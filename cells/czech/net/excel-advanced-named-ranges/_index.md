@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pokročilé operace s pojmenovanými oblastmi v Excelu
 
 ## Zavedení
@@ -46,11 +40,3 @@ Naučte se vytvořit sešit Excel v C# s pojmenovaným rozsahem a nastavením n�
 Naučte se, jak přiřadit název tabulce v Excelu a předejít konfliktům názvů pomocí Aspose.Cells pro .NET.
 ### [Jak přejmenovat název v Excelu v C# a vyhnout se konfliktům názvů tabulek](./how-to-rename-excel-name-in-c-and-avoid-table-name-conflicts/)
 Kompletní návod, jak v C# přejmenovat pojmenovaný rozsah v Excelu a zabránit konfliktům názvů tabulek pomocí Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

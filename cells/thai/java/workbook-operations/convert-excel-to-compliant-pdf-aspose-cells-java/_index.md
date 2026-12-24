@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แปลง Excel เป็น PDF ที่สอดคล้องโดยใช้ Aspose.Cells ใน Java
 
 ## การแนะนำ
@@ -197,11 +190,3 @@ pdfOptions.setCompliance(PdfCompliance.PDF_A_1_B);
 
 5. **ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับมาตรฐาน PDF/A ต่างๆ ได้จากที่ใด**
    - คุณสามารถสำรวจได้ [องค์กรมาตรฐานสากล (ISO)](https://www.iso.org/standards.html) เว็บไซต์สำหรับเอกสารรายละเอียดเกี่ยวกับระดับการปฏิบัติตาม PDF/A ต่าง ๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

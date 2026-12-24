@@ -46,10 +46,6 @@ title: วิธีฝังฟอนต์เมื่อแปลง Excel เ
 url: /th/java/excel-import-export/how-to-embed-fonts-when-converting-excel-to-html-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังฟอนต์เมื่อแปลง Excel เป็น HTML – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีฝังฟอนต์** เพื่อให้ HTML ที่ได้จาก Excel ดูเหมือนสเปรดชีตต้นฉบับหรือไม่? คุณไม่ได้เป็นคนเดียว เมื่อคุณแปลงไฟล์ Excel เป็น HTML พฤติกรรมเริ่มต้นมักจะละทิ้งฟอนต์ที่กำหนดเอง ทำให้หน้าเว็บของคุณดูเรียบและไม่ตรงกัน ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ Java คุณสามารถเก็บฟอนต์เหล่านั้นไว้ ทำให้ผลลัพธ์ HTML มีความแม่นยำระดับพิกเซล
@@ -204,8 +200,3 @@ import java.io.IOException;
 - [วิธีโหลดและสกัดฟอนต์จากไฟล์ Excel ด้วย Aspose.Cells Java: คู่มือฉบับสมบูรณ์](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [แปลง Excel เป็น HTML ด้วย Aspose.Cells Java: คู่มือขั้นตอนต่อขั้นตอน](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java: วิธีตั้งค่าการแสดงภาพสำหรับการแปลง HTML ของไฟล์ Excel](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

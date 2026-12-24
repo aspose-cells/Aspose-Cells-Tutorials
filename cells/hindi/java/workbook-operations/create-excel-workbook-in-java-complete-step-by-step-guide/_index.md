@@ -42,10 +42,6 @@ title: जावा में एक्सेल वर्कबुक बना
 url: /hi/java/workbook-operations/create-excel-workbook-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Excel वर्कबुक बनाएं – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **Excel वर्कबुक** को शून्य से जावा में बनाना पड़ा लेकिन शुरुआत नहीं पता थी? आप अकेले नहीं हैं। कई डेवलपर्स पहली बार “सेल वैल्यू आउटपुट” करने की आवश्यकता पर अटक जाते हैं, खासकर जब जटिल फ़ॉर्मूला लागू करना हो। इस ट्यूटोरियल में हम एक वास्तविक उदाहरण के माध्यम से दिखाएंगे कि कैसे **Excel फ़ॉर्मूला सेट** करें, **एरे को रेंज Excel में बदलें**, और अंत में शक्तिशाली `WRAPROWS` फ़ंक्शन का उपयोग करके **सेल वैल्यू आउटपुट** करें।
@@ -230,8 +226,3 @@ public class WrapDemo {
 - [Aspose.Cells Java के साथ Excel वर्कबुक बनाएं - पूर्ण गाइड](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
 - [Aspose.Cells for Java का उपयोग करके Excel में एक्टिव सेल सेट करने का पूरा गाइड](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose.Cells Java में वर्कबुक स्कोप के साथ नेम्ड रेंज इम्प्लीमेंट करने का गाइड](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

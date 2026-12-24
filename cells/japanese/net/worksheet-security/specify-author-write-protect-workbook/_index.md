@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用してワークブックの書き込み保護時に作成者を指定する
 
 ## 導入
@@ -85,12 +79,3 @@ Aspose.Cells は、開発者がプログラムによって Excel ファイルを
 はい、Aspose.Cells は、デスクトップ、Web、サービス指向プロジェクトなど、さまざまな .NET アプリケーションと互換性があります。
 ### Aspose.Cells に関する詳細なドキュメントはどこで入手できますか?
 包括的なドキュメントは以下から入手できます。 [Aspose.Cells リファレンス ガイド](https://reference。aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

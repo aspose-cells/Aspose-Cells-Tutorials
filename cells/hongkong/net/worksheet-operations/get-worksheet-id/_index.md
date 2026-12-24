@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 取得工作表的唯一ID
 
 ## 介紹
@@ -85,11 +79,3 @@ Aspose.Cells 是一個 .NET 函式庫，可讓開發人員無需 Microsoft Excel
 您可以使用各種 Excel 格式，包括 XLSX、XLS、CSV 等。
 ### Aspose.Cells 有免費試用版嗎？
 是的！您可以在購買許可證之前免費試用。查看免費試用版 [這裡](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

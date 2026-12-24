@@ -32,10 +32,6 @@ title: Προσθήκη προσαρμοσμένου μενού περιβάλλ
 url: /el/python/integration-and-interoperability/add-custom-context-menu-to-gridjs-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Προσαρμοσμένου Μενού Περιβάλλοντος στο GridJs – Πλήρης Οδηγός Python
 
 Έχετε αναρωτηθεί ποτέ πώς να **προσθέσετε προσαρμοσμένα στοιχεία μενού περιβάλλοντος** σε έναν πίνακα GridJs που τροφοδοτείται από ένα βιβλίο εργασίας Excel; Δεν είστε μόνοι. Σε πολλές εφαρμογές με μεγάλα δεδομένα χρειάζεστε αυτό το μενού δεξιού‑κλικ για να επιτρέψετε στους χρήστες να σηματοδοτούν γραμμές, να επισημαίνουν στοιχεία ως ελεγμένα ή να εκκινούν ενέργειες στο διακομιστή — χωρίς να αφήνουν το πλέγμα.
@@ -290,7 +286,6 @@ def index():
 def command(name):
 ```
 
-
 ## Τι Θα Μάθετε Στη Σειρά;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -298,8 +293,3 @@ def command(name):
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Add Custom XML Parts with ID to Workbook](/cells/english/net/workbook-operations/add-custom-xml-parts-with-id/)
 - [Aspose Cells Java Custom Load Filters Excel Export](/cells/hindi/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

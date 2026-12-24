@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép dữ liệu trong sổ làm việc bằng Aspose.Cells
 
 ## Giới thiệu
@@ -80,11 +74,3 @@ Chắc chắn rồi! Aspose.Cells hỗ trợ cả môi trường .NET Framework 
 Các `AddCopy` Phương pháp này giữ nguyên toàn bộ nội dung và định dạng, do đó trang tính bạn sao chép sẽ trông giống hệt như bản gốc.
 ### Tôi phải làm sao nếu muốn sao chép một trang tính sang một bảng tính khác?
 Bạn có thể sử dụng `Copy` phương pháp có tham chiếu đến một sổ làm việc khác, như `sheets.Add().Copy(wb.Worksheets["Sheet1"]);`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

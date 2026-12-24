@@ -23,10 +23,6 @@ title: Hoe XLSB opslaan – Aangepaste eigenschap toevoegen in C#
 url: /nl/net/document-properties/how-to-save-xlsb-add-custom-property-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe XLSB op te slaan – Aangepaste eigenschap toevoegen in C#
 
 Heb je je ooit afgevraagd **how to save xlsb** bestanden op te slaan terwijl je ook een stukje metadata erin verbergt? Misschien bouw je een rapportage‑engine die een verborgen ProjectId nodig heeft, of wil je gewoon werkbladen taggen voor downstream verwerking. **How to save xlsb** is geen rocket science, maar het combineren met een aangepaste eigenschap voegt een kleine wending toe die veel ontwikkelaars over het hoofd zien.
@@ -268,8 +264,3 @@ Vervolgens kun je verkennen:
 Voel je vrij om te experimenteren, de eigenschapsnamen aan te passen, of het binaire formaat te vervangen door XLSX als je bredere compatibiliteit nodig hebt. Heb je een lastig scenario? Laat een reactie achter, en we lossen het samen op. Veel plezier met coderen!  
 
 ![how to save xlsb example](
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

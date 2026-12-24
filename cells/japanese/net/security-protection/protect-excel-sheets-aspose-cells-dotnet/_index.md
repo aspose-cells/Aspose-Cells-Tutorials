@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells を使用して .NET でワークシート保護設定を実装する方法
 ## 導入
 スプレッドシート内の機密データを管理することは、意図しない変更や削除を防ぐために不可欠です。この包括的なガイドでは、スプレッドシートの使い方を説明します。 **Aspose.Cells .NET 版** Excel シートを効果的に保護し、特定のアクションを許可しながら、承認されたユーザーのみが変更できるようにします。
@@ -137,11 +130,3 @@ A5: 例外を適切に管理するために、ファイル操作の周囲に try
 - [無料トライアルアクセス](https://releases.aspose.com/cells/net/)
 - [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

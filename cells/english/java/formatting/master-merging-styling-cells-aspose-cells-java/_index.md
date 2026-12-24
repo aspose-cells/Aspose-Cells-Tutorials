@@ -12,13 +12,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Merge and Style Cells in Excel Using Aspose.Cells for Java: A Comprehensive Guide
 
 ## Introduction
@@ -177,12 +170,3 @@ In this guide, we've covered how to effectively merge and style cells using Aspo
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Embrace the power of Aspose.Cells for Java in your next Excel project and transform how you handle data with ease!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

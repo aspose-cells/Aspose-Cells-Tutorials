@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отображение рабочего листа
 
 ## Введение
@@ -80,11 +74,3 @@
 Узнайте, как разделить панели листа с помощью Aspose.Cells для .NET в пошаговом руководстве. Идеально подходит для улучшенного анализа данных и настройки представления.
 ### [Применить коэффициент масштабирования к рабочему листу](./apply-zoom-factor/)
 Узнайте, как настроить коэффициент масштабирования листов Excel с помощью Aspose.Cells для .NET. Пошаговое руководство для улучшения читаемости и представления данных.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

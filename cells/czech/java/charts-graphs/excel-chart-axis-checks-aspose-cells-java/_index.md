@@ -80,10 +80,6 @@ url: /cs/java/charts-graphs/excel-chart-axis-checks-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programaticky kontrolovat osy Excelu pomocí Aspose.Cells pro Java
 
 ### Úvod
@@ -271,12 +267,3 @@ A: Použijte `WorkbookSettings` pro povolení paměťově optimalizovaného nač
 - [Jak změnit popisky dat grafu a upravit grafy Excel pomocí Aspose.Cells pro Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Vytvořit Excel sešit v Javě s Aspose.Cells – tvorba sešitu a přizpůsobení grafu](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Analýza grafů Excel s Aspose.Cells Java](/cells/java/charts-graphs/excel-chart-analysis-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

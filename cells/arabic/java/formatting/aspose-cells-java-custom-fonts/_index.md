@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ إعدادات الخط المخصصة في تنسيق Aspose.Cells Java لـ Excel
 
 اكتشف كيفية دمج الخطوط المخصصة بسلاسة في مستندات Excel باستخدام Aspose.Cells لجافا. سيساعدك هذا الدليل على إعداد مصادر الخطوط وتكوينها بكفاءة، مما يضمن استخدام تطبيقاتك للخطوط الدقيقة المطلوبة.
@@ -195,12 +188,3 @@ FontConfigs.setFontSources(new FontSourceBase[] { sourceFolder, sourceFile, sour
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 بفضل هذا الدليل الشامل، أصبحتَ الآن جاهزًا لتطبيق إعدادات الخطوط المخصصة في Aspose.Cells لجافا بفعالية. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

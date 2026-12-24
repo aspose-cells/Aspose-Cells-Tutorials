@@ -23,10 +23,6 @@ title: Werkbladbereik exporteren in C# – Complete programmeergids
 url: /nl/net/excel-data-export-retrieval/export-worksheet-range-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkbladbereik exporteren in C# – Complete Programming Guide
 
 Heb je ooit **werkbladbereik moeten exporteren** maar was de standaardoutput niet wat je wilde? Je bent niet de enige—veel ontwikkelaars lopen tegen die muur aan wanneer ze een blok cellen naar een CSV‑ of JSON‑bestand proberen te halen. Het goede nieuws? Met een paar regels C# kun je niet alleen **excel‑bereik exporteren** maar ook **cel‑export aanpassen** zodat het past bij elk downstream‑formaat.
@@ -179,8 +175,3 @@ We hebben behandeld **hoe je werkbladbereik exporteert** met volledige controle 
 Volgende stappen? Vervang de haakjes‑wrapper door een JSON‑vriendelijk formaat, of experimenteer met conditionele logica die verborgen rijen overslaat. Je kunt ook onderzoeken hoe je direct naar een `MemoryStream` exporteert voor web‑API‑responses—geen tijdelijke bestanden nodig.
 
 Als je dit hebt gevolgd, heb je nu een solide, herbruikbaar patroon om elk werkbladbereik exact op de gewenste manier te exporteren. Veel programmeerplezier, en laat gerust een reactie achter als je ergens vastloopt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

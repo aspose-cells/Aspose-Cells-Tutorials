@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحميل مصنفات Excel والوصول إليها باستخدام Aspose.Cells لـ .NET: دليل شامل
 
 في عالمنا اليوم الذي يعتمد على البيانات، تُعدّ إدارة ملفات Excel ومعالجتها بكفاءة أمرًا بالغ الأهمية للشركات والمطورين على حد سواء. إذا كنت ترغب في أتمتة تحميل مصنفات Excel والوصول إليها في تطبيقات .NET، فسيرشدك هذا الدليل إلى كيفية استخدام **Aspose.Cells لـ .NET** لتحقيق ذلك. ستتعلم كيفية تحميل مصنف Excel من دليل، والوصول إلى أوراق العمل الخاصة به، واسترجاع معرفات فريدة.
@@ -161,11 +154,3 @@ Console.WriteLine("Unique Id: " + worksheet.UniqueId);
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل، ستكون على الطريق الصحيح لإتقان Aspose.Cells لـ .NET في مشاريع معالجة البيانات الخاصة بك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

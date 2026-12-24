@@ -56,10 +56,6 @@ title: Alternierende Zeilenfarben in Excel mit C# anwenden – Komplettanleitung
 url: /de/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wechselnde Zeilenfarben in Excel mit C# – Vollständige Anleitung
 
 Haben Sie schon einmal **wechselnde Zeilenfarben** anwenden müssen, wenn Sie eine C# `DataTable` nach Excel exportieren? Sie sind nicht allein – Entwickler fragen ständig, wie man diese Tabellen professionell aussehen lässt, ohne danach manuell in Excel herumzuwirbeln. Die gute Nachricht? Sie können das programmatisch in nur wenigen Codezeilen erledigen.
@@ -294,17 +290,10 @@ Nächste Schritte? Tauschen Sie die beiden Styles gegen ein individuelles Theme 
 
 Got a twist
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Apply Colors & Backgrounds in Excel using Aspose.Cells for .NET](/cells/english/net/formatting/colors-and-background/)
 - [Automate Excel Theme Colors Using Aspose.Cells .NET for Efficient Formatting](/cells/english/net/formatting/automate-excel-theme-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

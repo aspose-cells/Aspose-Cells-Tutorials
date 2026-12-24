@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Procesamiento de datos mediante funciones integradas en Excel
 
 ## Introducción
@@ -115,11 +109,3 @@ La documentación completa se puede encontrar [aquí](https://reference.aspose.c
 No, Aspose.Cells funciona independientemente de Microsoft Excel.
 ### ¿Cómo puedo respaldar una consulta sobre Aspose.Cells?
 Puedes publicar tus preguntas en el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

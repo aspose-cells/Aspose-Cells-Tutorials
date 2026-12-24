@@ -23,10 +23,6 @@ title: Aspose Cells Supprimer des lignes – Protéger la ligne d’en-tête dan
 url: /fr/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Delete Rows – Protéger la ligne d’en‑tête dans Excel
 
 Vous avez déjà essayé de **aspose cells delete rows** d’un tableau pour découvrir que l’en‑tête avait disparu ? C’est un piège courant lors de la manipulation programmatique des feuilles Excel. Dans ce guide, nous parcourrons une solution complète et exécutable qui **protège la ligne d’en‑tête**, vous montre comment **retrieve first table**, et supprime en toute sécurité les **delete Excel table rows** sans casser la structure.
@@ -274,8 +270,3 @@ Si vous avez trouvé ce tutoriel utile, donnez‑lui un pouce en l’air, partag
 ---
 
 ![Exemple de suppression de lignes Aspose Cells – En‑tête protégé](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

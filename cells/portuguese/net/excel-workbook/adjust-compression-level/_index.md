@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajustar nível de compressão
 
 ## Introdução
@@ -155,11 +149,3 @@ Aspose.Cells suporta vários níveis de compactação, que vão do Nível 1 (men
 
 ### Onde posso encontrar suporte para o Aspose.Cells?
 Você pode obter suporte e fazer perguntas sobre [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C# में Excel वर्कबुक बनाएं – चरण-�
 url: /hi/net/excel-workbook/create-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Excel वर्कबुक बनाएं – चरण‑दर‑चरण गाइड
 
 क्या आपको कभी रिपोर्टिंग टूल के लिए C# में **Excel वर्कबुक बनानी** पड़ी है, लेकिन शुरुआत नहीं पता थी? आप अकेले नहीं हैं—कई डेवलपर्स को पहली बार स्प्रेडशीट ऑटोमेट करने पर यही समस्या आती है। अच्छी बात यह है कि कुछ ही कोड लाइनों से आप एक वर्कबुक बना सकते हैं, संख्याओं की दिखावट नियंत्रित कर सकते हैं, सेल में वैल्यू लिख सकते हैं, और फ़ाइल को डिस्क पर सेव कर सकते हैं।  
@@ -196,8 +192,3 @@ Open the file in Excel to see the rounded value in A1.
 अगले कदम के लिए तैयार हैं? Aspose.Cells डिपेंडेंसी को EPPlus से बदलकर देखें कि API कैसे अलग है, या स्टाइलिंग (फ़ॉन्ट, रंग) के साथ प्रयोग करें ताकि जेनरेटेड स्प्रेडशीट्स प्रोडक्शन‑रेडी दिखें। **c# generate excel file** की दुनिया विशाल है, और आपने अभी पहला, सबसे महत्वपूर्ण कदम उठाया है।
 
 कोडिंग का आनंद लें, और आपकी स्प्रेडशीट्स हमेशा पूरी तरह से सटीक रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

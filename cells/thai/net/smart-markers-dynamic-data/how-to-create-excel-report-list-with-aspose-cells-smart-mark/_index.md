@@ -54,10 +54,6 @@ title: วิธีสร้างรายการรายงาน Excel ด
 url: /th/net/smart-markers-dynamic-data/how-to-create-excel-report-list-with-aspose-cells-smart-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างรายการรายงาน excel ด้วย Aspose.Cells smart markers
 
 หากคุณต้องการ **create excel report list** จากข้อมูลคำสั่งซื้อนำเข้าซ้อนกัน, บทเรียนนี้จะให้วิธีแก้ที่พร้อมใช้งาน คุณจะได้เห็นวิธี **export orders to excel** โดยใช้ Aspose.Cells smart markers ทำให้กระบวนการทั้งหมดเสร็จสิ้นด้วยการเรียกเมธอดเดียว
@@ -287,8 +283,3 @@ class Item
 - [สร้างอ็อบเจกต์รายการ Excel ด้วย Aspose.Cells .NET: คู่มือขั้นตอนต่อขั้นตอน](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [วิธีสร้างและจัดรูปแบบตาราง Excel ด้วย Aspose.Cells for .NET | คู่มือขั้นตอนต่อขั้นตอน](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
 - [วิธีส่งออกแถว Excel ที่มองเห็นได้ด้วย Aspose.Cells for .NET: คู่มือขั้นตอนต่อขั้นตอน](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

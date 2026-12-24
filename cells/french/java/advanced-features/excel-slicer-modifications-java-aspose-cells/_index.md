@@ -38,12 +38,6 @@ url: /fr/java/advanced-features/excel-slicer-modifications-java-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un segment à un tableau croisé dynamique dans Excel à l'aide d'Aspose.Cells pour Java
 
 ## Introduction
@@ -214,17 +208,8 @@ Prêt à mettre en œuvre ces techniques dans votre propre projet ? Essayez‑
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Maîtriser Aspose.Cells pour Java : charger et accéder efficacement aux tableaux croisés dynamiques dans Excel](/cells/java/data-analysis/aspose-cells-java-load-pivot-tables/)
 - [Enregistrer le fichier Excel Java & mettre à jour les segments avec Aspose.Cells](/cells/java/advanced-features/update-slicers-java-excel-aspose-cells/)
 - [Actualiser le segment Excel et le personnaliser avec Aspose.Cells pour Java](/cells/java/advanced-features/customize-slicers-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

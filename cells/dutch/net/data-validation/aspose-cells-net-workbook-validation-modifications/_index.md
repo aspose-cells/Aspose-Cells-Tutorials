@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Werkboekvalidatiewijzigingen in Excel onder de knie krijgen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -164,12 +157,3 @@ Ontdek meer met behulp van deze waardevolle bronnen:
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door Aspose.Cells voor .NET te gebruiken, kunt u naadloos Excel-bestandsmanipulatie en validatiebeheer binnen uw applicaties realiseren. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java ile Excel Hücre Doğrulamada Ustalaşma
 
 ## giriiş
@@ -211,11 +204,3 @@ Büyük Excel dosyalarıyla veya karmaşık doğrulama kurallarıyla çalışır
 - Aynı anda işlenen hücre sayısını sınırlayarak çalışma kitabının yüklenmesini ve işlenmesini optimize edin.
 - Doğrulama kurallarını yönetmek için verimli veri yapılarını kullanın.
 - Darboğazları belirlemek ve buna göre optimizasyon yapmak için uygulamanızı profilleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

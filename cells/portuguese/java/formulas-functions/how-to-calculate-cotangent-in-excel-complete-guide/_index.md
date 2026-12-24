@@ -66,10 +66,6 @@ title: Como Calcular a Cotangente no Excel – Guia Completo
 url: /pt/java/formulas-functions/how-to-calculate-cotangent-in-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Calcular a Cotangente no Excel – Guia Completo
 
 Já se perguntou **como calcular cotangente no Excel** sem precisar de uma calculadora científica? Você não está sozinho. Seja construindo um modelo financeiro, uma planilha de física ou simplesmente adorando brincar com trigonometria, dominar a função cotangente no Excel pode economizar muito tempo.
@@ -226,8 +222,6 @@ A função `MAP` (disponível em versões mais recentes do Excel) aplica `COT` a
 
 Abaixo está o **arquivo fonte completo** que você pode copiar‑colar no seu IDE. Sem dependências ocultas, tudo que você precisa está aqui.
 
-
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -235,8 +229,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como Usar a Função IF do Excel](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [Como Definir a Versão do Documento Excel Usando Aspose.Cells para Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
 - [Como Definir o Idioma em Arquivos Excel Usando Aspose.Cells .NET para Suporte Multilíngue](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

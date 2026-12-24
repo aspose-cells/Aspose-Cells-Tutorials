@@ -63,12 +63,6 @@ url: /hu/java/calculation-engine/aspose-cells-java-manual-calculation-mode/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az Aspose.Cells Java elsajátítása: képlet számítási mód beállítása manuálisan
 
 ## Bevezetés
@@ -216,17 +210,8 @@ A: Tekintse meg a hivatalos dokumentációt a [Aspose Documentation](https://ref
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Aspose.Cells Java: Custom Calculation Engine Guide](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
 - [Mastering Aspose.Cells Java: How to Interrupt Formula Calculation in Excel Workbooks](/cells/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [How to Implement Recursive Cell Calculation in Aspose.Cells Java for Enhanced Excel Automation](/cells/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

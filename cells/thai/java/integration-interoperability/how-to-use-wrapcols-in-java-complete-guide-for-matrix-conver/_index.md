@@ -28,10 +28,6 @@ title: วิธีใช้ WRAPCOLS ใน Java – คู่มือเต�
 url: /th/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-for-matrix-conver/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ WRAPCOLS ใน Java – คู่มือฉบับเต็มสำหรับการแปลงเมทริกซ์
 
 เคยสงสัย **วิธีใช้ WRAPCOLS** เมื่อต้องการแปลงรายการค่าที่เป็นแถวเดียวให้เป็นตารางที่เรียบร้อยหรือไม่? บางทีคุณอาจลองเขียนสูตรด้วยตนเองแล้วเจอข้อผิดพลาด “#VALUE!” ที่น่ากลัว ในบทแนะนำนี้เราจะพาคุณผ่านขั้นตอนทั้งหมดเพื่อเขียนสูตรลงในเซลล์, บังคับให้สูตรคำนวณ, และสุดท้ายอ่านผลลัพธ์เป็นสตริงกลับมา – ทั้งหมดโดยใช้ Aspose.Cells for Java
@@ -193,8 +189,3 @@ Happy coding, and may your matrices always spill exactly where you expect them t
 - [How to Convert Excel Cell Names to Indices Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [How to Select Cell Ranges in Excel Using Aspose.Cells for Java (2023 Guide)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Datei schützen
 
 ## Einführung
@@ -45,8 +39,6 @@ Eine der besten Möglichkeiten, eine Technologie zu verstehen, besteht darin, si
 
 Zusammenfassend lässt sich sagen, dass die Welt von Aspose.Cells für .NET reichhaltig und vielfältig ist und zahlreiche Möglichkeiten zur Verbesserung Ihrer Excel-bezogenen Aufgaben bietet. Mit unseren umfassenden Tutorials finden Sie alles, was Sie brauchen, um Ihre Fähigkeiten zu verbessern, Prozesse zu automatisieren und Datensicherheit zu gewährleisten. Worauf warten Sie also noch? Tauchen Sie ein in unsere Ressourcen, erkunden Sie jedes Tutorial und verändern Sie noch heute Ihre Arbeitsweise mit Excel! Wenn Sie neugierig geworden sind, vergessen Sie nicht, [mehr lesen](./protect-excel-worksheet/) über bestimmte Funktionen, um Ihr Wissen weiter zu vertiefen.
 
-
-
 ## Anleitungen 
 | Titel | Beschreibung |
 | --- | --- |
@@ -59,11 +51,3 @@ Zusammenfassend lässt sich sagen, dass die Welt von Aspose.Cells für .NET reic
 | [Schützen Sie bestimmte Zellen in einem Excel-Arbeitsblatt](./protect-specific-cells-in-a-excel-worksheet/) | Erfahren Sie in diesem Schritt-für-Schritt-Tutorial, wie Sie mit Aspose.Cells für .NET bestimmte Zellen in einem Excel-Arbeitsblatt schützen. |  
 | [Bestimmte Spalte im Excel-Arbeitsblatt schützen](./protect-specific-column-in-excel-worksheet/) | Erfahren Sie, wie Sie mit Aspose.Cells für .NET bestimmte Spalten in Excel effektiv schützen und so sicherstellen, dass Ihre Daten sicher und unveränderlich bleiben. |  
 | [Bestimmte Zeile im Excel-Arbeitsblatt schützen](./protect-specific-row-in-excel-worksheet/) | Erfahren Sie, wie Sie mit Aspose.Cells für .NET bestimmte Zeilen in Excel-Arbeitsblättern schützen. Eine Schritt-für-Schritt-Anleitung speziell für Entwickler. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

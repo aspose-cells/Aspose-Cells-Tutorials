@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 將 Access 資料庫與 Excel 集成
 
 ## 介紹
@@ -199,12 +192,3 @@ wd.Workbook.Save(outputDir + "output.xlsx");
 
 - **文件**： [Aspose.Cells .NET文檔](https://reference.aspose.com/cells/net/)
 - **下載**： [Aspose.Cells 發布](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

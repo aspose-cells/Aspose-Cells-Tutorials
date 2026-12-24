@@ -64,10 +64,6 @@ url: /cs/java/advanced-features/excel-external-links-aspose-cells-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak aktualizovat externí odkazy v Excelu pomocí Aspose.Cells pro Java
 
 ## Úvod
@@ -234,11 +230,3 @@ Odpověď: Zavolejte `setAbsolutePath()` s správnou základní cestou, aby se v
 - [Jak najít skryté externí odkazy v sešitech Excel pomocí Aspose.Cells pro Java](/cells/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-java/)
 - [Úprava datových připojení v Excelu pomocí Aspose.Cells pro Java – krok za krokem](/cells/java/advanced-features/master-excel-data-connections-aspose-cells-java/)
 - [Jak aktualizovat zdroj kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: komplexní průvodce](/cells/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

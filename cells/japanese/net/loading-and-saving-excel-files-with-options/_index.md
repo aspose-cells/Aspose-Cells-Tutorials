@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # オプション付きExcelファイルの読み込みと保存
 
 ## 導入
@@ -36,11 +30,3 @@ Aspose.Cells for .NET を使用して、HTML を Excel に読み込む際に列�
 Aspose.Cells for .NET を使用して、C# で新しいワークブックを作成し、日本のカレンダーを適用して Excel を読み込む方法を学びます。
 ### [Excel ファイルを読む C# – Excel ワークブックを効率的にロードする方法](./read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 Aspose.Cells for .NET を使用して、Excel ワークブックを効率的に読み込む方法を学びます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

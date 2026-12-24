@@ -5,13 +5,6 @@ weight: 15
 url: "/net/headers-footers/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Headers & Footers in Aspose.Cells for .NET
 
 Professional Excel documents require meticulous attention to page layout and print settings. Aspose.Cells for .NET provides powerful capabilities to programmatically configure headers, footers, margins, and other page setup options that enhance document presentation. These tutorials guide you through implementing comprehensive page layout solutions that ensure your spreadsheets look polished whether viewed on screen or in print.
@@ -19,7 +12,6 @@ Professional Excel documents require meticulous attention to page layout and pri
 You'll learn techniques for creating custom headers and footers with text, images, and dynamic fields, adjusting page margins for optimal content display, setting print areas to focus on relevant data, configuring paper sizes for various output requirements, and controlling page breaks for logical content separation. These page setup features are essential for generating professional reports, official documents, and printable spreadsheets that maintain consistent appearance across different viewing environments.
 
 Whether you need to create corporate reports with branded headers, prepare financial statements with consistent page layouts, or generate data exports with proper print settings, these tutorials provide the practical guidance needed to master Excel's page setup capabilities programmatically with Aspose.Cells for .NET.
-
 
 ## Headers & Footers Tutorials
 
@@ -109,13 +101,3 @@ Learn how to specify job names when printing Excel files with Aspose.Cells for .
 
 ### [How to Set Paper Size in .NET Excel Using Aspose.Cells for Accurate Printing](./tutorial-set-paper-size-net-excel-aspose-cells)
 Learn how to adjust paper size settings in .NET Excel documents with Aspose.Cells, ensuring precise print formats like A4 or Letter.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Implement Aspose.Cells .NET for Creating and Managing Excel Workbooks
 
 In today’s data-driven world, managing spreadsheets efficiently is crucial for businesses and developers alike. Whether you’re automating reports or integrating data into applications, creating and manipulating Excel files programmatically can save time and reduce errors. This tutorial will guide you through using Aspose.Cells for .NET to create workbooks and add hyperlinks to cells. By the end of this article, you’ll be equipped with the knowledge needed to streamline your Excel tasks in a .NET environment.
@@ -197,11 +190,3 @@ This tutorial covered essential techniques for creating and managing Excel workb
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 By using these resources, you can further explore the capabilities of Aspose.Cells and enhance your .NET applications with powerful Excel automation features.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

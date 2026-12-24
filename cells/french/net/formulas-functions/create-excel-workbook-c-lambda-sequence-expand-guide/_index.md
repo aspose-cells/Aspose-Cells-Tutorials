@@ -24,10 +24,6 @@ title: Créer un classeur Excel en C# – Guide Lambda, SEQUENCE et EXPAND
 url: /fr/net/formulas-functions/create-excel-workbook-c-lambda-sequence-expand-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel C# – Guide Lambda, SEQUENCE & EXPAND
 
 Vous avez déjà eu besoin de **créer un classeur Excel C#** pour un rapport automatisé, mais vous ne saviez pas quelles appels d’API utiliser ? Vous n’êtes pas seul — de nombreux développeurs rencontrent le même obstacle lorsqu’ils s’initient à la génération programmatique d’Excel. Dans ce guide, vous verrez un exemple complet et exécutable qui couvre tout, de la nouvelle **fonction SEQUENCE Excel** à la puissante **fonction LAMBDA Excel**, en passant par la façon d’**étendre les résultats de tableau Excel**.  
@@ -206,8 +202,3 @@ Et lorsque vous ouvrez *NewFunctions.xlsx*, vous verrez les mêmes nombres dispo
 
 - **Enregistrer dans un flux au lieu d’un fichier ?**  
   `work
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة شكل بيضاوي إلى ورقة العمل في Excel
 
 ## مقدمة
@@ -118,11 +112,3 @@ excelbook.Save(dataDir + "book1.out.xls");
 نعم، يمكنك تغيير لون خط البيضاوي باستخدام `Line.Color` ملكية.
 ### هل من الضروري الحصول على ترخيص لـ Aspose.Cells؟
 على الرغم من أنه يمكنك تجربة Aspose.Cells من خلال إصدار تجريبي مجاني، إلا أنك ستحتاج إلى [رخصة](https://purchase.aspose.com/buy) للاستخدام طويل الأمد أو للوصول إلى الميزات المتقدمة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

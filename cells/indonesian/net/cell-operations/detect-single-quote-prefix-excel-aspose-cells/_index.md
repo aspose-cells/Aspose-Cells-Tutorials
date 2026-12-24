@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mendeteksi Awalan Kutipan Tunggal di Sel Excel dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -146,11 +139,3 @@ Anda kini telah mempelajari cara mendeteksi nilai sel dengan awalan tanda kutip 
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertieren eines Arbeitsblatts in SVG in .NET
 
 ## Einführung
@@ -133,11 +127,3 @@ Ja, Aspose.Cells benötigt eine Lizenz für den produktiven Einsatz. Sie können
 
 ### Kann ich die SVG-Ausgabe anpassen?
 Ja, Sie können die `ImageOrPrintOptions` um verschiedene Aspekte der SVG-Ausgabe anzupassen, beispielsweise Auflösung und Skalierung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

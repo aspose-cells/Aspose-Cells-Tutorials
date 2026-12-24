@@ -7,10 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ιδιότητες εγγράφου
 
 ## Εισαγωγή
@@ -40,22 +36,8 @@
 ### [Πώς να προσθέσετε προσαρμοσμένες ιδιότητες σε ένα βιβλίο εργασίας Excel](./how-to-add-custom-properties-to-an-excel-workbook/)
 Μάθετε πώς να προσθέσετε προσαρμοσμένες ιδιότητες σε ένα βιβλίο εργασίας Excel χρησιμοποιώντας Aspose.Cells για .NET.
 
-
-
-
-
-
-
-
 ### [Πώς να αποθηκεύσετε XLSB – Προσθήκη προσαρμοσμένης ιδιότητας σε C#](./how-to-save-xlsb-add-custom-property-in-c/)
 Μάθετε πώς να αποθηκεύσετε αρχεία XLSB προσθέτοντας προσαρμοσμένη ιδιότητα χρησιμοποιώντας Aspose.Cells για .NET σε C#.
-
-
-
-
-
-
-
 
 ### [Πώς να αποθηκεύσετε XLSB με προσαρμοσμένη ιδιότητα – Οδηγός βήμα προς βήμα C#](./how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
 Μάθετε πώς να αποθηκεύσετε ένα αρχείο XLSB με προσαρμοσμένη ιδιότητα χρησιμοποιώντας το Aspose.Cells για .NET σε C#.
@@ -71,10 +53,3 @@
 Μάθετε πώς να αποθηκεύσετε αρχεία XLSB και να προσθέσετε προσαρμοσμένες ιδιότητες εγγράφου χρησιμοποιώντας Aspose.Cells για .NET σε C#.
 ### [Πώς να διαχειριστείτε προσαρμοσμένες ιδιότητες Excel σε C# – οδηγός βήμα‑βήμα](./how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/)
 Μάθετε πώς να δημιουργείτε, διαβάζετε και ενημερώνετε προσαρμοσμένες ιδιότητες Excel με Aspose.Cells για .NET σε C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าพื้นที่แผนภูมิ
 
 ## การแนะนำ
@@ -183,11 +177,3 @@ Aspose.Cells คือไลบรารี .NET สำหรับการจ�
 
 ### ฉันสามารถซื้อใบอนุญาตได้อย่างไร?
 คุณสามารถซื้อใบอนุญาตโดยตรงจากเว็บไซต์ Aspose [ที่นี่](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

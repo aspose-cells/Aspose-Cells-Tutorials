@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 .NET에서 TSV 파일을 여는 방법: 포괄적인 가이드
 
 ## 소개
@@ -142,12 +135,3 @@ Aspose.Cells for .NET을 사용하여 TSV 파일을 열고 관리하는 방법�
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/) 
 
 Aspose.Cells for .NET을 사용하여 효율적인 데이터 관리의 세계로 뛰어들어 프로젝트의 새로운 가능성을 열어보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

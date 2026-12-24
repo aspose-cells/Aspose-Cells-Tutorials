@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Charger uniquement les feuilles visibles à partir d'un fichier Excel
 
 ## Introduction
@@ -111,12 +105,3 @@ Oui, tu peux [télécharger un essai gratuit](https://releases.aspose.com/) pour
 Le [documentation](https://reference.aspose.com/cells/net/) fournit des informations complètes sur toutes les fonctionnalités.
 ### Comment acheter Aspose.Cells ?
 Vous pouvez facilement [acheter Aspose.Cells](https://purchase.aspose.com/buy) depuis leur page d'achat.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

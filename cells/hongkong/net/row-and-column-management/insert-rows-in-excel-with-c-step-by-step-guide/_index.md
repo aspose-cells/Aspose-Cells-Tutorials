@@ -20,10 +20,6 @@ title: 使用 C# 在 Excel 中插入列 – 逐步指南
 url: /zh-hant/net/row-and-column-management/insert-rows-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用 C# 插入行 – 步驟指南
 
 有沒有曾經需要**在 Excel 中插入行**，卻不知從何下手？你並不孤單——大多數開發者在首次自動化試算表時都會遇到這個問題。好消息是，只要幾行 C# 程式碼，就能在任意位置插入行、批量插入行，甚至一次性新增 500 行而不會影響效能。
@@ -195,8 +191,3 @@ Aspose.Cells 會自動擴展工作表以容納插入。對於其他函式庫，�
 如果你對相關主題感興趣，可參考**如何插入欄位**、**透過程式碼套用條件格式**或**將 Excel 資料匯出為 JSON**的教學。每個主題皆建立在你剛掌握的相同原則上。
 
 祝開發順利，願你的試算表保持整潔！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

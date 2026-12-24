@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 통합 문서를 만들고 XML 맵을 추가하는 방법
 
 ## 소개
@@ -185,11 +178,3 @@ XML 맵을 Excel 통합 문서에 통합하면 다음과 같은 다양한 실제
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이러한 리소스를 활용하면 Aspose.Cells의 기능을 더욱 자세히 살펴보고 .NET 애플리케이션에서 데이터 관리 역량을 향상시킬 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

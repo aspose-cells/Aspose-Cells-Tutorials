@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validasi Data Bersyarat
-
 
 ## Pengantar Aspose.Cells untuk Java
 
@@ -114,11 +107,3 @@ Tentu saja! Anda dapat menyesuaikan pesan kesalahan, judul, dan tampilan peringa
 ### Apakah ada batasan pada validasi data bersyarat di Aspose.Cells untuk Java?
 
 Meskipun Aspose.Cells untuk Java menyediakan fitur validasi data yang kuat, penting untuk meninjau dokumentasi untuk mengetahui batasan atau pertimbangan khusus saat menerapkan aturan validasi yang rumit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

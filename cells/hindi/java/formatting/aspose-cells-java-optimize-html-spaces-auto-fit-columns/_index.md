@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel में HTML स्पेसेस और ऑटो-फिट कॉलम को अनुकूलित करें
 
 ## परिचय
@@ -203,11 +196,3 @@ Aspose.Cells का उपयोग करते समय, प्रदर्�
 ## संसाधन
 - [Aspose.Cells जावा दस्तावेज़ीकरण](https://reference.aspose.com/cells/java/)
 - [Java के लिए Aspose.Cells डाउनलोड करें](https://downloads.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

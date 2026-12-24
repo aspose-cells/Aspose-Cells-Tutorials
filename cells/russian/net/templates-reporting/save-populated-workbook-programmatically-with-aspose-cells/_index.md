@@ -50,10 +50,6 @@ title: Сохранить заполненную рабочую книгу пр�
 url: /ru/net/templates-reporting/save-populated-workbook-programmatically-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить заполненную книгу программно – Полное руководство по C#
 
 Когда‑нибудь задавались вопросом, как **сохранить заполненную книгу программно** без ручного открытия Excel? Вы не одиноки — многие разработчики нуждаются в надёжном способе **генерировать Excel‑отчёт из шаблона** для счетов, панелей мониторинга или журналов аудита.  
@@ -273,8 +269,3 @@ namespace ExcelReportDemo
 - [Как создать и сохранить книгу Excel в формате ODS с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Создать и сохранить книгу Excel в PDF в ASP.NET с использованием Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Сохранить книгу Excel в PDF с пользовательскими шрифтами, используя Aspose.Cells для .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

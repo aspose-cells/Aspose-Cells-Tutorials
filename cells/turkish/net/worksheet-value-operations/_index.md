@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfası Değer İşlemleri
 
 ## giriiş
@@ -48,11 +42,3 @@ Bu ayrıntılı, adım adım eğitimde Aspose.Cells for .NET kullanarak Excel ç
 Bu adım adım eğitimle Aspose.Cells for .NET kullanarak Excel çalışma kitaplarındaki çalışma sayfalarını taşımayı öğrenin. Excel dosya yönetiminizi geliştirin.
 ### [Aspose.Cells'i kullanarak Çalışma Sayfasından Belirli Sayfa Sonunu Kaldırın](./remove-specific-page-break/)
 Bu ayrıntılı adım adım kılavuzla Aspose.Cells for .NET'i kullanarak Excel çalışma sayfalarındaki belirli sayfa sonlarını kaldırmayı öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Yorum Ekle Excel – C#'ta Akıllı İşaretçilerle Excel Şablonunu Nas
 url: /tr/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'e Yorum Ekle – C# ile Excel Şablonunu Doldurmanın Tam Kılavuzu
 
 Acilen **add comment Excel** dosyalarına ihtiyaç duyup, önceden tasarlanmış bir çalışma sayfasına özel metin eklemenin nasıl yapılacağından emin olmadınız mı? Tek başınıza değilsiniz. Birçok raporlama veya QA iş akışında en basit çözüm, Excel'i manuel olarak açmadan bir hücreye yorum eklemektir.  
@@ -214,8 +210,3 @@ Aspose Cells’ın Smart Marker motorunu kullanarak **add comment Excel** dosy
 Sırada ne var? Birden fazla işaretleyiciyi—yorumlar, hücre değerleri, görseller—tek bir şablonda zincirleyin ya da bu rutini günlük QA raporları üreten bir arka plan servisine entegre edin. Model ölçeklenebilir ve aynı prensipler, çalışma kitabınız ne kadar karmaşık olursa olsun geçerlidir.
 
 Burada ele alınmayan bir senaryonuz mu var? Bir yorum bırakın, birlikte inceleyelim. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

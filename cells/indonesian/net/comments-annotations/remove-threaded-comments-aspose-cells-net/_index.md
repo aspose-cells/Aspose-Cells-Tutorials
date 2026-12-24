@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menghapus Komentar Berulir dari Buku Kerja Excel Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -181,11 +174,3 @@ Siap untuk mencobanya? Terapkan solusinya dalam proyek Anda dan lihat bagaimana 
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda untuk menguasai manipulasi file Excel dengan Aspose.Cells untuk .NET dan tingkatkan produktivitas Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

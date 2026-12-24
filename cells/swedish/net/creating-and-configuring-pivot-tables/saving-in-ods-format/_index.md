@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara pivottabell i ODS-format programmatiskt i .NET
 
 ## Introduktion
@@ -133,11 +127,3 @@ Den stöder många format, inklusive XLSX, XLS, ODS, PDF och många andra.
 Du kan hitta hjälp på [Aspose Supportforum](https://forum.aspose.com/c/cells/9).
 ### Finns det en tillfällig licens tillgänglig?
 Ja, du kan ansöka om en tillfällig licens via Asposes webbplats [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

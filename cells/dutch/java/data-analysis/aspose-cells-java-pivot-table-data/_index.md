@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells voor Java onder de knie krijgen: toegang tot draaitabelgegevens in Excel-bestanden
 
 ## Invoering
@@ -180,11 +173,3 @@ Ontdek meer door je te verdiepen in de extra functies en mogelijkheden van Aspos
 - [Gratis proefversie en tijdelijke licentie](https://releases.aspose.com/cells/java/)
 
 Duik dieper in Aspose.Cells, breid uw Java-vaardigheden uit en verander de manier waarop u met Excel-gegevens omgaat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

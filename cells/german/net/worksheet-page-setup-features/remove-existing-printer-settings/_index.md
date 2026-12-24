@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Entfernen vorhandener Druckereinstellungen aus Arbeitsblättern
 
 ## Einführung
@@ -114,11 +108,3 @@ Ja! Wie im Tutorial gezeigt, können Sie jedes Arbeitsblatt durchlaufen, um die 
 Nein, das Entfernen der Druckereinstellungen wirkt sich nicht auf die tatsächlichen Daten in Ihren Arbeitsblättern aus.
 ### Wo finde ich Hilfe zu Aspose.Cells?
 Community-Support und Ressourcen finden Sie unter [Aspose-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

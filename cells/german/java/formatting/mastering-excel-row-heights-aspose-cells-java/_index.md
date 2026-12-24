@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So legen Sie Excel-Zeilenhöhen mit Aspose.Cells für Java fest
 
 ## Einführung
@@ -160,11 +153,3 @@ Experimentieren Sie mit weiteren Aspose.Cells-Funktionen, um Ihre Tabellenkalkul
 - **Kostenlose Testversion**: [Kostenlose Version testen](https://releases.aspose.com/cells/java/)
 - **Temporäre Lizenz**: [Beantragung einer temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

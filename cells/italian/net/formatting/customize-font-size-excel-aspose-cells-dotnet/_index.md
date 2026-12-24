@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come personalizzare la dimensione del carattere nelle celle di Excel utilizzando Aspose.Cells .NET | Guida completa
 ## Introduzione
 Desideri migliorare la leggibilità e l'aspetto visivo dei tuoi file Excel personalizzando le dimensioni dei caratteri a livello di codice? Che tu sia uno sviluppatore o un professionista del settore office, imparare a impostare dimensioni specifiche dei caratteri nelle celle di Excel utilizzando Aspose.Cells per .NET può semplificare il tuo flusso di lavoro. Questo tutorial affronta la sfida comune di gestire l'estetica dei documenti direttamente tramite codice. 
@@ -131,11 +124,3 @@ Pronti ad approfondire? Provate a implementare queste soluzioni nei vostri proge
 - [Informazioni sulla licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 Seguendo questa guida, sarai pronto a migliorare i tuoi file Excel con Aspose.Cells per .NET in modo efficiente ed efficace. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 读取图表轴标签
 
 ## 介绍
@@ -164,11 +157,3 @@ Aspose.Cells 提供丰富的功能。以下是一些实际应用：
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 立即踏上 Aspose.Cells 之旅，释放 .NET 中 Excel 文件操作的潜力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

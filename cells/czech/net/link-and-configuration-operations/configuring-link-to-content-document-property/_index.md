@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurace vlastnosti odkazu na obsah dokumentu v .NET
 
 ## Zavedení
@@ -152,11 +146,3 @@ Ano, ale bezplatná verze má omezení. Můžete získat [dočasná licence](htt
 
 ### Mohu tuto funkci použít s jinými formáty dokumentů, jako je CSV?
 Ne, tato funkce je určena konkrétně pro soubory aplikace Excel, protože soubory CSV nepodporují vlastní vlastnosti dokumentů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

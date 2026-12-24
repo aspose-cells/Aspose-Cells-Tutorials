@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrahera och spara OLE-objekt från Excel med hjälp av Aspose.Cells Java: En komplett guide
 
 ## Introduktion
@@ -196,11 +189,3 @@ Genom att följa den här guiden kan du effektivt extrahera och spara OLE-objekt
 - [Gratis nedladdningar av provversioner](https://releases.aspose.com/cells/java/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Forum för samhällsstöd](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

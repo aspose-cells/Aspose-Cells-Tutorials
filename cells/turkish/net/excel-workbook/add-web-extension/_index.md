@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Web Uzantısı Ekle
 
 ## giriiş
@@ -152,11 +146,3 @@ Aspose.Cells öncelikli olarak .NET uygulamalarına yöneliktir ancak Java ve di
 
 ### Aspose.Cells için desteği nereden bulabilirim?
 Herhangi bir sorunla karşılaşırsanız veya sorularınız varsa, şu adresi ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET におけるピボットテーブルデータの表示形式ランキング
 
 ## 導入
@@ -107,11 +101,3 @@ Aspose.Cellsは無料トライアルを提供していますが、フル機能�
 包括的な [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/net/) 詳細なガイダンスと API リファレンスについては、こちらをご覧ください。
 ### 問題が発生した場合はどうすればよいですか?
 何か問題がございましたら、お気軽にコミュニティに連絡してサポートを受けてください。 [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

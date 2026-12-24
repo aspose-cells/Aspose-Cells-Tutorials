@@ -64,10 +64,6 @@ title: Establecer formato de fecha en Excel con C# – Guía completa de formato
 url: /es/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer formato de fecha en Excel con C# – Guía completa de formato de importación
 
 ¿Alguna vez necesitaste **establecer el formato de fecha** en una hoja de Excel generada desde código C#, pero también querías que la columna tuviera un fondo o color de texto personalizado? No eres el único. En muchos escenarios de generación de informes extraes un `DataTable` de una base de datos, lo insertas en una hoja de cálculo y luego te apresuras a que las fechas se vean bien y las columnas resalten con los colores correctos.  
@@ -269,14 +265,8 @@ Luego ajusta el estilo para que muestre un formato personalizado que muestre “
 
 ## ¿Qué deberías aprender a continuación?
 
-
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Establecer color de fuente en celdas de Excel usando Aspose.Cells para .NET](/cells/english/net/formatting/setting-font-color/)
 - [Establecer color de fuente en Excel .NET con Aspose.Cells](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
 - [Establecer anchura de columnas de Excel en píxeles usando Aspose.Cells para .NET | Guía paso a paso](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

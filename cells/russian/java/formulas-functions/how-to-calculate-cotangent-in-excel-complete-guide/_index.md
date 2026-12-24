@@ -66,10 +66,6 @@ title: Как вычислить котангенс в Excel – Полное р
 url: /ru/java/formulas-functions/how-to-calculate-cotangent-in-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вычислить котангенс в Excel – Полное руководство
 
 Когда‑нибудь задумывались **how to calculate cotangent in Excel** без использования научного калькулятора? Вы не одиноки. Независимо от того, создаёте ли вы финансовую модель, физический лист или просто любите играть с тригонометрией, освоение функции котангенса в Excel может сэкономить кучу времени.
@@ -226,8 +222,6 @@ cells.get("C1").setFormula("=COT(RADIANS(30))"); // cot(30°) ≈ 1.732
 
 Ниже представлен **entire source file**, который можно скопировать и вставить в IDE. Нет скрытых зависимостей, всё, что нужно, уже здесь.
 
-
-
 ## Что изучать дальше?
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы вы могли освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
@@ -235,8 +229,3 @@ cells.get("C1").setFormula("=COT(RADIANS(30))"); // cot(30°) ≈ 1.732
 - [How to Use Excel IF Function](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
 - [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

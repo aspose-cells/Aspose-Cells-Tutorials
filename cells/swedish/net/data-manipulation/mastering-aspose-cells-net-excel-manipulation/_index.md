@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konfiguration av huvudkatalog och Excel-manipulation i .NET med Aspose.Cells
 
 ## Introduktion
@@ -173,12 +166,3 @@ Redo att komma igång? Dyk ner i världen av automatiserad filhantering med Aspo
 - **Gratis provperiod**: [Starta din gratis provperiod](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens**: [Begär här](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose-stöd](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

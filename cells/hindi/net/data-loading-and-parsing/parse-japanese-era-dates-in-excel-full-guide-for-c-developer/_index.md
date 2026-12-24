@@ -23,10 +23,6 @@ title: एक्सेल में जापानी युग तिथिय
 url: /hi/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जापानी युग तिथियों को पार्स करें – पूर्ण C# ट्यूटोरियल
 
 क्या आपको कभी Excel शीट से **जापानी युग तिथियों** को पार्स करने की जरूरत पड़ी है और आश्चर्य हुआ है कि मान अजीब संख्याओं में क्यों बदल रहे हैं? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है जब डिफ़ॉल्ट `DateTime` पार्सर जापानी कैलेंडर में उपयोग किए जाने वाले “Reiwa 1/04/01” शैली को पहचानता नहीं है।  
@@ -239,8 +235,3 @@ Workbook saved as japan_dates_converted.xlsx
 इसे आज़माएँ, विकल्पों को समायोजित करें, और लाइब्रेरी को भारी काम करने दें। कोडिंग का आनंद लें!  
 
 ![Screenshot of parsed Japanese era dates in a console window – parse japanese era dates example](/images/parse-japanese-era-dates.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

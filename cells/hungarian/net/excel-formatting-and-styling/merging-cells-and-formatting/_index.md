@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellák egyesítése és formázása Excelben
 
 ## Bevezetés
@@ -95,11 +89,3 @@ Igen! Ingyenes próbaverziót kaphatsz innen: [itt](https://releases.aspose.com/
 Támogatást találhatsz az Aspose-on [támogató fórum](https://forum.aspose.com/c/cells/9).
 ### Van ideiglenes licenc az Aspose.Cells-hez?
 Igen, szerezhet ideiglenes jogosítványt [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # स्केलेबल कॉलम के साथ Excel को HTML में अनुकूलित करने के लिए Aspose.Cells .NET को कैसे लागू करें
 
 ## परिचय
@@ -178,11 +171,3 @@ Aspose.Cells के साथ काम करते समय .NET मेमो
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 आज ही .NET के लिए Aspose.Cells के साथ अपनी यात्रा शुरू करें और Excel फ़ाइल प्रबंधन में शक्तिशाली क्षमताओं को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

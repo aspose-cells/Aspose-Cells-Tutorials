@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ẩn hoặc Hiển thị Tab trong Bảng tính bằng Aspose.Cells
 
 ## Giới thiệu
@@ -129,11 +123,3 @@ Chắc chắn rồi! Bạn có thể truy cập một [dùng thử miễn phí](
 
 ### Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?
 Bạn có thể tìm kiếm sự trợ giúp từ diễn đàn hỗ trợ chuyên dụng được tìm thấy [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbetsbladsvärdeoperationer
 
 ## Introduktion
@@ -48,11 +42,3 @@ Lär dig hur du kopierar kalkylblad mellan Excel-arbetsböcker med Aspose.Cells 
 Lär dig flytta kalkylblad i Excel-arbetsböcker med Aspose.Cells för .NET med den här steg-för-steg-handledningen. Förbättra din Excel-filhantering.
 ### [Ta bort specifik sidbrytning från kalkylblad med hjälp av Aspose.Cells](./remove-specific-page-break/)
 Lär dig ta bort specifika sidbrytningar i Excel-kalkylblad med hjälp av Aspose.Cells för .NET med den här detaljerade steg-för-steg-guiden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

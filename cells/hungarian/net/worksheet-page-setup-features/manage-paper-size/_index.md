@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A munkalap papírméretének kezelése
 
 ## Bevezetés
@@ -82,12 +76,3 @@ Csak cserélje ki `.Save(dataDir + "ManagePaperSize_out.xls")` -vel `.Save(dataD
 Igen, az Aspose.Cells számos beállítást lehetővé tesz, például a tájolást, a méretezést, a margókat és a fejléceket/lábléceket. `worksheet.PageSetup`.
 ### Hogyan szerezhetek ingyenes próbaverziót az Aspose.Cells-ből?
 Ingyenes próbaverziót tölthet le a következő címről: [Aspose.Cells letöltési oldal](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Aspose.Cells를 사용하여 Java에서 범위 복사하는 방법
 url: /ko/java/range-management/how-to-copy-range-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.Cells를 사용하여 범위 복사하는 방법
 
 Java에서 **범위 복사 방법**이 필요하다면, Aspose.Cells가 작업을 간단하게 해줍니다. 일반 셀 블록을 이동하든 전체 기능을 갖춘 피벗 테이블을 이동하든, 라이브러리는 복사 작업을 수행하면서 수식, 스타일 및 피벗 캐시를 그대로 유지합니다. 이 가이드에서는 **피벗 테이블 복사**, **피벗 테이블 복제**, 그리고 전체 서식이 포함된 새 워크북으로 **피벗 테이블 내보내기** 방법을 배웁니다.
@@ -270,8 +266,3 @@ public class CopyRangeDemo {
 - [Aspose.Cells for Java를 사용하여 Excel 피벗 테이블 소스 업데이트 방법: 종합 가이드](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Aspose.Cells를 이용한 Java 피벗 테이블 로딩 최적화 – 종합 가이드](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
 - [C#에서 피벗 테이블 복사 방법 – Excel을 PPTX로 변환, 범위 복사 및 텍스트 상자 만들기](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Cách chèn Unicode trong Excel và lưu dưới dạng PDF
 url: /vi/net/conversion-to-pdf/how-to-insert-unicode-in-excel-and-save-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chèn Unicode trong Excel và lưu dưới dạng PDF
 
 Bạn đã bao giờ tự hỏi **cách chèn unicode** vào một bảng tính Excel mà không bị hiện thị thành văn bản rối rắm chưa? Bạn không phải là người duy nhất—các nhà phát triển thường gặp khó khăn khi cần lưu các ký tự hiếm như emoji hay các glyph lịch sử. Tin tốt là gì? Chỉ với vài dòng C# bạn có thể vừa **cách chèn unicode** vừa **lưu excel dưới dạng pdf** trong một quy trình sạch sẽ, liền mạch.
@@ -216,8 +212,3 @@ Hãy thử, điều chỉnh kích thước phông chữ, thêm hình ảnh, và 
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

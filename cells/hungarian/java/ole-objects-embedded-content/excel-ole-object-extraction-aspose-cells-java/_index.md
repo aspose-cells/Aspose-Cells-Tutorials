@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # OLE objektumok kinyerése Excelből Aspose.Cells segítségével Java-ban
 
 ### Bevezetés
@@ -214,12 +207,3 @@ A5: Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével minden szükséges eszközzel kihasználhatod az Aspose.Cells Java erejét az OLE objektumok kinyeréséhez és az adatfeldolgozási munkafolyamatok fejlesztéséhez. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí výchozího nastavení písma v Excelu do HTML konverze pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -182,11 +175,3 @@ Naučili jste se, jak nastavit výchozí písmo při převodu souborů Excelu do
 - **Nákup**: [Koupit Aspose.Cells](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**: [Stažení zkušební verze](https://releases.aspose.com/cells/net/)
 - **Dočasná licence**: [Žádost o licenci](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

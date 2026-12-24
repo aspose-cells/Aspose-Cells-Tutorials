@@ -11,12 +11,6 @@ url: /ar/java/advanced-features/modify-vba-modules-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل وتعديل وحدات VBA في مصنف Excel باستخدام Aspose.Cells للغة Java
 
 ## المقدمة
@@ -211,14 +205,6 @@ workbook.save(outDir + "/MVBAorMacroCode_out.xlsm");
 - [نسخة تجريبية مجانية](https://releases.aspose.com/cells/java/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

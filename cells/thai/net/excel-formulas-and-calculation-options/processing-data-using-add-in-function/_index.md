@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผลข้อมูลโดยใช้ฟังก์ชัน Add-In ใน Excel
 
 ## การแนะนำ
@@ -115,11 +109,3 @@ Aspose.Cells คือไลบรารี .NET ที่ช่วยให้�
 คุณสามารถค้นหาการสนับสนุนสำหรับ Aspose.Cells ได้ผ่านทาง [ฟอรั่มสนับสนุน](https://forum-aspose.com/c/cells/9).
 ### ฉันสามารถซื้อ Aspose.Cells ได้ที่ไหน?
 คุณสามารถซื้อ Aspose.Cells ได้โดยตรงจากเว็บไซต์ [ที่นี่](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

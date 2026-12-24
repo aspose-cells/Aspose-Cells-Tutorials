@@ -36,10 +36,6 @@ title: Как переносить текст в ячейках и конвер�
 url: /ru/net/converting-excel-files-to-other-formats/how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как обернуть ячейки и конвертировать Excel в PowerPoint на C#
 
 Если вам нужно **how to wrap cells** в листе Excel, а затем превратить этот лист в презентацию PowerPoint, это руководство покажет вам полное, готовое к запуску решение. К концу первых двух предложений вы точно узнаете, какие вызовы API выполняют обёртку и какой метод сохраняет файл как PPTX.
@@ -196,8 +192,3 @@ dotnet run
 - [Как конвертировать Excel в PowerPoint с помощью Aspose.Cells for .NET: Полное руководство](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Как обернуть текст в Excel с помощью Aspose.Cells for .NET | Руководство по форматированию](/cells/english/net/formatting/wrap-text-excel-aspose-cells-net/)
 - [Экспортировать свойства рабочей книги и листа Excel в HTML с помощью Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

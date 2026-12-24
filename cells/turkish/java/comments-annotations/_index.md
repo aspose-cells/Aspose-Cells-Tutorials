@@ -5,13 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java için Excel Yorumları ve Açıklamaları Eğitimleri
 
 Yorumlar ve açıklamalar öğreticilerimiz, Aspose.Cells for Java kullanarak Excel belgelerinde işbirlikçi özellikleri nasıl uygulayacağınızı gösterir. Bu adım adım kılavuzlar, hücre yorumları oluşturma ve biçimlendirme, iş parçacıklı tartışmaları yönetme, yorum görünürlüğünü kontrol etme ve inceleme araçlarıyla programatik olarak çalışma konularını kapsar. Her öğretici, ekip iş birliğini desteklemek için elektronik tablolarınızı açıklayıcı notlar ve geri bildirim mekanizmalarıyla nasıl geliştireceğinizi gösteren pratik Java kod örnekleri içerir.
@@ -22,7 +15,6 @@ Yorumlar ve açıklamalar öğreticilerimiz, Aspose.Cells for Java kullanarak Ex
 - Tam kod örnekleriyle adım adım uygulama
 - En iyi uygulamalar ve optimizasyon teknikleri
 - Yorumlar ve açıklamalardaki yaygın zorluklara çözümler
-
 
 ## Mevcut Eğitimler
 
@@ -67,12 +59,3 @@ Java ve Aspose.Cells kullanarak Excel dosyalarına yorum eklemeyi adım adım ö
 - [Java için Aspose.Cells'i indirin](https://releases.aspose.com/cells/java/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

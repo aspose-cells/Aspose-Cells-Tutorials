@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel にボタン コントロールを追加する方法
 
 今日のデータドリブンな世界では、Excelスプレッドシート内でのタスクの自動化は生産性を大幅に向上させます。このチュートリアルでは、Aspose.Cells for .NETとC#を使用して、Excelシートに動的なボタンコントロールを統合する方法を説明します。これらの手順に従うことで、Excelファイル内で直接ワークフローを効率化できます。
@@ -165,11 +158,3 @@ Aspose.Cells アプリケーションの最適化には次の作業が含まれ�
 - [無料トライアル](https://releases.aspose.com/cells/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

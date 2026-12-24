@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como definir um tamanho de papel personalizado no Aspose.Cells .NET para renderização de PDF
 ## Introdução
 Você está com dificuldades com os tamanhos de papel padrão ao renderizar planilhas em PDF usando bibliotecas .NET? Com o Aspose.Cells para .NET, você pode personalizar as dimensões do papel para atender a requisitos comerciais ou de impressão específicos. Este tutorial orienta você na definição de um tamanho de papel personalizado para a renderização de planilhas.
@@ -144,11 +137,3 @@ Pronto para experimentar? Comece a implementar suas configurações personalizad
 - **Licença Temporária**: [Solicite aqui](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 Assuma o controle da renderização do seu documento com o Aspose.Cells e comece a otimizar seu fluxo de trabalho hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

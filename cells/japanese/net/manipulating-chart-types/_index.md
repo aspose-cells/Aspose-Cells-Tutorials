@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # チャートの種類の操作
 
 ## 導入
@@ -55,11 +49,3 @@ Aspose.Cells for .NET を使用して、チャートシリーズにMicrosoftテ�
 この詳細なステップバイステップ ガイドでは、Aspose.Cells for .NET を使用して Excel の折れ線グラフを変更する方法を学習します。
 ### [円グラフの変更](./modify-pie-chart/)
 Aspose.Cells for .NET のパワーをフル活用して、Excel の円グラフを簡単に編集しましょう。このチュートリアルでステップバイステップのガイドをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Cómo incrustar fuentes al guardar Excel como HTML – guía completa
 url: /es/java/excel-import-export/how-to-embed-fonts-when-saving-excel-as-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo incrustar fuentes al guardar Excel como HTML – guía completa
 
 Si necesitas **cómo incrustar fuentes** al exportar un libro de Excel a HTML, esta guía te muestra los pasos exactos. Incrustar fuentes garantiza que el archivo HTML generado muestre la misma tipografía que el libro original, incluso en sistemas que no tengan las tipografías requeridas. También aprenderás a **activar la incrustación de fuentes** usando Aspose.Cells for Java, una forma fiable de **guardar Excel HTML** con plena fidelidad visual.
@@ -218,8 +214,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo incrustar fuentes al guardar Excel como HTML con Aspose.Cells para C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
 - [Cómo usar wrapcols e incrustar fuentes al guardar Excel como HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
 - [Cómo incrustar fuentes en HTML al guardar un libro](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

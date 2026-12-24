@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Excel Table Formatting with Aspose.Cells for Java
 
 In the modern era, efficiently managing and presenting data is crucial for professionals across various fields. Whether you're an analyst or a developer, creating structured and visually appealing tables in Excel can significantly enhance the clarity of your reports. This tutorial will guide you through formatting ListObjects in Excel using the powerful Aspose.Cells library for Java. By mastering these techniques, you'll be able to automate table creation and formatting tasks with ease.
@@ -223,11 +216,3 @@ You've learned how to set up and use Aspose.Cells for Java to create, format, an
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Start implementing these techniques in your projects and see how Aspose.Cells can transform your Excel data management tasks.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

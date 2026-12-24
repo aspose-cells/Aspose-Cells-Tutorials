@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Реализация Aspose.Cells Java: освоение условного форматирования с помощью формул
 
 ## Введение
@@ -232,11 +225,3 @@ A: Убедитесь, что синтаксис формулы правильн
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Следуя этим шагам и ресурсам, вы будете хорошо подготовлены к эффективному внедрению Aspose.Cells для Java в ваши проекты. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

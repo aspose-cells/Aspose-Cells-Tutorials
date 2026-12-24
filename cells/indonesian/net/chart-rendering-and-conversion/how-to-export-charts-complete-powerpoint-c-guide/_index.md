@@ -56,10 +56,6 @@ title: Cara Mengekspor Grafik – Panduan Lengkap PowerPoint C#
 url: /id/net/chart-rendering-and-conversion/how-to-export-charts-complete-powerpoint-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor Grafik – Panduan Lengkap PowerPoint C# 
 
 Pernah bertanya-tanya **cara mengekspor grafik** dari sebuah deck PowerPoint tanpa kehilangan kemampuan untuk mengeditnya nanti? Anda tidak sendirian. Dalam banyak alur pelaporan data grafik berada di dalam file PPTX, dan begitu Anda menyerahkan file tersebut, penerima sering perlu menyesuaikan nilai atau mengubah label. Kabar baiknya, dengan beberapa baris C# Anda dapat mempertahankan kemampuan mengedit, dan bahkan dapat mengekspor objek OLE yang disematkan secara bersamaan.
@@ -232,8 +228,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Cara Mengekspor Grafik Excel ke PDF Menggunakan Aspose.Cells untuk .NET: Panduan Langkah‑per‑Langkah](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Cara Mengonversi Grafik Excel ke SVG Menggunakan Aspose.Cells untuk .NET (Panduan Langkah‑per‑Langkah)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Cara Menerapkan Tema pada Grafik Excel Menggunakan Aspose.Cells .NET: Panduan Langkah‑per‑Langkah](/cells/english/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

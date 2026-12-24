@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET onder de knie krijgen: aangepaste XML-onderdelen selecteren op ID
 
 ## Invoering
@@ -200,11 +193,3 @@ Voor meer informatie en ondersteuning kunt u de volgende bronnen raadplegen:
 - **Ondersteuningsforum**: Doe mee aan het gesprek op de [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Ga aan de slag met het beheersen van Aspose.Cells voor .NET en ontdek nieuwe mogelijkheden voor Excel-gegevensbeheer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

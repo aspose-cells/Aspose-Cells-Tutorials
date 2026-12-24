@@ -23,10 +23,6 @@ title: Ghi ngày giờ vào Excel – Hướng dẫn đầy đủ cho các nhà 
 url: /vi/net/excel-custom-number-date-formatting/write-datetime-to-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ghi datetime vào Excel – Hướng dẫn đầy đủ cho các nhà phát triển C#
 
 Bạn đã bao giờ cần **ghi datetime vào Excel** nhưng không chắc API nào thực sự lưu trữ một ngày Excel đúng? Bạn không phải là người duy nhất. Trong nhiều công cụ doanh nghiệp, chúng ta phải đưa một `DateTime` của C# vào bảng tính, và kết quả phải hoạt động như một ngày Excel thực thụ—có thể sắp xếp, lọc và sẵn sàng cho các bảng tổng hợp.  
@@ -180,8 +176,3 @@ Với bốn bước này, bạn có thể an toàn **chèn ngày vào worksheet*
 Hãy thoải mái thử nghiệm—thay thế niên hiệu Nhật bằng lịch Gregorian, thay đổi ô đích, hoặc xuất ra định dạng tệp khác (CSV, ODS). Ý tưởng cốt lõi vẫn giống: phân tích, chuyển đổi, và **ghi datetime vào Excel** một cách tự tin.
 
 Chúc lập trình vui vẻ, và mong bảng tính của bạn luôn sắp xếp đúng!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

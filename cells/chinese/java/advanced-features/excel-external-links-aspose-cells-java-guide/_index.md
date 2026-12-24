@@ -62,10 +62,6 @@ url: /zh/java/advanced-features/excel-external-links-aspose-cells-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells for Java 更新 Excel 外部链接
 
 ## 介绍
@@ -232,10 +228,3 @@ A: 使用正确的基路径调用 `setAbsolutePath()`，以正确解析所有链
 - [如何使用 Aspose.Cells for Java 在 Excel 工作簿中查找隐藏的外部链接](/cells/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 修改 Excel 数据连接 – 逐步指南](/cells/java/advanced-features/master-excel-data-connections-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 更新 Excel 数据透视表源：完整指南](/cells/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

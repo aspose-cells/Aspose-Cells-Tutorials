@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonaldiagram létrehozása adatjelölőkkel az Aspose.Cells-ben
 
 Ez az oktatóanyag bemutatja, hogyan hozhatsz létre adatjelölőkkel ellátott vonaldiagramot egy Excel-munkafüzetben az Aspose.Cells for .NET használatával. Megtanulod, hogyan generálhatsz véletlenszerű adatokat, hogyan szúrhatsz be azokat egy munkalapba, és hogyan konfigurálhatsz egy vizuálisan vonzó diagramot testreszabható stílusokkal. Az útmutató mindent lefed a munkafüzet beállításától a végleges fájl mentéséig. Akár Excel-jelentéseket automatizálsz, akár az adatvizualizációt fejleszted, ez a lépésről lépésre bemutatott példa segít a vonaldiagramok egyszerű megvalósításában C# használatával.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/create-line-with-data-marker-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások:  
 
 Az Aspose.Cells for .NET használatához a projektben kövesse az alábbi lépéseket:  
@@ -54,11 +43,3 @@ Ingyenes próbaverzióért látogasson el a következő oldalra: [Aspose ingyene
 Licenc vásárlásához látogasson el a következő oldalra: [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).  
 A teljes dokumentációért látogasson el a következő oldalra: [Aspose.Cells .NET dokumentációhoz](https://docs.aspose.com/cells/net/).  
 A teljes API-referencia megtekintéséhez tekintse meg a következőt: [Aspose.Cells .NET API-referencia](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

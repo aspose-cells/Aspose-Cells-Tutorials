@@ -7,12 +7,6 @@ weight: 18
 url: /net/workbook-operations/extract-embedded-mol-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Embedded Mol File from Workbook
 
 ## Introduction
@@ -99,11 +93,3 @@ Yes, as long as the file format is supported by Aspose.Cells.
 Absolutely! You can automate this process by placing the code in a scheduled task or a script.
 ### Where can I find further documentation on Aspose.Cells?
 You can check out the [Aspose.Cells documentation](https://reference.aspose.com/cells/net/) for more details and examples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

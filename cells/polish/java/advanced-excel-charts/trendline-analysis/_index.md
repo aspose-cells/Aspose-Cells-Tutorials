@@ -75,10 +75,6 @@ url: /pl/java/advanced-excel-charts/trendline-analysis/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj linię trendu do wykresu i wyeksportuj ją jako obraz
 
 W tym samouczku dowiesz się, jak **dodać linię trendu do wykresu**, wyświetlić wartość R‑kwadrat oraz wyeksportować wizualizację do pliku PNG lub JPEG przy użyciu Aspose.Cells for Java. Zobaczysz, dlaczego linie trendu są ważne, jak przygotować skoroszyt oraz dokładne kroki, aby wygenerować obraz wysokiej rozdzielczości, który można osadzić w raportach, e‑mailach lub stronach internetowych.
@@ -201,11 +197,3 @@ O: Tak. Możesz określić DPI przy wywołaniu `chart.toImage()` i następnie sk
 - [Dodaj etykiety danych do wykresu Excel przy użyciu Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Jak wyeksportować wykresy Excel jako SVG przy użyciu Aspose.Cells Java dla skalowalnej grafiki wektorowej](/cells/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Eksportuj wykresy Excel do PDF przy użyciu Aspose.Cells for Java&#58; Przewodnik po niestandardowych rozmiarach stron](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

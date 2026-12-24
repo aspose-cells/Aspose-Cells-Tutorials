@@ -24,10 +24,6 @@ title: Excel से ISO तिथि फ़ॉर्मेट – पूर्�
 url: /hi/net/excel-custom-number-date-formatting/format-date-iso-from-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel से तिथि को iso फ़ॉर्मेट करें – पूर्ण C# गाइड
 
 क्या आपको कभी Excel शीट से तिथियों को निकालते समय **format date iso** करने की ज़रूरत पड़ी है? शायद आप जापानी युग तिथियों से निपट रहे हैं, या आप सिर्फ API पेलोड के लिए एक साफ़ `yyyy‑MM‑dd` स्ट्रिंग चाहते हैं। इस ट्यूटोरियल में आप देखेंगे कि कैसे **read Excel datetime** सेल्स, **extract datetime Excel** वैल्यूज़ को पढ़ें, और उन्हें ISO‑8601 फ़ॉर्मेट में बदलें—बिना किसी अनुमान के।
@@ -211,8 +207,3 @@ else
 अगले कदम? पूरी कॉलम की तिथियों पर लूप चलाने की कोशिश करें, ISO परिणामों को नई शीट में लिखें, या उन्हें सीधे वेब सर्विस के लिए JSON पेलोड में फीड करें। यदि आप अन्य कैलेंडर सिस्टम (Hebrew, Islamic) के बारे में जिज्ञासु हैं, तो Aspose.Cells और .NET की `CultureInfo` इन प्रयोगों को भी उतना ही आसान बनाते हैं।
 
 कोई प्रश्न या कठिन तिथि फ़ॉर्मेट है जिसे आप नहीं सुलझा पा रहे? नीचे टिप्पणी छोड़ें, और खुश कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

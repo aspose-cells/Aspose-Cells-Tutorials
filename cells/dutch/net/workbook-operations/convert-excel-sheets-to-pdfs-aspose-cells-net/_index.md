@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-bladen naar PDF's converteren met Aspose.Cells voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -200,11 +193,3 @@ In deze tutorial heb je geleerd hoe je de conversie van Excel-werkbladen naar in
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Nu u beschikt over de kennis om Excel-sheets om te zetten in PDF's met Aspose.Cells voor .NET, kunt u vandaag nog beginnen met het automatiseren van uw workflow!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

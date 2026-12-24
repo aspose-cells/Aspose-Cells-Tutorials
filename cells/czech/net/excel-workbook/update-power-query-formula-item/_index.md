@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizace položky vzorce Power Query
 
 ## Zavedení
@@ -131,11 +125,3 @@ Ano, můžete si stáhnout bezplatnou zkušební verzi z [Stránka s vydáním A
 
 ### Jak mohu získat podporu pro Aspose.Cells?
 Podporu můžete získat prostřednictvím [Fórum Aspose](https://forum.aspose.com/c/cells/9), kde můžete klást otázky a najít odpovědi od komunity a týmu Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

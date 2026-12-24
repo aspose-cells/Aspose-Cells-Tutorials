@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 高级数据验证技术
-
 
 ## 介绍
 
@@ -111,11 +104,3 @@ dataValidation.setFormula2("12/31/2023");
 ### 在哪里可以找到有关 Aspose.Cells for Java 的更多文档？
 
 您可以在以下位置找到详细的文档和参考资料 [Aspose.Cells for Java API参考](https://reference。aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

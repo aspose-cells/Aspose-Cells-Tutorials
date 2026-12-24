@@ -23,10 +23,6 @@ title: Créer un nouveau classeur en C# – Conserver le tableau croisé dynamiq
 url: /fr/net/pivot-tables/create-new-workbook-in-c-preserve-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un nouveau classeur en C# – Conserver le tableau croisé dynamique
 
 Vous avez déjà eu besoin de **créer un nouveau classeur** en C# contenant une copie exacte d’un tableau croisé dynamique provenant d’un autre fichier ? Vous n’êtes pas seul. Dans de nombreux pipelines de reporting, le tableau croisé dynamique est le cœur de l’analyse, et perdre sa définition lorsqu’on déplace les données est un cauchemar.
@@ -189,8 +185,3 @@ Nous venons de montrer comment **créer un nouveau classeur** en C# et **copier 
 Prochaines étapes ? Essayez de modifier la plage copiée pour inclure des graphiques qui référencent le même tableau, ou expérimentez avec `PasteOptions` pour conserver exactement le formatage. Le même schéma fonctionne pour d’autres objets Aspose.Cells comme les tables et les plages nommées, alors n’hésitez pas à l’étendre.
 
 Vous avez un cas particulier — peut‑être un tableau qui puise dans une base de données externe, ou un classeur hébergé dans le cloud ? Laissez un commentaire ci‑dessous, et nous le résoudrons ensemble. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

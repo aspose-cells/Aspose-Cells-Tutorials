@@ -36,10 +36,6 @@ title: Egyedi objektumok importálása Excelbe az Aspose.Cells segítségével �
 url: /hu/java/excel-import-export/import-custom-objects-into-excel-with-aspose-cells-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyedi objektumok importálása Excelbe Aspose.Cells – Java útmutató
 
 Ha **egyedi objektumokat** kell **importálni** egy Excel munkalapra, ez az útmutató végigvezeti a teljes folyamaton az Aspose.Cells for Java használatával. Megmutatjuk, hogyan **importálj adatot Excelbe**, alkalmazz egy félkövér fejlécstílust, és generálj egy megosztható `.xlsx` fájlt.
@@ -186,7 +182,6 @@ Ezután fedezd fel a kapcsolódó témákat, például a **java export to excel*
 
 Boldog kódolást, és élvezd a Java objektumok közvetlen, stílusos Excel‑munkafüzetbe való áthelyezésének egyszerűségét!
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási módokat a saját projektjeidben.
@@ -194,8 +189,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Importálj egyedi objektumokat egyesített Excel cellákba Aspose.Cells for Java‑val: Átfogó útmutató](/cells/english/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
 - [Importálj ArrayList adatot Excelbe Aspose.Cells for Java‑val](/cells/english/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
 - [Excel adat import és export tutorialok Aspose.Cells Java‑hoz](/cells/english/java/import-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

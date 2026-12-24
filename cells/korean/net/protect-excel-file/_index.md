@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 파일 보호
 
 ## 소개
@@ -45,8 +39,6 @@ Aspose.Cells for .NET을 사용하는 것은 단순히 몇 가지 명령어를 �
 
 요약하자면, Aspose.Cells for .NET의 세계는 풍부하고 다양하며, Excel 관련 작업을 향상시킬 수 있는 무궁무진한 가능성을 제공합니다. 포괄적인 튜토리얼을 통해 기술 향상, 프로세스 자동화, 데이터 보안 강화에 필요한 모든 것을 찾을 수 있습니다. 자, 이제 무엇을 기다리시나요? 저희 리소스를 살펴보고 각 튜토리얼을 살펴보며 오늘부터 Excel 작업 방식을 혁신해 보세요! 궁금하시다면, [더 읽어보세요](./protect-excel-worksheet/) 귀하의 지식을 더욱 향상시키기 위해 특정 기능에 대해 알아보세요.
 
-
-
 ## 튜토리얼 
 | 제목 | 설명 |
 | --- | --- |
@@ -59,11 +51,3 @@ Aspose.Cells for .NET을 사용하는 것은 단순히 몇 가지 명령어를 �
 | [Excel 워크시트에서 특정 셀 보호하기](./protect-specific-cells-in-a-excel-worksheet/) | 이 단계별 튜토리얼을 통해 Aspose.Cells for .NET을 사용하여 Excel 워크시트의 특정 셀을 보호하는 방법을 알아보세요. |  
 | [Excel 워크시트에서 특정 열 보호](./protect-specific-column-in-excel-worksheet/) | Aspose.Cells for .NET을 사용하여 Excel의 특정 열을 효과적으로 보호하고 데이터가 안전하고 변경 불가능하게 유지되는 방법을 알아보세요. |  
 | [Excel 워크시트에서 특정 행 보호](./protect-specific-row-in-excel-worksheet/) | Aspose.Cells for .NET을 사용하여 Excel 워크시트의 특정 행을 보호하는 방법을 알아보세요. 개발자를 위한 단계별 가이드입니다. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

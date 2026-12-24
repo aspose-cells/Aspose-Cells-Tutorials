@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके चार्ट में डेटा लेबल का आकार प्रकार कैसे सेट करें
 
 ## परिचय
@@ -151,11 +144,3 @@ wb.Save(outputDir + "/outputSetShapeTypeOfDataLabelsOfChart.xlsx");
 - **मुफ्त परीक्षण**: आज ही निःशुल्क परीक्षण शुरू करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/cells/net/).
 - **अस्थायी लाइसेंस**: Aspose.Cells का पूर्णतः मूल्यांकन करने के लिए, से एक अस्थायी लाइसेंस प्राप्त करें [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: चर्चा में शामिल हों या मदद लें [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

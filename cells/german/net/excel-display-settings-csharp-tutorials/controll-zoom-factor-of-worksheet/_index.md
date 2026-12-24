@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoomfaktor des Arbeitsblatts steuern
 
 ## Einführung
@@ -160,11 +154,3 @@ Sie können es herunterladen von [dieser Link](https://releases.aspose.com/cells
 
 ### Wie erhalte ich Support für Aspose.Cells?
 Support erhalten Sie im Community-Forum [Hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

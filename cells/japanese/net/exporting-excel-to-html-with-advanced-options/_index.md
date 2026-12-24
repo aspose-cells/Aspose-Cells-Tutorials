@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 詳細オプションを使用して Excel を HTML にエクスポートする
 
 ## 導入
@@ -149,11 +143,3 @@ Aspose.Cells for .NET で wrapcols を使用し、フォントを埋め込んで
 
 ### [C# で完全な書式設定で Excel を HTML に変換する方法](./how-to-convert-excel-to-html-with-full-formatting-in-c/)
 Aspose.Cells for .NET を使用して、C# で Excel を完全な書式設定付きで HTML に変換する手順をステップバイステップで解説します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

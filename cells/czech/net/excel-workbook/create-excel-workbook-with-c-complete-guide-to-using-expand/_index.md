@@ -48,10 +48,6 @@ title: Vytvořte Excel sešit pomocí C# – Kompletní průvodce používáním
 url: /cs/net/excel-workbook/create-excel-workbook-with-c-complete-guide-to-using-expand/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu v C# – Kompletní průvodce používáním funkce EXPAND
 
 Už jste se někdy zamýšleli, jak **create excel workbook** od nuly pomocí C#? V tomto tutoriálu vám přesně ukážeme, jak na to, plus **how to use expand** pro vytvoření **dynamic array formula**. Také se podíváme na kroky **write excel file** a **add sample data**, abyste mohli okamžitě vidět výsledek.  
@@ -198,8 +194,3 @@ Máte otázky nebo chcete sdílet zajímavý případ použití? Zanechte koment
 - [Excel Automation: Vytvoření sešitu a přidání ListBoxu pomocí Aspose.Cells pro .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Jak vytvořit zaškrtávací políčka v Excelu pomocí Aspose.Cells pro .NET | Tutoriál o validaci dat](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Jak vytvořit pojmenované oblasti omezené na sešit v Excelu pomocí Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

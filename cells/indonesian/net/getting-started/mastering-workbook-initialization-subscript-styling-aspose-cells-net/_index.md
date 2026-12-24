@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Inisialisasi Buku Kerja dan Penataan Subskrip dengan Aspose.Cells .NET
 
 Dalam ranah manipulasi data, membuat dan menata file Excel secara terprogram dapat memperlancar alur kerja dan meningkatkan produktivitas. Bagi pengembang yang bekerja dalam ekosistem .NET, Aspose.Cells menyediakan solusi yang hebat untuk mengotomatiskan tugas-tugas ini. Tutorial ini akan memandu Anda dalam menginisialisasi buku kerja dan menerapkan penataan subskrip menggunakan Aspose.Cells untuk .NET.
@@ -173,11 +166,3 @@ Anda telah mempelajari cara menginisialisasi buku kerja dan menerapkan gaya subs
 - **Támogatási fórum**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah menerapkan teknik ini dalam aplikasi .NET Anda dan tingkatkan kemampuan penanganan file Excel Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

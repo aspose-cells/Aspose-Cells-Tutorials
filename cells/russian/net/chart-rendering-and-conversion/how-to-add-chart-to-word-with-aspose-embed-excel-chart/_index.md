@@ -65,10 +65,6 @@ title: Как добавить диаграмму в Word с помощью Aspo
 url: /ru/net/chart-rendering-and-conversion/how-to-add-chart-to-word-with-aspose-embed-excel-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить диаграмму в Word с помощью Aspose – встраивание диаграммы Excel
 
 Если вам нужно **быстро добавить диаграмму в Word**, этот учебник предоставляет полное готовое решение. Вы увидите, как встроить диаграмму Excel в файл Word, экспортировать диаграмму из Excel в Word и, наконец, **сохранить документ Word с диаграммой** всего несколькими строками C#.
@@ -270,8 +266,3 @@ class AddChartToWord
 - [Как сохранить DOCX из Excel – Полное руководство по экспорту диаграмм в Word](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
 - [Создание книги Excel с круговой диаграммой с помощью Aspose.Cells .NET – Подробное руководство](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
 - [Создание пузырьковой диаграммы в Excel с помощью Aspose.Cells .NET&#58; Пошаговое руководство](/cells/english/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

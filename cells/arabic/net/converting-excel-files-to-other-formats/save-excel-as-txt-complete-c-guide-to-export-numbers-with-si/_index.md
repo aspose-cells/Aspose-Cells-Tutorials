@@ -22,10 +22,6 @@ title: حفظ إكسل كملف txt – دليل C# الشامل لتصدير ا
 url: /ar/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ Excel كملف txt – دليل C# الكامل لتصدير الأرقام بالأرقام ذات الدقة المهمة
 
 هل احتجت يوماً إلى **حفظ Excel كملف txt** لكنك كنت قلقاً من فقدان الأرقام لدقتها؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحاولون تصدير Excel إلى txt وينتهي بهم الأمر إما بوجود عدد كبير من المنازل العشرية أو بنتيجة مقربة غير دقيقة.  
@@ -259,8 +255,3 @@ class Program
 
 *صورة: لقطة شاشة لملف `Numbers.txt` المُولد تُظهر القيم المقربة.*  
 *النص البديل: “ملف Numbers.txt يعرض 12350، 0.0001235، و -98800 بعد حفظ Excel كملف txt بأربعة أرقام ذات دقة مهمة.”*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

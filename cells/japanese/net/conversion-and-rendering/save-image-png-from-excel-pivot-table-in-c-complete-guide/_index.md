@@ -42,10 +42,6 @@ title: C#でExcelピボットテーブルからPNG画像を保存する – 完�
 url: /ja/net/conversion-and-rendering/save-image-png-from-excel-pivot-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel ピボットテーブルから PNG 画像を保存する – 完全ガイド
 
 C# を使って Excel のピボットテーブルから直接 **save image PNG** する方法を考えたことはありませんか？ あなただけではありません—開発者は常に *how to export pivot* データをポータブルな画像形式にエクスポートする方法を尋ねています。このチュートリアルでは、XLSX ファイルの読み取り、最初のピボットの取得、レンダリング、そして最終的にディスクに **save image PNG** する手順を解説します。余計な説明はなく、明確で実行可能なソリューションです。
@@ -242,8 +238,3 @@ namespace PivotToPngDemo
 - [Aspose.Cells for .NET を使用した Excel ピボットテーブルの互換性管理方法 | データ分析ガイド](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
 - [Aspose.Cells for .NET を使用して Excel ファイルの特定ページを PDF として保存する方法](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Aspose.Cells for Java を使用した Excel の PNG 変換：ステップバイステップガイド](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή στήλης στο Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -99,11 +93,3 @@ fstream.Close();
 Τα δεδομένα στις στήλες στα δεξιά θα μετατοπιστούν κατά μία στήλη προς τα πάνω, διατηρώντας όλα τα υπάρχοντα δεδομένα.
 ### Είναι το Aspose.Cells συμβατό με το .NET Core;  
 Ναι, το Aspose.Cells υποστηρίζει .NET Core, καθιστώντας το ευέλικτο για διαφορετικές εφαρμογές .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

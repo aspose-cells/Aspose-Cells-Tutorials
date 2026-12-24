@@ -29,10 +29,6 @@ title: Copiar tabla dinámica a otra hoja – Guía completa de C#
 url: /es/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar tabla dinámica a otra hoja – Guía completa en C#
 
 ¿Alguna vez necesitaste **copiar tabla dinámica a otra hoja** pero temías perder los segmentadores, campos calculados o el formato? No estás solo. Muchos desarrolladores se encuentran con ese problema al automatizar informes de Excel, y la frustración es real. En esta guía recorreremos una solución limpia, de extremo a extremo, que **preserva la tabla dinámica** tal como aparece.
@@ -198,8 +194,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo cambiar los datos de origen de una tabla dinámica usando Aspose.Cells para .NET | Guía de análisis de datos](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Dominar el formato de tablas dinámicas en .NET usando Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
 - [Acceder a fuentes de datos externas de tablas dinámicas en .NET usando Aspose.Cells](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

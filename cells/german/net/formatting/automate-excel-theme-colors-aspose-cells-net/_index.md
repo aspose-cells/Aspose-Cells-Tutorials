@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisieren Sie Excel-Designfarben mit Aspose.Cells .NET
 ## Beherrschen von Aspose.Cells für die Automatisierung von Excel-Designfarben
 ### Einführung
@@ -132,11 +125,3 @@ Implementieren Sie Try-Catch-Blöcke, um Ausnahmen zu verwalten, die während Da
 - **Kostenlose Testversion**: [Erste Schritte](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz**: [Hier bewerben](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Diskutieren Sie mit](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

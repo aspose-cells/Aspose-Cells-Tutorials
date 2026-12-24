@@ -52,10 +52,6 @@ title: Πώς να αποθηκεύσετε το Excel ως TXT χρησιμοπ
 url: /el/net/converting-excel-files-to-other-formats/how-to-save-excel-as-txt-using-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε το Excel ως TXT χρησιμοποιώντας το Aspose.Cells σε C#
 
 Εάν χρειάζεστε γρήγορη **αποθήκευση του Excel ως TXT**, αυτό το tutorial δείχνει τη διαδικασία ολοκληρωμένα σε λιγότερο από πέντε λεπτά. Θα δείτε πώς να εξάγετε το Excel σε TXT, να γράψετε τιμή σε κελί και να ορίσετε σημαντικά ψηφία ώστε το αρχείο κειμένου να περιέχει ακριβώς τα δεδομένα που αναμένετε.
@@ -219,8 +215,3 @@ namespace ExcelToTxtDemo
 - [Save Excel as Text – Complete C# Guide to Export Excel to TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
 - [Create New Workbook and Export Excel to TXT with Precision](/cells/english/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/)
 - [Create new workbook – Export Excel to TXT with Full Precision](/cells/english/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

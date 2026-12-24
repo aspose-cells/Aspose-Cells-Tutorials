@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar factor de zoom a la hoja de cálculo
 
 ## Introducción
@@ -137,13 +131,3 @@ Si bien puede usar una prueba gratuita, se requiere una licencia para uso profes
 
 ### ¿Dónde puedo encontrar ayuda adicional?  
 Puede encontrar ayuda en el foro de Aspose [aquí](https://forum.aspose.com/c/cells/9).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel İçe Aktarma Dışa Aktarma
-
 
 ## Java için Aspose.Cells ile Excel İçe ve Dışa Aktarmaya Giriş:
 
@@ -229,11 +222,3 @@ Aspose.Cells for Java kullanarak JSON verilerini XLSX dosyasına nasıl dönüş
 ### [Java ile Excel'i TXT'ye Aktarma – Tam Adım‑Adım Kılavuz](./export-excel-to-txt-with-java-complete-step-by-step-guide/)
 ### [Aspose.Cells ile Java'da Excel'i TXT'ye Dışa Aktarma ve Ondalık Hassasiyetini Kontrol Etme](./how-to-export-excel-to-txt-with-aspose-cells-and-control-dec/)
 ### [Java ve Aspose.Cells ile Excel'den TXT Dışa Aktarma](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

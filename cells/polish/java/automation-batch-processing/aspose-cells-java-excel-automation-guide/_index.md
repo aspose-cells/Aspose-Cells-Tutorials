@@ -12,12 +12,6 @@ url: /pl/java/automation-batch-processing/aspose-cells-java-excel-automation-gui
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie nazwanego zakresu w Excelu przy użyciu Aspose Cells Java
 
 ## Wprowadzenie
@@ -239,11 +233,3 @@ O: Tak, jest czystą Javą i działa na Windows, Linux oraz macOS z dowolnym JDK
 **Ostatnia aktualizacja:** 2026-03-04  
 **Testowano z:** Aspose.Cells 25.3 dla Javy  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

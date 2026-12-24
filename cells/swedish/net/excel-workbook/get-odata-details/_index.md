@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta Odata-information
 
 ## Introduktion
@@ -135,11 +129,3 @@ Du kan besöka [Aspose-forumet](https://forum.aspose.com/c/cells/9) för stöd o
 
 ### Var kan jag köpa Aspose.Cells?
 Du kan köpa Aspose.Cells från deras [köpsida](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

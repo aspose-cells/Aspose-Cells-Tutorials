@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Извлечение фонового изображения ODS с помощью Aspose.Cells для .NET: пошаговое руководство
 
 ## Введение
@@ -151,12 +144,3 @@ image.Save(outputDir + "/background.jpg");
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/cells/net/)
 
 Для получения дополнительной поддержки посетите [Форум Aspose](https://forum.aspose.com/c/cells/9). Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

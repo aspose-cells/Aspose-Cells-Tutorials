@@ -25,10 +25,6 @@ title: Créer un classeur Excel en C# – Ajouter une propriété personnalisée
 url: /fr/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel C# – Ajouter une propriété personnalisée et enregistrer en XLSB
 
 Besoin de **créer un classeur Excel C#** et d’y intégrer des métadonnées personnalisées ? Dans ce guide, nous verrons comment ajouter une propriété personnalisée, **enregistrer le classeur au format XLSB**, puis **récupérer la valeur de la propriété personnalisée**—le tout avec du code concis, prêt à être exécuté.  
@@ -200,8 +196,3 @@ Vous savez maintenant comment **créer un classeur Excel C#**, y intégrer une p
 N’hésitez pas à modifier l’exemple, à remplacer l’ID numérique par un GUID, ou à expérimenter avec d’autres formats de fichier. L’API est directe ; la vraie puissance réside dans la façon dont vous exploitez les métadonnées cachées dans votre logique métier.
 
 Bon codage ! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

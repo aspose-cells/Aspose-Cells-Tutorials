@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握 Excel 範圍操作
 ## 介紹
 使用 Aspose.Cells for .NET（一個旨在簡化複雜 Excel 操作的強大函式庫）在您的 .NET 應用程式中以程式設計方式利用 Microsoft Excel 的強大功能。無論您是自動執行資料處理任務還是建立動態報告工具，了解如何操作 Excel 範圍都至關重要。
@@ -149,11 +142,3 @@ Console.WriteLine("Entire Row: " + rng.EntireRow.Address);
 - **購買和免費試用**： [購買並試用 Aspose.Cells](https://purchase.aspose.com/buy)
 - **臨時執照**： [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**： [Aspose 支持社區](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

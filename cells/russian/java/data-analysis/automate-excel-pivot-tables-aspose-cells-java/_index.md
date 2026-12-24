@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Автоматизируйте сводные таблицы Excel с помощью Aspose.Cells Java для анализа данных
 
 ## Введение
@@ -176,12 +169,3 @@ Aspose.Cells может произвести революцию в управл�
 - **Покупка:** Купить лицензию на [Страница покупки Aspose](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия:** Тестовые функции с [Бесплатная пробная лицензия](https://releases.aspose.com/cells/java/)
 - **Временная лицензия:** Подать заявку на временный доступ через [Страница временной лицензии](https://purchase.aspose.com/temporary)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

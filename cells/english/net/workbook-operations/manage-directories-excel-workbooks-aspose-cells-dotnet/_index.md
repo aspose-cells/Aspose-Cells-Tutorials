@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering .NET Directory and Excel Workbook Management with Aspose.Cells
 
 Managing directories and creating complex Excel workbooks are common tasks in software development, especially when dealing with data-heavy applications. This tutorial will walk you through the process of checking for directory existence, creating directories if needed, and managing Excel workbooks using Aspose.Cells for .NET.
@@ -209,11 +202,3 @@ For further exploration:
 - [Community Support Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey to master directory and Excel workbook management today with Aspose.Cells for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ตัดและบันทึกไฟล์ Excel เป็น CSV โดยใช้ Aspose.Cells ใน Java
 
 ในสภาพแวดล้อมที่ขับเคลื่อนด้วยข้อมูลในปัจจุบัน การจัดการและแปลงไฟล์ Excel เป็นรูปแบบ CSV อย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับการประมวลผลและบูรณาการข้อมูลอย่างราบรื่น บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ไลบรารี Aspose.Cells ใน Java เพื่อโหลดเวิร์กบุ๊ก Excel ตัดแถวและคอลัมน์ว่างที่ไม่จำเป็น และบันทึกเป็นไฟล์ CSV ทั้งหมดนี้โดยไม่กระทบต่อประสิทธิภาพหรือความแม่นยำ
@@ -154,11 +147,3 @@ wb.save(outDir + "outputTrimBlankColumns.csv", opts);
 - [ดาวน์โหลดทดลองใช้งานฟรี](https://releases.aspose.com/cells/java/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

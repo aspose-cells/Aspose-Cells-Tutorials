@@ -51,10 +51,6 @@ title: Hoe een werkblad te dupliceren en draaitabellen te behouden in Java
 url: /nl/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een werkblad te dupliceren en draaitabellen te behouden in Java
 
 Het dupliceren van een werkblad terwijl de draaitabel intact blijft, is een veelvoorkomende behoefte bij het automatiseren van Excel-rapportage. Deze gids laat zien hoe je een draaitabel naar een nieuw werkboek kopieert met Aspose.Cells for Java, en behandelt ook hoe je de draaitabel behoudt wanneer je een werkboek vanuit een blad maakt.
@@ -179,8 +175,6 @@ Door het werkblad toe te voegen aan een nieuw `Workbook` nadat de draaitabel vol
 
 Hieronder staat het volledige programma dat alle besproken stappen bevat. Sla het op als `CopyPivotTable.java`, pas de bestands‑paden aan, en voer het uit met je favoriete IDE of via `javac`/`java`.
 
-
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -188,8 +182,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe draaitabellen te maken in Excel met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Hoe de bron van een Excel‑draaitabel bij te werken met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Hoe slicers te implementeren in draaitabellen met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

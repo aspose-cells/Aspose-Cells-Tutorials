@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkalap hozzáadása meglévő munkafüzethez C# oktatóanyag
 
 ## Bevezetés
@@ -152,11 +146,3 @@ Támogatást találhatsz és kérdéseket tehetsz fel náluk [támogató fórum]
 
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?
 Ideiglenes licencet igényelhet az Aspose weboldalán. [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Create Workbook C# – Import DataTable to Excel with Styles
 url: /net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Workbook C# – Import DataTable to Excel with Styles
 
 Ever needed to **create workbook c#** and wondered how to get your `DataTable` into Excel with proper formatting? In this guide, we’ll walk through **import datatable to excel**, add custom styles, and export the result with full formatting—all using plain C# code you can drop into any project.
@@ -187,8 +183,3 @@ for (int rowIndex = 0; rowIndex < dataTable.Rows.Count; rowIndex++)
     Style rowStyle = workbook.CreateStyle();
     rowStyle.Font.Color = (rowIndex % 2 == 0
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

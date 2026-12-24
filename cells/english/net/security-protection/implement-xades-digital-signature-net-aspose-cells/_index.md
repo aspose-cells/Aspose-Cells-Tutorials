@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Implement XAdES Digital Signatures in .NET with Aspose.Cells
 
 ## Introduction
@@ -199,11 +192,3 @@ For more information and resources:
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 By following this guide, you can effectively implement XAdES digital signatures in your .NET applications using Aspose.Cells. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

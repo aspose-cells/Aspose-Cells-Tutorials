@@ -22,10 +22,6 @@ title: Tạo Workbook C# – Xuất DataTable ra Excel với Định dạng
 url: /vi/net/excel-data-export-retrieval/create-workbook-c-export-datatable-to-excel-with-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Workbook C# – Xuất DataTable ra Excel với Định dạng
 
 Bạn đã bao giờ cần **create workbook C#** và xuất một `DataTable` ra Excel với định dạng tùy chỉnh chưa? Bạn không phải là người duy nhất. Trong nhiều ứng dụng doanh nghiệp, yêu cầu là tạo ra một bảng tính được định dạng đẹp mắt mà người dùng không chuyên có thể mở và hiểu ngay lập tức.  
@@ -285,8 +281,3 @@ class ExcelExporter
         // Tinh chỉnh tùy chọn
         worksheet.AutoFitColumns();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

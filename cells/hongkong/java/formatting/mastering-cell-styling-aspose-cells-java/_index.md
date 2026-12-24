@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握 Java 中的 Excel 儲存格樣式
 
 ## 介紹
@@ -170,12 +163,3 @@ Aspose.Cells for Java 可用於各種場景：
 - **支援論壇：** https://forum.aspose.com/c/cells/9
 
 本教學可以幫助您開始使用 Aspose.Cells 在 Java 中進行 Excel 儲存格樣式設定。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

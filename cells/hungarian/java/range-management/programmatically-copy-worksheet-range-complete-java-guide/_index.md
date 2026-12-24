@@ -54,10 +54,6 @@ title: Munkalap-tartomány programozott másolása – Teljes Java útmutató
 url: /hu/java/range-management/programmatically-copy-worksheet-range-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programozott módon munkalap tartomány másolása – Teljes Java útmutató
 
 Gondolkodtál már azon, hogyan **programozott módon másolhatod a munkalap tartományt** anélkül, hogy manuálisan megnyitnád az Excelt? Nem vagy egyedül. Akár egy jelentést kell duplikálnod, egy pivot‑alapú irányítópultot klónoznod, vagy egyszerűen adatokat mozgatnod kell fájlok között, a kód használata időt takarít meg és kiküszöböli az emberi hibákat.
@@ -269,8 +265,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan másoljunk több oszlopot Excelben Aspose.Cells Java használatával: Teljes útmutató](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Excel oszlopok hatékony másolása Aspose.Cells for Java használatával: Átfogó útmutató](/cells/english/java/range-management/copy-excel-columns-aspose-cells-java/)
 - [Képek másolása munkalapok között Excelben Aspose.Cells for Java használatával: Átfogó útmutató](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

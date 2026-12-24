@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengubah Data Sumber Tabel Pivot Menggunakan Aspose.Cells untuk .NET
 
 Dalam dunia yang digerakkan oleh data saat ini, mengelola dan memperbarui file Excel secara terprogram dapat menghemat waktu Anda yang tak terhitung banyaknya yang seharusnya dihabiskan untuk pembaruan manual. Tutorial ini memandu Anda mengubah data sumber dalam tabel pivot menggunakan pustaka Aspose.Cells untuk .NET—alat yang hebat untuk mengotomatiskan tugas Excel.
@@ -191,12 +184,3 @@ A: Validasi data baru Anda sebelum menerapkannya, pastikan tidak ada perubahan s
 - **Ingyenes próbaverzió**: [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

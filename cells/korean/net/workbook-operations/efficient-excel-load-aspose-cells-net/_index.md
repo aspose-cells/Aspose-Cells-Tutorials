@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET에서 Aspose.Cells를 사용하여 Excel 파일을 효율적으로 로드하는 방법
 
 Excel 파일은 매우 방대할 수 있으며, 다양한 데이터 유형과 서식 옵션을 포함하고 있어 로드 시간이 길어질 수 있습니다. **.NET용 Aspose.Cells**특정 시트나 셀 데이터 등 파일에서 필요한 부분만 선택적으로 로드하면 이 문제를 해결할 수 있습니다. 이 튜토리얼에서는 LoadFilter 옵션을 사용하여 .NET 애플리케이션에서 Excel 파일 처리를 최적화하는 방법을 안내합니다.
@@ -153,11 +146,3 @@ LoadFilter 옵션을 사용하면 특정 시트나 셀 데이터 등 파일의 �
 - **라이센스 구매**: 구매 옵션을 살펴보세요 [Aspose 구매 페이지](https://purchase.aspose.com/buy).
 - **무료 체험**: 무료 평가판을 사용하여 Aspose.Cells 기능을 사용해보세요. [Aspose 릴리스](https://releases.aspose.com/cells/net/).
 - **지원하다**: 문의사항은 다음 웹사이트를 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

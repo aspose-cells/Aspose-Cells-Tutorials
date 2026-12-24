@@ -55,10 +55,6 @@ title: Tworzenie arkuszy z listy przy użyciu Aspose.Cells Java – pełny przew
 url: /pl/java/worksheet-management/create-worksheets-from-list-with-aspose-cells-java-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie arkuszy roboczych z listy przy użyciu Aspose.Cells Java – Pełny przewodnik
 
 Zastanawiałeś się kiedyś, jak **tworzyć arkusze robocze z listy** bez pisania setek linii kodu szablonowego? Nie jesteś jedyny. Gdy potrzebujesz nowego arkusza dla każdego zamówienia, faktury lub wiersza danych, ręczne tworzenie to koszmar. Dobra wiadomość? Aspose.Cells for Java robi to łatwo, a możesz nawet pozwolić silnikowi **allow duplicate sheet names**, gdy pasuje to do Twojego scenariusza.
@@ -276,8 +272,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Create and Customize Excel Workbooks Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
 - [Hide Excel Worksheets Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

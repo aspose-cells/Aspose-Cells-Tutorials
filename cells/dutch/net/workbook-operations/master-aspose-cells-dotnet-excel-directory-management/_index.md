@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET onder de knie krijgen voor Excel-werkmap- en directorybeheer
 
 ## Invoering
@@ -194,12 +187,3 @@ A5: Verkrijg uw licentie via een gratis proefversie of aankoop en initialiseer d
 Voor meer informatie, zie de [Aspose.Cells-bronnen](https://reference.aspose.com/cells/net/). 
 
 Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

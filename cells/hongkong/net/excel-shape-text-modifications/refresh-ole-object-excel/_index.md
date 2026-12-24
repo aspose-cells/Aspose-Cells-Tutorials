@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中刷新 OLE 對象
 
 ## 介紹
@@ -76,11 +70,3 @@ OLE 物件允許將不同類型的檔案（如映像、Word 文件）嵌入到 E
 Aspose.Cells 不是免費的，但有免費試用版。你可以下載它 [這裡](https://releases。aspose.com/).
 ### 我可以在哪裡獲得 Aspose.Cells 的支援？
 Aspose 支援論壇是解決任何您可能需要協助的問題或故障排除的絕佳資源（[支援論壇](https://forum.aspose.com/c/cells/9)）。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

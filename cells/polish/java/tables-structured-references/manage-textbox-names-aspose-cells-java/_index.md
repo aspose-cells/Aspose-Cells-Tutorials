@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zarządzanie i nadawanie nazw polom tekstowym w programie Excel przy użyciu Aspose.Cells dla języka Java
 
 Efektywne zarządzanie polami tekstowymi w skoroszytach programu Excel może usprawnić prezentację danych i zwiększyć interakcję użytkownika. Ten samouczek przeprowadzi Cię przez proces używania Aspose.Cells for Java do zarządzania i nazywania pól tekstowych, potężnego narzędzia do automatyzacji manipulacji plikami programu Excel.
@@ -193,11 +186,3 @@ W kolejnym kroku rozważ zapoznanie się z innymi funkcjami pakietu Aspose.Cells
 
 **5. Jak rozwiązać błędy czasu wykonania związane z brakującymi zależnościami?**
    - Sprawdź dokładnie konfigurację kompilacji swojego projektu (Maven/Gradle), aby upewnić się, że wszystkie niezbędne zależności Aspose.Cells są poprawnie uwzględnione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

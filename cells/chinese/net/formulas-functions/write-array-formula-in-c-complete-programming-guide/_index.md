@@ -43,10 +43,6 @@ title: 在 C# 中编写数组公式 – 完整编程指南
 url: /zh/net/formulas-functions/write-array-formula-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中编写数组公式 – 完整编程指南
 
 是否曾经需要 **在 C# 中编写数组公式**，却不确定如何让 Excel 输出一个整齐的列表？你并不孤单。许多开发者在尝试 *生成 Excel 数组* 结果而不打开 UI 时会碰壁。在本教程中，我们将通过一个简洁的端到端示例，**编写数组公式**、**计算 Excel 单元格**，并 **将列表包装成列**，从而 **创建一个 2 列数组**，你可以保存并检查。
@@ -215,7 +211,6 @@ range.Calculate();
 
 动手试一试，调整列数，插入自己的数据，让 Excel 为你完成繁重的计算。祝编码愉快！
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，每篇资源都提供完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
@@ -223,8 +218,3 @@ range.Calculate();
 - [Master Excel Array Formulas with Aspose.Cells Java: Streamline Calculations and Formatting](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
 - [Create Excel List Objects Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Import Multi Dimensional Array Excel Aspose Cells Java](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Ενσωμάτωση γραμματοσειρών HTML κατά την ε
 url: /el/net/exporting-excel-to-html-with-advanced-options/embed-fonts-html-when-exporting-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # embed fonts html κατά την εξαγωγή Excel – Πλήρης οδηγός C#
 
 Σας έχει συμβεί ποτέ να χρειάζεται να **embed fonts html** κατά τη μετατροπή ενός βιβλίου εργασίας Excel σε μια ιστοσελίδα έτοιμη για web; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν το παραγόμενο HTML φαίνεται σωστό στον υπολογιστή τους αλλά χάνει την ακριβή τυπογραφία σε άλλο πρόγραμμα περιήγησης. Τα καλά νέα; Με λίγες γραμμές C# και Aspose.Cells μπορείτε να **export excel html** που μεταφέρει τις αρχικές γραμματοσειρές μέσα στο αρχείο.
@@ -192,8 +188,3 @@ namespace ExcelToHtmlWithEmbeddedFonts
 Τι ακολουθεί; Δοκιμάστε την εξαγωγή πολλαπλών φύλλων εργασίας σε μία σελίδα HTML, πειραματιστείτε με διαφορετικές επιλογές διαχείρισης εικόνων (`HtmlSaveOptions.ImageFormat`), ή συνδυάστε το με μετατροπή σε PDF για να προσφέρετε τόσο μορφές web όσο και εκτύπωσης. Ο ουρανός είναι το όριο, και τώρα έχετε την βασική τεχνική στα χέρια σας.
 
 Καλή προγραμματιστική δουλειά, και μη διστάσετε να αφήσετε ένα σχόλιο αν συναντήσετε κάποιο πρόβλημα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

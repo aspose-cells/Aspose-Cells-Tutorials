@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come implementare la denominazione sicura dei fogli in .NET utilizzando Aspose.Cells
 
 ## Introduzione
@@ -146,11 +139,3 @@ A5: Implementare una logica aggiuntiva per aggiungere identificatori univoci per
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Implementa questa soluzione nel tuo prossimo progetto ed esplora tutte le potenzialità di Aspose.Cells per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

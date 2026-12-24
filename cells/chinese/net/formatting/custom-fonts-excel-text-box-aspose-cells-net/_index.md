@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 在 Excel 文本框中使用自定义字体：综合指南
 
 ## 介绍
@@ -183,12 +176,3 @@ wb.Save("outputSpecifyFarEastAndLatinNameOfFontInTextOptionsOfShape.xlsx", SaveF
 - **支持论坛**：与社区互动 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 我们希望本教程能够帮助您有效地在项目中使用 Aspose.Cells。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

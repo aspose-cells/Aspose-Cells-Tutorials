@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة حجم ورقة العمل
 
 ## مقدمة
@@ -82,12 +76,3 @@ workbook.Save(dataDir + "ManagePaperSize_out.xls");
 نعم، يسمح لك Aspose.Cells بتعديل العديد من الإعدادات مثل الاتجاه والقياس والهوامش والرؤوس/التذييلات من خلال `worksheet.PageSetup`.
 ### كيف يمكنني الحصول على نسخة تجريبية مجانية من Aspose.Cells؟
 يمكنك تنزيل نسخة تجريبية مجانية من [صفحة تنزيل Aspose.Cells](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

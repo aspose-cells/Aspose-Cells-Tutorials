@@ -57,10 +57,6 @@ title: Применение стилей ячеек с Aspose.Cells — имп
 url: /ru/net/excel-formatting-and-styling/apply-cell-styles-with-aspose-cells-import-datatable-with-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение стилей ячеек с Aspose.Cells – импорт DataTable с форматированием
 
 Вы когда‑нибудь задумывались, как **применять стили ячеек** при загрузке `DataTable` в лист Excel? Вы не одиноки. Во многих сценариях отчётности данные должны выглядеть хорошо сразу — без последующего ручного форматирования. Хорошая новость в том, что Aspose.Cells упрощает **импорт с форматированием**, так что ваши строки могут быть красными или синими, полужирными или любыми другими.
@@ -258,8 +254,3 @@ for (int i = 1; i <= dataTable.Rows.Count; i++) // start at 1 to skip header
 - [Как импортировать DataTable в Excel с помощью Aspose.Cells для .NET (Пошаговое руководство)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Как задать стили шрифтов в Excel с помощью Aspose.Cells для .NET (Пошаговое руководство)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [Как применить текстовую тень в Excel с помощью Aspose.Cells .NET: Пошаговое руководство](/cells/english/net/formatting/apply-text-shadow-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

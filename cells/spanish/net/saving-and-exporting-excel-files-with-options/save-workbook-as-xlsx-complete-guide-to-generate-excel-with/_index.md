@@ -32,10 +32,6 @@ title: Guardar libro de trabajo como XLSX – Guía completa para generar Excel 
 url: /es/net/saving-and-exporting-excel-files-with-options/save-workbook-as-xlsx-complete-guide-to-generate-excel-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar Libro de Trabajo como XLSX – Guía Completa para Generar Excel con Datos
 
 ¿Alguna vez necesitaste **guardar libro de trabajo como XLSX** pero no estabas seguro de qué llamadas a la API realmente escriben el archivo en disco? No estás solo. Ya sea que estés construyendo un panel de informes o un botón de exportación de un solo clic, dominar cómo **generar Excel con datos** es una habilidad imprescindible para cualquier desarrollador .NET.
@@ -198,8 +194,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Generar informes dinámicos de Excel usando Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Automatizar libros de Excel con Aspose.Cells .NET&#58; Utilizar marcadores inteligentes para un procesamiento de datos eficiente](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Crear y guardar libro de Excel como PDF en ASP.NET usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

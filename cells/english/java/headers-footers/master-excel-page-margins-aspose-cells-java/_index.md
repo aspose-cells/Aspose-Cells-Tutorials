@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Set Excel Page Margins Using Aspose.Cells in Java
 
 ## Introduction
@@ -178,11 +171,3 @@ This guide has equipped you with the knowledge to set up Excel page margins prog
    - It offers comprehensive functionality with high performance and support for various Excel formats, making it versatile for different needs.
 5. **How do I resolve errors related to missing dependencies in my project?**
    - Ensure your build configuration (Maven or Gradle) includes the correct dependency entry for Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

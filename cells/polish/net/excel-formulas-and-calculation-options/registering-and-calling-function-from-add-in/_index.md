@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rejestrowanie i wywoływanie funkcji z dodatku w programie Excel
 
 ## Wstęp
@@ -113,11 +107,3 @@ Możesz ich odwiedzić [tymczasowa strona licencji](https://purchase.aspose.com/
 Tak! Możesz zarejestrować wiele funkcji z tego samego pliku dodatku, używając `RegisterAddInFunction` metoda.
 ### Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Cells?  
 Możesz zapoznać się z ich kompleksową dokumentacją na stronie [Tutaj](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Guardar libro de Excel desde JSON – Guía completa de C#
 url: /es/net/saving-and-exporting-excel-files-with-options/save-excel-workbook-from-json-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar libro de Excel desde JSON – Guía completa de C#  
 
 ¿Alguna vez te has preguntado cómo **guardar un libro de Excel** después de haber fusionado datos JSON en él? No eres el único. En muchos escenarios de informes o exportación de datos tienes una carga JSON, necesitas **convertir JSON a Excel**, y el paso final es persistir esa hoja en disco.  
@@ -202,8 +198,6 @@ workbook.Save("report.pdf", SaveFormat.Pdf);
 
 A continuación hay una versión pulida que demuestra **convertir JSON a Excel**, agrega un encabezado, maneja arreglos vacíos y guarda en tres formatos. Copia y pega esto en un nuevo proyecto de consola y ejecútalo.
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -211,8 +205,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Importar datos JSON a Excel usando Aspose.Cells Java: Guía completa](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Importar datos Json a Excel Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Importar datos Json a Excel Aspose Cells Java](/cells/french/java/import-export/import-json-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

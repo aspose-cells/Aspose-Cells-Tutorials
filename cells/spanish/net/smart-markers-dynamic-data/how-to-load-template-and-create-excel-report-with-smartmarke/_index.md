@@ -24,10 +24,6 @@ title: Cómo cargar la plantilla y crear un informe de Excel con SmartMarker
 url: /es/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo cargar una plantilla y crear un informe Excel con SmartMarker
 
 ¿Alguna vez te has preguntado **how to load template** y convertirla en un informe Excel pulido con solo unas pocas líneas de C#? No eres el único—muchos desarrolladores se encuentran con este problema cuando intentan automatizar la generación de informes por primera vez. La buena noticia es que con Aspose.Cells SmartMarker puedes **process excel template** archivos, renombrar hojas automáticamente cuando sea necesario y generar un libro de trabajo terminado sin abrir Excel.
@@ -245,8 +241,3 @@ Hemos cubierto **how to load template**, cómo **process excel template** con Sm
 ¿Tienes preguntas o has encontrado un caso límite complicado? Deja un comentario abajo—sigamos la conversación. ¡Feliz codificación! 
 
 ![Cómo cargar una plantilla en Excel usando SmartMarker](/images/how-to-load-template-excel.png "cómo cargar plantilla")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zirkelbezüge in Excel programmgesteuert erkennen
 
 ## Einführung
@@ -125,11 +119,3 @@ Sie müssen Visual Studio, das .NET Framework und die Aspose.Cells-Bibliothek in
 Ja, Aspose.Cells bietet eine kostenlose Testversion an, mit der Sie die Funktionen erkunden können.
 ### Wo finde ich weitere Informationen zu Aspose.Cells?
 Besuchen Sie die [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) für detaillierte Informationen und Beispiele.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

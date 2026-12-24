@@ -46,10 +46,6 @@ title: Phân tích ngày theo niên hiệu Nhật trong C# – Hướng dẫn đ
 url: /vi/net/data-loading-and-parsing/parse-japanese-era-date-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phân tích ngày theo niên hiệu Nhật trong C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **phân tích ngày theo niên hiệu Nhật** trong một ứng dụng .NET và thắc mắc tại sao kết quả lại sai lệch? Bạn không phải là người duy nhất. Trong nhiều hệ thống kế thừa, ngày được ghi dưới dạng “R3‑04‑01”, và bạn cần chuyển chúng thành một chuỗi **format datetime yyyy-mm-dd** sạch sẽ để gửi tới API hoặc cơ sở dữ liệu.  
@@ -238,8 +234,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Implement Date Validation in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
 - [Change Excel Date System to 1904 using Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
 - [How to Implement and Format Excel Comments Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

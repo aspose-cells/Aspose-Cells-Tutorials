@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatize a estilização e o salvamento de tabelas dinâmicas do Excel com Aspose.Cells para Java
 
 ## Introdução
@@ -207,11 +200,3 @@ Com este tutorial, você aprendeu a criar, carregar e manipular arquivos do Exce
 ## Recursos
 - [Documentação Java do Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Baixe Aspose.Cells para Java](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

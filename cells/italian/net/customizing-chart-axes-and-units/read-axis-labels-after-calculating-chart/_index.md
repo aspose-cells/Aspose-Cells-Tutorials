@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leggere le etichette degli assi dopo aver calcolato il grafico
 
 ## Introduzione
@@ -153,11 +147,3 @@ Puoi visitare il forum Aspose per supporto [Qui](https://forum.aspose.com/c/cell
 
 ### Posso ottenere una licenza temporanea?
 Sì! Aspose offre una licenza temporanea che puoi richiedere a [questo collegamento](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

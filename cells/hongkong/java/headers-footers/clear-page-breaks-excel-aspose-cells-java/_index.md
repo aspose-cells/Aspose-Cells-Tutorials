@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 清除 Excel 中的分頁符
 
 ## 介紹
@@ -194,11 +187,3 @@ sheet.getVerticalPageBreaks().clear();
 **後續步驟：**
 - 嘗試使用不同的工作表和工作簿來練習這些技巧。
 - 探索 Aspose.Cells for Java 的附加功能，進一步增強您的 Excel 文件處理能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

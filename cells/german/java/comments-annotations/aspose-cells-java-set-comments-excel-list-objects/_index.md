@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So legen Sie Kommentare zu Excel-Listenobjekten mit Aspose.Cells für Java fest
 
 Im Bereich Datenmanagement ist die effektive Kommentierung von Tabellenkalkulationen für Übersichtlichkeit und Zusammenarbeit unerlässlich. Wenn Sie Probleme damit hatten, Kommentare direkt zu bestimmten Objekten in einer Excel-Arbeitsmappe mit Java hinzuzufügen, hilft Ihnen diese Anleitung. Wir zeigen Ihnen, wie Sie mit Aspose.Cells für Java – Ihrer umfassenden Lösung für erweiterte Excel-Manipulationen – Kommentare für Tabellen- oder Listenobjekte in einem Excel-Arbeitsblatt festlegen.
@@ -171,11 +164,3 @@ Herzlichen Glückwunsch! Sie haben gelernt, wie Sie mit Aspose.Cells für Java K
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Erkunden Sie diese Ressourcen, während Sie Ihre Reise mit Aspose.Cells für Java fortsetzen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

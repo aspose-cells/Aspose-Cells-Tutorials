@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ukládání souborů aplikace Excel ve formátu XLSB pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -144,12 +137,3 @@ Více informací o Aspose.Cells pro .NET:
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 S těmito zdroji se můžete hlouběji ponořit do možností Aspose.Cells a zefektivnit své úkoly zpracování Excelu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

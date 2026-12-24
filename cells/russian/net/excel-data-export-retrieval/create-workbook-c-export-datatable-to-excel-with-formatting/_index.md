@@ -22,10 +22,6 @@ title: Создать рабочую книгу C# – экспорт DataTable 
 url: /ru/net/excel-data-export-retrieval/create-workbook-c-export-datatable-to-excel-with-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать рабочую книгу C# – Экспорт DataTable в Excel с форматированием
 
 Когда‑нибудь вам нужно было **create workbook C#** и выгрузить `DataTable` в Excel с пользовательским оформлением? Вы не одиноки. Во многих бизнес‑приложениях требуется вывести красиво отформатированную таблицу, которую нетехнический пользователь может открыть и сразу понять.  
@@ -285,8 +281,3 @@ class ExcelExporter
         // Optional polish
         worksheet.AutoFitColumns();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

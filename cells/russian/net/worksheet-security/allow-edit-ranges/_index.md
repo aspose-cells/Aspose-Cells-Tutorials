@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Разрешить пользователям редактировать диапазоны на рабочем листе с помощью Aspose.Cells
 
 ## Введение
@@ -106,11 +100,3 @@ Aspose.Cells for .NET предоставляет отличный способ �
 Если не определить редактируемые диапазоны, весь рабочий лист станет нередактируемым после защиты.
 ### Виден ли защищенный диапазон другим пользователям?
 Нет, защита внутренняя. Пользователям будет предложено ввести пароль только в случае попытки редактирования защищенной области.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

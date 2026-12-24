@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Operasi Excel yang Efisien di Java: Pemuatan Buku Kerja & Penghitungan Sel dengan Aspose.Cells
 
 ## Bevezetés
@@ -153,12 +146,3 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk mendalami fitur-fitur lanjuta
 - **Vásárlás és licencelés**: Jelajahi opsi lisensi melalui [vásárlási oldal](https://purchase.aspose.com/buy).
 
 Mulailah perjalanan Anda untuk menguasai manipulasi spreadsheet dengan Aspose.Cells dan tingkatkan aplikasi Java Anda hari ini!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

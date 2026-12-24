@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells kullanarak .NET'te Excel Manipülasyonu: Koşullu Biçimlendirmenin Kilidini Açma
 
 ## giriiş
@@ -204,11 +197,3 @@ Artık Aspose.Cells for .NET kullanarak Excel manipülasyonunu otomatikleştirme
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells ile .NET Excel manipülasyonunda ustalaşma yolculuğunuza başlayın ve veri görselleştirme görevlerinizi yönetme şeklinizi değiştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

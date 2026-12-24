@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить метку на рабочий лист в Excel
 
 ## Введение
@@ -104,11 +98,3 @@ Aspose.Cells for .NET — это библиотека, которая позво
 Да, вы можете настроить шрифт, размер и цвет текста этикетки, а также стили ее фона и границ.
 ### Как обрабатывать ошибки при сохранении книги?
 Убедитесь, что каталог, в который вы сохраняете, существует и у вас есть права на запись. Вы также можете обрабатывать исключения в своем коде, чтобы отлавливать любые проблемы.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

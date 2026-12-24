@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Wydajne operacje programu Excel w Javie: ładowanie skoroszytu i zliczanie komórek za pomocą Aspose.Cells
 
 ## Wstęp
@@ -153,12 +146,3 @@ Aby zbadać to dalej, rozważ zanurzenie się w zaawansowanych funkcjach, takich
 - **Zakup i licencjonowanie**:Przeglądaj opcje licencjonowania za pośrednictwem [strona zakupu](https://purchase.aspose.com/buy).
 
 Rozpocznij przygodę z doskonaleniem obsługi arkuszy kalkulacyjnych dzięki Aspose.Cells i udoskonalaj swoje aplikacje Java już dziś!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

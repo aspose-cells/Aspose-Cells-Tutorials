@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot tábla adatmegjelenítési formátum rangsorolása .NET-ben
 
 ## Bevezetés
@@ -107,11 +101,3 @@ Igen, az Aspose.Cells robusztus funkciókat biztosít a Pivot táblák programoz
 Az átfogó [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatásért és API-referenciákért.
 ### Mi van, ha problémákba ütközöm?
 Ha bármilyen problémába ütközik, forduljon bizalommal a közösséghez és kérjen támogatást a következő címen: [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

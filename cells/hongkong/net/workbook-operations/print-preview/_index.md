@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 列印工作簿預覽
 
 ## 介紹
@@ -93,11 +87,3 @@ Aspose.Cells 是一個功能強大的程式庫，用於在 .NET 應用程式中�
 不，Aspose.Cells 獨立運作並且不需要 Excel。
 ### 在哪裡可以找到對 Aspose.Cells 的支援？
 可在其 [論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การแยกจุดเชื่อมต่อรูปร่างด้วย Aspose.Cells สำหรับ .NET
 ## การแนะนำ
 ในโลกของการทำงานอัตโนมัติของ Excel การแยกจุดเชื่อมต่อรูปร่างเป็นงานสำคัญสำหรับนักพัฒนาที่ทำงานกับไดอะแกรมและผังงานที่ซับซ้อน บทช่วยสอนนี้ใช้ไลบรารี Aspose.Cells for .NET ที่มีประสิทธิภาพในการดึงจุดเหล่านี้โดยใช้ C# อย่างมีประสิทธิภาพ ไม่ว่าคุณจะกำลังสร้างรายงานอัตโนมัติหรือสร้างเครื่องมือแสดงภาพข้อมูล การทำความเข้าใจวิธีการเข้าถึงจุดเชื่อมต่อรูปร่างสามารถปรับปรุงการทำงานของแอปพลิเคชันของคุณได้อย่างมาก
@@ -118,11 +111,3 @@ foreach (var pt in connectionPoints)
 - [เวอร์ชันทดลองใช้งานฟรี](https://releases.aspose.com/cells/net/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

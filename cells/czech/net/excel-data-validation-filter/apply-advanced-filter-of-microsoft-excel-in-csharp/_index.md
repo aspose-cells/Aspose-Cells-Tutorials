@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití rozšířeného filtru aplikace Microsoft Excel v jazyce C#
 
 ## Zavedení
@@ -45,7 +39,6 @@ using Aspose.Cells;
 ```
 
 Jakmile to uděláte, můžete začít s kódováním.
-
 
 ## Krok 1: Načtěte zdrojový sešit
 
@@ -112,11 +105,3 @@ Rozhodně! Podporu komunity můžete získat na [Fórum Aspose](https://forum.as
 
 ### Jak získám dočasnou licenci pro Aspose.Cells?
 Dočasnou licenci si můžete vyžádat na jejich nákupní stránce. [zde](https://purchase.aspose.com/temporary-license/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

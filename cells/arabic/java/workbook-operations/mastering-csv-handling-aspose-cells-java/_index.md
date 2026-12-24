@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التعامل مع ملفات CSV باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -166,11 +159,3 @@ System.out.println("Invalid characters replaced!");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل، ستكون جاهزًا تمامًا للتعامل مع ملفات CSV بثقة باستخدام Aspose.Cells لـ Java. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

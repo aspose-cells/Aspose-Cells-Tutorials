@@ -54,10 +54,6 @@ title: Format Kolom Tanggal Excel – Panduan Lengkap C# untuk Mengekspor DataTa
 url: /id/net/excel-custom-number-date-formatting/format-date-column-excel-complete-c-guide-to-export-datatabl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Format Kolom Tanggal Excel – Panduan Lengkap C# untuk Mengekspor DataTable
 
 Pernahkah Anda perlu **format date column Excel** saat menarik data dari database, tetapi sel-selnya terus menampilkan timestamp mentah? Anda bukan satu-satunya. Dalam banyak aplikasi bisnis, ekspor default menghasilkan nilai `DateTime` seperti `2024‑03‑15 00:00:00` dan tidak ada yang menginginkan kekacauan itu.  
@@ -309,8 +305,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Mengimpor DataTable ke Excel Menggunakan Aspose.Cells untuk .NET (Panduan Langkah-demi-Langkah)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Ekspor Data Excel ke DataTable Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
 - [Ekspor String HTML dari Excel ke DataTable menggunakan Aspose.Cells untuk .NET: Panduan Langkah-demi-Langkah](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawienia wyświetlania programu Excel
 
 ## Wstęp
@@ -69,11 +63,3 @@ Znalezienie podejścia, które najlepiej Ci odpowiada, jest kluczowe. Zanurz si�
 | [Podgląd podziału strony arkusza kalkulacyjnego](./page-break-preview-of-worksheet/) | Naucz się korzystać z Aspose.Cells for .NET, aby włączyć podgląd podziału stron w arkuszach kalkulacyjnych programu Excel, korzystając z prostego samouczka krok po kroku. |  
 | [Usuń panele arkusza kalkulacyjnego](./remove-panes-of-worksheet/) Dowiedz się, jak bez wysiłku usuwać panele z arkusza kalkulacyjnego programu Excel za pomocą Aspose.Cells dla platformy .NET, korzystając z naszego przewodnika krok po kroku. |  
 | [Podziel panele arkusza kalkulacyjnego](./split-panes-of-worksheet/) | Dowiedz się, jak dzielić panele arkusza kalkulacyjnego w Aspose.Cells dla .NET dzięki naszemu przewodnikowi krok po kroku. Ulepsz nawigację po plikach Excel dzięki temu prostemu samouczkowi. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

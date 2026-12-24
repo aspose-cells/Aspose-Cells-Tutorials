@@ -32,10 +32,6 @@ title: Создание шаблона Excel с умными маркерами 
 url: /ru/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание шаблона Excel с умными маркерами в C# – Полное руководство
 
 Когда‑нибудь задумывались, как **create excel template**, который может реагировать на данные на лету? Вы не одиноки — многие разработчики сталкиваются с проблемой, когда им нужен переиспользуемый электронный лист, меняющий своё содержимое в зависимости от входных значений.  
@@ -233,7 +229,6 @@ Open the file and you’ll see "High" in cell A1.
 
 Удачной разработки! 🚀
 
-
 ## Что стоит изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
@@ -241,8 +236,3 @@ Open the file and you’ll see "High" in cell A1.
 - [Автоматизация Excel&#58; создание рабочей книги и добавление ListBox с помощью Aspose.Cells для .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Создание и сохранение рабочей книги Excel в PDF в ASP.NET с использованием Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Заполнение Excel данными с использованием Aspose.Cells и Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

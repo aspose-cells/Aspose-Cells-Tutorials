@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Šifrování a ochrana sešitu Excelu pomocí Aspose.Cells v Javě: Komplexní průvodce
 
 ## Zavedení
@@ -179,11 +172,3 @@ Dále zkuste implementovat tyto techniky ve svých projektech nebo se hlouběji 
    - Ujistěte se, že mají správné heslo, a zkontrolujte, zda je třeba nastavit nějaká další oprávnění.
 3. **Mohu použít Aspose.Cells pro dávkové zpracování souborů?**
    - Ano, podporuje dávkové operace, což může výrazně zvýšit produktivitu při práci s více soubory.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

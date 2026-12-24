@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel オートメーションの習得: Aspose.Cells for .NET を使用してワークブックを作成し、リスト ボックスを追加する
 
 ## 導入
@@ -207,12 +200,3 @@ Aspose.Cells の使用中にパフォーマンスを最適化するには:
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 今すぐ Aspose.Cells for .NET を使用して、Excel の自動化をマスターする旅に出かけましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

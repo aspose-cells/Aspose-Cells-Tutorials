@@ -5,13 +5,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erweiterte Excel-Funktionen in Aspose.Cells für .NET
 
 Wenn einfache Tabellenkalkulationsfunktionen nicht ausreichen, bietet Aspose.Cells für .NET umfassende Unterstützung für die anspruchsvollsten Excel-Funktionen. Diese Tutorials zeigen erweiterte Funktionen, die Standardarbeitsmappen in leistungsstarke Business-Tools mit verbesserter Interaktivität, Datenkonnektivität und Automatisierung verwandeln. Erfahren Sie, wie Sie professionelle Excel-Lösungen implementieren und das volle Potenzial der Microsoft-Tabellenkalkulationsplattform nutzen.
@@ -19,7 +12,6 @@ Wenn einfache Tabellenkalkulationsfunktionen nicht ausreichen, bietet Aspose.Cel
 Sie lernen Techniken kennen, mit denen Sie mithilfe von Slicern interaktive Daten-Dashboards erstellen, Hyperlinks für eine verbesserte Navigation verwalten, externe Verbindungen für Live-Datenfeeds verwalten, VBA-Makros für die Automatisierung bearbeiten und benutzerdefinierte Funktionen zur Erweiterung der Berechnungsmöglichkeiten implementieren können. Diese erweiterten Funktionen ermöglichen Ihnen die Erstellung anspruchsvollerer Excel-Lösungen, die komplexen Geschäftsanforderungen und Benutzererwartungen besser gerecht werden.
 
 Ob Sie die Datenfilterung mit Slicern verbessern, Dokumentbeziehungen mit Hyperlinks verwalten, Aufgaben mit VBA-Code automatisieren oder die Funktionalität von Excel mit benutzerdefinierten Implementierungen erweitern möchten, diese Tutorials bieten die nötige Anleitung, um diese erweiterten Funktionen programmgesteuert mit Aspose.Cells für .NET zu beherrschen.
-
 
 ## Tutorials zu erweiterten Funktionen
 
@@ -112,13 +104,3 @@ Erfahren Sie, wie Sie den Autofilter aus Excel-Tabellen entfernen und komplexe A
 
 ### [So aktualisieren Sie Excel Slicer-Elemente mit Aspose.Cells für .NET](./update-excel-slicers-aspose-cells-net)
 Erfahren Sie, wie Sie Excel-Slicer mit Aspose.Cells für .NET programmgesteuert aktualisieren, mit einer Schritt-für-Schritt-Anleitung zur Einrichtung, Implementierung und Speicherung von Änderungen.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

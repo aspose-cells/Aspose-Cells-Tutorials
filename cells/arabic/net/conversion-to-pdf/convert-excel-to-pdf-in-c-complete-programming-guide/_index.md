@@ -52,10 +52,6 @@ title: تحويل Excel إلى PDF في C# – دليل برمجي كامل
 url: /ar/net/conversion-to-pdf/convert-excel-to-pdf-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل Excel إلى PDF في C# – دليل برمجة شامل
 
 إذا كنت بحاجة إلى **تحويل Excel إلى PDF** بسرعة، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام Aspose.Cells for .NET. سواءً كنت تبني محرك تقارير، أو نظام فواتير، أو خدمة أرشفة مستندات، ستتعلم **تصدير المصنف كملف PDF** وحتى إنشاء ملفات متوافقة مع PDF/A‑1b للحفظ على المدى الطويل.
@@ -234,8 +230,3 @@ pdfOptions.ImageQuality = 80; // reduces size while keeping decent quality
 - [How to Convert Excel to PDF/A Using Aspose.Cells for .NET (Comprehensive Guide)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [How to Export Excel Slicers to PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดรูปแบบตามเงื่อนไขของ Aspose.Cells .NET สำหรับ Excel
 
 ## การแนะนำ
@@ -180,12 +173,3 @@ Aspose.Cells สามารถใช้งานได้ในสถานก�
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มใช้ Aspose.Cells วันนี้เพื่อปรับปรุงกระบวนการจัดการข้อมูล Excel ของคุณ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

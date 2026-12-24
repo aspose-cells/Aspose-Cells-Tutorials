@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells v Javě: Otáčení textu s tvary v Excelu
 
 ## Zavedení
@@ -199,11 +192,3 @@ V tomto tutoriálu jsme prozkoumali, jak manipulovat s textem v obrazcích v Exc
 - Dočasná licence: [Asposeova licence](https://purchase.aspose.com/temporary-license/)
 
 Experimentujte s těmito technikami a posuňte manipulaci s dokumenty Excelu na další úroveň pomocí Aspose.Cells pro Javu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

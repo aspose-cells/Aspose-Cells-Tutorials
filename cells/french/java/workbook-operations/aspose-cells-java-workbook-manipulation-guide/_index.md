@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la manipulation des classeurs avec Aspose.Cells pour Java
 
 ## Introduction
@@ -199,12 +192,3 @@ Expérimentez les fonctionnalités supplémentaires d'Aspose.Cells pour créer d
 - [Version d'essai gratuite](https://releases.aspose.com/cells/java/)
 - [Demande de permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

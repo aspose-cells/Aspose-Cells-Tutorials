@@ -62,12 +62,6 @@ url: /cs/java/advanced-features/excel-master-aspose-cells-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit Excel soubor v Javě a stylovat jej pomocí Aspose.Cells
 
 Vytváření Excel souborů programově může být ohromující, zejména když potřebujete **create excel file java** pro reportování, zadávání dat nebo automatizaci dokumentů. V tomto průvodci vás provedeme generováním sešitu, nastavením hodnot buněk, aplikací bohatého formátování písma a nakonec **save excel workbook java** — vše pomocí Aspose.Cells pro Javu. Na konci budete mít znovupoužitelnou šablonu, kterou můžete rozšířit pro jakýkoli obchodně kritický scénář reportování.
@@ -243,17 +237,8 @@ A: Praktický limit je dán systémovou pamětí; typické aplikace úspěšně 
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Mistrovská manipulace s Excelem pomocí Aspose.Cells pro Javu: Operace se sešitem a tutoriál stylování buněk](/cells/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [Mistrovské ovládání Aspose.Cells pro Javu: Pokročilý průvodce stylováním Excelu a správou písem](/cells/java/formatting/aspose-cells-java-style-font-management/)
 - [Uložit Excel soubor v Javě s Aspose.Cells — Mistrovství automatizace sešitu](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

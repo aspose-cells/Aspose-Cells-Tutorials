@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้ Aspose.Cells ใน Java: ส่งออกเวิร์กชีตเป็น HTML
 
 ## การแนะนำ
@@ -178,11 +171,3 @@ public class FilePathProvider {
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 หากทำตามคำแนะนำนี้ คุณจะสามารถใช้ Aspose.Cells สำหรับ Java ในการส่งออกเวิร์กชีต Excel เป็น HTML ได้อย่างคล่องแคล่ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

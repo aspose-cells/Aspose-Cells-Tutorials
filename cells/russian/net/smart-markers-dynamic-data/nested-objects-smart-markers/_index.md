@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка вложенных объектов с помощью интеллектуальных маркеров Aspose.Cells
 
 ## Введение
@@ -103,11 +97,3 @@ designer.Workbook.Save(dataDir + "output.xlsx");
 Не стесняйтесь получить доступ к [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9) по любым вопросам.
 ### Могу ли я обрабатывать сложные вложенные структуры данных?  
 Конечно! Aspose.Cells разработан для эффективной обработки сложных вложенных объектов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

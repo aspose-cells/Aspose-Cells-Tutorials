@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Slicers maken in draaitabellen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -195,12 +188,3 @@ Voor meer gedetailleerde informatie en aanvullende bronnen:
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door gebruik te maken van deze bronnen kunt u uw vaardigheden in het gebruik van Aspose.Cells voor dynamische Excel-gegevensmanipulatie verder verbeteren. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

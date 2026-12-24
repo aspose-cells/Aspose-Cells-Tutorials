@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή αρχείου Excel σε HTML με Tooltip σε .NET
 
 ## Εισαγωγή
@@ -111,7 +105,6 @@ workbook.Save(outputDir + "AddTooltipToHtmlSample_out.html", options);
 ### Είναι δυνατή η μετατροπή ενός αρχείου Excel με πολλά φύλλα σε ένα μόνο αρχείο HTML;
 Ναι! Το Aspose.Cells σάς επιτρέπει να ελέγχετε τον τρόπο χειρισμού πολλαπλών φύλλων κατά τη μετατροπή. Μπορείτε είτε να εξαγάγετε όλα τα φύλλα ως ξεχωριστές σελίδες HTML είτε να τα συνδυάσετε σε ένα αρχείο.
 
-
 ### Μπορώ να προσαρμόσω την εμφάνιση των tooltips σε HTML;
 Ενώ το Aspose.Cells προσθέτει βασικές συμβουλές εργαλείων, μπορείτε να τις διαμορφώσετε περαιτέρω χρησιμοποιώντας CSS και JavaScript στο αρχείο HTML σας μετά τη μετατροπή.
 
@@ -120,11 +113,3 @@ workbook.Save(outputDir + "AddTooltipToHtmlSample_out.html", options);
 
 ### Μπορώ να δοκιμάσω το Aspose.Cells δωρεάν;
 Ναι, η Aspose προσφέρει ένα [Δωρεάν δοκιμή](https://releases.aspose.com/) για όλα τα προϊόντα τους, ώστε να μπορείτε να εξερευνήσετε όλες τις δυνατότητες πριν δεσμευτείτε για μια αγορά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

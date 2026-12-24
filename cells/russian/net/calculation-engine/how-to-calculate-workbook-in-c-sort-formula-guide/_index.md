@@ -24,10 +24,6 @@ title: Как рассчитать рабочую книгу в C# – руко
 url: /ru/net/calculation-engine/how-to-calculate-workbook-in-c-sort-formula-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вычислять Workbook в C# – руководство по SORT и формулам
 
 Когда‑нибудь задавались вопросом **как вычислять значения workbook** «на лету», не открывая Excel? Вы не одиноки. Во многих сценариях автоматизации нужно создать файл Excel, поместить туда числа, отсортировать их и получить результаты обратно в ваше .NET‑приложение — полностью программно.  
@@ -214,8 +210,3 @@ public class WorkbookSorter
 Экспериментируйте — меняйте числа, диапазоны или цепочки формул. Автоматизация — это быстрые итерации, а теперь у вас есть надёжная база для дальнейшего развития.
 
 Удачной разработки, и пусть ваши workbook всегда вычисляются точно так, как вы ожидаете!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Zamroź pierwsze dwa wiersze w Excelu przy użyciu Javy – Kompletny prz
 url: /pl/java/worksheet-management/freeze-first-two-rows-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zamrożenie pierwszych dwóch wierszy w Excelu przy użyciu Java – Kompletny przewodnik
 
 Czy kiedykolwiek potrzebowałeś **zamrozić pierwsze dwa wiersze** w arkuszu Excel podczas programowego generowania raportów? Nie jesteś sam — nic nie jest bardziej frustrujące niż przewijanie poza wiersz nagłówka i utrata kontekstu. Dobrą wiadomością jest to, że przy użyciu Aspose.Cells for Java możesz zablokować te górne wiersze w miejscu i nawet **zapisz skoroszyt jako HTML**, aby zamrożony stan przetrwał w widoku internetowym.
@@ -224,8 +220,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Freeze Panes in Excel using Java – Aspose.Cells](/cells/english/java/advanced-features/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Convert Excel to HTML Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

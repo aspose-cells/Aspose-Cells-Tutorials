@@ -46,10 +46,6 @@ title: Ανάθεση ονόματος σε κελί στο Excel με Java – 
 url: /el/java/range-management/assign-name-to-cell-in-excel-using-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάθεση Ονόματος σε Κελί σε Excel με Java – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **αναθέσετε όνομα σε κελί** σε ένα φύλλο Excel χωρίς να ανοίξετε το UI; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται έναν προγραμματιστικό τρόπο να ετικετοποιήσουν ένα μόνο κελί ώστε τύποι και άλλος κώδικας να μπορούν να το αναφέρονται με ένα φιλικό αναγνωριστικό. Σε αυτό το tutorial θα περάσουμε βήμα-βήμα μια καθαρή λύση σε Java που όχι μόνο αναθέτει όνομα σε κελί αλλά δείχνει επίσης πώς να **προσθέσετε ονομαστικό εύρος Excel**, **δημιουργήσετε ονομαστικό κελί**, και τέλος **αποθηκεύσετε το βιβλίο εργασίας ως XLSX**.
@@ -219,8 +215,3 @@ public class NamedCellDemo {
 - [Πώς να Μετατρέψετε Ονόματα Κελιών Excel σε Δείκτες Χρησιμοποιώντας Aspose.Cells for Java: Οδηγός Βήμα‑Βήμα](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Κατακτήστε τη Διαχείριση Κελιών Βιβλίου Εργασίας με Aspose.Cells σε Java: Πλήρης Οδηγός Αυτοματοποίησης Excel](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Επανάληψη Βιβλίου Εργασίας και Κελιών με Aspose.Cells Java: Οδηγός για Προγραμματιστές](/cells/english/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

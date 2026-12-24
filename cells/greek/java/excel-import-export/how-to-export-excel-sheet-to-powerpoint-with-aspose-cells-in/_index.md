@@ -36,10 +36,6 @@ title: Πώς να εξάγετε φύλλο Excel σε PowerPoint με το Asp
 url: /el/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε φύλλο Excel σε PowerPoint με το Aspose.Cells σε Java
 
 Αν χρειάζεστε **πώς να εξάγετε φύλλο Excel σε PowerPoint**, αυτό το tutorial σας παρέχει μια πλήρη, έτοιμη προς εκτέλεση λύση. Θα δείτε ακριβώς πώς να **μετατρέψετε ένα βιβλίο εργασίας Excel σε παρουσίαση PowerPoint** διατηρώντας τα επεξεργάσιμα πλαίσια κειμένου και τη βασική μορφοποίηση.
@@ -196,8 +192,3 @@ Conversion successful. PowerPoint saved to: src/main/resources/Worksheet.pptx
 - [Πώς να εξάγετε Excel σε PowerPoint – Οδηγός βήμα‑βήμα](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
 - [Πώς να μετατρέψετε Excel σε PDF σε Java χρησιμοποιώντας Aspose.Cells: Οδηγός βήμα‑βήμα](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Πώς να εξάγετε ένα φύλλο εργασίας Excel σε PNG χρησιμοποιώντας Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

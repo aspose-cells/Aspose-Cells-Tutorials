@@ -33,10 +33,6 @@ title: كيفية إنشاء مصنف إكسل بتواريخ العصور ال�
 url: /ar/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مصنف Excel يحتوي على تواريخ العصور اليابانية في Java
 
 إذا كنت بحاجة إلى **إنشاء مصنف Excel** يخزن تواريخ العصور اليابانية، يوضح لك هذا الدليل الخطوات الدقيقة. ستتعرف على كيفية تنسيق الخلية كـ General، تطبيق نمط على خلية Excel، وأخيرًا **حفظ المصنف بصيغة XLSX** بحيث يتم تفسير التاريخ بشكل صحيح.
@@ -197,8 +193,3 @@ Workbook saved successfully to JapaneseEra.xlsx
 - [Excel Workbook Initialization & Cell Styling using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/formatting/excel-workbook-initialization-cell-styling-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

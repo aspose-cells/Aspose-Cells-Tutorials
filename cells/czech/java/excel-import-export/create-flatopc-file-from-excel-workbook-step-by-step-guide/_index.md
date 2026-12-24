@@ -45,10 +45,6 @@ title: Vytvořte soubor FlatOPC z Excel sešitu – krok za krokem průvodce
 url: /cs/java/excel-import-export/create-flatopc-file-from-excel-workbook-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření souboru FlatOPC z Excel sešitu – Kompletní tutoriál
 
 Už jste se někdy zamýšleli, jak **vytvořit soubor FlatOPC** přímo z Excel sešitu, aniž byste museli ručně manipulovat s XML? Nejste v tom sami. V mnoha podnikových scénářích potřebujete plochou OPC reprezentaci pro správu verzí nebo automatizované porovnávání, a provádět to ručně je obtížné.
@@ -305,8 +301,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit a uložit Excel sešit jako SVG pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Jak vytvořit a uložit Excel sešit jako ODS pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Vytvořit a uložit Excel sešit jako PDF v ASP.NET pomocí Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

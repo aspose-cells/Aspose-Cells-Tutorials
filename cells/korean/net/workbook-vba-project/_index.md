@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크북 VBA 프로젝트
 
 ## 소개
@@ -44,11 +38,3 @@ Aspose.Cells for .NET을 사용하여 Excel에서 VBA 프로젝트가 잠겨 있
 Aspose.Cells for .NET을 사용하여 Excel에서 VBA 프로젝트 보호 상태를 확인하는 방법을 알아보세요. 생성부터 확인까지, 코드 예제를 통해 쉽게 이해할 수 있습니다.
 ### [Aspose.Cells를 사용하여 Excel 통합 문서의 VBA 프로젝트를 암호로 보호합니다.](./password-protect-vba-project/)
 Aspose.Cells for .NET을 사용하여 Excel에서 VBA 프로젝트를 간편하게 암호로 보호하세요. 보안 강화를 위한 단계별 가이드를 따라해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

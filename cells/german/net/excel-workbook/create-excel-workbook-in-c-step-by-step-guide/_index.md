@@ -24,10 +24,6 @@ title: Excel‑Arbeitsmappe in C# erstellen – Schritt‑für‑Schritt‑Anlei
 url: /de/net/excel-workbook/create-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel‑Arbeitsmappe in C# erstellen – Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie jemals **Excel‑Arbeitsmappe** in C# für ein Reporting‑Tool erstellen müssen, waren sich aber nicht sicher, wo Sie anfangen sollen? Sie sind nicht allein – viele Entwickler stoßen beim ersten Versuch, Tabellen zu automatisieren, auf dieselbe Hürde. Die gute Nachricht ist, dass Sie mit wenigen Code‑Zeilen eine Arbeitsmappe erzeugen, das Aussehen von Zahlen steuern, einen Wert in eine Zelle schreiben und die Datei auf die Festplatte schreiben können.
@@ -197,8 +193,3 @@ Sie wissen nun, wie man **Excel‑Arbeitsmappe** in C# **erstellt**, die Anzeige
 Bereit für den nächsten Schritt? Versuchen Sie, die Aspose.Cells‑Abhängigkeit durch EPPlus zu ersetzen und sehen Sie, wie sich die API unterscheidet, oder experimentieren Sie mit Styling (Schriften, Farben), um die erzeugten Tabellen produktionsreif aussehen zu lassen. Die Welt von **c# generate excel file** ist groß, und Sie haben gerade den ersten, wichtigsten Schritt gemacht.
 
 Viel Spaß beim Coden, und möge Ihre Tabellenkalkulation stets perfekt genau bleiben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

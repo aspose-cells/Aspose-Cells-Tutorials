@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 將 Excel 表格轉換為區域：綜合指南
 
 ## 介紹
@@ -174,12 +167,3 @@ wb.save(outDir + "ConvertTableToRange_out.xlsx");
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 
 利用 Aspose.Cells 為您的 Java 專案提供服務並簡化您今天管理 Excel 檔案的方式！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

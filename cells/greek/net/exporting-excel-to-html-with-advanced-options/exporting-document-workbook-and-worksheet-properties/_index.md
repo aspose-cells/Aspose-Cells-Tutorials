@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή ιδιοτήτων βιβλίου εργασίας και φύλλου εργασίας εγγράφου σε HTML
 
 ## Εισαγωγή
@@ -144,11 +138,3 @@ Console.WriteLine("ExportDocumentWorkbookAndWorksheetPropertiesInHTML executed s
 
 ### Υπάρχει διαθέσιμη δοκιμαστική έκδοση;  
 Ναι, μπορείτε να αποκτήσετε μια δωρεάν δοκιμαστική έκδοση του Aspose.Cells από το [δικτυακός τόπος](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

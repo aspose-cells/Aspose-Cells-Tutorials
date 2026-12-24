@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Motore di calcolo Excel per applicazioni .NET
 
 ## Panoramica
@@ -73,13 +68,3 @@ Scopri come valutare le formule Excel in C# usando Aspose.Cells, con esempi prat
 - Soluzioni di business intelligence che richiedono implementazioni di formule personalizzate
 
 Esplora i nostri tutorial per padroneggiare le funzionalità del motore di calcolo di Aspose.Cells per .NET e portare l'automazione di Excel a un livello superiore.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

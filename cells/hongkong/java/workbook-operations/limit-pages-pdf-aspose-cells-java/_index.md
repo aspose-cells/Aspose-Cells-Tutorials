@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells 在 Java 中限制 PDF 頁面：逐步指南
 
 ## 介紹
@@ -140,11 +133,3 @@ wb.save(dataDir + "LNOfPagesGenerated_out.pdf", options);
 - **免費試用**： [Aspose.Cells 免費試用](https://releases.aspose.com/cells/java/)
 - **臨時執照**： [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 細胞論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando la gestión de metadatos de libros de trabajo en Java con Aspose.Cells
 
 ## Introducción
@@ -179,11 +172,3 @@ A5: Visita [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para 
 - **Prueba gratuita:** Comience con una prueba gratuita para probar las capacidades de Aspose.Cells.
 - **Licencia temporal:** Solicitar una licencia temporal para una evaluación en profundidad.
 - **Apoyo:** Acceda al apoyo comunitario y profesional a través de [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

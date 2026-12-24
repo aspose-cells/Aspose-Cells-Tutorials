@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용한 Excel 인쇄 영역 자동화: 종합 가이드
 
 ## 소개
@@ -186,11 +179,3 @@ System.out.println("Workbook saved with updated print area.");
 - **지원 포럼**: [Aspose 지원 커뮤니티](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells를 사용하여 Excel 처리를 자동화하는 여정을 시작하고 데이터 처리 방식을 혁신해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí automatizace .NET Excel: Přidávání hypertextových odkazů pomocí Aspose.Cells
 
 ## Zavedení
@@ -199,11 +192,3 @@ Prozkoumejte další funkce Aspose.Cells nebo integrujte toto řešení do vět�
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 těmito zdroji jste dobře vybaveni k hlubšímu ponoření se do automatizace Excelu s Aspose.Cells. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Zapisz skoroszyt jako XLSX – Kompletny przewodnik po generowaniu Excela
 url: /pl/net/saving-and-exporting-excel-files-with-options/save-workbook-as-xlsx-complete-guide-to-generate-excel-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz skoroszyt jako XLSX – Kompletny przewodnik generowania Excela z danymi
 
 Kiedykolwiek potrzebowałeś **zapisania skoroszytu jako XLSX**, ale nie byłeś pewien, które wywołania API faktycznie zapisują plik na dysku? Nie jesteś sam. Niezależnie od tego, czy tworzysz pulpit nawigacyjny raportów, czy przycisk eksportu jednym kliknięciem, opanowanie **generowania Excela z danymi** jest niezbędną umiejętnością każdego programisty .NET.
@@ -197,8 +193,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Automate Excel Workbooks with Aspose.Cells .NET&#58; Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

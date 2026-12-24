@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แปลง Excel เป็น HTML ด้วยการนำเสนอขั้นสูงใน .NET โดยใช้ Aspose.Cells
 
 ในโลกปัจจุบันที่ข้อมูลถูกขับเคลื่อน การนำเสนอข้อมูลอย่างชัดเจนและน่าดึงดูดถือเป็นสิ่งสำคัญ หากคุณเคยเผชิญกับความท้าทายในการแปลงไฟล์ Excel เป็นรูปแบบที่เป็นมิตรกับเว็บโดยไม่สูญเสียรูปลักษณ์ที่เป็นมืออาชีพ บทช่วยสอนนี้เหมาะสำหรับคุณ การใช้ประโยชน์จาก Aspose.Cells สำหรับ .NET จะทำให้คุณสามารถแปลงไฟล์ได้อย่างราบรื่นพร้อมตัวเลือกการนำเสนอที่ได้รับการปรับปรุง
@@ -148,11 +141,3 @@ A5: ใช่ รวมโซลูชัน .NET ของคุณเข้า
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 หากทำตามคำแนะนำนี้ คุณจะสามารถแปลงข้อมูล Excel ของคุณเป็นเอกสาร HTML ที่น่าสนใจโดยใช้ Aspose.Cells สำหรับ .NET ได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

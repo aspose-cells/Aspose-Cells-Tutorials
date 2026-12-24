@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells を使用した Java での効率的な Excel の行と列のグループ化
 
 ## 導入
@@ -181,12 +174,3 @@ Aspose.Cells を Java アプリケーションと統合すると、Excel ベー�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java で旅を始め、アプリケーションで Excel データを管理する方法を変革しましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

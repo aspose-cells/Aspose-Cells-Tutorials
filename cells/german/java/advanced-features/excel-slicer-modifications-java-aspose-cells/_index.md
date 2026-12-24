@@ -37,12 +37,6 @@ url: /de/java/advanced-features/excel-slicer-modifications-java-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slicer zu Pivot in Excel hinzufügen mit Aspose.Cells für Java
 
 ## Einleitung
@@ -214,16 +208,8 @@ Bereit, diese Techniken in Ihrem eigenen Projekt umzusetzen? Probieren Sie es no
 **Getestet mit:** Aspose.Cells 25.3 für Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Master Aspose.Cells for Java: Pivot‑Tabellen in Excel effizient laden und darauf zugreifen](/cells/java/data-analysis/aspose-cells-java-load-pivot-tables/)
 - [Excel‑Datei in Java speichern & Slicer mit Aspose.Cells aktualisieren](/cells/java/advanced-features/update-slicers-java-excel-aspose-cells/)
 - [Excel‑Slicer aktualisieren und mit Aspose.Cells für Java anpassen](/cells/java/advanced-features/customize-slicers-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

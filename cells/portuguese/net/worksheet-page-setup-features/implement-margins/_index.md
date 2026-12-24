@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementar Margens na Planilha
 
 ## Introdução
@@ -90,11 +84,3 @@ Você pode encontrar suporte através do fórum Aspose dedicado a [Aspose.Célul
 Com certeza! O Aspose.Cells permite amplas opções de formatação além das margens, incluindo fontes, cores e bordas.
 ### Como faço para comprar uma licença para o Aspose.Cells?  
 Você pode comprar uma licença diretamente do [Página de compra Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

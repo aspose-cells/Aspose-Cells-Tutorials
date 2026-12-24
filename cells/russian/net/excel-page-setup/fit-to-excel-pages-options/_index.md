@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Параметры подгонки под страницы Excel
 
 ## Введение
@@ -115,11 +109,3 @@ Aspose предлагает форум, где вы можете получит�
 
 ### Могу ли я получить временную лицензию для Aspose.Cells?
 Да, Aspose предоставляет возможность получения временной лицензии, которую вы можете запросить [здесь](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

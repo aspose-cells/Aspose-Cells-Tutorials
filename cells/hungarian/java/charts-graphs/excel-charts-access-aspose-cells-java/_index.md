@@ -63,10 +63,6 @@ url: /hu/java/charts-graphs/excel-charts-access-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet betöltése Java-ban és diagramok elérésének automatizálása
 
 ## Bevezetés
@@ -231,12 +227,3 @@ A: Látogassa meg a [hivatalos dokumentációt](https://reference.aspose.com/cel
 - [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step-by-Step Guide](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Create Dynamic Excel Charts with Aspose.Cells Java&#58; A Comprehensive Guide for Developers](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Customize Excel Chart Data Labels Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

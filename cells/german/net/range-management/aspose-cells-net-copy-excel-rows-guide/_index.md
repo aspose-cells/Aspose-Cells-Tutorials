@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So implementieren Sie das Kopieren von Excel-Zeilen mit Aspose.Cells für .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -170,11 +163,3 @@ Sie haben nun gelernt, wie Sie Zeilen in Excel mit Aspose.Cells für .NET effizi
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Mit diesen Ressourcen und den oben beschriebenen Schritten sind Sie bereit, Aspose.Cells für .NET zu nutzen, um Ihre Excel-Automatisierungsaufgaben zu verbessern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

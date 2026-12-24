@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ आकृति कनेक्शन बिंदु निकालना
 ## परिचय
 एक्सेल ऑटोमेशन की दुनिया में, जटिल आरेखों और फ़्लोचार्ट पर काम करने वाले डेवलपर्स के लिए शेप कनेक्शन पॉइंट्स को निकालना एक महत्वपूर्ण कार्य है। यह ट्यूटोरियल C# का उपयोग करके इन पॉइंट्स को कुशलतापूर्वक प्राप्त करने के लिए शक्तिशाली Aspose.Cells for .NET लाइब्रेरी का लाभ उठाता है। चाहे आप रिपोर्ट को स्वचालित कर रहे हों या डेटा विज़ुअलाइज़ेशन टूल बना रहे हों, शेप कनेक्शन पॉइंट्स तक पहुँचने का तरीका समझना आपके एप्लिकेशन की कार्यक्षमता को महत्वपूर्ण रूप से बढ़ा सकता है।
@@ -118,11 +111,3 @@ foreach (var pt in connectionPoints)
 - [निःशुल्क परीक्षण संस्करण](https://releases.aspose.com/cells/net/)
 - [अस्थायी लाइसेंस अनुरोध](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

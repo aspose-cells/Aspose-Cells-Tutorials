@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells .NET: Čtení a zápis dat z tabulek pomocí QueryTable DataSource
 
 ## Zavedení
@@ -173,11 +166,3 @@ Pro další zkoumání a řešení problémů:
 - [Podpora komunity](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto návodu budete na dobré cestě k plnému využití možností Aspose.Cells pro .NET při správě souborů aplikace Excel s využitím zdrojů dat dotazů. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

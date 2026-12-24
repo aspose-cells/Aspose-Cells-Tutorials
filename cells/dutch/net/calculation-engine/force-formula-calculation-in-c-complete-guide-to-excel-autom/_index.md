@@ -24,10 +24,6 @@ title: Krachtformuleberekening in C# – Complete gids voor Excel‑automatiseri
 url: /nl/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Forceer Formuleberekening in C# – Complete Gids voor Excel-automatisering
 
 Heb je ooit moeten **force formula calculation** in een Excel‑bestand gegenereerd vanuit C# maar wist je niet waar te beginnen? Je bent niet alleen. Veel ontwikkelaars lopen tegen een muur aan wanneer ze *calculate Excel formulas* on‑the‑fly willen, vooral met nieuwere Office‑365‑functies zoals `REDUCE` of bij het omzetten van een Markdown‑document naar een spreadsheet.  
@@ -228,8 +224,3 @@ We hebben een volledige C#‑oplossing doorlopen die **forces formula calculatio
 Probeer het, pas de formules aan, verwissel de Markdown‑bron, en je hebt een veelzijdige automatiseringsengine klaar voor productie. Veel programmeerplezier!
 
 ![diagram van force formula calculation](force-formula-calculation.png "Diagram die het force formula calculation‑proces illustreert")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

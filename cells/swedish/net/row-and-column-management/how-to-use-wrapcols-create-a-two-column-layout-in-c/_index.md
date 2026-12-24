@@ -22,10 +22,6 @@ title: 'Hur du använder WRAPCOLS: Skapa en tvåkolumnslayout i C#'
 url: /sv/net/row-and-column-management/how-to-use-wrapcols-create-a-two-column-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder WRAPCOLS: Skapa en två‑kolumnslayout i C#
 
 Har du någonsin undrat **hur man använder WRAPCOLS** när du behöver en snabb två‑kolumnsvy i ett Excel‑liknande kalkylblad? Du är inte ensam. Många utvecklare stöter på problem när de försöker dela upp en genererad lista i snygga kolumner utan att skriva en loop för varje cell. De goda nyheterna? Med `WRAPCOLS`‑funktionen kan du placera en enda formel i `A1` och låta Excel (eller en kompatibel motor) göra det tunga arbetet.
@@ -215,8 +211,3 @@ Nästa steg kan du utforska:
 - **Exportera till CSV** efter att layouten är byggd, för efterföljande bearbetning.
 
 Prova, justera kolumnantalet, och se hur snabbt du kan prototypa komplexa kalkylblad. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az egyéni DrawObject eseménykezelő elsajátítása az Aspose.Cells .NET-ben
 
 Javítsa Excel-dokumentumainak renderelését egy egyéni DrawObject eseménykezelő megvalósításával az Aspose.Cells for .NET-ben. Ez az oktatóanyag végigvezeti Önt egy egyéni kezelő létrehozásán, amely a cellákra és a képekre összpontosítva feldolgozza és testreszabja a rajzolási műveleteket.
@@ -170,11 +163,3 @@ A: Módosítsa a `Draw` módszer az információk fájlba vagy más naplózási 
 - [Ingyenes próbaverzió igénylése](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: Skapa interaktivt datagrid med Grid.js – Fullständig steg‑för‑ste
 url: /sv/python/import-and-export/create-interactive-data-grid-with-grid-js-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa interaktivt datagrid med Grid.js – Fullständig steg‑för‑steg‑guide
 
 Har du någonsin undrat hur man **skapar interaktivt datagrid** som låter användare sortera, söka och bläddra genom rader utan att skriva ett backend? Du är inte ensam. I många instrumentpaneler är den största smärtan att omvandla en statisk JSON‑dump till ett slimmat, sökbart bord—något som känns lika smidigt som ett kalkylblad men körs helt i webbläsaren.
@@ -206,8 +202,6 @@ Att åtgärda dessa problem tidigt sparar dig timmar av felsökning senare.
 
 Nedan är den kompletta HTML‑filen som du kan spara som `index.html`. Öppna den i en webbläsare, så ser du en fullt funktionell **create interactive data grid**‑demo som **display JSON data table** med sortering, sökning och en hjälpknapp.
 
-
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -215,8 +209,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Create & Import XML Data into Excel Using Aspose.Cells for Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

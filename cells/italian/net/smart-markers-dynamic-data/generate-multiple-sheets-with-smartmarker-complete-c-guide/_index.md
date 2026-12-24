@@ -45,10 +45,6 @@ title: Genera più fogli con SmartMarker – Guida completa C#
 url: /it/net/smart-markers-dynamic-data/generate-multiple-sheets-with-smartmarker-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Genera più fogli con SmartMarker – Guida completa in C#
 
 Ti è mai capitato di **generare più fogli** da un unico modello senza sapere come rendere il processo davvero dinamico? Non sei solo: molti sviluppatori incontrano questo ostacolo quando lavorano con l’automazione di Excel. Fortunatamente, il motore **SmartMarker** di Aspose.Cells lo rende un gioco da ragazzi **creare fogli dinamici** al volo, senza scrivere codice di looping a basso livello.
@@ -249,17 +245,10 @@ Se incontri difficoltà, lascia un commento qui sotto o consulta la documentazio
 
 ![Diagram showing the flow from data array → SmartMarker processing → multiple worksheets](/images/generate-multiple-sheets-diagram.png "generare più fogli usando SmartMarker")
 
-
 ## Cosa dovresti imparare dopo?
-
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Come unire e rinominare fogli Excel usando Aspose.Cells per .NET&#58; Guida passo‑passo](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Come combinare fogli Excel in un unico file di testo usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
 - [Convertire fogli Excel in PDF usando Aspose.Cells per .NET&#58; Guida passo‑passo](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

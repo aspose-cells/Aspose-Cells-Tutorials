@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare l'applicazione del subtotale e il controllo del contorno con Aspose.Cells .NET
 
 ## Introduzione
@@ -171,12 +164,3 @@ Esplora ulteriormente sperimentando diverse funzioni di consolidamento o modific
 - **Forum di supporto**: [Supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Inizia subito a implementare Aspose.Cells nei tuoi progetti .NET e scopri i vantaggi della gestione automatizzata dei dati Excel. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

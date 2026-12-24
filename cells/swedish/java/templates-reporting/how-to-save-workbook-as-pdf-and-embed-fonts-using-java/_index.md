@@ -38,10 +38,6 @@ title: Hur man sparar arbetsbok som PDF och bäddar in teckensnitt med Java
 url: /sv/java/templates-reporting/how-to-save-workbook-as-pdf-and-embed-fonts-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så sparar du arbetsbok som PDF och bäddar in teckensnitt med Java
 
 Om du behöver **save workbook as PDF** och garantera att den resulterande filen visar samma teckensnitt på vilken enhet som helst, visar den här handledningen exakt hur du gör. Att bädda in teckensnitt förhindrar problem med saknade tecken när PDF‑filen öppnas på ett system som inte har de ursprungliga typsnitten installerade. I den här guiden kommer du också att lära dig **how to embed fonts in PDF** medan du **convert Excel workbook to PDF** med bara tre kodrader.
@@ -245,8 +241,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man bäddar in teckensnitt i PDF – Spara arbetsbok som PDF i C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
 - [hur man bäddar in teckensnitt när man konverterar Excel till PDF med Java](/cells/english/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
 - [Hur man exporterar PDF från Excel – Komplett guide för att spara arbetsbok som PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

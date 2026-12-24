@@ -69,10 +69,6 @@ title: C#를 사용하여 Excel을 HTML로 저장할 때 글꼴을 포함하는 
 url: /ko/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#로 Excel을 HTML로 저장할 때 글꼴을 포함하는 방법
 
 Excel 워크북을 HTML로 저장할 때 글꼴을 포함하는 것은 브라우저 간에 스프레드시트의 정확한 모양을 유지하기 위한 일반적인 요구 사항입니다. 원본 서체를 유지하면서 Excel을 HTML로 내보내야 한다면, 이 가이드는 완전하고 바로 실행할 수 있는 솔루션을 보여줍니다.
@@ -274,8 +270,3 @@ class Program
 - [C#로 Excel을 HTML로 내보낼 때 글꼴을 포함하는 방법](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/)
 - [Excel을 HTML로 내보낼 때 글꼴을 포함하는 방법 – 완전한 C# 가이드](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/)
 - [wrapcols 사용 및 Excel을 HTML로 저장할 때 글꼴 포함 방법](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

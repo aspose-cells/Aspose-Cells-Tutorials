@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ phạm vi hiển thị Excel trong Java bằng cách sử dụng Aspose.Cells
 
 ## Giới thiệu
@@ -198,11 +191,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tận dụng sức 
 
 **Câu hỏi 4: Nếu tập dữ liệu của tôi quá lớn so với bộ nhớ JVM thì sao?**
 - Hãy cân nhắc sử dụng các kỹ thuật như truyền dữ liệu trực tuyến hoặc tối ưu hóa mã của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

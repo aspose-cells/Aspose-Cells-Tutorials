@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเข้ารหัสและการป้องกันสมุดงาน Excel โดยใช้ Aspose.Cells Java: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -179,11 +172,3 @@ workbook.save(outDir + "EncryptingFiles_out.xls"); // บันทึกไฟ�
    - ให้แน่ใจว่าพวกเขามีรหัสผ่านที่ถูกต้อง และตรวจสอบว่าจำเป็นต้องตั้งค่าการอนุญาตเพิ่มเติมหรือไม่
 3. **ฉันสามารถใช้ Aspose.Cells เพื่อประมวลผลไฟล์แบบแบตช์ได้หรือไม่**
    - ใช่ รองรับการทำงานแบบแบตช์ซึ่งจะช่วยเพิ่มประสิทธิภาพการทำงานได้อย่างมากเมื่อต้องจัดการกับไฟล์หลายไฟล์
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

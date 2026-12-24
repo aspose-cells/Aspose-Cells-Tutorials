@@ -38,10 +38,6 @@ title: 'Hogyan használjuk az Aspose.Cells-et: egyéni tulajdonság hozzáadása
 url: /hu/java/spreadsheet-automation/how-to-use-aspose-cells-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose.Cells – Egyéni tulajdonság hozzáadása és XLSB mentése
 
 Gondoltad már valaha, **hogyan használjuk az Aspose.Cells‑t**, hogy egy kis metaadatot szórjunk a táblázatokba, majd egy kompakt bináris fájlként továbbítsuk őket? Nem vagy egyedül. Sok vállalati helyzetben egy munkafüzetet projektazonosítóval kell ellátni, majd egy olyan downstream rendszernek átadni, amely csak az XLSB formátumot érti.
@@ -215,8 +211,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan hozzunk létre és mentsünk egy Excel munkafüzetet SVG‑ként az Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Hogyan hozzunk létre és exportáljunk Excel-t HTML‑be Aspose.Cells Java használatával | Munkafüzet műveletek útmutató](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Hogyan mentsünk Excel munkafüzetet Java-ban az Aspose.Cells használatával](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

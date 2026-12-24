@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET meistern: Verwalten und Streamen von Excel-Dateien in Java
 
 In der heutigen datengetriebenen Welt ist die effiziente Verwaltung und Bearbeitung von Excel-Dateien eine wichtige Fähigkeit für Entwickler. Dieses Tutorial führt Sie durch die Verwendung von Aspose.Cells .NET zur Verwaltung von Excel-Tabellen mit Java. Der Schwerpunkt liegt dabei auf dem Entfernen von Arbeitsblättern nach Index und der effektiven Handhabung von Dateiströmen.
@@ -168,11 +161,3 @@ Durch die Beherrschung dieser Funktionen von Aspose.Cells .NET mit Java können 
 - **Kauf & kostenlose Testversion**: Entdecken Sie Lizenzoptionen und starten Sie mit einer kostenlosen Testversion unter [Aspose Kauf](https://purchase.aspose.com/buy)
 
 Bringen Sie Ihre Excel-Dateiverwaltung auf die nächste Stufe, indem Sie noch heute Aspose.Cells für .NET in Ihren Java-Anwendungen nutzen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

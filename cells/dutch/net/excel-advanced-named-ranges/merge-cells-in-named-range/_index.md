@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellen in een benoemd bereik samenvoegen in Excel
 
 ## Invoering
@@ -185,11 +179,3 @@ Nee, een samengevoegd bereik fungeert als één cel. U kunt dus geen verschillen
 
 ### Hoe krijg ik toegang tot een samengevoegde cel nadat ik deze heb samengevoegd?  
 Na het samenvoegen hebt u nog steeds toegang tot de samengevoegde cel via de coördinaten in de linkerbovenhoek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

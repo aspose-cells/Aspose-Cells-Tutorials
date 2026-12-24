@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Feltételes adatérvényesítés
-
 
 ## Bevezetés az Aspose.Cells Java-ba
 
@@ -114,11 +107,3 @@ Természetesen! A hibaüzenetet, a címet és a hibariasztások megjelenését a
 ### Vannak-e korlátozások a feltételes adatérvényesítésre az Aspose.Cells for Java-ban?
 
 Bár az Aspose.Cells for Java robusztus adatérvényesítési funkciókat kínál, elengedhetetlen a dokumentáció áttekintése az esetleges korlátozások vagy szempontok figyelembevételével összetett érvényesítési szabályok implementálásakor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

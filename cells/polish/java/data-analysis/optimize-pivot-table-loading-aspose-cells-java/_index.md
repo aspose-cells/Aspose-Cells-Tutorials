@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optymalizacja ładowania tabeli przestawnej w Javie za pomocą Aspose.Cells
 
 ## Wstęp
@@ -159,12 +152,3 @@ Rozważ zapoznanie się z dodatkowymi funkcjami pakietu Aspose.Cells, takimi jak
 - **Forum wsparcia**: [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Przeglądaj te zasoby, aby pogłębić swoje zrozumienie i zwiększyć swoje umiejętności w korzystaniu z Aspose.Cells dla Java. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

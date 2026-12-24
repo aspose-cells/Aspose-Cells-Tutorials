@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la personalizzazione dei grafici con Aspose.Cells: visualizzare gli intervalli di celle come etichette dati
 
 ## Introduzione
@@ -164,11 +157,3 @@ Prova a implementare queste tecniche e scopri come possono migliorare le tue app
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Esplora la documentazione e le risorse fornite per migliorare ulteriormente le tue competenze con Aspose.Cells per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

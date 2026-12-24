@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как удалить столбец с помощью Aspose.Cells .NET в C#
 
 В управлении данными обновление и программная обработка файлов Excel часто являются необходимыми. Удаление столбцов из рабочих листов на основе изменяющихся требований или ошибочных записей является распространенной задачей. Это руководство поможет вам легко удалить столбцы с помощью Aspose.Cells для .NET в ваших приложениях C#.
@@ -173,12 +166,3 @@ namespace Aspose.Cells.Examples.CSharp.RowsColumns.InsertingAndDeleting
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Используя Aspose.Cells для .NET, вы можете эффективно управлять файлами Excel в своих приложениях C# с легкостью и точностью. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

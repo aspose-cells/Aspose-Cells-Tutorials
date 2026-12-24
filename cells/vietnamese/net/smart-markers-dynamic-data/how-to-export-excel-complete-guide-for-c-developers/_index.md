@@ -22,10 +22,6 @@ title: Cách xuất Excel – Hướng dẫn toàn diện cho các nhà phát tr
 url: /vi/net/smart-markers-dynamic-data/how-to-export-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng Dẫn Xuất Excel – Toàn Bộ Cho Các Nhà Phát Triển C#
 
 Bạn đã bao giờ tự hỏi **cách xuất Excel** từ một ứng dụng C# mà không phải vật lộn với COM interop hay các thủ thuật CSV lộn xộn chưa? Bạn không phải là người duy nhất. Nhiều lập trình viên gặp khó khăn khi cần tạo ra các bảng tính đẹp mắt một cách nhanh chóng, đặc biệt khi kết quả phải khớp với một mẫu đã được thiết kế sẵn.
@@ -260,8 +256,3 @@ Chúc lập trình vui vẻ, và hy vọng các báo cáo của bạn luôn khô
 --- 
 
 ![how to export excel example](excel-export.png){alt="ví dụ xuất excel"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

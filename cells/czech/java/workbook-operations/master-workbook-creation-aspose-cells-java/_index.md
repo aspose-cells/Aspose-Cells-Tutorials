@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí tvorby a stylování sešitů pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -165,12 +158,3 @@ Nyní jste zvládli vytváření a stylování sešitů aplikace Excel pomocí n
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Prozkoumejte tyto zdroje, abyste prohloubili své znalosti a maximalizovali užitečnost Aspose.Cells ve svých projektech. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

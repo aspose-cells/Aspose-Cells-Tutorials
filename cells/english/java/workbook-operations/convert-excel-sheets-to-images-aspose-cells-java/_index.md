@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convert Excel Sheets to Images with Aspose.Cells in Java: A Comprehensive Guide
 
 ## Introduction
@@ -224,12 +217,3 @@ Ready to try it yourself? Start implementing this solution in your projects toda
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Start leveraging Aspose.Cells for Java today to streamline your Excel-to-image conversion workflows!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

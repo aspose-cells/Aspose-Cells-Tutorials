@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportowanie arkusza kalkulacyjnego CSS oddzielnie w wyjściowym HTML
 
 ## Wstęp
@@ -101,11 +95,3 @@ Tak, Aspose.Cells oferuje różne opcje dostosowywania wyników HTML do Twoich p
 Oczywiście! Aspose.Cells pozwala manipulować wykresami, obrazami i wieloma innymi elementami w arkuszu kalkulacyjnym.
 ### Gdzie mogę znaleźć dodatkowe materiały?
 Sprawdź [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

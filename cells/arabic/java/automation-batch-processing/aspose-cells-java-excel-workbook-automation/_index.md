@@ -65,12 +65,6 @@ url: /ar/java/automation-batch-processing/aspose-cells-java-excel-workbook-autom
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة النص الفائق إلى خلية Excel – حفظ ملف Excel Java باستخدام Aspose.Cells
 
 ## مقدمة
@@ -261,16 +255,8 @@ workbook.save(outDir + "/ASuperscript_out.xls");
 **تم الاختبار مع:** Aspose.Cells 25.3 for Java  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [أتمتة Excel باستخدام Aspose.Cells for Java: دليل تنسيق دفتر العمل والخلية](/cells/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/)
 - [إتقان معالجة خلايا دفتر العمل باستخدام Aspose.Cells في Java: دليل شامل لأتمتة Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [دروس أتمتة Excel ومعالجة الدفعات لـ Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้ Aspose.Cells ใน Excel PivotTables ใน Java: คู่มือที่ครอบคลุมสำหรับการวิเคราะห์ข้อมูล
 
 ## การแนะนำ
@@ -188,11 +181,3 @@ A5: เยี่ยมชม [ฟอรั่ม Aspose](https://forum.aspose.co
 - **ซื้อ**:รับใบอนุญาตเต็มรูปแบบเพื่อปลดล็อคคุณสมบัติทั้งหมดบน [หน้าสั่งซื้อ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรี**: ทดสอบ Aspose.Cells ด้วย [ทดลองใช้งานฟรี](https://releases-aspose.com/cells/java/).
 - **ใบอนุญาตชั่วคราว**:รักษาความปลอดภัยการเข้าถึงชั่วคราวสำหรับการทดสอบอย่างครอบคลุมที่ [ใบอนุญาตชั่วคราว Aspose](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

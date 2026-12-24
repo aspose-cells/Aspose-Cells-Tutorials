@@ -61,12 +61,6 @@ url: /el/java/basic-excel-functions/excel-vlookup-tutorial/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εκτελέσετε vlookup με το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -189,17 +183,8 @@ A: Αν και το VLOOKUP επιστρέφει την πρώτη αντιστ�
 **Δοκιμάστηκε με:** Aspose.Cells for Java 23.12  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά μαθήματα
 
 - [Πώς να ανακτήσετε δεδομένα από κελιά Excel χρησιμοποιώντας το Aspose.Cells Java: Ένας ολοκληρωμένος οδηγός](/cells/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
 - [Αυτοματοποίηση ταξινόμησης δεδομένων Excel σε Java με το Aspose.Cells: Ένας ολοκληρωμένος οδηγός](/cells/java/data-analysis/excel-data-sorting-aspose-cells-java/)
 - [Εξαγωγή URL από Excel με το Aspose.Cells for Java – Φόρτωση συνδέσεων δεδομένων](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

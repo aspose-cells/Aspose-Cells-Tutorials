@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells .NET: снятие защиты и сохранение книг Excel
 
 ## Введение
@@ -172,11 +165,3 @@ workbook.Save(outputDir + "/output.out.xls", SaveFormat.Excel97To2003);
 - **Временная лицензия:** Запросить временную лицензию для полнофункционального доступа [здесь](https://purchase.aspose.com/temporary-license/)
 
 С этим руководством вы теперь будете готовы уверенно работать с файлами Excel, используя Aspose.Cells для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

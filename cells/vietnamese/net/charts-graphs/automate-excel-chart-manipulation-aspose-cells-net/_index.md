@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tự động hóa thao tác biểu đồ Excel với Aspose.Cells .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -173,12 +166,3 @@ A5: Tối ưu hóa bằng cách chỉ xử lý dữ liệu cần thiết, sử d
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và nâng cao ứng dụng của bạn với Aspose.Cells. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

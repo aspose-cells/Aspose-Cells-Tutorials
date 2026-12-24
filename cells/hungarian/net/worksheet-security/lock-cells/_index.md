@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellák zárolása a munkalapban az Aspose.Cells használatával
 
 ## Bevezetés
@@ -31,7 +25,6 @@ Install-Package Aspose.Cells
 2. Fejlesztői környezet: Ez az oktatóanyag feltételezi, hogy .NET fejlesztői környezetet (például Visual Studio) használsz. Győződj meg róla, hogy be van állítva és készen áll a C# kód futtatására.
 
 3. Licenc beállítása (opcionális): Bár az Aspose.Cells használható ingyenes próbaverzióval, a teljes funkcionalitás eléréséhez licencre van szükség. Szerezhet egy [ideiglenes jogosítvány itt](https://purchase.aspose.com/temporary-license/) ha a teljes funkciókészletet tesztelni szeretnéd.
-
 
 ## Csomagok importálása
 
@@ -116,11 +109,9 @@ Ez a kód:
 - A zárolt cellákkal ellátott munkafüzetet egy új, a következő nevű fájlba menti. `output.xlsx` a megadott könyvtárban.
 - Ha felül szeretné írni az eredeti fájlt, akkor az eredeti fájlnevet használhatja.
 
-
 ## Következtetés
 
 És ennyi! Sikeresen zároltál bizonyos cellákat egy munkalapon az Aspose.Cells for .NET segítségével. A következő lépéseket követve megvédheted a fontos adatokat az Excel-fájljaidban, biztosítva, hogy csak a kiválasztott cellák szerkeszthetők legyenek. Az Aspose.Cells segítségével minimális kóddal könnyedén hozzáadhatod ezt a funkciót, így a dokumentumaid biztonságosabbak és professzionálisabbak lesznek.
-
 
 ## GYIK
 
@@ -138,12 +129,3 @@ Beállíthatja `IsLocked` hogy `false` cella stílusán a zárolás feloldásáh
 
 ### Lehetséges jelszóval védeni a munkalapot?
 Igen, az Aspose.Cells lehetővé teszi jelszó hozzáadását a munkalap védelmekor, ami egy extra biztonsági réteget biztosít.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

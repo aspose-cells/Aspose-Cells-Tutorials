@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Odebrání ovládacích prvků ActiveX z Excelu pomocí Aspose.Cells .NET
 
 ## Jak odebrat ovládací prvky ActiveX pomocí Aspose.Cells pro .NET
@@ -157,11 +150,3 @@ Dodržováním tohoto návodu jste se naučili, jak efektivně odstraňovat ovl�
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Pro podrobnější informace a podporu si prohlédněte tyto zdroje. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

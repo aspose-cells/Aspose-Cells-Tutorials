@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So konvertieren Sie Excel-Farbverlaufsfüllungen mit Aspose.Cells Java in HTML
 
 ## Einführung
@@ -143,11 +136,3 @@ A5: Ja, durchlaufen Sie ein Verzeichnis mit Excel-Dateien und wenden Sie die Kon
 - **Unterstützung**: [Aspose-Foren](https://forum.aspose.com/c/cells/9)
 
 Machen Sie den nächsten Schritt zur Beherrschung von Aspose.Cells für Java und nutzen Sie sein volles Potenzial, um Ihre Datenpräsentationsprojekte zu verbessern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo crear un libro de trabajo y configurar un tamaño de papel personalizado usando Aspose.Cells para Java
 
 ## Introducción
@@ -173,12 +166,3 @@ Para explorar más a fondo las características de Aspose.Cells, profundice en [
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 ¡Sumérjase en Aspose.Cells para Java y mejore sus proyectos de automatización de Excel hoy mismo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

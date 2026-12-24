@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utiliser la liste générique dans les marqueurs intelligents Aspose.Cells
 
 ## Introduction
@@ -170,12 +164,3 @@ Vous pouvez commencer avec un essai gratuit à partir de [ici](https://releases.
 Les marqueurs intelligents sont des espaces réservés dans les modèles Excel qui sont remplacés par des données réelles lorsqu'ils sont traités par Aspose.Cells.
 ### Aspose.Cells est-il adapté aux grands ensembles de données ?
 Absolument ! Aspose.Cells est optimisé pour les performances, ce qui lui permet de gérer efficacement de grands ensembles de données.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-bladwijzers maken in Excel met Aspose.Cells voor .NET
 
 ## Invoering
@@ -215,11 +208,3 @@ U kunt nog een stap verder gaan door te integreren met andere systemen of door h
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Ontdek deze bronnen om dieper in te gaan op de mogelijkheden van Aspose.Cells voor .NET en uw documentbeheeroplossingen te verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

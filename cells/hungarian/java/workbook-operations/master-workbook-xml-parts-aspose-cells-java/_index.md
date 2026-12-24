@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Munkafüzet XML-részeinek kezelése az Aspose.Cells for Java segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -202,11 +195,3 @@ Fedezze fel tovább ezeket a technikákat nagyobb alkalmazásokba integrálva, v
 - **Vásárlás és licencelés**: Fedezze fel az ideiglenes engedély megvásárlásának vagy beszerzésének lehetőségeit a következő címen: [Aspose vásárlás](https://purchase.aspose.com/buy) és [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 
 Kezdje el utazását még ma az Aspose.Cells for Java segítségével, és alakítsa át az Excel-munkafüzetek kezelését az alkalmazásaiban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

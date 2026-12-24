@@ -22,10 +22,6 @@ title: สร้างสมุดงานจากเทมเพลตใน 
 url: /th/net/templates-reporting/create-workbook-from-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง workbook จากเทมเพลตใน C# – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยต้องการ **create workbook from template** แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? บางทีคุณอาจมีสเปรดชีตเปล่า ใบแจ้งหนี้ที่จัดรูปแบบไว้ล่วงหน้า หรือข้อมูลดัมพ์ที่ต้องการใช้ซ้ำหลายครั้ง ในบทแนะนำนี้เราจะพาคุณผ่านขั้นตอนเหล่านั้น—วิธีสร้างไฟล์ Excel ใหม่จากเทมเพลตที่มีอยู่, คัดลอกช่วงแบบ Excel, บันทึกผลลัพธ์เป็นไฟล์ XLSX, และแม้กระทั่งส่งออกเป็น PDF—ทั้งหมดด้วย Aspose.Cells ใน C#.
@@ -193,8 +189,3 @@ class Program
 - **Streaming large workbooks** เพื่อหลีกเลี่ยงการใช้หน่วยความจำสูง (`Workbook.LoadOptions` กับ `MemoryOptimization`)
 
 ลองทดลองไอเดียเหล่านี้ได้ตามสบาย และบอกชุมชนว่ามันทำงานอย่างไรสำหรับคุณ ขอให้เขียนโค้ดอย่างสนุกสนาน และขอให้สเปรดชีตของคุณเป็นระเบียบเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

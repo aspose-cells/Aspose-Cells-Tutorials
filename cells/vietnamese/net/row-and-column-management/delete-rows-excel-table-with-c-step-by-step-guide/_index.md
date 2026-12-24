@@ -22,10 +22,6 @@ title: Xóa các hàng trong bảng Excel bằng C# – Hướng dẫn từng b�
 url: /vi/net/row-and-column-management/delete-rows-excel-table-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa Các Hàng Trong Bảng Excel bằng C# – Hướng Dẫn Lập Trình Toàn Diện
 
 Bạn đã bao giờ cần **delete rows excel table** từ một workbook nhưng không chắc nên gọi API nào không? Bạn không phải là người duy nhất—hầu hết các nhà phát triển đều gặp khó khăn tương tự khi lần đầu cố gắng giảm kích thước một bảng bằng cách lập trình.  
@@ -236,8 +232,3 @@ Giải pháp hoàn chỉnh nằm trong đoạn mã ở trên—sao chép, dán v
 * Tự động cập nhật hàng loạt trên hàng chục workbook bằng một vòng lặp đơn giản `foreach (var file in Directory.GetFiles(...))`.
 
 Có thêm câu hỏi nào về tự động hoá Excel trong C#? Hãy để lại bình luận, và chúng ta sẽ tiếp tục thảo luận. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

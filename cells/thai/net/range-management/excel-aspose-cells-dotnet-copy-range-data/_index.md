@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # คัดลอกข้อมูลใน Excel โดยใช้ Aspose.Cells สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -201,12 +194,3 @@ A5: ใช้แนวทางการจัดการหน่วยคว�
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 สำรวจเพิ่มเติมและเริ่มนำ Aspose.Cells .NET ไปใช้งานวันนี้เพื่อปรับปรุงความสามารถในการจัดการข้อมูล Excel ของคุณ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protección de contraseña de Excel
-
 
 ## Introducción a la protección de contraseñas de Excel
 
@@ -131,11 +124,3 @@ Sí, puede cambiar la contraseña de un archivo de Excel ya protegido cargando e
 ### ¿Existen limitaciones para la protección con contraseña en los archivos de Excel?
 
 La protección con contraseña en los archivos de Excel es una medida de seguridad sólida, pero es esencial elegir contraseñas seguras y mantenerlas confidenciales para maximizar la seguridad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

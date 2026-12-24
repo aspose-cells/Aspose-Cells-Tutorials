@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tự động lọc Excel bằng Aspose.Cells trong Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -154,11 +147,3 @@ Bạn đã thành thạo việc tự động hóa các tác vụ lọc Excel b�
 - **Tải về**: Nhận bản phát hành mới nhất từ [Aspose phát hành](https://releases.aspose.com/cells/java/).
 - **Mua & Dùng thử**: Thăm nom [Mua Aspose](https://purchase.aspose.com/buy) cho giấy phép và [Dùng thử miễn phí](https://releases.aspose.com/cells/java/) để bắt đầu.
 - **Ủng hộ**: Tham gia diễn đàn cộng đồng tại [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szekvenciális oldalak renderelése az Aspose.Cells-ben
 
 ## Bevezetés
@@ -105,11 +99,3 @@ Nagy fájlok esetén érdemes a renderelést kisebb részekre bontani a memória
 Igen, `ImageOrPrintOptions` lehetővé teszi a DPI beállítását az egyéni felbontáshoz a `HorizontalResolution` és `VerticalResolution`.
 ### Mi van, ha csak az oldal egy részét kell megjelenítenem?  
 Használhatod a `PrintArea` ingatlan `PageSetup` a munkalapon megjelenítendő adott területek meghatározásához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

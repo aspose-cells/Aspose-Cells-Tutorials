@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj przycisk do arkusza kalkulacyjnego w programie Excel
 
 ## Wstęp
@@ -123,11 +117,3 @@ Użyj `PlacementType.Move` właściwość umożliwiająca zmianę rozmiaru przyc
 Oczywiście! Możesz dodać tyle przycisków, ile potrzebujesz, dzwoniąc pod numer `AddButton` Metodę tę stosuje się wielokrotnie.
 ### Czy mogę dodatkowo dostosować wygląd przycisku?
 Tak, możesz modyfikować wiele właściwości, m.in. kolor tła, styl obramowania i inne.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

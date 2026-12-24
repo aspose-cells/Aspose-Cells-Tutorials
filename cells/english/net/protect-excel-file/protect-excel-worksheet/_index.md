@@ -7,12 +7,6 @@ weight: 50
 url: /net/protect-excel-file/protect-excel-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protect Excel Worksheet
 
 ## Introduction
@@ -133,11 +127,3 @@ You can protect various elements, including all changes, formatting, and structu
 
 ### Where can I find more examples?
 You can explore detailed documentation and examples [here](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

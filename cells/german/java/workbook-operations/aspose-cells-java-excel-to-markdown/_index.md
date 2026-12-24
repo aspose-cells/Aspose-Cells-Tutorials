@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So laden und speichern Sie Excel als Markdown mit Aspose.Cells für Java
 
 ## Einführung
@@ -136,11 +129,3 @@ A: Ja, es unterstützt eine Vielzahl von Formaten wie PDF, CSV und HTML. Überpr
 - **Dokumentation:** Entdecken Sie umfassende Anleitungen unter [Aspose Cells Dokumentation](https://reference.aspose.com/cells/java/).
 - **Herunterladen:** Holen Sie sich die neueste Version von [Aspose-Veröffentlichungen](https://releases.aspose.com/cells/java/).
 - **Kauf und Support:** Bei Kauf- und Supportanfragen besuchen Sie [Aspose Kauf](https://purchase.aspose.com/buy) Und [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

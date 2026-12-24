@@ -23,10 +23,6 @@ title: Lägg till lösenord i Excel – Komplett guide för bladskydd
 url: /sv/net/worksheet-security/add-password-to-excel-complete-sheet-protection-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till lösenord i Excel – Komplett guide för bladskydd
 
 Har du någonsin undrat hur man **add password to Excel** filer utan att rycka ur håret? Du är inte ensam—många utvecklare stöter på problem när de måste låsa känslig data i kalkylblad. Den goda nyheten? Med några rader C# och Aspose.Cells kan du aktivera bladskydd, välja exakt de excel sheet protection-alternativ du behöver, och till och med tillåta val av olåsta celler för en smidigare användarupplevelse.
@@ -213,8 +209,3 @@ Känn dig fri att experimentera—kanske låser du ner en hel rapportsvit eller 
 ---
 
 *Lycklig kodning! Om den här guiden hjälpte dig att add password to Excel, låt oss veta i kommentarerna eller dela dina egna justeringar. Ju mer vi lär oss tillsammans, desto säkrare blir våra kalkylblad.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

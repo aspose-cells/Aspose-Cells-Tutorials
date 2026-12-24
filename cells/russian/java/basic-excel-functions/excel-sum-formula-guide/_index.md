@@ -53,12 +53,6 @@ url: /ru/java/basic-excel-functions/excel-sum-formula-guide/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel-файла в Java – Руководство по формуле Excel SUM
 
 ## Введение
@@ -225,12 +219,3 @@ A: Полную документацию и дополнительные рес�
 - [Как автоматизировать Excel с помощью Aspose.Cells для Java — Полное руководство](/cells/java/automation-batch-processing/aspose-cells-java-excel-automation-tutorial/)
 - [Мастерство стилизации ячеек Excel в Java с Aspose.Cells: Полное руководство](/cells/java/formatting/mastering-cell-styling-aspose-cells-java/)
 - [Мастерство динамических листов Excel в Java с Aspose.Cells: Полное руководство](/cells/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

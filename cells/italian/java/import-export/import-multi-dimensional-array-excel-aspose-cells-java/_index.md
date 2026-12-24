@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Importare array multidimensionali in Excel utilizzando Aspose.Cells Java
 
 ## Introduzione
@@ -156,12 +149,3 @@ Non dimenticare di scaricare un [prova gratuita](https://releases.aspose.com/cel
 - [Download di prova gratuito](https://releases.aspose.com/cells/java/)
 - [Richiesta di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

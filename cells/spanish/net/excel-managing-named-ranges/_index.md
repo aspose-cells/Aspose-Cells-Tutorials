@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Administrar rangos con nombre en Excel
 
 ## Introducción
@@ -32,11 +26,3 @@ Hay ocasiones en que los rangos con nombre se vuelven obsoletos o simplemente sa
 Aprenda a copiar rangos con nombre en Excel usando Aspose.Cells para .NET con nuestra guía detallada paso a paso. Ideal para principiantes.
 ### [Eliminar rango con nombre en Excel](./remove-named-range/)
 Aprenda a eliminar rangos con nombre en Excel usando Aspose.Cells para .NET con instrucciones detalladas paso a paso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Union cellatartomány létrehozása Excelben
 
 ## Bevezetés
@@ -88,11 +82,3 @@ Segítségért látogassa meg a következőt: [Aspose fórum](https://forum.aspo
 Igen! Az Aspose.Cells több nyelven is elérhető, beleértve a Java-t, a Python-t és egyebeket. A választott nyelv támogatását az Aspose dokumentációjában találod.
 ### Van mód ideiglenes licencet szerezni az Aspose.Cells-hez?
 Igen, szerezhet egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) értékelési célokra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

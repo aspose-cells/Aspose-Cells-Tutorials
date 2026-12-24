@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání ohraničení do oblasti v Excelu pomocí Aspose.Cells
   
 Aspose.Cells pro .NET je výkonná knihovna, která umožňuje vývojářům programově vytvářet, manipulovat a formátovat soubory aplikace Excel. V tomto příkladu si ukážeme, jak přidat ohraničení do určité oblasti buněk v sešitu aplikace Excel pomocí jazyka C#. Naučíte se, jak vytvořit sešit, jak přistupovat k listu, definovat oblast a jak použít silné ohraničení v různých směrech. Tento tutoriál nabízí praktický přístup k formátování v aplikaci Excel, což usnadňuje vylepšení vizuální struktury tabulek.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/adding-borders-to-range" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci:  
 Chcete-li použít Aspose.Cells pro .NET, postupujte podle těchto kroků instalace:  
 
@@ -49,11 +38,3 @@ Chcete-li použít Aspose.Cells pro .NET, postupujte podle těchto kroků instal
 Chcete-li zakoupit licenci, přejděte na [Nákupní stránka Aspose](https://purchase.aspose.com/buy).  
 Úplnou dokumentaci naleznete na [Dokumentace k Aspose.Cells pro .NET](https://docs.aspose.com/cells/net/).  
 Chcete-li si prohlédnout kompletní referenci API, podívejte se na [Referenční příručka k Aspose.Cells pro .NET API](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestand opslaan op een bepaalde locatie
 
 ## Invoering
@@ -111,12 +105,3 @@ Ja, u kunt Aspose.Cells gratis uitproberen door een beperkte proefversie te gebr
 Absoluut! Je kunt hulp vinden op de [Aspose Forum](https://forum.aspose.com/c/cells/9).
 ### Waar kan ik Aspose.Cells kopen?
 U kunt Aspose.Cells-licenties kopen [hier](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

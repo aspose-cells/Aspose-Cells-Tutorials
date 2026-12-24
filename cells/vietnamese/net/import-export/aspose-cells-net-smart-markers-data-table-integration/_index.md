@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells .NET: Tích hợp Smart Markers & DataTable
 
 ## Giới thiệu
@@ -211,11 +204,3 @@ A: Ghé thăm [Trang cấp phép của Aspose](https://purchase.aspose.com/tempo
 - **Tải về**: Tải phiên bản mới nhất của Aspose.Cells từ [liên kết này](https://releases.aspose.com/cells/net/).
 - **Mua**: Khám phá các tùy chọn cấp phép tại [Trang mua hàng của Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí để khám phá các khả năng [đây](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

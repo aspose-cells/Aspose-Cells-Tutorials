@@ -24,10 +24,6 @@ title: Erő képlet számítása C#-ban – Teljes útmutató az Excel automatiz
 url: /hu/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képletkiszámítás kényszerítése C#-ban – Teljes útmutató az Excel automatizáláshoz
 
 Valaha szükséged volt már **képletkiszámítás kényszerítésére** egy C#-ból generált Excel-fájlban, de nem tudtad, hol kezdj? Nem vagy egyedül. Sok fejlesztő akad el, amikor **Excel képleteket** szeretne futás közben kiszámolni, különösen az új Office‑365 függvényekkel, mint a `REDUCE`, vagy amikor egy Markdown dokumentumot szeretne táblázattá alakítani.  
@@ -232,8 +228,3 @@ Próbáld ki, finomhangold a képleteket, cseréld ki a Markdown forrást, és e
 ![képletkiszámítás kényszerítése diagram](force-formula-calculation.png "Diagram a képletkiszámítás kényszerítésének folyamatáról")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

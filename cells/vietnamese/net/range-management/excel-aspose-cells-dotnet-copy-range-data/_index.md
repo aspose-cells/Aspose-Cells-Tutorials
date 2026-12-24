@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sao chép dữ liệu trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -201,12 +194,3 @@ A5: Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và xử l�
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Khám phá thêm và bắt đầu triển khai Aspose.Cells .NET ngay hôm nay để nâng cao khả năng xử lý dữ liệu Excel của bạn!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Nonaktifkan Pemeriksaan Kesalahan 'Teks sebagai Angka' di Excel Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -175,12 +168,3 @@ A5: Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cel
 - **Ingyenes próbaverzió**:Cobalah dengan [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 
 Mulai terapkan Aspose.Cells untuk .NET hari ini untuk menyederhanakan tugas otomatisasi Excel Anda!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

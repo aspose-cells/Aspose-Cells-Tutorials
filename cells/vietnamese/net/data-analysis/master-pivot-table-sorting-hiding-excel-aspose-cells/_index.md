@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ thao tác bảng Pivot trong Excel với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -194,11 +187,3 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng bổ su
 - [Dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

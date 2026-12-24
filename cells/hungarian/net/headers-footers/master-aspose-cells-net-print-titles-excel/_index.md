@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az Aspose.Cells .NET elsajátítása: Címek nyomtatásának automatizálása Excel munkalapokon
 
 ## Bevezetés
@@ -168,12 +161,3 @@ Most már elsajátítottad a nyomtatási címek beállítását az Excel munkala
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Most, hogy felvértezve a tudással, miért ne alkalmaznád ezt a funkciót, és néznéd meg, hogyan alakíthatja át az Excel dokumentumkezelésedet? Jó programozást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

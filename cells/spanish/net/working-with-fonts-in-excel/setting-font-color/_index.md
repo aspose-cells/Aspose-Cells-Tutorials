@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurar el color de fuente en Excel
 
 ## Introducción
@@ -122,11 +116,3 @@ Sí, puedes comenzar con una prueba gratuita disponible en [este enlace](https:/
 La documentación ofrece una gran cantidad de ejemplos y guías. Puedes consultarla. [aquí](https://reference.aspose.com/cells/net/).
 ### ¿Qué pasa si necesito ayuda?  
 Si tiene problemas, puede visitar el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para obtener ayuda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

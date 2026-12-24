@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τη μορφοποίηση σχολίων στο Excel χρησιμοποιώντας το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -202,12 +195,3 @@ workbook.save(outDir + "/outputChangeCommentFontColor.xlsx");
 
 **3. Πώς μπορώ να χειριστώ αποτελεσματικά μεγάλα αρχεία Excel;**
 - Βελτιστοποιήστε τη χρήση μνήμης και τις δομές δεδομένων όπως περιγράφεται στην ενότητα που αφορά τις παραμέτρους απόδοσης.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

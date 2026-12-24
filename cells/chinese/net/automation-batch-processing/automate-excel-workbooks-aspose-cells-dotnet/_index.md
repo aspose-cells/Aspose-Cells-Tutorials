@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 高效自动化 Excel 工作簿
 
 ## 介绍
@@ -200,11 +193,3 @@ A5：探索 [Aspose 的文档](https://reference.aspose.com/cells/net/) 或加�
 - **支持论坛**： [加入 Aspose 社区论坛](https://forum.aspose.com/c/cells/9)
 
 立即开始使用 Aspose.Cells for .NET 并增强您的 Excel 自动化功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

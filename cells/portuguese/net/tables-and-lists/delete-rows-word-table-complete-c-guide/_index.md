@@ -56,10 +56,6 @@ title: Excluir linhas da tabela do Word – Guia Completo de C#
 url: /pt/net/tables-and-lists/delete-rows-word-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excluir linhas de tabela Word – Guia Completo em C#
 
 Já precisou **delete rows word table** mas não sabia por onde começar? Você não está sozinho; muitos desenvolvedores encontram esse obstáculo ao limpar relatórios gerados ou reduzir tabelas baseadas em dados. A boa notícia? Com algumas linhas de C# e Aspose.Words você pode remover facilmente linhas indesejadas, seja uma única linha ou um lote delas. Neste guia vamos percorrer *how to delete rows* e até cobrir o caso mais complicado de **delete multiple rows word** de uma só vez.
@@ -233,8 +229,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como Excluir Linhas no Excel Usando Aspose.Cells para Java | Guia & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Como Excluir Linhas em Branco no Excel Usando Aspose.Cells .NET para Limpeza de Dados](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [Como Inserir e Excluir Linhas no Excel com Aspose.Cells para .NET&#58; Um Guia Abrangente](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

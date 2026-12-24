@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come estrarre i font dai file Excel utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -138,11 +131,3 @@ Ora hai imparato come estrarre i font da una cartella di lavoro di Excel utilizz
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Esplora queste risorse per approfondire la tua conoscenza e migliorare i tuoi progetti utilizzando Aspose.Cells per .NET. Buon lavoro di programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

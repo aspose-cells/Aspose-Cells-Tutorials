@@ -49,10 +49,6 @@ title: Java로 워크시트에서 행 삭제 – 완전 가이드
 url: /ko/java/worksheet-management/delete-rows-in-worksheet-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트에서 행 삭제 – 완전 Java 튜토리얼
 
 워크시트에서 **행을 삭제**해야 할 때, 테이블 헤더가 움직이지 않아 난관에 부딪힌 적이 있나요? 당신만 그런 것이 아닙니다. 많은 Excel 자동화 시나리오에서 첫 번째 행은 구조화된 테이블에 속하며, `deleteRows`를 무분별하게 호출하면 예외가 발생하거나 헤더가 그대로 남게 됩니다.  
@@ -272,8 +268,3 @@ public class DeleteRowsInWorksheetFullDemo {
 - [Aspose.Cells for Java를 사용한 효율적인 Excel 행 관리: 행 삽입 및 삭제](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [Aspose.Cells for Java를 사용하여 Excel 파일에서 빈 행 제거하는 방법](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용한 Excel 행 삭제 방법 | 가이드 및 튜토리얼](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

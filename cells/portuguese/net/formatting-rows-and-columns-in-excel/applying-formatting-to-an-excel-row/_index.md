@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicando formatação a uma linha do Excel programaticamente
 
 ## Introdução
@@ -123,12 +117,3 @@ Você pode percorrer várias linhas usando um `for` faça um laço e aplique o m
 Sim, semelhante às linhas, você pode acessar as colunas usando o `Columns` coleção e aplicar estilos a elas.
 ### Posso usar o Aspose.Cells com aplicativos .NET Core?  
 Sim, o Aspose.Cells é totalmente compatível com o .NET Core, permitindo que você o use em diferentes plataformas.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

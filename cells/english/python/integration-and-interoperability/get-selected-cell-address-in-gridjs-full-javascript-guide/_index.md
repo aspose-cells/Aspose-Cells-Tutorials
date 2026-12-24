@@ -27,10 +27,6 @@ title: Get Selected Cell Address in GridJs – Full JavaScript Guide
 url: /python/integration-and-interoperability/get-selected-cell-address-in-gridjs-full-javascript-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Selected Cell Address – Complete GridJs JavaScript Tutorial
 
 Ever needed to **get selected cell address** from a GridJs table but weren’t sure which API call to use? You’re not the only one. In many admin panels, users click a cell, edit a value in a modal, and expect the grid to reflect the change instantly. This tutorial shows you exactly how to retrieve that address, read the new price from an input field, and **update grid cell value** without a page reload.
@@ -289,17 +285,10 @@ Below is the full code you can copy‑paste into a single HTML file. Open it in 
         document.getElementById('editModal').classList
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Get Address, Cell Count, and Offset for Entire Excel Range](/cells/english/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [Get Address Cell Count And Offset For Entire Excel Range](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [Get Address Cell Count And Offset For Entire Excel Range](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

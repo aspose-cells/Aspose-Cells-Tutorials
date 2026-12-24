@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie arkuszy kalkulacyjnych do nowego pliku Excela za pomocą Aspose.Cells
 
 ## Wstęp
@@ -109,11 +103,3 @@ Tak, ale wersja próbna ma ograniczenia. Aby uzyskać pełną funkcjonalność, 
 Używać `worksheet.Name = "New Name";` aby nadać każdemu arkuszowi kalkulacyjnemu własną nazwę.
 ### 5. Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?
 W przypadku jakichkolwiek problemów sprawdź [Forum wsparcia Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

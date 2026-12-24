@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan dan Memvalidasi Format Angka Kustom Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -184,12 +177,3 @@ Untuk eksplorasi lebih jauh, periksa tautan berikut:
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/cells/9) 
 
 Menerapkan Aspose.Cells untuk .NET tidak hanya meningkatkan kemampuan penanganan berkas Excel Anda, tetapi juga memastikan validasi format angka kustom yang kuat, sehingga menghasilkan aplikasi yang lebih andal. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

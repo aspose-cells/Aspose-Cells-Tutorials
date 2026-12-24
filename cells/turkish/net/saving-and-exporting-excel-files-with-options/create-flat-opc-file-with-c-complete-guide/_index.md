@@ -46,10 +46,6 @@ title: C# ile Düz OPC Dosyası Oluşturma – Tam Rehber
 url: /tr/net/saving-and-exporting-excel-files-with-options/create-flat-opc-file-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile düz OPC dosyası oluşturma – Tam Kılavuz
 
 XML ile manuel mücadele etmeden **düz OPC dosyası oluşturmayı** hiç merak ettiniz mi? Tek başınıza değilsiniz. İster sürüm kontrolü, otomatik testler ya da sadece merak için bir Excel çalışma kitabının hafif bir temsiline ihtiyacınız olsun, Flat OPC formatı kullanışlı bir araçtır.  
@@ -245,8 +241,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Excel Dosyasını Kaydet Aspose Cells .NET ile Oluştur](/cells/german/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Excel Dosyasını Kaydet Aspose Cells .NET ile Oluştur](/cells/french/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Excel Dosyasını Kaydet Aspose Cells .NET ile Oluştur](/cells/spanish/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

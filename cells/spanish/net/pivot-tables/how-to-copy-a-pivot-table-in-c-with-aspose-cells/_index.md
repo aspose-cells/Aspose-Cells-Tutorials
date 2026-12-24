@@ -37,10 +37,6 @@ title: Cómo copiar una tabla dinámica en C# con Aspose.Cells
 url: /es/net/pivot-tables/how-to-copy-a-pivot-table-in-c-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo copiar una tabla dinámica en C# con Aspose.Cells
 
 Si necesitas **copiar una tabla dinámica** de una hoja a otra, aprender **cómo copiar una tabla dinámica** en C# con Aspose.Cells puede ahorrarte horas de trabajo manual. El enfoque también te permite **copiar filas con formato**, mantener intacta la caché de la tabla dinámica e incluso **exportar la tabla dinámica a un nuevo libro** cuando necesitas un archivo independiente.
@@ -252,8 +248,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Crear nuevo libro – Cómo copiar una hoja con una tabla dinámica](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Copiar tabla dinámica en C# – Guía completa paso a paso](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
 - [Cómo copiar un rango con tablas dinámicas en C# – Guía completa](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

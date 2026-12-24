@@ -35,10 +35,6 @@ title: Java에서 새 워크북 저장 – 워크북 간 범위 복사 튜토리
 url: /ko/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 새 워크북 저장 – 워크북 간 범위 복사 튜토리얼
 
 한 Excel 파일에서 다른 파일로 데이터를 이동한 후 **새 워크북을 저장**해야 할 때, 원래 스타일을 유지하는 방법을 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 많은 기업 애플리케이션에서 템플릿에서 사용자 생성 파일로 **Excel 범위를 전송**해야 하는 경우가 많으며, 핵심은 서식이 손실되지 않도록 하는 것입니다.
@@ -210,8 +206,3 @@ Destination workbook saved successfully.
 - [Aspose.Cells Java에서 워크북 범위로 명명된 범위 구현하기 – Excel 데이터 관리 향상](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Aspose.Cells for Java로 Excel 워크북 저장 – 완전 가이드](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [Aspose.Cells와 Java로 Excel 파일 저장 – 워크북 자동화 마스터](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

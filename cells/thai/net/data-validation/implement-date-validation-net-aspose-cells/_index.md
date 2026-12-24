@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้การตรวจสอบวันที่ใน .NET ด้วย Aspose.Cells
 ## การตรวจสอบข้อมูลในแอปพลิเคชัน .NET โดยใช้ Aspose.Cells
 
@@ -172,11 +165,3 @@ A5: ใช่ รวมไว้ในลอจิกแบ็กเอนด์
 - **ทดลองใช้งานฟรี:** เริ่มทดลองใช้งานด้วยการทดลองใช้ฟรี [ที่นี่](https://releases-aspose.com/cells/net/).
 - **ใบอนุญาตชั่วคราว:** สมัครใบอนุญาตชั่วคราวเพื่อสำรวจฟีเจอร์เต็มรูปแบบ [ที่นี่](https://purchase-aspose.com/temporary-license/).
 - **ฟอรั่มการสนับสนุน:** หากมีคำถามเพิ่มเติม โปรดเข้าร่วมการสนทนาของชุมชน [ที่นี่](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

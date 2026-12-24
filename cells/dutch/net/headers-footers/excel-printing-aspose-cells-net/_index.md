@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-afdrukfuncties onder de knie krijgen met Aspose.Cells .NET
 
 ## Invoering
@@ -236,11 +229,3 @@ Deze afdrukfuncties zijn vooral handig in scenario's zoals:
 4. **Educatief materiaal**: Het produceren van duidelijke gedrukte materialen voor educatief gebruik.
 
 Wanneer u deze functies onder de knie krijgt, kunt u de kwaliteit en effectiviteit van uw Excel-documentpresentaties aanzienlijk verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

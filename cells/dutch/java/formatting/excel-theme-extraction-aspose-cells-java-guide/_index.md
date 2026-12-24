@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-thema's extraheren in Java met Aspose.Cells
 
 ## Invoering
@@ -200,11 +193,3 @@ Geëxtraheerde thema's kunnen worden gebruikt als sjablonen voor het stylen van 
 - **Gratis proefperiode**: [Probeer Aspose.Cells gratis](https://releases.aspose.com/cells/java/)
 - **Tijdelijke licentie**: [Tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

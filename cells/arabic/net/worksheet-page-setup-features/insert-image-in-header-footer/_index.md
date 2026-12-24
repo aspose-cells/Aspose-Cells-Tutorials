@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج صورة في رأس وتذييل ورقة العمل
 
 ## مقدمة
@@ -106,11 +100,3 @@ inFile.Close();
 نعم، طالما أن لديك بيئة تشغيل .NET، فيمكنك استخدام Aspose.Cells في أي بيئة تطوير متوافقة مع .NET.
 ### ماذا يجب أن أفعل إذا واجهت مشاكل؟
 إذا واجهت أي مشاكل أو كنت بحاجة إلى الدعم، تحقق من [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9) للحصول على المساعدة من المجتمع والمطورين.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatowanie warunkowe w programie Excel
 
 ## Wstęp
@@ -25,8 +19,6 @@ Dzięki Aspose.Cells dla .NET stosowanie formatowania warunkowego jest niezwykle
 
 Chcesz poznać więcej przykładów? Zanurz się w [stosowanie formatowania warunkowego w czasie wykonywania w programie Excel](./applying-conditional-formatting-at-runtime/) przewodnik ułatwiający opanowanie tej funkcji.
 
-
-
 ## Samouczki formatowania warunkowego w programie Excel
 ### [Stosowanie formatowania warunkowego w czasie wykonywania w programie Excel](./applying-conditional-formatting-at-runtime/)
 Dowiedz się, jak stosować formatowanie warunkowe w czasie wykonywania w programie Excel za pomocą Aspose.Cells dla platformy .NET, korzystając z tego kompleksowego przewodnika krok po kroku.
@@ -35,11 +27,3 @@ Dowiedz się, jak stosować formatowanie warunkowe w czasie wykonywania w progra
 Dowiedz się, jak tworzyć skoroszyt Excel w C# i stosować formatowanie warunkowe, korzystając z Aspose.Cells w praktycznym przewodniku krok po kroku.
 ### [Tworzenie formatowania warunkowego w programie Excel przy użyciu Aspose.Cells – przewodnik krok po kroku](./create-conditional-formatting-in-excel-with-aspose-cells-ste/)
 Dowiedz się, jak krok po kroku utworzyć formatowanie warunkowe w Excelu przy pomocy Aspose.Cells w środowisku .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

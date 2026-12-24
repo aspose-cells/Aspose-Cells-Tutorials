@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementare l'interruzione di testo in Excel con Aspose.Cells per .NET
 
 ## Introduzione
@@ -220,11 +213,3 @@ R5: Puoi cercare aiuto nel forum Aspose, dove i membri della community e gli esp
 - **Forum di supporto**: [Supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Ora che hai tutti gli strumenti e le conoscenze, prova a implementare l'interruzione di testo nei tuoi progetti Excel con Aspose.Cells per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

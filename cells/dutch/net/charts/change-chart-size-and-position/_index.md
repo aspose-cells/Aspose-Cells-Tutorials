@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formaat en positie van diagrammen in Excel wijzigen met Aspose.Cells 
 Aspose.Cells voor .NET biedt een krachtige API voor programmatisch werken met Excel-bestanden. Dit voorbeeld laat zien hoe u een grafiek in een Excel-werkmap kunt vergroten of verkleinen en verplaatsen met Aspose.Cells. Of u nu de afmetingen van een grafiek wilt aanpassen of deze naar een specifieke positie wilt verplaatsen, deze tutorial begeleidt u door het proces met gebruiksvriendelijke C#-code. Door Aspose.Cells te gebruiken, kunt u Excel-grafieken naadloos bewerken, zodat uw rapporten en visuele gegevenspresentaties nauwkeurig worden opgemaakt.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/change-chart-size-and-position" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies:  
 
 Volg deze stappen om Aspose.Cells voor .NET te gebruiken:  
@@ -55,11 +44,3 @@ Voor een gratis proefperiode, bezoek [Aspose gratis proefperiode](https://releas
 Om een licentie te kopen, ga naar [Aspose Aankooppagina](https://purchase.aspose.com/buy).  
 Voor volledige documentatie, bezoek [Aspose.Cells voor .NET-documentatie](https://docs.aspose.com/cells/net/).  
 Voor de volledige API-referentie kunt u terecht op [Aspose.Cells voor .NET API-referentie](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

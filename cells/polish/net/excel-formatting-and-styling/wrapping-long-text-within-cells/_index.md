@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zawijanie długiego tekstu w komórkach w programie Excel
 
 ## Wstęp
@@ -109,11 +103,3 @@ Oczywiście! Możesz przejść przez żądany zakres komórek i zastosować styl
 Aspose.Cells obsługuje różne formaty, w tym m.in. XLSX, CSV i PDF.
 ### Gdzie mogę znaleźć szczegółową dokumentację Aspose.Cells?  
 Sprawdź [dokumentacja](https://reference.aspose.com/cells/net/) Aby uzyskać więcej informacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

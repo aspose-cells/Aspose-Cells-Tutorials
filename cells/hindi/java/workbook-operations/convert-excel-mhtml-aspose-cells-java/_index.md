@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java के लिए Aspose.Cells का उपयोग करके Excel को MHTML में बदलें: एक व्यापक गाइड
 
 आज के डिजिटल युग में, जटिल स्प्रेडशीट को वेब-फ्रेंडली फ़ॉर्मेट में बदलना सहज डेटा शेयरिंग और एकीकरण के लिए महत्वपूर्ण है। यह ट्यूटोरियल आपको एक्सेल फ़ाइल को MHTML फ़ॉर्मेट में कुशलतापूर्वक बदलने के लिए Aspose.Cells for Java का उपयोग करने के बारे में मार्गदर्शन करेगा।
@@ -116,11 +109,3 @@ Java के लिए Aspose.Cells का उपयोग करते समय
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Cells का उपयोग करके आसानी से Excel रूपांतरण की दुनिया में गोता लगाएँ, और डेटा को साझा करने और प्रबंधित करने के तरीके को बदलें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

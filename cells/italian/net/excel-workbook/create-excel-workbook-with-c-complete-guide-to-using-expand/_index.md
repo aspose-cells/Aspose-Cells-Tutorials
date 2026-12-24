@@ -48,10 +48,6 @@ title: Crea una cartella di lavoro Excel con C# – Guida completa all'uso di EX
 url: /it/net/excel-workbook/create-excel-workbook-with-c-complete-guide-to-using-expand/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea cartella di lavoro Excel con C# – Guida completa all'uso di EXPAND
 
 Ti sei mai chiesto come **create excel workbook** da zero usando C#? In questo tutorial ti mostreremo esattamente questo, oltre a **how to use expand** per creare una **dynamic array formula**. Copriremo anche i passaggi per **write excel file** e **add sample data** così potrai vedere il risultato immediatamente.  
@@ -195,8 +191,3 @@ Hai domande o vuoi condividere un caso d'uso interessante? Lascia un commento qu
 - [Automazione Excel: Crea una cartella di lavoro e aggiungi una ListBox usando Aspose.Cells per .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Come creare caselle di controllo in Excel usando Aspose.Cells per .NET | Tutorial sulla convalida dei dati](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Come creare intervalli denominati a livello di cartella di lavoro in Excel usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

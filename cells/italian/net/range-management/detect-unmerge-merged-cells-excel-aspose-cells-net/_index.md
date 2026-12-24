@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rileva e separa le celle unite in Excel con Aspose.Cells per .NET
 ## Guida alla gestione del campo di tiro
 
@@ -149,11 +142,3 @@ Prima di esportare, utilizzare la logica sopra descritta per assicurarsi che tut
 - **Forum di supporto**: [Comunità di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Migliora la gestione dei file Excel con Aspose.Cells per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

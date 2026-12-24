@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nascondi e visualizza il foglio di lavoro utilizzando Aspose.Cells
 
 ## Introduzione
@@ -93,11 +87,3 @@ Assolutamente! Puoi implementare la logica C# per determinare se un foglio di la
 Puoi semplicemente controllare il `IsVisible` proprietà di un foglio di lavoro. Se restituisce `false`, il foglio di lavoro è nascosto.
 ### Dove posso ottenere supporto per i problemi di Aspose.Cells?
 Per qualsiasi problema o domanda, puoi visitare il [Forum di supporto di Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

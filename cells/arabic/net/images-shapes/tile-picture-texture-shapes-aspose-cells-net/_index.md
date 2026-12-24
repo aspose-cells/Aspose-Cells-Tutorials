@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تقسيم الصورة إلى نسيج داخل الأشكال باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -150,11 +143,3 @@ Console.WriteLine("TilePictureAsTextureInsideShape executed successfully.\r\n");
 - **رخصة الشراء:** [شراء Aspose.Cells](https://purchase.aspose.com/buy)
 - **النسخة التجريبية المجانية والترخيص المؤقت:** [جرب مجانًا أو احصل على ترخيص مؤقت](https://releases.aspose.com/cells/net/)
 - **منتدى الدعم:** [دعم مجتمع Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser le style Excel avec Aspose.Cells pour Java
 
 ## Introduction
@@ -216,11 +209,3 @@ A : Aspose fournit une solution complète [forum d'assistance](https://forum.asp
 ## Ressources
 
 - **Documentation:** Explorez l'intégralité [Documentation d'Aspose.Cells](https://docs.aspose.com/cells/java/) pour des fonctionnalités plus avancées.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

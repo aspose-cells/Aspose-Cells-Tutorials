@@ -5,13 +5,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Integrasi Excel & Interoperabilitas API dengan Aspose.Cells .NET
 
 Pengembangan modern sering kali memerlukan penyambungan berbagai teknologi dan sistem secara mulus. Aspose.Cells untuk .NET unggul dalam menjembatani fungsionalitas Excel dengan aplikasi, layanan, dan sumber data lainnya. Tutorial ini menunjukkan cara mengintegrasikan Aspose.Cells dengan produk Aspose lainnya, sistem pihak ketiga, dan lingkungan yang ada untuk memperluas kemampuan aplikasi Anda.
@@ -19,7 +12,6 @@ Pengembangan modern sering kali memerlukan penyambungan berbagai teknologi dan s
 Skenario integrasi meliputi akses dan pengelolaan ekstensi web, pengambilan koneksi SQL dari file Excel, penanganan properti dokumen, dan bekerja dengan proyek dan referensi VBA. Dengan menguasai teknik interoperabilitas ini, Anda akan membuat aplikasi yang lebih canggih yang memanfaatkan kemampuan Excel sekaligus terhubung ke ekosistem teknologi Anda yang lebih luas. Aspose.Cells untuk .NET membuat integrasi ini mudah, menghilangkan hambatan kompatibilitas, dan mengurangi waktu pengembangan.
 
 Ikuti tutorial praktis ini untuk memperluas otomatisasi Excel Anda melampaui manipulasi lembar kerja dasar dan menjadi sistem terintegrasi tangguh yang bekerja secara harmonis dengan infrastruktur teknis Anda yang sudah ada.
-
 
 ## Tutorial Integrasi & Interoperabilitas
 
@@ -37,13 +29,3 @@ Pelajari cara mengakses dan mengelola informasi ekstensi web di Excel menggunaka
 
 ### [Cara Mendapatkan Koneksi SQL di Excel Menggunakan Aspose.Cells untuk .NET](./retrieve-sql-connections-excel-aspose-cells-net)
 Pelajari cara mengambil detail koneksi SQL secara efisien dari file Excel menggunakan Aspose.Cells untuk .NET, yang meningkatkan kemampuan manajemen data Anda.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zobrazení záložky v pracovním listu pomocí Aspose.Cells
 
 ## Zavedení
@@ -80,11 +74,3 @@ Licenci si můžete zakoupit přímo od [Nákupní stránka Aspose](https://purc
 Ne, Aspose.Cells je navržen tak, aby fungoval nezávisle na aplikaci Microsoft Excel.
 ### Kde najdu další podporu pro Aspose.Cells?
 Podporu nebo dotazy můžete získat v [Fóra Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

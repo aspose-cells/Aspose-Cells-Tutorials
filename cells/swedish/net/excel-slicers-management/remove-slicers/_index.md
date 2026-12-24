@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort utsnitt i Aspose.Cells .NET
 
 ## Introduktion
@@ -101,11 +95,3 @@ Absolut! Aspose.Cells låter dig arbeta med olika Excel-format, inklusive XLSX, 
 Aspose.Cells erbjuder en [gratis provperiod](https://releases.aspose.com/) version, men du behöver en betald licens för full funktionalitet.
 ### Kan jag använda Aspose.Cells med .NET Core-applikationer?
 Ja, Aspose.Cells stöder .NET Core, så du kan använda det med dina .NET Core-projekt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

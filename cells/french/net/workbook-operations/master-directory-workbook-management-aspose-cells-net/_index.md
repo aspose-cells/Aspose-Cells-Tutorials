@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gestion des répertoires principaux et des classeurs dans .NET à l'aide d'Aspose.Cells pour l'automatisation Excel
 
 ## Introduction
@@ -196,11 +189,3 @@ Découvrez le [Documentation Aspose](https://reference.aspose.com/cells/net/) et
 - **Forum d'assistance :** [Communauté de soutien Aspose](https://forum.aspose.com/c/cells/9)
 
 Grâce à ce guide, vous êtes désormais équipé pour créer et gérer des répertoires et personnaliser des classeurs Excel avec Aspose.Cells dans .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

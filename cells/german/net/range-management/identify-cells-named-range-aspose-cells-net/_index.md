@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So identifizieren Sie Zellen in einem benannten Bereich mit Aspose.Cells für .NET
 
 ## Einführung
@@ -173,12 +166,3 @@ Erwägen Sie, weitere Funktionen von Aspose.Cells zu erkunden, z. B. das program
 - **Support-Forum:** [Aspose Support-Community](https://forum.aspose.com/c/cells/9)
 
 Mit diesem Leitfaden sind Sie bestens gerüstet, um die Leistungsfähigkeit von Aspose.Cells in Ihren .NET-Anwendungen zu nutzen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

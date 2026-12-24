@@ -31,10 +31,6 @@ title: Maak een werkboeksjabloon met Aspose.Cells – Complete gids
 url: /nl/net/templates-reporting/create-workbook-template-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkboektemplate maken met Aspose.Cells – Complete gids
 
 Heb je je ooit afgevraagd hoe je **create workbook template** kunt maken die zichzelf magisch uitbreidt voor elke afdeling, regio of productlijn? Je bent niet de enige. In veel rapportagescenario's heb je één Excel‑bestand nodig dat een werkblad herhaalt voor elke gegevensrij — denk aan maandelijkse verkoopbladen of HR‑roosters.  
@@ -241,8 +237,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een Excel‑werkmap te laden zonder gedefinieerde namen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Hoe een Excel‑werkmap te laden & printerformaten in te stellen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Een Excel‑werkmap maken met Aspose.Cells in Java: Een stapsgewijze gids](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

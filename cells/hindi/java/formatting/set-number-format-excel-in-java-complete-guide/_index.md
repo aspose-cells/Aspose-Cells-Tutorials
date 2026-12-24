@@ -53,10 +53,6 @@ title: जावा में एक्सेल के लिए नंबर �
 url: /hi/java/formatting/set-number-format-excel-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Excel के लिए नंबर फ़ॉर्मेट सेट करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि जावा प्रोग्राम से **set number format Excel** कैसे सेट किया जाए बिना सिर दर्द के? आप अकेले नहीं हैं। चाहे आप वित्तीय रिपोर्ट बना रहे हों या सेंसर लॉग्स को डंप कर रहे हों, बड़ी संख्याओं को *.xlsx* फ़ाइल में सुंदर तरीके से दिखाना एक आवश्यक कौशल है।
@@ -264,7 +260,6 @@ public class ExcelNumberFormatDemo {
 
 *वर्कफ़्लो को दर्शाता चित्र (alt text: “set number format excel workflow diagram showing Java code, scientific notation, and export to xlsx”)*
 
-
 ## अब आपको क्या सीखना चाहिए?
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
@@ -272,8 +267,3 @@ public class ExcelNumberFormatDemo {
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java Set Active Cell Excel](/cells/german/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java Set Active Cell Excel](/cells/french/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

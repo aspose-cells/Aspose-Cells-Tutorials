@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 색상 및 배경 설정
 
 ## 소개
@@ -44,11 +38,3 @@ Aspose.Cells for .NET을 사용해 C#로 Excel에서 교차 열 색상을 적용
 Aspose.Cells for .NET을 사용하여 C# 워크시트에서 교대 행 색상을 적용하는 방법을 단계별로 안내합니다.
 ### [C#로 Excel 교차 행 색상 적용 – 완전 가이드](./apply-alternating-row-colors-in-excel-with-c-complete-guide/)
 Aspose.Cells for .NET을 활용해 C# 코드로 교차 행 색상을 적용하는 방법을 단계별로 안내합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

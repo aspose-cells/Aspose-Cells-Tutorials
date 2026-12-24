@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toegang tot documenteigenschappen in .NET
 
 ## Invoering
@@ -78,11 +72,3 @@ Hoewel u een gratis proefversie kunt krijgen, is voor de volledige versie een ge
 Ja, u kunt toegang krijgen tot uitgebreide ondersteuningsbronnen, waaronder forums en documentatie, die beschikbaar zijn [hier](https://forum.aspose.com/c/cells/9).
 ### Hoe kan ik een tijdelijke licentie voor Aspose.Cells krijgen?
 U kunt een tijdelijke vergunning aanvragen om het product te beoordelen door naar [deze link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

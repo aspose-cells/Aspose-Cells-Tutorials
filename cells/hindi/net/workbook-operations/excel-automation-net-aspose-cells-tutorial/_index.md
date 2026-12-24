@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET में Excel स्वचालन: Aspose.Cells के साथ कार्यपुस्तिकाएँ खोलें, लिखें और सहेजें
 
 ## परिचय
@@ -166,11 +159,3 @@ Excel कार्यों को स्वचालित करने के 
 - [निःशुल्क परीक्षण डाउनलोड](https://releases.aspose.com/cells/net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

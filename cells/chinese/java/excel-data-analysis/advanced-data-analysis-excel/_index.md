@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 高级数据分析 Excel
-
 
 ## 介绍
 
@@ -208,11 +201,3 @@ workbook.save("data.csv", SaveFormat.CSV);
 ### 我可以将分析结果导出为哪些格式？
 
 Aspose.Cells for Java 支持将分析结果导出为各种格式，包括 PDF 和 CSV。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

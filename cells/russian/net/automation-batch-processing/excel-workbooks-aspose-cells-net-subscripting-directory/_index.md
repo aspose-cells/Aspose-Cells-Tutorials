@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создавать рабочие книги Excel с помощью Aspose.Cells .NET: Подписывание ячеек и управление каталогами
 
 В современном мире, где все основано на данных, автоматизация создания рабочих книг Excel может значительно повысить производительность и обеспечить единообразие в форматировании документов. Если вы хотите использовать эти преимущества с помощью C# и Aspose.Cells for .NET, это всеобъемлющее руководство здесь, чтобы помочь. Это руководство проведет вас через создание рабочей книги Excel с нуля, настройку стилей ячеек и эффективное управление каталогами.
@@ -188,11 +181,3 @@ if (!isExists)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Это руководство снабдило вас знаниями, необходимыми для создания и обработки книг Excel с помощью Aspose.Cells для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

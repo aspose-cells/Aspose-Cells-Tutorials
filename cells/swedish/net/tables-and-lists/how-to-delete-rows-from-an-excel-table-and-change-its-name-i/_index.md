@@ -35,10 +35,6 @@ title: Hur man tar bort rader från en Excel‑tabell och ändrar dess namn i C#
 url: /sv/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man tar bort rader från en Excel‑tabell och ändrar dess namn i C#
 
 Om du behöver **ta bort rader från en Excel‑tabell** när du arbetar med C#, visar den här guiden exakt vilka steg som krävs. Du kommer att se hur du **läser in en Excel‑arbetsbok i C#**, tar bort specifika rader från en tabell och sedan **uppdaterar Excel‑tabellens namn** så att filen förblir konsekvent.
@@ -251,8 +247,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Create Excel Table in C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
 - [Get First Table from Excel Workbook in C# – Complete Guide](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

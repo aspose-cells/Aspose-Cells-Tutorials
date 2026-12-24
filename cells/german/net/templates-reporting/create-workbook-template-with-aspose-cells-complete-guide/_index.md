@@ -31,10 +31,6 @@ title: Arbeitsmappenvorlage mit Aspose.Cells erstellen – Komplettleitfaden
 url: /de/net/templates-reporting/create-workbook-template-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen einer Arbeitsmappenvorlage mit Aspose.Cells – Komplettanleitung
 
 Haben Sie sich jemals gefragt, wie man **create workbook template** erstellt, das sich für jede Abteilung, Region oder Produktlinie magisch erweitern kann? Sie sind nicht allein. In vielen Reporting‑Szenarien benötigen Sie eine einzige Excel‑Datei, die ein Arbeitsblatt für jede Datenzeile wiederholt – denken Sie an monatliche Verkaufsblätter oder Personallisten.  
@@ -243,8 +239,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man eine Excel-Arbeitsmappe ohne definierte Namen mit Aspose.Cells für .NET lädt](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Wie man eine Excel-Arbeitsmappe lädt und Druckgrößen festlegt mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Erstellen einer Excel-Arbeitsmappe mit Aspose.Cells in Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

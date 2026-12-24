@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # حماية أوراق عمل Excel باستخدام Aspose.Cells لـ .NET: دليل شامل
 
 ## مقدمة
@@ -196,11 +189,3 @@ fstream.Close();
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 نأمل أن يُمكّنك هذا الدليل من تطبيق إجراءات أمان فعّالة لملفات Excel باستخدام Aspose.Cells. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

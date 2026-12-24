@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 為圖表新增標籤控制項
 
 ## 介紹
@@ -164,12 +157,3 @@ A5：當然。在 C# 程式碼中使用條件邏輯根據資料值或標準動�
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 
 使用 Aspose.Cells 踏上掌握資料視覺化的旅程，提升您呈現和分析資料的方式！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

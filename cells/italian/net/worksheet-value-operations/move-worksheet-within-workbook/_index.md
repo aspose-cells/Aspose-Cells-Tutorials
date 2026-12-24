@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spostare il foglio di lavoro all'interno della cartella di lavoro utilizzando Aspose.Cells
 
 ## Introduzione
@@ -91,11 +85,3 @@ Sì, puoi spostare un foglio di lavoro in qualsiasi posizione della cartella di 
 Aspose.Cells supporta vari formati Excel, tra cui XLS, XLSX, CSV e molti altri.
 ### Esiste una versione gratuita di Aspose.Cells?  
 Sì, Aspose.Cells offre una versione di prova gratuita che puoi esplorare prima di acquistare. Controlla il [Link di prova gratuito](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: حساب معادلة القوة في C# – دليل كامل لأتمت
 url: /ar/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حساب الصيغة بالقوة في C# – دليل شامل لأتمتة Excel
 
 هل احتجت يومًا إلى **إجبار حساب الصيغة** في ملف Excel تم إنشاؤه من C# لكنك لم تكن متأكدًا من أين تبدأ؟ أنت لست وحدك. يواجه العديد من المطورين صعوبة عندما يرغبون في *حساب صيغ Excel* مباشرةً، خاصةً مع وظائف Office‑365 الحديثة مثل `REDUCE` أو عند تحويل مستند Markdown إلى جدول بيانات.
@@ -254,8 +250,3 @@ dotnet run
 ![مخطط حساب الصيغة بالقوة](force-formula-calculation.png "مخطط يوضح عملية حساب الصيغة بالقوة")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: วิธีเปลี่ยนชื่อแผ่นงานใน 
 url: /th/net/worksheet-operations/how-to-rename-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปลี่ยนชื่อ Worksheet ใน C# – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **how to rename worksheet** อย่างโปรแกรมเมติกโดยไม่ต้องเปิด Excel หรือไม่? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ นักพัฒนาจำนวนมากต้องการสร้างรายงานแบบอัตโนมัติ และคำถามแรกที่พวกเขาถามคือวิธีเปลี่ยนชื่อ worksheet ให้มีความหมายเช่น “Report”. ในคู่มือนี้เราจะพาคุณผ่านตัวอย่างที่ทำงานได้เต็มรูปแบบซึ่งแสดงวิธีเปลี่ยนชื่อ worksheet พร้อมเทคนิคเพิ่มเติม เช่น การสร้าง Excel workbook, การตั้งชื่อ worksheet, และแม้กระทั่งการสร้าง report worksheet ที่สามารถนำกลับมาใช้ใหม่ได้ในภายหลัง
@@ -227,8 +223,3 @@ namespace WorksheetDemo
 - [วิธีแยกแผ่นงานใน Excel ด้วย Aspose.Cells .NET เพื่อการวิเคราะห์ข้อมูลที่ดีขึ้น](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [ตั้งค่าสีแท็บแผ่นงานใน Excel ด้วย Aspose.Cells .NET - คู่มือครบวงจร](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
 - [วิธีตรวจสอบการป้องกันด้วยรหัสผ่านของแผ่นงานใน Excel ด้วย Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

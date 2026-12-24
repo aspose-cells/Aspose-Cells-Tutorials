@@ -45,10 +45,6 @@ title: Vytvořte plochý OPC soubor pomocí C# – Kompletní průvodce
 url: /cs/net/saving-and-exporting-excel-files-with-options/create-flat-opc-file-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření plochého OPC souboru pomocí C# – Kompletní průvodce
 
 Už jste se někdy zamýšleli, jak **vytvořit plochý OPC soubor** bez ručního zápasu s XML? Nejste v tom sami. Ať už potřebujete lehkou reprezentaci sešitu Excel pro správu verzí, automatizované testování nebo jen ze zvědavosti, formát Flat OPC je užitečný nástroj.  
@@ -244,8 +240,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create Save Excel File Aspose Cells Dotnet](/cells/german/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Create Save Excel File Aspose Cells Dotnet](/cells/french/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Create Save Excel File Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

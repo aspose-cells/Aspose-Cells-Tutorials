@@ -44,10 +44,6 @@ title: สร้างแผ่นงานใหม่ใน C# – คู่�
 url: /th/net/excel-worksheet-csharp-tutorials/create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Worksheet ใหม่ใน C# – คู่มือฉบับสมบูรณ์สำหรับสูตร Dynamic Array
 
 เคยสงสัยไหมว่าจะ **create new worksheet** ใน C# อย่างไรโดยไม่ต้องเปิด Excel ด้วยตนเอง? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ นักพัฒนาจำนวนมากต้องการสร้างรายงาน, เรียงลำดับข้อมูลแบบเรียลไทม์, และส่งออกผลลัพธ์เป็นไฟล์ .xlsx – ทั้งหมดจากโค้ด  
@@ -246,8 +242,3 @@ Happy coding, and may your spreadsheets always stay sorted!
 - [วิธีสร้างและบันทึก Excel Workbook เป็น ODS ด้วย Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [สร้างและบันทึก Excel Workbook เป็น PDF ใน ASP.NET ด้วย Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [วิธีสร้างและจัดรูปแบบ Excel Tables ด้วย Aspose.Cells for .NET | คู่มือขั้นตอน](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

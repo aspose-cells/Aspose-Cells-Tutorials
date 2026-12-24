@@ -54,10 +54,6 @@ title: 建立 Excel 工作簿 C# – 完整指南：將陣列插入儲存格
 url: /zh-hant/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Excel 工作簿 C# – 完整的陣列插入儲存格指南
 
 是否曾經需要 **create excel workbook c#**，卻不確定如何將整個陣列放入單一 Excel 儲存格？你並不孤單。在許多報表情境中，你會有一串值——例如產品代碼或標籤——希望它們以 `A, B, C` 的形式顯示在同一個儲存格內，而不是分散到多列。好消息是，Aspose.Cells 的 SmartMarker 引擎讓這件事變得輕而易舉。
@@ -255,8 +251,3 @@ worksheet.Cells["B2"].PutValue(joined);
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

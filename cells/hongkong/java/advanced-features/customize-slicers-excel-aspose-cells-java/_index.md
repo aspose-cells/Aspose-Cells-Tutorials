@@ -77,10 +77,6 @@ url: /zh-hant/java/advanced-features/customize-slicers-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 精通 Excel 切片器自訂與 Aspose.Cells for Java
 
 ## 簡介
@@ -323,11 +319,3 @@ workbook.save("outputChangeSlicerProperties.xlsx", SaveFormat.XLSX);
 - [使用 Aspose.Cells for Java 儲存 Excel 檔案與更新切片器](/cells/java/advanced-features/update-slicers-java-excel-aspose-cells/)  
 - [如何使用 Aspose Cells 在 Java 中重新整理 Excel 工作簿](/cells/java/calculation-engine/how-to-refresh-excel-workbooks-in-java-using-aspose-cells/)  
 - [如何使用 Aspose.Cells for Java – 在 Excel 中加入按鈕](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

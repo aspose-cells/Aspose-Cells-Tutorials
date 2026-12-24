@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как преобразовать текст в столбцы в .NET с помощью Aspose.Cells
 
 ## Введение
@@ -161,12 +154,3 @@ wb.Save(outputDir + "outputTextToColumns.xlsx");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Не стесняйтесь обращаться на форум поддержки, если у вас есть дополнительные вопросы или вам нужна помощь с Aspose.Cells. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

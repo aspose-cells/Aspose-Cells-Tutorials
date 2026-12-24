@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตารางสรุปแบบไดนามิก
-
 
 ตารางสรุปข้อมูลเป็นเครื่องมือที่มีประสิทธิภาพในการวิเคราะห์ข้อมูล ช่วยให้คุณสรุปและจัดการข้อมูลในสเปรดชีตได้ ในบทช่วยสอนนี้ เราจะมาสำรวจวิธีการสร้างตารางสรุปข้อมูลแบบไดนามิกโดยใช้ Aspose.Cells สำหรับ Java API
 
@@ -109,11 +102,3 @@ pivotTable.calculateData();
 ### คำถามที่ 5: Aspose.Cells รองรับคุณลักษณะตารางสรุปขั้นสูงของ Excel หรือไม่
 
 ใช่ Aspose.Cells ให้การสนับสนุนอย่างครอบคลุมสำหรับฟีเจอร์ตารางสรุปขั้นสูงของ Excel ช่วยให้คุณสามารถสร้างตารางสรุปที่ซับซ้อนได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

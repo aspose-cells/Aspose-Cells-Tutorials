@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gombvezérlők hozzáadása Excelben az Aspose.Cells for .NET használatával
 
 A mai adatvezérelt világban az Excel-táblázatokon belüli feladatok automatizálása jelentősen növelheti a termelékenységet. Ez az oktatóanyag bemutatja, hogyan integrálhatsz dinamikus gombvezérlőket Excel-táblázataidba az Aspose.Cells for .NET és C# használatával. A lépéseket követve közvetlenül az Excel-fájljaidon belül egyszerűsítheted a munkafolyamatokat.
@@ -165,11 +158,3 @@ Készen állsz kipróbálni? Alkalmazd ezeket a technikákat a projektjeidben, �
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

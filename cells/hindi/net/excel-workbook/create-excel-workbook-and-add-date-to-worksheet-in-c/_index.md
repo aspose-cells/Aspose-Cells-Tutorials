@@ -35,10 +35,6 @@ title: C# में एक्सेल वर्कबुक बनाएं औ
 url: /hi/net/excel-workbook/create-excel-workbook-and-add-date-to-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Excel वर्कबुक बनाएं और वर्कशीट में तिथि जोड़ें
 
 यदि आपको प्रोग्रामेटिक रूप से **create excel workbook** करने की आवश्यकता है, तो यह गाइड आपको **write date to excel** और **save excel file** को *.xlsx* वर्कबुक के रूप में कैसे करना है दिखाता है। आप एक पूर्ण, चलाने योग्य उदाहरण देखेंगे जो एक जापानी साम्राज्य युग स्ट्रिंग को पार्स करता है और परिणामी `DateTime` को सेल A1 में संग्रहीत करता है।
@@ -239,8 +235,3 @@ class Program
 - [Excel वर्कबुक बनाएं C# – टिप्पणी जोड़ें और XLSX के रूप में सहेजें](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [C# में नया वर्कबुक बनाएं – फ़ॉर्मूला जोड़ें और Excel फ़ाइल सहेजें](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Excel वर्कबुक बनाएं – कॉलम रैप करें और XLSX के रूप में सहेजें](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

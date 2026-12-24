@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa och anpassa Excel-arbetsböcker med Aspose.Cells Java: En steg-för-steg-guide
 
 ## Introduktion
@@ -184,12 +177,3 @@ Redo att börja implementera? Skaffa en gratis provperiod eller tillfällig lice
 - **Gratis provperiod**: [Starta din gratis provperiod](https://releases.aspose.com/cells/java/)
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

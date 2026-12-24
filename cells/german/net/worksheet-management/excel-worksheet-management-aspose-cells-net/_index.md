@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen Sie die Excel-Arbeitsblattverwaltung in .NET mit Aspose.Cells
 
 Die effiziente Verwaltung von Excel-Arbeitsblättern kann Ihre Arbeitsweise bei großen Datensätzen oder komplexen Geschäftsprozessen grundlegend verändern. Diese umfassende Anleitung zeigt Ihnen, wie Sie mit Aspose.Cells für .NET Excel-Dateien mühelos öffnen, aufrufen, verschieben und speichern. Ob Sie Berichte automatisieren oder Daten-Workflows integrieren – die Beherrschung dieser Fähigkeiten optimiert Ihren Workflow.
@@ -151,11 +144,3 @@ Erkunden Sie diese Ressourcen, um Ihr Wissen und Ihre Fähigkeiten zu erweitern:
 - [Details zur temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 
 Bereit zum Einstieg? Implementieren Sie diese Techniken in Ihre Projekte und erleben Sie die Leistungsfähigkeit der automatisierten Excel-Verwaltung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Built-In Number Formats in Aspose.Cells for .NET
 
 In today's data-driven world, creating and managing Excel files programmatically is a crucial skill for developers. If you're tasked with formatting numbers in an Excel file using C#, then this comprehensive guide on implementing built-in number formats with Aspose.Cells for .NET is your perfect solution. This tutorial will walk you through setting up and utilizing Aspose.Cells to customize numeric displays, ensuring your data presentation is both accurate and visually appealing.
@@ -180,11 +173,3 @@ A: Visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for comm
 - **Free Trial**: Start with a free trial from [Aspose Downloads](https://releases.aspose.com/cells/net/).
 - **Temporary License**: Obtain a temporary license for full-feature evaluation at [Aspose Temporary License](https://purchase.aspose.com/temporary-license/).
 - **Support**: Get help on the [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

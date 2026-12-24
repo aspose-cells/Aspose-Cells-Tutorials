@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Renderuj strony programu Excel jako obrazy za pomocą Aspose.Cells dla platformy .NET
 dzisiejszym świecie opartym na danych, prezentacja informacji w wizualnie atrakcyjny sposób jest kluczowa. Konwersja arkuszy Excela na obrazy zwiększa czytelność i dostępność, co czyni je idealnymi do udostępniania raportów lub prezentacji. Ten kompleksowy przewodnik pokaże Ci, jak renderować określone strony pliku Excela jako obrazy przy użyciu potężnej biblioteki Aspose.Cells dla .NET.
 
@@ -168,11 +161,3 @@ Gotowy do rozpoczęcia? Wdróż te kroki i zobacz, jak mogą usprawnić zadania 
 - [Bezpłatna wersja próbna](https://releases.aspose.com/cells/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

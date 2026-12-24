@@ -47,10 +47,6 @@ title: Munkalap okos jelölők kibontása C#-ban Excel sablonokhoz
 url: /hu/net/smart-markers-dynamic-data/expand-worksheet-smart-markers-in-c-for-excel-templates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalap okos jelölők kibontása C#-ben Excel sablonokhoz
 
 Ha C# alkalmazásban **munkalap okos jelölőket** kell kibontani, ez az útmutató pontosan megmutatja, hogyan teheted ezt. Megtanulod, hogyan **ciklusozz Excel munkalapok** gyűjteményeken és **töltsd ki az Excel sablont C#-ban** projektekben anélkül, hogy kézi ciklusokat vagy celláról‑cellára kódot írnál.
@@ -248,8 +244,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Excel munkafüzetek automatizálása Aspose.Cells .NET‑el: Smart Markerek használata hatékony adatfeldolgozáshoz](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Excel sablon létrehozása Smart Markerekkel C#‑ban – Teljes útmutató](/cells/english/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
 - [Hogyan hozzunk létre smart marker adatokat és töltsük ki az Excel sablon adatokat](/cells/english/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

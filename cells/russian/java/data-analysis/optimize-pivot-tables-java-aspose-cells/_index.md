@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Оптимизация сводных таблиц в Java с помощью Aspose.Cells: подробное руководство
 ## Введение
 Хотите ли вы улучшить свои возможности анализа данных, оптимизировав сводные таблицы в файлах Excel с помощью Java? Если да, то это руководство призвано решить эту проблему, демонстрируя, как использовать мощные функции Aspose.Cells для Java. В сегодняшнем мире, управляемом данными, эффективное управление и обновление сводных таблиц может значительно улучшить ваш рабочий процесс.
@@ -167,11 +160,3 @@ Aspose.Cells для Java предлагает различные реальны�
 - [Загрузить Aspose.Cells для Java](https://releases.aspose.com/cells/java/)
 - [Купить лицензию](https://purchase.aspose.com/buy)
 - [Бесплатная пробная версия](https://releases.aspose.com/cells/java/) (ссылка на последнюю пробную версию)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

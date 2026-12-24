@@ -35,10 +35,6 @@ title: Πώς να διαγράψετε πίνακα από το Excel χρησ�
 url: /el/net/tables-and-lists/how-to-delete-table-from-excel-using-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαγράψετε πίνακα από το Excel χρησιμοποιώντας C# – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε να **διαγράψετε πίνακα από το Excel** προγραμματιστικά, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε με C#. Θα δείτε ένα πλήρες, εκτελέσιμο παράδειγμα που φορτώνει ένα βιβλίο εργασίας Excel, αφαιρεί τον πρώτο πίνακα και αποθηκεύει το αποτέλεσμα. Το ίδιο μοτίβο καλύπτει επίσης **read excel file c#** και **load excel workbook c#**, ώστε να το προσαρμόσετε σε οποιοδήποτε σενάριο αυτοματοποίησης.
@@ -241,8 +237,3 @@ Modified workbook saved to YOUR_DIRECTORY\output.xlsx
 - [Διαβάστε αρχείο Excel C# – Πώς να φορτώσετε βιβλίο εργασίας Excel C# αποδοτικά](/cells/english/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 - [Πώς να διαγράψετε γραμμές από έναν πίνακα Excel και να αλλάξετε το όνομά του σε C#](/cells/english/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
 - [Πώς να μετονομάσετε πίνακα στο Excel με C# – Οδηγός βήμα‑βήμα](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

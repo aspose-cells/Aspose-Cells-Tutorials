@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells 在 .NET 中實作安全性工作表命名
 
 ## 介紹
@@ -146,11 +139,3 @@ A5：實作額外的邏輯來為重複的名稱附加唯一識別碼。
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 在您的下一個專案中實施此解決方案並探索 Aspose.Cells for .NET 的全部潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

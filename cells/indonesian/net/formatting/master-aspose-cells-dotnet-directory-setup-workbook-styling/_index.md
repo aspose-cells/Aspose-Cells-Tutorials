@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells .NET: Pengaturan Direktori yang Efisien & Penataan Buku Kerja
 
 ## Bevezetés
@@ -192,11 +185,3 @@ Cobalah menerapkan solusi ini pada proyek Anda berikutnya dan lihat perbedaannya
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

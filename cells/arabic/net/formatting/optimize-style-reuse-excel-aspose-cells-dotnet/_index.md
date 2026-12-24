@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحسين إعادة استخدام الأنماط في ملفات Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -168,11 +161,3 @@ workbook.Save(dataDir + "StyledWorkbook.xlsx");
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 تطبيق إعادة استخدام الأنماط مع Aspose.Cells لـ .NET يُبسط إدارة ملفات Excel بشكل كبير، مما يُسهّل الحفاظ على الاتساق والأداء. تصميم موفق!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

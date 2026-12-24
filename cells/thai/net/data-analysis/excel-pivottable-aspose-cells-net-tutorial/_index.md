@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การสร้างตารางสรุปข้อมูล Excel ด้วย Aspose.Cells ใน .NET: โหลด เรียงลำดับ และบันทึก
 
 ## การแนะนำ
@@ -186,11 +179,3 @@ Workbook workbook = new Workbook(sourceDir + "Book1.xls");
 - ทดลองใช้งานฟรี: [ลองใช้ Aspose.Cells](https://releases.aspose.com/cells/net/)
 - ใบอนุญาตชั่วคราว: [ขอคำร้องได้ที่นี่](https://purchase.aspose.com/temporary-license/)
 - สนับสนุน: [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

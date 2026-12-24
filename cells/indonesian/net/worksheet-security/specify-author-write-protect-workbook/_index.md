@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szerző megadása írásvédett munkafüzet esetén az Aspose.Cells használatával
 
 ## Bevezetés
@@ -85,12 +79,3 @@ Ideiglenes engedélyt igényelhet a következő címen: [Aspose weboldal](https:
 Igen, az Aspose.Cells kompatibilis különféle .NET alkalmazásokkal, beleértve az asztali, webes és szolgáltatásorientált projekteket.
 ### Hol találok további dokumentációt az Aspose.Cells-ről?
 Átfogó dokumentáció érhető el a [Aspose.Cells referencia útmutató](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

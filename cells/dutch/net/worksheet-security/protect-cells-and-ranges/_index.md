@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellen en bereiken in werkbladen beveiligen met Aspose.Cells
 
 ## Invoering
@@ -104,11 +98,3 @@ Om het hele blad te beschermen, gebruikt u eenvoudig de `Protect()` methode met 
 Absoluut! U kunt zoveel bewerkbare bereiken toevoegen als u nodig hebt door `allowRanges.Add()` meerdere keren.
 ### Welke andere beveiligingsfuncties biedt Aspose.Cells?
 Aspose.Cells ondersteunt diverse beveiligingsfuncties, zoals werkmapversleuteling, het instellen van bestandswachtwoorden en het beveiligen van cellen en werkbladen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

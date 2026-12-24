@@ -32,10 +32,6 @@ title: Comment renommer une feuille de calcul en C# – Guide complet
 url: /fr/net/worksheet-operations/how-to-rename-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment renommer une feuille de calcul en C# – Guide complet
 
 Vous vous êtes déjà demandé **comment renommer worksheet** de façon programmatique sans ouvrir Excel ? Vous n'êtes pas le seul. De nombreux développeurs doivent générer des rapports à la volée, et la première question qu'ils posent est comment renommer worksheet en quelque chose de significatif comme « Report ». Dans ce guide, nous parcourrons un exemple complet et exécutable qui vous montre comment renommer worksheet, ainsi que quelques astuces supplémentaires comme créer un classeur Excel, définir le nom d'une feuille, et même créer une feuille de rapport réutilisable plus tard.
@@ -229,8 +225,3 @@ Si vous avez rencontré des problèmes — par exemple une erreur « nom de feui
 - [Comment diviser les volets d'une feuille de calcul dans Excel avec Aspose.Cells .NET pour une analyse de données améliorée](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Définir les couleurs des onglets de feuille dans Excel avec Aspose.Cells .NET - Guide complet](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
 - [Comment vérifier la protection par mot de passe d'une feuille de calcul dans Excel avec Aspose.Cells pour .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

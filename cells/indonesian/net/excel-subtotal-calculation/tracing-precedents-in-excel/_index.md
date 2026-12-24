@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menelusuri Preseden di Excel
 
 ## Bevezetés
@@ -94,12 +88,3 @@ Ya, Anda bisa; cukup lewati saja `ReferredAreaCollection` untuk mengakses lembar
 Ya, Aspose.Cells mendukung .NET Core, sehingga Anda dapat menggunakannya di berbagai kerangka kerja .NET.
 ### Hol találok támogatást az Aspose.Cells-hez?  
 Segítséget kaphatsz a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

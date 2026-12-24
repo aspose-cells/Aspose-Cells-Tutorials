@@ -51,10 +51,6 @@ title: ExcelからPPTXへ：編集可能なシェイプをエクスポートす�
 url: /ja/java/integration-interoperability/excel-to-pptx-complete-java-guide-to-export-editable-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel to pptx: 編集可能なシェイプをエクスポートする完全なJavaガイド
 
 テキストボックスを後から編集できる機能を失わずに **excel to pptx** できるか、考えたことはありませんか？ もしかしたら、Excelでレポート用のブックを作成し、いくつかのチャートを追加し、そしてそれらのビジュアルをチームがその場で調整できるPowerPointデッキに入れたいと思っているかもしれません。良いニュースは、Aspose Cells と Aspose Slides を使ってプログラムで実行でき、編集可能なテキストボックスを保持し、チャートをシェイプに変換し、さらに画像 pptx を埋め込むことができます。
@@ -221,8 +217,3 @@ public class ExportEditableShapes {
 - [Aspose.Cells for .NET を使用して Excel を PowerPoint に変換する完全ガイド](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Aspose.Cells .NET で Excel にテキストボックスを追加・アクセスする手順別ガイド](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [Aspose.Cells .NET を使用して Excel シートを画像に変換する手順別ガイド](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

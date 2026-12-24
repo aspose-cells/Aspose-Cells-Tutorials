@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกวัตถุ OLE ลงใน Excel
 
 ## การแนะนำ
@@ -132,11 +126,3 @@ workbook.Save(dataDir + "output.out.xls");
 Aspose.Cells สำหรับ .NET ได้รับการออกแบบมาโดยเฉพาะสำหรับแพลตฟอร์ม .NET อย่างไรก็ตาม ฟังก์ชันการทำงานอาจแตกต่างกันไปตามสภาพแวดล้อม Windows, Mac หรือคลาวด์ที่แตกต่างกัน
 ### ฉันจะได้รับความช่วยเหลือหากประสบปัญหาได้อย่างไร?
 คุณสามารถเข้าถึงการสนับสนุนได้ผ่านทาง [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) ที่นักพัฒนามาแบ่งปันข้อมูลเชิงลึกและโซลูชั่น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

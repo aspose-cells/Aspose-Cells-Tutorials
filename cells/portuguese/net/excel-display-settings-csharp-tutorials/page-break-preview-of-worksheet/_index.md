@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visualização de quebra de página da planilha
 
 ## Introdução
@@ -47,7 +41,6 @@ using Aspose.Cells;
 ### Criar um novo arquivo C#
 
 Abra seu Visual Studio ou IDE e crie um novo arquivo C#, caso ainda não tenha feito isso. É aqui que escreveremos nosso código de implementação.
-
 
 Agora, vamos analisar o código para habilitar a visualização de quebra de página em arquivos do Excel passo a passo.
 
@@ -135,11 +128,3 @@ Com certeza! Você pode obter assistência através do [Fórum de suporte Aspose
 
 ### Posso aplicar visualizações de quebra de página em várias planilhas?
 Sim, você pode percorrer as planilhas da sua pasta de trabalho e aplicar a mesma propriedade para cada uma delas individualmente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

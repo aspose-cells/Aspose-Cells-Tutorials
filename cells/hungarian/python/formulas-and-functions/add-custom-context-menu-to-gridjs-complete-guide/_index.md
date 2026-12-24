@@ -32,10 +32,6 @@ title: Egyéni helyi menü hozzáadása a GridJs-hez – Teljes útmutató
 url: /hu/python/formulas-and-functions/add-custom-context-menu-to-gridjs-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyedi helyi menü hozzáadása a GridJs‑hez – Teljes útmutató
 
 Szeretnél **egyedi helyi menüt** hozzáadni egy GridJs komponenshez? Ebben a tutorialban pontosan ezt mutatjuk be, és megmutatjuk, hogyan **exportálhatod a rácsot CSV‑be** egy **CSV fájl blob letöltésével**. Akár egy gyors admin panelt, akár egy teljes körű jelentéskészítő dashboardot építesz, egy jobb‑gombos menü, amely lehetővé teszi a felhasználók számára, hogy CSV‑ként kinyerjék az adatokat, valódi termelékenységnövelő lehet.
@@ -278,17 +274,10 @@ def index():
     <head>
 ```
 
-
 ## Mit érdemes következőként megtanulni?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázattal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Load Csv Files Custom Parsers Aspose Cells Java](/cells/hindi/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
 - [Csv Export Java Code](/cells/hindi/java/excel-import-export/csv-export-java-code/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

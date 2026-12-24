@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare l'automazione di Excel con Aspose.Cells .NET: creare, formattare e salvare cartelle di lavoro
 
 ## Introduzione
@@ -199,12 +192,3 @@ Per esplorare ulteriormente le funzionalità di Aspose.Cells, prendi in consider
 - **Scaricamento**: Inizia ad usare Aspose.Cells usando [pagina delle release](https://releases.aspose.com/cells/net/)
 - **Acquistare**: Esplora le opzioni di licenza su [pagina di acquisto](https://purchase.aspose.com/buy)
 - **Prova gratuita**: Scarica una versione di prova per testare le funzionalità su [Rilasci di Aspose](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

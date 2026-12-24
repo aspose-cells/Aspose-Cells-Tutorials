@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells Kullanarak Excel Liste Nesnelerine Yorumlar Nasıl Ayarlanır
 
 Veri yönetimi alanında, elektronik tabloları etkili bir şekilde açıklama eklemek açıklık ve iş birliği için önemlidir. Java kullanarak bir Excel çalışma kitabındaki belirli nesnelere doğrudan yorum ekleme konusunda zorluklarla karşılaştıysanız, bu kılavuz size yardımcı olacaktır. Gelişmiş Excel manipülasyonları için kapsamlı çözümünüz olan Java için Aspose.Cells ile bir Excel çalışma sayfasındaki tablo veya liste nesneleri için yorumların nasıl ayarlanacağını inceleyeceğiz.
@@ -171,11 +164,3 @@ Tebrikler! Aspose.Cells for Java kullanarak Excel liste nesnelerine yorum ekleme
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java ile yolculuğunuza devam ederken bu kaynakları keşfedin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java：加载 Excel 工作簿并将其转换为 PDF
 
 ## 介绍
@@ -172,11 +165,3 @@ Excel 工作簿通常包含复杂的公式。Aspose.Cells 允许您以编程方�
 
 **问：转换为 PDF 时如何处理不同的语言环境或数字格式？**
 答：Aspose.Cells 支持各种区域设置，您可以在保存操作期间进行配置。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحميل الأشكال بكفاءة باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -135,11 +128,3 @@ document.Save(outputDir + "sampleFilterChars_out.pdf", SaveFormat.Pdf);
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 من خلال إتقان هذه التقنيات، يمكنك تحسين قدراتك في التعامل مع ملفات Excel في تطبيقات .NET بشكل كبير.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

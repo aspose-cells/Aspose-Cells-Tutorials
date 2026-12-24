@@ -7,12 +7,6 @@ weight: 90
 url: /net/protect-excel-file/protect-specific-row-in-excel-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protect Specific Row In Excel Worksheet
 
 ## Introduction
@@ -158,11 +152,3 @@ No, Aspose.Cells is a .NET library and can work offline once you have it install
 
 ### Where can I get support for Aspose.Cells?  
 For any inquiries or support, you can visit the [Aspose support forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

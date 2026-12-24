@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSB Dosyasının Harici Bağlantısını Oku ve Yaz
 
 ## giriiş
@@ -143,11 +137,3 @@ Kesinlikle! Aspose.Cells, XLSX, CSV ve daha fazlası dahil olmak üzere çeşitl
 
 ### Sorun yaşarsam nereden yardım alabilirim?  
 Aspose forumlarından destek alabilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

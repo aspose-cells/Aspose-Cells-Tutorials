@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan lehet betűtípusokat kinyerni Excel fájlokból az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -138,11 +131,3 @@ Most már megtanultad, hogyan kinyerhetsz betűtípusokat egy Excel-munkafüzetb
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Böngészd át ezeket az anyagokat, hogy elmélyítsd a tudásodat és fejleszd a projektjeidet az Aspose.Cells for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

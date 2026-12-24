@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So implementieren Sie die Dezimalvalidierung in Excel-Zellen mit Aspose.Cells .NET
 
 ## Einführung
@@ -172,11 +165,3 @@ Zu den nächsten Schritten könnte die Erkundung erweiterter Funktionen von Aspo
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Beginnen Sie noch heute mit der Implementierung dieser Techniken, um Ihre Excel-Datenverwaltungsprozesse mit Aspose.Cells für .NET zu optimieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

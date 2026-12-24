@@ -72,10 +72,6 @@ title: Průvodce master‑detail v Excelu – vyplňte šablony pomocí Smart Ma
 url: /cs/net/smart-markers-dynamic-data/master-detail-excel-guide-populate-templates-with-smart-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # master detail excel – Vyplňte šablonu Excelu pomocí Smart Markerů
 
 Už jste se někdy zamýšleli, jak **master detail excel** reportování provést bez utopení v ručním kopírování‑vkládání? Nejste jediní. V mnoha firmách je potřeba denně vytvářet master‑detail report – například faktury s položkami nebo katalog produktů se specifikacemi. Dobrá zpráva? Několik řádků C# vám umožní **populate excel template** soubory automaticky, přičemž Smart Markery udělají těžkou práci.
@@ -250,8 +246,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Master Dynamic Excel Reporting: Smart Markers & Charts with Aspose.Cells for .NET](/cells/english/net/templates-reporting/dynamic-excel-reports-aspose-cells-net/)
 - [Master Aspose.Cells .NET Smart Markers for Data Integration in Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

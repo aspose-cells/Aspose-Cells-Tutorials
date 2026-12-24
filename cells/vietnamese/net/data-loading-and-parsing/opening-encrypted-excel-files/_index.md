@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mở các tập tin Excel được mã hóa
 
 ## Giới thiệu
@@ -87,11 +81,3 @@ Aspose.Cells hỗ trợ nhiều định dạng khác nhau, bao gồm .xls, .xlsx
 Có, Aspose.Cells tương thích với .NET Core và .NET Framework.
 ### Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?
 Bạn có thể yêu cầu trợ giúp trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9), nơi cả người dùng và nhà phát triển thảo luận các vấn đề.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Hoe een bereik te kopiëren in Java – Kopieer draaitabel met Aspose.Cel
 url: /nl/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een bereik te kopiëren in Java – Kopieer draaitabel met Aspose.Cells
 
 Heb je je ooit afgevraagd **hoe je een bereik** van de ene Excel-werkmap naar de andere kunt kopiëren zonder de integriteit van de draaitabel te verliezen? Je bent niet de enige. In veel rapportage‑pijplijnen is de noodzaak om *een Excel‑bereik te dupliceren* terwijl de draaitabel‑logica behouden blijft, een dagelijkse hoofdpijn. Gelukkig maakt Aspose.Cells voor Java dit een eitje, en in deze tutorial lopen we door een compleet, uitvoerbaar voorbeeld dat je ook laat zien hoe je **load Excel workbook**, een draaitabel kopieert en het resultaat opslaat.
@@ -258,8 +254,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een benoemd bereik met werkmap‑scope te implementeren in Aspose.Cells Java voor verbeterd Excel‑databeheer](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Hoe meerdere kolommen te kopiëren in Excel met Aspose.Cells Java: Een complete gids](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Excel Aspose Cells .NET Kopieer bereikgegevens](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

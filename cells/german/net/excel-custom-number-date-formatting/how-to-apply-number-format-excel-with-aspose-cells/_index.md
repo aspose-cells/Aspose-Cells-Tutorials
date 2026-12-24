@@ -36,10 +36,6 @@ title: Wie man das Zahlenformat in Excel mit Aspose.Cells anwendet
 url: /de/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man das Zahlenformat in Excel mit Aspose.Cells anwendet
 
 Wenn Sie **apply number format excel** beim Laden von Daten aus einer `DataTable` benötigen, zeigt Ihnen dieser Leitfaden genau, wie es geht. Sie lernen außerdem, wie man **set date format excel**, **set currency format excel** und **preserve header row excel** während des Imports einstellt, sodass das resultierende Arbeitsblatt professionell aussieht, ohne zusätzliche Nachbearbeitung.
@@ -223,8 +219,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [apply number format excel – Schritt‑für‑Schritt‑Leitfaden zum Formatieren von Spalten](/cells/english/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/)
 - [Excel-Arbeitsmappe erstellen C# – Währungsformat anwenden und DataTable importieren](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
 - [Datumsformat in Excel mit C# festlegen – Vollständiger Import‑Formatierungsleitfaden](/cells/english/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

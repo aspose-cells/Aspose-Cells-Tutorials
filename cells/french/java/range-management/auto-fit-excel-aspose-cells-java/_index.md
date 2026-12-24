@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ajuster automatiquement les lignes et les colonnes dans Excel avec Aspose.Cells pour Java
 
 ## Comment implémenter des fonctionnalités d'ajustement automatique pour les fichiers Excel avec Aspose.Cells pour Java
@@ -180,12 +173,3 @@ Pour plus d'informations, reportez-vous à :
 - [Essai gratuit et licence temporaire](https://releases.aspose.com/cells/java/)
 
 Pour obtenir de l'aide, visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9)Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل ورقة عمل Excel إلى صورة باستخدام Aspose.Cells لـ .NET
 
 يُعدّ Excel أداة فعّالة، ولكنك قد تحتاج أحيانًا إلى تحويل أوراق عملك إلى صور للعروض التقديمية أو التقارير. في هذا الدليل الشامل، سنشرح لك كيفية تحويل ورقة عمل Excel إلى صورة باستخدام Aspose.Cells لـ .NET. بنهاية هذا البرنامج التعليمي، ستعرف كيفية استخدام Aspose.Cells لتحسين قدراتك في عرض البيانات.
@@ -167,11 +160,3 @@ bmp.Save(outputDir + "outputRenderWorksheetToGraphicContext.png", System.Drawing
 - **نسخة تجريبية مجانية**: [جرب النسخة المجانية](https://releases.aspose.com/cells/net/)
 
 نأمل أن يساعدك هذا البرنامج التعليمي على استخدام Aspose.Cells for .NET بفعالية لتحسين قدراتك على معالجة بيانات Excel. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

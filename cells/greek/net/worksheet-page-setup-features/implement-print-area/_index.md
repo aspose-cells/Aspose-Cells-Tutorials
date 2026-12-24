@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υλοποίηση περιοχής εκτύπωσης φύλλου εργασίας
 
 ## Εισαγωγή
@@ -82,11 +76,3 @@ workbook.Save(dataDir + "SetPrintArea_out.xls");
 Απολύτως. Κάθε φύλλο εργασίας έχει το δικό του φύλλο εργασίας. `PageSetup` ιδιότητες, επιτρέποντάς σας να ορίσετε μοναδικές περιοχές εκτύπωσης για καθεμία.
 ### Πώς μπορώ να αποκτήσω μια δωρεάν δοκιμαστική έκδοση για το Aspose.Cells;  
 Μπορείτε να λάβετε μια δωρεάν δοκιμή [εδώ](https://releases.aspose.com/) ή να ζητήσετε ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

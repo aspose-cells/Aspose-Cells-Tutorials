@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo filtrar datos eficientemente al cargar libros de Excel usando Aspose.Cells en Java
 
 ## Introducción
@@ -153,11 +146,3 @@ A estas alturas, ya deberías tener una sólida comprensión de cómo filtrar da
 - [Prueba gratuita](https://releases.aspose.com/cells/java/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

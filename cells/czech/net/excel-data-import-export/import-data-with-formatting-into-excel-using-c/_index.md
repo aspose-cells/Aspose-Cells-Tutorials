@@ -21,10 +21,6 @@ title: Import dat s formátováním do Excelu pomocí C#
 url: /cs/net/excel-data-import-export/import-data-with-formatting-into-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Importovat data s formátováním do Excelu pomocí C#
 
 Už jste někdy potřebovali **importovat data s formátováním** do sešitu Excel, ale stále jste dostávali obyčejný, nudný list? Nejste v tom sami. Většina vývojářů narazí na tento problém, když zjistí, že výchozí import odstraní všechny barvy a styly, které jste tak pečlivě nastavili ve svých zdrojových datech.
@@ -281,8 +277,3 @@ Spusťte program (`dotnet run`) a otevřete vygenerovaný *Report.xlsx*, abyste 
 ## Závěr
 
 Nyní máte pevný, konec
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

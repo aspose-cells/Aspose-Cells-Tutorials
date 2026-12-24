@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les métadonnées des classeurs avec Aspose.Cells .NET
 
 Dans un monde où les données sont omniprésentes, la gestion et l'organisation des feuilles de calcul sont essentielles pour une analyse et un reporting efficaces. Un aspect souvent négligé de la gestion des feuilles de calcul est l'utilisation des métadonnées (informations sur les informations), qui peuvent considérablement améliorer le suivi des données, la conformité et la collaboration. Ce tutoriel vous guidera dans la définition des métadonnées des classeurs avec Aspose.Cells .NET, une puissante bibliothèque de manipulation de fichiers Excel en C#. Que vous soyez un développeur expérimenté ou que vous débutiez en C#, ce guide étape par étape vous aidera à exploiter tout le potentiel d'Aspose.Cells pour gérer efficacement les propriétés de vos documents.
@@ -177,11 +170,3 @@ Prêt à approfondir ? Découvrez [Documentation d'Aspose.Cells](https://refere
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide, vous serez parfaitement équipé pour exploiter la puissance d'Aspose.Cells et gérer les métadonnées de vos classeurs dans vos applications .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用自定义排序列表对列中的数据进行排序
 
 ## 介绍
@@ -144,11 +138,3 @@ Aspose.Cells for .NET 是一个综合库，允许您在 .NET 应用程序内操�
 
 ### 我可以下载 Aspose.Cells 的示例或文档吗？
 是的！Aspose 提供了丰富的文档和示例项目，可以为您提供极大的帮助。查看 [Aspose.Cells文档](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

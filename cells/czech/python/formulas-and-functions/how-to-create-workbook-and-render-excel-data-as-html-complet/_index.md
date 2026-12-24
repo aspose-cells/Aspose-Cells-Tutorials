@@ -70,10 +70,6 @@ title: Jak vytvořit sešit a zobrazit data z Excelu jako HTML – kompletní pr
 url: /cs/python/formulas-and-functions/how-to-create-workbook-and-render-excel-data-as-html-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit sešit a vykreslit data Excelu jako HTML – Kompletní průvodce
 
 Už jste se někdy zamysleli nad tím, **jak vytvořit sešit** programově a poté zobrazit tuto tabulku v prohlížeči bez těžkopádného doplňku Excel? Nejste sami. Mnoho vývojářů potřebuje *převést Excel do HTML* za běhu, zejména při tvorbě dashboardů nebo portálů pro reportování. V tomto tutoriálu projdeme vytvoření sešitu, **naplnění listu daty**, a nakonec **zobrazení dat Excelu na webu**‑přátelským způsobem pomocí lazy‑loading rendereru GridJs.
@@ -260,8 +256,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java | Průvodce operacemi sešitu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Jak exportovat data Excelu do HTML5 pomocí Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [Jak efektivně filtrovat data při načítání Excel sešitů pomocí Aspose.Cells v Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mendapatkan dan Mengatur Warna Tema di Excel
 
 ## Bevezetés
@@ -103,11 +97,3 @@ Ya, Anda dapat memanipulasi warna tema setiap lembar dalam buku kerja dengan mem
 Ya, jika Anda ingin kembali ke warna tema default, Anda dapat mengambil dan mengatur ulangnya menggunakan metode GetThemeColor dan SetThemeColor yang sama.
 ### Bisakah saya mengotomatiskan proses ini untuk beberapa buku kerja?
 Tentu saja! Aspose.Cells memungkinkan Anda menerapkan perubahan tema secara terprogram di beberapa buku kerja dalam proses batch.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

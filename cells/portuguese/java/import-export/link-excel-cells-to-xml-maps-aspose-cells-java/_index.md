@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como vincular células do Excel a mapas XML usando Aspose.Cells Java
 
 ## Introdução
@@ -156,11 +149,3 @@ R5: Sim, após a compra de uma licença. O teste gratuito permite avaliação co
 - **Teste gratuito:** [Baixe a versão gratuita](https://releases.aspose.com/cells/java/)
 - **Licença temporária:** [Obtenha sua licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

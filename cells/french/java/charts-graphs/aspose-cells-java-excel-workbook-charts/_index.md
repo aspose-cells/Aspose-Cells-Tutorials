@@ -14,10 +14,6 @@ url: /fr/java/charts-graphs/aspose-cells-java-excel-workbook-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatisation Excel Java : Créer des classeurs et des graphiques avec Aspose
 
 ## Introduction
@@ -233,8 +229,3 @@ A : Oui – vous pouvez créer ou conserver des macros VBA dans les classeurs XL
 **Last Updated:** 2026-04-11  
 **Tested With:** Aspose.Cells 25.3 (Java)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

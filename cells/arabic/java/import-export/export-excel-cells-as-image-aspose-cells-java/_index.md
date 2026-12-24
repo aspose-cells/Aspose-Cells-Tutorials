@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تصدير خلايا Excel كصور باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -209,12 +202,3 @@ worksheet.getPageSetup()
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 استكشف هذه الموارد لتعزيز فهمك وتطبيقك لـ Aspose.Cells في جافا. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

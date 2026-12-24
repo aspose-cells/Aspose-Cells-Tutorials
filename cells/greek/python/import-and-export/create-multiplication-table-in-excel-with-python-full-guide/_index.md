@@ -33,10 +33,6 @@ title: Δημιουργία πίνακα πολλαπλασιασμού στο E
 url: /el/python/import-and-export/create-multiplication-table-in-excel-with-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία πίνακα πολλαπλασιασμού στο Excel με Python – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε πίνακα πολλαπλασιασμού** στο Excel χωρίς να πληκτρολογείτε χειροκίνητα κάθε κελί; Δεν είστε μόνοι. Σε πολλές περιπτώσεις αναφοράς χρειάζεστε ένα γρήγορο πλέγμα 5×5 (ή μεγαλύτερο) προϊόντων, και η χειροκίνητη δημιουργία του είναι σπατάλη χρόνου.  
@@ -205,8 +201,3 @@ Row5     5    10    15    20    25
 - [Πώς να Δημιουργήσετε και να Διαμορφώσετε Βιβλία Εργασίας Excel με Aspose.Cells .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Tutorial Aspose.Cells .NET: Πώς να Δημιουργήσετε και να Τροποποιήσετε Βιβλία Εργασίας Excel Εύκολα](/cells/english/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
 - [Πώς να Δημιουργήσετε και να Στυλιζάτε Ονομαστικές Περιοχές στο Excel Χρησιμοποιώντας Aspose.Cells .NET | Οδηγός Βήμα‑Βήμα](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

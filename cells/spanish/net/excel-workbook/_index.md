@@ -7,10 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Libro de Excel
 
 ## Introducción
@@ -63,7 +59,6 @@ En resumen, Aspose.Cells para .NET abre un mundo de posibilidades para quienes b
 
 ¿Por qué no aprovechar esta oportunidad para mejorar tus habilidades en Excel? Cada tutorial no solo te proporciona instrucciones, sino que también te involucra en el proceso de aprendizaje. Con estas herramientas a tu disposición, estarás bien preparado para afrontar cualquier desafío que se te presente. 
 
-
 ## Tutoriales 
 | Título | Descripción |
 | --- | --- |
@@ -92,13 +87,6 @@ En resumen, Aspose.Cells para .NET abre un mundo de posibilidades para quienes b
 | [Crear libro de Excel en C# – Guía completa de programación](./create-excel-workbook-in-c-complete-programming-guide/) | Aprenda a crear un libro de Excel en C# paso a paso con Aspose.Cells para .NET en esta guía completa de programación. |
 | [Crear libro de Excel C# – Guía completa con función Expand](./create-excel-workbook-c-full-guide-with-expand-function/) | Aprenda a crear un libro de Excel en C# con Aspose.Cells, incluyendo la función Expand para gestionar rangos dinámicos paso a paso. |  
 
-
-
-
-
-
-
-
 | [Crear nuevo libro de trabajo en C# – Añadir fórmula y guardar archivo Excel](./create-new-workbook-in-c-add-formula-and-save-excel-file/) | Aprenda a crear un libro de Excel en C#, agregar una fórmula y guardar el archivo usando Aspose.Cells para .NET. |
 | [Crear libro de Excel y guardarlo en un archivo en C#](./create-excel-workbook-and-save-it-to-file-in-c/) | Aprenda a crear un libro de Excel y guardarlo en un archivo usando C# y Aspose.Cells paso a paso. |
 | [Crear libro de Excel C# – Guía paso a paso para escribir fechas y guardar como XLSX](./create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/) | Aprenda a crear un libro de Excel en C#, escribir fechas y guardarlo como archivo XLSX usando Aspose.Cells para .NET. |
@@ -114,10 +102,3 @@ En resumen, Aspose.Cells para .NET abre un mundo de posibilidades para quienes b
 | [Cómo crear un libro de trabajo en C# – Escribir valor y formatear número](./how-to-create-workbook-in-c-write-value-format-number/) | Aprenda a crear un libro de Excel en C#, escribir valores y aplicar formato numérico con Aspose.Cells para .NET paso a paso. |
 | [Crear libro de Excel con Aspose.Cells – Guía completa](./create-excel-workbook-with-aspose-cells-full-guide/) | Aprenda paso a paso cómo crear un libro de Excel usando Aspose.Cells para .NET en esta guía completa. |  
 | [Crear libro de Excel y escribir datos en C# – Guía completa paso a paso](./create-excel-workbook-and-write-data-in-c-full-step-by-step/) Aprenda a crear un libro de Excel y escribir datos en C# con Aspose.Cells mediante una guía detallada paso a paso.  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

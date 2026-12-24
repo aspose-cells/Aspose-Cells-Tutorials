@@ -47,10 +47,6 @@ title: How to delete Excel table row safely using Aspose.Cells
 url: /java/tables-structured-references/how-to-delete-excel-table-row-safely-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to delete Excel table row safely using Aspose.Cells
 
 If you need to **how to delete Excel table row** without breaking the table structure, this guide shows a reliable approach with Aspose.Cells for Java. You’ll see a full, runnable example that catches the safety exception and saves the workbook after the attempted deletion.
@@ -278,17 +274,10 @@ From here you can:
 
 Experiment with different table layouts, formulas, and data validation rules to see how Aspose.Cells enforces integrity. When you need to manipulate Excel files programmatically, the pattern shown here provides a solid, error‑aware foundation.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [How to Delete a Column in Excel Using Aspose.Cells .NET in C# - A Comprehensive Guide](/cells/english/net/worksheet-management/delete-column-aspose-cells-dotnet-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

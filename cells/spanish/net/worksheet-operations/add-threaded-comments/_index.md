@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar comentarios encadenados en la hoja de trabajo
 
 ## Introducción
@@ -79,11 +73,3 @@ Aunque puedes probar Aspose.Cells con una prueba gratuita, se requiere una licen
 Después de agregar comentarios, puede verlos colocando el cursor sobre la celda donde está el comentario o a través del panel de comentarios.
 ### ¿Dónde puedo encontrar más información sobre Aspose.Cells?  
 Puedes consultar el [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/) para obtener más información y ejemplos detallados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

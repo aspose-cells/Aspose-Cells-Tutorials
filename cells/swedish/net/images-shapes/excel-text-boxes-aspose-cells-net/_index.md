@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastertextrutor i Excel med Aspose.Cells .NET: En omfattande guide
 
 ## Introduktion
@@ -189,11 +182,3 @@ Genom att integrera Aspose.Cells för .NET kan du enkelt skapa och anpassa textr
 - **Gratis provperiod**: [Prova gratis](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens**: [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

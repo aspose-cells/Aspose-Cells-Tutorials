@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 데이터 마스킹 기술
-
 
 ## 소개
 
@@ -131,11 +124,3 @@ Aspose.Cells는 주로 Java를 대상으로 하지만 Aspose는 .NET, C++ 등 �
 ### 데이터 마스킹 모범 사례에 대해 자세히 알아보려면 어떻게 해야 하나요?
 
 데이터 마스킹 및 데이터 보안에 대한 모범 사례를 알아보려면 업계별 지침을 참조하고 데이터 보안 전문가와 상담하는 것을 고려하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

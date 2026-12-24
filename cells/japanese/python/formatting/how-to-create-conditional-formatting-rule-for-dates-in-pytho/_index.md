@@ -33,10 +33,6 @@ title: Pythonで日付の条件付き書式ルールを作成する方法
 url: /ja/python/formatting/how-to-create-conditional-formatting-rule-for-dates-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python で日付に基づく条件付き書式ルールを作成する方法
 
 日付に反応する **条件付き書式ルールを作成** したい場合は、Aspose.Cells for Python を使った手順をこのガイドでご紹介します。レポート用ダッシュボードや自動化スプレッドシートを作成する際に、昨日の日付をハイライトし、カスタム背景色を適用し、**列幅を自動調整** して見栄えを整える方法が分かります。
@@ -223,8 +219,3 @@ print(f"Workbook saved to {output_path}")
 - [Master Conditional Formatting in Excel Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [How to Extract Conditional Formatting Colors Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-conditional-formatting-colors-aspose-cells-net/)
 - [Master Conditional Formatting with Custom Fonts in Excel using Aspose.Cells for .NET and C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

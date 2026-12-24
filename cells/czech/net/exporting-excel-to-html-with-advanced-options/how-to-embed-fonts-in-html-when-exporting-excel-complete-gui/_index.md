@@ -24,10 +24,6 @@ title: Jak vložit písma do HTML při exportu z Excelu – kompletní průvodce
 url: /cs/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-exporting-excel-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit písma do HTML při exportu Excelu – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak vložit písma do HTML** při převodu sešitu Excel na webovou stránku? Nejste jediní. Mnoho vývojářů narazí na problém, když vygenerované HTML vypadá na jejich počítači dobře, ale v prohlížeči se zobrazí s generickými náhradními písmy. Dobrá zpráva? S několika řádky C# a správnými možnostmi ukládání můžete doručit přesně tu typografii, kterou jste navrhli v Excelu.
@@ -191,8 +187,3 @@ A: Rozhodně. Vzorce jsou vyhodnoceny před generováním HTML, takže zobrazen�
 A: Ano. Nastavte `htmlOptions.ExportToSingleFile = false` a Aspose.Cells vytvoří složku s oddělenými CSS a soubory písem, což některé týmy preferují pro správu verzí.
 
 **Q: Co když potřebuji vložit
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用して Excel シートを画像に変換する方法
 
 ## 導入
@@ -209,11 +202,3 @@ EMF (拡張メタファイル) 形式は高品質を維持し、ベクター グ
 
 ### 3. レンダリング時に画像の解像度を調整できますか?
 はい、設定できます `Resolution` 不動産の `ImageOrPrintOptions` 出力解像度をカスタマイズします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

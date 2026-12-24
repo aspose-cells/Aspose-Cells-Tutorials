@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimalkan Pengaturan Pemulihan Otomatis Buku Kerja dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -139,11 +132,3 @@ A5: Kunjungi [Forum dukungan Aspose](https://forum.aspose.com/c/cells/9) untuk b
 - **Aspose.Cells letöltése:** Dapatkan versi terbaru dari [Az Aspose kiadási oldala](https://releases.aspose.com/cells/net/).
 - **Pembelian dan Lisensi:** Untuk akses penuh, kunjungi [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc:** Mulailah dengan uji coba gratis atau dapatkan lisensi sementara di [Halaman lisensi Aspose](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

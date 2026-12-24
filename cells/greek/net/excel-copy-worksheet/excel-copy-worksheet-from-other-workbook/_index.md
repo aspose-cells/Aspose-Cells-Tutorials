@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντιγραφή φύλλου εργασίας Excel από άλλο βιβλίο εργασίας
 
 ## Εισαγωγή
@@ -149,11 +143,3 @@ excelWorkbook1.Save(dataDir + "CopyWorksheetFromWorkbookToOther_out.xls");
 
 ### Υπάρχει διαθέσιμη υποστήριξη για χρήστες του Aspose.Cells;  
 Απολύτως! Μπορείτε να λάβετε υποστήριξη μέσω του [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

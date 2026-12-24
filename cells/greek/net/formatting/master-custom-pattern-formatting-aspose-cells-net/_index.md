@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξασκηθείτε στη μορφοποίηση προσαρμοσμένων μοτίβων στο Aspose.Cells για .NET: Βελτιώστε τις αναφορές του Excel
 
 ## Εισαγωγή
@@ -172,12 +165,3 @@ using Aspose.Cells;
 - [Δωρεάν δοκιμή και προσωρινές άδειες χρήσης](https://releases.aspose.com/cells/net/)
 
 Ελπίζουμε ότι αυτός ο οδηγός θα βελτιώσει την ικανότητά σας να χρησιμοποιείτε αποτελεσματικά το Aspose.Cells για .NET. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

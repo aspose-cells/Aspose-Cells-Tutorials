@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells 在 .NET 中實作日期驗證
 ## 使用 Aspose.Cells 在 .NET 應用程式中進行資料驗證
 
@@ -172,11 +165,3 @@ A5：是的，將其整合到您的後端邏輯中以進行動態用戶輸入驗
 - **免費試用：** 開始免費試用 [這裡](https://releases。aspose.com/cells/net/).
 - **臨時執照：** 申請臨時許可證以探索全部功能 [這裡](https://purchase。aspose.com/temporary-license/).
 - **支援論壇：** 如有其他問題，請加入社區討論 [這裡](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

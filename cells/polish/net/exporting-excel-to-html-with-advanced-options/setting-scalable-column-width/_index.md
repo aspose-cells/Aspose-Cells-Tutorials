@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawianie skalowalnej szerokości kolumny programowo w programie Excel
 
 ## Wstęp
@@ -103,11 +97,3 @@ Możesz zakupić licencję bezpośrednio od Aspose na ich stronie [strona zakupu
 Oprócz plików HTML możesz konwertować pliki Excel do formatów XLSX, CSV, PDF i innych!
 ### Gdzie mogę uzyskać pomoc techniczną dotyczącą Aspose.Cells?
 Możesz uzyskać pomoc odwiedzając Aspose [forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

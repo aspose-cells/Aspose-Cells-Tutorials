@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verschillende lettertypen toepassen in Excel
 
 ## Invoering
@@ -123,11 +117,3 @@ Aspose.Cells biedt een gratis proefperiode aan. Voor langdurig gebruik moet u ee
 Aspose.Cells ondersteunt verschillende formaten, waaronder XLSX, XLS, CSV en meer.
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?  
 kunt hulp zoeken op de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor alle vragen met betrekking tot de bibliotheek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

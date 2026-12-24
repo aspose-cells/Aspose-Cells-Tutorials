@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Alterar a fonte de dados do gráfico do Excel usando Aspose.Cells .NET
 
 ## Introdução
@@ -175,11 +168,3 @@ Pronto para aplicar o que aprendeu? Implemente essas soluções em seus projetos
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Explore estes recursos para aprimorar sua compreensão e aplicação do Aspose.Cells em seus projetos. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

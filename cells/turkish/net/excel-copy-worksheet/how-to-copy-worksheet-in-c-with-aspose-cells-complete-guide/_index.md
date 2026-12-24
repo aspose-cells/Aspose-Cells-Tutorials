@@ -24,10 +24,6 @@ title: C#'ta Aspose.Cells ile Çalışma Sayfası Nasıl Kopyalanır – Tam Reh
 url: /tr/net/excel-copy-worksheet/how-to-copy-worksheet-in-c-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose.Cells Kullanarak Çalışma Sayfası Nasıl Kopyalanır – Tam Kılavuz
 
 Hiç **çalışma sayfası nasıl kopyalanır** sorusunu, bir pivot tablo ya da formülü kaybetmeden C# içinde merak ettiniz mi? Yalnız değilsiniz—birçok geliştirici, tüm özellikleri koruyarak bir sayfayı çoğaltmak zorunda kaldığında takılıp kalıyor. Bu öğreticide, veriyi kopyalamanın yanı sıra **çalışma sayfası pivot tablosunu kopyalama**, **hücre aralığını kopyalama** ve ihtiyacınız olacak **yeni çalışma sayfası ekleme kodu** gibi konuları kapsayan pratik, uçtan uca bir çözümü adım adım göstereceğiz.
@@ -281,8 +277,3 @@ class Program
 
 **S: Bu kod .xlsx dosyaları Excel 2019 ile oluşturulmuş dosyalarla çalışır mı?**  
 C: Kesinlikle. Aspose.Cells tüm modern Excel formatlarını destekler; aynı kod `.xlsx`, `.xlsm` ve hatta eski `.xls` dosyaları için de geçerlidir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

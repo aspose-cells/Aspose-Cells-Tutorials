@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo agregar puntas de flecha en Excel con Aspose.Cells para .NET: guía paso a paso
 
 ## Introducción
@@ -192,11 +185,3 @@ Incorporar puntas de flecha en archivos de Excel con Aspose.Cells para .NET es u
 - **Licencia de compra**: Adquiera su licencia completa para uso comercial [aquí](https://purchase.aspose.com/buy).
 - **Prueba gratuita**: Descargue una versión temporal para probar funciones en [Prueba gratuita de Aspose](https://releases.aspose.com/cells/net/).
 - **Apoyo**:Si tienes preguntas, únete al foro de la comunidad de Aspose en [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

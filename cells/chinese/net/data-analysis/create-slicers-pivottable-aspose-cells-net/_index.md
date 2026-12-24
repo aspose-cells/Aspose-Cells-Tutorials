@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 在数据透视表中创建切片器
 
 ## 介绍
@@ -195,12 +188,3 @@ wb.Save(outputDir + "outputCreateSlicerToPivotTable.xlsb", SaveFormat.Xlsb);
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 通过利用这些资源，您可以进一步提升使用 Aspose.Cells 进行动态 Excel 数据操作的技能。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

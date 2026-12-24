@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握 Excel 页面设置
 
 在当今数据驱动的世界中，有效地呈现信息至关重要。无论您是创建报告还是准备打印文档，设置正确的页面设置选项都可以显著提高可读性和专业性。使用 Aspose.Cells for .NET，您可以获得强大的功能，例如调整工作表的页面方向、跨多页显示内容、设置自定义纸张尺寸等等。在本教程中，我们将探索如何在 .NET 环境中使用 Aspose.Cells 利用这些功能来优化您的 Excel 文档。
@@ -175,11 +168,3 @@ Aspose.Cells for .NET 提供强大的功能来自定义 Excel 页面设置，这
 - [免费试用和临时许可证信息](https://releases.aspose.com/cells/net/)
 
 按照本指南，您可以使用 Aspose.Cells for .NET 强大的页面设置功能来增强您的 Excel 文档。探索这些选项，简化您的文档准备流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

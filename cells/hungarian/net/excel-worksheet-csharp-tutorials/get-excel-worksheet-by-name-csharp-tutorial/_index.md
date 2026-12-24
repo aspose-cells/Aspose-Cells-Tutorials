@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkalap beszerzése név szerint C# oktatóanyag
 
 ## Bevezetés
@@ -127,11 +121,3 @@ Míg van egy [ingyenes próba](https://releases.aspose.com/) elérhető, végül
 
 ### Hol találok támogatást az Aspose.Cells-hez?
 Támogatást kaphatsz rajtuk keresztül [támogató fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

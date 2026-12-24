@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить основные линии сетки диаграммы
 
 ## Введение
@@ -173,11 +167,3 @@ Aspose.Cells для .NET — это мощный API для работы с эл
 
 ### Существует ли бесплатная пробная версия Aspose.Cells?
 Да! Вы можете попробовать его, загрузив его с [здесь](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

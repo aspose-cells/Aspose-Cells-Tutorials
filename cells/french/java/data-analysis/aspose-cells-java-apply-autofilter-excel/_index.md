@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatiser le filtrage Excel avec Aspose.Cells en Java : guide complet
 
 ## Introduction
@@ -154,11 +147,3 @@ Vous maîtrisez l'automatisation des tâches de filtrage Excel avec Aspose.Cells
 - **Télécharger**: Obtenez la dernière version de [Sorties d'Aspose](https://releases.aspose.com/cells/java/).
 - **Achat et essai**: Visite [Achat Aspose](https://purchase.aspose.com/buy) pour les licences et [Essais gratuits](https://releases.aspose.com/cells/java/) pour commencer.
 - **Soutien**:Rejoignez le forum communautaire à [Assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

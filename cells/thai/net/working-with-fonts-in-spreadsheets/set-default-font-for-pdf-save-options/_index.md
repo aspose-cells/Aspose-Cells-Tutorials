@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าแบบอักษรเริ่มต้นสำหรับตัวเลือกการบันทึก PDF
 
 ## การแนะนำ
@@ -110,11 +104,3 @@ Aspose.Cells เป็นไลบรารี .NET ที่ทรงพลั�
 Aspose.Cells เป็นผลิตภัณฑ์เชิงพาณิชย์ แต่คุณสามารถทดลองใช้งานฟรีด้วยเวอร์ชันทดลองใช้แบบจำกัด หากต้องการฟังก์ชันการทำงานเต็มรูปแบบ คุณจะต้องซื้อใบอนุญาต
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Cells ได้ที่ไหน
 คุณสามารถค้นหาการสนับสนุนสำหรับ Aspose.Cells ได้โดยไปที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)ซึ่งคุณสามารถถามคำถามและแบ่งปันข้อมูลเชิงลึกกับผู้ใช้และนักพัฒนาคนอื่นๆ ได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

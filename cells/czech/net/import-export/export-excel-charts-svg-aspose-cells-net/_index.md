@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak exportovat grafy z Excelu do SVG pomocí Aspose.Cells pro .NET
 
 V dnešním světě založeném na datech může vizuální prezentace informací výrazně zlepšit porozumění a rozhodovací procesy. Export těchto vizuálů z Excelu do webově přívětivějších formátů, jako je SVG (škálovatelná vektorová grafika), však často představuje výzvu kvůli problémům s kompatibilitou a potřebě zachovat kvalitu v různých měřítcích. Tento tutoriál vás provede používáním Aspose.Cells pro .NET k bezproblémovému exportu grafů z Excelu jako souborů SVG.
@@ -125,11 +118,3 @@ Chcete-li dále prozkoumat, co Aspose.Cells nabízí, zvažte prostudování jej
 - [Zakoupit licenci](https://purchase.aspose.com/buy)
 - [Bezplatná zkušební verze a dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

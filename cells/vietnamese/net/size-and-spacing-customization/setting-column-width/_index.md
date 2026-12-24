@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt chiều rộng cột theo pixel với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -90,12 +84,3 @@ Không, việc thay đổi độ rộng cột chỉ ảnh hưởng đến bảng
 Aspose.Cells chủ yếu được thiết kế cho ngôn ngữ .NET, nhưng nó cũng có phiên bản dành cho Java, Android và các nền tảng khác.
 ### Có cách nào để hoàn nguyên những thay đổi tôi đã thực hiện không?
 Nếu bạn lưu thay đổi vào một tệp mới, tệp gốc sẽ không thay đổi. Luôn sao lưu khi thực hiện sửa đổi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

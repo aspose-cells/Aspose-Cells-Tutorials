@@ -51,10 +51,6 @@ title: Aspose.Cells を使用した Java の Excel からの日付読み取り �
 url: /ja/java/cell-operations/parse-japanese-era-date-from-excel-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java と Aspose.Cells で Excel から日付を読み取る – 完全ガイド
 
 日本の元号文字列を含む Excel ワークシートから **read date from Excel**（日付を読み取る）必要がある場合、ここが適切な場所です。多くのレガシー会計や官公庁のスプレッドシートでは、日付が “令和3年5月10日” のように保存されており、これを標準的なグレゴリオ暦の `LocalDateTime` に変換するのはエラーが起きやすいです。このチュートリアルでは、ステップバイステップで元号対応のパースを有効にし、セルの値を読み取り、Aspose.Cells for Java を使用して **extract datetime from Excel**（Excel から日時を抽出）する方法を示します。
@@ -279,10 +275,3 @@ A: はい。有効な Aspose.Cells ライセンスを取得すれば、評価版
 - [Java で Excel から日本の元号日付を解析する完全ガイド](/cells/java/cell-operations/parse-japanese-era-date-from-excel-in-java-full-guide/)
 - [Aspose.Cells を使用した Java の Excel ファイル読み取り – 完全ガイド](/cells/java/automation-batch-processing/aspose-cells-java-excel-manipulation/)
 - [Aspose.Cells for Java を使用した Excel ワークブックの保存 – 完全ガイド](/cells/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

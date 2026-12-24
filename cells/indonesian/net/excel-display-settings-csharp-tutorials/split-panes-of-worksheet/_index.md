@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membagi Panel Lembar Kerja
 
 ## Bevezetés
@@ -114,11 +108,3 @@ Igen, a `Split()` Metode ini berfungsi untuk format XLS dan XLSX.
 
 ### Használhatom az Aspose.Cells-t licenc nélkül?  
 Ya, tetapi ada batasannya. Untuk pengalaman yang lengkap, sebaiknya gunakan [ideiglenes](https://purchase.aspose.com/tempvagyary-license/) or [lisensi berbayar](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

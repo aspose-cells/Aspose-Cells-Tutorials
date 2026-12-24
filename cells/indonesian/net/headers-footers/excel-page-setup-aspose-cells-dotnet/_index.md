@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Pengaturan Halaman Excel dengan Aspose.Cells .NET
 
 Dalam dunia yang digerakkan oleh data saat ini, menyajikan informasi secara efektif sangatlah penting. Baik Anda membuat laporan atau menyiapkan dokumen untuk dicetak, pengaturan opsi pengaturan halaman yang tepat dapat meningkatkan keterbacaan dan profesionalisme secara signifikan. Dengan Aspose.Cells untuk .NET, Anda memperoleh kemampuan hebat untuk menyesuaikan orientasi halaman lembar kerja, menyesuaikan konten di beberapa halaman, mengatur ukuran kertas khusus, dan banyak lagi. Dalam tutorial ini, kita akan membahas cara memanfaatkan fitur-fitur ini untuk mengoptimalkan dokumen Excel Anda menggunakan Aspose.Cells dalam lingkungan .NET.
@@ -175,11 +168,3 @@ A: Tidak, Aspose.Cells menawarkan kustomisasi yang luas untuk berbagai persyarat
 - [Informasi Uji Coba Gratis dan Lisensi Sementara](https://releases.aspose.com/cells/net/)
 
 Dengan mengikuti panduan ini, Anda dapat menyempurnakan dokumen Excel Anda menggunakan fitur pengaturan halaman Aspose.Cells for .NET yang canggih. Jelajahi opsi-opsi ini untuk menyederhanakan proses persiapan dokumen Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

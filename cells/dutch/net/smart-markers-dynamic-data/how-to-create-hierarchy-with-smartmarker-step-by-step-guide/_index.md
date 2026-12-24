@@ -24,10 +24,6 @@ title: Hoe een hiërarchie te maken met SmartMarker – Stapsgewijze gids
 url: /nl/net/smart-markers-dynamic-data/how-to-create-hierarchy-with-smartmarker-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe hiërarchie te maken met SmartMarker – Complete gids
 
 Heb je je ooit afgevraagd **hoe je hiërarchie** kunt maken in een SmartMarker‑template zonder je haar uit te trekken? Je bent niet de enige. In veel rapportagescenario's heb je een ouder‑kindrelatie nodig — denk aan afdelingen en de mensen die er werken. Het goede nieuws is dat SmartMarker het een fluitje van een cent maakt zodra je de juiste stappen kent.
@@ -231,8 +227,3 @@ Klaar voor de volgende uitdaging? Probeer de anonieme types te vervangen door st
 ![How to create hierarchy diagram](image.png){alt="Diagram hoe hiërarchie te maken, toont de relatie tussen afdeling‑medewerker"}
 
 *Happy coding! If you hit any snags, drop a comment below—I'm happy to help.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

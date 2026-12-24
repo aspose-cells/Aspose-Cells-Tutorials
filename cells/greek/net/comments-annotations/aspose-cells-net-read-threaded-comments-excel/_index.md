@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εφαρμόσετε το Aspose.Cells .NET για να διαβάσετε σχόλια με νήματα σε φύλλα εργασίας του Excel
 
 ## Εισαγωγή
@@ -131,11 +124,3 @@ foreach (ThreadedComment comment in threadedComments)
 - **Αγορά**Για επιλογές αδειοδότησης, επισκεφθείτε την ιστοσελίδα [Σελίδα Αγοράς Aspose](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**Ξεκινήστε με μια δοκιμαστική έκδοση στη διεύθυνση [Δωρεάν δοκιμή Aspose](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια**: Υποβάλετε αίτηση για προσωρινή άδεια στο [Σελίδα άδειας χρήσης](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ekspor Excel Slicer ke PDF dengan Aspose.Cells untuk Java
 
 ### Bevezetés
@@ -136,12 +129,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengekspor grafik pemo
 - **Támogatás**:Untuk bantuan lebih lanjut, kunjungi [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini dan memanfaatkan Aspose.Cells untuk Java, Anda siap mengubah pemotong Excel Anda menjadi PDF secara efisien. Mulailah menerapkan solusi ini dalam proyek Anda hari ini!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

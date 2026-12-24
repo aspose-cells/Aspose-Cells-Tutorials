@@ -27,10 +27,6 @@ title: Πώς να αποθηκεύσετε το βιβλίο εργασίας �
 url: /el/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-guide-to-clearing-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αποθηκεύσετε το Workbook σε C# – Πλήρης Οδηγός για τον Καθαρισμό Φίλτρων και την Εξαγωγή Excel
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποθηκεύσετε το workbook** μετά τον καθαρισμό εκείνων των ενοχλητικών βελών φίλτρου; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν δυσκολίες όταν πρέπει να αφαιρέσουν προγραμματιστικά ένα φίλτρο, να διαβάσουν ένα αρχείο Excel σε C#, και στη συνέχεια να διατηρήσουν τις αλλαγές χωρίς να χάσουν δεδομένα. Τα καλά νέα; Είναι αρκετά απλό μόλις γνωρίζετε τα σωστά βήματα.
@@ -227,8 +223,3 @@ namespace ExcelFilterDemo
 Έχετε ερωτήσεις ή ένα δύσκολο σενάριο Excel; Αφήστε ένα σχόλιο παρακάτω, και ας το αντιμετωπίσουμε μαζί. Καλό κώδικα!  
 
 ![Διάγραμμα που δείχνει τη φόρτωση του workbook, τον καθαρισμό φίλτρου και τη διαδικασία αποθήκευσης – how to save workbook](/images/save-workbook-flow.png "how to save workbook")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

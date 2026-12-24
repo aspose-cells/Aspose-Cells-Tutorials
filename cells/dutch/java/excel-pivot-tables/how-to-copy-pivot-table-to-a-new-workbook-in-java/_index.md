@@ -56,10 +56,6 @@ title: Hoe een draaitabel naar een nieuw werkboek kopiëren in Java
 url: /nl/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een draaitabel naar een nieuw werkboek kopiëren in Java
 
 Als je een **draaitabel** van het ene Excel‑bestand naar het andere moet **kopiëren**, laat deze gids je een volledige, uitvoerbare oplossing zien. Je ziet hoe je de draaitabeldefinitie behoudt, alle opmaak behoudt en veelvoorkomende valkuilen bij het kopiëren van een Excel‑bereik vermijdt.
@@ -182,17 +178,10 @@ Je weet nu hoe je een **draaitabel** naar een nieuw werkboek in Java kunt **kopi
 
 Vanaf hier kun je gerelateerde onderwerpen verkennen, zoals **hoe een draaitabel te kopiëren** tussen verschillende werkbladen, grafieken naast draaitabellen insluiten, of batchverwerking van meerdere werkboeken automatiseren. Experimenteer met de `CopyOptions`‑instellingen om ze aan te passen aan jouw specifieke automatiseringsbehoeften, en je hebt een robuuste Excel‑manipulatie‑toolkit binnen handbereik.
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Create New Workbook in Java – Full Guide to Copy Pivot Table](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
 - [Copy Pivot Table Between Workbooks – Step‑by‑Step Java Guide](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
 - [How to copy range and preserve a pivot table in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

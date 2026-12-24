@@ -31,10 +31,6 @@ title: Excel'de (Java) Özel Özellik Nasıl Eklenir – Değeri Al ve XLSB Olar
 url: /tr/java/workbook-operations/how-to-add-custom-property-in-excel-java-retrieve-value-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Özel Özellik Ekleme (Java) – Değeri Al ve XLSB Olarak Kaydet
 
 Excel'de Java kullanarak özel özellik eklemek, çalışma sayfalarına meta veri eklemek istediğinizde yaygın bir ihtiyaçtır. Bu öğreticide ayrıca özel özellik değerini alacak ve **çalışma kitabını XLSB olarak kaydedecek** bir örnek sunacağız; böylece herhangi bir projeye ekleyebileceğiniz eksiksiz, uçtan uca bir çözüm elde edeceksiniz.
@@ -226,8 +222,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ilgili ko
 - [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

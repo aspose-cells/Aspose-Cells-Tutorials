@@ -12,12 +12,6 @@ url: /de/java/charts-graphs/aspose-cells-java-create-bubble-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Diagramm erstellt: Excel-Blasendiagramm mit Aspose.Cells Java
 
 Verbessern Sie Ihre Excel-Berichte mit dynamischen Blasendiagrammen mithilfe von Aspose.Cells für Java. In diesem Tutorial lernen Sie **wie man ein Diagramm erstellt** Objekte, die Daten als Blasendiagramme visualisieren und Ihre Präsentationen aussagekräftiger und interaktiver machen. Wir führen Sie durch jeden Schritt – vom Einrichten der Entwicklungsumgebung über die Konfiguration der Diagrammdaten bis hin zum Speichern der Arbeitsmappe.
@@ -203,11 +197,3 @@ A: Besuchen Sie die [temporäre Lizenzseite von Aspose](https://purchase.aspose.
 **Zuletzt aktualisiert:** 2026-04-02  
 **Getestet mit:** Aspose.Cells 25.3 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

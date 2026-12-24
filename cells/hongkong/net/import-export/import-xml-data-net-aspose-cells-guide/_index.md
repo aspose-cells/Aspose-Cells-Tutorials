@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 將 XML 資料匯入 Excel：逐步指南
 
 ## 介紹
@@ -171,12 +164,3 @@ A5：考慮分塊處理文件，並透過在使用後正確處理物件來優化
 - **免費試用**： [免費試用 Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **臨時執照**： [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**： [Aspose 支持社區](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

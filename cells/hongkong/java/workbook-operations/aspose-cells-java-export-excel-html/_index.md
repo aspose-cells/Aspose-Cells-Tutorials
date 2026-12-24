@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java：將工作表匯出為 HTML
 
 ## 介紹
@@ -178,11 +171,3 @@ public class FilePathProvider {
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過遵循本指南，您應該能夠充分利用 Aspose.Cells for Java 將 Excel 工作表匯出為 HTML。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

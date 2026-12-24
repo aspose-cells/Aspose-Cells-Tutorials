@@ -23,10 +23,6 @@ title: 新しいワークブックを作成 – C#でMarkdownをExcelに変換
 url: /ja/net/excel-workbook/create-new-workbook-convert-markdown-to-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 新しいワークブックの作成 – C#でMarkdownをExcelに変換
 
 プレーンテキストのソースから **新しいワークブックを作成** したい、でもコピー＆ペーストせずに Excel にデータを入れたい、と思ったことはありませんか？ あなただけではありません。レポートジェネレータやデータマイグレーションスクリプト、シンプルなメモ取りツールなど、さまざまなプロジェクトで Markdown ファイルがあり、最終的にきれいな `.xlsx` ファイルが欲しいというケースがあります。  
@@ -198,8 +194,3 @@ A: はい、`ExportToMarkdown` といったメソッドを提供しているラ�
 何か独自の工夫や問題に遭遇したら、ぜひコメントでシェアしてください。皆で情報を共有し、会話を続けましょう。ハッピーコーディング！  
 
 ![新しいワークブックの例のスクリーンショット](https://example.com/assets/create-new-workbook.png "新しいワークブックの例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

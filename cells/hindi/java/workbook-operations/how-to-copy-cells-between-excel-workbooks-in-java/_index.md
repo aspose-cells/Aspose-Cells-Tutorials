@@ -59,10 +59,6 @@ title: जावा में एक्सेल वर्कबुक्स क
 url: /hi/java/workbook-operations/how-to-copy-cells-between-excel-workbooks-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel कार्यपुस्तिकाओं के बीच Java में सेल्स कॉपी कैसे करें
 
 यदि आपको Java का उपयोग करके एक Excel कार्यपुस्तिका से दूसरी में **सेल्स कॉपी** करने की आवश्यकता है, तो यह गाइड आपको एक विश्वसनीय तरीका दिखाता है। आप सीखेंगे कि **load Excel workbook Java** कैसे किया जाता है, एक ऐसा रेंज कॉपी करें जिसमें पिवट टेबल हो सकती है, और अंत में **save workbook file** को कॉपी किए गए डेटा के साथ कैसे सहेजा जाता है।
@@ -277,8 +273,3 @@ destWb.save("dest.pdf");
 - [Save New Workbook in Java – Copy Range Between Workbooks Tutorial](/cells/english/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
 - [How to copy pivot tables between Excel workbooks in Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
 - [How to copy range in Java – Copy Pivot Table with Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

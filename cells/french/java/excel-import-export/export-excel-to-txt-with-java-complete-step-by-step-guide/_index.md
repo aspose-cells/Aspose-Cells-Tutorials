@@ -70,10 +70,6 @@ title: Exporter Excel en TXT avec Java – Guide complet étape par étape
 url: /fr/java/excel-import-export/export-excel-to-txt-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel to TXT with Java – Guide complet étape par étape
 
 Vous êtes-vous déjà demandé **comment exporter Excel en TXT** sans perdre la précision numérique ? Peut‑être avez‑vous besoin d’un dump texte brut pour un système hérité, ou vous alimentez des données dans un pipeline scientifique qui attend un nombre précis de chiffres significatifs. Dans ce tutoriel, nous parcourrons un **exemple Java complet et exécutable** qui montre exactement cela — ainsi que **comment définir les chiffres significatifs**, **enregistrer Excel en fichier texte**, et **enregistrer le classeur en txt** avec Aspose.Cells.
@@ -308,8 +304,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment enregistrer des fichiers Excel dans différents formats avec Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [Comment charger et enregistrer Excel en CSV avec Aspose.Cells pour Java : Guide complet](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Comment créer et exporter Excel en HTML avec Aspose.Cells Java | Guide des opérations de classeur](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

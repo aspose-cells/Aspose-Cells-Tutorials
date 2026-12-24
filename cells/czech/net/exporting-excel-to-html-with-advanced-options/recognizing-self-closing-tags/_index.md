@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programové rozpoznávání samouzavíracích tagů v Excelu
 
 ## Zavedení
@@ -83,11 +77,3 @@ Pro podporu navštivte [Fórum Aspose](https://forum.aspose.com/c/cells/9).
 Ano, Aspose.Cells je kompatibilní s více verzemi .NET, včetně .NET Core.
 ### Jak si mohu zakoupit licenci pro Aspose.Cells?  
 Můžeš [koupit licenci zde](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

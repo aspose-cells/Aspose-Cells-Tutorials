@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握使用 Aspose.Cells for .NET 進行工作簿操作：Excel 標籤替換和 PDF 匯出
 
 ## 介紹
@@ -203,12 +196,3 @@ A5：拆分標籤字串並循環遍歷每個組件以按順序執行替換。
 - **支援論壇：** [Aspose 支援](https://forum.aspose.com/c/cells/9) 
 
 立即踏上 Aspose.Cells for .NET 之旅，在您的應用程式中解鎖強大的 Excel 操作功能！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

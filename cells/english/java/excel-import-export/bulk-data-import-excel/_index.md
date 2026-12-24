@@ -7,14 +7,7 @@ weight: 10
 url: /java/excel-import-export/bulk-data-import-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bulk Data Import Excel
-
 
 In this comprehensive guide, we will walk you through the process of performing bulk data import from Excel using the powerful Aspose.Cells for Java API. Whether you are dealing with a large dataset or just looking to streamline your data processing, this step-by-step tutorial with source code examples will help you achieve your goals efficiently.
 
@@ -101,11 +94,3 @@ Absolutely! Aspose.Cells for Java supports both importing and exporting data to 
 Yes, please review the licensing information on the Aspose website for details on licensing and pricing.
 
 Feel free to explore further and adapt the code examples to meet your specific requirements. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'da Ustalaşma: Çalışma Sayfalarını HTML'ye Aktarma
 
 ## giriiş
@@ -178,11 +171,3 @@ Bu çözümü projelerinizde denemenizi ve deneyimlerinizi paylaşmanızı öner
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzu takip ederek, Excel çalışma sayfalarını HTML olarak dışa aktarmada Aspose.Cells for Java'yı kullanmak için iyi bir donanıma sahip olmalısınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Arkusz Excel do PNG – Eksportuj tabelę przestawną jako PNG w C#
 url: /pl/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel sheet to png – Export a Pivot Table as PNG in C#
 
 Czy kiedykolwiek potrzebowałeś zamienić **excel sheet to png**, ale nie wiedziałeś, jak uchwycić tylko tabelę przestawną? Nie jesteś sam. W wielu procesach raportowania wizualizacja tabeli przestawnej jest gwiazdą, a eksportowanie jej jako PNG pozwala osadzić ją w e‑mailach, dashboardach lub dokumentacji bez konieczności dołączania całego skoroszytu.
@@ -224,8 +220,3 @@ Co dalej? Spróbuj zamienić PNG na wysokiej rozdzielczości PDF (`ImageFormat.P
 Masz własny pomysł, którym chcesz się podzielić? zostaw komentarz lub przygotuj się na kolejny tutorial, w którym przyjrzymy się **export worksheet to image** dla pełnych migawków arkusza, w tym wykresów i formatowania warunkowego. Szczęśliwego kodowania!  
 
 <img src="pivot.png" alt="przykład eksportu tabeli przestawnej z arkusza Excel do PNG">
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

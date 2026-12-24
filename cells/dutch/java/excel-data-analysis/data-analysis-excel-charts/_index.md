@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gegevensanalyse Excel-grafieken
-
 
 ## Invoering
 
@@ -121,11 +114,3 @@ Aspose.Cells voor Java ondersteunt een breed scala aan diagramtypen, waaronder s
 ### Waar kan ik meer bronnen en tutorials over Aspose.Cells voor Java vinden?
 
 Voor meer bronnen en tutorials over Aspose.Cells voor Java, bezoek de documentatie op [hier](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

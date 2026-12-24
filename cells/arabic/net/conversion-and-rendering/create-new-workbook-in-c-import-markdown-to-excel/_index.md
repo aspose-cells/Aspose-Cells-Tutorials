@@ -22,10 +22,6 @@ title: إنشاء دفتر عمل جديد في C# – استيراد Markdown �
 url: /ar/net/conversion-and-rendering/create-new-workbook-in-c-import-markdown-to-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل جديد في C# – استيراد Markdown إلى Excel
 
 هل تساءلت يوماً كيف **تنشئ دفتر عمل جديد** من مصدر Markdown دون أن تفقد أعصابك؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى تحويل وثائق نصية بسيطة إلى ورقة Excel منسقة بشكل جميل، خاصةً عندما تكون البيانات موجودة في ملف `.md`.  
@@ -277,8 +273,3 @@ class Program
 جرّب ذلك، عدّل التنسيقات، ودع أتمتة الجداول تقوم بالعمل الشاق نيابةً عنك. هل لديك أسئلة أو ملف Markdown غريب يرفض الاستيراد؟ اترك تعليقًا أدناه—برمجة سعيدة!  
 
 ![Diagram illustrating the flow from Markdown file to Excel workbook
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

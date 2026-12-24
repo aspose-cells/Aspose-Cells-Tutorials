@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verziós napló előzményeinek frissítése a megosztott munkafüzetben
 
 ## Bevezetés
@@ -95,12 +89,3 @@ Igen! Ingyenes próbaverziót kaphatsz a funkcióinak kipróbálásához. Nézd 
 Ha segítségre van szüksége, látogassa meg a [Aspose.Cells fórum](https://forum.aspose.com/c/cells/9).
 ### Hogyan vásárolhatok Aspose.Cells-t?
 Biztonságosan megvásárolhatja [itt](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

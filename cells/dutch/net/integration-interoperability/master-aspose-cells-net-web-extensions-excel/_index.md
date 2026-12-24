@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET voor Excel Web Extensions onder de knie krijgen
 
 ## Invoering
@@ -179,11 +172,3 @@ Klaar om uw Excel-applicaties te verbeteren? Probeer deze oplossing vandaag nog!
 - **Gratis proefperiode**: Begin met een gratis proefperiode bij [Aspose gratis proefversies](https://releases.aspose.com/cells/net/).
 - **Tijdelijke licentie**: Vraag een tijdelijke licentie aan op [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Doe mee aan discussies en krijg ondersteuning op de [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

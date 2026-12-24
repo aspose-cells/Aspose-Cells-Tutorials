@@ -24,10 +24,6 @@ title: Wie man Excel mit Formatierung exportiert – Zahlenformat beibehalten
 url: /de/net/number-and-display-formats-in-excel/how-to-export-excel-with-formatting-preserve-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel mit Formatierung exportieren – Zahlenformat beibehalten
 
 Haben Sie sich jemals gefragt, **wie man Excel**‑Daten exportiert, während das Aussehen jeder Zelle exakt so bleibt, wie Sie es im Arbeitsblatt sehen? Vielleicht müssen Sie einen Bericht an einen Kunden senden, ein Grid‑Steuerelement füttern oder die Werte einfach in einer Datenbank speichern. Das Problem ist meist der Verlust von Zahlenformaten oder dass Formeln in rohe Zeichenketten umgewandelt werden.  
@@ -247,8 +243,3 @@ Ab hier können Sie:
 Experimentieren Sie gern mit verschiedenen Formaten (Währung, Prozentsätze) und größeren Datenblöcken. Wenn Sie auf Eigenheiten stoßen, schauen Sie noch einmal in die **häufigen Stolperfallen**‑Tabelle – sie deckt die häufigsten Probleme beim **Exportieren von Excel mit Formatierung** ab.
 
 Viel Spaß beim Coden und mögen Ihre exportierten Tabellen immer so poliert aussehen wie die Originale!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

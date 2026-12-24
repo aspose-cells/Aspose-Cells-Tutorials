@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells for .NET 複製行
 
 ## 介紹
@@ -81,11 +75,3 @@ excelWorkbook1.Save(dataDir + "output.xls");
 是的，Aspose.Cells 支援 .NET Framework、.NET Core 和 .NET Standard，在不同的 .NET 環境中提供彈性。
 ### 我需要許可證才能使用 Aspose.Cells for .NET 嗎？  
 雖然有免費試用，但 [臨時或正式執照](https://purchase.aspose.com/buy) 建議使用完整功能並消除任何限制。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

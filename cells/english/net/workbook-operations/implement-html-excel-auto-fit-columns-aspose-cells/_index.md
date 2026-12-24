@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Implement HTML Content and Auto-Fit Columns in Excel with Aspose.Cells .NET
 
 ## Introduction
@@ -144,11 +137,3 @@ By integrating Aspose.Cells for .NET into your projects, you can effortlessly en
 - **Free Trial:** https://releases.aspose.com/cells/net/
 - **Temporary License:** https://purchase.aspose.com/temporary-license/
 - **Support:** https://forum.aspose.com/c/cells/9
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

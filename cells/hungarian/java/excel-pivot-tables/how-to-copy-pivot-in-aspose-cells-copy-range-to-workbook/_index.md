@@ -59,10 +59,6 @@ title: Hogyan másoljuk a pivotot az Aspose.Cells-ben – tartomány másolása 
 url: /hu/java/excel-pivot-tables/how-to-copy-pivot-in-aspose-cells-copy-range-to-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan másoljuk a pivot táblát az Aspose.Cells‑ben – tartomány másolása munkafüzetbe
 
 Ha **how to copy pivot**‑t szeretne egy Excel‑fájlban az Aspose.Cells használatával, ez az útmutató pontosan bemutatja a folyamatot. A tutorial végére képes lesz **copy range to workbook** műveletet végrehajtani a pivot tábla definíciójának megőrzésével.
@@ -208,8 +204,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan hozzunk létre pivot táblákat Excelben Aspose.Cells for Java‑val: Átfogó útmutató](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Hogyan frissítsük az Excel pivot tábla forrását Aspose.Cells for Java‑val: Átfogó útmutató](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Hogyan valósítsuk meg a szeletelőket pivot táblákban Aspose.Cells for Java‑val: Átfogó útmutató](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

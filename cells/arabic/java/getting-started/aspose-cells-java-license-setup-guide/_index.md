@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ ترخيص Aspose.Cells Java والتحقق منه: دليل شامل
 
 ## مقدمة
@@ -196,11 +189,3 @@ public class LicenseSetup {
 - **شراء**:استكشف خيارات الشراء ومسارات الترقية في [شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية وترخيص مؤقت**:ابدأ بفترة تجريبية مجانية أو اطلب ترخيصًا مؤقتًا من خلال الروابط المقدمة.
 - **يدعم**:هل تحتاج إلى مساعدة؟ [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9) هو موردك المفضل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

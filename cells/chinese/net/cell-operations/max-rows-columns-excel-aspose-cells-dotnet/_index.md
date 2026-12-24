@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 发现 Excel 中的最大行数和列数
 
 ## 介绍
@@ -172,11 +165,3 @@ Aspose.Cells 允许您在文件格式之间动态切换，从而轻松创建可�
 ## 资源
 - **文档：** [Aspose.Cells for .NET文档](https://reference.aspose.com/cells/net/)
 - **下载：** [获取最新版本](https://releases.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

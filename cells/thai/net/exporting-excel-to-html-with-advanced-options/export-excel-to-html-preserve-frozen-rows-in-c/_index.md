@@ -24,10 +24,6 @@ title: ส่งออก Excel เป็น HTML – คงแถวที่�
 url: /th/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออก Excel เป็น HTML – รักษาแถวที่ตรึงไว้ใน C#
 
 เคยต้องการ **export Excel to HTML** และสงสัยว่าแถวที่ตรึงไว้ซึ่งคุณใช้เวลาตั้งค่าเป็นชั่วโมงจะคงอยู่หลังการแปลงหรือไม่? คุณไม่ได้เป็นคนเดียว ในแดชบอร์ดรายงานหลาย ๆ แห่ง แถวบนสุดจะถูกตรึงไว้ขณะผู้ใช้เลื่อนลง และการสูญเสียเลเอาต์นั้นในมุมมอง HTML เป็นปัญหาที่น่าหงุดหงิดจริง ๆ  
@@ -203,8 +199,3 @@ namespace ExcelToHtmlExport
 จากนี้คุณสามารถสำรวจต่อได้—อาจทำการประมวลผลเป็นชุดของโฟลเดอร์ทั้งหมด, แทรก CSS ของคุณเอง, หรือฝัง HTML ลงในพอร์ทัลรายงานที่ใหญ่ขึ้น แพทเทิร์นเดียวกันทำงานสำหรับ **save workbook as html** ในโครงการ .NET ใด ๆ ไม่ว่าจะเป็นยูทิลิตี้เดสก์ท็อปหรือบริการคลาวด์
 
 มีคำถามเกี่ยวกับการจัดการแผนภูมิ, รูปภาพ, หรือการปกป้องข้อมูลที่สำคัญระหว่างการส่งออก? แสดงความคิดเห็นหรือดูบทแนะนำที่เกี่ยวข้องของเราเกี่ยวกับ **convert xlsx to html** พร้อมสไตล์แบบกำหนดเองและ **export excel with freeze** สำหรับเวิร์กบุ๊กหลายชีต ขอให้เขียนโค้ดสนุกและเพลิดเพลินกับการเปลี่ยนจาก Excel ไปสู่เว็บอย่างราบรื่น!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Импорт JSON в Excel на C# – пошаговое руковод
 url: /ru/net/smart-markers-dynamic-data/import-json-to-excel-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Импорт JSON в Excel на C# – пошаговое руководство
 
 Если вам нужно импортировать JSON в Excel с помощью C#, этот учебник проведет вас через весь процесс. Вы узнаете, как загрузить JSON в DataSet, применить smart marker и сохранить результат в файл xlsx. Такой же подход позволяет также преобразовать JSON в xlsx для конвейеров отчетности или скриптов миграции данных.
@@ -223,8 +219,3 @@ namespace JsonToExcelDemo
 - [Легко импортировать JSON в Excel с помощью Aspose.Cells для .NET](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)
 - [Импорт данных JSON в Excel с помощью Aspose.Cells Java: Полное руководство](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Эффективный импорт JSON в Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: 如何在 Java 中在 Excel 工作簿之间复制透视表
 url: /zh/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中复制 Excel 工作簿之间的透视表
 
 如果您需要 **how to copy pivot** 表从一个 Excel 文件复制到另一个文件，本指南提供了一个可直接运行的解决方案。阅读完前两句话后，您将准确了解哪些 API 调用在复制数据范围时能够保留透视表的定义。
@@ -255,8 +251,3 @@ for (int i = 0; i < srcWb.getWorksheets().getCount(); i++) {
 - [如何使用 Aspose.Cells for Java 在 Excel 中创建透视表：综合指南](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [如何使用 Aspose.Cells Java 在 Excel 中复制多列：完整指南](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 在 Excel 中跨工作表复制图像：综合指南](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カテゴリデータの設定
 
 ## 導入
@@ -190,11 +184,3 @@ Aspose.Cellsは、Microsoft Excelを必要とせずにExcelファイルを管理
 
 ### Aspose.Cells の使用例をもっと知りたい場合は、どこに行けばよいですか?
 さらに多くの例と詳細なドキュメントについては、 [Aspose.Cells ドキュメントページ](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Cách nhúng phông chữ vào SVG khi chuyển đổi tệp Excel sang S
 url: /vi/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhúng phông chữ vào SVG khi chuyển đổi tệp Excel sang SVG và PowerPoint  
 
 Nếu bạn cần **nhúng phông chữ vào SVG** khi chuyển đổi một workbook Excel, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác. Bạn cũng sẽ học cách **xuất biểu đồ Excel sang PowerPoint**, và cách **chuyển đổi XLSX sang SVG** và **chuyển đổi XLSX sang PPTX** với biểu đồ có thể chỉnh sửa.  
@@ -285,8 +281,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Convert Excel Chart To Svg Aspose Cells Net](/cells/german/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Convert Excel Chart To Svg Aspose Cells Net](/cells/french/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

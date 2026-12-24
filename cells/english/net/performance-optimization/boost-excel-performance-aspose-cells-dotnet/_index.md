@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Boost Excel Performance with Aspose.Cells for .NET
 
 ## Introduction
@@ -155,12 +148,3 @@ Explore more of what Aspose.Cells can do by diving into its rich set of features
 - **Support:** [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Start exploring Aspose.Cells today and revolutionize your Excel file handling in .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Sorok törlése Excel táblázatból C#‑val – Lépésről lépésre �
 url: /hu/net/row-and-column-management/delete-rows-excel-table-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sorok törlése Excel táblázatból C#-al – Teljes programozási útmutató
 
 Valaha szükséged volt **delete rows excel table** törlésére egy munkafüzetből, de nem tudtad, melyik API hívást kell használni? Nem vagy egyedül – a legtöbb fejlesztő ugyanazzal a problémával szembesül, amikor először próbál programozottan csökkenteni egy táblázatot.  
@@ -224,8 +220,3 @@ A teljes megoldás a fenti kódrészletben található – másold, illeszd be, 
 * Automatizáld a tucatnyi munkafüzet tömeges frissítését egy egyszerű `foreach (var file in Directory.GetFiles(...))` ciklussal.
 
 Van még kérdésed az Excel automatizálásról C#-ban? Hagyj megjegyzést, és folytassuk a beszélgetést. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

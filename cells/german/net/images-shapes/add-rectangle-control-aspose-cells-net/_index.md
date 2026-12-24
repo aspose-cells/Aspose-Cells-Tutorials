@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie mit Aspose.Cells für .NET ein Rechteck-Steuerelement hinzu
 
 In der heutigen schnelllebigen Welt kann die Automatisierung von Aufgaben in Excel Zeit sparen und Fehler deutlich reduzieren. Das Hinzufügen interaktiver Elemente wie Rechteck-Steuerelemente verbessert die Benutzerinteraktion und Funktionalität. Dieses Tutorial führt Sie durch die Integration eines Rechteck-Steuerelements in Ihre .NET-Anwendungen mit Aspose.Cells.
@@ -149,11 +142,3 @@ A5: Stellen Sie sicher, dass Sie in Ihrem Projekt eine gültige Lizenzdatei fest
 - **Support-Forum**: [Aspose-Unterstützung](https://forum.aspose.com/c/cells/9)
 
 Mit dieser umfassenden Anleitung sind Sie bestens gerüstet, um die Rechteck-Steuerelementfunktion von Aspose.Cells effektiv in Ihre .NET-Anwendungen zu integrieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

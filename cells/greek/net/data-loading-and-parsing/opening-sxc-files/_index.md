@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Άνοιγμα αρχείων SXC
 
 ## Εισαγωγή
@@ -95,11 +89,3 @@ Console.WriteLine("OpeningSXCFiles executed successfully!");
 Ναι! Μόλις φορτώσετε το αρχείο SXC σε ένα αντικείμενο βιβλίου εργασίας, μπορείτε εύκολα να χειριστείτε τα δεδομένα μέσα στα κελιά του.
 ### Πού μπορώ να βρω περισσότερες πληροφορίες για το Aspose.Cells;
 Για περισσότερες λεπτομέρειες και προηγμένες λειτουργίες, ανατρέξτε στο [απόδειξη με έγγραφα](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

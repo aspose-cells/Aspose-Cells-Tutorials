@@ -36,10 +36,6 @@ title: Cara membuat Excel dari templat dan menghasilkan lembar berulang
 url: /id/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Excel dari Template dan Menghasilkan Sheet Berulang
 
 Jika Anda perlu **membuat Excel dari template** dan secara otomatis menduplikasi sebuah worksheet untuk setiap baris dalam `DataSet`, tutorial ini menunjukkan cara melakukannya secara tepat. Dengan menggunakan smart markers Aspose.Cells, Anda dapat **mengekspor dataset ke sheet**, mengulang worksheet, dan menghasilkan workbook yang berisi **banyak worksheet** tanpa menulis kode perulangan secara manual.
@@ -230,8 +226,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells Java: Create and Save Excel Workbooks - A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Create and Customize Excel Workbooks Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

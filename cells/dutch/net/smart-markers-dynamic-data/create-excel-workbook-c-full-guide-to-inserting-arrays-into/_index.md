@@ -56,10 +56,6 @@ title: Maak Excel-werkmap C# – Volledige gids voor het invoegen van arrays in 
 url: /nl/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-werkmap maken met C# – Volledige gids voor het invoegen van arrays in cellen
 
 Ever needed to **create excel workbook c#** but weren’t sure how to get an entire array into a single Excel cell? You’re not alone. In many reporting scenarios you have a list of values—say product codes or tags—and you want them to appear as `A, B, C` inside one cell rather than spreading across rows. The good news is that Aspose.Cells’ SmartMarker engine makes this a breeze.
@@ -257,8 +253,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

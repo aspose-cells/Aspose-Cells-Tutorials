@@ -7,12 +7,6 @@ weight: 25
 url: /net/worksheet-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Worksheet Management with Aspose.Cells for .NET
 
 ## Introduction
@@ -157,11 +151,3 @@ Learn how to use Aspose.Cells for .NET to split worksheet panes in Excel, improv
 
 ### [How to Use SmartMarkerProcessor – Rename Existing Sheet in Excel](./how-to-use-smartmarkerprocessor-rename-existing-sheet-in-exc/)
 Learn how to rename an existing worksheet using SmartMarkerProcessor in Aspose.Cells for .NET, with step-by-step code examples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

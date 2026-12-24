@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فرز جدول محوري مخصص برمجيًا في .NET
 
 ## مقدمة
@@ -136,11 +130,3 @@ Console.WriteLine("PivotTableCustomSort executed successfully.");
 بالتأكيد! يمكنك إضافة وفرز عدة حقول حسب احتياجاتك.
 ### أين يمكنني العثور على الدعم لـ Aspose.Cells؟
 المجتمع نشط للغاية، ويمكنك طرح الأسئلة على منتداه [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

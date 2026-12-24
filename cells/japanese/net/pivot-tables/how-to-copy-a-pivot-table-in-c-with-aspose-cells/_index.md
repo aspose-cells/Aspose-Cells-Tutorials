@@ -33,10 +33,6 @@ title: C# と Aspose.Cells を使用してピボットテーブルをコピー�
 url: /ja/net/pivot-tables/how-to-copy-a-pivot-table-in-c-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と Aspose.Cells を使用してピボットテーブルをコピーする方法
 
 ワークシート間で **ピボットテーブルをコピー** する必要がある場合、Aspose.Cells を使用した C# での **ピボットテーブルのコピー方法** を学ぶことで、手作業の時間を何時間も節約できます。この方法では **書式付きで行をコピー** でき、ピボットキャッシュをそのまま保持し、さらに **ピボットテーブルを新しいブックにエクスポート** して単体ファイルとして利用することも可能です。
@@ -250,8 +246,3 @@ namespace PivotTableCopyDemo
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Copy Pivot Table in C# – Complete Step‑by‑Step Guide](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
 - [How to copy range with pivot tables in C# – Complete Guide](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

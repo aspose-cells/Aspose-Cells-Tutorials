@@ -62,10 +62,6 @@ title: Cách lưu Excel dưới dạng văn bản với Aspose.Cells – hướn
 url: /vi/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu Excel dưới dạng văn bản với Aspose.Cells – hướng dẫn từng bước
 
 Nếu bạn cần **lưu Excel dưới dạng văn bản** nhanh chóng, hướng dẫn này sẽ chỉ cho bạn cách thực hiện trong C# với Aspose.Cells. Bạn sẽ thấy cách **chuyển đổi Excel sang txt**, kiểm soát độ chính xác số, và xử lý các trường hợp góc phổ biến — tất cả trong một ví dụ có thể chạy được.
@@ -269,8 +265,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Lưu Excel dưới dạng tệp văn bản với dấu phân cách tùy chỉnh bằng Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Lưu Excel dưới dạng txt – Hướng dẫn C# đầy đủ để xuất số với chữ số có nghĩa](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
 - [Cách lưu tệp Excel ở nhiều định dạng bằng Aspose.Cells .NET (Hướng dẫn 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

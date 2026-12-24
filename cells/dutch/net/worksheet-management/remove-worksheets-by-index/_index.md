@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkbladen verwijderen op index met Aspose.Cells
 
 ## Invoering
@@ -87,12 +81,3 @@ Nee, zodra een werkblad is verwijderd, wordt het permanent uit die werkmap verwi
 Ja, Aspose.Cells ondersteunt meerdere bestandsformaten, waaronder XLSX, CSV en PDF.
 ### Hoe krijg ik een tijdelijke licentie voor Aspose.Cells?  
 Je kunt een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) voor evaluatie, die volledige functionaliteit biedt voor een beperkte tijd.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

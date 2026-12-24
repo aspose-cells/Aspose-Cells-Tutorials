@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การปรับแต่งรูปร่างของ Excel โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -226,11 +219,3 @@ A5: แม้ว่าจะไม่มีข้อจำกัดที่เ�
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มต้นการเดินทางของคุณในการปรับปรุงการปรับเปลี่ยนรูปร่าง Excel วันนี้ด้วย Aspose.Cells สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

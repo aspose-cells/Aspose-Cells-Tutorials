@@ -44,10 +44,6 @@ title: Xuất dữ liệu ra Excel – Hướng dẫn toàn diện để điền
 url: /vi/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Dữ Liệu ra Excel – Hướng Dẫn Đầy Đủ với Smart Markers
 
 Bạn đã bao giờ tự hỏi làm sao **xuất dữ liệu ra Excel** mà không phải viết hàng trăm dòng mã lặp lại? Bạn không phải là người duy nhất. Nhiều lập trình viên gặp khó khăn khi cần điền dữ liệu vào một mẫu bảng tính đã có sẵn với cấu trúc phân cấp—như báo cáo master‑detail, hóa đơn, hoặc tóm tắt đơn hàng. Tin tốt là gì? Với Smart Markers của Aspose.Cells, bạn có thể **điền mẫu Excel** chỉ bằng một lần gọi, tự động **thêm sheet chi tiết**, và cuối cùng **lưu workbook xlsx** mà không gặp rắc rối.
@@ -211,8 +207,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Điền Dữ liệu vào Excel bằng Aspose.Cells và Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Tự Động Hóa Workbook Excel với Aspose.Cells .NET: Sử Dụng Smart Markers để Xử Lý Dữ Liệu Hiệu Quả](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Thành Thạo Aspose.Cells .NET Smart Markers cho Tích Hợp Dữ Liệu trong Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C# ile Biçimlendirilmiş Verileri Excel'e Aktarma
 url: /tr/net/excel-data-import-export/import-data-with-formatting-into-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'e Biçimlendirme ile Veri Aktarma C# Kullanarak
 
 Hiç bir Excel çalışma kitabına **import data with formatting** yapmanız gerektiğinde, ama sadece sade ve sıkıcı bir sayfa elde ettiğiniz oldu mu? Yalnız değilsiniz. Çoğu geliştirici, varsayılan içe aktarmanın kaynak verilerinizde özenle ayarladığınız tüm renk ve stilleri kaldırdığını keşfettiklerinde bu duvara çarpar.
@@ -287,8 +283,3 @@ Programı çalıştırın (`dotnet run`) ve oluşturulan *Report.xlsx* dosyasın
 ## Sonuç
 
 Artık sağlam bir temele sahipsiniz,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimiser Excel avec le calcul manuel de formules à l'aide d'Aspose.Cells pour .NET
 
 ## Introduction
@@ -155,11 +148,3 @@ En définissant le mode de calcul des formules de votre classeur Excel sur manue
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Ce tutoriel vise à fournir une base solide pour l'optimisation des classeurs Excel à l'aide d'Aspose.Cells, vous permettant d'améliorer les performances et les fonctionnalités de vos applications.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

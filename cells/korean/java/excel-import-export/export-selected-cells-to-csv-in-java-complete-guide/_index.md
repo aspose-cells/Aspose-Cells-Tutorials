@@ -34,10 +34,6 @@ title: Java에서 선택한 셀을 CSV로 내보내기 – 완전 가이드
 url: /ko/java/excel-import-export/export-selected-cells-to-csv-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 선택한 셀을 CSV로 내보내기 – 완전 가이드
 
 Excel 워크북에서 **export selected cells to CSV**를 해야 한다면, 이 튜토리얼은 바로 실행할 수 있는 솔루션을 보여줍니다. 가이드가 끝날 때쯤이면 **export Excel range to CSV**를 사용자 정의 자리수 정밀도로 수행하여, 다운스트림 처리에 적합한 깔끔한 출력물을 만들 수 있게 됩니다.
@@ -199,8 +195,3 @@ Happy coding, and feel free to adapt the example to fit your own data pipelines!
 - [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

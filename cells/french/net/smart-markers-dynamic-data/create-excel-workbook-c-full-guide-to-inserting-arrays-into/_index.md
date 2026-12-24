@@ -58,10 +58,6 @@ title: Créer un classeur Excel en C# – Guide complet pour insérer des tablea
 url: /fr/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel C# – Guide complet pour insérer des tableaux dans des cellules
 
 Vous avez déjà eu besoin de **create excel workbook c#** mais vous ne saviez pas comment placer un tableau entier dans une seule cellule Excel ? Vous n'êtes pas seul. Dans de nombreux scénarios de reporting, vous avez une liste de valeurs – par exemple des codes produit ou des tags – et vous souhaitez qu'elles apparaissent sous la forme `A, B, C` dans une seule cellule plutôt que de s'étendre sur plusieurs lignes. La bonne nouvelle, c’est que le moteur SmartMarker d’Aspose.Cells rend cela très simple.
@@ -259,8 +255,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

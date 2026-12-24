@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在页眉页脚中插入图片
 
 ## 介绍
@@ -157,11 +151,3 @@ Aspose.Cells 提供免费试用，但您也可以购买授权版本，享受完�
 
 ### 在哪里可以找到 Aspose.Cells 的其他文档？
 您可以找到详细的文档 [这里](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

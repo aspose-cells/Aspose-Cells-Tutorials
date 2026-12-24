@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Consultar áreas de celdas asignadas a la ruta del mapa XML mediante Aspose.Cells
 
 ## Introducción
@@ -104,11 +98,3 @@ Sí, se requiere una licencia para la funcionalidad completa. Puedes probar una 
 ¡Por supuesto! Puedes extraer los datos consultados y escribirlos en otro archivo de Excel o en cualquier otro formato compatible con Aspose.Cells.
 ### ¿Es posible consultar mapas XML en formatos distintos de Excel (.xlsx)?  
 La asignación de XML es compatible con archivos .xlsx. Para otros formatos, la funcionalidad puede ser limitada o no ser compatible.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

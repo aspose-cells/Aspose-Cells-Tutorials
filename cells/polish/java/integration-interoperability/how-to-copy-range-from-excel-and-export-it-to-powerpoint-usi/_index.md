@@ -37,10 +37,6 @@ title: Jak skopiować zakres z Excela i wyeksportować go do PowerPointa przy u�
 url: /pl/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak skopiować zakres z Excela i wyeksportować go do PowerPoint przy użyciu Javy
 
 Jeśli potrzebujesz **how to copy range** z skoroszytu Excel i następnie **export excel to PowerPoint**, ten przewodnik dostarcza kompletną, gotową do uruchomienia rozwiązanie. Zobaczysz dokładnie, jak skopiować zakres zawierający tabelę przestawną, utworzyć nowy arkusz dla kopii i w końcu **convert Excel to PPTX** za pomocą jednego wywołania metody.
@@ -227,8 +223,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak wyeksportować Excel do PowerPoint – przewodnik krok po kroku](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
 - [Jak skopiować wiele kolumn w Excelu przy użyciu Aspose.Cells Java&#58; kompletny przewodnik](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Jak przekonwertować Excel do PowerPoint przy użyciu Aspose.Cells dla .NET&#58; kompletny przewodnik](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

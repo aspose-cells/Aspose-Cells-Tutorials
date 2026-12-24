@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurar el nombre de la fuente en Excel usando Aspose.Cells
 
 Configurar el nombre de la fuente en un archivo de Excel es esencial para mantener un formato profesional y consistente. Con Aspose.Cells para .NET, puede crear fácilmente un libro de Excel, agregar una hoja de cálculo y modificar estilos de celda. Este tutorial le guía por el proceso de configurar un nombre de fuente personalizado para una celda específica en C#. Siga la guía paso a paso y mejore el formato de sus documentos de Excel fácilmente.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/setting-font-name" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación  
 
 Para utilizar Aspose.Cells para .NET, siga estos pasos:  
@@ -49,11 +38,3 @@ Para utilizar Aspose.Cells para .NET, siga estos pasos:
 Para comprar una licencia, vaya a [Página de compra de Aspose](https://purchase.aspose.com/buy).  
 Para obtener la documentación completa, visite [Documentación de Aspose.Cells para .NET](https://docs.aspose.com/cells/net/).  
 Para explorar la referencia completa de la API, consulte [Referencia de la API de Aspose.Cells para .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

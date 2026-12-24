@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak skonfigurować ustawienia HTML Cross-Type w Aspose.Cells .NET do konwersji z Excela do HTML
 
 ## Wstęp
@@ -192,12 +185,3 @@ Masz teraz solidną wiedzę na temat konfigurowania ustawień HTML Cross-Type za
 
 - **Dokumentacja:** [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Pobierać:** [Pobierz Aspose.Cells dla .NET](https:
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

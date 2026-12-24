@@ -48,10 +48,6 @@ title: Hur man bäddar in typsnitt i HTML när man sparar en arbetsbok
 url: /sv/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man bäddar in typsnitt i HTML när man sparar en arbetsbok
 
 Om du behöver **how to embed fonts in HTML** när du exporterar ett kalkylblad, visar den här handledningen en komplett, färdig‑att‑köra lösning. Oavsett om du bygger en rapportportal eller en klient‑sidig analysvy, garanterar inbäddning av typsnitt att den renderade HTML‑en ser exakt ut som den ursprungliga arbetsboken, oavsett vilka typsnitt som är installerade på betraktarens system.
@@ -292,8 +288,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man bäddar in typsnitt i HTML – Komplett C#‑guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [Hur man exporterar Excel till HTML – Steg‑för‑steg‑guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [Hur man bäddar in typsnitt i PDF – Spara arbetsbok som PDF i C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

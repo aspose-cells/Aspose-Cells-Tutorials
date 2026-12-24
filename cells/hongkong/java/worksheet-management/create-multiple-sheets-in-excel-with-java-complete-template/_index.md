@@ -30,10 +30,6 @@ title: 使用 Java 在 Excel 中建立多個工作表 – 完整範本指南
 url: /zh-hant/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用 Java 建立多個工作表 – 完整範本式指南
 
 是否曾需要在 Java 應用程式中 **建立多個工作表** 到 Excel 活頁簿，但不知從何開始？你並不孤單。無論你是在構建報表引擎、資料匯出工具，或只是想自動化繁瑣的試算表任務，掌握如何 *將資料匯出至工作表* 都能為你節省大量手動時間。
@@ -278,8 +274,3 @@ public class MultiSheetExporter {
 - [使用 Aspose.Cells for Java 建立與存取 Excel 工作表、加入 PDF 書籤](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 將 Excel 工作表匯出為圖片 – 完整指南](/cells/english/java/workbook-operations/export-excel-sheets-images-aspose-cells-java/)
 - [使用 Aspose.Cells Java 建立並匯出 Excel 為 HTML | 工作簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

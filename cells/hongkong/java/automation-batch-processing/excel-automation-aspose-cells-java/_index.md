@@ -81,12 +81,6 @@ url: /zh-hant/java/automation-batch-processing/excel-automation-aspose-cells-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 精通 Excel 自動化：使用 Aspose.Cells Java 建立 Excel 活頁簿並新增圖表
 
 ## 簡介
@@ -335,11 +329,3 @@ A: 可購買永久授權、訂閱授權，或透過 Aspose 入口網站申請延
 - [使用 Aspose.Cells for Java 建立活頁簿並新增圖表：完整指南](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Aspose.Cells Java：建立與儲存 Excel 活頁簿 - 步驟教學](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Excel 自動化與批次處理教學（適用於 Aspose.Cells Java）](/cells/java/automation-batch-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

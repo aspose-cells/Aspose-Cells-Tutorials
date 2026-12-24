@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة وكتابة اتصال خارجي لملف XLSB
 
 ## مقدمة
@@ -131,11 +125,3 @@ Console.WriteLine("ReadAndWriteExternalConnectionOfXLSBFile executed successfull
 
 ### هل يمكنني الحصول على ترخيص مؤقت لـ Aspose.Cells؟  
 نعم، يوفر Aspose [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) للمستخدمين الذين يرغبون في تقييم البرنامج قبل الشراء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

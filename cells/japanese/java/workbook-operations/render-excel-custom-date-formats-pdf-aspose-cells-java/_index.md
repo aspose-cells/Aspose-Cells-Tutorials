@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して、Excel をカスタム日付形式で PDF に効率的に変換する
 ## 導入
 Excelファイルをカスタム日付形式を維持したPDFに手動で変換するのに苦労していませんか？このプロセスを簡単に効率化できます。 **Java 用 Aspose.Cells**このガイドでは、データのプレゼンテーションを損なわずに変換を効率的に自動化する方法を説明します。
@@ -139,11 +132,3 @@ A5: コミュニティ サポートについては、Aspose フォーラムに�
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 このガイドに従うことで、Aspose.Cells for Java を使用してドキュメント変換プロセスを効率化できるようになります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Benutzerdefiniertes Kontextmenü zu GridJs hinzufügen – Komplettanleit
 url: /de/python/formulas-and-functions/add-custom-context-menu-to-gridjs-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benutzerdefiniertes Kontextmenü zu GridJs hinzufügen – Komplettanleitung
 
 Möchten Sie **ein benutzerdefiniertes Kontextmenü** zu einer GridJs‑Komponente hinzufügen? In diesem Tutorial führen wir Sie Schritt für Schritt durch genau das und zeigen Ihnen, wie Sie **die Grid‑Daten als CSV exportieren** können, indem Sie ein **CSV‑Datei‑Blob herunterladen**. Egal, ob Sie ein schnelles Admin‑Panel oder ein vollwertiges Reporting‑Dashboard bauen – ein Rechtsklick‑Menü, das Nutzern ermöglicht, Daten als CSV zu extrahieren, kann die Produktivität erheblich steigern.
@@ -278,17 +274,10 @@ def index():
     <head>
 ```
 
-
 ## Was Sie als Nächstes lernen sollten
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Csv‑Dateien mit benutzerdefinierten Parsern laden – Aspose Cells Java](/cells/hindi/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
 - [Csv‑Export Java‑Code](/cells/hindi/java/excel-import-export/csv-export-java-code/)
 - [Excel‑Csv‑Export – Leere Zeilen – Aspose Cells .NET](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

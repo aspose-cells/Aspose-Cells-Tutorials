@@ -68,10 +68,6 @@ title: スマートマーカー データの作成方法と Excel テンプレ�
 url: /ja/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スマートマーカー データの作成と Excel テンプレート データの入力
 
 Excel ワークブック用に **スマートマーカー データを作成** する必要がある場合、Aspose.Cells のスマートマーカーを使えば簡単です。このチュートリアルでは、C# の数行のコードで **Excel テンプレート データを入力** する方法を示します。
@@ -268,8 +264,3 @@ namespace SmartMarkerDemo
 - [Aspose.Cells .NET で Excel ワークブックを自動化：スマートマーカーを活用した効率的なデータ処理](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Aspose.Cells .NET スマートマーカーと DataTable 統合で Excel の効率的なデータ管理をマスター](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
 - [C# における Excel データマージ – 完全スマートマーカーガイド](/cells/english/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Hücre Formüllerini Özelleştirme
 Günümüzün veri odaklı dünyasında, farklı bölgelerde faaliyet gösteren işletmeler için elektronik tablo formüllerini özelleştirmek ve yerelleştirmek hayati önem taşır. Bu eğitim, çok dilli uygulamalar üzerinde çalışan geliştiriciler için güçlü bir özellik olan hücre formüllerinin küreselleştirme ayarlarını özelleştirmek için Aspose.Cells .NET'in nasıl kullanılacağını inceler.
 
@@ -149,11 +142,3 @@ C5: Ek bilgiler ve kod örnekleri için resmi belgeleri ve topluluk forumların�
 - **Destek Forumu:** [Aspose Topluluk Desteği](https://forum.aspose.com/c/cells/9)
 
 Artık Aspose.Cells .NET'te özel küreselleştirme ayarlarının nasıl uygulanacağı ve kullanılacağı konusunda sağlam bir anlayışa sahip olmalısınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

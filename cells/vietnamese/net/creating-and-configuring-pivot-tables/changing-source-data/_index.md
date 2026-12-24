@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi dữ liệu nguồn của Pivot Table theo chương trình trong .NET
 
 ## Giới thiệu
@@ -113,11 +107,3 @@ Không! Aspose.Cells là một thư viện độc lập, nghĩa là bạn không
 Aspose.Cells cung cấp phiên bản dùng thử miễn phí, nhưng để có đầy đủ chức năng, bạn sẽ phải mua giấy phép. Bạn có thể tìm thấy thông tin chi tiết [đây](https://purchase.aspose.com/buy).
 ### Tôi có thể tìm thêm ví dụ và hỗ trợ ở đâu?
 Để biết thêm ví dụ và hỗ trợ, hãy xem [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) và diễn đàn cộng đồng của họ [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

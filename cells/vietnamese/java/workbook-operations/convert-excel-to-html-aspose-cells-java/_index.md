@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi Excel sang HTML hiệu quả bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -176,12 +169,3 @@ Sẵn sàng thử chưa? Hãy triển khai giải pháp này vào dự án của
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bắt đầu hành trình đơn giản hóa việc trình bày dữ liệu bằng cách tận dụng Aspose.Cells cho Java. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

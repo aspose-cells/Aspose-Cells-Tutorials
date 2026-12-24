@@ -53,10 +53,6 @@ title: Đặt nền cột trong Excel bằng C# – Hướng dẫn toàn diện
 url: /vi/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt nền cột trong Excel bằng C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **set column background** trong một worksheet Excel từ C# nhưng không biết bắt đầu từ đâu? Bạn không đơn độc—nhiều nhà phát triển gặp khó khăn này khi lần đầu tiên cố gắng tạo kiểu cho bảng tính một cách lập trình. Tin tốt là gì? Chỉ với vài dòng code, bạn có thể **style specific column**, thay đổi **background color excel column**, và thậm chí **import datatable excel** trong một thao tác liền mạch.
@@ -273,8 +269,3 @@ Hãy tự do điều chỉnh màu sắc, mở rộng mảng kiểu, hoặc kết
 - [Cách Đặt Độ Rộng Cột Excel theo Pixel Sử dụng Aspose.Cells .NET | Hướng dẫn cho Nhà phát triển](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
 - [Cách Đặt Độ Rộng Cột trong Excel Sử dụng Aspose.Cells cho .NET - Hướng dẫn đầy đủ](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
 - [Đặt Độ Rộng Cột Excel theo Pixel Sử dụng Aspose.Cells cho .NET | Hướng dẫn Từng Bước](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

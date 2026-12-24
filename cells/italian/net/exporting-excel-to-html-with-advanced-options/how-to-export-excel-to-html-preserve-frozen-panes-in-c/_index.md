@@ -24,10 +24,6 @@ title: Come esportare Excel in HTML – Conservare i riquadri bloccati in C#
 url: /it/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come esportare Excel in HTML – Conservare le righe/colonne bloccate in C#
 
 Ti sei mai chiesto **come esportare Excel** in un formato adatto al web senza perdere quelle pratiche righe o colonne bloccate? Non sei l'unico. Quando devi condividere un foglio di calcolo su un sito web, l'ultima cosa che vuoi è una visualizzazione rotta in cui l'intestazione scompare durante lo scorrimento.  
@@ -257,8 +253,3 @@ Ora puoi incorporare fogli di calcolo nel tuo portale intranet, condividere repo
 **Prossimi passi:** sperimenta con CSS personalizzato, prova a esportare solo fogli specifici, o integra questa logica in un'API ASP.NET Core così gli utenti possono caricare un XLSX e ricevere immediatamente un'anteprima HTML curata.  
 
 Hai domande sull'*export freeze panes* o su altre particolarità di Excel‑to‑HTML? Lascia un commento qui sotto, e buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

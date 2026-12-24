@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementazione di calcoli personalizzati in Aspose.Cells per .NET: una guida passo passo
 
 ## Introduzione
@@ -170,11 +163,3 @@ Implementando un motore di calcolo personalizzato con Aspose.Cells per .NET, puo
 - **Scaricamento:** Ottieni la tua copia da [questo collegamento](https://releases.aspose.com/cells/net/).
 - **Acquistare:** Per le licenze complete, visitare [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy).
 - **Prova gratuita e licenza temporanea:** Accedi alle opzioni di prova e di licenza temporanea presso [pagina dei download](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

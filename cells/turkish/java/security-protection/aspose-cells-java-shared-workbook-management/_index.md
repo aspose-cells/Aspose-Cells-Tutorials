@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells ile Java'da Paylaşımlı Çalışma Kitaplarında Ustalaşma
 
 ## giriiş
@@ -148,11 +141,3 @@ C5: Evet, Spring ve Hibernate gibi popüler frameworklerle iyi entegre olur.
 - **Ücretsiz Deneme**: [Aspose Hücreleri Ücretsiz Deneme](https://releases.aspose.com/cells/java/)
 - **Geçici Lisans**: [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

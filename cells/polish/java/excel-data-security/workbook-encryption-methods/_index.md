@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metody szyfrowania skoroszytu
-
 
 ## Wprowadzenie do metod szyfrowania skoroszytów
 
@@ -104,11 +97,3 @@ Nie, odszyfrowanie zaszyfrowanego skoroszytu bez podania prawidłowego hasła ni
 ### Czy Aspose.Cells for Java obsługuje szyfrowanie innych formatów plików?
 
 Aspose.Cells for Java koncentruje się głównie na skoroszytach Excela, ale może również oferować obsługę szyfrowania dla innych formatów plików. Sprawdź dokumentację, aby uzyskać więcej szczegółów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

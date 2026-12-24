@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-werkmap maken en opslaan met Aspose.Cells voor .NET
 
 Het programmatisch maken en beheren van Excel-werkmappen is essentieel voor ontwikkelaars die zich bezighouden met taken op het gebied van gegevensbeheer. **Aspose.Cells voor .NET** Stroomlijnt dit proces, waardoor u het maken en bewerken van werkmappen eenvoudig kunt automatiseren. Deze tutorial begeleidt u bij het gebruik van Aspose.Cells om een nieuwe werkmap te maken, labelbesturingselementen toe te voegen, eigenschappen te configureren en uw document efficiënt op te slaan.
@@ -161,11 +154,3 @@ Om uw vaardigheden verder te verbeteren, kunt u de extra functies van Aspose.Cel
 - [Ontvang een gratis proefperiode](https://releases.aspose.com/cells/net/)
 - [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

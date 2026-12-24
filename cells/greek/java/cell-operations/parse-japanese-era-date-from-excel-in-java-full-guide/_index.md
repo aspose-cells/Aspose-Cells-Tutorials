@@ -53,10 +53,6 @@ title: Ανάγνωση ημερομηνίας από το Excel σε Java με 
 url: /el/java/cell-operations/parse-japanese-era-date-from-excel-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάγνωση ημερομηνίας από το Excel σε Java με Aspose.Cells – πλήρης οδηγός
 
 Αν χρειάζεστε να **διαβάσετε ημερομηνία από το Excel** φύλλα εργασίας που περιέχουν ιαπωνικές συμβολοσειρές εποχής, βρίσκεστε στο σωστό μέρος. Σε πολλά παλιά λογιστικά ή κυβερνητικά υπολογιστικά φύλλα η ημερομηνία αποθηκεύεται ως “令和3年5月10日”, και η μετατροπή της σε ένα τυπικό Γρηγοριανό `LocalDateTime` μπορεί να είναι επιρρεπής σε σφάλματα. Αυτό το tutorial σας δείχνει, βήμα προς βήμα, πώς να ενεργοποιήσετε την ανάλυση με γνώση εποχής, να διαβάσετε την τιμή του κελιού, και **να εξάγετε datetime από το Excel** χρησιμοποιώντας το Aspose.Cells για Java.
@@ -278,10 +274,3 @@ A: Ναι, μια έγκυρη άδεια Aspose.Cells αφαιρεί τους �
 - [Ανάλυση ημερομηνίας ιαπωνικής εποχής από το Excel σε Java – πλήρης οδηγός](/cells/java/cell-operations/parse-japanese-era-date-from-excel-in-java-full-guide/)
 - [Ανάγνωση αρχείου Excel σε Java με Aspose.Cells – πλήρης οδηγός](/cells/java/automation-batch-processing/aspose-cells-java-excel-manipulation/)
 - [Αποθήκευση βιβλίου εργασίας Excel με Aspose.Cells για Java – πλήρης οδηγός](/cells/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

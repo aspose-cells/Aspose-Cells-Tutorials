@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 查找 Xml Map 的根元素名称
 
 ## 介绍
@@ -79,11 +73,3 @@ XML 映射将 Excel 工作表中的数据链接到 XML 模式，从而可以导�
 不可以，根元素名称由 XML 模式决定，不能直接通过 Aspose.Cells 修改。
 ### 是否有免费版本的 Aspose.Cells 可供测试？
 是的，Aspose 提供 [免费试用](https://releases.aspose.com/) 让您在购买许可证之前试用 Aspose.Cells。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

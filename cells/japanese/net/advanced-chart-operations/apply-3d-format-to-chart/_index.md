@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # グラフに3D形式を適用する
 
 ## 導入
@@ -220,11 +214,3 @@ Aspose.Cells for .NET は、グラフや図の作成など、開発者が Excel 
 
 ### Aspose.Cells のサポートはどこで見つかりますか?
 サポートについては、 [Asposeフォーラム](https://forum.aspose.com/c/cells/9) コミュニティの支援と援助のため。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

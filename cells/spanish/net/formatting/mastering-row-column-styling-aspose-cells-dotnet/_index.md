@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo dominar el estilo de filas y columnas en Excel con Aspose.Cells .NET: una guía completa para desarrolladores
 ## Introducción
 ¿Quieres transformar la forma en que aplicas formato a las filas y columnas de tus archivos de Excel con C#? ¿Cansado de las repetitivas tareas de formato manual que merman tu productividad? Esta guía completa soluciona precisamente ese problema aprovechando la potencia de Aspose.Cells para .NET. Al dominar esta herramienta, podrás automatizar las operaciones de estilo sin esfuerzo.
@@ -161,11 +154,3 @@ A5: Utilice las capacidades de procesamiento de datos de Aspose, como operacione
 - **Prueba gratuita**: [Pruebe Aspose.Cells gratis](https://releases.aspose.com/cells/net/)
 - **Licencia temporal**: [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

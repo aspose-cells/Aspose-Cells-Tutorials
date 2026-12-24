@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukryj wiele wierszy i kolumn w Aspose.Cells .NET
 
 ## Wstęp
@@ -109,11 +103,3 @@ Nie, ukrywanie wierszy lub kolumn nie ma wpływu na rozmiar pliku, ponieważ dan
 Aspose.Cells obsługuje różne formaty plików, w tym XLS, XLSX, CSV i inne. Sprawdź [dokumentacja](https://reference.aspose.com/cells/net/) Aby zobaczyć pełną listę.
 ### Jak mogę wypróbować Aspose.Cells za darmo?  
 Możesz pobrać [bezpłatny okres próbny](https://releases.aspose.com/) lub złóż wniosek o [licencja tymczasowa](https://purchase.aspose.com/temporary-license/) dla Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

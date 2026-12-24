@@ -22,10 +22,6 @@ title: Создание новой рабочей книги в C# – поша
 url: /ru/net/excel-workbook/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание новой книги Excel в C# – Полное руководство по программированию
 
 Когда‑то вам нужно было **create new workbook** в C#, но вы не знали, с какими объектами начинать? Вы не одиноки; многие разработчики сталкиваются с этим при автоматизации файлов Excel. В этом руководстве мы пройдёмся по созданию новой книги, вставке таблицы, включению авто‑фильтра и, наконец, **save workbook as xlsx** — всё с понятным, готовым к запуску кодом.
@@ -196,8 +192,3 @@ public class WorkbookDemo
 - **Чтение существующих книг** — замените `new Workbook()` на `new Workbook("ExistingFile.xlsx")`, чтобы модифицировать файлы «на лету».
 
 Экспериментируйте с этими идеями и не стесняйтесь оставлять комментарии, если что‑то непонятно. Приятного кодинга и наслаждайтесь автоматизацией Excel с C#!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

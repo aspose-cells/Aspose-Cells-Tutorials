@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Dateiverwaltung mit Aspose.Cells für .NET meistern
 
 ## Einführung
@@ -236,11 +229,3 @@ Entdecken Sie weitere Möglichkeiten von Aspose.Cells, indem Sie sich die [Dokum
 
 1. **Wie gehe ich mit großen Excel-Dateien um?**
    - Nutzen Sie Stapelverarbeitung und asynchrone Methoden, um große Datensätze effizient zu verwalten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

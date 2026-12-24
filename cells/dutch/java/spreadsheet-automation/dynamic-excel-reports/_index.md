@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dynamische Excel-rapporten
-
 
 Dynamische Excel-rapporten zijn een krachtige manier om gegevens te presenteren die kunnen worden aangepast en bijgewerkt naarmate uw gegevens veranderen. In deze handleiding leggen we uit hoe u dynamische Excel-rapporten kunt maken met behulp van de Aspose.Cells voor Java API. 
 
@@ -88,7 +81,6 @@ Dynamische Excel-rapporten zijn een waardevolle tool voor bedrijven die afhankel
 
 Nu beschikt u over de basis om dynamische rapporten te maken die zijn afgestemd op uw specifieke behoeften. Experimenteer met verschillende functies en u bent op weg naar het bouwen van krachtige, datagestuurde Excel-rapporten.
 
-
 ## Veelgestelde vragen
 
 ### 1. Wat is het voordeel van het gebruik van Aspose.Cells voor Java?
@@ -110,12 +102,3 @@ De grootte van uw dynamische rapporten kan worden beperkt door het beschikbare g
 ### 5. Kan ik dynamische rapporten naar andere formaten exporteren?
 
 Ja, met Aspose.Cells voor Java kunt u uw dynamische Excel-rapporten exporteren naar verschillende formaten, waaronder PDF, HTML en meer, zodat u ze eenvoudig kunt delen en verspreiden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programový převod souboru Excel do formátu PPTX v .NET
 
 ## Zavedení
@@ -107,11 +101,3 @@ Tento kód můžete spustit bez licence, ale výstup bude obsahovat vodoznak. Pr
 
 ### Je možné automatizovat konverzi pro více souborů?
 Ano, tento proces můžete automatizovat tak, že budete procházet seznam souborů aplikace Excel a převádět je do formátu PPTX pomocí stejných kroků.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

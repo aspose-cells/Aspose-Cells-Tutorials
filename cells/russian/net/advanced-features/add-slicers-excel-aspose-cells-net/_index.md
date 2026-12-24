@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавить срезы в таблицы Excel с помощью Aspose.Cells для .NET
 ## Введение
 Улучшите свои отчеты Excel, добавив динамические фильтры данных с помощью срезов. Это всеобъемлющее руководство покажет вам, как добавлять срезы в таблицы Excel программным способом с помощью **Aspose.Cells для .NET**, превращая статические листы в интерактивные панели.
@@ -140,11 +133,3 @@ license.SetLicense("Aspose.Total.NET.lic");
 - [Бесплатная пробная версия](https://releases.aspose.com/cells/net/)
 - [Заявление на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

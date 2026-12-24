@@ -14,12 +14,6 @@ url: /el/java/automation-batch-processing/aspose-cells-java-two-three-color-scal
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αυτοματοποιήστε τις Αναφορές Excel με Aspose.Cells Java
 
 ## Εισαγωγή
@@ -229,11 +223,3 @@ workbook.save(outDir + "/ATAThreeColorScale_out.xlsx", SaveFormat.XLSX);
 **Τελευταία Ενημέρωση:** 2026-03-09  
 **Δοκιμασμένο Με:** Aspose.Cells 25.3 for Java  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

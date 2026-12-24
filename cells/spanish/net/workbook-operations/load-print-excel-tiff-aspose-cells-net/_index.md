@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo cargar e imprimir libros de Excel como TIFF con Aspose.Cells para .NET
 
 ## Introducción
@@ -180,12 +173,3 @@ Ya ha aprendido a cargar, configurar e imprimir libros de Excel con Aspose.Cells
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡No dudes en contactarnos en el foro si tienes más preguntas o necesitas ayuda con Aspose.Cells para .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

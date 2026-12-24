@@ -60,10 +60,6 @@ title: Sortera unika värden i Excel – Komplett Java‑guide för att skapa ma
 url: /sv/java/formulas-functions/sort-unique-values-excel-complete-java-guide-to-set-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sortera unika värden i Excel – Komplett Java‑guide för att sätta array‑formler
 
 Har du någonsin undrat hur man **sorterar unika värden i Excel** utan att dra formler runt? Du är inte ensam. I många rapporteringsscenario behöver du en ren, alfabetiskt sorterad lista med distinkta poster, och att göra det manuellt är jobbigt.  
@@ -322,8 +318,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Sort Excel Files by Cell Color Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-file-sorting-aspose-cells-java/)
 - [Mastering Aspose.Cells Java&#58; How to Interrupt Formula Calculation in Excel Workbooks](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

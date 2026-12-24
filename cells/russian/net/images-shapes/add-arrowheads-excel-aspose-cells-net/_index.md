@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавить стрелки в Excel с помощью Aspose.Cells для .NET: пошаговое руководство
 
 ## Введение
@@ -192,11 +185,3 @@ workbook.Save(dataDir + "EnhancedReport.xlsx");
 - **Лицензия на покупку**: Приобретите полную лицензию для коммерческого использования [здесь](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия**: Загрузите временную версию для тестирования функций по адресу [Бесплатная пробная версия Aspose](https://releases.aspose.com/cells/net/).
 - **Поддерживать**: Если у вас есть вопросы, присоединяйтесь к форуму сообщества Aspose по адресу [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operace s hodnotami v pracovním listu
 
 ## Zavedení
@@ -48,11 +42,3 @@ V tomto podrobném návodu se naučíte, jak kopírovat listy mezi sešity aplik
 Naučte se v tomto podrobném tutoriálu přesouvat listy v sešitech aplikace Excel pomocí Aspose.Cells pro .NET. Vylepšete si správu souborů v aplikaci Excel.
 ### [Odstranění konkrétního konce stránky z pracovního listu pomocí Aspose.Cells](./remove-specific-page-break/)
 Naučte se, jak odstranit konkrétní zalomení stránek v listech aplikace Excel pomocí Aspose.Cells pro .NET s tímto podrobným návodem krok za krokem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

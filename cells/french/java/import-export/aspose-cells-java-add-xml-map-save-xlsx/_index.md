@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java : ajouter des cartes XML et les enregistrer au format XLSX
 
 Dans un monde où les données sont omniprésentes, gérer et transformer efficacement les données est crucial pour les entreprises de toutes tailles. Que vous soyez une entreprise cherchant à optimiser ses opérations ou un développeur travaillant sur des projets d'intégration de données complexes, maîtriser la manipulation programmatique de fichiers Excel peut considérablement améliorer votre productivité. Ce tutoriel vous guidera dans l'utilisation d'Aspose.Cells Java pour ajouter des cartes XML à vos classeurs et les enregistrer au format XLSX, vous permettant ainsi de bénéficier de puissantes capacités de traitement de données.
@@ -139,11 +132,3 @@ Vous maîtrisez désormais les fonctionnalités clés d'Aspose.Cells Java, de l'
 - [Licence d'achat](https://purchase.aspose.com/buy)
 - [Essai gratuit](https://releases.aspose.com/cells/java/)
 - [Informations sur les licences temporaires](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

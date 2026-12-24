@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Festlegen der Schriftfarbe in Excel
 
 ## Einführung
@@ -122,11 +116,3 @@ Absolut! Aspose.Cells ist mit verschiedenen Frameworks kompatibel, einschließli
 Die Dokumentation bietet eine Fülle von Beispielen und Anleitungen. Sie können es sich ansehen [Hier](https://reference.aspose.com/cells/net/).
 ### Was ist, wenn ich Unterstützung brauche?  
 Wenn Sie auf Probleme stoßen, können Sie die [Aspose-Supportforum](https://forum.aspose.com/c/cells/9) um Hilfe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

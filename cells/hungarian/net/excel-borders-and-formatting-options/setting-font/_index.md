@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípus beállítása programozottan az Excelben
 
 ## Bevezetés
@@ -114,11 +108,3 @@ Az Aspose.Cells egy kereskedelmi termék, de ingyenesen kipróbálható egy korl
 Igen! Feltételes formázás segítségével beállíthatja egy teljes sor vagy oszlop formázását egy adott cella értéke alapján.
 ### Hol találok további információt az Aspose.Cells-ről?  
 Bőséges dokumentációt és forrásokat találhat a következő címen: [Aspose.Cells dokumentációs oldal](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

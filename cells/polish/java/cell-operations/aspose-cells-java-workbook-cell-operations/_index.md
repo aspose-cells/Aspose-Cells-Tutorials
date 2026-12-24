@@ -17,12 +17,6 @@ weight: 1
 
 Let's produce final Polish translation.
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj CSV do Excela przy użyciu Aspose.Cells dla Javy
 
 ## Wprowadzenie
@@ -216,11 +210,3 @@ O: Oczywiście. Po wstawieniu surowych danych możesz przypisać formuły, np. `
 **Ostatnia aktualizacja:** 2026-03-09  
 **Testowane z:** Aspose.Cells 25.3 dla Javy  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

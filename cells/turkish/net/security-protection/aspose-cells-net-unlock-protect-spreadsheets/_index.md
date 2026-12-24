@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel Çalışma Sayfalarının Kilidini Açma ve Koruma
 Aspose.Cells for .NET kullanarak sütunların kilidini açmayı, satırları kilitlemeyi ve çalışma sayfalarını korumayı öğrenerek Excel elektronik tablolarınızın tüm potansiyelini ortaya çıkarın. Bu kapsamlı kılavuz, bu özellikleri etkili bir şekilde uygulama konusunda size yol gösterecek ve veri yönetimi görevlerinizde hem esneklik hem de güvenlik sağlayacaktır.
 
@@ -191,11 +184,3 @@ Daha fazla okuma ve kaynak için:
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET ile Excel otomasyonunda ustalaşma yolculuğunuza bugün başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

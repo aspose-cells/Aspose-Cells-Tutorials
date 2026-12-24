@@ -52,10 +52,6 @@ title: 'Excel에서 PPTX로: 편집 가능한 도형을 내보내는 완전한 J
 url: /ko/java/integration-interoperability/excel-to-pptx-complete-java-guide-to-export-editable-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel to pptx: 편집 가능한 도형 내보내기를 위한 완전한 Java 가이드
 
 나중에 텍스트 상자를 편집할 수 있는 기능을 잃지 않고 **excel to pptx** 하는 방법이 궁금하셨나요? 아마 Excel에서 보고서 워크북을 만들고 차트를 몇 개 추가했으며, 이제 팀이 즉시 수정할 수 있는 PowerPoint 프레젠테이션에 그 시각화를 넣어야 할 것입니다. 좋은 소식은? Aspose Cells와 Aspose Slides를 사용해 프로그래밍 방식으로 수행할 수 있으며, 편집 가능한 텍스트 상자를 유지하고 차트 도형을 변환하며 이미지 pptx도 삽입할 수 있습니다.
@@ -219,8 +215,3 @@ public class ExportEditableShapes {
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Add and Access Text Boxes in Excel using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step‑By‑Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

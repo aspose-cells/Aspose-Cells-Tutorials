@@ -23,10 +23,6 @@ title: Excel에서 HTML에 글꼴을 삽입하는 방법 – 완전 가이드
 url: /ko/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Embed Fonts in HTML from Excel – Complete Guide
 
 Excel 워크북에서 생성된 HTML 파일에 **폰트를 삽입하는 방법**이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 개발자들이 내보낸 HTML은 자신의 컴퓨터에서는 정상적으로 보이지만 다른 장치에서는 원본 타이포그래피가 사라지는 문제에 직면합니다. 좋은 소식은? Aspose.Cells를 사용하면 해결 방법이 꽤 간단하며, 폰트를 HTML 출력에 바로 포함시킬 수 있습니다.
@@ -194,8 +190,3 @@ htmlSaveOptions.FontsList = new string[] { "Calibri", "Times New Roman" };
 - **Dynamic HTML generation in ASP.NET Core** – 파일 시스템을 거치지 않고 브라우저에 직접 스트리밍
 
 옵션을 마음대로 실험해 보고, 문제가 생기면 댓글로 알려 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

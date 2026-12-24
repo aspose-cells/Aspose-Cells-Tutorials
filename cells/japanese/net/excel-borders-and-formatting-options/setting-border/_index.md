@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelでプログラム的に境界線を設定する
 
 ## 導入
@@ -157,11 +151,3 @@ Aspose.Cells は、NuGet 経由で、またはサイトから DLL をダウン�
 
 ### 問題が発生した場合、どこでサポートを受けることができますか?  
 ご質問や問題が発生した場合は、Aspose サポート フォーラムにアクセスしてください。 [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Neues Blatt in Excel hinzufügen C#-Tutorial
 
 ## Einführung
@@ -134,11 +128,3 @@ Absolut! Sie können mithilfe der Bibliotheksfunktionen Stile, Formate und sogar
 
 ### Wo finde ich weitere Informationen und Unterstützung?  
 Sie können die [Dokumentation](https://reference.aspose.com/cells/net/) für detaillierte Anleitungen und treten Sie der Community-Unterstützung bei [Forum](https://forum.aspose.com/c/cells/9). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

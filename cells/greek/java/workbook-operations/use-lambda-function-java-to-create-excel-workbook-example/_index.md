@@ -39,10 +39,6 @@ title: Χρήση της λειτουργίας Lambda στη Java για δημ
 url: /el/java/workbook-operations/use-lambda-function-java-to-create-excel-workbook-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση Lambda Function Java για Δημιουργία Παραδείγματος Excel Workbook
 
 Θέλετε να **χρησιμοποιήσετε lambda function java** για να δημιουργήσετε ένα Excel workbook; Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα από ένα πλήρες παράδειγμα με Aspose.Cells που όχι μόνο δημιουργεί το αρχείο, αλλά δείχνει επίσης πώς να **χρησιμοποιήσετε expand function excel**, **χρησιμοποιήσετε reduce function excel**, και **υπολογίσετε array functions excel** σε ένα απλό, εύκολο‑να‑ακολουθήσεις script.
@@ -177,7 +173,6 @@ public class Office365FunctionsDemo {
 
 Παρόλο που δεν είναι αυστηρά βασισμένες σε πίνακες, οι συναρτήσεις COT
 
-
 ## Τι Θα Πρέπει να Μάθετε Στη Σύντομη Μελλοντική
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -185,8 +180,3 @@ public class Office365FunctionsDemo {
 - [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/english/java/calculation-engine/)
 - [Custom SUM Function in Excel using Aspose.Cells Java&#58; Enhance Your Calculations](/cells/english/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
 - [How to Use Aspose.Cells for Excel Slicer Automation in Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

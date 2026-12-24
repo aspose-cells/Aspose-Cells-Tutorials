@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تخصيص مربع نص في مخططات Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -156,12 +149,3 @@ lineformat.DashStyle = Aspose.Cells.Drawing.MsoLineDashStyle.Solid;
 - **منتدى الدعم**: [دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 بتطبيق هذه الخطوات، ستكون على الطريق الصحيح لاستخدام Aspose.Cells for .NET بفعالية لتحسين عروضك البيانية في Excel باستخدام عناصر تحكم مخصصة في مربعات النص. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

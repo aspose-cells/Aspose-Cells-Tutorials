@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Cells Java: Φόρτωση και μετατροπή βιβλίων εργασίας Excel σε PDF
 
 ## Εισαγωγή
@@ -172,11 +165,3 @@ public class ExcelToPDF {
 
 **Ε: Πώς μπορώ να χειριστώ διαφορετικές τοπικές ρυθμίσεις ή μορφές αριθμών κατά τη μετατροπή σε PDF;**
 A: Το Aspose.Cells υποστηρίζει διάφορες τοπικές ρυθμίσεις, τις οποίες μπορείτε να διαμορφώσετε κατά τη διάρκεια της λειτουργίας αποθήκευσης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

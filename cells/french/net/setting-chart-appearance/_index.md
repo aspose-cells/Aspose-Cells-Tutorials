@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paramètre d'apparence du graphique
 
 ## Introduction
@@ -52,11 +46,3 @@ Découvrez comment personnaliser les lignes de graphique dans Excel à l’aide 
 Apprenez à définir des titres et des axes dans des graphiques à l'aide d'Aspose.Cells pour .NET avec ce guide étape par étape, complet avec des exemples de code et des conseils.
 ### [Comment préserver les graphiques – conserver le format des graphiques dans PowerPoint C#](./how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/)
 Apprenez à conserver le format des graphiques dans PowerPoint à l'aide d'Aspose.Slides pour .NET en C# grâce à notre guide étape par étape.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

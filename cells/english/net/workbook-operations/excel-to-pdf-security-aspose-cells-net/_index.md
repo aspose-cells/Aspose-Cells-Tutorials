@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convert Excel to PDF Securely Using Aspose.Cells for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -210,11 +203,3 @@ A5: Visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for ass
 - **Support:** Get help from the Aspose community ([Link](https://forum.aspose.com/c/cells/9))
 
 Embark on your journey to secure document conversion today with Aspose.Cells for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

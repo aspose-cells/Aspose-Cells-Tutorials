@@ -28,10 +28,6 @@ title: Ekspor tabel pivot ke PNG dalam Java – Panduan Pemrograman Lengkap
 url: /id/java/excel-pivot-tables/export-pivot-table-to-png-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor tabel pivot ke PNG di Java – Panduan Pemrograman Lengkap
 
 Pernah perlu **mengekspor tabel pivot** dari sebuah workbook Excel tetapi tidak yakin bagaimana cara mendapatkan file gambar yang bersih? Anda tidak sendirian—banyak pengembang mengalami hal yang sama saat membangun dasbor pelaporan. Kabar baiknya, dengan beberapa baris kode Java Anda dapat mengubah tabel pivot apa pun menjadi **gambar pivot Excel** yang tajam dan disimpan sebagai PNG.  
@@ -260,8 +256,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Automate Excel Pivot Table Styling and Saving with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
 - [Excel Pivot Table Manipulation with Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

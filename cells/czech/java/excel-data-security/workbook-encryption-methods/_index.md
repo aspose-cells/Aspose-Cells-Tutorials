@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metody šifrování sešitů
-
 
 ## Úvod do metod šifrování sešitů
 
@@ -104,11 +97,3 @@ Ne, dešifrování zašifrovaného sešitu bez správného hesla není možné, 
 ### Podporuje Aspose.Cells pro Javu šifrování pro jiné formáty souborů?
 
 Aspose.Cells pro Javu se primárně zaměřuje na sešity aplikace Excel, ale může nabízet podporu šifrování i pro jiné formáty souborů. Další podrobnosti naleznete v dokumentaci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

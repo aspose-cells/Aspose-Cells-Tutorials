@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recorte de filas y columnas en blanco iniciales al exportar
 
 ## Introducción
@@ -89,11 +83,3 @@ Puede exportar a varios formatos, incluidos CSV, XLSX, PDF y más.
 Puede explorar varios tutoriales y documentación en el [Sitio de documentación de Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### ¿Qué debo hacer si tengo problemas con Aspose.Cells?
 Puede buscar apoyo y asesoramiento en el [Foro de Aspose](https://forum.aspose.com/c/cells/9) para obtener ayuda de la comunidad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

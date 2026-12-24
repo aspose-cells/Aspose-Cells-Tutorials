@@ -50,10 +50,6 @@ title: Python으로 Excel 워크북을 만들고 날짜를 포맷하는 방법
 url: /ko/python/formatting/how-to-create-excel-workbook-in-python-and-format-dates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 Excel 워크북을 만들고 날짜를 포맷하는 방법
 
 날짜를 기준으로 시각적 표시를 적용해야 한다면, 이 가이드에서 **Excel 워크북을 Python**으로 **생성**하고 정확한 단계를 보여줍니다. Excel 셀에 날짜를 삽입하고, 해당 셀을 `mm/dd/yyyy` 형식으로 포맷하며, 날짜에 따라 셀에 색을 입히고, 마지막으로 **워크북을 XLSX로 저장**하는 방법을 확인할 수 있습니다.
@@ -230,8 +226,3 @@ def apply_yesterday_highlight(worksheet, address_range):
 - [Aspose.Cells로 Python Excel 워크북 만들기](/cells/english/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
 - [Aspose.Cells와 함께하는 Python Excel 워크북 만들기 – 단계별 가이드](/cells/english/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
 - [Aspose.Cells 완전 가이드로 Python Excel 워크북 만들기](/cells/english/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

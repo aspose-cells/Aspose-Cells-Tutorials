@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la manipulation des fichiers Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -133,11 +126,3 @@ A : Optimisez l’utilisation de la mémoire en gérant soigneusement les objet
 - **Achat et licence**: [Acheter Aspose.Cells](https://purchase.aspose.com/buy)
 - **Essai gratuit et licence temporaire**: Explorez les fonctionnalités avant de vous engager avec une licence temporaire.
 - **Soutien**: Pour toute question, visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

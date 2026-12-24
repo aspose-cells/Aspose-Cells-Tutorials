@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 셀 범위를 이미지로 내보내기
 
 ## 소개
@@ -114,11 +108,3 @@ Aspose.Cells는 상당히 강력하지만, 범위가 너무 크면 성능에 영
 물론입니다! 이 코드를 대규모 애플리케이션이나 스크립트에 통합하여 Excel 작업을 자동화할 수 있습니다.
 ### 추가 지원은 어디서 받을 수 있나요?
 추가 지원이 필요하면 다음을 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

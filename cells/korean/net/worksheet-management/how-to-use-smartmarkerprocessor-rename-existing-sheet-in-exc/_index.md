@@ -47,10 +47,6 @@ title: SmartMarkerProcessor 사용 방법 – Excel에서 기존 시트 이름 �
 url: /ko/net/worksheet-management/how-to-use-smartmarkerprocessor-rename-existing-sheet-in-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartMarkerProcessor 사용 방법 – Excel에서 기존 시트 이름 바꾸기
 
 데이터를 채우는 중에 **SmartMarkerProcessor**를 사용해 기존 시트 이름을 바꾸는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 템플릿에 이미 “Detail” 워크시트가 존재하는데 SmartMarker 엔진이 같은 이름의 시트를 또 만들려고 할 때 많은 개발자가 난관에 봉착합니다. 좋은 소식은? 몇 줄의 코드만으로 **Excel 시트 이름 바꾸기 자동화**를 워크플로를 깨뜨리지 않고 구현할 수 있다는 것입니다.
@@ -292,8 +288,3 @@ Worksheets after processing:
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Change Excel Sheet IDs in .NET Using Aspose.Cells&#58; A Comprehensive Guide](/cells/english/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
 - [How to Use Aspose.Cells for .NET to Group Rows and Columns in Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

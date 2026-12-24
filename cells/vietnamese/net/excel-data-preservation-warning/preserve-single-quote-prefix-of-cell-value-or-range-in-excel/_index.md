@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Giữ nguyên tiền tố dấu nháy đơn của giá trị ô hoặc phạm vi trong Excel
 
 ## Giới thiệu
@@ -205,11 +199,3 @@ Bạn có thể ghé thăm [diễn đàn hỗ trợ](https://forum.aspose.com/c/
 
 ### Tôi có thể dùng thử Aspose.Cells mà không cần mua không?  
 Chắc chắn rồi! Bạn có thể truy cập bản dùng thử miễn phí [đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

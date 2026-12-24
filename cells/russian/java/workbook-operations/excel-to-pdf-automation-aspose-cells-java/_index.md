@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Автоматизация преобразования Excel в PDF с помощью Aspose.Cells Java
 
 ## Введение
@@ -165,11 +158,3 @@ The `save` Метод преобразует и сохраняет ваш фай
 - **Форум поддержки:** [Сообщество поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Возьмите под контроль свои данные Excel сегодня с помощью Aspose.Cells Java и насладитесь мощью автоматизации!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

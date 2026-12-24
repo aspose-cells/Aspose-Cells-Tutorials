@@ -56,10 +56,6 @@ title: Appliquer des couleurs de lignes alternées dans Excel avec C# – Guide 
 url: /fr/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Appliquer des couleurs de lignes alternées dans Excel avec C# – Guide complet
 
 Vous avez déjà eu besoin d'**appliquer des couleurs de lignes alternées** lors de l'exportation d'un `DataTable` C# vers Excel ? Vous n'êtes pas le seul — les développeurs demandent constamment comment rendre ces feuilles de calcul soignées sans devoir les modifier manuellement dans Excel par la suite. Bonne nouvelle ? Vous pouvez le faire de façon programmatique en quelques lignes de code seulement.
@@ -301,8 +297,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment importer DataTable dans Excel avec Aspose.Cells pour .NET (Guide étape par étape)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Appliquer des couleurs et arrière‑plans dans Excel avec Aspose.Cells pour .NET](/cells/english/net/formatting/colors-and-background/)
 - [Automatiser les couleurs de thème Excel avec Aspose.Cells .NET pour un formatage efficace](/cells/english/net/formatting/automate-excel-theme-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

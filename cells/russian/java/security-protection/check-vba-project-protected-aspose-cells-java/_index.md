@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как проверить, защищен ли проект VBA в Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -150,11 +143,3 @@ A5: Внимательно следите за использованием ре
 - **Бесплатная пробная версия**: Попробуйте функции с помощью бесплатной пробной версии [здесь](https://releases.aspose.com/cells/java/).
 - **Временная лицензия**: Запросить временную лицензию через [эта ссылка](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Нужна помощь? Обратитесь через [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

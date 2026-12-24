@@ -50,10 +50,6 @@ title: Converti Excel in XPS con C# – Guida completa passo passo
 url: /it/net/xps-and-pdf-operations/convert-excel-to-xps-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti Excel in XPS con C# – Guida Completa Passo‑Passo
 
 Hai mai dovuto **convertire Excel in XPS con C#** ma non sapevi da dove cominciare? Non sei solo. Che tu stia costruendo un motore di reporting, archiviando fogli di calcolo per conformità, o semplicemente voglia uno snapshot stampabile, trasformare un `.xlsx` in un file `.xps` è un trucco molto utile.
@@ -210,7 +206,6 @@ Tutti questi argomenti si basano sugli stessi concetti fondamentali trattati qui
 
 *Buon coding! Se incontri difficoltà, lascia un commento qui sotto o consulta la documentazione di Aspose.Cells per approfondimenti.*
 
-
 ## Cosa Dovresti Imparare Dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API e a esplorare approcci alternativi nei tuoi progetti.
@@ -218,8 +213,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [How to Convert Excel Sheets to XPS Format Using Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
 - [Convert Excel to XPS Format Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
 - [Convert Excel to XPS Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

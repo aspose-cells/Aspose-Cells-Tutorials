@@ -67,10 +67,6 @@ title: जावा में एक्सेल फ़ाइल बनाएं
 url: /hi/java/workbook-operations/generate-excel-file-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel फ़ाइल जावा उत्पन्न करें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आप कभी सोचते रहे हैं कि **generate Excel file Java** को बिना लो‑लेवल POI API के झंझट के कैसे बनाया जाए? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब उन्हें एक Excel वर्कबुक बनानी होती है, नई फ़ंक्शन लागू करनी होती है, और उसे *.xlsx* के रूप में एक ही साफ़ प्रवाह में निर्यात करना होता है।  
@@ -256,8 +252,3 @@ public class NewFunctionsDemo {
 - [Aspose.Cells for Java का उपयोग करके Excel वर्कबुक को SVG के रूप में कैसे बनाएं और सहेजें](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Aspose.Cells Java का उपयोग करके Excel को HTML में कैसे बनाएं और निर्यात करें | वर्कबुक ऑपरेशन्स गाइड](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Aspose.Cells के साथ Excel फ़ाइल जावा सहेजें – वर्कबुक ऑटोमेशन में महारत](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

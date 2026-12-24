@@ -21,10 +21,6 @@ title: 在 C# 中建立新工作簿 – 載入使用日本曆的 Excel
 url: /zh-hant/net/loading-and-saving-excel-files-with-options/create-new-workbook-in-c-load-excel-with-japanese-calendar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立新工作簿 – 載入使用日本曆法的 Excel
 
 有沒有曾經需要在 C# 中 **create new workbook**，卻不確定如何讓 Excel 尊重日本曆法？你並不孤單。在許多企業情境下，你會收到以日本年號系統儲存日期的試算表，而正確擷取這些日期感覺就像在解碼祕密語言。
@@ -228,8 +224,3 @@ Japanese date in A1 → 2021-05-12
 歡迎自行實驗——將 `CalendarType.Japanese` 換成 `CalendarType.Hijri` 或 `CalendarType.Gregorian`，即可看到相同程式碼自動適應。如果遇到任何問題，請在下方留言或查閱 Aspose.Cells 文件以取得更深入的 API 資訊。
 
 祝開發順利，盡情將那些神祕的日本年號日期轉換為乾淨的 .NET `DateTime` 值！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

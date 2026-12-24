@@ -33,10 +33,6 @@ title: Как вычислить котангенс в Excel с помощью C
 url: /ru/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вычислить котангенс в Excel с помощью C# – Полное руководство
 
 Когда‑то задумывались **как вычислить котангенс** внутри листа Excel из кода C#? Вы не одиноки — разработчики, создающие инструменты отчётности или научные калькуляторы, постоянно сталкиваются с этой проблемой. В этом руководстве мы пройдём через практический пример, который не только показывает вычисление котангенса, но и демонстрирует, как **создать книгу Excel**, **задать формулу ячейки**, **записать формулу массива**, а затем **получить значение ячейки** — всё с помощью Aspose.Cells.
@@ -179,17 +175,10 @@ Cotangent of π/4: 1
 
 ---
 
-
 ## Что изучать дальше?
-
 
 В следующих руководствах рассматриваются тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы вы могли освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
 
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [How to Adjust Excel Cell Size in Pixels Using Aspose.Cells for .NET](/cells/english/net/cell-operations/adjust-cell-size-pixels-aspose-cells-dotnet/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

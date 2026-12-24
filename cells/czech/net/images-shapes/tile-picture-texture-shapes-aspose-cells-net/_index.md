@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dlaždicově rozložit obrázek jako texturu uvnitř tvarů pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -150,11 +143,3 @@ tomto tutoriálu jsme se podívali na to, jak pomocí Aspose.Cells for .NET vytv
 - **Licence k zakoupení:** [Koupit Aspose.Cells](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze a dočasná licence:** [Vyzkoušejte zdarma nebo získejte dočasnou licenci](https://releases.aspose.com/cells/net/)
 - **Fórum podpory:** [Podpora komunity Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

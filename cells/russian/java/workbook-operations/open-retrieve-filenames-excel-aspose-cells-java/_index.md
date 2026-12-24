@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как открыть и извлечь имена файлов из файлов XLSX с помощью Aspose.Cells в Java
 ## Введение
 Обработка файлов Microsoft Excel в приложениях Java может быть сложной, особенно при работе со сложными форматами, такими как XLSX. В этом руководстве представлена мощная библиотека Aspose.Cells для Java, которая поможет вам открыть файл Excel 2007 (XLSX) и получить его имя.
@@ -133,11 +126,3 @@ String fileName = workbook4.getFileName();
 - [Бесплатная пробная версия](https://releases.aspose.com/cells/java/)
 - [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

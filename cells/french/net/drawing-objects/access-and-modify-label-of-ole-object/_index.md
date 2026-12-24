@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifier les étiquettes des objets Ole dans Excel à l'aide d'Aspose.Cells
 
 Cet exemple montre comment accéder et modifier l'étiquette d'un objet Ole dans un fichier Excel à l'aide de la bibliothèque Aspose.Cells pour .NET. En suivant les extraits de code fournis, les développeurs peuvent facilement manipuler les objets Ole, mettre à jour leurs étiquettes et enregistrer efficacement les modifications. Cette fonctionnalité est essentielle pour optimiser dynamiquement les fichiers Excel dans les applications.
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/access-and-modify-label-of-ole-object" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instructions d'installation
 1. Installer Aspose.Cells pour .NET : utilisez le gestionnaire de packages NuGet pour installer la bibliothèque Aspose.Cells dans votre projet.
    ```
@@ -40,11 +29,3 @@ Pour un essai gratuit, visitez [Essai gratuit d'Aspose](https://releases.aspose.
 Pour acheter une licence, rendez-vous sur [Page d'achat d'Aspose](https://purchase.aspose.com/buy).  
 Pour une documentation complète, visitez [Documentation d'Aspose.Cells pour .NET](https://docs.aspose.com/cells/net/).  
 Pour explorer la référence complète de l'API, consultez [Référence de l'API Aspose.Cells pour .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

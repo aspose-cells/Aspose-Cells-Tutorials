@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menambahkan Referensi dalam Proyek VBA Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -142,11 +135,3 @@ Dalam tutorial ini, Anda telah mempelajari cara menambahkan referensi terdaftar 
 - Ingyenes próbaverzió: [Mulai Uji Coba Gratis](https://releases.aspose.com/cells/net/)
 - Ideiglenes engedély: [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - Támogatási fórum: [Komunitas Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

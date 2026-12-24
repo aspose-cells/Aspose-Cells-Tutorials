@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 在 Excel 中选择单元格区域
 
 ## 介绍
@@ -148,11 +141,3 @@ Aspose.Cells 与各种 Java 框架无缝集成，使其能够适应涉及 Web �
 - **支持论坛：** [Aspose.Cells 支持](https://forum.aspose.com/c/cells/9)
 
 使用 Aspose.Cells for Java 掌握 Excel 操作并释放数据驱动应用程序的全部潜力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

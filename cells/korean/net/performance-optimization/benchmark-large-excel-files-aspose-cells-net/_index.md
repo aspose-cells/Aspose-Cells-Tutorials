@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 대용량 Excel 파일 로딩 벤치마킹
 
 ## 소개
@@ -192,12 +185,3 @@ Aspose.Cells의 추가 기능을 살펴보고 데이터 처리 기능을 더욱 
 - **지원 포럼:** [Aspose 지원 방문](https://forum.aspose.com/c/cells/9)
 
 이제 Aspose.Cells for .NET을 사용하여 대용량 Excel 파일을 벤치마킹하는 방법을 알았으니, 한번 시도해 보고 데이터 처리 작업을 어떻게 간소화할 수 있는지 살펴보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

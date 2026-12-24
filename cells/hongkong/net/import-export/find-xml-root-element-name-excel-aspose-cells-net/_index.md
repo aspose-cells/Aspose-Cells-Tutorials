@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 在 Excel 中尋找 XML 對應的根元素名稱
 
 在當今數據驅動的世界中，有效地管理和處理電子表格數據至關重要。通常，您需要使用 Excel 檔案中的 XML 映射 - 可能將它們整合到其他系統中或只是分析它們的結構。了解如何從這些 XML 映射中提取特定細節（例如根元素名稱）可以節省時間並增強資料處理工作流程。本指南將引導您使用 Aspose.Cells for .NET 在 Excel 檔案中尋找 XML 對應的根元素名稱，這是一個簡化複雜電子表格任務的強大工具。
@@ -170,11 +163,3 @@ Console.WriteLine("Root Element Name Of Xml Map: " + xmlMap.RootElementName);
 - **支援**：如需幫助，請訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 今天在您的專案中實施此解決方案，以使用 Aspose.Cells for .NET 解鎖強大的 Excel 檔案管理功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

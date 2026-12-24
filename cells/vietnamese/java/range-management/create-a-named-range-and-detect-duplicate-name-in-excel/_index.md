@@ -33,10 +33,6 @@ title: Tạo phạm vi có tên và phát hiện tên trùng lặp trong Excel
 url: /vi/java/range-management/create-a-named-range-and-detect-duplicate-name-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo một phạm vi có tên và phát hiện tên trùng lặp trong Excel
 
 Nếu bạn cần **create a named range** trong một workbook Excel và muốn tránh xung đột tên, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác bằng Aspose.Cells for Java. Bạn sẽ học cách **add named range**, **create Excel table**, **set table name**, và **detect duplicate name** lỗi trong một ví dụ duy nhất, tự chứa.
@@ -218,8 +214,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 - [Create Style Named Range Excel Aspose Cells Java](/cells/hindi/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Create Style Named Range Excel Aspose Cells Java](/cells/german/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Create Style Named Range Excel Aspose Cells Java](/cells/french/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

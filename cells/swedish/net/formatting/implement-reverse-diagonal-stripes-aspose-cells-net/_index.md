@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man applicerar omvända diagonala ränder i Excel med hjälp av Aspose.Cells för .NET
 
 ## Introduktion
@@ -164,11 +157,3 @@ Genom att följa den här guiden har du lärt dig hur du använder Aspose.Cells 
 - **Gratis provperiod**: [Skaffa en gratis provversion](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens**: [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**Gå med i [Aspose-forum](https://forum.aspose.com/c/cells/9) för hjälp och diskussioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

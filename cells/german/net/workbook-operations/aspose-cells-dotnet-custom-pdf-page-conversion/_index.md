@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Benutzerdefinierte PDF-Seitenkonvertierung mit Aspose.Cells für .NET meistern
 
 Willkommen zu diesem umfassenden Leitfaden zur Verwendung von Aspose.Cells für .NET zur Ausführung benutzerdefinierter Rückrufe für die PDF-Seitenkonvertierung. Perfekt für alle, die Präzision bei der Konvertierung von Excel-Dokumenten in PDFs benötigen – insbesondere beim selektiven Ein- oder Ausschließen von Seiten – ermöglicht Ihnen dieses Tutorial, bestimmte Seiten einer Excel-Arbeitsmappe mithilfe der leistungsstarken Funktionen von Aspose.Cells in eine PDF-Datei zu konvertieren.
@@ -157,12 +150,3 @@ Experimentieren Sie mit weiteren Funktionen wie dem Diagrammexport oder der Form
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Bereit, Ihre neuen Fähigkeiten anzuwenden? Beginnen Sie mit der Implementierung dieses Leitfadens in Ihrem nächsten Projekt und entdecken Sie das volle Potenzial von Aspose.Cells für .NET. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

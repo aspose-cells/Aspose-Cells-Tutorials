@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man justerar Excel-cellstorlek i pixlar med hjälp av Aspose.Cells för .NET
 
 Välkommen till den här omfattande guiden om hur du justerar cellstorleken i pixlar med Aspose.Cells för .NET. Fullända din kalkylarkslayout för presentationer eller rapporter genom att bemästra dynamisk storleksändring.
@@ -147,11 +140,3 @@ A: Även om Aspose.Cells hanterar stora texter effektivt, kan extremt långa str
 - [Gratis provperiod](https://releases.aspose.com/cells/net/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

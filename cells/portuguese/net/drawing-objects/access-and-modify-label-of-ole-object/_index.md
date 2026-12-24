@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modificar rótulos de objetos Ole no Excel usando Aspose.Cells
 
 Este exemplo demonstra como acessar e modificar o rótulo de um objeto Ole em um arquivo Excel usando a biblioteca Aspose.Cells para .NET. Seguindo os trechos de código fornecidos, os desenvolvedores podem manipular objetos Ole facilmente, atualizar seus rótulos e salvar alterações com eficiência. Esse recurso é essencial para aprimorar arquivos Excel dinamicamente em aplicativos.
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/access-and-modify-label-of-ole-object" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instruções de instalação
 1. Instalar o Aspose.Cells para .NET: use o Gerenciador de Pacotes NuGet para instalar a biblioteca Aspose.Cells no seu projeto.
    ```
@@ -40,11 +29,3 @@ Para um teste gratuito, visite [Teste gratuito do Aspose](https://releases.aspos
 Para adquirir uma licença, acesse [Página de compra da Aspose](https://purchase.aspose.com/buy).  
 Para documentação completa, visite [Documentação do Aspose.Cells para .NET](https://docs.aspose.com/cells/net/).  
 Para explorar a referência completa da API, confira [Referência da API Aspose.Cells para .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

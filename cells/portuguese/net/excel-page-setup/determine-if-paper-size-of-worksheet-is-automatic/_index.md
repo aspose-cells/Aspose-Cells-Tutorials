@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Determinar se o tamanho do papel da planilha é automático
 
 ## Introdução
@@ -119,11 +113,3 @@ Conforme demonstrado no guia, você pode conferir o `IsAutomaticPaperSize` propr
 
 ### Onde posso encontrar mais informações sobre o Aspose.Cells?
 Você pode encontrar documentação e tutoriais abrangentes [aqui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Excel munkafüzet létrehozása Pythonban az Aspose.Cells segítségével
 url: /hu/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása Pythonban az Aspose.Cells segítségével
 
 Gondolkodtál már azon, hogyan **create Excel workbook python** stílusban lehet létrehozni anélkül, hogy COM objektumokkal küzdenél vagy CSV trükkökkel babrálnál? Nem vagy egyedül. Sok adatintenzív projektben szükség van egy tiszta, programozott módra, hogy felhozzunk egy táblázatot, sorokban számokat tegyünk bele, és hagyjuk, hogy az Excel végezze a nehéz munkát – például egyetlen képlettel összegezze az oszlopokat.
@@ -203,8 +199,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Excel munkafüzet létrehozása diagramokkal az Aspose.Cells .NET használatával | Lépésről‑lépésre útmutató](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Excel munkafüzet létrehozása kördiagrammal az Aspose.Cells .NET – Átfogó útmutató](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
 - [Hogyan hozhatunk létre és egyesíthetünk Excel munkafüzeteket az Aspose.Cells for Java használatával | Teljes útmutató](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

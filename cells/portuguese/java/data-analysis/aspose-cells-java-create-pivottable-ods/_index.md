@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar e salvar uma tabela dinâmica usando Aspose.Cells Java no formato ODS
 ## Ferramentas de análise de dados
 No mundo acelerado da análise de dados, ter ferramentas robustas para gerenciar e interpretar vastos conjuntos de dados é crucial. Seja trabalhando em relatórios financeiros ou analisando tendências de marketing, criar Tabelas Dinâmicas perspicazes pode transformar dados brutos em insights práticos. Este tutorial guiará você pelo uso do Aspose.Cells para Java — uma biblioteca poderosa que simplifica a automação do Excel em aplicativos Java — para criar e salvar uma Tabela Dinâmica como um arquivo ODS.
@@ -155,11 +148,3 @@ Agora você domina a criação e o salvamento de uma Tabela Dinâmica usando o A
 - [Acesso de teste gratuito](https://releases.aspose.com/cells/java/)
 - [Solicitação de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

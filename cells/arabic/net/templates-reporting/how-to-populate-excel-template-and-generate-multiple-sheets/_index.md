@@ -49,10 +49,6 @@ title: كيفية تعبئة قالب Excel وإنشاء عدة أوراق با�
 url: /ar/net/templates-reporting/how-to-populate-excel-template-and-generate-multiple-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعبئة قالب Excel وإنشاء أوراق متعددة باستخدام Aspose.Cells
 
 إذا كنت بحاجة إلى **populate Excel template** مع بيانات ديناميكية، يوضح لك هذا الدليل حلاً كاملاً وجاهزًا للتنفيذ. باستخدام محرك Smart Marker في Aspose.Cells يمكنك **generate multiple sheets**، حفظ **Aspose workbook**، وإنتاج تقرير **master‑detail** كامل دون نسخ يدوي أو ماكرو VBA.
@@ -283,8 +279,3 @@ class SmartMarkerDetailSheetDemo
 - [إنشاء تقرير master detail في C# – تعبئة قالب Excel باستخدام SmartMarker](/cells/english/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
 - [كيفية إنشاء Excel من قالب باستخدام C# و Aspose.Cells](/cells/english/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
 - [Aspose Cells Smart Markers – تعبئة قالب Excel](/cells/english/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

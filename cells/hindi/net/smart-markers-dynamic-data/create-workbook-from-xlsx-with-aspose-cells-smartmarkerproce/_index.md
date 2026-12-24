@@ -43,10 +43,6 @@ title: Aspose.Cells SmartMarkerProcessor के साथ XLSX से वर्�
 url: /hi/net/smart-markers-dynamic-data/create-workbook-from-xlsx-with-aspose-cells-smartmarkerproce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells SmartMarkerProcessor के साथ XLSX से वर्कबुक बनाएं
 
 क्या आपको कभी **create workbook from XLSX** करनी पड़ी है लेकिन आप नहीं जानते थे कि कौन सा API कॉल शुरू करें? आप अकेले नहीं हैं—अधिकांश डेवलपर्स इस बाधा का सामना करते हैं जब वे एक साधारण फ़ाइल पढ़ने से पूर्ण‑टेम्प्लेट इंजन की ओर बढ़ते हैं।  
@@ -213,8 +209,3 @@ namespace WorkbookFromXlsxDemo
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

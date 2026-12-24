@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การบันทึกตารางสรุปข้อมูลในรูปแบบ ODS ด้วยโปรแกรมใน .NET
 
 ## การแนะนำ
@@ -133,11 +127,3 @@ Aspose.Cells เป็นไลบรารีที่ซับซ้อนท�
 คุณสามารถค้นหาความช่วยเหลือได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
 ### มีใบอนุญาตชั่วคราวให้ใช้หรือไม่?
 ใช่ คุณสามารถสมัครใบอนุญาตชั่วคราวผ่านทางเว็บไซต์ Aspose ได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

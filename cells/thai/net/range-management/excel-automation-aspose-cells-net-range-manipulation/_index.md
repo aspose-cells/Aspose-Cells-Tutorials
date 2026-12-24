@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการช่วงข้อมูลใน Excel ด้วย Aspose.Cells .NET
 ## การแนะนำ
 ใช้ประโยชน์จากพลังของโปรแกรม Microsoft Excel ในแอปพลิเคชัน .NET ของคุณโดยใช้ Aspose.Cells สำหรับ .NET ซึ่งเป็นไลบรารีที่มีประสิทธิภาพซึ่งออกแบบมาเพื่อเพิ่มประสิทธิภาพการทำงานของ Excel ที่ซับซ้อน ไม่ว่าคุณจะกำลังดำเนินการประมวลผลข้อมูลอัตโนมัติหรือสร้างเครื่องมือสร้างรายงานแบบไดนามิก การทำความเข้าใจวิธีการจัดการช่วงของ Excel ถือเป็นสิ่งสำคัญ
@@ -149,11 +142,3 @@ Console.WriteLine("Entire Row: " + rng.EntireRow.Address);
 - **สั่งซื้อและทดลองใช้งานฟรี**- [ซื้อและทดลองใช้ Aspose.Cells](https://purchase.aspose.com/buy)
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

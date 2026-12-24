@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ορισμός χρώματος καρτέλας φύλλου εργασίας Excel χρησιμοποιώντας το Aspose.Cells για Java: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -164,12 +157,3 @@ workbook.save(outDir + "worksheettabcolor.xls");
 - [Δωρεάν δοκιμή και προσωρινή άδεια χρήσης](https://releases.aspose.com/cells/java/)
 
 Εξερευνήστε αυτούς τους πόρους για να εμβαθύνετε την κατανόησή σας και να επεκτείνετε τις δυνατότητες χειρισμού αρχείων Excel με το Aspose.Cells για Java. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

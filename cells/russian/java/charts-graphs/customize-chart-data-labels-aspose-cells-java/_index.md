@@ -71,10 +71,6 @@ url: /ru/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение настройки диаграмм в Java с Aspose.Cells: изменение формы меток данных
 
 ## Введение
@@ -231,8 +227,6 @@ A: Итеративно пройдитесь по `ws.getCharts()` и приме
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
 
-
-
 ```java
 Workbook wb = new Workbook("YOUR_DATA_DIRECTORY/sampleSetShapeTypeOfDataLabelsOfChart.xlsx");
 ```
@@ -253,11 +247,3 @@ wb.save("YOUR_OUTPUT_DIRECTORY/outputSetShapeTypeOfDataLabelsOfChart.xlsx");
 - [Изменить метки данных диаграммы Excel с помощью Aspose.Cells Java](/cells/java/charts-graphs/modify-excel-chart-data-labels-aspose-cells-java/)
 - [Как изменить размер меток в диаграммах Excel с Aspose.Cells для Java](/cells/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/)
 - [Добавить метки к диаграммам Excel с Aspose Cells для Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

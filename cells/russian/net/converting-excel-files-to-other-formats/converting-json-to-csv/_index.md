@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Программное преобразование JSON в CSV в .NET
 
 ## Введение
@@ -112,11 +106,3 @@ Console.WriteLine("ConvertJsonToCsv executed successfully.");
 Конечно! Aspose.Cells поддерживает широкий спектр форматов, включая Excel (XLS, XLSX), PDF, HTML и многие другие.
 ### Как можно попробовать Aspose.Cells бесплатно?
 Ты можешь [скачать бесплатную пробную версию здесь](https://releases.aspose.com/) чтобы протестировать все функции перед покупкой.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

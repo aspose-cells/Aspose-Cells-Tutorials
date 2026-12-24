@@ -43,10 +43,6 @@ title: Vytvořte Excel programově v Javě – krok za krokem průvodce
 url: /cs/java/spreadsheet-automation/create-excel-programmatically-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excelu programově v Javě – Kompletní průvodce
 
 Už jste někdy potřebovali **vytvořit Excel programově**, ale nevěděli, kde začít? Z mé zkušenosti je největší překážkou zjistit, jak *zapsat číselnou hodnotu* s přesnou přesností, kterou potřebujete, a zároveň **uložit sešit Excel** bez problémů.  
@@ -217,17 +213,10 @@ Každé z těchto témat staví na základech, které jsme zde vytvořili, takž
 
 **Gratulujeme!** Právě jste zvládli základní kroky k **vytvoření Excelu programově** v Javě, od vložení číselné hodnoty po kontrolu přesnosti číslic a nakonec **uložení Excel souboru**. Pořiďte si další experimenty s API – svět automatizace tabulek na vás čeká. Šťastné programování!
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create Excel File Java and Style It with Aspose.Cells](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

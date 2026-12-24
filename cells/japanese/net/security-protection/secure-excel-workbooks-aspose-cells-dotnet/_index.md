@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET で Excel ブックを保護する方法: 包括的なガイド
 Aspose.Cells for .NET を使えば、共有 Excel ブックを簡単に保護できます。このガイドでは、ブックの保護と保護解除、プロパティの管理、パフォーマンスの最適化の方法を学びます。
 
@@ -148,11 +141,3 @@ wb.Save(outputDir + "/WorkbookProperties.xlsx");
 - **ダウンロード：** Aspose.Cells for .NET の最新リリースにアクセスします [ここ](https://releases。aspose.com/cells/net/).
 - **ライセンスを購入:** フルライセンスを購入すると、すべての機能を制限なく利用できるようになります。
 - **無料トライアル:** Aspose.Cells の機能を評価するには、無料トライアルから始めてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -76,10 +76,6 @@ title: Cách Lưu Sheet Excel Thành Hình Ảnh – Hướng Dẫn Toàn Diện
 url: /vi/net/image-and-chart-operations/how-to-save-excel-sheet-as-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu Bảng Excel thành Hình Ảnh – Hướng Dẫn C# Đầy Đủ
 
 Nếu bạn từng thắc mắc **cách lưu bảng excel thành hình ảnh**, bạn đang ở đúng nơi. Dù bạn cần một ảnh chụp nhanh cho báo cáo hay muốn nhúng biểu đồ vào trang web, việc chuyển một bảng Excel thành PNG thực sự dễ dàng với thư viện phù hợp. Trong hướng dẫn này, chúng ta sẽ cũng đề cập tới **xuất pivot table thành hình ảnh**, **lưu workbook thành png**, và thậm chí **chuyển đổi phạm vi excel thành hình ảnh** cho những trường hợp đặc biệt.
@@ -293,8 +289,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách Tạo Biểu Đồ Excel với Đường Xu hướng và Xuất ra Hình ảnh bằng Aspose.Cells cho Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Xuất Workbook Excel thành Ảnh bằng Aspose.Cells cho Java: Hướng Dẫn Từng Bước](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Xuất Workbook Excel thành Ảnh bằng Aspose Cells cho Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

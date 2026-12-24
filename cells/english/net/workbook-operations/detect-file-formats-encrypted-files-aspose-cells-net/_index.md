@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Detect File Formats of Encrypted Excel Files Using Aspose.Cells for .NET
 ## Introduction
 In today's data-driven world, securely handling encrypted files is a common challenge faced by developers and IT professionals. Whether ensuring sensitive information remains confidential or verifying the format of an encrypted document for compatibility with other software, these tasks can be complex. Aspose.Cells for .NET simplifies these processes.
@@ -151,11 +144,3 @@ We've explored how to detect the format of encrypted Excel files using Aspose.Ce
 - [Free Trial](https://releases.aspose.com/cells/net/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az Excel adat- és képletkeresések automatizálása az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -168,11 +161,3 @@ Próbáld ki ezeket a technikákat még ma, és tapasztald meg első kézből az
 - **Ingyenes próbaverzió:** Próbálja ki az Aspose.Cells ingyenes próbaverzióját a következő címen: [Aspose kiadások](https://releases.aspose.com/cells/net/).
 - **Ideiglenes engedély:** Ideiglenes hozzáférés beszerzése értékeléshez a következőn keresztül: [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Támogatás:** Csatlakozzon a gyakori problémákról és megoldásaikról szóló beszélgetéshez [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

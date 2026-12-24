@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Heben Sie den Schutz des passwortgeschützten Arbeitsblatts mit Aspose.Cells auf
 
 ## Einführung
@@ -93,11 +87,3 @@ Das Aufheben des Schutzes Ihres Arbeitsblatts mit Ihrem eigenen Kennwort ist abs
 Sie können die komplette [Dokumentation hier](https://reference.aspose.com/cells/net/).
 ### Wie kann ich Aspose.Cells kaufen?
 Sie können Aspose.Cells direkt kaufen bei [diesen Kauflink](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

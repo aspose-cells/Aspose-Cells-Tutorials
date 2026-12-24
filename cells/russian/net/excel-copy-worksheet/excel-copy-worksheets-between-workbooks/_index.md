@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Копирование рабочих листов между рабочими книгами
 
 ## Введение
@@ -39,7 +33,6 @@ using Aspose.Cells;
 ```
 
 Эта простая строка кода импортирует библиотеку Aspose.Cells, которая является вашим шлюзом ко всему волшебству Excel, над которым мы собираемся работать.
-
 
 Теперь, когда вы все настроили, давайте рассмотрим процесс копирования листов между книгами Excel. Каждый шаг разбит на части для простоты понимания. Поэтому, даже если вы новичок в Aspose.Cells, вы сможете разобраться.
 
@@ -127,11 +120,3 @@ excelWorkbook1.Save(dataDir + "CopyWorksheetsBetweenWorkbooks_out.xls");
 ### Как скопировать рабочий лист в определенное место новой рабочей книги?
 
 Вы можете указать индекс, куда следует поместить скопированный рабочий лист, используя `Worksheets.AddCopy` метод, позволяющий лучше контролировать направление перемещения листа.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

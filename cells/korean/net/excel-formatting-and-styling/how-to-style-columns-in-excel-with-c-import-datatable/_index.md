@@ -23,10 +23,6 @@ title: C#를 사용하여 Excel에서 열 스타일 지정하기 – DataTable �
 url: /ko/net/excel-formatting-and-styling/how-to-style-columns-in-excel-with-c-import-datatable/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#로 Excel에서 열 스타일 지정하기 – DataTable 가져오기
 
 Ever wondered **how to style columns** in an Excel worksheet while pulling data straight from a `DataTable`? You're not the only one. Many developers hit a wall when they need a quick splash of color—maybe red for the first column, blue for the second—without manually fiddling with each cell after the import.  
@@ -277,8 +273,3 @@ class Program
 - **conditional formatting**을 사용해 값을 동적으로 강조하세요(“color second column excel”과 연관).  
 - 단일 `DataTable` 세트에서 여러 워크시트를 내보내세요(월간 대시보드에 적합).  
 - **CSV → DataTable** 변환과 결합해 엔드‑투‑
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

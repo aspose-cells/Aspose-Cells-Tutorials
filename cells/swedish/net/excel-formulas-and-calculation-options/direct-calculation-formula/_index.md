@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Direkt beräkningsformel i Excel programmatiskt
 
 ## Introduktion
@@ -93,11 +87,3 @@ Ja, du kan få tillgång till en gratis testversion från [här](https://release
 Du kan hitta omfattande dokumentation [här](https://reference.aspose.com/cells/net/).
 ### Hur kan jag få support för Aspose.Cells?
 För stöd, tveka inte att kontakta dem [supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握 .NET Excel 中的自訂小數和群組分隔符
 
 ## 介紹
@@ -148,11 +141,3 @@ workbook.Save("YOUR_OUTPUT_DIRECTORY/CustomSeparator_out.pdf");
 - [免費試用和臨時許可證](https://releases.aspose.com/cells/net/)
 
 本綜合指南將協助您使用 Aspose.Cells for .NET 有效地自訂 Excel 檔案中的小數和群組分隔符，從而增強您的資料管理能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

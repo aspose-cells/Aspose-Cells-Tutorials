@@ -51,10 +51,6 @@ title: Java'da Aspose.Cells ile Excel'i SVG'ye dışa aktarma
 url: /tr/java/excel-import-export/how-to-export-excel-to-svg-using-aspose-cells-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java kullanarak Excel'i SVG olarak dışa aktarma
 
 Eğer **Excel'i SVG olarak dışa aktarmanız** gerekiyorsa, bu rehber Aspose.Cells for Java ile bunu nasıl yapacağınızı gösterir. **Excel'i SVG olarak kaydetmeyi** ve sadece birkaç satır kodla yüksek kaliteli bir **vektör görüntüsü** oluşturmayı öğreneceksiniz.
@@ -220,8 +216,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells Java kullanarak Excel Grafiklerini SVG olarak dışa aktarma (Scalable Vector Graphics)](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Aspose.Cells for Java ile bir Excel Çalışma Kitabını SVG olarak oluşturma ve kaydetme](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Excel'i SVG olarak dışa aktarma – Adım‑adım Java Rehberi](/cells/english/java/excel-import-export/how-to-export-excel-to-svg-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

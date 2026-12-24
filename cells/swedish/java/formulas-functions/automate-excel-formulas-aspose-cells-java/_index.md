@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisera Excel-formler med propagerande formler i Aspose.Cells för Java
 
 ## Introduktion
@@ -208,11 +201,3 @@ Tveka inte att experimentera och utforska de omfattande funktionerna som Aspose.
 ## FAQ-sektion
 1. **Vad är en förökningsformel i Excel?**
    En fortplantningsformel uppdateras automatiskt när nya datarader läggs till, vilket säkerställer kontinuerlig noggrannhet utan manuell inblandning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

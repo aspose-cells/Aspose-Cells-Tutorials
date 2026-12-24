@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyetlen lapfül nevének beállítása HTML exportáláskor
 
 ## Bevezetés
@@ -115,11 +109,3 @@ A részletes dokumentációért látogassa meg a [Aspose.Cells dokumentáció](h
 A [Aspose fórumok](https://forum.aspose.com/c/cells/9) közösségi támogatást nyújtson, ahol kérdéseket tehet fel és megoldásokat találhat.
 ### Lehetséges a rejtett munkalapok kezelése HTML exportáláskor?  
 Abszolút! A beállítással `options.ExportHiddenWorksheet = true;`, a rejtett munkalapok is szerepelnek az exportban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

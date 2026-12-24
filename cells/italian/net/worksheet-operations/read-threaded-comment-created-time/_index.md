@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leggi l'ora di creazione dei commenti con thread nel foglio di lavoro
 
 ## Introduzione
@@ -92,11 +86,3 @@ Sì, puoi provare Aspose.Cells gratuitamente visitando il [pagina di prova gratu
 Assolutamente! Puoi modificare il riferimento di cella in `GetThreadedComments` metodo per accedere ai commenti da qualsiasi cella.
 ### Dove posso ottenere supporto per Aspose.Cells?
 Per supporto, puoi visitare il [Forum di Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

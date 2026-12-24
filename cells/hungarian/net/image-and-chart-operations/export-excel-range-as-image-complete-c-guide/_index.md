@@ -55,10 +55,6 @@ title: Excel-tartomány exportálása képként – Teljes C# útmutató
 url: /hu/net/image-and-chart-operations/export-excel-range-as-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-tartomány exportálása képként – Teljes C# útmutató
 
 Valaha szükséged volt **export Excel range as image**-re, de nem tudtad, melyik API hívást kellene használnod? Nem vagy egyedül. Akár jelentéskészítő irányítópultot építesz, akár egy pivot tábla pillanatképére van szükséged egy PowerPoint diára, a cellatartomány PNG‑vé alakítása egy praktikus trükk.
@@ -306,8 +302,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Excel cellák exportálása képként Aspose.Cells .NET használatával: Lépésről‑lépésre útmutató](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
 - [Excel munkafüzet exportálása képként Aspose.Cells for Java használatával: Lépésről‑lépésre útmutató](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Excel munkafüzet exportálása képként Aspose Cells for Java használatával](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí nahrazování regulárních výrazů v Excelu pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -162,12 +155,3 @@ Implementujte bloky try-catch kolem kódu, abyste mohli elegantně zachytávat a
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto návodu budete dobře vybaveni k využití síly Aspose.Cells pro .NET ve vašich projektech automatizace Excelu. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

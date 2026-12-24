@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalap elrejtése és felfedése
 
 ## Bevezetés
@@ -150,11 +144,3 @@ Természetesen! A kódodban feltételes logikát alkalmazhatsz, hogy a kritériu
 
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 A támogatást a következőn keresztül veheti igénybe: [Aspose fórum](https://forum.aspose.com/c/cells/9) bármilyen kérdés vagy probléma esetén.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser le formatage personnalisé des nombres décimaux avec Aspose.Cells en Java
 Exploitez la puissance du formatage numérique de type Excel dans vos applications Java grâce à Aspose.Cells. Ce guide complet vous guidera dans la mise en œuvre d'un formatage numérique décimal personnalisé (DBNum) pour une présentation de données précise et professionnelle.
 
@@ -179,11 +172,3 @@ Prêt à passer à l'étape suivante ? Essayez d'intégrer ces fonctionnalités
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Lancez-vous dès aujourd'hui dans votre voyage avec Aspose.Cells et améliorez la façon dont vous gérez les données Excel en Java !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

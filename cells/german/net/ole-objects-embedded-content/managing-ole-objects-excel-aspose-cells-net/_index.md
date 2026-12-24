@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Anleitung zum Verwalten von OLE-Objekten in Excel mit Aspose.Cells für .NET
 
 ## So erhalten und setzen Sie die Klassenkennung eingebetteter OLE-Objekte mit Aspose.Cells für .NET
@@ -158,11 +151,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie eingebettete OLE-Objekte in Excel
 - **Kostenlose Testversion**: Laden Sie Testversionen herunter, um die Funktionen von Aspose.Cells zu testen [Hier](https://releases.aspose.com/cells/net/).
 - **Temporäre Lizenz**: Fordern Sie eine temporäre Lizenz zu Evaluierungszwecken an [Hier](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Weitere Hilfe finden Sie im [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

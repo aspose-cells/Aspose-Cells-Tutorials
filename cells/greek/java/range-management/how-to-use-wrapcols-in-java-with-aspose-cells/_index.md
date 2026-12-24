@@ -55,10 +55,6 @@ title: Πώς να χρησιμοποιήσετε το wrapcols σε Java με �
 url: /el/java/range-management/how-to-use-wrapcols-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το wrapcols σε Java με Aspose.Cells
 
 Αν χρειάζεστε **πώς να χρησιμοποιήσετε το wrapcols** για να αναδιαμορφώσετε δεδομένα σε ένα βιβλίο εργασίας Excel, αυτό το tutorial δείχνει τη διαδικασία από την αρχή μέχρι το τέλος. Θα δείτε πώς ο τύπος WRAPCOLS μετατρέπει μια κάθετη περιοχή σε σύνολο στηλών, καθιστώντας εύκολο το πλάσιμο λιστών πλάι‑πλάι.
@@ -208,7 +204,6 @@ public class WrapColsExample {
 
 ---
 
-
 ## Τι Θα Μάθετε Στη Σειρά;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -216,8 +211,3 @@ public class WrapColsExample {
 - [How to use wrapcols to convert a list into multiple columns in Java](/cells/english/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
 - [How to Use WRAPCOLS in Java – Complete Guide to Excel Array Formulas](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
 - [How to Use WRAPCOLS in Java – Complete Excel WRAPCOLS Example](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

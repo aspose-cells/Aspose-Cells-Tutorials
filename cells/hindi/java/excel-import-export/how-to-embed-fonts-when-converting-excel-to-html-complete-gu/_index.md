@@ -48,10 +48,6 @@ title: Excel को HTML में बदलते समय फ़ॉन्ट 
 url: /hi/java/excel-import-export/how-to-embed-fonts-when-converting-excel-to-html-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को HTML में कनवर्ट करते समय फ़ॉन्ट एम्बेड कैसे करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है **फ़ॉन्ट एम्बेड कैसे करें** ताकि आपका Excel‑से प्राप्त HTML मूल स्प्रेडशीट जैसा ही दिखे? आप अकेले नहीं हैं। जब आप एक Excel फ़ाइल को HTML में बदलते हैं, तो डिफ़ॉल्ट व्यवहार अक्सर कस्टम टाइपफ़ेस को हटा देता है, जिससे आपका पेज साधारण और बेमेल दिखता है। अच्छी ख़बर? कुछ ही Java लाइनों से आप उन फ़ॉन्ट्स को संरक्षित कर सकते हैं, जिससे HTML आउटपुट पिक्सेल‑परफेक्ट दिखेगा।
@@ -208,8 +204,3 @@ import java.io.IOException;
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java: How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

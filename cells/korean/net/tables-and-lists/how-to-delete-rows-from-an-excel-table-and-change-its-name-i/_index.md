@@ -34,10 +34,6 @@ title: C#에서 Excel 테이블의 행을 삭제하고 이름을 변경하는 �
 url: /ko/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel 테이블의 행을 삭제하고 이름을 변경하는 방법
 
 C#으로 작업하면서 **Excel 테이블의 행을 삭제**해야 할 경우, 이 가이드는 필요한 정확한 단계들을 보여줍니다. **C#에서 Excel 워크북을 로드**하고, 테이블에서 특정 행을 제거한 뒤, **Excel 테이블 이름을 업데이트**하여 파일의 일관성을 유지하는 방법을 확인할 수 있습니다.
@@ -250,8 +246,3 @@ using (Workbook wb = new Workbook(inputPath))
 - [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Create Excel Table in C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
 - [Get First Table from Excel Workbook in C# – Complete Guide](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

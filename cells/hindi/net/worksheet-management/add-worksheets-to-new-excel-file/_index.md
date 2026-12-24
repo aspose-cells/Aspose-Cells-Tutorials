@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके नई Excel फ़ाइल में वर्कशीट जोड़ें
 
 ## परिचय
@@ -109,11 +103,3 @@ Aspose.Cells for .NET एक शक्तिशाली लाइब्रे�
 उपयोग `worksheet.Name = "New Name";` प्रत्येक कार्यपत्रक को एक कस्टम नाम देने के लिए.
 ### 5. यदि मुझे कोई समस्या आती है तो मुझे सहायता कहां से मिल सकती है?
 किसी भी समस्या के लिए, देखें [Aspose.Cells समर्थन मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

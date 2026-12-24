@@ -24,10 +24,6 @@ title: Excel munkafüzet létrehozása C#‑ban – Lépésről‑lépésre útm
 url: /hu/net/excel-workbook/create-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása C#‑ban – Lépésről‑lépésre útmutató
 
 Valaha szükséged volt **Excel munkafüzet** létrehozására C#‑ban egy jelentéskészítő eszközhöz, de nem tudtad, hol kezdjed? Nem vagy egyedül – sok fejlesztő ugyanazon a problémán akadt el, amikor először próbálták automatizálni a táblázatokat. A jó hír, hogy néhány kódsorral előállíthatsz egy munkafüzetet, szabályozhatod a számok megjelenését, értéket írhatod egy cellába, és a fájlt lementheted a lemezre.  
@@ -199,8 +195,3 @@ Most már tudod, hogyan **hozz létre Excel munkafüzetet** C#‑ban, hogyan sza
 Készen állsz a következő lépésre? Próbáld megcserélni az Aspose.Cells függőséget EPPlus‑ra, és nézd meg, hogyan különbözik az API, vagy kísérletezz a stílusokkal (betűtípusok, színek), hogy a generált táblázatok éles környezetre készek legyenek. A **c# generate excel file** világa hatalmas, és most megtetted az első, legfontosabb lépést.
 
 Boldog kódolást, és legyenek a táblázataid mindig tökéletesen pontosak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Πώς να προσθέσετε προσαρμοσμένη ιδιότη�
 url: /el/java/workbook-operations/how-to-add-custom-property-in-excel-java-retrieve-value-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Προσαρμοσμένη Ιδιότητα στο Excel (Java) – Ανάκτηση Τιμής & Αποθήκευση ως XLSB
 
 Η προσθήκη προσαρμοσμένης ιδιότητας στο Excel χρησιμοποιώντας Java είναι μια συχνή ανάγκη όταν θέλετε να ετικετοποιήσετε φύλλα εργασίας με μεταδεδομένα. Σε αυτό το tutorial θα ανακτήσουμε επίσης την τιμή της προσαρμοσμένης ιδιότητας και **θα αποθηκεύσουμε το βιβλίο εργασίας ως XLSB**, ώστε να έχετε μια πλήρη, ολοκληρωμένη λύση που μπορείτε να ενσωματώσετε σε οποιοδήποτε έργο.
@@ -222,8 +218,3 @@ Workbook saved as XLSB at YOUR_DIRECTORY/customOut.xlsb
 - [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

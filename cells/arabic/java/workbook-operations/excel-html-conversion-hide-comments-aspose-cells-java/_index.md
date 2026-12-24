@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل Excel إلى HTML وإخفاء التعليقات باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -159,12 +152,3 @@ wb.save(outDir + "/outputDisableDownlevelRevealedComments_true.html", opts);
 - **تحميل**:احصل على أحدث إصدار من [صفحة الإصدارات](https://releases.aspose.com/cells/java/)
 - **الشراء والتجربة**:استكشف الأسعار واحصل على ترخيص تجريبي على [صفحة شراء Aspose](https://purchase.aspose.com/buy) أو [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:انضم إلى المناقشة في [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

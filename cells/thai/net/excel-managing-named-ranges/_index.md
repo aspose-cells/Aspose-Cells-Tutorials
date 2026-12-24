@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการช่วงที่มีชื่อใน Excel
 
 ## การแนะนำ
@@ -32,11 +26,3 @@
 เรียนรู้วิธีคัดลอกช่วงที่มีชื่อใน Excel โดยใช้ Aspose.Cells สำหรับ .NET พร้อมคำแนะนำทีละขั้นตอนโดยละเอียดของเรา เหมาะสำหรับผู้เริ่มต้น
 ### [ลบช่วงที่ตั้งชื่อใน Excel](./remove-named-range/)
 เรียนรู้วิธีการลบช่วงที่มีชื่อใน Excel โดยใช้ Aspose.Cells สำหรับ .NET พร้อมคำแนะนำทีละขั้นตอนโดยละเอียด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

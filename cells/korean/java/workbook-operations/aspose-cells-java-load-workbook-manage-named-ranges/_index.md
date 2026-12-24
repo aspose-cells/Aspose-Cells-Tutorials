@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java에서 Aspose.Cells를 사용하여 통합 문서 작업 마스터하기
 
 ## 소개
@@ -161,12 +154,3 @@ String refersTo = namedRange.getRefersTo();
 - [무료 평가판 및 임시 라이센스 정보](https://releases.aspose.com/cells/java/)
 
 이 종합 가이드는 Aspose.Cells를 사용하여 Java 애플리케이션을 개선하는 데 필요한 도구와 지식을 제공합니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

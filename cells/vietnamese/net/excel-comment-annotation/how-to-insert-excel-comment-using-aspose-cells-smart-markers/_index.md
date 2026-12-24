@@ -56,10 +56,6 @@ title: Cách chèn bình luận Excel bằng smart markers của Aspose.Cells
 url: /vi/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chèn bình luận Excel bằng các smart marker của Aspose.Cells
 
 Nếu bạn cần **chèn bình luận Excel** một cách lập trình, các smart marker của Aspose.Cells cung cấp cho bạn một cách tiếp cận sạch sẽ, dựa trên dữ liệu. Trong hướng dẫn này, bạn sẽ thấy chính xác **cách thêm bình luận** vào một worksheet bằng cách đặt một placeholder smart‑marker, xây dựng một mô hình, và xử lý các marker. Ví dụ hoàn chỉnh, có thể chạy được hoạt động với .NET 6+ và thư viện Aspose.Cells for .NET mới nhất.
@@ -248,8 +244,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Thêm ô bình luận trong Excel bằng Aspose.Cells Smart Marker](/cells/english/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
 - [Thêm bình luận vào ô Excel bằng Aspose.Cells C#](/cells/english/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
 - [Cách chèn bình luận trong Excel bằng Aspose.Cells](/cells/english/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

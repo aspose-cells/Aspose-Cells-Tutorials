@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldaltájolás implementálása a munkalapban
 
 ## Bevezetés
@@ -83,12 +77,3 @@ Az Aspose.Cells a .NET több verzióját is támogatja, beleértve a .NET Framew
 Támogatásért látogassa meg a következőt: [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) ahol a közösség és a csapat segíthet.
 ### Hol találom a teljes dokumentációt?
 Az Aspose.Cells átfogó dokumentációját itt találod: [itt](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

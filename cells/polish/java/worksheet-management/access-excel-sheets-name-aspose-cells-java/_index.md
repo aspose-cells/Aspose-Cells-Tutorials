@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektywny dostęp do arkuszy kalkulacyjnych programu Excel według nazwy przy użyciu Aspose.Cells w języku Java
 
 ## Wstęp
@@ -151,11 +144,3 @@ Aby uzyskać bardziej szczegółowe informacje i dokumentację:
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Możesz swobodnie eksplorować te zasoby, kontynuując swoją podróż z Aspose.Cells i Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

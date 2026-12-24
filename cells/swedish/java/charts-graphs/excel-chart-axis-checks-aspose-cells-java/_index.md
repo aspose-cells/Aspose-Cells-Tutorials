@@ -80,10 +80,6 @@ url: /sv/java/charts-graphs/excel-chart-axis-checks-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmerad kontroll av Excel-axlar med Aspose.Cells för Java
 
 ### Introduktion
@@ -271,12 +267,3 @@ A: Använd `WorkbookSettings` för att möjliggöra minnesoptimerad laddning och
 - [Hur man ändrar diagramdatamärkningar och modifierar Excel-diagram med Aspose.Cells för Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Skapa Excel-arbetsbok Java med Aspose.Cells – Arbetsboks skapande och diagramanpassning](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Excel-diagramanalys med Aspose.Cells Java](/cells/java/charts-graphs/excel-chart-analysis-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

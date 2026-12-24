@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cho phép người dùng chỉnh sửa phạm vi trong bảng tính bằng Aspose.Cells
 
 ## Giới thiệu
@@ -106,11 +100,3 @@ Hoàn toàn. Mỗi `ProtectedRange` có thể có mật khẩu riêng, giúp b�
 Nếu bạn không xác định phạm vi có thể chỉnh sửa, toàn bộ bảng tính sẽ không thể chỉnh sửa được sau khi được bảo vệ.
 ### Phạm vi được bảo vệ có hiển thị cho người dùng khác không?
 Không, bảo vệ là nội bộ. Người dùng sẽ chỉ được nhắc nhập mật khẩu nếu họ cố gắng chỉnh sửa vùng được bảo vệ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

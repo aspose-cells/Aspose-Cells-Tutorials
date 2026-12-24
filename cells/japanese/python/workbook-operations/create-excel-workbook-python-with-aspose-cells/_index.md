@@ -30,10 +30,6 @@ title: Aspose.Cells を使用して Python で Excel ワークブックを作成
 url: /ja/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用した Python での Excel ワークブック作成
 
 COM オブジェクトと格闘したり CSV ハックに手を出したりせずに、**create Excel workbook python** のように Excel ワークブックを作成する方法を考えたことはありませんか？ あなただけではありません。データが大量にあるプロジェクトでは、スプレッドシートをすっきりとプログラムで作成し、数値の行を投入し、Excel に列の合計を一つの数式で計算させるといった、クリーンな方法が必要です。
@@ -201,8 +197,3 @@ workbook.save("column_sums.xlsx")
 - [Aspose.Cells .NET を使用したチャート付き Excel ワークブック作成 | ステップバイステップガイド](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Aspose.Cells .NET を使用した円グラフ付き Excel ワークブック作成 - 包括的ガイド](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
 - [Aspose.Cells for Java を使用した Excel ワークブックの作成と結合方法 | 完全ガイド](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: 如何使用 C# 刪除 Excel 表格中的列
 url: /zh-hant/net/row-and-column-management/how-to-delete-rows-from-excel-table-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Excel 表格中刪除列（C#）—完整程式指南
 
 如果您需要在 .xlsx 檔案中**刪除 Excel 表格的列**，本教學會精確示範如何使用 C# 完成。您將看到一個簡潔、可執行的範例，載入 Excel 活頁簿、從第一個表格中移除特定列，並將結果儲存。此方法適用於流行的 Aspose.Cells 函式庫，亦可套用至其他 .NET Excel API。
@@ -313,8 +309,3 @@ The following tutorials cover closely related topics that build on the technique
 - [載入 Excel 檔案 C# – 如何刪除列並移除特定列](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
 - [如何在 Aspose.Cells for .NET 中插入與刪除 Excel 列：完整指南](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [如何使用 Aspose.Cells .NET 刪除 Excel 中的空白列以進行資料清理](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## ตั้งค่าสีแบบอักษรในเซลล์ Excel โดยใช้ Aspose.Cells
   
 บทช่วยสอนนี้สาธิตวิธีการตั้งค่าสีแบบอักษรในเซลล์ Excel โดยใช้ Aspose.Cells สำหรับ .NET คุณจะได้เรียนรู้วิธีสร้างเวิร์กบุ๊ก Excel เพิ่มเวิร์กชีต ปรับเปลี่ยนค่าและรูปแบบของเซลล์ และใช้สีแบบอักษรที่กำหนดเอง เมื่อทำตามขั้นตอนเหล่านี้ คุณจะสามารถควบคุมการจัดรูปแบบเซลล์ในไฟล์ Excel ได้ด้วยการเขียนโปรแกรมโดยใช้ C# ซึ่งมีประโยชน์อย่างยิ่งสำหรับการสร้างรายงาน การเน้นข้อมูลที่สำคัญ และการปรับปรุงความสามารถในการอ่านสเปรดชีต  
  
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/setting-font-color" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง  
 ในการใช้ Aspose.Cells สำหรับ .NET ให้ทำตามขั้นตอนเหล่านี้:  
 
@@ -50,11 +39,3 @@
 หากต้องการซื้อใบอนุญาต ให้ไปที่ [หน้าสั่งซื้อ Aspose](https://purchase-aspose.com/buy).  
 สำหรับเอกสารประกอบทั้งหมด กรุณาเยี่ยมชม [เอกสาร Aspose.Cells สำหรับ .NET](https://docs-aspose.com/cells/net/).  
 หากต้องการสำรวจข้อมูลอ้างอิง API แบบเต็ม โปรดดู [เอกสารอ้างอิง API Aspose.Cells สำหรับ .NET](https://reference-aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

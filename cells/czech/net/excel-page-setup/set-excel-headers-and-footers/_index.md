@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení záhlaví a zápatí v Excelu
 
 ## Zavedení
@@ -167,11 +161,3 @@ Podrobnou dokumentaci si můžete prohlédnout na adrese [Dokumentace k Aspose.C
 
 ### Jak získám podporu pro Aspose.Cells?
 Pro podporu navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

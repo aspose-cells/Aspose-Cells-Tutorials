@@ -52,10 +52,6 @@ title: How to Parse Date in Excel with C# – Complete Guide
 url: /net/excel-custom-number-date-formatting/how-to-parse-date-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Parse Date in Excel with C# – Complete Guide
 
 Ever wondered **how to parse date** stored in an Excel worksheet without manually fiddling with string conversions? You're not the only one. Whether you're pulling Japanese fiscal dates, European month‑day combos, or any locale‑specific string, getting a reliable `DateTime` in C# can feel like chasing a moving target.  
@@ -254,14 +250,8 @@ From here you can **format Excel cell date** for reports, feed the `DateTime` in
 
 Got a quirky date format you can’t crack? Drop a comment, and we’ll troubleshoot together. Happy coding!
 
-
 ## Related Tutorials
 
 - [Excel Custom Number and Date Formatting](/cells/english/net/excel-custom-number-date-formatting/)
 - [Mastering Data Presentation in Excel: Number and Custom Date Formatting with Aspose.Cells for Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Excel Custom Number Date Formatting](/cells/german/net/excel-custom-number-date-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

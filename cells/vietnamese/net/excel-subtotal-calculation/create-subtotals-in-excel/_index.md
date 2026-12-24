@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tổng phụ trong Excel
 
 ## Giới thiệu
@@ -90,11 +84,3 @@ Chắc chắn rồi! Aspose.Cells cho phép bạn thực hiện nhiều thao tá
 Bạn có thể [hãy thử dùng thử miễn phí](https://releases.aspose.com/) của Aspose.Cells để khám phá các tính năng của nó trước khi quyết định mua.
 ### Có những tùy chọn hỗ trợ nào?
 Đối với bất kỳ vấn đề nào, bạn có thể truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để nhận trợ giúp và chia sẻ hiểu biết với cộng đồng người dùng và nhà phát triển.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

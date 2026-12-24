@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dodawanie znaków wodnych WordArt do wykresów programu Excel za pomocą Aspose.Cells .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -191,11 +184,3 @@ tym samouczku sprawdziliśmy, jak dodawać znaki wodne WordArt do wykresów Exce
 - [Informacje o bezpłatnej wersji próbnej i licencji tymczasowej](https://releases.aspose.com/cells/net/)
 
 Postępując zgodnie z tym przewodnikiem, powinieneś teraz mieć solidne zrozumienie, jak używać Aspose.Cells do dodawania znaków wodnych WordArt do wykresów Excela przy użyciu .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere la barra di scorrimento al foglio di lavoro in Excel
 
 ## Introduzione
@@ -147,11 +141,3 @@ Puoi usare metodi simili a quelli mostrati per la barra di scorrimento. Consulta
 Aspose.Cells supporta principalmente i linguaggi .NET, tra cui C# e VB.NET.
 ### Dove posso trovare aiuto se riscontro dei problemi?
 Puoi cercare aiuto su [Forum Aspose](https://forum.aspose.com/c/cells/9) per qualsiasi domanda o dubbio tu possa avere.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Titre : Maîtriser Aspose.Cells Java : Impression de versions et rendu de feuilles vides au format PNG
 
 ## Introduction
@@ -176,11 +169,3 @@ Prêt à tester tout le potentiel d'Aspose.Cells ? Commencez à l'utiliser dès
 - [Essai gratuit](https://releases.aspose.com/cells/java/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

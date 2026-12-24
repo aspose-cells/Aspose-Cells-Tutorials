@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Custom Number Separators in Excel with Aspose.Cells for Java
 ## Introduction
 When working with large datasets in Excel files, maintaining clarity is essential—particularly when formatting numbers. The default settings often use commas as decimal separators and periods for thousands, which can confuse international users accustomed to different formats. By mastering custom number separators using Aspose.Cells for Java, you can tailor your Excel files to meet various regional standards seamlessly.
@@ -130,12 +123,3 @@ For further information, you can explore these resources:
 - [Temporary License Request](https://purchase.aspose.com/temporary-license/)
 - [Aspose Community Support](https://forum.aspose.com/c/cells/9)
 This tutorial empowers you to enhance your Excel-based applications with custom number formatting, ensuring data is presented in the clearest and most relevant manner for any audience. Start experimenting today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

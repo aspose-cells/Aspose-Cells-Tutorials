@@ -35,10 +35,6 @@ title: Excel'de adlandırılmış bir aralık oluşturun ve yinelenen adı tespi
 url: /tr/java/range-management/create-a-named-range-and-detect-duplicate-name-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de adlandırılmış bir aralık oluşturma ve yinelenen adı tespit etme
 
 Eğer bir Excel çalışma kitabında **adlandırılmış bir aralık oluşturmanız** ve ad çakışmalarından kaçınmanız gerekiyorsa, bu kılavuz Aspose.Cells for Java ile bunu tam olarak nasıl yapacağınızı gösterir. **Adlandırılmış aralık ekleme**, **Excel tablosu oluşturma**, **tablo adı ayarlama** ve **yinelenen ad** hatalarını tek bir, bağımsız örnek içinde tespit etmeyi öğreneceksiniz.
@@ -220,8 +216,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Stil Adlandırılmış Aralık Oluşturma Excel Aspose Cells Java](/cells/hindi/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Stil Adlandırılmış Aralık Oluşturma Excel Aspose Cells Java](/cells/german/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Stil Adlandırılmış Aralık Oluşturma Excel Aspose Cells Java](/cells/french/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment définir la couleur de police dans les fichiers Excel .NET avec Aspose.Cells
 
 ## Introduction
@@ -182,11 +175,3 @@ Pour des informations et des ressources plus détaillées sur Aspose.Cells pour 
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 En utilisant Aspose.Cells pour .NET, vous pouvez considérablement améliorer les fonctionnalités et l'apparence de vos fichiers Excel. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

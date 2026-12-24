@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προεπισκόπηση εκτύπωσης βιβλίου εργασίας
 
 ## Εισαγωγή
@@ -149,11 +143,3 @@ Console.WriteLine("PrintPreview executed successfully.");
 
 ### Τι γίνεται αν αντιμετωπίσω προβλήματα κατά τη χρήση του Aspose.Cells;
 Εάν αντιμετωπίσετε οποιαδήποτε προβλήματα ή έχετε ερωτήσεις, μπορείτε να ζητήσετε υποστήριξη μέσω του φόρουμ Aspose: [Υποστήριξη Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

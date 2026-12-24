@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formula di calcolo diretto in Excel a livello di programmazione
 
 ## Introduzione
@@ -93,11 +87,3 @@ Sebbene utile, non è strettamente necessario. L'utilizzo di Aspose.Cells consen
 Puoi trovare una documentazione completa [Qui](https://reference.aspose.com/cells/net/).
 ### Come posso ottenere supporto per Aspose.Cells?
 Per supporto, sentiti libero di contattarli [forum di supporto](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

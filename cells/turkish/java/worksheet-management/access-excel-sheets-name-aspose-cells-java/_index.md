@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java'da Aspose.Cells Kullanarak Excel Çalışma Sayfalarına Adına Göre Etkin Bir Şekilde Erişim
 
 ## giriiş
@@ -151,11 +144,3 @@ Daha detaylı bilgi ve dokümanlar için:
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells ve Java ile yolculuğunuza devam ederken bu kaynakları keşfetmekten çekinmeyin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

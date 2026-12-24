@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การเรียงลำดับข้อมูลใน Excel ด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -177,11 +170,3 @@ sorter.Sort(workbook.Worksheets[0].Cells, ca);
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/cells/9)
 
 หากทำตามคำแนะนำนี้ คุณก็พร้อมที่จะใช้ประโยชน์จากศักยภาพทั้งหมดของ Aspose.Cells สำหรับ .NET ในโปรเจ็กต์ที่เกี่ยวข้องกับ Excel ของคุณแล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

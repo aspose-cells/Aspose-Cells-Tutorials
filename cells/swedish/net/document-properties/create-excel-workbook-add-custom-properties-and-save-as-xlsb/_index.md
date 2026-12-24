@@ -22,10 +22,6 @@ title: Skapa Excel-arbetsbok – Lägg till anpassade egenskaper och spara som X
 url: /sv/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok – Lägg till anpassade egenskaper och spara som XLSB
 
 Har du någonsin behövt **skapa Excel-arbetsbok** programatiskt men också behålla lite metadata kopplad? Kanske bygger du en rapportmotor som märker varje fil med ett rapport‑ID, författarnamn eller versionsnummer. I så fall kommer kunskapen om hur du **lägger till anpassade egenskaper** samtidigt som du **sätter bladnamn** och slutligen **sparar som XLSB** att spara dig mycket manuellt efterarbete.
@@ -238,8 +234,3 @@ Kasta gärna in en kommentar om du stöter på problem, eller dela hur du har ut
 ---  
 
 ![Create Excel workbook screenshot](image.png){alt="Skärmdump av skapad Excel-arbetsbok med anpassade egenskaper"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

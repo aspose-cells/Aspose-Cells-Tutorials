@@ -24,10 +24,6 @@ title: C# के साथ चार्ट को PowerPoint में निर
 url: /hi/net/chart-rendering-and-conversion/export-chart-to-powerpoint-with-c-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint में चार्ट निर्यात करें – पूर्ण प्रोग्रामिंग ट्यूटोरियल
 
 क्या आपने कभी सोचा है कि **चार्ट को PowerPoint में निर्यात** करते समय संपादन योग्यता कैसे बनी रहे? कई रिपोर्टिंग परिदृश्यों में आपको स्लाइड डेक के अंदर एक लाइव चार्ट चाहिए होता है, फिर भी मैन्युअल कॉपी‑पेस्ट बहुत झंझट है। अच्छी खबर यह है कि आप इसे कुछ ही पंक्तियों के C# कोड से प्रोग्रामेटिकली कर सकते हैं।
@@ -233,8 +229,3 @@ Aspose.Cells वर्तमान डेटा मानों को PowerPoin
 यदि आपको कोई समस्या आती है, तो नीचे टिप्पणी छोड़ें या नवीनतम API बदलावों के लिए आधिकारिक Aspose.Cells दस्तावेज़ देखें। कोडिंग का आनंद लें, और कुछ ही पंक्तियों के C# कोड से अपने Excel चार्ट को परिष्कृत PowerPoint प्रस्तुतियों में बदलें!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

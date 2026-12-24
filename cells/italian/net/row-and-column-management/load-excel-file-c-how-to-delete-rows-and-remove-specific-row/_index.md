@@ -24,10 +24,6 @@ title: Carica file Excel C# – Come eliminare righe e rimuovere righe specifich
 url: /it/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carica file Excel C# – Come eliminare righe e rimuovere righe specifiche
 
 Ti è mai capitato di **caricare file Excel C#** e poi potare via le righe di cui non hai bisogno? Forse stai pulendo un dump di dati, o hai un modello in cui certe righe devono scomparire prima di inviare la cartella di lavoro a un cliente. In ogni caso, il problema è lo stesso: hai un file `.xlsx` sul disco, vuoi aprirlo in .NET, e devi **eliminare righe** senza rompere tabelle nascoste o oggetti elenco.
@@ -215,8 +211,3 @@ Abbiamo esaminato uno scenario pratico di **load excel file c#**, dimostrato **c
 Provalo su un dataset reale—magari pulisci un report di vendite o rimuovi righe di test da un modello. Una volta che ti senti a tuo agio, sperimenta con eliminazioni condizionali e operazioni consapevoli delle tabelle. L'API è abbastanza robusta sia per script semplici sia per processori batch di livello aziendale.
 
 Buon coding, e sentiti libero di lasciare un commento se incontri problemi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

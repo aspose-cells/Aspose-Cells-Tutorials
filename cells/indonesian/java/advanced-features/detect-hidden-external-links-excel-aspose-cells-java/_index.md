@@ -14,12 +14,6 @@ url: /id/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menemukan Tautan Eksternal Tersembunyi di Workbook Excel Menggunakan Aspose.Cells untuk Java
 
 ## Pendahuluan
@@ -210,11 +204,3 @@ A: Muat workbook dengan password menggunakan `Workbook(String fileName, LoadOpti
 **Terakhir Diperbarui:** 2026-05-03  
 **Diuji Dengan:** Aspose.Cells for Java 25.3  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

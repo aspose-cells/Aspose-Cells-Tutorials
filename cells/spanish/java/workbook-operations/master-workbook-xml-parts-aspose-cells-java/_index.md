@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo gestionar partes XML de un libro de trabajo con Aspose.Cells para Java: una guía completa
 
 ## Introducción
@@ -202,11 +195,3 @@ Explore más a fondo integrando estas técnicas en aplicaciones más grandes o e
 - **Compra y licencias**:Explore las opciones para comprar u obtener una licencia temporal en [Compra de Aspose](https://purchase.aspose.com/buy) y [Licencia temporal](https://purchase.aspose.com/temporary-license/).
 
 ¡Embárquese hoy mismo en su viaje con Aspose.Cells para Java y transforme el modo en que maneja los libros de Excel en sus aplicaciones!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

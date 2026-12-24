@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中將 Excel 檔案轉換為帶有工具提示的 HTML
 
 ## 介紹
@@ -111,7 +105,6 @@ workbook.Save(outputDir + "AddTooltipToHtmlSample_out.html", options);
 ### 是否可以將包含多個工作表的 Excel 檔案轉換為單一 HTML 檔案？
 是的！ Aspose.Cells 可讓您控制轉換期間如何處理多張工作表。您可以將所有工作表匯出為單獨的 HTML 頁面，也可以將它們合併為一個文件。
 
-
 ### 我可以自訂 HTML 中工具提示的外觀嗎？
 雖然 Aspose.Cells 新增了基本的工具提示，但您可以在轉換後在 HTML 檔案中使用 CSS 和 JavaScript 進一步設定它們的樣式。
 
@@ -120,11 +113,3 @@ Aspose.Cells 支援多種 Excel 格式，包括 `.xlsx`， `.xls`， 和 `.xlsb`
 
 ### 可以免費試用 Aspose.Cells 嗎？
 是的，Aspose 提供 [免費試用](https://releases.aspose.com/) 適用於其所有產品，因此您可以在購買之前探索其全部功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

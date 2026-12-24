@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man konverterar Excel-ark till TIFF-bilder med hjälp av Aspose.Cells för .NET
 
 ## Introduktion
@@ -187,11 +180,3 @@ Redo att dyka djupare? Försök att implementera lösningen i dina projekt idag!
 
 ## Resurser
 - **Dokumentation**Utforska omfattande guider på [Aspose.Cells-dokumentation](https://docs.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

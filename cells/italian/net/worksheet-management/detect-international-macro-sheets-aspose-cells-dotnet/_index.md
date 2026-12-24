@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come rilevare fogli macro internazionali utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -184,12 +177,3 @@ Per ulteriori informazioni e risorse, consultare:
 - [Forum di supporto e comunità](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida completa, sarai pronto a implementare il rilevamento di fogli macro internazionali nelle tue applicazioni .NET utilizzando Aspose.Cells. Buon lavoro!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

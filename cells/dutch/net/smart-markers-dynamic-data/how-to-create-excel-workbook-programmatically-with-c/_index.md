@@ -34,10 +34,6 @@ title: Hoe maak je een Excel-werkmap programmatisch met C#
 url: /nl/net/smart-markers-dynamic-data/how-to-create-excel-workbook-programmatically-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een Excel-werkmap programmatisch met C#
 
 Als je **een Excel-werkmap programmatisch wilt maken**, laat deze tutorial je een volledige oplossing zien met Aspose.Cells‑smart markers en een JSON‑achtige data‑object. Je ziet hoe je een marker invoegt, een JSON‑array bindt, de markers verwerkt en het resultaat opslaat — alles in één uitvoerbare C#‑console‑applicatie.
@@ -237,8 +233,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Create Excel workbook programmatically using Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [Create Excel Workbook from JSON – Complete Aspose.Cells Guide](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [How to Create Workbook with Smart Markers – Aspose.Cells Guide](/cells/english/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

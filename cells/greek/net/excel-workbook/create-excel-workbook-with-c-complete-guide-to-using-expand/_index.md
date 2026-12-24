@@ -49,10 +49,6 @@ title: Δημιουργία βιβλίου εργασίας Excel με C# – Π
 url: /el/net/excel-workbook/create-excel-workbook-with-c-complete-guide-to-using-expand/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Excel Workbook με C# – Πλήρης Οδηγός για τη Χρήση του EXPAND
 
 Έχετε αναρωτηθεί ποτέ πώς να **create excel workbook** από το μηδέν χρησιμοποιώντας C#; Σε αυτό το tutorial θα σας δείξουμε ακριβώς αυτό, καθώς και **how to use expand** για τη δημιουργία μιας **dynamic array formula**. Θα καλύψουμε επίσης τα βήματα **write excel file** και **add sample data** ώστε να δείτε το αποτέλεσμα άμεσα.  
@@ -196,8 +192,3 @@ class Program
 - [Excel Automation&#58; Δημιουργία Workbook και Προσθήκη ListBox Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Πώς να Δημιουργήσετε Checkboxes στο Excel χρησιμοποιώντας Aspose.Cells για .NET | Tutorial Επικύρωσης Δεδομένων](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Πώς να Δημιουργήσετε Named Ranges με Πεδίο Workbook στο Excel Χρησιμοποιώντας Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

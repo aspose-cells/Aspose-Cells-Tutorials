@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menyesuaikan Ukuran Sel Excel dalam Piksel Menggunakan Aspose.Cells untuk .NET
 
 Selamat datang di panduan lengkap tentang cara menyesuaikan ukuran sel dalam piksel dengan Aspose.Cells untuk .NET. Sempurnakan tata letak spreadsheet Anda untuk presentasi atau laporan dengan menguasai pengubahan ukuran dinamis.
@@ -147,11 +140,3 @@ A: Sementara Aspose.Cells menangani teks besar secara efisien, string yang sanga
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

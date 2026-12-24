@@ -61,10 +61,6 @@ title: Nastavte formát čísla buňky a převádějte japonské datumy v C#
 url: /cs/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavte formát čísla buňky a převádějte japonské datumy v C#
 
 Pokud potřebujete **nastavit formát čísla buňky** v projektu automatizace Excelu v C#, tento průvodce vám ukáže, jak **použít formát data v Excelu** a provést **C# Excel převod data** pro japonské éry. Získáte kompletní, spustitelný příklad, který převádí řetězec z éry Reiwa (např. `R3/04/01`) na gregoriánské datum `2021‑04‑01`.
@@ -243,8 +239,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [nastavit formát data v Excelu v C# – Kompletní krok‑za‑krokem průvodce](/cells/english/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/)
 - [Jak použít číselný formát v Excelu s Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
 - [Jak použít vlastní číselný formát v Excelu v C#](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

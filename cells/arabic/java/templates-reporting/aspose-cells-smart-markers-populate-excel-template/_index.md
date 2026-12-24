@@ -44,10 +44,6 @@ title: Aspose Cells Smart Markers – تعبئة قالب إكسل
 url: /ar/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # علامات Aspose Cells الذكية – تعبئة قالب Excel
 
 هل تساءلت يومًا كيف **تعبئ قالب Excel** دون كتابة حلقات لا نهائية وتعيينات خلية بخلية؟ الجواب غالبًا هو **Aspose Cells Smart Markers**، طريقة إعلانية لربط كائنات Java مباشرةً بملف Excel. في هذا الدرس سنستعرض تحميل المصنف، تعريف قالب علامة ذكية رئيسية‑تفصيلية، إمداده بنموذج بيانات، وأخيرًا حفظ النتيجة كملف **generate excel report** مكتمل.
@@ -221,8 +217,6 @@ processor.apply(wb.getWorksheets().get(0), dataModel);
 ### 1. معالجة مجموعات البيانات الكبيرة
 When you need to generate a report with tens of thousands of rows, enable streaming:
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -230,8 +224,3 @@ When you need to generate a report with tens of thousands of rows, enable stream
 - [كيفية أتمتة علامات Excel الذكية باستخدام Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [إتقان Aspose.Cells Java: تنفيذ العلامات الذكية والصيغ لأتمتة Excel](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [تعبئة Excel بالبيانات باستخدام Aspose.Cells والعلامات الذكية](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,13 +56,6 @@ schemas:
       for a full reference guide and additional code samples.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Create Excel Workbook Java – How to Automate Excel with Aspose.Cells for Java
 
 **Introduction**
@@ -285,17 +278,8 @@ Next steps include exploring advanced features such as pivot tables, chart gener
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

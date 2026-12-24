@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells .NET: قراءة وكتابة بيانات الجدول باستخدام مصدر بيانات QueryTable
 
 ## مقدمة
@@ -173,11 +166,3 @@ workbook.Save(outputDir + "SampleTableWithQueryTable_out.xls");
 - [دعم المجتمع](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل، ستكون على الطريق الصحيح للاستفادة الكاملة من إمكانات Aspose.Cells لـ .NET في إدارة ملفات Excel باستخدام مصادر بيانات الاستعلام. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Acceder a la etiqueta de objeto OLE en Excel
 
 ## Introducción
@@ -131,11 +125,3 @@ Los objetos OLE son archivos incrustados que le permiten integrar documentos de 
 ¡Por supuesto! Puedes recorrerlo `ws.OleObjects` para acceder a todos los objetos OLE incrustados en una hoja de cálculo.
 ### ¿Cómo compro una licencia para Aspose.Cells?  
 Puedes comprar una licencia directamente desde [aquí](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

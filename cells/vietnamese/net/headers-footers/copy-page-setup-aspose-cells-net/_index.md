@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách sao chép cài đặt thiết lập trang từ trang tính nguồn sang trang tính đích bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -201,12 +194,3 @@ Chúng tôi khuyến khích bạn thử triển khai giải pháp này trong cá
 - **Mua Giấy phép:** [Mua ngay](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí:** [Bắt đầu](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời:** [Nộp đơn tại đây](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

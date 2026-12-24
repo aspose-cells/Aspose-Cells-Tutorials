@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แยกภาพพื้นหลัง ODS โดยใช้ Aspose.Cells สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -151,12 +144,3 @@ image.Save(outputDir + "/background.jpg");
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/cells/net/)
 
 หากต้องการความช่วยเหลือเพิ่มเติม โปรดไปที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9). สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

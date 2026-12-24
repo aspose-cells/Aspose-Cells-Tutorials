@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konwertuj wypełnienia gradientowe programu Excel na HTML za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -146,11 +139,3 @@ A5: Do oceny wystarczy bezpłatna wersja próbna lub tymczasowa licencja. Pełna
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Już dziś zacznij eksportować pliki Excel z wypełnieniami gradientowymi do formatu HTML przy użyciu Aspose.Cells dla platformy .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

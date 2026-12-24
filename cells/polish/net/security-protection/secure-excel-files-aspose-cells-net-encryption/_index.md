@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zabezpieczyć pliki Excela za pomocą silnego szyfrowania przy użyciu Aspose.Cells dla .NET
 
 ## Wstęp
@@ -166,12 +159,3 @@ Następnie zapoznaj się z dodatkowymi funkcjami pakietu Aspose.Cells lub zinteg
 - [Bezpłatna wersja próbna](https://releases.aspose.com/cells/net/)
 - [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

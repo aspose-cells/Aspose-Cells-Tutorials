@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odstranění sloupce v Aspose.Cells .NET
 
 ## Zavedení
@@ -91,11 +85,3 @@ Neexistuje žádná vestavěná funkce pro vrácení zpět, ale před provedení
 Odstraněním sloupce se zbývající sloupce posunou doleva, což může ovlivnit odkazy nebo vzorce.
 ### Je možné mazat řádky místo sloupců?  
 Rozhodně! Použijte `DeleteRow()` podobným způsobem odstranit řádky.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

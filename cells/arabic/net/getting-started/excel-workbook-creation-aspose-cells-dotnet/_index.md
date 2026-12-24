@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء مصنفات Excel وتصميمها باستخدام Aspose.Cells لـ .NET
 
 في بيئة اليوم المعتمدة على البيانات، يُعدّ إنشاء تقارير Excel دقيقة وجذابة بصريًا أمرًا بالغ الأهمية للشركات والمطورين على حد سواء. سواء كنت تُؤتمت إنشاء التقارير أو تُخصّص جماليات جداول البيانات، فإن إتقان إنشاء المصنفات وتصميمها في .NET يُمكن أن يُحدث نقلة نوعية. يستكشف هذا الدليل الشامل مكتبة Aspose.Cells لـ .NET، وهي أداة فعّالة تُبسّط هذه المهام بسهولة.
@@ -186,12 +179,3 @@ workbook.Save(Path.Combine(outputDir, "book1.out.xls"));
 - **يدعم**: https://forum.aspose.com/c/cells/9
 
 انغمس في إمكانيات Aspose.Cells لـ .NET وارفع مستوى مشاريعك المتعلقة بـ Excel إلى مستويات جديدة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

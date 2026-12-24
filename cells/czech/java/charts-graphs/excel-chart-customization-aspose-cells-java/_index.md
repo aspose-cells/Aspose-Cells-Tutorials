@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přizpůsobení grafů v Excelu v Javě pomocí Aspose.Cells
 Excelové grafy jsou nezbytné pro efektivní vizualizaci dat. Tento tutoriál vás provede přizpůsobením excelových grafů pomocí **Aspose.Cells pro Javu**, se zaměřením na zakázání zalamování textu pro zlepšení přehlednosti datových popisků.
 
@@ -152,11 +145,3 @@ Bezplatná zkušební verze zahrnuje vodoznaky na výstupních souborech a omeze
 - **Fóra podpory**: [Podpora Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu k zvládnutí úpravy grafů v Excelu s Aspose.Cells pro Javu a vylepšete způsob, jakým prezentujete data. Hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

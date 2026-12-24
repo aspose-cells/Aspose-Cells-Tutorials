@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ Excel सेल संदर्भ रूपांतरण में महारत हासिल करें
 
 ## परिचय
@@ -156,11 +149,3 @@ Aspose.Cells का उपयोग करते समय इष्टतम �
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 आज ही Aspose.Cells के साथ Excel संचालन में निपुणता प्राप्त करने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells Java: Khởi tạo và cấu hình sổ làm việc Excel để thiết lập trang
 
 ## Giới thiệu
@@ -203,11 +196,3 @@ Trong hướng dẫn này, bạn đã học cách tạo một bảng tính Excel
 - **Tải xuống:** Nhận phiên bản mới nhất từ [Trang tải xuống của Aspose](https://releases.aspose.com/cells/java/).
 - **Mua:** Nhận giấy phép trực tiếp thông qua [Cổng mua hàng của Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí:** Kiểm tra tính năng bằng bản dùng thử miễn phí.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

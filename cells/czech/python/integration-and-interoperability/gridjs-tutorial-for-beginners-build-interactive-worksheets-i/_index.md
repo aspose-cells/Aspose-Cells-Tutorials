@@ -32,10 +32,6 @@ title: GridJS tutoriál pro začátečníky – Vytvořte interaktivní pracovn�
 url: /cs/python/integration-and-interoperability/gridjs-tutorial-for-beginners-build-interactive-worksheets-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # gridjs tutorial for beginners – Build Interactive Worksheets in Python
 
 Už jste se někdy zamýšleli, jak převést obyčejný list ve stylu Excelu na elegantní, web‑připravenou mřížku, aniž byste psali jediný řádek JavaScriptu? **gridjs tutorial for beginners** vám to umožní. V tomto průvodci spustíme instanci `GridJs`, připojíme list, zapneme užitečnou funkci vysvětlení vzorce, doladíme zpoždění tooltipu a nakonec získáme JSON konfiguraci na straně klienta pro ladění nebo vložení.
@@ -245,8 +241,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Zobrazit vzorec Aspose Cells Java Tutorial](/cells/hindi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/)
 - [Jak smazat řádky v Excelu pomocí Aspose.Cells pro Java | Průvodce](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Jak vytvořit zaškrtávací políčka v Excelu pomocí Aspose.Cells pro .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

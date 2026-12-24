@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengatur Nama Tab Satu Lembar di HTML Menggunakan Aspose.Cells Java
 
 ## Bevezetés
@@ -176,11 +169,3 @@ Pertimbangkan untuk mencoba solusi ini untuk melihat bagaimana solusi ini dapat 
 - **Licenc vásárlása:** Dapatkan lisensi penuh dari [Aspose vásárlás](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió és ideiglenes licenc:** Mulailah dengan uji coba gratis atau minta lisensi sementara di [Lisensi Aspose](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** Bergabunglah dalam diskusi dan dapatkan bantuan mengenai [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel शीट को TIFF छवियों में कैसे परिवर्तित करें
 
 ## परिचय
@@ -187,11 +180,3 @@ sr.ToImage(pageIndex, outputFile);
 
 ## संसाधन
 - **प्रलेखन**: यहां विस्तृत मार्गदर्शिका देखें [Aspose.Cells दस्तावेज़ीकरण](https://docs.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

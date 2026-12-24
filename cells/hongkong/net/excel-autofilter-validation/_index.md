@@ -7,10 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 自動篩選與驗證
 
 ## 介紹
@@ -57,10 +53,3 @@
 透過本教學了解如何在 Excel 中使用 C# 完全移除 AutoFilter，提升資料處理的靈活性。
 ### [在 C# 中停用 Excel 自動篩選 – 完整指南](./how-to-disable-autofilter-in-excel-with-c-complete-guide/)
 本指南說明如何使用 Aspose.Cells for .NET 在 C# 中停用 Excel 工作表的自動篩選功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

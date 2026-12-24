@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells में पुनरावर्ती विकल्पों का उपयोग करके Excel गणना समय का अनुकूलन करना
 
 ## परिचय
@@ -188,11 +181,3 @@ Aspose.Cells .NET वातावरण में प्रोग्रामे
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 इस ट्यूटोरियल का पालन करके, आप .NET के लिए Aspose.Cells के साथ एक्सेल गणनाओं को कुशलतापूर्वक संभालने के लिए अच्छी तरह से सुसज्जित हो जाएंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Comment créer une plage nommée Aspose et gérer les tableaux dans un cl
 url: /fr/java/tables-structured-references/how-to-create-named-range-aspose-and-manage-tables-in-a-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer une plage nommée aspose et gérer les tableaux dans un classeur Java
 
 Si vous devez **créer une plage nommée aspose** lors de la manipulation de fichiers Excel en Java, ce tutoriel vous propose une solution prête à l’emploi. Vous verrez comment ajouter un tableau, lui attribuer un nom d’affichage, définir une plage nommée distincte, gérer un conflit de nommage, puis **enregistrer le classeur xlsx**. À la fin, vous disposerez d’un **exemple de classeur aspose** fonctionnel que vous pourrez copier dans votre projet.
@@ -194,8 +190,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Create Style Named Range Excel Aspose Cells Java](/cells/english/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

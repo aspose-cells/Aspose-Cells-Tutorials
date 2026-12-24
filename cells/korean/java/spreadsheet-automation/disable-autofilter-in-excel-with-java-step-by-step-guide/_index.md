@@ -44,10 +44,6 @@ title: Java로 Excel에서 자동 필터 비활성화 – 단계별 가이드
 url: /ko/java/spreadsheet-automation/disable-autofilter-in-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 Excel 자동 필터 비활성화 – 단계별 가이드
 
 Java를 사용해 **Excel에서 자동 필터를 비활성화**해야 한다면 이곳이 정답입니다. 보고서를 배포용으로 정리하거나 최종 사용자에게 더 깔끔한 UI를 제공하고 싶을 때, 필터 드롭다운을 끄는 작은 조정만으로도 큰 차이를 만들 수 있습니다. 이번 튜토리얼에서는 **load excel workbook java**와 **remove autofilter from excel table** 방법도 함께 소개하여 파일의 다른 부분을 손상시키지 않고 작업하는 방법을 보여드립니다.
@@ -238,8 +234,3 @@ table.setShowAutoFilter(true);
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Automate Excel Filtering with Aspose.Cells in Java: A Comprehensive Guide to AutoFilter Implementation](/cells/english/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

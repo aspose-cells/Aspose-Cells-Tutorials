@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Moteur de calcul Excel pour les applications .NET
 
 ## Aperçu
@@ -76,13 +71,3 @@ Apprenez à étendre un tableau dans Excel en utilisant les fonctionnalités d'A
 - Solutions de Business Intelligence nécessitant des implémentations de formules personnalisées
 
 Explorez nos tutoriels pour maîtriser les capacités du moteur de calcul dans Aspose.Cells pour .NET et faites passer votre automatisation Excel au niveau supérieur.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

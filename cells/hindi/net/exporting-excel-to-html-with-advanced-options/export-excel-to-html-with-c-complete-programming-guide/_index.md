@@ -54,10 +54,6 @@ title: C# के साथ Excel को HTML में निर्यात क
 url: /hi/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ Excel को HTML में निर्यात – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपने कभी सोचा है कि **Excel को HTML में निर्यात** कैसे करें बिना फ़ॉर्मेटिंग की कमी के कारण सिरदर्द के? आप अकेले नहीं हैं। चाहे आप एक रिपोर्टिंग पोर्टल बना रहे हों या वेब पेज में स्प्रेडशीट डेटा एम्बेड करने का तेज़ तरीका चाहिए, `.xlsx` फ़ाइल को साफ़ HTML में बदलना वास्तव में समय बचा सकता है।
@@ -252,7 +248,6 @@ HTML में `excel_` प्रीफ़िक्स वाले CSS क्�
 
 ---
 
-
 ## अगला आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑बद्ध व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर कर सकें।
@@ -260,8 +255,3 @@ HTML में `excel_` प्रीफ़िक्स वाले CSS क्�
 - [Aspose.Cells for .NET का उपयोग करके Excel को HTML में निर्यात: एक पूर्ण गाइड](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [Aspose.Cells for .NET के साथ ग्रिड लाइन्स के साथ Excel को HTML में निर्यात कैसे करें](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Aspose.Cells for .NET का उपयोग करके Excel वर्कबुक और वर्कशीट प्रॉपर्टीज़ को HTML में निर्यात](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

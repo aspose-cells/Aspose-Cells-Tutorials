@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Importation de données avec des formules dans Excel à l'aide d'Aspose.Cells .NET
 
 ## Introduction
@@ -206,12 +199,3 @@ Vous savez maintenant comment importer des données avec des formules dans des f
 - **Soutien**: Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Ce guide vous apprend à implémenter efficacement des importations de données avec des formules grâce à Aspose.Cells .NET. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

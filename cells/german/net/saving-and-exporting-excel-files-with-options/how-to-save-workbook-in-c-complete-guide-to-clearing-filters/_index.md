@@ -26,10 +26,6 @@ title: Wie man ein Arbeitsbuch in C# speichert – Vollständige Anleitung zum L
 url: /de/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-guide-to-clearing-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Arbeitsbuch in C# speichert – Komplettanleitung zum Löschen von Filtern und Exportieren von Excel
 
 Haben Sie sich schon einmal gefragt, **wie man ein Arbeitsbuch** speichert, nachdem Sie diese lästigen Filterpfeile entfernt haben? Sie sind nicht allein. Viele Entwickler stoßen an ihre Grenzen, wenn sie programmgesteuert einen Filter entfernen, eine Excel‑Datei in C# lesen und dann die Änderungen ohne Datenverlust speichern müssen. Die gute Nachricht? Es ist ziemlich einfach, sobald man die richtigen Schritte kennt.
@@ -226,8 +222,3 @@ Probieren Sie es aus, passen Sie die Pfade an und experimentieren Sie mit zusät
 Fragen oder ein kniffliges Excel‑Szenario? Hinterlassen Sie einen Kommentar unten, und wir lösen das Problem gemeinsam. Viel Spaß beim Coden!  
 
 ![Diagramm, das das Laden des Arbeitsbuchs, das Löschen des Filters und den Speicherprozess zeigt – how to save workbook](/images/save-workbook-flow.png "wie man das Arbeitsbuch speichert")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

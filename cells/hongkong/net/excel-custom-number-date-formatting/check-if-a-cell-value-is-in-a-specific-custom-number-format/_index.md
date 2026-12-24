@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 檢查單元格值是否採用特定的自訂數字格式
 
 ## 介紹
@@ -147,11 +141,3 @@ Aspose.Cells主要支援.NET語言，例如C#和VB.NET。
 
 ### 我該如何回報問題或獲得支持？
 您可以在 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

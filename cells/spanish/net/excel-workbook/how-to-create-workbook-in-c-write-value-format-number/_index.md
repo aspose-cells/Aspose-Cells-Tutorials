@@ -24,10 +24,6 @@ title: Cómo crear un libro de trabajo en C# – Escribir valores y formatear n�
 url: /es/net/excel-workbook/how-to-create-workbook-in-c-write-value-format-number/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un libro de trabajo en C# – Escribir valor y formatear número
 
 Crear un libro de trabajo en C# es una tarea común cuando necesitas generar archivos Excel al vuelo. En esta guía te mostraremos cómo escribir un valor en una celda y formatear el número de la celda para que la hoja final tenga un aspecto pulido.
@@ -226,8 +222,3 @@ Ahora sabes **cómo crear objetos workbook** en C#, **escribir valor en la celda
 A continuación, podrías explorar **formatear número de celda** para fechas, porcentajes o formato condicional—cada uno se basa en los mismos principios que cubrimos. Sumérgete en la documentación de Aspose.Cells para opciones de estilo más avanzadas, o prueba combinar varias hojas en un solo workbook para informes más ricos.
 
 ¡Feliz codificación, y recuerda: una hoja de cálculo bien formateada es solo
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells के साथ वर्कबुक इंस्टेंशिएशन और सेल स्टाइलिंग में महारत हासिल करना
 
 ## परिचय
@@ -183,11 +176,3 @@ Aspose.Cells के साथ काम करते समय, इन प्र
 - **मुफ्त परीक्षण**: निःशुल्क परीक्षण के साथ आरंभ करें [Aspose डाउनलोड](https://releases.aspose.com/cells/java/).
 - **अस्थायी लाइसेंस**: अपना अस्थायी लाइसेंस सुरक्षित करें [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: समुदाय में शामिल हों या सहायता प्राप्त करें [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

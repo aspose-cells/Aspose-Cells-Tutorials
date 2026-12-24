@@ -10,12 +10,6 @@ url: /zh/java/charts-graphs/aspose-cells-java-excel-charts-enum-handling-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 显示 Aspose Cells 版本及图表枚举处理（Java）
 
 ## 简介
@@ -255,11 +249,3 @@ public class RetrieveChartPointTypes {
 **最后更新:** 2026-04-11  
 **已测试版本:** Aspose.Cells 25.3 for Java  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

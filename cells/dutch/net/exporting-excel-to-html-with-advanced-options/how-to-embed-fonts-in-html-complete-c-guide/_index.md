@@ -24,10 +24,6 @@ title: Hoe lettertypen in HTML insluiten – Complete C#‑gids
 url: /nl/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe lettertypen in HTML inbedden – Complete C# Gids
 
 Heb je je ooit afgevraagd **hoe je lettertypen in HTML kunt inbedden** bij het exporteren van een Excel-werkmap? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer de gegenereerde HTML er op hun eigen computer goed uitziet, maar de typografie verliest op een ander apparaat. Het goede nieuws? Met Aspose.Cells voor .NET kun je de exacte lettertypebestanden direct in de HTML-uitvoer inbedden—geen ontbrekende tekens meer.
@@ -218,8 +214,3 @@ We hebben **hoe je lettertypen in HTML kunt embedden** met Aspose.Cells behandel
 Klaar voor de volgende stap? Probeer het ingebedde lettertype te vervangen door een aangepast, merk‑specifiek lettertype, of experimenteer met de `Subset`‑embedmodus om je HTML lichtgewicht te houden. Hetzelfde patroon werkt voor PDF’s, afbeeldingen, en zelfs CSV‑exports—verander gewoon de `SaveOptions`‑klasse.
 
 Heb je meer vragen over het embedden van lettertypen, formule‑afhandeling, of print‑area‑trucs? Laat een reactie achter hieronder of stuur me een bericht op de Aspose‑communityforums. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

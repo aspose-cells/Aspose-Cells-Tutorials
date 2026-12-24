@@ -55,10 +55,6 @@ title: كيفية إنشاء أوراق عمل في جافا باستخدام Sm
 url: /ar/java/templates-reporting/how-to-generate-worksheets-in-java-using-smartmarkerprocesso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء أوراق عمل في Java باستخدام SmartMarkerProcessor
 
 إذا كنت بحاجة إلى **كيفية إنشاء أوراق عمل** في ملف Excel، فإن هذا الدليل يوضح لك حلاً كاملاً وجاهزًا للتنفيذ. بحلول نهاية الجملتين الأوليين ستفهم كيفية إنشاء أوراق عمل و أوراق Excel ديناميكية من مجموعة من الكائنات، وستحصل على عينة كود تعمل تلقائيًا على إنشاء Excel باستدعاء طريقة واحدة.
@@ -241,8 +237,3 @@ processor.setDetailSheetNewNameIsPattern(true); // enables pattern replacement
 - [كيفية إنشاء أسماء أوراق ديناميكية في Excel باستخدام Java](/cells/english/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
 - [كيفية إنشاء Excel من قالب وتوليد أوراق مكررة](/cells/english/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
 - [كيفية إنشاء تقرير باستخدام Smart Markers في Excel – دليل Java كامل](/cells/english/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

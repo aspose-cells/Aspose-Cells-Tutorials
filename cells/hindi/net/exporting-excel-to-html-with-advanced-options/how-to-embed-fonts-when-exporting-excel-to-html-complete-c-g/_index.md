@@ -51,10 +51,6 @@ title: Excel को HTML में निर्यात करते समय 
 url: /hi/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to embed fonts when exporting Excel to HTML – Complete C# Guide
 
 क्या आपने कभी सोचा है **कैसे फ़ॉन्ट एम्बेड करें** उस HTML में जो आप Excel वर्कबुक से जनरेट करते हैं? शायद आप एक रिपोर्टिंग पोर्टल बना रहे हैं और चाहते हैं कि एक्सपोर्टेड टेबल्स बिल्कुल उसी तरह दिखें जैसे मूल स्प्रेडशीट में—कस्टम टाइपफ़ेस तक। इस ट्यूटोरियल में हम पूरे प्रोसेस को कवर करेंगे, `.xlsx` फ़ाइल को लोड करने से लेकर उसे HTML पेज के रूप में सेव करने तक, जिसमें हर फ़ॉन्ट बेक्ड हो। कोई बाहरी CSS ट्रिक नहीं, कोई मिसिंग ग्लिफ़ नहीं।
@@ -223,8 +219,3 @@ public class ExcelExportController : ControllerBase
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

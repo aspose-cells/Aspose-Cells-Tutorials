@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambiar la dirección de la etiqueta de la marca de verificación
 
 ## Introducción
@@ -148,11 +142,3 @@ No dudes en buscar ayuda en el [Foro de Aspose](https://forum.aspose.com/c/cells
 
 ### ¿Puedo obtener una licencia temporal?  
 Sí, puedes solicitar una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

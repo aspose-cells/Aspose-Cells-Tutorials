@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET to Add Hyperlinks in Excel Workbooks
 
 ## Introduction
@@ -163,11 +156,3 @@ Try implementing these solutions in your projects to see the power of Aspose.Cel
 - **Free Trial:** [Get a Free Trial](https://releases.aspose.com/cells/net/)
 - **Temporary License:** [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support:** [Aspose Forum - Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

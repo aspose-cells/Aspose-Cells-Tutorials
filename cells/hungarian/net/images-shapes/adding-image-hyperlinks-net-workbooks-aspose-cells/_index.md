@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan adhatunk hozzá képhivatkozásokat .NET munkafüzetekhez az Aspose.Cells használatával a fokozott interaktivitás érdekében
 
 ## Bevezetés
@@ -216,12 +209,3 @@ További kutatáshoz:
 - **Támogatási fórumok:** [Aspose Közösségi Fórum](https://forum.aspose.com/c/cells/9)
 
 Ez az átfogó útmutató tartalmazza azokat az eszközöket, amelyekre szükséged van az Aspose.Cells for .NET hatékony használatához az alkalmazásaidban. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

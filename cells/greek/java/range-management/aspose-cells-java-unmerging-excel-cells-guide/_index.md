@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να αποσυνδέσετε κελιά στο Excel χρησιμοποιώντας το Aspose.Cells για Java: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -151,11 +144,3 @@ compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 - **Προσωρινή Άδεια**Αποκτήστε προσωρινή άδεια για εκτεταμένες δοκιμές από [Προσωρινή Άδεια Aspose](https://purchase.aspose.com/temporary-license/)
 
 Με αυτόν τον οδηγό, είστε άρτια εξοπλισμένοι για να χειρίζεστε λειτουργίες του Excel σε Java χρησιμοποιώντας το Aspose.Cells. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

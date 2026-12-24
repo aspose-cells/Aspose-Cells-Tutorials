@@ -22,10 +22,6 @@ title: Cách tạo sổ làm việc với Smart Markers – Hướng dẫn Aspos
 url: /vi/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Workbook với Smart Markers – Hướng Dẫn Aspose.Cells
 
 Bạn đã bao giờ tự hỏi **cách tạo workbook** tự động điền dữ liệu từ nguồn JSON chưa? Bạn không phải là người duy nhất—các nhà phát triển luôn hỏi cách thêm các marker để lấy giá trị từ mảng, đặc biệt khi làm việc với Aspose.Cells. Tin tốt? Khi nắm bắt được khái niệm smart‑marker, mọi thứ sẽ khá đơn giản. Trong hướng dẫn này, chúng ta sẽ đi qua việc tạo workbook, thêm marker, sử dụng một mảng JSON, và cấu hình smart markers trong Aspose.Cells để bạn có thể tạo file Excel ngay lập tức.
@@ -202,8 +198,3 @@ Chúng ta đã đi qua **cách tạo workbook** từ đầu, **cách thêm marke
 Hãy thử chạy mã, thay đổi JSON, và thử nghiệm thêm các marker. Khi bạn thành thạo những khối xây dựng này, việc tạo báo cáo Excel phức tạp sẽ trở nên dễ dàng. Có câu hỏi hoặc muốn chia sẻ một trường hợp sử dụng thú vị? Để lại bình luận bên dưới—chúc bạn lập trình vui vẻ! 
 
 ![Sơ đồ mô tả cách tạo workbook với smart markers trong Aspose.Cells](https://example.com/images/create-workbook-smart-markers.png "cách tạo workbook với Aspose.Cells smart markers")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chỉnh sửa chú thích luồng Excel bằng Aspose.Cells trong Java
 
 Excel rất cần thiết cho việc cộng tác và quản lý dữ liệu, nhưng việc chỉnh sửa các chú thích theo luồng theo chương trình có thể là một thách thức. Hướng dẫn này hướng dẫn bạn sử dụng thư viện Aspose.Cells để chỉnh sửa các chú thích theo luồng một cách hiệu quả trong tệp Excel bằng Java.
@@ -161,12 +154,3 @@ Nếu bạn thấy hướng dẫn này hữu ích, hãy thử áp dụng các k�
 - **Dùng thử miễn phí**: [Dùng thử Aspose.Cells miễn phí](https://releases.aspose.com/cells/java/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

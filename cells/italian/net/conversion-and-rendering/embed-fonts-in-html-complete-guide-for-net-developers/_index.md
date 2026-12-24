@@ -55,10 +55,6 @@ title: Incorporare i font in HTML – Guida completa per gli sviluppatori .NET
 url: /it/net/conversion-and-rendering/embed-fonts-in-html-complete-guide-for-net-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # incorporare i font in html – Guida completa per sviluppatori .NET
 
 Ti sei mai chiesto come **incorporare i font in html** in modo che le tue pagine web abbiano esattamente lo stesso aspetto del documento Word originale? Non sei l'unico. Quando devi **convertire docx in html** per un portale clienti o una piattaforma e‑learning, i font mancanti sono i silenziosi assassini della fedeltà del design.  
@@ -238,8 +234,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Convertire efficientemente Excel in HTML usando Aspose.Cells per Java: Guida completa](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
 - [Convertire Excel in HTML con presentazione migliorata usando Aspose.Cells in .NET](/cells/english/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
 - [Convertire Excel in HTML usando Aspose.Cells Java: Guida passo‑passo](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

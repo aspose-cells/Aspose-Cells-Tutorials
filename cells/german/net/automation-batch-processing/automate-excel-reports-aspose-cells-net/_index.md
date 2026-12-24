@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisieren Sie Excel-Berichte mit Aspose.Cells .NET
 ## Eine umfassende Schritt-für-Schritt-Anleitung
 ### Einführung
@@ -186,11 +179,3 @@ Bereit für den nächsten Schritt? Versuchen Sie, diese Lösung noch heute in Ih
 - [Kostenloser Testdownload](https://releases.aspose.com/cells/net/)
 - [Antrag auf eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

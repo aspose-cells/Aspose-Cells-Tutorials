@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 從 Excel 檔案中提取 OLE 物件
 
 ## 介紹
@@ -196,11 +189,3 @@ for (int i = 0; i < oles.Count; i++)
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過遵循本指南，您現在可以使用 Aspose.Cells for .NET 自信地處理 Excel 檔案中的嵌入物件。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

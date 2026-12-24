@@ -48,12 +48,6 @@ url: /vi/java/basic-excel-functions/countif-function-in-excel/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tệp excel java – sử dụng hàm COUNTIF trong Excel
 
 ## Giới thiệu về hàm COUNTIF trong Excel sử dụng Aspose.Cells cho Java
@@ -220,12 +214,3 @@ A: Bạn có thể tìm các hướng dẫn và tài liệu nâng cao cho Aspose
 - [Aspose.Cells cho Java&#58; Cách Tạo và Định Dạng Workbook Excel Hiệu Quả](/cells/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [Cách Tạo Liên Kết Siêu Văn Bản trong Excel Sử Dụng Aspose.Cells cho Java - Hướng Dẫn Bước‑Bước](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [Làm Chủ Aspose.Cells cho Java&#58; Tạo Workbook Excel & PivotTables Hiệu Quả](/cells/java/data-analysis/aspose-cells-java-excel-pivottables/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells के साथ एक्सेल रेंडरिंग को अनुकूलित करें
 
 ## परिचय
@@ -220,12 +213,3 @@ Aspose.Cells का उपयोग करते समय इष्टतम �
 - मुफ्त परीक्षण: [निःशुल्क परीक्षण लिंक](https://releases.aspose.com/cells/java/)
 - अस्थायी लाइसेंस: [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/)
 - सहायता: [Aspose.Cells फ़ोरम](https://forum.aspose.com/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

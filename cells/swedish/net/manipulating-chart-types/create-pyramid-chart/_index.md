@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa pyramiddiagram
 
 ## Introduktion
@@ -178,11 +172,3 @@ Se till att du har .NET-utvecklingsverktyg som Visual Studio konfigurerade på d
 
 ### Hur kan jag få support för Aspose.Cells?
 För stöd kan du besöka [Aspose.Cells supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

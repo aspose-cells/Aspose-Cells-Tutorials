@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i HTML Java'ya Aktar
 
 Bugünkü eğitimde, Aspose.Cells for Java API'sini kullanarak Excel dosyalarını HTML formatına aktarma sürecini inceleyeceğiz. Bu adım adım kılavuz, geliştirme ortamınızı kurmaktan kod yazmaya ve Excel elektronik tablolarından HTML dosyaları oluşturmaya kadar tüm süreçte size yol gösterecek. Hadi, hemen başlayalım!
@@ -65,7 +59,6 @@ Tebrikler! Aspose.Cells for Java kullanarak bir Excel dosyasını HTML'ye başar
 
 Daha gelişmiş özellikler ve özelleştirme seçenekleri için Aspose.Cells for Java belgelerine bakın.
 
-
 ## SSS
 
 ###	S: Karmaşık biçimlendirmeye sahip Excel dosyalarını HTML'e aktarabilir miyim?
@@ -82,11 +75,3 @@ Daha gelişmiş özellikler ve özelleştirme seçenekleri için Aspose.Cells fo
 
 ### S: Aspose.Cells for Java için daha fazla örnek ve kaynağı nerede bulabilirim?
    - A: Çok sayıda örnek, eğitim ve destek için Aspose.Cells belgelerini ve forumlarını ziyaret edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

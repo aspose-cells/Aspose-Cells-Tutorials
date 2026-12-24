@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تعطيل شريط جدول المحور باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -182,11 +175,3 @@ wb.Save("outputSamplePivotTableTest.xlsx");
 - **يدعم**: [منتديات أسبوزي](https://forum.aspose.com/c/cells/9)
 
 نأمل أن يكون هذا البرنامج التعليمي مفيدًا. جرّب تطبيق هذه الحلول في مشاريعك، واستكشف المزيد باستخدام Aspose.Cells لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells 将 .NET 中的文本转换为列
 
 ## 介绍
@@ -161,12 +154,3 @@ wb.Save(outputDir + "outputTextToColumns.xlsx");
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 如果您还有其他问题或需要 Aspose.Cells 方面的帮助，欢迎随时访问支持论坛。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

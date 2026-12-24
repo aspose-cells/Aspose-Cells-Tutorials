@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके चार्ट के बिना एक्सेल फ़ाइलों को कुशलतापूर्वक कैसे लोड करें
 
 ## परिचय
@@ -155,12 +148,3 @@ workbook.save(outDir + "LoadSourceExcelFile_out.pdf");
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 आज ही अपने Excel फ़ाइल प्रसंस्करण कार्यों को सरल बनाने के लिए Aspose.Cells for Java की शक्ति को अपनाएं!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

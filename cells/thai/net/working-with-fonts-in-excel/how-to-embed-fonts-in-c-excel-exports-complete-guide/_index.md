@@ -23,10 +23,6 @@ title: วิธีฝังฟอนต์ในไฟล์ Excel ที่ส
 url: /th/net/working-with-fonts-in-excel/how-to-embed-fonts-in-c-excel-exports-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังฟอนต์ในไฟล์ Excel ที่ส่งออกจาก C# – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีฝังฟอนต์** ในไฟล์ Excel ที่ส่งออกเพื่อให้ผลลัพธ์ดูเหมือนกันบนทุกเครื่องหรือไม่? คุณไม่ได้เป็นคนเดียว เมื่อคุณส่งแผ่นงานให้ลูกค้าที่ไม่มีฟอนต์เดียวกันติดตั้งอยู่ เอกสารอาจดูบิดเบี้ยวโดยเฉพาะถ้ามีสัญลักษณ์ Unicode พิเศษ ในบทเรียนนี้เราจะพาคุณผ่านโซลูชันแบบทำมือที่ไม่เพียงแต่แสดง **วิธีฝังฟอนต์** แต่ยังครอบคลุม **export excel to svg**, **how to write unicode**, และ **how to export xps** ด้วย Aspose.Cells  
@@ -172,8 +168,3 @@ namespace FontEmbeddingDemo
 พร้อมรับความท้าทายต่อไปหรือยัง? ลองฝังฟอนต์ TrueType ที่ไม่ได้ติดตั้งบนเซิร์ฟเวอร์ หรือทดลองส่งออกเป็น PDF พร้อมรักษาฟอนต์ที่ฝังไว้ ทั้งสองวิธีอาศัยหลักการเดียวกับที่เราอธิบายไว้ที่นี่
 
 ขอให้เขียนโค้ดสนุกและเอกสารที่ส่งออกออกมาดูเพอร์เฟคเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Comment remplir un modèle Excel et générer plusieurs feuilles avec Asp
 url: /fr/net/templates-reporting/how-to-populate-excel-template-and-generate-multiple-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment remplir un modèle Excel et générer plusieurs feuilles avec Aspose.Cells
 
 Si vous devez **remplir un modèle Excel** avec des données dynamiques, ce guide vous montre une solution complète, prête à l'exécution. En utilisant le moteur Smart Marker d'Aspose.Cells, vous pouvez **générer plusieurs feuilles**, enregistrer le **cahier de travail Aspose**, et produire un **rapport maître‑détail** complet sans copie manuelle ni macros VBA.
@@ -284,8 +280,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un rapport maître‑détail en C# – Remplir le modèle Excel avec SmartMarker](/cells/english/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
 - [Comment générer Excel à partir d’un modèle avec C# et Aspose.Cells](/cells/english/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
 - [Aspose Cells Smart Markers – Remplir le modèle Excel](/cells/english/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

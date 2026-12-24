@@ -7,12 +7,6 @@ weight: 90
 url: /net/excel-page-setup/set-excel-first-page-number/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Excel First Page Number
 
 ## Introduction
@@ -125,11 +119,3 @@ For any support-related questions, you can visit the [Aspose forum](https://foru
 
 ### Can I use Aspose.Cells in a cloud environment?
 Yes, Aspose.Cells can be integrated into any .NET application, including cloud-based setups, as long as .NET runtime is supported.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση αρχείου Excel σε μορφή 97-2003
 
 ## Εισαγωγή
@@ -81,11 +75,3 @@ workbook.Save(dataDir + "output.xls", SaveFormat.Excel97To2003);
 Μπορείτε να αποθηκεύσετε αρχεία Excel σε διάφορες μορφές όπως XLS, XLSX, CSV, PDF και άλλες.
 ### Πού μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Επισκεφθείτε το [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/cells/9) για βοήθεια.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

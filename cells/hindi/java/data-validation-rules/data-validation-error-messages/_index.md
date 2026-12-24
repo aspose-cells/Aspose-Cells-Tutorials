@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डेटा सत्यापन त्रुटि संदेश
-
 
 ## डेटा सत्यापन त्रुटि संदेशों का परिचय: एक व्यापक मार्गदर्शिका
 
@@ -109,11 +102,3 @@ validation.setErrorMessage("Please enter a number between 1 and 100.");
 ### मैं अपने अनुप्रयोग में सत्यापन त्रुटियों को सुचारू रूप से कैसे संभाल सकता हूँ?
 
 आप सत्यापन त्रुटियों को पकड़ सकते हैं और उपयोगकर्ताओं को अनुकूलित त्रुटि संदेश दिखा सकते हैं, तथा उन्हें उनके इनपुट को सही करने के लिए मार्गदर्शन दे सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

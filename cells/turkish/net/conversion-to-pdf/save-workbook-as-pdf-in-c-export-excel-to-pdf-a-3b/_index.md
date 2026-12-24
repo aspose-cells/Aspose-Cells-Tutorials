@@ -24,10 +24,6 @@ title: C#'de Çalışma Kitabını PDF Olarak Kaydet – Excel'i PDF/A‑3b'ye D
 url: /tr/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Çalışma Kitabını PDF Olarak Kaydet – Excel'i PDF/A‑3b'ye Dışa Aktar
 
 C# uygulamasından **save workbook as PDF** mi gerekiyor? Doğru yerdesiniz. Rapor motoru, fatura sistemi oluşturuyor olun ya da sadece bir `.xlsx` dosyasını şık bir PDF'e dönüştürmek istiyor olun, bu öğretici sizi tüm süreç boyunca yönlendirecek. Bu öğreticide **convert xlsx to pdf** nasıl yapılacağını, **c# export excel pdf** inceliklerini ve PDF/A‑3b uyumluluğu için **embed XMP metadata pdf** nasıl eklenir göstereceğiz. Sonunda, herhangi bir .NET projesine ekleyebileceğiniz yeniden kullanılabilir bir kod parçacığına sahip olacaksınız.
@@ -226,8 +222,3 @@ class PdfAExportDemo
 ## Sonuç
 
 C# kullanarak **save workbook as PDF** nasıl yapılacağını gösterdik; temel **convert xlsx to pdf** akışından PDF/A‑3b uyumluluğu için daha gelişmiş **embed XMP metadata pdf** senaryosuna kadar her şeyi kapsadık.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

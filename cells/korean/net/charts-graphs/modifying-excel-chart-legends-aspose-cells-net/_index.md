@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 차트 범례 수정
 ## 종합 가이드
 Aspose.Cells for .NET을 사용하여 Excel 차트 범례를 손쉽게 수정하는 강력한 기능을 활용하세요. 이 포괄적인 가이드는 기존 통합 문서 로드, 특정 차트 및 워크시트 접근, 범례 속성 변경, 변경 사항 저장 방법을 안내합니다. 이 강력한 라이브러리를 활용하여 Java에서 데이터 시각화 기술을 향상시키는 방법을 알아보세요.
@@ -160,11 +153,3 @@ Aspose.Cells를 사용할 때 성능을 최적화하려면:
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 
 즐거운 코딩을 경험하고, Aspose.Cells로 Excel 파일을 더욱 풍부하게 조작해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

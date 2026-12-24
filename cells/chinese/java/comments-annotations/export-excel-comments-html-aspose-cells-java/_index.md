@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 将 Excel 注释导出为 HTML
 
 ## 介绍
@@ -202,11 +195,3 @@ try {
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 本综合指南旨在帮助您有效地实现评论导出功能，确保您的应用程序提供增强的用户体验。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

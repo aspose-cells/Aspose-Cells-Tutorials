@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Загрузка файлов Excel без макросов VBA с помощью Aspose.Cells для .NET | Руководство по работе с рабочей книгой
 
 ## Введение
@@ -169,12 +162,3 @@ Aspose.Cells для .NET можно интегрировать в различн
 - **Бесплатная пробная версия и временная лицензия:** [Страница временной лицензии](https://purchase.aspose.com/temporary-license/)
 
 Взаимодействуйте с сообществом и оказывайте поддержку через [Форум Aspose](https://forum.aspose.com/c/cells/9) для любых вопросов или для обмена опытом. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Come incorporare i font in HTML quando converti un XLSX in HTML con Aspos
 url: /it/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-html-when-you-convert-an-xlsx-to-html-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come incorporare i font HTML quando converti un XLSX in HTML con Aspose.Cells
 
 Se hai bisogno di **incorporare i font HTML** durante una **conversione da Excel a HTML**, questa guida ti mostra i passaggi esatti. Vedrai come **convertire xlsx in html** e mantenere ogni carattere personalizzato visibile nel browser senza trucchi CSS aggiuntivi.
@@ -251,8 +247,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [How to Embed Fonts in HTML from Excel – Complete Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
 - [How to Embed Fonts in HTML from Excel – Full Guide](/cells/english/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
 - [Convert Excel to HTML Using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

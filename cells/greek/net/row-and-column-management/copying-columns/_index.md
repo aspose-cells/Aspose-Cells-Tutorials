@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντιγραφή στηλών χρησιμοποιώντας Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -86,11 +80,3 @@ excelWorkbook1.Save(dataDir + "output.xls");
 Ναι, φορτώνοντας ξεχωριστά βιβλία εργασίας, μπορείτε εύκολα να αντιγράψετε δεδομένα από το φύλλο εργασίας ενός βιβλίου εργασίας σε ένα άλλο.
 ### Πώς μπορώ να λάβω υποστήριξη εάν αντιμετωπίσω προβλήματα;  
 Μπορείτε να επισκεφθείτε το [Φόρουμ υποστήριξης Aspose.Cells](https://forum.aspose.com/c/cells/9) για βοήθεια και καθοδήγηση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

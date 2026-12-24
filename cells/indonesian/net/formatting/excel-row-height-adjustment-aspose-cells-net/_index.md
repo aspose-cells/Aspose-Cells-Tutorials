@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menyesuaikan Tinggi Baris Excel dengan Aspose.Cells untuk .NET
 
 Menyajikan informasi dengan jelas di Excel sangat penting untuk manajemen data yang efektif. Bagi pengembang yang bekerja dengan .NET, penyesuaian tinggi baris Excel secara terprogram dapat meningkatkan keterbacaan dan konsistensi format. Panduan ini menyediakan tutorial langkah demi langkah tentang penggunaan Aspose.Cells untuk .NET guna mengatur tinggi baris Excel secara efisien.
@@ -162,12 +155,3 @@ A5: Ya, sepenuhnya kompatibel dengan aplikasi ASP.NET dan dapat digunakan untuk 
 - **Ingyenes próbaverzió**: [Ismerkedés az Aspose.Cells-szel](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

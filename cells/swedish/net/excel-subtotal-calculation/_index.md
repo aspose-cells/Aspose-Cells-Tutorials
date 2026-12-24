@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-delsumma och beräkning
 
 ## Introduktion
@@ -34,11 +28,3 @@ Har du någonsin undrat var den där irriterande formeln hämtar sina data ifrå
 Lär dig hur du skapar delsummor i Excel med hjälp av Aspose.Cells för .NET med den här enkla steg-för-steg-handledningen.
 ### [Spåra prejudikat i Excel](./tracing-precedents-in-excel/)
 Lär dig hur du spårar prejudikat i Excel med Aspose.Cells för .NET! Upptäck steg-för-steg-kodhandledningar som förbättrar dina kalkylarkskunskaper.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtrisez la gestion des classeurs Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -153,12 +146,3 @@ Dans ce tutoriel, vous avez appris à gérer des répertoires et à créer, mani
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 N'hésitez pas à explorer ces ressources pour approfondir votre compréhension d'Aspose.Cells pour .NET, et bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

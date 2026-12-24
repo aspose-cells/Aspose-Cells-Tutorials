@@ -33,10 +33,6 @@ title: 如何使用 Python 在 Excel 中建立條件格式
 url: /zh-hant/python/formatting/how-to-create-conditional-formatting-in-excel-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中使用 Python 建立條件格式
 
 如果你需要在 Python 中 **建立條件格式** 於 Excel 檔案，本指南將一步步示範操作方式。你將學會 **create excel workbook python** 風格的建立方式、定義格式範圍，並在不離開 IDE 的情況下高亮顯示日期。
@@ -205,8 +201,3 @@ print(f"Workbook saved to {output_path}")
 - [Create Excel workbook Python date conditional formatting](/cells/english/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
 - [How to apply time period conditional formatting in Excel using Python](/cells/english/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
 - [Create Excel Workbook Python – Full Guide to Styling & Conditional Formatting](/cells/english/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

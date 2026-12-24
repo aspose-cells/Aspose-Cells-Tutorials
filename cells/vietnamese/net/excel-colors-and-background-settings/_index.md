@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cài đặt màu sắc và nền của Excel
 
 ## Giới thiệu
@@ -44,11 +38,3 @@ Hướng dẫn chi tiết cách áp dụng màu nền xen kẽ cho các cột tr
 Tìm hiểu cách áp dụng màu nền xen kẽ cho các hàng trong bảng tính C# bằng Aspose.Cells cho .NET, cải thiện khả năng đọc và thẩm mỹ.
 ### [Áp dụng màu nền xen kẽ cho các hàng trong Excel bằng C# – Hướng dẫn đầy đủ](./apply-alternating-row-colors-in-excel-with-c-complete-guide/)
 Hướng dẫn chi tiết cách tạo màu nền xen kẽ cho các hàng trong Excel bằng C# để cải thiện khả năng đọc và thẩm mỹ của bảng tính.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

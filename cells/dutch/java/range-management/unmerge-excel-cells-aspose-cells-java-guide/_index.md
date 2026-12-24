@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-cellen samenvoegen in Java met Aspose.Cells: een stapsgewijze handleiding
 
 ## Invoering
@@ -172,11 +165,3 @@ Klaar om je vaardigheden verder te ontwikkelen? Probeer deze oplossing eens in j
 - **Gratis proefperiode:** Begin met experimenteren met een proefversie van [Aspose gratis proefperiode](https://releases.aspose.com/cells/java/).
 - **Tijdelijke licentie:** Vraag een uitgebreide test aan via de [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
 - **Steun:** Neem contact op met de community en krijg hulp bij [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

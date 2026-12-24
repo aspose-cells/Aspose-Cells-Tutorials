@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 在 ODS 文件中创建数据透视表：分步指南
 
 ## 介绍
@@ -175,12 +168,3 @@ Console.WriteLine("PivotTableSaveInODS executed successfully.");
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 现在您已经掌握了工具和知识，今天就开始使用 Aspose.Cells for .NET 在 ODS 文件中创建动态数据透视表吧！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

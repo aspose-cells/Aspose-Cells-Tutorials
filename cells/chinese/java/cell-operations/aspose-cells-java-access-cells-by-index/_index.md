@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 通过索引访问 Excel 单元格
 
 在数据操作领域，以编程方式访问 Excel 文件中的特定单元格对于自动化报表或集成来自不同来源的数据等任务至关重要。本教程将指导您使用 Aspose.Cells for Java 通过行和列索引高效地访问单元格。最终，您将能够熟练地在 Java 应用程序中运用 Aspose.Cells。
@@ -176,12 +169,3 @@ public class UsingRowAndColumnIndexOfCell {
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 通过学习本教程，您将顺利掌握 Aspose.Cells for Java。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

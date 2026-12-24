@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 保护 Excel 工作表：综合指南
 
 ## 介绍
@@ -196,11 +189,3 @@ fstream.Close();
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 我们希望本指南能够帮助您使用 Aspose.Cells 为您的 Excel 文件实施强大的安全措施。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells for Java：样式和数据透视表自定义
 ## 介绍
 使用 Java 处理 Excel 电子表格中的数据时，通过样式化和自定义数据透视表，可以将单调乏味的报表提升到视觉上引人注目的水平。本指南将指导您如何利用 Aspose.Cells for Java 创建自定义样式并将其应用于数据透视表，从而提升报表的可读性和专业性。
@@ -177,11 +170,3 @@ wb.save(outDir + "/ModifyPivotTableQuickStyle_out.xlsx");
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/java/)
 - [下载 Aspose.Cells for Java](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

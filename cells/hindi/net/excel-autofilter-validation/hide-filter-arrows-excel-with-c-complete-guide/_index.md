@@ -24,10 +24,6 @@ title: C# के साथ एक्सेल में फ़िल्टर �
 url: /hi/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hide filter arrows excel with C# – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **hide filter arrows excel** को बिना मैन्युअली प्रत्येक कॉलम पर क्लिक किए कैसे छिपाया जाए? आप अकेले नहीं हैं—वो छोटे ड्रॉपडाउन एरो रिपोर्ट में वर्कशीट एम्बेड करने या गैर‑तकनीकी उपयोगकर्ताओं के साथ फ़ाइल साझा करने पर शोरगुल पैदा कर सकते हैं। अच्छी खबर यह है कि आप इन्हें प्रोग्रामेटिकली सिर्फ कुछ ही C# लाइनों में बंद कर सकते हैं।
@@ -259,8 +255,3 @@ package.SaveAs(new FileInfo(outputPath));
 Happy coding, and may your spreadsheets stay tidy! 
 
 ![hide filter arrows excel example](https://example.com/images/hide-filter-arrows-excel.png "hide filter arrows excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

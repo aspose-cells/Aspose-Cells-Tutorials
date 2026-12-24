@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Allineamento orizzontale del testo nelle celle di Excel
 
 ## Introduzione
@@ -96,11 +90,3 @@ Assolutamente! Aspose.Cells offre ampie opzioni per la formattazione delle celle
 Aspose.Cells supporta un'ampia gamma di formati Excel, tra cui XLS, XLSX e altri.
 ### Dove posso ottenere supporto per Aspose.Cells?
 Puoi trovare aiuto su [Forum di supporto di Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 12
 url: /net/advanced-chart-operations/change-tick-label-direction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Change Tick Label Direction
 
 ## Introduction
@@ -148,11 +142,3 @@ Feel free to seek help on the [Aspose forum](https://forum.aspose.com/c/cells/9)
 
 ### Can I get a temporary license?  
 Yes, you can request a temporary license [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

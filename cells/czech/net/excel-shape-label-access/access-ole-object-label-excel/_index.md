@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přístup k popisku objektu OLE v Excelu
 
 ## Zavedení
@@ -131,11 +125,3 @@ Ano! Můžeš to vyzkoušet. [zde](https://releases.aspose.com/).
 Rozhodně! Můžete to procházet `ws.OleObjects` pro přístup ke všem vloženým objektům OLE v listu.
 ### Jak si mohu zakoupit licenci pro Aspose.Cells?  
 Licenci si můžete zakoupit přímo od [zde](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

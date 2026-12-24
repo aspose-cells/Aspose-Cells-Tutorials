@@ -10,12 +10,6 @@ url: /zh/java/cell-operations/master-cell-merging-unmerging-java-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells for Java 创建合并标题 Excel
 
 ## 介绍
@@ -235,11 +229,3 @@ A: 合并后获取左上角单元格，修改其 `Style` 属性，例如 `setHor
 **最后更新：** 2026-03-28  
 **测试环境：** Aspose.Cells 25.3 (Java)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

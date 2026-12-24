@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การแปลง Excel เป็น HTML อย่างมีประสิทธิภาพโดยใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -176,12 +169,3 @@ workbook.save(outDir + "/PrintHeadings_out.html", options);
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มต้นการเดินทางของคุณเพื่อปรับปรุงการนำเสนอข้อมูลให้มีประสิทธิภาพโดยใช้ประโยชน์จาก Aspose.Cells สำหรับ Java ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

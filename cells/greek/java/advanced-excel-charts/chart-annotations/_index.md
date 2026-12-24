@@ -47,10 +47,6 @@ url: /el/java/advanced-excel-charts/chart-annotations/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σχόλια διαγραμμάτων
 
 ## Εισαγωγή στα σχόλια διαγραμμάτων χρησιμοποιώντας το Aspose.Cells για Java
@@ -199,11 +195,3 @@ You can find more tutorials and documentation on Aspose.Cells for Java at [Aspos
 - [Δημιουργία βιβλίου εργασίας & προσθήκη διαγραμμάτων με Aspose.Cells για Java: Ένας ολοκληρωμένος οδηγός](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Προσθήκη TextBox σε γράφημα Excel χρησιμοποιώντας Aspose.Cells Java](/cells/java/charts-graphs/add-textbox-excel-chart-aspose-cells-java/)
 - [Προσαρμογή ετικετών δεδομένων γραφήματος Excel με Aspose.Cells για Java: Οδηγός βήμα προς βήμα](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

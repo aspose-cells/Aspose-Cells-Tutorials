@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเรียงลำดับแบบกำหนดเองใน PivotTables ด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -165,11 +158,3 @@ pivotTable.CalculateData();
 - **ใบอนุญาตชั่วคราว**:รับใบอนุญาตชั่วคราวเพื่อปลดล็อคคุณสมบัติเต็มรูปแบบสำหรับการประเมินจาก [หน้าใบอนุญาตชั่วคราวของ Aspose](https://purchase.aspose.com/temporary-license/)
 
 เจาะลึก Aspose.Cells .NET และปฏิวัติทักษะการจัดการข้อมูล Excel ของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

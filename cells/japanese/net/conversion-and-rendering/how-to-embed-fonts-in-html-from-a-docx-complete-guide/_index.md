@@ -56,10 +56,6 @@ title: DOCXからHTMLにフォントを埋め込む方法 – 完全ガイド
 url: /ja/net/conversion-and-rendering/how-to-embed-fonts-in-html-from-a-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML にフォントを埋め込む方法 – 完全ガイド
 
 DOCX ファイルを HTML に変換する際に **フォントを埋め込む方法** を考えたことはありますか？ あなただけではありません。多くの開発者が、変換後の HTML が自分のマシンでは問題なく表示されても、別の環境では必要なフォントが欠けているために崩れるという壁にぶつかります。朗報です！数行のコードで、すべてのフォントを直接 HTML に埋め込めば、元の Word 文書とまったく同じ表示が実現でき、外部フォントファイルは不要です。
@@ -256,17 +252,10 @@ Happy coding, and may your HTML always look as polished as your Word docs!
 *HTML 出力に埋め込みフォントが適用された様子を示す画像*  
 ![HTML 出力に埋め込みフォントが適用された様子 – ページは外部リソースなしで元の Word スタイルを表示] 
 
-
 ## 次に学ぶべきこと
-
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているので、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

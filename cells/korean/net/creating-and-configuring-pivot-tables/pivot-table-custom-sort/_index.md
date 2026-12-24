@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 프로그래밍 방식으로 피벗 테이블 사용자 정의 정렬
 
 ## 소개
@@ -136,11 +130,3 @@ Visual Studio에서 NuGet을 통해 설치하거나 직접 다운로드할 수 �
 물론입니다! 필요에 따라 여러 필드를 추가하고 정렬할 수 있습니다.
 ### Aspose.Cells에 대한 지원은 어디에서 찾을 수 있나요?
 커뮤니티는 매우 활발하며 포럼에서 질문을 할 수 있습니다. [여기](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

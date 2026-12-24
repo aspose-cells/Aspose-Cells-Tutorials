@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng và Kiểu dáng Excel
 
 ## Giới thiệu
@@ -80,11 +74,3 @@ Tìm hiểu cách ngắt dòng văn bản dài trong ô Excel bằng Aspose.Cell
 Hướng dẫn tạo kiểu ô trong Aspose.Cells cho .NET bằng C#, áp dụng kiểu và căn giữa nội dung ô một cách dễ dàng.
 ### [Cách tạo workbook Excel bằng C# với định dạng tùy chỉnh và lưu dưới dạng XLSX](./how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)
 ### [Tạo file Excel C# – tạo kiểu ô và đặt định dạng tiền tệ](./create-excel-file-c-style-cells-and-set-currency-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

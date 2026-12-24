@@ -33,10 +33,6 @@ title: Jak obliczyć cotangens w Excelu przy użyciu C# – Kompletny przewodnik
 url: /pl/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak obliczyć cotangens w Excelu przy użyciu C# – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak obliczyć cotangens** w arkuszu Excel z poziomu kodu C#? Nie jesteś sam — deweloperzy tworzący narzędzia raportujące lub kalkulatory naukowe często napotykają ten problem. W tym tutorialu przeprowadzimy praktyczny przykład, który nie tylko pokazuje obliczenie cotangensa, ale także demonstruje, jak **utworzyć skoroszyt Excel**, **ustawić formułę w komórce**, **zapisać formułę tablicową** oraz w końcu **odczytać wartość komórki** — wszystko przy użyciu Aspose.Cells.
@@ -179,17 +175,10 @@ Następnie możesz zgłębiać bardziej zaawansowane formuły — np. `SUMPRODUC
 
 ---
 
-
 ## Co warto nauczyć się dalej?
-
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [How to Adjust Excel Cell Size in Pixels Using Aspose.Cells for .NET](/cells/english/net/cell-operations/adjust-cell-size-pixels-aspose-cells-dotnet/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

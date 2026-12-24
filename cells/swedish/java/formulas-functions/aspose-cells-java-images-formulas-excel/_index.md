@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Lägg till bilder och formler i Excel-arbetsböcker
 
 ## Introduktion
@@ -301,11 +294,3 @@ workbook.save(outDir + "IPCellReference_out.xlsx");
 
 - Se till att koden är ren och modulär för enkelt underhåll.
 - Uppdatera Aspose.Cells regelbundet för att utnyttja de senaste funktionerna och prestandaförbättringarna.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

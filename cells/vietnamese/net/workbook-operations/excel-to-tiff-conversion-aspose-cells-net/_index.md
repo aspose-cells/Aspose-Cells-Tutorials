@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi Excel sang TIFF hiệu quả với Aspose.Cells cho .NET
 Trong bối cảnh kỹ thuật số ngày nay, việc chuyển đổi bảng tính Excel thành hình ảnh có thể cải thiện đáng kể việc chia sẻ dữ liệu và tính nhất quán của bản trình bày. Hướng dẫn này sẽ hướng dẫn bạn quy trình chuyển đổi bảng tính Excel thành hình ảnh TIFF chất lượng cao bằng cách sử dụng **Aspose.Cells cho .NET**.
 
@@ -136,11 +129,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách chuyển đ�
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Bây giờ bạn đã nắm vững những kiến thức cơ bản, tại sao không triển khai chuyển đổi này vào dự án của bạn? Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

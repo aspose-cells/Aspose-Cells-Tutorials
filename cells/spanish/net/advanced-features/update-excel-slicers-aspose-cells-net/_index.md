@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo actualizar elementos de la segmentación de datos de Excel mediante Aspose.Cells para .NET
 
 ## Introducción
@@ -204,12 +197,3 @@ Para explorar más a fondo las características de Aspose.Cells o profundizar en
 - **Prueba gratuita**Pruebe las funciones con una versión de prueba gratuita descargándola desde [Descargas de Aspose](https://releases.aspose.com/cells/net/).
 - **Licencia temporal**:Solicitar una licencia temporal para evaluación en [Licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**:Acceda al soporte a través del foro de Aspose o comuníquese con su servicio de atención al cliente.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 将 Excel 工作表渲染为图像以实现无缝数据可视化
 
 在当今数据驱动的世界中，有效地传达来自复杂数据集的洞察至关重要。数据的可视化呈现，例如图表和图像，使传达洞察变得更加容易。如果您在 .NET 应用程序中使用 Excel 文件，并且需要将工作表无缝转换为图像，那么本教程非常适合您。在这里，我们将探索如何利用 Aspose.Cells for .NET 将 Excel 工作表渲染为图像，并提供可自定义的选项。
@@ -216,11 +209,3 @@ sr.ToImage(0, "YOUR_OUTPUT_DIRECTORY/outputRenderingSlicer.png");
 - **免费试用：** [Aspose 免费试用](https://releases.aspose.com/cells/net/)
 - **临时执照：** [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose .Cells 论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

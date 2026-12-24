@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Data Sorting with Aspose.Cells Java
 
 ## Introduction
@@ -219,11 +212,3 @@ We encourage you to try implementing the solution discussed here in your project
 - **Support Forum**: [Aspose.Cells Support](https://forum.aspose.com/c/cells/9)
 
 By following this comprehensive guide, you can confidently implement and optimize Excel data sorting within your Java applications using Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

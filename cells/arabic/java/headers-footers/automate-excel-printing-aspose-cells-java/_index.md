@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة الطباعة في Excel باستخدام Java باستخدام Aspose.Cells
 
 استغل قوة Aspose.Cells لجافا لأتمتة مهام طباعة Excel بسهولة. سيرشدك هذا الدليل الشامل خلال إنشاء مصنف من ملف Excel، والوصول إلى أوراق العمل، وطباعة المصنفات والأوراق الفردية باستخدام Aspose.Cells، وهي مكتبة رائدة مصممة للتعامل مع ملفات Excel بسهولة.
@@ -211,11 +204,3 @@ try {
 - **شراء**: [شراء Aspose.Cells](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**: [جرب Aspose.Cells مجانًا](https://releases.aspose.com/cells/java/)
 - **رخصة مؤقتة**:[طلب ترخيص مؤقت]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

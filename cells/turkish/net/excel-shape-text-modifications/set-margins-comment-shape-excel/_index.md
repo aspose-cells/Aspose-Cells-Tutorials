@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Yorum veya Şekil için Kenar Boşluklarını Ayarlama
 
 ## giriiş
@@ -114,11 +108,3 @@ Bu adresi ziyaret ederek bir Aspose.Cells lisansı satın alabilirsiniz. [satın
 Kesinlikle! Aspose.Cells .NET projelerine kolayca entegre olur ve API'si basittir.
 ### Aspose.Cells için desteği nereden bulabilirim?
 Aspose aracılığıyla destek alabilirsiniz [forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

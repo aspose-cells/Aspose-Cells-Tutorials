@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ορίσετε σχόλια σε αντικείμενα λίστας Excel χρησιμοποιώντας το Aspose.Cells για Java
 
 Στον τομέα της διαχείρισης δεδομένων, η αποτελεσματική προσθήκη σχολίων σε υπολογιστικά φύλλα είναι απαραίτητη για σαφήνεια και συνεργασία. Εάν έχετε αντιμετωπίσει δυσκολίες στην προσθήκη σχολίων απευθείας σε συγκεκριμένα αντικείμενα μέσα σε ένα βιβλίο εργασίας του Excel χρησιμοποιώντας Java, αυτός ο οδηγός θα σας βοηθήσει. Θα εξερευνήσουμε πώς να ορίσετε σχόλια για αντικείμενα πίνακα ή λίστας σε ένα φύλλο εργασίας του Excel με το Aspose.Cells για Java - την ολοκληρωμένη λύση σας για προηγμένους χειρισμούς στο Excel.
@@ -171,11 +164,3 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/ModifiedWorkbook_out.xlsx", com.aspose.cell
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Εξερευνήστε αυτούς τους πόρους καθώς συνεχίζετε το ταξίδι σας με το Aspose.Cells για Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

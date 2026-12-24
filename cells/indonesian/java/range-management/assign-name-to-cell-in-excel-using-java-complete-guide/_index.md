@@ -46,10 +46,6 @@ title: Menetapkan Nama pada Sel di Excel Menggunakan Java – Panduan Lengkap
 url: /id/java/range-management/assign-name-to-cell-in-excel-using-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menetapkan Nama ke Sel di Excel Menggunakan Java – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **menetapkan nama ke sel** dalam lembar kerja Excel tanpa membuka UI? Anda tidak sendirian. Banyak pengembang membutuhkan cara programatis untuk menandai satu sel sehingga rumus dan kode lain dapat merujuknya dengan identifier yang mudah dipahami. Dalam tutorial ini kami akan membahas solusi Java yang bersih yang tidak hanya menetapkan nama ke sel tetapi juga menunjukkan cara **menambahkan named range Excel**, **membuat named cell**, dan akhirnya **menyimpan workbook sebagai XLSX**.
@@ -219,8 +215,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Convert Excel Cell Names to Indices Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Master Workbook Cell Manipulation with Aspose.Cells in Java: A Complete Guide to Excel Automation](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Excel Workbook and Cell Iteration with Aspose.Cells Java: A Developer's Guide](/cells/english/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

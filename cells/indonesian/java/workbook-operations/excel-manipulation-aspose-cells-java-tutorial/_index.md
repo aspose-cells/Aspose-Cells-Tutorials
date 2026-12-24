@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Pembuatan Buku Kerja dan Penataan Sel dengan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -183,11 +176,3 @@ V: Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-lice
 - **Ingyenes próbaverzió**: Mulailah dengan uji coba gratis dari [Aspose letöltések](https://releases.aspose.com/cells/java/).
 - **Ideiglenes engedély**: Amankan lisensi sementara Anda di [Aspose ideiglenes engedélyek](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**: Bergabunglah dengan komunitas atau dapatkan bantuan melalui [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

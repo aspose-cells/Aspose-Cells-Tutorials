@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la creazione di cartelle di lavoro e l'implementazione di tabelle pivot utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -176,11 +169,3 @@ Come passaggi successivi, esplorate ulteriori funzionalità di Aspose.Cells, com
 ## Risorse
 - **Documentazione:** [Documentazione Java di Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Scarica:** Scarica l'ultima versione di Aspose.Cells per Java dal sito ufficiale.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

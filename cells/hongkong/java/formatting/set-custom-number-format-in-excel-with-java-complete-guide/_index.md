@@ -47,10 +47,6 @@ title: 使用 Java 在 Excel 中設定自訂數字格式 – 完整指南
 url: /zh-hant/java/formatting/set-custom-number-format-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用 Java 設定自訂數字格式 – 完整指南
 
 是否曾在使用 Java 時需要 **set custom number format** 於 Excel 工作表中？你並不孤單。無論是建立報表引擎，或只是想正確顯示日本元號日期，掌握這個技巧都能為你節省大量後處理時間。在本教學中，我們將示範一個真實案例，**creates Excel workbook Java**、套用特定語系的格式、重新計算公式，最後 **gets DateTime from cell** 以 **output datetime value**。
@@ -238,8 +234,6 @@ Converted DateTime: Tue Apr 01 00:00:00 UTC 2020
 
 如果你只想要一個沒有額外註解的單一檔案，以下是最精簡的版本：
 
-
-
 ## 接下來該學什麼？
 
 以下教學與本指南所示技巧密切相關，能幫助你進一步掌握 API 功能，並探索在實際專案中的其他實作方式。
@@ -247,8 +241,3 @@ Converted DateTime: Tue Apr 01 00:00:00 UTC 2020
 - [使用 Aspose.Cells for Java 建立 Excel 工作簿：一步步指南](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [精通 Excel 資料呈現：數字與自訂日期格式化（Aspose.Cells for Java）](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [使用 Aspose.Cells for Java 建立與格式化 Excel 儲存格：一步步指南](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

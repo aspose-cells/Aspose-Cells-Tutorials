@@ -45,10 +45,6 @@ title: Come impostare la locale in una cartella di lavoro Java usando Aspose.Cel
 url: /it/java/workbook-operations/how-to-set-locale-in-a-java-workbook-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare la locale in una cartella di lavoro Java con Aspose.Cells
 
 Impostare la locale in una cartella di lavoro Java è una necessità comune quando è necessario adattare il foglio di calcolo a diverse regioni. In questa guida imparerai a impostare la locale, cambiare la lingua della cartella di lavoro e impostare il calendario giapponese utilizzando l'API Aspose.Cells.
@@ -242,14 +238,8 @@ Se uno di questi controlli fallisce, ricontrolla che l'oggetto `WorkbookSettings
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Aspose Cells Date Format: How to Set Custom Date Format in Java](/cells/english/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/)
 - [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [How to set cell number format and convert Japanese dates in C# using Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

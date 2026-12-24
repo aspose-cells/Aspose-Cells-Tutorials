@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε εικόνες στο Excel χρησιμοποιώντας το Aspose.Cells .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -167,12 +160,3 @@ A5: Το Aspose.Cells δεν επιβάλλει σαφή όρια, αλλά εξ
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε το ταξίδι σας σήμερα και αξιοποιήστε τη δύναμη του Aspose.Cells για .NET για να βελτιώσετε τον χειρισμό εγγράφων Excel. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

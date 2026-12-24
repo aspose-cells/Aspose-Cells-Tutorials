@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geselecteerde tekens opmaken in Excel
 
 ## Invoering
@@ -96,11 +90,3 @@ Ja, Aspose.Cells is compatibel met .NET Core, waardoor het veelzijdig is voor ve
 Je kunt de [Documentatie](https://reference.aspose.com/cells/net/) voor meer diepgaande voorbeelden en tutorials.
 ### Hoe kan ik een tijdelijke licentie voor Aspose.Cells krijgen?
 Via deze weg kunt u een tijdelijke vergunning verkrijgen [Tijdelijke licentielink](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

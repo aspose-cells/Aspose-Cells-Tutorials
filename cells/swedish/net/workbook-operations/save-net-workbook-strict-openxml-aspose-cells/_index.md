@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man sparar en .NET-arbetsbok i strikt öppet XML-format med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -174,11 +167,3 @@ Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) för communitysuppor
 - **Gratis provperiod**: [Prova gratisversionen](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens**: [Skaffa tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak ODS Dosyalarında Pivot Tablolar Oluşturma: Adım Adım Kılavuz
 
 ## giriiş
@@ -175,12 +168,3 @@ Sonraki adımlar? Aspose.Cells'i diğer sistemlerle entegre etmeyi veya kütüph
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Artık araçlara ve bilgiye sahip olduğunuza göre, bugün Aspose.Cells for .NET ile ODS dosyalarında dinamik pivot tabloları oluşturmaya başlayın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

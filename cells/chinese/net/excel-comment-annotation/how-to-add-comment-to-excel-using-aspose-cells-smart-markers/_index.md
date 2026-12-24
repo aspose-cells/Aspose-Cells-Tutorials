@@ -48,10 +48,6 @@ title: 如何使用 Aspose.Cells 智能标记向 Excel 添加批注
 url: /zh/net/excel-comment-annotation/how-to-add-comment-to-excel-using-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 智能标记向 Excel 添加批注
 
 如果您需要以编程方式**向 Excel 添加批注**，本指南展示了使用 Aspose.Cells 智能标记的简洁、可投入生产的方式。无论是生成报告、为数据添加注释，还是构建审计轨迹，您都将看到如何在不手动编辑的情况下将批注插入单元格。
@@ -220,8 +216,3 @@ Comment in A1: Reviewed on 9/27/2026
 - [向 Excel 添加批注 – 如何使用智能标记填充 Excel 模板](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [使用 Aspose.Cells for Java 向 Excel 批注添加图片：完整指南](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 自动化 Excel 智能标记批注](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

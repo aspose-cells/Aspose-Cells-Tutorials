@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Główne pola tekstowe w programie Excel z Aspose.Cells .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -189,11 +182,3 @@ Dzięki integracji Aspose.Cells dla .NET możesz łatwo tworzyć i dostosowywać
 - **Bezpłatna wersja próbna**: [Wypróbuj za darmo](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

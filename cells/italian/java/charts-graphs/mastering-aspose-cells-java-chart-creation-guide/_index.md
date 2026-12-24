@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells per Java: guida completa alla creazione e alla formattazione di grafici
 
 ## Introduzione
@@ -243,12 +236,3 @@ public class SavingTheWorkbook {
 
 ## Conclusione
 Ora hai imparato come configurare Aspose.Cells per Java, creare e manipolare cartelle di lavoro di Excel, inserire dati nelle celle, aggiungere grafici, configurare serie di grafici, formattare aree di grafico e legende e salvare la cartella di lavoro. Queste competenze ti aiuteranno a generare in modo efficiente visualizzazioni dinamiche e informative nelle tue applicazioni Java.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

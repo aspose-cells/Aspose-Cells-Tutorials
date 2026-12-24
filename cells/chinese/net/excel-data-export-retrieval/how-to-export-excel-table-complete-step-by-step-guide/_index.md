@@ -29,10 +29,6 @@ title: 如何导出 Excel 表格——完整的逐步指南
 url: /zh/net/excel-data-export-retrieval/how-to-export-excel-table-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何导出 Excel 表格 – 完整分步指南
 
 是否曾经想过 **如何导出 Excel 表格** 而不把整个工作簿全部加载到内存中？你并不是唯一有此需求的人。在许多自动化任务中，下游系统只接受一个简单的 `.txt` 文件，所以你需要 **将 Excel 表格保存为 .txt 文件**，既快速又可靠。
@@ -227,7 +223,6 @@ namespace ExcelTableExport
 
 有问题或遇到卡点？欢迎留言，祝编码愉快！
 
-
 ## 接下来该学习什么？
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并在项目中尝试不同实现方式，每篇均提供完整可运行的代码示例和逐步解释。
@@ -235,8 +230,3 @@ namespace ExcelTableExport
 - [How to Export Excel Files in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [How to Export Visible Excel Rows Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [How to Combine Excel Sheets into a Single Text File Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إعداد التنسيق التلقائي لجدول المحور برمجيًا في .NET
 
 ## مقدمة
@@ -99,11 +93,3 @@ Aspose.Cells عبارة عن مكتبة .NET قوية للتعامل مع ملف
 تأكد من أن الجدول المحوري يتم الإشارة إليه بشكل صحيح وأن نوع التنسيق التلقائي موجود - وإلا، فقد يعود إلى الإعدادات الافتراضية.
 ### هل يمكنني أتمتة هذه العملية باستخدام المهام المجدولة؟
 نعم! بدمج هذا الكود في مهمة مجدولة، يمكنك أتمتة إنشاء التقارير وتنسيقها بانتظام.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

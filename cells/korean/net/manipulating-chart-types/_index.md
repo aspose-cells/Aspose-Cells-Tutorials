@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트 유형 조작
 
 ## 소개
@@ -55,11 +49,3 @@ Aspose.Cells for .NET을 사용하여 차트 시리즈에 Microsoft 테마 색�
 이 자세하고 단계별 가이드를 통해 Aspose.Cells for .NET을 사용하여 Excel에서 선형 차트를 수정하는 방법을 알아보세요.
 ### [파이 차트 수정](./modify-pie-chart/)
 Aspose.Cells for .NET의 강력한 기능을 활용하여 Excel 원형 차트를 손쉽게 수정해 보세요. 단계별 안내는 이 튜토리얼을 참조하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

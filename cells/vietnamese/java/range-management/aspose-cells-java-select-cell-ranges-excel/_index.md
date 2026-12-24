@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chọn phạm vi ô trong Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -148,11 +141,3 @@ Trong hướng dẫn này, bạn đã học cách sử dụng Aspose.Cells for J
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Làm chủ thao tác Excel với Aspose.Cells for Java và khai thác toàn bộ tiềm năng của các ứng dụng dựa trên dữ liệu của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

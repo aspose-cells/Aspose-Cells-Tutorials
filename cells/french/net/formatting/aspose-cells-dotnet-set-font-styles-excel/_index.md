@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment définir les styles de police dans Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -173,11 +166,3 @@ Prêt à améliorer vos fichiers Excel ? Commencez à expérimenter avec Aspose
 - **Essai gratuit**: Testez les fonctionnalités sans limitations. [Commencez ici](https://releases.aspose.com/cells/net/)
 - **Permis temporaire**: Prolongez votre période d'essai avec une licence temporaire. [Postulez maintenant](https://purchase.aspose.com/temporary-license/)
 - **Soutien**:Rejoignez la communauté pour des questions et des discussions. [Visitez le forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

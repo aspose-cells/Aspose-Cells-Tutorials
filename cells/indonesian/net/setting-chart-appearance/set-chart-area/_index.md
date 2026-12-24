@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramterület beállítása
 
 ## Bevezetés
@@ -183,11 +177,3 @@ Segítséget és támogatást kérhetsz az Aspose.Cells közösségtől és az e
 
 ### Hogyan vásárolhatok licencet?
 Licenc közvetlenül az Aspose weboldaláról vásárolható meg. [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

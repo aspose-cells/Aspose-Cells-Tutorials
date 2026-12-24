@@ -53,10 +53,6 @@ title: Excelの範囲を画像としてエクスポート – 完全なC#ガイ�
 url: /ja/net/image-and-chart-operations/export-excel-range-as-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 範囲を画像としてエクスポート – 完全 C# ガイド
 
 Excel 範囲を画像としてエクスポートしたいと思ったことはありませんか？どの API 呼び出しを使えば良いか分からないこともあるでしょう。レポート用ダッシュボードを作成する場合や、PowerPoint スライド用にピボットテーブルのスナップショットが必要な場合など、セルブロックを PNG に変換するのは便利なテクニックです。
@@ -304,8 +300,3 @@ Worksheet exported to: YOUR_DIRECTORY/FullSheet.png
 - [Aspose.Cells .NET を使用した Excel セルの画像エクスポート：ステップバイステップガイド](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
 - [Aspose.Cells for Java を使用した Excel ワークブックの画像エクスポート：ステップバイステップガイド](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Aspose Cells for Java を使用した Excel ワークブックの画像エクスポート](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

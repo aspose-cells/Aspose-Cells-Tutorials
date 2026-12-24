@@ -80,10 +80,6 @@ url: /el/java/calculation-engine/implement-iwarningcallback-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χειριστείτε τις προειδοποιήσεις με το IWarningCallback στο Aspose.Cells Java
 
 ## Εισαγωγή
@@ -271,11 +267,3 @@ public class Main {
 - [Aspose.Cells Java: Οδηγός Προσαρμοσμένου Μηχανισμού Υπολογισμού](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
 - [Κατακτήστε τη Λειτουργία Χειροκίνητου Υπολογισμού στο Aspose.Cells Java](/cells/java/calculation-engine/aspose-cells-java-manual-calculation-mode/)
 - [Κατακτώντας το Aspose.Cells Java: Πώς να Διακόψετε τον Υπολογισμό Τύπων σε Βιβλία Εργασίας Excel](/cells/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

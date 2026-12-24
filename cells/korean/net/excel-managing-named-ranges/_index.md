@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 명명된 범위 관리
 
 ## 소개
@@ -32,11 +26,3 @@ Excel 작업 시 명명된 범위를 관리하면 효율성을 크게 높이고 
 Aspose.Cells for .NET을 사용하여 Excel에서 명명된 범위를 복사하는 방법을 단계별로 자세히 알아보세요. 초보자에게 적합합니다.
 ### [Excel에서 명명된 범위 제거](./remove-named-range/)
 Aspose.Cells for .NET을 사용하여 Excel에서 명명된 범위를 제거하는 방법을 단계별 자세한 지침과 함께 알아보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

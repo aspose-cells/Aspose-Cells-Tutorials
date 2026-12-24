@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ovális hozzáadása a munkalaphoz Excelben
 
 ## Bevezetés
@@ -118,11 +112,3 @@ Az Aspose.Cells több formátumot is támogat, például az XLSX-et, a CSV-t és
 Igen, az ovális vonal színét megváltoztathatod a `Line.Color` ingatlan.
 ### Szükséges-e licenc az Aspose.Cells használatához?
 Bár kipróbálhatod az Aspose.Cells-t ingyenes próbaverzióval, szükséged lesz egy [engedély](https://purchase.aspose.com/buy) hosszú távú használatra vagy a speciális funkciók eléréséhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

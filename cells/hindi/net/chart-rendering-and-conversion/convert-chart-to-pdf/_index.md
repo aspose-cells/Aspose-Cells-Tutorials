@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट को पीडीएफ में बदलें
 
 ## परिचय
@@ -175,11 +169,3 @@ Aspose.Cells .NET के विभिन्न संस्करणों क�
 
 ### क्या कोई निःशुल्क परीक्षण संस्करण उपलब्ध है?
 हाँ! आप यहाँ से निःशुल्क परीक्षण डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 使用 C# 隐藏 Excel 筛选箭头 – 完整指南
 url: /zh/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 隐藏 Excel 筛选箭头 – 完整指南
 
 Ever wondered how to **hide filter arrows excel** without manually clicking each column? You're not the only one—those little dropdown arrows can be noisy when you embed a worksheet into a report or share a file with non‑technical users. The good news is you can turn them off programmatically in just a few lines of C#.
@@ -239,8 +235,3 @@ package.SaveAs(new FileInfo(outputPath));
 祝编码愉快，愿你的电子表格保持整洁！ 
 
 ![hide filter arrows excel example](https://example.com/images/hide-filter-arrows-excel.png "hide filter arrows excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

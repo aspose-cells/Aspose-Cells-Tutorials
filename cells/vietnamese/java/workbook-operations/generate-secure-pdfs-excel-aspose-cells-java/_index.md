@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo PDF an toàn từ Excel với Aspose.Cells cho Java
 ## Giới thiệu
 Trong thời đại kỹ thuật số ngày nay, việc bảo vệ thông tin nhạy cảm là vô cùng quan trọng. Cho dù bạn là chủ doanh nghiệp hay nhà phát triển xử lý dữ liệu bí mật, việc đảm bảo tài liệu của bạn được bảo mật là điều tối quan trọng. Hướng dẫn này giải quyết thách thức trong việc tạo tệp PDF an toàn từ tệp Excel bằng Aspose.Cells for Java. Bằng cách tích hợp thư viện mạnh mẽ này vào các dự án của bạn, bạn có thể bảo vệ tài liệu của mình bằng các tính năng bảo mật mạnh mẽ như bảo vệ bằng mật khẩu và hạn chế quyền.
@@ -160,11 +153,3 @@ A5: Hoàn toàn có thể! Chức năng này có thể được tích hợp li�
 - [Dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

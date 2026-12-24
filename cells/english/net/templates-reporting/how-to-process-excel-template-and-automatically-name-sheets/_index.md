@@ -54,10 +54,6 @@ title: How to process Excel template and automatically name sheets in C#
 url: /net/templates-reporting/how-to-process-excel-template-and-automatically-name-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to process Excel template and automatically name sheets in C#
 
 If you need to **process Excel template** in a .NET application, this guide shows you a reliable way to generate workbooks and **automatically name sheets**. Using GroupDocs.Parser's `SmartMarkerProcessor` you can bind data to a template, create detail sheets on the fly, and keep the workbook tidy without manual renaming.
@@ -292,17 +288,10 @@ You now know how to **process Excel template** files in C# while letting the lib
 
 Happy coding, and enjoy the streamlined Excel automation!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Excel from Template – Step‑by‑Step Guide for .NET Developers](/cells/english/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Link Sheets in Excel with SmartMarker – Step‑by‑Step Guide](/cells/english/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

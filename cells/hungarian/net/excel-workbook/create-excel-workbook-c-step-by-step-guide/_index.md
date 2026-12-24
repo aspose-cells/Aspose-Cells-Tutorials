@@ -25,10 +25,6 @@ title: Excel munkafüzet létrehozása C#‑ban – Lépésről‑lépésre útm
 url: /hu/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása C#‑ban – Lépésről‑lépésre útmutató
 
 Valaha szükséged volt **create Excel workbook C#** kódra, amely képleteket ír és elmenti a fájlt, de nem tudtad, hol kezdjed? Nem vagy egyedül. Ebben az útmutatóban egy teljes, futtatható példán keresztül bemutatjuk, **how to use expand**, **how to calculate cotangent**, és pontosan **how to write formula to cell** a népszerű Aspose.Cells könyvtár segítségével. A végére lesz egy .xlsx fájlod, amelyet megnyithatsz Excelben, és azonnal láthatod az eredményeket.
@@ -217,8 +213,3 @@ Next, you might want to explore:
 * A munkafüzet exportálása PDF‑be vagy CSV‑be jelentési csővezetékekhez.
 
 Próbáld ki ezeket az ötleteket, kísérletezz más Excel függvényekkel, és hagyd, hogy az automatizálás végezze a nehéz munkát. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

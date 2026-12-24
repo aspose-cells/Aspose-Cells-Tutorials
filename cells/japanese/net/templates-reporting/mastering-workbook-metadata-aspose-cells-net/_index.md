@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET でワークブックのメタデータをマスターする
 
 今日のデータドリブンな世界では、スプレッドシートの管理と整理は、効率的なデータ分析とレポート作成に不可欠です。スプレッドシート管理において見落とされがちなのが、メタデータ（情報に関する情報）の活用です。メタデータは、データの追跡、コンプライアンス、そしてコラボレーションを大幅に強化します。このチュートリアルでは、C#でExcelファイルを操作するための強力なライブラリであるAspose.Cells .NETを使用して、ワークブックのメタデータを設定する方法を解説します。経験豊富な開発者の方でも、C#を使い始めたばかりの方でも、このステップバイステップガイドは、Aspose.Cellsの潜在能力を最大限に活用し、ドキュメントのプロパティを効果的に管理するのに役立ちます。
@@ -177,11 +170,3 @@ Console.WriteLine("Metadata Custom Property MyTest: " + w.CustomDocumentProperti
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 このガイドに従うことで、Aspose.Cells のパワーを最大限に活用し、.NET アプリケーションでワークブックのメタデータを管理できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

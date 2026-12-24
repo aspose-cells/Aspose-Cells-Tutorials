@@ -24,10 +24,6 @@ title: Excel opslaan als txt – Complete C#‑gids voor het exporteren van geta
 url: /nl/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel opslaan als txt – Complete C# gids om getallen met significante cijfers te exporteren
 
 Heb je ooit **Excel als txt moeten opslaan** maar was je bang dat de getallen hun precisie zouden verliezen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze Excel naar txt exporteren en eindigen met ofwel te veel decimalen of een afgerond geheel geheel.  
@@ -261,8 +257,3 @@ Laat gerust een reactie achter als je ergens vastloopt, of deel hoe jij de expor
 
 *Afbeelding: Een screenshot van het gegenereerde `Numbers.txt`‑bestand met afgeronde waarden.*  
 *Alt‑tekst: “Numbers.txt‑bestand dat 12350, 0.0001235, en -98800 toont na het opslaan van Excel als txt met 4 significante cijfers.”*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

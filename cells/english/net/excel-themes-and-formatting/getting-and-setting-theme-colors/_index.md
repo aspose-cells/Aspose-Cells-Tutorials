@@ -7,12 +7,6 @@ weight: 11
 url: /net/excel-themes-and-formatting/getting-and-setting-theme-colors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Getting and Setting Theme Colors in Excel
 
 ## Introduction
@@ -103,11 +97,3 @@ Yes, you can manipulate the theme colors of individual sheets within the workboo
 Yes, if you want to revert to the default theme colors, you can retrieve and reset them using the same GetThemeColor and SetThemeColor methods.
 ### Can I automate this process for multiple workbooks?
 Absolutely! Aspose.Cells allows you to programmatically apply theme changes across multiple workbooks in a batch process.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

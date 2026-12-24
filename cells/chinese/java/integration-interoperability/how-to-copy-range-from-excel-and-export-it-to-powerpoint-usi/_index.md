@@ -33,10 +33,6 @@ title: 如何使用 Java 从 Excel 复制范围并导出到 PowerPoint
 url: /zh/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中从 Excel 复制范围并导出到 PowerPoint
 
 如果您需要 **how to copy range**（从 Excel 工作簿复制范围）并随后 **export excel to PowerPoint**（将 Excel 导出到 PowerPoint），本指南提供完整、可直接运行的解决方案。您将看到如何精确复制包含数据透视表的范围、为复制创建新工作表，最后通过一次方法调用 **convert Excel to PPTX**（将 Excel 转换为 PPTX）。
@@ -225,8 +221,3 @@ mvn compile exec:java -Dexec.mainClass=ExcelToPowerPoint
 - [如何将 Excel 导出到 PowerPoint – 步骤指南](/cells/english/net/converting-excel-files-to-other-forms/how-to-export-excel-to-powerpoint-step-by-step-guide/)
 - [如何使用 Aspose.Cells Java 复制 Excel 中的多列&#58; 完整指南](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [如何使用 Aspose.Cells for .NET 将 Excel 转换为 PowerPoint&#58; 完整指南](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

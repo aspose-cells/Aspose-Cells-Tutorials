@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zoptymalizować rozmiar pliku Excel do PDF za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -171,11 +164,3 @@ Gotowy, aby to wypróbować? Zacznij wdrażać te techniki w swoich projektach j
 - [Bezpłatna wersja próbna](https://releases.aspose.com/cells/net/)
 - [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

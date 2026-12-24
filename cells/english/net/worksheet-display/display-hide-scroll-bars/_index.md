@@ -7,12 +7,6 @@ weight: 13
 url: /net/worksheet-display/display-hide-scroll-bars/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Display or Hide Scroll Bars in Worksheet
 
 ## Introduction
@@ -95,11 +89,3 @@ While Aspose.Cells offers a free trial, to unlock all features you will need to 
 The library supports a wide range of features like reading, writing, formatting spreadsheets, and performing complex calculations.
 ### Where can I find more documentation?  
 You can find comprehensive documentation on all features and functionalities of Aspose.Cells [here](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

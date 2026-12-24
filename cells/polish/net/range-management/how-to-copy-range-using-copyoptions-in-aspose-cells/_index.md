@@ -58,10 +58,6 @@ title: Jak skopiować zakres przy użyciu CopyOptions w Aspose.Cells
 url: /pl/net/range-management/how-to-copy-range-using-copyoptions-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak kopiować zakres przy użyciu CopyOptions w Aspose.Cells
 
 Jeśli potrzebujesz **copy range using CopyOptions** w Aspose.Cells, ten przewodnik pokaże Ci dokładnie, jak skopiować blok komórek, zachowując całe formatowanie i osadzone tabele przestawne. Wielu programistów ma trudności z zachowaniem stylu przy przenoszeniu danych między arkuszami, a klasa `CopyOptions` rozwiązuje ten problem bez dodatkowych ręcznych kroków.
@@ -267,8 +263,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/french/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

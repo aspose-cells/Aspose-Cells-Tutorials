@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chroń konkretny wiersz w arkuszu kalkulacyjnym programu Excel
 
 ## Wstęp
@@ -158,11 +152,3 @@ Nie, Aspose.Cells to biblioteka .NET i po zainstalowaniu może działać w trybi
 
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Cells?  
 W przypadku pytań lub chęci uzyskania pomocy możesz odwiedzić stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gegevens met formules importeren in Excel met Aspose.Cells .NET
 
 ## Invoering
@@ -206,12 +199,3 @@ Je hebt nu geleerd hoe je gegevens met formules kunt importeren in Excel-werkbla
 - **Steun**: Bezoek de [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Deze handleiding leert je hoe je efficiënt gegevensimport met formules kunt implementeren met Aspose.Cells .NET. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

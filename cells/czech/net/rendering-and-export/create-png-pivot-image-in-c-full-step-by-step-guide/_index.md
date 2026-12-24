@@ -55,10 +55,6 @@ title: Vytvořte PNG pivotní obrázek v C# – Kompletní krok‑za‑krokem pr
 url: /cs/net/rendering-and-export/create-png-pivot-image-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PNG obrázku kontingenční tabulky v C# – Kompletní průvodce krok za krokem
 
 Chcete **vytvořit PNG obrázek kontingenční tabulky** přímo z Excel sešitu pomocí C#? V tomto tutoriálu vám ukážeme, jak **exportovat obrázek kontingenční tabulky**, vykreslit **kontingenční tabulku do PNG** a **uložit obrázek kontingenční tabulky** během pouhých tří řádků kódu.  
@@ -254,8 +250,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Create Slicer for Pivot Table in Aspose.Cells .NET](/cells/english/net/excel-slicers-management/create-slicer-pivot-table/)
 - [Create a New Pivot Table Programmatically in .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定 Excel 頁面方向
 
 ## 介紹
@@ -115,11 +109,3 @@ Aspose.Cells for .NET 是一個功能強大的函式庫，用於以程式設計�
 
 ### Aspose.Cells 可以處理大型 Excel 檔案嗎？
 是的，Aspose.Cells 針對處理大型檔案進行了最佳化，可以有效地執行各種操作。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

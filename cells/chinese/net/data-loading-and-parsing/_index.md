@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文件加载和解析
 
 ## 介绍
@@ -75,11 +69,3 @@
 本完整指南展示如何使用 C# 在 Aspose.Cells 中创建 Excel 工作簿并读取单元格中的日期。
 ### [在 C# 中解析日本年号日期 – 完整指南](./parse-japanese-era-date-in-c-complete-guide/)
 本完整指南教您在 C# 中解析日本年号日期，涵盖转换、格式化及实用示例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

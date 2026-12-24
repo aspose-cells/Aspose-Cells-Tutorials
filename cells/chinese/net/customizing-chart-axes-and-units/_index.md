@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自定义图表轴和单位
 
 ## 介绍
@@ -33,11 +27,3 @@
 学习如何像专业人士一样使用 Aspose.Cells for .NET 处理 Excel 中图表轴的自动单位！内含分步教程。
 ### [计算图表后读取轴标签](./read-axis-labels-after-calculating-chart/)
 使用 Aspose.Cells for .NET 释放您的潜能。通过我们详细的分步指南，学习如何轻松读取图表轴标签。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

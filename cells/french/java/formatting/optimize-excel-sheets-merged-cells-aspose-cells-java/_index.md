@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser l'optimisation des feuilles Excel avec des cellules fusionnées à l'aide d'Aspose.Cells pour Java
 
 ## Introduction
@@ -210,12 +203,3 @@ Explorez d'autres fonctionnalités d'Aspose.Cells en plongeant dans sa documenta
 - **Essai gratuit**: Essayez Aspose.Cells avec un essai gratuit disponible sur [ce lien](https://releases.aspose.com/cells/java/)
 - **Permis temporaire**:Demandez une licence temporaire pour explorer les fonctionnalités avancées [ici](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: Pour toute question, visitez le [Forum Aspose](https://forum.aspose.com/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

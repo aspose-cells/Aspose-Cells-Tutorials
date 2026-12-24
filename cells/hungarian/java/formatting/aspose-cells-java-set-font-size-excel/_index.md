@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Betűméret beállítása Excelben az Aspose.Cells Java használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -189,12 +182,3 @@ Készen állsz arra, hogy a következő szintre emeld a képességeidet? Próbá
 - **Letöltés:** Az Aspose.Cells for Java legújabb verziójának elérése a következő címen: [kiadási oldal](https://releases.aspose.com/cells/java/).
 - **Vásárlás:** Vásároljon licencet közvetlenül a [vásárlási oldal](https://purchase.aspose.com/buy) ha teljes hozzáférésre van szükséged.
 - **Ingyenes próbaverzió:** Ingyenes próbaverzió letöltésével
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

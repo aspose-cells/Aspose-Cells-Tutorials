@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod čísel Apple do PDF pomocí Aspose.Cells pro Javu: Komplexní průvodce
 
 ## Zavedení
@@ -181,12 +174,3 @@ Vyzkoušejte si řešení sami s bezplatnou zkušební verzí a prozkoumejte dal
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/cells/java/)
 
 Prozkoumejte tyto zdroje pro další vzdělávání a podporu. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

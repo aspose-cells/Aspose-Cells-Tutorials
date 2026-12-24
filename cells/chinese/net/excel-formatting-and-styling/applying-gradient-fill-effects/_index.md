@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在Excel中应用渐变填充效果
 
 ## 介绍
@@ -137,11 +131,3 @@ Aspose.Cells 是一个强大的 .NET 库，它允许您创建、操作和转换 
 免费试用版有一定的限制，例如输出文件会带有水印。建议购买许可证以获取完整功能。
 ### 在哪里可以找到 Aspose.Cells 文档？
 您可以找到全面的文档 [这里](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

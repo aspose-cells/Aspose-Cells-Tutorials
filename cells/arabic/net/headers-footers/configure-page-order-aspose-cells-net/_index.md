@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تكوين ترتيب الصفحات في Excel باستخدام Aspose.Cells .NET
 
 يُعدّ ضبط ترتيب صفحات مستند Excel أمرًا أساسيًا لتحقيق التخطيطات المطلوبة، خاصةً عند إعداد التقارير أو العروض التقديمية. يوفر Aspose.Cells for .NET أدوات فعّالة تُسهّل هذه العملية داخل تطبيقاتك. سيرشدك هذا الدليل خلال عملية ضبط إعدادات ترتيب الصفحات باستخدام Aspose.Cells for .NET لضمان تحكم دقيق في تخطيط طباعة مصنفك.
@@ -164,11 +157,3 @@ namespace PageOrderExample
 - **نسخة تجريبية مجانية وترخيص مؤقت**: [اطلب هنا](https://releases.aspose.com/cells/net/)
 
 للحصول على الدعم، لا تتردد في التواصل معنا عبر [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

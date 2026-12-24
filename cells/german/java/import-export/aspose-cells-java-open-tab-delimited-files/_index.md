@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java für tabulatorgetrennte Dateien beherrschen
 
 ## Einführung
@@ -134,11 +127,3 @@ Zu den nächsten Schritten gehört die Erkundung erweiterter Funktionen von Aspo
 - **Kostenlose Testversion:** Probieren Sie die Funktionen mit einer kostenlosen Testversion aus, die auf der [Veröffentlichungsseite](https://releases.aspose.com/cells/java/).
 - **Temporäre Lizenz:** Beantragen Sie eine vorläufige Lizenz über [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung:** Bei Fragen besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

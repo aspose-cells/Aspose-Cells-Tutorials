@@ -22,10 +22,6 @@ title: Cách chèn JSON vào mẫu Excel – Từng bước
 url: /vi/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chèn JSON vào mẫu Excel – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách chèn JSON** vào một mẫu Excel mà không phải viết hàng tá dòng code lộn xộn chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần đưa dữ liệu động—như danh sách người—vào một workbook được thiết kế sẵn. Tin tốt là gì? Với một vài bước đơn giản, bạn có thể tải một mẫu Excel, chèn JSON thô, và để engine SmartMarker thực hiện phần công việc nặng.
@@ -196,8 +192,3 @@ Tất cả những điều này dựa trên các khái niệm cốt lõi mà ch�
 Chúng ta đã đi qua **cách chèn JSON** vào mẫu Excel từng bước, từ việc tải mẫu đến lưu workbook cuối cùng. Bây giờ bạn có một đoạn mã vững chắc, sẵn sàng cho môi trường production, thể hiện **load excel template**, **how to populate workbook**, và **populate workbook from json**—tất cả trong một quy trình liền mạch.
 
 Hãy thử nghiệm, điều chỉnh payload JSON, và để Aspose.Cells thực hiện phần công việc nặng cho bạn. Nếu gặp bất kỳ vấn đề nào, hãy xem lại bảng “Những cạm bẫy thường gặp & Mẹo chuyên nghiệp” hoặc để lại bình luận bên dưới. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

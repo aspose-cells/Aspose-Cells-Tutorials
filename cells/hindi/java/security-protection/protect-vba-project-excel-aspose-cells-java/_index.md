@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java को कैसे लागू करें: VBA प्रोजेक्ट सुरक्षा की जाँच करें
 
 ## परिचय
@@ -175,11 +168,3 @@ Aspose.Cells के साथ काम करते समय इष्टत�
 - **सहायता:** [मंच समर्थन](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells के साथ अपनी यात्रा शुरू करें और जावा में एक्सेल प्रसंस्करण की पूरी क्षमता को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

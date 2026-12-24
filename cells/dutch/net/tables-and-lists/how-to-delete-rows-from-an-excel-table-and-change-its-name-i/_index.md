@@ -37,10 +37,6 @@ title: Hoe rijen uit een Excel‑tabel te verwijderen en de naam ervan te wijzig
 url: /nl/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe rijen uit een Excel-tabel te verwijderen en de naam te wijzigen in C#
 
 Als je **rijen uit een Excel-tabel** moet verwijderen tijdens het werken met C#, laat deze gids de exacte stappen zien die nodig zijn. Je zult zien hoe je **een Excel-werkmap in C# laadt**, specifieke rijen uit een tabel verwijdert, en vervolgens **de naam van de Excel-tabel bijwerkt** zodat het bestand consistent blijft.
@@ -251,8 +247,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een tabel te hernoemen in Excel met C# – Stapsgewijze gids](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Een Excel‑tabel maken in C# – Stapsgewijze gids](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
 - [Eerste tabel uit een Excel‑werkmap halen in C# – Complete gids](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

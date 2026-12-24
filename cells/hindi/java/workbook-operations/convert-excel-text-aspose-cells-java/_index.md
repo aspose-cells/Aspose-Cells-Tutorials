@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells के साथ एक्सेल शीट को टेक्स्ट में बदलें
 
 ## परिचय
@@ -240,12 +233,3 @@ A5: फ़ाइल पथ त्रुटियाँ, अपर्याप्
 - **मुफ्त परीक्षण**: [सुविधाओं का मूल्यांकन करें](https://releases.aspose.com/cells/java/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस के लिए आवेदन करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**: [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

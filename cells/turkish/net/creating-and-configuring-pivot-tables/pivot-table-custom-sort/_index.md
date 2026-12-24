@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Pivot Tablo Özel Sıralama Programlama
 
 ## giriiş
@@ -136,11 +130,3 @@ Evet! Ücretsiz olarak denemek için şu adresi ziyaret edebilirsiniz: [Ücretsi
 Kesinlikle! İhtiyaçlarınıza göre birden fazla alan ekleyebilir ve sıralayabilirsiniz.
 ### Aspose.Cells için desteği nereden bulabilirim?
 Topluluk oldukça aktiftir ve forumlarında soru sorabilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

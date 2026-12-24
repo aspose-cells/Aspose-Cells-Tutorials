@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementieren von Fensterfixierungen im Arbeitsblatt
 
 ## Einführung
@@ -102,11 +96,3 @@ Absolut! Rufen Sie einfach an `FreezePanes` Methode erneut mit neuen Parametern,
 Ja, fixierte Fenster bleiben in den meisten von Aspose.Cells unterstützten Excel-Formaten (z. B. XLS, XLSX) erhalten.
 ### Kann ich die Scheiben auftauen?
 Um Frostscheiben zu entfernen, rufen Sie einfach an `UnfreezePanes()` auf dem Arbeitsblatt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

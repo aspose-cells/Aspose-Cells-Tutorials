@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 行列管理
 
 ## 介紹
@@ -118,10 +112,3 @@
 了解如何在 C# 中使用 wrapcols、wraprows 以及重新計算公式，以有效管理 Excel 工作表。
 ### [使用 C# 在 Excel 中向上移動儲存格 – 完整指南](./shift-cells-up-in-excel-with-c-complete-guide/)
 了解如何使用 Aspose.Cells for .NET 以 C# 在 Excel 中將儲存格向上移動，提供完整步驟與範例程式碼。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

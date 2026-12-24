@@ -5,12 +5,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Автоматизация Excel и пакетная обработка
 
 ## Введение
@@ -199,11 +193,3 @@
 
 ### [Настройка каталогов и создание рабочих книг с помощью Aspose.Cells .NET](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 Учебник по коду для Aspose.Cells Net
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

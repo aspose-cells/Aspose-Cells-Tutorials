@@ -42,10 +42,6 @@ title: Excelテンプレートにデータを入力 – SmartMarkerでExcelデ�
 url: /ja/net/smart-markers-dynamic-data/populate-excel-template-fill-excel-data-via-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel テンプレートにデータを入力 – SmartMarker で Excel データを埋め込む
 
 Excel テンプレートを **埋め込み** したいけど、どう自動化すればいいか分からないことはありませんか？このチュートリアルでは、Aspose.Cells SmartMarker を使って **Excel にデータを埋め込む** 方法をご紹介します。SmartMarker は、静的なブックを動的なレポートジェネレータに変えるツールです。
@@ -218,15 +214,8 @@ processor.Process(ws, data, new SmartMarkerOptions {
 
 以下はコンソールアプリにコピペできる、すべてを網羅した自己完結型プログラムです。using ディレクティブ、データ準備、処理、保存までが含まれています。
 
-
-
 ## 次に学ぶべきこと
 
 - [Aspose.Cells と SmartMarkers を使用した Excel へのデータ埋め込み](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Aspose.Cells for .NET で Excel セルにデータを埋め込むステップバイステップガイド](/cells/english/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
 - [Aspose.Cells for .NET を使った Excel データエクスポート自動化ガイド](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

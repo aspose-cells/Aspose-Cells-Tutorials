@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controllo delle risorse esterne in Excel in PDF in Aspose.Cells
 
 ## Introduzione
@@ -115,11 +109,3 @@ Sì! Puoi ottenere una prova gratuita visitando il [Pagina di prova gratuita](ht
 Per qualsiasi domanda relativa al supporto, puoi visitare [Forum di supporto di Aspose](https://forum.aspose.com/c/cells/9).
 ### Come posso ottenere una licenza temporanea per Aspose.Cells?  
 Puoi richiedere una licenza temporanea [Qui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

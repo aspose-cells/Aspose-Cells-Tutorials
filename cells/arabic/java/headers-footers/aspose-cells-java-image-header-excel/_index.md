@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة رأس صورة في Excel باستخدام Aspose.Cells لـ Java (الرؤوس والتذييلات)
 
 ## مقدمة
@@ -163,11 +156,3 @@ workbook.save(outDir + "IGInFirstPageHeaderOnly_out.xlsx");
 - نسخة تجريبية مجانية: [التنزيلات المجانية](https://releases.aspose.com/cells/java/)
 - رخصة مؤقتة: [الحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - منتدى الدعم: [مجتمع خلايا أسبوزي](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

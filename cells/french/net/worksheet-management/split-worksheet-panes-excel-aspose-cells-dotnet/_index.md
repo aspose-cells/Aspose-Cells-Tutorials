@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment diviser les volets d'une feuille de calcul dans Excel avec Aspose.Cells .NET
 
 **Améliorez votre analyse de données en divisant les volets de vos feuilles de calcul avec Aspose.Cells pour .NET**
@@ -181,11 +174,3 @@ Optimisez les performances en limitant le nombre de divisions et en utilisant de
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Lancez-vous dans votre voyage avec Aspose.Cells pour .NET et révolutionnez la façon dont vous gérez les données Excel !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

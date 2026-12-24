@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 암호화된 Excel 파일 잠금 해제: 포괄적인 가이드
 
 ## 소개
@@ -169,11 +162,3 @@ Aspose.Cells를 사용할 때 최적의 성능을 보장하려면 다음 사항�
 - **구입:** 전체 액세스를 위해서는 라이센스를 구매하세요. [Aspose 구매](https://purchase.aspose.com/buy).
 - **무료 체험:** 무료 체험판을 통해 아무런 조건 없이 기능을 체험해 보세요.
 - **지원하다:** 도움과 토론을 원하시면 Aspose 커뮤니티의 지원 포럼에 가입하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

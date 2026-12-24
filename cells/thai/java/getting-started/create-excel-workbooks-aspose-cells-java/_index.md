@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้างและกำหนดสไตล์เวิร์กบุ๊ก Excel โดยใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -199,12 +192,3 @@ Aspose.Cells สำหรับ Java มีความยืดหยุ่น�
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ด้วยคู่มือที่ครอบคลุมนี้ ตอนนี้คุณก็พร้อมที่จะใช้ประโยชน์จากศักยภาพทั้งหมดของ Aspose.Cells สำหรับ Java ในโปรเจ็กต์ของคุณแล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

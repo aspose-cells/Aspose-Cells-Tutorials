@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシートのズーム率を制御する
 
 ## 導入
@@ -160,11 +154,3 @@ Excelワークシートのズーム率を制御することは些細なことの
 
 ### Aspose.Cells のサポートを受けるにはどうすればよいですか?
 コミュニティフォーラムからサポートを受けることができます [ここ](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

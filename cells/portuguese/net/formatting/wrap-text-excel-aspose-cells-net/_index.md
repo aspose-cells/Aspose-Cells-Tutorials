@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como implementar quebra de texto no Excel usando Aspose.Cells para .NET
 
 ## Introdução
@@ -170,11 +163,3 @@ R5: Com certeza. Ele funciona bem com vários frameworks .NET e pode ser integra
 - [Download de teste gratuito](https://releases.aspose.com/cells/net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

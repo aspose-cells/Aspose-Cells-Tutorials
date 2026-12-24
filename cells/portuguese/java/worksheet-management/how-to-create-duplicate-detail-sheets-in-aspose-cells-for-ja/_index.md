@@ -48,10 +48,6 @@ title: Como criar folhas de detalhe duplicadas no Aspose.Cells para Java
 url: /pt/java/worksheet-management/how-to-create-duplicate-detail-sheets-in-aspose-cells-for-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar planilhas de detalhe duplicadas no Aspose.Cells para Java
 
 Se você precisar **criar planilhas de detalhe duplicadas** em uma pasta de trabalho Excel, o Aspose.Cells para Java torna isso simples. Este tutorial mostra exatamente como permitir nomes de planilha duplicados ao gerar planilhas de detalhe com SmartMarkerProcessor, para que você possa produzir uma pasta de trabalho que contenha várias planilhas com o mesmo nome.
@@ -211,8 +207,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 - [Criar e acessar planilhas Excel, adicionar marcadores PDF usando Aspose.Cells para Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Criar e acessar planilhas Excel, adicionar marcadores PDF Aspose Cells Java](/cells/german/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Criar e acessar planilhas Excel, adicionar marcadores PDF Aspose Cells Java](/cells/french/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

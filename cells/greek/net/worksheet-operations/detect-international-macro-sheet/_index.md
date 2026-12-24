@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εντοπισμός διεθνούς φύλλου μακροεντολών στο βιβλίο εργασίας
 
 ## Εισαγωγή
@@ -84,11 +78,3 @@ Console.WriteLine("DetectInternationalMacroSheet executed successfully.");
 Το Aspose.Cells υποστηρίζει διάφορες μορφές Excel, συμπεριλαμβανομένων `.xls`, `.xlsx`, `.xlsm`, `.csv`, και άλλα.
 ### Πού μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Μπορείτε να έχετε πρόσβαση σε υποστήριξη μέσω του φόρουμ Aspose [εδώ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

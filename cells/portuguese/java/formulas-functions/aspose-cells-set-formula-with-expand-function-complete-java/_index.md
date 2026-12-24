@@ -36,10 +36,6 @@ title: Aspose.Cells define fórmula com a função EXPAND – guia completo em J
 url: /pt/java/formulas-functions/aspose-cells-set-formula-with-expand-function-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guia completo em Java para Aspose.Cells definir fórmula com a função EXPAND – tutorial completo
 
 Se você precisa **aspose cells set formula** programaticamente, este tutorial mostra exatamente como. Você aprenderá a usar a função EXPAND para criar um intervalo dinâmico que cresce cinco linhas e cinco colunas a partir de uma célula inicial, tudo a partir de código Java.
@@ -232,8 +228,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as
 - [Dominando Aspose.Cells Java: Como interromper o cálculo de fórmulas no Excel](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Converter tabelas do Excel em intervalos usando Aspose.Cells Java&#58; Um guia passo a passo](/cells/english/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
 - [Como definir a versão do documento Excel usando Aspose.Cells para Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

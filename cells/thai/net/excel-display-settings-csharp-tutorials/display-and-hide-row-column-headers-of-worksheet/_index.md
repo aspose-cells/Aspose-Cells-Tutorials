@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแสดงและซ่อนส่วนหัวคอลัมน์แถวของเวิร์กชีต
 
 ## การแนะนำ
@@ -133,11 +127,3 @@ Aspose.Cells เป็นไลบรารี .NET อันทรงพลั�
 
 ### ฉันจะได้รับใบอนุญาตชั่วคราวสำหรับ Aspose.Cells ได้อย่างไร  
 คุณสามารถสมัครขอใบอนุญาตชั่วคราวเพื่อวัตถุประสงค์การประเมินผลได้ที่ [ลิงค์นี้](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

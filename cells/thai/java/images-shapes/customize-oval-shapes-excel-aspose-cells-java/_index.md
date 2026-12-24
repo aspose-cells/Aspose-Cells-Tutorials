@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เพิ่มและปรับแต่งรูปร่างวงรีใน Excel โดยใช้ Aspose.Cells Java
 
 ## การแนะนำ
@@ -179,11 +172,3 @@ A: ตรวจสอบรูปแบบการใช้หน่วยค�
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 เมื่อทำตามคำแนะนำนี้แล้ว คุณจะพร้อมเพิ่มประสิทธิภาพสเปรดชีต Excel ของคุณด้วยรูปร่างที่กำหนดเองโดยใช้ Aspose.Cells สำหรับ Java ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

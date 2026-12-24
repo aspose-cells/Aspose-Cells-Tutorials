@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να δημιουργήσετε μια προσαρμοσμένη στατική συνάρτηση τιμής στο Aspose.Cells Java
 
 ## Εισαγωγή
@@ -179,12 +172,3 @@ public class Main {
 ## Ενότητα Συχνών Ερωτήσεων
 1. **Τι είναι το Aspose.Cells για Java;**
    - Μια βιβλιοθήκη που επιτρέπει στους προγραμματιστές να δημιουργούν, να τροποποιούν και να μετατρέπουν αρχεία Excel μέσω προγραμματισμού.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

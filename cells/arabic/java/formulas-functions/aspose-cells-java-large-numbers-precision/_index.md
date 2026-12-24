@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # الحفاظ على الدقة للأعداد الكبيرة باستخدام Aspose.Cells في Java
 
 ## مقدمة
@@ -151,11 +144,3 @@ workbook.save(outputPath, SaveFormat.XLSX);
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك مع Aspose.Cells اليوم وتأكد من الدقة العددية في جميع مشاريعك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

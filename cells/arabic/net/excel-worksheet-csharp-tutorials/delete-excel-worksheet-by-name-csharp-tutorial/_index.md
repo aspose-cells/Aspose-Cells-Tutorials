@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حذف ورقة عمل Excel حسب الاسم - برنامج تعليمي C#
 
 ## مقدمة
@@ -117,11 +111,3 @@ workbook.Save(dataDir + "output.out.xls");
 
 ### أين يمكنني العثور على المزيد من الموارد حول Aspose.Cells؟
 يمكنك الاطلاع على الدليل الشامل [التوثيق](https://reference.aspose.com/cells/net/) متاح لاستكشاف المزيد من الميزات والوظائف.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

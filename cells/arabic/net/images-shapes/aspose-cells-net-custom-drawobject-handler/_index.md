@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان معالج حدث DrawObject المخصص في Aspose.Cells .NET
 
 حسّن عرض مستندات Excel لديك بتطبيق معالج أحداث DrawObject مخصص في Aspose.Cells لـ .NET. يرشدك هذا البرنامج التعليمي إلى إنشاء معالج مخصص لمعالجة عمليات الرسم وتخصيصها، مع التركيز على الخلايا والصور.
@@ -170,11 +163,3 @@ public static void Run()
 - [احصل على نسخة تجريبية مجانية](https://releases.aspose.com/cells/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

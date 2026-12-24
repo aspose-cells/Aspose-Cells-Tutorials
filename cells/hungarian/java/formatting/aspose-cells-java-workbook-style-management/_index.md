@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells implementálása Java-ban: Munkafüzet és stíluskezelés
 
 ## Bevezetés
@@ -270,11 +263,3 @@ V5: A HtmlSaveOptions objektum konfigurálja az Excel-fájlok HTML-ként való m
 - **Támogatás:** [Aspose.Cells Fórum](https://forum.aspose.com/c/cells/9)
 
 Ennek az oktatóanyagnak a követésével felkészült leszel arra, hogy az Aspose.Cells for Java-t kihasználd a projektjeidben, növelve a termelékenységet és a hatékonyságot. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

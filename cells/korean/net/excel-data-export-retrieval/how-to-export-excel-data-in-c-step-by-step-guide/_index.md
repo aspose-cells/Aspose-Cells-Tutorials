@@ -23,10 +23,6 @@ title: C#에서 Excel 데이터 내보내는 방법 – 단계별 가이드
 url: /ko/net/excel-data-export-retrieval/how-to-export-excel-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel 데이터 내보내기 – 완전 프로그래밍 가이드
 
 원본 서식을 잃지 않고 **Excel 데이터를 내보내는 방법**이 궁금하셨나요? 빠르게 복사‑붙여넣기를 시도했지만 날짜가 “44728”처럼 보이거나 열 머리글이 사라진 적이 있나요? 정말 답답하죠. 이 튜토리얼에서는 Excel 워크시트를 읽고, 숫자 서식을 유지하며, 열 이름을 포함해 내보내고, 필요한 행만 선택하는 깔끔한 엔드‑투‑엔드 방법을 보여드립니다.
@@ -273,8 +269,3 @@ namespace ExcelExportDemo
 다음 도전 과제에 준비가 되었나요? 원본 숫자 서식을 유지하면서 CSV로 직접 내보내보거나, `DataTable`을 Entity Framework Core 컨텍스트에 전달해 대량 데이터베이스 삽입을 수행해 보세요. 두 시나리오 모두 여기서 다룬 기본 원리를 기반으로 합니다.
 
 If you found this guide helpful
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

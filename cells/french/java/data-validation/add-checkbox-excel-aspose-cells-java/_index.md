@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter une case à cocher dans Excel avec Aspose.Cells pour Java : guide complet
 
 ## Introduction
@@ -223,11 +216,3 @@ Nous vous encourageons à implémenter ces solutions dans vos projets. Bon codag
 
 **Q4 : Comment gérer les cases à cocher dans les classeurs partagés ?**
 - Assurez-vous de disposer des autorisations appropriées et envisagez de verrouiller des cellules spécifiques pour éviter les modifications involontaires lors de l'utilisation de cases à cocher dans des environnements partagés.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

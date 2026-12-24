@@ -53,10 +53,6 @@ title: चर का उपयोग करके गतिशील योग �
 url: /hi/net/excel-formulas-and-calculation-options/evaluate-excel-formula-with-a-dynamic-sum-range-using-variab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वेरिएबल्स का उपयोग करके डायनामिक सम रेंज के साथ Excel फ़ॉर्मूला का मूल्यांकन करें
 
 यदि आपको बदलते डेटा के अनुसार अनुकूलित **evaluate Excel formula** चाहिए, तो यह गाइड आपको **dynamic sum range** के साथ इसे करने का तरीका दिखाती है। **variables in the formula** का उपयोग करके आप **automate sum formula** निर्माण बिना सेल एड्रेस को हार्ड‑कोड किए कर सकते हैं, जिससे आपकी स्प्रेडशीट अधिक रखरखाव योग्य और आपका कोड अधिक पुन: उपयोग योग्य बनता है।
@@ -227,7 +223,6 @@ The dynamic sum of B2:B10 is 54
 
 * `StartRow` और `EndRow` को बदलें
 
-
 ## आगे आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच खोजने में मदद करेंगे।
@@ -235,8 +230,3 @@ The dynamic sum of B2:B10 is 54
 - [Excel फ़ाइल जावा में जनरेट करें – Excel SUM फ़ॉर्मूला गाइड](/cells/english/java/basic-excel-functions/excel-sum-formula-guide/)
 - [डायनामिक एरे फ़ॉर्मूला के साथ Excel वर्कबुक C# कैसे बनाएं](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 - [EXPAND फ़ॉर्मूला के साथ Excel वर्कबुक बनाएं – पूर्ण गाइड](/cells/english/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

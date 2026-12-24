@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java elsajátítása: Munkafüzet példányosítása és munkalap-oldalak konfigurálása
 
 ## Bevezetés
@@ -151,11 +144,3 @@ Készen állsz, hogy továbbfejleszd a képességeidet? Merülj el mélyebben a 
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Pivot Tablo Uyumluluğunun Aspose.Cells for .NET ile Nasıl Yönetileceği
 ## giriiş
 Excel dosyalarıyla çalışmak, genellikle çeşitli Excel sürümleri veya platformları arasında pivot tabloları işlerken uyumluluk sorunlarıyla uğraşmayı gerektirir. Excel 2003 gibi eski sürümler ile yenileri arasındaki veri işleme farklılıkları karmaşıklıklara neden olabilir. Bu kılavuz, .NET için Aspose.Cells kullanarak bu zorluklarla nasıl başa çıkacağınızı gösterecektir.
@@ -163,12 +156,3 @@ C: Evet, yazı tipi boyutu, rengi gibi stilleri ayarlayabilir ve okunabilirliği
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET ile Excel dosya yönetiminde ustalaşmaya bugün başlayın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

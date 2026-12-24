@@ -48,10 +48,6 @@ title: Crea proprietà personalizzata Aspose – Guida completa di Excel
 url: /it/net/document-properties/create-custom-property-aspose-complete-excel-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Proprietà Personalizzate Aspose – Guida Completa a Excel
 
 Ti sei mai chiesto come **creare una proprietà personalizzata aspose** per una cartella di lavoro Excel senza immergerti in VBA? Non sei l'unico. In molti scenari di reporting è necessario etichettare un foglio con un *ReportId* o altri metadati che vivono direttamente all'interno del file. Fortunatamente Aspose.Cells rende tutto questo un gioco da ragazzi, e in questo tutorial vedrai esattamente come aggiungere una custom property excel, recuperare il valore della custom property e persino leggere un excel file aspose in poche righe di C#.
@@ -196,8 +192,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Excel Workbook Property Management Aspose Cells Net](/cells/hindi/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

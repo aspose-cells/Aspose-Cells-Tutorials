@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用して Excel から PDF にカスタム プロパティをエクスポートする方法
 
 ## 導入
@@ -207,11 +200,3 @@ pdfSaveOpt.CustomPropertiesExport = Rendering.PdfCustomPropertiesExport.Standard
 - **ダウンロード**Aspose.Cellsにアクセスする [リリースページ](https://releases.aspose.com/cells/net/)
 - **購入と試用**無料トライアルまたはライセンスを購入するには [購入リンク](https://purchase.aspose.com/buy)
 - **サポート**ヘルプが必要ですか？ [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

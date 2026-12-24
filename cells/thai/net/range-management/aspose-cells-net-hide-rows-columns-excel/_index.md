@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการซ่อนแถวและคอลัมน์ใน Excel โดยใช้ Aspose.Cells .NET
 
 ยินดีต้อนรับสู่คู่มือที่ครอบคลุมเกี่ยวกับการใช้ Aspose.Cells สำหรับ .NET เพื่อจัดการการมองเห็นของแถวและคอลัมน์ในเวิร์กชีต Excel หากคุณต้องการควบคุมการแสดงผลของสเปรดชีตของคุณอย่างแม่นยำ บทช่วยสอนนี้เหมาะสำหรับคุณ เราจะสาธิตวิธีการจัดการไฟล์ Excel อย่างมีประสิทธิภาพด้วย Aspose.Cells
@@ -172,11 +165,3 @@ using (FileStream fstream = new FileStream(SourceDir + "/book1.xls", FileMode.Op
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/cells/net/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

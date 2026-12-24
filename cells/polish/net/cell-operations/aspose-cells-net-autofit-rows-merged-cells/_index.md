@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Główne automatyczne dopasowanie wierszy w połączonych komórkach przy użyciu Aspose.Cells dla .NET
 
 ## Wstęp
@@ -209,11 +202,3 @@ Postępuj zgodnie z naszym przewodnikiem konfiguracji i eksploruj [Dokumentacja 
 - **Bezpłatna wersja próbna**:Wypróbuj funkcje, pobierając bezpłatną wersję próbną.
 - **Licencja tymczasowa**:Złóż wniosek o rozszerzone możliwości testowania.
 - **Wsparcie**:Dołącz do dyskusji lub poszukaj pomocy na [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

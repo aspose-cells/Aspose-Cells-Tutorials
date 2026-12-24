@@ -60,10 +60,6 @@ schemas:
       successfully manage **thousands of worksheets** in a single workbook.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create Excel File Java and Style It with Aspose.Cells
 
 Creating Excel files programmatically can feel overwhelming, especially when you need to **create excel file java** for reporting, data entry, or document automation. In this guide we walk you through generating a workbook, setting cell values, applying rich font styling, and finally **save excel workbook java**—all with Aspose.Cells for Java. By the end you’ll have a reusable template that you can extend for any business‑critical reporting scenario.
@@ -239,17 +235,8 @@ A: The practical limit is governed by system memory; typical applications succes
 
 ---
 
-
-
 ## Related Tutorials
 
 - [Master Excel Manipulation with Aspose.Cells for Java: Workbook Operations and Cell Styling Tutorial](/cells/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [Mastering Aspose.Cells for Java: Advanced Excel Style & Font Management Guide](/cells/java/formatting/aspose-cells-java-style-font-management/)
 - [Save Excel File Java with Aspose.Cells – Mastering Workbook Automation](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

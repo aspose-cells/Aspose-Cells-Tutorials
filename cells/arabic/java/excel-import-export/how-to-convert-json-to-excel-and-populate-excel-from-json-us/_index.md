@@ -60,10 +60,6 @@ title: كيفية تحويل JSON إلى Excel وتعبئة Excel من JSON با
 url: /ar/java/excel-import-export/how-to-convert-json-to-excel-and-populate-excel-from-json-us/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل JSON إلى Excel وتعبئة Excel من JSON باستخدام Aspose.Cells
 
 إذا كنت بحاجة إلى **تحويل JSON إلى Excel**، يوضح لك هذا الدليل حلاً كاملاً وجاهزًا للتنفيذ. بحلول نهاية الجملتين الأوليين ستفهم كيفية **تعبئة Excel من JSON** باستخدام تعبير smart‑marker واحد ولماذا تُعدّ استدعاء `SmartMarkerOptions.setArrayAsSingle(true)` ضروريًا للحصول على التخطيط المطلوب.
@@ -194,8 +190,3 @@ workbook.getWorksheets().get(0).autoFitColumns();
 - [استيراد JSON إلى Excel بكفاءة باستخدام Aspose.Cells للـ Java: دليل شامل](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [استيراد بيانات JSON إلى Excel باستخدام Aspose.Cells Java: دليل شامل](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [استيراد Json إلى Excel Aspose Cells Java](/cells/spanish/java/import-export/import-json-to-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

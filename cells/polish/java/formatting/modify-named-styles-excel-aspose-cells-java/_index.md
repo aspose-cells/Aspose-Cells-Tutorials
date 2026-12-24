@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektywne modyfikowanie nazwanych stylów w programie Excel przy użyciu Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -171,12 +164,3 @@ Dowiedz się więcej, korzystając z poniższych zasobów:
 - **Bezpłatna wersja próbna**: [Pobierz licencję próbną](https://releases.aspose.com/cells/java/)
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Forum społeczności Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 高效能載入不帶圖表的 Excel 文件
 
 ## 介紹
@@ -179,11 +172,3 @@ Aspose.Cells for .NET 提供了多種實際應用程式：
 - **文件**：探索深入指南 [Aspose.Cells .NET文檔](https://reference。aspose.com/cells/net/).
 - **下載 Aspose.Cells**：從取得最新版本 [發布頁面](https://releases。aspose.com/cells/net/).
 - **購買許可證**：購買許可證以獲得完全存取權限 [Aspose 的購買頁面](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

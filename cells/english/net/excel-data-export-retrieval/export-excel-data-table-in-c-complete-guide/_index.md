@@ -23,10 +23,6 @@ title: Export Excel Data Table in C# – Complete Guide
 url: /net/excel-data-export-retrieval/export-excel-data-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel Data Table – Full C# Walkthrough
 
 Need to **export excel data table** from a workbook into a .NET `DataTable`? You're in the right place—this guide shows you exactly how to do it, keep the column headers, limit decimal places, and pull only the first 100 rows.  
@@ -206,8 +202,3 @@ Run the program, and you’ll see the first 100 rows of your sheet, nicely round
 |----------|--------|
 | **What if my sheet has merged cells?** | `ExportDataTable` flattens merged cells by taking the value of the top‑left cell. If you need custom handling, unmerge first or read the raw `Cell` objects. |
 | **Can I export to a `DataSet` instead?** | Yes—use `ExportDataTable`
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

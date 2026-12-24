@@ -21,10 +21,6 @@ title: วิธีสร้าง PDF จาก Workbook – คู่มือ
 url: /th/java/excel-import-export/how-to-create-pdf-from-a-workbook-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง PDF จาก Workbook – คู่มือ Java ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีสร้าง PDF** โดยตรงจาก Excel workbook โดยไม่ต้องใช้ตัวแปลงจากบุคคลที่สามหรือไม่? คุณไม่ได้เป็นคนเดียวที่คิดเช่นนั้น นักพัฒนาหลายคนเจออุปสรรคเมื่อพวกเขาต้องการการส่งออก PDF อย่างรวดเร็ว การแสดงตัวอย่าง HTML หรือสูตรอาเรย์ขั้นสูง—all in one go.  
@@ -274,8 +270,3 @@ GridJs เป็นกริด JavaScript ขนาดเล็กที่ Asp
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

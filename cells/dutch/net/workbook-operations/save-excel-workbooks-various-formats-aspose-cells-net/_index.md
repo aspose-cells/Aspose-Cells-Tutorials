@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-werkmappen opslaan in meerdere formaten met Aspose.Cells .NET: een uitgebreide handleiding
 ## Invoering
 Heb je moeite met het converteren van Excel-werkmappen naar formaten zoals PDF, HTML of oudere versies van Excel? In de huidige, onderling verbonden systemen is naadloze bestandsconversie essentieel voor efficiënte workflows. Deze uitgebreide handleiding laat je zien hoe je Aspose.Cells voor .NET gebruikt – een krachtige bibliotheek die is ontworpen om deze taken moeiteloos uit te voeren.
@@ -180,11 +173,3 @@ Deze tutorial heeft je laten zien hoe je Aspose.Cells voor .NET kunt gebruiken o
 - **Downloaden:** [Aspose.Cells-releases](https://releases.aspose.com/cells/net/)
 - **Aankoop:** [Koop Aspose.Cells](https://purchase.aspose.com/buy)
 - **Gratis proefperiode:** [Ontvang een gratis proefversie van Aspose.Cells](#)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

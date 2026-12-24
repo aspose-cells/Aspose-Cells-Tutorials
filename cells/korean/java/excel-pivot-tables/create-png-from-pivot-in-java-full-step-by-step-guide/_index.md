@@ -44,10 +44,6 @@ title: Java에서 피벗으로 PNG 만들기 – 전체 단계별 가이드
 url: /ko/java/excel-pivot-tables/create-png-from-pivot-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 피벗을 PNG로 만들기 – 전체 단계별 가이드
 
 Excel을 수동으로 열지 않고 **피벗에서 PNG 만들기**가 궁금하셨나요? 보고서에 피벗 차트를 삽입해야 하거나 .xlsx 파일에서 실시간 데이터를 가져오는 대시보드를 구축하고 있을 수도 있습니다. 좋은 소식은 COM 객체를 다루거나 화면을 스크래핑할 필요 없이 Java로 깔끔하게 할 수 있다는 것입니다.
@@ -211,8 +207,3 @@ Aspose는 DPI, 스케일링, 테두리 및 파일 형식 등 출력 이미지에
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Customize Pivot Table Globalization & PDF Export in Java with Aspose.Cells](/cells/english/java/data-analysis/customize-pivot-table-globalization-pdf-export-java/)
 - [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

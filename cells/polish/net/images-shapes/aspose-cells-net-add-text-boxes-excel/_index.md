@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodawać i uzyskiwać dostęp do pól tekstowych w programie Excel za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -193,11 +186,3 @@ Eksperymentuj, integrując te techniki ze swoimi projektami lub poznaj więcej f
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Dzięki temu kompleksowemu przewodnikowi jesteś dobrze wyposażony, aby zacząć dodawać i zarządzać polami tekstowymi w skoroszytach programu Excel przy użyciu Aspose.Cells dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

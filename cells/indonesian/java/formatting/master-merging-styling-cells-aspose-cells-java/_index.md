@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menggabungkan dan Menata Sel di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap
 
 ## Bevezetés
@@ -171,12 +164,3 @@ Dalam panduan ini, kami telah membahas cara menggabungkan dan menata sel secara 
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Manfaatkan kekuatan Aspose.Cells untuk Java di proyek Excel Anda berikutnya dan ubah cara Anda menangani data dengan mudah!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

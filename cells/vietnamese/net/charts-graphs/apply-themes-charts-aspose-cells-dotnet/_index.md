@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách áp dụng chủ đề vào biểu đồ Excel với Aspose.Cells .NET
 
 ## Giới thiệu
@@ -154,11 +147,3 @@ Hãy bắt đầu thực hiện những kỹ thuật này ngay hôm nay!
 - **Tải về**: Nhận phiên bản mới nhất từ [Aspose phát hành](https://releases.aspose.com/cells/net/).
 - **Mua**: Đảm bảo giấy phép để tiếp tục sử dụng thông qua [Mua Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí & Giấy phép tạm thời**: Hãy dùng thử Aspose.Cells với bản dùng thử miễn phí hoặc giấy phép tạm thời tại [Dùng thử miễn phí Aspose](https://releases.aspose.com/cells/net/) Và [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

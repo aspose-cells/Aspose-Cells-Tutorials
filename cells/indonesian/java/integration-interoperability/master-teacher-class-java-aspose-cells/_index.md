@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Implementasi Kelas Guru Java dengan Integrasi Aspose.Cells
 
 ## Bevezetés
@@ -148,12 +141,3 @@ Dengan mengikuti panduan ini, Anda telah belajar menerapkan `Teacher` kelas yang
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan menguasai konsep-konsep ini dan memanfaatkan Aspose.Cells, Anda akan siap untuk menangani tugas-tugas manajemen data yang rumit dalam aplikasi Java. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

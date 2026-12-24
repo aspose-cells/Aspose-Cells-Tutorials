@@ -57,10 +57,6 @@ title: Come utilizzare i segnaposto in Aspose.Cells per la denominazione dinamic
 url: /it/net/smart-markers-dynamic-data/how-to-use-markers-in-aspose-cells-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come utilizzare i marker in Aspose.Cells per la denominazione dinamica dei fogli in Excel
 
 Ti sei mai chiesto **come utilizzare i marker** per trasformare un modello Excel statico in un workbook master‑detail completo? Non sei solo. Molti sviluppatori incontrano difficoltà quando hanno bisogno di funzionalità di *denominazione dinamica dei fogli Excel*, soprattutto quando i nomi dei fogli devono riflettere i valori dei dati provenienti da JSON o da un database.  
@@ -287,8 +283,3 @@ Da qui puoi esplorare scenari più avanzati—aggiungere tabelle, stilizzare le 
 - [Come implementare gli Aspose.Cells Smart Markers in C# per report Excel dinamici](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Generare report Excel dinamici usando Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Mastering Aspose.Cells .NET: implementare Smart Markers e etichette personalizzate per report Excel dinamici](/cells/english/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

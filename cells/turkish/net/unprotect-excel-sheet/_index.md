@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Sayfasını Korumayı Kaldır
 
 ## giriiş
@@ -33,18 +27,9 @@ Bazen, basit bir korumayı kaldırmak önemli üretkenlik kazanımlarına yol a�
 
 Bu eğitimlerle, yalnızca Excel sayfalarının kilidini açmayı ve korumasını kaldırmayı öğrenmekle kalmayacak, aynı zamanda Aspose.Cells for .NET'in çok yönlü yetenekleri hakkında da fikir edineceksiniz. İster kişisel kullanım için ister profesyonel bir ortamda olsun, bu beceriler Excel deneyiminizi geliştirecektir. Daha derinlere dalmaya hazır mısınız? Yukarıda bağlantısı verilen her eğitime göz atın ve Excel dosyalarını işleme şeklinizi bugün değiştirin!
 
-
 ## Eğitimler 
 | Başlık | Açıklama |
 | --- | --- |
 | [Şifre Korumalı Excel Çalışma Sayfasını Aç](./unlock-password-protected-excel-worksheet/) | Aspose.Cells for .NET kullanarak parola korumalı bir Excel elektronik tablosunun kilidini nasıl açacağınızı öğrenin. C# dilinde adım adım eğitim. |  
 | [Korunan Excel Sayfasını Kilidini Aç](./unlock-protected-excel-sheet/) | Bu başlangıç seviyesindeki, adım adım eğitimde Aspose.Cells for .NET kullanarak korumalı Excel sayfalarının kilidini nasıl açacağınızı öğrenin.  
 | [Basit Excel Sayfasını Korumayı Kaldır](./unprotect-simple-excel-sheet/) | Bu adım adım kılavuzla Aspose.Cells for .NET kullanarak Excel sayfalarının korumasını nasıl kolayca kaldıracağınızı öğrenin. Verilerinize kısa sürede yeniden erişin. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

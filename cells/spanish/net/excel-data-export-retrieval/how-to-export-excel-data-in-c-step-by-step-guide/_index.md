@@ -25,10 +25,6 @@ title: Cómo exportar datos de Excel en C# – Guía paso a paso
 url: /es/net/excel-data-export-retrieval/how-to-export-excel-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo exportar datos de Excel en C# – Guía completa de programación
 
 ¿Alguna vez te has preguntado **cómo exportar excel** sin perder el formato original? Tal vez intentaste un rápido copiar‑pegar y terminaste con fechas que aparecen como “44728” o sin encabezados de columna. Eso es frustrante, ¿verdad? En este tutorial verás una forma limpia, de extremo a extremo, de leer una hoja de cálculo de Excel, conservar el formato numérico, exportar con nombres de columnas y, incluso, seleccionar solo las filas que necesitas.
@@ -275,8 +271,3 @@ Acabamos de recorrer **cómo exportar excel** usando Aspose.Cells, cubriendo tod
 ¿Listo para el siguiente reto? Prueba exportar directamente a CSV manteniendo el formato numérico original, o inserta el `DataTable` en un contexto de Entity Framework Core para inserciones masivas en la base de datos. Ambos escenarios se basan en los mismos fundamentos que cubrimos aquí.
 
 Si encontraste útil esta guía
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

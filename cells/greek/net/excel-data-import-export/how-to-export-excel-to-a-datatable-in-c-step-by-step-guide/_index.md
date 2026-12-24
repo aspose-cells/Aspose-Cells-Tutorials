@@ -25,10 +25,6 @@ title: Πώς να εξάγετε το Excel σε DataTable σε C# – Οδηγ
 url: /el/net/excel-data-import-export/how-to-export-excel-to-a-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε Excel σε DataTable σε C# – Οδηγός Βήμα‑βήμα
 
 Έχετε αναρωτηθεί **πώς να εξάγετε δεδομένα Excel** σε ένα `DataTable` χωρίς να χάσετε τη μορφοποίηση; Δεν είστε οι μόνοι—οι προγραμματιστές χρειάζονται συνεχώς να τραβούν ένα τμήμα ενός υπολογιστικού φύλλου στη μνήμη για αναφορές, επικυρώσεις ή λειτουργίες μαζικής εισαγωγής. Τα καλά νέα; Με λίγες γραμμές C# μπορείτε να εξάγετε ένα ακριβές εύρος (π.χ. *A1:F11*), να αναγκάσετε κάθε κελί να αντιμετωπίζεται ως συμβολοσειρά και ακόμη να εφαρμόσετε προσαρμοσμένη μορφή αριθμού.
@@ -291,8 +287,3 @@ foreach (DataRow row in table.Rows.Cast<DataRow>()
 - **Μορφοποίηση κελιών κατά την εξαγωγή** – εξερευνήστε περαιτέρω το `ExportTableOptions` για μορφές ημερομηνίας, προσαρμοσμένες ρυθμίσεις πολιτισμού, και άλλα.
 
 Έχετε ερωτήσεις ή διαφορετική περίπτωση χρήσης; Αφήστε ένα σχόλιο και ας συνεχίσουμε τη συζήτηση. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

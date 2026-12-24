@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट श्रृंखला का मान प्रारूप कोड सेट करें
 
 ## परिचय
@@ -157,11 +151,3 @@ Aspose.Cells for .NET एक शक्तिशाली लाइब्रे�
 
 ### एक्सेल फ़ाइलें सहेजते समय कौन से प्रारूप समर्थित हैं?
 Aspose.Cells XLSX, XLS, CSV, PDF, आदि सहित कई प्रकार के प्रारूपों का समर्थन करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

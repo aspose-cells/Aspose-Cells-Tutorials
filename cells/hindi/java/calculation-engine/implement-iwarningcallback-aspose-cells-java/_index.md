@@ -78,10 +78,6 @@ url: /hi/java/calculation-engine/implement-iwarningcallback-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Java में IWarningCallback के साथ चेतावनियों को कैसे संभालें
 
 ## परिचय
@@ -258,7 +254,6 @@ public class Main {
 
 ---
 
-
 **अंतिम अपडेट:** 2026-09-12  
 **परीक्षित संस्करण:** Aspose.Cells for Java 24.10  
 **लेखक:** Aspose
@@ -267,10 +262,3 @@ public class Main {
 - [Aspose.Cells Java: कस्टम कैलकुलेशन इंजन गाइड](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
 - [Aspose.Cells Java में मैनुअल कैलकुलेशन मोड में महारत](/cells/java/calculation-engine/aspose-cells-java-manual-calculation-mode/)
 - [Aspose.Cells Java में महारत: Excel वर्कबुक्स में फ़ॉर्मूला कैलकुलेशन को कैसे रोकें](/cells/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

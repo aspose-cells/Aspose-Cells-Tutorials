@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gegevensvalidatie voor beveiliging
-
 
 ## Invoering
 
@@ -154,11 +147,3 @@ Ja, u kunt aangepaste gegevensvalidatieregels maken met Aspose.Cells voor Java.
 ### Wat zijn enkele geavanceerde technieken voor gegevensvalidatie?
 
 Geavanceerde technieken zijn onder meer het weergeven van vervolgkeuzelijsten en het gebruiken van formules voor validatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

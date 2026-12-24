@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gerenciamento de diretório mestre e pasta de trabalho em .NET usando Aspose.Cells para automação do Excel
 
 ## Introdução
@@ -196,11 +189,3 @@ Confira o [Documentação Aspose](https://reference.aspose.com/cells/net/) e exp
 - **Fórum de suporte:** [Comunidade de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Com este guia, você agora está preparado para criar e gerenciar diretórios e personalizar pastas de trabalho do Excel usando Aspose.Cells no .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

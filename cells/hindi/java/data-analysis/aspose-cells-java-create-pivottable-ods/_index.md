@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ODS प्रारूप में Aspose.Cells Java का उपयोग करके PivotTable कैसे बनाएं और सेव करें
 ## डेटा विश्लेषण उपकरण
 डेटा विश्लेषण की तेज़ गति वाली दुनिया में, विशाल डेटासेट को प्रबंधित करने और व्याख्या करने के लिए मज़बूत उपकरण होना बहुत ज़रूरी है। चाहे आप वित्तीय रिपोर्ट पर काम कर रहे हों या मार्केटिंग रुझानों का विश्लेषण कर रहे हों, जानकारीपूर्ण PivotTables बनाने से कच्चे डेटा को कार्रवाई योग्य जानकारी में बदला जा सकता है। यह ट्यूटोरियल आपको जावा के लिए Aspose.Cells का उपयोग करने में मार्गदर्शन करेगा - एक शक्तिशाली लाइब्रेरी जो जावा अनुप्रयोगों में एक्सेल ऑटोमेशन को सरल बनाती है - एक PivotTable को ODS फ़ाइल के रूप में बनाने और सहेजने के लिए।
@@ -155,11 +148,3 @@ Aspose.Cells को डेटाबेस या वेब अनुप्रय
 - [निःशुल्क परीक्षण पहुँच](https://releases.aspose.com/cells/java/)
 - [अस्थायी लाइसेंस अनुरोध](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

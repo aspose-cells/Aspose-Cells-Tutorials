@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ενημερώσετε τους τύπους Power Query στο Excel χρησιμοποιώντας το Aspose.Cells .NET
 
 ### Εισαγωγή
@@ -189,11 +182,3 @@ Console.WriteLine("UpdatePowerQueryFormulaItem executed successfully.");
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ακολουθώντας αυτό το σεμινάριο, είστε πλέον εξοπλισμένοι για να αξιοποιήσετε τη δύναμη του Aspose.Cells για .NET στην ενημέρωση τύπων Power Query. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /el/java/advanced-features/add-image-hyperlinks-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία κλικ-με δυνατότητα εικόνας Excel χρησιμοποιώντας το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -248,12 +244,3 @@ workbook.save("AIHyperlinks_out.xls");
 - [Πώς να δημιουργήσετε υπερσυνδέσμους στο Excel χρησιμοποιώντας το Aspose.Cells για Java - Οδηγός βήμα‑βήμα](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [Πώς να μορφοποιήσετε κελιά Excel και να προσθέσετε υπερσυνδέσμους χρησιμοποιώντας το Aspose.Cells για Java](/cells/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
 - [Προσθήκη εικόνας σε σχόλιο Excel με Aspose.Cells για Java: Πλήρης οδηγός](/cells/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

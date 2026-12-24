@@ -51,10 +51,6 @@ title: Excel'i HTML'ye Dışa Aktarma – Dondurulmuş Bölmelerle Tam Kılavuz
 url: /tr/java/excel-import-export/export-excel-to-html-complete-guide-with-frozen-panes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i HTML'ye Dışa Aktarma – Dondurulmuş Panellerle Tam Kılavuz
 
 Excel'i **HTML'ye dışa aktarmanız** mı gerekiyor? Mükemmel web‑hazır bir elektronik tabloyu yakalamaya çalışan tek kişi siz değilsiniz. Bu öğreticide Aspose.Cells for Java kullanarak **Excel'i HTML'ye dışa aktarmayı** adım adım göstereceğiz ve ayrıca **Excel'i HTML olarak kaydetmeyi** gösterirken bu kullanışlı dondurulmuş panelleri koruyacağız.
@@ -204,7 +200,6 @@ Dışa aktarma ayarlarıyla ilgili sorularınız mı var, yoksa dondurulmuş pan
 
 ---
 
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakın konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
@@ -212,8 +207,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Export Excel to HTML Preserving Border Styles Using Aspose.Cells for Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

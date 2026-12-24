@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何在 .NET 中使用 Aspose.Cells 按名稱刪除 Excel 工作表
 
 ## 介紹
@@ -160,11 +153,3 @@ A5：常見問題包括檔案路徑不正確和工作表名稱不符－執行操
 - **支持：** [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過利用 Aspose.Cells for .NET，您可以有效地管理 Excel 檔案並簡化資料操作。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

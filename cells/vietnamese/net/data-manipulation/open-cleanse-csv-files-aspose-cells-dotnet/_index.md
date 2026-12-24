@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách mở và làm sạch tệp CSV bằng Aspose.Cells cho .NET (Xử lý dữ liệu)
 
 ## Giới thiệu
@@ -166,11 +159,3 @@ Các bước tiếp theo bao gồm khám phá các tính năng nâng cao hơn c�
 - **Dùng thử miễn phí:** [Bắt đầu](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời:** [Yêu cầu ở đây](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Đặt câu hỏi](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

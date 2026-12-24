@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách sử dụng Aspose.Cells cho .NET để nhóm các hàng và cột trong Excel
 
 ## Giới thiệu
@@ -169,11 +162,3 @@ Khám phá thêm các tính năng của Aspose.Cells như biểu đồ hoặc b�
 - **Dùng thử miễn phí**: [Dùng thử Aspose.Cells miễn phí](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: [Yêu cầu ở đây](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

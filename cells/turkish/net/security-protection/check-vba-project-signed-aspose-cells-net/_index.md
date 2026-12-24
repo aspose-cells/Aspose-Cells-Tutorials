@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gelişmiş Güvenlik için Aspose.Cells .NET Kullanarak Excel Dosyalarındaki VBA Proje İmzasını Doğrulama
 
 ## giriiş
@@ -170,12 +163,3 @@ Aspose.Cells özellik açısından zengindir, ancak özellikle ticari uygulamala
 - **Destek Forumu:** [Aspose Destek Topluluğu](https://forum.aspose.com/c/cells/9)
 
 Bu eğitimin, Aspose.Cells for .NET ile Excel dosya işleme yeteneklerinizi geliştirmenize yardımcı olmasını umuyoruz. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

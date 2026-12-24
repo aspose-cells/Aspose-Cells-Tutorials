@@ -35,10 +35,6 @@ title: Cara membuat workbook XLSB di Java – panduan langkah demi langkah
 url: /id/java/workbook-operations/how-to-create-xlsb-workbook-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat XLSB workbook di Java – panduan langkah demi langkah
 
 Jika Anda perlu **membuat XLSB workbook di Java**, tutorial ini menunjukkan langkah‑langkah tepat untuk melakukannya dengan Aspose.Cells. Anda juga akan belajar cara **menyimpan workbook sebagai XLSB** sambil menambahkan properti lembar kerja khusus, sehingga file siap untuk pemrosesan lanjutan atau pelaporan.
@@ -189,8 +185,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara menyimpan file xlsb dengan properti khusus menggunakan Aspose.Cells untuk Java](/cells/english/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
 - [Buat workbook baru Aspose – tambahkan properti khusus Excel dan simpan sebagai XLSB](/cells/english/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
 - [Buat workbook Excel Java menggunakan Aspose.Cells – Panduan Lengkap](/cells/english/java/automation-batch-processing/automate-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

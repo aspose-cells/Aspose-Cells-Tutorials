@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xóa một cột bằng Aspose.Cells .NET trong C#
 
 Trong quản lý dữ liệu, việc cập nhật và thao tác các tệp Excel theo chương trình thường rất cần thiết. Xóa các cột khỏi bảng tính dựa trên các yêu cầu thay đổi hoặc các mục nhập sai là một tác vụ phổ biến. Hướng dẫn này sẽ giúp bạn xóa các cột một cách liền mạch bằng Aspose.Cells cho .NET trong các ứng dụng C# của bạn.
@@ -173,12 +166,3 @@ Xóa một cột khỏi bảng tính Excel bằng Aspose.Cells trong C# rất hi
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách tận dụng Aspose.Cells cho .NET, bạn có thể quản lý hiệu quả các tệp Excel trong ứng dụng C# của mình một cách dễ dàng và chính xác. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

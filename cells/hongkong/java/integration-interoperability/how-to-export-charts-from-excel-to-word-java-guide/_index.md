@@ -47,10 +47,6 @@ title: 如何將 Excel 圖表匯出至 Word – Java 指南
 url: /zh-hant/java/integration-interoperability/how-to-export-charts-from-excel-to-word-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 Excel 圖表匯出至 Word – Java 教學
 
 有沒有想過 **如何匯出圖表** 從 Excel 檔案直接放入 Word 文件？你並不是唯一有此需求的人。無論是製作銷售簡報、技術報告，或是課堂講義，將那些精美的 Excel 圖表搬到 Word 常常讓人頭疼。
@@ -218,8 +214,3 @@ Workbook workbook = new Workbook(excelPath.toString());
 - [如何使用 Aspose.Cells Java 將 Excel 圖表匯出為 SVG（可縮放向量圖形）](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 將 Excel 圖表匯出為 PDF（自訂頁面大小指南）](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
 - [如何使用 Aspose.Cells Java 將 Excel 工作表匯出為 PNG](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

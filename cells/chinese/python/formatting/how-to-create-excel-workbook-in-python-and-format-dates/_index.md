@@ -50,10 +50,6 @@ title: 如何在 Python 中创建 Excel 工作簿并格式化日期
 url: /zh/python/formatting/how-to-create-excel-workbook-in-python-and-format-dates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中创建 Excel 工作簿并格式化日期
 
 如果您需要 **create Excel workbook Python** 并根据日期应用可视化提示，本指南将向您展示具体步骤。您将看到如何将日期插入 Excel 单元格、使用 `mm/dd/yyyy` 格式化这些单元格、根据日期为单元格着色，最后 **save workbook as XLSX**。
@@ -228,8 +224,3 @@ def apply_yesterday_highlight(worksheet, address_range):
 - [使用 Aspose.Cells 创建 Excel 工作簿 Python](/cells/english/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
 - [创建 Excel 工作簿 Python – Aspose.Cells 步骤指南](/cells/english/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
 - [创建 Excel 工作簿 Python – Aspose.Cells 完整指南](/cells/english/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

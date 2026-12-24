@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 시간 데이터 유효성 검사를 구현하는 방법
 
 ## 소개
@@ -181,11 +174,3 @@ A5: 물론입니다. 각 워크시트의 `Validations` 필요에 따라 규칙�
 - **지원하다**: [커뮤니티 포럼](https://forum.aspose.com/c/cells/9)
 
 이 종합 가이드는 Aspose.Cells for .NET을 사용하여 Excel에서 시간 데이터 유효성 검사를 구현하는 데 필요한 지식과 도구를 제공합니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

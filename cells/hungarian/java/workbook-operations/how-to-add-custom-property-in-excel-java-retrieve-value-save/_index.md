@@ -32,10 +32,6 @@ title: Hogyan adjunk hozzá egyéni tulajdonságot az Excelben (Java) – Érté
 url: /hu/java/workbook-operations/how-to-add-custom-property-in-excel-java-retrieve-value-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá egyéni tulajdonságot Excelben (Java) – Érték lekérése és mentés XLSB formátumban
 
 Az Excelben Java segítségével egyéni tulajdonság hozzáadása gyakori igény, ha munkalapokat szeretnél metaadatokkal ellátni. Ebben az útmutatóban lekérdezzük az egyéni tulajdonság értékét és **elmentjük a munkafüzetet XLSB formátumban**, így egy teljes, vég‑től‑végig megoldást kapsz, amelyet bármely projektbe beilleszthetsz.
@@ -222,8 +218,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Excel munkafüzet egyéni tulajdonságkezelése Aspose.Cells .NET használatával](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [Hogyan exportáljunk egyéni Excel tulajdonságokat PDF‑be Aspose.Cells for Java segítségével](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Hogyan érjünk el egyéni dokumentumtulajdonságokat Excelben Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

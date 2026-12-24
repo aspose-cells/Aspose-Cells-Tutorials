@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwijder de bescherming van het blad met Aspose.Cells
 
 ## Invoering
@@ -96,12 +90,3 @@ Absoluut! Aspose.Cells is compatibel met VB.NET, F# en andere .NET-talen. Import
 Als het wachtwoord onjuist is, wordt er een uitzondering gegenereerd om ongeautoriseerde toegang te voorkomen. Controleer of het opgegeven wachtwoord overeenkomt met het wachtwoord dat u gebruikt om het werkblad te beveiligen.
 ### Is Aspose.Cells compatibel met verschillende Excel-bestandsindelingen?  
 Ja, Aspose.Cells ondersteunt verschillende Excel-indelingen, waaronder XLSX, XLS en XLSM, waardoor u flexibel bent in het werken met verschillende bestandstypen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen Sie PDF-Lesezeichen mit benannten Zielen mit Aspose.Cells .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -183,11 +176,3 @@ A5: Absolut! Sie können Verzeichnisse durchlaufen und jede Datei mit einer ähn
 - **Kauf & kostenlose Testversion:** Starten Sie mit einer kostenlosen Testversion oder erwerben Sie Lizenzen unter [Aspose Kauf](https://purchase.aspose.com/buy) Und [Kostenlose Testversionen](https://releases.aspose.com/cells/net/).
 - **Antrag auf eine vorübergehende Lizenz:** Erhalten Sie vorübergehenden Zugriff auf alle Funktionen, indem Sie eine Lizenz beantragen [Hier](https://purchase.aspose.com/temporary-license/).
 - **Support-Forum:** Engagieren Sie sich in der Community oder suchen Sie Hilfe auf [Aspose-Foren](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

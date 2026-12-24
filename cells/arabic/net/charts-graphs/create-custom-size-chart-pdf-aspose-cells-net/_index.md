@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء مخطط حجم مخصص بصيغة PDF باستخدام Aspose.Cells .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -138,11 +131,3 @@ ch.ToPdf("outputCreateChartPDFWithDesiredPageSize.pdf", 7, 7, 	PageLayoutAlignme
 - **نسخة تجريبية مجانية:** ابدأ بإصدار تجريبي مجاني لاختبار الميزات.
 - **رخصة مؤقتة:** قم بتقديم طلب للحصول على وصول مؤقت لتقييم Aspose.Cells بالكامل.
 - **يدعم:** لأي استفسار قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

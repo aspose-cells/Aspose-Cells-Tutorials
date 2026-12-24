@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells를 사용하여 Excel에서 3D 모양 서식을 적용하는 방법
 
 ## 소개
@@ -170,12 +163,3 @@ Java에서 Aspose.Cells를 사용하는 경우:
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 
 
 Aspose.Cells Java의 힘을 활용해 오늘 Excel 데이터 프레젠테이션을 혁신해보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

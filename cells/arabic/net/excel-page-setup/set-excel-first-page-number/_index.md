@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين رقم الصفحة الأولى في Excel
 
 ## مقدمة
@@ -125,11 +119,3 @@ Aspose.Cells هي مكتبة .NET مصممة لإنشاء ملفات Excel وم�
 
 ### هل يمكنني استخدام Aspose.Cells في بيئة سحابية؟
 نعم، يمكن دمج Aspose.Cells في أي تطبيق .NET، بما في ذلك الإعدادات المستندة إلى السحابة، طالما يتم دعم وقت تشغيل .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

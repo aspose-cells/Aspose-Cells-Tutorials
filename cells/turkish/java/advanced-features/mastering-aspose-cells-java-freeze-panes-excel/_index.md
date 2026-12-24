@@ -34,12 +34,6 @@ url: /tr/java/advanced-features/mastering-aspose-cells-java-freeze-panes-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells ile Excel'de Dondurulmuş Bölmeleri Kullanma (Java)
 
 ## Giriş
@@ -186,12 +180,3 @@ Daha derin keşifler için—örneğin grafik oluşturma, veri doğrulama veya p
 - [Java'da Çalışma Kitabı İşlemlerini Ustalaştırma: Excel Dosyalarını Yükleme ve Adlandırılmış Aralıkları Aspose.Cells ile Yönetme](/cells/java/workbook-operations/aspose-cells-java-load-workbook-manage-named-ranges/)
 - [Aspose.Cells ile Excel Dosyasını Java'da Kaydet – Çalışma Kitabı Otomasyonunu Ustalaştırma](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Aspose.Cells for Java ile Excel'den URL Çıkarma – Veri Bağlantılarını Yükleme](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

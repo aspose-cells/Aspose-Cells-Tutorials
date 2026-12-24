@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells Java: Zarządzanie połączeniami skoroszytu programu Excel
 
 ## Wstęp
@@ -205,11 +198,3 @@ Podczas pracy z dużymi skoroszytami lub wieloma połączeniami, należy wziąć
 - Zoptymalizuj wykorzystanie pamięci, szybko zamykając nieużywane obiekty.
 - Jeśli masz do czynienia z dużymi zbiorami danych, przetwarzaj dane w blokach.
 - Regularnie aktualizuj Aspose.Cells for Java, aby korzystać z ulepszeń wydajności i poprawek błędów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

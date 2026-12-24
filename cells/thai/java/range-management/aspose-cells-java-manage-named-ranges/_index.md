@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้ Aspose.Cells ใน Java: สร้างและจัดการช่วงที่มีชื่อในไฟล์ Excel
 
 ## การแนะนำ
@@ -214,12 +207,3 @@ Aspose.Cells สำหรับ Java เปิดโลกแห่งควา�
 
 5. **ฉันสามารถหาทรัพยากรหรือความช่วยเหลือจากชุมชนเพิ่มเติมได้ที่ไหน**
    - เยี่ยมชม [เอกสารประกอบ Aspose.Cells](https://docs.aspose.com/cells/java/) และเข้าร่วมกับพวกเขา [ฟอรั่มชุมชน](https://forum-aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

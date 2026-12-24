@@ -22,10 +22,6 @@ title: Cách ghi Unicode vào Excel bằng C# – Hướng dẫn chi tiết từ
 url: /vi/net/xps-and-pdf-operations/how-to-write-unicode-in-excel-with-c-complete-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách viết Unicode trong Excel bằng C# – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ tự hỏi **cách viết Unicode** vào một worksheet Excel mà không làm rối mình chưa? Bạn không phải là người duy nhất. Các nhà phát triển thường xuyên cần chèn emoji, ký hiệu đặc biệt, hoặc các ký tự ngôn ngữ‑cụ thể vào bảng tính, và thủ thuật `Cell.Value = "😀"` thường thất bại vì sự không khớp mã hoá.  
@@ -202,8 +198,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử xuất cùng một workbook
 Có câu hỏi về các ký tự Unicode khác, xử lý phông chữ, hoặc chuyển đổi hàng loạt? Để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ! 
 
 ![how to write unicode in Excel using C#](/images/unicode-excel-csharp.png "Screenshot of Excel with Unicode emoji in cell A1")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

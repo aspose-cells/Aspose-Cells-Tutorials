@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # JavaでAspose.Cellsを使用してExcelからOLEオブジェクトを抽出する
 
 ### 導入
@@ -214,12 +207,3 @@ A5: 訪問 [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/
 - **サポート**： [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 このガイドに従うことで、Aspose.Cells Java のパワーを最大限に活用し、OLE オブジェクトを抽出してデータ処理ワークフローを強化できるようになります。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

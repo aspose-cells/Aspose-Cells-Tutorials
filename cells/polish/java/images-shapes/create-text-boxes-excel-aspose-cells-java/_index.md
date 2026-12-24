@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak tworzyć i konfigurować pola tekstowe w programie Excel za pomocą Aspose.Cells Java
 
 ## Wstęp
@@ -147,11 +140,3 @@ W celu dalszej lektury i eksploracji:
 - **Społeczność wsparcia:** [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, będziesz teraz dobrze przygotowany do rozpoczęcia integrowania Aspose.Cells Java ze swoimi projektami w celu zwiększenia automatyzacji i możliwości formatowania w programie Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ความปลอดภัยของ Excel
 
 ## การแนะนำ
@@ -35,18 +29,9 @@
 
 โดยสรุปแล้ว เพื่อนๆ ที่ชื่นชอบ Excel ทั้งหลาย โลกแห่ง Aspose.Cells สำหรับ .NET เต็มไปด้วยศักยภาพที่รอการปลดล็อก บทช่วยสอนที่เราจัดทำขึ้นอย่างพิถีพิถันเป็นกุญแจสำคัญในการเชี่ยวชาญเครื่องมือเหล่านี้ ขอให้สนุกกับการเรียนรู้ และอย่าลืมตรวจสอบลิงก์เพื่อดูคำแนะนำโดยละเอียดเพิ่มเติม!
 
-
 ## บทช่วยสอน 
 | ชื่อเรื่อง | คำอธิบาย |
 -
 - [การตั้งค่าการป้องกันขั้นสูงสำหรับเวิร์กชีต Excel](./advanced-protection-settings-for-excel-worksheet/) รักษาความปลอดภัยข้อมูล Excel ของคุณด้วยการตั้งค่าการป้องกันขั้นสูงโดยใช้ Aspose.Cells สำหรับ .NET! เรียนรู้วิธีนำการควบคุมไปใช้ทีละขั้นตอนในบทช่วยสอนที่ครอบคลุมนี้ -  
 | [ล็อคเซลล์ในเวิร์กชีต Excel](./lock-cell-in-excel-worksheet/) | เรียนรู้การล็อกเซลล์ในเวิร์กชีต Excel โดยใช้ Aspose.Cells สำหรับ .NET บทช่วยสอนแบบทีละขั้นตอนง่ายๆ สำหรับการจัดการข้อมูลที่ปลอดภัย -  
 | [ระบุผู้เขียนขณะเขียนปกป้องสมุดงาน Excel](./specify-author-while-write-protecting-excel-workbook/) | เรียนรู้วิธีเขียนการป้องกันเวิร์กบุ๊ก Excel ของคุณพร้อมระบุผู้เขียนโดยใช้ Aspose.Cells สำหรับ .NET ในคู่มือทีละขั้นตอนนี้  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

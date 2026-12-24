@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Set Paper Size in .NET Excel Using Aspose.Cells
 
 ## Introduction
@@ -165,12 +158,3 @@ For your next steps, consider delving deeper into other functionalities provided
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Explore these resources for more in-depth information and support. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

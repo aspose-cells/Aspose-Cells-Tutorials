@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 在 Excel 中自動調整行和列
 
 ## 如何使用 Aspose.Cells for Java 實作 Excel 檔案的自動調整功能
@@ -180,12 +173,3 @@ Aspose.Cells 可用於各種場景：
 - [免費試用和臨時許可證](https://releases.aspose.com/cells/java/)
 
 如需支持，請訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9)。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

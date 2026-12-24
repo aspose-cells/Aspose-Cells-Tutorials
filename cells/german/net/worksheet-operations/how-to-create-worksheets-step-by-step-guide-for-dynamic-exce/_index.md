@@ -24,10 +24,6 @@ title: Wie man Arbeitsblätter erstellt – Schritt‑für‑Schritt‑Anlei
 url: /de/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Arbeitsblätter erstellt – Vollständiges C#‑Tutorial
 
 Haben Sie sich jemals gefragt, **wie man Arbeitsblätter** on the fly erstellt, ohne jedes Mal Excel manuell zu öffnen? Sie sind nicht allein. Viele Entwickler stoßen an Grenzen, wenn sie **Excel‑Sheets** aus Datenquellen **generieren** müssen und jedes Blatt einen sinnvollen, dynamischen Namen erhalten soll. Die gute Nachricht? Mit Aspose.Cells können Sie den gesamten Prozess automatisieren, **process master sheet**, und schließlich **Workbook als XLSX speichern** – und das in nur wenigen Codezeilen.
@@ -246,8 +242,3 @@ Jede dieser Erweiterungen baut auf dem gleichen **process master sheet**‑Konze
 Wir haben die gesamte Pipeline behandelt: vom Initialisieren eines Workbooks, Einfügen eines Smart‑Markers, Konfigurieren **dynamischer Arbeitsblattnamen**, Verarbeiten des Master‑Sheets zum **Generieren von Excel‑Sheets** und schließlich **Speichern des Workbooks als XLSX**. Das Beispiel ist vollständig, ausführbar und demonstriert Best Practices für sowohl Performance als auch Wartbarkeit.  
 
 Probieren Sie es aus, passen Sie das Namensmuster an, füttern Sie es mit echten Geschäftsdaten und sehen Sie, wie Ihre Excel‑Automatisierung abhebt. Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar – happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

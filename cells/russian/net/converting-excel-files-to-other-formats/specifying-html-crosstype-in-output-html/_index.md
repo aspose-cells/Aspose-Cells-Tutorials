@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Указание HTML CrossType в выходном HTML программным способом в .NET
 
 ## Введение
@@ -95,11 +89,3 @@ Aspose.Cells предлагает бесплатную пробную верси
 Вы можете найти подробную документацию по Aspose.Cells [здесь](https://reference.aspose.com/cells/net/).
 ### Что делать, если при сохранении HTML-файла возникла ошибка?  
 Убедитесь, что пути к каталогам указаны правильно и у вас есть права на запись в выходной каталог. Если проблема не устранена, обратитесь за помощью на форум поддержки Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

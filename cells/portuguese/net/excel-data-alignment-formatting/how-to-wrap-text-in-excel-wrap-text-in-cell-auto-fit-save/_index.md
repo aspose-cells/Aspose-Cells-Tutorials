@@ -24,10 +24,6 @@ title: 'Como Quebrar Texto no Excel: Quebrar Texto na Célula, Auto‑Ajustar e 
 url: /pt/net/excel-data-alignment-formatting/how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Ajustar Texto em Células no Excel: Quebrar Texto, Auto‑Ajuste e Salvar
 
 Já se perguntou **como ajustar texto** em uma planilha Excel sem precisar alterar manualmente a largura das colunas? Você não está sozinho. Em muitos cenários de relatório, uma descrição longa precisa permanecer em uma única célula, mas ainda assim você quer que a coluna se expanda apenas o suficiente para exibir cada linha de forma organizada. A boa notícia? Com Aspose.Cells você pode programaticamente quebrar o texto em uma célula, auto‑ajustar a coluna respeitando essas linhas quebradas e, em seguida, **salvar o arquivo Excel** em um fluxo contínuo.
@@ -194,8 +190,3 @@ Todos esses tópicos ampliam naturalmente os conceitos abordados aqui e ajudarã
 ---
 
 *Feliz codificação! Se encontrar algum obstáculo, deixe um comentário abaixo ou me chame no Twitter @YourHandle. Vamos manter essas planilhas organizadas e seu código ainda mais limpo.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

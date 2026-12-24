@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Byt automatiskt namn på duplicerade kolumner vid export av Excel-data
 
 ## Introduktion
@@ -105,11 +99,3 @@ Du kan anpassa `RenameStrategy` för att bättre passa dina behov, till exempel 
 Aspose community forum är en utmärkt resurs för felsökning och råd: [Aspose-stöd](https://forum.aspose.com/c/cells/9).
 ### Finns det en tillfällig licens tillgänglig för Aspose.Cells?
 Ja! Du kan ansöka om ett tillfälligt körkort [här](https://purchase.aspose.com/temporary-license/) att testa alla funktioner utan begränsningar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

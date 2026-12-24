@@ -7,12 +7,6 @@ weight: 14
 url: /net/worksheet-page-setup-features/implement-custom-paper-size-for-rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implement Custom Paper Size in Worksheet for Rendering
 
 ## Introduction
@@ -95,11 +89,3 @@ You can save your workbook in various formats, including XLSX, XLS, and PDF, amo
 Aspose.Cells offers a free trial; however, purchasing a license is required for continued use beyond the trial period. You can explore more [here](https://purchase.aspose.com/buy).
 ### Where can I get support if I encounter issues?
 You can get support and engage with the community on the [Aspose forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

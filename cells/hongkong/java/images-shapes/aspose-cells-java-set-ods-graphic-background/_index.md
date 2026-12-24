@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 在 ODS 檔案中設定圖形背景
 
 ## 介紹
@@ -192,11 +185,3 @@ A5：免費試用版包括評估浮水印和使用限制，可以透過取得許
 - **支援論壇：** [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 立即開始使用 Aspose.Cells 建立視覺震撼的 ODS 檔案！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

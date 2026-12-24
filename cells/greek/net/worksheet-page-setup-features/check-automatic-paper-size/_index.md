@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ελέγξτε εάν το μέγεθος χαρτιού του φύλλου εργασίας είναι αυτόματο
 
 ## Εισαγωγή
@@ -94,11 +88,3 @@ Console.WriteLine("DetermineIfPaperSizeOfWorksheetIsAutomatic executed successfu
 Μπορείτε να εργαστείτε με διάφορες μορφές Excel, όπως XLS, XLSX, CSV και πολλές άλλες.
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Cells;
 Μπορείτε να βρείτε φόρουμ υποστήριξης και πόρους [εδώ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

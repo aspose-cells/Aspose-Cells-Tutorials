@@ -42,10 +42,6 @@ title: Grid.js로 인터랙티브 데이터 그리드 만들기 – 전체 단�
 url: /ko/python/import-and-export/create-interactive-data-grid-with-grid-js-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Interactive Data Grid with Grid.js – Full Step‑by‑Step Guide
 
 정적 JSON 덤프를 스프레드시트처럼 부드럽고 검색 가능한 테이블로 바꾸는 것이 가장 큰 고민이신가요? 백엔드를 작성하지 않고도 사용자가 정렬, 검색, 페이지 이동을 할 수 있는 **인터랙티브 데이터 그리드**를 만들고 싶다면, 당신만 그런 것이 아닙니다. 많은 대시보드에서 가장 큰 고통은 바로 이 작업입니다.
@@ -271,7 +267,6 @@ fetch('grid_data.json')
 </html
 ```
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 배운 기술을 확장하고, 추가 API 기능을 마스터하거나 다른 구현 방식을 탐구하는 데 도움이 됩니다.
@@ -279,8 +274,3 @@ fetch('grid_data.json')
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Create & Import XML Data into Excel Using Aspose.Cells for Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

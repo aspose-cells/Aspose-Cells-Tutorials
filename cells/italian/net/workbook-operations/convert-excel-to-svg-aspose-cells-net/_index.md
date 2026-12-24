@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertire fogli di lavoro Excel in SVG utilizzando Aspose.Cells per .NET: una guida passo passo
 
 ## Introduzione
@@ -171,12 +164,3 @@ Per maggiori informazioni:
 - **Forum di supporto**: [Supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Con questa guida, sarai pronto per iniziare a convertire fogli di lavoro Excel in SVG utilizzando Aspose.Cells per .NET. Buon lavoro!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

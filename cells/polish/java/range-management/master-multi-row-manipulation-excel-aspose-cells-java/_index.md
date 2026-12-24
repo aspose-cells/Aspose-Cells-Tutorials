@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanuj manipulację wieloma wierszami w programie Excel za pomocą Aspose.Cells Java
 
 ## Wstęp
@@ -195,11 +188,3 @@ A5: Zapisz i otwórz skoroszyt w programie Excel, aby wizualnie sprawdzić zmian
 - **Wsparcie**:W przypadku jakichkolwiek problemów skontaktuj się z nami za pośrednictwem [Forum Aspose](https://forum.aspose.com/c/cells/9).
 
 Przeglądaj te zasoby, aby pogłębić swoje zrozumienie i możliwości Aspose.Cells dla Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

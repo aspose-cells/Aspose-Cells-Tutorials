@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí vytváření instancí sešitů a stylování buněk pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -183,11 +176,3 @@ A: Navštivte [Webové stránky Aspose](https://purchase.aspose.com/temporary-li
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí od [Soubory ke stažení Aspose](https://releases.aspose.com/cells/java/).
 - **Dočasná licence**Zajistěte si dočasnou licenci na [Dočasné licence Aspose](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Připojte se ke komunitě nebo získejte pomoc prostřednictvím [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

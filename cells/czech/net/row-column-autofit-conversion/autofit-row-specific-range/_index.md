@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatické přizpůsobení řádku v určitém rozsahu Aspose.Cells .NET
 
 ## Zavedení
@@ -95,12 +89,3 @@ Můžete se podívat na [Dokumentace k Aspose.Cells](https://reference.aspose.co
 Rozhodně! Můžete získat [dočasná licence](https://purchase.aspose.com/temporary-license/) plně prozkoumat možnosti knihovny bez omezení.
 ### Jak mohu získat podporu pro Aspose.Cells?  
 Pro podporu můžete navštívit [Fóra Aspose](https://forum.aspose.com/c/cells/9) kde můžete klást otázky a sdílet své postřehy s ostatními uživateli.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

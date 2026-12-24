@@ -43,10 +43,6 @@ title: Wie man den Tabellenkopf in Excel mit Java löscht – Vollständiger Lei
 url: /de/java/spreadsheet-automation/how-to-delete-table-header-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Tabellenkopf in Excel mit Java löscht – Vollständige Anleitung
 
 **How to delete table header in Excel using Java** ist eine Frage, die häufig auftaucht, wenn Sie beginnen, Tabellen zu automatisieren. Vielleicht erstellen Sie einen Bericht und der Standard‑Header ist nur störend, oder Sie müssen **delete multiple rows Excel** verwenden, um veraltete Daten zu entfernen. Wie auch immer, Sie finden hier einen klaren Weg nach vorne, und wir zeigen Ihnen sogar, wie Sie **remove first data row** ohne die Tabellenstruktur zu zerstören.
@@ -242,8 +238,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Zeilen in Excel mit Aspose.Cells für Java löscht | Anleitung & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Effizientes Zeilenmanagement in Excel mit Aspose.Cells für Java: Zeilen einfügen und löschen](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [Wie man leere Zeilen aus Excel‑Dateien mit Aspose.Cells für Java entfernt](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

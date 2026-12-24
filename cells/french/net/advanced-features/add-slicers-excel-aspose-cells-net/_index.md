@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter des segments aux tableaux Excel avec Aspose.Cells pour .NET
 ## Introduction
 Améliorez vos rapports Excel en ajoutant des filtres de données dynamiques à l'aide de segments. Ce guide complet vous explique comment ajouter des segments à vos tableaux Excel par programmation. **Aspose.Cells pour .NET**, transformant des feuilles statiques en tableaux de bord interactifs.
@@ -140,11 +133,3 @@ En suivant ce guide, vous avez appris à charger un fichier Excel, à accéder �
 - [Essai gratuit](https://releases.aspose.com/cells/net/)
 - [Demande de permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

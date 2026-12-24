@@ -31,10 +31,6 @@ title: 强制完整计算并动态加载 Excel 工作簿
 url: /zh/java/calculation-engine/force-full-calculation-and-load-excel-workbook-dynamically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 强制完整计算并动态加载 Excel 工作簿
 
 如果您在使用 C# 处理 Excel 文件时需要 **强制完整计算**，本指南将向您展示如何使用 Aspose.Cells 完成此操作。无论工作簿包含动态数组公式、易变函数，还是自定义类似 VBA 的逻辑，完整的重新计算都能确保每个单元格反映最新的数据。
@@ -192,8 +188,3 @@ A1 after calculation: 42
 - [如何在 Java 中使用 Aspose.Cells 强制公式计算](/cells/english/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
 - [如何使用 Aspose.Cells for .NET 在不定义名称的情况下加载 Excel 工作簿](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [如何在 C# 中强制公式计算并在 Excel 中使用 lambda](/cells/english/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

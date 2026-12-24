@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un arc à une feuille de calcul dans Excel
 
 ## Introduction
@@ -121,11 +115,3 @@ Oui, vous pouvez essayer Aspose.Cells en utilisant leur [Essai gratuit](https://
 Aspose.Cells prend en charge plusieurs langages, notamment C#, VB.NET, etc.
 ### Où puis-je obtenir de l'aide pour Aspose.Cells ?
 Vous pouvez obtenir de l'aide via le [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

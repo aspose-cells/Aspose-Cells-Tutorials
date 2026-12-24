@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διακοπή ή ακύρωση υπολογισμού τύπου βιβλίου εργασίας
 
 ## Εισαγωγή
@@ -89,12 +83,3 @@ wb.CalculateFormula(opts);
 Ναι! Μπορείτε να εφαρμόσετε διάφορες λογικές και υπολογισμούς με βάση τις ανάγκες της εφαρμογής σας, συμπεριλαμβανομένων των συνθηκών για τη διακοπή των υπολογισμών, όπως φαίνεται σε αυτό το σεμινάριο.
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Cells;
 Μπορείτε να λάβετε υποστήριξη μέσω του φόρουμ Aspose [εδώ](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

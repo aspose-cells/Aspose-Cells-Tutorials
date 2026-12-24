@@ -24,10 +24,6 @@ title: Hur man exporterar Excel till HTML – Bevara frysta rutor i C#
 url: /sv/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man exporterar Excel till HTML – Bevarar frysta rutor i C#
 
 Har du någonsin undrat **hur man exporterar Excel** till ett webbvänligt format utan att förlora de praktiska frysta raderna eller kolumnerna? Du är inte ensam. När du behöver dela ett kalkylblad på en webbplats är det sista du vill ha en trasig vy där rubriken försvinner när du scrollar.  
@@ -255,8 +251,3 @@ Nu kan du bädda in kalkylblad i din intranätportal, dela rapporter med kunder 
 **Nästa steg:** experimentera med anpassad CSS, prova att exportera endast specifika arbetsblad, eller integrera denna logik i ett ASP.NET Core‑API så att användare kan ladda upp en XLSX och omedelbart få en polerad HTML‑förhandsgranskning.  
 
 Har du frågor om *freeze panes export* eller andra Excel‑till‑HTML‑egenskaper? Lämna en kommentar nedan, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

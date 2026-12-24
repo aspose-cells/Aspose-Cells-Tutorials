@@ -55,10 +55,6 @@ title: Konvertera JSON till XLSX i C# med SmartMarker
 url: /sv/net/smart-markers-dynamic-data/convert-json-to-xlsx-in-c-using-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera JSON till XLSX i C# med SmartMarker
 
 Om du behöver **konvertera JSON till XLSX i C#**, visar den här guiden hur du **importerar JSON till Excel** och **fyller Excel från JSON** med bara några rader kod. Du kommer att se hur du **skapar en Excel‑arbetsbok C#**, konfigurerar SmartMarker‑processorn och slutligen **importerar JSON till kalkylbladsceller**.
@@ -196,7 +192,6 @@ Känn dig fri att experimentera med mer komplexa JSON‑strukturer, lägga till 
 
 ---
 
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -204,8 +199,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Konvertera JSON till Excel med C# – Steg‑för‑steg‑guide](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
 - [Hur man infogar JSON i Excel‑mall – Steg‑för‑steg](/cells/english/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/)
 - [Skapa Excel‑arbetsbok C# – Infoga JSON och spara som XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

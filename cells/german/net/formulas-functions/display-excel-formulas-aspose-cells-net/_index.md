@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Formeln in Excel mit Aspose.Cells .NET anzeigen
 ## Einführung
 Sie haben Probleme mit der manuellen Überprüfung von Formeln in Excel? Egal, ob Sie Datenanalyst, Finanzmanager oder Entwickler sind – präzise Tabellenkalkulationen sind unerlässlich. Der Wechsel zwischen der Anzeige von Zellenwerten und den zugrunde liegenden Formeln ist für Genauigkeit und Transparenz unerlässlich.
@@ -175,12 +168,3 @@ Sind Sie bereit, Ihre Excel-Management-Kenntnisse auf das nächste Level zu hebe
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Entdecken Sie diese Ressourcen, um Ihr Verständnis zu vertiefen und Ihre Fähigkeiten im Umgang mit Excel-Dateien mit Aspose.Cells .NET zu verbessern. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

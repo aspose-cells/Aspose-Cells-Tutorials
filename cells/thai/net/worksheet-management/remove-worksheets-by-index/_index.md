@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบเวิร์กชีตตามดัชนีโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -87,12 +81,3 @@ fstream.Close();
 ใช่ Aspose.Cells สามารถจัดการไฟล์หลายรูปแบบได้ รวมถึง XLSX, CSV และ PDF
 ### ฉันจะได้รับใบอนุญาตชั่วคราวสำหรับ Aspose.Cells ได้อย่างไร  
 คุณจะได้รับ [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) เพื่อการประเมินผลซึ่งจะมีฟังก์ชั่นครบถ้วนในระยะเวลาจำกัด
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

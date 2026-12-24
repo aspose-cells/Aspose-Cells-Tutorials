@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan tölthetünk be és menthetünk Excelt Markdown formátumban az Aspose.Cells for Java segítségével?
 
 ## Bevezetés
@@ -136,11 +129,3 @@ V: Igen, számos formátumot támogat, például PDF-et, CSV-t és HTML-t. Ellen
 - **Dokumentáció:** Fedezze fel az átfogó útmutatókat a következő címen: [Aspose Cells dokumentáció](https://reference.aspose.com/cells/java/).
 - **Letöltés:** Szerezd meg a legújabb verziót innen: [Aspose kiadások](https://releases.aspose.com/cells/java/).
 - **Vásárlás és támogatás:** Vásárlási és támogatási kérdésekkel kapcsolatban látogasson el a következő oldalra: [Aspose vásárlás](https://purchase.aspose.com/buy) és [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

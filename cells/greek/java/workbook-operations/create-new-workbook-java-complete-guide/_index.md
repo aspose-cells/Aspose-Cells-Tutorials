@@ -59,10 +59,6 @@ title: Δημιουργία Νέου Workbook Java – Πλήρης Οδηγός
 url: /el/java/workbook-operations/create-new-workbook-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Νέου Workbook Java – Πλήρης Οδηγός
 
 Έχετε χρειαστεί ποτέ να **create new workbook java** για μια μονάδα αναφορών αλλά δεν ήξερες από πού να ξεκινήσεις; Σε αυτό το tutorial θα σας δείξουμε ακριβώς πώς να δημιουργήσετε ένα νέο workbook java και στη συνέχεια **save workbook as xlsb** χρησιμοποιώντας τη δυνατή βιβλιοθήκη Aspose.Cells. Στο τέλος θα καταλάβετε επίσης πώς να **save Excel binary format** αξιόπιστα, ακόμη και όταν προσθέτετε προσαρμοσμένες ιδιότητες φύλλου εργασίας.
@@ -279,8 +275,3 @@ Workbook saved successfully to C:/temp/ReportWithProps.xlsb
 - [Πώς να Δημιουργήσετε και να Αποθηκεύσετε ένα Excel Workbook ως SVG χρησιμοποιώντας το Aspose.Cells για Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Δημιουργία και Αποθήκευση Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Δημιουργία και Αποθήκευση Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

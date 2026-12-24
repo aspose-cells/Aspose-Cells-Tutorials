@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 在 Excel 中实现图表标题和轴
 
 在当今数据驱动的世界中，有效地可视化信息对各行各业都至关重要。如果没有合适的工具，创建能够传达重要数据并增强理解力的动态图表可能会令人望而生畏。本指南重点介绍如何使用 Aspose.Cells for .NET 简化此过程，方法是使用 C# 在 Excel 图表中添加和自定义图表标题和坐标轴。通过学习本教程，您将学习如何创建视觉上引人入胜的图表，从而有效地传达数据洞察。
@@ -172,12 +165,3 @@ Aspose.Cells 支持多种图表类型，包括柱状图、折线图、条形图�
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 利用 Aspose.Cells for .NET 的功能，您可以提升数据可视化项目的质量，确保其信息量丰富且视觉效果出色。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

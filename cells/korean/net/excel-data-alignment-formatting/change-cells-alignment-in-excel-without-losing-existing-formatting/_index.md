@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 서식을 잃지 않고 Excel 셀 정렬 변경
 
 ## 소개
@@ -184,11 +178,3 @@ Aspose.Cells는 주로 각각의 라이브러리를 통해 .NET, Java 및 기타
 
 ### 여러 스타일을 동시에 적용할 수 있나요?
 네, 여러 개의 Style 객체를 만들어 필요에 따라 순차적으로 또는 조건부로 적용할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

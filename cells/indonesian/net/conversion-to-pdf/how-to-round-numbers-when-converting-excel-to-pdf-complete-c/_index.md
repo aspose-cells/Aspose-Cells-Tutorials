@@ -65,10 +65,6 @@ title: Cara Membulatkan Angka Saat Mengonversi Excel ke PDF – Panduan Lengkap 
 url: /id/net/conversion-to-pdf/how-to-round-numbers-when-converting-excel-to-pdf-complete-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membulatkan Angka Saat Mengonversi Excel ke PDF – Panduan Lengkap C#
 
 Pernah bertanya-tanya **bagaimana cara membulatkan angka** saat Anda mengonversi workbook Excel ke PDF? Anda bukan satu-satunya—para pengembang sering perlu menjaga angka keuangan tetap rapi atau data ilmiah dapat dibaca, dan konversi default dapat meninggalkan Anda dengan deretan desimal yang sulit dibaca.  
@@ -240,8 +236,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara Mengonversi Excel ke PDF/A Menggunakan Aspose.Cells untuk .NET (Panduan Komprehensif)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [Cara Mengekspor Diagram Excel ke PDF Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Cara Menyimpan Halaman Tertentu dari File Excel sebagai PDF Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ochrana heslem projektu VBA v sešitu aplikace Excel pomocí Aspose.Cells
 
 ## Zavedení
@@ -76,12 +70,3 @@ Pokud heslo zapomenete, nebudete mít přístup k projektu VBA bez softwaru tře
 Ano, můžete odemknout projekt VBA pomocí `Unprotect` metodu zadáním správného hesla.
 ### Funguje ochrana heslem pro všechny verze Excelu?
 Ano, pokud je soubor Excel ve vhodném formátu (.xlsm), měla by ochrana heslem fungovat v různých verzích Excelu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

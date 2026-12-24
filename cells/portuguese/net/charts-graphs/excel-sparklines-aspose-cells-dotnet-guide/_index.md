@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Sparklines do Excel com Aspose.Cells no .NET: Ler e Adicionar
 
 Os minigráficos do Excel são representações gráficas concisas de tendências de dados dentro de células, fornecendo insights rápidos sem ocupar muito espaço na planilha. Mas gerenciá-los programaticamente pode ser um desafio. Este tutorial guiará você na leitura e adição de minigráficos a uma planilha do Excel usando o Aspose.Cells para .NET, simplificando seu fluxo de trabalho e aumentando a produtividade.
@@ -183,11 +176,3 @@ R5: Existem outras bibliotecas, mas o Aspose.Cells oferece recursos abrangentes 
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Ao aproveitar esses recursos, você pode aprofundar seu conhecimento e aprimorar seus aplicativos com o Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

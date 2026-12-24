@@ -7,12 +7,6 @@ weight: 28
 url: /net/creating-and-configuring-pivot-tables/parsing-pivot-cached-records/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parsing Pivot Cached Records while Loading Excel File in .NET
 
 ## Introduction
@@ -131,11 +125,3 @@ Yes! Aspose offers a [free trial](https://releases.aspose.com/) so you can explo
 You can find detailed documentation [here](https://reference.aspose.com/cells/net/).
 ### How do I get support for Aspose.Cells?
 For support, you can visit the Aspose forum for assistance [here](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

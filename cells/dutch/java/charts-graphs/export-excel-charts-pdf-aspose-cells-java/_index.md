@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-grafieken exporteren naar PDF met Aspose.Cells voor Java: handleiding voor aangepaste paginaformaten
 
 Beheers de kunst van het exporteren van Excel-grafieken als hoogwaardige PDF's, met behoud van aangepaste paginaformaten, met Aspose.Cells voor Java. Deze tutorial begeleidt u door het proces en zorgt ervoor dat uw documenten zowel visueel aantrekkelijk als professioneel opgemaakt zijn.
@@ -176,12 +169,3 @@ A: Pas de weergaveopties zoals resolutie en schaal aan in de Aspose.Cells-instel
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met Aspose.Cells voor Java en transformeer de manier waarop u Excel-gegevens verwerkt in uw professionele of academische projecten!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

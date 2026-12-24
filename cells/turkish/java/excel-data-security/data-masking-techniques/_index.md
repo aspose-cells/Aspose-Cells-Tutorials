@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Veri Maskeleme Teknikleri
-
 
 ## giriiş
 
@@ -131,11 +124,3 @@ Veri maskelemenin performans etkisi büyük ölçüde veri kümenizin karmaşık
 ### Veri maskeleme en iyi uygulamaları hakkında daha fazla bilgi nasıl edinebilirim?
 
 Veri maskeleme ve veri güvenliği için en iyi uygulamaları keşfetmek amacıyla sektöre özgü yönergelere başvurmayı ve veri güvenliği uzmanlarına danışmayı düşünebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

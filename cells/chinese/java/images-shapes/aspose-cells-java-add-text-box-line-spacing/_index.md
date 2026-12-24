@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 在 Excel 中添加文本框并设置行距
 
 ## 介绍
@@ -280,12 +273,3 @@ public class ExcelDemo {
 - “在 Excel 中设置行距”
 - “带有样式文本的 Excel 工作簿”
 - “Java 和 Aspose.Cells”
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

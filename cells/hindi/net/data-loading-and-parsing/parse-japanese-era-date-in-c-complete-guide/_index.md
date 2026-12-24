@@ -48,10 +48,6 @@ title: C# में जापानी युग की तिथि को प�
 url: /hi/net/data-loading-and-parsing/parse-japanese-era-date-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में जापानी युग तिथि को पार्स करें – पूर्ण गाइड
 
 क्या आपको कभी **जापानी युग तिथि** को .NET एप्लिकेशन में पार्स करने की ज़रूरत पड़ी और परिणाम सही नहीं आया? आप अकेले नहीं हैं। कई लेगेसी सिस्टमों में तिथियां “R3‑04‑01” शैली में आती हैं, और आपको उन्हें API या डेटाबेस के लिए **format datetime yyyy-mm-dd** स्ट्रिंग में बदलना होता है।
@@ -240,8 +236,3 @@ Converted ISO date: 2021-04-01
 - [How to Implement Date Validation in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
 - [Change Excel Date System to 1904 using Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
 - [How to Implement and Format Excel Comments Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

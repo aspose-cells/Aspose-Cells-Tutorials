@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie wykrywania osi wykresu za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -152,11 +145,3 @@ A: Rozważ złożenie wniosku o tymczasową licencję lub odnowienie istniejące
 - **Wsparcie:** [Fora Aspose](https://forum.aspose.com/c/cells/9)
 
 Życzymy udanego kodowania i zarządzania wykresami dzięki Aspose.Cells dla .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

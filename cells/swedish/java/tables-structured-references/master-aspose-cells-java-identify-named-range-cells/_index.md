@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Handledning: Bemästra Aspose.Cells Java för att identifiera celler i ett namngivet område
 
 ## Introduktion
@@ -198,11 +191,3 @@ För vidare utforskning kan du överväga att dyka in i mer avancerade funktione
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa med Aspose.Cells och lyft dina Java-applikationer till nya höjder!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

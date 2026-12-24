@@ -34,12 +34,6 @@ url: /zh-hant/java/automation-batch-processing/create-excel-workbook-button-aspo
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells for Java – 在 Excel 中新增按鈕
 
 ## 簡介
@@ -215,17 +209,8 @@ String dataDir = "YOUR_DATA_DIRECTORY"; // Replace with actual directory path.
 workbook.save(dataDir + "/AddingButtonControl_out.xls", SaveFormat.AUTO);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何使用 Aspose.Cells for Java 建立 Excel 活頁簿 - 新增標籤形狀](/cells/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
 - [使用 Aspose.Cells for Java 建立 Excel 活頁簿：逐步指南](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [如何在 Excel 中使用 Aspose.Cells for Java 新增核取方塊：逐步指南](/cells/java/data-validation/add-checkbox-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

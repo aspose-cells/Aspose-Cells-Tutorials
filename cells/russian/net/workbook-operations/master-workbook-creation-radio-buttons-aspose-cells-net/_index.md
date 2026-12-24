@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создать рабочие книги Excel с переключателями RadioButton с помощью Aspose.Cells .NET
 
 ## Введение
@@ -199,11 +192,3 @@ A: Да, рассмотрите возможность использовани�
 Для получения дополнительной информации и ресурсов посетите следующие ссылки:
 - [Документация Aspose.Cells](https://reference.aspose.com/cells/net)
 - [Справочник API Aspose.Cells .NET](https://apireference.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

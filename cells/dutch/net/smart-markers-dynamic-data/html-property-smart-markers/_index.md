@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-eigenschap gebruiken in slimme markeringen Aspose.Cells .NET
 
 ## Invoering
@@ -91,11 +85,3 @@ Ja, zolang u de slimme markeringen correct opmaakt, kunt u HTML in elke cel gebr
 Het werkt voornamelijk met Excel-formaten zoals XLS, XLSX en CSV.
 ### Is er klantenondersteuning beschikbaar voor Aspose.Cells?
 Ja, u kunt ondersteuning krijgen van de [Aspose-forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získejte hranice objektů Draw pomocí Aspose.Cells
-
 
 ## Zavedení
 
@@ -162,11 +155,3 @@ Další příklady a podrobnou dokumentaci si můžete prohlédnout na jejich st
 
 ### Jak mohu získat podporu pro Aspose.Cells?
 Pro podporu navštivte [Fórum Aspose](https://forum.aspose.com/c/cells/9) kde můžete klást otázky a získat pomoc od komunity.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

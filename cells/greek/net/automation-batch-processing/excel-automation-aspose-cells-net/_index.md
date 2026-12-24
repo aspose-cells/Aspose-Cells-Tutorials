@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αυτοματοποίηση Excel με Aspose.Cells .NET: Δημιουργία βιβλίου εργασίας και ορισμός εξωτερικών συνδέσμων
 
 ## Εισαγωγή
@@ -232,12 +225,3 @@ class Program
 Εξερευνήστε αυτούς τους πόρους για να εμβαθύνετε την κατανόησή σας σχετικά με τις δυνατότητες του Aspose.Cells. Για περαιτέρω βοήθεια, εγγραφείτε στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) και να συνδεθούν με άλλους χρήστες και ειδικούς.
 
 Με αυτόν τον ολοκληρωμένο οδηγό, είστε άρτια εξοπλισμένοι για να αξιοποιήσετε το Aspose.Cells για .NET στα έργα αυτοματισμού του Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

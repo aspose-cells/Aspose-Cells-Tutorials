@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrat pojmenovaný rozsah v Excelu
 
 ## Zavedení
@@ -222,11 +216,3 @@ Primárně podporuje jazyky .NET, jako jsou C# a VB.NET, mimo jiné.
 
 ### Kde mohu hledat podporu, pokud narazím na problémy?
 Můžete navštívit [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) pro pomoc s jakýmikoli dotazy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

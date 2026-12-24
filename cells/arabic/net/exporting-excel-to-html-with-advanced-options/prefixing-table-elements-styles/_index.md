@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة بادئة لأنماط عناصر الجدول باستخدام خيارات حفظ HTML
 
 ## مقدمة
@@ -105,11 +99,3 @@ Aspose.Cells for .NET هي مكتبة قوية لإنشاء ملفات Excel و�
 بالتأكيد! يمكنك الحصول على [تجربة مجانية هنا](https://releases.aspose.com/) لاختبار المكتبة.
 ### هل يمكنني نشر الأسئلة حول Aspose.Cells؟  
 نعم، يمكنك الحصول على دعم المجتمع من خلال نشر أسئلتك على [منتديات Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

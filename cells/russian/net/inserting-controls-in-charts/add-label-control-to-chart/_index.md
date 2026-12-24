@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить элемент управления меткой на диаграмму
 
 ## Введение
@@ -167,11 +161,3 @@ Aspose.Cells — платный продукт, однако вы можете �
 
 ### Где я могу найти более подробную документацию по Aspose.Cells?
 Проверьте [документация](https://reference.aspose.com/cells/net/) для получения подробных руководств и справок по API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

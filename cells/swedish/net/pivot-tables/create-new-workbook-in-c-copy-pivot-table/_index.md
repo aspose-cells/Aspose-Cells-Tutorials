@@ -47,10 +47,6 @@ title: Skapa ny arbetsbok i C# – Kopiera pivottabell
 url: /sv/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa ny arbetsbok i C# – Kopiera pivottabell
 
 Har du någonsin behövt **create new workbook** i C# bara för att flytta ett utdrag av data som inkluderar en pivottabell? Du är inte ensam. I många rapporteringspipeline tar du ett fåtal rader, kanske några kolumner, och du förväntar dig att pivottabellen förblir exakt som den var—inga brutna referenser, inga saknade beräkningar.  
@@ -251,8 +247,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa en ny pivottabell programatiskt i .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
 - [Hur man ändrar pivottabellens källdata med Aspose.Cells för .NET | Dataanalysguide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Hur man hanterar Excel-pivottabellens kompatibilitet med Aspose.Cells för .NET | Dataanalysguide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

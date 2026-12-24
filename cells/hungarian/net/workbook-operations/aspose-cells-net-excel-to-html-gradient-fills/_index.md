@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel színátmenetes kitöltések konvertálása HTML-be az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -146,11 +139,3 @@ V5: Az értékeléshez elegendő egy ingyenes próbaverzió vagy egy ideiglenes 
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje el színátmenetes kitöltésű Excel-fájljainak HTML-be exportálását az Aspose.Cells for .NET segítségével még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

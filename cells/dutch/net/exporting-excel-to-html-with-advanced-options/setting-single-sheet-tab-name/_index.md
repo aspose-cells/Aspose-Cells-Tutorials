@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Naam van tabblad voor één blad instellen in HTML-export
 
 ## Invoering
@@ -115,11 +109,3 @@ Voor uitgebreide documentatie, bezoek de [Aspose.Cells-documentatie](https://ref
 De [Aspose-forums](https://forum.aspose.com/c/cells/9) Bied communityondersteuning waar u vragen kunt stellen en oplossingen kunt vinden.
 ### Is het mogelijk om verborgen bladen te beheren in HTML-export?  
 Absoluut! Door in te stellen `options.ExportHiddenWorksheet = true;`, verborgen bladen worden in de export opgenomen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

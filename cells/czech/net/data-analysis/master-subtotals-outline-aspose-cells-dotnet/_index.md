@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí aplikace Mezisoučtů a ovládání osnovy s Aspose.Cells .NET
 
 ## Zavedení
@@ -171,12 +164,3 @@ Prozkoumejte dále experimentováním s různými konsolidačními funkcemi nebo
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/cells/9)
 
 Začněte implementovat Aspose.Cells ve svých .NET projektech ještě dnes a využijte výhody automatizované správy dat v Excelu. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

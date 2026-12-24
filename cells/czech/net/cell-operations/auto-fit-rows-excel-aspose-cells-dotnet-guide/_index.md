@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatické přizpůsobení řádků v Excelu s Aspose.Cells pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -167,12 +160,3 @@ Navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) o pomoc.
 - **Dočasná licence:** [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 
 Tato příručka vám poskytla znalosti pro vylepšení vašich dokumentů v Excelu pomocí Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Definir área de celda en Aspose.Cells y copiar rango de Excel en C#
 url: /es/net/range-management/define-cell-area-in-aspose-cells-and-copy-excel-range-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir área de celda en Aspose.Cells y copiar rango de Excel en C#
 
 Si necesitas **define cell area** para un rango y luego copiar ese rango en la misma hoja de cálculo, esta guía te muestra exactamente cómo hacerlo con Aspose.Cells para .NET. Ya sea que estés moviendo un informe impulsado por una tabla dinámica o duplicando un bloque de datos, aprenderás el proceso completo en solo unos pasos.
@@ -215,8 +211,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Excel Aspose Cells .NET Copiar rango de datos](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells .NET Copiar rango de datos](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells .NET Copiar rango de datos](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

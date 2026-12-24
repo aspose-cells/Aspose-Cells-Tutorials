@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utseende på inställningsdiagrammet
 
 ## Introduktion
@@ -51,11 +45,3 @@ Lär dig hur du anpassar diagramlinjer i Excel med hjälp av Aspose.Cells för .
 ### [Ange titlar och axlar i diagrammet](./set-titles-and-axes-in-chart/)
 Lär dig hur du ställer in titlar och axlar i diagram med Aspose.Cells för .NET med den här steg-för-steg-guiden, komplett med kodexempel och tips.
 ### [Bevara diagram – bevara diagramformat i PowerPoint C#](./how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

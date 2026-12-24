@@ -10,12 +10,6 @@ weight: 18
 
 .
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Freeze Panes Excel Java – Gelişmiş Aspose.Cells Eğitimleri
 
 Eğer **Aspose.Cells for Java** ile karmaşık elektronik tablo çözümleri geliştiriyorsanız, **freeze panes** gibi özelliklerde uzmanlaşmak—ve **how to freeze panes**—kullanıcı deneyimini büyük ölçüde iyileştirebilir. Bu merkez, etkileşimli, veri odaklı çalışma kitapları oluşturmanız için ihtiyacınız olan tüm gelişmiş Excel eğitimlerini toplar—slicer'lar ve hiperlink'lerden dış veri bağlantılarına ve tabii ki Java kullanarak Excel'de panelleri dondurmaya kadar.
@@ -122,11 +116,3 @@ A: `worksheet.freezePanes(0, 0)` çağırarak mevcut dondurma yapılandırmasın
 **Son Güncelleme:** 2026-02-14  
 **Test Edilen Versiyon:** Aspose.Cells for Java (latest)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

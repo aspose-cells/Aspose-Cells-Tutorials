@@ -20,10 +20,6 @@ title: 建立 Excel 工作簿 – 使用 WRAPCOLS 將陣列轉換為矩陣
 url: /zh-hant/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Excel 活頁簿 – 使用 WRAPCOLS 轉換陣列為矩陣
 
 是否曾經需要從頭 **建立 Excel 活頁簿**，卻在嘗試重新排列資料時卡住了？你並不孤單。許多開發者會直接使用簡單的陣列，結果發現 Excel 需要的是正確的二維範圍。
@@ -186,8 +182,3 @@ class Program
 這些擴充功能保留了核心概念—**建立 Excel 活頁簿**、**將陣列轉換為矩陣**、**強制活頁簿計算**，以及 **儲存活頁簿為 XLSX**—同時加入實務上的精緻度。
 
 結論：你現在擁有一套簡潔且完整的方式，可快速產生 Excel 檔案、使用 `WRAPCOLS` 重新排列平面資料、確保值已計算，並寫入磁碟。取得程式碼、調整陣列，讓下一個資料匯出任務變得輕而易舉。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

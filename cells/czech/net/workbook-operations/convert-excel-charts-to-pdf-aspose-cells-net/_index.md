@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod grafů z Excelu do PDF pomocí Aspose.Cells pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -190,12 +183,3 @@ Dodržováním tohoto návodu jste se naučili, jak převádět grafy aplikace E
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Využitím Aspose.Cells pro .NET můžete bezproblémově integrovat data z Excelu do svých aplikací a sdílet je v univerzálně dostupných formátech, jako je PDF. Přeji vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

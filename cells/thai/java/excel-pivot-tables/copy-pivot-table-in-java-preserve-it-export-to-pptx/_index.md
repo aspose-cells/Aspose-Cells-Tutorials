@@ -22,10 +22,6 @@ title: คัดลอก Pivot Table ใน Java – รักษาไว้, 
 url: /th/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คัดลอก Pivot Table ใน Java – รักษาไว้, ส่งออกเป็น PPTX
 
 เคยต้องการ **copy pivot table** จาก workbook หนึ่งไปยังอีก workbook หนึ่งโดยไม่สูญเสียการกำหนด pivot ด้านล่างหรือไม่? คุณไม่ได้เป็นคนเดียวที่สับสนกับเรื่องนี้ ในหลายโครงการจริง ๆ คุณจะพบว่าต้องย้ายข้อมูลไปมา และสิ่งสุดท้ายที่คุณต้องการคือ pivot ที่เสียหายและทำให้เกิดข้อผิดพลาดขณะรัน  
@@ -194,8 +190,3 @@ public class CompleteExcelAutomation {
         Workbook srcWb = new Workbook("YOUR_DIRECTORY/src.xlsx");
         Worksheet srcSheet = srcWb.getWorksheets
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

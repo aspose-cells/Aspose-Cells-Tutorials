@@ -25,10 +25,6 @@ title: Excel exportálása HTML-be – Fagyasztott sorok megőrzése C#‑ban
 url: /hu/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel exportálása HTML-be – Rögzített sorok megőrzése C#-ban
 
 Valaha szükséged volt **Excel exportálására HTML-be**, és azon tűnődtél, hogy a órákig beállított rögzített sorok túlélnek-e az átalakítást? Nem vagy egyedül. Sok jelentés‑dashboardon a legfelső sorok rögzítve maradnak, miközben a felhasználók görgetnek, és a layout elvesztése a HTML‑nézetben valóban bosszantó probléma.  
@@ -204,8 +200,3 @@ Ne feledd, a kulcsfontosságú lépések:
 Innen tovább felfedezheted a lehetőségeket – például egy egész mappát kötegelt feldolgozással, saját CSS‑et beillesztve, vagy a HTML‑t egy nagyobb jelentési portálba ágyazva. Ugyanez a minta működik **save workbook as html**-ként bármely .NET projektben, legyen szó asztali segédprogramról vagy felhőszolgáltatásról.
 
 Van kérdésed a diagramok, képek kezelése vagy az érzékeny adatok védelme kapcsán az export során? Írj egy megjegyzést, vagy nézd meg kapcsolódó oktatóanyagainkat a **convert xlsx to html** egyedi stílusokkal és a **export excel with freeze** több munkalapos munkafüzetekhez. Boldog kódolást, és élvezd a zökkenőmentes átmenetet az Excelről a webre!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

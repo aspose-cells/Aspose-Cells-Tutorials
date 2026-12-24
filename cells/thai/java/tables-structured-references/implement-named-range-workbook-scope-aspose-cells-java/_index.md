@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้ช่วงที่ตั้งชื่อกับขอบเขตเวิร์กบุ๊กโดยใช้ Aspose.Cells ใน Java
 
 ## การแนะนำ
@@ -149,11 +142,3 @@ A4: ใช้เครื่องมือการจัดการการ�
 A5: ตรวจสอบให้แน่ใจว่าชื่อช่วงไม่ซ้ำกันและถูกต้องทั่วทั้งเวิร์กบุ๊กเพื่อหลีกเลี่ยงความขัดแย้ง
 
 หากต้องการข้อมูลเพิ่มเติม โปรดดูแหล่งข้อมูลที่ [ดาวน์โหลด Aspose](https://releases.aspose.com/cells/java/) และพิจารณาการขอรับใบอนุญาตชั่วคราวเพื่อการเข้าถึงฟีเจอร์ครบถ้วน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

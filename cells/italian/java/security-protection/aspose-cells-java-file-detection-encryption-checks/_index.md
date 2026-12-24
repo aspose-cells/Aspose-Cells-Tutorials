@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare il rilevamento dei file e i controlli di crittografia con Aspose.Cells Java
 
 ## Introduzione
@@ -187,11 +180,3 @@ Pronti a mettere in pratica queste competenze? Provate a implementarle nel vostr
 - **Forum di supporto:** [Supporto Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Porta la tua programmazione Java a un livello superiore sfruttando la potenza di Aspose.Cells. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

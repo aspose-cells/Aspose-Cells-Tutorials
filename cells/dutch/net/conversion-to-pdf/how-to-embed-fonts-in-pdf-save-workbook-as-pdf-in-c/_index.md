@@ -24,10 +24,6 @@ title: Hoe lettertypen insluiten in PDF – Werkmap opslaan als PDF in C#
 url: /nl/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe lettertypen in PDF inbedden – Werkmap opslaan als PDF in C#
 
 Heb je je ooit afgevraagd **hoe je lettertypen kunt inbedden** wanneer je een Excel‑werkblad exporteert naar een PDF? Je bent niet de enige. Veel ontwikkelaars krijgen de gevreesde “missing font”-waarschuwing nadat ze een werkmap als PDF hebben opgeslagen, en ontdekken vervolgens dat het uiteindelijke bestand er op een andere computer verkeerd uitziet.  
@@ -219,8 +215,3 @@ Sla dit op als `Program.cs`, bouw het project, en voer het uit. De PDF verschijn
 We hebben behandeld **hoe je lettertypen kunt inbedden** wanneer je **workbook as pdf opslaat** met Aspose.Cells, elke regel code doorgenomen, en uitgelegd waarom inbedden belangrijk is voor een betrouwbare **convert excel to pdf**‑workflow. Je weet nu hoe je **export spreadsheet to pdf** uitvoert, de inbedding controleert, en typische randgevallen zoals aangepaste lettertypen of grote werkmappen afhandelt.  
 
 Vervolgens kun je overwegen om kop‑ en voetteksten toe te voegen, de PDF met een wachtwoord te beveiligen, of meerdere werkmappen in één run te batchen. Elk
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

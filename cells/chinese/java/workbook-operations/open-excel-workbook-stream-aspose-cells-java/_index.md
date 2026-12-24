@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells Java 从流中打开 Excel 工作簿
 
 **介绍**
@@ -171,11 +164,3 @@ String outDir = "YOUR_OUTPUT_DIRECTORY";
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 通过遵循这份全面的指南，您将能够在项目中充分利用 Aspose.Cells for Java，从而增强功能和效率。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

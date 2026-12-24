@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Triển khai sắp xếp bảng Pivot tùy chỉnh trong Aspose.Cells bằng Java
 
 ## Giới thiệu
@@ -184,11 +177,3 @@ Bây giờ bạn đã thành thạo việc tạo và tùy chỉnh bảng trục 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu khám phá Aspose.Cells ngay hôm nay và nâng cao khả năng xử lý dữ liệu của bạn bằng Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

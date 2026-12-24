@@ -25,10 +25,6 @@ title: Come salvare un file XLSB con proprietà personalizzate in C# – Guida p
 url: /it/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come salvare XLSB con proprietà personalizzate in C# – Guida passo‑passo
 
 Ti sei mai chiesto **come salvare XLSB** mantenendo metadati aggiuntivi allegati a un foglio di lavoro? Non sei il solo. In molti scenari aziendali hai bisogno di un file Excel binario che conservi le tue coppie chiave/valore—ad esempio un ID contratto, un flag di elaborazione o un tag di versione.  
@@ -227,8 +223,3 @@ Da qui potresti esplorare:
 Metti alla prova queste idee e diventerai rapidamente la figura di riferimento per l’automazione Excel nel tuo team. Hai domande o uno scenario complicato? Lascia un commento qui sotto, e buona programmazione!  
 
 ![Come salvare XLSB con proprietà personalizzata](/images/how-to-save-xlsb.png)   <!-- Image alt includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lavorare con stili e formattazione di oggetti
 
 ## Introduzione
@@ -233,11 +227,3 @@ Sì, Aspose.Cells può essere integrato in applicazioni e servizi web basati sul
 
 ### Dove posso trovare supporto per Aspose.Cells?  
 Puoi ottenere supporto tramite [Forum di Aspose](https://forum.aspose.com/c/cells/9) se riscontri problemi o hai domande.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

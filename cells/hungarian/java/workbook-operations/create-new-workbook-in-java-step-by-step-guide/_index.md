@@ -30,10 +30,6 @@ title: Új munkafüzet létrehozása Java-ban – Lépésről lépésre útmutat
 url: /hu/java/workbook-operations/create-new-workbook-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új munkafüzet létrehozása Java-ban – Teljes programozási útmutató
 
 Gondolkodtál már azon, hogyan **create new workbook** Java-ban anélkül, hogy alacsony szintű fájlfolyamokkal küzdenél? Nem vagy egyedül. Akár jelentéskészítő motoron dolgozol, akár egy projektre szabott Excel-fájlt kell szállítanod, a programozottan Excel munkafüzet létrehozásának képessége elengedhetetlen készség.  
@@ -204,8 +200,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan hozzunk létre és exportáljunk Excel-t HTML-be Aspose.Cells Java használatával | Munkafüzet műveletek útmutató](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Hogyan hozzunk létre és mentsünk egy Excel munkafüzetet SVG-ként Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Excel munkafüzet létrehozása és mentése Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

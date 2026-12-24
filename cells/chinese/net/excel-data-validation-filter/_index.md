@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 数据验证和筛选
 
 ## 介绍
@@ -32,11 +26,3 @@ Excel 在数据管理方面非常强大，但有时只需稍加润色就能更�
 学习如何使用 C# 和 Aspose.Cells 在 Excel 中应用高级筛选器。包含分步指南，助您轻松实现。
 ### [在 Excel 中向单元格添加验证区域](./add-validation-area-to-cells-in-excel/)
 按照我们的分步指南，学习如何使用 Aspose.Cells for .NET 在 Excel 中添加验证区域。增强您的数据完整性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

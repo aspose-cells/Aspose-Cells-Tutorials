@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ekspor Bagan Excel ke PDF Menggunakan Aspose.Cells untuk Java: Panduan Ukuran Halaman Kustom
 
 Kuasai seni mengekspor grafik Excel sebagai PDF berkualitas tinggi sambil mempertahankan ukuran halaman khusus dengan Aspose.Cells untuk Java. Tutorial ini akan memandu Anda melalui proses tersebut, memastikan bahwa dokumen Anda menarik secara visual dan diformat secara profesional.
@@ -176,12 +169,3 @@ A: Sesuaikan opsi rendering seperti resolusi dan skala dalam pengaturan Aspose.C
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda dengan Aspose.Cells untuk Java hari ini dan ubah cara Anda menangani data Excel dalam proyek profesional atau akademis Anda!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

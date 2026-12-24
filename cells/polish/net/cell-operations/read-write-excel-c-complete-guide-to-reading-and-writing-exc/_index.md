@@ -25,10 +25,6 @@ title: Odczyt i zapis Excel w C# – Kompletny przewodnik po odczytywaniu i zapi
 url: /pl/net/cell-operations/read-write-excel-c-complete-guide-to-reading-and-writing-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read Write Excel C# – Kompletny przewodnik po odczytywaniu i zapisywaniu komórek Excel
 
 Czy kiedykolwiek próbowałeś **read write Excel C#** i skończyło się to niejasnym wyjątkiem lub nieprawidłową datą? Nie jesteś sam. Wielu programistów napotyka problemy, gdy muszą wyciągnąć japońską datę z epoką z arkusza i następnie zapisać prawidłowy `DateTime` z powrotem do tej samej komórki.  
@@ -240,8 +236,3 @@ Właśnie opanowałeś **read write Excel C#**, ucząc się, jak **read excel ce
 Co dalej? Spróbuj rozszerzyć skrypt, aby przetwarzał całą kolumnę dat epok, lub zbadaj bogate opcje formatowania Aspose.Cells, aby stylizować komórki wyjściowe. Możesz także poeksperymentować z innymi bibliotekami, takimi jak EPPlus lub ClosedXML — większość logiki pozostaje taka sama, zmieniają się jedynie wywołania API.
 
 Masz pytania lub trudny scenariusz Excel? zostaw komentarz poniżej, i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

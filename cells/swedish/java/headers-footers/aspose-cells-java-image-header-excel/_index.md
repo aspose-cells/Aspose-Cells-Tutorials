@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till en bildrubrik i Excel med hjälp av Aspose.Cells för Java (sidhuvuden och sidfot)
 
 ## Introduktion
@@ -163,11 +156,3 @@ För vidare läsning och stöd, besök [Asposes dokumentation](https://reference
 - Gratis provperiod: [Gratis nedladdningar](https://releases.aspose.com/cells/java/)
 - Tillfällig licens: [Tillfällig licensinhämtning](https://purchase.aspose.com/temporary-license/)
 - Supportforum: [Aspose Cells Community](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: How to create Excel workbook in C# with the EXPAND function
 url: /net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-with-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create Excel workbook in C# with the EXPAND function
 
 If you need to **create Excel workbook** programmatically, this guide shows you a complete, ready‑to‑run solution. You’ll see how to **populate column with numbers**, apply the **EXPAND** function to spill data horizontally, **force formula calculation**, and finally **save workbook as XLSX**.  
@@ -202,17 +198,10 @@ You now know how to **create Excel workbook** in C#, **populate column with numb
 
 Feel free to experiment with different ranges, sheet names, and output formats. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Calculate Cotangent in Excel with C# – Create Workbook, Use EXPAND,](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

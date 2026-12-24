@@ -36,10 +36,6 @@ title: Как заморозить первые две строки в Excel с 
 url: /ru/java/worksheet-management/freeze-first-two-rows-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Заморозка первых двух строк в Excel с помощью Java – Полное руководство
 
 Когда‑то вам нужно **заморозить первые две строки** в листе Excel при программной генерации отчётов? Вы не одиноки — ничто не раздражает больше, чем прокрутка мимо строки‑заголовка и потеря контекста. Хорошая новость в том, что с Aspose.Cells for Java вы можете зафиксировать эти верхние строки и даже **save workbook as HTML**, чтобы состояние заморозки сохранялось в веб‑просмотре.
@@ -223,8 +219,3 @@ public class HtmlFreezeTopRows {
 - [How to Freeze Panes in Excel using Java – Aspose.Cells](/cells/english/java/advanced-features/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Convert Excel to HTML Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

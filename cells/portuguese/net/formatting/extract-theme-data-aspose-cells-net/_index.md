@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extraia e gerencie dados de temas do Excel usando Aspose.Cells para .NET em C# | Guia passo a passo
 
 No mundo atual, orientado a dados, manter uma aparência consistente e profissional para seus arquivos do Excel é crucial. Seja gerando relatórios ou compartilhando planilhas com colegas, gerenciar o estilo melhora a legibilidade e a estética. Este guia demonstra como extrair dados de tema de pastas de trabalho do Excel usando o Aspose.Cells para .NET em C#. Ao final deste tutorial, você integrará perfeitamente essas técnicas aos seus projetos.
@@ -168,12 +161,3 @@ Tente implementar essas técnicas em um projeto pequeno para consolidar sua comp
 - **Teste gratuito:** [Experimente o Aspose.Cells gratuitamente](https://releases.aspose.com/cells/net/)
 - **Licença temporária:** [Solicitar uma Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

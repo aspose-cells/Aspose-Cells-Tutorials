@@ -35,10 +35,6 @@ title: Как использовать wrapcols и встраивание шри
 url: /ru/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать wrapcols и внедрять шрифты при сохранении Excel в HTML
 
 Если вам нужно **how to use wrapcols** в формуле Aspose.Cells, это руководство покажет точные шаги. Вы также узнаете, как **embed fonts in HTML** и **save Excel as HTML**, чтобы вывод выглядел одинаково во всех браузерах.  
@@ -136,7 +132,6 @@ class HtmlExportDemo
 
 > **Edge case:** Если исходная книга ссылается на шрифт, который не установлен на сервере, Aspose.Cells переключится на шрифт по умолчанию и выдаст предупреждение. Убедитесь, что необходимые шрифты доступны
 
-
 ## Что вам следует изучить дальше?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -144,8 +139,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Как использовать WRAPCOLS в C# – Создание Excel Workbook с функциями Wrap](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Как внедрять шрифты в HTML – Конвертация Excel в HTML с C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
 - [Как конвертировать файлы Excel в HTML с помощью Aspose.Cells для .NET: Скрытие наложенного контента](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

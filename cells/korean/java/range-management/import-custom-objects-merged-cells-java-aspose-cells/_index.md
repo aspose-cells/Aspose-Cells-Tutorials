@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 병합된 Excel 셀에 사용자 정의 개체 가져오기
 ## 소개
 Excel 파일로 데이터를 효율적으로 가져오는 데 어려움을 겪어 본 적이 있으신가요? 특히 병합된 셀을 다룰 때 더욱 그렇습니다. 적절한 도구가 없다면 이 작업은 매우 어려울 수 있습니다. 다행히 Aspose.Cells for Java를 사용하면 이 과정을 손쉽게 간소화할 수 있습니다. 이 종합 가이드는 Aspose.Cells를 사용하여 Excel 시트의 병합된 영역으로 사용자 지정 객체를 가져오는 방법을 안내합니다. 이 기능을 숙달하면 Java 애플리케이션에서 데이터 처리 능력이 향상될 것입니다.
@@ -164,12 +157,3 @@ workbook.save(outDir + "sampleMergedTemplate_out.xlsx", SaveFormat.XLSX);
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 이제 지식과 도구를 갖추었으니 프로젝트에 착수하여 Aspose.Cells가 데이터 처리 역량을 어떻게 변화시킬 수 있는지 확인해 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

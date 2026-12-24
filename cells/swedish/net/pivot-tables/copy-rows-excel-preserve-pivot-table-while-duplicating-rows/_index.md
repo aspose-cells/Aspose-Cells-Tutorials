@@ -23,10 +23,6 @@ title: Kopiera rader i Excel – bevara pivottabell när du duplicerar rader
 url: /sv/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # copy rows excel – Bevara pivottabell vid duplicering av rader
 
 Har du någonsin behövt **copy rows excel** medan du behåller pivottabellen intakt? I den här handledningen går vi igenom en komplett, körbar lösning som visar dig **how to copy rows**, behåller **preserve pivot table**‑beteendet levande, och till och med **duplicate rows with pivot** över blad med Aspose.Cells för .NET.
@@ -197,8 +193,3 @@ Klar för nästa utmaning? Prova att utöka koden till:
 Om du stöter på problem, lämna en kommentar nedan eller ping mig på GitHub. Lycka till med kodandet, och njut av den tid du sparat genom att inte dra runt Excel manuellt!
 
 <img src="copy-rows-excel.png" alt="copy rows excel diagram" style="max-width:100%; height:auto;" />
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

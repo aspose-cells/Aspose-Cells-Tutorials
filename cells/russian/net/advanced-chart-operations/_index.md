@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Расширенные операции с картами
 
 ## Введение
@@ -75,11 +69,3 @@ Aspose.Cells for .NET — ваш инструмент для управлени�
 Узнайте, как задать код формата значений для ряда диаграмм в Aspose.Cells для .NET с помощью этого подробного пошагового руководства. Идеально подходит для новичков.
 ### [Использование спарклайнов](./using-sparklines/)
 Узнайте, как эффективно использовать спарклайны в Excel с помощью Aspose.Cells для .NET. Пошаговое руководство включено для удобства использования.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando links externos no Excel com Aspose.Cells .NET: um guia completo para desenvolvedores
 
 ## Introdução
@@ -142,11 +135,3 @@ Agora você aprendeu a gerenciar links externos com eficiência no Excel usando 
 - [Teste grátis](https://releases.aspose.com/cells/net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

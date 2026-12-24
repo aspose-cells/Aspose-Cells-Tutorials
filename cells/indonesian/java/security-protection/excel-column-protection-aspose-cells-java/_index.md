@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Proteksi Kolom Excel dengan Aspose.Cells untuk Java
 
 Manfaatkan sepenuhnya potensi buku kerja Excel Anda dengan menguasai fitur perlindungan kolom dengan Aspose.Cells untuk Java. Panduan lengkap ini akan memandu Anda membuka dan mengunci kolom, serta melindungi seluruh lembar kerja.
@@ -223,11 +216,3 @@ Dengan menguasai Aspose.Cells untuk Java, Anda telah mempelajari cara membuka da
 - [Legújabb verzió letöltése](https://releases.aspose.com/cells/java/)
 - [Licenc vásárlása](https://purchase.aspose.com/buy)
 - [Paket Uji Coba Gratis](#)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

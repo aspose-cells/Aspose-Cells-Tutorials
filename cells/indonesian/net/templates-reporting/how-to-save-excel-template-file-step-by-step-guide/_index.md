@@ -52,10 +52,6 @@ title: Cara Menyimpan File Template Excel – Panduan Langkah demi Langkah
 url: /id/net/templates-reporting/how-to-save-excel-template-file-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan File Template Excel – Tutorial Lengkap C#
 
 Pernah bertanya-tanya **cara menyimpan file template Excel** agar Anda dapat menggunakan kembali tata letak yang sama berulang kali? Anda tidak sendirian. Banyak pengembang membutuhkan cara bersih untuk mengirimkan spreadsheet yang kemudian diisi dengan data nyata, dan triknya adalah menyisipkan placeholder langsung di dalam workbook.
@@ -262,8 +258,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Create and Save Excel Files with Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [How to Save Excel Files in Multiple Formats Using Aspose.Cells .NET (2023 Guide)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

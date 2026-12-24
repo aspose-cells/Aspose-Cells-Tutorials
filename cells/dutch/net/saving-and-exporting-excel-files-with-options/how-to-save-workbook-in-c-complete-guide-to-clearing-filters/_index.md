@@ -26,10 +26,6 @@ title: Hoe een werkmap opslaan in C# – Complete gids voor het wissen van filte
 url: /nl/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-guide-to-clearing-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Werkmap op te slaan in C# – Complete gids voor het wissen van filters en exporteren van Excel
 
 Heb je je ooit afgevraagd **hoe je een werkmap opslaat** nadat je die vervelende filterpijlen hebt opgeruimd? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze een filter programmatically moeten verwijderen, een Excel‑bestand in C# moeten lezen en vervolgens de wijzigingen moeten behouden zonder data te verliezen. Het goede nieuws? Het is best simpel zodra je de juiste stappen kent.
@@ -226,8 +222,3 @@ Probeer het, pas de paden aan, en experimenteer met extra tabellen of werkbladen
 Heb je vragen of een lastig Excel‑scenario? Laat een reactie achter, en laten we samen een oplossing vinden. Veel programmeerplezier!  
 
 ![Diagram showing workbook loading, filter clearing, and saving process – how to save workbook](/images/save-workbook-flow.png "how to save workbook")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

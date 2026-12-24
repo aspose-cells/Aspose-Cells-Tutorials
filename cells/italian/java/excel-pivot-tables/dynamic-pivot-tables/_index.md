@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabelle pivot dinamiche
-
 
 Le tabelle pivot sono un potente strumento per l'analisi dei dati, consentendo di riassumere e manipolare i dati in un foglio di calcolo. In questo tutorial, esploreremo come creare tabelle pivot dinamiche utilizzando l'API Aspose.Cells per Java.
 
@@ -109,11 +102,3 @@ Sì, è possibile applicare filtri alle tabelle pivot per visualizzare sottoinsi
 ### D5: Aspose.Cells supporta le funzionalità avanzate delle tabelle pivot di Excel?
 
 Sì, Aspose.Cells fornisce un ampio supporto per le funzionalità avanzate delle tabelle pivot di Excel, consentendo di creare tabelle pivot complesse.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

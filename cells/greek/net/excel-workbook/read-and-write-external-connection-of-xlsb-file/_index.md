@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάγνωση και εγγραφή εξωτερικής σύνδεσης αρχείου XLSB
 
 ## Εισαγωγή
@@ -143,11 +137,3 @@ Console.WriteLine("ReadAndWriteExternalConnectionOfXLSBFile executed successfull
 
 ### Πού μπορώ να ζητήσω βοήθεια αν αντιμετωπίσω προβλήματα;  
 Μπορείτε να λάβετε υποστήριξη από τα φόρουμ Aspose [εδώ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

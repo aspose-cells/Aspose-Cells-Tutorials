@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel'de Pivot Grafikler Nasıl Oluşturulur ve Yapılandırılır
 
 ## giriiş
@@ -188,11 +181,3 @@ Bu bilgiyi uygulamaya koymaya hazır mısınız? Belirli ihtiyaçlarınıza gör
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET yolculuğunuzda daha detaylı bilgi ve destek için bu kaynakları incelemekten çekinmeyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

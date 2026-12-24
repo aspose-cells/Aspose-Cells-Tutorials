@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τις τροποποιήσεις σχημάτων του Excel χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -226,11 +219,3 @@ A5: Παρόλο που δεν υπάρχει αυστηρό όριο, η από
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε το ταξίδι σας για να βελτιστοποιήσετε τις τροποποιήσεις σχημάτων του Excel σήμερα με το Aspose.Cells για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εργασία με ιδιότητες τύπου περιεχομένου του βιβλίου εργασίας
 
 ## Εισαγωγή
@@ -85,11 +79,3 @@ Console.WriteLine("WorkingWithContentTypeProperties executed successfully.");
 Απολύτως! Μπορείτε να δείτε τη δωρεάν δοκιμαστική περίοδο από [αυτός ο σύνδεσμος](https://releases.aspose.com/).
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Cells;
 Για οποιαδήποτε απορία υποστήριξης, μπορείτε να επικοινωνήσετε στο [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

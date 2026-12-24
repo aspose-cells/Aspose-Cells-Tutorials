@@ -51,10 +51,6 @@ title: Hogyan ágyazzuk be a betűtípusokat Excel HTML exportálásakor – Tel
 url: /hu/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzunk be betűtípusokat az Excel HTML‑re exportálásakor – Teljes C# útmutató
 
 Gondolkodtál már azon, **hogyan ágyazzunk be betűtípusokat** a HTML‑ben, amelyet egy Excel munkafüzetből generálsz? Lehet, hogy egy jelentési portált építesz, és szükséged van arra, hogy az exportált táblázatok pontosan úgy nézzenek ki, mint az eredeti táblázatban – beleértve az egyedi betűtípusokat is. Ebben az útmutatóban végigvezetünk a teljes folyamaton, az `.xlsx` fájl betöltésétől egészen a HTML oldal mentéséig, ahol minden betűtípus be van ágyazva. Nincs külső CSS trükk, nincs hiányzó karakter.
@@ -221,8 +217,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

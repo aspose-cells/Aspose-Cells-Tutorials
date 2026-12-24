@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트에 인쇄 제목 구현
 
 ## 소개
@@ -79,11 +73,3 @@ Aspose.Cells for .NET을 사용하면 몇 가지 간단한 단계만으로 Excel
 여기에서 다운로드할 수 있습니다 [이 링크](https://releases.aspose.com/cells/net/).
 ### Aspose.Cells에 대한 지원을 받을 수 있는 방법이 있나요?
 네, 지원을 받으려면 다음을 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9) 도움이 필요하면.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

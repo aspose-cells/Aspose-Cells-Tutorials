@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 색상을 프로그래밍 방식으로 사용하기
 
 ## 소개
@@ -158,11 +152,3 @@ Aspose.Cells에 대한 라이센스를 구매할 수 있습니다. [여기](http
 
 ### Aspose.Cells에 대한 임시 라이센스를 받을 수 있나요?
 네, Aspose에서는 평가 목적으로 임시 라이선스를 받을 수 있습니다. 여기에서 확인하실 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

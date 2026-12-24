@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การห่อข้อความยาวๆ ภายในเซลล์ใน Excel
 
 ## การแนะนำ
@@ -109,11 +103,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Excel97To2003);
 Aspose.Cells รองรับรูปแบบต่างๆ รวมถึง XLSX, CSV และ PDF เป็นต้น
 ### ฉันสามารถหาเอกสารโดยละเอียดเกี่ยวกับ Aspose.Cells ได้ที่ไหน  
 ตรวจสอบออก [เอกสารประกอบ](https://reference.aspose.com/cells/net/) สำหรับข้อมูลเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

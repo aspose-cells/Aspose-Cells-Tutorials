@@ -24,10 +24,6 @@ title: Crea cartella di lavoro Excel in C# – Guida a Lambda, SEQUENCE e EXPAND
 url: /it/net/formulas-functions/create-excel-workbook-c-lambda-sequence-expand-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Cartella di Lavoro Excel C# – Guida a Lambda, SEQUENCE & EXPAND
 
 Ti è mai capitato di **creare una cartella di lavoro Excel C#** per un report automatizzato, ma non sapevi quali chiamate API utilizzare? Non sei solo: molti sviluppatori incontrano lo stesso ostacolo al loro primo approccio alla generazione programmatica di Excel. In questa guida vedrai un esempio completo e funzionante che copre tutto, dalla nuova **funzione SEQUENCE di Excel** alla potente **funzione LAMBDA di Excel**, e anche come **espandere i risultati di un array in Excel**.  
@@ -206,8 +202,3 @@ E quando apri *NewFunctions.xlsx* vedrai gli stessi numeri disposti nelle prime 
 
 - **Salvare su uno stream invece che su file?**  
   `work
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

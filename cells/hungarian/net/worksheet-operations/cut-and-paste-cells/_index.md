@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellák kivágása és beillesztése a munkalapon belül
 
 ## Bevezetés
@@ -94,11 +88,3 @@ Abszolút! Az Aspose.Cells lehetővé teszi a tartományok egyszerű kezelését
 Bőséges dokumentációt találhat [itt](https://reference.aspose.com/cells/net/) további funkciókért és példákért.
 ### Hogyan kaphatok támogatást, ha problémákba ütközöm?  
 Ha segítségre van szükséged, mindig fordulhatsz hozzánk a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi és szakértői segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

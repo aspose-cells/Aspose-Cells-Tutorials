@@ -45,10 +45,6 @@ title: Как задать локаль в Java‑рабочей книге с �
 url: /ru/java/workbook-operations/how-to-set-locale-in-a-java-workbook-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить локаль в Java‑книге Excel с помощью Aspose.Cells
 
 Установка локали в Java‑книге Excel — распространённая задача, когда необходимо адаптировать таблицу к различным регионам. В этом руководстве вы узнаете, как задать локаль, изменить язык книги и установить календарь на японский с помощью API Aspose.Cells.
@@ -247,8 +243,3 @@ public class FullLocaleExample {
 - [Aspose Cells Date Format: How to Set Custom Date Format in Java](/cells/english/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/)
 - [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [How to set cell number format and convert Japanese dates in C# using Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

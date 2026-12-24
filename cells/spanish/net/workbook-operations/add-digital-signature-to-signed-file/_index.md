@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar firma digital a un archivo de Excel firmado
 
 ## Introducción
@@ -111,12 +105,3 @@ Sí, necesita un certificado digital emitido por una autoridad de certificación
 Si intenta agregar una firma digital a un documento que aún no está firmado, funcionará sin problemas, pero la firma original no estará presente.
 ### ¿Dónde puedo encontrar más información sobre Aspose.Cells?
 Puedes comprobarlo [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/) para guías detalladas y referencias API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

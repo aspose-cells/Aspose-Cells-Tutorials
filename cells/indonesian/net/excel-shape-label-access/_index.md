@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akses Bentuk dan Label Excel
 
 ## Bevezetés
@@ -36,11 +30,3 @@ Mekanismenya mudah. Dengan potongan kode yang tepat, Anda akan mempelajari cara 
 Pelajari cara mengakses dan mengubah label Objek OLE di Excel menggunakan Aspose.Cells untuk .NET. Panduan sederhana dengan contoh kode disertakan.
 ### [Tentukan apakah Bentuk adalah Seni Cerdas di Excel](./determine-smart-art-shape-excel/)
 Pelajari cara mudah untuk memeriksa apakah suatu bentuk di Excel adalah Smart Art menggunakan Aspose.Cells for .NET dengan panduan langkah demi langkah ini. Sempurna untuk mengotomatiskan tugas Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

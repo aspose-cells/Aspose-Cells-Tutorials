@@ -12,12 +12,6 @@ url: /ru/java/cell-operations/aspose-cells-java-set-active-cell-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление данных в ячейку в Excel с помощью Aspose.Cells для Java
 
 В современных приложениях, ориентированных на данные, операции **add data to cell** являются основной частью автоматизации рабочих процессов Excel. Независимо от того, создаёте ли вы финансовую модель, импортёр данных опроса или механизм отчётности, возможность программно помещать значения и затем устанавливать активную ячейку делает взаимодействие с пользователем гораздо плавнее. Это руководство проведёт вас через установку Aspose.Cells для Java, добавление данных в ячейку и использование библиотеки для установки активной ячейки, сохранения книги и управления начальным видом.
@@ -151,11 +145,3 @@ A: Да, вы можете изменить видимое окно с помо�
 **Последнее обновление:** 2026-03-07  
 **Тестировано с:** Aspose.Cells 25.3 for Java  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

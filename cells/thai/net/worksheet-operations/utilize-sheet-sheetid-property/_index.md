@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้คุณสมบัติ Sheet_SheetId ของ OpenXml ในเวิร์กชีต
 
 ## การแนะนำ
@@ -97,12 +91,3 @@ Aspose.Cells เป็นส่วนประกอบ .NET สำหรับ�
 คุณสามารถรับการสนับสนุนได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
 ### ฉันสามารถสร้างไฟล์ Excel ตั้งแต่เริ่มต้นโดยใช้ Aspose.Cells ได้หรือไม่
 แน่นอน! Aspose.Cells ช่วยให้คุณสามารถสร้าง แก้ไข และแปลงไฟล์ Excel ได้ด้วยโปรแกรม
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

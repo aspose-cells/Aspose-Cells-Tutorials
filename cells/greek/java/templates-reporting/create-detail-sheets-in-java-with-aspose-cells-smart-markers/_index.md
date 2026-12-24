@@ -63,10 +63,6 @@ title: Δημιουργία φύλλων λεπτομερειών σε Java με
 url: /el/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία φύλλων λεπτομερειών σε Java με τα smart markers του Aspose.Cells
 
 Αν χρειάζεστε **δημιουργία φύλλων λεπτομερειών** σε μια εφαρμογή Java, αυτό το tutorial σας δείχνει πώς να το κάνετε με τα smart markers του Aspose.Cells. Θα δείτε ένα πλήρες, εκτελέσιμο παράδειγμα που **java create worksheets**, αντλεί το **sheet name from field** και **process data source** σε λίγες μόνο γραμμές κώδικα.
@@ -237,8 +233,6 @@ String safeName = ("Order_" + orderId).replaceAll("[\\\\/:*?\\[\\]]", "_");
 
 ## Πλήρης κώδικας (έτοιμος για αντιγραφή)
 
-
-
 ## Τι θα πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -246,8 +240,3 @@ String safeName = ("Order_" + orderId).replaceAll("[\\\\/:*?\\[\\]]", "_");
 - [Δημιουργία Δυναμικών Διαγραμμάτων με Smart Markers στο Aspose.Cells για Java | Βήμα‑βήμα Οδηγός](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Δημιουργία & Πρόσβαση σε Φύλλα Excel, Προσθήκη Σελιδοδεικτών PDF χρησιμοποιώντας Aspose.Cells για Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Πώς να Δημιουργήσετε και να Συγχωνεύσετε Βιβλία Εργασίας Excel χρησιμοποιώντας Aspose.Cells για Java | Πλήρης Οδηγός](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Excel 中可用颜色的调色板
 
 ## 介绍
@@ -148,11 +142,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Auto);
 
 ### 在哪里可以找到更多示例和文档？
 访问 Aspose.Cells for .NET 文档 ([https://reference.aspose.com/cells/net/](https://reference.aspose.com/cells/net/)) 以获取更多信息和代码示例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

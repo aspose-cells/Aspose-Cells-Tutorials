@@ -57,10 +57,6 @@ title: Hogyan importáljunk listát Excelbe, és formázzuk az oszlopokat Java-b
 url: /hu/java/excel-import-export/how-to-import-list-to-excel-and-style-columns-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan importáljunk listát Excelbe és formázzuk az oszlopokat Java‑ban
 
 Ha **listát szeretne importálni Excelbe** egy Java‑alkalmazásból, ez az útmutató egy teljes, azonnal futtatható megoldást mutat be. Megtanulja, hogyan hozhat létre egy Excel‑munkafüzetet, hogyan importálhat egy listát térképekből adat táblaként, hogyan alkalmazhat félkövér stílust egy adott oszlopra, és hogyan mentheti az eredményt **xlsx** fájlként.
@@ -235,8 +231,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [Create & Import XML Data into Excel Using Aspose.Cells for Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
 - [Excel Data Import and Export Tutorials for Aspose.Cells Java](/cells/english/java/import-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

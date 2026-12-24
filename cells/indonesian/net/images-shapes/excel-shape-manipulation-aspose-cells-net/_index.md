@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Manipulasi Bentuk di Excel dengan Aspose.Cells .NET
 
 ## Bevezetés
@@ -177,11 +170,3 @@ Siap untuk mengendalikan tampilan dokumen Excel Anda? Cobalah hari ini!
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini, Anda akan dapat menguasai manipulasi dokumen Excel dengan Aspose.Cells untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

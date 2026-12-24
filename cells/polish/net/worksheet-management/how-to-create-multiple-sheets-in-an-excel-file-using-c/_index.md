@@ -54,10 +54,6 @@ title: Jak utworzyć wiele arkuszy w pliku Excel przy użyciu C#
 url: /pl/net/worksheet-management/how-to-create-multiple-sheets-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć wiele arkuszy w pliku Excel przy użyciu C#
 
 Jeśli potrzebujesz **utworzyć wiele arkuszy** w skoroszycie Excel z poziomu C#, ten tutorial dostarcza gotowe rozwiązanie do uruchomienia. Po zakończeniu przewodnika będziesz mieć program, który generuje arkusz główny, tworzy arkusze szczegółowe za pomocą smart markers i zapisuje wynik jako plik **XLSX** — przy jednoczesnym bezpiecznym obsługiwaniu **duplikatów nazw arkuszy**.
@@ -240,8 +236,3 @@ Teraz wiesz, jak **create multiple sheets** w skoroszycie Excel przy użyciu C#,
 * [Utwórz skoroszyt Excel C# – Przewodnik krok po kroku, jak zapisać daty i zapisać jako XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
 * [Utwórz nowy skoroszyt w C# – Dodaj formułę i zapisz plik Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 * [Utwórz skoroszyt Excel i zapisz go do pliku w C#](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

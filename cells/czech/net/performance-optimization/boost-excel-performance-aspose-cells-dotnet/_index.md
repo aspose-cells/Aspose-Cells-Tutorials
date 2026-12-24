@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvyšte výkon Excelu s Aspose.Cells pro .NET
 
 ## Zavedení
@@ -150,12 +143,3 @@ Prozkoumejte více o tom, co Aspose.Cells dokáže, a ponořte se do jeho bohat�
 - **Podpora:** [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Začněte s Aspose.Cells ještě dnes a zrevolucionizujte práci s excelovými soubory v .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

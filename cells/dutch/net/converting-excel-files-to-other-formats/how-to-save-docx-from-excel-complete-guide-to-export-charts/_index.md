@@ -24,10 +24,6 @@ title: Hoe DOCX opslaan vanuit Excel – Complete gids voor het exporteren van g
 url: /nl/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe DOCX op te slaan vanuit Excel – Complete gids voor het exporteren van grafieken naar Word
 
 Heb je je ooit afgevraagd **hoe je DOCX** direct vanuit een Excel-werkmap kunt opslaan zonder handmatig copy‑paste? Misschien bouw je een rapportage‑engine en moet de grafiek automatisch in een Word‑document verschijnen. Het goede nieuws? Het is een fluitje van een cent met de juiste bibliotheek. In deze tutorial lopen we door het converteren van een `.xlsx`‑bestand naar een `.docx`, het exporteren van de volledige werkmap **en** de grafieken naar Word—alles in een handvol regels C#.
@@ -240,8 +236,3 @@ docxOptions.MemorySetting = MemorySetting.MemoryPreference; // uses disk cache
 Je weet nu **how to save DOCX** vanuit een Excel‑werkmap, hoe je **convert Excel to DOCX** uitvoert, en hoe je **export chart to Word** gebruikt met Aspose.Cells voor .NET. De kernstappen—laden, configureren, opslaan—zijn eenvoudig, maar toch flexibel genoeg voor real‑world scenario’s zoals het genereren van klantklare rapporten of het automatiseren van document‑pijplijnen.
 
 Heb je meer vragen? Misschien moet je **export Excel workbook word** met aangepaste headers, of ben je benieuwd naar het samenvoegen van meerdere DOCX‑bestanden na export. Voel je vrij om de Aspose‑documentatie te verkennen of een reactie hieronder achter te laten. Veel plezier met coderen, en geniet van het omzetten van spreadsheets naar bewerkbare Word‑documenten zonder handmatige inspanning!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

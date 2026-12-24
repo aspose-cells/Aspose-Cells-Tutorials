@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrahera Excel-filversioner med Aspose.Cells .NET: En omfattande guide
 
 ## Introduktion
@@ -173,11 +166,3 @@ Redo att ta nästa steg? Implementera den här lösningen i dina projekt och utf
 - [Gratis provperiod](https://releases.aspose.com/cells/net/)
 - [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

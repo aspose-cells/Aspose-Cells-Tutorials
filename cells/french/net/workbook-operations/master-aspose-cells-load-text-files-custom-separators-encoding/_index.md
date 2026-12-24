@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Charger des fichiers texte avec des séparateurs personnalisés à l'aide d'Aspose.Cells pour .NET : guide complet
 
 ## Introduction
@@ -173,12 +166,3 @@ En maîtrisant le chargement de fichiers texte avec séparateurs et encodages pe
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Lancez-vous dès aujourd'hui dans votre voyage avec Aspose.Cells pour .NET et libérez le potentiel de gestion efficace des fichiers texte dans vos applications !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

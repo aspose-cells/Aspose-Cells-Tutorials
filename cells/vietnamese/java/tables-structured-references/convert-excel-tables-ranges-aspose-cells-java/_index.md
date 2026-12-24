@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi bảng Excel thành phạm vi bằng Aspose.Cells Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -174,12 +167,3 @@ Khám phá thêm với các tài nguyên sau:
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Tận dụng Aspose.Cells cho các dự án Java của bạn và hợp lý hóa cách bạn quản lý các tệp Excel ngay hôm nay!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

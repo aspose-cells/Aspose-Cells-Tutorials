@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como configurar e verificar uma licença Aspose.Cells no .NET
 
 ## Introdução
@@ -180,11 +173,3 @@ A: Visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para obter assis
 - **Licença temporária:** [Solicite aqui](https://purchase.aspose.com/temporary-license/)
 
 Sinta-se à vontade para explorar esses recursos e começar a implementar o Aspose.Cells em seus projetos hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

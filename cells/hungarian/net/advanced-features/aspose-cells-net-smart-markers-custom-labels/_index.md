@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET elsajátítása: Intelligens jelölők és egyéni címkék megvalósítása dinamikus Excel-jelentésekhez
 
 ## Bevezetés
@@ -188,12 +181,3 @@ Az Aspose.Cells funkcióinak további felfedezéséhez érdemes lehet áttanulm�
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Készen állsz a következő lépésre? Merülj el az Aspose.Cells for .NET világában, és kezdd el átalakítani Excel-jelentéseidet még ma!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

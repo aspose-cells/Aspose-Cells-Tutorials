@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ställa in sidmarginaler i Excel med Aspose.Cells för .NET: En omfattande guide
 
 ## Introduktion
@@ -173,12 +166,3 @@ Varför inte prova det? Börja implementera dessa lösningar i dina egna applika
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Börja använda Aspose.Cells för .NET idag och förbättra dina hanteringsmöjligheter för Excel-dokument.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 12
 url: /net/workbook-settings/implement-errors-in-russian-languages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implement Errors and Boolean Value in Russian or Other Languages
 
 ## Introduction
@@ -110,12 +104,3 @@ To extend the `RussianGlobalization` class to support more error values and bool
 Yes, the `GlobalizationSettings` class is a common feature across various Aspose products, including Aspose.Cells for .NET, Aspose.Cells for .NET, and Aspose.PDF for .NET. You can create a similar custom globalization settings class and use it with other Aspose products to ensure a consistent language experience across your applications.
 ### Where can I find more information and resources on Aspose.Cells for .NET?
 You can find more information and resources on Aspose.Cells for .NET on the [Aspose documentation website](https://reference.aspose.com/cells/net/). Here, you can find detailed API references, user guides, examples, and other helpful resources to assist you in your development journey.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

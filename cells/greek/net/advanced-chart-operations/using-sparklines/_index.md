@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση γραμμών σπινθήρων
 
 ## Εισαγωγή
@@ -175,11 +169,3 @@ Console.WriteLine("UsingSparklines executed successfully.");
 
 ### Υπάρχει διαθέσιμη δωρεάν δοκιμαστική περίοδος;
 Ναι, μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση του Aspose.Cells [εδώ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

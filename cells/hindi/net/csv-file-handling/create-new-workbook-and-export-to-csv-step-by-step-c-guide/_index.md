@@ -25,10 +25,6 @@ title: नया वर्कबुक बनाएं और CSV में न�
 url: /hi/net/csv-file-handling/create-new-workbook-and-export-to-csv-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # नया वर्कबुक बनाएं और CSV में निर्यात करें – पूर्ण C# ट्यूटोरियल
 
 क्या आपको कभी C# में **नया वर्कबुक बनाना** पड़ा और फिर *CSV कैसे निर्यात करें* इस बात को लेकर उलझन हुई, बिना सटीकता खोए? आप अकेले नहीं हैं। कई डेटा‑पाइपलाइन प्रोजेक्ट्स में अंतिम चरण एक साफ़ CSV फ़ाइल होता है, और फ़ॉर्मेटिंग सही करना सिरदर्द बन सकता है।  
@@ -213,8 +209,3 @@ namespace CsvExportDemo
 इन विचारों के साथ प्रयोग करें, और यदि कोई समस्या आए तो टिप्पणी करें। हैप्पी कोडिंग, और आपके CSV निर्यात हमेशा सही संख्या के महत्वपूर्ण अंकों को बनाए रखें! 
 
 ![C# वर्कबुक को CSV फ़ाइल के रूप में सहेजा जा रहा है – नया वर्कबुक बनाना](/images/create-new-workbook-csv.png "नया वर्कबुक चित्रण")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

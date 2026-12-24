@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort rutor från kalkylblad med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -79,11 +73,3 @@ Ja, genom att loopa igenom flera arbetsblad och tillämpa `RemoveSplit()` Med me
 Du kan besöka [Aspose.Cells supportforum](https://forum.aspose.com/c/cells/9) att ställa frågor och få hjälp av experter.
 ### Fungerar Aspose.Cells med .NET Core?  
 Ja, Aspose.Cells är kompatibelt med både .NET Core och .NET Framework, vilket gör det mångsidigt för olika projektuppsättningar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

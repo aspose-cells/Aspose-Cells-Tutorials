@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Enhance Your Excel Workbooks with Aspose.Cells Java: Adding a Web Extension and Task Pane
 
 ## Introduction
@@ -211,12 +204,3 @@ Check Aspose's [support forum](https://forum.aspose.com/c/cells/9) for solutions
 - **Free Trial & Temporary License**: Evaluate and test with licenses available on [Aspose Downloads](https://releases.aspose.com/cells/java/) and [Temporary License](https://purchase.aspose.com/temporary-license/).
 
 This guide empowers you to integrate powerful web extensions and task panes into your Excel workbooks, enhancing functionality and workflow efficiency using Aspose.Cells for Java.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

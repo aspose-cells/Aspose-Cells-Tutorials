@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้ Pivot Table ใน .NET อย่างเชี่ยวชาญด้วย Aspose.Cells: คู่มือฉบับสมบูรณ์
 
 การจัดการชุดข้อมูลที่ซับซ้อนและความต้องการรายงานแบบไดนามิกใน Excel อาจเป็นเรื่องท้าทาย โดยเฉพาะอย่างยิ่งเมื่อทำงานกับตารางสรุปข้อมูล อย่างไรก็ตาม Aspose.Cells สำหรับ .NET นำเสนอคุณลักษณะที่แข็งแกร่งเพื่อลดความซับซ้อนของงานเหล่านี้ ในคู่มือที่ครอบคลุมนี้ คุณจะได้เรียนรู้วิธีโหลดไฟล์ Excel เข้าถึงและกำหนดค่าคุณสมบัติของตารางสรุปข้อมูล ตั้งค่าหน้าตัวกรองรายงานตามดัชนีและชื่อ และบันทึกการเปลี่ยนแปลงของคุณอย่างมีประสิทธิภาพโดยใช้ Aspose.Cells
@@ -151,11 +144,3 @@ Aspose.Cells สามารถรวมเข้ากับสถานกา�
 - [ดาวน์โหลดทดลองใช้งานฟรี](https://releases.aspose.com/cells/net/)
 - [ใบสมัครใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

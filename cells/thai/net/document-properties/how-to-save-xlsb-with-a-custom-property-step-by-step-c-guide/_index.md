@@ -22,10 +22,6 @@ title: วิธีบันทึกไฟล์ XLSB พร้อมคุณ�
 url: /th/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก XLSB พร้อมคุณสมบัติที่กำหนดเอง – คำแนะนำ C# ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีบันทึก XLSB** หลังจากที่คุณได้แนบเมตาดาต้าบางอย่างลงในชีตหรือไม่? บางทีคุณอาจกำลังสร้างแดชบอร์ดการเงินและต้องการแท็กแต่ละ worksheet ด้วยแผนกของมัน, หรือคุณแค่ต้องการฝังข้อมูลเพิ่มเติมที่ไม่ได้เป็นส่วนของข้อมูลเซลล์โดยตรง สรุปคือคุณต้อง **เปิดไฟล์ XLSB**, **สร้างคุณสมบัติที่กำหนดเอง**, แล้ว **บันทึกเวิร์กบุ๊ก** โดยไม่ทำให้รูปแบบไบนารีเสียหาย
@@ -237,11 +233,4 @@ A: ดึงค่าแบบเดียวกัน: `var dept = worksheet.Cu
 
 ถ้าคุณชอบบทเรียนนี้ อย่าลืมกดไลค์, แชร์ให้ทีม, หรือแสดงความคิดเห็นด้านล่างพร้อมกรณีการใช้งานของคุณเอง ขอให้เขียนโค้ดอย่างสนุกสนานและสเปรดชีตของคุณเต็มไปด้วยข้อมูลที่อธิบายชัดเจน!  
 
-
-
 ![Diagram showing the flow of opening an XLSB file, adding a custom property, and saving the workbook – how to save xlsb](https://example.com/images/save-xlsb-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

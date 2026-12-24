@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Niet-gesequenceerde bereiken maken met Aspose.Cells .NET
 
 ## Invoering
@@ -195,11 +188,3 @@ Voor meer informatie en bronnen:
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door deze tutorial te volgen, bent u goed op weg om niet-gesequentieerde bereiken in Excel efficiënt te beheren en te benutten met Aspose.Cells voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

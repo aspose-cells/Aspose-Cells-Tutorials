@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar los minigráficos de Excel con Aspose.Cells en .NET: Leer y sumar
 
 Los minigráficos de Excel son representaciones gráficas concisas de las tendencias de datos dentro de las celdas, que proporcionan información rápida sin ocupar mucho espacio en la hoja de cálculo. Sin embargo, gestionarlos mediante programación puede ser un desafío. Este tutorial le guiará en la lectura y la adición de minigráficos a una hoja de cálculo de Excel con Aspose.Cells para .NET, simplificando su flujo de trabajo y mejorando su productividad.
@@ -183,11 +176,3 @@ A5: Existen otras bibliotecas, pero Aspose.Cells ofrece funciones integrales y f
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/cells/9)
 
 Al aprovechar estos recursos, puede profundizar su comprensión y mejorar sus aplicaciones con Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

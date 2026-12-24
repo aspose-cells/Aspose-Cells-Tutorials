@@ -53,10 +53,6 @@ title: Java에서 범위 복사 방법 – Aspose.Cells를 사용한 피벗 테�
 url: /ko/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to copy range in Java – Copy Pivot Table with Aspose.Cells
 
 Excel 워크북 간에 피벗 테이블 무결성을 유지하면서 **범위를 복사하는 방법**이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 보고 파이프라인에서 피벗 로직을 보존하면서 *Excel 범위를 복제*해야 하는 상황이 매일 발생합니다. 다행히 Aspose.Cells for Java를 사용하면 이 작업이 아주 쉬워지며, 이번 튜토리얼에서는 Excel 워크북을 **로드**, 피벗 테이블을 복사하고 결과를 저장하는 완전한 실행 예제를 단계별로 살펴보겠습니다.
@@ -250,17 +246,10 @@ public class CopyPivotDemo {
 
 ![Diagram illustrating how a range with a pivot table is copied from one workbook to another](https://example.com/images/how-to-copy-range-diagram.png "how to copy range diagram")
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [How to Copy Multiple Columns in Excel Using Aspose.Cells Java: A Complete Guide](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

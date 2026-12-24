@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้รูปแบบเซลล์ใน Excel โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -187,11 +180,3 @@ workbook.Save("StyledExcelFile.xls", SaveFormat.Excel97To2003);
 - **สนับสนุน**- [ฟอรั่มชุมชน](https://forum.aspose.com/c/cells/9)
 
 หากทำตามคำแนะนำนี้ คุณก็จะสามารถเรียนรู้การใช้รูปแบบเซลล์ใน Excel โดยใช้ Aspose.Cells สำหรับ .NET ได้เป็นอย่างดี ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

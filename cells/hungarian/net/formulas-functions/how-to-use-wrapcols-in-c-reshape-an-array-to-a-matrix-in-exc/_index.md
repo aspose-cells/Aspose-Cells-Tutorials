@@ -50,10 +50,6 @@ title: Hogyan használjuk a WRAPCOLS-t C#‑ban – Tömb átalakítása mátrix
 url: /hu/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a WRAPCOLS-t C#-ban – Tömb átalakítása mátrixszá Excelben
 
 Gondolkodtál már azon, **hogyan használjuk a WRAPCOLS-t**, hogy egy egyszerű számlistát rendezett táblázattá alakítsunk Excelben? Nem vagy egyedül. Akár jelentéskészítő eszközt építesz, akár csak adatokal kísérletezel, egy tömb mátrixszá alakítása rengeteg kézi másolás‑beillesztés helyett megkönnyítheti a munkát.
@@ -282,8 +278,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan töltsünk be Excel fájlokat hatékonyan az Aspose.Cells segítségével .NET-ben](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
 - [Hogyan töltsünk be és módosítsunk Excel fájlokat az Aspose.Cells for .NET segítségével: Átfogó útmutató](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
 - [Hogyan állítsuk be a nyelvet Excel fájlokban az Aspose.Cells .NET többnyelvű támogatásához](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: एक्सेल टेबल को निर्यात करने
 url: /hi/net/excel-data-export-retrieval/how-to-export-excel-table-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel तालिका को निर्यात करने का तरीका – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है **how to export Excel table** को पूरी वर्कबुक को मेमोरी में लोड किए बिना? आप अकेले नहीं हैं। कई ऑटोमेशन कार्यों में डाउनस्ट्रीम सिस्टम केवल एक साधारण `.txt` फ़ाइल स्वीकार करता है, इसलिए आपको **save Excel table to .txt file** को जल्दी और भरोसेमंद तरीके से करना होगा।  
@@ -236,8 +232,3 @@ namespace ExcelTableExport
 - [Aspose.Cells का उपयोग करके .NET में Excel फ़ाइलें निर्यात करने का व्यापक गाइड](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [Aspose.Cells for .NET के साथ दृश्यमान Excel पंक्तियों को निर्यात करने का चरण‑दर‑चरण गाइड](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET का उपयोग करके कई Excel शीट्स को एकल टेक्स्ट फ़ाइल में संयोजित करने का तरीका](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

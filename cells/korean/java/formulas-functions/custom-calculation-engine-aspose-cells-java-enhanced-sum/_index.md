@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 제목: Aspose.Cells Java에서 사용자 정의 계산 엔진 구현: SUM 기능 향상
 
 ## 소개
@@ -219,11 +212,3 @@ public class CustomCalculationEngineDemo {
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 이제 Aspose.Cells Java에서 사용자 정의 계산 엔진을 구현하는 방법을 익혔으니, 여러분의 기술을 시험해보고 그 어느 때보다 뛰어난 방식으로 스프레드시트를 최적화해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้ช่วงที่ตั้งชื่อใน Excel ด้วย Aspose.Cells สำหรับ Java
 
 ปลดล็อกพลังของช่วงที่มีชื่อใน Excel โดยใช้ Aspose.Cells สำหรับ Java เพื่อปรับปรุงงานการจัดการข้อมูลของคุณ
@@ -192,11 +185,3 @@ book.save(outDir + "/SetSimpleFormulaNamedRange_out.xlsx");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 หากทำตามคำแนะนำนี้ คุณก็พร้อมที่จะใช้ประโยชน์จากช่วงที่มีชื่อด้วย Aspose.Cells สำหรับ Java ในโปรเจ็กต์ของคุณแล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

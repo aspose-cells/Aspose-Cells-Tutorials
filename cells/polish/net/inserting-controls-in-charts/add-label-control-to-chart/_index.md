@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj kontrolkę etykiety do wykresu
 
 ## Wstęp
@@ -167,11 +161,3 @@ Jeśli ustawisz typ umiejscowienia na stały, będzie się on przesuwał wraz z 
 
 ### Gdzie mogę znaleźć bardziej szczegółową dokumentację Aspose.Cells?
 Sprawdź [dokumentacja](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

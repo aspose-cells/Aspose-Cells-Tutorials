@@ -51,10 +51,6 @@ title: حفظ المصنف كملف CSV – دليل جافا الكامل لت�
 url: /ar/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ دفتر العمل كملف CSV – دليل Java الكامل لتصدير Excel إلى CSV
 
 هل احتجت يومًا إلى **save workbook as csv** لكنك واجهت مشاكل في التقريب؟ لست وحدك. عند تصدير Excel إلى CSV، يمكن أن تتحول تلك الكسور العشرية الزائدة المزعجة إلى فوضى من الأرقام في تقرير نظيف.  
@@ -271,8 +267,3 @@ public class CsvExportDemo {
 - [كيفية تحميل وحفظ Excel كملف CSV باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java تقليم حفظ CSV](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [حفظ دفتر العمل إلى تنسيق نص CSV](/cells/hongkong/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

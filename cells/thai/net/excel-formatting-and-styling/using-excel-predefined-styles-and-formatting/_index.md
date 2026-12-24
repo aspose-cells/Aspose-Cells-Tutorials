@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้รูปแบบและรูปแบบที่กำหนดไว้ล่วงหน้าของ Excel
 
 ## การแนะนำ
@@ -106,11 +100,3 @@ workbook.Save(dataDir + "book1.out.xlsx");
 คุณสามารถปรับแต่งแบบอักษร สี ขอบ และอื่นๆ อีกมากมาย ทำให้สามารถปรับแต่งสเปรดชีตของคุณได้อย่างกว้างขวาง
 ### ฉันสามารถหาเอกสารรายละเอียดเพิ่มเติมได้ที่ไหน
 ตรวจสอบความครอบคลุม [เอกสารประกอบ](https://reference.aspose.com/cells/net/) สำหรับตัวอย่างและคุณสมบัติเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

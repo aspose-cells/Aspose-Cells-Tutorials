@@ -21,10 +21,6 @@ title: 使用 C# 创建 Excel 工作簿 – 插入 JSON 并保存为 XLSX
 url: /zh/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 Excel 工作簿 C# – 插入 JSON 并保存为 XLSX
 
 是否曾需要 **create Excel workbook C#** 并将 JSON 直接写入单元格？你并不是唯一遇到这种情况的人——开发者经常在需要将 API 负载或配置文件放入电子表格以进行报告或共享时面对同样的难题。  
@@ -243,8 +239,3 @@ workbook.Save("JsonSingleCell.xls", SaveFormat.Excel97To2003);
 准备好下一步了吗？尝试将 JSON 数组转换为正式表格（设置 `ArrayAsSingle = false`），或在插入后为工作表添加样式。同样的方法也适用于 CSV、XML，甚至自定义对象——只需调整 Smart Marker 类型即可。
 
 祝编码愉快，尽情尝试吧！如果遇到任何问题，欢迎在下方留言，或查阅 Aspose 官方文档深入了解 Smart Markers。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

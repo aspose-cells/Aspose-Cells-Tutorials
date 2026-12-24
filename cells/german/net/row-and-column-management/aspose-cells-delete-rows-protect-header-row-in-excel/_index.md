@@ -22,10 +22,6 @@ title: Aspose Cells Zeilen löschen – Kopfzeile in Excel schützen
 url: /de/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Delete Rows – Headerzeile in Excel schützen
 
 Haben Sie schon einmal versucht, **aspose cells delete rows** aus einer Tabelle zu entfernen, nur um festzustellen, dass die Kopfzeile verschwunden ist? Das ist ein häufiger Stolperstein beim programmgesteuerten Umgang mit Excel‑Tabellen. In diesem Leitfaden führen wir Sie durch eine vollständige, ausführbare Lösung, die **die Kopfzeile schützt**, Ihnen zeigt, wie Sie **die erste Tabelle abrufen**, und sicher **Excel‑Tabellenzeilen löschen** können, ohne die Struktur zu zerstören.
@@ -273,8 +269,3 @@ Wenn Ihnen dieses Tutorial geholfen hat, geben Sie ihm einen Daumen hoch, teilen
 ---
 
 ![Aspose Cells Delete Rows Beispiel – Kopfzeile geschützt](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

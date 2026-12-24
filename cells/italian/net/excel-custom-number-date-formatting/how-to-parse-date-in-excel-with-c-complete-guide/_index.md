@@ -53,10 +53,6 @@ title: Come analizzare le date in Excel con C# – Guida completa
 url: /it/net/excel-custom-number-date-formatting/how-to-parse-date-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come analizzare le date in Excel con C# – Guida completa
 
 Ti sei mai chiesto **come analizzare una data** memorizzata in un foglio Excel senza dover manipolare manualmente le conversioni di stringa? Non sei l'unico. Che tu stia estraendo date fiscali giapponesi, combinazioni mese‑giorno europee, o qualsiasi stringa specifica di locale, ottenere un `DateTime` affidabile in C# può sembrare inseguire un bersaglio in movimento.  
@@ -260,8 +256,3 @@ Hai un formato di data strano che non riesci a decifrare? Lascia un commento e l
 - [Formattazione personalizzata di numeri e date in Excel](/cells/english/net/excel-custom-number-date-formatting/)
 - [Padroneggiare la presentazione dei dati in Excel: formattazione di numeri e date personalizzate con Aspose.Cells per Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Formattazione personalizzata di numeri e date in Excel](/cells/german/net/excel-custom-number-date-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

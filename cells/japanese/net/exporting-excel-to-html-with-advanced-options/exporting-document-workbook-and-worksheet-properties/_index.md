@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントのワークブックとワークシートのプロパティを HTML でエクスポートする
 
 ## 導入
@@ -144,11 +138,3 @@ Aspose.Cells は、PDF、CSV、XML などさまざまな形式をサポートし
 
 ### 試用版はありますか？  
 はい、Aspose.Cellsの無料試用版は以下から入手できます。 [Webサイト](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells 在 .NET 中实现 XAdES 数字签名
 
 ## 介绍
@@ -192,11 +185,3 @@ workbook.Save(outputDir + "XAdESSignatureSupport_out.xlsx");
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 按照本指南，您可以使用 Aspose.Cells 在 .NET 应用程序中有效地实现 XAdES 数字签名。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

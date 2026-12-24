@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memanipulasi Urutan Bentuk Z di Excel menggunakan Aspose.Cells
  
 Contoh ini menunjukkan cara menggunakan Aspose.Cells for .NET untuk memuat buku kerja Excel, memanipulasi posisi urutan Z bentuk dalam lembar kerja, dan menyimpan buku kerja yang diperbarui. Dengan mengikuti panduan ini, pengembang dapat memperoleh wawasan tentang cara mengakses bentuk, menyesuaikan urutan penumpukan visualnya, dan memastikan representasi elemen yang benar dalam file Excel. Cuplikan kode yang disediakan menawarkan pendekatan langkah demi langkah yang jelas untuk melakukan operasi ini secara efisien.
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/send-shape-front-or-back-in-worksheet" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások  
 1. Pastikan Anda telah menyiapkan lingkungan pengembangan .NET, seperti Visual Studio.  
 2. Instal Aspose.Cells untuk .NET melalui Pengelola Paket NuGet. Gunakan perintah berikut di Konsol Pengelola Paket:  
@@ -41,11 +30,3 @@ Contoh ini menunjukkan cara menggunakan Aspose.Cells for .NET untuk memuat buku 
 Untuk membeli lisensi, kunjungi [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).  
 Untuk dokumentasi lengkap, kunjungi [Aspose.Cells .NET dokumentációhoz](https://docs.aspose.com/cells/net/).  
 Untuk menjelajahi referensi API lengkap, lihat [Aspose.Cells .NET API-referencia](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

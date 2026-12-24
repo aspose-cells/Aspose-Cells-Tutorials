@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatize a conversão do Excel para PDF com Aspose.Cells .NET
 
 ## Introdução
@@ -176,12 +169,3 @@ Agora você já está equipado com as habilidades necessárias para automatizar 
 - **Apoiar:** Junte-se à comunidade e procure ajuda no [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Aproveite o poder do Aspose.Cells para .NET e transforme a maneira como você lida com dados do Excel hoje mesmo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

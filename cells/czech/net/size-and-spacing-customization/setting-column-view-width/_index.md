@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení šířky zobrazení sloupce v pixelech pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -85,11 +79,3 @@ Ano! Aspose.Cells je navržen tak, aby efektivně zpracovával velké soubory ap
 Rozhodně! Můžete získat bezplatnou zkušební verzi Aspose.Cells. [zde](https://releases.aspose.com/).
 ### Kde mohu najít pomoc nebo podporu?
 Pro podporu se podívejte na fórum Aspose [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

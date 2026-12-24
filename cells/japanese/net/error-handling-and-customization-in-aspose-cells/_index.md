@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells におけるエラー処理とカスタマイズ
 
 ## 導入
@@ -36,11 +30,3 @@ ExcelからPDFへのレンダリングでエラーを無視する方法につい
 Aspose.Cells for .NET を使用して、Excel の Office アドインを PDF に変換する方法を学びましょう。ステップバイステップのチュートリアルに従って、効率的なドキュメント変換を実現しましょう。
 ### [Aspose.Cells を使用した Excel から PDF へのレンダリングでエラーを無視する](./ignore-errors-while-rendering/)
 Aspose.Cells を使用して、変換エラーを無視しながら C# で Excel を PDF に簡単に変換し、ワークフローを効率化します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Excel munkafüzet létrehozása C#-ban és mentése XLSB formátumban
 url: /hu/net/saving-and-exporting-excel-files-with-options/create-excel-workbook-c-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása C#-ban és mentése XLSB formátumban
 
 Ha **Excel munkafüzetet C#-ban** kell létrehoznod egy jelentési rutinhoz, valószínűleg azt is szeretnéd, hogy a fájl extra metaadatokat is megőrizzen, például a jelentés tulajdonosát. Ez a bemutató megmutatja, hogyan **állíts be munkalap egyéni tulajdonságot** és hogyan **mentsd a munkafüzetet XLSB formátumban** egyetlen, reprodukálható munkafolyamatban.
@@ -218,8 +214,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Excel munkafüzet létrehozása C# – Egyéni tulajdonság hozzáadása és mentés XLSB formátumban](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
 - [Excel munkafüzet – Egyéni tulajdonságok hozzáadása és mentés XLSB formátumban](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [Hogyan hozzunk létre Excel munkafüzetet C#-ban egyéni formázással és mentés XLSX formátumban](/cells/english/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

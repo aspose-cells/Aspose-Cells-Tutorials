@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggunakan Metode Salin Secara Terprogram di Excel
 
 ## Bevezetés
@@ -114,11 +108,3 @@ Aspose.Cells menawarkan uji coba gratis, tetapi untuk penggunaan berkelanjutan, 
 Anda dapat mencari bantuan melalui forum dukungan Aspose yang ditemukan [itt](https://forum.aspose.com/c/cells/9).
 ### Di mana saya dapat mengunduh pustaka Aspose.Cells?
 Anda dapat mengunduh perpustakaan dari halaman rilis [itt](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

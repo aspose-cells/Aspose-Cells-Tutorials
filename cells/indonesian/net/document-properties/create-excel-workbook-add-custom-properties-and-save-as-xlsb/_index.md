@@ -22,10 +22,6 @@ title: Buat Buku Kerja Excel – Tambahkan Properti Kustom dan Simpan sebagai XL
 url: /id/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Workbook Excel – Tambahkan Properti Kustom dan Simpan sebagai XLSB
 
 Pernah perlu **membuat workbook Excel** secara programatik tetapi juga ingin menyimpan beberapa metadata yang terlampir? Mungkin Anda sedang membangun mesin pelaporan yang menandai setiap file dengan ID laporan, nama penulis, atau nomor versi. Dalam kasus itu, mempelajari cara **menambahkan properti kustom** sambil **menetapkan nama worksheet** dan akhirnya **menyimpan sebagai XLSB** akan menghemat banyak pekerjaan manual pasca‑pemrosesan.
@@ -238,8 +234,3 @@ Silakan tinggalkan komentar jika Anda menemukan kendala, atau bagikan bagaimana 
 ---  
 
 ![Create Excel workbook screenshot](image.png){alt="Buat workbook Excel dengan properti kustom"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

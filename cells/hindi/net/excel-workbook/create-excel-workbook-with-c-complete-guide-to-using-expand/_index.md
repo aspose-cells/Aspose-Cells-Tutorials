@@ -47,10 +47,6 @@ title: C# के साथ Excel वर्कबुक बनाएं – EXPAN
 url: /hi/net/excel-workbook/create-excel-workbook-with-c-complete-guide-to-using-expand/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ Excel Workbook बनाना – EXPAND का उपयोग करने के लिए पूर्ण गाइड
 
 क्या आप कभी सोचते रहे हैं कि C# का उपयोग करके **create excel workbook** को शून्य से कैसे बनाया जाए? इस ट्यूटोरियल में हम आपको वही दिखाएंगे, साथ ही **how to use expand** का उपयोग करके **dynamic array formula** बनाने का तरीका बताएंगे। हम **write excel file** के चरणों और **add sample data** को भी कवर करेंगे ताकि आप तुरंत परिणाम देख सकें।  
@@ -196,8 +192,3 @@ class Program
 - [Excel Automation: Aspose.Cells for .NET का उपयोग करके Workbook बनाना और ListBox जोड़ना](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Aspose.Cells for .NET का उपयोग करके Excel में चेकबॉक्स बनाना | डेटा वैलिडेशन ट्यूटोरियल](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose.Cells .NET का उपयोग करके Excel में Workbook Scoped Named Ranges बनाना](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Find and Manage Formula Cells in Excel Using Aspose.Cells for .NET
 
 Welcome to our comprehensive guide on using Aspose.Cells for .NET. Discover how this powerful library can help you manipulate Excel files programmatically, especially when dealing with large datasets and complex formulas.
@@ -124,11 +117,3 @@ For further exploration:
 - [Temporary License](https://purchase.aspose.com/temporary-license/) 
 
 Start streamlining your Excel file manipulations with Aspose.Cells for .NET today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

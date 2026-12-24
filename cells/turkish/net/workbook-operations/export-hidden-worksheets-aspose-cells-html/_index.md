@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gizli Çalışma Sayfalarını Aspose.Cells for .NET ile HTML'ye Aktarma
 
 ## giriiş
@@ -164,11 +157,3 @@ C5: Uygulamanızı çalıştırmadan önce lisanslama ayarlarınızın doğru ol
 - **Ücretsiz Deneme:** [Aspose.Cells'i deneyin](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans:** [Buraya Başvurun](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu:** [Aspose Topluluk Desteği](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

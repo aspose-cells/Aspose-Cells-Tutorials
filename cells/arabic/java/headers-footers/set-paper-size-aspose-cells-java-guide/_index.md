@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إعداد حجم الورقة الرئيسي في Aspose.Cells Java: تكوين الرؤوس والتذييلات بسهولة
 
 ## كيفية ضبط حجم الورق باستخدام Aspose.Cells Java: دليل المطور
@@ -222,11 +215,3 @@ compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 **قراءة إضافية:**
 - [توثيق Aspose.Cells](https://docs.aspose.com/cells/java/)
 - [أساسيات برمجة جافا](https://docs.oracle.com/javase/tutorial/index.html)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

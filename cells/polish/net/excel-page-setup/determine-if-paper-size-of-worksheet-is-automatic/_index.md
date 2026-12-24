@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Określ, czy rozmiar papieru arkusza kalkulacyjnego jest automatyczny
 
 ## Wstęp
@@ -119,11 +113,3 @@ Jak pokazano w przewodniku, możesz sprawdzić `IsAutomaticPaperSize` własnoś�
 
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.Cells?
 Można znaleźć obszerną dokumentację i samouczki [Tutaj](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

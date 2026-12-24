@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come esportare le celle di Excel come immagini utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -209,12 +202,3 @@ Per ulteriori approfondimenti, si consiglia di approfondire le numerose funziona
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Esplora queste risorse per migliorare la tua comprensione e implementazione di Aspose.Cells per Java. Buon coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

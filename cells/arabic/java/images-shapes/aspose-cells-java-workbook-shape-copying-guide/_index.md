@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التعامل مع مصنفات العمل ونسخ الأشكال باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -183,11 +176,3 @@ compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 عند العمل مع مصنفات كبيرة أو أشكال معقدة:
 - قم بتحسين استخدام الذاكرة من خلال الاستفادة من واجهات برمجة التطبيقات الخاصة ببث Aspose.Cells للتعامل مع الملفات الكبيرة بكفاءة.
 - قم بتقليل عدد عمليات الشكل عن طريق تجميعها معًا عندما يكون ذلك ممكنًا، مما يقلل من وقت المعالجة واستهلاك الموارد.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: JavaでExcelシートを複製し、ピボットテーブルをそのま�
 url: /ja/java/excel-pivot-tables/how-to-duplicate-an-excel-sheet-and-keep-pivot-tables-intact/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java で Excel シートを複製し、ピボットテーブルをそのまま保持する方法
 
 ピボットテーブルをすべて保持したまま **Excel シートを複製** したい場合は、このガイドをご覧ください。シート全体のコピー、特定範囲のコピー、ピボットテーブルを別ブックへコピーする方法を、Aspose.Cells を使用した純粋な Java で示します。
@@ -211,8 +207,3 @@ System.out.println("Pivot cache ID: " + pt.getCacheIndex());
 - [How to duplicate worksheet and preserve pivot tables in Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
 - [How to Copy Pivot Table in Java – Complete Aspose.Cells Guide](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [How to copy range and preserve a pivot table in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

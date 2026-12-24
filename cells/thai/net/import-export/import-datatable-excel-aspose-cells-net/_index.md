@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการนำเข้า DataTable เข้าสู่เวิร์กชีต Excel โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -184,12 +177,3 @@ workbook.Save(outputDir + "output.xls");
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 หากคุณมีคำถามใด ๆ โปรดติดต่อเราได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9). สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

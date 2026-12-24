@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een VBA-module en -knop maken in Excel met Aspose.Cells voor .NET
 
 ## Invoering
@@ -193,11 +186,3 @@ Voor meer informatie en bronnen:
 - **Gratis proefperiode:** [Probeer Aspose.Cells gratis](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie:** [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

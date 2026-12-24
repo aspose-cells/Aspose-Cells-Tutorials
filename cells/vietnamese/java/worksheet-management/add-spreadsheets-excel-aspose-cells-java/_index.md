@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm trang tính vào Excel bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ
 
 Trong thế giới dữ liệu ngày nay, việc quản lý bảng tính Excel theo chương trình có thể rất quan trọng đối với các nhà phát triển. Cho dù bạn đang tự động hóa báo cáo hay tích hợp các chức năng bảng tính vào ứng dụng của mình, thì việc xử lý các tệp Excel hiệu quả là chìa khóa. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Aspose.Cells for Java để thêm các bảng tính vào bảng tính hiện có một cách liền mạch.
@@ -191,11 +184,3 @@ A5: Kiểm tra [Tài liệu Aspose](https://reference.aspose.com/cells/java/) v�
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí có sẵn tại [Aspose phát hành](https://releases.aspose.com/cells/java/).
 - **Giấy phép tạm thời**: Nhận quyền truy cập tạm thời từ [đây](https://purchase.aspose.com/temporary-license/).
 - **Diễn đàn hỗ trợ**: Tham gia thảo luận và nhận trợ giúp về [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

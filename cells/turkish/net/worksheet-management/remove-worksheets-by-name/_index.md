@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak Çalışma Sayfalarını Adına Göre Kaldırın
 
 ## giriiş
@@ -85,11 +79,3 @@ Bir çalışma sayfası silinip kaydedildiğinde, aynı dosyadan geri alamazsın
 ### Aspose.Cells için geçici lisansı nasıl alabilirim?
 Geçici bir lisansı şuradan alabilirsiniz: [Aspose satın alma sayfası](https://purchase.aspose.com/temporary-license/).
 .NET için Aspose.Cells ile.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

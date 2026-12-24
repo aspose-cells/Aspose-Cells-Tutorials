@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uzamknutí buněk v pracovním listu pomocí Aspose.Cells
 
 ## Zavedení
@@ -31,7 +25,6 @@ Install-Package Aspose.Cells
 2. Vývojové prostředí: Tento tutoriál předpokládá, že používáte vývojové prostředí .NET (například Visual Studio). Ujistěte se, že je nastavené a připravené ke spuštění kódu C#.
 
 3. Nastavení licence (volitelné): Ačkoli lze Aspose.Cells používat s bezplatnou zkušební verzí, pro plnou funkčnost budete potřebovat licenci. Můžete získat [dočasná licence zde](https://purchase.aspose.com/temporary-license/) pokud chcete otestovat kompletní sadu funkcí.
-
 
 ## Importovat balíčky
 
@@ -116,11 +109,9 @@ Tento kód:
 - Uloží sešit s uzamčenými buňkami do nového souboru s názvem `output.xlsx` v zadaném adresáři.
 - Pokud chcete přepsat původní soubor, můžete místo toho použít původní název souboru.
 
-
 ## Závěr
 
 to je vše! Úspěšně jste uzamkli konkrétní buňky v listu pomocí Aspose.Cells pro .NET. Dodržováním těchto kroků můžete chránit důležitá data v souborech Excel a zajistit, aby bylo možné upravovat pouze vybrané buňky. Aspose.Cells usnadňuje přidání této funkce s minimálním kódem, takže vaše dokumenty budou bezpečnější a profesionálnější.
-
 
 ## Často kladené otázky
 
@@ -138,12 +129,3 @@ Můžete nastavit `IsLocked` na `false` na styl buňky ji odemkněte a poté ode
 
 ### Je možné pracovní list chránit heslem?
 Ano, Aspose.Cells umožňuje přidat heslo při ochraně listu, což přidává další vrstvu zabezpečení.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

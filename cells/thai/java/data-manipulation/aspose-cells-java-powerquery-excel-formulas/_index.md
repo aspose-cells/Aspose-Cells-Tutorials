@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เข้าถึงและประมวลผลสูตร Excel PowerQuery โดยใช้ Aspose.Cells Java
 
 ในแวดวงการจัดการข้อมูลและการวิเคราะห์ การดึงข้อมูลเชิงลึกจากเวิร์กบุ๊ก Excel ถือเป็นสิ่งสำคัญ เนื่องจากแหล่งข้อมูลมีความซับซ้อนมากขึ้น ผู้เชี่ยวชาญจึงมักประสบปัญหาในการใช้สูตร PowerQuery ที่ฝังอยู่ในไฟล์ Excel บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการเข้าถึงและประมวลผลสูตรเหล่านี้โดยใช้ Aspose.Cells สำหรับ Java ซึ่งเป็นไลบรารีที่มีประสิทธิภาพซึ่งออกแบบมาเพื่อลดความซับซ้อนของงานดังกล่าว
@@ -170,11 +163,3 @@ Aspose.Cells ให้การประมวลผลที่มีประ�
 - **เอกสารประกอบ**:เรียนรู้เพิ่มเติมเกี่ยวกับคุณลักษณะ Aspose.Cells ได้ที่ [อ้างอิง.aspose.com](https://reference-aspose.com/cells/java/).
 - **ดาวน์โหลด**:รับเวอร์ชันล่าสุดของ Aspose.Cells จาก [releases.aspose.com](https://releases-aspose.com/cells/java/).
 - **ซื้อ**:ซื้อใบอนุญาตหรือขอทดลองใช้ได้ที่ [ซื้อ.aspose.com](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

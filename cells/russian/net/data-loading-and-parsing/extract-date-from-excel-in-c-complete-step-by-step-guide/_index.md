@@ -24,10 +24,6 @@ title: Извлечение даты из Excel в C# – Полное пош�
 url: /ru/net/data-loading-and-parsing/extract-date-from-excel-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение даты из Excel – Полный программный обзор
 
 Когда‑нибудь вам нужно было **извлечь дату из Excel**, но вы не знали, как работать с форматами, зависящими от культуры? Вы не одиноки. Независимо от того, извлекаете ли вы финансовый период из японской таблицы или просто нормализуете даты для конвейера отчетности, главный прием — правильно загрузить рабочую книгу, прочитать нужную ячейку и указать .NET, какую культуру использовать.
@@ -214,8 +210,3 @@ class ExcelDateExtractor
 ---  
 
 ![Пример извлечения даты из Excel](image.png "Извлечение даты из Excel"){: alt="извлечение даты из excel"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

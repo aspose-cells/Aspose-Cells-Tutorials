@@ -24,10 +24,6 @@ title: एक्सेल से पावरपॉइंट बनाएं –
 url: /hi/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel से PowerPoint बनाएं – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपको कभी **Excel से PowerPoint बनाना** पड़ा है लेकिन आपको नहीं पता था कि कौन सा API कॉल करना है? आप अकेले नहीं हैं। कई डेवलपर्स को तब रुकावट आती है जब वे स्प्रेडशीट को स्लाइड डेक में मैन्युअल कॉपी‑पेस्टिंग के बिना बदलना चाहते हैं।  
@@ -201,8 +197,3 @@ namespace ExcelToPowerPointDemo
 - कोड को ASP.NET Core API में इंटीग्रेट करना ताकि यूज़र Excel फ़ाइल अपलोड कर सकें और तुरंत PPTX प्राप्त कर सकें।
 
 इसे आज़माएँ, स्लाइड साइज को ट्यून करें, एक कस्टम टाइटल जोड़ें—आउटपुट को अपना बनाने के लिए बहुत जगह है। कोई सवाल या समस्या हो तो नीचे कमेंट करें, और हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

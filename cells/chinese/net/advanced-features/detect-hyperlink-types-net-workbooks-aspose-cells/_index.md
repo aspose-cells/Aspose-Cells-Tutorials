@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 检测和管理 .NET Excel 工作簿中的超链接类型
 
 ## 介绍
@@ -164,12 +157,3 @@ A5：使用 `LinkType` 属性来区分并相应地处理每个超链接。
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/cells/9)
 
 立即踏上 Aspose.Cells 之旅，改变您在 .NET 中处理 Excel 文件的方式！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

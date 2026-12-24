@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Populate Excel with Nested Data Using Aspose.Cells for Java
 
 ## Introduction
@@ -239,11 +232,3 @@ public class ProcessWorkbook {
 By following this guide, you've learned how to efficiently manage and populate Excel workbooks with nested data using Aspose.Cells for Java. This approach not only simplifies handling complex datasets but also enhances the flexibility of your data management processes.
 
 For further exploration, consider diving into more advanced features of Aspose.Cells or experimenting with different types of data structures.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

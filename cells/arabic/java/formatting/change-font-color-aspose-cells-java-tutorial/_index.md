@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تغيير لون الخط في Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -184,12 +177,3 @@ workbook.save(dataDir + "SetFontColor_out.xls");
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 حاول دمج هذه التقنيات في تطبيقات Java الخاصة بك اليوم وشاهد كيف يمكن لـ Aspose.Cells تعزيز قدرات معالجة بيانات Excel الخاصة بك!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

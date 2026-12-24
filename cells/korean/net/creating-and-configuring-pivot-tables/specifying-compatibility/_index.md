@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 Excel 파일의 호환성을 프로그래밍 방식으로 지정
 
 ## 소개
@@ -248,11 +242,3 @@ Excel 호환성은 파일을 의도한 Excel 버전에서 열고 사용할 수 �
 
 ### 행 높이와 너비 외에 셀 서식을 사용자 지정할 수 있나요?  
 물론입니다! Aspose.Cells를 사용하면 다양한 셀 서식을 지정할 수 있습니다. 글꼴 스타일, 색상, 테두리, 숫자 서식 등을 변경할 수 있습니다. `Style` 수업.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

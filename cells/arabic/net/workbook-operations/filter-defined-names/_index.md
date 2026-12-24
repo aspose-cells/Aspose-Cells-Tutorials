@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصفية الأسماء المحددة أثناء تحميل المصنف
 
 ## مقدمة
@@ -89,12 +83,3 @@ Console.WriteLine("FilterDefinedNamesWhileLoadingWorkbook executed successfully.
 نعم! يمكنك تجربة Aspose.Cells مجانًا مع توفر نسخته التجريبية. [هنا](https://releases.aspose.com/).
 ### أين يمكنني العثور على الدعم لـ Aspose.Cells؟  
 يمكنك العثور على الدعم والتفاعل مع المجتمع على منتدى Aspose [هنا](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

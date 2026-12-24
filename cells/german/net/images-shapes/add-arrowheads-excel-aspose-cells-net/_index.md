@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie mit Aspose.Cells für .NET Pfeilspitzen in Excel hinzu: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -192,11 +185,3 @@ Nächste Schritte? Experimentieren Sie mit verschiedenen Linienkonfigurationen u
 - **Lizenz erwerben**: Erwerben Sie Ihre Volllizenz für die kommerzielle Nutzung [Hier](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion**: Laden Sie eine temporäre Version herunter, um die Funktionen zu testen unter [Kostenlose Aspose-Testversion](https://releases.aspose.com/cells/net/).
 - **Unterstützung**: Bei Fragen besuchen Sie das Aspose-Community-Forum unter [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

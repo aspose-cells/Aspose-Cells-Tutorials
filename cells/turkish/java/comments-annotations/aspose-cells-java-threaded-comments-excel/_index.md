@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java API ile Excel'de İş Parçacıklı Yorumları Verimli Şekilde Yönetme
 
 ## giriiş
@@ -165,11 +158,3 @@ C1: Geliştiricilerin Java uygulamalarında Excel dosyalarını programlı bir �
 C2: Daha önce gösterildiği gibi Maven veya Gradle bağımlılıklarını kullanın ve uygun JDK kurulumunuz olduğundan emin olun.
 **S3: Yorumlara birden fazla yazar ekleyebilir miyim?**
 C3: Evet, Excel çalışma kitabınızdaki çeşitli yorumcuları yönetmek için birden fazla yazar ekleyebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

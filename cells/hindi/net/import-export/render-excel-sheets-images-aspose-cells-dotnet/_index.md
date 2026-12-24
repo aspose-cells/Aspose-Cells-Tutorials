@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # सहज डेटा विज़ुअलाइज़ेशन के लिए Aspose.Cells .NET का उपयोग करके एक्सेल शीट को छवियों के रूप में कैसे प्रस्तुत करें
 
 आज की डेटा-संचालित दुनिया में, जटिल डेटासेट से अंतर्दृष्टि को प्रभावी ढंग से संप्रेषित करना महत्वपूर्ण है। चार्ट और छवियों जैसे डेटा के दृश्य प्रतिनिधित्व, निष्कर्षों को व्यक्त करना आसान बनाते हैं। यदि आप .NET अनुप्रयोगों में Excel फ़ाइलों के साथ काम कर रहे हैं और वर्कशीट को छवियों में बदलने के लिए एक सहज तरीके की आवश्यकता है, तो यह ट्यूटोरियल आपके लिए है। यहाँ, हम यह पता लगाएंगे कि अनुकूलन योग्य विकल्पों के साथ Excel शीट को छवियों के रूप में प्रस्तुत करने के लिए .NET के लिए Aspose.Cells का उपयोग कैसे करें।
@@ -216,11 +209,3 @@ Aspose.Cells का उपयोग करते समय प्रदर्श
 - **मुफ्त परीक्षण:** [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/cells/net/)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** [.Cells के लिए Aspose फ़ोरम](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

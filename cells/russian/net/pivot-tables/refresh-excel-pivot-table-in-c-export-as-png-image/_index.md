@@ -22,10 +22,6 @@ title: Обновление сводной таблицы Excel в C# – эк�
 url: /ru/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обновление сводной таблицы Excel в C# – Экспорт в PNG‑изображение
 
 Когда‑нибудь вам нужно было **обновить сводную таблицу Excel** из приложения на C# и затем превратить её в изображение? Вы не одиноки в этой проблеме. В этом руководстве мы подробно покажем, как **refresh Excel pivot table**, **load Excel workbook C#**, и, наконец, **export pivot as image** — всё в чистом, готовом к запуску фрагменте кода.
@@ -226,8 +222,3 @@ class PivotExportDemo
 Не стесняйтесь экспериментировать, ломать вещи и задавать вопросы в комментариях — удачной разработки! 
 
 ![Refresh Excel pivot table screenshot](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

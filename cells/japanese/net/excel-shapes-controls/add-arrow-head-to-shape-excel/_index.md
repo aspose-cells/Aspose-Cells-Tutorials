@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelで図形に矢印を追加する
 
 ## 導入
@@ -127,11 +121,3 @@ Aspose.Cellsは有料製品ですが、 [無料トライアル](https://releases
 もちろんです! Aspose.Cells は、長方形、楕円など、さまざまな図形をサポートしています。
 ### 追加のドキュメントはどこで入手できますか?
 Aspose.Cells for .NET の使用に関する包括的なドキュメントが見つかります。 [ここ](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

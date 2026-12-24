@@ -34,10 +34,6 @@ title: Cara menyimpan workbook sebagai PDF dengan presisi numerik di Java
 url: /id/java/excel-import-export/how-to-save-workbook-as-pdf-with-numeric-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan workbook sebagai PDF dengan presisi numerik di Java
 
 Jika Anda perlu **menyimpan workbook sebagai PDF** sambil mempertahankan format numerik yang tepat, panduan ini menunjukkan cara melakukannya. Anda akan belajar **mengekspor Excel ke PDF**, mengontrol jumlah digit signifikan, dan memastikan PDF yang dihasilkan cocok dengan presisi spreadsheet Anda.
@@ -161,8 +157,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Export PDF from Excel – Complete Guide to Save Workbook as PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
 - [How to Set PDF Options in C# – Export Excel to PDF with Full Control](/cells/english/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
 - [Save Workbook as PDF in C# – Export Excel to PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

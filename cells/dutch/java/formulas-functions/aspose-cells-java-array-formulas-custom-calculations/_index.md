@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Matrixformules en aangepaste berekeningen onder de knie krijgen met Aspose.Cells Java
 
 ## Invoering
@@ -233,11 +226,3 @@ Klaar voor de volgende stap? Duik in meer geavanceerde onderwerpen of integreer 
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)
 - [Download Aspose.Cells voor Java](https://releases.aspose.com/cells/java/)
 - [Koop een licentie](https://purchase.aspose.com/pricing/aspose.cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

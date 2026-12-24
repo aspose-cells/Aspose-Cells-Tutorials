@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان ضبط الصفوف تلقائيًا في Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -168,12 +161,3 @@ A4: تحقق جيدًا من مسارات الملفات، وتأكد من تث�
 - **يدعم:** [دعم منتدى Aspose](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل الشامل، أصبحتَ الآن جاهزًا لإدارة ارتفاعات الصفوف بكفاءة في Excel باستخدام Aspose.Cells لـ .NET، مما يضمن لك دائمًا أفضل مظهر لبياناتك. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

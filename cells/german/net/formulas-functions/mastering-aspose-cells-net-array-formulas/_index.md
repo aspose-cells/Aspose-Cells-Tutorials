@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Array-Formeln in .NET mit Aspose.Cells meistern: Ein umfassender Leitfaden
 
 ## Einführung
@@ -149,11 +142,3 @@ Bereit, Ihre Fähigkeiten auf die nächste Stufe zu heben? Versuchen Sie, diese 
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich mit Aspose.Cells auf Ihre Reise und schöpfen Sie das volle Potenzial der Tabellenkalkulationsautomatisierung in .NET aus!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

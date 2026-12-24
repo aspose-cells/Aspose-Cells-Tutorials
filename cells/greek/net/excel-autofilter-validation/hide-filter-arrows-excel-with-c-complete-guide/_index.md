@@ -24,10 +24,6 @@ title: Απόκρυψη βελών φίλτρου στο Excel με C# – Πλ�
 url: /el/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hide filter arrows excel – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **hide filter arrows excel** χωρίς να κάνετε κλικ χειροκίνητα σε κάθε στήλη; Δεν είστε ο μόνος—αυτά τα μικρά βέλη αναπτυσσόμενου μενού μπορούν να είναι ενοχλητικά όταν ενσωματώνετε ένα φύλλο εργασίας σε μια αναφορά ή μοιράζεστε ένα αρχείο με μη‑τεχνικούς χρήστες. Τα καλά νέα είναι ότι μπορείτε να τα απενεργοποιήσετε προγραμματιστικά με λίγες γραμμές C#.
@@ -261,8 +257,3 @@ package.SaveAs(new FileInfo(outputPath));
 Καλή προγραμματιστική, και να παραμείνουν τα spreadsheets σας τακτοποιημένα!
 
 ![παράδειγμα απόκρυψης βελών φίλτρου excel](https://example.com/images/hide-filter-arrows-excel.png "απόκρυψη βελών φίλτρου excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

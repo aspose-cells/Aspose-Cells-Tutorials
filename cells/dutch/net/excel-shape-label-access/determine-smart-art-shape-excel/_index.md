@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bepalen of vorm een slimme kunst is in Excel
 
 ## Invoering
@@ -96,11 +90,3 @@ Hoewel er een proefversie beschikbaar is, is Aspose.Cells een betaalde bibliothe
 U kunt contact opnemen voor hulp op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
 ### Waar kan ik meer documentatie voor Aspose.Cells vinden?
 Er is uitgebreide documentatie beschikbaar [hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

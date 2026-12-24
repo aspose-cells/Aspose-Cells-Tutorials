@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A pivot tábla forrásadatainak programozott módosítása .NET-ben
 
 ## Bevezetés
@@ -113,11 +107,3 @@ Nem! Az Aspose.Cells egy önálló függvénykönyvtár, ami azt jelenti, hogy n
 Az Aspose.Cells ingyenes próbaverziót kínál, de a teljes funkcionalitás eléréséhez licencet kell vásárolnia. A részleteket itt találja. [itt](https://purchase.aspose.com/buy).
 ### Hol találok további példákat és támogatást?
 További példákért és támogatásért tekintse meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) és a közösségi fórumuk [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

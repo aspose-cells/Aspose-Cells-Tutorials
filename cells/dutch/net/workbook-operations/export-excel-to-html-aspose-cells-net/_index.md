@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exporteer Excel naar HTML zonder framescripts met Aspose.Cells voor .NET
 
 ## Invoering
@@ -160,12 +153,3 @@ Klaar om het uit te proberen? Implementeer deze stappen in uw project en zie het
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Met deze hulpmiddelen bent u klaar om elke uitdaging aan te gaan en Aspose.Cells voor .NET optimaal te benutten. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

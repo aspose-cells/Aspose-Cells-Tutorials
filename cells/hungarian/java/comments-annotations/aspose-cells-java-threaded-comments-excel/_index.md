@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # A témaként szolgáló megjegyzések hatékony kezelése Excelben az Aspose.Cells Java API segítségével
 
 ## Bevezetés
@@ -165,11 +158,3 @@ A1: Ez egy olyan függvénykönyvtár, amely lehetővé teszi a fejlesztők szá
 A2: Használja a Maven vagy Gradle függőségeket a korábban bemutatott módon, és győződjön meg arról, hogy rendelkezik a megfelelő JDK beállítással.
 **3. kérdés: Hozzáadhatok több szerzőt a megjegyzésekhez?**
 A3: Igen, több szerzőt is hozzáadhat a különböző hozzászólók kezeléséhez az Excel-munkafüzetében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

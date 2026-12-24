@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här skyddar du Excel-kalkylblad med Aspose.Cells för Java: En omfattande guide
 
 ## Introduktion
@@ -198,11 +191,3 @@ I den här handledningen utforskade vi hur Aspose.Cells för Java kan användas 
 ## Resurser
 - **Dokumentation**: [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/)
 - **Ladda ner**Hämta den senaste versionen från [Aspose-utgåvor](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

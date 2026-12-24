@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ملحق الويب إلى المصنف باستخدام Aspose.Cells
 
 ## مقدمة
@@ -98,12 +92,3 @@ Aspose.Cells هي مكتبة قوية لـ .NET تسمح للمطورين بإن
 يمكنك طلب المساعدة من مجتمع Aspose على [منتدى الدعم](https://forum.aspose.com/c/cells/9).
 ### أين يمكنني العثور على مزيد من الوثائق حول Aspose.Cells؟
 يمكنك الوصول إلى الوثائق الكاملة لـ Aspose.Cells [هنا](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

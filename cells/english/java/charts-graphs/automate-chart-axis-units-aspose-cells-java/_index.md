@@ -53,12 +53,6 @@ schemas:
       to define a fixed interval.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Chart to PDF and Automate Axis Units in Java
 
 ## Introduction
@@ -218,9 +212,3 @@ A: Call `chart.getCategoryAxis().setMajorUnit(10.0)` (or `setMinorUnit`) to defi
 - [Export Excel Charts to PDF Using Aspose.Cells for Java: Custom Page Sizes Guide](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
 - [How to Create and Export Charts in Java Using Aspose.Cells: A Complete Guide](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)
 - [Extract Excel Chart Axis Labels Using Aspose.Cells Java: A Comprehensive Guide](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

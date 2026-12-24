@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การคำนวณสูตรในโปรแกรม Excel
 
 ## การแนะนำ
@@ -118,11 +112,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีที่�
 ใช่ Aspose.Cells ช่วยให้คุณโหลดไฟล์ Excel ที่มีอยู่และปรับเปลี่ยนตามต้องการได้
 ### ฉันสามารถหาเอกสารเพิ่มเติมเกี่ยวกับ Aspose.Cells สำหรับ .NET ได้จากที่ใด
 คุณสามารถค้นหาเอกสารประกอบที่ครอบคลุมได้ [ที่นี่](https://reference-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

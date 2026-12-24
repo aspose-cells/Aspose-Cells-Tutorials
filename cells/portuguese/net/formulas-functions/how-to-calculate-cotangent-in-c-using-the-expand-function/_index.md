@@ -65,10 +65,6 @@ title: Como calcular a cotangente em C# usando a função EXPAND
 url: /pt/net/formulas-functions/how-to-calculate-cotangent-in-c-using-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como calcular a cotangente em C# usando a função EXPAND
 
 Se você precisa **calcular a cotangente** em um arquivo .xlsx a partir de C#, este guia oferece uma solução completa e pronta‑para‑executar. Você verá como **adicionar fórmula a uma célula**, aproveitar a função **EXPAND** para gerar arrays dinâmicos e, finalmente, **avaliar todas as fórmulas** para que a pasta de trabalho contenha os resultados calculados.
@@ -234,7 +230,6 @@ Próximos passos que você pode explorar:
 
 Sinta‑se à vontade para experimentar outras funções matemáticas (`SIN`, `COS`, `TAN`, `COT`) e combiná‑las com `EXPAND` para construir calculadoras poderosas dirigidas por planilhas diretamente a partir de C#. Boa programação!
 
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
@@ -242,8 +237,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to Calculate Cotangent in Excel with C# – Step‑by‑Step Guide](/cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
 - [How to Evaluate Formulas in C# – Complete Aspose.Cells Guide](/cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
 - [How to Expand Array in C# with Aspose.Cells – Step‑by‑Step Guide](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

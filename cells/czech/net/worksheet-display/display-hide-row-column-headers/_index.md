@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zobrazení nebo skrytí záhlaví řádků a sloupců v listu
 
 ## Zavedení
@@ -140,11 +134,3 @@ Více podrobností a metod souvisejících s Aspose.Cells si můžete prohlédno
 
 ### Co když narazím na problémy nebo chyby?
 Pokud se při používání Aspose.Cells setkáte s jakýmikoli problémy, můžete požádat o pomoc v jejich specializovaném [Fórum podpory](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

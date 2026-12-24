@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إعدادات الألوان والتخصيص في Excel
 
 ## مقدمة
@@ -28,11 +22,3 @@
 ## إعدادات الألوان والتخصيص في دروس Excel
 ### [حساب اللون الذي تم اختياره بواسطة MS Excel برمجيًا](./compute-color-chosen-by-ms-excel/)
 تعلّم كيفية حساب اللون الذي يختاره MS Excel باستخدام Aspose.Cells لـ .NET. اتبع هذا الدليل خطوة بخطوة للوصول إلى لون التنسيق الشرطي في Excel برمجيًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

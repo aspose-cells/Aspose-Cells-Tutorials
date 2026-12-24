@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إدارة صيغ النطاقات المسماة في الإعدادات المحلية الألمانية باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -163,11 +156,3 @@ wbSource.save("sampleOutputNamedRangeTest.xlsm");
 - **شراء**:فكر في الحصول على ترخيص كامل للاستخدام المكثف في [شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية وترخيص مؤقت**: اختبار الميزات مع [نسخة تجريبية مجانية](https://releases.aspose.com/cells/java/) أو الحصول على [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:انضم إلى المجتمع واحصل على الدعم على [منتدى أسبوزي](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

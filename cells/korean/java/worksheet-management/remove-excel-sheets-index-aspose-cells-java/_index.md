@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 인덱스별로 Excel 시트를 효율적으로 제거하기
 ## 소개
 Excel 통합 문서를 프로그래밍 방식으로 관리하는 것은 어려울 수 있으며, 특히 불필요한 시트를 효율적으로 제거해야 할 때 더욱 그렇습니다. 이 튜토리얼에서는 **자바용 Aspose.Cells** 인덱스를 사용하여 워크시트를 빠르고 효과적으로 제거합니다.
@@ -135,11 +128,3 @@ A: try-catch 블록을 사용하여 예외를 관리하고 스트림이 닫혔�
 - **임시 면허**: [임시 면허증을 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 커뮤니티 지원](https://forum.aspose.com/c/cells/9)
 이 튜토리얼을 통해 Aspose.Cells for Java의 잠재력을 데이터 관리 작업에 최대한 활용할 수 있기를 바랍니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

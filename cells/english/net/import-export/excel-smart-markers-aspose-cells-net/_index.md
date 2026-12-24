@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementing Excel Smart Markers with Aspose.Cells for .NET
 
 Discover how to effortlessly initialize a new Excel workbook and process smart markers using Aspose.Cells for .NET. This tutorial will guide you through setting up, providing data, and saving processed Excel files.
@@ -189,11 +182,3 @@ Ready to automate your Excel tasks? Implement Aspose.Cells in your projects toda
 - [Free Trial Download](https://releases.aspose.com/cells/net/)
 - [Temporary License Information](https://purchase.aspose.com/temporary-license/)
 - [Community Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

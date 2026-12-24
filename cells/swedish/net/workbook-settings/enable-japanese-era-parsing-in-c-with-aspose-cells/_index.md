@@ -31,10 +31,6 @@ title: Aktivera parsning av japansk era i C# med Aspose.Cells
 url: /sv/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktivera japansk era‑parsing i C# med Aspose.Cells
 
 Har du någonsin behövt **enable japanese era parsing** när du genererar Excel‑filer för en japansk kund? Du är inte ensam—många utvecklare stöter på problem när den äldre japanska kalendern (令和, 平成, osv.) dyker upp i data. Den goda nyheten är att Aspose.Cells gör det enkelt att känna igen dessa era‑datum och omvandla dem till vanliga gregorianska värden.
@@ -192,8 +188,3 @@ Redo för nästa utmaning? Prova att kombinera **set workbook culture** med talf
 - [Ladda Excel‑arbetsböcker med kultur‑specifika datum med Aspose.Cells för .NET](/cells/english/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
 - [Hur man ställer in språk i Excel‑filer med Aspose.Cells .NET för flerspråkigt stöd](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [Ladda arbetsbok med kultur‑specifika datum Aspose Cells Net](/cells/chinese/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

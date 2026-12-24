@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية حذف الأعمدة الفارغة في Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -168,12 +161,3 @@ Console.WriteLine("Successfully deleted blank columns.");
 - **النسخة التجريبية المجانية والتراخيص المؤقتة**: [احصل على نسخة تجريبية مجانية أو ترخيص مؤقت](https://releases.aspose.com/cells/net/)
 
 استكشف هذه الموارد لتعميق فهمك لـ Aspose.Cells لـ .NET والاستفادة القصوى من إمكانياتها. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

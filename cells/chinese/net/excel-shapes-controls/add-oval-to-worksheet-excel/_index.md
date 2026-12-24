@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中将椭圆形添加到工作表
 
 ## 介绍
@@ -118,11 +112,3 @@ Aspose.Cells 支持多种格式，例如 XLSX、CSV 和 PDF 等。
 是的，你可以使用 `Line.Color` 财产。
 ### Aspose.Cells 需要许可证吗？
 虽然您可以免费试用 Aspose.Cells，但您需要 [执照](https://purchase.aspose.com/buy) 适合长期使用或访问高级功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

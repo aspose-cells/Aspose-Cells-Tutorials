@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Επισήμανση τεμνόμενων περιοχών στο Excel χρησιμοποιώντας το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -166,11 +159,3 @@ workbook.Save("outputIntersectionOfRanges.xlsx");
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Τώρα, είναι η σειρά σας να εφαρμόσετε αυτήν τη λύση και να βελτιώσετε τη διαχείριση των υπολογιστικών φύλλων του Excel με το Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

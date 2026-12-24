@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # パスワード保護された Excel ワークシートのロックを解除する
 
 ## 導入
@@ -154,11 +148,3 @@ NuGet経由でインストールするか、直接ダウンロードすること
 
 ### Aspose.Cells のサポートはどこで受けられますか?  
 コミュニティ主導のサポートは、 [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

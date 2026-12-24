@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells .NET: Carregar pastas de trabalho sem dados de gráfico
 
 No mundo atual, impulsionado por dados, gerenciar pastas de trabalho do Excel com eficiência é crucial para empresas que buscam otimizar seus fluxos de trabalho de processamento de dados. No entanto, carregar arquivos grandes do Excel pode, às vezes, consumir muitos recursos e ser desnecessário, especialmente quando você não precisa de todos os elementos da pasta de trabalho, como gráficos. Este tutorial o guiará pelo uso do Aspose.Cells para .NET para carregar pastas de trabalho do Excel, excluindo dados de gráficos — um recurso que melhora significativamente o desempenho e a eficiência.
@@ -165,11 +158,3 @@ Pronto para experimentar? Implemente esta solução e veja como ela otimiza seus
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Implemente estas etapas para aprimorar os recursos de manipulação de dados do seu aplicativo usando o Aspose.Cells para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

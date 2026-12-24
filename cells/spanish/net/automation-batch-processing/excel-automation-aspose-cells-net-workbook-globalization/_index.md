@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatización de Excel con Aspose.Cells .NET: Domine las operaciones de libros de trabajo y la globalización
 
 ## Introducción
@@ -186,12 +179,3 @@ Los próximos pasos podrían incluir la integración de estas tareas de automati
 - Apoyo: [Foro de Aspose](https://forum.aspose.com/c/cells/9)
 
 Explora estos recursos y solicita ayuda si la necesitas. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: สร้างตาราง Excel ใน C# – คู่มือแ�
 url: /th/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างตาราง Excel ใน C# – คู่มือทีละขั้นตอน
 
 เคยต้องการ **create Excel table** อย่างโปรแกรมโดยใช้ C# หรือไม่? การสร้างตาราง Excel สามารถทำได้ง่ายเมื่อคุณรู้ขั้นตอนที่ถูกต้อง ในบทแนะนำนี้เราจะเดินผ่านตัวอย่างที่ทำงานได้เต็มรูปแบบซึ่งแสดง **how to add table**, **define table range**, **hide table header**, และแม้กระทั่ง **disable table filter** – ทั้งหมดโดยไม่ต้องออกจาก IDE ของคุณ
@@ -226,8 +222,3 @@ Aspose.Cells จะตรวจจับรูปแบบโดยอัตโ�
 ต่อไปคุณอาจสำรวจ **how to add table** ด้วยข้อมูลไดนามิก, ใช้สไตล์กำหนดเอง, หรือส่งออก workbook เดียวกันเป็น PDF แต่ละหัวข้อสร้างบนพื้นฐานที่คุณเพิ่งเรียนรู้ ดังนั้นอย่ากลัวทดลองและปรับโค้ดให้เข้ากับโปรเจกต์ของคุณ
 
 มีไอเดียหรือวิธีการใหม่ที่อยากแชร์? แสดงความคิดเห็นด้านล่าง แล้วขอให้เขียนโค้ดอย่างสนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

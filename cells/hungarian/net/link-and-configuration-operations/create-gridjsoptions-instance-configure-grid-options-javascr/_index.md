@@ -54,10 +54,6 @@ title: GridJsOptions példány létrehozása – Grid Options JavaScript konfigu
 url: /hu/net/link-and-configuration-operations/create-gridjsoptions-instance-configure-grid-options-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GridJsOptions példány létrehozása – Grid Options JavaScript konfigurálása
 
 Ever wondered how to **create GridJsOptions instance** without hunting through scattered docs? You’re not the only one. When you need a slick, sortable table on a web page, mastering how to configure grid options JavaScript is the first step toward a polished UI.
@@ -308,8 +304,3 @@ Van egy használati eset, amiben bizonytalan vagy? Hagyj egy megjegyzést, és e
 - [Hogyan hozzunk létre és konfiguráljunk Excel munkafüzeteket az Aspose.Cells .NET segítségével: Lépésről‑lépésre útmutató](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Hogyan hozzunk létre és formázzunk Excel táblákat az Aspose.Cells for .NET használatával | Lépésről‑lépésre útmutató](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
 - [Hogyan hozzunk létre és formázzunk Excel cellákat az Aspose.Cells for Java segítségével: Lépésről‑lépésre útmutató](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

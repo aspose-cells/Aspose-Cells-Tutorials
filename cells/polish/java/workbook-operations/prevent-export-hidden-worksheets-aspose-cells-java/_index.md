@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zapobiec eksportowaniu ukrytych arkuszy kalkulacyjnych za pomocą Aspose.Cells Java
 
 W dzisiejszym świecie opartym na danych efektywne zarządzanie plikami Excel programowo jest kluczowe dla firm i deweloperów. Ten samouczek przeprowadzi Cię przez korzystanie z Aspose.Cells dla Java, aby zapobiec eksportowaniu ukrytych arkuszy kalkulacyjnych z pliku Excel, zapewniając czyste wyniki.
@@ -177,11 +170,3 @@ A5: Zdecydowanie. Aspose.Cells sprawnie zarządza i eksportuje arkusze ze skompl
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Dokumentacja Aspose](https://reference.aspose.com/cells/java/).
 - **Pobierać**:Pobierz najnowszą wersję Aspose.Cells z [Wydania](https://releases.aspose.com/cells/java/).
 - **Zakup**:Aby uzyskać pełny dostęp, rozważ zakup licencji za pośrednictwem [Zakup Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

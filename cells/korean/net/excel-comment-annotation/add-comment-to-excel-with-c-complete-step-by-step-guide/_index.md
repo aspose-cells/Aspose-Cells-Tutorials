@@ -61,10 +61,6 @@ title: C#로 Excel에 주석 추가 – 완전 단계별 가이드
 url: /ko/net/excel-comment-annotation/add-comment-to-excel-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 로 Excel에 주석 추가 – 완전 단계별 가이드
 
 Excel 파일을 직접 열지 않고 **C# 애플리케이션에서 Excel에 주석을 추가**하는 방법이 궁금하셨나요? 혼자가 아닙니다. 많은 개발자들이 **셀에 주석을 쓰는** 작업을 프로그램matically 수행해야 합니다—감사 추적, 검토자 메모, 동적 보고서 등 다양한 상황에서 필요합니다. 이번 튜토리얼에서는 Aspose.Cells의 Smart Marker 기능을 활용한 깔끔한 엔드‑투‑엔드 솔루션을 단계별로 살펴보고, 각 단계 뒤에 숨은 “왜”에 대해서도 설명합니다. 이를 통해 여러분의 프로젝트에 맞게 패턴을 자유롭게 적용할 수 있습니다.
@@ -322,14 +318,8 @@ A: 실질적으로 Excel은 최대 32,767자까지 지원합니다. Aspose.Cells
 
 우리는 C#을 사용해 **Excel에 주석을 추가**하는 방법을 살펴보고, Smart Marker를 활용한 **셀에 주석 쓰기** 기술을 시연했습니다. 또한 다중 주석, Unicode 지원, 성능 튜닝 등 다양한 변형도 다루었습니다. 핵심 패턴—플레이스홀더 → 데이터 객체 → 프로세서 → 저장—은 동적 콘텐츠가 필요한 모든 상황에 재사용할 수 있습니다.
 
-
 ## What Should You Learn Next?
 
 - [Add a Comment with Image in Excel](/cells/english/net/excel-comment-annotation/add-comment-with-image-excel/)
 - [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Comment With Image Excel](/cells/german/net/excel-comment-annotation/add-comment-with-image-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

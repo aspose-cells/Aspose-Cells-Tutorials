@@ -36,10 +36,6 @@ title: Java ile Excel'i Görüntü Olarak Dışa Aktarma – Tam Kılavuz
 url: /tr/java/images-shapes/export-excel-as-image-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Excel’i Görüntü Olarak Dışa Aktarma – tam kılavuz
 
 Bir Java uygulamasında **Excel’i görüntü olarak dışa aktarmanız** gerektiğinde, bu öğretici hazır‑çalıştır çözümü gösterir. Çalışma sayfasına resim eklemeyi, dışa aktarma seçeneklerini yapılandırmayı ve sonunda sadece birkaç satır kodla **Excel’i PNG dosyası olarak kaydetmeyi** öğreneceksiniz.
@@ -186,17 +182,10 @@ Bu genişletmeler aynı `ImageOrPrintOptions` desenine dayanır ve kod tabanın�
 
 Java ile **Excel’i görüntü olarak dışa aktarmayı**, **çalışma sayfasına resim eklemeyi** ve **Excel’i PNG dosyası olarak kaydetmeyi** Aspose.Cells kullanarak öğrendiniz. Tam örnek, **çalışma kitabını görüntü olarak kaydetme**, çözünürlük ayarları ve yaygın hatalardan kaçınma konusunda güvenilir bir yol gösterir. Bu deseni rapor otomasyonu, küçük resim üretimi veya herhangi bir Java‑tabanlı iş akışına elektronik tablo görselleri entegrasyonu için uygulayın.
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Export Excel Workbook As Image Using Aspose Cells For Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: Cara Menghitung Kotangen di Excel – Panduan Lengkap
 url: /id/java/formulas-functions/how-to-calculate-cotangent-in-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menghitung Kotangen di Excel – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara menghitung kotangen di Excel** tanpa harus mengeluarkan kalkulator ilmiah? Anda bukan satu-satunya. Baik Anda sedang membangun model keuangan, lembar kerja fisika, atau sekadar suka bermain dengan trigonometri, menguasai fungsi kotangen di Excel dapat menghemat banyak waktu Anda.
@@ -275,8 +271,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [How to Use Excel IF Function](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
 - [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

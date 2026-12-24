@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 掌握 Excel 自動化：管理屬性和儲存文件
 
 ## 介紹
@@ -206,12 +199,3 @@ A5：參觀 [Aspose 的文檔](https://reference.aspose.com/cells/java/) 以獲�
 - **支援論壇**： [加入社區](https://forum.aspose.com/c/cells/9)
 
 踏上 Aspose.Cells for Java 之旅，開啟 Excel 自動化的新可能性！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

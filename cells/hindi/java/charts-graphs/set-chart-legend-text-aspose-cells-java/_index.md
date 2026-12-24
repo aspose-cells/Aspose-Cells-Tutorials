@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java में चार्ट लेजेंड टेक्स्ट कैसे सेट करें
 ## चार्ट और ग्राफ़
 
@@ -150,11 +143,3 @@ public class Feature_SetTextOfChartLegend {
 - **खरीदना**: उत्पादन उपयोग के लिए लाइसेंस खरीदें [Aspose खरीद](https://purchase.aspose.com/buy).
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: निःशुल्क परीक्षण या अस्थायी लाइसेंस के साथ सुविधाओं का मूल्यांकन करें।
 - **सहायता**सहायता के लिए यहां जाएं: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

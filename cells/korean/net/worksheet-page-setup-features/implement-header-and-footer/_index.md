@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트에 머리글과 바닥글 구현
 
 ## 소개
@@ -57,7 +51,6 @@ Workbook excel = new Workbook();
 
 여기서 우리는 다음을 생성했습니다. `Workbook` Excel 파일을 나타내는 객체입니다. `PageSetup` 워크시트에서 머리글과 바닥글 옵션을 수정할 수 있습니다.
 
-
 ## 2단계: 워크시트 및 페이지 설정 속성에 액세스
 
 Aspose.Cells에서는 각 워크시트에 다음이 있습니다. `PageSetup` 헤더와 푸터를 포함한 레이아웃 기능을 제어하는 속성입니다. `PageSetup` 워크시트의 객체입니다.
@@ -69,7 +62,6 @@ PageSetup pageSetup = excel.Worksheets[0].PageSetup;
 
 이것으로, `pageSetup` 이제 헤더와 푸터를 사용자 지정하는 데 필요한 모든 설정이 포함되었습니다.
 
-
 ## 3단계: 헤더의 왼쪽 섹션 설정
 
 Excel의 머리글은 왼쪽, 가운데, 오른쪽의 세 부분으로 나뉩니다. 먼저 왼쪽 부분에 워크시트 이름을 표시하도록 설정해 보겠습니다.
@@ -80,7 +72,6 @@ pageSetup.SetHeader(0, "&A");
 ```
 
 사용 중 `&A` 워크시트 이름을 동적으로 표시할 수 있습니다. 특히 통합 문서에 여러 시트가 있고 각 머리글에 시트 제목이 반영되도록 하려는 경우 유용합니다.
-
 
 ## 4단계: 헤더 중앙에 날짜 및 시간 추가
 
@@ -96,7 +87,6 @@ pageSetup.SetHeader(1, "&\"Times New Roman,Bold\"&D-&T");
 - `&T` 현재 시간을 삽입합니다.
 - `"Times New Roman,Bold"` 이러한 요소에는 Times New Roman을 굵게 적용합니다.
 
-
 ## 5단계: 헤더의 오른쪽 섹션에 파일 이름 표시
 
 헤더를 완성하기 위해 오른쪽에 파일 이름을 표시하고 글꼴도 조정해 보겠습니다.
@@ -109,7 +99,6 @@ pageSetup.SetHeader(2, "&\"Times New Roman,Bold\"&12&F");
 - `&F` 파일 이름을 나타내므로 인쇄된 페이지가 어느 파일에 속하는지 명확하게 알 수 있습니다.
 - `&12` 이 섹션의 글꼴 크기를 12로 변경합니다.
 
-
 ## 6단계: 왼쪽 바닥글 섹션에 사용자 정의 글꼴을 사용하여 텍스트 추가
 
 이제 바닥글로 넘어가 볼까요! 먼저 왼쪽 바닥글 섹션에 사용자 지정 텍스트와 지정된 글꼴 스타일을 설정해 보겠습니다.
@@ -120,7 +109,6 @@ pageSetup.SetFooter(0, "Hello World! &\"Courier New\"&14 123");
 ```
 
 그만큼 `&\"Courier New\"&14` 위 코드의 설정은 지정된 텍스트에 크기 14의 "Courier New" 글꼴을 적용합니다.`123`). 나머지 텍스트는 기본 바닥글 글꼴로 유지됩니다.
-
 
 ## 7단계: 바닥글 중앙에 페이지 번호 삽입
 
@@ -133,7 +121,6 @@ pageSetup.SetFooter(1, "&P");
 
 여기, `&P` 현재 페이지 번호를 바닥글 가운데 섹션에 추가합니다. 사소한 기능이지만 전문적인 문서에 필수적인 요소입니다.
 
-
 ## 8단계: 오른쪽 바닥글 섹션에 총 페이지 수 표시
 
 마지막으로, 오른쪽 섹션에 전체 페이지 수를 표시하여 바닥글을 완성해 보겠습니다.
@@ -145,7 +132,6 @@ pageSetup.SetFooter(2, "&N");
 
 - `&N` 총 페이지 수를 제공하여 독자에게 문서의 길이를 알려줍니다.
 
-
 ## 9단계: 통합 문서 저장
 
 머리글과 바닥글을 설정했으면 이제 통합 문서를 저장할 차례입니다. 이는 머리글과 바닥글을 완벽하게 사용자 지정한 Excel 파일을 생성하는 마지막 단계입니다.
@@ -156,7 +142,6 @@ excel.Save(dataDir + "SetHeadersAndFooters_out.xls");
 ```
 
 이 줄은 사용자 정의 헤더와 푸터가 포함된 파일을 지정된 디렉토리에 저장합니다.
-
 
 ## 결론
 
@@ -178,11 +163,3 @@ Excel 워크시트에 머리글과 바닥글을 추가하는 것은 체계적이
 
 ### 헤더나 푸터 높이를 어떻게 조절할 수 있나요?  
 Aspose.Cells는 다음과 같은 옵션을 제공합니다. `PageSetup` 헤더와 푸터 여백을 조정하는 클래스를 사용하면 간격을 제어할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

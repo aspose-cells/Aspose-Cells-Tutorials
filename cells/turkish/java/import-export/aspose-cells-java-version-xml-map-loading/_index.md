@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'da Ustalaşma: Sürümleri Kontrol Etme ve XML Haritalarını Yükleme
 
 ## giriiş
@@ -215,11 +208,3 @@ A2: Dosya yolunun doğru olduğundan ve XML şemasının beklenen biçime uyduğ
 
 **S3: Üretim ortamlarında lisans olmadan Aspose.Cells'i kullanabilir miyim?**
 C3: Üretim ortamlarında değerlendirme sınırlamalarını kaldırmak için geçici veya satın alınmış bir lisansa ihtiyaç vardır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

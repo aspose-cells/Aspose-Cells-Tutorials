@@ -46,10 +46,6 @@ title: 创建包含日本历日期的 Excel 工作簿 – 完整指南
 url: /zh/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建带有日本历法日期的 Excel 工作簿 – 完整指南
 
 是否曾需要 **create Excel workbook**（创建 Excel 工作簿）以符合日本年号历法？你并不孤单——许多开发者在尝试解析类似 “令和3年5月1日” 的日期并将其塞入电子表格时会卡住。好消息是？只要掌握正确步骤，这非常简单。
@@ -246,8 +242,3 @@ class JapaneseDateExcelDemo
 - [Excel Automation with Aspose.Cells .NET&#58; Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

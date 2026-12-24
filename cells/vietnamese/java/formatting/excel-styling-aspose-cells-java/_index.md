@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ phong cách Excel với Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -216,11 +209,3 @@ A: Aspose cung cấp một giải pháp toàn diện [diễn đàn hỗ trợ](h
 ## Tài nguyên
 
 - **Tài liệu:** Khám phá đầy đủ [Tài liệu Aspose.Cells](https://docs.aspose.com/cells/java/) để có nhiều tính năng nâng cao hơn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: إنشاء مصنف إكسل بايثون – دليل خطوة بخطو�
 url: /ar/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel باستخدام بايثون – دليل Aspose.Cells الكامل
 
 هل تساءلت يومًا كيف يمكنك **create Excel workbook python** كود يبدو طبيعيًا ككتابة سكريبت لملف نصي؟ لست وحدك. سواء كنت بحاجة إلى إنشاء تقارير شهرية، أو إخراج لوحات معلومات تعتمد على البيانات، أو مجرد تجربة صيغ الجداول، فإن إتقان هذه المهمة يوفر لك ساعات من النسخ واللصق اليدوي.
@@ -196,8 +192,3 @@ Aspose.Cells يدعم مكتبة وظائف Excel بالكامل، لذا يمك
 - [إنشاء مصنف Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [كيفية إنشاء ودمج مصنفات Excel باستخدام Aspose.Cells للـ Java | دليل كامل](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
 - [كيفية تحويل أوراق Excel إلى صور باستخدام Aspose.Cells للـ Java (عمليات المصنف)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

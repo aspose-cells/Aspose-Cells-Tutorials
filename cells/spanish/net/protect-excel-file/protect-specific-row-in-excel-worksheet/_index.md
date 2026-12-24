@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteger una fila específica en una hoja de cálculo de Excel
 
 ## Introducción
@@ -158,11 +152,3 @@ No, Aspose.Cells es una biblioteca .NET y puede funcionar sin conexión una vez 
 
 ### ¿Dónde puedo obtener soporte para Aspose.Cells?  
 Para cualquier consulta o soporte, puede visitar el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

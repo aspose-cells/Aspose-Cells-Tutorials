@@ -35,10 +35,6 @@ title: Maak een benoemd bereik en detecteer dubbele naam in Excel
 url: /nl/java/range-management/create-a-named-range-and-detect-duplicate-name-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een named range en detecteer duplicate name in Excel
 
 Als je een **named range** moet **maken** in een Excel-werkmap en naamconflicten wilt vermijden, laat deze gids je precies zien hoe je dat doet met Aspose.Cells for Java. Je leert **add named range**, **create Excel table**, **set table name**, en **detect duplicate name** fouten in één zelf‑bevat voorbeeld.
@@ -220,8 +216,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak stijl named range Excel Aspose Cells Java](/cells/hindi/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Maak stijl named range Excel Aspose Cells Java](/cells/german/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Maak stijl named range Excel Aspose Cells Java](/cells/french/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

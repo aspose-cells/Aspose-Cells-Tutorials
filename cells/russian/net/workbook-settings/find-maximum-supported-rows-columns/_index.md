@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Найдите максимальное количество строк и столбцов, поддерживаемых форматами XLS и XLSX
 
 ## Введение
@@ -86,12 +80,3 @@ Console.WriteLine("FindMaximumRowsAndColumnsSupportedByXLSAndXLSXFormats execute
 Максимальное количество столбцов, поддерживаемых форматом XLSX (Excel 2007 и более поздние версии), составляет 16 384.
 ### Можно ли использовать библиотеку Aspose.Cells for .NET для работы с другими форматами файлов Excel?
 Да, библиотека Aspose.Cells for .NET поддерживает широкий спектр форматов файлов Excel, включая XLS, XLSX, ODS и другие. Вы можете изучить [документация](https://reference.aspose.com/cells/net/) чтобы узнать о доступных функциях и возможностях.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

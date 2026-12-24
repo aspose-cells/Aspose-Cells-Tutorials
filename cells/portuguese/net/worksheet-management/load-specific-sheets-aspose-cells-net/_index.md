@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como carregar planilhas específicas usando Aspose.Cells para .NET
 
 ## Introdução
@@ -175,12 +168,3 @@ Para mais informações e recursos, confira:
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Embarque hoje mesmo em sua jornada para dominar o Aspose.Cells para .NET e libere todo o potencial da manipulação de dados do Excel em seus aplicativos!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

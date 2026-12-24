@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تصميم المصنفات ومعالجة SmartMarker باستخدام Aspose.Cells Java
 
 أهلاً بكم في الدليل الشامل لاستخدام Aspose.Cells في Java لتصميم مصنفات العمل ومعالجة العلامات الذكية بكفاءة! إذا كنت ترغب في تبسيط مهام أتمتة Excel، وخاصةً عند التعامل مع التقارير المستندة إلى البيانات، فسيرشدك هذا البرنامج التعليمي إلى كل ما تحتاجه. بنهاية هذه الرحلة، ستصبح بارعًا في إنشاء تقارير Excel ديناميكية باستخدام تقنية SmartMarker.
@@ -202,11 +195,3 @@ report.process();
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 
 استمتع بقوة Aspose.Cells لـ Java وقم بتحويل مهام معالجة البيانات الخاصة بك بسهولة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

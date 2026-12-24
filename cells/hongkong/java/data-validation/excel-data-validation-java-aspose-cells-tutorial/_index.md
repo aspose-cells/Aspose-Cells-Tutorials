@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握 Java 中的 Excel 資料驗證
 
 ## 介紹
@@ -195,11 +188,3 @@ A5：使用不同的 `Validation` 具有根據特定規則和範圍自訂的自�
 - **支援論壇**： [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 歡迎隨意探索這些資源並立即開始使用 Aspose.Cells for Java！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

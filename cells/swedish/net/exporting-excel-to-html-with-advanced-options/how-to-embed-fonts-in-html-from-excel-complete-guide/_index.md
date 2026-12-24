@@ -25,10 +25,6 @@ title: Hur man bäddar in typsnitt i HTML från Excel – Komplett guide
 url: /sv/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man bäddar in teckensnitt i HTML från Excel – Komplett guide
 
 Har du någonsin undrat **hur man bäddar in teckensnitt** i en HTML‑fil som genereras från en Excel‑arbetsbok? Du är inte ensam. Många utvecklare stöter på ett problem när den exporterade HTML‑filen ser bra ut på deras maskin men förlorar den ursprungliga typografin på en annan enhet. Den goda nyheten? Lösningen är ganska enkel med Aspose.Cells, och du kan ha dina teckensnitt inbäddade direkt i HTML‑utdata.
@@ -196,8 +192,3 @@ I den här guiden gick vi igenom **hur man bäddar in teckensnitt** i HTML när 
 - **Dynamisk HTML‑generering i ASP.NET Core** – strömma HTML direkt till webbläsaren utan att röra filsystemet.
 
 Känn dig fri att experimentera med alternativen, lämna en kommentar om du stöter på problem, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

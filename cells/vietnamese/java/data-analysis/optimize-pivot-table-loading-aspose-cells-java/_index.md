@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tối ưu hóa việc tải bảng Pivot trong Java với Aspose.Cells
 
 ## Giới thiệu
@@ -159,12 +152,3 @@ Hãy khám phá thêm nhiều tính năng khác của Aspose.Cells như thao tá
 - **Diễn đàn hỗ trợ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và nâng cao kỹ năng sử dụng Aspose.Cells cho Java. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

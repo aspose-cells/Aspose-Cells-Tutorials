@@ -32,10 +32,6 @@ title: Crea cartella di lavoro Excel in Java – Guida completa passo passo
 url: /it/java/workbook-operations/create-excel-workbook-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Cartella di Lavoro Excel Java – Guida Completa Passo‑Passo
 
 Ti sei mai chiesto come **create Excel workbook Java** applicazioni senza lottare con flussi di file a basso livello? Non sei solo. Molti sviluppatori si trovano in difficoltà quando devono generare fogli di calcolo al volo, soprattutto quando sono coinvolte formule come `WRAPCOLS`.  
@@ -269,8 +265,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come creare e salvare una cartella di lavoro Excel come SVG usando Aspose.Cells per Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Crea e salva una cartella di lavoro Excel Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Crea e salva una cartella di lavoro Excel Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

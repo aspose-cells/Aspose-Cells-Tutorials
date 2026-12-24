@@ -71,12 +71,6 @@ url: /java/advanced-excel-charts/chart-animation/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Animate Chart in Java
 
 Creating eye‑catching visualisations can turn a static spreadsheet into a compelling story. In this tutorial you’ll learn **how to animate chart** with the Aspose.Cells for Java API, and see exactly how to **add animation Excel chart** elements that bring your data to life. We'll walk through every step, from setting up the project to saving the animated workbook, so you can integrate animated charts into reports, dashboards, or presentations with confidence.
@@ -188,17 +182,8 @@ By following these steps you now know how to **animate chart** and **add animati
 **Tested With:** Aspose.Cells for Java 24.12  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Add Data Labels to Excel Chart with Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Create Dynamic Charts with Smart Markers in Aspose.Cells for Java | Step-by-Step Guide](/cells/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Create Dynamic Excel Charts with Aspose.Cells Java: A Comprehensive Guide for Developers](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

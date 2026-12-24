@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java を使用して Excel から画像を抽出する方法: 開発者ガイド
 
 ## 導入
@@ -165,12 +158,3 @@ Javaのネイティブ画像ライブラリを使用して画像をさらに操�
 - **購入**： [Aspose.Cellsを購入する](https://purchase.aspose.com/buy)
 - **無料トライアルと一時ライセンス**： [ダウンロードとライセンス](https://releases.aspose.com/cells/java/) / [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム**： [Aspose サポートコミュニティ](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

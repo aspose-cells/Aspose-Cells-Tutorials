@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Data Extraction: En omfattande guide med Aspose.Cells för .NET
 
 ## Introduktion
@@ -189,11 +182,3 @@ Se till att cellvärdena är kompatibla med `Double` typkonverteringar och hante
 
 **2. Kan jag exportera icke-numerisk data med hjälp av Aspose.Cells?**
 Ja, använd lämpliga datatyper eller konvertera dem till strängar för kompatibilitet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

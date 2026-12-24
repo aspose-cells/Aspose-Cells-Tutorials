@@ -24,10 +24,6 @@ title: Automatizar a Geração de Faturas – Nomeação Dinâmica de Planilhas 
 url: /pt/net/smart-markers-dynamic-data/automate-invoice-generation-dynamic-worksheet-naming-repeati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatizar a Geração de Faturas – Nomeação Dinâmica de Planilhas & Repetição em C#
 
 Já se perguntou como **automatizar a geração de faturas** sem copiar planilhas manualmente para cada pedido? Você não está sozinho. Muitos desenvolvedores encontram dificuldades quando precisam de uma planilha separada por fatura, mas também desejam que o nome da planilha reflita o número do pedido. Neste tutorial, resolveremos esse problema usando o `SmartMarkerProcessor` do SmartMarker e mostraremos **como nomear planilhas** dinamicamente, além de abordar **como repetir planilhas** para cada registro. Ao final, você terá um exemplo pronto‑para‑executar em C# que produz uma pasta de trabalho onde cada fatura está em sua própria aba, com nome adequado.
@@ -294,8 +290,3 @@ Acabamos de **automatizar a geração de faturas** aproveitando o recurso de rep
 Desde a extração de dados, configuração de um modelo, configuração de `SmartMarkerOptions`, até o tratamento de casos de borda, agora você tem uma solução completa e executável. Em seguida, experimente adicionar tabelas de itens, aplicar formatação condicional ou exportar os mesmos dados para PDF, criando um pipeline de faturamento totalmente automatizado.
 
 Pronto para evoluir? Explore tópicos relacionados como “exportação em massa de Excel com Aspose.Cells”, “conversão de planilhas para PDF” ou “envio de faturas geradas por e‑mail diretamente do C#”. O céu é o limite—bom código!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

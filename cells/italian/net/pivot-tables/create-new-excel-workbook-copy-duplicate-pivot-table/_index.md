@@ -25,10 +25,6 @@ title: Crea nuovo foglio di lavoro Excel – Copia e duplica tabella pivot
 url: /it/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Nuova Cartella di Lavoro Excel – Copia & Duplica Tabella Pivot
 
 Ti è mai capitato di **creare una nuova cartella di lavoro Excel** che riporti una tabella pivot complessa da un file esistente? Non sei l'unico: molti sviluppatori incontrano questo ostacolo quando automatizzano pipeline di reporting. La buona notizia è che, con poche righe di C# e la libreria Aspose.Cells, puoi **come copiare pivot** rapidamente, **duplicare la tabella pivot**, e **salvare la cartella di lavoro come nuova** senza aprire Excel manualmente.
@@ -200,8 +196,3 @@ Prossimi passi, potresti esplorare:
 * Esportare la cartella di lavoro in PDF o CSV per sistemi a valle.
 
 Provalo, modifica l'intervallo e lascia che l'automazione tolga il lavoro pesante dal tuo flusso di reporting. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

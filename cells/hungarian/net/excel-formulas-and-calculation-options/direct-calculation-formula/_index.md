@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Közvetlen számítási képlet Excelben programozottan
 
 ## Bevezetés
@@ -93,11 +87,3 @@ Bár hasznos, nem feltétlenül szükséges. Az Aspose.Cells használata lehető
 Átfogó dokumentációt találhat [itt](https://reference.aspose.com/cells/net/).
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Támogatásért forduljon bizalommal hozzájuk [támogató fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

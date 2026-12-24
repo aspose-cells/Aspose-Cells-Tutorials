@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Định vị lại biểu đồ Excel bằng Aspose.Cells Java
 
 ## Giới thiệu
@@ -174,11 +167,3 @@ Trong hướng dẫn này, chúng tôi đã hướng dẫn cách định vị l�
 - **Tài liệu**: Khám phá hướng dẫn chuyên sâu tại [Tài liệu Aspose](https://reference.aspose.com/cells/java/).
 - **Tải về**: Truy cập các phiên bản mới nhất từ [Aspose phát hành](https://releases.aspose.com/cells/java/).
 - **Mua & Dùng thử miễn phí**: Bắt đầu bằng bản dùng thử hoặc mua hàng thông qua [Trang web của Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

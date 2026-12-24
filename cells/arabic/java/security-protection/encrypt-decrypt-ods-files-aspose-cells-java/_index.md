@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تشفير وفك تشفير ملفات ODS باستخدام Aspose.Cells لـ Java
 
 في عالمنا اليوم الذي تحكمه البيانات، يُعدّ تأمين المعلومات الحساسة أمرًا بالغ الأهمية. سواءً كنت تتعامل مع تقارير مالية أو بيانات شخصية، فإن ضمان حماية ملفاتك أمرٌ بالغ الأهمية. سيرشدك هذا الدليل الشامل خلال عملية تشفير وفك تشفير ملفات ODS باستخدام Aspose.Cells for Java، وهي مكتبة قوية تُبسّط هذه المهام.
@@ -172,11 +165,3 @@ encrypted.save(outDir + "/outputDecryptedODSFile.ods");
 - **منتدى الدعم**: [دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل، ستكون جاهزًا تمامًا لتطبيق تشفير وفك تشفير الملفات في تطبيقات جافا باستخدام Aspose.Cells. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

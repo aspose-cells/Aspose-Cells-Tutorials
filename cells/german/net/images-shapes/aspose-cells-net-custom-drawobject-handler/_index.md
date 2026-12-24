@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen des benutzerdefinierten DrawObject-Ereignishandlers in Aspose.Cells .NET
 
 Verbessern Sie die Darstellung Ihrer Excel-Dokumente durch die Implementierung eines benutzerdefinierten DrawObject-Ereignishandlers in Aspose.Cells für .NET. Dieses Tutorial führt Sie durch die Erstellung eines benutzerdefinierten Handlers zur Verarbeitung und Anpassung von Zeichenvorgängen mit Schwerpunkt auf Zellen und Bildern.
@@ -170,11 +163,3 @@ A: Ändern Sie die `Draw` Methode zum Schreiben von Informationen in eine Datei 
 - [Kostenlose Testversion](https://releases.aspose.com/cells/net/)
 - [Antrag auf eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

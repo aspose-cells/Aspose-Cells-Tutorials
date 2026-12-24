@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 刷新資料透視表數據
-
 
 資料透視表是資料分析中強大的工具，可讓您彙總和視覺化複雜的資料集。然而，為了最大限度地利用它們，保持數據最新至關重要。在本逐步指南中，我們將向您展示如何使用 Aspose.Cells for Java 刷新資料透視表資料。
 
@@ -92,11 +85,3 @@ workbook.save(outputFilePath);
    - 是的，您可以使用 Aspose.Cells 和 Java 調度庫來安排自動資料刷新。這使得您無需手動幹預即可保持資料透視表處於最新狀態。
 
 現在您已經掌握了在 Aspose.Cells for Java 中刷新資料透視表資料的知識。保持分析的準確性並在數據驅動的決策中保持領先。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

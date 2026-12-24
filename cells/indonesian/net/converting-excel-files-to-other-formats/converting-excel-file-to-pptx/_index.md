@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi File Excel ke PPTX Secara Terprogram di .NET
 
 ## Bevezetés
@@ -107,11 +101,3 @@ Anda dapat menjalankan kode ini tanpa lisensi, tetapi output akan menyertakan ta
 
 ### Apakah mungkin untuk mengotomatiskan konversi untuk beberapa file?
 Ya, Anda dapat mengotomatiskan proses ini dengan mengulang daftar file Excel dan mengonversinya ke PPTX menggunakan langkah yang sama.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

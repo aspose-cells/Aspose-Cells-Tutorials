@@ -54,10 +54,6 @@ title: تضمين الخطوط في HTML – دليل كامل لمطوري .NET
 url: /ar/net/conversion-and-rendering/embed-fonts-in-html-complete-guide-for-net-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تضمين الخطوط في HTML – دليل كامل لمطوري .NET
 
 هل تساءلت يومًا كيف **تضمّن الخطوط في HTML** بحيث تبدو صفحات الويب الخاصة بك مطابقة تمامًا لمستند Word الأصلي؟ لست وحدك. عندما تحتاج إلى **تحويل docx إلى html** لبوابة عملاء أو منصة تعلم إلكتروني، تكون الخطوط المفقودة هي القاتل الصامت لدقة التصميم.  
@@ -237,8 +233,3 @@ foreach (var docPath in docs)
 - [Efficiently Convert Excel to HTML Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
 - [Convert Excel to HTML with Enhanced Presentation Using Aspose.Cells in .NET](/cells/english/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
 - [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: Hogyan jelenítsük meg a Gridjs‑t – Lépésről‑lépésre útmutat
 url: /hu/python/import-and-export/how-to-render-gridjs-step-by-step-guide-for-dynamic-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rendereljük a Gridjs‑t – Lépés‑ről‑lépésre útmutató dinamikus táblázatokhoz
 
 Gondolkodtál már azon, **hogyan rendereljük a Gridjs‑t** egy egyszerű HTML oldalon anélkül, hogy nehézkes keretrendszert húznánk be? Nem vagy egyedül. Sok fejlesztőnek szüksége van egy könnyű, rendezhető táblázatra, amely adatokat kap egy JSON fájlból, és a Gridjs ezt gyerekjátékká teszi. Ebben a tutorialban végigvezetünk minden soron, amelyre szükséged van, a Gridjs könyvtár CDN‑ről való betöltésétől a konfigurációs JSON lazán történő lekéréséig, egészen a render metódus meghívásáig.
@@ -302,8 +298,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Render Excel Sheets as Images Using Aspose.Cells .NET for Seamless Data Visualization](/cells/english/net/import-export/render-excel-sheets-images-aspose-cells-dotnet/)
 - [How to Render Excel Sheets as Images Using Aspose.Cells for Java (Workbook Operations)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καθορισμός συγγραφέα κατά την εγγραφή - Προστασία βιβλίου εργασίας Excel
 
 ## Εισαγωγή
@@ -119,11 +113,3 @@ wb.Save(outputDir + "outputSpecifyAuthorWhileWriteProtectingWorkbook.xlsx");
 
 ### Τι πρέπει να κάνω εάν χρειαστώ υποστήριξη;  
 Για ερωτήσεις και αντιμετώπιση προβλημάτων, η κοινότητα Aspose είναι πολύ χρήσιμη. Μπορείτε να επισκεφθείτε την [φόρουμ υποστήριξης](https://forum.aspose.com/c/cells/9) για βοήθεια.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

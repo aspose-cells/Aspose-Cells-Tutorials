@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells を使って Java でカスタム パーサーを使用して CSV ファイルを読み込む方法
 
 ## 導入
@@ -242,12 +235,3 @@ Aspose.Cells の機能をさらに詳しく調べるには、データ操作、�
 
 5. **問題が発生した場合、どこでサポートを受けられますか?**
    - 訪問 [Asposeフォーラム](https://forum.aspose.com/) コミュニティの専門家からのサポートを受けることができます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

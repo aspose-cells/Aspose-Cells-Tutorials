@@ -49,10 +49,6 @@ title: XLSX opslaan als PDF in C# – Volledige gids met PDF/A‑1b
 url: /nl/net/conversion-to-pdf/save-xlsx-as-pdf-in-c-complete-guide-with-pdf-a-1b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSX opslaan als PDF in C# – Complete gids met PDF/A‑1b
 
 Heb je ooit **XLSX opslaan als PDF** moeten doen maar wist je niet welke API je moest kiezen? Je bent niet de enige. Of je nu een rapportage‑engine bouwt of een exportfunctie voor een SaaS‑app, het vermogen om **Excel naar PDF** betrouwbaar te **converteren** is een onmisbare vaardigheid voor elke C#‑ontwikkelaar.
@@ -244,8 +240,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak en sla Excel-werkmap op als PDF in ASP.NET met Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Maak Excel-werkmap opslaan als PDF Aspnet Aspose Cells](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Maak Excel-werkmap opslaan als PDF Aspnet Aspose Cells](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Görüntü Dönüştürme Çalışma Sayfası
 
 ## giriiş
@@ -114,11 +108,3 @@ Aspose.Cells, JPEG, PNG, BMP ve GIF dahil olmak üzere çeşitli resim formatlar
 Aspose.Cells için destek forumuna erişebilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells için geçici lisansı nasıl alabilirim?
 Geçici lisans, işyerini ziyaret ederek alınabilir. [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

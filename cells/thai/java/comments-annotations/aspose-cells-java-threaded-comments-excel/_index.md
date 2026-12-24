@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การจัดการความคิดเห็นแบบเธรดอย่างมีประสิทธิภาพใน Excel ด้วย Aspose.Cells Java API
 
 ## การแนะนำ
@@ -165,11 +158,3 @@ A1: เป็นไลบรารีที่ช่วยให้นักพ�
 A2: ใช้การอ้างอิง Maven หรือ Gradle ตามที่แสดงก่อนหน้านี้ และตรวจสอบให้แน่ใจว่าคุณมีการตั้งค่า JDK ที่เหมาะสม
 **คำถามที่ 3: ฉันสามารถเพิ่มผู้เขียนหลายคนสำหรับความคิดเห็นได้หรือไม่**
 A3: ใช่ คุณสามารถเพิ่มผู้เขียนหลายคนเพื่อจัดการผู้แสดงความเห็นหลายคนในเวิร์กบุ๊ก Excel ของคุณได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET에 열 삽입
 
 ## 소개
@@ -99,11 +93,3 @@ Aspose.Cells for .NET을 사용하여 Excel 워크시트에 새 열을 삽입했
 오른쪽 열의 데이터는 한 열만큼 이동하며, 기존 데이터는 모두 보존됩니다.
 ### Aspose.Cells는 .NET Core와 호환됩니까?  
 네, Aspose.Cells는 .NET Core를 지원하므로 다양한 .NET 애플리케이션에 다양하게 활용할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

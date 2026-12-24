@@ -20,10 +20,6 @@ title: 创建主数据对象 – 生成明细表的分步指南
 url: /zh/net/smart-markers-dynamic-data/create-master-data-object-step-by-step-guide-to-generate-det/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建主数据对象 – 完整教程
 
 是否曾经需要为 Excel 工作表 **创建主数据对象**，但不确定如何将其关联到 SmartMarker 明细表？你并不孤单。在许多报表场景中，主对象驱动动态的明细表，而正确的连接方式往往像在没有参考图的拼图。  
@@ -207,8 +203,3 @@ SmartMarker 能够高效流式处理数据，但如果超过数十万行，可�
 - 使用 `workbook.SaveAsPdf(...)` 将生成的工作簿导出为 PDF
 
 尽情实验、敢于出错，然后再把它们组合起来。这是掌握工作表自动化的最快途径。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

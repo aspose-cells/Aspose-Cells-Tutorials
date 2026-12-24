@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение создания и стилизации рабочих книг с помощью Aspose.Cells .NET
 
 ## Введение
@@ -234,11 +227,3 @@ Aspose.Cells для .NET предлагает множество вариант�
 - **Скачать**: Доступ к последней версии с [Релизы Aspose](https://releases.aspose.com/cells/net/).
 - **Лицензии на покупку и пробный период**: Изучите варианты покупки и пробные лицензии на [Покупка Aspose](https://purchase.aspose.com/buy) и [Временная лицензия](https://purchase.aspose.com/temporary-license/) страниц.
 - **Форум поддержки**: Присоединяйтесь к обсуждениям или задавайте вопросы в [Сообщество поддержки Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

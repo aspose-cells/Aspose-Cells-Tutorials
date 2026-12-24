@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างรายการวัตถุใน Excel โดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -140,11 +134,3 @@ Aspose.Cells เป็น API อันทรงพลังสำหรับ�
 
 ### ฉันสามารถหาเอกสารเพิ่มเติมได้ที่ไหน  
 สำหรับข้อมูลเพิ่มเติมและเอกสารประกอบอย่างละเอียด โปรดไปที่เว็บไซต์ [ที่นี่](https://reference-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

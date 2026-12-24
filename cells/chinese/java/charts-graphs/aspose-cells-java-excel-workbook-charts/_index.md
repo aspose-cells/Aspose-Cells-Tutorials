@@ -13,12 +13,6 @@ url: /zh/java/charts-graphs/aspose-cells-java-excel-workbook-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 自动化 Java：使用 Aspose 创建工作簿和图表
 
 ## 介绍
@@ -232,11 +226,3 @@ A: 支持——您可以在 XLSM 工作簿中创建或保留 VBA 宏。
 **Last Updated:** 2026-04-11  
 **Tested With:** Aspose.Cells 25.3 (Java)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: Crea cartella di lavoro Excel – Guida passo passo per aggiungere tabell
 url: /it/net/excel-advanced-named-ranges/create-excel-workbook-step-by-step-guide-to-adding-tables-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Cartella di Lavoro Excel – Guida Completa C# a Tabelle e Nominazione
 
 Ti è mai capitato di **create excel workbook** programmaticamente e di chiederti perché il nome della tua tabella collida improvvisamente con un intervallo denominato? Non sei solo. In molti progetti di automazione, nel momento in cui provi a dare alla tabella un identificatore amichevole, Excel genera un *named range error* che blocca l'intero processo.
@@ -190,8 +186,3 @@ Sentiti libero di sperimentare—cambia l'intervallo, aggiungi più tabelle o gi
 ---
 
 *Buona programmazione, e che le tue cartelle di lavoro non entrino mai più in conflitto!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

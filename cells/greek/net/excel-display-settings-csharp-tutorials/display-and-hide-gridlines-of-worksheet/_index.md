@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εμφάνιση και απόκρυψη γραμμών πλέγματος του φύλλου εργασίας
 
 ## Εισαγωγή
@@ -142,11 +136,3 @@ fstream.Close();
 
 ### Ποιες μορφές αρχείων υποστηρίζει το Aspose.Cells;  
 Το Aspose.Cells υποστηρίζει ένα ευρύ φάσμα μορφών, συμπεριλαμβανομένων `.xls`, `.xlsx`, `.csv`, `.pdf`, και άλλα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

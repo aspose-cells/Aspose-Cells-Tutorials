@@ -52,10 +52,6 @@ title: Cách lưu Excel thành TXT bằng Aspose.Cells trong C#
 url: /vi/net/converting-excel-files-to-other-formats/how-to-save-excel-as-txt-using-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu Excel dưới dạng TXT bằng Aspose.Cells trong C#
 
 Nếu bạn cần **lưu Excel dưới dạng TXT** nhanh chóng, hướng dẫn này sẽ trình bày quy trình đầy đủ trong chưa đầy năm phút. Bạn sẽ thấy cách xuất Excel sang TXT, ghi giá trị vào ô, và đặt số chữ số có ý nghĩa để tệp văn bản chứa chính xác dữ liệu bạn mong muốn.
@@ -219,8 +215,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Lưu Excel dưới dạng Văn bản – Hướng dẫn C# đầy đủ để xuất Excel sang TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
 - [Tạo Workbook mới và xuất Excel sang TXT với độ chính xác](/cells/english/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/)
 - [Tạo workbook mới – Xuất Excel sang TXT với Độ chính xác đầy đủ](/cells/english/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

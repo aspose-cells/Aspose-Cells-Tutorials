@@ -51,12 +51,6 @@ url: /hu/java/advanced-excel-charts/interactive-dashboards/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre interaktív Excel irányítópultot gombbal
 
 A gyors tempójú, adat‑vezérelt döntéshozatali világban **interaktív Excel irányítópult létrehozása** lehetővé teszi, hogy egy statikus munkalapot önkiszolgáló jelentési központtá alakíts. Gomb hozzáadásával a munkalaphoz a végfelhasználóknak egy ismerős kattintás‑indítású vezérlőt biztosít, amely azonnal frissíti a diagramokat vagy egyedi Java logikát futtat – mindezt Excel elhagyása nélkül. Ez a lépésről‑lépésre útmutató megmutatja, hogyan állítsunk be egy üres munkafüzetet, importáljunk adatokat, építsünk oszlopdiagramot, csatoljunk egy diagram‑frissítő gombot, és végül exportáljuk az irányítópultot PDF‑be az Aspose.Cells for Java használatával.
@@ -207,10 +201,3 @@ Most már megtanulta, hogyan **adjunk gombot az Excelhez**, építsen dinamikus 
 - [Excel munkafüzet létrehozása gombbal az Aspose.Cells for Java&#58; átfogó útmutató](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Interaktív diagramok létrehozása Excelben jelölőnégyzetekkel az Aspose.Cells for Java](/cells/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/)
 - [Dinamikus Excel diagramok létrehozása az Aspose.Cells Java&#58; átfogó útmutató fejlesztőknek](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

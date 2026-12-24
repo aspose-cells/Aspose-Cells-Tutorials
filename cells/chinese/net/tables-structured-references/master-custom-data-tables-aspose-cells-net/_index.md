@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 掌握 Excel 中的自定义数据表：综合指南
 
 在当今数据驱动的世界中，高效地管理和呈现应用程序中的表格数据至关重要。无论您是开发商业智能工具还是构建财务模型的开发人员，掌握如何以编程方式操作 Excel 文件都能显著提高生产力。本教程将指导您使用 Aspose.Cells for .NET 实现自定义数据表，使您能够将此功能无缝集成到您的项目中。
@@ -229,12 +222,3 @@ Aspose.Cells 中的自定义数据表可用于各种实际应用：
 如需进一步探索和支持：
 
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

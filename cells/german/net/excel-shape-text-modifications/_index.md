@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Form- und Textänderungen
 
 ## Einführung
@@ -72,11 +66,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells für .NET die Schriftgröße von Textfeld
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET auf nicht-primitive Formen in Excel zugreifen. Entdecken Sie Schritt-für-Schritt-Methoden in diesem umfassenden Handbuch.
 ### [OLE-Objekt in Excel aktualisieren](./refresh-ole-object-excel/)
 Erfahren Sie anhand einer Schritt-für-Schritt-Anleitung, wie Sie OLE-Objekte in Excel mit Aspose.Cells für .NET aktualisieren und so Ihre Excel-Automatisierungskenntnisse nahtlos verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

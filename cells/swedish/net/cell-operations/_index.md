@@ -5,13 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Celloperationer med Aspose.Cells för .NET
 
 ## Introduktion
@@ -53,11 +46,3 @@ Den här samlingen handledningar täcker allt från grundläggande cellåtkomst 
 ### [Läsa och skriva Excel C# – Komplett guide för att läsa och skriva Excel-celler](./read-write-excel-c-complete-guide-to-reading-and-writing-exc/)
 ### [Hur du skriver datum i Excel i C# – Komplett programmeringsguide](./how-to-write-date-excel-in-c-complete-programming-guide/)
 Lär dig hur du skriver datumvärden till Excel-filer med Aspose.Cells för .NET i C# med steg-för-steg‑exempel och bästa praxis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스프레드시트에서 글꼴 작업
 
 ## 소개
@@ -40,11 +34,3 @@ Aspose.Cells for .NET을 사용하여 PDF 저장 옵션에 대한 기본 글꼴�
 Aspose.Cells for .NET을 사용하여 통합 문서 렌더링에 사용자 지정 글꼴을 지정하는 방법을 알아보세요. 완벽한 PDF 출력을 위한 단계별 가이드입니다.
 ### [그리드에서 텍스트 상자 글꼴 변경 – 완전 단계별 가이드](./change-textbox-font-in-a-grid-complete-step-by-step-guide/)
 Aspose.Cells for .NET을 사용하여 그리드 내 텍스트 상자의 글꼴을 변경하는 방법을 단계별로 안내합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

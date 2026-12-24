@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo vệ tập tin Excel
 
 ## Giới thiệu
@@ -45,8 +39,6 @@ Một trong những cách tốt nhất để hiểu bất kỳ công nghệ nào
 
 Tóm lại, thế giới Aspose.Cells cho .NET rất phong phú và đa dạng, tràn ngập các khả năng để nâng cao các tác vụ liên quan đến Excel của bạn. Với các hướng dẫn toàn diện của chúng tôi, bạn sẽ tìm thấy mọi thứ bạn cần để nâng cao kỹ năng, tự động hóa các quy trình và đảm bảo an ninh dữ liệu. Vậy, bạn còn chờ gì nữa? Hãy khám phá các tài nguyên của chúng tôi, khám phá từng hướng dẫn và chuyển đổi cách bạn làm việc với Excel ngay hôm nay! Nếu tò mò, đừng quên [đọc thêm](./protect-excel-worksheet/) về các chức năng cụ thể để nâng cao hơn nữa kiến thức của bạn.
 
-
-
 ## Hướng dẫn 
 | Tiêu đề | Mô tả |
 | --- | --- |
@@ -59,11 +51,3 @@ Tóm lại, thế giới Aspose.Cells cho .NET rất phong phú và đa dạng, 
 | [Bảo vệ các ô cụ thể trong bảng tính Excel](./protect-specific-cells-in-a-excel-worksheet/) | Tìm hiểu cách bảo vệ các ô cụ thể trong bảng tính Excel bằng Aspose.Cells cho .NET với hướng dẫn từng bước này. |  
 | [Bảo vệ cột cụ thể trong bảng tính Excel](./protect-specific-column-in-excel-worksheet/) | Tìm hiểu cách bảo vệ các cột cụ thể trong Excel bằng Aspose.Cells cho .NET một cách hiệu quả, đảm bảo dữ liệu của bạn luôn an toàn và không thể thay đổi. |  
 | [Bảo vệ hàng cụ thể trong bảng tính Excel](./protect-specific-row-in-excel-worksheet/) | Tìm hiểu cách bảo vệ các hàng cụ thể trong bảng tính Excel bằng Aspose.Cells cho .NET. Hướng dẫn từng bước dành riêng cho nhà phát triển. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

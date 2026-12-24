@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して時刻データの検証を実装する方法
 
 ## 導入
@@ -181,11 +174,3 @@ A5: もちろんです。各ワークシートの `Validations` 必要に応じ�
 - **サポート**： [コミュニティフォーラム](https://forum.aspose.com/c/cells/9)
 
 この包括的なガイドでは、Aspose.Cells for .NET を使用して Excel で時間データの検証を実装するための知識とツールを習得できます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esportazione delle proprietà della cartella di lavoro e del foglio di lavoro del documento in HTML
 
 ## Introduzione
@@ -144,11 +138,3 @@ Aspose.Cells supporta vari formati, tra cui PDF, CSV, XML e altri.
 
 ### È disponibile una versione di prova?  
 Sì, puoi ottenere una versione di prova gratuita di Aspose.Cells da [sito web](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

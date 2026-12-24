@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo & Định dạng Phạm vi được Đặt tên trong Excel Sử dụng Aspose.Cells cho Java: Hướng dẫn Đầy đủ
 
 ## Giới thiệu
@@ -192,11 +185,3 @@ A5: Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và cân nh
 - **Diễn đàn hỗ trợ và cộng đồng:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách tận dụng Aspose.Cells for Java, bạn có thể nâng cao các tác vụ tự động hóa Excel của mình lên một tầm cao mới về hiệu quả và sự rõ ràng. Chúc bạn viết code vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

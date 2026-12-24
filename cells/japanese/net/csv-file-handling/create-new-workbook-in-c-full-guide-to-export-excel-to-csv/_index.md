@@ -28,10 +28,6 @@ title: C#で新しいワークブックを作成 – ExcelをCSVにエクスポ�
 url: /ja/net/csv-file-handling/create-new-workbook-in-c-full-guide-to-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で新しいワークブックを作成 – Excel を CSV にエクスポートする完全ガイド
 
 C# で **create new workbook** が必要だったけど、セルに小さな数値を入れてクリーンな CSV としてエクスポートする方法が分からなかったことはありませんか？ あなたは一人ではありません—Excel の自動化とデータ交換フォーマットを初めて扱う多くの開発者が同じ壁にぶつかります。
@@ -186,8 +182,3 @@ class Program
 - [Aspose.Cells .NET を使用したチャート付き Excel ワークブックの作成 | ステップバイステップガイド](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Aspose.Cells for .NET を使用して Excel ワークブックを ODS として作成・保存する方法](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Excel ワークブックの作成と保存（Aspose Cells .NET）](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

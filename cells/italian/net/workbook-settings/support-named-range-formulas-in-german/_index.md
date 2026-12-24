@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supporto per le formule di intervallo denominato nelle impostazioni locali tedesche
 
 ## Introduzione
@@ -81,11 +75,3 @@ Sì, Aspose.Cells per .NET fornisce metodi per convertire le formule tra diverse
 Sì, Aspose.Cells per .NET è una potente libreria che consente di creare, leggere e modificare file Excel a livello di codice. È possibile eseguire un'ampia gamma di operazioni, come la creazione di fogli di lavoro, la formattazione di celle e l'applicazione di formule e funzioni.
 ### Dove posso trovare ulteriori risorse e supporto per Aspose.Cells per .NET?
 Puoi trovare la documentazione per Aspose.Cells per .NET su [Sito web della documentazione di Aspose](https://reference.aspose.com/cells/net/)Inoltre, è possibile scaricare l'ultima versione della libreria da [Pagina di download di Aspose.Cells per .NET](https://releases.aspose.com/cells/net/)Se hai bisogno di ulteriore assistenza o hai domande, puoi contattare il team di supporto di Aspose tramite [Forum di Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

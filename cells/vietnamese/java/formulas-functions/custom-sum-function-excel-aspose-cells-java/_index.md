@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hàm SUM tùy chỉnh trong Excel sử dụng Aspose.Cells Java: Nâng cao tính toán của bạn
 
 ## Giới thiệu
@@ -139,11 +132,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách mở rộng c
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu thử nghiệm Aspose.Cells for Java ngay hôm nay và khám phá tiềm năng mới trong các tác vụ xử lý dữ liệu của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

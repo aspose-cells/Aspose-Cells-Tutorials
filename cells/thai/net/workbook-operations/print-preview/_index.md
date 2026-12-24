@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # พิมพ์ตัวอย่างสมุดงานโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -93,11 +87,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังส�
 ไม่ Aspose.Cells ทำงานอย่างอิสระและไม่จำเป็นต้องใช้ Excel
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Cells ได้ที่ไหน
 การสนับสนุนมีให้บริการบน [ฟอรั่ม](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

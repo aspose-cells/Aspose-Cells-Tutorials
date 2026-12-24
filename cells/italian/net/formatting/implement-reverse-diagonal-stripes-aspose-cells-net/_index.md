@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come applicare strisce diagonali inverse in Excel utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -164,11 +157,3 @@ Seguendo questa guida, hai imparato come sfruttare Aspose.Cells per applicare st
 - **Prova gratuita**: [Ottieni una versione di prova gratuita](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea**: [Richiedi licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: Unisciti al [Forum di Aspose](https://forum.aspose.com/c/cells/9) per assistenza e discussioni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

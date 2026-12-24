@@ -26,10 +26,6 @@ title: Nummeropmaak toepassen in Excel – Stapsgewijze gids voor het opmaken va
 url: /nl/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # getalnotatie toepassen excel – Hoe Excel‑kolommen opmaken in C#
 
 Heb je je ooit afgevraagd hoe je **apply number format excel** kunt **toepassen** terwijl je al door een `DataTable` loopt? Je bent niet de enige. De meeste ontwikkelaars lopen tegen een muur aan wanneer ze een blauwe‑lettertype‑koptekst *en* een valuta‑opgemaakte kolom in dezelfde importoperatie nodig hebben. Het goede nieuws? Met een paar regels C# en de juiste style‑objecten kun je dit doen zonder de sheet na‑te bewerken.
@@ -272,8 +268,3 @@ Voel je vrij om het patroon uit te breiden: voeg conditionele styling toe, merge
 - Probeer **set column number format** voor datums, percentages, of aangepaste wetenschappelijke notatie.
 
 Heb je een eigen twist geprobeerd? Deel het in de reacties—laten we de
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

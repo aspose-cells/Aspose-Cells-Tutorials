@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment copier les paramètres de mise en page d'une feuille de calcul source vers une feuille de calcul de destination à l'aide d'Aspose.Cells .NET
 
 ## Introduction
@@ -201,12 +194,3 @@ Nous vous encourageons à essayer d'implémenter cette solution dans vos propres
 - **Acheter une licence :** [Acheter maintenant](https://purchase.aspose.com/buy)
 - **Essai gratuit :** [Commencer](https://releases.aspose.com/cells/net/)
 - **Licence temporaire :** [Postulez ici](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

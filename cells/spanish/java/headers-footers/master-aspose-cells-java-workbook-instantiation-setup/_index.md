@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominio de Aspose.Cells en Java: Creación de instancias y configuración de libros de Excel para la configuración de página
 
 ## Introducción
@@ -203,11 +196,3 @@ Para mejorar aún más sus habilidades, considere explorar características adic
 - **Descargar:** Obtenga la última versión de [Página de descarga de Aspose](https://releases.aspose.com/cells/java/).
 - **Compra:** Adquirir licencias directamente a través de [Portal de compras de Aspose](https://purchase.aspose.com/buy).
 - **Prueba gratuita:** Pruebe nuestras funciones con una prueba gratuita.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

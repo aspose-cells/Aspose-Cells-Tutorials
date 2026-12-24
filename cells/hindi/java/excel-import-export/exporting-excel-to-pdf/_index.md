@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल को पीडीएफ में निर्यात करना
-
 
 इस विस्तृत गाइड में, हम आपको Aspose.Cells for Java लाइब्रेरी का उपयोग करके Excel फ़ाइल को PDF दस्तावेज़ में निर्यात करने की प्रक्रिया से परिचित कराएँगे। यह लाइब्रेरी जावा डेवलपर्स को प्रोग्रामेटिक रूप से Excel फ़ाइलों के साथ काम करने में सक्षम बनाती है और PDF सहित विभिन्न फ़ाइल स्वरूपों के लिए मज़बूत समर्थन प्रदान करती है। इन विस्तृत चरणों का पालन करके, आपको Excel फ़ाइलों को PDF प्रारूप में सहजता से परिवर्तित करने के तरीके की गहरी समझ प्राप्त होगी।
 
@@ -108,11 +101,3 @@ workbook.save(pdfFilePath, SaveFormat.PDF);
 प्रश्न 5: मैं Aspose.Cells के लिए अधिक दस्तावेज़ और उदाहरण कहां पा सकता हूं?
 
 Aspose.Cells API दस्तावेज़न का अन्वेषण करें [https://reference.aspose.com/cells/java/](https://reference.aspose.com/cells/java/) आपके ज्ञान को और अधिक विस्तारित करने के लिए व्यापक दस्तावेज़ीकरण और उदाहरणों का खजाना।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

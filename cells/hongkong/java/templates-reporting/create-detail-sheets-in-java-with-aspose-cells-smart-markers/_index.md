@@ -58,10 +58,6 @@ title: 在 Java 中使用 Aspose.Cells 智慧標記建立詳細工作表
 url: /zh-hant/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 智能標記在 Java 中建立明細工作表
 
 如果您需要在 Java 應用程式中 **建立明細工作表**，本教學將示範如何使用 Aspose.Cells 智能標記來完成。您將看到一個完整、可執行的範例，能 **java create worksheets**、從欄位 **sheet name from field** 取得工作表名稱，並在幾行程式碼內 **process data source**。
@@ -251,7 +247,6 @@ public class DuplicateDetailSheets {
             "A
 ```
 
-
 ## 接下來您應該學習什麼？
 
 以下教學涵蓋與本指南緊密相關的主題，能在此基礎上進一步擴展。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在自己的專案中探索替代實作方式。
@@ -259,8 +254,3 @@ public class DuplicateDetailSheets {
 - [使用 Aspose.Cells for Java 的智能標記建立動態圖表 | 步驟指南](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [建立與存取 Excel 工作表、使用 Aspose.Cells for Java 新增 PDF 書籤](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 建立與合併 Excel 活頁簿 | 完整指南](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

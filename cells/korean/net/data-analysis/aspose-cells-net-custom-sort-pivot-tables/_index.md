@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용한 피벗 테이블의 사용자 지정 정렬
 
 ## 소개
@@ -165,11 +158,3 @@ Aspose.Cells에 대한 자세한 정보와 설명서는 다음과 같습니다.
 - **임시 면허**: 평가를 위해 전체 기능을 잠금 해제하기 위한 임시 라이센스를 얻으십시오. [Aspose 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Cells .NET을 살펴보고 오늘부터 Excel 데이터 조작 기술을 혁신해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

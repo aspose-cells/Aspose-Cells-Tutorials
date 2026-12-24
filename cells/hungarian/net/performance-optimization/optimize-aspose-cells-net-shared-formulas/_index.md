@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel műveletek optimalizálása .NET-ben az Aspose.Cells segítségével: Megosztott képletek elsajátítása
 
 ## Bevezetés
@@ -169,12 +162,3 @@ Az Aspose.Cells for .NET megosztott képleteinek elsajátításával hatékony a
 - Támogatási fórum: [Aspose közösségi támogatás](https://forum.aspose.com/c/cells/9)
 
 Kezdd el alkalmazni ezeket a technikákat a következő projektedben, hogy lásd, hogyan javíthatja az Aspose.Cells az adatfeldolgozási képességeidet!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

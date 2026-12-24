@@ -58,10 +58,6 @@ title: Разбор DateTime с учётом японского императо
 url: /ru/net/excel-custom-number-date-formatting/parse-datetime-with-japanese-emperor-reign-using-aspose-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Разбор DateTime с японским императорским правлением с использованием Aspose.Cells
 
 Если вам нужно **разобрать DateTime с японским императорским правлением** в .NET‑приложении, это руководство покажет, как сделать это с помощью Aspose.Cells. Включив календарь японских эпох, записав строку с эпохой и считав полученное значение `DateTime`, вы получаете надёжные, учитывающие культуру даты без ручной обработки строк.
@@ -255,8 +251,3 @@ Parsed Gregorian date: 2021-05-10
 - [Разбор японских дат эпох в Excel – Полное руководство для разработчиков C#](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
 - [Как разобрать японские даты в C# – Полное руководство](/cells/english/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
 - [Как реализовать проверку дат в .NET с помощью Aspose.Cells: Полное руководство](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyimpan Tabel Pivot dalam Format ODS Secara Terprogram di .NET
 
 ## Bevezetés
@@ -133,11 +127,3 @@ Mendukung banyak format, termasuk XLSX, XLS, ODS, PDF, dan banyak lainnya.
 Anda dapat menemukan bantuan di [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
 ### Van ideiglenes jogosítvány?
 Ya, Anda dapat mengajukan lisensi sementara melalui situs Aspose [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

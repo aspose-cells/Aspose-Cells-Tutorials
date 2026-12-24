@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání komentáře s obrázkem v Excelu
 
 ## Zavedení
@@ -118,11 +112,3 @@ Aspose.Cells nabízí bezplatnou zkušební verzi, ale pro plnou funkčnost si b
 Ano, můžete si přizpůsobit písmo, velikost a barvu textu komentáře a také můžete změnit tvar a velikost samotného komentáře.
 ### Kde najdu další dokumentaci k Aspose.Cells?
 Komplexní dokumentaci naleznete na Aspose.Cells. [zde](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

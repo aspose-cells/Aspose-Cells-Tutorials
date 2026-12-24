@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 中的傳播公式自動化 Excel 公式
 
 ## 介紹
@@ -208,11 +201,3 @@ public class ExcelCreator {
 ## 常見問題部分
 1. **Excel 中的傳播公式是什麼？**
    隨著新資料行的添加，傳播公式會自動更新，確保無需人工幹預即可持續保持準確性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-custom-number-date-formatting/check-if-a-cell-value-is-in-a-specific-custom-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Check if a Cell Value is in a Specific Custom Number Format
 
 ## Introduction
@@ -147,11 +141,3 @@ Aspose.Cells primarily supports .NET languages such as C# and VB.NET.
 
 ### How can I report an issue or get support?
 You can ask questions or report issues on the [Aspose forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

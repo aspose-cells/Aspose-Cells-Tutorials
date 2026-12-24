@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 글꼴 밑줄 유형 사용
 
 ## 소개
@@ -124,11 +118,3 @@ Visual Studio의 NuGet 패키지 관리자를 통해 설치하거나 Aspose 릴�
 Aspose.Cells는 XLS, XLSX, CSV 등 다양한 형식을 지원합니다.
 ### Aspose.Cells에 대한 도움이나 지원은 어디에서 찾을 수 있나요?
 Aspose 웹사이트에서 커뮤니티 지원과 포럼에 접속할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

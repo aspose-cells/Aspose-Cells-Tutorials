@@ -72,10 +72,6 @@ title: Excel-Arbeitsmappe mit Python erstellen – Vollständige Anleitung
 url: /de/python/import-and-export/create-excel-workbook-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe mit Python erstellen – Vollständige Anleitung
 
 Haben Sie sich jemals gefragt, wie man **create Excel workbook python**‑style ohne Excel selbst zu öffnen erstellt? Vielleicht müssen Sie eine Liste von Celsius‑Temperaturen in Fahrenheit‑Werte „on the fly“ umwandeln und möchten Formeln nicht manuell kopieren‑einfügen. In diesem Tutorial lösen wir genau das: Sie sehen, wie man eine Excel‑Datei erstellt, eine Spalte mit Celsius‑Daten einfügt und dann **convert celsius to fahrenheit** mit einer einzigen eleganten Formel, die die **MAP function** und ein **lambda** verwendet.
@@ -211,8 +207,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man eine Excel‑Arbeitsmappe als SVG mit Aspose.Cells für Java erstellt und speichert](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Wie man Excel nach HTML mit Aspose.Cells Java exportiert | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Wie man eine Excel‑Arbeitsmappe als ODS mit Aspose.Cells für .NET erstellt und speichert](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επικύρωση δεδομένων λίστας στο Excel
-
 
 ## Εισαγωγή στην επικύρωση δεδομένων λίστας στο Excel
 
@@ -136,11 +129,3 @@ workbook.save("validated_data.xlsx");
 ### Μπορώ να προσαρμόσω την εμφάνιση των μηνυμάτων σφάλματος στο Excel;
 
 Ναι, μπορείτε να προσαρμόσετε τα μηνύματα σφάλματος που εμφανίζονται όταν οι χρήστες εισάγουν μη έγκυρα δεδομένα. Το Aspose.Cells για Java σάς επιτρέπει να ορίσετε προσαρμοσμένα μηνύματα σφάλματος για να παρέχετε σαφείς οδηγίες στους χρήστες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

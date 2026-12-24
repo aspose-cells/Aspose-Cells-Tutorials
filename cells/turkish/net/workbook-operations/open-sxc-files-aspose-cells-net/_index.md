@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Kullanarak SXC Dosyaları Nasıl Açılır
 
 ## giriiş
@@ -141,11 +134,3 @@ A5: Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cells/net/) Ayr
 - **Lisans Satın Alın**: Bu lisansı satın alarak tam erişimi güvence altına alın [bağlantı](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme ve Geçici Lisans**: Bu kaynakları kullanarak Aspose.Cells'i sınırsızca deneyin.
 - **Destek**: Herhangi bir sorun veya sorunuz varsa, şu adresi ziyaret edin: [Aspose destek forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

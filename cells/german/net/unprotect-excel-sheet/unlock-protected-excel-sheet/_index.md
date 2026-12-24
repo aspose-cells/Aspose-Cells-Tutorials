@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geschütztes Excel-Blatt entsperren
 
 ## Einführung
@@ -134,11 +128,3 @@ Absolut! Nach dem Entsperren können Sie die Arbeitsmappe in verschiedenen Forma
 
 ### Wo finde ich weitere Aspose.Cells-Tutorials?
 Sie können die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) für detaillierte Anleitungen und Beispiele.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

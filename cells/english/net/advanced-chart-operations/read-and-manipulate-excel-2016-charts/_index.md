@@ -7,12 +7,6 @@ weight: 13
 url: /net/advanced-chart-operations/read-and-manipulate-excel-2016-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read and Manipulate Excel 2016 Charts
 
 ## Introduction
@@ -150,11 +144,3 @@ Yes, Aspose offers a free trial that you can access [here](https://releases.aspo
 
 ### Where can I get support for Aspose.Cells?
 You can find support and community discussions in the Aspose forum [here](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

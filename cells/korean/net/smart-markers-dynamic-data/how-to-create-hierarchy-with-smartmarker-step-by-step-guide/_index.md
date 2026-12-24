@@ -22,10 +22,6 @@ title: SmartMarker로 계층 구조 만들기 – 단계별 가이드
 url: /ko/net/smart-markers-dynamic-data/how-to-create-hierarchy-with-smartmarker-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartMarker로 계층 구조 만들기 – 완전 가이드
 
 SmartMarker 템플릿 안에서 **계층 구조를 만드는 방법**이 궁금하셨나요? 머리카락이 빠질 정도로 복잡하게 느껴질 수 있지만, 혼자만 그런 것이 아닙니다. 많은 보고서 시나리오에서 부모‑자식 관계가 필요합니다—예를 들어 부서와 그 부서에 속한 직원들 같은 경우죠. 좋은 소식은, 올바른 단계를 알면 SmartMarker가 이를 아주 쉽게 처리해 준다는 점입니다.
@@ -229,8 +225,3 @@ class Program
 ![How to create hierarchy diagram](image.png){alt="부서‑직원 관계를 보여주는 계층 구조 다이어그램"}
 
 *코딩 즐겁게! 진행 중 문제가 생기면 아래 댓글로 알려 주세요—도와드리겠습니다.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

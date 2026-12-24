@@ -24,10 +24,6 @@ title: c# Excel-Datei erstellen – Schritt‑für‑Schritt‑Anleitung mit bed
 url: /de/net/excel-formulas-and-calculation-options/c-create-excel-file-step-by-step-guide-with-conditional-logi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# Excel-Datei erstellen – Komplettes Tutorial mit bedingter Logik
 
 Haben Sie jemals eine **c# create excel file** benötigt, die Preise automatisch als „High“ oder „Low“ markiert, ohne ein Makro zu schreiben? Sie sind nicht der Einzige. In vielen Reporting‑Szenarien haben Sie eine Liste von Zahlen, aber die Geschäftsregel — price > 100 → „High“, sonst „Low“ — muss direkt in das Tabellenblatt eingebettet werden.
@@ -197,8 +193,3 @@ Nächste Schritte könnten sein:
 - Kombination von Smart Markers mit Diagrammen für umfangreichere Dashboards.
 
 Probieren Sie es aus, passen Sie die Bedingungen an und sehen Sie, wie schnell Sie rohe Zahlen in einen professionellen Excel‑Report verwandeln können. Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar — viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

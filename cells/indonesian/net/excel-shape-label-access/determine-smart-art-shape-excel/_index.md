@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tentukan apakah Bentuk adalah Seni Cerdas di Excel
 
 ## Bevezetés
@@ -96,11 +90,3 @@ Meskipun ada versi uji coba yang tersedia, Aspose.Cells adalah pustaka berbayar.
 Anda dapat menghubungi kami untuk meminta bantuan di [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
 ### Di mana saya dapat menemukan dokumentasi lebih lanjut untuk Aspose.Cells?
 Dokumentasi lengkap tersedia [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

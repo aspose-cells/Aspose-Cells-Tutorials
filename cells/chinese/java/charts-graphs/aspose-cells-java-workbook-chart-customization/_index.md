@@ -56,12 +56,6 @@ url: /zh/java/charts-graphs/aspose-cells-java-workbook-chart-customization/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 精通使用 Aspose.Cells Java 创建工作簿和自定义图表
 
 ## 介绍
@@ -220,16 +214,8 @@ A: 完全可以——图表对象公开了类型、样式、调色板以及各�
 **测试环境：** Aspose.Cells 25.3 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.Cells for Java 创建带按钮的 Excel 工作簿：完整指南](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [使用 Aspose.Cells 保存 Excel 文件 Java – 精通工作簿自动化](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [使用 Aspose.Cells for Java 创建 Excel 工作簿和图表：完整指南](/cells/java/charts-graphs/aspose-cells-java-excel-workbook-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

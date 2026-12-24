@@ -47,10 +47,6 @@ title: Đọc tệp Excel C# – Cách tải Workbook Excel C# một cách hiệ
 url: /vi/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc Tệp Excel C# – Hướng Dẫn Toàn Diện về Tải Workbook Excel
 
 Bạn đã bao giờ tự hỏi cách **read Excel file C#** mà không phải vật lộn với COM interop hay các thủ thuật CSV lộn xộn? Bạn không phải là người duy nhất. Trong nhiều dự án—dù là công cụ tạo báo cáo tài chính hay công cụ di chuyển dữ liệu—bạn sẽ cần **load Excel workbook C#** nhanh chóng, an toàn và giữ nguyên độ chính xác.  
@@ -277,14 +273,8 @@ Có câu hỏi hoặc muốn chia sẻ cách bạn tùy biến quy trình? Để
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách Tải Workbook Excel Không Có Defined Names Bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Xử Lý Tệp Excel Hiệu Quả: Tải Tệp Không Có Biểu Đồ Bằng Aspose.Cells .NET](/cells/english/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
 - [Cách Tải Workbook Excel & Đặt Kích Thước Máy In Bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

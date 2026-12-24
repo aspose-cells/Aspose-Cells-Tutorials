@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créer des tableaux croisés dynamiques dans des fichiers ODS à l'aide d'Aspose.Cells .NET : guide étape par étape
 
 ## Introduction
@@ -175,12 +168,3 @@ Prochaines étapes ? Essayez d'intégrer Aspose.Cells à d'autres systèmes ou 
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Maintenant que vous disposez des outils et des connaissances, commencez dès aujourd'hui à créer des tableaux croisés dynamiques dans des fichiers ODS avec Aspose.Cells pour .NET !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opmaak met Stijl ophalen of Stijl instellen in Excel
 
 ## Invoering
@@ -136,11 +130,3 @@ Aspose.Cells ondersteunt voornamelijk .NET, Java en verschillende andere program
 U kunt door celverzamelingen heen bladeren om stijlen op meerdere cellen tegelijk toe te passen.
 ### Waar kan ik meer documentatie over Aspose.Cells vinden?
 Aanvullende bronnen en documentatie zijn te vinden [hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

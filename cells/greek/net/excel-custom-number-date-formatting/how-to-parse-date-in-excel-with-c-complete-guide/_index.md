@@ -54,10 +54,6 @@ title: Πώς να κάνετε ανάλυση ημερομηνίας στο Exc
 url: /el/net/excel-custom-number-date-formatting/how-to-parse-date-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αναλύσετε Ημερομηνία στο Excel με C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **how to parse date** που αποθηκεύεται σε ένα φύλλο Excel χωρίς να παίζετε χειροκίνητα με μετατροπές συμβολοσειρών; Δεν είστε οι μόνοι. Είτε εξάγετε ιαπωνικές ημερομηνίες οικονομικού έτους, ευρωπαϊκούς συνδυασμούς μήνα‑ημέρας, είτε οποιαδήποτε συμβολοσειρά εξειδικευμένης τοπικής ρύθμισης, η λήψη ενός αξιόπιστου `DateTime` σε C# μπορεί να μοιάζει με κυνήγι ενός κινούμενου στόχου.  
@@ -261,8 +257,3 @@ class Program
 - [Excel Custom Number and Date Formatting](/cells/english/net/excel-custom-number-date-formatting/)
 - [Mastering Data Presentation in Excel: Number and Custom Date Formatting with Aspose.Cells for Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Excel Custom Number Date Formatting](/cells/german/net/excel-custom-number-date-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

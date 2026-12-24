@@ -24,10 +24,6 @@ title: C# में वर्कबुक को कैसे सहेजें
 url: /hi/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Workbook कैसे Save करें – पूर्ण Excel ऑटोमेशन गाइड
 
 क्या आपने कभी सोचा है **how to save workbook** C# में कुछ डेटा प्रोसेस करने के बाद? आप अकेले नहीं हैं। अधिकांश डेवलपर्स को तब समस्या आती है जब रिपोर्ट स्क्रीन पर परफेक्ट दिखती है लेकिन डिस्क पर लिखने से इनकार कर देती है। इस ट्यूटोरियल में हम एक पूर्ण‑फ़ीचर वाला उदाहरण देखेंगे जो न केवल आपको **how to save workbook** दिखाता है, बल्कि **how to load Excel**, **how to create sheet**, **how to reuse sheet**, और **how to generate report** को भी कवर करता है—सभी Aspose.Cells के साथ।
@@ -190,8 +186,3 @@ namespace ExcelReportDemo
 अगली चुनौती के लिए तैयार हैं? ऑर्डर मात्रा को विज़ुअलाइज़ करने वाला चार्ट जोड़ने की कोशिश करें, या डाउनस्ट्रीम प्रोसेसिंग के लिए आउटपुट फ़ॉर्मेट को CSV में बदलें। एक ही सिद्धांत—लोडिंग, प्रोसेसिंग, और सेविंग—अब भी लागू होते हैं, इसलिए आप इस पैटर्न को कई रिपोर्टिंग कार्यों में पुनः उपयोग करते पाएँगे।
 
 यदि आपको कोई समस्या आती है या आपके पास विस्तार के विचार हैं, तो बेझिझक टिप्पणी छोड़ें। कोडिंग का आनंद लें, और अंततः **save workbook** को बिल्कुल उसी तरह करने के सुगम अनुभव का आनंद उठाएँ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

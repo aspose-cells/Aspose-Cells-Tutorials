@@ -31,10 +31,6 @@ title: Créer un classeur XLSB par programmation – Guide complet Java
 url: /fr/java/workbook-operations/create-xlsb-workbook-programmatically-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur XLSB programmatique – Guide complet Java
 
 Vous vous êtes déjà demandé comment **créer un classeur XLSB programmatique** sans ouvrir Excel au préalable ? Vous n'êtes pas le seul. De nombreux développeurs se heurtent à un mur lorsqu'ils ont besoin d'un fichier Excel binaire contenant des métadonnées supplémentaires—pensez aux ID de projet, aux propriétaires ou à tout drapeau personnalisé—tout en restant entièrement orienté code.
@@ -191,8 +187,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Créer un classeur et définir une taille de papier personnalisée avec Aspose.Cells pour Java](/cells/english/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
 - [Ajouter des propriétés de type de contenu personnalisées aux classeurs Excel avec Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Comment créer et exporter Excel vers HTML avec Aspose.Cells Java | Guide des opérations sur les classeurs](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Optimasi Lembar Excel dengan Sel Gabungan Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -210,12 +203,3 @@ Jelajahi lebih jauh fungsionalitas Aspose.Cells dengan mempelajari dokumentasiny
 - **Ingyenes próbaverzió**:Coba Aspose.Cells dengan uji coba gratis yang tersedia di [ezt a linket](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély**Ajukan lisensi sementara untuk menjelajahi fitur-fitur lanjutan [itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**Bármilyen kérdés esetén látogassa meg a [Aspose Fórum](https://forum.aspose.com/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как определить диалоговые листы в Excel с помощью Aspose.Cells .NET: подробное руководство
 
 ## Введение
@@ -162,11 +155,3 @@ Console.WriteLine("FindIfWorksheetIsDialogSheet executed successfully.");
 - **Бесплатная пробная версия и временная лицензия**: Начните с бесплатной пробной версии или запросите временную лицензию по соответствующим ссылкам.
 
 С этим всеобъемлющим руководством вы хорошо подготовлены к эффективной интеграции и использованию Aspose.Cells .NET в своих проектах. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

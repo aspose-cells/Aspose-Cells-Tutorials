@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thu nhỏ văn bản để vừa với kích thước ô trong Excel
 
 ## Giới thiệu
@@ -112,11 +106,3 @@ Về cơ bản, Aspose.Cells hỗ trợ các ngôn ngữ .NET như C# và VB.NET
 Bạn có thể truy cập hỗ trợ thông qua [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
 ### Tôi có thể mua giấy phép tạm thời cho Aspose.Cells không?  
 Vâng, bạn có thể có được một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) nếu bạn muốn sử dụng sau thời gian dùng thử.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

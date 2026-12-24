@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie manipulacji danymi za pomocą Aspose.Cells .NET: eksport skoroszytu i tabeli danych z formatowaniem
 
 ## Wstęp
@@ -248,11 +241,3 @@ Gotowy na głębsze zanurzenie? Spróbuj wdrożyć te rozwiązania w swoich proj
 
 - **Dokumentacja**: [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Pobierać**: [Wydania Aspose.Cells](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

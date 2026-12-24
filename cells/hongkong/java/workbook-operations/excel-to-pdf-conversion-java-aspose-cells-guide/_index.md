@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 在 Java 中有效地實現 Excel 到 PDF 的轉換
 
 ## 介紹
@@ -136,11 +129,3 @@ A5：檢查檔案路徑，確保您擁有正確的權限，並參考 Aspose 文�
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 
 現在您已經掌握了工具和知識，可以開始使用 Aspose.Cells 有效地將 Excel 檔案轉換為 PDF！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

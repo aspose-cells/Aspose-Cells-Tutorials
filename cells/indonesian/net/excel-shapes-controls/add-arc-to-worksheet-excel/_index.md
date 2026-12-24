@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Arc ke Lembar Kerja di Excel
 
 ## Bevezetés
@@ -121,11 +115,3 @@ Ya, Anda dapat mencoba Aspose.Cells menggunakan [Ingyenes próbaverzió](https:/
 Aspose.Cells mendukung banyak bahasa, termasuk C#, VB.NET, dan banyak lagi.
 ### Hol kaphatok támogatást az Aspose.Cells-hez?
 Anda bisa mendapatkan dukungan melalui [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Verzióellenőrző implementálása az Aspose.Cells-hez C#-ban: Átfogó útmutató
 
 ## Bevezetés
@@ -147,11 +140,3 @@ Ez az oktatóanyag az Aspose.Cells for .NET verzióellenőrzőjének beállítá
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Ezt az átfogó útmutatót követve zökkenőmentesen integrálhatod az Aspose.Cells for .NET-et a projektjeidbe, és egy robusztus rendszert tarthatsz fenn. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

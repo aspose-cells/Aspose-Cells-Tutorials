@@ -67,10 +67,6 @@ title: Hogyan másoljuk a pivot táblát Java-ban – Teljes Aspose.Cells útmut
 url: /hu/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan másoljuk a Pivot táblát Java‑ban – Teljes Aspose.Cells útmutató
 
 Valaha is elgondolkodtál már azon, **hogyan másoljuk a pivot táblát** az egyik Excel munkafüzetből a másikba Java használatával? A jó hír, hogy az Aspose.Cells könnyedén lehetővé teszi a **tartomány másolását munkafüzetek között**, miközben a pivot minden részletét megőrzi.  
@@ -284,17 +280,10 @@ A: Nem közvetlenül. A pivot cache a munkafüzetben él; a forrásadatok eltáv
 
 Most már van egy világos, vég‑től‑végig megoldásod arra, **hogyan másoljuk a pivot táblát** Java‑ban az Aspose.Cells segítségével. A forrás munkafüzet betöltésével, a pivot tartományának meghatározásával és a `copyRange` használatával egyszerűen **másolhatod a tartományt munkafüzetek között**, miközben a pivot változatlanul megmarad.
 
-
 ## Mit érdemes még megtanulni?
-
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépés‑ről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhass.
 
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [How to Create Pivot Tables in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [How to Implement Slicers in Pivot Tables Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

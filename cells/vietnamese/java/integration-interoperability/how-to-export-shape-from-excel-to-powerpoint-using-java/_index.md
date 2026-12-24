@@ -52,10 +52,6 @@ title: Cách xuất hình dạng từ Excel sang PowerPoint bằng Java
 url: /vi/java/integration-interoperability/how-to-export-shape-from-excel-to-powerpoint-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất shape từ Excel sang PowerPoint bằng Java
 
 Nếu bạn cần **how to export shape** từ một workbook Excel vào một slide PowerPoint, hướng dẫn này sẽ cho bạn các bước chính xác. Bạn sẽ thấy cách **convert Excel chart** các đối tượng, chuyển chúng thành một **shape to PowerPoint**, và cuối cùng **save shape PPTX** với các tùy chọn xuất đúng.
@@ -227,8 +223,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 - [Cách xuất shape với ShapeExportOptions trong Java](/cells/english/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
 - [Cách xuất sheet Excel sang PowerPoint với Aspose.Cells trong Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
 - [Cách xuất biểu đồ từ Excel sang PowerPoint – Hướng dẫn Java đầy đủ](/cells/english/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

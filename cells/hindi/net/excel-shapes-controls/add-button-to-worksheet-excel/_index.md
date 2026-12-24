@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में वर्कशीट में बटन जोड़ें
 
 ## परिचय
@@ -123,11 +117,3 @@ Aspose.Cells for .NET एक शक्तिशाली लाइब्रे�
 बिल्कुल! आप कॉल करके जितने चाहें उतने बटन जोड़ सकते हैं `AddButton` विधि का कई बार प्रयोग करें।
 ### क्या मैं बटन के स्वरूप को और अधिक अनुकूलित कर सकता हूँ?
 हां, आप पृष्ठभूमि रंग, बॉर्डर शैली आदि सहित कई गुणों को संशोधित कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

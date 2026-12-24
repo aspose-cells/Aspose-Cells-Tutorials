@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan kerüljük el az üres oldalakat a PDF kimenetben az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -165,11 +158,3 @@ Igen, az Aspose.Cells integrálható különféle rendszerekkel, például adatb
 - **Támogatás**: [Aspose Fórumok](https://forum.aspose.com/c/cells/9)
 
 Próbálja ki a megoldás bevezetését még ma, és nézze meg, hogyan javíthatja az Aspose.Cells dokumentumfeldolgozási képességeit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การปรับแต่งการตั้งค่ารูปแบบของคอลัมน์
 
 ## การแนะนำ
@@ -127,11 +121,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีที่�
 ใช่ Aspose.Cells สำหรับ .NET รองรับทั้ง .NET Framework และ .NET Core
 ### ฉันสามารถทดลองใช้ Aspose.Cells ก่อนซื้อได้หรือไม่?  
 ใช่ คุณสามารถรับได้ [ทดลองใช้งานฟรี](https://releases.aspose.com/) หรือร้องขอ [ใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

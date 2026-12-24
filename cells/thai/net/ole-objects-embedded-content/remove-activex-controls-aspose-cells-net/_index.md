@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ลบ ActiveX Controls ออกจาก Excel ด้วย Aspose.Cells .NET
 
 ## วิธีการลบตัวควบคุม ActiveX โดยใช้ Aspose.Cells สำหรับ .NET
@@ -157,11 +150,3 @@ wb.Save(outputDir + "RemoveActiveXControl_our.xlsx");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 สำรวจแหล่งข้อมูลเหล่านี้เพื่อดูข้อมูลและการสนับสนุนโดยละเอียดเพิ่มเติม ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

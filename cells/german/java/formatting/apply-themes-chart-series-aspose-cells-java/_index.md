@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So wenden Sie mit Aspose.Cells Java Designs auf Diagrammreihen in Excel an
 
 ## Einführung
@@ -185,11 +178,3 @@ Sie haben gelernt, wie Sie mit Aspose.Cells für Java Themen auf eine Diagrammre
 - **Kostenlose Testversion:** [Kostenlose Aspose-Testversionen](https://releases.aspose.com/cells/java/)
 - **Temporäre Lizenz:** [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

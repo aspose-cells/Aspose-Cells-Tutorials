@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel चार्ट निर्माण और निर्यात में महारत हासिल करें
 
 ## परिचय
@@ -223,12 +216,3 @@ chart.ToPdf(outputDir + "/outputChartRendering.pdf");
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 इस गाइड का पालन करके, आपने .NET के लिए Aspose.Cells का उपयोग करके आकर्षक Excel चार्ट बनाने के ज्ञान से खुद को सुसज्जित किया है। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Collegamento di celle Excel a dati XML con Aspose.Cells .NET
 ## Introduzione
 Integrare dati dinamici da un'origine XML nei fogli di calcolo Excel può essere complicato, soprattutto quando sono necessari aggiornamenti in tempo reale. Con Aspose.Cells per .NET, puoi collegare facilmente le celle di Excel agli elementi di mappe XML, migliorando l'automazione dei flussi di lavoro dati. Questo tutorial ti guiderà nell'utilizzo di Aspose.Cells per collegare efficacemente le celle di Excel ai dati XML.
@@ -127,11 +120,3 @@ A: Utilizzare pratiche efficienti di gestione della memoria e semplificare le ro
 - **Licenza temporanea**: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum Aspose - Supporto Cells](https://forum.aspose.com/c/cells/9)
 Seguendo questa guida completa, sarai pronto a integrare Aspose.Cells nelle tue applicazioni .NET per una migliore automazione di Excel. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

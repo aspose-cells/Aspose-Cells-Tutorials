@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definindo opções de formato de tabela dinâmica no .NET
 
 ## Introdução
@@ -112,11 +106,3 @@ Sim, o Aspose.Cells permite que você crie, modifique e manipule Tabelas Dinâmi
 Aspose.Cells é uma biblioteca paga, mas uma avaliação gratuita está disponível.
 ### Onde posso encontrar mais documentação do Aspose.Cells?
 Confira o [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/) para guias e exemplos detalhados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # คู่มือครอบคลุมในการแปลงสมุดงานเป็น PDF โดยใช้ Aspose.Cells Java
 
 ## การแนะนำ
@@ -194,11 +187,3 @@ class TestPageSavingCallback implements IPageSavingCallback {
 - **ดาวน์โหลด:** เข้าถึงข่าวสารล่าสุดจาก [หน้าดาวน์โหลด Aspose](https://releases.aspose.com/cells/java)
 - **ซื้อใบอนุญาต:** ตัวเลือกการซื้อโดยตรงมีให้เลือกได้ที่ [การซื้อ Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว:** สำรวจคุณสมบัติต่างๆ ด้วยการทดลองใช้ฟรี หรือขอใบอนุญาตชั่วคราว
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

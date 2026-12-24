@@ -54,10 +54,6 @@ title: 如何在使用 Aspose.Cells 將 XLSX 轉換為 HTML 時嵌入字型
 url: /zh-hant/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-html-when-you-convert-an-xlsx-to-html-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在使用 Aspose.Cells 將 XLSX 轉換為 HTML 時嵌入字體 (embed fonts html)
 
 如果您需要在 **excel to html conversion** 期間 **embed fonts html**，本指南將向您展示具體步驟。您將看到如何 **convert xlsx to html**，並在瀏覽器中保留所有自訂字型，無需額外的 CSS 技巧。
@@ -246,8 +242,3 @@ namespace ExcelToHtmlWithEmbeddedFonts
 - [如何在 HTML 中嵌入字型（Excel）— 完整指南](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
 - [如何在 HTML 中嵌入字型（Excel）— 完整指南](/cells/english/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
 - [使用 Aspose.Cells Java 將 Excel 轉換為 HTML：逐步指南](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

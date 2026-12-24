@@ -5,93 +5,22 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vizuální tutoriály k Aspose.Cells pro .NET  
 Vizuální tutoriály Aspose.Cells pro .NET poskytují komplexní a podrobný návod pro vývojáře, kteří chtějí automatizovat zpracování souborů Excelu v aplikacích .NET. Tyto tutoriály pokrývají širokou škálu úkolů, od základního vytváření tabulek a manipulace s daty až po pokročilé funkce, jako jsou grafy, kontingenční tabulky a výpočty vzorců. Každý tutoriál je navržen tak, aby byl vizuálně poutavý a snadno sledovatelný, díky čemuž jsou složité úlohy automatizace Excelu přístupnější i vývojářům s minimálními zkušenostmi.  
 
 Výukové programy jsou uspořádány do vnořených stránek, z nichž každá se zaměřuje na specifické funkce pro zjednodušení procesu učení. Ať už chcete importovat/exportovat data, dynamicky formátovat buňky nebo generovat profesionální zprávy, tyto průvodce vás provedou potřebným kódem a technikami. Dodržováním těchto výukových programů získáte praktické poznatky o maximalizaci možností Aspose.Cells pro .NET a snadném vytváření efektivních a na funkce bohatých tabulkových řešení.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Zvládnutí grafů s Aspose.Cells v .NET](./charts/)
 Naučte se, jak vytvářet, upravovat a spravovat grafy v aplikacích .NET pomocí Aspose.Cells. Prozkoumejte různé typy grafů s jednoduchými a efektivními příklady.
 
-{{< tutorial-card link="./charts/applying-3d-format/" title="Vytváření a formátování 3D grafů v Excelu" imgSrc="./charts/applying-3d-format/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/change-chart-size-and-position/" title="Změna velikosti a umístění grafu v Excelu" imgSrc="./charts/change-chart-size-and-position/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/change-tick-label-direction/" title="Změna směru popisků zaškrtnutí grafu v Excelu" imgSrc="./charts/change-tick-label-direction/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/create-chart-pdf-with-desired-page-size/" title="Vytvoření PDF z tabulky v Excelu se zadanou velikostí stránky" imgSrc="./charts/create-chart-pdf-with-desired-page-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/create-line-with-data-marker-chart/" title="Vytvořte spojnicový graf s datovými značkami v Aspose.Cells" imgSrc="./charts/create-line-with-data-marker-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/find-type-of-x-and-y-values-of-points-in-chart-series/" title="Nalezení typu hodnot X a Y v bodech grafu" imgSrc="./charts/find-type-of-x-and-y-values-of-points-in-chart-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/get-chart-sub-title-for-ods-file/" title="Získejte titulky grafu ze souboru ODS pomocí Aspose.Cells" imgSrc="./charts/get-chart-sub-title-for-ods-file/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/set-shape-type-of-data-labels-of-chart/" title="Úprava tvaru popisku dat grafu v Excelu" imgSrc="./charts/set-shape-type-of-data-labels-of-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/setting-category-data/" title="Vytvořte tabulku v Excelu s Aspose.Cells pro .NET" imgSrc="./charts/setting-category-data/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Kreslení objektů pomocí Aspose.Cells pro .NET](./drawing-objects/)
 Naučte se, jak vytvářet, upravovat a spravovat grafy v aplikacích .NET pomocí Aspose.Cells. Prozkoumejte různé typy grafů s jednoduchými a efektivními příklady.
 
-{{< tutorial-card link="./drawing-objects/access-and-modify-label-of-ole-object/" title="Úprava popisků objektů OLE v Excelu pomocí Aspose.Cells" imgSrc="./drawing-objects/access-and-modify-label-of-ole-object/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/adding-pictures/" title="Vytváření a ukládání souborů aplikace Excel pomocí Aspose.Cells" imgSrc="./drawing-objects/adding-pictures/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/rotate-text-with-shape-inside-worksheet/" title="Úprava zarovnání textu tvaru v Excelu pomocí Aspose.Cells" imgSrc="./drawing-objects/rotate-text-with-shape-inside-worksheet/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/send-shape-front-or-back-in-worksheet/" title="Manipulace s uspořádáním tvarů v ose Z v Excelu pomocí Aspose.Cells" imgSrc="./drawing-objects/send-shape-front-or-back-in-worksheet/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/specify-far-east-and-latin-name-of-font-in-text-options-of-shape/" title="Vytvořte sešit aplikace Excel s písmy Dálného východu a latinky" imgSrc="./drawing-objects/specify-far-east-and-latin-name-of-font-in-text-options-of-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/tile-picture-as-texture-inside-shape/" title="Vyplňování textur dlaždic v Excelu pomocí Aspose.Cells" imgSrc="./drawing-objects/tile-picture-as-texture-inside-shape/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Formátování v Aspose.Cells pro .NET – styly, barvy a další](./formatting/)
 Naučte se, jak používat formátování v Aspose.Cells pro .NET, včetně stylů, barev, písem, ohraničení a dalších prvků pro profesionální excelovské sestavy.
 
-{{< tutorial-card link="./formatting/adding-borders-to-range/" title="Přidání ohraničení do oblasti v Excelu pomocí Aspose.Cells" imgSrc="./formatting/adding-borders-to-range/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/colors-and-background/" title="Použití barev a pozadí v Excelu pomocí Aspose.Cells" imgSrc="./formatting/colors-and-background/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/merging-cells/" title="Sloučení buněk v Excelu pomocí Aspose.Cells pro .NET" imgSrc="./formatting/merging-cells/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/setting-font-color/" title="Nastavení barvy písma v buňkách aplikace Excel pomocí Aspose.Cells" imgSrc="./formatting/setting-font-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/setting-font-name/" title="Nastavení názvu písma v Excelu pomocí Aspose.Cells" imgSrc="./formatting/setting-font-name/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/setting-font-size/" title="Nastavení velikosti písma v Excelu pomocí Aspose.Cells" imgSrc="./formatting/setting-font-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/text-alignment-horizontal/" title="Horizontální zarovnání textu v Excelu s Aspose.Cells" imgSrc="./formatting/text-alignment-horizontal/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/wrapping-text/" title="Zalamování textu v buňkách aplikace Excel pomocí Aspose.Cells" imgSrc="./formatting/wrapping-text/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Kontingenční tabulky v Aspose.Cells pro .NET](./pivot-tables/)
 Naučte se, jak vytvářet, formátovat a spravovat kontingenční tabulky v Aspose.Cells pro .NET. Generujte dynamické sestavy a analyzujte data bez námahy v jazyce C#.
-
-{{< tutorial-card link="./pivot-tables/create-pivot-table/" title="Vytvořte kontingenční tabulku v Excelu pomocí Aspose.Cells" imgSrc="./pivot-tables/create-pivot-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./pivot-tables/pivot-table-save-in-ods/" title="Uložit kontingenční tabulku jako ODS v Aspose.Cells" imgSrc="./pivot-tables/pivot-table-save-in-ods/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Návody
 
@@ -335,11 +264,3 @@ Objevte základní tutoriály o Aspose.Cells pro .NET, které pokrývají operac
 Prozkoumejte tutoriály k Aspose.Cells pro .NET, které se zabývají přístupem k datům, přizpůsobením XML, podpisy, webovými rozšířeními a dalšími aspekty. Snadno si vylepšete dovednosti v automatizaci Excelu.
 ### [Operace s mapou XML](./xml-map-operations/)
 Objevte komplexní tutoriály k Aspose.Cells pro .NET, které pokrývají operace s mapami XML a snadno si tak vylepšíte své dovednosti v Excelu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

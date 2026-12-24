@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellen in werkblad vergrendelen met Aspose.Cells
 
 ## Invoering
@@ -31,7 +25,6 @@ Install-Package Aspose.Cells
 2. Ontwikkelomgeving: In deze tutorial wordt ervan uitgegaan dat u een .NET-ontwikkelomgeving gebruikt (zoals Visual Studio). Zorg ervoor dat deze is ingesteld en klaar is om C#-code uit te voeren.
 
 3. Licentie-instelling (optioneel): Hoewel Aspose.Cells met een gratis proefperiode kan worden gebruikt, hebt u een licentie nodig voor volledige functionaliteit. U kunt een [tijdelijke licentie hier](https://purchase.aspose.com/temporary-license/) als u de volledige functieset wilt testen.
-
 
 ## Pakketten importeren
 
@@ -116,11 +109,9 @@ Deze code:
 - Slaat de werkmap, met de vergrendelde cellen, op in een nieuw bestand met de naam `output.xlsx` in de opgegeven directory.
 - Als u het originele bestand wilt overschrijven, kunt u de originele bestandsnaam gebruiken.
 
-
 ## Conclusie
 
 En dat is alles! Je hebt met succes specifieke cellen in een werkblad vergrendeld met Aspose.Cells voor .NET. Door deze stappen te volgen, kun je belangrijke gegevens in je Excel-bestanden beschermen, zodat alleen de door jou gekozen cellen bewerkbaar zijn. Aspose.Cells maakt het eenvoudig om deze functionaliteit toe te voegen met minimale code, waardoor je documenten veiliger en professioneler worden.
-
 
 ## Veelgestelde vragen
 
@@ -138,12 +129,3 @@ Je kunt instellen `IsLocked` naar `false` op de stijl van de cel om deze te ontg
 
 ### Is het mogelijk om het werkblad met een wachtwoord te beveiligen?
 Ja, Aspose.Cells biedt u de mogelijkheid om een wachtwoord toe te voegen wanneer u het werkblad beveiligt, wat een extra beveiligingslaag toevoegt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

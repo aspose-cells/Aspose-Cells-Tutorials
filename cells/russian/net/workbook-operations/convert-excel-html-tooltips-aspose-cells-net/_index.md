@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Преобразование файлов Excel в интерактивный HTML с подсказками с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -149,11 +142,3 @@ workbook.Save(outputDir + "AddTooltipToHtmlSample_out.html", options);
 - **Бесплатная пробная версия**: Тестовые функции с ограниченными возможностями на [Испытания Aspose](https://releases.aspose.com/cells/net/).
 - **Заявление на временную лицензию**: Подайте заявку на временный доступ к полным функциям.
 - **Форум поддержки**: Присоединяйтесь к обсуждениям и получайте помощь от сообщества [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

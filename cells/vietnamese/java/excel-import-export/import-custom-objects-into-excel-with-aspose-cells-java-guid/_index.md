@@ -36,10 +36,6 @@ title: Nhập các đối tượng tùy chỉnh vào Excel bằng Aspose.Cells �
 url: /vi/java/excel-import-export/import-custom-objects-into-excel-with-aspose-cells-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhập các đối tượng tùy chỉnh vào Excel với Aspose.Cells – Hướng dẫn Java
 
 Nếu bạn cần **import custom objects** vào một worksheet Excel, hướng dẫn này sẽ đưa bạn qua toàn bộ quá trình sử dụng Aspose.Cells for Java. Bạn sẽ thấy cách **import data to Excel**, áp dụng kiểu tiêu đề in đậm, và tạo một tệp `.xlsx` sẵn sàng chia sẻ.
@@ -193,8 +189,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Import Custom Objects into Merged Excel Cells Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
 - [Import ArrayList Data into Excel with Aspose.Cells for Java](/cells/english/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
 - [Excel Data Import and Export Tutorials for Aspose.Cells Java](/cells/english/java/import-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

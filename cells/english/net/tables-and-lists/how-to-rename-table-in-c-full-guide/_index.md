@@ -47,10 +47,6 @@ title: How to Rename Table in C# – Full Guide
 url: /net/tables-and-lists/how-to-rename-table-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Rename Table in C# – Full Guide
 
 Ever wondered **how to rename table** in a Word document while writing C# automation code? You're not the only one—developers constantly hit the snag where a table already carries a name and the API throws an exception. In this tutorial we’ll walk through a clean, defensive way to rename that table, **set table name c#** safely, and even **assign unique name to table** when collisions occur.
@@ -291,17 +287,10 @@ Now that you’ve got the basics down, try extending the script: rename tables b
 
 Got more questions? Drop a comment, or explore our next tutorial on *how to add rows to a table in C#*—another handy skill for building dynamic reports. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Remove Excel Worksheets by Name Using Aspose.Cells in .NET for Efficient File Management](/cells/english/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
 - [How to Customize Single Sheet Tab Name in HTML Using Aspose.Cells for .NET](/cells/english/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

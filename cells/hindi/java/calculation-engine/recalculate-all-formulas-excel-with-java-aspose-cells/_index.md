@@ -58,10 +58,6 @@ title: Java Aspose.Cells के साथ Excel में सभी सूत्
 url: /hi/java/calculation-engine/recalculate-all-formulas-excel-with-java-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Aspose.Cells के साथ सभी Excel फ़ॉर्मूले पुनर्गणना करें
 
 यदि आपको वर्कबुक में डेटा बदलने के बाद **सभी Excel फ़ॉर्मूले पुनर्गणना** करने की आवश्यकता है, तो यह गाइड आपको जावा में इसे बिल्कुल कैसे करना है दिखाता है। Aspose.Cells के साथ Excel फ़ाइल लोड करके, एक ही मेथड को कॉल करके, और परिणाम को सेव करके, आप सेकंडों में डायनेमिक एरेज़ और किसी भी निर्भर गणनाओं को रीफ़्रेश कर सकते हैं।
@@ -250,8 +246,3 @@ public class ExcelFormulaRefresher {
 - [Excel फ़ॉर्मूले Java में गणना करें: Aspose.Cells के साथ अनुकूलित करें](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Java में Excel ऑटोमेशन: वर्कबुक लोड करें और Aspose.Cells के साथ साझा फ़ॉर्मूले लागू करें](/cells/english/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/)
 - [Java के लिए Aspose.Cells का उपयोग करके Excel में फ़ॉर्मूले पहचानें और खोजें](/cells/english/java/formulas-functions/detect-formulas-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

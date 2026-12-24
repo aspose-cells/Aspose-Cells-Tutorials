@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man öppnar en Excel-arbetsbok från en ström med hjälp av Aspose.Cells Java
 
 **Introduktion**
@@ -171,11 +164,3 @@ I den här guiden har vi gått igenom hur man öppnar en Excel-arbetsbok från e
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här omfattande guiden kommer du att vara väl rustad att utnyttja Aspose.Cells för Java i dina projekt, vilket förbättrar både funktionalitet och effektivitet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

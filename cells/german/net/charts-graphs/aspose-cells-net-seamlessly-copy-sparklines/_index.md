@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So kopieren Sie Sparklines in Excel mit Aspose.Cells .NET: Ein umfassender Leitfaden für C#-Entwickler
 ### Diagramme und Grafiken
 
@@ -160,11 +153,3 @@ Entdecken Sie weitere Funktionen von Aspose.Cells, wie z. B. Diagrammbearbeitung
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Cells .NET und heben Sie Ihre Möglichkeiten zur Excel-Dateibearbeitung auf die nächste Stufe!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

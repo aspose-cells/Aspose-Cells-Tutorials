@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มแถบเลื่อนลงในเวิร์กชีตใน Excel
 
 ## การแนะนำ
@@ -147,11 +141,3 @@ Aspose.Cells เป็นไลบรารี .NET อันทรงพลั�
 Aspose.Cells รองรับภาษา .NET เป็นหลัก รวมถึง C# และ VB.NET
 ### ฉันสามารถขอความช่วยเหลือได้ที่ไหนหากประสบปัญหา?
 คุณสามารถขอความช่วยเหลือได้ที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) หากคุณมีคำถามหรือข้อสงสัยใด ๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

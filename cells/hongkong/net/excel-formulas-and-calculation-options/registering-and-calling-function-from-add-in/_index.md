@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中註冊並呼叫外掛函數
 
 ## 介紹
@@ -113,11 +107,3 @@ Excel 外掛程式是一種向 Excel 添加自訂特性、功能或命令的程�
 是的！您可以使用 `RegisterAddInFunction` 方法。
 ### 在哪裡可以找到有關 Aspose.Cells 的更多文件？  
 您可以在網站上瀏覽其全面的文檔 [這裡](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

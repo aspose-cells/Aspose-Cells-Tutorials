@@ -23,10 +23,6 @@ title: Přidejte heslo do Excelu – Kompletní průvodce ochranou listu
 url: /cs/net/worksheet-security/add-password-to-excel-complete-sheet-protection-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání hesla do Excelu – Kompletní průvodce ochranou listu
 
 Už jste se někdy zamýšleli, jak **přidat heslo do Excel** souborů, aniž byste si trhali vlasy? Nejste jediní — mnoho vývojářů narazí na problém, když potřebují zabezpečit citlivá data v tabulkách. Dobrá zpráva? Stačí jen pár řádků C# a Aspose.Cells a můžete povolit ochranu listu, vybrat přesně ty možnosti ochrany Excelu, které potřebujete, a dokonce povolit výběr odemčených buněk pro plynulejší uživatelský zážitek.
@@ -213,8 +209,3 @@ Nebojte se experimentovat — možná uzamknete celý reportingový balík n
 ---
 
 *Šťastné kódování! Pokud vám tento průvodce pomohl přidat heslo do Excelu, dejte nám vědět v komentářích nebo sdílejte své úpravy. Čím více se učíme společně, tím bezpečnější naše tabulky budou.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

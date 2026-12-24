@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OLE-Objekt aus Excel extrahieren
 
 ## Einführung
@@ -120,11 +114,3 @@ Ja, Aspose.Cells kann verschiedene OLE-Objekte verwalten, darunter Word-Dokument
 Sie können Aspose.Cells installieren, indem Sie es von der [Veröffentlichungsseite](https://releases.aspose.com/cells/net/).
 ### Wo finde ich Unterstützung für Aspose.Cells?
 Sie erhalten Unterstützung für Aspose.Cells auf deren [Support-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

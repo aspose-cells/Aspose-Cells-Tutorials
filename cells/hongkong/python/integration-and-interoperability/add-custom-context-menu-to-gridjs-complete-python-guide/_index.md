@@ -27,10 +27,6 @@ title: 為 GridJs 添加自訂右鍵選單 – 完整 Python 指南
 url: /zh-hant/python/integration-and-interoperability/add-custom-context-menu-to-gridjs-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 為 GridJs 新增自訂右鍵功能表 – 完整 Python 教學
 
 有沒有想過要 **為 GridJs 表格**（其資料來源是 Excel 活頁簿）加入自訂右鍵功能表項目？你並不孤單。在許多資料密集的應用程式中，需要透過右鍵選單讓使用者標記列、將項目標記為已審核，或啟動伺服器端動作——而不必離開表格。
@@ -285,7 +281,6 @@ def index():
 def command(name):
 ```
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南所示技術密切相關，並提供完整的程式碼範例與逐步說明，協助你精通更多 API 功能，或在自己的專案中探索替代實作方式。
@@ -293,8 +288,3 @@ def command(name):
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Add Custom XML Parts with ID to Workbook](/cells/english/net/workbook-operations/add-custom-xml-parts-with-id/)
 - [Aspose Cells Java Custom Load Filters Excel Export](/cells/hindi/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

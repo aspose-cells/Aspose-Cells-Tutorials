@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 创建工作簿并在其中添加 XML 映射
 
 ## 介绍
@@ -185,11 +178,3 @@ wb.Save(outputDir + "outputAddXmlMapInsideWorkbook.xlsx");
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 通过利用这些资源，您可以进一步探索 Aspose.Cells 的功能并增强 .NET 应用程序中的数据管理能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Tworzenie Excela z szablonu – Przewodnik krok po kroku dla programistó
 url: /pl/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie Excela z szablonu – Kompletny samouczek .NET
 
 Czy kiedykolwiek potrzebowałeś **create Excel from template**, ale utknąłeś, żonglując danymi JSON i nazwami arkuszy? Nie jesteś jedyny. W wielu projektach raportowych szablon zawiera układ, a ładunek JSON dostarcza rzeczywiste wartości, a połączenie ich ze sobą może być uciążliwe.  
@@ -270,8 +266,3 @@ Uruchomienie tej aplikacji konsolowej wygeneruje `output.xlsx` z przemianowanym 
 Omówiliśmy wszystko, co potrzebne do **create Excel from template**, **map JSON to Excel**, **populate Excel from JSON**, użycia **dynamic worksheet naming excel**, a w końcu **generate Excel using JSON**. Kod jest kompletny, wyjaśnienia mówią *dlaczego* każda linia ma znaczenie i masz teraz solidne podstawy do budowy większych potoków raportowych.  
 
 Masz pomysł, który chcesz wdrożyć? Dodaj komentarz poniżej, a wspólnie rozwiążemy problem. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

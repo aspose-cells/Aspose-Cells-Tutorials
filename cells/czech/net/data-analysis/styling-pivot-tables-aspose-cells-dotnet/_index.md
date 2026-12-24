@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytváření a stylování buněk kontingenční tabulky pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -186,11 +179,3 @@ Zkuste implementovat toto řešení ve svém dalším projektu a uvidíte, jak v
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto návodu můžete efektivně využít Aspose.Cells pro .NET k vylepšení prezentace a funkčnosti vašich pivotních tabulek. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

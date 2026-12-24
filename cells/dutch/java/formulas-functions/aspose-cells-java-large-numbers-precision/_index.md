@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Behoud precisie voor grote getallen met Aspose.Cells in Java
 
 ## Invoering
@@ -151,11 +144,3 @@ Als u verder wilt ontdekken wat Aspose.Cells te bieden heeft, kunt u experimente
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met Aspose.Cells en zorg voor numerieke nauwkeurigheid in al uw projecten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

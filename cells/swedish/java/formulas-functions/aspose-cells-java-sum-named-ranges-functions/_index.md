@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Summera värden med namngivna områden i Aspose.Cells Java: En omfattande handledning
 
 ## Introduktion
@@ -179,11 +172,3 @@ Den här handledningen visade hur man använder namngivna områden med SUM-funkt
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Den här handledningen ger dig en omfattande förståelse för hur du implementerar namngivna områden och summafunktioner med Aspose.Cells för Java. Testa den för att utnyttja den fulla potentialen hos Excel-automation i dina applikationer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

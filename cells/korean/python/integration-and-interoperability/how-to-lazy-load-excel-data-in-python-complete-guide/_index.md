@@ -50,10 +50,6 @@ title: Python으로 Excel 데이터를 지연 로드하는 방법 – 완전 가
 url: /ko/python/integration-and-interoperability/how-to-lazy-load-excel-data-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 Excel 데이터를 지연 로드하는 방법 – 완전 가이드
 
 Python에서 대용량 Excel 워크북을 지연 로드하는 것은 수 기가바이트에 달하는 행을 다루는 사람이라면 흔히 겪는 문제입니다. 스프레드시트를 열었을 때 스크립트가 멈추는 것을 본 적 있나요? 이 튜토리얼에서는 **how to lazy load** 데이터를 효율적으로 로드하는 방법, **how to bind worksheet** 객체를 연결하는 방법, **how to limit columns** 로 컬럼을 제한하는 방법, 그리고 **how to get config** 로 클라이언트‑사이드 GridJs 컴포넌트에 필요한 설정을 얻는 방법을 **load excel workbook python** 워크플로우를 사용해 단계별로 살펴봅니다.
@@ -256,8 +252,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Load Excel Files Efficiently Using Aspose.Cells in .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [How to Load and Modify Excel Files Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

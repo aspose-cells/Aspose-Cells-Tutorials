@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การปรับแต่งเอฟเฟกต์ Super Script บนข้อความใน Excel
 
 ## การแนะนำ
@@ -112,12 +106,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังท�
 คุณสามารถเข้าร่วมฟอรั่มชุมชนเพื่อขอความช่วยเหลือได้ [ที่นี่](https://forum-aspose.com/c/cells/9).
 ### ฉันสามารถดาวน์โหลด Aspose.Cells ได้ที่ไหน
 คุณสามารถดาวน์โหลดได้อย่างง่ายดายจากเว็บไซต์ [ที่นี่](https://releases-aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

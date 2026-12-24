@@ -32,10 +32,6 @@ title: 如何在 C# 中创建 Excel 工作簿并设置公式
 url: /zh/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-and-set-formulas/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中创建 Excel 工作簿并设置公式
 
 如果你需要 **创建 Excel 工作簿 C#** 的代码来向单元格写入公式，本指南将一步步演示。你将看到如何在工作表中设置公式、使用内置的 PI 函数，以及计算角度的余切——全部使用 Aspose.Cells。
@@ -168,7 +164,6 @@ Cotangent of PI/4 = 1
 
 欢迎尝试不同的角度、函数和工作表布局。掌握 C# 中的公式处理后，你就能构建全自动的 Excel 报表流水线。祝编码愉快！
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖了与本指南技术密切相关的主题，帮助你在自己的项目中进一步使用 API 功能并探索替代实现方式。每篇资源都提供了完整的可运行代码示例和逐步解释。
@@ -176,8 +171,3 @@ Cotangent of PI/4 = 1
 - [How to Calculate Cotangent in Excel with C# – Create Workbook, Use EXPAND](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

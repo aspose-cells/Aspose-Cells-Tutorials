@@ -56,10 +56,6 @@ title: Сохранить Excel в формате HTML – полное рук�
 url: /ru/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-with-code-samples/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить Excel как HTML – Полное руководство с примерами кода
 
 Когда‑нибудь задумывались **как сохранить Excel как HTML** без потери форматирования? Возможно, вы пробовали копировать‑вставлять из Excel в веб‑страницу и получали кучу сломанных таблиц. Хорошая новость? С несколькими строками C# вы можете экспортировать рабочую книгу *.xlsx* напрямую в чистый HTML, сохраняя замороженные строки, стили и формулы.
@@ -287,8 +283,3 @@ A: Aspose.Cells потоково обрабатывает данные, но и�
 - [Export Excel to HTML Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

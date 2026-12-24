@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment désactiver l'habillage du texte dans les étiquettes de données des graphiques Excel à l'aide d'Aspose.Cells pour .NET
 
 ## Introduction
@@ -141,11 +134,3 @@ Explorez davantage avec [Documentation d'Aspose.Cells](https://reference.aspose.
 - **Essai gratuit :** [Téléchargements gratuits d'Aspose Cells](https://releases.aspose.com/cells/net/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

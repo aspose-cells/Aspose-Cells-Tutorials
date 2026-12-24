@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Копировать параметры страницы с другого листа
 
 ## Введение
@@ -158,11 +152,3 @@ Aspose.Cells в первую очередь поддерживает языки 
 
 ### Могу ли я получить временную лицензию для Aspose.Cells?  
 Конечно! Вы можете запросить [временная лицензия](https://purchase.aspose.com/temporary-license/) для оценки продукта.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

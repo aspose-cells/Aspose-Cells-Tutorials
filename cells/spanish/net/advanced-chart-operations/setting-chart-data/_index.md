@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuración de datos del gráfico
 
 ## Introducción
@@ -166,11 +160,3 @@ Puedes descargarlo desde [aquí](https://releases.aspose.com/cells/net/) y agré
 
 ### ¿Cómo puedo obtener soporte técnico para Aspose.Cells?  
 Para obtener ayuda, puede visitar el sitio [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

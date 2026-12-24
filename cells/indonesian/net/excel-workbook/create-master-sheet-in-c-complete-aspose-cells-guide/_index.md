@@ -23,10 +23,6 @@ title: Buat lembar master di C# – Panduan Lengkap Aspose.Cells
 url: /id/net/excel-workbook/create-master-sheet-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat lembar master di C# – Panduan Lengkap Aspose.Cells
 
 Pernah perlu **membuat lembar master** dalam file Excel tetapi tidak yakin bagaimana menangani sekumpulan lembar detail yang memiliki nama dasar yang sama? Anda tidak sendirian. Dalam banyak skenario pelaporan, Anda berakhir dengan puluhan tab detail, dan perilaku default sebagian besar pustaka adalah melemparkan pengecualian ketika dua lembar akan memiliki nama yang sama.  
@@ -239,8 +235,3 @@ Tentu saja. Metode `Save` menulis paket Open XML yang diharapkan Excel. Anda bah
 | Tip | Why it matters |
 |-----|----------------|
 | **Dispose `Workbook
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

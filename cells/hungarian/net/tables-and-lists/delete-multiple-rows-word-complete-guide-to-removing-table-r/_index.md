@@ -31,10 +31,6 @@ title: Több sor törlése Wordben – Teljes útmutató a táblázatsorok eltá
 url: /hu/net/tables-and-lists/delete-multiple-rows-word-complete-guide-to-removing-table-r/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Több sor törlése Word-ben – Teljes útmutató a táblázatsorok eltávolításához
 
 Valaha is szükséged volt **delete multiple rows word** dokumentumok törlésére, de nem tudtad, melyik API hívást kellene használni? Nem vagy egyedül – a legtöbb fejlesztő hasonló problémába ütközik, amikor egy táblázatot szeretne csökkenteni, miközben a fejléc érintetlen marad.  
@@ -206,8 +202,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan szúrjunk be és töröljünk sorokat Excelben az Aspose.Cells for .NET használatával: Átfogó útmutató](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Több sor törlése Excelben az Aspose.Cells .NET használatával: Átfogó útmutató az adatmanipulációhoz](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [Több sor törlése az Aspose.Cells .NET-ben](/cells/english/net/row-and-column-management/delete-multiple-rows-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

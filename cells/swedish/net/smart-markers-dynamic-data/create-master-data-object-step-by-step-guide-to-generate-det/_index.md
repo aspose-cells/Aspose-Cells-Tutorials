@@ -22,10 +22,6 @@ title: Skapa masterdataobjekt – Steg‑för‑steg guide för att generera det
 url: /sv/net/smart-markers-dynamic-data/create-master-data-object-step-by-step-guide-to-generate-det/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Master Data Object – Komplett handledning
 
 Har du någonsin behövt **create master data object** för ett Excel-ark men varit osäker på hur du kopplar det till ett SmartMarker detail sheet? Du är inte ensam. I många rapporteringsscenarier styr master‑objektet ett dynamiskt detaljblad, och att få kopplingen rätt kan kännas som att lägga ett pussel utan bild.  
@@ -209,8 +205,3 @@ Från här kan du utforska:
 - Exportera den genererade arbetsboken till PDF med `workbook.SaveAsPdf(...)`
 
 Känn dig fri att experimentera, bryta saker och sedan sätta ihop dem igen. Det är det snabbaste sättet att bemästra kalkylbladsautomatisering. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

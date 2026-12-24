@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gruppera pivotfält i Excel med Aspose.Cells för Java
 
 ## Introduktion
@@ -183,11 +176,3 @@ Utforska mer genom att fördjupa dig i andra funktioner i Aspose.Cells-bibliotek
 - [Gratis provversion](https://releases.aspose.com/cells/java/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

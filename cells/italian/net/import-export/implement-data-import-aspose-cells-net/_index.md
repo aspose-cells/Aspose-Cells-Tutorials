@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come implementare l'importazione di dati in .NET utilizzando Aspose.Cells per l'integrazione con Excel
 
 ## Introduzione
@@ -203,11 +196,3 @@ Pronto a implementare questa soluzione? Provala nel tuo prossimo progetto!
 - [Download di prova gratuito](https://releases.aspose.com/cells/net/)
 - [Acquisizione di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

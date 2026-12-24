@@ -45,10 +45,6 @@ title: 如何使用 Aspose.Cells 安全删除 Excel 表格行
 url: /zh/java/tables-structured-references/how-to-delete-excel-table-row-safely-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何安全地使用 Aspose.Cells 删除 Excel 表格行
 
 如果您需要 **如何删除 Excel 表格行** 而不破坏表格结构，本指南展示了使用 Aspose.Cells for Java 的可靠方法。您将看到一个完整、可运行的示例，该示例捕获安全异常并在尝试删除后保存工作簿。
@@ -281,8 +277,3 @@ public class SafeTableDeletion {
 - [如何在 Excel 中使用 Aspose.Cells for .NET 插入和删除行：综合指南](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [如何使用 Aspose.Cells .NET 删除 Excel 中的空白行进行数据清理](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [如何在 C# 中使用 Aspose.Cells .NET 删除 Excel 列：综合指南](/cells/english/net/worksheet-management/delete-column-aspose-cells-dotnet-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

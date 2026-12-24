@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak změnit barvu písma v Excelu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -184,12 +177,3 @@ Můžete použít širokou škálu barev poskytovaných třídou Color v Javě, 
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Zkuste tyto techniky začlenit do svých Java aplikací ještě dnes a uvidíte, jak Aspose.Cells může vylepšit vaše možnosti zpracování dat v Excelu!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

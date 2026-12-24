@@ -5,13 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel OLE-Objekte und eingebettete Inhalte in Aspose.Cells .NET
 
 Die Arbeit mit OLE-Objekten (Object Linking and Embedding) und eingebetteten Inhalten ist für die Erstellung interaktiver Excel-Dokumente unerlässlich. Aspose.Cells für .NET bietet leistungsstarke Funktionen zur präzisen und flexiblen programmatischen Verwaltung dieser Elemente. Diese Tutorials führen Sie durch das Einbetten verschiedener Dateitypen, das Extrahieren von OLE-Objekten, die Verwaltung benutzerdefinierter XML-Elemente und die Handhabung von ActiveX-Steuerelementen in Ihren Excel-Arbeitsmappen.
@@ -19,7 +12,6 @@ Die Arbeit mit OLE-Objekten (Object Linking and Embedding) und eingebetteten Inh
 Mit der OLE-Technologie können Sie verschiedene Inhaltstypen – wie Audiodateien, Dokumente oder Anwendungen – direkt in Ihre Tabellen integrieren und dabei deren ursprüngliche Funktionalität beibehalten. Mit diesen Techniken erstellen Sie dynamischere und interaktivere Excel-Dokumente, verbessern die Datenpräsentation und optimieren Dokumenten-Workflows. Ob Sie WAV-Dateien einbetten, eingebettete Objekte extrahieren oder benutzerdefinierte XML-Teile bearbeiten möchten – Aspose.Cells für .NET bietet umfassende Lösungen zur Automatisierung dieser Prozesse, ohne dass Microsoft Excel installiert werden muss.
 
 Folgen Sie diesen Schritt-für-Schritt-Tutorials, um zu erfahren, wie Sie nahtlos mit OLE-Objekten, eingebetteten Inhalten, verknüpften Dateien und Anhängen in Ihren .NET-Anwendungen arbeiten.
-
 
 ## Tutorials zu OLE-Objekten und eingebetteten Inhalten
 
@@ -55,13 +47,3 @@ Erfahren Sie, wie Sie ActiveX-Steuerelemente mit Aspose.Cells für .NET einfach 
 
 ### [Aktualisieren Sie ActiveX ComboBox in Excel mit Aspose.Cells für .NET – Eine Schritt-für-Schritt-Anleitung](./update-active-x-combobox-aspose-cells-dotnet)
 Erfahren Sie in dieser umfassenden Anleitung, wie Sie ein ActiveX-ComboBox-Steuerelement in Excel mit Aspose.Cells für .NET aktualisieren. Ideal für Entwickler, die dynamische Datenlösungen benötigen.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

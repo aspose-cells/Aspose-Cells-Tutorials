@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rimuovi la protezione da un foglio semplice usando Aspose.Cells
 
 ## Introduzione
@@ -75,12 +69,3 @@ Aspose.Cells offre una prova gratuita, ma per continuare a utilizzarlo dopo il p
 Sì, Aspose.Cells supporta un'ampia gamma di formati Excel, tra cui XLS, XLSX e molti altri. 
 ### Dove posso ottenere supporto per Aspose.Cells?
 Puoi trovare supporto su [Forum di Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

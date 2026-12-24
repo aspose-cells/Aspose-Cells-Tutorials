@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells Java: Oculte e salve guias do Excel sem esforço
 
 ## Introdução
@@ -165,12 +158,3 @@ Pronto para o próximo passo? Explore mais recursos do Aspose.Cells e integre-os
 - [Apoiar](https://forum.aspose.com/c/cells/9)
 
 Seguindo este guia, você poderá gerenciar e personalizar seus arquivos do Excel com eficiência usando o Aspose.Cells para Java. Experimente implementar essas soluções em seus projetos hoje mesmo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

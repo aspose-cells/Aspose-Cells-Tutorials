@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatische Anpassung von Zeilen und Spalten in Excel mit Aspose.Cells Java: Nahtlose Arbeitsmappenverwaltung
 
 ## Einführung
@@ -170,12 +163,3 @@ Erfahren Sie mehr über Aspose.Cells mit diesen Ressourcen:
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Mit diesen Tools und Kenntnissen sind Sie bestens gerüstet, um Ihre Excel-Projekte mit Aspose.Cells Java zu verbessern. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

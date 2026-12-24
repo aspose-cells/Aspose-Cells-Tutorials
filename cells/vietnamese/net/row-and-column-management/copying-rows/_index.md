@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép hàng bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -81,11 +75,3 @@ Chắc chắn rồi! `CopyRow` Phương pháp này sao chép dữ liệu, địn
 Có, Aspose.Cells hỗ trợ .NET Framework, .NET Core và .NET Standard, mang lại sự linh hoạt trên nhiều môi trường .NET khác nhau.
 ### Tôi có cần giấy phép để sử dụng Aspose.Cells cho .NET không?  
 Trong khi có bản dùng thử miễn phí, một [giấy phép tạm thời hoặc đầy đủ](https://purchase.aspose.com/buy) được khuyến nghị để có đầy đủ chức năng và loại bỏ mọi hạn chế.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

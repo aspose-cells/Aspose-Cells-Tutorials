@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimalizálja az Excel renderelést az Aspose.Cells for Java segítségével
 
 ## Bevezetés
@@ -220,12 +213,3 @@ Készen állsz arra, hogy továbbfejleszd a képességeidet? Próbáld ki ezeket
 - Ingyenes próbaverzió: [Ingyenes próbaverzió linkje](https://releases.aspose.com/cells/java/)
 - Ideiglenes engedély: [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/)
 - Támogatás: [Aspose.Cells Fórum](https://forum.aspose.com/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

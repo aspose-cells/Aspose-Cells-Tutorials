@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ส่งออกข้อมูล Excel ไปยัง DataTable ด้วย Aspose.Cells สำหรับ .NET
 
 จัดการข้อมูล Excel อย่างมีประสิทธิภาพด้วยการส่งออกข้อมูลเป็นรูปแบบ DataTable ที่มีความยืดหยุ่นมากขึ้นโดยใช้ Aspose.Cells สำหรับ .NET ไม่ว่าคุณจะทำงานกับรายงานทางการเงิน รายการสินค้าคงคลัง หรือชุดข้อมูลใดๆ ที่เก็บไว้ในไฟล์ Excel คู่มือนี้จะแสดงวิธีการแปลงข้อมูล Excel ของคุณอย่างราบรื่นเพื่อการวิเคราะห์และการบูรณาการเพิ่มเติม
@@ -169,11 +162,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีที่�
 - **ทดลองใช้งานฟรี**- [ทดลองใช้ Aspose Cells ฟรี](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [ถามคำถามในฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

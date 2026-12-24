@@ -34,10 +34,6 @@ title: How to create named range aspose and manage tables in a Java workbook
 url: /java/tables-structured-references/how-to-create-named-range-aspose-and-manage-tables-in-a-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create named range aspose and manage tables in a Java workbook
 
 If you need to **create named range aspose** while working with Excel files in Java, this tutorial shows you a ready‑to‑run solution. You’ll see how to add a table, give the table a display name, define a separate named range, handle a naming conflict, and finally **save workbook xlsx**. By the end, you’ll have a functional **aspose workbook example** that you can copy into your project.
@@ -184,17 +180,10 @@ Next, explore related topics such as:
 
 Feel free to adapt the example to your own data models, and experiment with additional Aspose.Cells features like conditional formatting or chart creation. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Create Style Named Range Excel Aspose Cells Java](/cells/english/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

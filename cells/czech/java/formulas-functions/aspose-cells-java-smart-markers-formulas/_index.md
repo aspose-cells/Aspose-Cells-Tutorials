@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells v Javě: Implementace inteligentních značek a vzorců pro automatizaci Excelu
 
 ## Zavedení
@@ -205,11 +198,3 @@ Implementací funkcí popsaných v tomto tutoriálu jste odemkli výkonné možn
 - **Stáhnout:** Získejte nejnovější verzi z [Aspose Releases](https://releases.aspose.com/cells/java/).
 - **Nákup:** Přístup k různým možnostem licencování prostřednictvím [Nákup Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze a dočasná licence:** Začněte s bezplatnou zkušební verzí nebo si získejte dočasnou licenci na [Bezplatná zkušební verze Aspose](https://releases.aspose.com/cells/java/) a [Dočasná licence](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

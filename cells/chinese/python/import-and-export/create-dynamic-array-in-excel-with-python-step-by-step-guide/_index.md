@@ -30,10 +30,6 @@ title: 使用 Python 在 Excel 中创建动态数组 – 步骤指南
 url: /zh/python/import-and-export/create-dynamic-array-in-excel-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 在 Excel 中创建动态数组 – 完整指南
 
 是否曾想过在不离开 Python 脚本的情况下 **创建动态数组** 公式？你并不是唯一有此想法的人。无论是自动化月度报告还是构建轻量级数据引擎，能够将 `SEQUENCE` 公式写入工作簿、重新计算并将溢出范围拉回 Python，都是改变游戏规则的利器。
@@ -205,7 +201,6 @@ Matrix values:
 
 有问题或想分享你如何扩展此模式？欢迎在下方留言，祝编码愉快！
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式。每篇资源都提供完整可运行的代码示例和逐步解释。
@@ -213,8 +208,3 @@ Matrix values:
 - [Processing Data Using Array Function in Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
 - [Create Dynamic Line Charts in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
 - [Create Dynamic Excel Charts with Aspose.Cells Java&#58; A Comprehensive Guide for Developers](/cells/english/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

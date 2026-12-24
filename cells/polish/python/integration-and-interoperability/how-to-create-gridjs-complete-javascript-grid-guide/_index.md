@@ -52,10 +52,6 @@ title: Jak stworzyć Gridjs – Kompletny przewodnik po siatce JavaScript
 url: /pl/python/integration-and-interoperability/how-to-create-gridjs-complete-javascript-grid-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak stworzyć Gridjs – Kompletny przewodnik po JavaScript Grid
 
 Zastanawiałeś się kiedyś **jak stworzyć gridjs** i od razu zobaczyć elegancką tabelę danych na swojej stronie? Nie jesteś jedyny. Wielu programistów napotyka trudności, gdy po raz pierwszy próbują skonfigurować Gridjs, szczególnie przy obiekcie konfiguracji i wywołaniu render. Dobra wiadomość? To naprawdę bułka z masłem, gdy znasz właściwe kroki.
@@ -269,8 +265,6 @@ Każda siatka działa niezależnie, więc możesz mieszać limity paginacji, zes
 
 Poniżej znajduje się kompletny plik HTML, który możesz zapisać jako `gridjs-demo.html` i otworzyć bezpośrednio w przeglądarce.
 
-
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe tutoriale obejmują tematy blisko powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
@@ -278,8 +272,3 @@ Poniższe tutoriale obejmują tematy blisko powiązane, które rozwijają techni
 - [Aspose.Cells for Java: Jak tworzyć i formatować skoroszyty Excel efektywnie](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [Jak tworzyć i eksportować Excel do HTML przy użyciu Aspose.Cells Java | Przewodnik po operacjach na skoroszytach](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Jak tworzyć i scalać skoroszyty Excel przy użyciu Aspose.Cells for Java | Kompletny przewodnik](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

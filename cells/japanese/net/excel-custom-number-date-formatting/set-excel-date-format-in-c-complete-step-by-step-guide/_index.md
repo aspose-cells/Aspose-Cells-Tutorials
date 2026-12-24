@@ -20,10 +20,6 @@ title: C#でExcelの日付形式を設定する – 完全ステップバイス�
 url: /ja/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelの日付形式を設定 – 完全なC#ガイド
 
 スプレッドシートをリアルタイムで生成するときに **Excelの日付形式を設定** するのに苦労したことはありませんか？ あなただけではありません。多くの開発者が、セルが適切な日付ではなく生の文字列を表示してしまう壁にぶつかります。特に和暦やカスタムロケール文字列の場合は顕著です。
@@ -175,8 +171,3 @@ static List<DateTime> ExtractAllDates(string filePath)
 - **タイムゾーン対応の日付:** `DateTimeOffset` と Excel のシリアル番号を組み合わせてグローバルアプリケーションに対応させます。
 
 自由に実験したり、条件付き書式を追加したり、データベースに日付を格納したりしてください。問題が発生したらコメントを残してください—ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

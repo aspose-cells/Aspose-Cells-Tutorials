@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crie um gráfico de pirâmide no Excel usando Aspose.Cells para .NET: um guia passo a passo
 
 ## Introdução
@@ -181,11 +174,3 @@ Sim, o Aspose.Cells suporta a exportação de dados para vários formatos, como 
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Embarque em sua jornada com o Aspose.Cells para .NET hoje mesmo e transforme a maneira como você lida com a visualização de dados no Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

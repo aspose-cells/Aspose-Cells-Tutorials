@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # نسخ الصور بين الأوراق في Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -203,11 +196,3 @@ workbook.save(outDir + "CPfOneWToAnother_out.xls");
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 من خلال استكشاف هذه الموارد، يمكنك التعمق أكثر في Aspose.Cells لجافا وتحسين قدراتك في أتمتة Excel. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

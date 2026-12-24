@@ -37,12 +37,6 @@ url: /hu/java/advanced-features/excel-slicer-modifications-java-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slicer hozzáadása pivot táblához Excelben az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -213,17 +207,8 @@ Készen állsz, hogy ezeket a technikákat a saját projektedben alkalmazd? Pró
 **Tesztelve ezzel:** Aspose.Cells 25.3 for Java  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Az Aspose.Cells for Java mesterfogása: Pivot táblák hatékony betöltése és elérése Excelben](/cells/java/data-analysis/aspose-cells-java-load-pivot-tables/)
 - [Excel fájl mentése Java-ban és slicerek frissítése az Aspose.Cells segítségével](/cells/java/advanced-features/update-slicers-java-excel-aspose-cells/)
 - [Excel slicer frissítése és testreszabása az Aspose.Cells for Java használatával](/cells/java/advanced-features/customize-slicers-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

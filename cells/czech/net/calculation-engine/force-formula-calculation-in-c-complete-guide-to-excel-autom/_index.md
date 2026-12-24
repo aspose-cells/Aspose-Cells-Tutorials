@@ -24,10 +24,6 @@ title: Výpočet vzorce Force v C# – Kompletní průvodce automatizací Excelu
 url: /cs/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vynucení výpočtu vzorců v C# – Kompletní průvodce automatizací Excelu
 
 Už jste někdy potřebovali **vynutit výpočet vzorců** v souboru Excel vygenerovaném z C#, ale nevedeli jste, kde začít? Nejste v tom sami. Mnoho vývojářů narazilo na problém, když chtějí *vypočítat Excelové vzorce* za běhu, zejména s novějšími funkcemi Office‑365 jako `REDUCE` nebo při převodu Markdown dokumentu do tabulky.  
@@ -256,8 +252,3 @@ Vyzkoušejte ho, upravte vzorce, vyměňte zdrojový Markdown a získáte univer
 ![diagram vynucení výpočtu vzorců](force-formula-calculation.png "Diagram ilustrující proces vynucení výpočtu vzorců")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

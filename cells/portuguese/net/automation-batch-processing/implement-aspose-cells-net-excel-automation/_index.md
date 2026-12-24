@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como implementar o Aspose.Cells .NET para criar e gerenciar pastas de trabalho do Excel
 
 No mundo atual, impulsionado por dados, gerenciar planilhas com eficiência é crucial para empresas e desenvolvedores. Seja automatizando relatórios ou integrando dados a aplicativos, criar e manipular arquivos do Excel programaticamente pode economizar tempo e reduzir erros. Este tutorial guiará você pelo uso do Aspose.Cells para .NET para criar pastas de trabalho e adicionar hiperlinks às células. Ao final deste artigo, você estará equipado com o conhecimento necessário para otimizar suas tarefas do Excel em um ambiente .NET.
@@ -190,11 +183,3 @@ Este tutorial abordou técnicas essenciais para criar e gerenciar pastas de trab
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Ao usar esses recursos, você pode explorar ainda mais os recursos do Aspose.Cells e aprimorar seus aplicativos .NET com poderosos recursos de automação do Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

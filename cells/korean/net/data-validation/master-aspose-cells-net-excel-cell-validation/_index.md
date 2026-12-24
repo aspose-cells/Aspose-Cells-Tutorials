@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel 셀 데이터 유효성 검사를 위한 Aspose.Cells .NET 마스터하기
 
 ## 소개
@@ -196,12 +189,3 @@ Aspose.Cells를 사용할 때 다음 팁을 고려하세요.
 - [무료 체험판 다운로드](https://releases.aspose.com/cells/net/)
 - [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

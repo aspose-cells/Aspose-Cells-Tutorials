@@ -70,10 +70,6 @@ title: Excel exportálása TXT-be Java-val – Teljes lépésről‑lépésre ú
 url: /hu/java/excel-import-export/export-excel-to-txt-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel TXT-be exportálása Java‑val – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan exportáljunk Excel‑t TXT‑be** anélkül, hogy a numerikus pontosságot elveszítenénk? Lehet, hogy egy egyszerű szöveges dumpra van szükséged egy régi rendszerhez, vagy adatokat adsz egy tudományos csővezetékbe, amely egy meghatározott számú jelentős számjegyet vár. Ebben az útmutatóban egy **teljes, futtatható Java példát** mutatunk be, amely pontosan ezt teszi – valamint **hogyan állítsuk be a jelentős számjegyeket**, **Excel mentése szövegfájlba**, és **munkafüzet mentése txt‑ként** az Aspose.Cells használatával.
@@ -308,8 +304,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan mentsünk Excel fájlokat különböző formátumokban az Aspose.Cells Java használatával](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [Hogyan töltsünk be és mentsünk Excel fájlt CSV‑ként az Aspose.Cells for Java használatával: Átfogó útmutató](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Hogyan hozzunk létre és exportáljunk Excel‑t HTML‑be az Aspose.Cells Java használatával | Munkafüzet műveletek útmutató](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Cách sử dụng SmartMarkerProcessor để đặt tên sheet động
 url: /vi/java/worksheet-management/how-to-use-smartmarkerprocessor-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng SmartMarkerProcessor Để Đặt Tên Sheet Động
 
 Bạn đã bao giờ tự hỏi **cách sử dụng SmartMarkerProcessor** khi cần tạo ra một loạt các sheet chi tiết từ một mẫu chưa? Bạn không phải là người duy nhất—các nhà phát triển luôn gặp khó khăn trong việc giữ cho tên sheet gọn gàng khi dữ liệu tạo ra hàng chục hàng. Tin tốt là gì? Chỉ với vài dòng Java, bạn có thể để SmartMarkerProcessor thực hiện phần việc nặng và tự động đặt tên có ý nghĩa cho mỗi worksheet được tạo ra.
@@ -230,8 +226,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Use Aspose.Cells for Excel Slicer Automation in Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
 - [How to Use Aspose to Manage Excel Hyperlinks in Java](/cells/english/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
 - [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

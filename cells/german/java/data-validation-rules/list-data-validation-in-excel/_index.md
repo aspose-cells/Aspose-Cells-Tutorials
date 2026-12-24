@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Listendatenvalidierung in Excel
-
 
 ## Einführung in die Listendatenvalidierung in Excel
 
@@ -136,11 +129,3 @@ Ja, Aspose.Cells für Java ist vielseitig und kann sowohl einfache als auch komp
 ### Kann ich die Darstellung von Fehlermeldungen in Excel anpassen?
 
 Ja, Sie können die Fehlermeldungen anpassen, die angezeigt werden, wenn Benutzer ungültige Daten eingeben. Mit Aspose.Cells für Java können Sie benutzerdefinierte Fehlermeldungen festlegen, um Benutzern klare Anweisungen zu geben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

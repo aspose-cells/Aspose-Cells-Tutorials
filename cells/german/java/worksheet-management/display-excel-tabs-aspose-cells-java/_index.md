@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Verwalten Sie die Sichtbarkeit von Excel-Registerkarten mit Aspose.Cells in Java
 
 ## Einführung
@@ -145,12 +138,3 @@ Sie haben gelernt, wie Sie die Sichtbarkeit von Excel-Registerkarten mit Aspose.
 - [Unterstützung](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich auf die Reise zur Beherrschung der Excel-Tabulatormanipulation mit Aspose.Cells für Java und übernehmen Sie die volle Kontrolle über die Verwaltung und Präsentation Ihrer Daten!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

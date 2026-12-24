@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertir des tableaux Excel en plages avec Aspose.Cells Java : guide complet
 
 ## Introduction
@@ -174,12 +167,3 @@ Explorez davantage avec ces ressources :
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Tirez parti d'Aspose.Cells pour vos projets Java et rationalisez la façon dont vous gérez les fichiers Excel dès aujourd'hui !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

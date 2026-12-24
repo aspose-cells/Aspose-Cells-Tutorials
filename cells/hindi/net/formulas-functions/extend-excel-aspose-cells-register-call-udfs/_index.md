@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ Excel का विस्तार करें: .NET में उपयोगकर्ता-परिभाषित फ़ंक्शन (UDF) को पंजीकृत करें और कॉल करें
 
 ## परिचय
@@ -148,12 +141,3 @@ workbook.Save("outputPath\\test_udf.xlsx", Aspose.Cells.SaveFormat.Xlsx);
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 इस व्यापक गाइड का पालन करके, आप .NET के लिए Aspose.Cells का उपयोग करके Excel कार्यपुस्तिकाओं में UDF की शक्ति का उपयोग करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,13 +12,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create and Use Union Ranges in Excel with Aspose.Cells .NET (C# Guide)
 
 ## Introduction
@@ -217,12 +210,3 @@ In this tutorial, we've covered the creation and usage of union ranges in Excel 
 - [Free Trial Download](https://releases.aspose.com/cells/net/)
 - [Temporary License Request](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

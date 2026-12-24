@@ -33,10 +33,6 @@ title: Πώς να αποθηκεύσετε XLSB και να προσθέσετ�
 url: /el/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αποθηκεύσετε XLSB και να Προσθέσετε Προσαρμοσμένες Ιδιότητες Εγγράφου σε C#
 
 Έχετε αναρωτηθεί **πώς να αποθηκεύσετε XLSB** χωρίς να χάσετε τα μεταδεδομένα που προσθέσατε με κόπο; Δεν είστε οι μόνοι. Σε πολλές αλυσίδες αναφορών η δυαδική μορφή XLSB είναι απαραίτητη επειδή είναι εξαιρετικά γρήγορη και συμπαγής, όμως οι προγραμματιστές συχνά αντιμετωπίζουν δυσκολίες όταν πρέπει να επισυνάψουν επιπλέον πληροφορίες—π.χ. ID έργου, σημαίες ελέγχου ή σήματα έκδοσης.
@@ -210,8 +206,3 @@ class Program
 - [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

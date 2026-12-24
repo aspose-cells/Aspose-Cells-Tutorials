@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells के साथ Excel पंक्तियों और स्तंभों को समूहीकृत और रेखांकित करना
 
 ## परिचय
@@ -195,11 +188,3 @@ Aspose.Cells में बड़े डेटासेट के साथ क�
 
 ## संसाधन
 - **प्रलेखन**: [Aspose.Cells जावा दस्तावेज़ीकरण](https://reference.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

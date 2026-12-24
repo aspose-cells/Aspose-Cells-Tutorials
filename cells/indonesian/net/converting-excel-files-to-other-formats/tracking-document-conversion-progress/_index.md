@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pelacakan Kemajuan Konversi Dokumen Secara Terprogram di .NET
 
 ## Bevezetés
@@ -112,11 +106,3 @@ Ya, dengan menggunakan panggilan balik, Anda dapat menyesuaikan bagaimana halama
 Tentu saja! Anda dapat menentukan nama apa pun untuk berkas keluaran saat menyimpan buku kerja.
 ### Hol találok támogatást az Aspose.Cells-hez?
 Támogatást kaphatsz, ha ellátogatsz a következő oldalra: [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

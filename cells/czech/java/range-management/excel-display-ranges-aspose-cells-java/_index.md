@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí rozsahů zobrazení v Excelu v Javě pomocí Aspose.Cells
 
 ## Zavedení
@@ -198,11 +191,3 @@ Pro další zkoumání zvažte ponoření se do pokročilejších funkcí Aspose
 
 **Q4: Co když je moje datová sada příliš velká pro paměť JVM?**
 - Zvažte použití technik, jako je streamování dat nebo optimalizace kódu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

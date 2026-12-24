@@ -48,10 +48,6 @@ title: Hogyan adjunk hozzá egyéni tulajdonságokat egy Excel munkafüzethez
 url: /hu/net/document-properties/how-to-add-custom-properties-to-an-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá egyéni tulajdonságokat egy Excel munkafüzethez
 
 Ha **egyéni tulajdonságokat** kell hozzáadni egy Excel munkafüzethez, ez az útmutató pontosan megmutatja, hogyan teheted meg az Aspose.Cells for .NET segítségével. Emellett megtanulod, hogyan adj hozzá egy projektazonosítót, állíts be egy ellenőrző nevet, és később **visszaolvasd az egyéni tulajdonságokat** a fájlból.
@@ -276,8 +272,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Excel munkafüzet létrehozása – Egyéni tulajdonságok hozzáadása és mentés XLSB‑ként](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [Hogyan érhetők el egyéni dokumentumtulajdonságok Excelben az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Excel egyéni tulajdonságok elsajátítása az Aspose.Cells .NET segítségével a fejlett adatkezeléshez](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuwanie określonego podziału strony z arkusza kalkulacyjnego za pomocą Aspose.Cells
 
 ## Wstęp
@@ -81,11 +75,3 @@ Obecnie Aspose.Cells jest dostępny dla .NET, Java i kilku innych języków, dzi
 Tak! Możesz pobrać bezpłatną wersję próbną z [Strona wydania Aspose.Cells](https://releases.aspose.com/cells/net/).
 ### Jak uzyskać pomoc, jeśli napotkam problem?
 Możesz skontaktować się z [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) aby uzyskać pomoc w przypadku jakichkolwiek pytań lub problemów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

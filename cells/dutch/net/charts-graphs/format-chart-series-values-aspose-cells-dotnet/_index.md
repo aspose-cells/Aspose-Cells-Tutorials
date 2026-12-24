@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Waarden in grafiekreeksen opmaken in Excel met Aspose.Cells .NET
 
 ## Invoering
@@ -183,11 +176,3 @@ A5: Ontdek gedetailleerde handleidingen en codevoorbeelden op [Aspose-documentat
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Met deze hulpmiddelen bent u goed toegerust om Aspose.Cells voor .NET in uw projecten te gebruiken. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: チャートを画像としてエクスポート – Excel を Word に�
 url: /ja/java/excel-import-export/export-chart-as-image-complete-guide-to-convert-excel-to-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # チャートを画像としてエクスポート – Excel を Word に変換する完全ガイド
 
 Excel ワークブックからチャートを画像としてエクスポートし、直接 Word 文書に貼り付ける方法を考えたことはありますか？ あなただけではありません—開発者は常に「XLSX からチャートをエクスポートして品質を落とさずに DOCX に埋め込むにはどうすればいいですか？」と質問しています。  
@@ -241,8 +237,3 @@ Excel ファイルの変換、画像埋め込み、パフォーマンス最適�
 - [Convert Excel Chart to Image with Aspose.Cells .NET](/cells/english/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Convert Excel Pie Chart to Image Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

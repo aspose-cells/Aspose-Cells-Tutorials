@@ -50,10 +50,6 @@ title: Hogyan írjunk lambda függvényt Excelben Python segítségével – Lé
 url: /hu/python/import-and-export/how-to-write-lambda-in-excel-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan írjunk lambda‑t Excelben Python‑nal – Lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan írjunk lambda**‑t egy Excel képletben, amikor Python‑ból automatizálod a táblázatokat? Nem vagy egyedül. Sok fejlesztő akad el, amikor megpróbálja kombinálni az Excel új dinamikus tömbfüggvényeinek erejét egy Python‑alapú munkafolyammal. Ebben az útmutatóban egy teljes, futtatható példán keresztül vezetünk végig, amely pontosan ezt mutatja — plusz érintjük a **create excel workbook python**, **how to read cells**, és a hasznos **how to use byrow** mintát.
@@ -216,8 +212,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

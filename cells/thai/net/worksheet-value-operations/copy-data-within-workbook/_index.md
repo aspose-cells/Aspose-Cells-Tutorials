@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คัดลอกข้อมูลภายในเวิร์กบุ๊กโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -80,11 +74,3 @@ Aspose.Cells ไม่รองรับการคัดลอกแผ่น�
 การ `AddCopy` วิธีการนี้จะรักษาเนื้อหาและการจัดรูปแบบทั้งหมดไว้ ดังนั้นแผ่นงานที่คุณคัดลอกจะมีหน้าตาเหมือนต้นฉบับทุกประการ
 ### จะเกิดอะไรขึ้นหากฉันต้องการคัดลอกแผ่นงานไปยังสมุดงานอื่น?
 คุณสามารถใช้ `Copy` วิธีการที่มีการอ้างอิงถึงสมุดงานอื่น เช่น `sheets-Add().Copy(wb.Worksheets["Sheet1"]);`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

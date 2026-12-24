@@ -70,10 +70,6 @@ title: PythonでExcelワークブックを作成する – 完全ガイド
 url: /ja/python/import-and-export/create-excel-workbook-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークブックを Python で作成 – 完全ガイド
 
 Excel を自分で開かずに **create Excel workbook python**‑style で作成できたらと思ったことはありませんか？たとえば、摂氏温度のリストを瞬時に華氏に変換したい場合、手作業で数式をコピー＆ペーストしたくないですよね。このチュートリアルではまさにそれを実現します。Excel ファイルを作成し、摂氏データの列を投入し、**MAP 関数** と **lambda** を使ったエレガントな数式で **convert celsius to fahrenheit** します。
@@ -211,8 +207,3 @@ print(fahrenheit)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

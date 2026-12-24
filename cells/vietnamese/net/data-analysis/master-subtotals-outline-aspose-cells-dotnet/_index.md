@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ ứng dụng Subtotal và kiểm soát phác thảo với Aspose.Cells .NET
 
 ## Giới thiệu
@@ -171,12 +164,3 @@ Khám phá thêm bằng cách thử nghiệm các chức năng hợp nhất khá
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu triển khai Aspose.Cells vào các dự án .NET của bạn ngay hôm nay và trải nghiệm những lợi ích của việc quản lý dữ liệu Excel tự động. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

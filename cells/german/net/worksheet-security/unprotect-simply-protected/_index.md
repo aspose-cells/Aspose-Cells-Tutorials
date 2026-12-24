@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Heben Sie den Schutz des Simply Protected-Arbeitsblatts mit Aspose.Cells auf
 
 ## Einführung
@@ -82,12 +76,3 @@ Nein, Aspose.Cells arbeitet unabhängig von Microsoft Excel, Sie müssen es also
 Ja, das können Sie. Aspose.Cells unterstützt mehrere Formate, darunter `XLSX`. Ändern Sie einfach das Speicherformat entsprechend in der `Save` Verfahren.
 ### Ist Aspose.Cells für andere Plattformen als .NET verfügbar?
 Ja, Aspose.Cells hat Versionen für Java und andere Plattformen, die ähnliche Funktionen in verschiedenen Programmierumgebungen ermöglichen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

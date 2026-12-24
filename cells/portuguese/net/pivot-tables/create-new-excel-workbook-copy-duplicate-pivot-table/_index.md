@@ -26,10 +26,6 @@ title: Criar Nova Pasta de Trabalho do Excel – Copiar e Duplicar Tabela Dinâm
 url: /pt/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Nova Pasta de Trabalho Excel – Copiar & Duplicar Tabela Dinâmica
 
 Já precisou **criar nova pasta de trabalho Excel** que mantenha uma tabela dinâmica complexa de um arquivo existente? Você não está sozinho—muitos desenvolvedores encontram esse obstáculo ao automatizar pipelines de relatórios. A boa notícia é que, com algumas linhas de C# e a biblioteca Aspose.Cells, você pode **como copiar pivot** rapidamente, **duplicar tabela dinâmica**, e **salvar pasta de trabalho como nova** sem abrir o Excel manualmente.
@@ -201,8 +197,3 @@ Próximos passos, você pode explorar:
 * Exportar a pasta de trabalho para PDF ou CSV para sistemas downstream.
 
 Teste, ajuste o intervalo e deixe a automação eliminar o trabalho manual do seu fluxo de relatórios. Feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

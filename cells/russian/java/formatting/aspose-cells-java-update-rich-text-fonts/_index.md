@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells Java: обновление ячеек форматированного текста и настроек шрифта
 
 ## Введение
@@ -201,12 +194,3 @@ A5: Интегрируйте его с веб-приложениями на ос
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Попробуйте реализовать это решение в своем следующем проекте Java и оцените мощь Aspose.Cells на собственном опыте!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

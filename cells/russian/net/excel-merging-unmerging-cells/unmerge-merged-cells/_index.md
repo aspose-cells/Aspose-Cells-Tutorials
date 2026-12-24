@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Разъединить объединенные ячейки в Excel
 
 ## Введение
@@ -151,11 +145,3 @@ Aspose.Cells — мощная библиотека для создания, об
 
 ### Где я могу найти дополнительную документацию по Aspose.Cells?  
 Вы можете изучить полную документацию по [Справочная страница Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

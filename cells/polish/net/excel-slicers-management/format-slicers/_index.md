@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatowanie fragmentatorów w Aspose.Cells .NET
 
 ## Wstęp
@@ -114,11 +108,3 @@ Możesz kupić licencję [Tutaj](https://purchase.aspose.com/buy) lub uzyskaj ty
 Oczywiście! Slicers pozwalają użytkownikom na interaktywne filtrowanie i eksplorowanie danych w plikach Excel.
 ### W jakich formatach mogę zapisać skoroszyt?  
 Aspose.Cells obsługuje różne formaty, m.in. XLSX, XLS i CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

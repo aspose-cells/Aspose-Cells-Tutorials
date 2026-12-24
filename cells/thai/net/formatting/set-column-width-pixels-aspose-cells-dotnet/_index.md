@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีตั้งค่าความกว้างของคอลัมน์เป็นพิกเซลโดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -173,11 +166,3 @@ workbook.Save(outDir + "SetColumnViewWidthInPixels_Out.xlsx");
 - **สนับสนุน**:เข้าร่วมฟอรัมชุมชนเพื่อการสนับสนุนและการสนทนา
 
 หากปฏิบัติตามคำแนะนำที่ครอบคลุมนี้ คุณจะสามารถกำหนดความกว้างของคอลัมน์เป็นพิกเซลในไฟล์ Excel ของคุณได้อย่างมั่นใจโดยใช้ Aspose.Cells .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

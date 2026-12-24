@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: XML 맵 추가 및 XLSX로 저장
 
 오늘날 데이터 중심 세상에서 효율적인 데이터 관리 및 변환은 규모에 관계없이 모든 기업에 필수적입니다. 운영 효율을 높이고자 하는 대기업이든, 정교한 데이터 통합 프로젝트를 진행하는 개발자든, Excel 파일을 프로그래밍 방식으로 조작하는 기술을 익히면 생산성을 크게 향상시킬 수 있습니다. 이 튜토리얼에서는 Aspose.Cells Java를 사용하여 통합 문서에 XML 맵을 추가하고 XLSX 파일로 저장하여 강력한 데이터 처리 기능을 활용하는 방법을 안내합니다.
@@ -139,11 +132,3 @@ Aspose.Cells Java를 통합하면 복잡한 데이터 워크플로를 효율적�
 - [라이센스 구매](https://purchase.aspose.com/buy)
 - [무료 체험](https://releases.aspose.com/cells/java/)
 - [임시 면허 정보](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

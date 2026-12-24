@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 명명된 범위 제거
 
 ## 소개
@@ -222,11 +216,3 @@ Aspose.Cells는 Excel 파일을 프로그래밍 방식으로 조작하도록 설
 
 ### 문제가 생기면 어디에서 지원을 받을 수 있나요?
 방문할 수 있습니다 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 문의사항이 있으시면 도움을 드리겠습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

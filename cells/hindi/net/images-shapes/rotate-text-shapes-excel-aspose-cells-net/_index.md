@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel में आकृतियों के साथ टेक्स्ट को कैसे घुमाएँ
 
 ## परिचय
@@ -138,11 +131,3 @@ Console.WriteLine("Rotation executed successfully.");
 - **सहायता**किसी भी प्रश्न के लिए, सहायता फ़ोरम पर जाएँ [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
 
 .NET के लिए Aspose.Cells का लाभ उठाकर आज ही अपने Excel दस्तावेज़ों को बेहतर बनाना शुरू करें और डेटा प्रस्तुति में नई संभावनाओं की खोज करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

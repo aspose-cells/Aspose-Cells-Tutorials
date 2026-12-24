@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So implementieren Sie die Datumsvalidierung in .NET mit Aspose.Cells
 ## Datenvalidierung in .NET-Anwendungen mit Aspose.Cells
 
@@ -172,11 +165,3 @@ A5: Ja, integrieren Sie es in Ihre Backend-Logik zur dynamischen Validierung der
 - **Kostenlose Testversion:** Beginnen Sie mit einer kostenlosen Testversion zu experimentieren [Hier](https://releases.aspose.com/cells/net/).
 - **Temporäre Lizenz:** Beantragen Sie eine temporäre Lizenz, um alle Funktionen zu nutzen [Hier](https://purchase.aspose.com/temporary-license/).
 - **Support-Forum:** Bei weiteren Fragen nehmen Sie an den Community-Diskussionen teil [Hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

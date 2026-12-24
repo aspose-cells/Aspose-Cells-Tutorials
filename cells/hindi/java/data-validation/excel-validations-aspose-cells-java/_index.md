@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ जावा में Excel डेटा सत्यापन में महारत हासिल करें
 ## परिचय
 Excel में जटिल डेटासेट प्रबंधित करते समय डेटा अखंडता सुनिश्चित करना महत्वपूर्ण है। अमान्य या असंगत प्रविष्टियाँ विश्लेषण और निर्णय लेने में त्रुटियाँ पैदा कर सकती हैं। Aspose.Cells for Java एक शक्तिशाली लाइब्रेरी है जो आपको सीधे अपने Java अनुप्रयोगों से Excel कार्यों को स्वचालित करने की अनुमति देती है। यह ट्यूटोरियल आपको Aspose.Cells का उपयोग करके कार्यपुस्तिकाएँ लोड करने, कार्यपत्रकों तक पहुँचने, सत्यापन नियमों को प्रबंधित करने, सत्यापन के लिए सेल क्षेत्रों को परिभाषित करने और परिवर्तनों को सहेजने के लिए मार्गदर्शन करता है - सभी आसानी से।
@@ -147,12 +140,3 @@ Aspose.Cells का उपयोग विभिन्न परिदृश्�
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 यह गाइड आपको जावा अनुप्रयोगों में Aspose.Cells का उपयोग करके एक्सेल सत्यापन को लागू करने में मदद करती है। आगे के प्रश्नों के लिए, FAQ देखें या Aspose के सहायता समुदाय से संपर्क करें।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Đặt số luồng cho tính toán Excel đa luồng trong Python
 url: /vi/python/formulas-and-functions/set-number-of-threads-for-multi-threaded-excel-calculation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Số Luồng cho Tính Toán Excel Đa Luồng trong Python
 
 Bạn đã bao giờ tự hỏi cách **set number of threads** để các công thức Excel của bạn tính nhanh hơn? Bạn không phải là người duy nhất—nhiều data‑engineer gặp khó khăn khi các workbook lớn làm CPU bị kẹt. Tin tốt? Chỉ với vài dòng Python, bạn có thể **enable multi‑threaded calculation** và **increase Excel calculation speed** một cách đáng kể.
@@ -241,8 +237,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Optimize Excel Calculations Using Aspose.Cells Java: Mastering Calculation Chains for Efficient Workbook Processing](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Set Excel First Page Number](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

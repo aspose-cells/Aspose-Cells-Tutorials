@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET でテキスト ボックスの行間隔を設定する: ステップバイステップ ガイド
 
 ## 導入
@@ -157,11 +150,3 @@ wb.Save(outputDir + "/outputSetTextboxOrShapeParagraphLineSpacing.xlsx", SaveFor
 
 5. **図形内のテキストをフォーマットするにはどうすればよいですか?**
    - アクセス `TextBody` このチュートリアルで示されているように、図形のプロパティを使用して行間隔などのテキスト プロパティを変更します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

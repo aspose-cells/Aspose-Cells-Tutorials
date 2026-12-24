@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # XML-leképezési lekérdezések elsajátítása Excelben az Aspose.Cells for .NET segítségével
 
 A mai adatvezérelt környezetben az XML-adatok hatékony kezelése és lekérdezése az Excel-táblázatokban kulcsfontosságú mind a vállalkozások, mind a fejlesztők számára. Az Aspose.Cells könyvtár robusztus megoldást kínál az XML-leképezések zökkenőmentes integrálására és lekérdezésére a .NET-alkalmazásokban C# használatával. Ez az átfogó útmutató végigvezeti Önt az XML-leképezési lekérdezések Aspose.Cells for .NET segítségével történő megvalósításának folyamatán, lehetővé téve az adatkezelés hatékony képességeinek kiaknázását.
@@ -152,11 +145,3 @@ Most már megtanultad, hogyan állíthatod be és használhatod az Aspose.Cells 
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 
 Ezzel az átfogó útmutatóval most már készen állsz arra, hogy az Aspose.Cells for .NET-et használd a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

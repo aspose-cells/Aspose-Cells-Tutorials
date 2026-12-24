@@ -23,10 +23,6 @@ title: Excel opslaan als HTML met bevroren rijen – Complete C#‑gids
 url: /nl/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel opslaan als HTML – Complete C# Gids
 
 Heb je ooit **Excel als HTML willen opslaan** maar was je bang dat bevroren rijen of kolommen zouden verdwijnen? Je bent niet de enige. In deze gids lopen we stap voor stap door **hoe je Excel HTML exporteert** terwijl we die handige bevroren panelen behouden, met behulp van de populaire Aspose.Cells‑bibliotheek voor .NET.
@@ -247,8 +243,3 @@ class FullExportDemo
 ```
 
 Voer het programma uit (`dotnet run`) en je krijgt
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αυτοματοποιήστε το φιλτράρισμα του Excel με το Aspose.Cells σε Java: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -154,11 +147,3 @@ try {
 - **Λήψη**: Αποκτήστε την τελευταία έκδοση από [Aspose Releases](https://releases.aspose.com/cells/java/).
 - **Αγορά & Δοκιμή**: Επίσκεψη [Αγορά Aspose](https://purchase.aspose.com/buy) για άδειες και [Δωρεάν Δοκιμές](https://releases.aspose.com/cells/java/) για να ξεκινήσετε.
 - **Υποστήριξη**Γίνετε μέλος του φόρουμ της κοινότητας στη διεύθυνση [Υποστήριξη Aspose](https://forum.aspose.com/c/cells/9) για βοήθεια.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

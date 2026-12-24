@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir les en-têtes et les pieds de page Excel
 
 ## Introduction
@@ -167,11 +161,3 @@ Vous pouvez consulter la documentation détaillée sur [Documentation d'Aspose.C
 
 ### Comment obtenir de l'aide pour Aspose.Cells ?
 Pour obtenir de l'aide, visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

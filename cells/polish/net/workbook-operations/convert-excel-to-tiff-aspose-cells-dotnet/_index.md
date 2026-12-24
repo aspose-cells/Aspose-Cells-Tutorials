@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konwersja Excela do TIFF za pomocą Aspose.Cells dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -145,11 +138,3 @@ Gotowy, aby to wprowadzić w życie? Przejdź do zasobów poniżej, aby uzyskać
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Wdrożenie tego rozwiązania może znacznie zwiększyć możliwości aplikacji .NET i zapewnić niezawodne narzędzie do łatwej konwersji skoroszytów programu Excel na obrazy w formacie TIFF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

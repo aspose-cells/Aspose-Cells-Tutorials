@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้งานเวิร์กบุ๊ก Excel ด้วย Aspose.Cells Java: คู่มือครอบคลุมสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -199,11 +192,3 @@ Aspose.Cells Java มอบความหลากหลายในโดเ�
 3. **ระบบจัดการเอกสาร**:นำคุณลักษณะต่างๆ มาใช้เพื่อสร้างและจัดการเอกสารที่ใช้ Excel ภายในระบบองค์กรได้อย่างราบรื่น
 4. **เครื่องมือทางการศึกษา**:พัฒนาแอปพลิเคชันสำหรับนักการศึกษาเพื่อใช้การให้คะแนนแบบอัตโนมัติหรือสร้างสื่อการเรียนรู้แบบกำหนดเอง
 5. **การจัดการสินค้าคงคลัง**:ใช้เวิร์กบุ๊กเพื่อรักษาและอัปเดตบันทึกสินค้าคงคลังแบบไดนามิกโดยบูรณาการกับฐานข้อมูลที่มีอยู่
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

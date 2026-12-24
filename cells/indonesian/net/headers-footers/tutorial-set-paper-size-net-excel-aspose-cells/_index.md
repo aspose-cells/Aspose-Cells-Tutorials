@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengatur Ukuran Kertas di .NET Excel Menggunakan Aspose.Cells
 
 ## Bevezetés
@@ -160,12 +153,3 @@ Untuk langkah selanjutnya, pertimbangkan untuk mempelajari lebih dalam fungsi la
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Jelajahi sumber daya ini untuk mendapatkan informasi dan dukungan yang lebih mendalam. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

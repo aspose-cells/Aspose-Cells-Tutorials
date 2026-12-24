@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้ Aspose.Cells ใน Java เพื่อเพิ่มประสิทธิภาพตารางสรุปข้อมูล
 
 ในภูมิทัศน์ที่ขับเคลื่อนด้วยข้อมูลสมัยใหม่ การจัดการข้อมูลอย่างมีประสิทธิผลถือเป็นสิ่งสำคัญ ไม่ว่าคุณจะเป็นนักวิเคราะห์ข้อมูลหรือผู้พัฒนาซอฟต์แวร์ การเรียนรู้ตารางสรุปข้อมูลสามารถเปลี่ยนข้อมูลดิบให้กลายเป็นข้อมูลเชิงลึกที่ดำเนินการได้อย่างรวดเร็ว บทช่วยสอนนี้จะแนะนำคุณตลอดกระบวนการปรับแต่งตารางสรุปข้อมูลโดยใช้ไลบรารี Aspose.Cells ใน Java โดยเน้นที่การรีเฟรชและการเรียงลำดับฟีเจอร์
@@ -194,11 +187,3 @@ workbook.save(outDir + "/PivotTableHideAndSort_out.xlsx");
 - **ซื้อ:** หากต้องการเข้าถึงแบบเต็มรูปแบบ โปรดซื้อใบอนุญาตที่ [หน้าการซื้อของ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรี:** ทดสอบฟีเจอร์ต่างๆ พร้อมทดลองใช้งานฟรีได้ที่ [การทดลองของอาโพส](https://releases-aspose.com/cells/java/).
 - **ใบอนุญาตชั่วคราว:** สำรวจความสามารถทั้งหมดโดยรับใบอนุญาตชั่วคราวจาก [อาโปเซ่](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

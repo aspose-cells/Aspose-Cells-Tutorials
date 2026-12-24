@@ -38,10 +38,6 @@ title: Munkafüzet mentése CSV‑ként – Teljes útmutató az Excel CSV‑be 
 url: /hu/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkafüzet mentése CSV‑ként – Teljes útmutató az Excel CSV‑re exportálásához szabályozott számjegyekkel
 
 Gondolkodtál már **arról, hogyan lehet korlátozni a CSV** kimenetet, amikor egy Excel munkafüzetet exportálsz? Lehet, hogy már megpróbáltad **szám írását cellába**, és a kapott CSV tele van felesleges tizedesjegyekkel. A jó hír, hogy az Aspose.Cells segítségével **mentheted a munkafüzetet CSV‑ként**, miközben pontosan szabályozhatod a jelentős számjegyek számát. Ebben a bemutatóban minden lépést végigvezetünk, a munkafüzet létrehozásától a `CsvSaveOptions` beállításáig, hogy a fájl pontosan a kívánt adatokat tartalmazza.
@@ -198,17 +194,10 @@ Ne feledd: a kulcsfontosságú tulajdonság a `SignificantDigits`, amely kéz a 
 
 Van még kérdésed az Aspose.Cells‑szel, a CSV formázással vagy az adat‑export stratégiákkal kapcsolatban? Írj egy megjegyzést alább, és jó kódolást kívánok!
 
-
 ## Mit érdemes még megtanulni?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket is felfedezhess a saját projektjeidben.
 
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

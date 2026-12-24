@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak włączyć podgląd podziału stron w programie Excel za pomocą Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -192,11 +185,3 @@ Postępując zgodnie z tym samouczkiem, nauczyłeś się, jak włączyć podglą
 - **Bezpłatna wersja próbna i licencja tymczasowa:** Wypróbuj funkcje za pomocą bezpłatnej wersji próbnej lub licencji tymczasowej na stronie [ten link](https://releases.aspose.com/cells/java/)
 
 Dzięki temu kompleksowemu przewodnikowi jesteś dobrze wyposażony, aby wykorzystać Aspose.Cells for Java, umożliwiając skutecznie podglądy podziału stron. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

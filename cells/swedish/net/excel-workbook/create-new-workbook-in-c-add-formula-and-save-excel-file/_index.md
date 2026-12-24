@@ -22,10 +22,6 @@ title: Skapa ny arbetsbok i C# – Lägg till formel och spara Excel‑fil
 url: /sv/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa ny arbetsbok i C# – Lägg till formel och spara Excel‑fil
 
 Har du någonsin funderat på hur man **create new workbook**‑objekt från kod utan att någonsin öppna Excel? Du är inte ensam. Många utvecklare fastnar när de måste generera ett kalkylblad i farten – kanske för en rapport, en export eller en snabb data‑dump.  
@@ -228,8 +224,3 @@ Du vet nu hur du **create new workbook**, **add formula to cell**, och **save ex
 Vad blir nästa steg? Prova att byta ut den konstanta arrayen mot ett område, experimentera med olika `EXPAND`‑dimensioner, eller kedja flera formler över blad. Samma mönster fungerar för diagram, formatering och till och med pivottabeller – så fortsätt utforska.
 
 Om du stöter på problem, lämna en kommentar nedan. Lycka till med kodandet, och njut av kraften i programmatisk Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat dan Menyimpan File Excel dengan Aspose.Cells
 Tutorial ini menunjukkan cara memanfaatkan Aspose.Cells for .NET untuk membuat file Excel baru secara terprogram. Anda akan belajar cara memeriksa keberadaan direktori, membuat objek Workbook, menambahkan lembar kerja, menyisipkan gambar ke dalam sel tertentu, dan menyimpan file ke jalur yang Anda inginkan. Ikuti cuplikan kode sederhana yang disediakan untuk mulai menyempurnakan tugas otomatisasi Excel Anda.
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/adding-pictures" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások
 1. Instal Aspose.Cells: Pastikan Anda telah menginstal pustaka Aspose.Cells. Anda dapat melakukannya menggunakan NuGet Package Manager dengan menjalankan:
    ```
@@ -35,11 +24,3 @@ Untuk uji coba gratis, kunjungi [Aspose ingyenes próbaverzió](https://releases
 Untuk membeli lisensi, kunjungi [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).  
 Untuk dokumentasi lengkap, kunjungi [Aspose.Cells .NET dokumentációhoz](https://docs.aspose.com/cells/net/).  
 Untuk menjelajahi referensi API lengkap, lihat [Aspose.Cells .NET API-referencia](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Włącz sprawdzanie pisowni w GridJs – Kompletny przewodnik programisty
 url: /pl/python/integration-and-interoperability/enable-spell-check-in-gridjs-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Włącz sprawdzanie pisowni w GridJs – Kompletny przewodnik programistyczny
 
 Zastanawiałeś się kiedyś **jak włączyć sprawdzanie pisowni** w arkuszu GridJs, nie przeszukując setek dokumentacji? Nie jesteś sam. W tym tutorialu przeprowadzimy Cię krok po kroku przez proces włączania spell‑check, aktywacji sprawdzania składni, ustawiania języka dla spell‑checking oraz pobrania konfiguracji klienta w formacie JSON, abyś mógł ją przejrzeć lub zapisać.
@@ -283,17 +279,10 @@ Jeśli napotkasz problemy lub masz pomysły na rozszerzenie funkcjonalności, zo
 
 ![Screenshot of GridJs settings panel with spell check enabled](https://example.com/images/enable-spell-check.png "Enable spell check in GridJs settings")
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, pomagające opanować dodatkowe funkcje API i poznać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [How to Check Worksheet Password Protection in Excel using Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
 - [How to Check VBA Project Locks in Excel Files Using Aspose.Cells for .NET](/cells/english/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

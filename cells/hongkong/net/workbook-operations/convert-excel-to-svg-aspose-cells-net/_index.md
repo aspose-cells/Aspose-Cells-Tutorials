@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 將 Excel 工作表轉換為 SVG：逐步指南
 
 ## 介紹
@@ -171,12 +164,3 @@ class Workbook.Save(string.Format("{0}ConvertWorksheetToSVG_out.svg", outputDir)
 - **支援論壇**： [Aspose 支援](https://forum.aspose.com/c/cells/9)
 
 透過本指南，您可以開始使用 Aspose.Cells for .NET 將 Excel 工作表轉換為 SVG。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

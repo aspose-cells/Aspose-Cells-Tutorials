@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργήστε ένα γράφημα φυσαλίδων στο Excel χρησιμοποιώντας το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -182,12 +175,3 @@ Workbook workbook = new Workbook();
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Ακολουθώντας αυτόν τον οδηγό, θα πρέπει πλέον να είστε καλά εξοπλισμένοι για να δημιουργείτε και να χειρίζεστε γραφήματα φυσαλίδων στο Excel χρησιμοποιώντας το Aspose.Cells για .NET. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

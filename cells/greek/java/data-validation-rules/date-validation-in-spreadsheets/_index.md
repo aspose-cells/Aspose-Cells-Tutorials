@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επικύρωση ημερομηνίας σε υπολογιστικά φύλλα
-
 
 ## Εισαγωγή
 
@@ -115,11 +108,3 @@ workbook.save("updated_excel_file.xlsx");
 ### Πού μπορώ να βρω περισσότερους πόρους και παραδείγματα για το Aspose.Cells για Java;
 
 Μπορείτε να ανατρέξετε στο [Aspose.Cells για αναφορά API Java](https://reference.aspose.com/cells/java/) για πλήρη τεκμηρίωση και παραδείγματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

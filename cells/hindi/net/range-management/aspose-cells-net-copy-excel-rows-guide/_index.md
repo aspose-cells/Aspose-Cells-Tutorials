@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel पंक्ति की प्रतिलिपि कैसे क्रियान्वित करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -170,11 +163,3 @@ workbook.Save(outputDir + "/outputCopyingSingleRow.xlsx");
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 इन संसाधनों और ऊपर उल्लिखित चरणों के साथ, आप अपने Excel स्वचालन कार्यों को बढ़ाने के लिए .NET के लिए Aspose.Cells का लाभ उठाने के लिए पूरी तरह तैयार हैं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

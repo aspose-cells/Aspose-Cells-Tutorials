@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية قراءة تسميات محاور الرسم البياني باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -164,11 +157,3 @@ ch.Calculate();
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك مع Aspose.Cells اليوم، واكتشف إمكانات معالجة ملفات Excel في .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: Excelでカスタムプロパティを追加する方法（Java） – �
 url: /ja/java/workbook-operations/how-to-add-custom-property-in-excel-java-retrieve-value-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel（Java）でカスタム プロパティを追加する方法 – 値の取得と XLSB での保存
 
 Excel にカスタム プロパティを Java で追加することは、ワークシートにメタデータをタグ付けしたいときによくある要件です。このチュートリアルでは、カスタム プロパティの値を取得し、**ワークブックを XLSB として保存**する方法も紹介します。これにより、任意のプロジェクトにすぐ組み込める、完結したエンドツーエンドのソリューションが手に入ります。
@@ -223,8 +219,3 @@ Workbook saved as XLSB at YOUR_DIRECTORY/customOut.xlsb
 - [Excel ワークブック カスタム プロパティ管理（Aspose.Cells .NET）](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [Aspose.Cells for Java でカスタム Excel プロパティを PDF にエクスポートする方法](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Aspose.Cells for .NET で Excel のカスタム ドキュメント プロパティにアクセスする方法](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

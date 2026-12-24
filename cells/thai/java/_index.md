@@ -48,10 +48,6 @@ url: /th/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีรวมไฟล์ Excel ด้วย Aspose.Cells สำหรับ Java
 
 Aspose.Cells for Java ช่วยให้คุณ **how to merge excel** เวิร์กบุ๊กอย่างรวดเร็วและเชื่อถือได้ โดยไม่ต้องติดตั้ง Microsoft Excel ในเครื่อง ในคู่มือนี้คุณจะได้เรียนรู้วิธีตั้งค่าห้องสมุด, สร้างเวิร์กบุ๊กใหม่, เพิ่มข้อมูล, ใช้การจัดรูปแบบ, และใช้ API `Workbook.merge` ที่มีมาในตัวเพื่อรวมไฟล์หลายไฟล์เป็นสเปรดชีตเดียวที่พร้อมเผยแพร่
@@ -213,10 +209,3 @@ A: สร้างอ็อบเจ็กต์ `Validation`, ตั้งค�
 - [Create & Access Excel Sheets, Add PDF Bookmarks Using Aspose.Cells for Java](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Master Workbook Cell Manipulation with Aspose.Cells in Java: A Complete Guide to Excel Automation](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Master Aspose.Cells Java: Instantiating Workbooks & Leveraging Smart Markers for Data Manipulation](/cells/java/data-manipulation/master-aspose-cells-java-workbook-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

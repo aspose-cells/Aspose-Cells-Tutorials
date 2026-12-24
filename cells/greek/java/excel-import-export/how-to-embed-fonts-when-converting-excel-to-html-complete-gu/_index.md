@@ -50,10 +50,6 @@ title: Πώς να ενσωματώσετε γραμματοσειρές κατ�
 url: /el/java/excel-import-export/how-to-embed-fonts-when-converting-excel-to-html-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενσωματώσετε γραμματοσειρές κατά τη μετατροπή Excel σε HTML – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενσωματώσετε γραμματοσειρές** ώστε το HTML που προέρχεται από το Excel να φαίνεται ακριβώς όπως το αρχικό φύλλο εργασίας; Δεν είστε ο μόνος. Όταν μετατρέπετε ένα αρχείο Excel σε HTML, η προεπιλεγμένη συμπεριφορά συχνά παραλείπει τις προσαρμοσμένες γραμματοσειρές, αφήνοντας τη σελίδα σας να φαίνεται απλή και ασυμφωνική. Τα καλά νέα; Με λίγες γραμμές Java μπορείτε να διατηρήσετε αυτές τις γραμματοσειρές, κάνοντας το αποτέλεσμα HTML να είναι pixel‑perfect.
@@ -210,8 +206,3 @@ import java.io.IOException;
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java: How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

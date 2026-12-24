@@ -77,10 +77,6 @@ title: Vytvořte Excel sešit s vlastním formátem – průvodce C#
 url: /cs/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření sešitu Excel s vlastním formátem – průvodce C#
 
 Už jste někdy potřebovali **create excel workbook** od nuly, vložit číslo do buňky a poté odeslat tento soubor jako CSV? Nejste v tom sami. V mnoha reportovacích pipelinech je smyslem generování souboru Excel předat jej jinému systému, který rozumí jen CSV, a nastavení formátování může být obtížné.  
@@ -224,8 +220,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit a uložit Excel sešit Aspose Cells .NET](/cells/hindi/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Vytvořit a uložit Excel sešit PDF Aspnet Aspose Cells](/cells/hindi/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Excel automatizace Vytvořit sešit a přidat ListBox Aspose Cells](/cells/hindi/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Festlegen von Excel-Kopf- und Fußzeilen
 
 ## Einführung
@@ -167,11 +161,3 @@ Die ausführliche Dokumentation finden Sie unter [Aspose.Cells-Dokumentation](ht
 
 ### Wie erhalte ich Support für Aspose.Cells?
 Für Unterstützung besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

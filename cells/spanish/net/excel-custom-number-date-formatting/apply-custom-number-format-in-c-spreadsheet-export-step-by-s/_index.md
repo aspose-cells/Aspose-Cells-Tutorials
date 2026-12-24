@@ -25,10 +25,6 @@ title: Aplicar formato numérico personalizado en la exportación de hojas de c�
 url: /es/net/excel-custom-number-date-formatting/apply-custom-number-format-in-c-spreadsheet-export-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar formato numérico personalizado en la exportación de hojas de cálculo C# – Tutorial completo
 
 ¿Alguna vez necesitaste **apply custom number format** a una celda y luego extraer esa cadena formateada de una hoja de cálculo? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando descubren que el valor bruto se devuelve en lugar de la cadena bonita y con conciencia de la configuración regional que esperan. En esta guía te mostraremos exactamente cómo **format number in spreadsheet** cells y cómo exportar el valor de la celda como una cadena formateada usando una popular biblioteca de hojas de cálculo C#.
@@ -209,8 +205,3 @@ Ahora sabes cómo **apply custom number format** a una celda de hoja de cálculo
 ¿Listo para el próximo desafío? Prueba combinar esta técnica con **how to format numeric cell** para fechas, símbolos de moneda o formato condicional. O explora exportar múltiples celdas como CSV manteniendo el formato personalizado de cada celda. El cielo es el límite, y con estos fundamentos tienes una base sólida.
 
 ¡Feliz codificación, y no olvides experimentar—a veces las mejores respuestas aparecen cuando ajustas la cadena de formato un poco!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

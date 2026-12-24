@@ -30,10 +30,6 @@ title: PythonでExcelの動的配列を作成する – ステップバイステ
 url: /ja/python/import-and-export/create-dynamic-array-in-excel-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python で Excel の動的配列を作成する – 完全ガイド
 
 Python スクリプトから離れずに **動的配列** 形式の数式を Excel に作成したことはありますか？ あなただけではありません。月次レポートを自動化したり、軽量なデータエンジンを構築したりする際に、`SEQUENCE` 数式をブックに投入し、再計算させ、スピル範囲を Python に取り込めることは大きな変化です。
@@ -212,8 +208,3 @@ Python から Excel に **動的配列** 数式を作成し、**SEQUENCE 関数*
 - [Processing Data Using Array Function in Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
 - [Create Dynamic Line Charts in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
 - [Create Dynamic Excel Charts with Aspose.Cells Java&#58; A Comprehensive Guide for Developers](/cells/english/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

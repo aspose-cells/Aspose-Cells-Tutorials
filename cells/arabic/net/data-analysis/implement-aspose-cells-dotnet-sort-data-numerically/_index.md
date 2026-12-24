@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ Aspose.Cells .NET لفرز البيانات الرقمية في Excel
 
 يُعد فرز البيانات الرقمية بكفاءة أمرًا بالغ الأهمية لتعزيز الرؤى والإنتاجية. سيوضح لك هذا الدليل كيفية استخدام Aspose.Cells for .NET لفرز البيانات رقميًا في ملفات Excel باستخدام لغة C#. سواءً كنت تتعامل مع البيانات المالية أو مجموعات البيانات الأخرى، فإن إتقان هذه المهارة يوفر الوقت ويحسّن الدقة.
@@ -170,12 +163,3 @@ workbook.Save(dataDir + "outputSortAsNumber.xlsx");
 - [نسخة تجريبية مجانية](https://releases.aspose.com/cells/net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

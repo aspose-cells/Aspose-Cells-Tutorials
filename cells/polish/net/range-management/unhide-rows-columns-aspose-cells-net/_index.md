@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Odkrywanie wierszy i kolumn w programie Excel przy użyciu Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -124,11 +117,3 @@ A: Odkryj [Repozytorium Aspose.Cells GitHub](https://github.com/aspose-cells) ab
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę z Aspose.Cells for .NET już dziś i odkryj pełen potencjał automatyzacji w programie Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

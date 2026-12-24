@@ -7,12 +7,6 @@ weight: 20
 url: /net/excel-formulas-and-calculation-options/registering-and-calling-function-from-add-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Registering and Calling Function from Add-In in Excel
 
 ## Introduction
@@ -113,11 +107,3 @@ You can visit their [temporary license page](https://purchase.aspose.com/tempora
 Yes! You can register multiple functions from the same add-in file using the `RegisterAddInFunction` method.
 ### Where can I find more documentation on Aspose.Cells?  
 You can explore their comprehensive documentation on the site [here](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel에서 SmartArt 그래픽 업데이트 자동화
 
 ## 소개
@@ -175,11 +168,3 @@ A5: 방문 [Aspose의 문서](https://reference.aspose.com/cells/java/) 추가 �
 - **라이센스 구매**: 모든 기능을 사용하려면 라이선스를 구매하는 것을 고려하세요.
 - **무료 체험**: Aspose.Cells 웹사이트에서 무료 체험판을 이용해 보세요.
 - **지원 포럼**: 토론에 참여하고 도움을 구하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

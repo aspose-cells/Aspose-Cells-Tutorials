@@ -23,10 +23,6 @@ title: Cara Menyematkan Font di HTML – Mengonversi Excel ke HTML dengan C#
 url: /id/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyematkan Font di HTML – Mengonversi Excel ke HTML dengan C#
 
 Pernah bertanya-tanya **cara menyematkan font di HTML** sehingga konversi Excel‑ke‑HTML Anda tampak pixel‑perfect? Anda tidak sendirian. Saat Anda mengekspor workbook ke HTML, perilaku default adalah merujuk ke font sistem, yang dapat merusak tata letak pada mesin yang tidak memiliki font tersebut terpasang.  
@@ -201,8 +197,3 @@ Selanjutnya, Anda dapat menjelajahi **create HTML from Excel** untuk beberapa le
 Cobalah, sesuaikan opsi, dan biarkan font yang disematkan melakukan pekerjaan berat. Jika Anda mengalami kendala, tinggalkan komentar—selamat coding!  
 
 ![How to embed fonts in HTML example](https://example.com/images/embed-fonts.png "How to embed fonts in HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

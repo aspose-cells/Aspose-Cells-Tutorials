@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تخصيص عولمة جدول البيانات المحوري وتصدير ملفات PDF في Java باستخدام Aspose.Cells
 
 ## مقدمة
@@ -188,12 +181,3 @@ Workbook workbook = new Workbook("path/to/excel/file.xlsx");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 اتخذ الخطوة التالية في رحلة إدارة البيانات الخاصة بك مع Aspose.Cells for Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

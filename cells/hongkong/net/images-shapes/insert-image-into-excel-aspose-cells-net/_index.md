@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 將影像插入 Excel
 
 在當今數據驅動的世界中，使用圖像來增強報告和簡報是一種常見的需求。無論您在 Excel 中建立銷售報告還是專案計劃，嵌入影像都可以顯著提高文件的品質。本教學將指導您使用 Java 從 URL 下載圖像並使用 Aspose.Cells for .NET 將其插入 Excel 工作簿。透過遵循本指南，您將學會有效地實現文件客製化的自動化。
@@ -164,11 +157,3 @@ A3：當然，Aspose.Cells 允許詳細的放置選項，包括行、列索引�
 
 **Q4：圖片下載或插入失敗怎麼辦？**
 A4：在程式碼中實作錯誤處理機制。檢查網路連線是否有下載問題，並在插入之前驗證影像格式相容性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

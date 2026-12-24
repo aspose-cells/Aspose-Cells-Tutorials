@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在工作表中實作適合頁面選項
 
 ## 介紹
@@ -86,12 +80,3 @@ Aspose.Cells 是一個用於處理 Excel 檔案操作的 .NET 程式庫，可讓
 絕對地！您可以找到購買選項 [這裡](https://purchase。aspose.com/buy).
 ### 如果在使用 Aspose.Cells 時遇到問題，該怎麼辦？
 如果您需要協助，您可以在 Aspose 上發佈您的疑問 [支援論壇](https://forum。aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

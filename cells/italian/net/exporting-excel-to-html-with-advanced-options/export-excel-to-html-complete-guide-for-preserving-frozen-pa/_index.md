@@ -72,10 +72,6 @@ title: Esporta Excel in HTML – Guida completa per preservare i riquadri blocca
 url: /it/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-complete-guide-for-preserving-frozen-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esporta Excel in HTML – Guida Completa per Conservare le Righe Congelate
 
 Hai mai dovuto **esportare Excel in HTML** ma temuto che le righe congelate scomparissero nel browser? Non sei l'unico. In molti dashboard di reporting, le righe di intestazione più in alto rimangono visibili mentre si scorre, e perdere questo comportamento rende l'interfaccia utente poco intuitiva. La buona notizia? Con poche righe di C# puoi **convertire xlsx in HTML**, mantenere le riquadri congelati e ottenere un file pulito, pronto per il browser.
@@ -321,8 +317,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che approfondiscon
 - [Export Excel to HTML in .NET with Aspose.Cells: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

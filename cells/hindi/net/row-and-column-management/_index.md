@@ -7,10 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पंक्ति और स्तंभ प्रबंधन
 
 ## परिचय
@@ -116,10 +112,3 @@ C# के साथ Excel में सेल्स को ऊपर शिफ�
 
 ### [Excel तालिका से पंक्तियों को हटाएँ – पूर्ण C# गाइड](./delete-rows-from-excel-table-complete-c-guide/)
 Excel तालिका से पंक्तियों को हटाने की पूरी प्रक्रिया को C# में सीखें। चरण‑दर‑स्टेप मार्गदर्शिका आपके डेटा को साफ़ करने में मदद करेगी।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

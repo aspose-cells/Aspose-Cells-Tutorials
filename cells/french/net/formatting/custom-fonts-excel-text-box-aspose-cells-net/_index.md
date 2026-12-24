@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Utilisation de polices personnalisées dans les zones de texte Excel avec Aspose.Cells pour .NET : guide complet
 
 ## Introduction
@@ -183,12 +176,3 @@ Pour une exploration et un dépannage plus approfondis :
 - **Forum d'assistance**: Engagez-vous avec la communauté à [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Nous espérons que ce tutoriel vous aura été utile et vous permettra d'utiliser efficacement Aspose.Cells dans vos projets. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

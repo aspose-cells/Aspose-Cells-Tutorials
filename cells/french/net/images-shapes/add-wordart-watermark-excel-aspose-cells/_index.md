@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter un filigrane WordArt à une feuille de calcul Excel avec Aspose.Cells .NET
 
 ## Introduction
@@ -187,11 +180,3 @@ R : Il n'y a pas de limites explicites, mais les performances peuvent se dégra
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Passez à l'étape supérieure dans votre automatisation Excel avec Aspose.Cells pour .NET et explorez ses fonctionnalités complètes. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

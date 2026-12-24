@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelでプログラム的に見出しを印刷する
 
 ## 導入
@@ -79,11 +73,3 @@ Aspose.Cellsは無料トライアルでご利用いただけますが、長期�
 サポートフォーラムにアクセスできます [ここ](https://forum.aspose.com/c/cells/9) あらゆる質問やトラブルシューティングのニーズに対応します。
 ### Aspose.Cells は他のプログラミング言語でも使用できますか?  
 はい、Aspose.Cells には Java、Python、その他の言語用のバージョンがあり、プラットフォーム間での多様な開発が可能です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

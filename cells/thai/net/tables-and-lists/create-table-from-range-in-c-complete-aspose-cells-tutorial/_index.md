@@ -22,10 +22,6 @@ title: สร้างตารางจากช่วงใน C# – บท�
 url: /th/net/tables-and-lists/create-table-from-range-in-c-complete-aspose-cells-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างตารางจากช่วงใน C# – คู่มือ Aspose.Cells ฉบับสมบูรณ์
 
 เคยต้อง **สร้างตารางจากช่วง** ใน C# แต่ไม่แน่ใจว่าจะเปลี่ยนบล็อกข้อมูลธรรมดาให้เป็นตาราง Excel ที่เต็มรูปแบบได้อย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะทำอัตโนมัติรายงาน, สร้างสกอร์การ์ด, หรือแค่ทำความสะอาดข้อมูลเพื่อการวิเคราะห์ต่อไป การเชี่ยวชาญเทคนิคเล็ก ๆ นี้สามารถช่วยลดงานมือได้มาก
@@ -223,8 +219,3 @@ A: API เดียวกันใช้ได้ แต่แนะนำให
 ลองปรับเปลี่ยนชุดข้อมูล, สไตล์ตาราง, หรือแม้แต่หลาย worksheet ดูได้เลย API มีความยืดหยุ่นพอรับมือกับทุกกรณี ตั้งแต่สกอร์การ์ดขนาดเล็กจนถึงบัญชีการเงินขนาดใหญ่
 
 มีคำถามหรือเจออุปสรรค? แสดงความคิดเห็นด้านล่างหรือทักมาที่ GitHub ของฉัน ขอให้สนุกกับการเขียนโค้ดและแปลงช่วงข้อมูลดิบให้เป็นตาราง Excel ที่สวยงาม!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

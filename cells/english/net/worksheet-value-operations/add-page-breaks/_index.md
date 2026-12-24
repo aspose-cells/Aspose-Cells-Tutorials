@@ -7,12 +7,6 @@ weight: 10
 url: /net/worksheet-value-operations/add-page-breaks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Page Breaks in Worksheet using Aspose.Cells
 
 ## Introduction
@@ -80,12 +74,3 @@ You can remove a page break using the `HorizontalPageBreaks.RemoveAt()` or `Vert
 Aspose.Cells doesn’t provide an automatic feature to add page breaks based on content size, but you can programmatically calculate where breaks should occur based on row/column count.
 ### Can I set page breaks based on a specific range of cells?
 Yes, you can specify page breaks for any cell or range by providing the corresponding cell reference, such as "A1" or "B15".
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

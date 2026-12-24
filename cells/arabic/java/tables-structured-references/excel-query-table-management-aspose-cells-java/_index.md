@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إدارة جدول استعلامات Excel باستخدام Aspose.Cells في Java
 
 تُعد إدارة جداول الاستعلامات بكفاءة في ملفات Excel أمرًا بالغ الأهمية للمطورين الذين يعملون مع مصادر بيانات ديناميكية أو يُؤتمتون إنشاء التقارير. يُرشدك هذا البرنامج التعليمي خلال عملية قراءة وكتابة جداول استعلامات Excel باستخدام Aspose.Cells لـ Java، مما يُعزز مهاراتك في إدارة البيانات.
@@ -199,11 +192,3 @@ System.out.println("Preserve Formatting: " + preserveFormatting);
 - **رخصة مؤقتة:** احصل عليه عبر [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/)
 
 استمتع بالبرمجة السعيدة وإدارة بيانات Excel مثل المحترفين باستخدام Aspose.Cells لـ Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

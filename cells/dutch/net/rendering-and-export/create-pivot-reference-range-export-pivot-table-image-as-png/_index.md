@@ -24,10 +24,6 @@ title: Maak Pivot-referentiebereik – Exporteer Pivot-tabelafbeelding als PNG
 url: /nl/net/rendering-and-export/create-pivot-reference-range-export-pivot-table-image-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Pivot‑referentiegebied – Exporteer Pivot‑tabelafbeelding als PNG
 
 Moet je **pivot reference range** maken in een Excel‑werkmap met C#? Je kunt ook **pivot table image** exporteren en **Excel range als png** opslaan met slechts een paar regels code. Naar mijn ervaring is het omzetten van een live pivot naar een statische afbeelding een handige manier om analyses in rapporten, e‑mails of dashboards te embedden zonder de hele werkmap mee te nemen.
@@ -230,8 +226,3 @@ Je hebt zojuist geleerd hoe je **pivot reference range** maakt, **pivot table im
 Vanaf hier kun je batch‑export verkennen, verschillende afbeeldingsformaten (SVG, JPEG) proberen, of de PNG zelfs in PDF‑ of Word‑documenten embedden. De mogelijkheden zijn eindeloos zodra je de pivot hebt vastgelegd als statische grafiek.
 
 Heb je vragen of een lastig scenario? Laat een reactie achter, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Automatisierung meistern mit Aspose.Cells Java: Arbeitsmappen effizient erstellen und ändern
 
 ## Einführung
@@ -195,11 +188,3 @@ Sie verfügen nun über eine solide Grundlage für die Automatisierung von Excel
 - [Community-Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Mit dieser umfassenden Anleitung sind Sie auf dem besten Weg, die Excel-Automatisierung mit Aspose.Cells für Java zu meistern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

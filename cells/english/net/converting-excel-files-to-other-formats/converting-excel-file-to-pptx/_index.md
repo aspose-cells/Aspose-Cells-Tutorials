@@ -7,12 +7,6 @@ weight: 16
 url: /net/converting-excel-files-to-other-formats/converting-excel-file-to-pptx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converting Excel File to PPTX Programmatically in .NET
 
 ## Introduction
@@ -107,11 +101,3 @@ You can run this code without a license, but the output will include a watermark
 
 ### Is it possible to automate the conversion for multiple files?
 Yes, you can automate this process by looping through a list of Excel files and converting them to PPTX using the same steps.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

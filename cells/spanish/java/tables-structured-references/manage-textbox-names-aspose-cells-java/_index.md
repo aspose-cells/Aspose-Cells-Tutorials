@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Administrar y nombrar cuadros de texto en Excel con Aspose.Cells para Java
 
 Gestionar eficazmente los cuadros de texto en sus libros de Excel puede optimizar la presentación de datos y mejorar la interacción del usuario. Este tutorial le guiará en el uso de Aspose.Cells para Java para administrar y nombrar cuadros de texto, una potente herramienta para automatizar la manipulación de archivos de Excel.
@@ -193,11 +186,3 @@ Como próximos pasos, considere explorar otras características de Aspose.Cells 
 
 **5. ¿Cómo resuelvo errores de tiempo de ejecución relacionados con dependencias faltantes?**
    - Verifique nuevamente la configuración de compilación de su proyecto (Maven/Gradle) para asegurarse de que todas las dependencias Aspose.Cells necesarias estén incluidas correctamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

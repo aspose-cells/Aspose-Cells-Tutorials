@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία γραφήματος γραμμών
 
 ## Εισαγωγή
@@ -164,11 +158,3 @@ Console.WriteLine("HowToCreateLineChart executed successfully.");
 
 ### Πώς μπορώ να αγοράσω μια άδεια χρήσης;  
 Οι άδειες μπορούν να αγοραστούν εύκολα μέσω του [σελίδα αγοράς](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

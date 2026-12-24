@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 통합 문서의 인쇄 미리 보기
 
 ## 소개
@@ -93,11 +87,3 @@ Aspose.Cells는 Microsoft Excel을 설치하지 않고도 .NET 애플리케이�
 아니요, Aspose.Cells는 독립적으로 작동하며 Excel이 필요하지 않습니다.
 ### Aspose.Cells에 대한 지원은 어디에서 찾을 수 있나요?
 지원은 다음에서 가능합니다. [법정](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

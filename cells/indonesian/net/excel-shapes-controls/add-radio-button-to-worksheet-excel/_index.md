@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Tombol Radio ke Lembar Kerja di Excel
 
 ## Bevezetés
@@ -141,11 +135,3 @@ Sel yang ditautkan (misalnya, A1) akan menampilkan indeks tombol radio yang dipi
 Tidak, tidak ada batasan pasti mengenai jumlah tombol radio yang dapat Anda tambahkan. Akan tetapi, sebaiknya antarmuka tetap ramah pengguna.
 ### Használhatom az Aspose.Cells-t más programozási nyelvekkel?  
 Ya, Aspose.Cells mendukung banyak bahasa pemrograman, termasuk Java. Namun, tutorial ini secara khusus berfokus pada .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

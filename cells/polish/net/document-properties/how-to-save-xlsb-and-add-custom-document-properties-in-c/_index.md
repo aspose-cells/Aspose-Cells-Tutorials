@@ -30,10 +30,6 @@ title: Jak zapisać plik XLSB i dodać własne właściwości dokumentu w C#
 url: /pl/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać XLSB i dodać własne właściwości dokumentu w C#
 
 Zastanawiałeś się kiedyś **jak zapisać XLSB** bez utraty metadanych, które tak starannie dodałeś? Nie jesteś jedyny. W wielu przepływach raportowania format binarny XLSB jest niezbędny, ponieważ jest błyskawicznie szybki i kompaktowy, jednak programiści często napotykają trudności, gdy muszą dołączyć dodatkowe informacje — pomyśl o identyfikatorach projektów, flagach recenzji czy znacznikach wersji.  
@@ -207,8 +203,3 @@ Poniższe tutoriale obejmują tematy blisko powiązane, które rozwijają techni
 - [Jak uzyskać dostęp do własnych właściwości dokumentu w Excelu przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Jak wyeksportować własne właściwości Excela do PDF przy użyciu Aspose.Cells dla Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Dodaj własne właściwości typu zawartości do skoroszytów Excel przy użyciu Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

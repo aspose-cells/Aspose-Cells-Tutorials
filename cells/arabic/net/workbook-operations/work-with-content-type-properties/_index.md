@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # العمل مع خصائص نوع المحتوى للمصنف
 
 ## مقدمة
@@ -85,11 +79,3 @@ Aspose.Cells هي مكتبة قوية للتعامل مع ملفات Excel بت�
 بالتأكيد! يمكنك تجربة النسخة التجريبية المجانية من [هذا الرابط](https://releases.aspose.com/).
 ### أين يمكنني العثور على الدعم لـ Aspose.Cells؟
 لأي استفسارات حول الدعم، يمكنك التواصل معنا عبر [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 11
 url: /net/workbook-vba-project/copy-vbamacro-user-form-designer/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copy VBAMacro User Form Designer Storage to Workbook using Aspose.Cells
 
 ## Introduction
@@ -136,11 +130,3 @@ While it's highly recommended because of its user-friendly features, any C# IDE 
 You can explore the [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/) for more examples and in-depth explanations.
 ### How do I resolve issues while using Aspose.Cells?
 You should visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for help from the community and Aspose support staff.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

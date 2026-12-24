@@ -53,10 +53,6 @@ title: Copier des lignes d'une feuille de calcul à une autre – Guide complet 
 url: /fr/net/row-and-column-management/copy-rows-from-one-worksheet-to-another-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copier des lignes d'une feuille de calcul à une autre – Guide complet C#  
 
 Vous avez déjà eu besoin de **copier des lignes d'une feuille de calcul à une autre** mais vous n'étiez pas sûr de comment conserver les formules et les tableaux croisés dynamiques intacts ? Vous n'êtes pas seul. Dans de nombreux pipelines de reporting, nous devons extraire une tranche de données d'une feuille maîtresse et la placer dans un nouveau classeur pour le traitement en aval. La bonne nouvelle ? Avec Aspose.Cells, vous pouvez le faire de manière programmatique, et l'opération complète ne nécessite que quelques lignes.  
@@ -227,8 +223,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Comment copier des lignes dans Excel avec Aspose.Cells pour .NET : Guide C#](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)  
 - [Copier une feuille de calcul d’un classeur à un autre avec Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)  
 - [Comment exporter les lignes visibles d’Excel avec Aspose.Cells pour .NET : Guide pas à pas](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

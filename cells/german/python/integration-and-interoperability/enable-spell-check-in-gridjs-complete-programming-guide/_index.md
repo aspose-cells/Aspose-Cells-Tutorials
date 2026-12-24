@@ -62,10 +62,6 @@ title: Rechtschreibprüfung in GridJs aktivieren – Vollständiger Programmierl
 url: /de/python/integration-and-interoperability/enable-spell-check-in-gridjs-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechtschreibprüfung in GridJs aktivieren – Vollständige Programmieranleitung
 
 Haben Sie sich jemals gefragt, **wie man die Rechtschreibprüfung** für ein GridJs‑Arbeitsblatt aktiviert, ohne endlose Dokumentation zu durchsuchen? Sie sind nicht allein. In diesem Tutorial führen wir Sie Schritt für Schritt durch das Aktivieren der Rechtschreibprüfung, das Einschalten der Syntaxprüfung, das Festlegen der Sprache für die Rechtschreibprüfung und schließlich das Abrufen der Client‑Konfigurations‑JSON, damit Sie die Einstellungen prüfen oder speichern können.
@@ -274,8 +270,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man die Sprache in Excel‑Dateien mit Aspose.Cells .NET für mehrsprachige Unterstützung festlegt](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [Wie man den Passwortschutz von Arbeitsblättern in Excel mit Aspose.Cells für .NET überprüft](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
 - [Wie man VBA‑Projekt‑Sperren in Excel‑Dateien mit Aspose.Cells für .NET prüft](/cells/english/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

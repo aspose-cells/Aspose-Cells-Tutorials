@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Renderowanie arkuszy kalkulacyjnych z niestandardowymi czcionkami przy użyciu Aspose.Cells .NET: kompletny przewodnik
 
 ## Wstęp
@@ -157,11 +150,3 @@ Ten przewodnik umożliwia renderowanie arkuszy kalkulacyjnych z niestandardowymi
 - **Bezpłatna wersja próbna**: [Darmowe pobieranie Aspose](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

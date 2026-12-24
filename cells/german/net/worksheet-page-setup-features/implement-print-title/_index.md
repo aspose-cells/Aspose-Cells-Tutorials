@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementieren des Drucktitels im Arbeitsblatt
 
 ## Einführung
@@ -79,11 +73,3 @@ Sie können die Dokumentation überprüfen [Hier](https://reference.aspose.com/c
 Sie können es herunterladen von [dieser Link](https://releases.aspose.com/cells/net/).
 ### Gibt es eine Möglichkeit, Support für Aspose.Cells zu erhalten?
 Ja, für Support besuchen Sie bitte die [Aspose-Forum](https://forum.aspose.com/c/cells/9) um Hilfe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

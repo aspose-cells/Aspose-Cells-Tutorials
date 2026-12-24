@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 中的范围格式
 
 ## 介绍
@@ -200,11 +194,3 @@ Aspose.Cells 与 .NET Framework 4.0 及更高版本兼容，包括 .NET Core 和
 
 ### 如果在使用 Aspose.Cells 时遇到问题，该怎么办？
 如果您遇到任何挑战，请随时访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求社区和 Aspose 专家的帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

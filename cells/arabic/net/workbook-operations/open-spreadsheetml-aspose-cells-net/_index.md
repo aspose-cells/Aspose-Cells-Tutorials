@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية فتح ملفات SpreadsheetML باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -142,11 +135,3 @@ Workbook workbook = new Workbook(SourceDir + "/Book3.xml", loadOptions);
 - **نسخة تجريبية مجانية**: [تجارب مجانية لـ Aspose](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [اطرح الأسئلة على منتدى Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 복사 워크시트
 
 ## 소개
@@ -47,11 +41,3 @@ Aspose.Cells for .NET은 스프레드시트 복사를 포함하여 Excel 파일�
 | [C#에서 Aspose.Cells를 사용한 워크시트 복사 완전 가이드](./how-to-copy-worksheet-in-c-with-aspose-cells-complete-guide/) | Aspose.Cells for .NET을 사용해 C#에서 워크시트를 복사하는 전체 과정을 단계별로 안내합니다. |  
 | [C#를 사용해 Excel에서 중복 상세 시트 만들기](./create-duplicated-detail-sheets-in-excel-using-c/) | Aspose.Cells for .NET을 활용해 C#로 Excel에서 상세 시트를 복제하는 방법을 단계별로 안내합니다. |  
 | [C#에서 워크북 복사 – 테이블을 다른 워크시트로 내보내기](./copy-workbook-in-c-export-table-to-another-worksheet/) | Aspose.Cells for .NET을 사용하여 C#에서 워크북을 복사하고 테이블을 다른 워크시트로 내보내는 방법을 단계별로 안내합니다. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Como usar WRAPCOLS em C# – Criar pasta de trabalho Excel com funções 
 url: /pt/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Usar WRAPCOLS em C# – Criar Pasta de Trabalho Excel com Funções Wrap
 
 Já se perguntou **como usar WRAPCOLS** ao automatizar o Excel com C#? Você não está sozinho—muitos desenvolvedores esbarram em um obstáculo quando precisam transformar um intervalo horizontal em um array vertical sem escrever muito código. A boa notícia é que o Aspose.Cells torna isso muito simples.
@@ -206,8 +202,3 @@ Antecipando essas variações, você pode adaptar o padrão central a quase qual
 * **Dica de pro:** Envolva a criação da pasta de trabalho em um bloco `using` se estiver mirando .NET Core 3.1+ para garantir que todos os recursos sejam liberados rapidamente.  
 * **Fique atento a:** Definir a mesma fórmula em um grande intervalo sem chamar `CalculateFormula()` pode causar gargalos de desempenho. Processar fórmulas em lote sempre que possível.  
 * **Sugestão:** Se precisar ler de volta os valores calculados no código, chame `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

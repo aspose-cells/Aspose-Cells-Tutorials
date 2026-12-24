@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobieranie ciągu HTML5 z komórki w programie Excel programowo
 
 ## Wstęp
@@ -92,11 +86,3 @@ Aspose.Cells obsługuje wiele języków programowania, w tym C#, Java i Python.
 Aspose.Cells jest zoptymalizowany pod kątem wydajności i może sprawnie obsługiwać duże arkusze kalkulacyjne, dzięki czemu nadaje się do zastosowań korporacyjnych.
 ### Gdzie mogę znaleźć więcej przykładów użycia Aspose.Cells?  
 Możesz zapoznać się z całością [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) aby zobaczyć więcej przykładów i szczegółowych poradników.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

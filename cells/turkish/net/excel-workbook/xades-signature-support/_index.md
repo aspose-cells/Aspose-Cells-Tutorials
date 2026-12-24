@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xades İmza Desteği
 
 ## giriiş
@@ -131,11 +125,3 @@ Aspose.Cells, .NET framework'ün çeşitli sürümlerini destekler. Kontrol edin
 
 ### Sorun yaşarsam nereden destek alabilirim?
 Ziyaret edebilirsiniz [Aspose forumu](https://forum.aspose.com/c/cells/9) Toplum desteği ve yardımı için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: Πώς να διαγράψετε την κεφαλίδα πίνακα σ�
 url: /el/java/spreadsheet-automation/how-to-delete-table-header-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Διαγράψετε την Κεφαλίδα Πίνακα στο Excel με Java – Πλήρης Οδηγός
 
 **How to delete table header in Excel using Java** είναι μια ερώτηση που εμφανίζεται συχνά όταν αρχίζετε να αυτοματοποιείτε τα υπολογιστικά φύλλα. Ίσως δημιουργείτε μια αναφορά και η προεπιλεγμένη κεφαλίδα είναι απλώς θόρυβος, ή ίσως χρειάζεται να **delete multiple rows Excel** για να αφαιρέσετε παλιά δεδομένα. Όποια και αν είναι η περίπτωση, θα βρείτε εδώ ένα σαφές μονοπάτι, και θα σας δείξουμε ακόμη και πώς να **remove first data row** χωρίς να διασπάτε τη δομή του πίνακα.
@@ -242,8 +238,3 @@ Workbook saved as sample_modified.xlsx
 - [Πώς να Διαγράψετε Γραμμές στο Excel Χρησιμοποιώντας Aspose.Cells for Java | Οδηγός & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Αποτελεσματική Διαχείριση Γραμμών στο Excel με Aspose.Cells for Java: Εισαγωγή και Διαγραφή Γραμμών](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [Πώς να Αφαιρέσετε Κενές Γραμμές από Αρχεία Excel χρησιμοποιώντας Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

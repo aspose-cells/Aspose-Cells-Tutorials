@@ -23,10 +23,6 @@ title: วิธีบันทึกเวิร์กบุ๊กใน C# –
 url: /th/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-guide-to-clearing-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก Workbook ใน C# – คู่มือฉบับเต็มสำหรับการล้างฟิลเตอร์และการส่งออก Excel
 
 เคยสงสัย **how to save workbook** หลังจากที่คุณทำความสะอาดลูกศรฟิลเตอร์ที่น่ารำคาญหรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อจำเป็นต้องลบฟิลเตอร์โดยโปรแกรม อ่านไฟล์ Excel ใน C# แล้วบันทึกการเปลี่ยนแปลงโดยไม่สูญเสียข้อมูล ข่าวดีคือ? มันค่อนข้างตรงไปตรงมาถ้าคุณรู้ขั้นตอนที่ถูกต้อง
@@ -223,8 +219,3 @@ namespace ExcelFilterDemo
 มีคำถามหรือสถานการณ์ Excel ที่ซับซ้อน? แสดงความคิดเห็นด้านล่าง แล้วมาช่วยกันแก้ไขกันเถอะ Happy coding!  
 
 ![Diagram showing workbook loading, filter clearing, and saving process – how to save workbook](/images/save-workbook-flow.png "how to save workbook")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seitenabmessungen des Arbeitsblatts abrufen
 
 ## Einführung
@@ -85,11 +79,3 @@ Das Standardpapierformat ist in der Regel A4. Dies kann jedoch von regionalen Ei
 Während Aspose.Cells keine grafische Vorschau bietet, können Sie Layouts programmgesteuert einrichten und Druckvorschauen in Excel verwenden.
 ### Wie installiere ich Aspose.Cells für .NET?  
 Sie können Aspose.Cells mit dem NuGet Package Manager in Visual Studio installieren oder die DLL von der [Aspose.Cells-Downloadseite](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

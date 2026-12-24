@@ -25,10 +25,6 @@ title: Wyodrębnij datę z Excela w C# – Kompletny przewodnik krok po kroku
 url: /pl/net/data-loading-and-parsing/extract-date-from-excel-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie daty z Excela – Pełny przewodnik programistyczny
 
 Kiedykolwiek potrzebowałeś **extract date from Excel**, ale nie byłeś pewien, jak obsłużyć formaty specyficzne dla kultury? Nie jesteś sam. Niezależnie od tego, czy pobierasz okres fiskalny z japońskiego arkusza kalkulacyjnego, czy po prostu normalizujesz daty dla potoku raportowania, sztuczka polega na prawidłowym załadowaniu skoroszytu, odczytaniu właściwej komórki i poinformowaniu .NET, której kultury użyć.
@@ -215,8 +211,3 @@ Szczęśliwego kodowania i niech każdy napotkany arkusz kalkulacyjny dostarcza 
 ---  
 
 ![Extract date from Excel example](image.png "Extract date from Excel"){: alt="wyodrębnianie daty z excela"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

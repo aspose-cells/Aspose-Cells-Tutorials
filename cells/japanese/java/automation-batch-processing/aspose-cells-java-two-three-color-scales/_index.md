@@ -20,12 +20,6 @@ Check that we preserved all markdown formatting.
 
 Now produce final output with translated content.
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells JavaでExcelレポートを自動化する
 
 ## はじめに
@@ -233,11 +227,3 @@ A: ワークブック作成前に `License license = new License(); license.setL
 **最終更新日:** 2026-03-09  
 **テスト環境:** Aspose.Cells 25.3 for Java  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

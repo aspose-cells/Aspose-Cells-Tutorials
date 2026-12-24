@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวอย่างการพิมพ์สมุดงาน
 
 ## การแนะนำ
@@ -149,11 +143,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังส�
 
 ### จะเกิดอะไรขึ้นหากฉันประสบปัญหาขณะใช้ Aspose.Cells?
 หากคุณพบปัญหาใดๆ หรือมีคำถาม คุณสามารถขอความช่วยเหลือได้ผ่านฟอรัม Aspose: [การสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

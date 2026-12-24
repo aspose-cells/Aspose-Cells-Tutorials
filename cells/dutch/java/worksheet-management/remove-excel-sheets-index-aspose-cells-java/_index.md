@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficiënt verwijderen van Excel-bladen op index met Aspose.Cells voor Java
 ## Invoering
 Het programmatisch beheren van Excel-werkmappen kan een uitdaging zijn, vooral wanneer u onnodige bladen efficiënt wilt verwijderen. Deze tutorial laat zien hoe u **Aspose.Cells voor Java** om werkbladen snel en effectief op basis van hun index te verwijderen.
@@ -135,11 +128,3 @@ Voor uitgebreidere handleidingen en documentatie:
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Aspose Community Support](https://forum.aspose.com/c/cells/9)
 We hopen dat deze tutorial je helpt om het volledige potentieel van Aspose.Cells voor Java te benutten bij je databeheertaken. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

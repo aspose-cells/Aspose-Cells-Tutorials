@@ -56,10 +56,6 @@ title: Aspose.Cells akıllı işaretçileriyle Excel rapor listesi nasıl oluşt
 url: /tr/net/smart-markers-dynamic-data/how-to-create-excel-report-list-with-aspose-cells-smart-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells akıllı işaretçilerle Excel rapor listesi nasıl oluşturulur
 
 Eğer iç içe geçmiş sipariş verilerinden **excel rapor listesi** oluşturmanız gerekiyorsa, bu öğretici size çalıştırmaya hazır bir çözüm sunar. Aspose.Cells akıllı işaretçileri kullanarak **siparişleri excel'e dışa aktarmayı** göreceksiniz; böylece tüm süreç tek bir metod çağrısı ile tamamlanır.
@@ -291,8 +287,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Aspose.Cells .NET ile Excel Liste Nesneleri Oluşturma: Adım Adım Kılavuz](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Aspose.Cells for .NET ile Excel Tabloları Oluşturma ve Stil Verme: Adım Adım Kılavuz](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
 - [Aspose.Cells for .NET ile Görünür Excel Satırlarını Dışa Aktarma: Adım Adım Kılavuz](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 27
 url: /net/data-loading-and-parsing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # File Loading and Parsing
 
 ## Introduction
@@ -75,11 +69,3 @@ Learn how to generate Excel files from JSON using C# and Aspose.Cells for .NET w
 Learn how to create an Excel workbook in C# and read date values from cells using Aspose.Cells for .NET.
 ### [Parse Japanese era date in C# – Complete Guide](./parse-japanese-era-date-in-c-complete-guide/)
 Learn how to parse Japanese era dates in C# using Aspose.Cells for .NET with step-by-step examples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

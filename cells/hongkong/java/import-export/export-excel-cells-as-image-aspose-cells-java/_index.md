@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 將 Excel 儲存格匯出為映像
 
 ## 介紹
@@ -209,12 +202,3 @@ Aspose.Cells for Java 功能多樣，可用於各種場景：
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 探索這些資源以增強您對 Aspose.Cells for Java 的理解和實作。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

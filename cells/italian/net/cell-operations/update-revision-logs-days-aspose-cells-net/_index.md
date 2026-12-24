@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiornare i giorni conservando la cronologia dei registri di revisione nelle cartelle di lavoro condivise utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -173,11 +166,3 @@ Seguendo questa guida, hai imparato a gestire in modo efficiente i registri dell
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida completa, sarai pronto a gestire efficacemente i registri delle revisioni nelle cartelle di lavoro condivise utilizzando Aspose.Cells per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

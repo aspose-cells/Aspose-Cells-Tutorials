@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение автоматизации Excel: создание рабочей книги и добавление ListBox с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -207,12 +200,3 @@ workbook.save(outputFilePath);
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните свой путь к освоению автоматизации Excel с помощью Aspose.Cells для .NET уже сегодня!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

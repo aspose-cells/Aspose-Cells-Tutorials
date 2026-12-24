@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhập dữ liệu từ Excel
-
 
 Trong hướng dẫn toàn diện này, chúng tôi sẽ hướng dẫn bạn quy trình nhập dữ liệu từ các tệp Excel bằng thư viện Aspose.Cells for Java mạnh mẽ. Cho dù bạn đang làm việc về phân tích dữ liệu, báo cáo hay bất kỳ ứng dụng Java nào yêu cầu tích hợp dữ liệu Excel, Aspose.Cells đều đơn giản hóa nhiệm vụ. Hãy bắt đầu.
 
@@ -79,7 +72,6 @@ Biên dịch và chạy mã Java trong IDE của bạn. Đảm bảo rằng bạ
 
 Bây giờ bạn đã biết cách nhập dữ liệu từ Excel bằng Aspose.Cells for Java. Thư viện này cung cấp nhiều khả năng để làm việc với các tệp Excel trong ứng dụng Java của bạn, giúp tích hợp dữ liệu trở nên dễ dàng.
 
-
 ## Câu hỏi thường gặp
 
 ### 1. Tôi có thể nhập dữ liệu từ các trang tính Excel cụ thể không?
@@ -98,11 +90,3 @@ Bây giờ bạn đã biết cách nhập dữ liệu từ Excel bằng Aspose.C
    Truy cập tài liệu Aspose.Cells [đây](https://reference.aspose.com/cells/java/) để biết thêm tài nguyên và ví dụ chuyên sâu.
 
 Hãy thoải mái khám phá thêm và điều chỉnh mã này cho phù hợp với yêu cầu nhập dữ liệu cụ thể của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

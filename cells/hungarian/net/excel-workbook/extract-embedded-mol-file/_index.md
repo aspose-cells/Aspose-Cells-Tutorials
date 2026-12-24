@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beágyazott Mol fájl kibontása
 
 ## Bevezetés
@@ -68,7 +62,6 @@ string outputDir = "Your Document Directory";
 ```
 
 Ez inicializálja a munkafüzetet a beágyazott MOL-fájlokat tartalmazó Excel-fájl segítségével.
-
 
 Bontsuk le a kivonási folyamatot könnyen követhető lépésekre.
 
@@ -147,11 +140,3 @@ Bár a Visual Studio használatával mutattuk be, a projekt futtatásához bárm
 
 ### Hol találok támogatást az Aspose.Cells-hez?  
 Hozzáférhet [Aspose támogatási fórumok](https://forum.aspose.com/c/cells/9) útmutatásért és hibaelhárításért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

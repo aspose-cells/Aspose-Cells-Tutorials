@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách kết xuất một bảng tính trống dưới dạng hình ảnh PNG bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -160,12 +153,3 @@ Sẵn sàng thử triển khai giải pháp? Hãy tìm hiểu sâu hơn bằng c
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hãy tận dụng những tài nguyên này để hiểu sâu hơn và ứng dụng Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

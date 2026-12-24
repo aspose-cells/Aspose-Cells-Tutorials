@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحميل ملفات Excel وتعديلها بكفاءة باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -236,11 +229,3 @@ A4: يدعم Aspose.Cells تنسيقات ملفات Excel المختلفة، ب�
 
 **س5: هل يمكنني إنشاء مخططات بيانية باستخدام Aspose.Cells لـ .NET؟**
 ج5: نعم، يوفر Aspose.Cells إمكانيات رسم بياني شاملة لتوضيح البيانات بشكل فعال.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

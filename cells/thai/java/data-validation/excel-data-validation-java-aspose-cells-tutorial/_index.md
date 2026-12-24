@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การตรวจสอบข้อมูล Excel อย่างมืออาชีพใน Java โดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -195,11 +188,3 @@ A5: ใช้ความแตกต่าง `Validation` วัตถุท�
 - **ฟอรั่มสนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 อย่าลังเลที่จะสำรวจทรัพยากรเหล่านี้และเริ่มต้นใช้งาน Aspose.Cells สำหรับ Java วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

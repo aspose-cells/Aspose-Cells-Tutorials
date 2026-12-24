@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-bestanden laden en opslaan met opties
 
 ## Invoering
@@ -36,11 +30,3 @@ Leer hoe u verborgen opmerkingen kunt uitschakelen bij het opslaan van een Excel
 Leer hoe u een nieuw werkboek maakt in C# en een Excel-bestand laadt met de Japanse kalenderinstelling met Aspose.Cells voor .NET.
 ### [Excel-bestand lezen C# – Hoe Excel-werkmap efficiënt laden in C#](./read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 Leer hoe u een Excel-werkmap efficiënt kunt laden in C# met Aspose.Cells, inclusief prestatie‑tips en voorbeeldcode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

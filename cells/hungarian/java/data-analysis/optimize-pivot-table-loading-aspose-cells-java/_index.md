@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimalizálja a pivot tábla betöltését Java-ban az Aspose.Cells segítségével
 
 ## Bevezetés
@@ -159,12 +152,3 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Cells for J
 - **Támogatási fórum**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Böngészd át ezeket az anyagokat, hogy elmélyítsd az Aspose.Cells Java-beli használatának megértését és fejleszd a készségeidet. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

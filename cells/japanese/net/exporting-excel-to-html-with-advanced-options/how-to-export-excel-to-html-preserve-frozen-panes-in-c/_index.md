@@ -21,10 +21,6 @@ title: ExcelをHTMLにエクスポートする方法 – C#で固定ペインを
 url: /ja/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel を HTML にエクスポートする方法 – C# で固定ペインを保持する
 
 便利な固定行や列を失わずに、ウェブフレンドリーな形式に **Excel をエクスポートする方法** を考えたことはありませんか？ あなただけではありません。ウェブサイトでスプレッドシートを共有する必要があるとき、スクロールするとヘッダーが消えてしまう壊れた表示は絶対に避けたいものです。  
@@ -252,8 +248,3 @@ namespace ExcelToHtmlExporter
 **次のステップ:** カスタム CSS を試したり、特定のワークシートだけをエクスポートしたり、このロジックを ASP.NET Core API に統合して、ユーザーが XLSX をアップロードするとすぐに洗練された HTML プレビューを受け取れるようにしてください。
 
 *freeze panes export* やその他の Excel‑to‑HTML の疑問がありますか？以下にコメントを残してください。コーディングを楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otevření souboru přes Stream
 
 ## Zavedení
@@ -78,11 +72,3 @@ Podporu a pomoc komunity najdete na [Fórum Aspose](https://forum.aspose.com/c/c
 Rozhodně! Můžete se podívat na [bezplatná zkušební verze](https://releases.aspose.com/) abyste zjistili, zda to splňuje vaše potřeby.
 ### Jak si mohu zakoupit Aspose.Cells?
 Aspose.Cells si můžete koupit přímo od [odkaz na nákup](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

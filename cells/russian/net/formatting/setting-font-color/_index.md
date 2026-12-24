@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## Установка цвета шрифта в ячейках Excel с помощью Aspose.Cells
   
 В этом руководстве показано, как задать цвет шрифта в ячейке Excel с помощью Aspose.Cells for .NET. Вы узнаете, как создать книгу Excel, добавить лист, изменить значение и стиль ячейки и применить пользовательский цвет шрифта. Выполнив эти шаги, вы сможете программно управлять форматированием ячеек в файлах Excel с помощью C#. Это особенно полезно для создания отчетов, выделения важных данных и улучшения читаемости электронных таблиц.  
  
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/setting-font-color" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке  
 Чтобы использовать Aspose.Cells для .NET, выполните следующие действия:  
 
@@ -50,11 +39,3 @@
 Чтобы приобрести лицензию, перейдите по ссылке [Страница покупки Aspose](https://purchase.aspose.com/buy).  
 Для получения полной документации посетите [Документация Aspose.Cells для .NET](https://docs.aspose.com/cells/net/).  
 Чтобы изучить полный справочник API, посетите [Справочник API Aspose.Cells для .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

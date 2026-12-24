@@ -23,10 +23,6 @@ title: Excelをエクスポートする際にHTMLにフォントを埋め込む�
 url: /ja/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-exporting-excel-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel をエクスポートする際の HTML へのフォント埋め込み – 完全ガイド
 
 Excel ワークブックを Web 用ページに変換する際に **HTML にフォントを埋め込む方法** を考えたことはありますか？ あなただけではありません。多くの開発者が、生成された HTML が自分のマシンでは問題なく表示されても、ブラウザ上では汎用フォントに置き換わってしまう壁にぶつかります。朗報です！数行の C# と適切な保存オプションさえあれば、Excel でデザインした正確なタイポグラフィをそのまま配布できます。
@@ -192,8 +188,3 @@ A: Absolutely. Formulas are evaluated before the HTML is generated, so the displ
 A: Yes. Set `htmlOptions.ExportToSingleFile = false` and Aspose.Cells will create a folder with separate CSS and font files, which some teams prefer for version control.
 
 **Q: What if I need to embed
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

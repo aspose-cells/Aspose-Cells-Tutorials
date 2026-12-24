@@ -60,10 +60,6 @@ url: /pl/java/charts-graphs/excel-automation-aspose-cells-java-workbook-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanowanie automatyzacji Excel: tworzenie skoroszytów i wykresów przy użyciu Aspose.Cells Java
 
 ## Wprowadzenie
@@ -325,10 +321,3 @@ A: Odwiedź [Aspose forum](https://forum.aspose.com/c/cells/9) w celu uzyskania 
 - [Aspose.Cells Java: Tworzenie i zapisywanie skoroszytów Excel – przewodnik krok po kroku](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Jak zmienić etykiety danych wykresu i modyfikować wykresy Excel przy użyciu Aspose.Cells dla Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Automatyzacja Excel z Aspose.Cells Java: ładowanie i wyszukiwanie danych w skoroszytach](/cells/java/workbook-operations/excel-automation-aspose-cells-java-load-find-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

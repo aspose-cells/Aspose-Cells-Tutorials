@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisation de la conversion d'Excel en PDF avec Aspose.Cells Java
 
 ## Introduction
@@ -165,11 +158,3 @@ Prêt à l'essayer ? Plongez dans la manipulation automatisée d'Excel en toute
 - **Forum d'assistance :** [Communauté de soutien Aspose](https://forum.aspose.com/c/cells/9)
 
 Prenez le contrôle de vos données Excel dès aujourd'hui avec Aspose.Cells Java et profitez de la puissance de l'automatisation !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

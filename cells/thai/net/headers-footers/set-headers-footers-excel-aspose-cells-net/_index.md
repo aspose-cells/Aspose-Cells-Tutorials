@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ตั้งค่าส่วนหัวและส่วนท้ายใน Excel โดยใช้ Aspose.Cells .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -163,11 +156,3 @@ A: แน่นอน! Aspose.Cells รองรับ .NET Standard ทำใ�
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและเสริมทักษะในการทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

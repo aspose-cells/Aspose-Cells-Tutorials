@@ -69,10 +69,6 @@ title: How to create Excel workbook Java with Aspose.Cells markers
 url: /java/templates-reporting/how-to-create-excel-workbook-java-with-aspose-cells-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create Excel workbook Java with Aspose.Cells markers
 
 If you need to **create Excel workbook Java** code that writes a JSON array into a single cell, this tutorial shows you exactly how. Using Aspose.Cells smart markers you can treat an entire array as one value, avoiding manual loops and cell‑by‑cell writes.
@@ -225,17 +221,10 @@ If the cell shows the raw marker text (`{{jsonArray:ArrayAsSingle}}`), double‑
 | **Nested JSON objects** | Supply a nested `Map<String, Object>`; reference fields with dot notation (`{{parent.child}}`). |
 | **Large data sets** | For thousands of rows, prefer the `Array` option to let Aspose.Cells expand rows automatically, which
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step‑by‑Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

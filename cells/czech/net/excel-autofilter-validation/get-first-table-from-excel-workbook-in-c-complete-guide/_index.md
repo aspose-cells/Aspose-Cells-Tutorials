@@ -32,10 +32,6 @@ title: Získat první tabulku z Excel sešitu v C# – Kompletní průvodce
 url: /cs/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání první tabulky z Excel sešitu v C# – Kompletní průvodce
 
 Už jste někdy potřebovali **get first table** z Excel sešitu v C#, ale nebyli jste si jisti, jak odstranit otravný řádek AutoFilter? Nejste v tom sami. Mnoho vývojářů narazí na stejný problém při importu tabulek pro reportování nebo úlohy migrace dat.  
@@ -298,8 +294,3 @@ Pokud se vám tento průvodce hodil, dejte mu hvězdičku, sdílejte ho s kolegy
 - [Jak implementovat AutoFilter v Excelu pomocí Aspose.Cells pro .NET (průvodce analýzou dat)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [Jak implementovat Excel Autofilter 'EndsWith' pomocí Aspose.Cells pro .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
 - [Jak použít Autofilter Not Contains v Aspose.Cells .NET pro analýzu dat v Excelu](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

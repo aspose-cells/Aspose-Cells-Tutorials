@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exportera Excel-ark till bilder med Aspose.Cells för Java
 ## En omfattande guide
 ### Introduktion
@@ -151,11 +144,3 @@ Redo att implementera dessa lösningar i dina projekt? Testa de medföljande kod
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 Fördjupa dig i Aspose.Cells och börja exportera dina Excel-ark som bilder idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Hoe lettertypen inbedden bij het exporteren van Excel naar HTML – Compl
 url: /nl/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe lettertypen inbedden bij het exporteren van Excel naar HTML – Complete C# Gids
 
 Heb je je ooit afgevraagd **hoe je lettertypen kunt inbedden** in de HTML die je genereert vanuit een Excel-werkmap? Misschien bouw je een rapportageportaal en moet je ervoor zorgen dat de geëxporteerde tabellen er precies zo uitzien als in de oorspronkelijke spreadsheet—tot op het aangepaste lettertype. In deze tutorial lopen we het volledige proces door, van het laden van een `.xlsx`‑bestand tot het opslaan als een HTML‑pagina met elk lettertype ingebed. Geen externe CSS‑trucs, geen ontbrekende tekens.
@@ -219,8 +215,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Excel naar HTML exporteren met rasterlijnen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Hoe vergelijkbare randstijlen van Excel naar HTML exporteren met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [Excel naar HTML converteren met tooltips met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

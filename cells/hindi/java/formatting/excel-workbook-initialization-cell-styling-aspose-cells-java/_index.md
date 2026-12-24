@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java के साथ वर्कबुक आरंभीकरण और सेल संशोधन में महारत हासिल करना
 
 ## परिचय
@@ -187,12 +180,3 @@ Aspose.Cells Java बुनियादी सेल स्टाइलिंग
 
 ## संसाधन
 - [Aspose.Cells दस्तावेज़ीकरण](https://reference.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

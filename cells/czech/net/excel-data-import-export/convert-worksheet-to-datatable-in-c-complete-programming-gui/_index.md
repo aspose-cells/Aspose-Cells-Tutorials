@@ -29,10 +29,6 @@ title: Převod listu do DataTable v C# – Kompletní programovací průvodce
 url: /cs/net/excel-data-import-export/convert-worksheet-to-datatable-in-c-complete-programming-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod listu do DataTable v C# – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **convert worksheet to DataTable**, ale nebyli jste si jisti, kterou API zavolat? Nejste v tom sami — mnoho vývojářů narazí na tento problém při automatizaci reportů nebo při načítání dat z Excelu do databáze. Dobrá zpráva? S několika řádky C# můžete načíst soubor Excel do `DataTable` a být připraveni spouštět LINQ dotazy, hromadné vkládání nebo cokoli dalšího.  
@@ -231,8 +227,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak importovat DataTable do Excelu pomocí Aspose.Cells pro .NET (průvodce krok za krokem)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Export dat z Excelu do DataTable pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
 - [Export HTML řetězců z Excelu do DataTable pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

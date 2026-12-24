@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में नामित श्रेणी में कक्षों को मर्ज करें
 
 ## परिचय
@@ -185,11 +179,3 @@ wb1.Save(dataDir + "outputMergeCellsInNamedRange.xlsx");
 
 ### विलय के बाद मैं विलयित सेल तक कैसे पहुंच सकता हूं?  
 विलय के बाद भी आप विलय किए गए सेल तक उसके ऊपरी-बाएं कोने के निर्देशांकों का उपयोग करके पहुंच सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

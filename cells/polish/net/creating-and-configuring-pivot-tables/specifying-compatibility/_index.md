@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Określanie zgodności pliku Excel programowo w środowisku .NET
 
 ## Wstęp
@@ -248,11 +242,3 @@ Możesz użyć `StringValue` własność `Cell` obiekt, aby pobrać zawartość 
 
 ### Czy mogę dostosować formatowanie komórek poza wysokością i szerokością wiersza?  
 Oczywiście! Aspose.Cells umożliwia rozbudowane formatowanie komórek. Możesz zmieniać style czcionek, kolory, obramowania, formaty liczb i wiele więcej za pomocą `Style` klasa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

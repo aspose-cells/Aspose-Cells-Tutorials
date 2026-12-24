@@ -49,10 +49,6 @@ title: حذف الصفوف في ورقة العمل باستخدام جافا �
 url: /ar/java/worksheet-management/delete-rows-in-worksheet-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حذف الصفوف في ورقة العمل – دليل Java كامل
 
 هل احتجت يومًا إلى **حذف الصفوف في ورقة العمل** لكن واجهت صعوبة لأن رأس الجدول يرفض التحرك؟ لست وحدك. في العديد من سيناريوهات أتمتة Excel تكون الصف الأول جزءًا من جدول منظم، واستدعاء `deleteRows` بطريقة ساذجة يثير استثناءً أو يترك الرأس دون تعديل.  
@@ -274,8 +270,3 @@ public class DeleteRowsInWorksheetFullDemo {
 - [إدارة الصفوف بفعالية في Excel باستخدام Aspose.Cells for Java: إدراج وحذف الصفوف](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [كيفية إزالة الصفوف الفارغة من ملفات Excel باستخدام Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
 - [كيفية حذف الصفوف في Excel باستخدام Aspose.Cells for Java | دليل وتعليمات](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

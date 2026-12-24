@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 掌握 Excel 中的目录创建和形状样式
 
 ## 介绍
@@ -222,11 +215,3 @@ com.aspose.cells.Workbook.save(workbook, outputDir + "/book1.out.xls"); // 保�
 
 3. **除了 Aspose.Cells 中的预定义选项外，我还可以自定义破折号样式吗？**
    - 虽然有实线或虚线等标准样式，但自定义可能需要内置方法之外的额外逻辑。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจสอบว่าเวิร์กชีตเป็นแผ่นงานกล่องโต้ตอบหรือไม่
 
 ## การแนะนำ
@@ -133,12 +127,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีอัน�
 
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้จากที่ไหน  
 คุณสามารถรับความช่วยเหลือได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

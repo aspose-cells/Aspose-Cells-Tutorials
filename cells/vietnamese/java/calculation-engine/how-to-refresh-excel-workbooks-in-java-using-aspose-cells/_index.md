@@ -57,10 +57,6 @@ title: Cách làm mới sổ làm việc Excel trong Java bằng Aspose.Cells
 url: /vi/java/calculation-engine/how-to-refresh-excel-workbooks-in-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách làm mới sổ làm việc Excel trong Java bằng Aspose.Cells
 
 Nếu bạn cần **how to refresh Excel** files programmatically, this guide shows you exactly that using Java and Aspose.Cells. By the end of the tutorial you’ll know how to load an Excel workbook, trigger a full formula recalculation, and save the refreshed result—all in a few concise steps.
@@ -225,8 +221,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Cách mở tệp Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn đầy đủ](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [Cách tải tệp Excel mà không có biểu đồ bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [Cách lưu sổ làm việc Excel trong Java bằng Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells का क्रियान्वयन: जावा में एक्सेल वर्कबुक मैनिपुलेशन
 
 ## परिचय
@@ -171,12 +164,3 @@ try {
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 यह व्यापक गाइड आपको Aspose.Cells for Java का उपयोग करके Excel फ़ाइलों को प्रभावी ढंग से संचालित करने के लिए आवश्यक ज्ञान से लैस करता है। आज ही इसकी पूरी क्षमता का पता लगाना शुरू करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

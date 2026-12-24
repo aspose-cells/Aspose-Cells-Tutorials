@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficient Dual-Sort Data in Excel Using Aspose.Cells for Java: A Step-by-Step Guide
 
 ## Introduction
@@ -197,12 +190,3 @@ For further exploration of Aspose.Cells capabilities, consider delving into its 
 - [Free Trial Downloads](https://releases.aspose.com/cells/java/)
 - [Temporary License Information](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

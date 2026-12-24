@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odblokuj chroń arkusz za pomocą Aspose.Cells
 
 ## Wstęp
@@ -96,12 +90,3 @@ Oczywiście! Aspose.Cells jest kompatybilny z VB.NET, F# i innymi językami .NET
 Jeśli hasło jest nieprawidłowe, zgłaszany jest wyjątek, uniemożliwiający nieautoryzowany dostęp. Upewnij się, że podane hasło jest zgodne z tym użytym do ochrony arkusza.
 ### Czy Aspose.Cells jest kompatybilny z różnymi formatami plików Excel?  
 Tak, Aspose.Cells obsługuje różne formaty Excela, w tym XLSX, XLS i XLSM, co zapewnia elastyczność pracy z różnymi typami plików.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

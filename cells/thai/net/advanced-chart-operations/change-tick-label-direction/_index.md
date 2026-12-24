@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปลี่ยนทิศทางของป้ายเครื่องหมายถูก
 
 ## การแนะนำ
@@ -148,11 +142,3 @@ Aspose.Cells รองรับรูปแบบต่างๆ เช่น XL
 
 ### ฉันสามารถขอใบอนุญาตชั่วคราวได้ไหม?  
 ใช่ คุณสามารถขอใบอนุญาตชั่วคราวได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

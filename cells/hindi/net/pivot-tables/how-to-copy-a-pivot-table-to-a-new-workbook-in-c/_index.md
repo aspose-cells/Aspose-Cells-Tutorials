@@ -74,10 +74,6 @@ title: C# में पिवट टेबल को नई वर्कबु�
 url: /hi/net/pivot-tables/how-to-copy-a-pivot-table-to-a-new-workbook-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में नई वर्कबुक में पिवट टेबल कैसे कॉपी करें
 
 यदि आपको एक Excel फ़ाइल से नई वर्कबुक में **how to copy pivot table** कॉपी करनी है, तो यह गाइड आपको सटीक कदम दिखाएगा। आप सीखेंगे कि **load excel workbook c#** कैसे किया जाता है, स्रोत रेंज को कैसे परिभाषित किया जाए, और **copy range to new workbook** कैसे किया जाए जबकि पिवट को अपरिवर्तित रखा जाए।
@@ -283,8 +279,3 @@ A: नहीं। पिवट टेबल को अपने कैश क�
 - [C# में नई वर्कबुक बनाएं – पिवट टेबल कॉपी करें](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
 - [C# और Aspose.Cells के साथ Excel में पिवट टेबल कॉपी कैसे करें](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [पिवट टेबल को नई वर्कबुक में कॉपी करें, शैप को PowerPoint में एक्सपोर्ट करें](/cells/english/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

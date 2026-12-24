@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo agregar segmentaciones de datos a tablas de Excel mediante Aspose.Cells para .NET
 ## Introducción
 Mejore sus informes de Excel añadiendo filtros de datos dinámicos mediante segmentaciones de datos. Esta guía completa le mostrará cómo añadir segmentaciones de datos a tablas de Excel mediante programación. **Aspose.Cells para .NET**, convirtiendo hojas estáticas en paneles interactivos.
@@ -140,11 +133,3 @@ Siguiendo esta guía, ha aprendido a cargar un archivo de Excel, acceder a sus e
 - [Prueba gratuita](https://releases.aspose.com/cells/net/)
 - [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

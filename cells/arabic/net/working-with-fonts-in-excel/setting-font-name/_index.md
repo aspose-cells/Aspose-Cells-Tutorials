@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين اسم الخط في Excel
 
 ## مقدمة
@@ -124,11 +118,3 @@ Aspose.Cells هو منتج تجاري، ولكن يمكنك البدء بـ [ن�
 بالتأكيد! يمكنك التكرار من خلال `workbook.Worksheets` للوصول إلى أوراق عمل متعددة وتعديلها داخل نفس المصنف.
 ### أين يمكنني العثور على المساعدة إذا واجهت مشاكل؟  
 يمكنك زيارة [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9) للحصول على المساعدة بشأن أي أسئلة أو مشكلات تواجهها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

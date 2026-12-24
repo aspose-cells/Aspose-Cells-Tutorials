@@ -56,10 +56,6 @@ title: Πώς να ενσωματώσετε γραμματοσειρές στη 
 url: /el/java/excel-import-export/how-to-embed-fonts-in-excel-to-svg-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενσωματώσετε γραμματοσειρές στη μετατροπή Excel σε SVG
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενσωματώσετε γραμματοσειρές** κατά τη μετατροπή ενός βιβλίου εργασίας Excel σε εικόνα SVG; Δεν είστε ο μόνος—οι προγραμματιστές συχνά αντιμετωπίζουν πρόβλημα όταν το παραγόμενο SVG χάνει το αρχικό στυλ γραμματοσειράς ή αφαιρεί selectors παραλλαγής. Τα καλά νέα είναι ότι με μερικές γραμμές κώδικα μπορείτε να διατηρήσετε κάθε γλύφη ακριβώς όπως εμφανίζεται στο φύλλο εργασίας.
@@ -174,8 +170,3 @@ imageOptions.setFontConfigs(fontConfigs);
 - [Μετατροπή Excel σε SVG Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [Πώς να Εξάγετε Γραμματοσειρές από Αρχεία Excel Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Πώς να Ορίσετε Στυλ Γραμματοσειρών σε Excel Χρησιμοποιώντας Aspose.Cells για .NET (Οδηγός Βήμα‑Βήμα)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

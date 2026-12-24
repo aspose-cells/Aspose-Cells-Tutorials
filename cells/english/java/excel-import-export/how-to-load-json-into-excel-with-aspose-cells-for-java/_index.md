@@ -50,10 +50,6 @@ title: How to load JSON into Excel with Aspose.Cells for Java
 url: /java/excel-import-export/how-to-load-json-into-excel-with-aspose-cells-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load JSON into Excel with Aspose.Cells for Java
 
 If you need to **load JSON into Excel**, this tutorial shows you a reliable way to do it with Aspose.Cells for Java. You’ll see how to generate XLSX from JSON, populate Excel from JSON, and finally **save workbook as XLSX**—all in a single, self‑contained program.
@@ -235,17 +231,10 @@ If you prefer each object on a separate row, replace the marker with `&=JSONData
 
 3. Verify that `JsonSingleCell.xlsx` appears in the working directory and opens without errors.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Excel Workbook from JSON – Complete Aspose.Cells Guide](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Create Excel Workbook C# – Insert JSON and Save as XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
 - [Save Excel Workbook from JSON – Complete Guide](/cells/english/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vykreslení doplňků Office v Excelu do PDF pomocí Aspose.Cells
 
 ## Zavedení
@@ -80,11 +74,3 @@ když můžete používat zkušební verzi, lze také získat dočasnou licenci 
 Zkontrolujte, zda můžete importovat jmenný prostor Aspose.Cells bez chyb. Můžete se také podívat na [dokumentace](https://reference.aspose.com/cells/net/) pro více informací.
 ### Kde najdu podporu pro Aspose.Cells?
 Pomoc můžete získat od komunity Aspose a fóra podpory, které se nachází [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

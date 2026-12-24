@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alternativ för att anpassa till Excel-sidor
 
 ## Introduktion
@@ -115,11 +109,3 @@ Aspose erbjuder ett forum där du kan få support och diskutera problem med andr
 
 ### Kan jag få en tillfällig licens för Aspose.Cells?
 Ja, Aspose erbjuder ett alternativ för en tillfällig licens, som du kan begära. [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

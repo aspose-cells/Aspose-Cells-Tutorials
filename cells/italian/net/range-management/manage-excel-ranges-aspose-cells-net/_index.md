@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crea e gestisci in modo efficiente intervalli di Excel con Aspose.Cells per .NET
 
 ## Introduzione
@@ -178,11 +171,3 @@ Pronti a fare il passo successivo? Provate a implementare queste soluzioni nei v
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Sfrutta queste risorse per approfondire Aspose.Cells per .NET e migliorare le tue competenze di automazione in Excel. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

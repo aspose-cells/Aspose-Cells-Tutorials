@@ -76,10 +76,6 @@ title: Wstaw komentarz do Excela w C# – przewodnik krok po kroku
 url: /pl/net/excel-comment-annotation/insert-comment-into-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw komentarz do Excela przy użyciu C# – przewodnik krok po kroku
 
 Jeśli potrzebujesz **wstawić komentarz do Excela** z aplikacji C#, ten przewodnik pokaże Ci kompletną, gotową do uruchomienia rozwiązanie. Korzystając z wielokrotnego użytku szablonu skoroszytu, możesz **wypełnić szablon Excela** komórki, dodać komentarz przy użyciu smart markera i w końcu **zapisać plik Excela w stylu C#** bez ręcznej edycji.
@@ -299,8 +295,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Dodaj komentarz w Excel – Jak wypełnić szablon Excela przy użyciu smart markerów](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Jak wstawiać obrazy do Excela przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Jak wstawić powiązany obraz w Excelu przy użyciu Aspose.Cells .NET](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Adicionar quebras de página no Excel usando Aspose.Cells para Java: um guia completo
 
 Na área de gerenciamento de dados e relatórios, apresentar as informações com clareza é fundamental. Muitas vezes, planilhas longas podem se tornar difíceis de manusear se não forem formatadas corretamente. Este tutorial aborda esse desafio demonstrando como usar o Aspose.Cells para Java para adicionar quebras de página horizontais e verticais em arquivos Excel de forma eficiente.
@@ -181,12 +174,3 @@ Ao dominar os recursos de quebra de página do Aspose.Cells para Java, você pod
 - [Apoiar](https://forum.aspose.com/c/cells/9)
 
 Seguindo este guia completo, você estará no caminho certo para aproveitar o poder do Aspose.Cells para Java em seus projetos relacionados ao Excel. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

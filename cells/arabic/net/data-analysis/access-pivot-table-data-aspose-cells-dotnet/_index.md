@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # الوصول إلى مصادر البيانات الخارجية لجدول Pivot في .NET باستخدام Aspose.Cells
 
 ## مقدمة
@@ -142,12 +135,3 @@ Console.WriteLine("Type: " + pivotTable.ExternalConnectionDataSource.Type);
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك لإتقان معالجة البيانات باستخدام Aspose.Cells لـ .NET اليوم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

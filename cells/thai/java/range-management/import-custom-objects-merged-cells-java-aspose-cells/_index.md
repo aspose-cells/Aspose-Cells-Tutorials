@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การนำเข้าวัตถุที่กำหนดเองเข้าสู่เซลล์ Excel ที่ผสานด้วย Aspose.Cells สำหรับ Java
 ## การแนะนำ
 คุณเคยเผชิญกับความท้าทายในการนำเข้าข้อมูลอย่างมีประสิทธิภาพลงในไฟล์ Excel หรือไม่ โดยเฉพาะอย่างยิ่งเมื่อต้องจัดการกับเซลล์ที่ผสานกัน งานนี้อาจดูท้าทายหากไม่มีเครื่องมือที่เหมาะสม โชคดีที่คุณสามารถปรับกระบวนการนี้ให้ราบรื่นได้โดยไม่ต้องใช้ความพยายามใดๆ ด้วย Aspose.Cells สำหรับ Java คู่มือที่ครอบคลุมนี้จะแนะนำคุณเกี่ยวกับการนำเข้าอ็อบเจ็กต์ที่กำหนดเองลงในพื้นที่ที่ผสานกันภายในแผ่นงาน Excel โดยใช้ Aspose.Cells เมื่อคุณเชี่ยวชาญฟังก์ชันนี้แล้ว คุณจะปรับปรุงความสามารถในการจัดการข้อมูลของคุณในแอปพลิเคชัน Java ได้ดีขึ้น
@@ -164,12 +157,3 @@ workbook.save(outDir + "sampleMergedTemplate_out.xlsx", SaveFormat.XLSX);
 - **ใบอนุญาตชั่วคราว:** [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 ตอนนี้คุณได้รับความรู้และเครื่องมือแล้ว เริ่มลงมือในโครงการของคุณและดูว่า Aspose.Cells สามารถเปลี่ยนความสามารถในการจัดการข้อมูลของคุณได้อย่างไร!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

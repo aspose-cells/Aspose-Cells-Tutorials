@@ -23,10 +23,6 @@ title: วิธีส่งออก CSV ด้วย Java – ตั้งค�
 url: /th/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการส่งออก CSV ด้วย Java – ตั้งค่าตัวเลขสำคัญและส่งออกช่วงเป็น CSV
 
 เคยสงสัยไหมว่า **how to export csv** จาก workbook ของ Java โดยไม่สูญเสียความแม่นยำของตัวเลข? บางทีคุณอาจลองใช้ `toString()` อย่างรวดเร็วแล้วได้ผลลัพธ์ที่เต็มไปด้วยข้อผิดพลาดจากการปัดเศษ. นั่นเป็นปัญหาที่พบบ่อย, โดยเฉพาะเมื่อคุณต้อง **set significant digits** สำหรับข้อมูลการเงินหรือผลลัพธ์ทางวิทยาศาสตร์.  
@@ -260,8 +256,3 @@ Parsed Japanese date: 2021-04-01T00:00:00
 
 - **ถ้าแผ่นของฉันใช้โลคัลที่ต่างสำหรับตัวเลขจะทำอย่างไร?**  
   ตั้งค่า `exportOptions.setCultureInfo(new CultureInfo("fr-FR"))` ก่อนทำการส่งออก; นี้จะสลับ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

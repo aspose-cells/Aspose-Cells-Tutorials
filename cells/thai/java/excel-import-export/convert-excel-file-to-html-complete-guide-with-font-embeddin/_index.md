@@ -56,10 +56,6 @@ title: แปลงไฟล์ Excel เป็น HTML – คู่มือ�
 url: /th/java/excel-import-export/convert-excel-file-to-html-complete-guide-with-font-embeddin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงไฟล์ Excel เป็น HTML – คู่มือฉบับสมบูรณ์พร้อมการฝังฟอนต์
 
 เคยต้องการ **convert Excel file to HTML** แต่กังวลว่าฟอนต์จะดูแปลกในเบราว์เซอร์หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์การรายงานเลย์เอาต์อาจสมบูรณ์ใน Excel แต่ผลลัพธ์ HTML กลับใช้ฟอนต์ทั่วไป ทำให้การออกแบบเสียหาย.
@@ -268,8 +264,3 @@ A: ห่อรอบตรรกะการแปลงในลูป ใช�
 - [แปลง Excel เป็น HTML ด้วย Aspose.Cells Java: คู่มือขั้นตอนที่ละเอียด](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [แปลง Excel เป็น HTML พร้อม Tooltip ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนที่ละเอียด](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [ส่งออกคอมเมนต์ขณะบันทึกไฟล์ Excel เป็น HTML](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara fil i ODS-format
 
 ## Introduktion
@@ -77,11 +71,3 @@ För stöd kan du besöka [Aspose-forumet](https://forum.aspose.com/c/cells/9) d
 Ja, du kan få en gratis provperiod av Aspose.Cells från [plats](https://releases.aspose.com/).
 ### Hur kan jag få en tillfällig licens för Aspose.Cells?  
 Du kan få en tillfällig licens från [Aspose köpsida](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Cách tạo workbook Excel và phân tích ngày Nhật trong C#
 url: /vi/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo Excel workbook và phân tích ngày Nhật trong C#
 
 Nếu bạn cần **create Excel workbook** từ đầu, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ học cách **set cell value** bằng một chuỗi ngày theo niên hiệu Nhật, **apply custom format** mà hiểu được niên hiệu, và cuối cùng **read date cell** để lấy một `DateTime` của .NET. Ví dụ đầy đủ hoạt động với phiên bản mới nhất của Aspose.Cells cho .NET, vì vậy bạn có thể sao chép‑dán mã vào bất kỳ dự án C# nào.
@@ -194,8 +190,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Tạo Excel Workbook trong C# – Áp dụng Custom Number Format](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
 - [Tạo Excel Workbook với Custom Format – Hướng dẫn C#](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
 - [Tự động hoá Excel với Aspose.Cells .NET: Tạo Workbook & Đặt External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

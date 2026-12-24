@@ -20,10 +20,6 @@ title: 如何在 C# 中绑定数据 – 创建 Excel 工作簿
 url: /zh/net/excel-data-import-export/how-to-bind-data-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中绑定数据 – 创建 Excel 工作簿
 
 有没有想过 **如何在 C# 中将数据绑定** 到图表而不抓狂？你并不是唯一的遇到这种困惑的人。许多开发者在需要以编程方式生成看起来和手动创建的一模一样的 Excel 文件时，都会卡住。
@@ -186,8 +182,3 @@ class WaterfallDemo
 准备好进一步探索了吗？尝试添加多系列、实验堆叠图，或自动生成每月报告并通过邮件发送给相关方。一旦掌握了 Aspose.Cells 的 Excel 自动化基础，天地皆可为你所用。
 
 祝编码愉快，愿你的电子表格永远完美呈现！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

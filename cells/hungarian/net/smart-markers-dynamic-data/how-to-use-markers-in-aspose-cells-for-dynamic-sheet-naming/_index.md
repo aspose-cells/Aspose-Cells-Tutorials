@@ -57,10 +57,6 @@ title: Hogyan használjunk jelölőket az Aspose.Cells-ben a dinamikus munkalap 
 url: /hu/net/smart-markers-dynamic-data/how-to-use-markers-in-aspose-cells-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a marker-eket az Aspose.Cells-ben a dinamikus munkalap‑nevezéshez Excelben
 
 Gondolkodtál már azon, **hogyan használjuk a marker-eket**, hogy egy statikus Excel‑sablont teljes értékű master‑detail munkafüzetté alakítsunk? Nem vagy egyedül. Sok fejlesztő elakad, amikor *dynamic sheet naming excel* funkcióra van szükség, különösen akkor, ha a munkalap‑neveknek a JSON‑ból vagy adatbázisból származó értékeket kell tükrözniük.  
@@ -285,8 +281,3 @@ Innen tovább felfedezheted a fejlettebb forgatókönyveket – táblázatok hoz
 - [How to Implement Aspose.Cells Smart Markers in C# for Dynamic Excel Reporting](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Mastering Aspose.Cells .NET: Implement Smart Markers and Custom Labels for Dynamic Excel Reports](/cells/english/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

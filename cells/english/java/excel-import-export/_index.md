@@ -7,14 +7,7 @@ weight: 16
 url: /java/excel-import-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Import Export
-
 
 ## Introduction to Excel Import and Export with Aspose.Cells for Java:
 
@@ -30,7 +23,6 @@ By mastering the art of Excel import and export with Aspose.Cells for Java, you 
 
 ## Excel Import Export Tutorials
 ### [How to create SVG from Excel with Java – step‑by‑step guide](./how-to-create-svg-from-excel-with-java-step-by-step-guide/)
-
 
 ### [Bulk Data Import Excel](./bulk-data-import-excel/)
 Learn how to perform bulk data import from Excel using Aspose.Cells for Java API. Streamline your data processing with this step-by-step guide.
@@ -126,11 +118,3 @@ Learn how to set a custom cell separator when exporting an Excel table to TXT us
 ### [How to export Excel as text with tab‑delimited output](./how-to-export-excel-as-text-with-tab-delimited-output/)
 Learn how to export Excel data as a tab‑delimited text file using Aspose.Cells for Java with a step‑by‑step guide.
 ### [How to export txt from Excel using Java and Aspose.Cells](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

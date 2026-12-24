@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz tabelę przestawną jako ODS w Aspose.Cells dla .NET 
 
 Aspose.Cells for .NET oferuje potężne funkcje automatyzacji arkuszy kalkulacyjnych, w tym tabele przestawne. Ten samouczek przeprowadzi Cię przez proces tworzenia tabeli przestawnej w skoroszycie, dodawania danych, konfigurowania ustawień tabeli przestawnej i zapisywania jej jako pliku ODS. Dzięki prostej implementacji C# będziesz w stanie bez wysiłku generować dynamiczne raporty. Niezależnie od tego, czy przetwarzasz dane finansowe, raporty sprzedaży czy jakiekolwiek informacje tabelaryczne, ten przewodnik zapewnia bezproblemowe tworzenie i eksportowanie tabeli przestawnej w formacie ODS.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/pivot-tables/pivot-table-save-in-ods" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji
 Aby rozpocząć korzystanie z Aspose.Cells dla platformy .NET, wykonaj następujące kroki:  
 
@@ -42,11 +31,3 @@ Aby rozpocząć korzystanie z Aspose.Cells dla platformy .NET, wykonaj następuj
 Aby zakupić licencję przejdź do [Strona zakupu Aspose](https://purchase.aspose.com/buy).  
 Aby uzyskać pełną dokumentację, odwiedź stronę [Dokumentacja Aspose.Cells dla .NET](https://docs.aspose.com/cells/net/).  
 Aby zapoznać się z pełnym odniesieniem do interfejsu API, sprawdź [Aspose.Cells dla .NET API Reference](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

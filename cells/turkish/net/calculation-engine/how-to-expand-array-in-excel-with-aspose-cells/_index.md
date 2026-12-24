@@ -49,10 +49,6 @@ title: Aspose.Cells ile Excel'de diziyi nasıl genişletilir
 url: /tr/net/calculation-engine/how-to-expand-array-in-excel-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Aspose.Cells ile dizi nasıl genişletilir
 
 Eğer C# ile bir Excel çalışma sayfasında **diziyi nasıl genişletilir** ihtiyacınız varsa, bu öğretici tam adımları gösterir. Bir Excel çalışma kitabı oluşturacak, `EXPAND` ve `REDUCE` gibi dinamik dizi fonksiyonlarını kullanacak, bir **lambda** biriktirici uygulayacak ve sonunda **Excel dosyasını yaz**acaksınız. Yaklaşım Aspose.Cells 23.10 veya daha yeni sürümlerle çalışır ve manuel Excel kurulumu gerektirmez.
@@ -195,8 +191,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Dinamik dizi formülüyle C# Excel çalışma kitabı nasıl oluşturulur](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 - [Excel'de diziyi genişletme ve bir şablonu doldurma](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
 - [Aspose.Cells ile C#'ta Dizi Nasıl Genişletilir – Adım Adım Kılavuz](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

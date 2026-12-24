@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تشفير وحماية مصنفات Excel باستخدام Aspose.Cells Java: دليل شامل
 
 ## مقدمة
@@ -179,11 +172,3 @@ workbook.save(outDir + "EncryptingFiles_out.xls"); // حفظ الملف المش
    - تأكد من أن لديهم كلمة المرور الصحيحة وتحقق مما إذا كان هناك حاجة إلى تعيين أي أذونات إضافية.
 3. **هل يمكنني استخدام Aspose.Cells لمعالجة الملفات دفعة واحدة؟**
    - نعم، فهو يدعم عمليات الدفعات التي يمكنها تعزيز الإنتاجية بشكل كبير عند التعامل مع ملفات متعددة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συρρίκνωση κειμένου για προσαρμογή στο μέγεθος κελιού στο Excel
 
 ## Εισαγωγή
@@ -112,11 +106,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Excel97To2003);
 Μπορείτε να έχετε πρόσβαση στην υποστήριξη μέσω του [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
 ### Μπορώ να αγοράσω μια προσωρινή άδεια χρήσης για το Aspose.Cells;  
 Ναι, μπορείτε να αποκτήσετε ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) αν θέλετε να το χρησιμοποιήσετε πέραν της δοκιμαστικής περιόδου.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

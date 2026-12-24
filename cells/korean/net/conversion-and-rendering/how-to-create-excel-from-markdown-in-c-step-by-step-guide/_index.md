@@ -51,10 +51,6 @@ title: C#에서 마크다운을 엑셀로 변환하는 방법 – 단계별 가�
 url: /ko/net/conversion-and-rendering/how-to-create-excel-from-markdown-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Markdown을 Excel로 만들기 – 단계별 가이드
 
 Markdown을 **Excel로 만들** 필요가 있다면, 이 가이드는 완전한 실행 가능한 솔루션을 보여줍니다. **Markdown 파일을 읽고**, **Markdown을 Excel로 변환**하고, 마지막으로 **Aspose.Cells for .NET** 라이브러리를 사용해 **Excel 파일로 저장**하는 방법을 배울 수 있습니다.  
@@ -302,8 +298,3 @@ Success! Excel file created at 'C:\Path\To\Project\output.xlsx'.
 - [Convert markdown to Excel – Complete C# Guide](/cells/english/net/conversion-and-rendering/convert-markdown-to-excel-complete-c-guide/)
 - [How to Load Markdown into Excel – Complete C# Guide](/cells/english/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/)
 - [How to Load Markdown into Excel – Import Markdown File with Aspose.Cells](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi etichette personalizzate con marcatori intelligenti in Aspose.Cells
 
 ## Introduzione
@@ -91,11 +85,3 @@ Sì, Aspose.Cells per .NET è una libreria .NET Standard, il che significa che p
 Sì, Aspose.Cells per .NET offre un [prova gratuita](https://releases.aspose.com/) che consente di valutare le caratteristiche e le funzionalità della libreria prima di effettuare un acquisto.
 ### Dove posso trovare maggiori informazioni e supporto per Aspose.Cells per .NET?
 Puoi trovare il [documentazione](https://reference.aspose.com/cells/net/) E [supporto del forum](https://forum.aspose.com/c/cells/9) per Aspose.Cells per .NET sul sito web di Aspose. Inoltre, è possibile acquistare [una licenza](https://purchase.aspose.com/buy) O [richiedere una licenza temporanea](https://purchase.aspose.com/temporary-license/) se hai bisogno di utilizzare la libreria in un progetto commerciale.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

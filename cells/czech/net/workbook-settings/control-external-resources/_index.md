@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ovládání externích zdrojů pomocí nastavení sešitu
 
 ## Zavedení
@@ -118,12 +112,3 @@ Ano! Zkušební verzi Aspose.Cells si můžete zdarma stáhnout od nich. [strán
 Aspose.Cells podporuje různé formáty Excelu, včetně XLS, XLSX, CSV a dalších.
 ### Kde najdu podporu pro Aspose.Cells?
 Fórum podpory Aspose můžete navštívit na adrese [Fórum Aspose](https://forum.aspose.com/c/cells/9) o pomoc.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

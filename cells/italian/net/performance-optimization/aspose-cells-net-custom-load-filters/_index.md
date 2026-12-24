@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crea un titolo SEO-friendly:
 **Ottimizza il caricamento della cartella di lavoro con filtri personalizzati utilizzando Aspose.Cells .NET**
 
@@ -211,11 +204,3 @@ Prossimi passi:
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida, sarai pronto a implementare un caricamento efficiente e selettivo delle cartelle di lavoro di Excel utilizzando Aspose.Cells per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengakses dan Memproses Rumus Excel PowerQuery Menggunakan Aspose.Cells Java
 
 Dalam bidang manajemen dan analisis data, mengekstrak wawasan dari buku kerja Excel sangatlah penting. Dengan meningkatnya kompleksitas sumber data, para profesional sering kali kesulitan dengan rumus PowerQuery yang tertanam dalam file Excel. Tutorial ini akan memandu Anda dalam mengakses dan memproses rumus-rumus ini menggunakan Aspose.Cells untuk Java, pustaka canggih yang dirancang untuk menyederhanakan tugas-tugas tersebut.
@@ -170,11 +163,3 @@ Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) untuk dukun
 - **Dokumentáció**:Pelajari lebih lanjut tentang fitur Aspose.Cells di [referensi.aspose.com](https://reference.aspose.com/cells/java/).
 - **Letöltés**Szerezd meg az Aspose.Cells legújabb verzióját innen: [rilis.aspose.com](https://releases.aspose.com/cells/java/).
 - **Vásárlás**: Beli lisensi atau minta uji coba di [beli.aspose.com](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

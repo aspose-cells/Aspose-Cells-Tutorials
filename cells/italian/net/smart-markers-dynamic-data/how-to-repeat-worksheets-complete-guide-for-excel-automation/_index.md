@@ -78,10 +78,6 @@ title: Come ripetere i fogli di lavoro – Guida completa all’automazione di E
 url: /it/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come ripetere i fogli di lavoro – Guida completa per l'automazione di Excel
 
 Ti sei mai chiesto **come ripetere i fogli di lavoro** in un file Excel senza copiarli manualmente uno‑per‑uno? Non sei l'unico. In molti scenari di reporting hai un foglio modello che devi duplicare per ogni mese, dipartimento o qualsiasi altra suddivisione di dati. La buona notizia? Con poche righe di C# puoi **generare fogli Excel dinamici** automaticamente, facendo crescere la cartella di lavoro man mano che crescono i dati.
@@ -249,8 +245,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Generare report Excel dinamici usando Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Come unire e rinominare fogli Excel usando Aspose.Cells per .NET: Guida passo‑a‑passo](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Come unire fogli di lavoro in Excel usando Aspose.Cells per .NET: Guida completa](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

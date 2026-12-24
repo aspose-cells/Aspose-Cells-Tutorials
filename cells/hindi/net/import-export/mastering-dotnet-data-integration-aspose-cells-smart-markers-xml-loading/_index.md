@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ .NET डेटा एकीकरण में महारत हासिल करना: स्मार्ट मार्कर और XML लोडिंग तकनीक
 
 ## परिचय
@@ -209,11 +202,3 @@ Aspose.Cells के साथ काम करते समय, इन अनु
 - [Aspose.Cells दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/)
 - [.NET के लिए Aspose.Cells डाउनलोड करें](https://releases.aspose.com/cells/net/)
 - [लाइसेंस खरीदने के विकल्प](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Comment exporter Excel vers PowerPoint – guide étape par étape
 url: /fr/java/excel-import-export/how-to-export-excel-to-powerpoint-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exporter Excel vers PowerPoint – guide étape par étape
 
 Si vous avez besoin de **how to export Excel** dans une présentation PowerPoint modifiable, ce guide fournit la solution complète. Vous verrez comment convertir Excel en PPTX, définir la zone d’impression et générer un diaporama que vous pouvez éditer directement dans PowerPoint.
@@ -198,17 +194,10 @@ Vous savez maintenant **how to export Excel** dans un diaporama PowerPoint enti�
 
 N’hésitez pas à expérimenter avec différentes zones d’impression, orientations de page et options d’exportation afin d’adapter la sortie à vos besoins de reporting exacts. Bon codage !
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία και αποθήκευση αρχείων Excel με το Aspose.Cells
 Αυτό το σεμινάριο δείχνει πώς να χρησιμοποιήσετε το Aspose.Cells για .NET για να δημιουργήσετε ένα νέο αρχείο Excel μέσω προγραμματισμού. Θα μάθετε να ελέγχετε την ύπαρξη ενός καταλόγου, να δημιουργείτε ένα αντικείμενο Βιβλίου Εργασίας, να προσθέτετε ένα φύλλο εργασίας, να εισάγετε μια εικόνα σε ένα συγκεκριμένο κελί και να αποθηκεύετε το αρχείο στην επιθυμητή διαδρομή. Ακολουθήστε το απλό απόσπασμα κώδικα που παρέχεται για να ξεκινήσετε να βελτιώνετε τις εργασίες αυτοματοποίησης του Excel.
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/adding-pictures" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης
 1. Εγκατάσταση Aspose.Cells: Βεβαιωθείτε ότι έχετε εγκαταστήσει τη βιβλιοθήκη Aspose.Cells. Μπορείτε να το κάνετε αυτό χρησιμοποιώντας το NuGet Package Manager εκτελώντας:
    ```
@@ -35,11 +24,3 @@
 Για να αγοράσετε μια άδεια χρήσης, μεταβείτε στη διεύθυνση [Σελίδα Αγοράς Aspose](https://purchase.aspose.com/buy).  
 Για πλήρη τεκμηρίωση, επισκεφθείτε την ιστοσελίδα [Τεκμηρίωση Aspose.Cells για .NET](https://docs.aspose.com/cells/net/).  
 Για να εξερευνήσετε την πλήρη αναφορά API, ανατρέξτε στο [Aspose.Cells για αναφορά API .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

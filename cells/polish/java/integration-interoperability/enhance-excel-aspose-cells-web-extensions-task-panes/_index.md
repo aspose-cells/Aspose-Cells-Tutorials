@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ulepszyć skoroszyty programu Excel za pomocą Aspose.Cells Java: Dodawanie rozszerzenia internetowego i panelu zadań
 
 ## Wstęp
@@ -206,12 +199,3 @@ Sprawdź Aspose [forum wsparcia](https://forum.aspose.com/c/cells/9) aby uzyska�
 - **Bezpłatna wersja próbna i licencja tymczasowa**:Oceń i przetestuj z dostępnymi licencjami [Pobieranie Aspose](https://releases.aspose.com/cells/java/) I [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/).
 
 W tym przewodniku dowiesz się, jak zintegrować zaawansowane rozszerzenia internetowe i panele zadań ze skoroszytami programu Excel, zwiększając funkcjonalność i wydajność przepływu pracy przy użyciu pakietu Aspose.Cells for Java.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

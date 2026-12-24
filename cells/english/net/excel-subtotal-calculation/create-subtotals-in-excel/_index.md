@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-subtotal-calculation/create-subtotals-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Subtotals in Excel
 
 ## Introduction
@@ -90,11 +84,3 @@ Absolutely! Aspose.Cells enables you to perform various Excel operations like cr
 You can [try out a free trial](https://releases.aspose.com/) of Aspose.Cells to explore its features before deciding to purchase.
 ### What support options are available?
 For any issues, you can visit the [Aspose support forum](https://forum.aspose.com/c/cells/9) to get help and share insights with a community of users and developers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Java'da Aspose.Cells akıllı işaretçileriyle detay sayfaları oluştur
 url: /tr/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Aspose.Cells akıllı işaretçiler kullanarak detay sayfaları oluşturma
 
 Eğer bir Java uygulamasında **create detail sheets** oluşturmanız gerekiyorsa, bu öğretici Aspose.Cells akıllı işaretçileriyle bunu nasıl yapacağınızı gösterir. **java create worksheets**, **sheet name from field** ve **process data source** işlemlerini sadece birkaç satır kodla gerçekleştiren eksiksiz, çalıştırılabilir bir örnek göreceksiniz.
@@ -236,8 +232,6 @@ Binlerce satır için, JVM yığın boyutunu (`-Xmx2g`) artırmayı ve tüm sayf
 
 ## Tam kaynak kodu (kopyalamaya hazır)
 
-
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
@@ -245,8 +239,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Java için Aspose.Cells ile Akıllı İşaretçiler Kullanarak Dinamik Grafikler Oluşturma | Adım Adım Kılavuz](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Excel Sayfaları Oluşturma ve Erişme, Aspose.Cells for Java ile PDF Yer İmleri Ekleme](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Aspose.Cells for Java Kullanarak Excel Çalışma Kitapları Oluşturma ve Birleştirme | Tam Kılavuz](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

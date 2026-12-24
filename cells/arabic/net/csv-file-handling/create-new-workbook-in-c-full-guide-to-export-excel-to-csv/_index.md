@@ -30,10 +30,6 @@ title: إنشاء دفتر عمل جديد في C# – دليل كامل لتص�
 url: /ar/net/csv-file-handling/create-new-workbook-in-c-full-guide-to-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف جديد في C# – دليل كامل لتصدير Excel إلى CSV
 
 هل احتجت يومًا إلى **إنشاء مصنف جديد** في C# لكنك لم تكن متأكدًا من كيفية وضع رقم صغير في خلية ثم تصديره كملف CSV نظيف؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يتعاملون لأول مرة مع أتمتة Excel وتنسيقات تبادل البيانات.
@@ -188,8 +184,3 @@ class Program
 - [إنشاء مصنف Excel مع مخططات باستخدام Aspose.Cells .NET | دليل خطوة بخطوة](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [كيفية إنشاء وحفظ مصنف Excel كملف ODS باستخدام Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [إنشاء وحفظ مصنف Excel Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

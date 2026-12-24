@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till länk till extern fil i Excel
 
 ## Introduktion
@@ -94,11 +88,3 @@ Du kan ansöka om ett tillfälligt körkort [här](https://purchase.aspose.com/t
 Du kan läsa dokumentationen för omfattande guider och exempel [här](https://reference.aspose.com/cells/net/).
 ### Finns teknisk support tillgänglig för Aspose.Cells-användare?
 Ja, du kan söka hjälp på Asposes supportforum [här](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

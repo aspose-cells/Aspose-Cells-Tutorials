@@ -24,10 +24,6 @@ title: टेक्स्टबॉक्स पर बोल्ड फ़ॉन�
 url: /hi/net/working-with-fonts-in-excel/apply-bold-font-to-a-textbox-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टेक्स्टबॉक्स पर बोल्ड फ़ॉन्ट लागू करें – पूर्ण C# ट्यूटोरियल
 
 क्या आपको कभी **बोल्ड फ़ॉन्ट** को टेक्स्टबॉक्स पर लागू करना था लेकिन शुरू करने का तरीका नहीं पता था? आप अकेले नहीं हैं। कई UI फ्रेमवर्क में API थोड़ा बिखरा हुआ लगता है, और “bold” शब्द `Bold`, `Weight`, या एक अलग `FontStyle` enum जैसे प्रॉपर्टीज़ के पीछे छिपा हो सकता है।  
@@ -233,8 +229,3 @@ namespace BoldFontDemo
 प्रयोग करें, दोहराएँ, और जहाँ ज़रूरत हो वहाँ बोल्ड टेक्स्ट के साथ अपने UI को अधिक प्रभावशाली बनाएँ। Happy coding!  
 
 ![Screenshot of a window displaying a bold “Note” textbox – apply bold font example](https://example.com/images/bold-font-textbox.png "apply bold font example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

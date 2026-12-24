@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel में पेज ब्रेक पूर्वावलोकन कैसे सक्षम करें
 
 ## परिचय
@@ -192,11 +185,3 @@ Java के लिए Aspose.Cells का उपयोग करते समय
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस:** निःशुल्क परीक्षण या अस्थायी लाइसेंस के साथ सुविधाओं का परीक्षण करें [इस लिंक](https://releases.aspose.com/cells/java/)
 
 इस व्यापक गाइड के साथ, आप पेज ब्रेक पूर्वावलोकन को प्रभावी ढंग से सक्षम करने के लिए Aspose.Cells for Java का उपयोग करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

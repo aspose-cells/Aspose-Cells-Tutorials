@@ -29,10 +29,6 @@ title: Tạo Excel từ mẫu – Thêm dữ liệu, hình ảnh, lưu XLSX
 url: /vi/net/templates-reporting/create-excel-from-template-add-data-image-save-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Excel từ Mẫu – Hướng Dẫn C# Đầy Đủ
 
 Cần **tạo Excel từ mẫu** trong C#? Bạn không đơn độc—nhiều nhà phát triển gặp phải rào cản này khi tự động hoá báo cáo, hoá đơn hoặc bảng điều khiển. Trong hướng dẫn này, chúng tôi sẽ đi qua một giải pháp thực hành, từ đầu đến cuối, cho bạn thấy cách tải một mẫu, **thêm dữ liệu vào Excel**, chèn một **hình ảnh vào Excel**, và cuối cùng **lưu workbook dưới dạng XLSX** để bạn có thể gửi tệp cho người dùng hoặc các hệ thống downstream.
@@ -98,15 +94,8 @@ Một mẫu cho phép nhà thiết kế làm việc trong giao diện Excel, áp
 
 Với workbook đã được nạp vào bộ nhớ, bước tiếp theo hợp lý là **thêm dữ liệu vào Excel**. Hãy tưởng tượng bạn có một danh sách số liệu bán hàng muốn chèn vào một bảng bắt đầu từ ô `A2`. Đây là cách ngắn gọn để thực hiện:
 
-
-
 ## Các Bài Hướng Dẫn Liên Quan
 
 - [How to Insert Images into Excel using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

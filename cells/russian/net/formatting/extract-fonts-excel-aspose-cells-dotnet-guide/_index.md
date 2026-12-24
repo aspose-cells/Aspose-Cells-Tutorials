@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как извлечь шрифты из файлов Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -138,11 +131,3 @@ foreach (var font in fonts)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Изучите эти ресурсы, чтобы углубить свои знания и улучшить свои проекты с помощью Aspose.Cells для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

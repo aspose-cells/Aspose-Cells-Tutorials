@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells 마스터하기: Excel 통합 문서에서 텍스트를 효율적으로 로드하고 추출하기
 
 ## 소개
@@ -198,11 +191,3 @@ Java용 Aspose.Cells는 다양한 애플리케이션에 통합될 수 있습니�
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 지금 Aspose.Cells for Java를 사용하여 여정을 시작하고 Excel 파일 처리의 모든 잠재력을 활용해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

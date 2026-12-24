@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como copiar várias colunas em uma planilha do Excel usando Aspose.Cells Java
 ## Introdução
 Reorganize dados no Excel com eficiência com o Aspose.Cells para Java. Este guia completo mostra como automatizar a cópia de várias colunas em uma planilha, economizando tempo e reduzindo erros.
@@ -126,11 +119,3 @@ Este guia abordou como copiar várias colunas em uma planilha usando o Aspose.Ce
 - [Downloads de teste gratuitos](https://releases.aspose.com/cells/java/)
 - [Pedido de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

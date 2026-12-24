@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 在 Excel 中建立圖表：開發人員指南
 
 ## 介紹
@@ -236,11 +229,3 @@ workbook.Save(outputDir + "outputSettingCategoryData.xlsx");
    - 是的，它支援多種圖表類型，包括長條圖、折線圖、圓餅圖等。
 4. **Aspose.Cells 可以使用哪些程式語言？**
    - 它主要支援 C# 和 VB.NET，但也提供 Java、Python 和其他語言的 API。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

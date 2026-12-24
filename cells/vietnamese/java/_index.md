@@ -48,10 +48,6 @@ url: /vi/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách hợp nhất các tệp Excel với Aspose.Cells cho Java
 
 Aspose.Cells cho Java cho phép bạn **how to merge excel** các workbook một cách nhanh chóng và đáng tin cậy, mà không cần cài đặt Microsoft Excel. Trong hướng dẫn này, bạn sẽ học cách thiết lập thư viện, tạo workbook mới, thêm dữ liệu, áp dụng định dạng, và sử dụng API `Workbook.merge` tích hợp để kết hợp nhiều tệp thành một bảng tính sẵn sàng xuất bản.
@@ -211,10 +207,3 @@ A: Tạo một đối tượng `Validation`, thiết lập `Type`, `Operator` v�
 - [Tạo & Truy cập các Sheet Excel, Thêm dấu trang PDF bằng Aspose.Cells cho Java](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Thành thạo thao tác ô Workbook với Aspose.Cells trong Java: Hướng dẫn toàn diện về tự động hoá Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Thành thạo Aspose.Cells Java: Khởi tạo Workbooks & Tận dụng Smart Markers cho việc biến đổi dữ liệu](/cells/java/data-manipulation/master-aspose-cells-java-workbook-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

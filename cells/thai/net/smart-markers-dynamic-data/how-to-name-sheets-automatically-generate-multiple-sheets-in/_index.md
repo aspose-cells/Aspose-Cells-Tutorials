@@ -20,10 +20,6 @@ title: วิธีตั้งชื่อแผ่นงานอัตโน�
 url: /th/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งชื่อชีตอัตโนมัติ – สร้างหลายชีตใน C#
 
 เคยสงสัย **วิธีตั้งชื่อชีต** ในไฟล์ Excel workbook โดยไม่ต้องคลิก “Rename” ด้วยตนเองทุกครั้งหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์การรายงานคุณอาจต้องจัดการกับชีตรายละเอียดหลายสิบชีตที่ต้องการชื่อที่เป็นระบบ และการทำด้วยมือเป็นเรื่องน่าอับอาย  
@@ -234,8 +230,3 @@ class Program
 ต่อไปทำอะไรดี? ลองเปลี่ยนแหล่งข้อมูลเป็นการ query จากฐานข้อมูล, ทดลองรูปแบบ suffix ที่กำหนดเอง, หรือเชื่อมหลายกลุ่ม SmartMarker เพื่อสร้างเครื่องมือรายงานเต็มรูปแบบ ความเป็นไปได้ไม่มีที่สิ้นสุดเมื่อให้ไลบรารีจัดการงานตั้งชื่อที่ทำซ้ำ ๆ  
 
 หากคุณพบว่าคู่มือนี้เป็นประโยชน์ อย่าลืมกดดาวบน GitHub, แชร์กับทีม, หรือแสดงความคิดเห็นด้านล่างพร้อมเทคนิคการตั้งชื่อของคุณเอง ขอให้เขียนโค้ดอย่างสนุกสนาน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

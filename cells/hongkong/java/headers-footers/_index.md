@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Excel 頁首和頁尾教學
 
 使用我們關於 Java 頁首和頁尾的詳細 Aspose.Cells 教學掌握頁面佈局和列印設定。這些實用指南示範如何透過設定頁面方向、邊距、縮放選項以及自訂頁首和頁尾來建立專業的可列印 Excel 文件。每個教學都包含可用的 Java 程式碼範例，展示如何在多個工作表之間實現一致的分頁和佈局，確保您的電子表格在螢幕上和列印時看起來都很完美。
@@ -22,7 +15,6 @@
 - 完整的程式碼範例逐步實現
 - 最佳實踐和優化技術
 - 頁首和頁尾常見問題的解決方案
-
 
 ## 可用教程
 
@@ -92,8 +84,6 @@ Aspose.Words Java 程式碼教程
 ### [在 Aspose.Cells Java 中掌握紙張尺寸設定：輕鬆配置頁首和頁尾](./set-paper-size-aspose-cells-java-guide/)
 了解如何使用 Aspose.Cells for Java 設定和檢索紙張尺寸，如 A4、A3、A2 和 Letter。本指南涵蓋了從設定到進階配置的所有內容。
 
-
-
 ## 其他資源
 
 - [Aspose.Cells for Java文檔](https://docs.aspose.com/cells/java/)
@@ -101,12 +91,3 @@ Aspose.Words Java 程式碼教程
 - [下載 Aspose.Cells for Java](https://releases.aspose.com/cells/java/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 工作表中锁定单元格
 
 ## 介绍
@@ -121,11 +115,3 @@ workbook.Save(dataDir + "output.xlsx");
 
 ### Aspose.Cells 可以免费使用吗？
 Aspose.Cells 为用户提供免费试用。但如需继续使用，则需要购买许可证。请访问 [Aspose购买页面](https://purchase.aspose.com/buy) 了解更多详情。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

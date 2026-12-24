@@ -31,10 +31,6 @@ title: Jak vložit písma při převodu Excelu do PDF pomocí Javy
 url: /cs/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak vložit písma při převodu Excelu na PDF pomocí Javy
 
 Už jste se někdy zamysleli **jak vložit písma**, aby váš PDF vypadal přesně jako originální list Excelu na jakémkoli počítači? Nejste sami — mnoho vývojářů narazí na problém, kdy vygenerovaný PDF přechází na výchozí písma, což rozbije rozvržení. Dobrou zprávou je, že s několika řádky kódu Aspose.Cells pro Javu můžete **převést Excel na PDF** a zachovat každé písmo beze změny.
@@ -225,8 +221,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak převést Excel na PDF v Javě pomocí Aspose.Cells: Průvodce krok za krokem](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Jak načíst a extrahovat písma ze souborů Excel pomocí Aspose.Cells Java: Kompletní průvodce](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Převod Excelu na optimalizované PDF pomocí Aspose.Cells Java: Průvodce krok za krokem](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Создание динамической таблицы Excel — рук
 url: /ru/net/smart-markers-dynamic-data/create-dynamic-excel-table-smart-marker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание динамической таблицы Excel – Руководство по Smart Marker
 
 Когда‑нибудь вам нужно было **создать динамическую таблицу Excel**, которая автоматически расширяется для каждой записи в вашем наборе данных? Вы не одиноки. Независимо от того, создаёте ли вы ежемесячную панель продаж или набор счетов для каждого клиента, возможность **заполнять Excel из JSON** без написания бесконечных циклов может сэкономить часы.
@@ -226,8 +222,3 @@ namespace DynamicExcelDemo
 - [Создание сводной таблицы в Excel с помощью Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Создание динамических линейных диаграмм в Excel с помощью Aspose.Cells for .NET: пошаговое руководство](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
 - [Как создать флажки в Excel с использованием Aspose.Cells for .NET | Руководство по проверке данных](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

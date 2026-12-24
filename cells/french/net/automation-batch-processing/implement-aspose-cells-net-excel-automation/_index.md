@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment implémenter Aspose.Cells .NET pour créer et gérer des classeurs Excel
 
 Dans un monde où les données sont omniprésentes, gérer efficacement les feuilles de calcul est crucial pour les entreprises comme pour les développeurs. Que vous automatisiez des rapports ou intégriez des données dans des applications, la création et la manipulation de fichiers Excel par programmation permettent de gagner du temps et de réduire les erreurs. Ce tutoriel vous guidera dans l'utilisation d'Aspose.Cells pour .NET pour créer des classeurs et ajouter des hyperliens aux cellules. À la fin de cet article, vous maîtriserez les connaissances nécessaires pour optimiser vos tâches Excel dans un environnement .NET.
@@ -190,11 +183,3 @@ Ce tutoriel a abordé les techniques essentielles pour créer et gérer des clas
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 En utilisant ces ressources, vous pouvez explorer davantage les capacités d’Aspose.Cells et améliorer vos applications .NET avec de puissantes fonctionnalités d’automatisation Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

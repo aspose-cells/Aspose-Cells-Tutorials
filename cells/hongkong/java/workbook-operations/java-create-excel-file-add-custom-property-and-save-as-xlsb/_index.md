@@ -51,10 +51,6 @@ title: Java 建立 Excel 檔案，加入自訂屬性並儲存為 XLSB
 url: /zh-hant/java/workbook-operations/java-create-excel-file-add-custom-property-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 建立 Excel 檔案、加入自訂屬性並儲存為 XLSB
 
 如果你需要 **java create excel file** 並攜帶額外的中繼資料，本指南將精確說明做法。使用 Aspose.Cells for Java，你可以在工作表上加入自訂屬性，然後只需三個簡單步驟即可 **save workbook as xlsb**。
@@ -218,8 +214,3 @@ if (!projectId.equals(expectedId)) {
 - [Create Save Excel Workbook Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create Excel File Java and Style It with Aspose.Cells](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

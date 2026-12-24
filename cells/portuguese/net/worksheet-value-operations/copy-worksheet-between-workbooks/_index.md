@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar planilha de uma pasta de trabalho para outra usando Aspose.Cells
 
 ## Introdução
@@ -120,12 +114,3 @@ Você pode usar o `Cells` propriedade para acessar e manipular células específ
 Você pode usar código personalizado para copiar valores célula por célula se preferir excluir a formatação.
 ### Posso testar esse recurso sem uma licença?  
 Sim, a Aspose oferece uma [teste gratuito](https://releases.aspose.com/) para explorar seus recursos sem limitações.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

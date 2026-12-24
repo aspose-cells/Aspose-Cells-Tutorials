@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 .NET에서 차트 만들기: 단계별 가이드
 
 오늘날 데이터 중심 사회에서 효과적인 정보 시각화는 정보에 기반한 의사 결정을 내리는 데 필수적입니다. 애플리케이션 개선을 원하는 개발자든, 데이터 인사이트를 설득력 있게 제시하려는 비즈니스 분석가든, 프로그래밍 방식으로 차트를 만드는 것은 혁신적인 변화를 가져올 수 있습니다. 이 튜토리얼에서는 Aspose.Cells for .NET을 사용하여 Excel 통합 문서에서 차트를 효율적으로 만들고 사용자 지정하는 방법을 안내합니다.
@@ -226,11 +219,3 @@ A2: 앞서 설명한 대로 NuGet 패키지 관리자나 .NET CLI를 통해 설�
 
 **질문 3: 라이선스 없이 Aspose.Cells를 사용할 수 있나요?**
 A3: 네, 하지만 제약이 있습니다. 무료 체험판을 통해 기능을 평가해 보실 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

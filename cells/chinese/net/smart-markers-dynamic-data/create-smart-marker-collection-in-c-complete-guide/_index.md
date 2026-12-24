@@ -20,10 +20,6 @@ title: 在 C# 中创建智能标记集合 – 完整指南
 url: /zh/net/smart-markers-dynamic-data/create-smart-marker-collection-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建智能标记集合 – 完整 C# 教程
 
 是否曾经需要在电子表格中**创建智能标记集合**却不知道从何入手？你并非唯一遇到此问题的开发者——许多开发者在尝试以编程方式向 Excel 工作表注入变量和公式时都会卡住。  
@@ -247,8 +243,3 @@ ws.SmartMarkers.Apply();
 准备好下一步了吗？尝试基于折后价格添加条件格式，或从 JSON 配置文件中读取折扣率。探索这些变体将加深你对 Aspose.Cells 智能标记的掌握，使你的 Excel 自动化真正灵活。
 
 祝编码愉快，尽情实验——使用智能标记，你可以自动化的内容没有限制！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

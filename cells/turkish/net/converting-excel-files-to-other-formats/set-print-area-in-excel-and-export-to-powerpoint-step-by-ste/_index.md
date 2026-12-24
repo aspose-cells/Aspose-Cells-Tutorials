@@ -25,10 +25,6 @@ title: Excel'de Yazdırma Alanını Ayarlayın ve PowerPoint'e Aktarın – Adı
 url: /tr/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Yazdırma Alanını Ayarlama ve PowerPoint'e Aktarma – Tam Programlama Öğreticisi
 
 Hiç Excel çalışma sayfasında **set print area** ihtiyacı duydunuz ve ardından bu bölümü bir PowerPoint slaytına dönüştürmek istediniz mi? Tek başınıza değilsiniz. Birçok raporlama sürecinde güzel bir şekilde yazdırılan aynı verilerin bir sunumda da görünmesi gerekir; genellikle ilk satır başlık olarak tekrarlanır. İyi haber? Birkaç C# satırıyla **convert excel to powerpoint** yapabilir, tüm metin kutularını düzenlenebilir tutabilir ve hatta **repeat title row** otomatik olarak gerçekleştirebilirsiniz.
@@ -177,8 +173,3 @@ Excel çalışma sayfasında **set print area** nasıl yapılır, ilk satırın 
 Bir sonraki adıma hazır mısınız? Onlarca raporu toplu olarak dönüştürmeyi otomatikleştirmeyi deneyin ya da dışa aktarmadan sonra PowerPoint SDK'sını kullanarak özel slayt düzenleri ekleyin. Sınır yok—deneyin, hatalar yapın ve programatik belge oluşturmanın gücünün tadını çıkarın.
 
 Bu öğreticiyi faydalı bulduysanız, paylaşın, kendi düzenlemelerinizle bir yorum bırakın veya **export excel to pptx** ve ilgili otomasyon konularındaki diğer rehberlerimize göz atın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

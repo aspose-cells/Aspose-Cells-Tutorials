@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak VBAMacro Kullanıcı Formu Tasarımcısı Depolamasını Çalışma Kitabına Kopyalayın
 
 ## giriiş
@@ -136,11 +130,3 @@ Kullanıcı dostu özellikleri nedeniyle şiddetle tavsiye edilse de, .NET geli�
 Keşfedebilirsiniz [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/) Daha fazla örnek ve detaylı açıklamalar için.
 ### Aspose.Cells kullanırken sorunları nasıl çözebilirim?
 Ziyaret etmelisiniz [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Topluluktan ve Aspose destek ekibinden yardım isteyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

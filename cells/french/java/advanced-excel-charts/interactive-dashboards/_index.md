@@ -51,12 +51,6 @@ url: /fr/java/advanced-excel-charts/interactive-dashboards/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un tableau de bord interactif Excel avec un bouton
 
 Dans le monde **rapide** de la prise de décision basée sur les données, **créer un tableau de bord interactif Excel** vous permet de transformer une feuille de calcul statique en un hub de reporting en libre‑service. En ajoutant un bouton à la feuille, vous offrez aux utilisateurs finaux un contrôle familier « cliquer‑pour‑exécuter » qui rafraîchit instantanément les graphiques ou exécute une logique Java personnalisée — le tout sans quitter Excel. Ce tutoriel pas à pas vous montre comment configurer un classeur vierge, importer des données, créer un graphique en colonnes, attacher un bouton de rafraîchissement du graphique, puis exporter le tableau de bord au format PDF à l’aide d’Aspose.Cells for Java.
@@ -207,11 +201,3 @@ Vous avez maintenant appris comment **ajouter un bouton à Excel**, créer un gr
 - [Créer un classeur Excel avec un bouton en utilisant Aspose.Cells for Java : Guide complet](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Créer des graphiques interactifs dans Excel avec des cases à cocher en utilisant Aspose.Cells for Java](/cells/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/)
 - [Créer des graphiques Excel dynamiques avec Aspose.Cells Java : Guide complet pour les développeurs](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء شريحة لجدول Excel في Aspose.Cells .NET
 
 ## مقدمة
@@ -106,11 +100,3 @@ Aspose.Cells for .NET مصمم لنظام Windows. ومع ذلك، يمكنك ا
   
 ### كيف يمكنني الحصول على الدعم لـ Aspose.Cells؟
 يمكنك الحصول على المساعدة من خلال منتدى الدعم المخصص المتوفر [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

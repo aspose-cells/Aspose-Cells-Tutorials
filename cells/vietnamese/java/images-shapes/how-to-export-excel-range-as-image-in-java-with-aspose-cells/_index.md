@@ -55,10 +55,6 @@ title: Cách xuất vùng Excel thành hình ảnh trong Java với Aspose.Cells
 url: /vi/java/images-shapes/how-to-export-excel-range-as-image-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất vùng Excel thành hình ảnh trong Java với Aspose.Cells
 
 Nếu bạn cần **xuất vùng Excel thành hình ảnh**, hướng dẫn này sẽ chỉ cho bạn cách thực hiện giải pháp Java hoàn chỉnh bằng thư viện Aspose.Cells. Bạn cũng sẽ học cách **xuất các ô đã chọn thành hình ảnh** và cách **lưu worksheet Excel dưới dạng ảnh** cho mục đích báo cáo hoặc tài liệu.
@@ -256,8 +252,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Xuất Workbook Excel thành hình ảnh bằng Aspose.Cells cho Java: Hướng dẫn từng bước](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Cách tạo biểu đồ Excel với đường xu hướng và xuất ra hình ảnh bằng Aspose.Cells cho Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Xuất các ô Excel thành hình ảnh bằng Aspose.Cells .NET: Hướng dẫn từng bước](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

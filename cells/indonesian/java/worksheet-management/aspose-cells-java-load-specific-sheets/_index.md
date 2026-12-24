@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Memuat Lembar Tertentu Secara Efisien dengan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -203,12 +196,3 @@ Siap untuk meningkatkan keterampilan penanganan Java Excel Anda ke tingkat berik
 - **Ingyenes próbaverzió**: [Kezdje itt](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély**: [Daftar Sekarang](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Közösségi fórum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

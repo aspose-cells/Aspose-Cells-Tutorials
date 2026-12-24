@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ chuyển đổi Excel sang PDF: Aspose.Cells .NET để sắp xếp cột hoàn hảo
 
 ## Giới thiệu
@@ -143,11 +136,3 @@ Hãy thử nghiệm với các cấu hình khác nhau trong `PdfSaveOptions` đ�
 - **Dùng thử miễn phí**: Bắt đầu bằng bản dùng thử để khám phá các tính năng [đây](https://releases.aspose.com/cells/net/).
 - **Giấy phép tạm thời**: Yêu cầu cấp giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Tham gia diễn đàn cộng đồng Aspose để được trợ giúp và thảo luận tại [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

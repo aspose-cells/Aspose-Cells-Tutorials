@@ -37,10 +37,6 @@ title: Copy range between workbooks in Java – step‑by‑step guide
 url: /java/range-management/copy-range-between-workbooks-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copy range between workbooks in Java – step‑by‑step guide
 
 If you need to **copy range between workbooks** in Java, Aspose.Cells provides a clean API that handles complex objects such as pivot tables and pictures. This tutorial shows how to **copy pivot table workbook**, **export picture to PowerPoint**, and **remove AutoFilter from Excel table** while keeping the code easy to read and maintain.
@@ -217,17 +213,10 @@ Next steps you might explore:
 
 Feel free to experiment with different range addresses, multiple pivot tables, or custom picture formats. The Aspose.Cells API is designed for programmatic flexibility, so you can adapt the patterns shown here to fit any enterprise Excel automation scenario.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Copy Images Between Sheets in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Copy Page Setup Settings Between Worksheets in Excel Using Aspose.Cells Java](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
 - [Excel Copy Worksheets Between Workbooks](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

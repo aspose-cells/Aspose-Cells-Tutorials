@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelの書式設定とスタイル
 
 ## 導入
@@ -82,11 +76,3 @@ Aspose.Cells for .NET を使用して、C# でセルにスタイルを適用し�
 Aspose.Cells for .NET を使用して、C# でカスタム書式設定付きの Excel ワークブックを作成し、XLSX 形式で保存する方法を学びます。
 ### [C#でExcelファイルを作成 – セルにスタイルを設定し通貨形式を適用](./create-excel-file-c-style-cells-and-set-currency-format/)
 Aspose.Cells for .NET を使用して、C# で Excel ファイルを作成し、セルにスタイルを設定し通貨形式を適用する方法を学びます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

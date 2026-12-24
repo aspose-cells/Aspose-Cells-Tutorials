@@ -36,10 +36,6 @@ title: Jak utworzyć skoroszyt Excel z japońskimi datami ery w Javie
 url: /pl/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć skoroszyt Excel z datami w japońskim systemie ery w Javie
 
 Jeśli potrzebujesz **utworzyć skoroszyt Excel**, który przechowuje daty w japońskim systemie ery, ten przewodnik pokaże Ci dokładne kroki. Zobaczysz, jak sformatować komórkę jako General, zastosować styl do komórki Excel oraz w końcu **zapisz skoroszyt XLSX**, aby data była interpretowana poprawnie.
@@ -200,8 +196,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Excel Workbook Initialization & Cell Styling using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/formatting/excel-workbook-initialization-cell-styling-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

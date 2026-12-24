@@ -47,10 +47,6 @@ title: 如何使用 Aspose.Cells 在 Excel 中展开数组
 url: /zh/net/calculation-engine/how-to-expand-array-in-excel-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中使用 Aspose.Cells 扩展数组
 
 如果您需要在 C# 中 **扩展数组** 到 Excel 工作表，本教程将展示完整步骤。您将创建一个 Excel 工作簿，使用 `EXPAND`、`REDUCE` 等动态数组函数，应用 **lambda** 累加器，最后 **写入 Excel 文件** 到磁盘。该方法适用于 Aspose.Cells 23.10 及以上版本，无需手动安装 Excel。
@@ -193,8 +189,3 @@ Excel 的动态数组引擎可以使用字面量数组常量。我们将在单�
 - [How to create Excel workbook C# with a dynamic array formula](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 - [How to expand array in Excel and populate a template](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
 - [How to Expand Array in C# with Aspose.Cells – Step‑by‑Step Guide](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

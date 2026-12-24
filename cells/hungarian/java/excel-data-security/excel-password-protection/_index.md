@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel jelszóvédelem
-
 
 ## Bevezetés az Excel jelszóvédelmébe
 
@@ -131,11 +124,3 @@ Igen, egy már védett Excel-fájl jelszavát módosíthatja a fájl betöltés�
 ### Vannak-e korlátozások a jelszóvédelemre az Excel fájlokban?
 
 Az Excel-fájlok jelszavas védelme erős biztonsági intézkedés, de a biztonság maximalizálása érdekében elengedhetetlen az erős jelszavak kiválasztása és bizalmas kezelése.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

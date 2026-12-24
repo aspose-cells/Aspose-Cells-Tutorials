@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wdrażanie obszaru wydruku arkusza kalkulacyjnego
 
 ## Wstęp
@@ -82,11 +76,3 @@ Tak, Aspose.Cells dla .NET jest kompatybilny zarówno ze środowiskami .NET Fram
 Oczywiście. Każdy arkusz ma swój własny `PageSetup` właściwości, co pozwala na ustawienie unikalnych obszarów wydruku dla każdego z nich.
 ### Jak mogę uzyskać bezpłatną wersję próbną Aspose.Cells?  
 Możesz otrzymać bezpłatną wersję próbną [Tutaj](https://releases.aspose.com/) lub poproś o [licencja tymczasowa](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

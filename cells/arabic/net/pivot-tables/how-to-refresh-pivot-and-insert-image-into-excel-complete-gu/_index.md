@@ -22,10 +22,6 @@ title: كيفية تحديث الجداول المحورية وإدراج صور
 url: /ar/net/pivot-tables/how-to-refresh-pivot-and-insert-image-into-excel-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحديث Pivot وإدراج صورة في Excel – دليل كامل
 
 هل تساءلت يومًا **كيفية تحديث Pivot** عندما تتغير بيانات المصدر، ثم إدراج مخطط أو صورة جدول جديدة مباشرةً في نفس الورقة؟ لست الوحيد. في العديد من خطوط تقارير البيانات، تكون البيانات مخزنة في قاعدة بيانات، وتقوم جدول Pivot بسحبها، ويحتاج ملف Excel النهائي إلى عرض الأرقام الأخيرة كصورة—حتى لا يتمكن المستخدمون اللاحقون من تعديل المصدر عن طريق الخطأ.
@@ -234,8 +230,3 @@ namespace ExcelPivotImageDemo
 لا تتردد في التجربة—استبدل PNG بـ JPEG، غيّر DPI، أو أضف صورًا متعددة. الفكرة الأساسية تبقى نفسها: حافظ على البيانات محدثة، التقطها كصورة، وأدرجها حيث تحتاجها.
 
 برمجة سعيدة! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

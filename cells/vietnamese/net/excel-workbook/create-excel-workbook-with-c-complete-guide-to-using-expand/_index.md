@@ -47,10 +47,6 @@ title: Tạo sổ làm việc Excel bằng C# – Hướng dẫn đầy đủ v�
 url: /vi/net/excel-workbook/create-excel-workbook-with-c-complete-guide-to-using-expand/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Excel Workbook với C# – Hướng Dẫn Toàn Diện về Sử Dụng EXPAND
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create excel workbook** từ đầu bằng C#? Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách thực hiện, cùng với **how to use expand** để xây dựng một **dynamic array formula**. Chúng tôi cũng sẽ đề cập đến các bước **write excel file** và **add sample data** để bạn có thể thấy kết quả ngay lập tức.  
@@ -197,8 +193,3 @@ Có câu hỏi hoặc muốn chia sẻ một trường hợp sử dụng thú v�
 - [Excel Automation: Tạo Workbook và Thêm ListBox Sử Dụng Aspose.Cells cho .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Cách Tạo Checkboxes trong Excel bằng Aspose.Cells cho .NET | Hướng Dẫn Data Validation](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Cách Tạo Named Ranges Có Phạm Vi Workbook trong Excel Sử Dụng Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

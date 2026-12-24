@@ -51,10 +51,6 @@ title: Grafikleri koruma – PowerPoint C#'ta grafik biçimlendirmesini koruma
 url: /tr/net/setting-chart-appearance/how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # grafiklerin nasıl korunacağı – PowerPoint C#'ta grafik biçimlendirmesini koruma
 
 Programlı olarak bir PowerPoint dosyasını dışa aktarmanız veya değiştirmeniz gerektiğinde **grafiklerin nasıl korunacağını** hiç merak ettiniz mi? Belki hızlı bir kaydetme denediniz ve grafik statik bir görüntüye dönüştü, beklediğiniz düzenlenebilirliği bozdu.  
@@ -197,8 +193,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells for .NET ile Excel Grafiklerini PDF'ye Dışa Aktarma: Adım Adım Kılavuz](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Aspose.Cells for .NET Kullanarak Excel Grafiklerini SVG'ye Dönüştürme (Adım Adım Kılavuz)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Aspose.Cells for .NET ile Excel'de Grafik Oluşturma: Geliştirici Kılavuzu](/cells/english/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

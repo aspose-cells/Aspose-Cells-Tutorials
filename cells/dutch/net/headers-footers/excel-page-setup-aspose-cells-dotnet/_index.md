@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-pagina-instelling onder de knie krijgen met Aspose.Cells .NET
 
 In de huidige datagedreven wereld is het effectief presenteren van informatie cruciaal. Of u nu rapporten maakt of documenten voorbereidt voor drukwerk, het instellen van de juiste pagina-instellingen kan de leesbaarheid en professionaliteit aanzienlijk verbeteren. Met Aspose.Cells voor .NET krijgt u krachtige mogelijkheden om de pagina-oriëntatie van uw werkblad aan te passen, inhoud over meerdere pagina's te verdelen, aangepaste papierformaten in te stellen en meer. In deze tutorial onderzoeken we hoe u deze functies kunt gebruiken om uw Excel-documenten te optimaliseren met Aspose.Cells in een .NET-omgeving.
@@ -175,11 +168,3 @@ A: Nee, Aspose.Cells biedt uitgebreide maatwerkopties voor uiteenlopende afdrukv
 - [Informatie over gratis proefversie en tijdelijke licentie](https://releases.aspose.com/cells/net/)
 
 Door deze handleiding te volgen, kunt u uw Excel-documenten verbeteren met de krachtige pagina-instellingsfuncties van Aspose.Cells voor .NET. Ontdek deze opties om uw documentvoorbereidingsproces te stroomlijnen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

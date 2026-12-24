@@ -22,10 +22,6 @@ title: Export tabulky do CSV v C# – Kompletní průvodce
 url: /cs/net/csv-file-handling/export-table-to-csv-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Table to CSV – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **export table to CSV** z listu Excel, ale nebyli jste si jisti, které příznaky nastavit? Nejste v tom sami. V mnoha reálných aplikacích se ocitnete při získávání dat ze strukturované tabulky a jejich předávání jinému systému, který rozumí jen prostým textovým CSV souborům.
@@ -207,8 +203,3 @@ Tento úryvek ukazuje kompletní cyklus: Excel → CSV → Excel, což může b�
 | **Cesta k souboru není zapisovatelná** | Vyvolána výjimka `UnauthorizedAccessException`. | Ověřte, že cílová složka existuje a proces má oprávnění k zápisu. |
 
 > **Pamatujte:** Operace **export table to csv** je vstupně‑výstupně‑vázaná, nikoli výpočetně‑vázaná.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

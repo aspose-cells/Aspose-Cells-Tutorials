@@ -65,12 +65,6 @@ url: /vi/java/automation-batch-processing/aspose-cells-java-excel-manipulation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc Tập Tin Excel Java với Aspose.Cells – Hướng Dẫn Đầy Đủ
 
 ## Giới thiệu
@@ -248,17 +242,8 @@ A: Tận dụng các cập nhật batch, tránh thay đổi style không cần t
 **Kiểm tra với:** Aspose.Cells for Java 25.3 (or later)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Tạo Workbook Excel bằng Aspose.Cells trong Java: Hướng dẫn từng bước](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Tự động hoá Excel với Aspose.Cells Java: Hướng dẫn toàn diện về thao tác Workbook](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-master-workbook-manipulation/)
 - [Cách tạo và xuất Excel sang HTML bằng Aspose.Cells Java | Hướng dẫn thao tác Workbook](/cells/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

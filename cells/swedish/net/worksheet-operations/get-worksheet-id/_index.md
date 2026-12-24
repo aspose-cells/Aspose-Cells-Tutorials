@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta unikt ID för arbetsblad
 
 ## Introduktion
@@ -85,11 +79,3 @@ Absolut! Aspose.Cells fungerar oberoende och kräver inte att Excel är installe
 Du kan arbeta med olika Excel-format, inklusive XLSX, XLS, CSV med flera.
 ### Finns det en gratis provversion av Aspose.Cells?
 Ja! Du kan prova det gratis innan du köper en licens. Kolla in den kostnadsfria provperioden. [här](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel cellakeresések elsajátítása .NET-ben az Aspose.Cells segítségével
 
 ## Bevezetés
@@ -221,11 +214,3 @@ Készen állsz, hogy elkezdjed? Tekintsd meg forrásainkat, és kezdd el megval�
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével felkészült leszel arra, hogy robusztus Excel keresési funkciókat valósíts meg .NET alkalmazásaidban az Aspose.Cells használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

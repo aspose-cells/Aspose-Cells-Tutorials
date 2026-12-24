@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wybrać zakresy komórek w programie Excel za pomocą Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -148,11 +141,3 @@ Aby uzyskać dalsze informacje, spróbuj manipulować różnymi typami danych lu
 - **Forum wsparcia:** [Wsparcie Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Opanuj obsługę programu Excel dzięki Aspose.Cells for Java i odkryj pełny potencjał swoich aplikacji opartych na danych!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

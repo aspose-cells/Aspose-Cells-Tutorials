@@ -25,10 +25,6 @@ title: Aggiungi colore di sfondo in Excel – Stili di riga alternati in C#
 url: /it/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere colore di sfondo excel – Stili di riga alternati in C#
 
 Hai mai avuto bisogno di **add background color excel** righe ma non sapevi come farlo senza mille righe di codice complicato? Non sei solo—la maggior parte degli sviluppatori si imbatte in questo ostacolo quando tenta per la prima volta di far apparire i propri fogli di calcolo più di un semplice dump grezzo di dati.  
@@ -287,8 +283,3 @@ class Program
 ```
 
 Esegui il programma, apri `Report.xlsx` e vedrai lo sfondo alternato esattamente come descritto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

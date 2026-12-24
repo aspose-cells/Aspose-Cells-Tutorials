@@ -70,10 +70,6 @@ title: HTML में फ़ॉन्ट एम्बेड करें – प
 url: /hi/net/conversion-and-rendering/embed-fonts-in-html-complete-guide-to-converting-docx-to-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML में फ़ॉन्ट एम्बेड करें – DOCX को HTML में पूरी फ़ॉन्ट सपोर्ट के साथ बदलने की संपूर्ण गाइड
 
 क्या आपने कभी सोचा है कि Word डॉक्यूमेंट को बदलते समय HTML में फ़ॉन्ट कैसे एम्बेड करें? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है कि एक्सपोर्ट किया गया HTML उनके मशीन पर ठीक दिखता है लेकिन दूसरे मशीन पर फ़ॉन्ट की कमी के कारण बिगड़ जाता है। अच्छी खबर? सही विकल्पों को जानने के बाद HTML में फ़ॉन्ट एम्बेड करना बहुत आसान है।
@@ -306,8 +302,3 @@ Happy coding, and may your HTML always render with the perfect typography!
 - [How to Configure HTML Cross-Type Settings in Aspose.Cells .NET for Excel-to-HTML Conversion](/cells/english/net/workbook-operations/configure-html-cross-type-aspose-cells-net/)
 - [How to Control Comments in .NET HTML Export Using Aspose.Cells](/cells/english/net/comments-annotations/net-html-export-comment-control-aspose-cells/)
 - [How to Implement a Custom Stream Provider for HTML Export in Aspose.Cells .NET](/cells/english/net/import-export/custom-stream-provider-html-export-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как снять защиту с листа Excel с помощью Aspose.Cells для Java
 
 Устали иметь дело с защищенными файлами Excel, которые блокируют изменения? Независимо от того, обновляете ли вы общий файл или вам нужно настроить некоторые данные, управление настройками защиты может быть обременительным. **Aspose.Cells для Java** предлагает комплексное решение для снятия защиты с листов Excel, эффективно интегрирующееся в ваши приложения.
@@ -186,11 +179,3 @@ A: Хотя Aspose.Cells оптимизирован для повышения э
 - **Поддерживать:** [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните внедрять это решение уже сегодня, чтобы оптимизировать управление файлами Excel с помощью Aspose.Cells для Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

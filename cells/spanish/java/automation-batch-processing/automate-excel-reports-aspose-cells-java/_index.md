@@ -12,12 +12,6 @@ url: /es/java/automation-batch-processing/automate-excel-reports-aspose-cells-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/pf/main-container >}}  
-
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # Crear panel de KPI en Excel – Iconos de semáforo con Aspose.Cells Java  
 
 Excel sigue siendo la herramienta preferida para los paneles KPI, pero añadir manualmente iconos de semáforo, ajustar el ancho de las columnas y mantener el archivo con buen rendimiento es un dolor de cabeza. En este tutorial **construirás un panel KPI en Excel** desde cero con Aspose.Cells para Java, aprendiendo cómo configurar dinámicamente el ancho de las columnas, aplicar iconos de formato condicional y manejar archivos Excel grandes de manera eficiente. Al final, tendrás un libro de trabajo listo para producción que se puede guardar con una sola línea de código Java.  
@@ -224,11 +218,3 @@ A5: Recorre las celdas de cada columna, calcula la longitud máxima de caractere
 **Última actualización:** 2026-04-21  
 **Probado con:** Aspose.Cells Java 25.3  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-
-{{< /blocks/products/pf/main-container >}}  
-
-{{< /blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/products-backtop-button >}}

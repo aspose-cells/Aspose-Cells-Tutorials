@@ -52,10 +52,6 @@ title: Salvar Pasta de Trabalho como XLSX com Smart Marker – Exportar Pedidos 
 url: /pt/java/excel-import-export/save-workbook-as-xlsx-with-smart-marker-export-orders-to-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar Pasta de Trabalho como XLSX com Smart Marker – Exportar Pedidos para Excel
 
 Já precisou **save workbook as xlsx** mas não sabia como transformar uma coleção de pedidos em planilhas Excel organizadas? Você não está sozinho. Em muitos cenários de relatórios os dados vivem em objetos, e você quer uma planilha refinada sem criar manualmente linhas e colunas.  
@@ -325,8 +321,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as
 - [Criar uma Pasta de Trabalho Excel usando Aspose.Cells em Java: Um Guia Passo a Passo](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Salvar Pasta de Trabalho Excel com Aspose.Cells para Java – Guia Completo](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [Como Carregar e Salvar Excel como CSV Usando Aspose.Cells para Java: Um Guia Abrangente](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

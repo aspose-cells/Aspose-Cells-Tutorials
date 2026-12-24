@@ -80,10 +80,6 @@ url: /pl/java/advanced-excel-charts/custom-chart-templates/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szablony wykresów niestandardowych
 
 W dzisiejszych aplikacjach opartych na danych **dynamiczne generowanie wykresów** jest kluczem do przekształcania surowych liczb w atrakcyjne historie wizualne. **aspose.cells bar chart example** pokazuje dokładnie, jak można zautomatyzować ten proces w Javie. Aspose.Cells for Java zapewnia w pełni funkcjonalne API do budowania, stylizacji i ponownego użycia niestandardowych szablonów wykresów bezpośrednio z kodu, umożliwiając **generowanie wykresu Excel z danych** w locie dla dowolnego scenariusza raportowego.
@@ -223,11 +219,3 @@ Opanowując **dynamiczne generowanie wykresów** z Aspose.Cells dla Javy, możes
 - [Opanuj Excel z Aspose.Cells Java: Tworzenie skoroszytów i dostosowywanie wykresów](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Tworzenie dynamicznych wykresów Excel z Aspose.Cells Java: Kompletny przewodnik dla programistów](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [aspose cells java – Tworzenie wykresu Excel z adnotacjami](/cells/java/advanced-excel-charts/chart-annotations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

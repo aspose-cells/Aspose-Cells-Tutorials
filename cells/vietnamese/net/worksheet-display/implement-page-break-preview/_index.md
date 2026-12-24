@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Triển khai Xem trước ngắt trang trong Bảng tính
 
 ## Giới thiệu
@@ -97,11 +91,3 @@ Có, bạn có thể! Chỉ cần thay đổi chỉ mục bảng tính hoặc s�
 Có, Aspose.Cells tương thích với .NET Framework và .NET Core, khiến nó trở nên linh hoạt cho nhiều ứng dụng .NET khác nhau.
 ### Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?  
 Aspose cung cấp [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9) nơi bạn có thể nhận được trợ giúp cho bất kỳ vấn đề hoặc câu hỏi nào.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

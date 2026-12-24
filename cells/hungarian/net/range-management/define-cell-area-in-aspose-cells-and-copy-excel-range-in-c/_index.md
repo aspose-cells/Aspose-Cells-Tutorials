@@ -50,10 +50,6 @@ title: Cellaterület definiálása az Aspose.Cells-ben és Excel‑tartomány m�
 url: /hu/net/range-management/define-cell-area-in-aspose-cells-and-copy-excel-range-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellaterület meghatározása Aspose.Cells-ben és Excel-tartomány másolása C#‑ban
 
 Ha **cellaterületet** kell definiálnod egy tartományhoz, majd ugyanazon munkalapon szeretnéd azt a tartományt másolni, ez az útmutató pontosan megmutatja, hogyan teheted meg az Aspose.Cells for .NET‑el. Akár egy pivot‑vezérelt jelentést mozgatod, akár egy adatblokkot duplikálsz, néhány lépésben megtanulod a teljes folyamatot.
@@ -216,8 +212,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

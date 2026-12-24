@@ -7,12 +7,6 @@
 "weight": 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-intervall- och adressberäkning
 
 ## Introduktion
@@ -27,17 +21,8 @@ Har du någonsin velat kombinera flera icke-angränsande celler till ett enda om
 
 Nu ska vi prata om grunderna i avståndsmanipulation! Har du någonsin känt dig vilse i ett hav av data och kämpat med att hålla koll på var saker befinner sig? Handledningen om [Hämta adress, cellantal och offset för hela Excel-området](./get-address-cell-count-and-offset-for-entire-excel-range/) är utformad för att hjälpa dig att återfå fotfästet i Excel. Vi går igenom hur du hämtar adressen för ett område, räknar antalet celler det omfattar och beräknar offset snabbt och exakt. Tänk på det som att ha en GPS för dina data – du slipper gissa var allting finns. I slutet av den här guiden kommer du inte bara att förstå teorin utan också få praktiska exempel som visar verkliga tillämpningar.
 
-
 ## Handledningar för beräkning av intervall och adresser i Excel
 ### [Skapa ett unionsområde av celler i Excel](./create-union-range-of-cells-in-excel/)
 Lär dig hur du skapar ett unionsområde av celler i Excel med hjälp av Aspose.Cells för .NET i enkla steg. Förbättra dina Excel-kunskaper programmatiskt.
 ### [Hämta adress, cellantal och offset för hela Excel-området](./get-address-cell-count-and-offset-for-entire-excel-range/)
 Lär dig hur du manipulerar Excel-intervall med Aspose.Cells för .NET. Få insikter om adresser, offsets och mer med vår enkla handledning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

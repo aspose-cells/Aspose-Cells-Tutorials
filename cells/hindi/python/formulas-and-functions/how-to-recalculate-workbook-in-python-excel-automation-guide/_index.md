@@ -52,10 +52,6 @@ title: Python में वर्कबुक को पुनः गणना �
 url: /hi/python/formulas-and-functions/how-to-recalculate-workbook-in-python-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में Workbook को पुनः गणना कैसे करें – Excel ऑटोमेशन गाइड
 
 क्या आप कभी सोचते हैं **how to recalculate workbook** कि फ़ॉर्मूला शीट में डालने के बाद इसे पुनः गणना कैसे करें? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में, आप Python से डेटा पुश करते हैं, Excel में एक शानदार MAP/LAMBDA कॉम्बो डालते हैं, और फिर एक स्थिर शीट को देखते हैं क्योंकि इंजन ने कभी गणना नहीं चलायी।  
@@ -219,8 +215,3 @@ ws.cells["B1:B5"].style.number = "0 \"°F\""
 - [Aspose.Cells for .NET का उपयोग करके Excel Workbook को ODS के रूप में कैसे बनाएं और सहेजें](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose.Cells for .NET का उपयोग करके परिभाषित नामों के बिना Excel Workbook कैसे लोड करें](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Aspose.Cells for .NET का उपयोग करके Excel Workbook लोड करें और प्रिंटर आकार सेट करें](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

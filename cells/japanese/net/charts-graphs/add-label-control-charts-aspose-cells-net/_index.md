@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用してグラフにラベル コントロールを追加する
 
 ## 導入
@@ -164,12 +157,3 @@ A5: もちろんです。C# コード内で条件付きロジックを使用し�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells を使用してデータ視覚化をマスターし、データの表示および分析の方法を向上させましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

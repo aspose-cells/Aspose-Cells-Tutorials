@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominio de la inicialización de libros de trabajo y la modificación de celdas con Aspose.Cells Java
 
 ## Introducción
@@ -187,12 +180,3 @@ Ha completado con éxito el proceso de inicializar un libro de Excel, agregar un
 
 ## Recursos
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

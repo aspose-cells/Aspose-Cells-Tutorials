@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelシートにデータをインポートするときに数式フィールドを指定する
 
 ## 導入
@@ -186,12 +180,3 @@ Aspose.Cells は、Excel ファイルをプログラムで作成、操作、変�
 
 ### Aspose の使用中に問題が発生した場合はどうすればよいですか?
 Asposeサポートフォーラムからサポートを受けることができます [ここ](https://forum。aspose.com/c/cells/9).
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

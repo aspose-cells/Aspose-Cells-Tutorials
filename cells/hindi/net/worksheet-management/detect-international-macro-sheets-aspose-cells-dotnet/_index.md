@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके अंतर्राष्ट्रीय मैक्रो शीट का पता कैसे लगाएं
 
 ## परिचय
@@ -184,12 +177,3 @@ Aspose.Cells का उपयोग करते समय प्रदर्श
 - [समर्थन और सामुदायिक मंच](https://forum.aspose.com/c/cells/9)
 
 इस व्यापक गाइड का पालन करके, आप Aspose.Cells का उपयोग करके अपने .NET अनुप्रयोगों में अंतर्राष्ट्रीय मैक्रो शीट डिटेक्शन को लागू करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

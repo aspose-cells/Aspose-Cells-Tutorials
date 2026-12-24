@@ -32,10 +32,6 @@ title: Salva cartella di lavoro come XLSX – Guida completa per generare Excel 
 url: /it/net/saving-and-exporting-excel-files-with-options/save-workbook-as-xlsx-complete-guide-to-generate-excel-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva Cartella di Lavoro come XLSX – Guida Completa per Generare Excel con Dati
 
 Hai mai avuto bisogno di **save workbook as XLSX** ma non eri sicuro di quali chiamate API scrivano effettivamente il file su disco? Non sei solo. Che tu stia creando un cruscotto di reportistica o un pulsante di esportazione con un solo click, padroneggiare come **generate Excel with data** è una competenza indispensabile per qualsiasi sviluppatore .NET.
@@ -196,8 +192,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Genera Report Excel Dinamici Usando Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Automatizza Cartelle di Lavoro Excel con Aspose.Cells .NET&#58; Utilizza Smart Markers per un'Efficiente Elaborazione dei Dati](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Crea e Salva una Cartella di Lavoro Excel come PDF in ASP.NET Usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

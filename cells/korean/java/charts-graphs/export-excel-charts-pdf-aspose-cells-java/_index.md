@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel 차트를 PDF로 내보내기: 사용자 지정 페이지 크기 가이드
 
 Aspose.Cells for Java를 사용하여 사용자 지정 페이지 크기를 유지하면서 Excel 차트를 고품질 PDF로 내보내는 기술을 익혀 보세요. 이 튜토리얼은 문서를 시각적으로 매력적이고 전문적인 형식으로 만들 수 있도록 과정을 안내합니다.
@@ -176,12 +169,3 @@ A: 물론입니다. 루프를 사용하여 일괄 작업을 스크립팅하거�
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 지금 Aspose.Cells for Java를 사용하여 여행을 시작하고 전문적 또는 학업적 프로젝트에서 Excel 데이터를 처리하는 방식을 혁신해 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

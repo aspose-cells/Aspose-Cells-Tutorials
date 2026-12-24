@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्प्रेडशीट स्वचालन
-
 
 हमारे स्प्रेडशीट ऑटोमेशन ट्यूटोरियल में जावा के लिए Aspose.Cells की शक्ति का पता लगाएं। डेटा कार्यों को सुव्यवस्थित करना, स्प्रेडशीट में हेरफेर करना और आसानी से रिपोर्ट तैयार करना सीखें।
 
@@ -73,11 +66,3 @@ Aspose.Cells का उपयोग करके नया वर्कबुक
 ### [Aspose.Cells का उपयोग कैसे करें: कस्टम प्रॉपर्टी जोड़ें और XLSB सहेजें](./how-to-use-aspose-cells-add-custom-property-save-xlsb/)
 ### [Java में Smart Markers का उपयोग करके सूची से शीट बनाना](./how-to-create-sheets-from-list-in-java-using-smart-markers/)
 Smart Markers के साथ सूची डेटा से कई शीट्स स्वचालित रूप से जनरेट करना सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

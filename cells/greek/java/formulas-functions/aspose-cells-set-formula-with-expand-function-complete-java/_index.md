@@ -37,10 +37,6 @@ title: Aspose.Cells ορίζει τύπο με τη λειτουργία EXPAND 
 url: /el/java/formulas-functions/aspose-cells-set-formula-with-expand-function-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells ορισμός τύπου με τη λειτουργία EXPAND – πλήρης οδηγός Java
 
 Αν χρειάζεστε να **aspose cells set formula** προγραμματιστικά, αυτό το tutorial σας δείχνει ακριβώς πώς. Θα μάθετε πώς να χρησιμοποιείτε τη λειτουργία EXPAND για να δημιουργήσετε μια δυναμική περιοχή που επεκτείνεται πέντε γραμμές και πέντε στήλες από ένα αρχικό κελί, όλα από κώδικα Java.
@@ -233,8 +229,3 @@ public class ExpandFunctionDemo {
 - [Κατακτώντας το Aspose.Cells Java: Πώς να διακόψετε τον υπολογισμό τύπων στο Excel](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Μετατροπή Πινάκων Excel σε Περιοχές χρησιμοποιώντας Aspose.Cells Java: Οδηγός βήμα‑βήμα](/cells/english/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
 - [Πώς να ορίσετε την έκδοση εγγράφου Excel χρησιμοποιώντας Aspose.Cells για Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

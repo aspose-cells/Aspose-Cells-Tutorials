@@ -58,10 +58,6 @@ title: Jak zarządzać niestandardowymi właściwościami Excela w C# – samouc
 url: /pl/net/document-properties/how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek właściwości niestandardowych Excela – kompletny przewodnik dla programistów C#
 
 Jeśli potrzebujesz przechowywać metadane takie jak nazwiska recenzentów, numery wersji lub identyfikatory projektów wewnątrz skoroszytu Excel, ten **excel custom properties tutorial** pokazuje dokładnie, jak zrobić to w C#. Po zakończeniu przewodnika będziesz w stanie dodawać, odczytywać i zachowywać właściwości niestandardowe w pliku *.xlsb* przy użyciu biblioteki Aspose.Cells.
@@ -260,8 +256,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Create Excel Workbook – Add Custom Properties and Save as XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Master Excel Custom Properties Using Aspose.Cells .NET for Enhanced Data Management](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

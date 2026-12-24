@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatiseer Excel met Aspose.Cells in .NET
 
 ## Invoering
@@ -189,11 +182,3 @@ We hebben behandeld hoe je Aspose.Cells voor .NET kunt gebruiken om Excel-taken 
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Ontdek deze bronnen om uw kennis en mogelijkheden met Aspose.Cells voor .NET verder te vergroten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

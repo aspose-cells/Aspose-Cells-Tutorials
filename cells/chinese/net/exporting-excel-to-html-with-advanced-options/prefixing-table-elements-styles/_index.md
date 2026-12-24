@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 HTML 保存选项为表格元素样式添加前缀
 
 ## 介绍
@@ -105,11 +99,3 @@ Aspose.Cells for .NET 是一个功能强大的库，用于在 .NET 应用程序�
 当然！你可以买一个 [点击此处免费试用](https://releases.aspose.com/) 测试该库。
 ### 我可以发布有关 Aspose.Cells 的问题吗？  
 是的，您可以通过在 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengatur Teks Legenda Bagan di Aspose.Cells Java
 ## Bagan & Grafik
 
@@ -150,11 +143,3 @@ Sekarang, Anda seharusnya sudah merasa nyaman dalam menyesuaikan legenda bagan m
 - **Vásárlás**: Beli lisensi untuk penggunaan produksi di [Aspose vásárlás](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc**: Evaluasi fitur dengan uji coba gratis atau lisensi sementara.
 - **Támogatás**:Untuk bantuan, kunjungi [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

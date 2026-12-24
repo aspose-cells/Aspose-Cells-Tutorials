@@ -20,10 +20,6 @@ title: C#でExcelブックを作成 – スマートマーカーでコメント�
 url: /ja/net/excel-comment-annotation/create-excel-workbook-c-add-and-fill-comments-with-smart-mar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークブック作成（C#） – スマートマーカーでコメントを追加・入力
 
 Excel ワークブックを **C# で作成** したことがあり、コメントが自動的に更新される仕組みを知りたくありませんか？ あなただけではありません。多くのレポートシナリオでは、セルのコメントに *“Created by Alice on 2024‑07‑15”* のように、毎回名前や日付をハードコーディングせずに表示させたいものです。  
@@ -240,8 +236,3 @@ A: Retrieve the target worksheet (`workbook.Worksheets["MySheet"]`) and repeat *
 私たちは **create excel workbook c#**、**add comment to excel**、そして **fill excel comment** を Smart Markers を使って実装する一連の流れを解説しました。ソリューションはコンパクトで再利用可能、そして本番環境でもすぐに使えます。  
 
 ぜひ試してプレースホルダーを調整し、ライブラリに重い処理を任せてみてください。問題があればコメントで教えてくださいね—Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

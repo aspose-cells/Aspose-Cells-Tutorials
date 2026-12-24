@@ -24,10 +24,6 @@ title: 'Ekspor Data ke Excel: Isi Template dari Array dalam C#'
 url: /id/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Data ke Excel: Isi Template dari Array dalam C#
 
 Pernah membutuhkan untuk **mengekspor data ke Excel** tetapi tidak yakin bagaimana mengubah array biasa menjadi workbook yang terformat rapi? Anda tidak sendirian—banyak pengembang mengalami hal ini saat pertama kali mencoba membagikan data kepada pemangku kepentingan non‑teknis. Kabar baiknya, dengan beberapa baris kode C# Anda dapat **memuat template Excel**, menambahkan data Anda, dan secara instan **menghasilkan laporan Excel** yang terlihat profesional.
@@ -228,8 +224,3 @@ Kami baru saja menelusuri solusi lengkap untuk **mengekspor data ke Excel** meng
 Apa selanjutnya? Coba ganti tipe anonim dengan kelas `Order` yang sesungguhnya, tambahkan marker yang lebih kompleks seperti `${OrderDate:MM/dd/yyyy}`, atau integrasikan logika ini ke dalam Web API yang mengembalikan file sesuai permintaan. Pola yang sama berlaku untuk faktur, lembar inventaris, atau output tabular apa pun yang perlu Anda bagikan.
 
 Ada pertanyaan atau skenario rumit? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

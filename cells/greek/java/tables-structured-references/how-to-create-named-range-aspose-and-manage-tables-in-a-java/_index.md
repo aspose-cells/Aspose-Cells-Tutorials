@@ -38,10 +38,6 @@ title: Πώς να δημιουργήσετε ονομασμένη περιοχ�
 url: /el/java/tables-structured-references/how-to-create-named-range-aspose-and-manage-tables-in-a-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε ονομαστική περιοχή aspose και να διαχειριστείτε πίνακες σε ένα βιβλίο εργασίας Java
 
 Αν χρειάζεστε να **create named range aspose** ενώ εργάζεστε με αρχεία Excel σε Java, αυτό το tutorial σας παρουσιάζει μια έτοιμη λύση. Θα δείτε πώς να προσθέσετε έναν πίνακα, να δώσετε στον πίνακα ένα όνομα εμφάνισης, να ορίσετε μια ξεχωριστή ονομαστική περιοχή, να διαχειριστείτε μια σύγκρουση ονομάτων και, τελικά, **save workbook xlsx**. Στο τέλος, θα έχετε ένα λειτουργικό **aspose workbook example** που μπορείτε να αντιγράψετε στο πρόγραμμά σας.
@@ -195,8 +191,3 @@ public class DefineNameConflictDemo {
 - [Πώς να Εφαρμόσετε μια Ονομαστική Περιοχή με Πεδίο Εφαρμογής Βιβλίου Εργασίας στο Aspose.Cells Java για Βελτιωμένη Διαχείριση Δεδομένων Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Δημιουργία Στυλ Ονομαστικής Περιοχής Excel Aspose Cells Java](/cells/english/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Πώς να Δημιουργήσετε και να Αποθηκεύσετε ένα Βιβλίο Εργασίας Excel ως SVG χρησιμοποιώντας Aspose.Cells για Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

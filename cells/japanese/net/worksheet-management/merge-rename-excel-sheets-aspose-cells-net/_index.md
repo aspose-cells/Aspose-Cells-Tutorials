@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel シートを結合および名前変更する方法: ステップバイステップガイド
 
 ## 導入
@@ -176,11 +169,3 @@ Aspose.Cells for .NET を使用して複数の Excel ファイルを 1 つに結
 - **無料トライアルと一時ライセンス**それぞれのページで無料トライアルにアクセスし、テスト用の一時ライセンスをリクエストします。
 
 このチュートリアルに従うことで、Aspose.Cells for .NET を使用して複雑な Excel ファイル操作を簡単に処理できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

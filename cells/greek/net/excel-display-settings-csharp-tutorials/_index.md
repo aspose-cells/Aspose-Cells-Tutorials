@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ρυθμίσεις εμφάνισης Excel
 
 ## Εισαγωγή
@@ -69,11 +63,3 @@
 | [Προεπισκόπηση αλλαγής σελίδας του φύλλου εργασίας](./page-break-preview-of-worksheet/) | Μάθετε να χρησιμοποιείτε το Aspose.Cells για .NET για να ενεργοποιήσετε τις προεπισκοπήσεις αλλαγής σελίδας σε φύλλα εργασίας του Excel μέσω ενός απλού οδηγού βήμα προς βήμα. |  
 | [Αφαίρεση παραθύρων από το φύλλο εργασίας](./remove-panes-of-worksheet/) Ανακαλύψτε πώς να αφαιρείτε εύκολα τμήματα παραθύρου από ένα φύλλο εργασίας του Excel χρησιμοποιώντας το Aspose.Cells για .NET με τον αναλυτικό μας οδηγό. |  
 | [Διαχωρισμένα τμήματα παραθύρων του φύλλου εργασίας](./split-panes-of-worksheet/) | Μάθετε πώς να διαχωρίζετε τα τμήματα πλαισίων φύλλων εργασίας στο Aspose.Cells για .NET με τον αναλυτικό μας οδηγό. Βελτιώστε την πλοήγηση σε αρχεία Excel με αυτό το εύκολο σεμινάριο. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

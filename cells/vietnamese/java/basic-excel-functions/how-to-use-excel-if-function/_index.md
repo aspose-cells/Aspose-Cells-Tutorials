@@ -76,12 +76,6 @@ url: /vi/java/basic-excel-functions/how-to-use-excel-if-function/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tính điểm trong Excel bằng hàm IF trong Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -193,11 +187,3 @@ A: Có. Thư viện cung cấp tính toán công thức hiệu suất cao, hỗ 
 - [Làm chủ các hàm Add-In Excel với Aspose.Cells cho Java](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
 - [Tính công thức Excel Java: Tối ưu với Aspose.Cells](/cells/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Thành thạo trình bày dữ liệu trong Excel: Định dạng số và ngày tùy chỉnh với Aspose.Cells cho Java](/cells/java/formatting/aspose-cells-java-data-formatting-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

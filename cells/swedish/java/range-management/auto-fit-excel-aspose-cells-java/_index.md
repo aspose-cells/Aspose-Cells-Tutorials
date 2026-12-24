@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Autopassa rader och kolumner i Excel med Aspose.Cells för Java
 
 ## Hur man implementerar automatisk anpassning för Excel-filer med Aspose.Cells för Java
@@ -180,12 +173,3 @@ För ytterligare information, se:
 - [Gratis provperiod och tillfällig licens](https://releases.aspose.com/cells/java/)
 
 För support, besök [Aspose-forumet](https://forum.aspose.com/c/cells/9)Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: Pythonでカスタムコンテキストメニューを追加する – �
 url: /ja/python/integration-and-interoperability/add-custom-context-menu-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonでカスタムコンテキストメニューを追加 – 完全ガイド
 
 Python から提供しているスプレッドシートグリッドに **カスタムコンテキストメニュー** を追加したいと思ったことはありませんか？たとえば、ユーザーがセルを右クリックしたときに「レビュー済みとしてマーク」ボタンが表示され、Excel のセルに値を書き込み、更新されたブックを保存する、といった操作を Web UI から離れずに実現したい場合です。
@@ -269,8 +265,3 @@ if __name__ == "__main__":
 - [Preserve Single Quote Prefix of Cell Value or Range in Excel](/cells/english/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Preserve Single Quote Prefix Of Cell Value Or Range In Excel](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Preserve Single Quote Prefix Of Cell Value Or Range In Excel](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

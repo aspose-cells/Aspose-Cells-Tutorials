@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSB 파일의 외부 연결 읽기 및 쓰기
 
 ## 소개
@@ -131,11 +125,3 @@ XLSB 파일은 스프레드시트 데이터를 바이너리 형식으로 저장�
 
 ### Aspose.Cells에 대한 임시 라이센스를 받을 수 있나요?  
 예, Aspose는 다음을 제공합니다. [임시 면허](https://purchase.aspose.com/temporary-license/) 구매하기 전에 소프트웨어를 평가하고 싶은 사용자를 위해.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

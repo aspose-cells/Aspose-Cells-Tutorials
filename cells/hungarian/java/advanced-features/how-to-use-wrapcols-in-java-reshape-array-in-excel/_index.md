@@ -35,10 +35,6 @@ title: Hogyan használjuk a wrapcols-t Java-ban – tömb átalakítása Excelbe
 url: /hu/java/advanced-features/how-to-use-wrapcols-in-java-reshape-array-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan használjuk a wrapcols-t Java-ban – tömb átalakítása Excelben
 
 Ha szükséged van arra, hogy **how to use wrapcols**-t használj egy lapos értéklistát több soros tartománnyá alakíts, ez az útmutató pontos lépéseket mutat. Látni fogsz egy **excel wrapcols example**-t, amely egy 1‑D tömböt 3‑soros × 2‑oszlopos blokkká alakít, és megtanulod, hogyan **save workbook to file**-t hajtsd végre az Aspose.Cells segítségével.
@@ -244,8 +240,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan nyissunk meg egy Excel fájlt az Aspose.Cells for Java használatával: Teljes útmutató](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [Hogyan hozzunk létre és egyesítsünk Excel munkafüzeteket az Aspose.Cells for Java használatával | Teljes útmutató](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
 - [Hogyan rendereljünk Excel lapokat képekként az Aspose.Cells for Java használatával (Munkafüzet műveletek)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

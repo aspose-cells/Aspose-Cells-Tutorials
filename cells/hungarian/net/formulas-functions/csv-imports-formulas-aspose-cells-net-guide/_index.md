@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hatékony CSV-importálás képletekkel az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -136,11 +129,3 @@ Mostanra már alaposan ismernie kell a képleteket tartalmazó CSV-fájlok Excel
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje el az adatimportálás egyszerűsítését az Aspose.Cells for .NET segítségével még ma, és aknázza ki CSV-adatkészleteiben rejlő összes lehetőséget az Excelben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

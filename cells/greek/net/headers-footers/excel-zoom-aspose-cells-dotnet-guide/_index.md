@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ρύθμιση ζουμ σε φύλλο εργασίας Master Excel χρησιμοποιώντας Aspose.Cells για .NET
 
 Θέλετε να βελτιώσετε τις παρουσιάσεις αρχείων Excel προσαρμόζοντας το ζουμ του φύλλου εργασίας; Αυτός ο οδηγός θα σας δείξει πώς να τροποποιήσετε εύκολα τον συντελεστή ζουμ των φύλλων εργασίας χρησιμοποιώντας την ισχυρή βιβλιοθήκη Aspose.Cells σε περιβάλλον .NET, καθιστώντας τα δεδομένα σας πιο προσβάσιμα και οπτικά ελκυστικά.
@@ -159,11 +152,3 @@ A5: Τα επίπεδα ζουμ κυμαίνονται συνήθως από 10
 - [Δωρεάν δοκιμαστική έκδοση](https://releases.aspose.com/cells/net/)
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

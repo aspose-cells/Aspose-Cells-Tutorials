@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Suivi de la progression de la conversion des documents par programmation dans .NET
 
 ## Introduction
@@ -112,11 +106,3 @@ Oui, en utilisant des rappels, vous pouvez personnaliser la manière dont les pa
 Absolument ! Vous pouvez donner n'importe quel nom à votre fichier de sortie lors de l'enregistrement du classeur.
 ### Où puis-je trouver du support pour Aspose.Cells ?
 Vous pouvez obtenir de l'aide en visitant le [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

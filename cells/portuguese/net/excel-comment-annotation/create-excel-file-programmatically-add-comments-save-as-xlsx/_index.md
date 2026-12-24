@@ -25,10 +25,6 @@ title: Criar arquivo Excel programaticamente – Adicionar comentários e salvar
 url: /pt/net/excel-comment-annotation/create-excel-file-programmatically-add-comments-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Arquivo Excel Programaticamente – Guia Completo
 
 Já precisou **criar arquivo Excel programaticamente** mas não sabia por onde começar? Talvez você tenha ficado olhando para uma planilha em branco e pensado, *“Como inserir um comentário em B2 sem abrir o Excel?”* Você não está sozinho. Neste tutorial vamos percorrer os passos exatos para gerar um arquivo `.xlsx`, espalhar um comentário em uma célula usando Smart Markers e, finalmente, persistir o resultado no disco.
@@ -192,8 +188,3 @@ Todos esses se baseiam nos mesmos conceitos que abordamos—carregar uma pasta d
 Acabamos de percorrer todo o ciclo de vida de **creating an Excel file programmatically**, desde o carregamento de um modelo, **adding a comment to a cell**, usando **Smart Markers**, e finalmente **saving the workbook as XLSX**. O código é curto, os conceitos são claros, e você pode adaptá‑lo a qualquer cenário de automação—seja relatórios de QA, resumos financeiros ou dashboards diários.
 
 Experimente, ajuste o texto do comentário, teste uma coleção de marcadores e veja quão rápido você pode gerar arquivos Excel bem elaborados sem nunca abrir a interface. Se encontrar algum problema, deixe um comentário abaixo; feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

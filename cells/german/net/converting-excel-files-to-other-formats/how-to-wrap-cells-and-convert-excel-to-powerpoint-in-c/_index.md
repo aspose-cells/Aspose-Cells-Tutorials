@@ -36,10 +36,6 @@ title: Wie man Zellen umbricht und Excel in PowerPoint in C# konvertiert
 url: /de/net/converting-excel-files-to-other-formats/how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Zellen umbricht und Excel in PowerPoint in C# konvertiert
 
 Wenn Sie **wie man Zellen umbricht** in einem Excel‑Blatt und dieses Blatt anschließend in eine PowerPoint‑Präsentation umwandeln möchten, zeigt Ihnen dieser Leitfaden eine vollständige, sofort ausführbare Lösung. Nach den ersten beiden Sätzen wissen Sie genau, welche API‑Aufrufe den Umbruch ausführen und welche Methode die Datei als PPTX speichert.
@@ -189,17 +185,10 @@ Sie wissen jetzt **how to wrap cells** in einem Excel‑Arbeitsblatt, **how to u
 
 Experimentieren Sie gern mit unterschiedlichen Spaltenzahlen, Quellbereichen oder sogar mit einer Kombination aus Diagrammen und Tabellen in derselben PPTX. Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Wrap Text in Excel Using Aspose.Cells for .NET | Formatting Tutorial](/cells/english/net/formatting/wrap-text-excel-aspose-cells-net/)
 - [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

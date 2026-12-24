@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel में सेल रेंज का चयन कैसे करें
 
 ## परिचय
@@ -148,11 +141,3 @@ Aspose.Cells विभिन्न जावा फ्रेमवर्क क�
 - **सहयता मंच:** [Aspose.Cells समर्थन](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java के साथ एक्सेल हेरफेर में महारत हासिल करें और अपने डेटा-संचालित अनुप्रयोगों की पूरी क्षमता को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

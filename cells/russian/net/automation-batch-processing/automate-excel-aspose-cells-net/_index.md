@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Автоматизация задач Excel с помощью Aspose.Cells для .NET: подробное руководство
 
 Хотите оптимизировать операции Excel с помощью C#? Будь то создание отчетов или обработка больших наборов данных, **Aspose.Cells для .NET** предоставляет мощное решение. Это руководство проведет вас через манипуляции с рабочими книгами и листами и продемонстрирует, как использовать анонимные пользовательские объекты в ваших приложениях.
@@ -156,12 +149,3 @@ designer.Workbook.Save(outputPath);
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Теперь, когда вы обладаете знаниями по автоматизации задач Excel с помощью Aspose.Cells для .NET, начните создавать свои приложения и посмотрите, сколько времени вы сможете сэкономить!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Manipulace s Excelem v .NET pomocí Aspose.Cells: Odemknutí podmíněného formátování
 
 ## Zavedení
@@ -204,11 +197,3 @@ Nyní máte nástroje pro automatizaci manipulace s Excelem pomocí Aspose.Cells
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu k zvládnutí manipulace s Excelem v .NET s Aspose.Cells a transformujte způsob, jakým zvládáte úkoly vizualizace dat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

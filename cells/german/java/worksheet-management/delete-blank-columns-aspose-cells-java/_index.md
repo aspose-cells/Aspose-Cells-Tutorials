@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So löschen Sie leere Spalten in Excel mit Aspose.Cells Java
 
 In der heutigen datengetriebenen Welt ist die effiziente Verwaltung von Tabellenkalkulationen für Unternehmen und Entwickler gleichermaßen entscheidend. Das Bereinigen von Daten durch das Entfernen unnötiger leerer Spalten kann die Organisation Ihrer Excel-Dateien deutlich verbessern. Diese umfassende Anleitung zeigt Ihnen, wie Sie Aspose.Cells mit Java verwenden, um diese ungenutzten Spalten nahtlos zu entfernen.
@@ -161,12 +154,3 @@ Sie sollten nun ein solides Verständnis dafür haben, wie Sie mit Aspose.Cells 
 - **Kauf und Lizenzierung:** Erfahren Sie mehr über Kaufoptionen unter [Aspose Kauf](https://purchase.aspose.com/buy) oder erhalten Sie eine vorübergehende Lizenz von [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/).
 - **Kostenlose Testversion:** Beginnen Sie mit einer kostenlosen Testversion, um Funktionen von zu testen [Seite „Veröffentlichungen“](https://releases.aspose.com/cells/java/)
 - **Unterstützung:** Engagieren Sie sich mit Community-Support auf der [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

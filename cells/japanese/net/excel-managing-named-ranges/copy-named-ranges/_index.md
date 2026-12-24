@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelで名前付き範囲をコピーする
 
 ## 導入
@@ -121,11 +115,3 @@ Aspose.Cells は、Java や Python など、さまざまな言語向けにさま
 訪問することができます [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9) サポートが必要な場合や質問がある場合。
 ### ドキュメントはどこにありますか?
 その [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/net/) 利用可能なすべてのクラスとメソッドに関する包括的な情報を提供します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

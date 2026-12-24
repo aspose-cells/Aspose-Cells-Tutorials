@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके HTML में एकल शीट टैब नाम कैसे सेट करें
 
 ## परिचय
@@ -176,11 +169,3 @@ wb.save(outDir + "outputSampleSingleSheet.htm", options);
 - **क्रय लाइसेंस:** से पूर्ण लाइसेंस प्राप्त करें [Aspose खरीद](https://purchase.aspose.com/buy)
 - **निःशुल्क परीक्षण एवं अस्थायी लाइसेंस:** निःशुल्क परीक्षण के साथ आरंभ करें या अस्थायी लाइसेंस का अनुरोध करें [Aspose लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच:** चर्चा में शामिल हों और सहायता प्राप्त करें [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

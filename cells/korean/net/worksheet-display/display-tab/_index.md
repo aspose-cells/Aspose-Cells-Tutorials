@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 워크시트에 탭 표시
 
 ## 소개
@@ -80,11 +74,3 @@ Aspose.Cells는 Microsoft Excel을 설치하지 않고도 Excel 파일을 만들
 아니요, Aspose.Cells는 Microsoft Excel과 독립적으로 작동하도록 설계되었습니다.
 ### Aspose.Cells에 대한 추가 지원은 어디에서 찾을 수 있나요?
 지원을 받거나 질문을 할 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

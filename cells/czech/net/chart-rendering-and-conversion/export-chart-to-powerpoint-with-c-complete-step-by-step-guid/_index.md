@@ -23,10 +23,6 @@ title: Export grafu do PowerPointu pomocí C# – Kompletní průvodce krok za k
 url: /cs/net/chart-rendering-and-conversion/export-chart-to-powerpoint-with-c-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export grafu do PowerPointu – Kompletní programovací tutoriál
 
 Už jste se někdy zamýšleli, jak **exportovat graf do PowerPointu** bez ztráty editovatelnosti? V mnoha scénářích reportování potřebujete živý graf v prezentaci, ale ruční kopírování a vkládání je obtížné. Dobrou zprávou je, že to můžete provést programově pomocí několika řádků C#.
@@ -232,8 +228,3 @@ Probrali jsme, jak **exportovat graf do PowerPointu** pomocí C#, ukázali přes
 Pokud narazíte na nějaké potíže, zanechte komentář níže nebo si prohlédněte oficiální dokumentaci Aspose.Cells pro nejnovější změny API. Šťastné programování a užívejte si převod těchto Excel grafů do elegantních PowerPoint prezentací pomocí několika řádků C#!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

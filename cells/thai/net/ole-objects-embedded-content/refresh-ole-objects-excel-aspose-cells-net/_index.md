@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการรีเฟรชวัตถุ OLE ใน Excel โดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -168,11 +161,3 @@ wb.Save(outputDir + "RefreshOLEObjects_out.xlsx", SaveFormat.Xlsx);
 - **สนับสนุน**- [ฟอรั่มชุมชน Aspose](https://forum.aspose.com/c/cells/9)
 
 หากทำตามคู่มือนี้ คุณจะจัดการและรีเฟรชอ็อบเจ็กต์ OLE ในเวิร์กบุ๊ก Excel ได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

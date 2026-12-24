@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar um intervalo de união no Excel usando Aspose.Cells Java
 
 ## Introdução
@@ -173,12 +166,3 @@ Para obter informações mais detalhadas, explore estes recursos:
 - **Apoiar**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguindo este guia, você estará bem equipado para utilizar o Aspose.Cells Java para criar intervalos de união no Excel com eficiência. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

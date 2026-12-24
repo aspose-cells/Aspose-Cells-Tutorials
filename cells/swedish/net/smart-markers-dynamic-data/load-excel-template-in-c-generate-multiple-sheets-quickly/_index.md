@@ -51,10 +51,6 @@ title: Läs in Excel-mall i C# – Generera flera blad snabbt
 url: /sv/net/smart-markers-dynamic-data/load-excel-template-in-c-generate-multiple-sheets-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load Excel Template in C# – Generera flera blad snabbt
 
 Har du någonsin undrat hur man **load excel template** i C# och omedelbart skapar en arbetsbok med ett blad för varje anställd, kund eller transaktion? Du är inte ensam. I många rapporteringsscenarier börjar du med en snyggt formaterad mall, sedan behöver du **fill excel with data** och **generate multiple sheets** utan att skriva en loop som klonar kalkylblad manuellt.
@@ -223,8 +219,6 @@ Om något blad visas tomt, dubbelkolla att Smart Marker-taggarna i mallen exakt 
 
 ## Fullt fungerande exempel (Kopiera‑klistra redo)
 
-
-
 ## Vad du bör lära dig härnäst?
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -232,8 +226,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man slår ihop och byter namn på Excel-blad med Aspose.Cells för .NET : En steg‑för‑steg‑guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Hur man konverterar Excel-blad till bilder med Aspose.Cells .NET (Steg‑för‑steg‑guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
 - [Hur man importerar XML‑data till Excel med Aspose.Cells för .NET : En steg‑för‑steg‑guide](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

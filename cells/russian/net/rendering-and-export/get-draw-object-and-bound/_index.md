@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получите границы объектов рисования с помощью Aspose.Cells
-
 
 ## Введение
 
@@ -162,11 +155,3 @@ Aspose.Cells поддерживает различные форматы, вкл�
 
 ### Как я могу получить поддержку по Aspose.Cells?
 Для получения поддержки посетите [Форум Aspose](https://forum.aspose.com/c/cells/9) где вы можете задать вопросы и получить помощь от сообщества.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

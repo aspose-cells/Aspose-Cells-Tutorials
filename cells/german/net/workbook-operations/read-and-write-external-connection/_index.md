@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Externe Verbindung zum Lesen und Schreiben einer XLSB-Datei
 
 ## Einführung
@@ -131,11 +125,3 @@ Ja! Sie können beitreten [Aspose.Cells Support Forum](https://forum.aspose.com/
 
 ### Kann ich eine temporäre Lizenz für Aspose.Cells erhalten?  
 Ja, Aspose bietet eine [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/) für Benutzer, die die Software vor dem Kauf testen möchten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

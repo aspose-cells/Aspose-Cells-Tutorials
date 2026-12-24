@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java で Excel ブックとスライサーを管理する
 ## 導入
 スライサーだらけの複雑なExcelブックを手動で管理するのにうんざりしていませんか？データアナリスト、ビジネスプロフェッショナル、ソフトウェア開発者など、これらのタスクを自動化することで、膨大な時間を節約できます。この包括的なガイドでは、強力なAspose.Cells for Javaライブラリを使用して、Excelファイルをプログラムで管理する方法を説明します。
@@ -185,11 +178,3 @@ Aspose.Cells for Javaを使ってExcelのワークブックとスライサーを
    - スライサーは、データをフィルター処理し、ピボット テーブル内で視覚化するためのインタラクティブな方法を提供します。
 3. **ライセンスなしで Aspose.Cells を使用できますか?**
    - はい、ただし制限があります。すべての機能をご利用いただくには、一時ライセンスまたは永久ライセンスの申請をご検討ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

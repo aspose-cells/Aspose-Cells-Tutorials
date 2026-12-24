@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells でグラフのカスタマイズをマスターする: セル範囲をデータラベルとして表示する
 
 ## 導入
@@ -164,11 +157,3 @@ Aspose.Cells for .NET を使用して、セル範囲をグラフのデータラ�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET のスキルをさらに向上させるには、提供されているドキュメントとリソースをぜひご活用ください。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

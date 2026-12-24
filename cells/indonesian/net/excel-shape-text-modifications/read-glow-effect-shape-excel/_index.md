@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baca Efek Cahaya Bentuk di Excel
 
 ## Bevezetés
@@ -91,11 +85,3 @@ Dokumentasi yang lebih rinci dapat ditemukan di [Aspose halaman referensi](https
 Anda dapat mencari bantuan di forum dukungan Aspose [itt](https://forum.aspose.com/c/cells/9).
 ### Apakah ada cara untuk mendapatkan lisensi sementara untuk Aspose.Cells?  
 Ya! Anda bisa mendapatkan lisensi sementara [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java'da Aspose.Cells ile XLSB Dosya Sıkıştırmasını Optimize Edin
 
 Günümüzün veri odaklı ortamında, büyük Excel dosyalarını verimli bir şekilde yönetmek hem işletmeler hem de geliştiriciler için hayati önem taşır. İster finansal raporlarla ister kapsamlı veri kümeleriyle ilgileniyor olun, performanstan ödün vermeden dosya boyutunu optimize etmek dönüştürücü olabilir. Bu kapsamlı kılavuz, kullanımınızda size yol gösterecektir **Java için Aspose.Cells** XLSB (Excel Binary Workbook) dosyalarının sıkıştırma seviyesini ayarlayarak daha hızlı işlem ve daha az depolama gereksinimi sağlamak.
@@ -193,11 +186,3 @@ Denemeye hazır mısınız? Şuraya gidin: [Aspose'un resmi belgeleri](https://r
 - [Ücretsiz Deneme](https://releases.aspose.com/cells/java/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

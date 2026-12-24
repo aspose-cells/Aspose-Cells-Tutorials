@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-querytabellen onder de knie krijgen met Aspose.Cells .NET
 
 ## Invoering
@@ -163,11 +156,3 @@ A5: Ja, overweeg geheugenbeheer en batchverwerking voor grote datasets.
 - **Gratis proefperiode:** [Ontvang een gratis proefperiode](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie:** [Vraag een tijdelijke vergunning aan](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

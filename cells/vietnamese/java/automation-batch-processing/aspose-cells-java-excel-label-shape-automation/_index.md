@@ -69,12 +69,6 @@ url: /vi/java/automation-batch-processing/aspose-cells-java-excel-label-shape-au
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo sổ làm việc Excel với Aspose.Cells cho Java: Thêm hình nhãn
 
 ## Giới thiệu
@@ -279,12 +273,3 @@ Thông qua hướng dẫn này, bạn đã có nền tảng vững chắc để 
 - [Aspose.Cells Java: Tạo và Lưu Sổ làm việc Excel - Hướng dẫn từng bước](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Tạo một sổ làm việc Excel với nút bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Tạo sổ làm việc Excel với Aspose.Cells Java - Hướng dẫn đầy đủ](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

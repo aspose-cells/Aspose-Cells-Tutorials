@@ -69,10 +69,6 @@ title: Aspose.Cells ile bir Excel çalışma kitabından PDF nasıl kaydedilir
 url: /tr/net/conversion-to-pdf/how-to-save-pdf-from-an-excel-workbook-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells ile bir Excel çalışma kitabından PDF kaydetme
 
 Eğer bir Excel çalışma kitabından **PDF nasıl kaydedilir** öğrenmek istiyorsanız, bu kılavuz .NET için Aspose.Cells kullanarak üretim‑hazır bir iş akışı gösterir. Dinamik olarak bir aralığı nasıl genişleteceğinizi, kaydederken Unicode yazı tipi varyasyon seçicilerini nasıl koruyacağınızı, bir Markdown belgesini doğrudan bir çalışma sayfasına nasıl içe aktaracağınızı ve koşullu ifadelerle Smart Marker mantığını nasıl uygulayacağınızı öğreneceksiniz.
@@ -277,8 +273,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Aspose.Cells for .NET kullanarak bir Excel dosyasının belirli sayfalarını PDF olarak kaydetme](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Aspose.Cells for .NET kullanarak özel yazı tipleriyle Excel çalışma kitabını PDF olarak kaydetme](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Excel'den PDF Dışa Aktarma – Çalışma Kitabını PDF Olarak Kaydetme Tam Kılavuzu](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

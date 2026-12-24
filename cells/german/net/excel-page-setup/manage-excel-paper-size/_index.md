@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwalten der Excel-Papiergröße
 
 ## Einführung
@@ -128,11 +122,3 @@ Sie können Ihren Code in einen Try-Catch-Block einschließen, um alle Ausnahmen
 
 ### Wo finde ich zusätzliche Ressourcen und Support für Aspose.Cells?
 Weitere Informationen finden Sie im [Dokumentation](https://reference.aspose.com/cells/net/) oder besuchen Sie die [Support-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

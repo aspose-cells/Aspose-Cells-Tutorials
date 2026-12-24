@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ Excel कार्यपुस्तिकाओं को स्वचालित करें: कुशल डेटा प्रोसेसिंग के लिए स्मार्ट मार्कर का उपयोग करें
 ## परिचय
 मैन्युअल, दोहराए जाने वाले Excel कार्यों से थक गए हैं? .NET के लिए Aspose.Cells के साथ अपने वर्कफ़्लो को सुव्यवस्थित करें। यह मार्गदर्शिका आपको समय बचाने और त्रुटियों को कम करने के लिए स्मार्ट मार्करों का उपयोग करके कार्यपुस्तिकाओं को सेट अप करने और स्वचालित करने के बारे में बताएगी।
@@ -142,11 +135,3 @@ A5: बहुमुखी होने के बावजूद, इसमे�
 - **मुफ्त परीक्षण**: [निःशुल्क संस्करण के साथ आरंभ करें](https://releases.aspose.com/cells/net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

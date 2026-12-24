@@ -50,10 +50,6 @@ title: Crear libro de Excel en C# – Guía completa de programación
 url: /es/net/excel-workbook/create-excel-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear Excel Workbook en C# – Guía completa de programación
 
 ¿Alguna vez te has preguntado cómo **create Excel workbook** en C# sin luchar con la interoperabilidad COM o trucos desordenados de CSV? No estás solo. Muchos desarrolladores necesitan una forma limpia y nativa de .NET para generar un archivo .xlsx, colocar un número en una celda y luego exportar ese valor como una cadena con buen formato.  
@@ -272,8 +268,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Dominar operaciones de libros de trabajo en Aspose.Cells .NET: cargar archivos Excel y rastrear precedentes de celdas de manera eficaz](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
 - [Dominar el formato de celdas Excel y la gestión de libros de trabajo con Aspose.Cells para .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Dominar Aspose.Cells para .NET: gestión avanzada de libros de trabajo y celdas Excel](/cells/english/net/advanced-features/excel-aspose-cells-net-create-manage/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

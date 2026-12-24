@@ -36,10 +36,6 @@ title: Egyéni cellaelválasztó beállítása – Excel táblázat exportálás
 url: /hu/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni cellaelválasztó beállítása – Excel táblázat exportálása TXT-be
 
 Az egyéni cellaelválasztó a titkos összetevő, amire szükséged van, ha rendezett szöveges kiírást szeretnél egy Excel munkalapról. Kíváncsi vagy már arra, hogyan **export excel table to txt** anélkül, hogy egy kusza vessző- és sortörés‑zavart kapnál? Ebben az útmutatóban végigvezetünk a teljes folyamaton az Aspose.Cells for Java használatával, a munkafüzet betöltésétől a **save worksheet as txt file**-ig, a választott elválasztóval.
@@ -174,8 +170,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Excel mentése szövegfájlba egyéni elválasztóval az Aspose.Cells használatával](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Excel szöveg mentése egyéni elválasztóval – Aspose Cells .NET](/cells/german/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Excel szöveg mentése egyéni elválasztóval – Aspose Cells .NET](/cells/french/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

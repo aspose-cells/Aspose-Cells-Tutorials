@@ -65,12 +65,6 @@ url: /el/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αλλάξετε τις Ετικέτες Δεδομένων Γραφήματος και να Τροποποιήσετε τα Διαγράμματα Excel Χρησιμοποιώντας το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -272,17 +266,8 @@ fntSetting.getFont().setBold(true);
 **Tested With:** Aspose.Cells 24.12 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να Αυτο-Αλλάξετε το Μέγεθος των Ετικετών Δεδομένων Γραφήματος σε Excel Χρησιμοποιώντας το Aspose.Cells για Java](/cells/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/)
 - [Πώς να Προσθέσετε Ετικέτες σε Γραφήματα Excel Χρησιμοποιώντας το Aspose.Cells για Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
 - [Κατακτήστε το Aspose.Cells Java για Προσαρμογή Γραφημάτων Excel: Ένας Πλήρης Οδηγός](/cells/java/charts-graphs/aspose-cells-java-excel-charts-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

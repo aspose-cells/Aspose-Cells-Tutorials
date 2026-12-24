@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعامل مع ملفات Excel
 
 ## مقدمة
@@ -40,11 +34,3 @@
 تعرف على كيفية تحميل الأوراق المرئية فقط من ملفات Excel باستخدام Aspose.Cells لـ .NET في هذا الدليل خطوة بخطوة.
 ### [إنشاء ملف Excel برمجيًا في C# – درس تعليمي](./create-excel-file-programmatically-in-c-tutorial/)
 تعلم كيفية إنشاء ملف Excel برمجيًا باستخدام C# و Aspose.Cells لـ .NET خطوة بخطوة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

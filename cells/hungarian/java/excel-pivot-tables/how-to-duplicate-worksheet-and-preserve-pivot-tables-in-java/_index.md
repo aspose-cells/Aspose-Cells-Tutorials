@@ -51,10 +51,6 @@ title: Munkalap duplikálása és pivot táblák megőrzése Java-ban
 url: /hu/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan duplikáljunk munkalapot és megőrizzük a pivot táblákat Java-ban
 
 A munkalap duplikálása, miközben a pivot tábla érintetlen marad, gyakori igény az Excel jelentések automatizálásakor. Ez az útmutató bemutatja, hogyan másolhatja a pivotot egy új munkafüzetbe az Aspose.Cells for Java használatával, valamint azt is, hogyan őrizheti meg a pivotot, amikor egy munkafüzetet hoz létre egy munkalapról.
@@ -179,8 +175,6 @@ A munkalap egy új `Workbook`-ba való hozzáadásával, miután a pivot teljese
 
 Az alábbiakban a teljes program látható, amely tartalmazza az összes megvitatott lépést. Mentse `CopyPivotTable.java` néven, módosítsa a fájl útvonalakat, és futtassa a kedvenc IDE-jével vagy a `javac`/`java` parancsokkal.
 
-
-
 ## Mit tanuljon meg legközelebb?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek az ebben az útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
@@ -188,8 +182,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek az 
 - [Hogyan hozzunk létre pivot táblákat Excelben az Aspose.Cells for Java használatával: átfogó útmutató](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Hogyan frissítsük az Excel pivot tábla forrását az Aspose.Cells for Java használatával: átfogó útmutató](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Hogyan valósítsuk meg a szeletelőket pivot táblákban az Aspose.Cells for Java használatával: átfogó útmutató](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java でピボット テーブルを表示する: コンパクト、アウトライン、表形式
 
 ## 導入
@@ -185,12 +178,3 @@ Aspose.Cellsのより高度な機能については、包括的な [ドキュメ
 - **一時ライセンス:** [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/) 
 
 これらのソリューションをプロジェクトに実装し、Aspose.Cells Java の強力な機能をぜひお試しください。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عمليات مصنف Aspose.Cells
 
 ## مقدمة
@@ -602,13 +596,3 @@
 
 ### [تعيين إصدار مستند Excel باستخدام Aspose.Cells في C#](./set-excel-document-version-aspose-csharp)
 برنامج تعليمي لبرمجة Aspose.Cells Net
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

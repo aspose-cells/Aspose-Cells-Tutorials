@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: Erstellen und Speichern von Excel-Arbeitsmappen – Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -202,11 +195,3 @@ Um die Funktionen von Aspose.Cells noch besser kennenzulernen, sollten Sie erwei
 
 2. **Kann ich Aspose.Cells mit anderen Build-Tools außer Maven/Gradle verwenden?**
    - Ja, Sie können JAR-Dateien manuell herunterladen und zum Klassenpfad Ihres Projekts hinzufügen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

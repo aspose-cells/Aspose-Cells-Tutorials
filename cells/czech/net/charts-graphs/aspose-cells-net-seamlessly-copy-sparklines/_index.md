@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak kopírovat jiskrové čáry v Excelu pomocí Aspose.Cells .NET: Komplexní průvodce pro vývojáře v C#
 ### Grafy a tabulky
 
@@ -160,11 +153,3 @@ Prozkoumejte další funkce Aspose.Cells, jako je manipulace s grafy nebo pokro�
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu s Aspose.Cells .NET ještě dnes a pozvedněte své schopnosti manipulace s Excelovými soubory na další úroveň!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

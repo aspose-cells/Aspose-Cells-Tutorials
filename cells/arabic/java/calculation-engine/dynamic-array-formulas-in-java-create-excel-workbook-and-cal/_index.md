@@ -31,10 +31,6 @@ title: 'صيغ المصفوفات الديناميكية في جافا: إنشا
 url: /ar/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الصيغ الديناميكية للمصفوفات في جافا: إنشاء مصنف إكسل وحساب جميع الصيغ
 
 هل تساءلت يومًا كيف تعمل **الصيغ الديناميكية للمصفوفات** عندما تقوم بأتمتة إكسل من جافا؟ لست وحدك—العديد من المطورين يواجهون صعوبة عندما يحتاجون إلى إدخال صيغ متقدمة مثل `EXPAND` أو `REDUCE` في مصنف دون فتح إكسل نفسه.
@@ -213,8 +209,3 @@ public class DynamicArrayDemo {
 - [إنشاء مصنف إكسل باستخدام Aspose.Cells في جافا: دليل خطوة بخطوة](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [حساب صيغ إكسل جافا: تحسين باستخدام Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [إتقان صيغ المصفوفات في إكسل مع Aspose.Cells جافا: تبسيط الحسابات والتنسيق](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

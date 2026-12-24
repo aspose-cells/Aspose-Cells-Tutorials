@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Themakleuren ophalen en instellen in Excel
 
 ## Invoering
@@ -103,11 +97,3 @@ Ja, u kunt de themakleuren van afzonderlijke bladen in de werkmap bewerken door 
 Ja, als u wilt terugkeren naar de standaardthema-kleuren, kunt u deze ophalen en opnieuw instellen met dezelfde GetThemeColor- en SetThemeColor-methoden.
 ### Kan ik dit proces voor meerdere werkmappen automatiseren?
 Absoluut! Met Aspose.Cells kunt u themawijzigingen programmatisch toepassen op meerdere werkmappen in een batchproces.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

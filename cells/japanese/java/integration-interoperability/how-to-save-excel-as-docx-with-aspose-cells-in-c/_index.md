@@ -34,10 +34,6 @@ title: C#でAspose.Cellsを使用してExcelをDOCXとして保存する方法
 url: /ja/java/integration-interoperability/how-to-save-excel-as-docx-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Aspose.Cells を使用して Excel を DOCX に保存する方法
 
 Excel を **DOCX として保存** したい場合、このガイドでは C# で必要な手順を詳しく解説します。Excel を Word に **変換** して後から編集したい場合や、Excel のチャートを Word レポートに埋め込みたい場合でも、以下のソリューションで最小限のコードで対応できます。
@@ -239,8 +235,6 @@ class Program
 
 ### 期待されるコンソール出力
 
-
-
 ## 次に学ぶべきこと
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているため、API の追加機能を習得したり、独自プロジェクトで代替実装を検討したりする際に役立ちます。
@@ -248,8 +242,3 @@ class Program
 - [How to Convert Excel Files to DOCX Using Aspose.Cells for .NET in C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

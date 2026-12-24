@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cellen in Excel samenvoegen met Aspose.Cells voor Java: een stapsgewijze handleiding
 
 ## Invoering
@@ -151,11 +144,3 @@ Klaar om je vaardigheden in spreadsheetbeheer naar een hoger niveau te tillen? P
 - **Tijdelijke licentie**: Verkrijg een tijdelijke licentie voor uitgebreide tests van [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/)
 
 Met deze handleiding bent u goed toegerust om Excel-bewerkingen in Java uit te voeren met Aspose.Cells. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

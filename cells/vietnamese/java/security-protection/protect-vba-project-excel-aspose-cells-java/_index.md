@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai Aspose.Cells Java: Kiểm tra VBA Project Protection
 
 ## Giới thiệu
@@ -175,11 +168,3 @@ Hãy hành động ngay và thử áp dụng giải pháp này vào dự án c�
 - **Ủng hộ:** [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình cùng Aspose.Cells và khai thác toàn bộ tiềm năng xử lý Excel trong Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

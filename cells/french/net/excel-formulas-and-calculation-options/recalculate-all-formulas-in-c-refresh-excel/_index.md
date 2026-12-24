@@ -23,10 +23,6 @@ title: Recalculer toutes les formules en C# – Actualiser Excel
 url: /fr/net/excel-formulas-and-calculation-options/recalculate-all-formulas-in-c-refresh-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recalculer toutes les formules en C# – Rafraîchir Excel
 
 Vous êtes‑vous déjà demandé comment **recalculer toutes les formules** dans un classeur Excel sans l’ouvrir manuellement ? Vous n’êtes pas le seul — les développeurs ont constamment besoin d’un moyen de garder les tableaux dynamiques et les autres calculs à jour depuis le code. Dans ce tutoriel, nous allons parcourir exactement cela : charger un fichier Excel, forcer un rafraîchissement complet des formules, puis enregistrer ou rouvrir le classeur.  
@@ -243,8 +239,3 @@ Un scénario n’est pas couvert ici ? Laissez un commentaire ou contactez‑m
 <img src="placeholder.png" alt="Recalculer toutes les formules dans un classeur Excel avec C#" style="display:none;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Calcular páginas de planilhas e pastas de trabalho com Aspose.Cells Java
 
 No mundo digital acelerado de hoje, gerenciar documentos com eficiência é crucial. Seja você um desenvolvedor ou um analista de dados, saber quantas páginas sua pasta de trabalho ou planilha abrangerá pode ser inestimável. Com o poder do Aspose.Cells para Java, o cálculo da contagem de páginas se torna simples, permitindo otimizar o manuseio e a apresentação de documentos. Este tutorial orienta você na implementação de um recurso que calcula e imprime o número total de páginas em uma pasta de trabalho e suas planilhas usando o Aspose.Cells Java.
@@ -195,11 +188,3 @@ R5: Sim, o Aspose.Cells pode ser facilmente integrado a projetos usando Maven ou
 - **Teste grátis**: [Comece com um teste gratuito](https://releases.aspose.com/cells/java/)
 - **Licença Temporária**: [Solicitar uma Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum da Comunidade Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe implementeer je een aangepaste MemoryStream Factory in .NET met Aspose.Cells?
 
 ## Invoering
@@ -199,11 +192,3 @@ We moedigen u aan om deze oplossingen in uw projecten te implementeren. Veel ple
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door deze gids te volgen, bent u goed op weg om de aangepaste taal onder de knie te krijgen `MemoryStream` implementaties in .NET-toepassingen met Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

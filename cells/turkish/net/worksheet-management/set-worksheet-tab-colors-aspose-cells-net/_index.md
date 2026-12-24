@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel Manipülasyonunda Ustalaşma: Çalışma Sayfası Sekme Renklerini Ayarlama
 
 ## giriiş
@@ -165,12 +158,3 @@ Aspose.Cells for .NET kullanarak Excel çalışma kitaplarını nasıl açacağ�
 - **Destek Forumu:** [Tartışmaya Katılın](https://forum.aspose.com/c/cells/9)
 
 Keyifli kodlamalar ve Excel dosyalarınızın netlik ve düzen ile parlamasını sağlayın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

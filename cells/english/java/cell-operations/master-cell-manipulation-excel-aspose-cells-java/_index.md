@@ -10,10 +10,6 @@ keywords:
   - cut and paste cells in Excel
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Cut Cells in a Spreadsheet with Java
 
 Efficiently handling large spreadsheets is a critical task for developers who work with data daily. In this guide, you’ll discover **how to cut cells** quickly and reliably using Aspose.Cells for Java, helping you **optimize large Excel** files without manual copy‑paste effort.
@@ -152,11 +148,3 @@ A: Absolutely. It offers thread‑safe operations, extensive format support, and
 **Last Updated:** 2026-03-20  
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

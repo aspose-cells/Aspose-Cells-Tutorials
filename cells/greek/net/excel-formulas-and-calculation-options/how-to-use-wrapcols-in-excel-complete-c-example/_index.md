@@ -52,10 +52,6 @@ title: Πώς να χρησιμοποιήσετε το WRAPCOLS στο Excel –
 url: /el/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-excel-complete-c-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε το WRAPCOLS στο Excel – Πλήρες Παράδειγμα C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε το WRAPCOLS** για να διανείμετε έναν μονοδιάστατο πίνακα σε ένα πλέγμα κελιών; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν πρέπει να **δημιουργήσουν σειρές από πίνακα** χωρίς να γράψουν βρόχο για κάθε κελί.  
@@ -186,8 +182,3 @@ C2 = 6
 - [Mastering Aspose.Cells Java: How to Interrupt Formula Calculation in Excel Workbooks](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [How to Export Visible Excel Rows Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [How to Create and Use Union Ranges in Excel with Aspose.Cells .NET (C# Guide)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

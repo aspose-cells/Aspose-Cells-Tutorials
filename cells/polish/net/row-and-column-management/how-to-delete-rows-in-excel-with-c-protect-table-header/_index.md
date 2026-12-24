@@ -34,10 +34,6 @@ title: Jak usunąć wiersze w Excelu przy użyciu C# – zachować nagłówek ta
 url: /pl/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak usunąć wiersze w Excelu przy użyciu C# – ochrona nagłówka tabeli
 
 Jeśli potrzebujesz dowiedzieć się, **jak usuwać wiersze** w arkuszu Excel przy użyciu C#, ten przewodnik pokaże Ci bezpieczne podejście, które chroni nagłówek tabeli. Zobaczysz także, jak **read excel file c#** bez wciągania nagłówka do zestawu danych, skutecznie **skip header rows** podczas przetwarzania arkusza.
@@ -179,8 +175,6 @@ Po usunięciu możesz chcieć wyeksportować pozostałe dane do `DataTable`. Uż
 
 ## Pełny, działający przykład  
 
-
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -188,8 +182,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak wstawiać i usuwać wiersze w Excelu przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Jak chronić wiersze w Excelu przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
 - [Jak usuwać puste wiersze w Excelu przy użyciu Aspose.Cells .NET do czyszczenia danych](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

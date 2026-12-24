@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabblad weergeven in werkblad met Aspose.Cells
 
 ## Invoering
@@ -80,11 +74,3 @@ U kunt een licentie rechtstreeks bij ons aanschaffen. [De aankooppagina van Aspo
 Nee, Aspose.Cells is ontworpen om onafhankelijk van Microsoft Excel te werken.
 ### Waar kan ik aanvullende ondersteuning voor Aspose.Cells vinden?
 U kunt ondersteuning krijgen of vragen stellen in de [Aspose-forums](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

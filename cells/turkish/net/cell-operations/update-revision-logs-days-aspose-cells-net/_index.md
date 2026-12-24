@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Paylaşılan Çalışma Kitaplarındaki Revizyon Günlüklerinin Geçmişini Koruyarak Aspose.Cells .NET Kullanarak Günleri Nasıl Güncellersiniz
 
 ## giriiş
@@ -173,11 +166,3 @@ Bu kılavuzu takip ederek, Aspose.Cells for .NET kullanarak paylaşılan çalı�
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kapsamlı kılavuzu takip ederek, Aspose.Cells for .NET'i kullanarak paylaşılan çalışma kitaplarındaki revizyon günlüklerini etkili bir şekilde yönetmek için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

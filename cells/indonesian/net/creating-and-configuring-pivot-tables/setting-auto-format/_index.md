@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Format Otomatis Tabel Pivot Secara Terprogram di .NET
 
 ## Bevezetés
@@ -99,11 +93,3 @@ Tentu saja! Anda dapat memulai dengan versi uji coba gratis yang tersedia [itt](
 Pastikan tabel pivot direferensikan dengan benar dan jenis format otomatis ada—jika tidak, pengaturan mungkin akan kembali ke pengaturan default.
 ### Bisakah saya mengotomatiskan proses ini dengan tugas terjadwal?
 Ya! Dengan memasukkan kode ini ke dalam tugas terjadwal, Anda dapat mengotomatiskan pembuatan dan pemformatan laporan secara berkala.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Kenarlıkları ve Biçimlendirme Seçenekleri
 
 ## giriiş
@@ -38,11 +32,3 @@ Aspose.Cells for .NET kullanarak Excel'de sınırları programatik olarak nasıl
 Aspose.Cells for .NET kullanarak Excel'de yazı tiplerini programlı olarak nasıl ayarlayacağınızı öğrenin. Şık yazı tipleriyle elektronik tablolarınızı geliştirin.
 ### [Excel'de Deseni Programatik Olarak Ayarlama](./setting-pattern/)
 Bu adım adım eğitimle Aspose.Cells for .NET kullanarak Excel'de desenleri programlı olarak nasıl ayarlayacağınızı öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

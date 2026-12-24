@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizuj element formuły Power Query w skoroszycie
 
 ## Wstęp
@@ -90,12 +84,3 @@ Opisany proces skupia się na aktualizowaniu elementów dodatku Power Query, je�
 Sprawdź dokumentację, aby uzyskać kompleksowe wskazówki i przykłady. Odwiedź [dokumentacja](https://reference.aspose.com/cells/net/).
 ### Jak zgłaszać błędy lub problemy związane z Aspose.Cells?
 Jeśli napotkasz jakiś problem, możesz skontaktować się z ich forum wsparcia, aby uzyskać pomoc.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

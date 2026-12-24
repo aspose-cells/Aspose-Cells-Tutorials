@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट की गणना के बाद अक्ष लेबल पढ़ें
 
 ## परिचय
@@ -153,11 +147,3 @@ Aspose.Cells .NET में Excel फ़ाइलों में हेरफ�
 
 ### क्या मुझे अस्थायी लाइसेंस मिल सकता है?
 हाँ! Aspose एक अस्थायी लाइसेंस प्रदान करता है जिसे आप अनुरोध कर सकते हैं [इस लिंक](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

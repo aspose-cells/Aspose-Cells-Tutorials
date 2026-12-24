@@ -22,10 +22,6 @@ title: كيفية إنشاء دفتر عمل باستخدام العلامات �
 url: /ar/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-output-high-low/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مصنف باستخدام العلامات الذكية – إخراج عالي منخفض
 
 هل تساءلت يومًا **كيفية إنشاء مصنف** يقرر تلقائيًا ما إذا كانت القيمة “عالية” أو “منخفضة”؟ ربما تقوم ببناء لوحة تحكم مالية وتحتاج إلى دمج هذه المنطق مباشرةً في ملف Excel. في هذا الدرس سنستعرض ذلك بالضبط—باستخدام العلامات الذكية في Aspose.Cells **لإخراج عالي منخفض**، **لإنشاء Excel برمجيًا**، وأخيرًا **لحفظ المصنف بصيغة xlsx** للتوزيع.
@@ -181,8 +177,3 @@ workbook.Save("report.csv", SaveFormat.Csv);
 - **إضافة تنسيق** – استخدم كائنات `Style` لتلوين خلايا “High” باللون الأحمر، وخلايا “Low” باللون الأخضر.  
 
 لا تتردد في التجربة، وكسر الأشياء، والعودة بأسئلة. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

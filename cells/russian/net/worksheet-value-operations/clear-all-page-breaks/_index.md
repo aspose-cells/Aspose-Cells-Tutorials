@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить все разрывы страниц из рабочего листа с помощью Aspose.Cells
 
 ## Введение
@@ -75,12 +69,3 @@ The `Save` метод сохраняет книгу в указанном вам
 Конечно! Aspose.Cells позволяет вам добавлять разрывы страниц обратно, когда это необходимо, используя такие методы, как `AddHorizontalPageBreak` и `AddVerticalPageBreak`.
 ### Поддерживает ли Aspose.Cells другие изменения форматирования?  
 Да, Aspose.Cells предоставляет надежный API для работы с файлами Excel, включая стили, форматирование и работу со сложными формулами.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

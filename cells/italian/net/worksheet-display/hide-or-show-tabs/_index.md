@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nascondi o mostra le schede nel foglio di lavoro usando Aspose.Cells
 
 ## Introduzione
@@ -129,11 +123,3 @@ Assolutamente! Puoi accedere a un [prova gratuita](https://releases.aspose.com/)
 
 ### Come posso ottenere supporto se riscontro dei problemi?
 Puoi cercare aiuto nel forum di supporto dedicato che trovi [Qui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

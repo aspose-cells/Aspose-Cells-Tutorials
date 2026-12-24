@@ -49,10 +49,6 @@ title: توسيع المصفوفة في إكسل باستخدام جافا – �
 url: /ar/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # توسيع المصفوفة في Excel باستخدام Java – دليل برمجة كامل
 
 هل تساءلت يومًا كيف **توسيع المصفوفة في Excel** دون سحب الخلايا يدويًا؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى إنشاء نطاق ديناميكي برمجيًا—خاصةً عندما تكون دالة Excel `EXPAND` الجديدة لا تزال حديثة. في هذا الدليل سنوضح لك بالضبط **كيفية استخدام EXPAND**، وإدراج الصيغة في ورقة العمل، وجعل النتيجة تمتد إلى الصفوف التي تريدها. بنهاية القراءة ستتمكن من **توسيع المصفوفة إلى صفوف** بسطر واحد من كود Java.
@@ -280,8 +276,3 @@ public class ExpandArrayDemo {
 - [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [How to Insert a Column in Excel Using Aspose.Cells for Java - A Comprehensive Guide](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
 - [How to Select Cell Ranges in Excel Using Aspose.Cells for Java (2022023 Guide)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

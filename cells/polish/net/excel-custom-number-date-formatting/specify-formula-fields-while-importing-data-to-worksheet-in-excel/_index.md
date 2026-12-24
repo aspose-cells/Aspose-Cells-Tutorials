@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Określ pola formuły podczas importowania danych do arkusza programu Excel
 
 ## Wstęp
@@ -186,12 +180,3 @@ Dodatkowe przykłady i dokumentację można znaleźć na stronie [Strona dokumen
 
 ### Co zrobić, jeśli napotkam problemy podczas korzystania z Aspose?
 Możesz szukać pomocy na forum pomocy technicznej Aspose [Tutaj](https://forum.aspose.com/c/cells/9).
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

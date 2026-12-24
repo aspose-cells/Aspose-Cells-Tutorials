@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ thiết kế sổ làm việc và xử lý SmartMarker với Aspose.Cells Java
 
 Chào mừng bạn đến với hướng dẫn xác đáng về cách tận dụng Aspose.Cells for Java để thiết kế sổ làm việc và xử lý các điểm đánh dấu thông minh một cách hiệu quả! Nếu bạn đang muốn sắp xếp hợp lý các tác vụ tự động hóa Excel, đặc biệt là khi xử lý các báo cáo dựa trên dữ liệu, hướng dẫn này sẽ hướng dẫn bạn mọi thứ bạn cần. Đến cuối hành trình này, bạn sẽ thành thạo trong việc tạo báo cáo Excel động bằng công nghệ SmartMarker.
@@ -202,11 +195,3 @@ Các bước tiếp theo bao gồm thử nghiệm các mẫu phức tạp hơn h
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Tận dụng sức mạnh của Aspose.Cells for Java và chuyển đổi các tác vụ xử lý dữ liệu của bạn một cách dễ dàng!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

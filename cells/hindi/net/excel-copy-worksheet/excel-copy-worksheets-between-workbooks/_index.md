@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल वर्कबुक के बीच वर्कशीट कॉपी करें
 
 ## परिचय
@@ -39,7 +33,6 @@ using Aspose.Cells;
 ```
 
 कोड की यह सरल पंक्ति Aspose.Cells लाइब्रेरी को आयात करती है, जो कि आपके लिए उस सभी Excel मैजिक का प्रवेश द्वार है जिस पर हम काम करने वाले हैं।
-
 
 अब जब आपने सब कुछ सेट कर लिया है, तो चलिए Excel वर्कबुक के बीच वर्कशीट कॉपी करने की प्रक्रिया को समझते हैं। प्रत्येक चरण को आसानी से समझने के लिए विभाजित किया गया है। इसलिए, भले ही आप Aspose.Cells में नए हों, आप इसका अनुसरण करने में सक्षम होंगे।
 
@@ -127,11 +120,3 @@ excelWorkbook1.Save(dataDir + "CopyWorksheetsBetweenWorkbooks_out.xls");
 ### मैं किसी कार्यपत्रक को नई कार्यपुस्तिका में किसी विशिष्ट स्थान पर कैसे कॉपी करूँ?
 
 आप इंडेक्स निर्दिष्ट कर सकते हैं जहां कॉपी की गई वर्कशीट को रखा जाना चाहिए `Worksheets.AddCopy` इस पद्धति से शीट कहां रखी जाए, इस पर अधिक नियंत्रण प्राप्त होता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

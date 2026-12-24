@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odblokuj po prostu zabezpieczony arkusz roboczy za pomocą Aspose.Cells
 
 ## Wstęp
@@ -82,12 +76,3 @@ Nie, Aspose.Cells działa niezależnie od programu Microsoft Excel, więc nie mu
 Tak, możesz. Aspose.Cells obsługuje wiele formatów, w tym `XLSX`. Wystarczy zmienić format zapisu odpowiednio w `Save` metoda.
 ### Czy Aspose.Cells jest dostępny na platformach innych niż .NET?
 Tak, Aspose.Cells ma wersje dla Java i innych platform, zapewniające podobną funkcjonalność w różnych środowiskach programistycznych.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

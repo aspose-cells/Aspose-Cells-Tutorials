@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中添加文档属性
 
 ## 介绍
@@ -79,11 +73,3 @@ Aspose.Cells 提供免费试用。如需完整功能，则需购买。查看 [�
 您可以找到全面的文档 [这里](https://reference。aspose.com/cells/net/).
 ### 如果我在使用 Aspose.Cells 时需要帮助怎么办？
 您可以访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 向社区和支持团队寻求帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

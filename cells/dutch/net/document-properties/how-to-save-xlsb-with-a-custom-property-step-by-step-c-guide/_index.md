@@ -24,10 +24,6 @@ title: Hoe een XLSB met een aangepaste eigenschap op te slaan – Stapsgewijze C
 url: /nl/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe XLSB op te slaan met een aangepaste eigenschap – Complete C# Tutorial
 
 Heb je je ooit afgevraagd **hoe je een XLSB kunt opslaan** nadat je een stukje metadata aan het blad hebt toegevoegd? Misschien bouw je een financieel dashboard en moet je elk werkblad taggen met de afdeling, of je wilt simpelweg extra informatie embedden die niet tot de celgegevens behoort. Kortom, je moet **een XLSB‑bestand openen**, **een aangepaste eigenschap aanmaken**, en vervolgens **het werkboek opslaan** zonder het binaire formaat te breken.
@@ -239,11 +235,4 @@ Klaar voor de volgende uitdaging? Probeer alle bestaande aangepaste eigenschappe
 
 Als je deze tutorial nuttig vond, geef dan een duimpje omhoog, deel hem met collega’s, of laat een reactie achter met jouw eigen use‑case. Happy coding, en moge je spreadsheets altijd goed geannoteerd zijn!  
 
-
-
 ![Diagram die de stroom van het openen van een XLSB‑bestand, het toevoegen van een aangepaste eigenschap, en het opslaan van het werkboek toont – hoe XLSB op te slaan](https://example.com/images/save-xlsb-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

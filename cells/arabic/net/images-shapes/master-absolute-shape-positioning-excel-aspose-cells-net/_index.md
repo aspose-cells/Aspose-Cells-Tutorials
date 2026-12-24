@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تحديد موضع الشكل المطلق في مصنفات Excel باستخدام Aspose.Cells لـ .NET
 
 **مقدمة**
@@ -134,12 +127,3 @@ Console.WriteLine("Absolute Position of this Shape is ({0}, {1})", shape.LeftToC
 - [نسخة تجريبية مجانية](https://releases.aspose.com/cells/net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

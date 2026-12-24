@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan hozhatunk létre és használhatunk egyesített tartományokat Excelben az Aspose.Cells .NET segítségével (C# útmutató)
 
 ## Bevezetés
@@ -211,12 +204,3 @@ Ebben az oktatóanyagban az Aspose.Cells .NET használatával létrehozott és h
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells .NET для управления книгами и каталогами Excel
 
 ## Введение
@@ -194,12 +187,3 @@ A5: Получите лицензию через бесплатную пробн
 Для получения более подробной информации см. [Ресурсы Aspose.Cells](https://reference.aspose.com/cells/net/). 
 
 Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

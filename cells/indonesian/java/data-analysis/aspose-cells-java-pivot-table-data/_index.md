@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells untuk Java: Mengakses Data Tabel Pivot dalam File Excel
 
 ## Bevezetés
@@ -180,11 +173,3 @@ Jelajahi lebih jauh dengan mempelajari fitur dan kemampuan tambahan Aspose.Cells
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/cells/java/)
 
 Pelajari Aspose.Cells lebih dalam, kembangkan keterampilan Java Anda, dan revolusikan cara Anda berinteraksi dengan data Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

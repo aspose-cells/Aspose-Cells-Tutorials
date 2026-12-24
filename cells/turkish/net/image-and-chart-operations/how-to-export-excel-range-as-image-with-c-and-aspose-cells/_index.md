@@ -46,10 +46,6 @@ title: C# ve Aspose.Cells ile Excel aralığını resim olarak nasıl dışa akt
 url: /tr/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ve Aspose.Cells ile Excel aralığını görüntü olarak dışa aktarma
 
 Bir .NET uygulamasında **excel aralığını görüntü olarak dışa aktarmanız** gerekiyorsa, bu rehber size eksiksiz, doğrudan çalıştırılabilir bir çözüm sunar. İster bir gösterge tablosu yayınlıyor olun, ister bir pivot tabloyu bir web sayfasına gömüyor olun, ister bir rapor küçük resmi oluşturuyor olun, birkaç satır C# kodu ile herhangi bir çalışma sayfası alanını PNG (veya JPEG) formatına dönüştürebilirsiniz.
@@ -269,8 +265,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells .NET Kullanarak Excel Hücrelerini Görüntü Olarak Dışa Aktarma: Adım Adım Kılavuz](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
 - [Aspose.Cells for Java Kullanarak Excel Çalışma Kitabını Görüntü Olarak Dışa Aktarma](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Aspose.Cells Java Kullanarak Excel Çalışma Sayfasını PNG Olarak Dışa Aktarma](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

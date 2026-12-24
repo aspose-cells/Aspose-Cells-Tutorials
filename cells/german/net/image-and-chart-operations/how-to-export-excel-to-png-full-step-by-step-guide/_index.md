@@ -35,10 +35,6 @@ title: Wie man Excel nach PNG exportiert – vollständige Schritt‑für‑Schr
 url: /de/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Excel nach PNG exportiert – vollständige Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie **wie man Excel nach PNG exportiert** benötigen, führt Sie diese Anleitung durch den gesamten Prozess mit Aspose.Cells für .NET. Egal, ob Sie **Excel‑Bereich als Bild speichern**, ein Arbeitsblatt‑Bild in einen Bericht einbetten oder **Pivot‑Tabellen‑Bild exportieren** für ein Dashboard möchten – die nachfolgenden Schritte bieten Ihnen eine sofort einsatzbereite Lösung.
@@ -221,17 +217,10 @@ Sie wissen jetzt **wie man Excel nach PNG exportiert** mit Aspose.Cells, vom Lad
 
 Bereit für den nächsten Schritt? Erkunden Sie, wie Sie das PNG **in ein PDF konvertieren** für druckbare Berichte, oder integrieren Sie das Bild in einen Web‑Service, der Live‑Excel‑Visualisierungen liefert. Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [How to Export Excel Cells as Images Using Aspose.Cells for Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

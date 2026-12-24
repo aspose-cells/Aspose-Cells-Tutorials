@@ -31,10 +31,6 @@ title: 如何在 C# 中將 Excel 轉換為完整格式的 HTML
 url: /zh-hant/net/exporting-excel-to-html-with-advanced-options/how-to-convert-excel-to-html-with-full-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中將 Excel 轉換為完整格式的 HTML
 
 如果您需要 **將 Excel 轉換為 HTML**，同時保留儲存格樣式、凍結窗格與公式，本指南將提供完整解決方案。您將學會如何使用 Aspose.Cells 這個可靠的 Excel 自動化函式庫 **將活頁簿另存為 HTML**。
@@ -197,8 +193,3 @@ namespace ExcelToHtmlDemo
 - [How to Export Excel to HTML – Preserve Frozen Panes in C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Save Excel as HTML – Complete Guide to Export Excel with Formatting](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
 - [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

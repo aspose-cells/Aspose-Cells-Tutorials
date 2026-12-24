@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET で Excel ファイルを読み込むときに警告が表示される
 
 ## 導入
@@ -92,11 +86,3 @@ Aspose.Cellsは、以下のサイトから直接購入できます。 [購入ペ
 重複した定義名、数式の警告、スタイルの警告など、さまざまな警告を、 `WarningCallback`。
 ### Aspose.Cells に関するドキュメントはどこにありますか?
 包括的な [ドキュメントはこちら](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

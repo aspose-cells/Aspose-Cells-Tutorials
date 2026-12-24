@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके वर्कशीट से सभी पेज ब्रेक्स साफ़ करें
 
 ## परिचय
@@ -75,12 +69,3 @@ The `Save` विधि कार्यपुस्तिका को आपक
 बिल्कुल! Aspose.Cells आपको जब भी ज़रूरत हो, इस तरह के तरीकों का उपयोग करके पेज ब्रेक जोड़ने की अनुमति देता है `AddHorizontalPageBreak` और `AddVerticalPageBreak`.
 ### क्या Aspose.Cells अन्य स्वरूपण परिवर्तनों का समर्थन करता है?  
 हां, Aspose.Cells एक्सेल फाइलों में हेरफेर करने के लिए एक मजबूत API प्रदान करता है, जिसमें स्टाइलिंग, फ़ॉर्मेटिंग और जटिल सूत्रों के साथ काम करना शामिल है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

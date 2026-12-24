@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells .NET: creazione di una cartella di lavoro Excel con grafici e dati
 
 ## Introduzione
@@ -214,11 +207,3 @@ A5: Utilizzare `PlotArea.Area.FillFormat.ImageData` proprietà, assicurandoti di
 ## Risorse
 - **Documentazione**: [Riferimento Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Scaricamento**: [Ottieni l'ultima versione](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

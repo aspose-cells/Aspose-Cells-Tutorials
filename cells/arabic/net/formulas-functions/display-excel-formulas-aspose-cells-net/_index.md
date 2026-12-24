@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # عرض الصيغ في Excel باستخدام Aspose.Cells .NET
 ## مقدمة
 هل تواجه صعوبة في التحقق يدويًا من الصيغ في Excel؟ سواء كنت محلل بيانات أو مديرًا ماليًا أو مطورًا، فإن دقة حسابات جداول البيانات أمر بالغ الأهمية. التبديل بين عرض قيم الخلايا والصيغ الأساسية لها ضروري لضمان الدقة والشفافية.
@@ -175,12 +168,3 @@ workbook.Save(outputDir + "/outputShowFormulasInsteadOfValues.xlsx");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 استكشف هذه الموارد لتعميق فهمك وتحسين مهاراتك في التعامل مع ملفات Excel باستخدام Aspose.Cells .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

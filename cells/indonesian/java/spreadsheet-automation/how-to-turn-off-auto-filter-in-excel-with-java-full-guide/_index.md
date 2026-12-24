@@ -57,10 +57,6 @@ title: Cara Menonaktifkan Auto Filter di Excel dengan Java – Panduan Lengkap
 url: /id/java/spreadsheet-automation/how-to-turn-off-auto-filter-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menonaktifkan Auto Filter di Excel dengan Java – Panduan Lengkap
 
 Pernah bertanya-tanya **cara menonaktifkan auto filter** di sebuah workbook Excel tanpa harus membuka file secara manual? Anda bukan satu-satunya. Dalam banyak pipeline otomatisasi kami perlu *menghapus baris auto filter excel*, membersihkan panah dropdown, atau sekadar mengirimkan salinan laporan yang bersih. Kabar baiknya? Dengan beberapa baris kode Java Anda dapat menonaktifkan filter pada tabel mana pun, dan hasilnya adalah spreadsheet rapi yang siap didistribusikan.
@@ -238,8 +234,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara Memfilter Sel Kosong di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
 - [Cara Memfilter Data Secara Efisien Saat Memuat Workbook Excel Menggunakan Aspose.Cells di Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [Mendapatkan Indeks Baris Tersembunyi Setelah Menyegarkan Auto Filter di Excel](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

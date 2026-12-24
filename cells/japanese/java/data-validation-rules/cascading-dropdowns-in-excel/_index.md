@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel のカスケードドロップダウン
-
 
 ## Excel のカスケード ドロップダウンの概要
 
@@ -128,11 +121,3 @@ Javaの基礎知識は役立ちますが、Aspose.Cells for Javaには、プロ�
 ### Aspose.Cells for Java に関するその他のリソースやドキュメントはどこで入手できますか?
 
 Aspose.Cells for Javaの包括的なドキュメントとリソースは以下からアクセスできます。 [ここ](https://reference。aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

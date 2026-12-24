@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลงเป็น XPS ใน .NET
 
 ## การแนะนำ
@@ -91,11 +85,3 @@ XPS (XML Paper Specification) เป็นรูปแบบเอกสาร�
 คุณสามารถระบุดัชนีของชีตที่คุณต้องการได้ใน `SheetRender` วัตถุตามที่แสดงในขั้นตอนของเรา
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Cells ได้จากที่ไหน
 คุณสามารถสำรวจได้ [เอกสารประกอบ](https://reference.aspose.com/cells/net/) สำหรับคุณสมบัติและตัวเลือกขั้นสูงเพิ่มเติมที่มีอยู่ในไลบรารี
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

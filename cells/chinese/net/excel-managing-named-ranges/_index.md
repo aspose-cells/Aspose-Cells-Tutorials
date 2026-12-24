@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中管理命名范围
 
 ## 介绍
@@ -32,11 +26,3 @@
 通过我们详细的分步指南，学习如何使用 Aspose.Cells for .NET 在 Excel 中复制命名范围。非常适合初学者。
 ### [在 Excel 中删除命名范围](./remove-named-range/)
 了解如何使用 Aspose.Cells for .NET 删除 Excel 中的命名范围，并提供详细的分步说明。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

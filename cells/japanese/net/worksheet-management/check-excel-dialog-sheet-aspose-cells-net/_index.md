@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用して Excel のダイアログ シートを識別する方法: 包括的なガイド
 
 ## 導入
@@ -162,11 +155,3 @@ Aspose.Cells for .NET を使用して Excel ファイル内のダイアログシ
 - **無料トライアルと一時ライセンス**無料トライアルから始めるか、提供されているそれぞれのリンクから一時ライセンスをリクエストしてください。
 
 この包括的なガイドを活用すれば、Aspose.Cells .NET をプロジェクトに効果的に統合し、活用できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

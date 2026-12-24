@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين الخلفية الرسومية في ملف ODS
 
 ## مقدمة
@@ -162,12 +156,3 @@ Console.WriteLine("SetODSGraphicBackground executed successfully.");
 
 ### هل هناك أي دعم متاح لـ Aspose.Cells؟
 نعم، يمكنك العثور على الدعم على [منتدى Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

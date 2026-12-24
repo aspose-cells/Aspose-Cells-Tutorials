@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a criação de diretórios e estilo de formas no Excel com Aspose.Cells para .NET
 
 ## Introdução
@@ -222,11 +215,3 @@ Ao longo deste tutorial, exploramos como o Java pode ser integrado de forma efic
 
 3. **Posso personalizar o estilo do traço além das opções predefinidas no Aspose.Cells?**
    - Embora existam estilos padrão, como sólido ou tracejado, personalizações podem exigir lógica adicional fora dos métodos integrados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

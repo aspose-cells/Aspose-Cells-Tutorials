@@ -36,10 +36,6 @@ title: Kényszerített teljes számítás és az Excel munkafüzet dinamikus bet
 url: /hu/java/calculation-engine/force-full-calculation-and-load-excel-workbook-dynamically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teljes újraszámítás kényszerítése és az Excel munkafüzet dinamikus betöltése
 
 Ha **teljes újraszámítást** szeretnél kényszeríteni C#‑ban Excel fájlok kezelésekor, ez az útmutató pontosan megmutatja, hogyan teheted ezt meg az Aspose.Cells segítségével. Akár dinamikus tömbképleteket, volatilis függvényeket vagy egyedi VBA‑szerű logikát tartalmaz a munkafüzet, a teljes újraszámítás garantálja, hogy minden cella a legfrissebb adatot tükrözze.
@@ -197,8 +193,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to force formula calculation in Java with Aspose.Cells](/cells/english/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to force formula calculation and use lambda in Excel with C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

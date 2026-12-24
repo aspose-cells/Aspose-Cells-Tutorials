@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Otomatisasi Excel dengan Aspose.Cells Java: Memuat dan Menemukan Data
 
 ## Bevezetés
@@ -162,12 +155,3 @@ Sekarang, Anda seharusnya sudah merasa nyaman memuat file Excel ke dalam buku ke
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda menuju otomatisasi Excel yang efisien hari ini dengan Aspose.Cells untuk Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

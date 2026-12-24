@@ -34,10 +34,6 @@ title: Freeze First Two Rows in Excel with Java – Complete Guide
 url: /java/worksheet-management/freeze-first-two-rows-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Freeze First Two Rows in Excel with Java – Complete Guide
 
 Ever needed to **freeze first two rows** in an Excel sheet while you’re generating reports programmatically? You’re not alone—nothing is more frustrating than scrolling past a header row and losing context. The good news is that with Aspose.Cells for Java you can lock those top rows in place and even **save workbook as HTML** so the frozen state survives in a web view.
@@ -214,17 +210,10 @@ We’ve taken a simple requirement—**freeze first two rows** in an Excel workb
 
 Give it a try, tweak the row count, or experiment with column freezes. The API is flexible enough to handle most reporting scenarios you’ll encounter. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Freeze Panes in Excel using Java – Aspose.Cells](/cells/english/java/advanced-features/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Convert Excel to HTML Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

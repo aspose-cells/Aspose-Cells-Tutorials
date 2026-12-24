@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Afdrukgebied exporteren naar HTML met Aspose.Cells voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -195,11 +188,3 @@ Zet de volgende stap: probeer deze oplossingen in uw eigen omgeving te implement
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Met deze handleiding bent u goed toegerust om afdrukgebieden van Excel-bestanden naar HTML te exporteren met Aspose.Cells voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

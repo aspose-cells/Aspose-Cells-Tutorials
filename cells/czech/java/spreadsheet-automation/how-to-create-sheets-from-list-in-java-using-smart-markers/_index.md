@@ -57,10 +57,6 @@ title: Jak vytvořit listy ze seznamu v Javě pomocí Smart Markerů
 url: /cs/java/spreadsheet-automation/how-to-create-sheets-from-list-in-java-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit listy ze seznamu v Javě pomocí Smart Markers
 
 Pokud potřebujete **vytvořit listy ze seznamu** v Java aplikaci, tento průvodce vám ukáže kompletní, připravené řešení. Pomocí Aspose.Cells Smart Markers můžete **opakovat šablony listů** pro každý objekt v kolekci, **automatizovat vytváření listů** a **naplnit Excel sešit** bez ručních smyček.
@@ -287,8 +283,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit detailní listy v Javě s Aspose.Cells smart markers](/cells/english/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
 - [Vytvořit více listů v Excelu s Javou – Kompletní průvodce založený na šablonách](/cells/english/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
 - [Vytvořit Excel sešit s Smart Markers – Java průvodce](/cells/english/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

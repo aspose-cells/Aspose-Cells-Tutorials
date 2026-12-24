@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Oval ke Lembar Kerja di Excel
 
 ## Bevezetés
@@ -118,11 +112,3 @@ Aspose.Cells mendukung berbagai format seperti XLSX, CSV, dan PDF, antara lain.
 Ya, Anda dapat mengubah warna garis oval menggunakan `Line.Color` ingatlan.
 ### Apakah perlu memiliki lisensi untuk Aspose.Cells?
 Meskipun Anda dapat mencoba Aspose.Cells dengan uji coba gratis, Anda memerlukan [engedély](https://purchase.aspose.com/buy) untuk penggunaan jangka panjang atau untuk mengakses fitur-fitur lanjutan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

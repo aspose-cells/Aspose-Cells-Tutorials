@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Fitur Pencetakan Excel dengan Aspose.Cells .NET
 
 ## Bevezetés
@@ -236,11 +229,3 @@ Fitur pencetakan ini sangat berguna dalam skenario seperti:
 4. **Oktatási anyag**: Menghasilkan materi cetak yang jelas untuk penggunaan pendidikan.
 
 Dengan menguasai fitur-fitur ini, Anda dapat meningkatkan kualitas dan efektivitas presentasi dokumen Excel Anda secara signifikan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

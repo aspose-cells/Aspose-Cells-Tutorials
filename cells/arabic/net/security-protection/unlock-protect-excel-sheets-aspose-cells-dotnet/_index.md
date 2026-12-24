@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # فتح وحماية جداول بيانات Excel باستخدام Aspose.Cells في C#: دليل كامل
 
 ## مقدمة
@@ -200,11 +193,3 @@ Worksheet sheet = wb.Worksheets[0];
 - [شراء ترخيص](https://purchase.aspose.com/buy)
 - [عرض تجريبي مجاني](https://releases.aspose.com/cells/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

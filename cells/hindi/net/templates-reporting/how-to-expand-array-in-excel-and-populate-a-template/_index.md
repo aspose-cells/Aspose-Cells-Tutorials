@@ -33,10 +33,6 @@ title: Excel में एरे को कैसे विस्तारित
 url: /hi/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में ऐरे को विस्तारित करने और टेम्पलेट को भरने का तरीका
 
 यदि आपको Excel में **how to expand array** को प्री‑डिज़ाइन टेम्पलेट भरते समय विस्तारित करने की आवश्यकता है, तो यह गाइड आपको एक पूर्ण, अंत‑से‑अंत समाधान दिखाता है। `EXPAND` फ़ंक्शन को Aspose.Cells के Smart Markers के साथ उपयोग करके, आप एकल सेल रेफ़रेंस को 5 × 5 रेंज में बदल सकते हैं और `{IsActive}` जैसे मार्कर्स को स्वचालित रूप से लाइव डेटा से बदल सकते हैं।
@@ -194,8 +190,3 @@ Workbook saved successfully.
 - [Excel में डेटा निर्यात: C# में ऐरे से टेम्पलेट भरें](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [C# के साथ Excel में ऐरे कैसे बनाएं – चरण‑दर‑चरण गाइड](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
 - [Excel में ऐरे फ़ंक्शन का उपयोग करके डेटा प्रोसेसिंग](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie Schaltflächensteuerelemente in Excel mit Aspose.Cells für .NET hinzu
 
 In der heutigen datengetriebenen Welt kann die Automatisierung von Aufgaben in Excel-Tabellen die Produktivität deutlich steigern. Dieses Tutorial zeigt Ihnen, wie Sie dynamische Schaltflächen-Steuerelemente mithilfe von Aspose.Cells für .NET und C# in Ihre Excel-Tabellen integrieren. Mit diesen Schritten können Sie Arbeitsabläufe direkt in Ihren Excel-Dateien optimieren.
@@ -165,11 +158,3 @@ Bereit zum Ausprobieren? Implementieren Sie diese Techniken in Ihren Projekten u
 - [Kostenlose Testversion](https://releases.aspose.com/cells/net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

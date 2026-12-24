@@ -51,10 +51,6 @@ title: C#'ta Excel'de özel sayı formatı nasıl uygulanır
 url: /tr/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta custom number format excel nasıl uygulanır
 
 Eğer **custom number format excel** kullanarak belirli bir anlamlı basamak sayısını göstermek istiyorsanız, bu rehber tam olarak nasıl yapılacağını C# içinde gösterir. Anlamlı basamakları ayarlamayı, bir Excel çalışma kitabı oluşturmayı ve çalışma kitabını XLSX dosyası olarak kaydetmeyi birkaç satır kodla öğreneceksiniz.
@@ -201,17 +197,10 @@ Bu konular, burada gösterilen aynı `Workbook` ve `Worksheet` kavramları üzer
 
 `NumberFormatOptions` ile **significant digits** ayarlayarak **custom number format excel** nasıl yapılır, bir Excel çalışma kitabı C#’ta nasıl oluşturulur, değerler nasıl yazılır ve **workbook XLSX** olarak nasıl kaydedilir öğrendiniz. Yukarıdaki tam, çalıştırılabilir kod her adımı gösterir, neden gerekli olduğunu açıklar ve yaygın varyasyonlar için ipuçları sunar. Kod parçacıklarını kendi projelerinize uyarlamaktan ve diğer biçimlendirme senaryolarını denemekten çekinmeyin.
 
-
 ## What Should You Learn Next?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [Custom Number Format Excel in C# – Complete Guide](/cells/english/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
 - [Create Excel Workbook C# – Limit Significant Digits Excel](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
 - [How to apply number format excel with Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

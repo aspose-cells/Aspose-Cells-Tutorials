@@ -68,10 +68,6 @@ title: 如何创建工作簿并将 Excel 数据渲染为 HTML – 完整指南
 url: /zh/python/formulas-and-functions/how-to-create-workbook-and-render-excel-data-as-html-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何创建工作簿并将 Excel 数据渲染为 HTML – 完整指南
 
 是否曾好奇如何以编程方式 **创建工作簿**，然后在浏览器中显示该电子表格，而无需笨重的 Excel 加载项？你并不孤单。许多开发者需要在构建仪表板或报告门户时实时 *将 Excel 转换为 HTML*。在本教程中，我们将一步步演示如何创建工作簿、**用数据填充工作表**，以及最终使用懒加载的 GridJs 渲染器 **以网页友好的方式显示 Excel 数据**。
@@ -258,8 +254,3 @@ if __name__ == "__main__":
 - [如何使用 Aspose.Cells Java 创建并导出 Excel 为 HTML | 工作簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [如何使用 Aspose.Cells Java 将 Excel 数据导出为 HTML5](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [如何在加载 Excel 工作簿时高效过滤数据（使用 Aspose.Cells Java）](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

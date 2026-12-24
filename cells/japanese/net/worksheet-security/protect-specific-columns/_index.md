@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用してワークシート内の特定の列を保護する
 
 ## 導入
@@ -109,12 +103,3 @@ Aspose.Cells for .NET を使用して Excel ワークシート内の特定の列
 はい、ワークシート内のすべての列のロックを解除したのと同じように、セルまたは列の範囲をループしてロックを解除できます。
 ### 列ごとに異なる保護設定を適用できますか?
 はい、スタイルと保護フラグの組み合わせを使用して、異なる列またはセルに異なる保護設定を適用できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

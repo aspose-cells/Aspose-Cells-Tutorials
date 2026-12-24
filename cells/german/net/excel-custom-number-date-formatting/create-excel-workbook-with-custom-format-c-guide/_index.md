@@ -79,10 +79,6 @@ title: Excel‑Arbeitsmappe mit benutzerdefiniertem Format erstellen – C#‑Le
 url: /de/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe mit benutzerdefiniertem Format erstellen – C#‑Leitfaden
 
 Haben Sie jemals **eine Excel-Arbeitsmappe** von Grund auf erstellen, eine Zahl in eine Zelle einfügen und die Datei dann als CSV ausgeben müssen? Sie sind nicht allein. In vielen Reporting‑Pipelines besteht der eigentliche Zweck, eine Excel‑Datei zu erzeugen, darin, sie an ein anderes System zu übergeben, das nur CSV versteht, und das richtige Format zu erhalten kann mühsam sein.  
@@ -220,8 +216,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel-Arbeitsmappe erstellen und speichern – Aspose Cells .NET](/cells/hindi/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Excel-Arbeitsmappe erstellen und als PDF speichern – Aspnet Aspose Cells](/cells/hindi/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Excel‑Automatisierung: Arbeitsmappe erstellen und Listbox hinzufügen – Aspose Cells](/cells/hindi/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

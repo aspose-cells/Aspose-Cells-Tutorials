@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells .NET: تكامل العلامات الذكية وجداول البيانات
 
 ## مقدمة
@@ -211,11 +204,3 @@ class SmartMarkerCallBack : ISmartMarkerCallBack
 - **تحميل**:احصل على أحدث إصدار من Aspose.Cells من [هذا الرابط](https://releases.aspose.com/cells/net/).
 - **شراء**:استكشف خيارات الترخيص في [صفحة شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية لاستكشاف الإمكانيات [هنا](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

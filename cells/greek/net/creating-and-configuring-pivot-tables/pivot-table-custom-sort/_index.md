@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμοσμένη ταξινόμηση Συγκεντρωτικού Πίνακα μέσω Προγραμματισμού σε .NET
 
 ## Εισαγωγή
@@ -136,11 +130,3 @@ Console.WriteLine("PivotTableCustomSort executed successfully.");
 Απολύτως! Μπορείτε να προσθέσετε και να ταξινομήσετε πολλά πεδία με βάση τις απαιτήσεις σας.
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Cells;
 Η κοινότητα είναι αρκετά ενεργή και μπορείτε να κάνετε ερωτήσεις στο φόρουμ τους [εδώ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

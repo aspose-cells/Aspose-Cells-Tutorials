@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Configure Page Order in Excel Using Aspose.Cells .NET
 
 Configuring the page order of an Excel document is essential for achieving desired layouts, especially when preparing reports or presentations. Aspose.Cells for .NET offers powerful tools that make this process seamless within your applications. This guide will walk you through configuring page order settings using Aspose.Cells for .NET to ensure precise control over your workbook's print layout.
@@ -169,11 +162,3 @@ Try implementing the solution in your next project and unlock new potential for 
 - **Free Trial & Temporary License**: [Request Here](https://releases.aspose.com/cells/net/)
 
 For support, feel free to reach out through the [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

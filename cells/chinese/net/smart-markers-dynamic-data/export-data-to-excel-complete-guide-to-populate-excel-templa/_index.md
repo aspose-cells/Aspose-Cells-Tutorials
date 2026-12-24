@@ -40,10 +40,6 @@ title: 导出数据到 Excel – 使用智能标记填充 Excel 模板的完整�
 url: /zh/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 导出数据到 Excel – 使用 Smart Markers 的完整演练
 
 有没有想过如何在不编写上百行样板代码的情况下 **export data to Excel**？你并不是唯一的。许多开发者在需要将层次化数据填充到已有的电子表格模板时会遇到瓶颈——比如主从报表、发票或订单汇总。好消息是？使用 Aspose.Cells 的 Smart Markers，你可以在一次调用中 **populate Excel template**，自动 **add detail sheet**，最后 **save workbook xlsx**，毫不费力。
@@ -207,8 +203,3 @@ workbook.Save("filled-report.xlsx", SaveFormat.Xlsx);
 - [使用 Aspose.Cells 和 Smart Markers 将数据填充到 Excel](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [使用 Aspose.Cells .NET 自动化 Excel 工作簿：利用 Smart Markers 实现高效数据处理](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [精通 Aspose.Cells .NET Smart Markers 在 Excel 中的数据集成](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

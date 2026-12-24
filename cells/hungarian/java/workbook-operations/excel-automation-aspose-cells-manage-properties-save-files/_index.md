@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel automatizálás elsajátítása az Aspose.Cells for Java segítségével: Tulajdonságok kezelése és fájlok mentése
 
 ## Bevezetés
@@ -206,12 +199,3 @@ A5: Látogatás [Aspose dokumentációja](https://reference.aspose.com/cells/jav
 - **Támogatási fórum**: [Csatlakozz a közösséghez](https://forum.aspose.com/c/cells/9)
 
 Indulj el az utazásodra az Aspose.Cells for Java segítségével, és tárd fel az Excel automatizálás új lehetőségeit!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

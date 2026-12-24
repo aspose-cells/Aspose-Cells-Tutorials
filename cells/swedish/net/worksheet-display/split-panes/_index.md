@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dela rutor i kalkylblad med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -81,12 +75,3 @@ Absolut! Genom att ange olika aktiva celler kan du skapa vertikala, horisontella
 Ja, använd `RemoveSplit()` metod för att ta bort delade paneler från ditt kalkylblad.
 ### Behöver jag en licens för att använda Aspose.Cells?  
 Ja, även om du kan prova Aspose.Cells med en gratis provperiod krävs en licens för obegränsad åtkomst. Du kan få en tillfällig licens. [här](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

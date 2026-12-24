@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementazione di formule dinamiche di Excel e ComboBox con Aspose.Cells per .NET
 
 ## Introduzione
@@ -173,12 +166,3 @@ Hai imparato a creare intervalli denominati, ad aggiungere ComboBox collegati a 
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Questa guida ti aiuterà a creare report Excel dinamici e interattivi con facilità. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

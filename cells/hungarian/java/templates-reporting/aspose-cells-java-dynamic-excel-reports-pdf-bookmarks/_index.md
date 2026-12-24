@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dinamikus Excel-jelentések létrehozása és PDF-könyvjelzők konfigurálása Aspose.Cells Java-val
 
 ## Bevezetés
@@ -197,11 +190,3 @@ További felfedezéshez érdemes lehet belemerülni az Aspose.Cells fejlettebb f
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)
 - [Aspose.Cells letöltése](https://releases.aspose.com/cells/java/)
 - [Licenc vásárlása](https://purchase.aspose.com/pricing/aspose-cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

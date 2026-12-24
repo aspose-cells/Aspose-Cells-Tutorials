@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να φιλτράρετε γραφήματα από βιβλία εργασίας του Excel χρησιμοποιώντας το Aspose.Cells .NET για βελτιωμένη επεξεργασία δεδομένων
 
 ## Εισαγωγή
@@ -165,11 +158,3 @@ workbook.Save(outputDir + "outputFilteringObjects.pdf", pOptions);
 - **Απόδειξη με έγγραφα:** Εξερευνήστε τους οδηγούς στο [Τεκμηρίωση Aspose](https://reference.aspose.com/cells/net/).
 - **Λήψη:** Αποκτήστε την τελευταία έκδοση του Aspose.Cells από [Aspose Releases](https://releases.aspose.com/cells/net/).
 - **Αγορά & Δοκιμή:** Σκεφτείτε μια αγορά ή μια δωρεάν δοκιμή μέσω [Αγορά Aspose](https://purchase.aspose.com/buy) και [Δωρεάν δοκιμή](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

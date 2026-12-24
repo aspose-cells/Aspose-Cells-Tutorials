@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak odstranit pracovní listy aplikace Excel podle názvu pomocí Aspose.Cells v .NET
 
 ## Zavedení
@@ -160,11 +153,3 @@ A5: Mezi běžné problémy patří nesprávné cesty k souborům a neshodné n�
 - **Podpora:** [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Využitím Aspose.Cells pro .NET můžete efektivně spravovat soubory aplikace Excel a zefektivnit operace s daty. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

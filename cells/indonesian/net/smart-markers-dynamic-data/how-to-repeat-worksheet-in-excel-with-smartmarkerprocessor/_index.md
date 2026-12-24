@@ -50,10 +50,6 @@ title: Cara mengulang lembar kerja di Excel dengan SmartMarkerProcessor
 url: /id/net/smart-markers-dynamic-data/how-to-repeat-worksheet-in-excel-with-smartmarkerprocessor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengulang worksheet di Excel dengan SmartMarkerProcessor
 
 Jika Anda perlu **how to repeat worksheet** saat menghasilkan laporan Excel, panduan ini menunjukkan solusi lengkap yang dapat dijalankan. Pada akhir tutorial Anda akan dapat **populate Excel with array** data, **generate multiple worksheets**, dan **populate worksheet from list** menggunakan pustaka SmartMarkerProcessor.
@@ -259,8 +255,3 @@ Berikut tutorial yang mencakup topik terkait yang membangun teknik yang ditunjuk
 - [How to Repeat Worksheets – Complete Guide for Excel Automation](/cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
 - [Create Worksheet Per Item – How to Repeat Worksheet in C#](/cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 - [How to expand array in Excel and populate a template](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

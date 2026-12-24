@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دليل شامل: تحويل Excel إلى PDF باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -153,12 +146,3 @@ workbook.Save(outputDir + "output-" + CellsHelper.GetVersion() + ".pdf");
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 
 ابدأ رحلتك مع Aspose.Cells اليوم وقم بتعزيز قدرات إدارة البيانات لديك بكل سهولة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

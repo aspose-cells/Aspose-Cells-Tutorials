@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การจัดการไฟล์ Excel ขนาดใหญ่ที่มีประสิทธิภาพด้วย Aspose.Cells ใน Java
 
 ## การแนะนำ
@@ -152,11 +145,3 @@ Workbook workbook = new Workbook(filePath, loadOptions);
 - สนับสนุน: [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 ด้วยคู่มือที่ครอบคลุมนี้ คุณจะพร้อมจัดการไฟล์ Excel ขนาดใหญ่เหมือนมืออาชีพด้วย Aspose.Cells สำหรับ Java แล้ว!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

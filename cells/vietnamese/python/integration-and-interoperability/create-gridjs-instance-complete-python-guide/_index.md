@@ -30,10 +30,6 @@ title: Tạo Instance GridJs – Hướng Dẫn Python Toàn Diện
 url: /vi/python/integration-and-interoperability/create-gridjs-instance-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Instance GridJs – Hướng Dẫn Python Đầy Đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tạo gridjs instance** từ Python mà không rối rắm? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một bảng điều khiển admin, một danh mục sản phẩm, hay một bảng tính nhanh, việc đưa GridJs lên và chạy là rào cản đầu tiên.  
@@ -245,14 +241,8 @@ Hãy thử nghiệm, điều chỉnh kích thước modal, thay worksheet bằng
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách Tạo và Cấu Hình Sổ Excel với Aspose.Cells .NET: Hướng Dẫn Từng Bước](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Tạo PDF Biểu Đồ Kích Thước Tùy Chỉnh với Aspose.Cells .NET: Hướng Dẫn Từng Bước](/cells/english/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
 - [Cách Tạo Hàm Giá Trị Tĩnh Tùy Chỉnh trong Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

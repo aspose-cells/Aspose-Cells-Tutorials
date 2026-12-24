@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πρόσβαση σε πληροφορίες επέκτασης ιστού Excel χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -102,11 +96,3 @@ Console.WriteLine("AccessWebExtensionInformation executed successfully.");
 Μπορείτε να εξερευνήσετε το [απόδειξη με έγγραφα](https://reference.aspose.com/cells/net/) για λεπτομερείς οδηγούς και πόρους.
 ### Υπάρχει διαθέσιμη δωρεάν δοκιμαστική έκδοση για το Aspose.Cells;
 Ναι! Μπορείτε να λάβετε μια δωρεάν δοκιμή [εδώ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

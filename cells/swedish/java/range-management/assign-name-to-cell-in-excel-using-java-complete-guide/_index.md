@@ -46,10 +46,6 @@ title: Tilldela namn till cell i Excel med Java – Komplett guide
 url: /sv/java/range-management/assign-name-to-cell-in-excel-using-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tilldela namn till cell i Excel med Java – Komplett guide
 
 Har du någonsin undrat hur man **assign name to cell** i ett Excel‑blad utan att öppna UI‑gränssnittet? Du är inte ensam. Många utvecklare behöver ett programatiskt sätt att märka en enskild cell så att formler och annan kod kan referera till den med en vänlig identifierare. I den här handledningen går vi igenom en ren Java‑lösning som inte bara tilldelar ett namn till en cell utan också visar hur du **add named range Excel**, **create named cell**, och slutligen **save workbook as XLSX**.
@@ -217,8 +213,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på de 
 - [Hur man konverterar Excel‑cellnamn till index med Aspose.Cells för Java: En steg‑för‑steg‑guide](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Behärska arbetsboks‑cellmanipulation med Aspose.Cells i Java: En komplett guide till Excel‑automatisering](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Excel‑arbetsbok och cell‑iteration med Aspose.Cells Java: En utvecklarguide](/cells/english/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

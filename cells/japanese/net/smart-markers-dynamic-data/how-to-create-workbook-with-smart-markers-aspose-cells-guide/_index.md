@@ -19,10 +19,6 @@ title: スマートマーカーでワークブックを作成する方法 – As
 url: /ja/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smart マーカーでワークブックを作成する方法 – Aspose.Cells ガイド
 
 JSON ソースから自動的にデータを埋め込む **ワークブックの作成方法** を知りたくありませんか？ あなた一人だけではありません—開発者は常に、特に Aspose.Cells を使用する際に、配列から値を取得するマーカーの追加方法を質問しています。良いニュースは、スマートマーカーの概念を理解すればかなりシンプルになるということです。このチュートリアルでは、ワークブックの作成、マーカーの追加、JSON 配列の使用、そして Aspose.Cells でのスマートマーカーの設定手順を順を追って解説し、Excel ファイルをリアルタイムで生成できるようにします。
@@ -199,8 +195,3 @@ class SmartMarkerDemo
 コードを試し、JSON をいじって、追加マーカーで実験してみてください。これらの基本ブロックをマスターすれば、洗練された Excel レポートの生成は簡単です。質問や面白いユースケースがあれば、下のコメントでシェアしてください—ハッピーコーディング！
 
 ![Aspose.Cells のスマートマーカーを使用してワークブックを作成する方法を示す図](https://example.com/images/create-workbook-smart-markers.png "Aspose.Cells のスマートマーカーを使用してワークブックを作成する方法")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

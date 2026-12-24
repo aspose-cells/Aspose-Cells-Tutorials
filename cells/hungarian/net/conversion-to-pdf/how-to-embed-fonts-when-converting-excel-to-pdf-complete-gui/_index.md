@@ -26,10 +26,6 @@ title: Hogyan ágyazzunk be betűtípusokat Excel PDF-re konvertálásakor – T
 url: /hu/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzunk be betűtípusokat Excel PDF‑re konvertálásakor – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan ágyazzunk be betűtípusokat**, hogy az Excel‑PDF konverziód minden gépen pontosan ugyanúgy nézzen ki? Nem vagy egyedül. A hiányzó betűtípusok a csendes bűnösök, amelyek egy tökéletesen formázott táblázatot összezavart kuszasággá változtatnak, amint egy PDF‑nézőben megnyílik.
@@ -222,8 +218,3 @@ Próbáld ki: ágyazz be egy egyedi vállalati betűtípust, kísérletezz a ré
 - Vizsgáld meg a **PDF/A megfelelőséget**, ha archiválási szintű PDF‑ekre van szükséged.
 
 További kérdésed vagy egy bonyolult szélhelyzeted van? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

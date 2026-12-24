@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Excel'de Dairesel Başvuruları Algılama
 
 ## giriiş
@@ -196,11 +189,3 @@ The `CircularMonitor` Sınıf, aynı çalışma kitabındaki farklı çalışma 
 
 **S4: Aspose.Cells'de yinelemeli hesaplamalar nelerdir?**
 Tekrarlı hesaplamalar, diğer hesaplanan hücrelere bağlı formüllerin, bir sonuç sabitlenene veya maksimum yineleme sayısına ulaşılana kadar tekrar tekrar değerlendirilmesine olanak tanır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

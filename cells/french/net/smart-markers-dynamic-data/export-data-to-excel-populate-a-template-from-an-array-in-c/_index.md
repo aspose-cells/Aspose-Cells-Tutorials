@@ -25,10 +25,6 @@ title: 'Exporter des données vers Excel : remplir un modèle à partir d’un 
 url: /fr/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporter des données vers Excel : remplir un modèle à partir d’un tableau en C#
 
 Vous avez déjà eu besoin d’**exporter des données vers Excel** sans savoir comment transformer un simple tableau en un classeur bien formaté ? Vous n’êtes pas seul — la plupart des développeurs rencontrent ce problème lorsqu’ils essaient de partager des données avec des parties prenantes non techniques. La bonne nouvelle, c’est qu’avec quelques lignes de C# vous pouvez **charger un modèle Excel**, y injecter vos données, et **générer instantanément un rapport Excel** à l’aspect professionnel.
@@ -229,8 +225,3 @@ Nous venons de parcourir une solution complète pour **exporter des données ver
 Et après ? Essayez de remplacer le type anonyme par une vraie classe `Order`, ajoutez des marqueurs plus complexes comme `${OrderDate:MM/dd/yyyy}`, ou intégrez cette logique dans une API Web qui renvoie le fichier à la demande. Le même modèle fonctionne pour les factures, les fiches d’inventaire ou tout autre tableau que vous devez partager.
 
 Des questions ou un scénario difficile ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

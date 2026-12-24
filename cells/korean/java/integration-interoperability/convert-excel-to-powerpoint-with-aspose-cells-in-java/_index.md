@@ -47,10 +47,6 @@ title: Java에서 Aspose.Cells를 사용하여 Excel을 PowerPoint로 변환
 url: /ko/java/integration-interoperability/convert-excel-to-powerpoint-with-aspose-cells-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용한 Java에서 Excel을 PowerPoint로 변환하기
 
 Excel을 PowerPoint로 **변환**해야 하는 경우, 이 가이드는 간결하고 프로덕션에 적합한 방법을 보여줍니다. 차트를 PPTX로 내보내고, 텍스트 상자를 편집 가능하게 유지하며, **save workbook as PPTX**를 Java 코드 세 줄만으로 수행하는 방법을 확인할 수 있습니다.
@@ -219,8 +215,3 @@ A: `SaveFormat.PDF`와 동일한 `PdfSaveOptions`를 사용하면 됩니다. `se
 - [Aspose.Cells for Java를 사용해 트렌드라인이 포함된 Excel 차트를 만들고 이미지를 내보내는 방법](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Aspose.Cells in Java를 사용해 Excel 차트를 SVG로 변환하는 방법](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
 - [Aspose.Cells&#58; 단계별 가이드를 통해 Java에서 Excel을 PDF로 변환하는 방법](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

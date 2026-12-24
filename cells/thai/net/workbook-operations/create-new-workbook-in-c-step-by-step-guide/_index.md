@@ -22,10 +22,6 @@ title: สร้างสมุดงานใหม่ใน C# – คู่�
 url: /th/net/workbook-operations/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง workbook ใหม่ใน C# – คู่มือขั้นตอนโดยละเอียด
 
 ต้องการ **สร้าง workbook ใหม่ใน C#** โดยไม่ต้องบิดหัวของคุณไหม? ในบทแนะนำนี้เราจะเดินผ่านกระบวนการทั้งหมด ตั้งแต่ **การเพิ่มแถวหัวตาราง** จนถึง **การบันทึกข้อความข้อผิดพลาด** เมื่อมีบางอย่างผิดพลาด ไม่ว่าคุณจะทำอัตโนมัติขั้นตอนการรายงานหรือแค่ต้องการสเปรดชีตอย่างรวดเร็วสำหรับงานเดียว ขั้นตอนด้านล่างจะพาคุณไปถึงอย่างเร็ว
@@ -188,8 +184,3 @@ Error deleting range: Cannot delete a range that consists solely of header rows.
 ลองใช้โค้ด ปรับชื่อหัวตาราง หรือเพิ่มแผ่นงานเพิ่มเติม—อะไรก็ตามที่เหมาะกับสถานการณ์ของคุณ ครั้งต่อไปคุณอาจสำรวจการจัดรูปแบบเซลล์, การแทรกสูตร, หรือการส่งออกเป็น CSV หัวข้อเหล่านี้ต่อเนื่องจากที่เราได้ครอบคลุมไว้แล้ว ดังนั้นอย่าลังเลที่จะลึกลงไปต่อ
 
 มีคำถามเกี่ยวกับไลบรารีเฉพาะหรืออยากให้ช่วยปรับให้เข้ากับ .NET 6? แสดงความคิดเห็นด้านล่างและขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

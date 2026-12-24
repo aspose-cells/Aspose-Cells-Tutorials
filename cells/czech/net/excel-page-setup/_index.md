@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení stránky v Excelu
 
 ## Zavedení
@@ -60,7 +54,6 @@ Správné formátování dokumentů Excelu může často znamenat rozdíl mezi p
 
 S tolika tutoriály na dosah ruky nemusí být zvládnutí Aspose.Cells pro .NET skličujícím úkolem. Každý průvodce je navržen tak, aby poskytoval srozumitelnost a praktická řešení, která zlepší vaše dovednosti v oblasti správy tabulek. Od nastavení tisku až po rozměry stránky, každý tutoriál vás přiblíží k tomu, abyste se stali profesionálem v Excelu. Jste tedy připraveni dát svým tabulkám upgrade, který si zaslouží? Začněte prozkoumávat naše tutoriály ještě dnes a odemkněte potenciál své správy dat! 
 
-
 ## Návody 
 | Název | Popis |
 | --- | --- |
@@ -82,11 +75,3 @@ S tolika tutoriály na dosah ruky nemusí být zvládnutí Aspose.Cells pro .NET
 | [Nastavení kvality tisku v Excelu](./set-excel-print-quality/) Naučte se, jak nastavit kvalitu tisku v Excelu pomocí Aspose.Cells pro .NET s naším podrobným návodem. Jednoduché techniky kódování pro lepší výsledky tisku. |  
 | [Nastavení titulku pro tisk v Excelu](./set-excel-print-title/) | Naučte se efektivně nastavovat titulky pro tisk v Excelu pomocí Aspose.Cells pro .NET. Zjednodušte si proces tisku s naším podrobným návodem. |  
 | [Nastavení faktoru škálování v Excelu](./set-excel-scaling-factor/) | Naučte se snadno manipulovat s excelovými soubory a upravovat faktor měřítka pomocí Aspose.Cells pro .NET. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

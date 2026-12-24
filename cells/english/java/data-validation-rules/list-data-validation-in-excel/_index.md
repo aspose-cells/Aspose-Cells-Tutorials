@@ -7,14 +7,7 @@ weight: 16
 url: /java/data-validation-rules/list-data-validation-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # List Data Validation in Excel
-
 
 ## Introduction to List Data Validation in Excel
 
@@ -136,11 +129,3 @@ Yes, Aspose.Cells for Java is versatile and can handle both simple and complex d
 ### Can I customize the appearance of error messages in Excel?
 
 Yes, you can customize the error messages displayed when users enter invalid data. Aspose.Cells for Java allows you to set custom error messages to provide clear instructions to users.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

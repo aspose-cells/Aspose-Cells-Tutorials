@@ -42,10 +42,6 @@ title: Hur man tar bort tabellrubrik i Excel med Java – Fullständig guide
 url: /sv/java/spreadsheet-automation/how-to-delete-table-header-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man tar bort tabellrubrik i Excel med Java – Fullständig guide
 
 **Hur man tar bort tabellrubrik i Excel med Java** är en fråga som ofta dyker upp när du börjar automatisera kalkylblad. Kanske genererar du en rapport och standardrubriken bara är brus, eller så behöver du **ta bort flera rader i Excel** för att rensa bort gammal data. Oavsett vad, hittar du en tydlig väg framåt här, och vi visar dig även hur du **tar bort den första dataraden** utan att förstöra tabellstrukturen.
@@ -241,8 +237,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Efficient Row Management in Excel using Aspose.Cells for Java: Insert and Delete Rows](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [How to Remove Blank Rows from Excel Files using Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

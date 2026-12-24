@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Könyvtárkészítés és alakzatstílus-kezelés elsajátítása Excelben az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -222,11 +215,3 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan integrálható hatékonyan 
 
 3. **Testreszabhatom a kötőjel stílusát az Aspose.Cells előre definiált beállításain túl?**
    - Bár léteznek szabványos stílusok, mint például a folytonos vagy a szaggatott, a testreszabásokhoz a beépített metódusokon kívül további logika szükséges lehet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 在 Excel 中应用文本阴影
 
 ## 介绍
@@ -142,11 +135,3 @@ wb.Save(outputDir + "/outputSettingTextEffectsShadowOfShapeOrTextbox.xlsx", Save
 - **免费试用**：从免费试用开始评估 Aspose.Cells。
 - **临时执照**：如果您需要扩展访问权限，请申请一个。
 - **支持**伸出援手 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

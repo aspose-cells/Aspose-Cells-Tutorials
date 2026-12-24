@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Οδηγός για τη δημιουργία και αποθήκευση αρχείων Excel με το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -165,11 +158,3 @@ workbook.Save(Path.Combine(outputDir, "output.out.xls"));
 - **Αγορά:** Ενδιαφέρεστε για μια πλήρη άδεια χρήσης; Επισκεφθείτε την ιστοσελίδα μας [Σελίδα Αγοράς Aspose](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή:** Ξεκινήστε με μια δωρεάν δοκιμή στο [Δωρεάν δοκιμές Aspose](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια:** Αίτημα προσωρινής άδειας για εκτεταμένη αξιολόγηση στη διεύθυνση [Προσωρινή Άδεια Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

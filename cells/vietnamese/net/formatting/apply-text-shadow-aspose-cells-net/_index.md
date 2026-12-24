@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách áp dụng bóng đổ văn bản trong Excel bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -142,11 +135,3 @@ A: Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) đ�
 - **Dùng thử miễn phí**: Bắt đầu bằng bản dùng thử miễn phí để đánh giá Aspose.Cells.
 - **Giấy phép tạm thời**: Yêu cầu nếu bạn cần quyền truy cập mở rộng.
 - **Ủng hộ**: Tiếp cận trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

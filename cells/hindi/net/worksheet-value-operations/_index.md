@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट मूल्य संचालन
 
 ## परिचय
@@ -48,11 +42,3 @@
 इस चरण-दर-चरण ट्यूटोरियल के साथ .NET के लिए Aspose.Cells का उपयोग करके Excel वर्कबुक में वर्कशीट को स्थानांतरित करना सीखें। अपने Excel फ़ाइल प्रबंधन को बेहतर बनाएँ।
 ### [Aspose.Cells का उपयोग करके वर्कशीट से विशिष्ट पृष्ठ विराम हटाएं](./remove-specific-page-break/)
 इस विस्तृत चरण-दर-चरण मार्गदर्शिका के साथ .NET के लिए Aspose.Cells का उपयोग करके Excel कार्यपत्रकों में विशिष्ट पृष्ठ विरामों को हटाना सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

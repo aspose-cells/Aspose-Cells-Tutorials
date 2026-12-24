@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operasi Lanjutan dengan Rentang Bernama di Excel
 
 ## Bevezetés
@@ -46,11 +40,3 @@ Pelajari cara membuat workbook Excel di C# dengan menambahkan rentang bernama da
 Pelajari cara menetapkan nama pada tabel Excel serta menghindari konflik penamaan dengan tutorial langkah demi langkah.
 ### [Cara mengganti nama Excel di C# dan menghindari konflik nama tabel](./how-to-rename-excel-name-in-c-and-avoid-table-name-conflicts/)
 Pelajari cara mengganti nama rentang atau nama Excel di C# serta menghindari konflik penamaan tabel dengan contoh kode praktis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

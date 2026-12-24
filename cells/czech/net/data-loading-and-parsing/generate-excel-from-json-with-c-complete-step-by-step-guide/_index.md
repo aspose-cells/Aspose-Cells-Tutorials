@@ -29,10 +29,6 @@ title: Generování Excelu z JSON pomocí C# – Kompletní krok za krokem prův
 url: /cs/net/data-loading-and-parsing/generate-excel-from-json-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování Excelu z JSON pomocí C# – Kompletní krok‑za‑krokem průvodce
 
 Už jste se někdy ptali, jak **generovat Excel z JSON** bez ručního otevírání Excelu? Nejste v tom sami. Mnoho vývojářů potřebuje převést odpovědi API, konfigurační soubory nebo jednoduché výpisy dat na připravené tabulky—rychle, spolehlivě a bez zásahu uživatele.  
@@ -252,8 +248,3 @@ Máte otázky ohledně konkrétních struktur JSON nebo úpravy výstupního for
 - [Jak vytvořit a uložit Excel sešit jako ODS pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Vytvořit a uložit Excel sešit jako PDF v ASP.NET pomocí Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Import JSON dat do Excelu pomocí Aspose.Cells Java: Kompletní průvodce](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จัดการหน่วยแกนแผนภูมิอัตโนมัติเช่น Microsoft Excel
 
 ## การแนะนำ
@@ -160,11 +154,3 @@ Aspose.Cells เป็นไลบรารี .NET อันทรงพลั�
 
 ### ฉันสามารถขอความช่วยเหลือได้ที่ไหนหากประสบปัญหา?
 คุณสามารถขอความช่วยเหลือจากชุมชน Aspose ได้ [ที่นี่](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

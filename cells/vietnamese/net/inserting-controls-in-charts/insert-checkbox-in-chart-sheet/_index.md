@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn hộp kiểm vào bảng biểu đồ
 
 ## Giới thiệu
@@ -149,11 +143,3 @@ Bạn có thể mua Aspose.Cells từ [liên kết mua hàng](https://purchase.a
 
 ### Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?  
 Aspose cung cấp diễn đàn hỗ trợ nơi bạn có thể đặt câu hỏi và tìm giải pháp. Hãy xem [trang hỗ trợ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

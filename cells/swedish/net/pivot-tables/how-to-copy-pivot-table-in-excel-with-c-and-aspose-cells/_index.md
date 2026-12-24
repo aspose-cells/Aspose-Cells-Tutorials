@@ -36,10 +36,6 @@ title: Hur man kopierar pivottabell i Excel med C# och Aspose.Cells
 url: /sv/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man kopierar pivottabell i Excel med C# och Aspose.Cells
 
 Om du behöver **copy pivot table** från en arbetsbok till en annan, visar den här handledningen en komplett, körbar lösning. Du kommer att se exakt hur du laddar en källfil, definierar området som innehåller pivottabellen, kopierar raderna (inklusive pivottabellens definition) och sparar resultatet. Oavsett om du automatiserar en rapporteringspipeline eller bygger ett migrationsverktyg, låter stegen nedan dig duplicera en pivottabell med bara några rader C#.
@@ -252,8 +248,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Copy Pivot Table in C# – Complete Step‑by‑Step Guide](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [copy rows excel – Preserve Pivot Table While Duplicating Rows](/cells/english/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

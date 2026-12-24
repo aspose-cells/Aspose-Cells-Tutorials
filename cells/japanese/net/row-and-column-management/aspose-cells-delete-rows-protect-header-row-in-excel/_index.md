@@ -19,10 +19,6 @@ title: Aspose Cellsで行を削除 – Excelでヘッダー行を保護
 url: /ja/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Delete Rows – ヘッダー行を保護する Excel
 
 テーブルから **aspose cells delete rows** を実行したら、ヘッダーが消えてしまったことはありませんか？ これは Excel シートをプログラムで操作する際によくある落とし穴です。このガイドでは、**ヘッダー行を保護**し、**retrieve first table** の方法を示し、構造を壊さずに **delete Excel table rows** を安全に行う完全な実行可能ソリューションをステップバイステップで解説します。
@@ -270,8 +266,3 @@ class AsposeDeleteRowsDemo
 ---
 
 ![Aspose Cells Delete Rows Example – Header Row Protected](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

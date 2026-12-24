@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java で Aspose.Cells を使用して Excel ワークシートに名前で効率的にアクセスする
 
 ## 導入
@@ -151,11 +144,3 @@ Cell cell = worksheet.getCells().get(0, 0); // 最初のセル (A1) にアクセ
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 Aspose.CellsとJavaの学習を続ける際には、ぜひこれらのリソースをご活用ください。楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

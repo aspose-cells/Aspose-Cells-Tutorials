@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektywne automatyzowanie skoroszytów programu Excel za pomocą Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -200,11 +193,3 @@ A5: Eksploruj [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) lub
 - **Forum wsparcia**: [Dołącz do forum społeczności Aspose](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę z Aspose.Cells dla .NET i już dziś zwiększ możliwości automatyzacji w programie Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

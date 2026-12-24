@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in kolumnvyns bredd i pixlar med Aspose.Cells för .NET
 
 ## Introduktion
@@ -85,11 +79,3 @@ Ja! Aspose.Cells är utformat för att effektivt hantera stora Excel-filer samti
 Absolut! Du kan få en gratis provversion av Aspose.Cells [här](https://releases.aspose.com/).
 ### Var kan jag hitta hjälp eller stöd?
 För support, besök Aspose-forumet [här](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

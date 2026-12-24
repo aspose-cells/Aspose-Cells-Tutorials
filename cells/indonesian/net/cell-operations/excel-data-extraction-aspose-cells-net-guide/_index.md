@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Ekstraksi Data Excel: Panduan Lengkap Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -189,11 +182,3 @@ Pastikan nilai sel kompatibel dengan `Double` konversi tipe dan menangani pengec
 
 **2. Dapatkah saya mengekspor data non-numerik menggunakan Aspose.Cells?**
 Ya, gunakan tipe data yang sesuai atau ubah menjadi string untuk kompatibilitas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

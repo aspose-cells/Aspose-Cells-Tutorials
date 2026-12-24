@@ -57,10 +57,6 @@ title: Excel'i HTML olarak kaydet – Kod örnekleriyle tam rehber
 url: /tr/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-with-code-samples/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i HTML olarak Kaydet – Kod Örnekleriyle Tam Kılavuz
 
 Hiç **Excel'i HTML olarak nasıl kaydedeceğinizi** formatı kaybetmeden merak ettiniz mi? Belki Excel'den bir web sayfasına kopyala‑yapıştır yapmayı denediniz ve kırık tablolarla dolu bir karmaşa elde ettiniz. İyi haber? Birkaç satır C# ile bir *.xlsx* çalışma kitabını doğrudan temiz HTML'e dışa aktarabilir, dondurulmuş satırları, stilleri ve formülleri aynı şekilde tutabilirsiniz.
@@ -270,8 +266,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Aspose.Cells for .NET ile Excel'i HTML Olarak Dışa Aktarma: Tam Kılavuz](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [Aspose.Cells for .NET ile Çizgili Grid Lines Kullanarak Excel'i HTML Olarak Dışa Aktarma](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Aspose.Cells for .NET ile Excel'den HTML'e Benzer Kenar Stillerini Dışa Aktarma](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

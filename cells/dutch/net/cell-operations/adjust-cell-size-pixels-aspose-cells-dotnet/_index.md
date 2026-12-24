@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u de celgrootte in Excel in pixels kunt aanpassen met Aspose.Cells voor .NET
 
 Welkom bij deze uitgebreide handleiding voor het aanpassen van de celgrootte in pixels met Aspose.Cells voor .NET. Perfectioneer de lay-out van uw spreadsheet voor presentaties of rapporten door dynamisch formaat wijzigen onder de knie te krijgen.
@@ -147,11 +140,3 @@ A: Hoewel Aspose.Cells grote teksten efficiënt verwerkt, vereisen extreem lange
 - [Gratis proeftoegang](https://releases.aspose.com/cells/net/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

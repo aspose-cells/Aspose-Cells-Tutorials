@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Suchen Sie nach dem Typ der X- und Y-Werte von Punkten in Diagrammserien
 
 ## Einführung
@@ -143,11 +137,3 @@ Sie erhalten Support über die [Aspose-Forum](https://forum.aspose.com/c/cells/9
 
 ### Gibt es eine temporäre Lizenz für Aspose.Cells?
 Ja, Sie können eine [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/) um das Produkt frei zu bewerten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

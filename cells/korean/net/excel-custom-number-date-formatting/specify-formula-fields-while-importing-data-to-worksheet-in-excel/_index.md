@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 시트로 데이터를 가져올 때 수식 필드 지정
 
 ## 소개
@@ -186,12 +180,3 @@ Aspose.Cells는 Excel 파일을 프로그래밍 방식으로 만들고, 조작�
 
 ### Aspose를 사용하는 동안 문제가 발생하면 어떻게 해야 하나요?
 Aspose 지원 포럼에서 도움을 요청할 수 있습니다. [여기](https://forum.aspose.com/c/cells/9).
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

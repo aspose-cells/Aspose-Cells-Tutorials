@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créer et styliser des classeurs Excel avec Aspose.Cells Java
 ## Introduction
 Dans le monde de la gestion des données, créer des feuilles de calcul visuellement attrayantes et bien structurées est crucial. Que vous soyez développeur et que vous créiez des systèmes de rapports automatisés ou que vous cherchiez simplement à améliorer vos classeurs Excel par programmation, Aspose.Cells pour Java offre une solution efficace. Ce guide vous explique comment utiliser Aspose.Cells pour créer des classeurs, styliser des cellules et enregistrer des documents au format PDF avec des options de personnalisation avancées.
@@ -145,11 +138,3 @@ Prêt à relever le prochain défi ? Essayez d'implémenter une solution dans v
 - [Essai gratuit](https://releases.aspose.com/cells/java/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

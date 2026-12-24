@@ -54,10 +54,6 @@ title: Kommentar zu Excel‑Zelle hinzufügen mit Aspose.Cells C#
 url: /de/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kommentar zu Excel-Zelle hinzufügen mit Aspose.Cells C#
 
 Haben Sie sich jemals gefragt, wie man **Kommentar zu Excel-Zelle hinzufügen** ohne die Datei manuell zu öffnen? Sie sind nicht allein – viele Entwickler stoßen bei der Automatisierung von Berichtserstellung oder Qualitäts‑Check‑Sheets auf dieses Hindernis. Die gute Nachricht? Mit der Smart‑Marker‑Engine von Aspose.Cells können Sie einen Kommentar in jede Zelle mit einer einzigen Zeile C#‑Code einfügen.
@@ -220,8 +216,3 @@ Haben Sie weitere Szenarien, die Sie interessieren – z. B. das Hinzufügen v
 - [Bild zu Excel-Kommentar hinzufügen mit Aspose.Cells für Java: Eine vollständige Anleitung](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Bild zu Excel-Kommentar hinzufügen Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Bild zu Excel-Kommentar hinzufügen Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

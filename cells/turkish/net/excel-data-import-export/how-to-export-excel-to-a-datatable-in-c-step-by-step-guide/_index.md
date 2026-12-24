@@ -25,10 +25,6 @@ title: C#'ta Excel'i DataTable'a Nasıl Dışa Aktarılır – Adım Adım Kıla
 url: /tr/net/excel-data-import-export/how-to-export-excel-to-a-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i C#'ta DataTable'a Nasıl Dışa Aktarılır – Adım Adım Kılavuz
 
 Hiç **Excel'i dışa aktarmanın** `DataTable`'a nasıl yapılacağını, biçimlendirmeyi kaybetmeden merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler sürekli olarak raporlama, doğrulama veya toplu ekleme işlemleri için bir elektronik tablonun bir dilimini belleğe çekmek zorunda kalıyor. İyi haber? Birkaç C# satırıyla belirli bir aralığı (örneğin *A1:F11*) dışa aktarabilir, her hücreyi string olarak işleyebilir ve hatta özel bir sayı biçimi uygulayabilirsiniz.
@@ -290,8 +286,3 @@ Denemekten çekinmeyin: aralığı değiştirin, `ExportAsString`'i açıp kapat
 - **Dışa aktarımda hücreleri biçimlendirme** – tarih formatları, özel kültür ayarları ve daha fazlası için `ExportTableOptions`'ı daha ayrıntılı inceleyin.
 
 Sorularınız veya farklı bir kullanım senaryonuz mu var? Bir yorum bırakın, sohbeti sürdürelim. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

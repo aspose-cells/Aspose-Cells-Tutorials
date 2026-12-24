@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man extraherar och visar undertexter till diagram från ODS-filer med hjälp av Aspose.Cells för Java
 
 ## Introduktion
@@ -148,11 +141,3 @@ För att utforska Aspose.Cells funktioner ytterligare, överväg att dyka in i m
 - [Gratis provperiod](https://releases.aspose.com/cells/java/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

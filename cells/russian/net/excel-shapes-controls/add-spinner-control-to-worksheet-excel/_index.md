@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить элемент управления Spinner на рабочий лист в Excel
 
 ## Введение
@@ -128,11 +122,3 @@ Aspose.Cells предлагает бесплатную пробную верси
 Для получения поддержки посетите [Форум Aspose](https://forum.aspose.com/c/cells/9) где вы можете задать вопросы и найти ответы.
 ### Можно ли добавить несколько счетчиков на один рабочий лист?
 Конечно! Вы можете добавить столько спиннеров, сколько необходимо, выполнив те же шаги для каждого элемента управления.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة صيغ Excel باستخدام الصيغ المنتشرة في Aspose.Cells لـ Java
 
 ## مقدمة
@@ -208,11 +201,3 @@ public class ExcelCreator {
 ## قسم الأسئلة الشائعة
 1. **ما هي صيغة الانتشار في Excel؟**
    يتم تحديث الصيغة المنتشرة تلقائيًا عند إضافة صفوف بيانات جديدة، مما يضمن الدقة المستمرة دون تدخل يدوي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

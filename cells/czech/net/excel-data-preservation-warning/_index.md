@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uchování dat a varování v Excelu
 
 ## Zavedení
@@ -40,11 +34,3 @@ Tento tutoriál vás provede procesem zadávání varování řazení pomocí As
 Naučte se, jak zachovat jednoduché uvozovky v buňkách aplikace Excel pomocí Aspose.Cells pro .NET v tomto jednoduchém podrobném tutoriálu.
 ### [Zadejte varování řazení při řazení dat v Excelu](./specify-sort-warning-while-sorting-data-in-excel/)
 Snadno tříděte data v Excelu pomocí Aspose.Cells pro .NET. V tomto komplexním tutoriálu se naučte krok za krokem strategie pro efektivní správu dat v Excelu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

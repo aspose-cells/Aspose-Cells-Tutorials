@@ -28,10 +28,6 @@ title: ฝังแบบอักษรใน HTML – ส่งออกเว
 url: /th/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ฝังฟอนต์ใน HTML – ส่งออกเวิร์กบุ๊ก Excel เป็น HTML ด้วย Aspose.Cells
 
 เคยสงสัยไหมว่า **ฝังฟอนต์ใน HTML** อย่างไรเมื่อคุณส่งออกแผ่นงาน Excel? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาหลายคนเจออุปสรรคเมื่อ HTML ที่สร้างขึ้นแสดงฟอนต์ sans‑serif ทั่วไปแทนสไตล์เดิมของ Excel. ข่าวดีคือ? เพียงไม่กี่บรรทัดของโค้ดคุณก็สามารถ **บันทึกเวิร์กบุ๊กเป็น HTML** และรักษาฟอนต์ทั้งหมดไว้ได้อย่างครบถ้วน.
@@ -179,8 +175,3 @@ saveOptions.CssClassPrefix = "myExcel_";
 - [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานกับเวิร์กบุ๊ก](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [ตั้งค่าฟอนต์เริ่มต้นในการแปลง Excel เป็น HTML ด้วย Aspose.Cells for .NET | คู่มือการทำงานกับเวิร์กบุ๊ก](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [วิธีส่งออก Excel เป็น HTML พร้อมเส้นกริดด้วย Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

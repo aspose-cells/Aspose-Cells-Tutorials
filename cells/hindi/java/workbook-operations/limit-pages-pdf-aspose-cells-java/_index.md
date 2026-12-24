@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells का उपयोग करके जावा में पीडीएफ पृष्ठों को कैसे सीमित करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -140,11 +133,3 @@ wb.save(dataDir + "LNOfPagesGenerated_out.pdf", options);
 - **मुफ्त परीक्षण**: [Aspose.Cells निःशुल्क परीक्षण](https://releases.aspose.com/cells/java/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [सेल के लिए एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

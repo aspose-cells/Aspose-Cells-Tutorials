@@ -39,10 +39,6 @@ title: Come creare una cartella di lavoro Excel in C# con formattazione personal
 url: /it/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare una cartella di lavoro Excel C# con formattazione personalizzata e salvarla come XLSX
 
 Se hai bisogno di **create Excel workbook C#** che importi dati, applichi un formato numerico personalizzato e cambi il colore del carattere della cella, questo tutorial ti mostra esattamente come fare. Otterrai un esempio pronto all'uso che produce un file `StyleArrayImport.xlsx` formattato in pochi secondi.
@@ -303,8 +299,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Crea cartella di lavoro Excel in C# – Applica formato numerico personalizzato](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
 - [Crea cartella di lavoro Excel con formato personalizzato – Guida C#](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
 - [Crea cartella di lavoro Excel C# – Guida passo‑a‑passo per scrivere date e salvare come XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

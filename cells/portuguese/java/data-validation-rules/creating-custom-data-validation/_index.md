@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criando Validação de Dados Personalizada
-
 
 ## Introdução
 
@@ -114,11 +107,3 @@ Você pode personalizar a mensagem de erro modificando o `setErrorMessage` méto
 ### O Aspose.Cells para Java funciona com arquivos Excel em diferentes formatos?
 
 Sim, o Aspose.Cells para Java suporta uma ampla variedade de formatos de arquivo do Excel, incluindo XLS, XLSX, XLSM e muito mais.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Draaitabellen in .NET onder de knie krijgen met Aspose.Cells: een uitgebreide handleiding
 
 Het beheren van complexe datasets en dynamische rapportagebehoeften in Excel kan een uitdaging zijn, vooral bij het werken met draaitabellen. Aspose.Cells voor .NET biedt echter robuuste functies om deze taken te vereenvoudigen. In deze uitgebreide handleiding leert u hoe u een Excel-bestand laadt, de eigenschappen van draaitabellen opent en configureert, rapportfilterpagina's instelt op index en naam, en uw wijzigingen efficiënt opslaat met Aspose.Cells.
@@ -151,11 +144,3 @@ A: Ja, Aspose.Cells ondersteunt meerdere formaten zoals CSV, ODS en meer.
 - [Gratis proefversies downloaden](https://releases.aspose.com/cells/net/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

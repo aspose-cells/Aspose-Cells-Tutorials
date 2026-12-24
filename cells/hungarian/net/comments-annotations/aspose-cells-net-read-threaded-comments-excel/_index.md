@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az Aspose.Cells .NET implementálása a menetes megjegyzések olvasásához Excel munkalapokban
 
 ## Bevezetés
@@ -131,11 +124,3 @@ A következő lépések magukban foglalhatják az Aspose.Cells egyéb funkcióin
 - **Vásárlás**A licencelési lehetőségekért látogasson el a következő oldalra: [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**Kezdje egy próbaverzióval a következő címen: [Aspose ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**Ideiglenes engedélyt kell kérnie a következő címen: [Licencoldal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

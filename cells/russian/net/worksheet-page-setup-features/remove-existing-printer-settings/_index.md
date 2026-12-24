@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить существующие настройки принтера из рабочих листов
 
 ## Введение
@@ -114,11 +108,3 @@ Aspose.Cells — это библиотека .NET, которая позволя
 Нет, удаление настроек принтера не повлияет на фактические данные в ваших рабочих листах.
 ### Где я могу найти помощь по Aspose.Cells?
 Поддержку и ресурсы сообщества можно найти на сайте [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

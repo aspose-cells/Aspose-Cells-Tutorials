@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить рабочие листы по индексу с помощью Aspose.Cells
 
 ## Введение
@@ -87,12 +81,3 @@ fstream.Close();
 Да, Aspose.Cells может обрабатывать несколько форматов файлов, включая XLSX, CSV и PDF.
 ### Как получить временную лицензию для Aspose.Cells?  
 Вы можете получить [временная лицензия](https://purchase.aspose.com/temporary-license/) для оценки, которая обеспечивает полную функциональность в течение ограниченного времени.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

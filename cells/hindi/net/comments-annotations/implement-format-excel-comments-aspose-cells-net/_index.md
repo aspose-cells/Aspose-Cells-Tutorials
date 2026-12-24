@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel टिप्पणियाँ कैसे क्रियान्वित और प्रारूपित करें: एक चरण-दर-चरण मार्गदर्शिका
 
 एक्सेल फ़ाइलों को प्रोग्रामेटिक रूप से प्रबंधित करना चुनौतीपूर्ण हो सकता है, खासकर जब ऐसी टिप्पणियाँ जोड़ने की बात आती है जो कार्यात्मक और दृश्यमान दोनों हों। Aspose.Cells for .NET के साथ, आप आसानी से कार्यपुस्तिकाएँ बना सकते हैं, कार्यपत्रक जोड़ सकते हैं, और टिप्पणियों को सटीकता के साथ प्रबंधित कर सकते हैं। यह ट्यूटोरियल आपको Aspose.Cells for .NET का उपयोग करके एक्सेल टिप्पणियों को लागू करने और फ़ॉर्मेट करने की प्रक्रिया के माध्यम से मार्गदर्शन करेगा।
@@ -165,11 +158,3 @@ Workbook workbook = new Workbook();
 - **डाउनलोड करना**: [नवीनतम रिलीज़](https://releases.aspose.com/cells/net/)
 - **खरीद और परीक्षण**: यहां विकल्प खोजें [खरीद पृष्ठ](https://purchase.aspose.com/buy) और [निःशुल्क परीक्षण डाउनलोड](https://releases.aspose.com/cells/net/).
 - **लाइसेंस प्रबंधन**: से एक अस्थायी लाइसेंस प्राप्त करें [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/)..
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

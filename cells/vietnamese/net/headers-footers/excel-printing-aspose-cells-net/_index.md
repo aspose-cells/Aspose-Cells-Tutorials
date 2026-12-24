@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ các tính năng in của Excel với Aspose.Cells .NET
 
 ## Giới thiệu
@@ -236,11 +229,3 @@ Các tính năng in này đặc biệt hữu ích trong các trường hợp nh�
 4. **Tài liệu giáo dục**: Sản xuất tài liệu in rõ ràng phục vụ mục đích giáo dục.
 
 Bằng cách thành thạo các tính năng này, bạn có thể cải thiện đáng kể chất lượng và hiệu quả của bài thuyết trình trên tài liệu Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

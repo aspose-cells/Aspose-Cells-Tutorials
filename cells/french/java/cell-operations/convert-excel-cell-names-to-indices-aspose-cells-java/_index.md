@@ -13,12 +13,6 @@ url: /fr/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir les indices de ligne et de colonne d’une cellule Excel avec Aspose.Cells pour Java
 
 ## Introduction
@@ -197,11 +191,3 @@ Vous disposez maintenant d’une méthode claire et prête pour la production af
 - [Essai gratuit](https://releases.aspose.com/cells/java/)  
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)  
 - [Forum d’assistance](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

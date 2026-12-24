@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tự động hóa tổng phụ Excel trong Java bằng Aspose.Cells
 ## Giới thiệu
 Quản lý các tập dữ liệu lớn thường đòi hỏi phải tóm tắt dữ liệu một cách hiệu quả. Áp dụng tổng phụ theo chương trình là một cách mạnh mẽ để đạt được điều này, đặc biệt là khi làm việc với bảng tính thông qua Java. Hướng dẫn này sẽ hướng dẫn bạn cách tự động hóa quy trình thêm tổng phụ vào tệp Excel bằng cách sử dụng **Aspose.Cells cho Java**Bằng cách tận dụng API mạnh mẽ của Aspose.Cells, bạn có thể sắp xếp hợp lý các tác vụ phân tích dữ liệu trực tiếp từ các ứng dụng Java của mình.
@@ -150,11 +143,3 @@ Hãy cân nhắc chia nhỏ các nhiệm vụ thành các hoạt động nhỏ h
 - **Dùng thử miễn phí**: [Dùng thử miễn phí Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

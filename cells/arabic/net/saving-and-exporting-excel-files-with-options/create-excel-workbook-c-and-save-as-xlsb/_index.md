@@ -50,10 +50,6 @@ title: إنشاء مصنف إكسل C# وحفظه كملف XLSB
 url: /ar/net/saving-and-exporting-excel-files-with-options/create-excel-workbook-c-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel C# وحفظه كـ XLSB
 
 إذا كنت بحاجة إلى **إنشاء مصنف Excel C#** لروتين تقارير، فمن المحتمل أنك تريد أيضًا أن يحتوي الملف على بيانات تعريفية إضافية مثل مالك التقرير. يوضح هذا الدرس كيفية **تعيين خاصية مخصصة للورقة** ثم **حفظ المصنف كـ XLSB** في سير عمل واحد قابل لإعادة الإنتاج.
@@ -221,8 +217,3 @@ namespace ExcelAutomation
 - [Create Excel Workbook C# – Add Custom Property & Save XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
 - [Create Excel Workbook – Add Custom Properties and Save as XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [How to create Excel workbook C# with custom formatting and save as XLSX](/cells/english/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

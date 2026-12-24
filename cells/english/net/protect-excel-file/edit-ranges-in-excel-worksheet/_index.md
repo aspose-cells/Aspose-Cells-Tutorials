@@ -7,12 +7,6 @@ weight: 20
 url: /net/protect-excel-file/edit-ranges-in-excel-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Edit Ranges In Excel Worksheet
 
 ## Introduction
@@ -158,11 +152,3 @@ While this tutorial focuses on .NET, Aspose.Cells is available for several progr
 
 ### Where can I find more information about Aspose.Cells?  
 You can explore the full documentation [here](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

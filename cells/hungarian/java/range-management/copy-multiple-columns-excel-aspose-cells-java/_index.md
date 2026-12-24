@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Több oszlop másolása egy Excel munkalapban az Aspose.Cells Java használatával
 ## Bevezetés
 Az Aspose.Cells for Java segítségével hatékonyan átrendezheti az adatokat Excelben. Ez az átfogó útmutató bemutatja, hogyan automatizálhatja több oszlop másolását egy munkalapon belül, időt takarítva meg és csökkentve a hibákat.
@@ -126,11 +119,3 @@ Ez az útmutató bemutatta, hogyan másolhat több oszlopot egy munkalapon belü
 - [Ingyenes próbaverziók letöltése](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

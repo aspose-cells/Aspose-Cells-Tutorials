@@ -47,10 +47,6 @@ title: Dinamik Sayfa Adlandırma için SmartMarkerProcessor Nasıl Kullanılır
 url: /tr/java/worksheet-management/how-to-use-smartmarkerprocessor-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartMarkerProcessor'ı Dinamik Sayfa Adlandırma için Nasıl Kullanılır
 
 Şablondan bir sürü detay sayfası çıkarmanız gerektiğinde **SmartMarkerProcessor'ı nasıl kullanılır** diye hiç merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler, veriler onlarca satır üretirken sayfa adlarını düzenli tutmakta sürekli sorun yaşıyor. İyi haber? Birkaç Java satırıyla SmartMarkerProcessor'ı ağır işi halletmesi ve oluşturulan her çalışma sayfasına otomatik olarak anlamlı bir ad vermesi sağlanabilir.
@@ -228,8 +224,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Java'da Aspose.Cells ile Excel Dilimleyici Otomasyonu Nasıl Kullanılır](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
 - [Java'da Aspose ile Excel Hiperlinklerini Yönetme](/cells/english/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
 - [Aspose.Cells Kullanarak Java'da Excel'i PDF'e Dönüştürme: Adım Adım Kılavuz](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

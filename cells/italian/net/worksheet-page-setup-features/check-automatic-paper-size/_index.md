@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controlla se il formato carta del foglio di lavoro è automatico
 
 ## Introduzione
@@ -94,11 +88,3 @@ Puoi acquistare una licenza tramite la loro pagina di acquisto trovata [Qui](htt
 Puoi lavorare con vari formati Excel, tra cui XLS, XLSX, CSV e molti altri.
 ### Dove posso trovare supporto per Aspose.Cells?
 Puoi trovare forum di supporto e risorse [Qui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

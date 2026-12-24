@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como adicionar um cabeçalho de imagem no Excel usando Aspose.Cells para Java (cabeçalhos e rodapés)
 
 ## Introdução
@@ -163,11 +156,3 @@ Para mais leitura e suporte, visite [Documentação do Aspose](https://reference
 - Teste gratuito: [Downloads gratuitos](https://releases.aspose.com/cells/java/)
 - Licença temporária: [Aquisição de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - Fórum de suporte: [Comunidade Aspose Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET meistern: Erstellen einer Excel-Arbeitsmappe mit Diagrammen und Daten
 
 ## Einführung
@@ -214,11 +207,3 @@ A5: Verwendung `PlotArea.Area.FillFormat.ImageData` und stellen Sie sicher, dass
 ## Ressourcen
 - **Dokumentation**: [Aspose.Cells .NET-Referenz](https://reference.aspose.com/cells/net/)
 - **Herunterladen**: [Holen Sie sich die neueste Version](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

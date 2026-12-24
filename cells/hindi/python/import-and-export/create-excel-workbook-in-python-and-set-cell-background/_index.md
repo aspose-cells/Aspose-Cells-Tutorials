@@ -69,10 +69,6 @@ title: Python में Excel वर्कबुक बनाएं और स�
 url: /hi/python/import-and-export/create-excel-workbook-in-python-and-set-cell-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में Excel वर्कबुक बनाएं और सेल बैकग्राउंड सेट करें
 
 Python में Excel वर्कबुक बनाएं और कुछ ही लाइनों के कोड से कंडीशनल फ़ॉर्मेटिंग लागू करें। यह ट्यूटोरियल आपको प्रोग्रामेटिकली **excel कैसे बनाएं** फ़ाइलें, सेल बैकग्राउंड रंग सेट करने, Excel कॉलम को ऑटो‑फ़िट करने, और Aspose.Cells लाइब्रेरी का उपयोग करके Excel में तिथियों को पॉप्युलेट करने का तरीका दिखाता है।
@@ -234,8 +230,3 @@ Workbook saved to: YOUR_DIRECTORY/TimePeriodDemo.xlsx
 - [Excel वर्कबुक Python बनाएं – पूर्ण गाइड](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
 - [Excel वर्कबुक Python बनाएं – पूर्ण चरण‑दर‑चरण गाइड](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
 - [Excel वर्कबुक Python बनाएं – लैम्ब्डा के साथ पूर्ण गाइड](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

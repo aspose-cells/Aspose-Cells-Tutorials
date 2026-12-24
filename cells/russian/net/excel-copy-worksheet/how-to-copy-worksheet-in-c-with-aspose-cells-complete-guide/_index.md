@@ -24,10 +24,6 @@ title: Как скопировать лист в C# с помощью Aspose.Cel
 url: /ru/net/excel-copy-worksheet/how-to-copy-worksheet-in-c-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как скопировать лист в C# с помощью Aspose.Cells – Полное руководство
 
 Когда‑нибудь задумывались **how to copy worksheet** в C# без потери единой сводной таблицы или формулы? Вы не одиноки — многие разработчики сталкиваются с проблемой, когда нужно дублировать лист, сохранив все детали. В этом руководстве мы пройдем практическое, сквозное решение, которое не только копирует данные, но и сохраняет **copy worksheet pivot table**, обрабатывает **copy cell range** и показывает **add new worksheet code**, который вам понадобится.
@@ -261,8 +257,3 @@ class Program
 
 **В:** Работает ли это с файлами .xlsx, созданными в Excel 2019?  
 **О:** Абсолютно. Aspose.Cells поддерживает все современные форматы Excel, поэтому тот же код работает с `.xlsx`, `.xlsm` и даже более старыми файлами `.xls`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

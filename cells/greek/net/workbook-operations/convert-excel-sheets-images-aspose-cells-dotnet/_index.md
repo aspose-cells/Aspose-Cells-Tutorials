@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να μετατρέψετε φύλλα Excel σε εικόνες χρησιμοποιώντας το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -209,11 +202,3 @@ lic.SetLicense("path_to_license_file");
 
 ### 3. Μπορώ να προσαρμόσω την ανάλυση της εικόνας κατά την απόδοση;
 Ναι, μπορείτε να ρυθμίσετε το `Resolution` ιδιοκτησία σε `ImageOrPrintOptions` για να προσαρμόσετε την ανάλυση εξόδου.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: إنشاء نطاق مرجع محوري – تصدير صورة الجد�
 url: /ar/net/rendering-and-export/create-pivot-reference-range-export-pivot-table-image-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء نطاق مرجع لل Pivot – تصدير صورة جدول Pivot كملف PNG
 
 هل تحتاج إلى **إنشاء نطاق مرجع لل Pivot** في مصنف Excel باستخدام C#؟ يمكنك أيضًا **تصدير صورة جدول Pivot** و **حفظ نطاق Excel كملف png** ببضع أسطر من الشيفرة فقط. في تجربتي، تحويل Pivot حي إلى صورة ثابتة طريقة مفيدة لتضمين التحليلات في التقارير أو الرسائل الإلكترونية أو لوحات التحكم دون الحاجة لسحب المصنف بالكامل.
@@ -228,8 +224,3 @@ doc.Save("YOUR_DIRECTORY/report.docx");
 من هنا يمكنك استكشاف تصدير دفعي، صيغ صور مختلفة (SVG, JPEG)، أو حتى تضمين PNG في ملفات PDF أو Word. السماء هي الحد عندما تمتلك الـ Pivot كرسمة ثابتة.
 
 هل لديك أسئلة أو سيناريو صعب؟ اترك تعليقًا أدناه، ونتمنى لك برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

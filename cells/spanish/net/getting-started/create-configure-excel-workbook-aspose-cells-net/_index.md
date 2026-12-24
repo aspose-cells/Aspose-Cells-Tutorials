@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo crear y configurar un libro de Excel con Aspose.Cells .NET
 
 ## Introducción
@@ -158,12 +151,3 @@ Has aprendido a crear y configurar un libro de Excel con Aspose.Cells en .NET. E
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Comience a implementar estas soluciones en sus proyectos y aproveche Aspose.Cells para .NET para optimizar sus tareas de administración de archivos de Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

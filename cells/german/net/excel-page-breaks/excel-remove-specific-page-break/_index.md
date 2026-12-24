@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel: Bestimmten Seitenumbruch entfernen
 
 ## Einführung
@@ -126,11 +120,3 @@ Absolut! Ändern Sie einfach die Indexnummer in `workbook.Worksheets[index]` um 
 
 ### Ist Aspose.Cells ein kostenloses Tool?  
 Aspose.Cells bietet eine kostenlose Testversion an, für den vollen Funktionsumfang ist jedoch eine Lizenz erforderlich. Sie können es ausprobieren [Hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

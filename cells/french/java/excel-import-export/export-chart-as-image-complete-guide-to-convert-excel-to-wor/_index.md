@@ -56,10 +56,6 @@ title: Exporter le graphique sous forme d'image – Guide complet pour convertir
 url: /fr/java/excel-import-export/export-chart-as-image-complete-guide-to-convert-excel-to-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Chart as Image – Guide complet pour convertir Excel en Word
 
 Vous vous êtes déjà demandé comment exporter un graphique en tant qu'image depuis un classeur Excel et le placer directement dans un document Word ? Vous n'êtes pas le seul — les développeurs demandent constamment « Comment exporter un graphique depuis un XLSX et l'intégrer dans un DOCX sans perdre en qualité ? ».
@@ -243,8 +239,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Convertir un graphique Excel en image avec Aspose.Cells .NET](/cells/english/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
 - [Comment créer un graphique Excel avec ligne de tendance et l’exporter en image en utilisant Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Convertir un graphique circulaire Excel en image avec Aspose.Cells .NET : guide étape par étape](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

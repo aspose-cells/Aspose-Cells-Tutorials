@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak nastavit a přizpůsobit velikosti papíru v Excelu pomocí Aspose.Cells .NET
 
 dnešní digitální krajině je přizpůsobení rozvržení tisku nezbytné pro profesionální dokumenty, jako jsou zprávy, faktury nebo prezentace s velkým množstvím dat. Tento tutoriál vám ukáže, jak nastavit a přizpůsobit velikosti papíru v Excelu pomocí Aspose.Cells pro .NET – výkonné knihovny pro správu tabulek.
@@ -202,11 +195,3 @@ tomto tutoriálu jste se naučili, jak nastavit a zobrazit různé velikosti pap
 - **Bezplatná zkušební verze**: [Vyzkoušejte Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Podpora komunity Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: إنشاء مصنف جديد – تحويل Markdown إلى Excel باس�
 url: /ar/net/excel-workbook/create-new-workbook-convert-markdown-to-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف جديد – تحويل Markdown إلى Excel باستخدام C#
 
 هل احتجت يوماً إلى **إنشاء مصنف جديد** من مصدر نصي عادي وتساءلت كيف تنقل تلك البيانات إلى Excel دون نسخ‑لصق؟ لست وحدك. في العديد من المشاريع—مولّدات التقارير، سكريبتات ترحيل البيانات، أو أدوات تدوين بسيطة—نملك ملف Markdown ونرغب في الحصول على ملف `.xlsx` أنيق كمنتج نهائي.  
@@ -198,8 +194,3 @@ namespace MarkdownToExcelDemo
 هل لديك تعديل ترغب بمشاركته، أو واجهت مشكلة؟ اترك تعليقًا أدناه، ولنستمر في النقاش. Happy coding!  
 
 ![مثال على إنشاء مصنف جديد](https://example.com/assets/create-new-workbook.png "مثال على إنشاء مصنف جديد")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 安全性和加密
 
 ## 介紹
@@ -38,11 +32,3 @@
 使用 Aspose.Cells for .NET 透過密碼保護來保護您的 Excel 檔案。本指南將引導您逐步完成加密。
 ### [在.NET中加密ODS文件](./encrypting-ods-files/)
 了解如何使用 Aspose.Cells for .NET 加密和解密 ODS 檔案。保護您的資料的逐步指南。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

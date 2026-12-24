@@ -37,10 +37,6 @@ title: Zapisz nowy skoroszyt w Javie – Poradnik kopiowania zakresu między sko
 url: /pl/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz nowy skoroszyt w Javie – kopiowanie zakresu między skoroszytami – Samouczek
 
 Kiedykolwiek potrzebowałeś **zapisz nowy skoroszyt** po przeniesieniu danych z jednego pliku Excel do drugiego, ale nie byłeś pewien, jak zachować oryginalne formatowanie? Nie jesteś sam. W wielu aplikacjach korporacyjnych musimy **przenieść zakres Excel** z szablonu do pliku generowanego przez użytkownika, a sztuczka polega na zapewnieniu, że formatowanie przetrwa podróż.
@@ -212,8 +208,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Save Excel Workbook with Aspose.Cells for Java – Complete Guide](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [Save Excel File Java with Aspose.Cells – Mastering Workbook Automation](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

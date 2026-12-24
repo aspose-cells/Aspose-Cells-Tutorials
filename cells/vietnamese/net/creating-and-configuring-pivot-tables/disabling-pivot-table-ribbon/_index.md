@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tắt Pivot Table Ribbon theo chương trình trong .NET
 
 ## Giới thiệu
@@ -93,11 +87,3 @@ Chắc chắn rồi! Bạn có thể đặt câu hỏi và nhận lời khuyên 
 Aspose.Cells hỗ trợ rất nhiều định dạng bao gồm XLS, XLSX, ODS và nhiều định dạng khác.
 ### Làm thế nào tôi có thể có được giấy phép tạm thời cho Aspose.Cells?
 Bạn có thể xin giấy phép tạm thời bằng cách truy cập [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

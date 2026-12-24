@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Basamaklı Açılır Listeler
-
 
 ## Excel'de Basamaklı Açılır Listelere Giriş
 
@@ -128,11 +121,3 @@ Java'ya dair temel bir anlayış faydalı olsa da, Aspose.Cells for Java, süre�
 ### Aspose.Cells for Java için daha fazla kaynak ve belgeyi nerede bulabilirim?
 
 Java için Aspose.Cells'e ilişkin kapsamlı belgelere ve kaynaklara şu adresten erişebilirsiniz: [Burada](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az Aspose.Cells Java implementálása az adatok értesítésekkel való egyesítéséhez
 
 ## Bevezetés
@@ -221,12 +214,3 @@ public class GetNotificationsWhileMergingData {
 ## Következtetés
 
 Az útmutató követésével megtanultad, hogyan használhatod hatékonyan az Aspose.Cells for Java-t az adatok Excel-sablonokba való egyesítésére, miközben valós idejű értesítéseket kapsz. Ez a funkció felbecsülhetetlen értékű azokban a forgatókönyvekben, amelyek dinamikus tartalomfrissítéseket igényelnek, és minden lépést felügyelnek.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

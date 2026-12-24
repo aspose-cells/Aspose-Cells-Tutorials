@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการโหลดไฟล์ Excel อย่างมีประสิทธิภาพโดยใช้ Aspose.Cells ใน .NET
 
 ไฟล์ Excel อาจมีขนาดใหญ่ มีประเภทข้อมูลและตัวเลือกการจัดรูปแบบที่หลากหลาย ซึ่งทำให้เวลาในการโหลดช้าลง **Aspose.Cells สำหรับ .NET**คุณสามารถเอาชนะปัญหานี้ได้โดยโหลดเฉพาะส่วนที่จำเป็นของไฟล์ เช่น แผ่นงานหรือข้อมูลเซลล์ที่ต้องการ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ตัวเลือก LoadFilter เพื่อเพิ่มประสิทธิภาพการจัดการไฟล์ Excel ในแอปพลิเคชัน .NET
@@ -153,11 +146,3 @@ Aspose.Cells เป็นไลบรารีที่ช่วยให้ค�
 - **ซื้อใบอนุญาต**:สำรวจตัวเลือกการซื้อบน [หน้าสั่งซื้อ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรี**:ลองใช้ฟีเจอร์ของ Aspose.Cells โดยใช้รุ่นทดลองใช้งานฟรีได้ที่ [การเปิดตัว Aspose](https://releases-aspose.com/cells/net/).
 - **สนับสนุน**: หากมีคำถามใด ๆ โปรดไปที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

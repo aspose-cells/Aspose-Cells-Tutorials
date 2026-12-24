@@ -49,10 +49,6 @@ title: Εισαγωγή σχολίου Excel με C# – Πλήρης οδηγό
 url: /el/net/excel-comment-annotation/insert-excel-comment-with-c-complete-smartmarker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή Σχόλιου Excel με C# – Πλήρης Οδηγός SmartMarker
 
 Έχετε αναρωτηθεί ποτέ πώς να **εισάγετε σχόλιο σε Excel** χωρίς να ανοίξετε το αρχείο χειροκίνητα; Δεν είστε μόνοι· πολλοί προγραμματιστές συναντούν αυτό το εμπόδιο όταν χρειάζεται να προσθέσουν σημειώσεις σε ένα φύλλο εργασίας αυτόματα. Τα καλά νέα; Με το Aspose.Cells SmartMarker μπορείτε να **προσθέσετε σχόλιο σε αρχεία Excel** με λίγες μόνο γραμμές κώδικα.
@@ -264,8 +260,3 @@ c.Author = "AutomationBot";
 - [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

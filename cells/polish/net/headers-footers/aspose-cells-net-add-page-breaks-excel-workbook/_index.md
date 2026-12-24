@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodać podziały stron w programie Excel za pomocą Aspose.Cells dla .NET
 
 nowoczesnym świecie zorientowanym na dane, efektywne zarządzanie dużymi arkuszami kalkulacyjnymi jest kluczowe. Raporty i dokumenty często stają się skomplikowane, co sprawia, że podziały stron są niezbędne do zwiększenia czytelności i organizacji. Ten przewodnik pokaże Ci, jak używać Aspose.Cells dla .NET do wstawiania poziomych i pionowych podziałów stron do skoroszytów programu Excel, usprawniając przepływ pracy i poprawiając prezentację danych.
@@ -177,11 +170,3 @@ Możesz poznać więcej funkcji Aspose.Cells, eksperymentując z innymi funkcjam
 - [Bezpłatna wersja próbna](https://releases.aspose.com/cells/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

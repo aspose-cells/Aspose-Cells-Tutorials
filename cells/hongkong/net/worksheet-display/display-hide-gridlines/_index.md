@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在工作表中顯示或隱藏網格線
 
 ## 介紹
@@ -86,12 +80,3 @@ Aspose.Cells 提供免費試用，但要廣泛使用或使用高級功能，則�
 絕對地！ Aspose.Cells 功能多樣，提供多種操作工作表的屬性，例如格式化儲存格、新增公式等等。
 ### 我可以在哪裡獲得有關使用 Aspose.Cells 的支援？
 有關 Aspose.Cells 的支援和問題，您可以訪問 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

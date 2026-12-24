@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中以程式設計方式列印標題
 
 ## 介紹
@@ -79,11 +73,3 @@ Aspose.Cells for .NET 是一個功能強大的程式庫，可讓開發人員以�
 您可以造訪支援論壇 [這裡](https://forum.aspose.com/c/cells/9) 滿足您的所有疑問和故障排除需求。
 ### Aspose.Cells 可以與其他程式語言一起使用嗎？  
 是的，Aspose.Cells 具有 Java、Python 和其他語言版本，允許跨平台進行多功能開發。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

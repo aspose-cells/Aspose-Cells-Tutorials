@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java-handleiding: Excel-werkmapmanipulatie onder de knie krijgen
 
 ## Invoering
@@ -225,11 +218,3 @@ Om optimale prestaties te garanderen bij het gebruik van Aspose.Cells:
 Door deze handleiding te volgen, hebt u essentiële technieken geleerd voor het bewerken van Excel-bestanden met Aspose.Cells in Java. Deze vaardigheden stellen u in staat uw gegevensbeheerprocessen effectief te automatiseren en te stroomlijnen.
 
 Als u de mogelijkheden van Aspose.Cells verder wilt verkennen, kunt u zich verdiepen in geavanceerde functies zoals het maken van diagrammen, gegevensvalidatie en meer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

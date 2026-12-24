@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crittografare e proteggere i file Excel utilizzando Aspose.Cells per .NET: una guida completa alla protezione dei dati
 
 ## Introduzione
@@ -159,11 +152,3 @@ A5: Aspose.Cells supporta password robuste lunghe fino a 255 caratteri.
 - **Prova gratuita:** [Prova Aspose.Cells gratuitamente](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea:** [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

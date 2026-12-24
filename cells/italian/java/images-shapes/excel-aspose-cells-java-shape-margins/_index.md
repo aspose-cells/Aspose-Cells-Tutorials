@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come regolare i margini delle forme in Excel utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -209,12 +202,3 @@ Come passaggi successivi, valuta la possibilità di esplorare funzionalità più
 - **Documentazione**: Esplora le guide dettagliate su [Documentazione Java di Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Scaricamento**: Ottieni le ultime versioni da [Rilasci di Aspose](https://releases.aspose.com/cells/java/)
 - **Acquistare**Per acquistare una licenza, visita il sito Web ufficiale di Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till en rektangelkontroll med hjälp av Aspose.Cells för .NET
 
 dagens snabba värld kan automatisering av uppgifter i Excel spara tid och minska fel avsevärt. Att lägga till interaktiva element som rektangelkontroller förbättrar användarinteraktion och funktionalitet. Den här handledningen guidar dig genom att integrera en rektangelkontroll i dina .NET-applikationer med Aspose.Cells.
@@ -149,11 +142,3 @@ A5: Se till att du har ställt in en giltig licensfil i ditt projekt för att un
 - **Supportforum**: [Aspose-stöd](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här omfattande guiden är du väl rustad för att effektivt integrera Aspose.Cells rektangelkontrollfunktionalitet i dina .NET-applikationer. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

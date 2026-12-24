@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在工作表中實作縮放因子
 
 ## 介紹
@@ -29,7 +23,6 @@
 - 許可證：如需完整功能，請取得 [Aspose 臨時許可證](https://purchase.aspose.com/temporary-license/) 或考慮購買 [完整許可證](https://purchase。aspose.com/buy).
 
 請確定您已安裝 Aspose.Cells for .NET。一切準備就緒後，讓我們導入必要的命名空間。
-
 
 ## 導入包
 
@@ -52,9 +45,7 @@ using System;
 string dataDir = "Your Document Directory";
 ```
 
-
 此行初始化將保存輸出檔案的資料夾的路徑。代替 `"Your Document Directory"` 您希望 Excel 檔案去往的實際路徑。很簡單，對吧？讓我們進入下一步。
-
 
 ## 步驟 2：實例化工作簿對象
 
@@ -65,9 +56,7 @@ string dataDir = "Your Document Directory";
 Workbook workbook = new Workbook();
 ```
 
-
 在這裡，我們正在初始化一個新的 `Workbook` 目的。將工作簿視為可以包含多個工作表的整個 Excel 檔案。現在，它是空的，但可供我們進行修改。
-
 
 ## 步驟 3：存取第一個工作表
 
@@ -78,9 +67,7 @@ Workbook workbook = new Workbook();
 Worksheet worksheet = workbook.Worksheets[0];
 ```
 
-
 `Worksheets[0]` 在這裡用於獲取第一個工作表。如果您習慣使用 Excel，可以將其視為簡單地選擇工作簿中的第一個工作表。我們透過處理第一張表來讓事情變得簡單。
-
 
 ## 步驟 4：設定工作表的縮放因子
 
@@ -91,9 +78,7 @@ Worksheet worksheet = workbook.Worksheets[0];
 worksheet.PageSetup.Zoom = 100;
 ```
 
-
 在這一行中，我們應用了 100% 的縮放因子，這意味著工作表將以其實際大小顯示。您可以根據需要變更此值，例如將其設為 50 以獲得較小的視圖，或將其設為 150 以獲得較大的視圖。這對於在單一頁面上擬合資料或針對不同裝置進行調整特別方便。
-
 
 ## 步驟 5：儲存應用了縮放因子的工作簿
 
@@ -104,9 +89,7 @@ worksheet.PageSetup.Zoom = 100;
 workbook.Save(dataDir + "ScalingFactor_out.xls");
 ```
 
-
 在這裡，我們使用檔案名稱儲存工作簿 `ScalingFactor_out.xls`。該文件將包含應用了縮放因子的工作表。確保指定的路徑（在 `dataDir`）是正確的，因此您在查找文件時不會遇到任何問題。
-
 
 ## 結論
 
@@ -128,11 +111,3 @@ workbook.Save(dataDir + "ScalingFactor_out.xls");
 
 ### 我需要許可證才能使用 Aspose.Cells for .NET 的縮放因子功能嗎？  
 你可以嘗試一下 [免費試用](https://releases.aspose.com/)，但要獲得完整功能， [暫時的](https://purchase.aspose.com/temporary-license/) 或建議付費許可。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ställ in sidhuvuden och sidfot i Excel med Aspose.Cells .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -163,11 +156,3 @@ A: Absolut! Aspose.Cells stöder .NET Standard, vilket gör det kompatibelt med 
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Utforska dessa resurser för att fördjupa din förståelse och förbättra dina färdigheter inom Excel-automation med Aspose.Cells. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

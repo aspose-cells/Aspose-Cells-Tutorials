@@ -22,10 +22,6 @@ title: Como incorporar fontes em HTML – Converter Excel para HTML com C#
 url: /pt/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Incorporar Fontes em HTML – Converter Excel para HTML com C#
 
 Já se perguntou **como incorporar fontes em HTML** para que sua conversão de Excel‑para‑HTML fique pixel‑perfeita? Você não está sozinho. Quando você exporta uma pasta de trabalho para HTML, o comportamento padrão é referenciar as fontes do sistema, o que pode quebrar o layout em máquinas que não têm essas fontes instaladas.  
@@ -200,8 +196,3 @@ Em seguida, você pode explorar **criar HTML a partir de Excel** para várias pl
 Experimente, ajuste as opções e deixe as fontes incorporadas fazerem o trabalho pesado. Se encontrar algum problema, deixe um comentário — feliz codificação!  
 
 ![Exemplo de como incorporar fontes em HTML](https://example.com/images/embed-fonts.png "Exemplo de como incorporar fontes em HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

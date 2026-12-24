@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 연결 지점을 사용하여 아크 제어 추가
 
 ## 소개
@@ -115,11 +109,3 @@ Aspose.Cells.Drawing 네임스페이스에서 제공되는 다양한 클래스�
 XLS, XLSX, CSV 등 다양한 Excel 형식을 만들고 조작할 수 있습니다.
 ### Aspose.Cells에 대한 기술 지원을 받을 수 있나요?
 물론입니다! [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 도움이 필요하면.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

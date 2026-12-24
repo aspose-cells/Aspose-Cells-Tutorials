@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Egyéni témaszínek elsajátítása Aspose.Cells Java-ban: Átfogó oktatóanyag
 ## Bevezetés
 Szeretnéd fokozni Excel-jelentéseid vizuális vonzerejét egyéni témaszínek alkalmazásával? Az Aspose.Cells for Java segítségével a személyre szabott színséma létrehozása egyszerű és hatékony is. Ez az oktatóanyag végigvezet a Java használatával programozottan beállítható és alkalmazható egyéni témaszíneken. A lépésről lépésre haladva megtanulhatod, hogyan javíthatod könnyedén táblázataid esztétikai minőségét.
@@ -133,11 +126,3 @@ Ebben az oktatóanyagban megtanultad, hogyan valósíthatsz meg egyéni témasz�
 - Licenc vásárlása: [Vásárlási oldal](https://purchase.aspose.com/buy)
 - Ingyenes próbaverzió: [Próbálja ki az Aspose-t ingyen](https://releases.aspose.com/cells/java/)
 - Ideiglenes engedély: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

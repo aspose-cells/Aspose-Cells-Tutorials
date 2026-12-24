@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # นำเข้า CSV อย่างมีประสิทธิภาพด้วยสูตรที่ใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -136,11 +129,3 @@ workbook.Save("YOUR_OUTPUT_DIRECTORY/outputImportCSVWithFormulas.xlsx");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มต้นการเดินทางของคุณเพื่อปรับปรุงการนำเข้าข้อมูลด้วย Aspose.Cells สำหรับ .NET วันนี้ และปลดล็อกศักยภาพทั้งหมดของชุดข้อมูล CSV ของคุณใน Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

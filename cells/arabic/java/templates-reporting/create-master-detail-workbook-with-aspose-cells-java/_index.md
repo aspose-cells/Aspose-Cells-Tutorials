@@ -29,10 +29,6 @@ title: إنشاء دفتر عمل رئيسي وتفصيلي باستخدام Asp
 url: /ar/java/templates-reporting/create-master-detail-workbook-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل رئيس‑تفصيل باستخدام Aspose.Cells (Java)
 
 إذا كنت بحاجة إلى **إنشاء دفتر عمل رئيس‑تفصيل** في Java، فقد وجدت المكان المناسب. سواء كنت تبني لوحة تحكم مبيعات، مولد فواتير، أو أي أداة تقارير تتطلب عرض رئيس‑تفصيل، سيوضح لك هذا الدليل العملية بالكامل—بدون حشو، فقط كود صلب وقابل للتنفيذ.
@@ -201,8 +197,3 @@ The concepts of **master‑
 - [إنشاء دفتر عمل Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [معالجة ملفات Excel المتقدمة باستخدام Aspose.Cells for Java \| دليل عمليات دفتر العمل](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java \| دليل عمليات دفتر العمل](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

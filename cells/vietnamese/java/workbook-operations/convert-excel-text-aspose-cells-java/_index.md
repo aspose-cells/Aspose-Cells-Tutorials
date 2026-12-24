@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi bảng tính Excel thành văn bản bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -240,12 +233,3 @@ A5: Kiểm tra các sự cố thường gặp như lỗi đường dẫn tệp, 
 - **Dùng thử miễn phí**: [Đánh giá các tính năng](https://releases.aspose.com/cells/java/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

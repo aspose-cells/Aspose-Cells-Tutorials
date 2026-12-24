@@ -28,10 +28,6 @@ title: 使用 Java 从 Excel 中移除自动筛选 – 完整指南
 url: /zh/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 移除 Excel 自动筛选 – 完整指南
 
 是否曾想过 **在不手动点击 UI 的情况下移除 Excel 的自动筛选**？你并非唯一有此需求的人。无论是清理报表模板，还是在分发工作簿前进行准备，能够以编程方式 **禁用 Excel 表格筛选** 都能节省时间并避免用户错误。
@@ -177,8 +173,3 @@ public class RemoveTableAutoFilter {
 - [Implement AutoFilter 'Begins With' in Excel using Aspose.Cells Java](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
 - [Implement 'Ends With' Autofilter in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

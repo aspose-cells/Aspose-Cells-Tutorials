@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les formules partagées dans Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -174,11 +167,3 @@ Prêt à développer vos compétences ? Mettez en œuvre ces techniques dans vo
 - **Essai gratuit :** [Téléchargements d'Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak načíst sešit se specifickým formátem čísla CultureInfo pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -167,11 +160,3 @@ Jako další kroky můžete experimentovat s různými kulturami nebo prozkoumat
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu s Aspose.Cells pro .NET ještě dnes a s jistotou se vypořádejte s výzvami regionálního formátování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

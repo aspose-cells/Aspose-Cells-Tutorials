@@ -21,10 +21,6 @@ title: 使用 SmartMarker 在 JSON 中替换变量 – 完整指南
 url: /zh/net/smart-markers-dynamic-data/how-to-substitute-variables-in-json-with-smartmarker-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 JSON 中使用 SmartMarker 替换变量 – 完整指南
 
 是否曾想过 **如何在 JSON 负载中替换变量** 而无需编写自定义解析器？你并不孤单。在许多集成场景——比如发票、定价引擎或动态配置文件——中，你需要注入运行时值、应用简单的条件判断，甚至进行一次快速的乘法运算。本教程将向你展示 **如何使用 SmartMarker 库替换变量**，同时保持 JSON 的整洁可读。
@@ -248,8 +244,3 @@ Generated JSON:
 - 探索其他模板库（如 Handlebars.NET），进行对比，特别是当你需要更丰富的语法时。
 
 有任何问题或特定使用场景想要讨论？在下方留言，我们一起排查。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chèn hình ảnh liên kết vào Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -172,11 +165,3 @@ Sẵn sàng tiến xa hơn? Triển khai các giải pháp này vào dự án c�
 - [Nhận bản dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

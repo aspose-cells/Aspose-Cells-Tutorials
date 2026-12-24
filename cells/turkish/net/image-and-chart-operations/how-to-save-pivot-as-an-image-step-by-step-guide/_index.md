@@ -23,10 +23,6 @@ title: Pivot'i Görüntü Olarak Kaydetme – Adım Adım Rehber
 url: /tr/net/image-and-chart-operations/how-to-save-pivot-as-an-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot'i Görüntü Olarak Kaydetme – Tam C# Öğreticisi
 
 Excel çalışma sayfasından dosyayı manuel olarak açmadan **pivot nasıl kaydedilir** diye hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok raporlama akışında pivot tablo son görseldir ve bir sonraki adım—PDF'e gömmek, e-posta ile göndermek ya da bir gösterge paneline yerleştirmek—statik bir görüntü gerektirir. İyi haber? Sadece birkaç API çağrısıyla **pivot nasıl kaydedilir** sıfır UI etkileşimiyle yapabilirsiniz.
@@ -251,8 +247,3 @@ Sonraki adımlar? Oluşturulan PNG'yi Aspose.PDF kullanarak bir PDF'e gömmeyi d
 Kenar durumları, lisanslama veya performans hakkında sorularınız mı var? Aşağıya bir yorum bırakın, iyi kodlamalar!
 
 ![pivot nasıl kaydedilir](/images/pivot-save-example.png "pivot nasıl kaydedilir")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

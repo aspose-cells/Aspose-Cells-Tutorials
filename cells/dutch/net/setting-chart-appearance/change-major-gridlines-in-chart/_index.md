@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wijzig de belangrijkste rasterlijnen in de grafiek
 
 ## Invoering
@@ -199,11 +193,3 @@ Aspose.Cells ondersteunt meerdere bestandsformaten, waaronder XLSX, XLS, CSV en 
 
 ### Waar kan ik documentatie voor Aspose.Cells vinden?  
 U kunt de gedetailleerde documentatie raadplegen op [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

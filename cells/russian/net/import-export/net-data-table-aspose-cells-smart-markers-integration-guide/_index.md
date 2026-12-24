@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Интеграция .NET DataTable с интеллектуальными маркерами Aspose.Cells: пошаговое руководство
 
 ## Введение
@@ -176,12 +169,3 @@ workbook.Save(System.IO.Path.Combine(outputDir, "output.xlsx"), SaveFormat.Xlsx)
 - **Скачать**: [Релизы Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Лицензия на покупку**: [Купить Aspose.Cells](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: [Получите бесплатную пробную версию](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

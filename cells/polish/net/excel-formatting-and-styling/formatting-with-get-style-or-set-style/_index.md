@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatowanie za pomocą polecenia Pobierz styl lub Ustaw styl w programie Excel
 
 ## Wstęp
@@ -136,11 +130,3 @@ Aspose.Cells obsługuje przede wszystkim .NET, Java i kilka innych języków pro
 Można przechodzić przez zbiory komórek, aby stosować style do wielu komórek jednocześnie.
 ### Gdzie mogę znaleźć dalszą dokumentację dotyczącą Aspose.Cells?
 Dodatkowe zasoby i dokumentację można znaleźć [Tutaj](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

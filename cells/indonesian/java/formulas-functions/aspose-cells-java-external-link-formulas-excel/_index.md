@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Rumus Tautan Eksternal di Excel menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -185,11 +178,3 @@ A5: Batasannya bergantung pada versi Excel dan sumber daya sistem. Untuk kumpula
 - [Unduh Aspose.Cells untuk Java](https://releases.aspose.com/cells/java/)
 - [Licenc vásárlása](https://purchase.aspose.com/buy)
 - [Informasi Uji Coba Gratis dan Lisensi Sementara](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

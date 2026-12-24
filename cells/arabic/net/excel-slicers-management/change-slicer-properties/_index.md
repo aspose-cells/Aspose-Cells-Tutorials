@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير خصائص المقطع في Aspose.Cells .NET
 
 ## مقدمة
@@ -167,11 +161,3 @@ Aspose.Cells هي مكتبة قوية لإدارة ملفات Excel بتنسيق
 
 ### هل يمكنني استخدام Aspose.Cells لإنشاء المخططات أيضًا؟
 نعم! يتميز Aspose.Cells بميزات شاملة لإنشاء المخططات البيانية ومعالجتها، بالإضافة إلى أدوات التقطيع وجداول البيانات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

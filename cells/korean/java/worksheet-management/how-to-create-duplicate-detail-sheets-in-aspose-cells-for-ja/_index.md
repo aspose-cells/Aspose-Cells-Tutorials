@@ -46,10 +46,6 @@ title: Aspose.Cells for Java에서 상세 시트 복제하는 방법
 url: /ko/java/worksheet-management/how-to-create-duplicate-detail-sheets-in-aspose-cells-for-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java에서 중복 상세 시트 만들기
 
 Excel 워크북에서 **중복 상세 시트**를 만들어야 할 경우, Aspose.Cells for Java를 사용하면 간단합니다. 이 튜토리얼에서는 SmartMarkerProcessor를 사용하여 시트 이름 중복을 허용하면서 상세 시트를 생성하는 방법을 정확히 보여줍니다. 이를 통해 동일한 이름을 공유하는 여러 시트를 포함하는 워크북을 만들 수 있습니다.
@@ -209,8 +205,3 @@ processor.getOptions().setDetailSheetNewName("DetailSheet_{0}");
 - [Create & Access Excel Sheets, Add PDF Bookmarks Using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Create Access Excel Sheets Add Pdf Bookmarks Aspose Cells Java](/cells/german/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Create Access Excel Sheets Add Pdf Bookmarks Aspose Cells Java](/cells/french/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

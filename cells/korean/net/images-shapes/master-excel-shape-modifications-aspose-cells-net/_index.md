@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 도형 수정 마스터하기
 
 ## 소개
@@ -226,11 +219,3 @@ A5: 엄격한 제한은 없지만, 복잡한 모양 작업이 매우 많으면 �
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 오늘 Aspose.Cells for .NET을 사용하여 Excel 도형 수정을 간소화하는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

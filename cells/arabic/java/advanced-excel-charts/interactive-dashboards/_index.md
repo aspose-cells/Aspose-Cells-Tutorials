@@ -48,12 +48,6 @@ url: /ar/java/advanced-excel-charts/interactive-dashboards/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء لوحة تحكم تفاعلية في Excel مع زر
 
 في عالم اتخاذ القرارات المستند إلى البيانات سريع الوتيرة، **creating an interactive dashboard excel** يتيح لك تحويل ورقة عمل ثابتة إلى مركز تقارير ذاتي الخدمة. بإضافة زر إلى الورقة، تمنح المستخدمين النهائيين تحكمًا مألوفًا بالنقر لتشغيله يقوم فورًا بتحديث المخططات أو تشغيل منطق Java مخصص — كل ذلك دون مغادرة Excel. يوضح لك هذا الدليل خطوة بخطوة كيفية إعداد مصنف فارغ، استيراد البيانات، إنشاء مخطط عمودي، إرفاق زر لتحديث المخطط، وأخيرًا تصدير لوحة التحكم إلى PDF باستخدام Aspose.Cells for Java.
@@ -206,11 +200,3 @@ workbook.save("InteractiveDashboard.pdf", SaveFormat.PDF);
 - [إنشاء مصنف Excel مع زر باستخدام Aspose.Cells for Java&#58; دليل شامل](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [إنشاء مخططات تفاعلية في Excel مع مربعات اختيار باستخدام Aspose.Cells for Java](/cells/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/)
 - [إنشاء مخططات Excel ديناميكية باستخدام Aspose.Cells Java&#58; دليل شامل للمطورين](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

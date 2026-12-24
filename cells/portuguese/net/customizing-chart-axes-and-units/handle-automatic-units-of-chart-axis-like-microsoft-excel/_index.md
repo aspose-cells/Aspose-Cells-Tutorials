@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipule unidades automáticas do eixo do gráfico como o Microsoft Excel
 
 ## Introdução
@@ -160,11 +154,3 @@ Com certeza! O Aspose.Cells suporta vários formatos, como XLSX, HTML e imagens.
 
 ### Onde posso encontrar suporte se tiver problemas?
 Você pode buscar ajuda na comunidade Aspose [aqui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

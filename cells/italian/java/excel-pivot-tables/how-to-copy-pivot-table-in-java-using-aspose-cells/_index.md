@@ -31,10 +31,6 @@ title: Come copiare una tabella pivot in Java usando Aspose.Cells
 url: /it/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come copiare una tabella pivot in Java usando Aspose.Cells
 
 Ti sei mai chiesto **come copiare le pivot** all'interno di un file Excel senza aprire manualmente la cartella di lavoro? Non sei l'unico. In molti flussi di reporting è necessario **duplicare le tabelle pivot di Excel** al volo—magari per creare uno snapshot, spostarla in un nuovo foglio, o generare un modello per gli utenti downstream.
@@ -214,8 +210,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come creare tabelle pivot in Excel usando Aspose.Cells per Java&#58; Guida completa](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Manipolazione delle tabelle pivot di Excel con Aspose.Cells Java&#58; Guida completa](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [Come aggiornare l'origine della tabella pivot di Excel con Aspose.Cells per Java&#58; Guida completa](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

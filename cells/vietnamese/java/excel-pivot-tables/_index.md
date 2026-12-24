@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảng Pivot Excel
 
 Bảng Pivot Excel là công cụ mạnh mẽ để phân tích và báo cáo dữ liệu. Với Aspose.Cells for Java, bạn có thể khai thác hết tiềm năng của chúng và trở thành chuyên gia về Bảng Pivot. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn các khái niệm và thao tác thiết yếu.
@@ -286,11 +280,3 @@ Hướng dẫn chi tiết cách sao chép bảng Pivot trong Java bằng Aspose.
 Hướng dẫn chi tiết cách sao chép bảng Pivot trong Java bằng Aspase.Cells.
 ### [Cách sao chép bảng Pivot bằng Aspose.Cells Java](./how-to-duplicate-pivot-tables-using-aspose-cells-java/)
 Hướng dẫn chi tiết cách sao chép bảng Pivot trong Java bằng Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

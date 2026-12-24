@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurowanie właściwości dokumentu Link to Content w .NET
 
 ## Wstęp
@@ -152,11 +146,3 @@ Tak, ale darmowa wersja ma ograniczenia. Możesz otrzymać [licencja tymczasowa]
 
 ### Czy mogę używać tej funkcji w przypadku innych formatów dokumentów, np. CSV?
 Nie, ta funkcja jest przeznaczona wyłącznie dla plików Excel, ponieważ pliki CSV nie obsługują niestandardowych właściwości dokumentów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

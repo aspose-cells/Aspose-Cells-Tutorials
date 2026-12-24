@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel の行と列を表示する
 
 ## 導入
@@ -124,11 +117,3 @@ A: 探索する [Aspose.Cells GitHubリポジトリ](https://github.com/aspose-c
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/cells/9)
 
 今すぐ Aspose.Cells for .NET を使い始め、Excel 自動化の可能性を最大限に引き出しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

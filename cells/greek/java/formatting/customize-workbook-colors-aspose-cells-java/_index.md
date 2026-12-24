@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργήστε ένα πλούσιο σε SEO σεμινάριο: Προσαρμογή χρωμάτων βιβλίου εργασίας με το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -226,11 +219,3 @@ workbook.save("ColorsAndPalette_out.xls", SaveFormat.EXCEL_97_TO_2003);
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9) 
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Cells σήμερα και μεταμορφώστε τον τρόπο που χειρίζεστε δεδομένα υπολογιστικών φύλλων!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

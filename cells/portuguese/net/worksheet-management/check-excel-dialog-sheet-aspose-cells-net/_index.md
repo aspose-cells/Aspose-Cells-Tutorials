@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como identificar planilhas de diálogo no Excel usando Aspose.Cells .NET: um guia completo
 
 ## Introdução
@@ -162,11 +155,3 @@ Os próximos passos podem incluir explorar técnicas de manipulação de dados o
 - **Teste gratuito e licença temporária**: Comece com um teste gratuito ou solicite uma licença temporária nos respectivos links fornecidos.
 
 Com este guia completo, você estará bem equipado para integrar e aproveitar o Aspose.Cells .NET de forma eficaz em seus projetos. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

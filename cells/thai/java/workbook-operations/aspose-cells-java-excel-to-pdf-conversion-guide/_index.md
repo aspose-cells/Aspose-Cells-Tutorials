@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้ Aspose.Cells Java: การโหลดและการแปลงเวิร์กบุ๊ก Excel เป็น PDF
 
 ## การแนะนำ
@@ -172,11 +165,3 @@ A: แน่นอน! คุณสามารถทำซ้ำไฟล์ Ex
 
 **ถาม: ฉันจะจัดการตำแหน่งหรือรูปแบบตัวเลขที่แตกต่างกันได้อย่างไรเมื่อแปลงเป็น PDF**
 A: Aspose.Cells รองรับการตั้งค่าตำแหน่งต่างๆ ซึ่งคุณสามารถกำหนดค่าได้ในระหว่างการดำเนินการบันทึก
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

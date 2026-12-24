@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Kullanarak Bir OLE Nesnesinin Etiketine Nasıl Erişilir ve Etiket Nasıl Değiştirilir
 
 ## giriiş
@@ -142,12 +135,3 @@ Artık Aspose.Cells for .NET kullanarak OLE nesnelerinin etiketlerine nasıl eri
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET ile Excel otomasyonunun tüm potansiyelini ortaya çıkarmak için bu teknikleri bugün uygulamaya başlayın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

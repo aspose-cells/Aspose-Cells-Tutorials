@@ -58,12 +58,6 @@ url: /ru/java/charts-graphs/aspose-cells-java-workbook-chart-customization/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение создания рабочей книги и настройки диаграмм с Aspose.Cells Java
 
 ## Введение
@@ -237,17 +231,8 @@ A: Конечно — объекты диаграмм предоставляют
 **Тестировано с:** Aspose.Cells 25.3 for Java  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Создание рабочей книги Excel с кнопкой с помощью Aspose.Cells для Java: Полное руководство](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Сохранение файла Excel в Java с Aspose.Cells – Освоение автоматизации рабочей книги](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Создание рабочих книг и диаграмм Excel с Aspose.Cells для Java: Полное руководство](/cells/java/charts-graphs/aspose-cells-java-excel-workbook-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

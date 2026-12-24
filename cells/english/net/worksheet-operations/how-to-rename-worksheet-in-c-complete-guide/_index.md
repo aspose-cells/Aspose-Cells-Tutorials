@@ -30,10 +30,6 @@ title: How to Rename Worksheet in C# – Complete Guide
 url: /net/worksheet-operations/how-to-rename-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Rename Worksheet in C# – Complete Guide
 
 Ever wondered **how to rename worksheet** programmatically without opening Excel? You're not the only one. Lots of developers need to generate reports on the fly, and the first thing they ask is how to rename worksheet to something meaningful like “Report”. In this guide we’ll walk through a full, runnable example that shows you how to rename worksheet, plus a few extra tricks such as creating Excel workbook, setting worksheet name, and even creating a report worksheet that can be reused later.
@@ -222,14 +218,8 @@ What’s next? Try adding data to the renamed sheet, experiment with cell stylin
 
 If you ran into any hiccups—perhaps an “invalid sheet name” error or a duplicate‑sheet issue—drop a comment below. Happy coding, and enjoy the power of programmatic Excel manipulation!
 
-
 ## Related Tutorials
 
 - [How to Split Worksheet Panes in Excel Using Aspose.Cells .NET for Enhanced Data Analysis](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Set Worksheet Tab Colors in Excel Using Aspose.Cells .NET - A Comprehensive Guide](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
 - [How to Check Worksheet Password Protection in Excel using Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

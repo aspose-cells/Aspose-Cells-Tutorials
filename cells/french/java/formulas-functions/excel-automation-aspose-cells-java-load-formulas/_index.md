@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisation Excel en Java : chargement de classeurs et application de formules partagées avec Aspose.Cells
 
 ## Introduction
@@ -171,12 +164,3 @@ Prêt à mettre ces compétences en pratique ? Implémentez cette solution dans
 - **Forum d'assistance :** [Communauté de soutien Aspose](https://forum.aspose.com/c/cells/9)
 
 Lancez-vous dans votre voyage vers la maîtrise de l'automatisation Excel avec Aspose.Cells Java et transformez votre façon de gérer les données !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

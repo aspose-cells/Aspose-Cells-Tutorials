@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mở File thông qua Stream
 
 ## Giới thiệu
@@ -78,11 +72,3 @@ Bạn có thể tìm thấy sự hỗ trợ và trợ giúp của cộng đồng
 Chắc chắn rồi! Bạn có thể kiểm tra [dùng thử miễn phí](https://releases.aspose.com/) để xem nó có đáp ứng nhu cầu của bạn không.
 ### Tôi có thể mua Aspose.Cells như thế nào?
 Bạn có thể mua Aspose.Cells trực tiếp từ [liên kết mua hàng](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

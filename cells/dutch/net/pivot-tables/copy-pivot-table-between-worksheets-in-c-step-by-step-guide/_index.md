@@ -34,10 +34,6 @@ title: Kopieer draaitabel tussen werkbladen in C# – stapsgewijze handleiding
 url: /nl/net/pivot-tables/copy-pivot-table-between-worksheets-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopieer draaitabel tussen werkbladen in C# – stapsgewijze handleiding
 
 Als je een **draaitabel wilt kopiëren** van het ene blad naar het andere in een .xlsx‑bestand, laat deze handleiding je precies zien hoe je dat doet met C#. Je leert hoe je **load Excel workbook C#**, definieert overeenkomende bereiken, en **copy range to worksheet** terwijl de draaitabel intact blijft. De oplossing werkt met Aspose.Cells .NET, een bibliotheek die draaitabeldefinities behoudt tijdens kopieerbewerkingen.
@@ -170,8 +166,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Nieuw Werkboek maken – Hoe een werkblad met een draaitabel te kopiëren](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Nieuw Excel-werkboek maken – Kopiëren & dupliceren van draaitabel](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Hoe bereik met draaitabellen te kopiëren in C# – Complete gids](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

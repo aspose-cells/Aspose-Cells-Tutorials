@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين ارتفاع جميع الصفوف في Excel باستخدام Aspose.Cells
 
 ## مقدمة
@@ -95,11 +89,3 @@ Aspose.Cells هي مكتبة قوية تتيح للمطورين إنشاء مل�
 نعم، يمكن استخدام Aspose.Cells في أي إطار عمل .NET، مما يجعله متعدد الاستخدامات لمختلف سيناريوهات التطبيق.
 ### كيف يمكنني الحصول على الدعم لـ Aspose.Cells؟
 يمكنك طلب المساعدة أو طرح الأسئلة في [منتدى أسبوزي](https://forum.aspose.com/c/cells/9) مخصص لمستخدمي Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

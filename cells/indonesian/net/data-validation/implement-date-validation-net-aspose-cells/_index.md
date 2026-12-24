@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Validasi Tanggal di .NET dengan Aspose.Cells
 ## Validasi Data dalam Aplikasi .NET Menggunakan Aspose.Cells
 
@@ -172,11 +165,3 @@ A5: Ya, integrasikan dalam logika backend Anda untuk validasi masukan pengguna y
 - **Ingyenes próbaverzió:** Mulailah bereksperimen dengan uji coba gratis [itt](https://releases.aspose.com/cells/net/).
 - **Ideiglenes engedély:** Ajukan lisensi sementara untuk menjelajahi fitur lengkap [itt](https://purchase.aspose.com/temporary-license/).
 - **Támogatási fórum:** Untuk pertanyaan lebih lanjut, bergabunglah dengan diskusi komunitas [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

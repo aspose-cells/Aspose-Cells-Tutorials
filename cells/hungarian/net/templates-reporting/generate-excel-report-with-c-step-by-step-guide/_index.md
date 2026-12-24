@@ -54,10 +54,6 @@ title: Excel jelentés létrehozása C#‑val – Lépésről lépésre útmutat
 url: /hu/net/templates-reporting/generate-excel-report-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel jelentés generálása – Teljes C# útmutató
 
 Valaha is szükséged volt **Excel jelentés generálására** egy megrendelési lista alapján, de nem tudtad, hol kezdjed? Nem vagy egyedül. Sok üzleti alkalmazásban a legnagyobb fájdalom pont az, hogy a nyers objektumokat egy szépen formázott táblázattá alakítsuk, amelyet a nem technikai felhasználók egy kattintással megnyithatnak.  
@@ -326,8 +322,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan hozzunk létre jelölőnégyzeteket Excelben az Aspose.Cells for .NET használatával | Adatellenőrzési útmutató](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose Cells .NET Excel adatok feltöltése](/cells/hongkong/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
 - [Hogyan hozzunk létre és exportáljunk Excelt HTML-be az Aspose.Cells Java használatával | Munkafüzet műveletek útmutató](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Freigegebene Arbeitsmappe mit Kennwort schützen oder Schutz aufheben
 
 ## Einführung
@@ -87,11 +81,3 @@ Während sich dieses Tutorial auf .NET konzentriert, ist Aspose.Cells auch für 
 Weitere Beispiele und eine ausführliche Dokumentation finden Sie auf der [Aspose.Cells-Dokumentationsseite](https://reference.aspose.com/cells/net/).
 ### Was soll ich tun, wenn ich auf Supportprobleme stoße?
 Wenn Sie vor Herausforderungen stehen, besuchen Sie bitte die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für die Unterstützung der Gemeinschaft.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#에서 셀 스타일 만들기 – 셀에 스타일을 적용하고 텍
 url: /ko/net/excel-formatting-and-styling/create-cell-style-in-c-how-to-apply-style-to-a-cell-and-cent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 셀 스타일 만들기 – 스타일 적용 및 텍스트 가운데 정렬 완전 가이드
 
 Excel 워크시트에서 **create cell style**을 만들어야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 혼자가 아닙니다. 많은 자동화 프로젝트에서 **apply style to cell** 객체를 적용하는 능력은 평범한 스프레드시트와 정교한 보고서의 차이를 만듭니다.
@@ -240,8 +236,3 @@ class Program
 - 스타일을 유지하면서 **PDF로 내보내기**.
 
 *코딩을 즐기세요!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

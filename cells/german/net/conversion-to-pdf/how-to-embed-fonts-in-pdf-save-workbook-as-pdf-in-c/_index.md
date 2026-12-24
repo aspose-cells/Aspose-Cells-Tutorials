@@ -24,10 +24,6 @@ title: Wie man Schriftarten in PDF einbettet – Arbeitsmappe als PDF in C# spei
 url: /de/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Schriftarten in PDF einbettet – Arbeitsmappe als PDF in C# speichern
 
 Haben Sie sich jemals gefragt, **wie man Schriftarten einbettet**, wenn Sie eine Excel‑Tabelle als PDF exportieren? Sie sind nicht allein. Viele Entwickler stoßen nach dem Speichern einer Arbeitsmappe als PDF auf die gefürchtete „missing font“-Warnung, nur um festzustellen, dass die endgültige Datei auf einem anderen Rechner falsch aussieht.  
@@ -219,8 +215,3 @@ Speichern Sie dies als `Program.cs`, bauen Sie das Projekt und führen Sie es au
 Wir haben **how to embed fonts** behandelt, wenn Sie **save workbook as pdf** mit Aspose.Cells verwenden, jede Codezeile durchgegangen und erklärt, warum das Einbetten für einen zuverlässigen **convert excel to pdf**‑Workflow wichtig ist. Sie wissen jetzt, wie man **export spreadsheet to pdf** durchführt, die Einbettung überprüft und typische Randfälle wie benutzerdefinierte Schriftarten oder große Arbeitsmappen handhabt.  
 
 Als Nächstes könnten Sie das Hinzufügen von Kopf‑/Fußzeilen, das Schützen des PDFs mit einem Passwort oder das Stapelverarbeiten mehrerer Arbeitsmappen in einem Durchlauf erkunden. Each
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

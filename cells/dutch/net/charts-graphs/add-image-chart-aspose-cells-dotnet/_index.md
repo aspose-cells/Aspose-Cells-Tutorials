@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een afbeelding toevoegen aan een grafiek met Aspose.Cells voor .NET
 
 ## Invoering
@@ -149,12 +142,3 @@ Klaar om het uit te proberen? Duik in de [Aspose-documentatie](https://reference
 - **Licentie kopen:** [Aspose Aankoop](https://purchase.aspose.com/buy)
 - **Gratis proefversie en tijdelijke licentie:** [Gratis proefversies downloaden](https://releases.aspose.com/cells/net/) En [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

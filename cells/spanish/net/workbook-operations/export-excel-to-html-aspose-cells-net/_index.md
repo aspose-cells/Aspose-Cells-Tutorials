@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exportar Excel a HTML sin marcos de scripts usando Aspose.Cells para .NET
 
 ## Introducción
@@ -160,12 +153,3 @@ En este tutorial, exploramos cómo exportar archivos de Excel a HTML sin scripts
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Con estos recursos, estarás preparado para afrontar cualquier desafío y sacar el máximo provecho de Aspose.Cells para .NET. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

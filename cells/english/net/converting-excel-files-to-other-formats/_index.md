@@ -7,12 +7,6 @@ weight: 35
 url: /net/converting-excel-files-to-other-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converting Excel Files to Other Formats
 
 ## Introduction
@@ -88,10 +82,3 @@ Learn to track TIFF conversion progress programmatically using Aspose.Cells for 
 Learn how to embed fonts in SVG output when converting Excel files to SVG and PowerPoint using Aspose.Cells for .NET.
 ### [How to Save Excel as TXT Using Aspose.Cells in C#](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-txt-using-aspose-cells-in-c/)
 Learn how to save an Excel workbook as a TXT file using Aspose.Cells for .NET in C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

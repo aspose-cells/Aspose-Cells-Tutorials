@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen Sie eine benutzerdefinierte statische Wertfunktion in Aspose.Cells Java
 
 ## Einführung
@@ -179,12 +172,3 @@ In diesem Tutorial haben wir untersucht, wie man die `AbstractCalculationEngine`
 ## FAQ-Bereich
 1. **Was ist Aspose.Cells für Java?**
    - Eine Bibliothek, die es Entwicklern ermöglicht, Excel-Dateien programmgesteuert zu erstellen, zu ändern und zu konvertieren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

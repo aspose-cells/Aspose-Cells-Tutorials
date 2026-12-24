@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET meistern: Excel-Zeilen effizient einfügen und löschen
 
 ## Einführung
@@ -167,11 +160,3 @@ Um die Funktionen von Aspose.Cells noch weiter zu erkunden, können Sie sich auc
 - **Kauflizenz:** Für die kommerzielle Nutzung sollten Sie den Erwerb einer Lizenz in Erwägung ziehen [Hier](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion und temporäre Lizenz:** Beginnen Sie mit einer kostenlosen Testversion oder fordern Sie eine temporäre Lizenz an [Hier](https://releases.aspose.com/cells/net/) Und [Hier](https://purchase.aspose.com/temporary-license/), jeweils.
 - **Unterstützung:** Wenn Sie Hilfe benötigen, besuchen Sie das Aspose-Forum unter [Aspose-Unterstützung](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

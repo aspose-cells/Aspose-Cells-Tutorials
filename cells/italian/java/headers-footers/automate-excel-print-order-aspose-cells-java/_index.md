@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizza l'ordine di stampa di Excel utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -179,12 +172,3 @@ Hai imparato ad automatizzare la configurazione degli ordini di stampa nelle car
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Con queste risorse, sarai pronto per iniziare a implementare Aspose.Cells nei tuoi progetti Java. Buon lavoro!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

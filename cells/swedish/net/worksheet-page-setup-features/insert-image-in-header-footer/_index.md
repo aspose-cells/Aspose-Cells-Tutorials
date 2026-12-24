@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga bild i sidfoten på arbetsbladet
 
 ## Introduktion
@@ -106,11 +100,3 @@ Du kan fördjupa dig i funktionerna och funktionerna i Aspose.Cells genom att be
 Ja, så länge du har .NET runtime-miljön kan du använda Aspose.Cells i vilken .NET-kompatibel utvecklingsmiljö som helst.
 ### Vad ska jag göra om jag stöter på problem?
 Om du stöter på problem eller behöver support, kolla [Aspose supportforum](https://forum.aspose.com/c/cells/9) för hjälp från communityn och utvecklare.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

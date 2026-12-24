@@ -61,10 +61,6 @@ title: Πώς να ορίσετε το διαχωριστικό και να απ
 url: /el/java/excel-import-export/how-to-set-delimiter-and-save-as-csv-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε το διαχωριστικό και να αποθηκεύσετε ως CSV με το Aspose.Cells
 
 Αν χρειάζεστε **πώς να ορίσετε το διαχωριστικό** κατά την εξαγωγή δεδομένων από ένα βιβλίο εργασίας Excel, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, ολοκληρωμένη λύση χρησιμοποιώντας το Aspose.Cells for Java. Θα μάθετε πώς να ρυθμίσετε το διαχωριστικό CSV, να περιορίσετε τον αριθμό των σημαντικών ψηφίων, να εξάγετε μια συμβολοσειρά CSV και να ανανεώσετε τους τύπους dynamic‑array μετά τη φόρτωση ενός βιβλίου εργασίας.
@@ -307,8 +303,3 @@ public class AsposeCsvFullDemo {
 - [Πώς να φορτώσετε και να αποθηκεύσετε Excel ως CSV χρησιμοποιώντας το Aspose.Cells for Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Πώς να φορτώσετε ένα αρχείο CSV χρησιμοποιώντας το Aspose.Cells for Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/workbook-operations/load-csv-aspose-cells-java-tutorial/)
 - [Πώς να φορτώσετε αρχεία CSV χρησιμοποιώντας προσαρμοσμένους αναλυτές σε Java με το Aspose.Cells](/cells/english/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

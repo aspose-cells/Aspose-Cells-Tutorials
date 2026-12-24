@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Comment Formatting Using Aspose.Cells for Java
 
 ## Introduction
@@ -207,12 +200,3 @@ If you have any questions or need assistance, visit the [Aspose support forum](h
 
 **3. How do I handle large Excel files efficiently?**
 - Optimize memory usage and data structures as described in the performance considerations section.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

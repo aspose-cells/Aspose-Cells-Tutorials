@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Управление дублирующимися столбцами в Excel с помощью Aspose.Cells .NET
 ## Введение
 Эффективное управление данными в электронных таблицах имеет важное значение, особенно при работе с дублирующимися столбцами в файлах Excel. Автоматизация процесса создания рабочих книг, написания имен столбцов, вставки данных и экспорта при обработке дубликатов может быть сложной задачей. К счастью, Aspose.Cells для .NET предлагает мощное решение для упрощения этих задач. В этом руководстве мы рассмотрим, как использовать Aspose.Cells для создания рабочих книг, бесперебойного управления данными и эффективной обработки дубликатов столбцов.
@@ -137,11 +130,3 @@ Aspose.Cells для .NET можно использовать в различны
 - [Бесплатная пробная версия](https://releases.aspose.com/cells/net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

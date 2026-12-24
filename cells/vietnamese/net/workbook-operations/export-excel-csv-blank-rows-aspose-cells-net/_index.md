@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xuất tệp Excel dưới dạng CSV có dấu phân cách hàng trống bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -133,12 +126,3 @@ Bây giờ, bạn đã hiểu cách sử dụng Aspose.Cells cho .NET để xu�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy thoải mái khám phá sâu hơn các tài nguyên được cung cấp và tìm hiểu khả năng mở rộng của Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

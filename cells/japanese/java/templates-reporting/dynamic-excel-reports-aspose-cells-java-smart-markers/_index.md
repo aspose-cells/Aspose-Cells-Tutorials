@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java とスマートマーカーを使用した動的な Excel レポートの作成
 
 ## 導入
@@ -235,11 +228,3 @@ A: スマート マーカーを使用すると、ネストされたプロパテ�
 
 **Q: Aspose.Cells のライセンス オプションは何ですか?**
 A: 無料トライアル、一時ライセンス、完全版購入のオプションがあります。 [Asposeのウェブサイト](https://purchase.aspose.com/buy) 詳細についてはこちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

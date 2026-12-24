@@ -60,10 +60,6 @@ title: Πώς να αντιγράψετε εύρος στη Java με το Aspos
 url: /el/java/range-management/how-to-copy-range-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αντιγράψετε περιοχή σε Java με Aspose.Cells
 
 Αν χρειάζεστε **how to copy range** σε Java, το Aspose.Cells κάνει την εργασία απλή. Είτε μετακινείτε ένα κανονικό μπλοκ κελιών είτε έναν πλήρη πίνακα Pivot, η βιβλιοθήκη διαχειρίζεται την ενέργεια αντιγραφής διατηρώντας τους τύπους, τα στυλ και την κρυφή μνήμη του Pivot. Σε αυτόν τον οδηγό θα μάθετε να **copy pivot table**, **duplicate pivot table**, και ακόμη **export pivot table** σε νέο βιβλίο εργασίας με πλήρη μορφοποίηση.
@@ -272,8 +268,3 @@ public class CopyRangeDemo {
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Optimize Pivot Table Loading in Java using Aspose.Cells – A Comprehensive Guide](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

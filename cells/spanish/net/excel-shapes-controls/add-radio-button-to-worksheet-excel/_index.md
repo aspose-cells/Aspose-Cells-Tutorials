@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar un botón de opción a una hoja de cálculo en Excel
 
 ## Introducción
@@ -141,11 +135,3 @@ La celda vinculada (p. ej., A1) mostrará el índice del botón de opción selec
 No hay un límite estricto para la cantidad de botones de opción que se pueden agregar. Sin embargo, conviene mantener una interfaz intuitiva.
 ### ¿Puedo utilizar Aspose.Cells con otros lenguajes de programación?  
 Sí, Aspose.Cells es compatible con varios lenguajes de programación, incluido Java. Sin embargo, este tutorial se centra específicamente en .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

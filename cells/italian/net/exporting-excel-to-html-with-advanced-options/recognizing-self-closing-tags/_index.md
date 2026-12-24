@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Riconoscimento dei tag autochiudenti a livello di programmazione in Excel
 
 ## Introduzione
@@ -83,11 +77,3 @@ Per supporto, visita il [Forum di Aspose](https://forum.aspose.com/c/cells/9).
 Sì, Aspose.Cells è compatibile con più versioni di .NET, tra cui .NET Core.
 ### Come posso acquistare una licenza per Aspose.Cells?  
 Puoi [acquista una licenza qui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

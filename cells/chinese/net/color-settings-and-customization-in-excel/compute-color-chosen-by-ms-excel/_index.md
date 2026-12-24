@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 通过编程计算 MS Excel 选择的颜色
 
 ## 介绍
@@ -93,11 +87,3 @@ Console.WriteLine(c.Name);
 您可以从以下位置下载 Aspose.Cells for .NET 的免费试用版 [这里](https://releases。aspose.com/).
 ### 如何使用 Aspose.Cells 处理大型 Excel 文件？
 Aspose.Cells 针对性能进行了优化，即使在处理大型文件时也能保持优异的性能。您可以利用流式 API 高效地处理大数据。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Excel táblázat létrehozása Java-ban – lépésről‑lépésre útmu
 url: /hu/java/tables-structured-references/create-excel-table-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel táblázat létrehozása Java-ban – lépésről‑lépésre útmutató
 
 Ha **excel táblázatot** kell létrehoznod Java-ban, ez a tutorial pontosan megmutatja, hogyan teheted meg. Megtanulod, hogyan **definiáld a cellatartományt**, **kapcsold ki az autofiltert**, és **mentsd el a munkafüzetet xlsx formátumban** egyetlen, futtatható programmal.
@@ -211,8 +207,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan hozzunk létre és mentsünk Excel munkafüzetet SVG‑ként az Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Excel munkafüzet létrehozása és mentése Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Excel munkafüzet létrehozása és mentése Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

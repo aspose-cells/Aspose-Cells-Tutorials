@@ -57,10 +57,6 @@ title: Esporta grafico Excel in PowerPoint con C# – guida completa ad Aspose.C
 url: /it/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esporta grafico Excel in PowerPoint con C# – guida completa Aspose.Cells
 
 Se hai bisogno di **esportare un grafico Excel in PowerPoint**, questo tutorial ti mostra come farlo con Aspose.Cells e Aspose.Slides in C#. Otterrai un file PPTX completamente modificabile che conserva i dati e le forme del grafico, rendendo la conversione pronta per ulteriori lavori di design.
@@ -278,8 +274,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Export Excel Cells to Image Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

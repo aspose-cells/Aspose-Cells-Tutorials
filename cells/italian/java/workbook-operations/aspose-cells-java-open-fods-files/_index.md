@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aprire i file FODS utilizzando Aspose.Cells per Java: una guida completa
 
 ## Introduzione
@@ -167,11 +160,3 @@ Pronti a iniziare? Implementate questi passaggi nel vostro progetto e scoprite c
 - [Prova gratuita](https://releases.aspose.com/cells/java/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Supporto](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

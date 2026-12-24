@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak Gizli Çalışma Sayfalarının Dışa Aktarılması Nasıl Önlenir
 
 Günümüzün veri odaklı dünyasında, Excel dosyalarını programatik olarak etkin bir şekilde yönetmek işletmeler ve geliştiriciler için hayati önem taşır. Bu eğitim, bir Excel dosyasından gizli çalışma sayfalarını dışa aktarmayı önlemek ve temiz çıktılar sağlamak için Aspose.Cells for Java'yı kullanmanızda size rehberlik eder.
@@ -177,11 +170,3 @@ C5: Kesinlikle. Aspose.Cells, karmaşık formül hesaplamaları içeren sayfalar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose Belgeleri](https://reference.aspose.com/cells/java/).
 - **İndirmek**: Aspose.Cells'in en son sürümünü şu adresten edinin: [Sürümler](https://releases.aspose.com/cells/java/).
 - **Satın almak**: Tam erişim için, şu adresten bir lisans satın almayı düşünün: [Aspose Satın Alma](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الأمن والتشفير
 
 ## مقدمة
@@ -38,11 +32,3 @@
 أمّن ملفات Excel بكلمة مرور باستخدام Aspose.Cells لـ .NET. يرشدك هذا الدليل خطوة بخطوة إلى عملية التشفير.
 ### [تشفير ملفات ODS في .NET](./encrypting-ods-files/)
 تعرّف على كيفية تشفير وفك تشفير ملفات ODS باستخدام Aspose.Cells لـ .NET. دليل خطوة بخطوة لتأمين بياناتك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

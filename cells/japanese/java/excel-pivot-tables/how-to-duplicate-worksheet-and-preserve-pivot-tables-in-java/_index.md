@@ -47,10 +47,6 @@ title: Javaでワークシートを複製し、ピボットテーブルを保持
 url: /ja/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシートを複製し、ピボットテーブルを保持する方法（Java）
 
 Excelレポートを自動化する際、ピボットテーブルをそのまま保持したままワークシートを複製する必要が頻繁にあります。このガイドでは、Aspose.Cells for Java を使用してピボットを新しいブックにコピーする方法と、シートからブックを作成する際にピボットを保持する方法について説明します。
@@ -175,8 +171,6 @@ newWorkbook.save("YOUR_DIRECTORY/created_from_sheet.xlsx");
 
 以下は、説明したすべての手順を組み込んだ完全なプログラムです。`CopyPivotTable.java` として保存し、ファイルパスを調整した上で、好みの IDE もしくは `javac`/`java` で実行してください。
 
-
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
@@ -184,8 +178,3 @@ newWorkbook.save("YOUR_DIRECTORY/created_from_sheet.xlsx");
 - [Aspose.Cells for Java を使用した Excel のピボットテーブル作成方法：包括的ガイド](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Aspose.Cells for Java を使用した Excel ピボットテーブルソースの更新方法：包括的ガイド](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Aspose.Cells for Java を使用したピボットテーブルのスライサー実装方法：包括的ガイド](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

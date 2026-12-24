@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 Excel에서 Union 범위를 만드는 방법
 
 ## 소개
@@ -173,12 +166,3 @@ Excel에서 "연합 범위 만들기" 기능을 구현하는 방법을 성공적
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 가이드를 따라 하면 Aspose.Cells Java를 활용하여 Excel에서 공용체 범위를 효율적으로 만들 수 있습니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

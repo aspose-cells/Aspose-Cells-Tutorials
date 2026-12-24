@@ -22,10 +22,6 @@ title: Jak utworzyć PDF ze skoroszytu – Kompletny przewodnik Java
 url: /pl/java/excel-import-export/how-to-create-pdf-from-a-workbook-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć PDF z skoroszytu – Kompletny przewodnik Java
 
 Zastanawiałeś się kiedyś **jak utworzyć PDF** bezpośrednio z skoroszytu Excel, nie używając zewnętrznych konwerterów? Nie jesteś sam. Wielu programistów napotyka problem, gdy potrzebują szybkiego eksportu PDF, podglądu HTML lub zaawansowanych formuł tablicowych — wszystko w jednym kroku.  
@@ -293,8 +289,3 @@ GridJs to lekka siatka JavaScript, którą Aspose może wyrenderować do HTML. W
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

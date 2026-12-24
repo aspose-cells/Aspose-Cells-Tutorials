@@ -7,12 +7,6 @@ weight: 22
 url: /net/row-and-column-management/insert-column-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insert a Column in Aspose.Cells .NET
 
 ## Introduction
@@ -99,11 +93,3 @@ Yes, you can format columns by applying styles to cells in that column after ins
 The data in columns to the right will shift one column over, preserving all existing data.
 ### Is Aspose.Cells compatible with .NET Core?  
 Yes, Aspose.Cells supports .NET Core, making it versatile for different .NET applications.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

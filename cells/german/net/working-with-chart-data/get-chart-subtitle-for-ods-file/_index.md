@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagrammuntertitel für ODS-Datei abrufen
 
 ## Einführung
@@ -143,11 +137,3 @@ Sie können auf der Aspose-Kaufplattform eine temporäre Lizenz zu Evaluierungsz
 
 ### Wo finde ich Unterstützung für Aspose.Cells?
 Support ist über das Aspose-Forum verfügbar, wo Sie Fragen stellen und vorhandene Lösungen finden können.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

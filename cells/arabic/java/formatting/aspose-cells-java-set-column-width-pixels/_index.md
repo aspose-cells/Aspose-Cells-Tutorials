@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells في Java: تعيين عرض العمود بالبكسل
 
 ## مقدمة
@@ -177,12 +170,3 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/SetColumnViewWidthInPixels_Out.xlsx");
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 استمتع بقوة Aspose.Cells لـ Java وقم بتحويل التعامل مع مستندات Excel الخاصة بك اليوم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

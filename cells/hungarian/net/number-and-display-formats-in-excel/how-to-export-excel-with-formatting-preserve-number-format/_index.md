@@ -24,10 +24,6 @@ title: Hogyan exportáljunk Excel-t formázással – a számformátum megőrzé
 url: /hu/net/number-and-display-formats-in-excel/how-to-export-excel-with-formatting-preserve-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk Excel-t formázással – Számformátum megőrzése
 
 Valaha is elgondolkodtál azon, **how to export Excel** adatokat, miközben minden cella megjelenését pontosan úgy őrzöd, ahogy a munkafüzetben látható? Lehet, hogy jelentést kell elküldened egy ügyfélnek, egy rácsvezérlőnek kell adatot adnod, vagy egyszerűen csak az értékeket egy adatbázisban szeretnéd tárolni. A leggyakoribb probléma a számformátum elvesztése vagy a képletek nyers szöveggé válása.  
@@ -247,8 +243,3 @@ From here you can:
 Nyugodtan kísérletezz különböző formátumokkal (pénznem, százalék) és nagyobb adatblokkokkal. Ha bármilyen furcsaságba ütközöl, nézd meg újra a **common pitfalls** táblázatot – ez lefedi a leggyakoribb akadályokat, amikor **export excel with formatting**-et végzel.
 
 Boldog kódolást, és legyenek az exportált táblázataid mindig olyan kifinomultak, mint az eredetiek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Javaでwrapcolsを使用する方法 – Excelで配列をリシェイプ
 url: /ja/java/advanced-features/how-to-use-wrapcols-in-java-reshape-array-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでwrapcolsを使用する方法 – Excelで配列を再形成する
 
 フラットな値のリストを複数行の範囲に変換するために **how to use wrapcols** が必要な場合、このガイドでは正確な手順を示します。**excel wrapcols example** では、1次元配列を3行×2列のブロックに再形成する様子を確認でき、Aspose.Cells を使用した **save workbook to file** の方法も学べます。
@@ -239,8 +235,3 @@ public class WrapColsDemo {
 - [How to Open an Excel File Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
 - [How to Render Excel Sheets as Images Using Aspose.Cells for Java (Workbook Operations)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Úprava tvaru popisku dat grafu v Excelu pomocí Aspose.Cells
 V tomto tutoriálu se podíváme na to, jak upravit typ tvaru popisků dat v excelovém grafu pomocí Aspose.Cells pro .NET. Popisky dat v grafech pomáhají zajistit lepší vizualizaci a změna jejich tvaru může zlepšit čitelnost. Tento příklad ukazuje, jak přistupovat k existujícímu excelovému grafu, načíst popisky dat řady a změnit jejich typ tvaru na oválný tvar řečové bubliny (popisek klínové elipsy). Pomocí několika řádků kódu C# můžete efektivně vylepšit vizuální atraktivitu vašich excelových grafů.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/set-shape-type-of-data-labels-of-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci:  
 
 Chcete-li ve svém projektu použít Aspose.Cells pro .NET, postupujte takto:  
@@ -51,11 +40,3 @@ Pro bezplatnou zkušební verzi navštivte [Bezplatná zkušební verze Aspose](
 Chcete-li zakoupit licenci, přejděte na [Nákupní stránka Aspose](https://purchase.aspose.com/buy).  
 Úplnou dokumentaci naleznete na [Dokumentace k Aspose.Cells pro .NET](https://docs.aspose.com/cells/net/).  
 Chcete-li si prohlédnout kompletní referenci API, podívejte se na [Referenční příručka k Aspose.Cells pro .NET API](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

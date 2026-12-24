@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java を使用して非表示のワークシートのエクスポートを防止する方法
 
 今日のデータドリブンな世界では、Excelファイルをプログラムで効率的に管理することが、企業や開発者にとって不可欠です。このチュートリアルでは、Aspose.Cells for Javaを使用して、Excelファイルから非表示のワークシートがエクスポートされるのを防ぎ、クリーンな出力を実現する方法を説明します。
@@ -177,11 +170,3 @@ A5: その通りです。Aspose.Cells は複雑な数式計算を含むシート
 - **ドキュメント**詳細なガイドをご覧ください [Aspose ドキュメント](https://reference。aspose.com/cells/java/).
 - **ダウンロード**Aspose.Cellsの最新バージョンを入手するには、 [リリース](https://releases。aspose.com/cells/java/).
 - **購入**フルアクセスをご希望の場合は、以下のライセンスをご購入ください。 [Aspose 購入](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

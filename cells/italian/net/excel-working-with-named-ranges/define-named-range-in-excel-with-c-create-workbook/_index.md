@@ -39,10 +39,6 @@ title: Definisci un intervallo denominato in Excel con C# – crea una cartella 
 url: /it/net/excel-working-with-named-ranges/define-named-range-in-excel-with-c-create-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definire un intervallo denominato in Excel con C# – creare cartella di lavoro
 
 Se hai bisogno di **definire un intervallo denominato in Excel** dal codice C#, questo tutorial ti mostra esattamente come farlo. Vedrai anche come **aggiungere una tabella a un foglio di lavoro**, creare la cartella di lavoro **programmaticamente** e infine **salvare la cartella di lavoro su file** senza uscire dall'IDE.
@@ -227,8 +223,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Create Named Range of Cells in Excel](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
 - [How to Implement Named Range Formulas in .NET using Aspose.Cells for Excel Automation](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

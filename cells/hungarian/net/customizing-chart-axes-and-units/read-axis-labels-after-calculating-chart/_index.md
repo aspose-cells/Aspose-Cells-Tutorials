@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tengelyfeliratok olvasása a diagram kiszámítása után
 
 ## Bevezetés
@@ -153,11 +147,3 @@ Segítségért látogassa meg az Aspose fórumot [itt](https://forum.aspose.com/
 
 ### Kaphatok ideiglenes jogosítványt?
 Igen! Az Aspose ideiglenes licencet kínál, amelyet igényelhet. [ezt a linket](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

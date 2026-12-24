@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء ملفات Excel كبيرة الحجم وتحسينها باستخدام Aspose.Cells .NET لتحسين كفاءة الأداء
 
 في عالمنا اليوم الذي يعتمد على البيانات، يُعدّ إنشاء ملفات Excel كبيرة بكفاءة أمرًا بالغ الأهمية. سواء كنت تُدير مخزونًا، أو تُعدّ تقارير، أو تُحلّل مجموعات بيانات، فإنّ امتلاك الأدوات المناسبة يُبسّط سير عملك بشكل كبير. يُرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells for .NET لإنشاء ملفات Excel واختبار أدائها، وهي مكتبة فعّالة تُبسّط المهام المُعقّدة بسهولة.
@@ -151,12 +144,3 @@ using Aspose.Cells;
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 مع Aspose.Cells، أنت جاهز لإنشاء ملفات Excel وتحسينها باحترافية. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: PowerPoint létrehozása Excelből az Aspose.Cells segítségével – l�
 url: /hu/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-with-aspose-cells-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint létrehozása Excelből az Aspose.Cells segítségével – lépésről lépésre útmutató
 
 Ha **PowerPointot kell létrehoznia Excelből**, ez a bemutató megmutatja, hogyan teheti meg az Aspose.Cells for .NET segítségével. Megtanulja, hogyan **exportálja az Excelt PowerPointba**, hogyan konvertál egy XLSX munkafüzetet PPTX prezentációvá, és hogyan testreszabja a kapott diákot anélkül, hogy elhagyná a C# projektjét.
@@ -215,8 +211,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Convert Excel To Powerpoint Aspose Cells Dotnet](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Convert Excel To Powerpoint Aspose Cells Dotnet](/cells/french/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Convert Excel To Powerpoint Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

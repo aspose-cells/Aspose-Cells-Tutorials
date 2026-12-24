@@ -23,10 +23,6 @@ title: Aspose Cells पंक्तियों को हटाएँ – Excel
 url: /hi/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Delete Rows – Excel में हेडर पंक्ति की सुरक्षा
 
 क्या आपने कभी तालिका से **aspose cells delete rows** करने की कोशिश की है और पाया कि हेडर गायब हो गया? यह Excel शीट्स को प्रोग्रामेटिकली मैनीपुलेट करते समय एक आम समस्या है। इस गाइड में हम एक पूर्ण, चलाने योग्य समाधान दिखाएंगे जो **हेडर पंक्ति की सुरक्षा** करता है, आपको **retrieve first table** कैसे करें दिखाता है, और संरचना को बिगाड़े बिना **Excel table rows** को सुरक्षित रूप से **delete** करता है।
@@ -260,8 +256,3 @@ class AsposeDeleteRowsDemo
 ---
 
 ![Aspose Cells Delete Rows Example – Header Row Protected](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

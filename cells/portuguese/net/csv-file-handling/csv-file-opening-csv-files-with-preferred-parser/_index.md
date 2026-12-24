@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abrindo arquivos CSV com o analisador preferido
 
 ## Introdução
@@ -134,11 +128,3 @@ Você pode definir o `Encoding` propriedade de `TxtLoadOptions` para qualquer es
 Você pode definir o formato de data específico usando um analisador personalizado, garantindo a análise correta dos valores de data.
 ### Posso salvar a pasta de trabalho em outros formatos?
 Sim, o Aspose.Cells permite que você salve a pasta de trabalho em vários formatos, como XLSX, CSV, PDF e muito mais.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

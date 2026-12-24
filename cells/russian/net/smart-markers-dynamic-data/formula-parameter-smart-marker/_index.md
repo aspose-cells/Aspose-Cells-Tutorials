@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использовать параметр формулы в поле смарт-маркера Aspose.Cells
 
 ## Введение
@@ -114,12 +108,3 @@ Aspose.Cells — это библиотека .NET для программной 
 Вы можете создавать, изменять и сохранять различные форматы файлов Excel, включая XLSX, XLS, CSV и другие.
 ### Где я могу получить поддержку по Aspose.Cells?  
 Для получения поддержки посетите [форум поддержки](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

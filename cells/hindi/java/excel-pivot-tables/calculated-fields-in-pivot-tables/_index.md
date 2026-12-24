@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पिवट तालिकाओं में परिकलित फ़ील्ड
 
 ## परिचय
@@ -85,11 +79,3 @@ pivotTable.calculateData();
 
 ### मैं Aspose.Cells for Java पर अधिक संसाधन कहां पा सकता हूं?
    आप API दस्तावेज़न यहाँ देख सकते हैं [Aspose.Cells for Java दस्तावेज़ीकरण](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

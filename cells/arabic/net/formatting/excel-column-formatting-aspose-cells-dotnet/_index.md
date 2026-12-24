@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة تنسيق أعمدة Excel باستخدام Aspose.Cells .NET
 
 في بيئة الأعمال الحالية المعتمدة على البيانات، يُعدّ عرض المعلومات بفعالية أمرًا أساسيًا لاتخاذ قرارات مدروسة. لا يُحسّن تنسيق جداول البيانات الآلي سهولة القراءة فحسب، بل يُحسّن أيضًا من جماليتها. مع ذلك، قد يكون تنسيق الأعمدة يدويًا مُملًا وعرضةً للأخطاء. **Aspose.Cells لـ .NET** يقدم حلاً قويًا من خلال السماح لك بأتمتة تصميم الأعمدة برمجيًا، مما يوفر الوقت ويضمن الاتساق عبر مستنداتك.
@@ -188,11 +181,3 @@ namespace ExcelColumnFormatting
 - [نسخة تجريبية مجانية](https://releases.aspose.com/cells/net/)
 - [معلومات الترخيص المؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

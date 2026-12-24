@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحويل ملفات Excel إلى HTML باستخدام Aspose.Cells لـ .NET: إخفاء المحتوى المتراكب
 
 في عالمنا اليوم الذي يعتمد على البيانات، يُعد تحويل ملفات Excel المعقدة إلى صيغ متوافقة مع الويب مثل HTML أمرًا بالغ الأهمية. يركز هذا البرنامج التعليمي على استخدام Aspose.Cells لـ .NET لتحميل ملف Excel وحفظه بتنسيق HTML مع إدارة المحتوى المتراكب بإخفاء عناصر محددة. ستتعلم كيفية تكوين `HtmlSaveOptions` لتحقيق هذه الوظيفة، تأكد من أن ملفاتك المحولة جذابة بصريًا وعملية.
@@ -140,11 +133,3 @@ wb.Save(outputDir + "outputHidingOverlaidContentWithCrossHideRightWhileSavingToH
 - **نسخة تجريبية مجانية:** [تجربة مجانية لـ Aspose Cells](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة:** [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

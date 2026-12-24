@@ -14,12 +14,6 @@ url: /de/java/charts-graphs/aspose-cells-java-excel-charts-creation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen und Gestalten von Excel-Diagrammen mit Aspose.Cells Java
 
 ## Einleitung
@@ -269,11 +263,3 @@ A: Ja, Aspose.Cells schreibt native Excel‑Diagrammobjekte, sodass alle Stile, 
 **Zuletzt aktualisiert:** 2026-04-08  
 **Getestet mit:** Aspose.Cells 25.3 für Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

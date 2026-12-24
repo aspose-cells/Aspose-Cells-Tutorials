@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में Excel फ़ाइल लोड करते समय पिवट कैश्ड रिकॉर्ड्स को पार्स करना
 
 ## परिचय
@@ -131,11 +125,3 @@ Aspose.Cells एक शक्तिशाली .NET लाइब्रेरी
 आप विस्तृत दस्तावेज पा सकते हैं [यहाँ](https://reference.aspose.com/cells/net/).
 ### मैं Aspose.Cells के लिए समर्थन कैसे प्राप्त करूं?
 सहायता के लिए, आप Aspose फ़ोरम पर जा सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

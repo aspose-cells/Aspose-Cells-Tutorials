@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment configurer les paramètres de type croisé HTML dans Aspose.Cells .NET pour la conversion Excel en HTML
 
 ## Introduction
@@ -192,12 +185,3 @@ Vous maîtrisez désormais parfaitement la configuration des paramètres HTML Cr
 
 - **Documentation:** [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Télécharger:** [Obtenez Aspose.Cells pour .NET](https:
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

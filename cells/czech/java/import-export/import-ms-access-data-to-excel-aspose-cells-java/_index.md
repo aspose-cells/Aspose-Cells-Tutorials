@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Import dat z MS Access do Excelu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -190,11 +183,3 @@ Jste připraveni vylepšit své schopnosti zpracování dat? Implementujte výš
 - [Zakoupit licenci](https://purchase.aspose.com/buy)
 - [Bezplatná zkušební licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

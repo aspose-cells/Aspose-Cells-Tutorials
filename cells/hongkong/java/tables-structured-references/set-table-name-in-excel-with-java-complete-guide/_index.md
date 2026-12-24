@@ -43,10 +43,6 @@ title: 使用 Java 在 Excel 中設定表格名稱 – 完整指南
 url: /zh-hant/java/tables-structured-references/set-table-name-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 Excel 中設定表格名稱 – 完整指南
 
 想要 **在 Excel 活頁簿中設定表格名稱** 嗎？您來對地方了。無論您是在建構報表引擎，或只是需要一個整齊的試算表，了解 *如何建立表格* 結構與 *加入具名範圍* 的方式，都能讓您的程式碼更易維護。
@@ -211,8 +207,3 @@ implementation 'com.aspose:aspose-cells:23.12:jdk17'
 - [如何在 Aspose.Cells Java 中實作活頁簿層級具名範圍，以提升 Excel 資料管理](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 為 Excel List Objects 設定註解 | 步驟說明](/cells/english/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
 - [如何使用 Aspose.Cells for Java 更新 Excel 樞紐分析表來源：完整指南](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

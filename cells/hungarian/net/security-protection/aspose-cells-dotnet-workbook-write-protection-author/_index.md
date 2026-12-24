@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-munkafüzetek védelme .NET-ben az Aspose.Cells segítségével: írásvédelem és szerző-hozzárendelés megvalósítása
 
 ## Bevezetés
@@ -164,11 +157,3 @@ V5: Igen, zökkenőmentesen integrálható különféle .NET-összetevőkkel a r
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Kezdje el útját az Excel-munkafüzetek hatékony biztonságossá tétele és kezelése felé az Aspose.Cells .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

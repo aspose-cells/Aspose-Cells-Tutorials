@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تصدير Excel إلى HTML مع خطوط الشبكة باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -181,12 +174,3 @@ wb.Save("YOUR_OUTPUT_DIRECTORY/outputExportToHTMLWithGridLines.html", opts);
 - **منتدى الدعم**: [دعم مجتمع Aspose](https://forum.aspose.com/c/cells/9)
 
 استمتع بالبرمجة واستمتع بقوة Aspose.Cells لـ .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

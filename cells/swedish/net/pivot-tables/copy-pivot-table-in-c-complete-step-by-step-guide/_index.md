@@ -24,10 +24,6 @@ title: Kopiera pivottabell i C# – Komplett steg‑för‑steg‑guide
 url: /sv/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiera pivottabell i C# – Komplett steg‑för‑steg‑guide
 
 Har du någonsin behövt **copy pivot table** från en arbetsbok till en annan och undrat om pivottlogiken överlever flytten? Du är inte ensam. I många rapporteringspipelines genererar vi en huvudarbetsbok och skickar sedan en lättviktig kopia som fortfarande låter slutanvändare skiva data. Den goda nyheten? Med några rader C# och Aspose.Cells kan du göra exakt det—ingen manuell hackning krävs.
@@ -231,8 +227,3 @@ Vi har gått igenom allt du behöver för att **copy pivot table** med C# och As
 Nu när du vet *how to copy pivot* programatiskt kan du automatisera rapportdistribution, bygga mallgeneratorer eller integrera Excel‑analys i större .NET‑tjänster. Nästa steg kan vara att utforska **export pivot table file** till andra format (PDF, CSV) eller bädda in arbetsboken i ett web‑API för analys i realtid.
 
 Har du ett knep du vill dela—kanske att kopiera pivoter mellan olika Excel‑versioner eller hantera PowerPivot‑modeller? Lägg en kommentar, så fortsätter vi diskussionen. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

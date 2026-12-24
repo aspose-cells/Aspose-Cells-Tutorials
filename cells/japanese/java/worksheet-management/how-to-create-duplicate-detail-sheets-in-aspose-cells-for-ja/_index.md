@@ -44,10 +44,6 @@ title: Aspose.Cells for Javaで詳細シートを複製する方法
 url: /ja/java/worksheet-management/how-to-create-duplicate-detail-sheets-in-aspose-cells-for-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java で重複した詳細シートを作成する方法
 
 Excel ワークブックで **重複した詳細シートを作成** する必要がある場合、Aspose.Cells for Java を使用すれば簡単です。このチュートリアルでは、SmartMarkerProcessor を使用して詳細シートを生成する際にシート名の重複を許可する方法を正確に示すので、同じ名前を持つシートが複数含まれるワークブックを作成できます。
@@ -207,8 +203,3 @@ processor.getOptions().setDetailSheetNewName("DetailSheet_{0}");
 - [Aspose.Cells for Java を使用した Excel シートの作成とアクセス、PDF ブックマークの追加](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Aspose.Cells for Java を使用した Excel シートの作成とアクセス、PDF ブックマークの追加（ドイツ語）](/cells/german/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Aspose.Cells for Java を使用した Excel シートの作成とアクセス、PDF ブックマークの追加（フランス語）](/cells/french/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

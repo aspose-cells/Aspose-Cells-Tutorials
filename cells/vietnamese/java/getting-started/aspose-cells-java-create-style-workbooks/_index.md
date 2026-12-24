@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo & Định dạng Sổ làm việc Excel với Aspose.Cells Java
 ## Giới thiệu
 Trong thế giới quản lý dữ liệu, việc tạo ra các bảng tính hấp dẫn về mặt hình ảnh và có cấu trúc tốt là rất quan trọng. Cho dù bạn là nhà phát triển xây dựng hệ thống báo cáo tự động hay chỉ muốn cải thiện sổ làm việc Excel của mình theo chương trình, Aspose.Cells for Java cung cấp một giải pháp hiệu quả. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Aspose.Cells để tạo sổ làm việc, định dạng ô và lưu tài liệu dưới dạng PDF với các tùy chọn tùy chỉnh nâng cao.
@@ -145,11 +138,3 @@ Sẵn sàng đón nhận thử thách tiếp theo? Hãy thử triển khai giả
 - [Dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

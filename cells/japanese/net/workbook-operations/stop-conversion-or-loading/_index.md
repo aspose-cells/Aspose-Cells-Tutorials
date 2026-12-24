@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 割り込みモニタを使用して変換または読み込みを停止する
 
 ## 導入
@@ -126,11 +120,3 @@ Thread.Sleep() は、割り込みをトリガーする前に遅延を作成し�
 ### 割り込みプロセスはパフォーマンスに影響しますか?  
 影響は最小限であり、長時間実行されるプロセスの管理に非常に有益です。
 詳細については、 [Aspose.Cells for .NET ドキュメント](https://reference.aspose.com/cells/net/)ヘルプが必要な場合は、 [サポートフォーラム](https://forum.aspose.com/c/cells/9) または [無料トライアル](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

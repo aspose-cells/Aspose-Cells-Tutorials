@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Java 中的 Aspose.Cells 将 Excel 工作表转换为 TIFF 图像
 ## 工作簿操作
 ### 如何使用 Aspose.Cells for Java 将 Excel 工作表加载并渲染为 TIFF 图像
@@ -161,11 +154,3 @@ sr.toImage(0, outDir + "WorksheetToImage_out.tiff");
 - **免费试用**： [开始免费试用](https://releases.aspose.com/cells/java/)
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**： [Aspose 支持社区](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

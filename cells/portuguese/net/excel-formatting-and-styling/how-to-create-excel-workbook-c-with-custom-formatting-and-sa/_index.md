@@ -39,10 +39,6 @@ title: Como criar uma pasta de trabalho Excel em C# com formatação personaliza
 url: /pt/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar uma pasta de trabalho Excel em C# com formatação personalizada e salvar como XLSX
 
 Se você precisa **criar uma pasta de trabalho Excel C#** que importe dados, aplique um formato numérico personalizado e altere a cor da fonte da célula, este tutorial mostra exatamente como fazer. Você receberá um exemplo pronto‑para‑executar que produz um arquivo `StyleArrayImport.xlsx` estilizado em segundos.
@@ -303,8 +299,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 - [Create Excel Workbook in C# – Apply Custom Number Format](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
 - [Create Excel Workbook with Custom Format – C# Guide](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
 - [Create Excel Workbook C# – Step‑by‑Step Guide to Write Dates & Save as XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

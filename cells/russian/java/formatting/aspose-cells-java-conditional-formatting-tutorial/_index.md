@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение условного форматирования в Aspose.Cells Java: полное руководство
 
 ## Введение
@@ -182,11 +175,3 @@ book.save(outDir + "ASToARAC_out.xlsx");
 
 **В4: Как обеспечить совместимость со старыми версиями Excel при сохранении книг?**
 Укажите желаемый формат сохранения (например, XLS или XLSX) для обеспечения совместимости с различными версиями Excel. Aspose.Cells поддерживает несколько форматов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργήστε μια γραμμή σύνοψης παρακάτω με το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -80,12 +74,3 @@ workbook.Save(dataDir + "output.xls");
 Υποστηρίζει διάφορες μορφές, όπως XLSX, XLS, CSV και άλλες.
 ### Πού μπορώ να βρω περισσότερες πληροφορίες για το Aspose.Cells;  
 Μπορείτε να επισκεφθείτε το [απόδειξη με έγγραφα](https://reference.aspose.com/cells/net/) για λεπτομερείς οδηγούς και αναφορές API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

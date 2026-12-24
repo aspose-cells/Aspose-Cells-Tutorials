@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lösenordsskydda eller avaktivera skyddet för delad arbetsbok
 
 ## Introduktion
@@ -87,11 +81,3 @@ Aspose.Cells erbjuder en gratis provperiod, men för fortsatt användning utan b
 Du hittar fler exempel och detaljerad dokumentation på [Aspose.Cells dokumentationssida](https://reference.aspose.com/cells/net/).
 ### Vad ska jag göra om jag stöter på supportproblem?
 Om du stöter på några utmaningar, besök gärna [Aspose-forumet](https://forum.aspose.com/c/cells/9) för samhällsstöd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

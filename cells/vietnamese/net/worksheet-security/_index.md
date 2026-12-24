@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo mật bảng tính
 
 ## Giới thiệu
@@ -77,11 +71,3 @@ Tìm hiểu cách khóa ô trong Excel bằng Aspose.Cells cho .NET với hướ
 Hướng dẫn cách khóa hàng tiêu đề trong bảng tính Excel bằng Aspose.Cells cho .NET sử dụng C#.
 ### [Chỉ định Tác giả khi Viết Bảo vệ Sổ làm việc bằng Aspose.Cells](./specify-author-write-protect-workbook/)
 Tìm hiểu cách chỉ định tác giả khi viết bảo vệ sổ làm việc Excel bằng Aspose.Cells cho .NET trong hướng dẫn từng bước này.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

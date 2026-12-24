@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Wykrywanie i zarządzanie typami hiperłączy w skoroszytach programu Excel .NET za pomocą Aspose.Cells
 
 ## Wstęp
@@ -164,12 +157,3 @@ A5: Użyj `LinkType` właściwość umożliwiająca odpowiednie rozróżnianie i
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę z Aspose.Cells już dziś i zmień sposób obsługi plików Excel w środowisku .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

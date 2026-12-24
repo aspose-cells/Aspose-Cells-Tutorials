@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj tabelę na zakres z opcjami
 
 ## Wstęp
@@ -86,11 +80,3 @@ Chociaż możesz pobrać bezpłatną wersję próbną, aby przetestować jej fun
 Oczywiście! Dzięki bogatej dokumentacji i licznym przykładom początkujący mogą szybko przyzwyczaić się do korzystania z biblioteki.
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.Cells?
 W serwisie znajdziesz bogactwo wiedzy, możesz zadawać pytania i wchodzić w interakcje ze społecznością. [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

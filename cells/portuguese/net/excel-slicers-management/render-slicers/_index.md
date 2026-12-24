@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Segmentadores de renderização no Aspose.Cells .NET
 
 ## Introdução
@@ -104,11 +98,3 @@ Sim! Você pode começar com um teste gratuito disponível [aqui](https://releas
 Sim, você pode definir a área de impressão para um intervalo que inclua vários segmentadores e renderizá-los juntos.
 ### Onde posso encontrar suporte para o Aspose.Cells?  
 Você pode obter suporte da comunidade em [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

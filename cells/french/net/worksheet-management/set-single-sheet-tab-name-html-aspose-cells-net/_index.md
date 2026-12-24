@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment personnaliser le nom d'un onglet de feuille unique en HTML avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -149,12 +142,3 @@ R : Vérifiez la sortie de la console et les journaux pour détecter d'éventue
 - **Soutien:** [Assistance du forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Nous espérons que ce guide vous a été utile. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les tableaux croisés dynamiques en Java avec Aspose.Cells
 **Créer et modifier des tableaux croisés dynamiques avec Aspose.Cells pour Java**
 
@@ -172,11 +165,3 @@ Découvrez d'autres fonctionnalités d'Aspose.Cells telles que la création de g
 - **Télécharger:** [Libération des cellules Aspose](https://releases.aspose.com/cells/java/)
 - **Achat et essai :** [Aspose Achat et essai gratuit](https://purchase.aspose.com/buy)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

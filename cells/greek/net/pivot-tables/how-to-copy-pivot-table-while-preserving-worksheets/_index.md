@@ -73,10 +73,6 @@ title: Πώς να αντιγράψετε έναν συγκεντρωτικό π
 url: /el/net/pivot-tables/how-to-copy-pivot-table-while-preserving-worksheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αντιγράψετε έναν πίνακα Pivot διατηρώντας τα φύλλα εργασίας
 
 Αν χρειάζεστε **πώς να αντιγράψετε έναν πίνακα Pivot** από ένα βιβλίο εργασίας σε άλλο χωρίς να χάσετε την υποκείμενη κρυφή μνήμη Pivot, αυτός ο οδηγός παρέχει μια έτοιμη λύση. Θα δείτε επίσης πώς να **αντιγράψετε φύλλο εργασίας με Pivot** και πώς να **αποθηκεύσετε το βιβλίο εργασίας ως pptx** διατηρώντας τα επεξεργάσιμα πλαίσια κειμένου. Όλα τα παραδείγματα χρησιμοποιούν την πιο πρόσφατη έκδοση του Aspose.Cells για .NET, ώστε να μπορείτε να ενσωματώσετε τον κώδικα σε οποιοδήποτε έργο C# και να δείτε άμεσα τα αποτελέσματα.
@@ -329,8 +325,3 @@ class Program
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step‑By‑Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

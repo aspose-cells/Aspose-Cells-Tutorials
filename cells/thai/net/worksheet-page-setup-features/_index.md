@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คุณสมบัติการตั้งค่าหน้าเวิร์กชีต
 
 ## การแนะนำ
@@ -82,11 +76,3 @@
 เรียนรู้วิธีการนำคุณภาพการพิมพ์ไปใช้กับเวิร์กชีตใน Aspose.Cells สำหรับ .NET ในคู่มือที่ทำตามได้ง่ายนี้ เหมาะอย่างยิ่งสำหรับการจัดการเอกสาร Excel อย่างมีประสิทธิภาพ
 ### [การนำ Print Title ไปใช้งานในเวิร์คชีต](./implement-print-title/)
 เรียนรู้วิธีนำการพิมพ์ชื่อเรื่องไปใช้ในเวิร์กชีต Excel ด้วย Aspose.Cells สำหรับ .NET โดยใช้บทช่วยสอนทีละขั้นตอนง่ายๆ นี้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

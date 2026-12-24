@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός ονόματος γραμματοσειράς στο Excel
 
 ## Εισαγωγή
@@ -124,11 +118,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Excel97To2003);
 Απολύτως! Μπορείτε να επαναλάβετε `workbook.Worksheets` για να αποκτήσετε πρόσβαση και να τροποποιήσετε πολλά φύλλα εργασίας μέσα στο ίδιο βιβλίο εργασίας.
 ### Πού μπορώ να βρω βοήθεια αν αντιμετωπίσω προβλήματα;  
 Μπορείτε να επισκεφθείτε το [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/cells/9) για βοήθεια σε τυχόν ερωτήσεις ή προβλήματα που αντιμετωπίζετε.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer et fusionner des classeurs Excel avec Aspose.Cells pour Java
 
 ## Introduction
@@ -167,11 +160,3 @@ Prêt à passer à l'étape suivante ? Mettez en œuvre ces techniques dans vos
 - **Essai gratuit :** [Commencez par un essai gratuit](https://releases.aspose.com/cells/java/)
 - **Licence temporaire :** [Demander un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके Excel को PDF के रूप में लोड और सेव करें
 
 ## परिचय
@@ -153,11 +146,3 @@ Aspose.Cells के साथ प्रदर्शन को अनुकूल
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 आज इन शक्तिशाली सुविधाओं को लागू करना शुरू करें और Aspose.Cells for Java के साथ अपनी Excel कार्यपुस्तिका प्रसंस्करण क्षमताओं को बढ़ाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

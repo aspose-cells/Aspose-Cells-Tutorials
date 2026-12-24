@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 将图像添加到 Excel：综合指南
 
 ## 介绍
@@ -167,12 +160,3 @@ A5：Aspose.Cells 没有施加明确的限制，但出于性能原因考虑优�
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/cells/9)
 
 立即开启您的旅程，利用 Aspose.Cells for .NET 的强大功能提升您的 Excel 文档处理能力。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

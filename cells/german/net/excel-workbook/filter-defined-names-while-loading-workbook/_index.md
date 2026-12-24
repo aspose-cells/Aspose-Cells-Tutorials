@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Filtern Sie definierte Namen beim Laden der Arbeitsmappe
 
 ## Einführung
@@ -115,11 +109,3 @@ Ja, Sie können Aspose.Cells vor dem Kauf kostenlos testen. Probieren Sie es aus
 
 ### Wo finde ich weitere Beispiele und Dokumentation?
 Eine umfassende Dokumentation und weitere Beispiele finden Sie auf der Aspose.Cells-Referenzseite. [Hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

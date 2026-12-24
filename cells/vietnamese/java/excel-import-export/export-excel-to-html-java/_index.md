@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Excel sang HTML Java
 
 Trong hướng dẫn hôm nay, chúng ta sẽ đi sâu vào quá trình xuất tệp Excel sang định dạng HTML bằng API Aspose.Cells for Java. Hướng dẫn từng bước này sẽ hướng dẫn bạn thực hiện toàn bộ quá trình, từ thiết lập môi trường phát triển đến viết mã và tạo tệp HTML từ bảng tính Excel. Vậy, hãy cùng bắt đầu ngay nhé!
@@ -65,7 +59,6 @@ Xin chúc mừng! Bạn đã xuất thành công tệp Excel sang HTML bằng As
 
 Để biết thêm các tính năng nâng cao và tùy chọn tùy chỉnh, hãy tham khảo tài liệu Aspose.Cells cho Java.
 
-
 ## Câu hỏi thường gặp
 
 ###	H: Tôi có thể xuất các tệp Excel có định dạng phức tạp sang HTML không?
@@ -82,11 +75,3 @@ Xin chúc mừng! Bạn đã xuất thành công tệp Excel sang HTML bằng As
 
 ### H: Tôi có thể tìm thêm ví dụ và tài nguyên về Aspose.Cells cho Java ở đâu?
    - A: Truy cập tài liệu và diễn đàn Aspose.Cells để xem nhiều ví dụ, hướng dẫn và hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

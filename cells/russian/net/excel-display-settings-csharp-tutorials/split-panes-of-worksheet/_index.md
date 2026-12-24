@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Разделение панелей рабочего листа
 
 ## Введение
@@ -114,11 +108,3 @@ book.Save(dataDir + "output.xls");
 
 ### Могу ли я использовать Aspose.Cells без лицензии?  
 Да, но это имеет свои ограничения. Для полного опыта лучше всего использовать [временный](https://purchase.aspose.com/tempилиary-license/) or [платная лицензия](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

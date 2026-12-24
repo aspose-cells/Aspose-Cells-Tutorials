@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kompleksowy przewodnik po konwersji skoroszytów do plików PDF przy użyciu Aspose.Cells Java
 
 ## Wstęp
@@ -194,11 +187,3 @@ Gotowy, aby rozwinąć swoje umiejętności? Zanurz się w [Dokumentacja Aspose.
 - **Pobierać:** Uzyskaj dostęp do najnowszych wydań z [Strona pobierania Aspose](https://releases.aspose.com/cells/java)
 - **Kup licencję:** Opcje zakupu bezpośredniego dostępne w [Zakup Aspose](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna i licencja tymczasowa:** Poznaj funkcje, korzystając z bezpłatnej wersji próbnej lub poproś o licencję tymczasową.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

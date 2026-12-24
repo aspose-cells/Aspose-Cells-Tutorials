@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة عنصر تحكم مستطيل باستخدام Aspose.Cells لـ .NET
 
 في عالمنا المتسارع، تُوفّر أتمتة المهام داخل Excel الوقت وتُقلّل الأخطاء بشكل ملحوظ. إضافة عناصر تفاعلية، مثل عناصر تحكم المستطيل، تُحسّن تفاعل المستخدم ووظائفه. سيرشدك هذا البرنامج التعليمي خلال عملية دمج عنصر تحكم مستطيل في تطبيقات .NET باستخدام Aspose.Cells.
@@ -149,11 +142,3 @@ A4: ضبط معلمات التنسيب أو إعادة ترتيب الأشكال
 - **منتدى الدعم**: [دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل الشامل، ستكون جاهزًا تمامًا لدمج وظيفة التحكم بالمستطيلات في Aspose.Cells في تطبيقات .NET الخاصة بك بفعالية. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

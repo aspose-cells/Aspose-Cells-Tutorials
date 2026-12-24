@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменить направление метки галочки
 
 ## Введение
@@ -148,11 +142,3 @@ Aspose.Cells поддерживает различные форматы, так�
 
 ### Могу ли я получить временную лицензию?  
 Да, вы можете запросить временную лицензию. [здесь](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

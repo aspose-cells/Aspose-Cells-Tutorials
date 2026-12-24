@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man kopierar VBA-makron och användarformulär med Aspose.Cells .NET
 
 dagens datadrivna värld kan automatisering av uppgifter i Excel med hjälp av VBA-makron öka produktiviteten avsevärt. Den här handledningen guidar dig genom hur du använder Aspose.Cells .NET för att enkelt kopiera VBA-makron och användarformulär mellan Excel-filer.
@@ -201,11 +194,3 @@ Redo att ta dina Excel-projekt till nästa nivå? Testa att implementera den hä
 - [Gratis provversion nedladdning](https://releases.aspose.com/cells/net/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

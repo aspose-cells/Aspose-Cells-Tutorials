@@ -34,10 +34,6 @@ title: วิธีใช้รูปแบบตัวเลขแบบกำ�
 url: /th/java/formatting/how-to-apply-a-custom-number-format-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้รูปแบบตัวเลขแบบกำหนดเองใน Excel ด้วย Java
 
 หากคุณต้องการ **custom number format** คอลัมน์ในแผ่นงาน Excel คำแนะนำนี้จะแสดงให้คุณเห็นอย่างละเอียดว่าทำอย่างไรโดยใช้ Java ไม่ว่าคุณจะสร้างรายงานการเงินหรือส่งออกข้อมูลบัญชี การจัดรูปแบบคอลัมน์แรกเป็นสกุลเงินทำให้ผลลัพธ์อ่านง่ายทันที
@@ -271,8 +267,3 @@ Next, try:
 - [ตั้งค่ารูปแบบตัวเลขใน Excel ด้วย Java – คู่มือเต็ม](/cells/english/java/formatting/set-number-format-excel-in-java-complete-guide/)
 - [ใช้รูปแบบตัวเลขใน Excel ด้วย Java – คู่มือ Aspose.Cells เต็ม](/cells/english/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
 - [วิธีสร้าง workbook Excel ด้วยรูปแบบสกุลเงินและตัวหนาใน Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

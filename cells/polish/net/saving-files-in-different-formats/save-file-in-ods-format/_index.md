@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz plik w formacie ODS
 
 ## Wstęp
@@ -77,11 +71,3 @@ Aby uzyskać pomoc, możesz odwiedzić stronę [Forum Aspose](https://forum.aspo
 Tak, możesz otrzymać bezpłatną wersję próbną Aspose.Cells od [strona](https://releases.aspose.com/).
 ### Jak mogę uzyskać tymczasową licencję na Aspose.Cells?  
 Możesz nabyć tymczasową licencję od [Strona zakupu Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

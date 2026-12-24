@@ -11,12 +11,6 @@ url: /ko/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 대용량 Excel 파일 처리 – Aspose로 축 레이블 추출
 
 ## 소개
@@ -180,11 +174,3 @@ A: 공식 문서와 샘플 프로젝트에 다양한 시나리오가 포함되�
 **마지막 업데이트:** 2026-04-08  
 **테스트 환경:** Aspose.Cells 25.3 for Java  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

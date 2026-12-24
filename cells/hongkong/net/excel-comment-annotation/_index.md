@@ -7,10 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 註釋與註解
 
 ## 介紹
@@ -43,13 +39,6 @@
 ### [使用 C# 為 Excel 新增註釋 – 完整步驟指南](./add-comment-to-excel-with-c-complete-step-by-step-guide/)
 了解如何使用 Aspose.Cells for .NET 及 C# 在 Excel 中新增註釋，提供完整的逐步操作說明。
 
-
-
-
-
-
-
-
 ### [建立 Excel 工作簿 C# – 新增註解並另存為 XLSX](./create-excel-workbook-c-add-comment-save-as-xlsx/)
 了解如何使用 Aspose.Cells for .NET 在 C# 中建立 Excel 工作簿、加入註解並儲存為 XLSX 格式。
 
@@ -73,10 +62,3 @@
 
 ### [如何使用 Aspose.Cells 智慧標記在 Excel 中新增註解](./how-to-add-comment-to-excel-using-aspose-cells-smart-markers/)
 了解如何透過 Aspose.Cells 智慧標記在 Excel 中自動新增註解，以提升工作表的互動性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

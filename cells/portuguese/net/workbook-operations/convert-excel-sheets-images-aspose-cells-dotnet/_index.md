@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como converter planilhas do Excel em imagens usando Aspose.Cells .NET
 
 ## Introdução
@@ -209,11 +202,3 @@ formato EMF (Enhanced Metafile) mantém alta qualidade e suporta gráficos vetor
 
 ### 3. Posso ajustar a resolução da imagem durante a renderização?
 Sim, você pode definir o `Resolution` propriedade em `ImageOrPrintOptions` para personalizar a resolução de saída.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

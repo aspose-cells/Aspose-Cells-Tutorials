@@ -24,10 +24,6 @@ title: Factuurgeneratie automatiseren – Dynamische werkbladnaamgeving en herha
 url: /nl/net/smart-markers-dynamic-data/automate-invoice-generation-dynamic-worksheet-naming-repeati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Factuurgeneratie automatiseren – Dynamische werkbladnaamgeving & herhalen in C#
 
 Heb je je ooit afgevraagd hoe je **factuurgeneratie kunt automatiseren** zonder handmatig werkbladen te kopiëren voor elke bestelling? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur wanneer ze een apart werkblad per factuur nodig hebben, maar ook willen dat de bladnaam het ordernummer weergeeft. In deze tutorial lossen we dat probleem op met SmartMarker’s `SmartMarkerProcessor` en laten we je zien **hoe je werkbladen dynamisch kunt benoemen** terwijl we ook behandelen **hoe je een werkblad kunt herhalen** voor elk record. Aan het einde heb je een kant‑klaar C#‑voorbeeld dat een werkmap produceert waarin elke factuur op een eigen, mooi benoemde tab staat.
@@ -294,8 +290,3 @@ We hebben zojuist **factuurgeneratie geautomatiseerd** door gebruik te maken van
 Van het ophalen van data, het opzetten van een sjabloon, het configureren van `SmartMarkerOptions`, tot het afhandelen van randgevallen – je beschikt nu over een complete, uitvoerbare oplossing. Probeer nu lijn‑item‑tabellen toe te voegen, voorwaardelijke opmaak toe te passen, of dezelfde data naar PDF te exporteren voor een volledig geautomatiseerde facturatie‑pipeline.
 
 Klaar om een stap hoger te gaan? Verken gerelateerde onderwerpen zoals “bulk Excel‑export met Aspose.Cells”, “PDF‑conversie van werkbladen”, of “facturen direct vanuit C# e‑mailen”. De mogelijkheden zijn eindeloos – happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

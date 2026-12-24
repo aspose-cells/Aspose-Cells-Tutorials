@@ -70,10 +70,6 @@ url: /pt/java/cell-operations/aspose-cells-java-column-iteration-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipular arquivos Excel grandes com iteração Aspose.Cells Java
 
 Desbloqueie o poder da manipulação de dados em planilhas Excel com Aspose.Cells para Java! Este guia abrangente mostrará como iterar sobre colunas em um arquivo Excel, demonstrando como aproveitar essa funcionalidade de forma eficaz—especialmente quando você precisa **handle large excel files**.
@@ -258,10 +254,3 @@ A: Certifique‑se de que o JAR está incluído nas dependências do seu projeto
 - [Como carregar arquivos Excel sem gráficos usando Aspose.Cells para Java: Um guia abrangente](/cells/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [Carregar e iterar linhas Excel com Aspose.Cells em Java: Um guia abrangente](/cells/java/workbook-operations/excel-manipulation-aspose-cells-java/)
 - [Dominar operações de workbook em Java: Carregar arquivos Excel e gerenciar intervalos nomeados com Aspose.Cells](/cells/java/workbook-operations/aspose-cells-java-load-workbook-manage-named-ranges/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

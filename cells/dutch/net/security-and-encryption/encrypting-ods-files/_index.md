@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ODS-bestanden versleutelen in .NET
 
 ## Invoering
@@ -114,11 +108,3 @@ Absoluut! Je kunt een script instellen dat bestanden automatisch versleutelt op 
 Ja, voor commercieel gebruik is een licentie vereist, maar u kunt de beschikbare gratis proefversies bekijken.
 ### Waar kan ik meer informatie vinden over de functies van Aspose.Cells?
 U kunt de uitgebreide [documentatie](https://reference.aspose.com/cells/net/) voor meer informatie over functies en functionaliteiten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

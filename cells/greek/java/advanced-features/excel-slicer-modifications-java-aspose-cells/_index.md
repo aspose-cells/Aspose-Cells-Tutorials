@@ -37,12 +37,6 @@ url: /el/java/advanced-features/excel-slicer-modifications-java-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Slicer σε Pivot στο Excel χρησιμοποιώντας το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -213,17 +207,8 @@ public class SaveWorkbook {
 **Δοκιμάστηκε Με:** Aspose.Cells 25.3 for Java  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Master Aspose.Cells for Java: Efficiently Load and Access Pivot Tables in Excel](/cells/java/data-analysis/aspose-cells-java-load-pivot-tables/)
 - [Save Excel File Java & Update Slicers with Aspose.Cells](/cells/java/advanced-features/update-slicers-java-excel-aspose-cells/)
 - [Refresh Excel Slicer and Customize with Aspose.Cells for Java](/cells/java/advanced-features/customize-slicers-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

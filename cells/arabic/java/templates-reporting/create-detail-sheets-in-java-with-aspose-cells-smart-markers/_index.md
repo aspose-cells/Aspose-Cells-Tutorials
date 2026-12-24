@@ -62,10 +62,6 @@ title: إنشاء أوراق تفصيلية في جافا باستخدام ال�
 url: /ar/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء أوراق تفصيلية في Java باستخدام علامات Aspose.Cells الذكية
 
 إذا كنت بحاجة إلى **إنشاء أوراق تفصيلية** في تطبيق Java، يوضح لك هذا الدليل كيفية القيام بذلك باستخدام علامات Aspose.Cells الذكية. سترى مثالًا كاملًا وقابلًا للتنفيذ يوضح **java create worksheets**، ويستخرج **sheet name from field**، و**process data source** في بضع أسطر من الشيفرة.
@@ -236,8 +232,6 @@ String safeName = ("Order_" + orderId).replaceAll("[\\\\/:*?\\[\\]]", "_");
 
 ## الشيفرة المصدرية الكاملة (جاهزة للنسخ)
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
@@ -245,8 +239,3 @@ String safeName = ("Order_" + orderId).replaceAll("[\\\\/:*?\\[\\]]", "_");
 - [إنشاء مخططات ديناميكية باستخدام العلامات الذكية في Aspose.Cells لـ Java | دليل خطوة بخطوة](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [إنشاء والوصول إلى أوراق Excel، إضافة إشارات PDF باستخدام Aspose.Cells لـ Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [كيفية إنشاء ودمج ملفات Excel باستخدام Aspose.Cells لـ Java | دليل كامل](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

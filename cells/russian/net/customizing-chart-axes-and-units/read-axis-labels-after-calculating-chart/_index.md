@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Прочитайте метки осей после расчета диаграммы
 
 ## Введение
@@ -153,11 +147,3 @@ Aspose.Cells — мощная библиотека для работы с фай
 
 ### Могу ли я получить временную лицензию?
 Да! Aspose предлагает временную лицензию, которую вы можете запросить у [эта ссылка](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

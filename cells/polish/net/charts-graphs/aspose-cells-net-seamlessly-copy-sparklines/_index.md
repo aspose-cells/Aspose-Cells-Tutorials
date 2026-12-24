@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak kopiować wykresy Sparkline w programie Excel za pomocą Aspose.Cells .NET: kompleksowy przewodnik dla programistów C#
 ### Wykresy i grafy
 
@@ -160,11 +153,3 @@ Poznaj inne funkcje pakietu Aspose.Cells, takie jak manipulowanie wykresami i za
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę z Aspose.Cells .NET już dziś i przenieś możliwości manipulowania plikami Excel na wyższy poziom!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells'i kullanarak .NET Çalışma Kitaplarında Koşullu Biçimlendirmeyi Öğrenme
 
 ## giriiş
@@ -206,11 +199,3 @@ Bu eğitimde, .NET çalışma kitaplarında koşullu biçimlendirmeyi otomatikle
      ```java
      fcs.addCondition(FormatConditionType.CELL_VALUE, OperatorType.GREATER, "100", null);
      ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir imagem no cabeçalho e rodapé da planilha
 
 ## Introdução
@@ -106,11 +100,3 @@ Você pode se aprofundar nos recursos e funções do Aspose.Cells visitando o [d
 Sim, desde que você tenha o ambiente de execução .NET, você pode usar o Aspose.Cells em qualquer ambiente de desenvolvimento compatível com .NET.
 ### O que devo fazer se tiver problemas?
 Se você tiver algum problema ou precisar de suporte, verifique o [Fórum de suporte Aspose](https://forum.aspose.com/c/cells/9) para obter ajuda da comunidade e dos desenvolvedores.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

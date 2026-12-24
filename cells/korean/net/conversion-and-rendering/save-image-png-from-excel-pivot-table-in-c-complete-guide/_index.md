@@ -43,10 +43,6 @@ title: C#에서 Excel 피벗 테이블의 PNG 이미지 저장 – 완전 가이
 url: /ko/net/conversion-and-rendering/save-image-png-from-excel-pivot-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel 피벗 테이블을 **Save Image PNG** 로 저장하기 – 완전 가이드
 
 Excel 피벗 테이블을 C#으로 직접 **save image PNG** 하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다—개발자들은 *피벗을 이미지 형식으로 내보내는 방법*을 지속적으로 묻습니다. 이 튜토리얼에서는 XLSX 파일을 읽고, 첫 번째 피벗을 찾아 렌더링한 뒤, 최종적으로 **save image PNG** 를 디스크에 저장하는 과정을 단계별로 살펴봅니다. 불필요한 내용은 없으며, 바로 실행 가능한 솔루션을 제공합니다.
@@ -245,8 +241,3 @@ namespace PivotToPngDemo
 - [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Convert Excel to PNG Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

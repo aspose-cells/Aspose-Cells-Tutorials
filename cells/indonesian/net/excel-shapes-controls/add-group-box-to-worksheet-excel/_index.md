@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Kotak Grup ke Lembar Kerja di Excel
 
 ## Bevezetés
@@ -151,11 +145,3 @@ Tentu saja! Aspose.Cells menyediakan berbagai pilihan untuk menata bentuk, terma
 Ya! Anda dapat mencobanya secara gratis dengan mengunjungi [Aspose ingyenes próbaverzió](https://releases.aspose.com/).
 ### Hol találok további forrásokat vagy támogatást az Aspose.Cells-hez?
 A [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) adalah tempat yang sangat baik untuk mencari bantuan dan berbagi pengetahuan dengan masyarakat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

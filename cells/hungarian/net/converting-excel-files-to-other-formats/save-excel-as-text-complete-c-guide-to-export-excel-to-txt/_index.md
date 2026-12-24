@@ -23,10 +23,6 @@ title: Excel mentése szövegként – Teljes C# útmutató az Excel TXT formát
 url: /hu/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel mentése szövegként – Teljes C# útmutató
 
 Valaha szükséged volt **Excel mentése szövegként**, de nem tudtad, melyik API‑hívást kell használni? Nem vagy egyedül. Sok fejlesztő akad el, amikor megpróbálja **exportálni az Excelt txt‑be**, mert az alapértelmezett interop könyvtárak nehézkesek és lassúak.
@@ -192,8 +188,3 @@ Most már tudod, hogyan **exportálj Excelt txt‑be**, **convert spreadsheet to
 Nyugodtan kísérletezz—változtasd meg az elválasztót, finomítsd a számjegypontosságot, vagy akár közvetlenül egy hálózati socket‑re streameld a kimenetet. Az API rugalmas, és ha már elsajátítottad az alapokat, a bővítése gyerekjáték.
 
 *Boldog kódolást! Ha bármilyen problémába ütközöl, hagyj megjegyzést alább vagy jelezd az Aspose közösségi fórumokon. Együtt vagyunk ebben.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

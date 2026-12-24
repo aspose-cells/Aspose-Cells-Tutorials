@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment charger et accéder à des classeurs Excel avec Aspose.Cells pour .NET : guide complet
 
 Dans un monde où les données sont omniprésentes, gérer et traiter efficacement les fichiers Excel est crucial pour les entreprises comme pour les développeurs. Si vous souhaitez automatiser le chargement et l'accès aux classeurs Excel dans vos applications .NET, ce guide vous guidera dans son utilisation. **Aspose.Cells pour .NET** Pour y parvenir, vous apprendrez à charger un classeur Excel depuis un répertoire, à accéder à ses feuilles de calcul et à récupérer des identifiants uniques.
@@ -161,11 +154,3 @@ Envisagez d’explorer davantage de fonctionnalités telles que la manipulation 
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide, vous serez sur la bonne voie pour maîtriser Aspose.Cells pour .NET dans vos projets de traitement de données. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

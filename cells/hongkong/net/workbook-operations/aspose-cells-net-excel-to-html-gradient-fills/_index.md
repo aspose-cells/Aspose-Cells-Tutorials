@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 將 Excel 漸層填色轉換為 HTML
 
 ## 介紹
@@ -146,11 +139,3 @@ A5：免費試用或臨時許可證足以進行評估。評估期結束後，商
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 立即開始使用 Aspose.Cells for .NET 將帶有漸層填滿的 Excel 檔案匯出為 HTML！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

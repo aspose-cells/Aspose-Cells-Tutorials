@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak połączyć arkusze Excela w jeden plik tekstowy za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -188,12 +181,3 @@ Więcej informacji i zasobów:
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Eksperymentuj z tymi narzędziami i technikami, aby opanować zarządzanie danymi programu Excel w aplikacjach .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: C#'da Aspose.Cells ile Excel başlık satırını nasıl kilitleyebilirim
 url: /tr/net/worksheet-security/how-to-lock-excel-header-row-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel başlık satırını Aspose.Cells ile C#'ta nasıl kilitlebilirsiniz
 
 Kullanıcıların sütun başlıklarını düzenleyememesi için **Excel başlık satırını kilitlemeniz** gerekiyorsa, bu kılavuz size tam adımları gösterir. Bir tablonun başlığını nasıl koruyacağınızı, korumayı nasıl doğrulayacağınızı ve ek yapılandırma olmadan **korumalı çalışma kitabını kaydetmeyi** göreceksiniz.
@@ -205,8 +201,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose Cells Delete Rows – Protect Header Row in Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [how to delete rows in Excel with C# – protect table header](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
 - [How to Lock Cells and Protect Sheets in Excel using Aspose.Cells for .NET](/cells/english/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Grafieken maken in Excel met Aspose.Cells voor .NET: een handleiding voor ontwikkelaars
 
 ## Invoering
@@ -236,11 +229,3 @@ Implementeer deze technieken in uw volgende project en zie hoe ze uw workflow ku
    - Ja, het ondersteunt een breed scala aan diagrammen, waaronder kolom-, lijn-, cirkeldiagrammen en meer.
 4. **Welke programmeertalen kunnen met Aspose.Cells worden gebruikt?**
    - Het ondersteunt voornamelijk C# en VB.NET, maar biedt ook API's voor Java, Python en andere talen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

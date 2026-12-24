@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Tutorial: Dodawanie i stylizowanie pól tekstowych w programie Excel
 
 W dziedzinie zarządzania danymi skuteczne prezentowanie informacji jest kluczowe. Niezależnie od tego, czy tworzysz szczegółowe raporty, czy interaktywne pulpity nawigacyjne, dobrze ustrukturyzowany plik Excela może zrobić całą różnicę. Ten przewodnik przeprowadzi Cię przez dodawanie i stylizowanie pól tekstowych za pomocą Aspose.Cells for Java — potężnej biblioteki, która płynnie łączy Twoje aplikacje z plikami Microsoft Excel.
@@ -189,11 +182,3 @@ Wypróbuj te techniki już dziś w swoich projektach i przekonaj się o ich ulep
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Pobierz Aspose.Cells dla Java](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

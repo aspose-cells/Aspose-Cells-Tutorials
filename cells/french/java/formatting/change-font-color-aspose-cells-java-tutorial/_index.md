@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment modifier la couleur de police dans Excel avec Aspose.Cells pour Java
 
 ## Introduction
@@ -184,12 +177,3 @@ Vous pouvez utiliser une large gamme de couleurs fournies par la classe Color de
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Essayez d’intégrer ces techniques dans vos applications Java dès aujourd’hui et découvrez comment Aspose.Cells peut améliorer vos capacités de traitement de données Excel !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: วิธีฝังฟอนต์ใน HTML – แปลง Excel �
 url: /th/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังฟอนต์ใน HTML – แปลง Excel เป็น HTML ด้วย C#
 
 เคยสงสัย **วิธีฝังฟอนต์ใน HTML** เพื่อให้การแปลง Excel‑to‑HTML ของคุณดูพิกเซล‑เพอร์เฟกต์หรือไม่? คุณไม่ได้เป็นคนเดียว เมื่อคุณส่งออกเวิร์กบุ๊กเป็น HTML พฤติกรรมเริ่มต้นคืออ้างอิงฟอนต์ของระบบ ซึ่งอาจทำให้เลย์เอาต์เสียหายบนเครื่องที่ไม่มีฟอนต์เหล่านั้นติดตั้ง  
@@ -195,8 +191,3 @@ class EmbedFontsDemo
 ลองทำดู ปรับตัวเลือกต่าง ๆ แล้วให้ฟอนต์ที่ฝังทำหน้าที่หนัก ๆ หากเจอปัญหาใด ๆ แสดงความคิดเห็นได้—ขอให้สนุกกับการเขียนโค้ด!  
 
 ![ตัวอย่างการฝังฟอนต์ใน HTML](https://example.com/images/embed-fonts.png "ตัวอย่างการฝังฟอนต์ใน HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

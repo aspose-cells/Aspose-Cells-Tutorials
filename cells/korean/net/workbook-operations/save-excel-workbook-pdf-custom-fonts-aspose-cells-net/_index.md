@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 통합 문서를 사용자 지정 글꼴이 포함된 PDF로 저장
 
 ## 소개
@@ -123,11 +116,3 @@ Aspose.Cells를 사용하는 동안 성능을 최적화하려면 다음 사항�
 - [무료 체험](https://releases.aspose.com/cells/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

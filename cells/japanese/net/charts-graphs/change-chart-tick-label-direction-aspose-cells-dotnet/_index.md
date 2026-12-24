@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET でグラフの目盛りラベルの方向を変更する方法
 
 ## 導入
@@ -181,11 +174,3 @@ Aspose.Cells for .NET を使用する際に最適なパフォーマンスを得�
 - **サポートフォーラム:** [Aspose サポート](https://forum.aspose.com/c/cells/9)
 
 このチュートリアルに従うことで、Aspose.Cells for .NET を使ってグラフを強化できるようになります。コーディングを楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

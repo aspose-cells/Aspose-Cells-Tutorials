@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stosowanie różnych stylów czcionek w programie Excel
 
 ## Wstęp
@@ -123,11 +117,3 @@ Aspose.Cells oferuje bezpłatną wersję próbną. Do dłuższego użytkowania m
 Aspose.Cells obsługuje różne formaty, w tym XLSX, XLS, CSV i inne.
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.Cells?  
 Możesz szukać pomocy na [Forum Aspose](https://forum.aspose.com/c/cells/9) w przypadku pytań dotyczących biblioteki.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

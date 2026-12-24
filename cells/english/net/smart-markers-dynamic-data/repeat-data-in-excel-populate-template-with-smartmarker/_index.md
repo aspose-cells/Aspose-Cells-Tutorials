@@ -23,10 +23,6 @@ title: repeat data in excel – Populate template with SmartMarker
 url: /net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # repeat data in excel – Populate template with SmartMarker
 
 Ever needed to **repeat data in Excel** but weren't sure how to avoid manual copy‑pasting? You're not alone. In many reporting scenarios you have a list of items that must expand into rows automatically, and doing it by hand is a recipe for errors.
@@ -209,8 +205,3 @@ class Program
 ## Conclusion
 
 You now know how to **repeat data in excel** efficiently by leveraging the SmartMarkerProcessor. By defining a simple data object, loading a template workbook, and calling `Process`, you can **populate excel template**, **repeat rows in excel**, and generally **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

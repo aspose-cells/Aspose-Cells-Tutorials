@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Методы маскировки данных
-
 
 ## Введение
 
@@ -131,11 +124,3 @@ Aspose.Cells в первую очередь ориентирован на Java, 
 ### Как я могу узнать больше о передовых методах маскирования данных?
 
 Чтобы изучить передовой опыт маскировки и безопасности данных, рассмотрите возможность обращения к отраслевым рекомендациям и консультации со специалистами по безопасности данных.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

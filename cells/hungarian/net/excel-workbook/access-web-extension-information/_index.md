@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzáférés webbővítmény-információkhoz
 
 ## Bevezetés
@@ -131,11 +125,3 @@ Az Aspose.Cells több nyelvet is támogat, beleértve a C#-t, a VB.NET-et és az
 
 ### Kipróbálhatom ingyen az Aspose.Cells-t?
 Természetesen! Ingyenes próbaverziót kaphatsz, ha ellátogatsz ide: [ezt a linket](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteger colunas na planilha usando Aspose.Cells
 
 ## Introdução
@@ -118,12 +112,3 @@ Para remover a proteção, basta ligar `sheet.Unprotect()`. Você pode passar um
 Sim, você pode passar uma senha como parâmetro para `sheet.Protect("yourPassword")` para garantir que somente usuários autorizados possam desproteger a planilha.
 ### É possível proteger células individuais em vez de colunas inteiras?  
 Sim, você pode bloquear células individuais acessando o estilo de cada célula e aplicando a propriedade de bloqueio a elas.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

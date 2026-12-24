@@ -46,10 +46,6 @@ title: How to embed fonts when converting Excel to HTML – Complete Guide
 url: /java/excel-import-export/how-to-embed-fonts-when-converting-excel-to-html-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to embed fonts when converting Excel to HTML – Complete Guide
 
 Ever wondered **how to embed fonts** so your Excel‑derived HTML looks exactly like the original spreadsheet? You’re not the only one. When you convert an Excel file to HTML, the default behavior often drops the custom typefaces, leaving your page looking bland and mismatched. The good news? With a few lines of Java you can preserve those fonts, making the HTML output look pixel‑perfect.
@@ -199,17 +195,10 @@ Ready to try it yourself? Grab a styled Excel file, plug in the paths, run the p
 
 Happy coding, and may your web‑generated spreadsheets always look as polished as the originals!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java: How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

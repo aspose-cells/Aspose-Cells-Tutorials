@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como detectar formatos de arquivo de arquivos criptografados do Excel usando Aspose.Cells para .NET
 ## Introdução
 No mundo atual, impulsionado por dados, o manuseio seguro de arquivos criptografados é um desafio comum enfrentado por desenvolvedores e profissionais de TI. Seja garantindo a confidencialidade de informações sensíveis ou verificando a compatibilidade do formato de um documento criptografado com outros softwares, essas tarefas podem ser complexas. O Aspose.Cells para .NET simplifica esses processos.
@@ -146,11 +139,3 @@ Exploramos como detectar o formato de arquivos criptografados do Excel usando o 
 - [Teste grátis](https://releases.aspose.com/cells/net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

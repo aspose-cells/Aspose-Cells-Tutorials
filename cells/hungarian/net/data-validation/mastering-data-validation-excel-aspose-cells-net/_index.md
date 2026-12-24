@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Adatérvényesítés elsajátítása Excelben az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -204,11 +197,3 @@ Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre könyvtárakat, hog
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével most már felkészült arra, hogy fejlett adatérvényesítési funkciókat valósítson meg Excel-munkafüzeteiben az Aspose.Cells for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

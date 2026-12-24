@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells Java: Efektywne zarządzanie komentarzami w programie Excel
 
 ## Wstęp
@@ -172,11 +165,3 @@ W tym samouczku zbadano użycie Aspose.Cells for Java do efektywnego zarządzani
    - Tak, stosując metody takie jak `addThreadedComment(String cellName, String text)` na `CommentCollection`.
 5. **Jak wydajnie obsługiwać duże skoroszyty?**
    - Ładuj tylko niezbędne arkusze i optymalizuj wykorzystanie pamięci, przetwarzając dane w blokach.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

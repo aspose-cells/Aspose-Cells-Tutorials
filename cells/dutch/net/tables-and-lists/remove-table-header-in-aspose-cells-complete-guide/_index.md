@@ -25,10 +25,6 @@ title: Verwijder tabelkop in Aspose.Cells – Complete gids
 url: /nl/net/tables-and-lists/remove-table-header-in-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # remove table header in Aspose.Cells – Complete Guide
 
 Moet je **remove table header** in een Excel-werkblad gebruiken met Aspose.Cells? Je bent niet de enige. Veel ontwikkelaars lopen vast wanneer ze proberen **how to delete rows** van een ListObject en eindigen met een `InvalidOperationException`.  
@@ -186,8 +182,3 @@ We hebben alles behandeld wat je nodig hebt om **remove table header** in Aspose
 Wat is de volgende stap? Probeer deze technieken te combineren met **delete rows excel table**‑automatiseringsscripts die meerdere bladen verwerken, of verken `ListObject.Clear()` voor een één‑regelige clear‑operatie. Je kunt ook kijken naar **how to delete rows** op basis van een voorwaarde (bijv. rijen verwijderen waar een kolomwaarde null is) – dezelfde principes gelden.
 
 Heb je een andere invalshoek op dit probleem? Laat een reactie achter, en laten we het gesprek voortzetten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

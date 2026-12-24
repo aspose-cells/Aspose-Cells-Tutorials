@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή γραμμής με μορφοποίηση στο Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -105,12 +99,3 @@ fstream.Close();
 Το Aspose.Cells υποστηρίζει διάφορες μορφές, όπως XLSX, CSV και PDF, μεταξύ άλλων.
 ### Πώς μπορώ να μάθω περισσότερα για τις λειτουργίες του Aspose.Cells;
 Μπορείτε να εξερευνήσετε περισσότερες δυνατότητες και λειτουργίες, μεταβαίνοντας στο [απόδειξη με έγγραφα](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

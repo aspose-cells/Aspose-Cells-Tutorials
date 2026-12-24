@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel 파일을 XLSB 형식으로 저장
 
 ## 소개
@@ -144,12 +137,3 @@ Aspose.Cells를 사용할 때 성능을 최적화하려면:
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이러한 리소스를 사용하면 Aspose.Cells의 기능을 더욱 심층적으로 알아보고 Excel 처리 작업을 간소화할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

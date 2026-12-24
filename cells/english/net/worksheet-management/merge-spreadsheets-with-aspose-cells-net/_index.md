@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Merge Worksheets in Excel Using Aspose.Cells for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -174,12 +167,3 @@ Ready to take your automation skills further? Try implementing this solution tod
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey with Aspose.Cells for .NET today and unlock the full potential of Excel automation!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

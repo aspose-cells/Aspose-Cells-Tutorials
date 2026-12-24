@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak odstranit řádek v Excelu pomocí Aspose.Cells .NET: Komplexní průvodce
 
 ## Zavedení
@@ -194,11 +187,3 @@ Chcete-li dále prozkoumat možnosti Aspose.Cells, zvažte prostudování jeho r
 - **Stáhnout**Získejte nejnovější verzi z [Stránka s vydáními](https://releases.aspose.com/cells/net/).
 - **Nákup a licencování**Navštivte [Nákupní stránka Aspose](https://purchase.aspose.com/buy) pro více informací.
 - **Bezplatná zkušební verze a dočasná licence**Začněte s bezplatnou zkušební verzí nebo si pořiďte dočasnou licenci na [Stránka s dočasnou licencí](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

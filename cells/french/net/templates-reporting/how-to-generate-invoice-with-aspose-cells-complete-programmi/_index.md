@@ -44,10 +44,6 @@ title: Comment générer une facture avec Aspose.Cells – Guide complet de prog
 url: /fr/net/templates-reporting/how-to-generate-invoice-with-aspose-cells-complete-programmi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment générer une facture avec Aspose.Cells – Guide complet de programmation
 
 Vous vous êtes déjà demandé **comment générer des factures** sans saisir manuellement les chiffres dans Excel ? Vous n'êtes pas le seul. Dans de nombreuses applications pour petites entreprises, le point douloureux consiste à prendre un modèle de facture prêt à l'emploi, y insérer les données client, et obtenir un fichier XLSX propre prêt à être envoyé par e‑mail.  
@@ -284,14 +280,8 @@ Maintenant que vous avez maîtrisé les étapes essentielles de **comment géné
 
 ## Que devez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Comment créer et enregistrer des fichiers Excel avec Aspose.Cells pour .NET : Guide complet](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Comment charger un classeur Excel sans noms définis avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Comment charger un classeur Excel & définir les tailles d’imprimante avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

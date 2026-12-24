@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обрезка начальных пустых строк и столбцов при экспорте
 
 ## Введение
@@ -89,11 +83,3 @@ Aspose.Cells — мощная библиотека .NET для программ�
 Вы можете изучить различные учебные пособия и документацию по [Сайт документации Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### Что делать, если у меня возникли проблемы с Aspose.Cells?
 Вы можете обратиться за поддержкой и советом к [Форум Aspose](https://forum.aspose.com/c/cells/9) получить помощь от общества.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

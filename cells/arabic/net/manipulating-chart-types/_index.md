@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التلاعب بأنواع المخططات
 
 ## مقدمة
@@ -55,11 +49,3 @@
 تعرف على كيفية تعديل المخططات الخطية في Excel باستخدام Aspose.Cells لـ .NET باستخدام هذا الدليل المفصل خطوة بخطوة.
 ### [تعديل مخطط الفطيرة](./modify-pie-chart/)
 استخدم Aspose.Cells لـ .NET لتعديل مخططات Excel الدائرية بسهولة. اتبع هذا البرنامج التعليمي للحصول على إرشادات خطوة بخطوة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Hogyan mentse el az XLSB fájlt és adjon hozzá egyéni dokumentumtulajd
 url: /hu/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan menthetünk XLSB-t és adhatunk hozzá egyéni dokumentumtulajdonságokat C#‑ban
 
 Gondolkodtál már azon, **hogyan mentheted az XLSB-t** anélkül, hogy elveszítenéd a gondosan hozzáadott metaadatokat? Nem vagy egyedül. Sok jelentéskészítő folyamatban a bináris XLSB formátum elengedhetetlen, mert villámgyors és kompakt, ám a fejlesztők gyakran elakadnak, amikor extra információkat kell csatolniuk – például projektazonosítókat, felülvizsgálati jelzőket vagy verzióbélyegeket.
@@ -209,8 +205,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

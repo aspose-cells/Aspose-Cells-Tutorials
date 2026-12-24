@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # استخراج بيانات سمات Excel وإدارتها باستخدام Aspose.Cells لـ .NET في C# | دليل خطوة بخطوة
 
 في عالمنا اليوم الذي يعتمد على البيانات، يُعدّ الحفاظ على مظهر متناسق واحترافي لملفات Excel أمرًا بالغ الأهمية. سواءً كنت تُنشئ تقارير أو تُشارك جداول بيانات مع زملائك، فإن إدارة التنسيق تُحسّن سهولة القراءة والجمال. يوضح هذا الدليل كيفية استخراج بيانات السمات من مصنفات Excel باستخدام Aspose.Cells لـ .NET بلغة C#. بنهاية هذا البرنامج التعليمي، ستتمكن من دمج هذه التقنيات بسلاسة في مشاريعك.
@@ -168,12 +161,3 @@ license.SetLicense("Aspose.Cells.lic");
 - **نسخة تجريبية مجانية:** [جرب Aspose.Cells مجانًا](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة:** [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

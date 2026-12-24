@@ -54,10 +54,6 @@ title: Establecer el fondo de la columna en Excel con C# – Guía completa
 url: /es/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer el fondo de columna en Excel con C# – Guía completa
 
 ¿Alguna vez necesitaste **set column background** en una hoja de cálculo de Excel desde C# pero no sabías por dónde empezar? No estás solo—muchos desarrolladores se encuentran con este obstáculo cuando intentan dar estilo a las hojas de cálculo de forma programática. ¿La buena noticia? Con solo unas pocas líneas de código puedes **style specific column**, cambiar el **background color excel column**, e incluso **import datatable excel** en una operación fluida.
@@ -274,8 +270,3 @@ Siéntete libre de ajustar los colores, expandir el array de estilos o conectar 
 - [Cómo establecer el ancho de columna de Excel en píxeles usando Aspose.Cells .NET | Guía para desarrolladores](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
 - [Cómo establecer el ancho de columna en Excel usando Aspose.Cells para .NET - Guía completa](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
 - [Establecer anchos de columna de Excel en píxeles usando Aspose.Cells para .NET | Guía paso a paso](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

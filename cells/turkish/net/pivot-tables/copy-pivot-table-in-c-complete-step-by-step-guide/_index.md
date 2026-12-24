@@ -25,10 +25,6 @@ title: C#'de Pivot Tablosunu Kopyala – Tam Adım Adım Rehber
 url: /tr/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta Pivot Tablosu Kopyalama – Tam Adım‑Adım Kılavuz
 
 Bir çalışma kitabından diğerine **copy pivot table** yapmanız gerektiğinde ve pivot mantığının taşınma sırasında korunup korunmadığını merak ettiğiniz oldu mu? Tek başınıza değilsiniz. Birçok raporlama hattında bir ana çalışma kitabı oluşturur, ardından son kullanıcıların veriyi dilimlemesine izin veren hafif bir kopya göndeririz. İyi haber? Birkaç satır C# ve Aspose.Cells kodu ile tam da bunu yapabilirsiniz—elle müdahale gerektirmez.
@@ -232,8 +228,3 @@ C# ve Aspose.Cells kullanarak **copy pivot table** (pivot tablosu kopyalama) iç
 Artık *how to copy pivot* (pivotu nasıl kopyalayacağınızı) programlı olarak bildiğinize göre, rapor dağıtımını otomatikleştirebilir, şablon üreticileri oluşturabilir veya Excel analizlerini daha büyük .NET servislerine entegre edebilirsiniz. Bir sonraki adımda **export pivot table file**'ı diğer formatlara (PDF, CSV) dönüştürmeyi keşfedebilir veya çalışma kitabını anlık analizler için bir web API'ye gömebilirsiniz.
 
 Paylaşmak istediğiniz bir farklılık var mı—belki farklı Excel sürümleri arasında pivot kopyalama ya da PowerPivot modelleriyle çalışma? Bir yorum bırakın, sohbeti sürdürelim. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Exportera Excel till HTML med C# – Komplett programmeringsguide
 url: /sv/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera Excel till HTML med C# – Komplett programmeringsguide
 
 Har du någonsin undrat hur man **exporterar Excel till HTML** utan att rycka upp håret över saknad formatering? Du är inte ensam. Oavsett om du bygger en rapportportal eller behöver ett snabbt sätt att bädda in kalkylbladsdata på en webbsida, kan det vara en riktig tidsbesparing att omvandla en `.xlsx`‑fil till ren HTML.
@@ -250,7 +246,6 @@ Om du stöter på problem eller har idéer för ytterligare förbättringar, lä
 
 ---
 
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -258,8 +253,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Exportera Excel till HTML med Aspose.Cells för .NET: En komplett guide](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [Hur du exporterar Excel till HTML med rutlinjer med Aspose.Cells för .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Exportera Excel‑arbetsbok och arbetsblads‑egenskaper till HTML med Aspose.Cells för .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

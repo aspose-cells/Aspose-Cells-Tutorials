@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg tájolási beállításainak testreszabása az Excelben
 
 ## Bevezetés
@@ -159,11 +153,3 @@ Természetesen! Támogatást kaphatsz az Aspose fórumon, amely kifejezetten az 
 
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?
 Ideiglenes licencet igényelhet az Aspose vásárlási oldalán. [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

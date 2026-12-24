@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer el ancho de la vista de columna en píxeles con Aspose.Cells para .NET
 
 ## Introducción
@@ -85,11 +79,3 @@ Puedes descargar Aspose.Cells desde [aquí](https://releases.aspose.com/cells/ne
 ¡Por supuesto! Puedes obtener una prueba gratuita de Aspose.Cells. [aquí](https://releases.aspose.com/).
 ### ¿Dónde puedo encontrar ayuda o soporte?
 Para obtener ayuda, consulte el foro de Aspose [aquí](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

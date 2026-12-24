@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasının Yakınlaştırma Faktörünü Kontrol Et
 
 ## giriiş
@@ -160,11 +154,3 @@ Buradan indirebilirsiniz [bu bağlantı](https://releases.aspose.com/cells/net/)
 
 ### Aspose.Cells için desteği nasıl alabilirim?
 Topluluk forumundan destek alabilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

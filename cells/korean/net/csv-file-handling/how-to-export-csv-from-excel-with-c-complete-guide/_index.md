@@ -56,10 +56,6 @@ title: C#를 사용하여 Excel에서 CSV 내보내는 방법 – 완전 가이�
 url: /ko/net/csv-file-handling/how-to-export-csv-from-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 C#으로 CSV 내보내기 – 완전 가이드
 
 Excel 워크북을 직접 열지 않고 **CSV를 내보내는 방법**이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 데이터 파이프라인 상황에서 **워크북을 CSV로 저장**해야 할 때가 있으며, 숫자 정밀도를 유지하고 전체 프로세스를 완전 자동화해야 합니다. 이 튜토리얼에서는 바로 그 방법—C#을 사용해 CSV를 내보내고, **유효숫자 설정**을 구성하며, XLSX를 CSV로 변환할 때 발생하는 특이 사항들을 처리하는 방법을 보여드립니다.
@@ -277,8 +273,3 @@ Successfully exported CSV to 'C:\Data\numbers_sig.csv'.
 - [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [How to Open and Cleanse CSV Files Using Aspose.Cells for .NET (Data Manipulation Tutorial)](/cells/english/net/data-manipulation/open-cleanse-csv-files-aspose-cells-dotnet/)
 - [Load CSV & Export to JSON Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

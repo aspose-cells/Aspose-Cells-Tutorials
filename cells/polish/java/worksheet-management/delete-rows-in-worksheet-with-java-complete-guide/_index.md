@@ -50,10 +50,6 @@ title: Usuwanie wierszy w arkuszu kalkulacyjnym w Javie – kompletny przewodnik
 url: /pl/java/worksheet-management/delete-rows-in-worksheet-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuwanie wierszy w arkuszu – Pełny samouczek Java
 
 Kiedykolwiek potrzebowałeś **delete rows in worksheet**, ale napotkałeś problem, ponieważ nagłówek tabeli nie chce się ruszyć? Nie jesteś sam. W wielu scenariuszach automatyzacji Excela pierwszy wiersz należy do strukturalnej tabeli, a prosty wywołanie `deleteRows` generuje wyjątek lub po prostu pozostawia nagłówek nietknięty.  
@@ -275,8 +271,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Efektywne zarządzanie wierszami w Excelu przy użyciu Aspose.Cells for Java: wstawianie i usuwanie wierszy](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [Jak usunąć puste wiersze z plików Excel przy użyciu Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
 - [Jak usuwać wiersze w Excelu przy użyciu Aspose.Cells for Java | Przewodnik i samouczek](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

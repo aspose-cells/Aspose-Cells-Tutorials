@@ -69,10 +69,6 @@ url: /fr/java/charts-graphs/create-sparklines-excel-aspose-cells-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer des sparklines dans Excel avec Aspose.Cells pour Java
 
 ## Introduction
@@ -286,11 +282,3 @@ R : Visitez le forum officiel de support ou consultez la documentation complè
 - [Créer des classeurs Excel et des graphiques avec Aspose.Cells pour Java : guide complet](/cells/java/charts-graphs/aspose-cells-java-excel-workbook-charts/)
 - [Maîtriser Aspose.Cells Java pour la personnalisation des graphiques Excel : guide complet](/cells/java/charts-graphs/aspose-cells-java-excel-charts-customization/)
 - [Créer des graphiques Excel dynamiques avec Aspose.Cells Java : guide complet pour les développeurs](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

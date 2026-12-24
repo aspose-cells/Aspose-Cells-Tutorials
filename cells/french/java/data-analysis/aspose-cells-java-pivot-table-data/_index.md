@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells pour Java : Accéder aux données des tableaux croisés dynamiques dans les fichiers Excel
 
 ## Introduction
@@ -180,11 +173,3 @@ Explorez davantage en explorant les fonctionnalités supplémentaires d'Aspose.C
 - [Essai gratuit et licence temporaire](https://releases.aspose.com/cells/java/)
 
 Plongez plus profondément dans Aspose.Cells, développez vos compétences Java et révolutionnez votre façon d'interagir avec les données Excel !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中以程式設計方式指定 Excel 檔案的兼容性
 
 ## 介紹
@@ -248,11 +242,3 @@ Excel 相容性對於確保文件可以在目標版本的 Excel 中開啟和使�
 
 ### 除了行高和行寬之外，我還可以自訂儲存格格式嗎？  
 絕對地！ Aspose.Cells 允許進行廣泛的單元格格式化。您可以透過 `Style` 班級。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

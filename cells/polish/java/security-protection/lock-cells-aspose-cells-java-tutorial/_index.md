@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Blokowanie komórek w programie Excel za pomocą Aspose.Cells dla języka Java
 Odblokuj potencjał bezpiecznego zarządzania danymi, ucząc się blokowania komórek w skoroszycie programu Excel za pomocą Aspose.Cells for Java. Ten kompleksowy przewodnik obejmuje wszystko, od konfiguracji środowiska po wdrożenie ochrony komórek.
 
@@ -161,12 +154,3 @@ A5: Wykorzystaj funkcje przesyłania strumieniowego i przetwarzaj dane w blokach
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Zrób kolejny krok w zarządzaniu danymi dzięki Aspose.Cells for Java i zacznij wdrażać te potężne funkcje już dziś!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

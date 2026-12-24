@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Методы шифрования рабочей книги
-
 
 ## Введение в методы шифрования рабочих книг
 
@@ -104,11 +97,3 @@ Aspose.Cells для Java использует надежные алгоритм�
 ### Поддерживает ли Aspose.Cells для Java шифрование для других форматов файлов?
 
 Aspose.Cells for Java в первую очередь фокусируется на книгах Excel, но может также предлагать поддержку шифрования для других форматов файлов. Проверьте документацию для получения более подробной информации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

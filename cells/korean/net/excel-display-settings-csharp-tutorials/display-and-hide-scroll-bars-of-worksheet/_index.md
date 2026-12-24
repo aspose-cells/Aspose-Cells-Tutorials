@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트의 스크롤 막대 표시 및 숨기기
 
 ## 소개
@@ -48,7 +42,6 @@ using Aspose.Cells;
 
 여기에서 작업하려는 Excel 파일의 경로를 지정합니다.
 
-
 ```csharp
 string dataDir = "YOUR DOCUMENT DIRECTORY";
 ```
@@ -58,7 +51,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 ## 2단계: 파일 스트림 만들기
 
 여기에서 Excel 파일을 읽기 위한 파일 스트림을 생성합니다.
-
 
 ```csharp
 FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
@@ -70,7 +62,6 @@ FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
 
 다음으로, 다음을 생성해야 합니다. `Workbook` 코드에서 Excel 파일을 나타내는 객체입니다.
 
-
 ```csharp
 Workbook workbook = new Workbook(fstream);
 ```
@@ -80,7 +71,6 @@ Workbook workbook = new Workbook(fstream);
 ## 4단계: 세로 스크롤 막대 숨기기
 
 이제 재밌는 부분입니다! 세로 스크롤 막대를 숨겨 더욱 깔끔한 인터페이스를 만들 수 있습니다.
-
 
 ```csharp
 workbook.Settings.IsVScrollBarVisible = false;
@@ -92,7 +82,6 @@ workbook.Settings.IsVScrollBarVisible = false;
 
 수직 스크롤과 마찬가지로 수평 스크롤 막대도 숨길 수 있습니다.
 
-
 ```csharp
 workbook.Settings.IsHScrollBarVisible = false;
 ```
@@ -103,7 +92,6 @@ workbook.Settings.IsHScrollBarVisible = false;
 
 표시 설정을 변경한 후에는 변경 사항을 저장해야 합니다. 
 
-
 ```csharp
 workbook.Save(dataDir + "output.xls");
 ```
@@ -113,7 +101,6 @@ workbook.Save(dataDir + "output.xls");
 ## 7단계: 파일 스트림 닫기
 
 마지막으로, 시스템 리소스를 확보하기 위해 항상 파일 스트림을 닫는 것을 잊지 마세요.
-
 
 ```csharp
 fstream.Close();
@@ -141,11 +128,3 @@ Aspose.Cells는 완전히 무료는 아니지만 제한된 기간 동안 무료�
 
 ### Aspose.Cells를 사용하는 동안 문제가 발생하면 어떻게 해야 하나요?  
 Aspose 지원 포럼에서 도움을 요청하거나 문제를 보고할 수 있습니다. [여기](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

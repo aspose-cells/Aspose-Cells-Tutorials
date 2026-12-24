@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertir une feuille de calcul Excel en image TIFF avec Aspose.Cells pour .NET
 ## Introduction
 Convertir des feuilles de calcul Excel en images est essentiel pour partager des données sur différentes plateformes tout en préservant la cohérence de la mise en forme. Ce tutoriel montre comment utiliser Aspose.Cells pour .NET pour convertir une feuille de calcul Excel en image TIFF de haute qualité.
@@ -147,11 +140,3 @@ Essayez d’implémenter cette solution dans votre prochain projet pour voir com
 - [Version d'essai gratuite](https://releases.aspose.com/cells/net/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

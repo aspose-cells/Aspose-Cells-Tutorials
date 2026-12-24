@@ -23,10 +23,6 @@ title: Vytvořte Excel report v C# – průvodce krok za krokem
 url: /cs/net/templates-reporting/create-excel-report-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel reportu v C# – krok za krokem průvodce
 
 Potřebujete **vytvořit excel report** z živých dat? Nejste jediní, kdo se nad tím trápí. V tomto tutoriálu vás provedeme **jak naplnit excel** pomocí šablony s podporou SmartMarker, a poté **exportovat data do excelu** jako upravený sešit, který můžete předat zainteresovaným stranám.  
@@ -232,8 +228,3 @@ Nyní máte kompletní, připravený ke zkopírování a vložení průvodce, ja
 Vyzkoušejte to, upravte zdroj dat a sledujte, jak se report během sekund znovu vygeneruje. Dále můžete zkoumat přidávání grafů, podmíněného formátování nebo dokonce generování PDF přímo ze sešitu – každé z těchto rozšíření je přirozeným pokračováním konceptů, které jste právě zvládli.
 
 Máte otázky nebo složitý scénář? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Implement Named Range Formulas in .NET Using Aspose.Cells
 
 ## Introduction
@@ -179,12 +172,3 @@ You’ve now learned how to implement named range formulas in a localized contex
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Take your Excel automation to the next level by implementing named range formulas with Aspose.Cells for .NET today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

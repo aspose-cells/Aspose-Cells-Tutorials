@@ -22,10 +22,6 @@ title: Crear libro de Excel – Convertir arreglo a matriz con WRAPCOLS
 url: /es/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear libro de Excel – Convertir matriz a tabla con WRAPCOLS
 
 ¿Alguna vez necesitaste **crear un libro de Excel** desde cero y de repente te encontraste con un obstáculo al intentar remodelar los datos? No estás solo. Muchos desarrolladores usan un simple array, solo para descubrir que Excel espera un rango 2‑D adecuado.  
@@ -190,8 +186,3 @@ Estas extensiones conservan la idea central—**crear libro de Excel**, **conver
 ---
 
 **En conclusión:** Ahora dispones de una forma concisa y totalmente funcional de generar un archivo de Excel, remodelar datos planos con `WRAPCOLS`, asegurar que los valores se calculen y escribir el resultado en disco. Toma el código, modifica el array y deja que tu próxima tarea de exportación de datos sea pan comido. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beheer Excel-schuifbalken met Aspose.Cells .NET
 
 ## Invoering
@@ -173,11 +166,3 @@ Je beheerst nu de zichtbaarheid van de schuifbalk in Excel met Aspose.Cells voor
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met het optimaliseren van uw Excel-workflows met Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

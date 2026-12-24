@@ -24,10 +24,6 @@ title: XLSB'yi Özel Bir Özellik ile Kaydetme – Adım Adım C# Rehberi
 url: /tr/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSB Dosyasını Özel Bir Özellik ile Kaydetme – Tam C# Öğreticisi
 
 Hiç **XLSB dosyasını** bir meta veri parçası ekledikten sonra nasıl kaydedeceğinizi merak ettiniz mi? Belki bir finans panosu oluşturuyorsunuz ve her çalışma sayfasını departmanıyla etiketlemeniz gerekiyor, ya da hücre verilerinin bir parçası olmayan ekstra bilgi eklemek istiyorsunuz. Kısacası **XLSB dosyasını açmanız**, **özel bir özellik oluşturmanız** ve ardından **çalışma kitabını** ikili formatı bozmadan kaydetmeniz gerekiyor.
@@ -239,11 +235,4 @@ Bir sonraki zorluğa hazır mısınız? Mevcut tüm özel özellikleri listeleyi
 
 Bu öğreticiyi faydalı bulduysanız, beğenin, ekip arkadaşlarınızla paylaşın veya kendi kullanım senaryonuzu yorumlarda bırakın. Mutlu kodlamalar ve elektronik tablolarınız her zaman iyi belgelenmiş olsun!  
 
-
-
 ![Diagram showing the flow of opening an XLSB file, adding a custom property, and saving the workbook – how to save xlsb](https://example.com/images/save-xlsb-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

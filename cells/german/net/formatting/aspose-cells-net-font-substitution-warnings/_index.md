@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So implementieren Sie Warnungen zur Schriftartersetzung mit Aspose.Cells für .NET
 
 ## Einführung
@@ -159,12 +152,3 @@ Bereit zum Start? Versuchen Sie, diese Lösung in Ihrem nächsten Projekt zu imp
 - **Kostenlose Testversion:** Entdecken Sie Funktionen mit einem [kostenlose Testversion](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz:** Erhalten Sie eine [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** Erhalten Sie Unterstützung bei der [Aspose-Forum](https://forum.aspose.com/c/cells/) für zusätzliche Hilfe und Diskussionen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

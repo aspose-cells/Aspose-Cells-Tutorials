@@ -23,10 +23,6 @@ title: สร้างสมุดงาน Excel พร้อมตาราง
 url: /th/net/excel-workbook/create-excel-workbook-with-styled-table-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook – คู่มือการเขียนโปรแกรมแบบครบถ้วน
 
 เคยต้องการ **create excel workbook** ที่ดูเรียบหรูโดยตรงจากโค้ดหรือไม่? บางทีคุณอาจดึงข้อมูลจากฐานข้อมูลและต้องการให้วันที่แสดงในรูปแบบที่ถูกต้องโดยไม่ต้องแก้ไขใน Excel หลังจากนั้น นี่เป็นปัญหาที่พบบ่อย—โดยเฉพาะเมื่อผลลัพธ์ส่งถึงกล่องจดหมายของลูกค้าและพวกเขาคาดหวังว่าทุกอย่างพร้อมใช้งานแล้ว
@@ -261,8 +257,3 @@ workbook.CalculateFormula();
 คุณมีสูตรครบวงจรเพื่อ **create excel workbook**, **import datatable to excel**, **set column style**, **export data to excel**, และ **format excel cells date**—ทั้งหมดในไม่ถึงสิบสองบรรทัดของโค้ด C# วิธีนี้รวดเร็ว เชื่อถือได้ และจัดการเรื่องการจัดรูปแบบทั้งหมดในโค้ด ทำให้สเปรดชีตสุดท้ายพร้อมใช้งานสำหรับผู้ใช้ธุรกิจทันทีที่เปิด
 
 พร้อมรับความท้าทายต่อไปหรือยัง? ลองเพิ่ม conditional formatting, แทรก charts, หรือแปลงไฟล์ต่อไป
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

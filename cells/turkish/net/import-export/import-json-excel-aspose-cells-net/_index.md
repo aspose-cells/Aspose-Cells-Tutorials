@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET kullanarak JSON'u Excel'e zahmetsizce aktarın
 
 ## giriiş
@@ -166,12 +159,3 @@ A5: Şuna bir göz atın: [resmi belgeler](https://reference.aspose.com/cells/ne
 - **Ücretsiz Deneme:** [Ücretsiz Deneme Sürümleri](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans:** [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu:** [Aspose Desteği](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

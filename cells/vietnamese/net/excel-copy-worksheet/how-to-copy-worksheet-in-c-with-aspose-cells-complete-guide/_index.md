@@ -24,10 +24,6 @@ title: Cách sao chép Worksheet trong C# với Aspose.Cells – Hướng dẫn 
 url: /vi/net/excel-copy-worksheet/how-to-copy-worksheet-in-c-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sao Chép Worksheet trong C# với Aspose.Cells – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách sao chép worksheet** trong C# mà không mất bất kỳ pivot table hay công thức nào chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi cần nhân bản một sheet mà vẫn giữ nguyên mọi thứ. Trong tutorial này, chúng ta sẽ đi qua một giải pháp thực tế, từ đầu đến cuối, không chỉ sao chép dữ liệu mà còn bảo tồn **copy worksheet pivot table**, xử lý **copy cell range**, và hiển thị **add new worksheet code** mà bạn cần.
@@ -281,8 +277,3 @@ class Program
 
 **Q: Điều này có hoạt động với file .xlsx được tạo bằng Excel 2019 không?**  
 A: Hoàn toàn có. Aspose.Cells hỗ trợ tất cả các định dạng Excel hiện đại, vì vậy cùng một đoạn code hoạt động cho `.xlsx`, `.xlsm`, và thậm chí các file `.xls` cũ hơn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

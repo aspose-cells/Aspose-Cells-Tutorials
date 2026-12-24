@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportowanie właściwości skoroszytu dokumentu i arkusza kalkulacyjnego w formacie HTML
 
 ## Wstęp
@@ -144,11 +138,3 @@ Aspose.Cells obsługuje różne formaty, w tym PDF, CSV, XML i inne.
 
 ### Czy jest dostępna wersja próbna?  
 Tak, możesz uzyskać bezpłatną wersję próbną Aspose.Cells na stronie [strona internetowa](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

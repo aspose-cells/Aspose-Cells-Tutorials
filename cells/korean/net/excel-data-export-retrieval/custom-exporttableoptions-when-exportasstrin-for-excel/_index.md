@@ -35,10 +35,6 @@ title: Excel에서 ExportAsString을 사용할 때 사용자 정의 ExportTableO
 url: /ko/net/excel-data-export-retrieval/custom-exporttableoptions-when-exportasstrin-for-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Custom ExportTableOptions when ExportAsStrin – C#에서 Excel을 문자열로 내보내기
 
 만약 **Custom ExportTableOptions when ExportAsStrin**을 사용하여 모든 셀 값을 순수 문자열로 가져와야 한다면, 이 가이드는 정확히 어떻게 하는지 보여줍니다. 데이터 가져오기 파이프라인을 구축하거나 깔끔한 CSV 준비 덤프가 필요할 때, 이렇게 옵션을 구성하면 타입 변환에 대한 놀라움을 방지할 수 있다는 것을 알게 될 것입니다.
@@ -135,8 +131,6 @@ foreach (DataRow row in dataTable.Rows)
 
 궁극적인 목표가 순수 텍스트 파일이라면 `DataTable`을 CSV로 쉽게 직렬화할 수 있습니다:
 
-
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스는 완전한 동작 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
@@ -144,8 +138,3 @@ foreach (DataRow row in dataTable.Rows)
 - [Export HTML Strings from Excel to DataTable using Aspose.Cells for .NET: A Step‑by‑Step Guide](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
 - [Export Custom Properties Excel Pdf Aspose Cells Net](/cells/hongkong/net/workbook-operations/export-custom-properties-excel-pdf-aspose-cells-net/)
 - [Aspose Cells Java Custom Load Filters Excel Export](/cells/hongkong/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Imposta l'area di stampa in Excel ed esporta in PowerPoint – Guida pass
 url: /it/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta l'area di stampa in Excel ed esporta in PowerPoint – Tutorial di programmazione completo
 
 Ti è mai capitato di dover **impostare l'area di stampa** in un foglio Excel e poi trasformare quella porzione in una diapositiva PowerPoint? Non sei l'unico. In molti flussi di reporting gli stessi dati che stampano bene devono apparire anche in una presentazione, spesso con la prima riga ripetuta come titolo. La buona notizia? Con poche righe di C# puoi **convertire excel in powerpoint**, mantenere tutte le caselle di testo modificabili e persino **ripetere la riga del titolo** automaticamente.
@@ -179,8 +175,3 @@ Abbiamo visto come **impostare l'area di stampa** in un foglio Excel, ripetere l
 Pronto per il passo successivo? Prova ad automatizzare una conversione batch di decine di report, o aggiungi layout diapositive personalizzati usando il PowerPoint SDK dopo l'esportazione. Il cielo è il limite—sperimenta, rompi le cose e goditi la potenza della generazione programmatica di documenti.
 
 Se questo tutorial ti è stato utile, condividilo, lascia un commento con le tue personalizzazioni, o esplora le nostre altre guide su **export excel to pptx** e argomenti di automazione correlati. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

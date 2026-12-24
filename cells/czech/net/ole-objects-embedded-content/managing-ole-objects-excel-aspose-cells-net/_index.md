@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Průvodce správou objektů OLE v Excelu pomocí Aspose.Cells pro .NET
 
 ## Jak získat a nastavit identifikátor třídy vložených objektů OLE pomocí Aspose.Cells pro .NET
@@ -158,11 +151,3 @@ Dodržováním tohoto průvodce jste se naučili, jak efektivně spravovat vlož
 - **Bezplatná zkušební verze**Stáhněte si zkušební verze pro otestování funkcí Aspose.Cells [zde](https://releases.aspose.com/cells/net/).
 - **Dočasná licence**Požádejte o dočasnou licenci pro účely vyhodnocení [zde](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Pro další pomoc navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

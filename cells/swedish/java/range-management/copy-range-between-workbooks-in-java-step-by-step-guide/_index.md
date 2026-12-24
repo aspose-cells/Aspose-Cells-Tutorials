@@ -37,10 +37,6 @@ title: Kopiera område mellan arbetsböcker i Java – steg‑för‑steg guide
 url: /sv/java/range-management/copy-range-between-workbooks-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiera område mellan arbetsböcker i Java – steg‑för‑steg guide
 
 Om du behöver **copy range between workbooks** i Java, erbjuder Aspose.Cells ett rent API som hanterar komplexa objekt såsom pivottabeller och bilder. Denna handledning visar hur du **copy pivot table workbook**, **export picture to PowerPoint**, och **remove AutoFilter from Excel table** samtidigt som koden hålls lättläst och underhållbar.
@@ -222,8 +218,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Kopiera bilder mellan blad i Excel med Aspose.Cells för Java: En omfattande guide](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Kopiera sidinställningar mellan kalkylblad i Excel med Aspose.Cells Java](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
 - [Excel Kopiera kalkylblad mellan arbetsböcker](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

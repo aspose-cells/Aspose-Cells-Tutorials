@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Περιστροφή και αλλαγή κατεύθυνσης κειμένου στο Excel
 
 ## Εισαγωγή
@@ -127,11 +121,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Excel97To2003);
 Μόνο η βιβλιοθήκη Aspose.Cells χρειάζεται να προστεθεί στο έργο σας.
 ### Πού μπορώ να βρω περισσότερες πληροφορίες για το Aspose.Cells;  
 Μπορείτε να ελέγξετε το [απόδειξη με έγγραφα](https://reference.aspose.com/cells/net/) για ολοκληρωμένους οδηγούς και αναφορές API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

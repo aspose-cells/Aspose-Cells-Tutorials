@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells Java : instanciation et configuration de classeurs Excel pour la mise en page
 
 ## Introduction
@@ -203,11 +196,3 @@ Pour améliorer davantage vos compétences, envisagez d’explorer des fonctionn
 - **Télécharger:** Obtenez la dernière version à partir de [Page de téléchargement d'Aspose](https://releases.aspose.com/cells/java/).
 - **Achat:** Acquérir des licences directement via [Portail d'achat d'Aspose](https://purchase.aspose.com/buy).
 - **Essai gratuit :** Testez les fonctionnalités avec un essai gratuit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

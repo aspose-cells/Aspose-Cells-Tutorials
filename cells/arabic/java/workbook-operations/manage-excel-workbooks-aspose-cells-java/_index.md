@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إدارة مصنفات Excel وشرائحها باستخدام Aspose.Cells لـ Java
 ## مقدمة
 هل سئمت من إدارة مصنفات Excel المعقدة والمليئة بأدوات التقطيع يدويًا؟ سواء كنت محلل بيانات، أو خبير أعمال، أو مطور برامج، فإن أتمتة هذه المهام توفر عليك ساعات لا تُحصى. سيوضح لك هذا الدليل الشامل كيفية استخدام مكتبة Aspose.Cells القوية لجافا لإدارة ملفات Excel برمجيًا.
@@ -185,11 +178,3 @@ public class SaveExcelFile {
    - توفر أداة التقطيع طريقة تفاعلية لتصفية البيانات وتصورها داخل جداول محورية.
 3. **هل يمكنني استخدام Aspose.Cells بدون ترخيص؟**
    - نعم، ولكن مع قيود. فكّر في التقدم بطلب للحصول على ترخيص مؤقت أو دائم للاستفادة من جميع الميزات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

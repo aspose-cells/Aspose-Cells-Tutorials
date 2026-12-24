@@ -33,10 +33,6 @@ title: Πώς να γράψετε ημερομηνία στο Excel με C# – 
 url: /el/net/cell-operations/how-to-write-date-excel-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να γράψετε ημερομηνία Excel σε C# – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε αναρωτηθεί ποτέ **πώς να γράψετε ημερομηνία Excel** κελιά από C# χωρίς να παλεύετε με μορφές συμβολοσειρών; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν το ιαπωνικό ημερολόγιο του αυτοκράτορα ή άλλες τοπικές ημερομηνίες εισχωρούν στα φύλλα εργασίας τους. Τα καλά νέα; Με μερικές γραμμές κώδικα μπορείτε να **ορίσετε τιμή κελιού ημερομηνίας** σωστά, και ολόκληρο το βιβλίο εργασίας μπορεί να δημιουργηθεί, να φορτωθεί και να αποθηκευτεί εξ ολοκλήρου από το .NET project σας.
@@ -266,8 +262,3 @@ namespace ExcelDateDemo
 - [Πώς να φορτώσετε ένα Excel Workbook & να ορίσετε μεγέθη εκτυπωτή χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Πώς να δημιουργήσετε και να αποθηκεύσετε ένα Excel Workbook ως ODS χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Κατακτήστε τις λειτουργίες Workbook στο Aspose.Cells .NET: Φόρτωση αρχείων Excel και εντοπισμός προγενέστερων κελιών αποτελεσματικά](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells ile Java'da Excel Çalışma Kitapları Oluşturma ve Şekillendirme
 
 ## giriiş
@@ -254,12 +247,3 @@ Daha fazla araştırma için, Aspose.Cells ile grafik düzenleme veya formül i�
 - Birincil anahtar sözcük: "Aspose.Cells Java"
 - İkincil anahtar sözcük 1: "Excel çalışma kitabı oluşturma"
 - İkincil anahtar sözcük 2: "Java ile Excel hücrelerini biçimlendirme"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

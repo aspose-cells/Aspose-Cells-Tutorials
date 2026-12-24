@@ -67,10 +67,6 @@ title: Πώς να εξάγετε το Excel σε PowerPoint – Πλήρης ο
 url: /el/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε το Excel σε PowerPoint – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε δεδομένα Excel** απευθείας σε μια παρουσίαση PowerPoint χωρίς να χάσετε τη μορφοποίηση; Δεν είστε ο μόνος. Σε πολλές αλυσίδες αναφοράς, το στενό σημείο είναι η μεταφορά γραφημάτων και πινάκων από ένα βιβλίο εργασίας Excel σε μια κομψή παρουσίαση διαφανειών. Τα καλά νέα; Με λίγες μόνο γραμμές C# μπορείτε να **μετατρέψετε το Excel σε PowerPoint**, να δημιουργήσετε ένα πλήρως επεξεργάσιμο PPTX και ακόμη να διατηρήσετε την πιστότητα των γραφημάτων.
@@ -276,8 +272,3 @@ A: Βιβλιοθήκες ανοιχτού κώδικα όπως η EPPlus μπ�
 - [Πώς να Μετατρέψετε το Excel σε PowerPoint Χρησιμοποιώντας Aspose.Cells για .NET: Ένας Πλήρης Οδηγός](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Πώς να Εξάγετε Γραφήματα Excel σε PDF Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Πώς να Εξάγετε Excel σε HTML με Γραμμές Πλέγματος Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

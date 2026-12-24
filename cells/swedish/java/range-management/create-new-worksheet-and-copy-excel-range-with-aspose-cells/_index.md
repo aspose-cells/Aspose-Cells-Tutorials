@@ -51,10 +51,6 @@ title: Skapa ett nytt arbetsblad och kopiera Excel‑område med Aspose.Cells
 url: /sv/java/range-management/create-new-worksheet-and-copy-excel-range-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa nytt kalkylblad och kopiera Excel‑intervall med Aspose.Cells
 
 Om du behöver **skapa ett nytt kalkylblad** och flytta data i en Excel‑fil, gör Aspose.Cells det enkelt. Denna guide visar exakt hur du kopierar ett Excel‑intervall från ett blad till ett annat samtidigt som eventuella pivottabeller i intervallet bevaras.
@@ -215,17 +211,10 @@ Du vet nu hur du **skapar ett nytt kalkylblad** och **kopierar excel‑intervall
 
 Nästa steg är att utforska relaterade ämnen som **copy range aspose.cells** för kors‑arbetsboks‑operationer, automatisera pivottabelluppdateringar eller exportera det kopierade bladet till PDF. Experimentera med olika källintervall och bladnamn för att anpassa lösningen till ditt specifika automationsscenario. Lycka till med kodandet!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Copy Shapes Between Excel Sheets Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/)
 - [Copy Images Between Sheets in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

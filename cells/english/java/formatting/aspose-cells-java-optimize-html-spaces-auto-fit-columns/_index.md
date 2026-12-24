@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimize HTML Spaces & Auto-Fit Columns in Excel Using Aspose.Cells for Java
 
 ## Introduction
@@ -208,11 +201,3 @@ Ready to take your Java projects to the next level? Try implementing these solut
 ## Resources
 - [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)
 - [Download Aspose.Cells for Java](https://downloads.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

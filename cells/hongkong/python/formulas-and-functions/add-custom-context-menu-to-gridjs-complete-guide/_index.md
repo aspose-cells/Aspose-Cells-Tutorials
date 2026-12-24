@@ -28,10 +28,6 @@ title: 為 GridJs 添加自訂右鍵功能表 – 完整指南
 url: /zh-hant/python/formulas-and-functions/add-custom-context-menu-to-gridjs-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 為 GridJs 新增自訂右鍵功能表 – 完整指南
 
 想要 **新增自訂右鍵功能表** 到 GridJs 元件嗎？在本教學中，我們會一步步帶你完成，並示範如何使用 **download CSV file blob** 來 **export grid to CSV**。無論你是要快速建立管理介面，或是完整的報告儀表板，一個右鍵功能表讓使用者能將資料匯出為 CSV，都能大幅提升工作效率。
@@ -272,7 +268,6 @@ def index():
     <head>
 ```
 
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
@@ -280,8 +275,3 @@ def index():
 - [載入 CSV 檔案自訂解析器 – Aspose Cells Java](/cells/hindi/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
 - [CSV 匯出 Java 程式碼](/cells/hindi/java/excel-import-export/csv-export-java-code/)
 - [匯出 Excel CSV 空白列 – Aspose Cells .NET](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: วิธีฝังฟอนต์เมื่อแปลง Excel เ
 url: /th/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังฟอนต์เมื่อแปลง Excel เป็น PDF – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีฝังฟอนต์** เพื่อให้การแปลง Excel‑to‑PDF ของคุณดูเหมือนกันทุกเครื่องหรือไม่? คุณไม่ได้เป็นคนเดียว ฟอนต์ที่หายไปเป็นสาเหตุเงียบ ๆ ที่ทำให้สเปรดชีตที่สวยงามกลายเป็นไฟล์ PDF ที่อ่านยากเมื่อเปิดในโปรแกรมดู PDF  
@@ -221,8 +217,3 @@ pdfOptions.FontConfigs = fontConfigs;
 - ศึกษา **การทำให้เป็น PDF/A** หากต้องการ PDF ระดับการเก็บรักษา  
 
 มีคำถามเพิ่มเติมหรือกรณีที่ซับซ้อน? แสดงความคิดเห็นด้านล่าง แล้วขอให้เขียนโค้ดอย่างสนุกสนาน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 15
 url: /net/advanced-chart-operations/setting-category-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Setting Category Data
 
 ## Introduction
@@ -190,11 +184,3 @@ You can add charts by creating a new chart object and linking it to cell ranges 
 
 ### Where can I find more examples of using Aspose.Cells?
 You can explore more examples and detailed documentation at the [Aspose.Cells Documentation page](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

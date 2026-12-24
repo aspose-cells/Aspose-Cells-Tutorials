@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatiser les tableaux croisés dynamiques Excel avec Aspose.Cells Java pour l'analyse des données
 
 ## Introduction
@@ -176,12 +169,3 @@ Prêt à l'essayer ? Plongez dans le [Documentation d'Aspose.Cells](https://refe
 - **Achat:** Achetez une licence chez [Page d'achat d'Aspose](https://purchase.aspose.com/buy)
 - **Essai gratuit :** Tester les fonctionnalités avec un [Licence d'essai gratuite](https://releases.aspose.com/cells/java/)
 - **Licence temporaire :** Demandez un accès temporaire via le [Page de licence temporaire](https://purchase.aspose.com/temporary)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

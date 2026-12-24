@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení šířky všech sloupců v listu pomocí Aspose.Cells
 
 ## Zavedení
@@ -90,12 +84,3 @@ Ano, Aspose nabízí [bezplatná zkušební verze](https://releases.aspose.com/)
 Aspose.Cells pro .NET si můžete zakoupit přímo od [Webové stránky Aspose](https://purchase.aspose.com/buy).
 ### Kde najdu více informací a podpory pro Aspose.Cells pro .NET?
 Můžete najít [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net/) na webových stránkách Aspose a pokud potřebujete další pomoc, můžete se obrátit na [Tým podpory Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

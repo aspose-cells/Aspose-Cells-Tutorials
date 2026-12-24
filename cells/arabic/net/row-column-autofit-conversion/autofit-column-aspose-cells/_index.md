@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ملاءمة العمود تلقائيًا في Aspose.Cells .NET
 
 ## مقدمة
@@ -100,11 +94,3 @@ Aspose.Cells هي مكتبة مدفوعة الأجر، ولكنها توفر ن�
 يمكنك العثور على وثائق وأمثلة مفصلة على [صفحة توثيق Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### كيف يمكنني الحصول على الدعم لـ Aspose.Cells؟  
 إذا كانت لديك أسئلة أو تحتاج إلى مساعدة، يمكنك زيارة [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9) للحصول على المساعدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

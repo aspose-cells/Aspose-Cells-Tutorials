@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípus nevének beállítása Excelben az Aspose.Cells használatával
 
 betűtípus nevének beállítása egy Excel-fájlban elengedhetetlen a professzionális és egységes dokumentumformátum fenntartásához. Az Aspose.Cells for .NET segítségével könnyedén létrehozhat Excel-munkafüzeteket, hozzáadhat munkalapokat és módosíthatja a cellastílusokat. Ez az oktatóanyag végigvezeti Önt egy adott cellához tartozó egyéni betűtípus nevének beállításán C#-ban. Kövesse a lépésről lépésre szóló útmutatót, és könnyedén javítsa Excel-dokumentumának formázását.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/setting-font-name" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások  
 
 Az Aspose.Cells .NET-hez való használatához kövesse az alábbi lépéseket:  
@@ -49,11 +38,3 @@ Az Aspose.Cells .NET-hez való használatához kövesse az alábbi lépéseket:
 Licenc vásárlásához látogasson el a következő oldalra: [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).  
 A teljes dokumentációért látogasson el a következő oldalra: [Aspose.Cells .NET dokumentációhoz](https://docs.aspose.com/cells/net/).  
 A teljes API-referencia megtekintéséhez tekintse meg a következőt: [Aspose.Cells .NET API-referencia](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट छिपाएँ और दिखाएँ
 
 ## परिचय
@@ -150,11 +144,3 @@ Aspose.Cells XLS, XLSX, CSV, और अन्य सहित कई प्र�
 
 ### मैं Aspose.Cells के लिए समर्थन कैसे प्राप्त करूं?
 आप के माध्यम से समर्थन प्राप्त कर सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) किसी भी प्रश्न या समस्या के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

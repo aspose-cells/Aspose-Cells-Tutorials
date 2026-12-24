@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel 97-2003 Biçiminde Bir Çalışma Kitabı Nasıl Oluşturulur ve Kaydedilir
 
 ## giriiş
@@ -242,11 +235,3 @@ Aspose.Cells hakkındaki anlayışınızı derinleştirmek için bu kaynakları 
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzu takip ederek, .NET uygulamalarınızda Aspose.Cells ile Excel dosyası oluşturma ve düzenleme işlemlerini halletmek için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как настроить порядок страниц в Excel с помощью Aspose.Cells .NET
 
 Настройка порядка страниц документа Excel имеет важное значение для достижения желаемых макетов, особенно при подготовке отчетов или презентаций. Aspose.Cells for .NET предлагает мощные инструменты, которые делают этот процесс бесшовным в ваших приложениях. Это руководство проведет вас через настройку параметров порядка страниц с помощью Aspose.Cells for .NET, чтобы обеспечить точный контроль над макетом печати вашей рабочей книги.
@@ -164,11 +157,3 @@ namespace PageOrderExample
 - **Бесплатная пробная версия и временная лицензия**: [Запросить здесь](https://releases.aspose.com/cells/net/)
 
 Для получения поддержки обращайтесь через [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

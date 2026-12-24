@@ -58,10 +58,6 @@ title: 嵌入字体的HTML – Excel 转 HTML，实现完整字体嵌入
 url: /zh/java/excel-import-export/embed-fonts-html-excel-to-html-with-full-font-embedding/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 嵌入字体 HTML – 将 Excel 工作簿转换为 HTML 的完整指南
 
 是否曾想过如何 **embed fonts HTML**，以便您的 Excel 表在浏览器中看起来完全相同？您并不孤单。当您从 Excel 生成 HTML 而未嵌入字体时，结果通常会出现锯齿，尤其是原始工作簿使用自定义或非系统字体时。  
@@ -262,8 +258,3 @@ public class ExcelToHtmlWithEmbeddedFonts {
 - [Convert Excel to HTML Using Aspose.Cells Java : A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java : How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells Java : A Comprehensive Guide](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

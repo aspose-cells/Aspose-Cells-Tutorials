@@ -19,10 +19,6 @@ title: 使用 C# 编程创建 Excel 文件 – 步骤指南
 url: /zh/net/excel-workbook/create-excel-file-programmatically-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 编程创建 Excel 文件 – 完整教程
 
 是否曾经需要**以编程方式创建 Excel 文件**却不知从何入手？你并不孤单。无论是构建报表引擎、从 Web API 导出数据，还是仅仅自动化每日的电子表格，掌握这项任务都能为你节省数小时的手工工作。
@@ -208,8 +204,3 @@ sheet.Cells["C3"].PutValue(12345);
 随意尝试——更换字符串、修改单元格地址，或尝试不同的保存格式（CSV、PDF 等）。底层模式保持不变，使用 Aspose.Cells，你手中拥有强大的工具箱。
 
 祝编码愉快，愿你的电子表格永远保持整洁！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

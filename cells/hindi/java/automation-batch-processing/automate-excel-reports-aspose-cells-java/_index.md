@@ -12,12 +12,6 @@ url: /hi/java/automation-batch-processing/automate-excel-reports-aspose-cells-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/pf/main-container >}}  
-
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # KPI डैशबोर्ड एक्सेल बनाएं – ट्रैफ़िक लाइट आइकॉन Aspose.Cells Java के साथ  
 
 Excel KPI डैशबोर्ड के लिए प्रमुख टूल बना रहता है, लेकिन ट्रैफ़िक‑लाइट आइकॉन को मैन्युअल रूप से जोड़ना, कॉलम चौड़ाई समायोजित करना, और फ़ाइल को प्रदर्शनकारी बनाये रखना सिरदर्द बन जाता है। इस ट्यूटोरियल में आप **KPI डैशबोर्ड एक्सेल** को Aspose.Cells for Java के साथ शून्य से बनाएँगे, सीखेंगे कि कॉलम चौड़ाई को गतिशील रूप से कैसे कॉन्फ़िगर करें, कंडीशनल फ़ॉर्मेटिंग आइकॉन कैसे लागू करें, और बड़े Excel फ़ाइलों को कुशलता से कैसे संभालें। अंत में, आपके पास एक प्रोडक्शन‑रेडी वर्कबुक होगा जिसे एक ही Java लाइन से सहेजा जा सकता है।  
@@ -224,11 +218,3 @@ A5: प्रत्येक कॉलम की सेल्स के मा�
 **अंतिम अपडेट:** 2026-04-21  
 **परीक्षित संस्करण:** Aspose.Cells Java 25.3  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-
-{{< /blocks/products/pf/main-container >}}  
-
-{{< /blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/products-backtop-button >}}

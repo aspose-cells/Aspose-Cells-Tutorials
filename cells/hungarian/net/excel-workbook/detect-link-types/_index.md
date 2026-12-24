@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kapcsolattípusok észlelése
 
 ## Bevezetés
@@ -153,11 +147,3 @@ Belső, külső, e-mailes, sőt, az Excel-fájlokon belüli más dokumentumokra 
 
 ### Hol kaphatok támogatást az Aspose.Cells-hez?  
 Támogatásért látogassa meg az Aspose fórumot [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

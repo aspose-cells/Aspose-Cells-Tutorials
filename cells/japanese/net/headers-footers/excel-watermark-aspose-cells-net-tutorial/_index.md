@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用して Excel に透かしを追加する方法
 
 今日のデジタル世界では、スプレッドシートなどのドキュメントを共有する際には、機密データの保護が不可欠です。さりげなくも強力な視覚的効果である透かしを追加することで、機密性や所有権を示すことができます。この包括的なガイドでは、Aspose.Cells for .NET を使用してExcelシートに透かしテキスト効果を追加およびカスタマイズする方法を詳しく説明します。
@@ -171,12 +164,3 @@ Aspose.Cells for .NET を使いこなし、Excel シートに透かしを追加�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 知識が得られたので、これらのテクニックを実践し、Excel ドキュメントを効果的に保護しましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

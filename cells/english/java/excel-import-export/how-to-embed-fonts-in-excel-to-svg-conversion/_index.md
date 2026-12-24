@@ -56,10 +56,6 @@ title: How to embed fonts in Excel to SVG conversion
 url: /java/excel-import-export/how-to-embed-fonts-in-excel-to-svg-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to embed fonts in Excel to SVG conversion
 
 Ever wondered **how to embed fonts** while turning an Excel workbook into an SVG image? You’re not the only one—developers often hit a snag when the resulting SVG loses the original font styling or drops variation selectors. The good news is that with a few lines of code you can preserve every glyph exactly as it appears in the spreadsheet.
@@ -167,17 +163,10 @@ We started with the question **how to embed fonts** in an Excel‑to‑SVG workf
 
 Feel free to experiment—swap out the source workbook, try different fonts, or integrate this snippet into a larger automation pipeline. If you run into snags, drop a comment below; happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert Excel to SVG Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

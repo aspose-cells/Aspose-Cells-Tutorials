@@ -24,10 +24,6 @@ title: Jak vložit písma do PDF – Uložit sešit jako PDF v C#
 url: /cs/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit písma do PDF – Uložit sešit jako PDF v C#
 
 Už jste se někdy zamýšleli **jak vložit písma**, když exportujete tabulku Excel do PDF? Nejste sami. Mnoho vývojářů narazí na otravné varování „chybějící písmo“ po uložení sešitu jako PDF, jen aby zjistili, že výsledný soubor vypadá špatně na jiném počítači.  
@@ -219,8 +215,3 @@ Uložte tento soubor jako `Program.cs`, sestavte projekt a spusťte jej. PDF se 
 Probrali jsme **jak vložit písma**, když **uložíte sešit jako pdf** pomocí Aspose.Cells, prošli jsme každý řádek kódu a vysvětlili, proč je vložení důležité pro spolehlivý workflow **convert excel to pdf**. Nyní víte, jak **export spreadsheet to pdf**, ověřit vložení a řešit typické okrajové případy jako vlastní písma nebo velké sešity.  
 
 Další krok může být přidání záhlaví/zápatí, ochrana PDF heslem nebo dávkové zpracování více sešitů v jednom běhu. Each
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके कार्यपुस्तिका का प्रिंट पूर्वावलोकन
 
 ## परिचय
@@ -93,11 +87,3 @@ Aspose.Cells .NET अनुप्रयोगों में Microsoft Excel �
 नहीं, Aspose.Cells स्वतंत्र रूप से काम करता है और उसे Excel की आवश्यकता नहीं है।
 ### मैं Aspose.Cells के लिए समर्थन कहां पा सकता हूं?
 उनके यहां सहायता उपलब्ध है [मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

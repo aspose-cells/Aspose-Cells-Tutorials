@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lege kolommen in Excel verwijderen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -168,12 +161,3 @@ Voor meer gedetailleerde informatie kunt u de volgende bronnen bezoeken:
 - **Gratis proefversie en tijdelijke licenties**: [Ontvang een gratis proefversie of tijdelijke licentie](https://releases.aspose.com/cells/net/)
 
 Verken deze bronnen om je kennis van Aspose.Cells voor .NET te verdiepen en de mogelijkheden ervan optimaal te benutten. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ title: Java'da aralığı kopyalama ve pivot tabloyu koruma
 url: /tr/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da aralığı kopyalama ve pivot tabloyu koruma
 
 Eğer bir pivot tablo içeren **how to copy range**'e ihtiyacınız varsa, bu kılavuz pivotun bozulmadan kalmasını sağlayan güvenilir bir yol gösterir. Birçok geliştirici veriyi dışa aktarırken pivotun kaybolmasıyla karşılaşır, ancak aşağıdaki yaklaşım **copy pivot table** verilerini işlevselliğini kaybetmeden kopyalamanıza olanak tanır. Bu öğreticinin sonunda **preserve pivot table** yapısını koruyabilecek, **export pivot table** dosyaları oluşturabilecek ve farklı senaryolarda **how to preserve pivot** sorusunun cevabını anlayabileceksiniz.
@@ -261,17 +257,10 @@ Bu öğreticide, pivot tablo içeren bir **how to copy range** nasıl kopyalanı
 * Birden fazla sayfa için kopyalamayı otomatikleştirme (döngü içinde ikincil anahtar kelime **copy pivot table** kullanın).
 * Dışa aktarılan çalışma kitabını CSV’ye dönüştürürken ham veriyi koruma (kaynak için hâlâ **preserve pivot table** mantığını sürdürün).
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakın konuları kapsar. Her kaynak, adım‑adım açıklamalarla tam çalışan kod örnekleri içerir ve kendi projelerinizde ek API özelliklerini öğrenmenize ve alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olur.
 
 - [Copy Pivot Table in Java – Preserve It, Export to PPTX](/cells/english/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [How to Export Pivot Table as an Image in C# – Step‑by‑Step Guide](/cells/english/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

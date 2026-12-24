@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка параметров ориентации текста в Excel
 
 ## Введение
@@ -159,11 +153,3 @@ Aspose.Cells для .NET — это надежная библиотека, ко�
 
 ### Как получить временную лицензию для Aspose.Cells?
 Вы можете запросить временную лицензию на странице покупки Aspose. [здесь](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

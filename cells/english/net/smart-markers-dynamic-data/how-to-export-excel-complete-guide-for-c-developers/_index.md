@@ -22,10 +22,6 @@ title: How to Export Excel – Complete Guide for C# Developers
 url: /net/smart-markers-dynamic-data/how-to-export-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Export Excel – Complete Guide for C# Developers
 
 Ever wondered **how to export Excel** from a C# application without wrestling with COM interop or messy CSV hacks? You're not alone. Many devs hit a wall when they need to generate polished spreadsheets on the fly, especially when the output must match a pre‑designed template.  
@@ -260,8 +256,3 @@ Happy coding, and may your reports always be error‑free!
 --- 
 
 ![how to export excel example](excel-export.png){alt="how to export excel example"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

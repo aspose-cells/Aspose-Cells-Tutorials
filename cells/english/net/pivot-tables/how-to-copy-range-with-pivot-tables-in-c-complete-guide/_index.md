@@ -22,10 +22,6 @@ title: How to copy range with pivot tables in C# – Complete Guide
 url: /net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to copy range with pivot tables in C# – Complete Guide
 
 Ever wondered **how to copy range** that contains a pivot table without breaking the link to its source data? You're not the only one. In many real‑world projects I’ve hit this exact snag—Excel files arrive with sophisticated pivot tables, and the requirement is to reposition them or duplicate the data elsewhere.  
@@ -195,8 +191,3 @@ Give it a try with your own files, tweak the destination address, and experiment
 ![Diagram showing the source range A1:G20 being copied to A25 in the same worksheet – how to copy range with pivot tables](/images/how-to-copy-range-diagram.png "how to copy range with pivot tables")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

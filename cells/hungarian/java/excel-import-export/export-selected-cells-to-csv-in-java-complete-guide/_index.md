@@ -35,10 +35,6 @@ title: Kijelölt cellák exportálása CSV-be Java-ban – teljes útmutató
 url: /hu/java/excel-import-export/export-selected-cells-to-csv-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kijelölt cellák exportálása CSV-be Java-ban – teljes útmutató
 
 Ha **kijelölt cellákat szeretne exportálni CSV-be** egy Excel munkafüzetből, ez a bemutató egy kész‑a‑futtatáshoz megoldást mutat be. A útmutató végére képes lesz **Excel tartományt exportálni CSV-be** egyedi számjegy pontossággal, így a kimenet tiszta lesz a további feldolgozáshoz.
@@ -198,8 +194,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Excel exportálása CSV-be üres sorokkal az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Excel CSV üres sorok exportálása Aspose Cells .NET](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Hogyan exportáljunk egyéni Excel tulajdonságokat PDF-be az Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

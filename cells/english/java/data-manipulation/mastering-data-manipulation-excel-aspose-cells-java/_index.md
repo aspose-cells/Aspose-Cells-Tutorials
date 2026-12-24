@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Data Manipulation in Excel with Aspose.Cells Java
 
 ## Introduction
@@ -216,12 +209,3 @@ To deepen your knowledge, consider exploring more advanced features like chart c
 - **Purchase and Licensing**: Explore purchasing options and obtain a temporary license on [Aspose's Purchase Page](https://purchase.aspose.com/buy).
 
 Experiment with what you've learned today, and don't hesitate to reach out to the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for any questions or assistance. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

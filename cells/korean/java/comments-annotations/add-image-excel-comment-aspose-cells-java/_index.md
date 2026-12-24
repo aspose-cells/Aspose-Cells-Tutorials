@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel 주석에 이미지 추가: 완벽한 가이드
 
 ## 소개
@@ -173,11 +166,3 @@ JPEG, PNG와 같은 일반적인 이미지 형식이 일반적으로 지원됩�
 - [구매 또는 체험판 라이센스](https://purchase.aspose.com/buy)
 - [무료 체험판](https://releases.aspose.com/cells/java/)
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

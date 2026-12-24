@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เซลล์รูปภาพอ้างอิงใน Excel
 
 ## การแนะนำ
@@ -112,11 +106,3 @@ Aspose.Cells คือไลบรารี .NET สำหรับการจ�
 Aspose.Cells รองรับรูปแบบต่างๆ รวมถึง XLSX, XLS, CSV, PDF และอื่นๆ อีกมากมาย
 ### ฉันสามารถขอรับการสนับสนุนได้อย่างไรหากประสบปัญหา?
 คุณสามารถรับการสนับสนุนได้ผ่านทาง [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)ซึ่งชุมชนและเจ้าหน้าที่ Aspose จะสามารถช่วยเหลือคุณเกี่ยวกับข้อสงสัยของคุณได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

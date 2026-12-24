@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Title: Mastering Column Widths in Excel with Aspose.Cells .NET
 
 ## Introduction
@@ -191,11 +184,3 @@ Ready to implement these changes? Try setting up your environment today!
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Explore these resources to deepen your understanding and get the most out of Aspose.Cells for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

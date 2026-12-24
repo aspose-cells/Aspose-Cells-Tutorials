@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 Excel에서 글꼴 크기 설정: 포괄적인 가이드
 
 ## 소개
@@ -189,12 +182,3 @@ Aspose.Cells를 더 자세히 알아보려면 광범위한 설명서를 살펴�
 - **다운로드:** Java용 Aspose.Cells의 최신 버전에 액세스하세요. [출시 페이지](https://releases.aspose.com/cells/java/).
 - **구입:** 라이센스를 직접 구매하세요 [구매 페이지](https://purchase.aspose.com/buy) 전체 접근 권한이 필요한 경우.
 - **무료 체험:** 무료 체험판을 다운로드해서 시작하세요
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

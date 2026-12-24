@@ -5,13 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hướng dẫn về bảng Excel và tham chiếu có cấu trúc cho Aspose.Cells Java
 
 Làm chủ bảng Excel và dữ liệu có cấu trúc với hướng dẫn chi tiết về Aspose.Cells dành cho nhà phát triển Java của chúng tôi. Các hướng dẫn từng bước này trình bày cách tạo và tùy chỉnh bảng Excel, triển khai các phạm vi được đặt tên, làm việc với các tham chiếu có cấu trúc và quản lý dữ liệu dạng bảng hiệu quả. Mỗi hướng dẫn cung cấp các ví dụ mã Java thực tế cho thấy cách tận dụng chức năng bảng của Excel để có các ứng dụng bảng tính mạnh mẽ và dễ bảo trì hơn với các cấu trúc dữ liệu được tổ chức rõ ràng.
@@ -22,7 +15,6 @@ Làm chủ bảng Excel và dữ liệu có cấu trúc với hướng dẫn chi
 - Triển khai từng bước với các ví dụ mã hoàn chỉnh
 - Thực hành tốt nhất và kỹ thuật tối ưu hóa
 - Giải pháp cho những thách thức phổ biến trong bảng và tham chiếu có cấu trúc
-
 
 ## Hướng dẫn có sẵn
 
@@ -77,12 +69,3 @@ Hướng dẫn tạo phạm vi đặt tên và thao tác các bảng trong workb
 - [Tải xuống Aspose.Cells cho Java](https://releases.aspose.com/cells/java/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

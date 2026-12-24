@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare l'automazione di Excel con Aspose.Cells Java: caricare cartelle di lavoro e recuperare i risultati della tabella delle query
 
 ## Introduzione
@@ -186,12 +179,3 @@ Pronti a fare il passo successivo? Provate a implementare queste soluzioni nei v
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Sfrutta la potenza dell'automazione con Aspose.Cells Java e trasforma il modo in cui interagisci con i file Excel nelle tue applicazioni. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

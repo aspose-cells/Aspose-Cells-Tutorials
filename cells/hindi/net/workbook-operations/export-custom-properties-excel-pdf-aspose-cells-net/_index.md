@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel से PDF में कस्टम गुण कैसे निर्यात करें
 
 ## परिचय
@@ -207,11 +200,3 @@ pdfSaveOpt.CustomPropertiesExport = Rendering.PdfCustomPropertiesExport.Standard
 - **डाउनलोड करना**: Aspose.Cells तक पहुंचें [विज्ञप्ति पृष्ठ](https://releases.aspose.com/cells/net/)
 - **खरीद और परीक्षण**: निःशुल्क परीक्षण प्राप्त करें या लाइसेंस खरीदें [खरीद लिंक](https://purchase.aspose.com/buy)
 - **सहायता**: मदद चाहिए? यहाँ जाएँ [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

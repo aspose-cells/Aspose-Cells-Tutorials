@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Set Excel Column Widths in Pixels Using Aspose.Cells for .NET
 
 ## Introduction
@@ -190,12 +183,3 @@ Ready to dive deeper into Excel automation? Try implementing these steps in your
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 We hope this tutorial has been informative and helps you harness the power of Aspose.Cells for .NET in your projects. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel C# pour supprimer une feuille de calcul Excel par nom
 
 ## Introduction
@@ -117,11 +111,3 @@ Une fois qu'une feuille de calcul est supprimée et que les modifications sont e
 
 ### Où puis-je trouver plus de ressources sur Aspose.Cells ?
 Vous pouvez consulter le document complet [documentation](https://reference.aspose.com/cells/net/) disponible pour explorer davantage de fonctionnalités et de fonctionnalités.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

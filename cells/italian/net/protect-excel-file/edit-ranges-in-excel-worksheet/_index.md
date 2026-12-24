@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifica intervalli nel foglio di lavoro Excel
 
 ## Introduzione
@@ -158,11 +152,3 @@ Sebbene questo tutorial si concentri su .NET, Aspose.Cells è disponibile per di
 
 ### Dove posso trovare maggiori informazioni su Aspose.Cells?  
 Puoi esplorare la documentazione completa [Qui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

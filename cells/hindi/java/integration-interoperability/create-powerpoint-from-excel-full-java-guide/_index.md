@@ -78,10 +78,6 @@ title: एक्सेल से पावरपॉइंट बनाएं –
 url: /hi/java/integration-interoperability/create-powerpoint-from-excel-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel से PowerPoint बनाएं – पूर्ण Java गाइड
 
 क्या आपने कभी सोचा है कि **Excel से PowerPoint कैसे बनाएं** बिना ऐप्स को मैन्युअल रूप से खोले? आप अकेले नहीं हैं। हममें से कई को डेटा‑समृद्ध स्प्रेडशीट्स को प्रेजेंटेशन‑तैयार डेक्स में बदलना पड़ता है, चाहे वह साप्ताहिक बिक्री समीक्षाएँ हों या त्वरित स्टेकहोल्डर अपडेट। अच्छी खबर? कुछ ही Java कोड लाइनों के साथ आप पूरे प्रोसेस को ऑटोमेट कर सकते हैं—कोई कॉपी‑पेस्ट नहीं, कोई मैन्युअल फॉर्मेटिंग नहीं।
@@ -288,8 +284,3 @@ public class ExcelToPowerPoint {
 - [Java में Aspose.Cells का उपयोग करके Excel को PDF में कैसे कन्वर्ट करें: चरण‑दर‑चरण गाइड](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Aspose.Cells Java का उपयोग करके Excel शीट्स को XPS फ़ॉर्मेट में कैसे कन्वर्ट करें](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
 - [Aspose.Cells for .NET का उपयोग करके Excel को PowerPoint में कैसे कन्वर्ट करें: पूर्ण गाइड](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar archivo de texto con separador personalizado
 
 ## Introducción
@@ -87,11 +81,3 @@ Aunque hay una prueba gratuita disponible, deberá adquirir una licencia para us
 Verifique las rutas de sus archivos y asegúrese de que sus archivos de Excel no estén abiertos en otro programa. Si el problema persiste, puede buscar ayuda en [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9).
 ### ¿Puedo guardar en formatos distintos a CSV?
 ¡Por supuesto! Aspose.Cells admite varios formatos, como XLSX, XLS e incluso PDF. Solo tienes que cambiar la extensión del archivo al guardarlo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

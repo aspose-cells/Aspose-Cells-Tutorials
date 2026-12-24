@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells में ODS वर्कबुक कैसे सेट करें और ग्राफिक बैकग्राउंड कैसे जोड़ें
 
 ## परिचय
@@ -174,11 +167,3 @@ A5: का उपयोग करें `Workbook` क्लास विधि�
 - **मुफ्त परीक्षण**: [.NET के लिए Aspose रिलीज़](https://releases.aspose.com/cells/net/)
 - **अस्थायी लाइसेंस**: [Aspose अस्थायी लाइसेंस अनुरोध](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**: [Aspose समर्थन समुदाय](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

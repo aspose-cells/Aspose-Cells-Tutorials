@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Triển khai Phông chữ Tùy chỉnh trong Aspose.Cells cho Java: Đảm bảo Kết xuất Sổ làm việc Nhất quán
 
 ## Giới thiệu
@@ -200,11 +193,3 @@ Chúng tôi khuyến khích bạn thử triển khai các giải pháp này tron
 
 4. **Làm thế nào để cập nhật Aspose.Cells trong Maven?**
    - Thay đổi số phiên bản trong `pom.xml` tập tin lên bản phát hành mới nhất và làm mới các phụ thuộc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo đối tượng danh sách trong Excel bằng Aspose.Cells
 
 ## Giới thiệu
@@ -140,11 +134,3 @@ Không, Aspose.Cells không yêu cầu phải cài đặt Excel trên máy để
 
 ### Tôi có thể tìm thêm tài liệu ở đâu?  
 Để biết thêm thông tin và tài liệu chuyên sâu, hãy truy cập trang web [đây](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

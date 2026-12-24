@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo renderizar hojas de Excel como imágenes con Aspose.Cells para Java
 ## Introducción
 ¿Tiene dificultades para visualizar datos de Excel en sus aplicaciones Java? Esta guía le enseñará a convertir hojas de Excel en imágenes utilizando la potente biblioteca Aspose.Cells para Java. Tanto si es un desarrollador que mejora las funciones de informes como si busca integrar elementos visuales de Excel a la perfección, este tutorial le guiará paso a paso.
@@ -145,11 +138,3 @@ Aprendiste a representar hojas de Excel como imágenes usando Aspose.Cells en Ja
 - **Prueba gratuita:** [Pruebas gratuitas de Aspose](https://releases.aspose.com/cells/java/)
 - **Licencia temporal:** [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/)
 ¡Con estas herramientas y consejos, estará bien encaminado para dominar la representación de hojas de Excel en Java con Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

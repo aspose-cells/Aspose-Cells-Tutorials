@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Stilisera Excel-celler enkelt med Aspose.Cells .NET: En komplett guide för C#-utvecklare
 
 Upptäck hur du effektiviserar processen att utforma Excel-celler med Aspose.Cells för .NET, vilket förbättrar både utseendet och funktionaliteten i dina kalkylblad.
@@ -190,11 +183,3 @@ Du har nu lärt dig hur du skapar och formaterar ett cellområde med Aspose.Cell
 - **Stöd**Engagera dig i gemenskapen eller sök hjälp på Aspose-forumet. 
 
 Börja omvandla dina Excel-filer idag med Aspose.Cells för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

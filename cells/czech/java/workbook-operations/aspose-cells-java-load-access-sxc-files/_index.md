@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak načíst a přistupovat k souborům SXC pomocí Aspose.Cells v Javě: Komplexní průvodce
 ## Zavedení
 Práce se staršími formáty tabulek, jako je SXC, který je nativní pro OpenOffice Calc, může být náročná. S Aspose.Cells pro Javu můžete tyto soubory efektivně načítat a manipulovat s nimi pomocí možností Javy. Tento tutoriál poskytuje podrobný návod, jak načítat a přistupovat k datům ze souborů SXC pomocí Aspose.Cells.
@@ -138,11 +131,3 @@ Aspose.Cells umí číst soubory s povolenými makry, ale spouštění maker vy�
 - **Dočasná licence:** [Žádost zde](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 Dodržováním tohoto komplexního průvodce jste nyní připraveni efektivně pracovat se soubory SXC pomocí Aspose.Cells pro Javu. Ať už jste vývojář, který chce vylepšit své aplikace, nebo organizace, která se snaží zefektivnit úlohy zpracování dat, Aspose.Cells nabízí nástroje potřebné k bezproblémovému dosažení těchto cílů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

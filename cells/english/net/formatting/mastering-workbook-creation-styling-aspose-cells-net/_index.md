@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Workbook Creation and Styling with Aspose.Cells .NET
 
 Are you looking to harness the full potential of spreadsheet manipulation in your .NET applications? Aspose.Cells for .NET offers a powerful solution, enabling developers to create, modify, and style Excel workbooks programmatically. This tutorial will guide you through initializing a new workbook, accessing worksheets, creating named ranges, applying styles, and saving your masterpiece—all using Aspose.Cells. By the end of this guide, you'll be adept at leveraging these features for diverse applications.
@@ -178,11 +171,3 @@ Ready to take this further? Dive into [Aspose's documentation](https://reference
 - **Support:** [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 By following this guide, you can seamlessly integrate Aspose.Cells into your .NET projects and elevate your Excel manipulation capabilities. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

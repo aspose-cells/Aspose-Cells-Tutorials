@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保护 Excel 工作表
 
 ## 介绍
@@ -133,11 +127,3 @@ Aspose.Cells 提供免费试用，但要获得完整功能，您需要付费许�
 
 ### 在哪里可以找到更多示例？
 您可以探索详细的文档和示例 [这里](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

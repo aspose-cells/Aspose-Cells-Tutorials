@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel शीट के बीच आकृतियों की प्रतिलिपि बनाएँ: एक संपूर्ण मार्गदर्शिका
 
 ## परिचय
@@ -146,11 +139,3 @@ workbook.Save(outputDir + "outputCopyControls.xlsx");
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 
 अधिक उन्नत कार्यक्षमताओं और समर्थन के लिए इन संसाधनों का अन्वेषण करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: C#'de WRAPCOLS Nasıl Kullanılır – Wrap Fonksiyonlarıyla Excel Çal�
 url: /tr/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # WRAPCOLS'i C#'ta Nasıl Kullanılır – Wrap Fonksiyonlarıyla Excel Çalışma Kitabı Oluşturma
 
 Excel'i C# ile otomatikleştirirken **WRAPCOLS'i nasıl kullanacağınızı** hiç merak ettiniz mi? Tek başınıza değilsiniz—birçok geliştirici, yatay bir aralığı çok fazla kod yazmadan dikey bir diziye dönüştürmek zorunda kaldığında bir engelle karşılaşıyor. İyi haber, Aspose.Cells bunu çocuk oyuncağı haline getiriyor.
@@ -194,8 +190,3 @@ Yani **C1**'den başlayan bir değer sütunu ve **C2**'den başlayan bir değer 
 * **Pro tip:** .NET Core 3.1+ hedefliyorsanız, tüm kaynakların hızlıca serbest bırakılmasını sağlamak için çalışma kitabı oluşturmayı bir `using` bloğu içinde sarın.
 * **Watch out for:** `CalculateFormula()` çağırmadan büyük bir aralıkta aynı formülü ayarlamak performans darboğazlarına yol açabilir. Mümkün olduğunda formülleri toplu işleyin.
 * **Tip:** Kod içinde hesaplanmış değerleri geri okumak istiyorsanız, call `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

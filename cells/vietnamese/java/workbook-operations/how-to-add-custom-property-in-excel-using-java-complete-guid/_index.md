@@ -64,10 +64,6 @@ title: Cách Thêm Thuộc Tính Tùy Chỉnh trong Excel bằng Java – Hướ
 url: /vi/java/workbook-operations/how-to-add-custom-property-in-excel-using-java-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Thuộc Tính Tùy Chỉnh vào Excel Bằng Java – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách thêm thuộc tính tùy chỉnh** vào một workbook Excel từ Java chưa? Có thể bạn đang xây dựng một engine báo cáo và cần gắn nhãn cho mỗi tệp với một định danh dự án, số phiên bản, hoặc bất kỳ siêu dữ liệu nào mà quy trình downstream của bạn có thể đọc sau này. Tin tốt? Khi đã có thư viện phù hợp, việc này khá đơn giản.
@@ -243,14 +239,8 @@ Nếu bạn thấy hướng dẫn này hữu ích, hãy cân nhắc star reposit
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh cùng giải thích chi tiết từng bước, giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Efficiently Convert Excel to PDF with Custom Date Formats Using Aspose.Cells for Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

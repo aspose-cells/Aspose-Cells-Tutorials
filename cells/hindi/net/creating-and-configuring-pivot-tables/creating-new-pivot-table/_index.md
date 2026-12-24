@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में प्रोग्रामेटिक रूप से एक नई पिवट तालिका बनाएँ
 
 ## परिचय
@@ -137,11 +131,3 @@ Aspose.Cells एक्सेल स्प्रेडशीट को प्र�
 
 ### मैं Aspose.Cells के लिए समर्थन कैसे प्राप्त करूं?
 आप इसके माध्यम से सहायता प्राप्त कर सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

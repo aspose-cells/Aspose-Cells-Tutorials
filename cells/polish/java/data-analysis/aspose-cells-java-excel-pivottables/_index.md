@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie tworzenia skoroszytów i implementacji tabel przestawnych przy użyciu Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -176,11 +169,3 @@ W kolejnych krokach zbadaj dalsze funkcjonalności Aspose.Cells, takie jak tworz
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)
 - **Pobieranie:** Najnowszą wersję Aspose.Cells dla Java możesz pobrać z oficjalnej strony.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

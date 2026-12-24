@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Automatisierung mit Aspose.Cells .NET meistern: Text, Kommentare und Bilder zu Excel-Zellen hinzufügen
 
 In der heutigen datengetriebenen Welt kann die Automatisierung von Aufgaben in Microsoft Excel wertvolle Zeit sparen und die Produktivität steigern. Egal, ob Sie Entwickler sind und Ihre Datenverarbeitung optimieren möchten, oder Büroangestellter, der Effizienz anstrebt – die Beherrschung der Excel-Automatisierung ist entscheidend. Dieses Tutorial führt Sie durch die Verwendung von Aspose.Cells für .NET, um mühelos Text, Kommentare und Bilder in Excel-Zellen einzufügen.
@@ -199,11 +192,3 @@ Durch die Integration von Aspose.Cells für .NET in Ihren Workflow können Sie E
 - **Unterstützung**: Treten Sie dem Community-Forum für Support und Diskussionen bei. [Besuchen Sie das Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Mit diesem Leitfaden sind Sie bestens gerüstet, Ihre Excel-Automatisierungsaufgaben mit Aspose.Cells für .NET zu verbessern. Beginnen Sie noch heute mit der Implementierung dieser Funktionen und steigern Sie Ihre Produktivität deutlich!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

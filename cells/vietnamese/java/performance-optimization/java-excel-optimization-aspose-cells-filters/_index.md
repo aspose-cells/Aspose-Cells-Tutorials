@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tối ưu hóa việc tải Java Excel bằng Aspose.Cells: Triển khai bộ lọc bảng tính tùy chỉnh để nâng cao hiệu suất
 
 ## Giới thiệu
@@ -190,11 +183,3 @@ Sẵn sàng nâng cao kỹ năng xử lý Java và Excel của bạn lên một 
 - **Dùng thử miễn phí:** Bắt đầu với bản dùng thử miễn phí từ [Trang phát hành của Aspose](https://releases.aspose.com/cells/java/).
 - **Giấy phép tạm thời:** Xin giấy phép tạm thời để thử nghiệm tại [Cổng thông tin cấp phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ:** Nhận trợ giúp và thảo luận các vấn đề trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

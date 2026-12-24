@@ -51,10 +51,6 @@ title: 使用 C# 在 Excel 中创建重复的明细工作表
 url: /zh/net/excel-copy-worksheet/create-duplicated-detail-sheets-in-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 在 Excel 中创建重复的明细工作表
 
 如果您需要在 Excel 工作簿中**创建重复的明细工作表**，本指南将带您完成整个过程。您将了解如何从主‑明细数据集**生成多个工作表**，并直接从表格生成精美的 Excel 报告。
@@ -248,8 +244,6 @@ static void GenerateReport()
 
 ## Full source code (ready to copy)
 
-
-
 ## What Should You Learn Next?
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。
@@ -257,8 +251,3 @@ static void GenerateReport()
 - [How to Name Sheets Automatically – Generate Multiple Sheets in C#](/cells/english/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
 - [How to Create Worksheets – Step‑by‑Step Guide for Dynamic Excel Generation](/cells/english/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
 - [How to Generate Excel Report in C# – Full Guide Using SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Disable the Pivot Table Ribbon with Aspose.Cells for .NET
 
 ## Introduction
@@ -187,11 +180,3 @@ A: Disabling UI elements can slightly improve performance by reducing overhead, 
 - **Support**: [Aspose Forums](https://forum.aspose.com/c/cells/9)
 
 We hope this tutorial has been helpful. Try implementing these solutions in your projects and explore further with Aspose.Cells for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

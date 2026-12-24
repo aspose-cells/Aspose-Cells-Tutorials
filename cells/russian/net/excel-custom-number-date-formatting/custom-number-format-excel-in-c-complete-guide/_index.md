@@ -25,10 +25,6 @@ title: Пользовательский числовой формат Excel в C
 url: /ru/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пользовательский числовой формат Excel – Full‑Stack C# учебник
 
 Задумывались ли вы когда‑нибудь, как применить стиль **custom number format excel** непосредственно из C#? Возможно, вы пробовали выгрузить DataTable в таблицу и видели только обычные числа, без цветов и без форматирования валюты. Это распространённая проблема — особенно когда нужен отшлифованный отчёт для заинтересованных сторон.
@@ -290,8 +286,3 @@ Aspose применит стиль по умолчанию к любому ст�
 ## Заключение
 
 Мы рассмотрели всё, что вам нужно для **custom number format excel** файлов из C#: извлечение данных из `DataTable`, **import datatable to excel**, применение **set column background color**, использование **format column as currency**, и, наконец, **save workbook as x
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

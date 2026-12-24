@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter des contrôles de boutons dans Excel avec Aspose.Cells pour .NET
 
 Dans un monde où les données sont omniprésentes, l'automatisation des tâches dans les feuilles de calcul Excel peut considérablement améliorer la productivité. Ce tutoriel vous guidera dans l'intégration de boutons dynamiques dans vos feuilles Excel avec Aspose.Cells pour .NET et C#. En suivant ces étapes, vous pourrez optimiser vos flux de travail directement dans vos fichiers Excel.
@@ -165,11 +158,3 @@ Prêt à l'essayer ? Mettez en œuvre ces techniques dans vos projets et décou
 - [Essai gratuit](https://releases.aspose.com/cells/net/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

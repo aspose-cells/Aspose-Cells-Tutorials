@@ -30,10 +30,6 @@ title: Vytvořit Excel ze šablony – Přidat data, obrázek, uložit XLSX
 url: /cs/net/templates-reporting/create-excel-from-template-add-data-image-save-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excelu ze šablony – Kompletní průvodce v C#  
 
 Potřebujete **vytvořit Excel ze šablony** v C#? Nejste v tom sami — mnoho vývojářů narazí na stejný problém při automatizaci reportů, faktur nebo dashboardů. V tomto tutoriálu vás provedeme praktickým, end‑to‑end řešením, které ukáže, jak načíst šablonu, **přidat data do Excelu**, vložit **obrázek do Excelu** a nakonec **uložit sešit jako XLSX**, abyste mohli soubor poslat uživatelům nebo downstream systémům.
@@ -97,15 +93,8 @@ Worksheet sheet = workbook.Worksheets[0];
 
 S načteným sešitem v paměti je dalším logickým krokem **přidat data do Excelu**. Představte si, že máte seznam prodejních čísel, který chcete vložit do tabulky začínající v buňce `A2`. Zde je stručný způsob, jak to udělat:
 
-
-
 ## Související tutoriály
 
 - [Jak vložit obrázky do Excelu pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Vytvoření Excel sešitu s grafy pomocí Aspose.Cells .NET \| Průvodce krok za krokem](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Vytvoření a uložení Excel sešitu jako PDF v ASP.NET pomocí Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

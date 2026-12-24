@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel में नामित श्रेणियों तक कैसे पहुँचें
 ## परिचय
 जटिल स्प्रेडशीट से निपटने के दौरान विशिष्ट डेटा रेंज तक कुशलता से पहुँचना महत्वपूर्ण है। चाहे आप रिपोर्ट को स्वचालित कर रहे हों या इनसाइट्स निकाल रहे हों, नामित रेंज को इंगित करना आवश्यक हो जाता है। यह गाइड आपको C# का उपयोग करके Excel फ़ाइल में किसी विशेष नामित रेंज तक पहुँचने और उसमें हेरफेर करने के लिए .NET के लिए Aspose.Cells का उपयोग करने के बारे में बताएगा। इस ट्यूटोरियल के अंत तक, आप आसानी से अपने स्प्रेडशीट कार्यों को सुव्यवस्थित करने में सक्षम होंगे।
@@ -133,11 +126,3 @@ Aspose.Cells के साथ काम करते समय इष्टत�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells के साथ एक्सेल स्वचालन की दुनिया में गोता लगाएँ और उत्पादकता के एक नए स्तर को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

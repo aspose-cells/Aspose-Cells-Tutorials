@@ -68,10 +68,6 @@ url: /ru/java/advanced-features/master-excel-data-connections-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Автоматизация обновления данных Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -282,11 +278,3 @@ workbook.save(outDir + "MESQLDataConnection_out.xlsx");
 - [Aspose.Cells Java: мастерство соединений Excel‑книг для интеграции данных и анализа](/cells/java/import-export/aspose-cells-java-excel-connections/)
 - [Автоматизация сводных таблиц Excel с помощью Aspose.Cells Java для анализа данных](/cells/java/data-analysis/automate-excel-pivot-tables-aspose-cells-java/)
 - [Как обновить источник данных сводной таблицы Excel с Aspose.Cells for Java: Полное руководство](/cells/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo aplicar temas a gráficos de Excel con Aspose.Cells .NET
 
 ## Introducción
@@ -154,11 +147,3 @@ A lo largo de esta guía, ha aprendido a aprovechar Aspose.Cells para .NET para 
 - **Descargar**: Obtenga la última versión de [Lanzamientos de Aspose](https://releases.aspose.com/cells/net/).
 - **Compra**:Obtenga una licencia para uso continuo a través de [Compra de Aspose](https://purchase.aspose.com/buy).
 - **Prueba gratuita y licencia temporal**Pruebe Aspose.Cells con una prueba gratuita o una licencia temporal en [Prueba gratuita de Aspose](https://releases.aspose.com/cells/net/) y [Licencia temporal](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopírování pojmenovaných oblastí v Excelu
 
 ## Zavedení
@@ -121,11 +115,3 @@ Aspose.Cells nabízí různé verze pro různé jazyky, včetně Javy a Pythonu.
 Můžete navštívit [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) o pomoc nebo s dotazy.
 ### Kde najdu dokumentaci?
 Ten/Ta/To [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net/) poskytuje komplexní informace o všech dostupných třídách a metodách.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

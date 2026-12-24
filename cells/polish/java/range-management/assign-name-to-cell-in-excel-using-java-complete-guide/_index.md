@@ -46,10 +46,6 @@ title: Przypisz nazwę komórce w Excelu przy użyciu Javy – Kompletny przewod
 url: /pl/java/range-management/assign-name-to-cell-in-excel-using-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przypisywanie nazwy do komórki w Excelu przy użyciu Javy – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, jak **assign name to cell** w arkuszu Excel bez otwierania interfejsu? Nie jesteś sam. Wielu programistów potrzebuje programowego sposobu na oznaczenie pojedynczej komórki, aby formuły i inny kod mogły odwoływać się do niej przy użyciu przyjaznego identyfikatora. W tym samouczku przeprowadzimy Cię przez czyste rozwiązanie w Javie, które nie tylko przypisuje nazwę do komórki, ale także pokazuje, jak **add named range Excel**, **create named cell**, oraz w końcu **save workbook as XLSX**.
@@ -217,8 +213,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak konwertować nazwy komórek Excel na indeksy przy użyciu Aspose.Cells dla Javy: przewodnik krok po kroku](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Mistrzowska manipulacja komórkami skoroszytu z Aspose.Cells w Javie: kompletny przewodnik po automatyzacji Excel](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Iteracja skoroszytu i komórek Excel przy użyciu Aspose.Cells Java: przewodnik dla deweloperów](/cells/english/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

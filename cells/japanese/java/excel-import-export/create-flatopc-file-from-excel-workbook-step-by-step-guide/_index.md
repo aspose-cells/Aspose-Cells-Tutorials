@@ -44,10 +44,6 @@ title: ExcelブックからFlatOPCファイルを作成する – ステップ�
 url: /ja/java/excel-import-export/create-flatopc-file-from-excel-workbook-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークブックから FlatOPC ファイルを作成 – 完全チュートリアル
 
 Excel ワークブックから直接 **FlatOPC ファイル** を作成する方法を、手作業で XML をいじらずに知りたくありませんか？ あなただけではありません。多くのエンタープライズシナリオでは、バージョン管理や自動差分比較のためにフラット OPC 表現が必要で、手動で行うのは面倒です。
@@ -306,8 +302,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Java 用 Aspose.Cells で Excel ワークブックを SVG として作成・保存する方法](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [.NET 用 Aspose.Cells で Excel ワークブックを ODS として作成・保存する方法](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [ASP.NET で Aspose.Cells を使用して Excel ワークブックを PDF として作成・保存する方法](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

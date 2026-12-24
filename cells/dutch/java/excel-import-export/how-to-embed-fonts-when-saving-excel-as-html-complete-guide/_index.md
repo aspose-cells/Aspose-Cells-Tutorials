@@ -56,10 +56,6 @@ title: Hoe lettertypen insluiten bij het opslaan van Excel als HTML – volledig
 url: /nl/java/excel-import-export/how-to-embed-fonts-when-saving-excel-as-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe lettertypen inbedden bij het opslaan van Excel als HTML – volledige gids
 
 Als je **hoe lettertypen in te bedden** nodig hebt bij het exporteren van een Excel-werkmap naar HTML, laat deze gids je de exacte stappen zien. Het inbedden van lettertypen garandeert dat het gegenereerde HTML‑bestand dezelfde typografie weergeeft als de oorspronkelijke werkmap, zelfs op systemen die de benodigde lettertypen niet hebben. Je leert ook hoe je **lettertype‑inbedden inschakelt** met Aspose.Cells for Java, een betrouwbare manier om **Excel HTML op te slaan** met volledige visuele getrouwheid.
@@ -224,8 +220,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe lettertypen inbedden bij het opslaan van Excel naar HTML met Aspose.Cells voor C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
 - [Hoe wrapcols te gebruiken en lettertypen inbedden bij het opslaan van Excel naar HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
 - [Hoe lettertypen in HTML inbedden bij het opslaan van een werkmap](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

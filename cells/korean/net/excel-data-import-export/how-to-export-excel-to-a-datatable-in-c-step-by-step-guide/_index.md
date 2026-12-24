@@ -23,10 +23,6 @@ title: C#에서 Excel을 DataTable로 내보내는 방법 – 단계별 가이�
 url: /ko/net/excel-data-import-export/how-to-export-excel-to-a-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 DataTable로 내보내는 방법 (C#) – 단계별 가이드
 
 Excel 데이터를 서식 손실 없이 `DataTable`로 **내보내는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다—개발자들은 보고서 작성, 검증, 대량 삽입 작업 등을 위해 스프레드시트의 일부를 메모리로 가져와야 합니다. 좋은 소식은? 몇 줄의 C# 코드만으로 정확한 범위(예: *A1:F11*)를 내보내고, 모든 셀을 문자열로 처리하도록 강제하며, 사용자 정의 숫자 서식도 적용할 수 있다는 것입니다.
@@ -269,8 +265,3 @@ Aspose.Cells는 단일 호출에서 비연속 범위를 지원하지 않습니�
 - **내보내기 시 셀 서식 지정** – 날짜 형식, 사용자 정의 문화 설정 등 `ExportTableOptions`를 더 탐색합니다.
 
 질문이나 다른 사용 사례가 있나요? 댓글을 남겨 주세요. 계속 이야기를 이어가요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение управления книгами Excel с помощью Aspose.Cells для .NET
 ## Пошаговое руководство
 ### Введение
@@ -153,11 +146,3 @@ Aspose.Cells для .NET можно использовать в различны
 - **Лицензия на покупку:** [Купить лицензию](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия и временная лицензия:** [Начните работу с Aspose.Cells](https://releases.aspose.com/cells/net/)
 Изучите эти ресурсы, чтобы углубить свое понимание Aspose.Cells для .NET и улучшить навыки управления книгами Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

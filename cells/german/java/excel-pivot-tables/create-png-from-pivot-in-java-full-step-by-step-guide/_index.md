@@ -46,10 +46,6 @@ title: PNG aus Pivot in Java erstellen – Vollständige Schritt‑für‑Schrit
 url: /de/java/excel-pivot-tables/create-png-from-pivot-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG aus Pivot in Java erstellen – Vollständige Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie sich jemals gefragt, wie man **PNG aus Pivot** erstellt, ohne Excel manuell zu öffnen? Vielleicht müssen Sie ein Pivot‑Diagramm in einen Bericht einbetten oder Sie bauen ein Dashboard, das Live‑Daten aus einer .xlsx‑Datei abruft. Die gute Nachricht ist, dass Sie nicht mit COM‑Objekten oder Screen‑Scraping kämpfen müssen – Java kann das sauber erledigen.
@@ -213,8 +209,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel‑Arbeitsmappe als Bild exportieren mit Aspose.Cells für Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Pivot‑Tabelle Globalisierung & PDF‑Export in Java mit Aspose.Cells anpassen](/cells/english/java/data-analysis/customize-pivot-table-globalization-pdf-export-java/)
 - [Wie man die Kompatibilität von Excel‑Pivot‑Tabellen mit Aspose.Cells für .NET verwaltet | Datenanalyse‑Leitfaden](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

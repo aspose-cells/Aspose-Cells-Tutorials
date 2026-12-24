@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Spaltenschutz mit Aspose.Cells für Java meistern
 
 Nutzen Sie das volle Potenzial Ihrer Excel-Arbeitsmappen, indem Sie die Spaltenschutzfunktionen von Aspose.Cells für Java beherrschen. Diese umfassende Anleitung führt Sie durch das Entsperren und Sperren von Spalten sowie den Schutz ganzer Arbeitsblätter.
@@ -223,11 +216,3 @@ Mit Aspose.Cells für Java haben Sie gelernt, Spalten effektiv zu entsperren und
 - [Lade die neueste Version herunter](https://releases.aspose.com/cells/java/)
 - [Erwerben Sie eine Lizenz](https://purchase.aspose.com/buy)
 - [Kostenloses Testpaket](#)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

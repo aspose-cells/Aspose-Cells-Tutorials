@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเรียนรู้ Aspose.Cells สำหรับ Java: จัดการเวอร์ชันเวิร์กบุ๊กและโหลดตัวเลือก
 
 ## การแนะนำ
@@ -173,11 +166,3 @@ workbook.save(outDir + "/outputFilterDefinedNamesWhileLoadingWorkbook.xlsx");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและความสามารถของคุณด้วย Aspose.Cells สำหรับ Java ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

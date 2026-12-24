@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Carregar pastas de trabalho do Excel com datas específicas da cultura usando Aspose.Cells para .NET
 
 ## Introdução
@@ -184,11 +177,3 @@ Os próximos passos incluem explorar mais recursos do Aspose.Cells ou integrá-l
 
 5. **Onde encontro mais recursos sobre o Aspose.Cells?**
    - Visite o [documentação oficial](https://reference.aspose.com/cells/net/) para guias abrangentes e referências de API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 将 Excel 文件导出为 HTML
 
 ## 介绍
@@ -160,11 +153,3 @@ A：利用内存优化技术，分批处理，提高效率。
 - **免费试用：** [免费试用 Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **临时执照：** [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

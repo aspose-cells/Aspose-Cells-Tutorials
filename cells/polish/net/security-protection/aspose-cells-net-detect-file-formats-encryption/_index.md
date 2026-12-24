@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie zarządzania skoroszytami i arkuszami kalkulacyjnymi za pomocą Aspose.Cells .NET: wykrywanie formatu pliku i szyfrowania
 
 ## Wstęp
@@ -158,11 +151,3 @@ Wypróbuj te techniki już dziś w swoich projektach i zobacz, jaką różnicę 
 - [Bezpłatna wersja próbna do pobrania](https://releases.aspose.com/cells/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

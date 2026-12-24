@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크시트에 대한 고급 보호 설정
 
 ## 소개
@@ -166,11 +160,3 @@ Aspose.Cells는 .NET에서 Excel 파일을 프로그래밍 방식으로 만들�
 
 ### Aspose.Cells에 대한 지원 포럼이 있나요?
 물론입니다! 커뮤니티 지원 및 리소스는 다음에서 확인하실 수 있습니다. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

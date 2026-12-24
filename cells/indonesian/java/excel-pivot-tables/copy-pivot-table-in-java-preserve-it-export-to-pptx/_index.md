@@ -23,10 +23,6 @@ title: Salin Tabel Pivot di Java – Pertahankan, Ekspor ke PPTX
 url: /id/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salin Tabel Pivot di Java – Pertahankan, Ekspor ke PPTX
 
 Pernahkah Anda perlu **menyalin tabel pivot** dari satu workbook ke workbook lain tanpa kehilangan definisi pivot yang mendasarinya? Anda bukan satu-satunya yang kebingungan tentang hal ini. Dalam banyak proyek dunia nyata, Anda akan menemukan diri Anda memindahkan data, dan hal terakhir yang Anda inginkan adalah pivot yang rusak yang menghasilkan error saat runtime.  
@@ -195,8 +191,3 @@ public class CompleteExcelAutomation {
         Workbook srcWb = new Workbook("YOUR_DIRECTORY/src.xlsx");
         Worksheet srcSheet = srcWb.getWorksheets
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere interruzioni di pagina nel foglio di lavoro utilizzando Aspose.Cells
 
 ## Introduzione
@@ -80,12 +74,3 @@ Sì, puoi specificare il foglio di lavoro utilizzando il `Worksheets[index]` pro
 Aspose.Cells non fornisce una funzionalità automatica per aggiungere interruzioni di pagina in base alle dimensioni del contenuto, ma è possibile calcolare a livello di programmazione dove devono essere inserite le interruzioni in base al conteggio di righe/colonne.
 ### Posso impostare interruzioni di pagina in base a un intervallo specifico di celle?
 Sì, puoi specificare interruzioni di pagina per qualsiasi cella o intervallo specificando il riferimento di cella corrispondente, ad esempio "A1" o "B15".
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Penyesuaian Zoom Lembar Kerja Excel menggunakan Aspose.Cells untuk .NET
 
 Apakah Anda ingin menyempurnakan presentasi berkas Excel dengan menyesuaikan zoom lembar kerja? Panduan ini akan menunjukkan kepada Anda cara mengubah faktor zoom lembar kerja dengan mudah menggunakan pustaka Aspose.Cells yang canggih dalam lingkungan .NET, sehingga data Anda lebih mudah diakses dan menarik secara visual.
@@ -159,11 +152,3 @@ A5: Tingkat pembesaran biasanya berkisar antara 10% hingga 400%. Pastikan tingka
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

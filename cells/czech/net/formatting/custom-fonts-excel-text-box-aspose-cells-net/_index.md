@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Používání vlastních písem v textových polích aplikace Excel s Aspose.Cells pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -183,12 +176,3 @@ Pro další zkoumání a řešení problémů:
 - **Fórum podpory**Zapojte se do komunity na [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Doufáme, že tento tutoriál byl informativní a umožnil vám efektivně používat Aspose.Cells ve vašich projektech. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

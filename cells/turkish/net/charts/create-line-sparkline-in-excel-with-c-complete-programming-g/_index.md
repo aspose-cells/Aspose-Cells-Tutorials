@@ -31,10 +31,6 @@ title: C# ile Excel'de Çizgi Sparkline Oluşturma – Tam Programlama Rehberi
 url: /tr/net/charts/create-line-sparkline-in-excel-with-c-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Excel’de Çizgi Sparkline Oluşturma – Tam Programlama Rehberi
 
 Hiç **çizgi sparkline** oluşturmayı C# kullanarak bir Excel dosyasında nasıl yapacağınızı merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler sürekli “Excel’i manuel olarak açmadan rapora sparkline eklemek nasıl olur?” diye soruyor. İyi haber şu ki, birkaç satır kodla çalışma kitabının içinde, UI olmadan şık bir çizgi sparkline oluşturabilirsiniz.
@@ -239,14 +235,8 @@ Paylaşmak istediğiniz bir farklılık var mı? Aşağıya yorum bırakın, kod
 
 ## Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/french/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

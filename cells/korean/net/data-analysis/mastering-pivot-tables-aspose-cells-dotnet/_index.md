@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 .NET에서 피벗 테이블 마스터하기: 종합 가이드
 
 Excel에서 복잡한 데이터 세트와 동적 보고 요구 사항을 관리하는 것은, 특히 피벗 테이블 작업 시 어려울 수 있습니다. 하지만 Aspose.Cells for .NET은 이러한 작업을 간소화하는 강력한 기능을 제공합니다. 이 포괄적인 가이드에서는 Aspose.Cells를 사용하여 Excel 파일을 로드하고, 피벗 테이블 속성에 액세스하고 구성하고, 인덱스 및 이름으로 보고서 필터 페이지를 설정하고, 변경 사항을 효율적으로 저장하는 방법을 알아봅니다.
@@ -151,11 +144,3 @@ A: 네, Aspose.Cells는 CSV, ODS 등 다양한 형식을 지원합니다.
 - [무료 체험판 다운로드](https://releases.aspose.com/cells/net/)
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

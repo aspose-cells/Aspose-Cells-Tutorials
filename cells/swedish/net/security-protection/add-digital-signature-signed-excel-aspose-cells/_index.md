@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till en digital signatur till en redan signerad Excel-fil med hjälp av Aspose.Cells för .NET
 
 ## Introduktion
@@ -164,12 +157,3 @@ Redo att utveckla dina kunskaper ytterligare? Försök att implementera den här
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Med dessa resurser till ditt förfogande är du väl rustad att börja integrera digitala signaturer i dina Excel-filer med hjälp av Aspose.Cells för .NET. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

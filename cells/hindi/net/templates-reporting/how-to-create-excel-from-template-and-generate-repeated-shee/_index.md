@@ -36,10 +36,6 @@ title: टेम्पलेट से एक्सेल बनाना और
 url: /hi/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टेम्पलेट से Excel कैसे बनाएं और दोहराए गए शीट्स उत्पन्न करें
 
 यदि आपको **create Excel from template** की आवश्यकता है और `DataSet` की प्रत्येक पंक्ति के लिए स्वचालित रूप से एक वर्कशीट डुप्लिकेट करनी है, तो यह ट्यूटोरियल आपको बिल्कुल बताता है। Aspose.Cells के स्मार्ट मार्कर्स का उपयोग करके आप **export dataset to sheets** कर सकते हैं, वर्कशीट को दोहरा सकते हैं, और बिना कोई लूपिंग कोड लिखे एक वर्कबुक प्राप्त कर सकते हैं जिसमें **multiple worksheets** हों।
@@ -228,8 +224,3 @@ namespace ExcelTemplateRepeater
 - [Aspose.Cells का उपयोग करके Java में Excel वर्कबुक बनाएं: चरण-दर-चरण गाइड](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells Java: Excel वर्कबुक बनाएं और सहेजें - चरण-दर-चरण गाइड](/cells/english/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Aspose.Cells Java का उपयोग करके Excel वर्कबुक बनाएं और अनुकूलित करें: चरण-दर-चरण गाइड](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

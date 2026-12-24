@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เพิ่มประสิทธิภาพช่องว่าง HTML และปรับคอลัมน์ให้พอดีอัตโนมัติใน Excel โดยใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -203,11 +196,3 @@ workbook.save(outDir + "/AutoFitSample_out.xlsx", SaveFormat.XLSX);
 ## ทรัพยากร
 - [เอกสาร Java ของ Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [ดาวน์โหลด Aspose.Cells สำหรับ Java](https://downloads.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

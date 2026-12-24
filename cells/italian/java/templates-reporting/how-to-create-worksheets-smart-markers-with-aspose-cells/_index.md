@@ -69,10 +69,6 @@ title: Come creare smart marker nei fogli di lavoro con Aspose.Cells
 url: /it/java/templates-reporting/how-to-create-worksheets-smart-markers-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare smart marker nei fogli di lavoro con Aspose.Cells
 
 Se hai bisogno di **creare smart marker nei fogli di lavoro** in una cartella di lavoro Java, questa guida ti mostra i passaggi esatti per farlo con Aspose.Cells. Vedrai come configurare `SmartMarkerOptions` affinché ogni foglio di dettaglio riceva un nome unico e prevedibile.
@@ -250,17 +246,10 @@ public class DuplicateDetailSheetNames {
 
 * `MasterDetailDuplicatedNames.xlsx` contiene:
 
-
 ## Cosa dovresti imparare dopo?
-
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Mastering Aspose.Cells Java: Utilize Smart Markers for Dynamic Data in Worksheets](/cells/english/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
 - [Create Dynamic Charts with Smart Markers in Aspose.Cells for Java | Step-by-Step Guide](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Aspose Cells Java Smart Markers Worksheets](/cells/german/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET में स्मार्टमार्कर्स का उपयोग करके कार्यपुस्तिका डिज़ाइन में महारत हासिल करना
 
 ## परिचय
@@ -205,11 +198,3 @@ Aspose.Cells में स्मार्टमार्कर्स और क�
 
 **प्रश्न 3: क्या मैं गैर-एक्सेल फ़ाइल स्वरूपों के लिए स्मार्टमार्कर्स का उपयोग कर सकता हूँ?**
 Aspose.Cells मुख्य रूप से Excel फ़ाइलों के लिए डिज़ाइन किया गया है; हालाँकि, आप SmartMarkers को लागू करने से पहले अन्य फ़ाइल स्वरूपों को Excel में परिवर्तित कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

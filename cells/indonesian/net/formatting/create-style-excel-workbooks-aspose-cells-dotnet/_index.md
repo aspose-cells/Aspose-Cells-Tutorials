@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat dan Menata Buku Kerja Excel Menggunakan Aspose.Cells untuk .NET (Panduan 2023)
 
 ## Bevezetés
@@ -215,11 +208,3 @@ A5: Itu [Repositori GitHub Aspose.Cells](https://github.com/aspose-cells) menyed
 - **Letöltés**: Szerezd meg a legújabb verziót innen: [Aspose kiadások](https://releases.aspose.com/cells/net/)
 - **Vásárlás**Beli lisensi atau dapatkan uji coba di [Aspose vásárlás](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: Mulailah dengan uji coba gratis di [Aspose letöltések](https://downloads.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

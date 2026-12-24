@@ -49,10 +49,6 @@ title: Jak połączyć arkusze w Excelu za pomocą SmartMarker – Przewodnik kr
 url: /pl/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak połączyć arkusze w Excelu za pomocą SmartMarker – przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś **jak połączyć arkusze** w Excelu bez ręcznego kopiowania wierszy czy pisania niekończących się pętli VBA? Nie jesteś sam. Większość programistów napotyka problem, gdy potrzebują czystego raportu master‑detail, który pozostaje zsynchronizowany w miarę zmian danych. Dobra wiadomość? SmartMarkerProcessor wykona ciężką pracę za Ciebie, zamieniając kilka linii C# w w pełni funkcjonalny skoroszyt master‑detail.
@@ -216,8 +212,6 @@ processor.Map("MasterId", "Id"); // tells the engine that MasterId maps to Id
 
 Łącząc wszystko razem, oto kompletny program gotowy do skopiowania i uruchomienia od razu.
 
-
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
@@ -225,8 +219,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Mistrzowskie formuły zewnętrznych odnośników w Excelu przy użyciu Aspose.Cells dla Javy](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
 - [Mistrzowskie dynamiczne arkusze Excel w Javie z Aspose.Cells&#58; Kompletny przewodnik](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Mistrzowskie dynamiczne raporty Excel przy użyciu Aspose.Cells Java&#58; Nazwane zakresy i złożone formuły](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

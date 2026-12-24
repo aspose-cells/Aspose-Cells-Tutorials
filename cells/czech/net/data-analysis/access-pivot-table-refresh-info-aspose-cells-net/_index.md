@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak získat přístup k informacím o aktualizaci kontingenční tabulky pomocí Aspose.Cells .NET pro analýzu dat
 
 ## Zavedení
@@ -149,12 +142,3 @@ Jste připraveni to vyzkoušet? Implementujte tato řešení ve svých projektec
 - [Bezplatný zkušební přístup](https://releases.aspose.com/cells/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

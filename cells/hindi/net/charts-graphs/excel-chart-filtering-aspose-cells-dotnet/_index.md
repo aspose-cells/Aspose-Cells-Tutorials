@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # उन्नत डेटा प्रोसेसिंग के लिए Aspose.Cells .NET का उपयोग करके Excel कार्यपुस्तिकाओं से चार्ट फ़िल्टर कैसे करें
 
 ## परिचय
@@ -165,11 +158,3 @@ Aspose.Cells का उपयोग करके किसी भी ऑपर�
 - **दस्तावेज़ीकरण:** यहां गाइड देखें [Aspose दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/).
 - **डाउनलोड करना:** नवीनतम Aspose.Cells संस्करण प्राप्त करें [एस्पोज रिलीज](https://releases.aspose.com/cells/net/).
 - **खरीद और परीक्षण:** के माध्यम से खरीद या निःशुल्क परीक्षण पर विचार करें [Aspose खरीद](https://purchase.aspose.com/buy) और [मुफ्त परीक्षण](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

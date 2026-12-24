@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells for Java: Enhance Your Excel Workbooks with Dynamic Pivot Tables
 
 ## Introduction
@@ -219,11 +212,3 @@ A5: Visit the [Aspose.Cells documentation](https://reference.aspose.com/cells/ja
 - **Support**: [Community Forum](https://forum.aspose.com/c/cells/9)
 
 Happy coding, and feel free to explore more with Aspose.Cells for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

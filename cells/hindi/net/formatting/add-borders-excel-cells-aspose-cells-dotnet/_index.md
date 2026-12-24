@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel कक्षों में बॉर्डर कैसे जोड़ें
 आज की डेटा-संचालित दुनिया में, जानकारी को स्पष्ट और प्रभावी ढंग से प्रस्तुत करना महत्वपूर्ण है। चाहे आप डैशबोर्ड, वित्तीय विवरण या प्रोजेक्ट प्लान बना रहे हों, बॉर्डर जोड़ने से आपके दस्तावेज़ों की दृश्य अपील में काफी सुधार हो सकता है। यह ट्यूटोरियल आपको C# के साथ Excel सेल में स्टाइलिश बॉर्डर जोड़ने के लिए .NET के लिए Aspose.Cells का उपयोग करने के बारे में मार्गदर्शन करता है।
 
@@ -148,11 +141,3 @@ workbook.Save(dataDir + "StyledWorkbook.xls");
 - **मुफ्त परीक्षण**: निःशुल्क परीक्षण के साथ लाइब्रेरी का परीक्षण करें [यहाँ](https://releases.aspose.com/cells/net/)
 - **अस्थायी लाइसेंस**: सभी सुविधाओं तक पूर्ण पहुँच के लिए अस्थायी लाइसेंस का अनुरोध करें [यहाँ](https://purchase.aspose.com/temporary-license/)
 - **सहायता**चर्चा में शामिल हों या प्रश्न पूछें [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

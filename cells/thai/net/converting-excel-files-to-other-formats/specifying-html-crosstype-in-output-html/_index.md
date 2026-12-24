@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การระบุ HTML CrossType ในโปรแกรมเอาท์พุต HTML ใน .NET
 
 ## การแนะนำ
@@ -95,11 +89,3 @@ Aspose.Cells นำเสนอเวอร์ชันทดลองใช้�
 คุณสามารถค้นหาเอกสารประกอบที่ครอบคลุมเกี่ยวกับ Aspose.Cells ได้ [ที่นี่](https://reference-aspose.com/cells/net/).
 ### ฉันควรทำอย่างไรหากพบข้อผิดพลาดขณะบันทึกไฟล์ HTML?  
 ตรวจสอบให้แน่ใจว่าเส้นทางไดเรกทอรีถูกต้องและคุณมีสิทธิ์ในการเขียนสำหรับไดเรกทอรีเอาต์พุต หากปัญหายังคงมีอยู่ โปรดตรวจสอบฟอรัมสนับสนุน Aspose เพื่อขอความช่วยเหลือ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

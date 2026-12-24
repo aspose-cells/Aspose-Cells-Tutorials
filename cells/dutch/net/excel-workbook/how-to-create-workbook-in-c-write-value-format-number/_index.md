@@ -24,10 +24,6 @@ title: Hoe een werkmap maken in C# – Waarde schrijven en getal opmaken
 url: /nl/net/excel-workbook/how-to-create-workbook-in-c-write-value-format-number/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Workbook maken in C# – Waarde schrijven & Getal opmaken
 
 Hoe een workbook maken in C# is een veelvoorkomende taak wanneer je Excel‑bestanden on‑the‑fly moet genereren. In deze gids lopen we stap voor stap door hoe je een waarde naar een cel schrijft en het getal in de cel opmaakt zodat het uiteindelijke blad er gepolijst uitziet.
@@ -226,8 +222,3 @@ Je weet nu **hoe je een workbook** maakt in C#, **waarde naar een cel schrijft**
 Vervolgens kun je **format cell number** verkennen voor datums, percentages of voorwaardelijke opmaak — elk bouwt voort op dezelfde principes die we hebben behandeld. Duik in de Aspose.Cells‑documentatie voor uitgebreidere stijlopti​es, of probeer meerdere werkbladen te combineren in één workbook voor rijkere rapporten.
 
 Happy coding, and remember: a well‑formatted spreadsheet is just
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

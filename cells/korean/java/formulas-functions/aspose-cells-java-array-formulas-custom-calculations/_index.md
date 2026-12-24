@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 활용한 배열 수식 및 사용자 정의 계산 마스터하기
 
 ## 소개
@@ -233,11 +226,3 @@ workbook.save(outDir + "output.pdf");
 - [Aspose.Cells 문서](https://reference.aspose.com/cells/java/)
 - [Java용 Aspose.Cells 다운로드](https://releases.aspose.com/cells/java/)
 - [라이센스 구매](https://purchase.aspose.com/pricing/aspose.cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

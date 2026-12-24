@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení sešitu
 
 ## Zavedení
@@ -54,11 +48,3 @@ Zjistěte, jak pracovat s pojmenovanými oblastmi v německém prostředí pomoc
 Naučte se, jak pomocí Aspose.Cells pro .NET v C# vytvořit sešit s podporou japonských znaků a lokalizovaných funkcí.
 ### [Povolení parsování japonské éry v C# pomocí Aspose.Cells](./enable-japanese-era-parsing-in-c-with-aspose-cells/)
 Naučte se, jak povolit a zpracovat japonské éry v Excelu pomocí Aspose.Cells pro .NET v C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

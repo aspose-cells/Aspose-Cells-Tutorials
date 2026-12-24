@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel에서 명명된 범위 만들기 및 스타일 지정: 완전한 가이드
 
 ## 소개
@@ -192,11 +185,3 @@ A5: 효율적인 메모리 관리 관행을 활용하고, 성능 문제가 발�
 - **지원 및 커뮤니티 포럼:** [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java를 활용하면 Excel 자동화 작업의 효율성과 명확성을 한 단계 더 높일 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการตั้งค่าและตรวจสอบใบอนุญาต Aspose.Cells ใน .NET
 
 ## การแนะนำ
@@ -180,11 +173,3 @@ A: ใช้การประมวลผลแบบแบตช์และ�
 - **ใบอนุญาตชั่วคราว:** [ขอคำร้องได้ที่นี่](https://purchase.aspose.com/temporary-license/)
 
 อย่าลังเลที่จะสำรวจทรัพยากรเหล่านี้และเริ่มนำ Aspose.Cells ไปใช้ในโครงการของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

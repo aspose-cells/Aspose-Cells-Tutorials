@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add Arrowheads in Excel with Aspose.Cells for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -197,11 +190,3 @@ Next steps? Experiment with different line configurations and integrate these te
 - **Purchase License**: Acquire your full license for commercial usage [here](https://purchase.aspose.com/buy).
 - **Free Trial**: Download a temporary version to test features at [Aspose Free Trial](https://releases.aspose.com/cells/net/).
 - **Support**: For questions, join the Aspose community forum at [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

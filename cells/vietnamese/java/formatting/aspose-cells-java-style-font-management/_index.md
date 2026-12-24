@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells cho Java: Hướng dẫn quản lý phông chữ và kiểu Excel nâng cao
 
 ## Giới thiệu
@@ -162,12 +155,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách khởi tạo 
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và mở rộng khả năng của Aspose.Cells trong các dự án Java của bạn. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

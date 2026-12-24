@@ -43,10 +43,6 @@ title: 在 C# 中创建新工作簿 – 复制数据透视表
 url: /zh/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建新工作簿 – 复制数据透视表
 
 是否曾经需要在 C# 中 **create new workbook** 只是为了移动包含数据透视表的一段数据？你并不是唯一的遇到这种情况的人。在许多报告流程中，你会抓取少量行，可能还有几列，并且期望数据透视表保持原样——没有断开的引用，没有缺失的计算。  
@@ -243,8 +239,3 @@ A: 使用接受 `CopyOptions` 对象的 `CopyRows`/`CopyColumns` 重载——根
 - [在 .NET 中以编程方式创建新数据透视表](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
 - [使用 Aspose.Cells for .NET 更改数据透视表源数据 | 数据分析指南](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [使用 Aspose.Cells for .NET 管理 Excel 数据透视表兼容性 | 数据分析指南](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

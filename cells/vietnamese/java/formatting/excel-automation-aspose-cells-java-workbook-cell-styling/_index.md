@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ tự động hóa Excel với Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -228,11 +221,3 @@ Trong hướng dẫn này, bạn đã học cách tạo và cấu hình sổ là
    - Có, bạn có thể áp dụng các kiểu cho phạm vi bằng cách sử dụng `StyleFlag` lớp học.
 3. **Aspose.Cells hỗ trợ những định dạng tệp nào cho Java?**
    - Nó hỗ trợ nhiều định dạng Excel khác nhau, bao gồm XLSX và CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

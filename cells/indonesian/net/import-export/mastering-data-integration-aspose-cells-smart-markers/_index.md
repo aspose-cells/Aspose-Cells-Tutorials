@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Integrasi Data: Menggunakan Penanda Cerdas Aspose.Cells .NET
 
 Dalam lingkungan bisnis yang serba cepat saat ini, mengelola dan menyajikan data secara efisien sangatlah penting. Baik Anda seorang pengembang yang ingin mengotomatiskan pembuatan laporan atau seorang analis yang menginginkan alur kerja yang efisien, mengintegrasikan data ke dalam lembar kerja Excel dapat menjadi tantangan—terutama dengan kumpulan data yang besar. Tutorial ini akan memandu Anda menggunakan Aspose.Cells for .NET untuk menggabungkan data ke dalam Excel dengan mudah menggunakan Smart Markers.
@@ -173,11 +166,3 @@ Selamat! Anda sekarang memiliki dasar yang kuat untuk mengintegrasikan data ke E
 - **Támogatás**Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) untuk bantuan.
 
 Dengan mengikuti panduan ini, Anda kini siap memanfaatkan Aspose.Cells .NET Smart Markers secara efektif dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

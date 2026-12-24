@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين رمز تنسيق القيم لسلسلة المخططات
 
 ## مقدمة
@@ -157,11 +151,3 @@ Aspose.Cells for .NET هي مكتبة قوية تسمح للمطورين بإن�
 
 ### ما هي التنسيقات المدعومة عند حفظ ملفات Excel؟
 يدعم Aspose.Cells مجموعة واسعة من التنسيقات، بما في ذلك XLSX، وXLS، وCSV، وPDF، والمزيد.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

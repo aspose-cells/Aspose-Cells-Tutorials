@@ -65,10 +65,6 @@ title: 'Formato de Data do Aspose Cells: Como Definir Formato de Data Personaliz
 url: /pt/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formato de Data do Aspose Cells – Guia Completo em Java
 
 Já se perguntou como definir um formato de data personalizado no Aspose Cells para Java? Você não é o único. Seja gerando relatórios para um cliente japonês ou apenas precisando de um estilo de data consistente em toda a pasta de trabalho, dominar **aspose cells date format** é essencial.
@@ -321,8 +317,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as 
 - [Converter Excel para PDF de Forma Eficiente com Formatos de Data Personalizados Usando Aspose.Cells para Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
 - [Dominar a Apresentação de Dados no Excel: Formatação de Números e Datas Personalizadas com Aspose.Cells para Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Como Criar e Formatar Células Excel Usando Aspose.Cells para Java: Um Guia Passo a Passo](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

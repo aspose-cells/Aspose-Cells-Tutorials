@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come implementare formule di intervalli denominati in .NET utilizzando Aspose.Cells
 
 ## Introduzione
@@ -174,12 +167,3 @@ Ora hai imparato come implementare formule di intervalli denominati in un contes
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Porta l'automazione di Excel a un livello superiore implementando subito le formule per intervalli denominati con Aspose.Cells per .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

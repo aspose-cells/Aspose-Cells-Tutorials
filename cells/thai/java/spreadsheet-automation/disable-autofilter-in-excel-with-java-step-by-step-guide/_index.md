@@ -44,10 +44,6 @@ title: ปิดการใช้งาน Autofilter ใน Excel ด้วย
 url: /th/java/spreadsheet-automation/disable-autofilter-in-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปิดการใช้งาน Autofilter ใน Excel ด้วย Java – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **disable autofilter in Excel** ด้วย Java คุณมาถูกที่แล้ว ไม่ว่าคุณจะกำลังทำความสะอาดรายงานเพื่อแจกจ่ายหรือเพียงแค่ต้องการ UI ที่สะอาดตาสำหรับผู้ใช้ขั้นสุดท้าย การปิด dropdown ของฟิลเตอร์เป็นการปรับแต่งเล็ก ๆ ที่ทำให้เกิดความแตกต่างอย่างมาก ในบทแนะนำนี้เราจะสาธิตวิธี **load excel workbook java** และ **remove autofilter from excel table** โดยไม่ทำให้ไฟล์เสียหาย
@@ -216,8 +212,3 @@ table.setShowAutoFilter(true);
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Automate Excel Filtering with Aspose.Cells in Java: A Comprehensive Guide to AutoFilter Implementation](/cells/english/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

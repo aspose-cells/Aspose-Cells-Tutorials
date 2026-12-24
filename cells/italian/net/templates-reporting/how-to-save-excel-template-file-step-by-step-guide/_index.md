@@ -52,10 +52,6 @@ title: Come salvare un file modello Excel – Guida passo passo
 url: /it/net/templates-reporting/how-to-save-excel-template-file-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come salvare un file modello Excel – Tutorial completo C#
 
 Ti sei mai chiesto **come salvare un file modello Excel** così da poter riutilizzare lo stesso layout più e più volte? Non sei solo. Molti sviluppatori hanno bisogno di un modo pulito per distribuire un foglio di calcolo che in seguito verrà riempito con dati reali, e il trucco è inserire i segnaposto direttamente all'interno della cartella di lavoro.
@@ -260,8 +256,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [How to Create and Save Excel Files with Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [How to Save Excel Files in Multiple Formats Using Aspose.Cells .NET (2023 Guide)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

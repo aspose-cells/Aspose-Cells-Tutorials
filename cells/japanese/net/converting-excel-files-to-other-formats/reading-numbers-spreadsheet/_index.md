@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET でプログラム的に数値スプレッドシートを読み取る
 
 ## 導入
@@ -89,11 +83,3 @@ Aspose.Cellsは無料トライアルを提供していますが、長期間使�
 正しい読み込みオプションを使用していること、およびファイルパスが正確であることを確認してください。さらにサポートが必要な場合は、 [Aspose サポートフォーラム](https://forum。aspose.com/c/cells/9).
 ### Aspose.Cells の一時ライセンスを取得するにはどうすればよいですか?  
 一時ライセンスを申請できます [ここ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

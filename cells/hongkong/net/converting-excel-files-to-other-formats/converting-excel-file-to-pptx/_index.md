@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在.NET中以程式設計方式將Excel檔案轉換為PPTX
 
 ## 介紹
@@ -107,11 +101,3 @@ Aspose.Cells 將在轉換過程中保留大部分圖表、表格和其他視覺�
 
 ### 是否可以自動轉換多個文件？
 是的，您可以透過循環遍歷 Excel 文件清單並使用相同的步驟將其轉換為 PPTX 來自動執行此程序。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,12 +58,6 @@ url: /zh-hant/java/charts-graphs/aspose-cells-java-pivot-charts-excel-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells 圖表範例：精通 Java 中的樞紐圖表
 
 在當今以數據為驅動的世界，將原始數字轉化為清晰的視覺洞察至關重要。本教程向您展示建立動態樞紐圖表所需的 **aspose cells chart example**，使用 Java 在 Excel 中操作。完成本指南後，您將能夠載入工作簿、添加專用圖表工作表、綁定樞紐表，並匯出結果——只需幾行程式碼。
@@ -294,11 +288,3 @@ Workbook workbook = new Workbook(dataDir + "/pivotTable_test.xls");
 - [精通 Excel 樞紐表（使用 Aspose.Cells for Java）：資料分析完整指南](/cells/java/data-analysis/excel-pivot-tables-aspose-cells-java-tutorial/)
 - [使用 Aspose.Cells for Java 建立工作簿與圖表：完整指南](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Java 中的 Excel 圖表自訂：精通 Aspose.Cells 以實現無縫資料視覺化](/cells/java/charts-graphs/excel-chart-customization-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

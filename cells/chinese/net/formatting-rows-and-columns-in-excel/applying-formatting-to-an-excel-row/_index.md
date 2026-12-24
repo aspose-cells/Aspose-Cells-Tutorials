@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以编程方式将格式应用于 Excel 行
 
 ## 介绍
@@ -123,12 +117,3 @@ Aspose.Cells 提供丰富的功能，并且可以轻松扩展此处介绍的方�
 是的，与行类似，您可以使用 `Columns` 收集并应用样式。
 ### 我可以将 Aspose.Cells 与 .NET Core 应用程序一起使用吗？  
 是的，Aspose.Cells 与 .NET Core 完全兼容，允许您在不同的平台上使用它。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

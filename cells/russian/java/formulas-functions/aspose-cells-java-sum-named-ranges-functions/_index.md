@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Суммирование значений с именованными диапазонами в Aspose.Cells Java: подробное руководство
 
 ## Введение
@@ -179,11 +172,3 @@ book.save(dataDir + "NamedRangeToSumValues_out.xlsx");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Этот учебник предлагает вам полное понимание реализации именованных диапазонов и функций суммирования с использованием Aspose.Cells для Java. Попробуйте, чтобы использовать весь потенциал автоматизации Excel в ваших приложениях!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

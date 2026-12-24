@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用形状旋转文本
 
 ## 介绍
@@ -116,11 +110,3 @@ Aspose.Cells 支持多种 Excel 格式，包括 XLS、XLSX、CSV 等。
 您可以探索全面的 [文档](https://reference.aspose.com/cells/net/) 以获得更多见解。
 ### 如何获得 Aspose.Cells 的支持？
 您可以通过访问以下方式寻求支持 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

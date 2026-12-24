@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment déprotéger une feuille de calcul Excel avec Aspose.Cells pour Java
 
 Fatigué de gérer des fichiers Excel protégés qui bloquent les modifications ? Que vous mettiez à jour un fichier partagé ou que vous ayez besoin de modifier des données, la gestion des paramètres de protection peut s'avérer fastidieuse. **Aspose.Cells pour Java** offre une solution transparente pour déprotéger les feuilles de calcul Excel, s'intégrant efficacement dans vos applications.
@@ -186,11 +179,3 @@ R : Bien qu’Aspose.Cells soit optimisé pour l’efficacité, pensez à optim
 - **Soutien:** [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Commencez à mettre en œuvre cette solution dès aujourd'hui pour rationaliser la gestion de vos fichiers Excel avec Aspose.Cells pour Java !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

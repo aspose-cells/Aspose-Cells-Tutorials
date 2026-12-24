@@ -69,10 +69,6 @@ title: Xuất Excel sang TXT bằng Java – Hướng dẫn chi tiết từng b�
 url: /vi/java/excel-import-export/export-excel-to-txt-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Excel sang TXT bằng Java – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ tự hỏi **cách xuất Excel sang TXT** mà không mất độ chính xác số học chưa? Có thể bạn cần một bản sao dạng văn bản thuần cho hệ thống kế thừa, hoặc bạn đang đưa dữ liệu vào một quy trình khoa học yêu cầu một số chữ số có nghĩa nhất định. Trong hướng dẫn này, chúng tôi sẽ trình bày một **ví dụ Java đầy đủ, có thể chạy được** cho bạn thấy chính xác cách thực hiện—cùng với **cách đặt số chữ số có nghĩa**, **lưu Excel dưới dạng tệp văn bản**, và **lưu workbook dưới dạng txt** bằng Aspose.Cells.
@@ -307,8 +303,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to Save Excel Files in Various Formats Using Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare e definire intervalli denominati in Excel utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -177,12 +170,3 @@ Ora hai imparato a creare e definire stili per intervalli denominati in Excel ut
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Ci auguriamo che questa guida vi aiuti a gestire e formattare in modo efficiente i vostri dati Excel utilizzando Aspose.Cells .NET. Per qualsiasi domanda, non esitate a contattarci sul forum di supporto o a consultare l'ulteriore documentazione fornita da Aspose. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

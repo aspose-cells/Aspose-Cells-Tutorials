@@ -36,10 +36,6 @@ title: Java'da seçili hücreleri CSV'ye dışa aktar – tam rehber
 url: /tr/java/excel-import-export/export-selected-cells-to-csv-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Seçili Hücreleri CSV’ye Aktarma – Tam Kılavuz
 
 Excel çalışma kitabından **seçili hücreleri CSV’ye aktarmanız** gerektiğinde, bu öğretici hazır‑çalıştır çözümünü gösterir. Kılavuzun sonunda **Excel aralığını CSV’ye aktarma** işlemini, özel basamak hassasiyetiyle gerçekleştirebilecek ve çıktıyı sonraki işlem adımları için temiz hâle getirebileceksiniz.
@@ -201,8 +197,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.Cells for .NET kullanarak Boş Satırlarla Excel'i CSV'ye Aktarma](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Aspose.Cells for Java kullanarak Özel Excel Özelliklerini PDF'ye Aktarma](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

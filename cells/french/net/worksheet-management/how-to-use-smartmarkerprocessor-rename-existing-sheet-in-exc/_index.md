@@ -50,10 +50,6 @@ title: Comment utiliser SmartMarkerProcessor – Renommer une feuille existante 
 url: /fr/net/worksheet-management/how-to-use-smartmarkerprocessor-rename-existing-sheet-in-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser SmartMarkerProcessor – Renommer une feuille existante dans Excel
 
 Vous vous êtes déjà demandé **comment utiliser SmartMarkerProcessor** pour renommer une feuille existante pendant que vous remplissez des données ? Vous n'êtes pas le seul. De nombreux développeurs se heurtent à un problème lorsque leur modèle contient déjà une feuille de calcul « Detail » et que le moteur SmartMarker tente d’en créer une autre avec le même nom. La bonne nouvelle ? En quelques lignes de code, vous pouvez **automatiser le renommage des feuilles Excel** sans interrompre votre flux de travail.
@@ -292,8 +288,3 @@ Bon codage, et que vos fichiers Excel restent toujours bien organisés !
 - [Comment fusionner et renommer des feuilles Excel avec Aspose.Cells pour .NET : guide pas à pas](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Comment modifier les ID de feuilles Excel en .NET avec Aspose.Cells : guide complet](/cells/english/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
 - [Comment utiliser Aspose.Cells pour .NET afin de regrouper des lignes et colonnes dans Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

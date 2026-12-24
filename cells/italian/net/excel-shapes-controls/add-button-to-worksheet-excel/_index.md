@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere un pulsante al foglio di lavoro in Excel
 
 ## Introduzione
@@ -123,11 +117,3 @@ Utilizzare il `PlacementType.Move` proprietà per consentire al pulsante di ridi
 Assolutamente! Puoi aggiungere tutti i pulsanti di cui hai bisogno chiamando il `AddButton` metodo più volte.
 ### Posso personalizzare ulteriormente l'aspetto dei pulsanti?
 Sì, puoi modificare molte proprietà, tra cui il colore dello sfondo, lo stile del bordo e altro ancora.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

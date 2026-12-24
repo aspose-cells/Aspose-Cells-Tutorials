@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 修改圓餅圖資料標籤：綜合指南
 
 ## 介紹
@@ -159,11 +152,3 @@ A5：循環遍歷每個 `NSeries` 在圖表中，應用所示的類似步驟來�
 - **免費試用：** [取得免費試用](https://releases.aspose.com/cells/net/)
 - **臨時執照：** [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支持：** 如有任何疑問，請訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

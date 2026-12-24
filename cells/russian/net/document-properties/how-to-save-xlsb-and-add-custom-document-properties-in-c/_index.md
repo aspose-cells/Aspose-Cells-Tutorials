@@ -30,10 +30,6 @@ title: Как сохранить XLSB и добавить пользовател
 url: /ru/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить XLSB и добавить пользовательские свойства документа в C#
 
 Когда‑то задавались вопросом **как сохранить XLSB**, не потеряв метаданные, которые вы так тщательно добавляли? Вы не одиноки. Во многих конвейерах отчетности бинарный формат XLSB обязателен, потому что он молниеносно быстрый и компактный, однако разработчики часто сталкиваются с проблемой, когда нужно прикрепить дополнительную информацию — например, идентификаторы проектов, флаги проверки или метки версии.
@@ -207,8 +203,3 @@ class Program
 - [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

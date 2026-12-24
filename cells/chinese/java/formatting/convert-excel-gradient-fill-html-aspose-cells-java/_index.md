@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells Java 将 Excel 渐变填充转换为 HTML
 
 ## 介绍
@@ -143,11 +136,3 @@ A5：是的，循环遍历 Excel 文件目录并迭代应用转换逻辑。
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/cells/9)
 
 进一步掌握 Aspose.Cells for Java 并充分利用其潜力来增强您的数据演示项目！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

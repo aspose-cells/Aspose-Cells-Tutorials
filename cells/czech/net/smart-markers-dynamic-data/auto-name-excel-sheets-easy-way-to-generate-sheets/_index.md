@@ -23,10 +23,6 @@ title: Automatické pojmenování listů v Excelu – Jednoduchý způsob, jak g
 url: /cs/net/smart-markers-dynamic-data/auto-name-excel-sheets-easy-way-to-generate-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatické pojmenování listů Excel – Kompletní C# tutoriál
 
 Už jste se někdy zamysleli, jak **automaticky pojmenovat listy Excel** bez psaní smyčky, která ručně přejmenuje každý list? Nejste v tom sami. V mnoha projektech reportování se počet listů během běhu zvyšuje a udržování názvů v pořádku se stává problémem. Dobrá zpráva? S **SmartMarkers** od Aspose.Cells můžete nechat knihovnu, aby se postarala o pojmenování za vás, a dokonce vám umožní **jak generovat listy** za běhu.
@@ -235,8 +231,3 @@ Spusťte program, otevřete vzniklý soubor *AutoNamedSheets.xlsx* a uvidíte fu
 Nyní víte **jak automaticky pojmenovat listy Excel** pomocí Aspose.Cells SmartMarkers a také jste viděli osvědčený vzor pro **jak dynamicky generovat listy** v C#. Hlavní myšlenka je jednoduchá: nakonfigurujte `SmartMarkerOptions.DetailSheetNewName`, předáte kolekci a nechte knihovnu udělat zbytek. Tento přístup eliminuje boilerplate smyčky, zaručuje jedinečné názvy a škáluje se plynule.
 
 Připraven na další krok? Zkuste vyměnit zdrojová data za `Data
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

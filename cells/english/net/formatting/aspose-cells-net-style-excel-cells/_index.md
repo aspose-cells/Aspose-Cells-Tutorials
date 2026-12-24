@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Style Excel Cells Easily with Aspose.Cells .NET: A Complete Guide for C# Developers
 
 Discover how to streamline the process of styling Excel cells with Aspose.Cells for .NET, enhancing both appearance and functionality in your spreadsheets.
@@ -195,11 +188,3 @@ You've now learned how to create and style a range of cells using Aspose.Cells f
 - **Support**: Engage with the community or seek help on the Aspose forum. 
 
 Start transforming your Excel files today with Aspose.Cells for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

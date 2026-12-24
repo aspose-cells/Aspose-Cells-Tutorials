@@ -27,10 +27,6 @@ title: Προσθήκη Σχολίου στο Excel – Πώς να Συμπλη
 url: /el/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Σχολίου στο Excel – Πλήρης Οδηγός για Συμπλήρωση Προτύπου Excel με C#
 
 Κάποτε χρειάστηκε να **προσθέσετε σχόλιο Excel** σε αρχεία εν κινήσει αλλά δεν ήξερες πώς να ενσωματώσεις προσαρμοσμένο κείμενο σε ένα προ‑σχεδιασμένο φύλλο εργασίας; Δεν είσαι μόνος. Σε πολλές ροές εργασίας αναφορών ή QA η πιο απλή λύση είναι να ρίξεις ένα σχόλιο σε ένα κελί χωρίς να ανοίξεις το Excel χειροκίνητα.  
@@ -217,8 +213,3 @@ foreach (Comment c in wb.Worksheets[0].Comments)
 Τι έπεται; Δοκίμασε να συνδυάσεις πολλαπλά markers—σχόλια, τιμές κελιών, εικόνες—σε ένα ενιαίο πρότυπο, ή ενσωμάτωσε αυτή τη ρουτίνα σε μια υπηρεσία παρασκηνίου που παράγει καθημερινές αναφορές QA. Το μοτίβο κλιμακώνεται, και οι ίδιες αρχές ισχύουν ανεξάρτητα από την πολυπλοκότητα του βιβλίου εργασίας.
 
 Έχεις σενάριο που δεν καλύφθηκε εδώ; Άφησε ένα σχόλιο και θα το εξετάσουμε μαζί. Καλό coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

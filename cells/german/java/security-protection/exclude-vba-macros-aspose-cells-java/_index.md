@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So schließen Sie VBA-Makros aus Excel-Arbeitsmappen mit Aspose.Cells für Java aus: Ein Sicherheitshandbuch
 
 ## Einführung
@@ -198,11 +191,3 @@ Bereit für die Implementierung dieser Lösung? Starten Sie noch heute mit einer
 
 3. **Was passiert, wenn meine Arbeitsmappe nach dem Filtern immer noch VBA enthält?**
    - Stellen Sie sicher, dass der Dateipfad korrekt ist und überprüfen Sie, ob `LoadOptions` richtig konfiguriert sind.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

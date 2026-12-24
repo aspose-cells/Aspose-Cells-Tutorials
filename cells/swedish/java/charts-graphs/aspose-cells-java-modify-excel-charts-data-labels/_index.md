@@ -65,12 +65,6 @@ url: /sv/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ändrar diagramdatamärkningar och modifierar Excel-diagram med Aspose.Cells för Java
 
 ## Introduktion
@@ -271,16 +265,8 @@ Utforska dessa länkar för att fördjupa din kunskap och upptäcka ytterligare 
 **Testad med:** Aspose.Cells 24.12 for Java  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [How to Auto-Resize Chart Data Labels in Excel Using Aspose.Cells for Java](/cells/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/) → "Hur man automatiskt ändrar storlek på diagramdatamärkningar i Excel med Aspose.Cells för Java"
 - [How to Add Labels to Excel Charts Using Aspose.Cells for Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/) → "Hur man lägger till etiketter till Excel-diagram med Aspose.Cells för Java"
 - [Master Aspose.Cells Java for Excel Chart Customization: A Complete Guide](/cells/java/charts-graphs/aspose-cells-java-excel-charts-customization/) → "Behärska Aspose.Cells Java för anpassning av Excel-diagram: En komplett guide"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

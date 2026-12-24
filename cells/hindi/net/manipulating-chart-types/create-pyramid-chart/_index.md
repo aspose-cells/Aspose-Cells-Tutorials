@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पिरामिड चार्ट बनाएं
 
 ## परिचय
@@ -178,11 +172,3 @@ Aspose.Cells .NET अनुप्रयोगों के भीतर Excel �
 
 ### मैं Aspose.Cells के लिए समर्थन कैसे प्राप्त कर सकता हूं?
 सहायता के लिए आप यहां जा सकते हैं [Aspose.Cells समर्थन मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

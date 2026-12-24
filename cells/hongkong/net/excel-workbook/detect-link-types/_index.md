@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 檢測連結類型
 
 ## 介紹
@@ -153,11 +147,3 @@ Aspose.Cells for .NET 是一個功能強大的程式庫，讓開發人員無需�
 
 ### 我可以在哪裡獲得 Aspose.Cells 的支援？  
 如需支持，請查看 Aspose 論壇 [這裡](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

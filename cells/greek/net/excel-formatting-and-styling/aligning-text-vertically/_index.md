@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Στοίχιση κειμένου κάθετα σε κελιά του Excel
 
 ## Εισαγωγή
@@ -120,11 +114,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Excel97To2003);
 Απολύτως! Το Aspose.Cells μπορεί να χρησιμοποιηθεί σε διάφορες εφαρμογές .NET, συμπεριλαμβανομένων εφαρμογών web, εφαρμογών για υπολογιστές και υπηρεσιών.
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Cells;  
 Εάν έχετε ερωτήσεις ή χρειάζεστε βοήθεια, μπορείτε να επικοινωνήσετε με το φόρουμ υποστήριξης του Aspose [εδώ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

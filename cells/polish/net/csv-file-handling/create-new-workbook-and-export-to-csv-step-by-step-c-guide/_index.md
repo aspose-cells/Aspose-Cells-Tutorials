@@ -25,10 +25,6 @@ title: Utwórz nowy skoroszyt i wyeksportuj do CSV – Przewodnik krok po kroku 
 url: /pl/net/csv-file-handling/create-new-workbook-and-export-to-csv-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz nowy skoroszyt i wyeksportuj do CSV – Kompletny samouczek C#
 
 Czy kiedykolwiek potrzebowałeś **create new workbook** w C#, a potem zastanawiałeś się *how to export CSV* bez utraty precyzji? Nie jesteś jedyny. W wielu projektach pipeline danych ostatnim krokiem jest czysty plik CSV, a uzyskanie właściwego formatowania może być uciążliwe.  
@@ -213,8 +209,3 @@ Omówiliśmy wszystko, co potrzebujesz, aby **create new workbook**, wypełnić 
 Śmiało eksperymentuj z tymi pomysłami i zostaw komentarz, jeśli napotkasz problemy. Szczęśliwego kodowania i niech Twoje eksporty CSV zawsze zachowują właściwą liczbę cyfr znaczących! 
 
 ![Illustration of a C# workbook being saved as a CSV file – create new workbook](/images/create-new-workbook-csv.png "create new workbook illustration")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ thao tác bảng tính Excel với Aspose.Cells .NET: Sao chép và di chuyển bảng tính trong và giữa các sổ làm việc
 
 ## Giới thiệu
@@ -196,12 +189,3 @@ Khám phá thêm các tính năng của Aspose.Cells, chẳng hạn như khả n
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/cells/net/)
 - [Tải xuống](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

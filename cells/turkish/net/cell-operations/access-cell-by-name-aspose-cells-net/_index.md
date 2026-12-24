@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Bir Excel Hücresine Adına Göre Nasıl Erişilir: Adım Adım Kılavuz
 
 ## giriiş
@@ -167,12 +160,3 @@ Aspose.Cells'in daha gelişmiş özelliklerini keşfedin veya kütüphaneyi daha
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzu takip ederek, projelerinizde Aspose.Cells for .NET'i uygulamak için gereken donanıma sahip olacak ve Excel dosyalarıyla programlı olarak etkileşiminizi geliştireceksiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

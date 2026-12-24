@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定 Excel 頁首和頁尾
 
 ## 介紹
@@ -167,11 +161,3 @@ Aspose.Cells 是一個 .NET 函式庫，用於以程式設計方式建立、操�
 
 ### 如何獲得 Aspose.Cells 的支援？
 如需支持，請訪問 [Aspose 支援論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

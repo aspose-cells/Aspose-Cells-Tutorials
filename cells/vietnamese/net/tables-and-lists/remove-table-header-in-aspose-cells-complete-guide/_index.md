@@ -24,10 +24,6 @@ title: Xóa tiêu đề bảng trong Aspose.Cells – Hướng dẫn chi tiết
 url: /vi/net/tables-and-lists/remove-table-header-in-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # xóa tiêu đề bảng trong Aspose.Cells – Hướng dẫn toàn diện
 
 Cần **xóa tiêu đề bảng** trong một worksheet Excel bằng Aspose.Cells? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cố gắng **cách xóa hàng** từ một ListObject và kết thúc bằng một `InvalidOperationException`.  
@@ -185,8 +181,3 @@ Chúng ta đã bao phủ mọi thứ bạn cần để **xóa tiêu đề bảng
 Tiếp theo? Hãy thử kết hợp các kỹ thuật này với các script tự động **delete rows excel table** xử lý nhiều sheet, hoặc khám phá `ListObject.Clear()` cho một lệnh một dòng xóa sạch. Bạn cũng có thể tìm hiểu **cách xóa hàng** dựa trên điều kiện (ví dụ: xóa các hàng có giá trị cột bằng null) – các nguyên tắc vẫn áp dụng.
 
 Có cách tiếp cận khác? Hãy để lại bình luận, và chúng ta sẽ tiếp tục thảo luận. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

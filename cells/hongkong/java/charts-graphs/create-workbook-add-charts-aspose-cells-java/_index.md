@@ -78,10 +78,6 @@ url: /zh-hant/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 快速自訂 Excel 圖表，使用 Aspose.Cells for Java
 
 ## 簡介
@@ -279,12 +275,3 @@ A: 請確保您的 `pom.xml` 或 `build.gradle` 使用最新版本號，且儲�
 - [使用 Aspose.Cells for Java 自訂 Excel 圖表資料標籤：逐步指南](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [精通 Aspose.Cells Java：活頁簿建立與圖表自訂](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [使用 Aspose.Cells Java 建立動態 Excel 圖表：開發者完整指南](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

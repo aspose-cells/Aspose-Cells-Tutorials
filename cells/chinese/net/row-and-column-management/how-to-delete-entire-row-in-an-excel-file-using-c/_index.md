@@ -32,10 +32,6 @@ title: 如何使用 C# 删除 Excel 文件中的整行
 url: /zh/net/row-and-column-management/how-to-delete-entire-row-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 删除 Excel 文件中的整行
 
 如果您需要在 Excel 工作簿中**删除整行**，本指南将向您展示如何使用 C# 完成此操作。无论是清理导入的数据还是构建报表工具，下面的步骤都可以让您按索引删除行并保存结果，而不会丢失其他数据。  
@@ -212,8 +208,3 @@ workbook.Save("YOUR_DIRECTORY/cleaned.xlsx");
 - [如何使用 Aspose.Cells .NET 删除 Excel 行：完整指南](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [Aspose Cells 删除行 – 在 Excel 中保护标题行](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [使用 Aspose.Cells for Java 高效管理 Excel 行：插入和删除行](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

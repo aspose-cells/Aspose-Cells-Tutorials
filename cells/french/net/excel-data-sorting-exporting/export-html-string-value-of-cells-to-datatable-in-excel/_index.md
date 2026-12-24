@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporter la valeur de la chaîne HTML des cellules vers DataTable dans Excel
 
 ## Introduction
@@ -142,11 +136,3 @@ Absolument ! Vous pouvez personnaliser `ExportTableOptions` pour répondre à v
 
 ### Où puis-je trouver une documentation plus détaillée sur Aspose.Cells ?  
 Vous trouverez une documentation complète [ici](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

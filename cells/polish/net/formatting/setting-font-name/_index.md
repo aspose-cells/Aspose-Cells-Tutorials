@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawianie nazwy czcionki w programie Excel za pomocą Aspose.Cells
 
 Ustawienie nazwy czcionki w pliku Excel jest niezbędne do zachowania profesjonalnego i spójnego formatu dokumentu. Dzięki Aspose.Cells dla .NET możesz łatwo utworzyć skoroszyt Excela, dodać arkusz kalkulacyjny i zmodyfikować style komórek. Ten samouczek przeprowadzi Cię przez proces ustawiania niestandardowej nazwy czcionki dla określonej komórki w C#. Postępuj zgodnie z przewodnikiem krok po kroku i z łatwością ulepsz formatowanie dokumentu Excela.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/setting-font-name" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji  
 
 Aby użyć Aspose.Cells dla .NET, wykonaj następujące kroki:  
@@ -49,11 +38,3 @@ Aby użyć Aspose.Cells dla .NET, wykonaj następujące kroki:
 Aby zakupić licencję przejdź do [Strona zakupu Aspose](https://purchase.aspose.com/buy).  
 Aby uzyskać pełną dokumentację, odwiedź stronę [Dokumentacja Aspose.Cells dla .NET](https://docs.aspose.com/cells/net/).  
 Aby zapoznać się z pełnym odniesieniem do interfejsu API, sprawdź [Aspose.Cells dla .NET API Reference](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

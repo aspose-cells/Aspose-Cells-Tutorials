@@ -23,10 +23,6 @@ title: C#を使ってExcelで余接を計算する方法 – ステップバイ�
 url: /ja/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ExcelでC#を使用して余接を計算する方法 – 完全チュートリアル
 
 C# アプリケーションから直接 Excel シート内で **余接を計算する方法** を考えたことがありますか？財務モデルや科学計算機を作成している、あるいはレポートを自動化していて、別のツールにデータを持ち出さずに角度の余接が必要な場合などです。良いニュースは、数行のコードで **Excel ワークブックを作成** し、セルに `COT` 数式を入れるだけで、Excel が計算してくれます。
@@ -235,8 +231,3 @@ double cotValue = worksheet.Cells["B1"].DoubleValue; // should be 1.0
 Excel で C# を使って **余接を計算する方法** の全容を網羅しました。**excel ワークブックを作成** から **expand の使い方**, **セル数式の設定**, **excel の保存方法** まで、実行可能なサンプルが手元にあります。ファイルを開き、数式を調整して、Excel に計算を任せてみてください。
 
 問題が発生したらコメントを残すか、Aspose.Cells のドキュメントで詳細な API を確認してください。コーディングを楽しんで、スプレッドシートが常に正しい値を返すことを願っています！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

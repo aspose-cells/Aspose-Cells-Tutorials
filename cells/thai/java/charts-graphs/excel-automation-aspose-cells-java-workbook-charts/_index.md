@@ -60,10 +60,6 @@ url: /th/java/charts-graphs/excel-automation-aspose-cells-java-workbook-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เชี่ยวชาญการทำอัตโนมัติ Excel: การสร้างเวิร์กบุ๊กและแผนภูมิด้วย Aspose.Cells Java
 
 ## บทนำ
@@ -325,10 +321,3 @@ A: เยี่ยมชม [Aspose forum](https://forum.aspose.com/c/cells/9) �
 - [Aspose.Cells Java: สร้างและบันทึกเวิร์กบุ๊ก Excel - คู่มือขั้นตอนต่อขั้น](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [วิธีเปลี่ยนป้ายข้อมูลแผนภูมิและแก้ไขแผนภูมิ Excel ด้วย Aspose.Cells สำหรับ Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [การทำอัตโนมัติ Excel ด้วย Aspose.Cells Java: โหลดและค้นหาข้อมูลในเวิร์กบุ๊ก](/cells/java/workbook-operations/excel-automation-aspose-cells-java-load-find-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

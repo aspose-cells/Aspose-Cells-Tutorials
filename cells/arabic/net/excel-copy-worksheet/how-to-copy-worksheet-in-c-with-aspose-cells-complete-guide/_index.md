@@ -24,10 +24,6 @@ title: كيفية نسخ ورقة العمل في C# باستخدام Aspose.Cel
 url: /ar/net/excel-copy-worksheet/how-to-copy-worksheet-in-c-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية نسخ ورقة العمل في C# باستخدام Aspose.Cells – دليل كامل
 
 هل تساءلت يومًا **how to copy worksheet** في C# دون فقدان أي جدول محوري أو صيغة؟ لست وحدك—العديد من المطورين يواجهون صعوبة عندما يحتاجون إلى تكرار ورقة مع الحفاظ على جميع العناصر intact. في هذا الدرس سنستعرض حلًا عمليًا من البداية إلى النهاية لا ينسخ البيانات فحسب بل يحافظ أيضًا على **copy worksheet pivot table**، ويتعامل مع **copy cell range**، ويظهر لك **add new worksheet code** التي ستحتاجها.
@@ -261,8 +257,3 @@ class Program
 
 **س: هل يعمل هذا مع ملفات .xlsx التي تم إنشاؤها بواسطة Excel 2019؟**  
 ج: بالتأكيد. Aspose.Cells يدعم جميع صيغ Excel الحديثة، لذا يعمل نفس الكود مع ملفات `.xlsx`، `.xlsm`، وحتى ملفات `.xls` القديمة
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

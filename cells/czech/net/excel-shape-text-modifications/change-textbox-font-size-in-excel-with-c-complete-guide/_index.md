@@ -47,10 +47,6 @@ title: Změna velikosti písma textového pole v Excelu pomocí C# – Kompletn�
 url: /cs/net/excel-shape-text-modifications/change-textbox-font-size-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna velikosti písma textového pole v Excelu pomocí C# – Kompletní průvodce
 
 Potřebujete **změnit velikost písma textového pole** v listu Excelu z C#? Jste na správném místě. Ať už generujete reporty, stavíte dashboard nebo jen upravujete šablonu, úprava vzhledu textového pole může vašemu sešitu dodat mnohem profesionálnější vzhled.
@@ -249,8 +245,3 @@ Pokud dáváte přednost rychlému vizuálnímu náhledu, představte si násled
 - [Changing Font Size in Excel](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
 - [How to Customize Font Size in Excel Cells Using Aspose.Cells .NET | Complete Guide](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
 - [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie automatyzacji programu Excel za pomocą Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -228,11 +221,3 @@ tym przewodniku nauczyłeś się, jak tworzyć i konfigurować skoroszyty progra
    - Tak, możesz stosować style do zakresów za pomocą `StyleFlag` klasa.
 3. **Jakie formaty plików dla języka Java obsługuje Aspose.Cells?**
    - Obsługuje różne formaty Excela, w tym XLSX i CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

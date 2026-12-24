@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμογή μορφών εμφάνισης με αριθμούς που ορίζονται από τον χρήστη
 
 ## Εισαγωγή
@@ -126,12 +120,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Excel97To2003);
 Απολύτως! Μπορείτε να χρησιμοποιήσετε προσαρμοσμένες μορφές αριθμών για να εμφανίσετε αρνητικούς αριθμούς με διαφορετικά χρώματα ή σύμβολα.
 ### Είναι το Aspose.Cells για .NET δωρεάν;
 Το Aspose.Cells προσφέρει μια δωρεάν δοκιμαστική περίοδο, αλλά για πλήρη λειτουργικότητα, θα χρειαστείτε μια έγκυρη άδεια χρήσης. Μπορείτε να αποκτήσετε μια [προσωρινή άδεια εδώ](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

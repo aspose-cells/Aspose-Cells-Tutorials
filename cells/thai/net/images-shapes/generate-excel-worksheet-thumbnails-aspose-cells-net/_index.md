@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้างภาพขนาดย่อของเวิร์กชีต Excel ด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -159,11 +152,3 @@ A: การทดลองใช้ฟรีอาจรวมถึงลา�
 - **ทดลองใช้งานฟรี**- [เริ่มต้นที่นี่](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว**- [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

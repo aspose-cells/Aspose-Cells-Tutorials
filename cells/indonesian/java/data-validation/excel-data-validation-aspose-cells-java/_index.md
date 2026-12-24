@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat Daftar Validasi Data Excel Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -203,11 +196,3 @@ Panduan ini telah membekali Anda untuk membuat Daftar Validasi Data dalam lembar
 - **Vásárlás:** Dapatkan lisensi melalui [Aspose Vásárlási Portál](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió:** Uji fitur dengan uji coba gratis di situs Aspose.
 - **Ideiglenes engedély:** Minta lisensi sementara untuk evaluasi yang diperpanjang di [Halaman Lisensi](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Kedvezmény sablon létrehozása C#-ban – Lépésről lépésre útmuta
 url: /hu/net/smart-markers-dynamic-data/create-discount-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kedvezmény Sablon Létrehozása – Teljes C# Bemutató
 
 Valaha szükséged volt **create discount template** létrehozására egy értékesítési jelentéshez, de nem tudtad, hogyan tápláld be az adatokat automatikusan egy táblázatba? Nem vagy egyedül. Ebben az útmutatóban pontosan megmutatjuk, hogyan **create discount template**, majd hogyan **apply discount in spreadsheet** cellákban, **inject data into template**, és még **define variable prefix** a smart markerjeidhez – mindezt tiszta C# kóddal.
@@ -218,8 +214,3 @@ Készen állsz a következő szintre? Próbáld ki:
 Ezek a kiegészítések megőrzik a központi elképzelést, miközben bővítik a kedvezmény sablon hasznosságát.
 
 Van kérdésed vagy egy klassz felhasználási eset? Hagyj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: Créer un classeur Excel – Guide étape par étape pour ajouter des tab
 url: /fr/net/excel-advanced-named-ranges/create-excel-workbook-step-by-step-guide-to-adding-tables-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel – Guide complet C# sur les tableaux et la nomination
 
 Vous avez déjà eu besoin de **créer un classeur Excel** de façon programmatique et vous êtes demandé pourquoi le nom de votre tableau entre en conflit avec une plage nommée ? Vous n'êtes pas seul. Dans de nombreux projets d’automatisation, dès que vous essayez d’attribuer un identifiant convivial à un tableau, Excel génère une *erreur de plage nommée* qui bloque tout le processus.
@@ -190,8 +186,3 @@ N’hésitez pas à expérimenter — changez la plage, ajoutez d’autres t
 ---
 
 *Bon codage, et que vos classeurs ne se heurtent jamais à nouveau !*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

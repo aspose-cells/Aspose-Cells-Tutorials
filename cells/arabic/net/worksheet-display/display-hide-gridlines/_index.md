@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض أو إخفاء خطوط الشبكة في ورقة العمل
 
 ## مقدمة
@@ -86,12 +80,3 @@ fstream.Close();
 بالتأكيد! يتميز Aspose.Cells بتعدد استخداماته، ويوفر مجموعة واسعة من الخصائص لإدارة أوراق العمل، مثل تنسيق الخلايا، وإضافة الصيغ، وغير ذلك الكثير.
 ### أين يمكنني الحصول على الدعم لاستخدام Aspose.Cells؟
 للحصول على الدعم والاستفسارات المتعلقة بـ Aspose.Cells، يمكنك زيارة [منتدى أسبوزي](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تغيير اتجاه علامة التجزئة في Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -181,11 +174,3 @@ Console.WriteLine("Tick label direction changed successfully.");
 - **منتدى الدعم:** [دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا البرنامج التعليمي، أصبحتَ الآن جاهزًا لتحسين مخططاتك باستخدام Aspose.Cells لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man implementerar kopieringsformer mellan kalkylblad med hjälp av Aspose.Cells för .NET
 
 ## Introduktion
@@ -226,11 +219,3 @@ För ytterligare information, besök dokumentationen på deras webbplats [offici
 4. **Kan Aspose.Cells hantera komplexa former som bilder och diagram?**
    
    Ja, den stöder kopiering av en mängd olika former, inklusive bilder, diagram och textrutor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

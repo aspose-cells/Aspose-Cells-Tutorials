@@ -21,10 +21,6 @@ title: C# के साथ प्रोग्रामेटिकली Excel �
 url: /hi/net/excel-workbook/create-excel-file-programmatically-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ प्रोग्रामेटिकली Excel फ़ाइल बनाएं – पूर्ण ट्यूटोरियल
 
 क्या आपको कभी **create Excel file programmatically** बनाने की ज़रूरत पड़ी, लेकिन शुरू करने का तरीका नहीं पता चला? आप अकेले नहीं हैं। चाहे आप रिपोर्टिंग इंजन बना रहे हों, वेब API से डेटा एक्सपोर्ट कर रहे हों, या सिर्फ दैनिक स्प्रेडशीट को ऑटोमेट कर रहे हों, इस कार्य में निपुणता हासिल करने से आपके कई घंटे मैन्युअल काम बच सकते हैं।
@@ -210,8 +206,3 @@ sheet.Cells["C3"].PutValue(12345);
 बिना झिझक प्रयोग करें—स्ट्रिंग बदलें, सेल एड्रेस बदलें, या कोई अलग सेव फ़ॉर्मेट (CSV, PDF, आदि) आज़माएँ। मूल पैटर्न वही रहता है, और Aspose.Cells के साथ आपके पास एक शक्तिशाली टूलबॉक्स आपके हाथों में है।
 
 कोडिंग का आनंद लें, और आपकी स्प्रेडशीट्स हमेशा व्यवस्थित रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

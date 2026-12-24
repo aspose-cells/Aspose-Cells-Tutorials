@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Объединение и разделение ячеек в Excel
 
 ## Введение
@@ -28,11 +22,3 @@
 ## Объединение и разделение ячеек в учебных пособиях Excel
 ### [Разъединить объединенные ячейки в Excel](./unmerge-merged-cells/)
 Легко разделяйте объединенные ячейки в Excel с помощью Aspose.Cells для .NET. Следуйте нашему пошаговому руководству, чтобы создавать лучшие электронные таблицы.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

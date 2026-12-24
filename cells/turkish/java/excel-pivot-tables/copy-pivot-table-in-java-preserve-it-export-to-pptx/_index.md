@@ -24,10 +24,6 @@ title: Java’da Pivot Tablosunu Kopyala – Koruyun, PPTX’e Aktarın
 url: /tr/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Pivot Tablosunu Kopyala – Koruyun, PPTX’e Dışa Aktarın
 
 Hiç bir çalışma kitabından diğerine **pivot tabloyu kopyalamak** zorunda kaldınız mı ve alttaki pivot tanımını kaybetmeden? Bu konuda yalnız değilsiniz. Gerçek dünyadaki birçok projede verileri taşımanız gerekir ve en son istediğiniz, çalışma zamanında hata veren kırık bir pivot olur.  
@@ -196,8 +192,3 @@ public class CompleteExcelAutomation {
         Workbook srcWb = new Workbook("YOUR_DIRECTORY/src.xlsx");
         Worksheet srcSheet = srcWb.getWorksheets
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

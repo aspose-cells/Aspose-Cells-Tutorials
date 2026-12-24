@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET と LightCells API を使用して大規模な Excel ファイルを簡単に処理する
 
 ## 導入
@@ -218,11 +211,3 @@ A5: チェックしてください [Aspose ドキュメント](https://reference
 - **無料トライアル**： [始める](https://releases.aspose.com/cells/net/)
 - **一時ライセンス**： [リクエストはこちら](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム**： [Aspose コミュニティ サポート](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

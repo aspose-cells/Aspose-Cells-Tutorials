@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werken met lettertypen in Excel
 
 ## Invoering
@@ -74,11 +68,3 @@ Leer hoe u met Aspose.Cells het lettertype van een Excel-cel naar een TextBox ko
 Leer stap voor stap hoe u lettertypen insluit in Excel-exporten met C# en Aspose.Cells, zodat uw spreadsheets er overal goed uitzien.
 ### [Vet lettertype toepassen op een tekstvak – Stapsgewijze C#‑handleiding](./apply-bold-font-to-a-textbox-step-by-step-c-guide/)
 Leer hoe u een vet lettertype op een tekstvak toepast in Excel met Aspose.Cells voor .NET via een eenvoudige stap‑voor‑stap C#‑handleiding.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

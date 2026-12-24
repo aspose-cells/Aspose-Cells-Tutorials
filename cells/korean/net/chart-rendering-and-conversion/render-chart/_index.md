@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 렌더 차트
 
 ## 소개
@@ -40,7 +34,6 @@ using Aspose.Cells.Rendering;
 ```
 
 이러한 네임스페이스를 사용하면 Aspose.Cells 라이브러리가 제공하는 기능에 액세스하여 차트를 원활하게 만들고 조작할 수 있습니다.
-
 
 이제 필수 구성 요소와 가져오기를 살펴보았으니, 차트 렌더링의 세부적인 내용을 살펴보겠습니다! 명확하고 관리하기 쉬운 단계로 나누어 설명하겠습니다.
 
@@ -187,11 +180,3 @@ chart.ToPdf(outputDir + "outputChartRendering.pdf");
 
 ### Aspose.Cells를 사용하려면 라이선스가 필요합니까?
 예, 체험판 이후에도 계속 사용하려면 라이선스가 필요하지만 임시 라이선스를 신청할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

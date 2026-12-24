@@ -22,10 +22,6 @@ title: บันทึก Excel เป็น HTML พร้อมแผ่นค
 url: /th/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Excel เป็น HTML – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้องการ **บันทึก Excel เป็น HTML** แต่กังวลว่าแถวหรือคอลัมน์ที่ถูกตรึงจะหายไปหรือไม่? คุณไม่ได้เป็นคนเดียว ในคู่มือนี้เราจะอธิบาย **วิธีส่งออก Excel เป็น HTML** พร้อมคงไว้ซึ่งแผ่นที่ตรึงไว้โดยใช้ไลบรารี Aspose.Cells ที่เป็นที่นิยมสำหรับ .NET.
@@ -244,8 +240,3 @@ class FullExportDemo
 ```
 
 รันโปรแกรม (`dotnet run`) แล้วคุณจะได้ผลลัพธ์เป็น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

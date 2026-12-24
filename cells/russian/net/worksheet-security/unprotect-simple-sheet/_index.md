@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Снимите защиту с простого листа с помощью Aspose.Cells
 
 ## Введение
@@ -75,12 +69,3 @@ Aspose.Cells предлагает бесплатную пробную верси
 Да, Aspose.Cells поддерживает широкий спектр форматов Excel, включая XLS, XLSX и многие другие. 
 ### Где я могу получить поддержку по Aspose.Cells?
 Вы можете найти поддержку на [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

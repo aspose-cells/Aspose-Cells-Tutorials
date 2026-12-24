@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ορίσετε τα ύψη γραμμών στο Excel χρησιμοποιώντας το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -160,11 +153,3 @@ workbook.save(outDir + "SettingHeightAllRows_out.xls");
 - **Δωρεάν δοκιμή**: [Δοκιμάστε τη δωρεάν έκδοση](https://releases.aspose.com/cells/java/)
 - **Προσωρινή Άδεια**: [Λήψη προσωρινής άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

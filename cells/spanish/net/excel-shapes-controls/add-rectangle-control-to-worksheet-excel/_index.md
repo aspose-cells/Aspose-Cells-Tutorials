@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar control de rectángulo a una hoja de cálculo en Excel
 
 ## Introducción
@@ -108,11 +102,3 @@ Sí, Aspose.Cells es compatible con .NET Core, así como con .NET Framework y ot
 Sí, puedes colocar el rectángulo dentro de filas y columnas específicas, o usar el `PlacementType` para controlar cómo está anclado.
 ### ¿Hay una prueba gratuita disponible para Aspose.Cells?  
 Sí, puedes conseguir uno [prueba gratuita](https://releases.aspose.com/) desde el sitio web para probar las funciones de la biblioteca antes de comprar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

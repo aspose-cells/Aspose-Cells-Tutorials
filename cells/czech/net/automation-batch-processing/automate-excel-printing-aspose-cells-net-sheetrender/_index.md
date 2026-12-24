@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tisk excelových tabulek pomocí Aspose.Cells.NET a SheetRender
 
 ## Zavedení
@@ -202,11 +195,3 @@ A5: Zatímco `SheetRender` je určen pro excelové listy, ale před vykreslením
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Doufáme, že vám tento průvodce pomůže s Aspose.Cells pro .NET. Přejeme vám příjemné programování a tisk!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

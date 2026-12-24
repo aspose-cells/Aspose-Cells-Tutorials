@@ -5,11 +5,6 @@ weight: 22
 url: "/net/calculation-engine/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Excel Calculation Engine for .NET Applications
 
 ## Overview
@@ -87,13 +82,3 @@ Learn how to expand arrays in Excel worksheets using Aspose.Cells for .NET.
 - Business intelligence solutions requiring custom formula implementations
 
 Explore our tutorials to master the calculation engine capabilities in Aspose.Cells for .NET and take your Excel automation to the next level.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

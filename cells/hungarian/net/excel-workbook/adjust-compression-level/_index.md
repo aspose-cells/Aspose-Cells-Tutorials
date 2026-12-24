@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tömörítési szint beállítása
 
 ## Bevezetés
@@ -155,11 +149,3 @@ Az Aspose.Cells több tömörítési szintet támogat az 1. szinttől (legkisebb
 
 ### Hol találok támogatást az Aspose.Cells-hez?
 Támogatást kaphatsz és kérdéseket tehetsz fel a következő címen: [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

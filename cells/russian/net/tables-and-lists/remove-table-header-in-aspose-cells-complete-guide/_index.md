@@ -25,10 +25,6 @@ title: Удалить заголовок таблицы в Aspose.Cells – По
 url: /ru/net/tables-and-lists/remove-table-header-in-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # удалить заголовок таблицы в Aspose.Cells – Полное руководство
 
 Нужно **удалить заголовок таблицы** в листе Excel с помощью Aspose.Cells? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда пытаются **how to delete rows** из ListObject и получают `InvalidOperationException`.  
@@ -186,8 +182,3 @@ wb.Save("sample_cleared.xlsx");
 Что дальше? Попробуйте комбинировать эти техники с автоматизацией **delete rows excel table** для обработки нескольких листов, или изучите `ListObject.Clear()` для однострочной очистки. Также можно исследовать **how to delete rows** по условию (например, удалить строки, где значение столбца равно null) — принципы остаются теми же.
 
 Есть свои варианты решения? Оставляйте комментарий, будем обсуждать. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

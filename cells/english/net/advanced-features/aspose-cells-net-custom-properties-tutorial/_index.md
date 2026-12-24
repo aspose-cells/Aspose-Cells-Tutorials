@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Custom Properties in Aspose.Cells.NET Workbooks
 
 In today's data-driven world, the ability to customize and efficiently manage Excel workbooks is crucial for businesses and developers alike. Whether you're looking to enhance data organization or add specific metadata to your spreadsheets, mastering custom properties in .NET workbooks using Aspose.Cells can be a game-changer. In this tutorial, we'll guide you through adding simple and DateTime custom properties to an Excel workbook with Aspose.Cells for .NET.
@@ -193,11 +186,3 @@ Try implementing these solutions today to streamline your Excel workflows!
 - **Support**: [Join the Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Feel free to explore these resources for more advanced topics and community support. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

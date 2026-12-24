@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells'i kullanarak Çalışma Sayfasındaki Belirli Satırları Koruyun
 
 ## giriiş
@@ -119,11 +113,3 @@ Belirli hücrelerin kilidini, stillerine erişerek ve `IsLocked` mülk `false`.
 Evet, tüm hücrelere koruma uygulayarak ve hiçbir hücreyi açık bırakarak çalışma sayfasının tamamını koruyabilirsiniz.
 ### Bir çalışma sayfasının korumasını nasıl kaldırabilirim?  
 Korumayı kaldırmak için çağrı merkezini arayabilirsiniz. `Unprotect` Çalışma sayfasındaki yöntemi belirtin ve koruma şifresini (eğer ayarlanmışsa) sağlayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

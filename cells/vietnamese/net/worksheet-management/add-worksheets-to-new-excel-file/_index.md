@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm trang tính vào tệp Excel mới bằng Aspose.Cells
 
 ## Giới thiệu
@@ -109,11 +103,3 @@ Có, nhưng phiên bản dùng thử có những hạn chế. Để có đầy �
 Sử dụng `worksheet.Name = "New Name";` để đặt tên tùy chỉnh cho mỗi trang tính.
 ### 5. Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?
 Đối với bất kỳ vấn đề nào, hãy kiểm tra [Diễn đàn hỗ trợ Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

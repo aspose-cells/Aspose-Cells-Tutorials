@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जाँचें कि वर्कशीट का पेपर साइज़ स्वचालित है या नहीं
 
 ## परिचय
@@ -94,11 +88,3 @@ Aspose.Cells एक शक्तिशाली लाइब्रेरी ह�
 आप XLS, XLSX, CSV और कई अन्य सहित विभिन्न एक्सेल प्रारूपों के साथ काम कर सकते हैं।
 ### मैं Aspose.Cells के लिए समर्थन कहां पा सकता हूं?
 आप सहायता फ़ोरम और संसाधन पा सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

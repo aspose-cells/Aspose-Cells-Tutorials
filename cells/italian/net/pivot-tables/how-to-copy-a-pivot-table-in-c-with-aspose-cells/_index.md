@@ -37,10 +37,6 @@ title: Come copiare una tabella pivot in C# con Aspose.Cells
 url: /it/net/pivot-tables/how-to-copy-a-pivot-table-in-c-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come copiare una tabella pivot in C# con Aspose.Cells
 
 Se hai bisogno di **copiare una tabella pivot** da un foglio di lavoro a un altro, imparare **come copiare una tabella pivot** in C# con Aspose.Cells può farti risparmiare ore di lavoro manuale. L'approccio ti consente anche di **copiare righe con formattazione**, mantenere intatto il cache della pivot e persino **esportare la tabella pivot in una nuova cartella di lavoro** quando ti serve un file autonomo.
@@ -254,8 +250,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Crea nuova cartella di lavoro – Come copiare un foglio di lavoro con una tabella pivot](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Copia tabella pivot in C# – Guida completa passo‑passo](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
 - [Come copiare un intervallo con tabelle pivot in C# – Guida completa](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

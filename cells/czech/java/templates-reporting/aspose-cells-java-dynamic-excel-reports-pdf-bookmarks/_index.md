@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytváření dynamických sestav Excelu a konfigurace záložek PDF pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -197,11 +190,3 @@ Pro další zkoumání zvažte ponoření se do pokročilejších funkcí, jako 
 - [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Stáhnout Aspose.Cells](https://releases.aspose.com/cells/java/)
 - [Zakoupit licenci](https://purchase.aspose.com/pricing/aspose-cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

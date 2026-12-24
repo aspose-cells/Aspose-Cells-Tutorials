@@ -73,10 +73,6 @@ url: /id/java/advanced-excel-charts/waterfall-charts/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram Air Terjun
 
 ## Pengenalan diagram air terjun menggunakan Aspose.Cells untuk Java
@@ -169,14 +165,6 @@ A: Ya. Setelah memodifikasi nilai sel, cukup simpan kembali workbook—diagram a
 **Diuji dengan:** Aspose.Cells untuk Java (terbaru)  
 **Penulis:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.cells.*;
 ```
@@ -221,11 +209,3 @@ workbook.save("WaterfallChart.xlsx");
 - [Sesuaikan Label Data Diagram Excel Menggunakan Aspose.Cells untuk Java: Panduan Langkah demi Langkah](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [Tambahkan Label Data ke Diagram Excel dengan Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Cara Membuat dan Mengekspor Diagram di Java Menggunakan Aspose.Cells: Panduan Lengkap](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

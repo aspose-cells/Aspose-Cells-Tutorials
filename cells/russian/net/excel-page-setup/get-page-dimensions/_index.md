@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить размеры страницы
 
 ## Введение
@@ -149,11 +143,3 @@ Aspose.Cells — это библиотека .NET, используемая дл
 
 ### Как я могу получить поддержку по Aspose.Cells?
 Вы можете получить помощь, посетив форум поддержки Aspose: [Поддержка Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

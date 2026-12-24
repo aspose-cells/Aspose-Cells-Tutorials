@@ -25,10 +25,6 @@ title: Arbeitsmappe als CSV in C# speichern – Excel nach CSV exportieren
 url: /de/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsmappe als CSV speichern in C# – Excel nach CSV exportieren
 
 Haben Sie jemals **eine Arbeitsmappe als CSV speichern** müssen, waren sich aber nicht sicher, wie Sie die Zahlen ordentlich halten? Sie sind nicht allein. In vielen Daten‑Pipeline‑Szenarien müssen wir **Excel nach CSV exportieren**, wobei wir eine bestimmte Anzahl signifikanter Stellen beibehalten, und die Aspose.Cells‑Bibliothek macht das kinderleicht.
@@ -250,8 +246,3 @@ Sie haben nun ein solides, produktionsreifes Rezept zum **Speichern einer Arbeit
 - Erkunden Sie `CsvLoadOptions` von Aspose.Cells, falls Sie CSV‑Dateien wieder in eine Arbeitsmappe einlesen müssen.
 
 Passen Sie die Genauigkeit gerne an, fügen Sie benutzerdefinierte Header hinzu oder binden Sie den Exporter ein
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

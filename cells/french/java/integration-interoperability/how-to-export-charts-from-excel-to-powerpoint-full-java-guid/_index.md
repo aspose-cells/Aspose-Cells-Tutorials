@@ -47,10 +47,6 @@ title: Comment exporter des graphiques d’Excel vers PowerPoint – Guide compl
 url: /fr/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exporter des graphiques d’Excel vers PowerPoint – Guide complet Java
 
 Vous vous êtes déjà demandé **comment exporter des graphiques** d’un classeur Excel directement dans une diapositive PowerPoint ? Vous n’êtes pas seul — les développeurs doivent souvent transformer des feuilles de calcul basées sur les données en présentations prêtes à l’emploi sans le cauchemar du copier‑coller manuel. Dans ce tutoriel, nous parcourrons une solution propre et programmatique qui vous permet de **convertir une feuille de calcul en PowerPoint**, d’enregistrer le résultat au format PPTX, et même d’ajuster le traitement des graphiques à la volée.
@@ -261,8 +257,3 @@ Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient s
 - [How to Create and Export Charts in Java Using Aspose.Cells&#58; A Complete Guide](/cells/english/java/charts-graphs/aspose-cells-java-create-export-charts/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Export Excel Charts to PDF Using Aspose.Cells for Java&#58; Custom Page Sizes Guide](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

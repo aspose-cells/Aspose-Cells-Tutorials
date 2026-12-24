@@ -60,10 +60,6 @@ title: Vytvořte nový sešit a zkopírujte kontingenční tabulku v Javě – K
 url: /cs/java/excel-pivot-tables/create-new-workbook-and-copy-pivot-table-in-java-full-step-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření nového sešitu a kopírování kontingenční tabulky v Javě – Kompletní průvodce krok za krokem
 
 Už jste se někdy zamýšleli, jak **create new workbook** při zachování složité kontingenční tabulky z existujícího souboru? Pokud jste někdy zírali na list v Excelu, pomysleli si „Potřebuji tuto kontingenční tabulku v jiném sešitu“ a pak si poškrábali hlavu, nejste sami. Dobrou zprávou je, že s Aspose.Cells for Java můžete duplikovat kontingenční tabulku během několika řádků.
@@ -279,8 +275,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Jak aktualizovat zdroj kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Manipulace s kontingenčními tabulkami v Excelu pomocí Aspose.Cells Java: Kompletní průvodce](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

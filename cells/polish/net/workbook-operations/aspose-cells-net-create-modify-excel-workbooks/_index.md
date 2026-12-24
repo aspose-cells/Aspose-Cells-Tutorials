@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Tutorial: Jak tworzyć i modyfikować skoroszyty programu Excel
 
 ## Wstęp
@@ -175,11 +168,3 @@ Opanowując funkcje i techniki opisane w tym przewodniku, możesz skutecznie uż
 - [Opcje bezpłatnej wersji próbnej i licencji tymczasowej](https://releases.aspose.com/cells/net/)
 
 Dzięki temu przewodnikowi jesteś na dobrej drodze do opanowania manipulacji plikami Excela za pomocą Aspose.Cells dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

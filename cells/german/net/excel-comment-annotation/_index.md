@@ -7,10 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Kommentare und -Anmerkungen
 
 ## Einführung
@@ -43,16 +39,10 @@ Erfahren Sie, wie Sie mit Aspose.Cells für .NET in C# Kommentare zu Excel-Zelle
 ### [Kommentar zu Excel mit C# hinzufügen – vollständige Schritt‑für‑Schritt‑Anleitung](./add-comment-to-excel-with-c-complete-step-by-step-guide/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET in C# Kommentare zu Excel hinzufügen – detaillierte Schritt‑für‑Schritt‑Anleitung.
 
-
-
-
 ### [Kommentar in Excel einfügen mit C# – Schritt‑für‑Schritt‑Anleitung](./insert-comment-into-excel-with-c-step-by-step-guide/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET in C# Kommentare in Excel einfügen – eine detaillierte Schritt‑für‑Schritt‑Anleitung.
 ### [Wie man einen Kommentar zu Excel mit Aspose.Cells Smart Markern hinzufügt](./how-to-add-comment-to-excel-using-aspose-cells-smart-markers/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET über Smart Marker Kommentare zu Excel hinzufügen.
-
-
-
 
 ### [Excel-Arbeitsmappe erstellen C# – Kommentar hinzufügen und als XLSX speichern](./create-excel-workbook-c-add-comment-save-as-xlsx/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET in C# eine Excel-Arbeitsmappe erstellen, einen Kommentar hinzufügen und sie als XLSX speichern.
@@ -71,10 +61,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells für .NET und SmartMarker Kommentare in E
 Erfahren Sie, wie Sie mit Aspose.Cells Smart Markern Kommentare in Excel einfügen.
 ### [Wie man einen Kommentar in Excel mit Aspose.Cells einfügt](./how-to-insert-comment-in-excel-using-aspose-cells/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET Kommentare in Excel einfügen und Ihre Tabellen interaktiv gestalten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

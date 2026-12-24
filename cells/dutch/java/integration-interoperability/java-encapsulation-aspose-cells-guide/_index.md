@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementatie van ingekapselde dataobjecten in Java met Aspose.Cells
 
 ## Invoering
@@ -219,11 +212,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u ingekapselde dataobjecten 
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 U kunt deze bronnen verkennen voor meer informatie en ondersteuning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

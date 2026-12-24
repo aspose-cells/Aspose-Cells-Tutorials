@@ -21,10 +21,6 @@ title: 讀寫 Excel C# – 完整指南：讀取與寫入 Excel 儲存格
 url: /zh-hant/net/cell-operations/read-write-excel-c-complete-guide-to-reading-and-writing-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 讀寫 Excel C# – 完整指南：讀取與寫入 Excel 儲存格
 
 曾嘗試過 **read write Excel C#**，卻遇到難以理解的例外或日期不匹配嗎？你並不孤單。許多開發者在需要從工作表中取出日本元號日期，然後再將正確的 `DateTime` 寫回同一儲存格時，常會卡關。  
@@ -236,8 +232,3 @@ Conversion complete – saved as EraDates_Converted.xlsx
 接下來可以嘗試將腳本擴展至處理整欄元號日期，或探索 Aspose.Cells 豐富的格式設定功能，以美化輸出儲存格。你也可以試試其他函式庫，如 EPPlus 或 ClosedXML——大部分邏輯相同，僅 API 呼叫不同。  
 
 有任何問題或棘手的 Excel 情境嗎？歡迎在下方留言，祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

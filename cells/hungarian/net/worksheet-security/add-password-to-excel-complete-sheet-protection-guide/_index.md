@@ -24,10 +24,6 @@ title: Jelszó hozzáadása az Excelhez – Teljes munkalapvédelmi útmutató
 url: /hu/net/worksheet-security/add-password-to-excel-complete-sheet-protection-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jelszó hozzáadása az Excelhez – Teljes munkalap védelem útmutató
 
 Gondolkodtál már azon, hogyan **add password to Excel** fájlokhoz anélkül, hogy a hajadba ragadnál? Nem vagy egyedül – sok fejlesztő akad el, amikor érzékeny adatokat kell lezárni a táblázatokban. A jó hír? Néhány C# és Aspose.Cells sorral engedélyezheted a munkalap védelmét, kiválaszthatod a pontos excel sheet protection beállításokat, és még engedélyezheted a kiválasztott feloldott cellákat is a felhasználói élmény javítása érdekében.
@@ -214,8 +210,3 @@ Nyugodtan kísérletezz – lehet, hogy egy teljes jelentési csomagot vagy csak
 ---
 
 *Boldog kódolást! Ha ez az útmutató segített **add password to Excel**-ben, jelezd a megjegyzésekben vagy oszd meg saját módosításaidat. Minél többet tanulunk együtt, annál biztonságosabbak lesznek a táblázataink.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

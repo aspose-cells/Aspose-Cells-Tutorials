@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chroń arkusze kalkulacyjne programu Excel za pomocą Aspose.Cells dla platformy .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -196,11 +189,3 @@ Aby uzyskać dalsze informacje i szczegółową dokumentację na temat Aspose.Ce
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Mamy nadzieję, że ten przewodnik pomoże Ci wdrożyć solidne środki bezpieczeństwa dla plików Excel przy użyciu Aspose.Cells. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

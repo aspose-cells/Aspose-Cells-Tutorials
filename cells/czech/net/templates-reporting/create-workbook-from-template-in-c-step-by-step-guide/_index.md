@@ -23,10 +23,6 @@ title: Vytvoření sešitu ze šablony v C# – průvodce krok za krokem
 url: /cs/net/templates-reporting/create-workbook-from-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření sešitu ze šablony v C# – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **create workbook from template**, ale nebyli jste si jisti, kde začít? Možná máte prázdný tabulkový list, předformátovanou fakturu nebo výpis dat, který chcete opakovaně používat. V tomto tutoriálu vás provedeme přesně tím – jak vytvořit nový soubor Excel z existující šablony, zkopírovat oblast ve stylu Excelu, uložit výsledek jako soubor XLSX a dokonce jej exportovat do PDF – vše pomocí Aspose.Cells v C#.
@@ -193,8 +189,3 @@ Další kroky, které můžete prozkoumat:
 - **Streamování velkých sešitů** pro snížení paměťové náročnosti (`Workbook.LoadOptions` s `MemoryOptimization`)
 
 Neváhejte s těmito nápady experimentovat a dejte komunitě vědět, jak to funguje u vás. Šťastné programování a ať jsou vaše tabulky vždy úhledné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

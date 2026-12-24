@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET で条件付き書式の色を抽出する方法
 
 ## 導入
@@ -186,12 +179,3 @@ Aspose.Cells のパフォーマンスを最適化するには:
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 さらに詳しく調べて、今すぐプロジェクトに Aspose.Cells を実装し始めましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

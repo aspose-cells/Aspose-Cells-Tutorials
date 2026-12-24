@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء ملفات Excel وتنسيقها باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -201,11 +194,3 @@ if (!isExists)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 يقدم هذا الدليل أساسًا متينًا لإنشاء ملفات Excel وتصميمها باستخدام Aspose.Cells في .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Afficher des pages Excel sous forme d'images avec Aspose.Cells pour .NET
 Dans un monde où les données sont omniprésentes, présenter l'information de manière visuellement attrayante est crucial. Convertir des feuilles Excel en images améliore la lisibilité et l'accessibilité, ce qui en fait un outil idéal pour le partage de rapports ou de présentations. Ce guide complet vous explique comment afficher des pages spécifiques d'un fichier Excel sous forme d'images grâce à la puissante bibliothèque Aspose.Cells pour .NET.
 
@@ -168,11 +161,3 @@ Prêt à vous lancer ? Suivez ces étapes et découvrez comment elles peuvent s
 - [Essai gratuit](https://releases.aspose.com/cells/net/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

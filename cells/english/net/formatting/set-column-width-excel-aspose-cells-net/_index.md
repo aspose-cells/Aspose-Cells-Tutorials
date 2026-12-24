@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Set Column Width in Excel Using Aspose.Cells for .NET
 
 ## Introduction
@@ -165,12 +158,3 @@ For further reading and additional resources:
 - [Community Support](https://forum.aspose.com/c/cells/9)
 
 By following this comprehensive guide, you're now equipped to leverage the full potential of Aspose.Cells for .NET in managing Excel documents effectively. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

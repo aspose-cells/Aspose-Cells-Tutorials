@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatize tarefas do Excel com Aspose.Cells para .NET: um guia completo
 
 Quer otimizar suas operações do Excel usando C#? Seja gerando relatórios ou processando grandes conjuntos de dados, **Aspose.Cells para .NET** oferece uma solução poderosa. Este tutorial guiará você pela manipulação de pastas de trabalho e planilhas e demonstrará como usar objetos personalizados anônimos em seus aplicativos.
@@ -156,12 +149,3 @@ Você aprendeu a manipular arquivos do Excel e a usar fontes de dados personaliz
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Agora que você está equipado com o conhecimento para automatizar tarefas do Excel usando o Aspose.Cells para .NET, comece a criar seus aplicativos e veja quanto tempo você pode economizar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

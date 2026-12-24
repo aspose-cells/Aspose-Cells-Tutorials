@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen Sie ein sicheres PDF-Dokument mit Aspose.Cells für .NET
 ## Einführung
 Im digitalen Zeitalter ist der Schutz sensibler Informationen von größter Bedeutung. Viele Unternehmen müssen Dokumente sicher verteilen, um unbefugten Zugriff und Datenschutzverletzungen zu verhindern. Dieses Tutorial führt Sie durch die Verwendung von Aspose.Cells für .NET zum Erstellen sicherer PDF-Dokumente mit Kennwortschutz und ermöglicht Ihnen die Kontrolle darüber, wer Ihre Dokumente anzeigen, ändern oder drucken kann.
@@ -144,11 +137,3 @@ Zu den nächsten Schritten gehört das Erkunden weiterer Funktionen von Aspose.C
 - **Kaufen:** [Aspose.Cells-Abonnement kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion:** [Kostenlose Testversionen von Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz:** [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

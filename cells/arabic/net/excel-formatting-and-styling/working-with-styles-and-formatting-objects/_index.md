@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # العمل مع الأنماط وتنسيق الكائنات
 
 ## مقدمة
@@ -233,11 +227,3 @@ Aspose.Cells هو منتج مدفوع الأجر؛ ومع ذلك، فهو يوف
 
 ### أين يمكنني العثور على الدعم لـ Aspose.Cells؟  
 يمكنك الحصول على الدعم عبر [منتدى Aspose](https://forum.aspose.com/c/cells/9) إذا واجهت أي مشاكل أو كان لديك أسئلة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

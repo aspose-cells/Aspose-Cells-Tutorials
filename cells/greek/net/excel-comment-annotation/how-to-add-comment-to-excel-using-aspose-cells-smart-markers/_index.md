@@ -51,10 +51,6 @@ title: Πώς να προσθέσετε σχόλιο σε Excel χρησιμοπ
 url: /el/net/excel-comment-annotation/how-to-add-comment-to-excel-using-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε σχόλιο σε Excel χρησιμοποιώντας τα smart markers του Aspose.Cells
 
 Αν χρειάζεστε να **προσθέσετε σχόλιο σε Excel** προγραμματιστικά, αυτός ο οδηγός παρουσιάζει έναν σύντομο, έτοιμο για παραγωγή τρόπο χρησιμοποιώντας τα smart markers του Aspose.Cells. Είτε δημιουργείτε αναφορές, σχολιάζετε δεδομένα ή χτίζετε ένα αποτύπωμα ελέγχου, θα δείτε ακριβώς πώς να ενσωματώσετε ένα σχόλιο σε ένα κελί χωρίς χειροκίνητη επεξεργασία.
@@ -223,8 +219,3 @@ Comment in A1: Reviewed on 9/27/2026
 - [Προσθήκη Σχολίου σε Excel – Πώς να Συμπληρώσετε ένα Πρότυπο Excel με Smart Markers](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Προσθήκη Εικόνας σε Σχόλιο Excel με Aspose.Cells για Java: Πλήρης Οδηγός](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Σχόλιο αυτοματοποίηση Smart Markers Excel με Aspose.Cells για Java](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

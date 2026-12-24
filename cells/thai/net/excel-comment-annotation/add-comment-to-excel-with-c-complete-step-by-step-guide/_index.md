@@ -61,10 +61,6 @@ title: เพิ่มคอมเมนต์ใน Excel ด้วย C# – �
 url: /th/net/excel-comment-annotation/add-comment-to-excel-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มคอมเมนต์ใน Excel ด้วย C# – คู่มือขั้นตอนเต็ม
 
 เคยสงสัยไหมว่า **เพิ่มคอมเมนต์ใน Excel** จากแอปพลิเคชัน C# ได้อย่างไรโดยไม่ต้องเปิดไฟล์ด้วยตนเอง? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนต้องการ **เขียนคอมเมนต์ลงเซลล์** อย่างอัตโนมัติ—ไม่ว่าจะเป็นเพื่อบันทึกการตรวจสอบ, หมายเหตุของผู้ตรวจสอบ, หรือรายงานแบบไดนามิก ในบทแนะนำนี้เราจะพาคุณผ่านโซลูชันที่สะอาดและครบวงจรโดยใช้ฟีเจอร์ Smart Marker ของ Aspose.Cells และเราจะอธิบาย “ทำไม” ของแต่ละขั้นตอนเพื่อให้คุณปรับใช้กับโปรเจกต์ของตนเองได้
@@ -327,8 +323,3 @@ A: โดยปฏิบัติ Excel รองรับคอมเมนต�
 - [Add a Comment with Image in Excel](/cells/english/net/excel-comment-annotation/add-comment-with-image-excel/)
 - [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Comment With Image Excel](/cells/german/net/excel-comment-annotation/add-comment-with-image-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

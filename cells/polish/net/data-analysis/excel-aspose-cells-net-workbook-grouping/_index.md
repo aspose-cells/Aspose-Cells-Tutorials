@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanuj grupowanie i podsumowywanie skoroszytów w programie Excel za pomocą Aspose.Cells .NET
 
 Excel jest niezastąpionym narzędziem do analizy danych, ale zarządzanie dużymi zestawami danych może być trudne. Dzięki Aspose.Cells dla .NET możesz bez wysiłku inicjować skoroszyty, grupować wiersze lub kolumny, ustawiać kolumny podsumowujące i wydajnie zapisywać pliki. Ten przewodnik przeprowadzi Cię przez te funkcje, aby ulepszyć zarządzanie plikami w programie Excel.
@@ -193,11 +186,3 @@ Gotowy, aby przenieść swoje umiejętności Excela na wyższy poziom? Spróbuj 
 ---
 
 Postępując zgodnie z tym przewodnikiem, jesteś na dobrej drodze do opanowania manipulacji plikami Excela przy użyciu Aspose.Cells dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกภาพในส่วนหัวส่วนท้าย
 
 ## การแนะนำ
@@ -157,11 +151,3 @@ Aspose.Cells นำเสนอรุ่นทดลองใช้งานฟ�
 
 ### ฉันสามารถหาเอกสารเพิ่มเติมสำหรับ Aspose.Cells ได้จากที่ใด
 คุณสามารถค้นหาเอกสารรายละเอียดได้ [ที่นี่](https://reference-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

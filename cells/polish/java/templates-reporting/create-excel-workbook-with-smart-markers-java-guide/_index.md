@@ -64,10 +64,6 @@ title: Utwórz skoroszyt Excel z inteligentnymi znacznikami – przewodnik Java
 url: /pl/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie skoroszytu Excel przy użyciu Smart Markers – Przewodnik Java
 
 Czy kiedykolwiek potrzebowałeś **utworzyć skoroszyt Excel** od podstaw, ale nie wiedziałeś, jak wstrzyknąć dynamiczne dane bez pisania niekończącego się kodu komórka‑po‑komórce? Nie jesteś sam. W wielu projektach korporacyjnych ten sam schemat się powtarza: szablon znajduje się na współdzielonym dysku, lista obiektów pochodzi z usługi, a ostateczny plik Excel musi być gotowy do pobrania w ciągu kilku sekund.  
@@ -256,8 +252,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Java: przewodnik krok po kroku](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Jak utworzyć i zapisać skoroszyt Excel jako SVG przy użyciu Aspose.Cells dla Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Jak utworzyć i wyeksportować Excel do HTML przy użyciu Aspose.Cells Java | Przewodnik po operacjach skoroszytu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

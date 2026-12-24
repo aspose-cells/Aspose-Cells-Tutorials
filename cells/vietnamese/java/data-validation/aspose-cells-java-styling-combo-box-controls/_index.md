@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells Java: Định dạng Cells & Thêm điều khiển ComboBox
 ## Giới thiệu
 Bạn đang gặp khó khăn trong việc tự động hóa các tác vụ Excel hoặc cải thiện chức năng bảng tính bằng Java? **Aspose.Cells cho Java** cho phép bạn tạo, định dạng và quản lý các bảng tính Excel theo chương trình. Hướng dẫn này hướng dẫn bạn các tính năng thiết yếu như định dạng ô và thêm các điều khiển hộp kết hợp vào bảng tính Excel bằng Aspose.Cells for Java.
@@ -136,11 +129,3 @@ Hãy thử triển khai các giải pháp này vào dự án của bạn để x
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình của bạn với Aspose.Cells for Java và khai thác toàn bộ tiềm năng của tính năng tự động hóa Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

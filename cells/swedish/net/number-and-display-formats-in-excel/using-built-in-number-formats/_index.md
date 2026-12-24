@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda inbyggda talformat i Excel programmatiskt
 
 ## Introduktion
@@ -124,12 +118,3 @@ Absolut! Du kan tillämpa stilar på hela rader eller kolumner med hjälp av `Ro
 Du kan använda `Range` objekt för att markera flera celler och tillämpa format på dem alla samtidigt.
 ### Behöver jag ha Microsoft Excel installerat för att använda Aspose.Cells?
 Nej, Aspose.Cells fungerar oberoende av Microsoft Excel, så du behöver inte ha Excel installerat på din dator.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

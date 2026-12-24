@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells ile .NET'te Excel Dosya İşlemede Uzmanlaşma: Adım Adım Kılavuz
 
 ## giriiş
@@ -175,11 +168,3 @@ C5: Evet, Aspose.Cells hem .NET Framework hem de .NET Core uygulamalarıyla tam 
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuz, projelerinizde Aspose.Cells for .NET'i etkili bir şekilde kullanmanız için gereken bilgiyle sizi donatmalıdır. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

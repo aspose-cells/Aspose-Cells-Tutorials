@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi Excel sang PNG bằng Aspose.Cells cho Java
 ## Cách chuyển đổi bảng tính Excel sang PNG bằng Aspose.Cells Java
 ### Giới thiệu
@@ -142,11 +135,3 @@ A5: Aspose.Cells hỗ trợ nhiều định dạng khác nhau như JPEG, BMP ho�
 - **Dùng thử miễn phí**: [Nhận bản dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

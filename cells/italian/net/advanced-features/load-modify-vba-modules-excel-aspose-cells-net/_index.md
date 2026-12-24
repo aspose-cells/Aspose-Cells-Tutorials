@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Caricare e modificare i moduli VBA in Excel utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -136,11 +129,3 @@ Prova a implementare questa soluzione in uno scenario reale oppure fai degli esp
 - [Versione di prova gratuita](https://releases.aspose.com/cells/net/)
 - [Richiedi licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

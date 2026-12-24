@@ -32,10 +32,6 @@ title: Προσθήκη Προσαρμοσμένου Μενού Περιβάλλ
 url: /el/python/formulas-and-functions/add-custom-context-menu-to-gridjs-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Προσαρμοσμένου Μενού Περιβάλλοντος σε GridJs – Πλήρης Οδηγός
 
 Θέλετε να **προσθέσετε προσαρμοσμένο μενού περιβάλλοντος** σε ένα στοιχείο GridJs; Σε αυτόν τον οδηγό θα σας καθοδηγήσουμε βήμα προς βήμα και θα σας δείξουμε πώς να **εξάγετε το πλέγμα σε CSV** χρησιμοποιώντας ένα **download CSV file blob**. Είτε δημιουργείτε ένα γρήγορο πίνακα διαχείρισης είτε ένα πλήρες ταμπλό αναφορών, ένα μενού δεξί‑κλικ που επιτρέπει στους χρήστες να εξάγουν δεδομένα ως CSV μπορεί να αυξήσει πραγματικά την παραγωγικότητα.
@@ -284,8 +280,3 @@ def index():
 - [Φόρτωση Αρχείων CSV με Προσαρμοσμένους Αναλυτές Aspose Cells Java](/cells/hindi/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
 - [Εξαγωγή CSV Java Κώδικας](/cells/hindi/java/excel-import-export/csv-export-java-code/)
 - [Εξαγωγή Excel CSV Κενές Γραμμές Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

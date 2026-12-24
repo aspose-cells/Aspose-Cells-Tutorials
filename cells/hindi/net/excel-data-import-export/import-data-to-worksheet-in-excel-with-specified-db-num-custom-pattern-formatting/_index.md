@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कस्टम DB संख्या पैटर्न स्वरूपण के साथ Excel में डेटा आयात करें
 
 ## परिचय
@@ -170,11 +164,3 @@ Aspose.Cells XLSX, XLS, CSV, PDF, और कई अन्य सहित वि
 
 ### मुझे और अधिक सहायता कहां मिल सकती है?  
 यदि आपको सहायता की आवश्यकता हो तो उनके पास जाएँ [सहयता मंच](https://forum.aspose.com/c/cells/9) समुदाय और विशेषज्ञों से सहायता प्राप्त करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

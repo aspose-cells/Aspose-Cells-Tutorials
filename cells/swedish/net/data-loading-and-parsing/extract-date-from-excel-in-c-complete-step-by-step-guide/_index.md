@@ -24,10 +24,6 @@ title: Extrahera datum från Excel i C# – Komplett steg‑för‑steg‑guide
 url: /sv/net/data-loading-and-parsing/extract-date-from-excel-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera datum från Excel – Fullständig programmeringsgenomgång
 
 Har du någonsin behövt **extrahera datum från Excel** men varit osäker på hur du hanterar kultur‑specifika format? Du är inte ensam. Oavsett om du hämtar en räkenskapsperiod från ett japanskt kalkylblad eller helt enkelt normaliserar datum för en rapporteringspipeline, är tricket att ladda arbetsboken korrekt, läsa rätt cell och tala om för .NET vilken kultur som ska användas.
@@ -214,8 +210,3 @@ Lycka till med kodandet, och må varje kalkylblad du stöter på ge rena, korrek
 ---  
 
 ![Exempel på extrahera datum från Excel](image.png "Extrahera datum från Excel"){: alt="extrahera datum från excel"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

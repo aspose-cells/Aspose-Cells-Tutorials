@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Microsoft-Designfarbe in Diagrammreihen anwenden
 
 ## Einführung
@@ -176,11 +170,3 @@ Sie können die Aspose.Cells-Dokumentation erkunden [Hier](https://reference.asp
 
 ### Gibt es Support, wenn ich auf Probleme stoße?
 Ja! Sie können das Aspose-Forum besuchen [Hier](https://forum.aspose.com/c/cells/9) für Community-Support und um Hilfe bei Ihren Fragen zu erhalten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

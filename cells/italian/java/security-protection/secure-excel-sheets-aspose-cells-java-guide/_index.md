@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come proteggere i fogli Excel utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -173,12 +166,3 @@ Pronti a proteggere i vostri fogli Excel? Iniziate provando i frammenti di codic
 Per ulteriore supporto, unisciti a [Forum della comunità Aspose](https://forum.aspose.com/c/cells/9) per entrare in contatto con altri utenti ed esperti.
 
 Inizia oggi stesso il tuo viaggio per proteggere le tue cartelle di lavoro Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

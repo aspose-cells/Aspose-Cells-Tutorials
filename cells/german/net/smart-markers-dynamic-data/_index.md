@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Intelligente Markierungen in Aspose.Cells für dynamische Daten
 
 ## Einführung
@@ -57,7 +51,6 @@ Die Flexibilität generischer Listen ermöglicht Entwicklern die strukturierte D
 
 ## Intelligente Markierungen in Aspose.Cells für dynamische Daten-Tutorials
 ### [How to create Excel from JSON data with Aspose.Cells and Smart Marker](./how-to-create-excel-from-json-data-with-aspose-cells-and-sma/)
-
 
 ### [Fügen Sie benutzerdefinierte Beschriftungen mit Smart Markers in Aspose.Cells hinzufügen](./add-custom-labels-smart-markers/)
 Nutzen Sie die Leistungsfähigkeit von Aspose.Cells für .NET, um Ihren Excel-Dokumenten benutzerdefinierte Beschriftungen und intelligente Markierungen hinzuzufügen. Folgen Sie dieser Schritt‑für‑Schritt‑Anleitung und erstellen Sie dynamische, optisch ansprechende Berichte.
@@ -225,10 +218,3 @@ Erfahren Sie, wie Sie Arbeitsblätter in Excel automatisch duplizieren und wiede
 
 ### [Wie man ein Arbeitsblatt in Excel mit SmartMarkerProcessor wiederholt](./how-to-repeat-worksheet-in-excel-with-smartmarkerprocessor/)
 Erfahren Sie, wie Sie mit dem SmartMarkerProcessor von Aspose.Cells Arbeitsblätter in Excel programmgesteuert duplizieren und wiederholen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

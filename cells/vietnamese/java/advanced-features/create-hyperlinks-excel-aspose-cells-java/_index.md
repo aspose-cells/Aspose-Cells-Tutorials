@@ -63,10 +63,6 @@ url: /vi/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm siêu liên kết Excel bằng Aspose.Cells cho Java – hướng dẫn từng bước
 
 ## Giới thiệu
@@ -233,17 +229,8 @@ A5: Kiểm tra lại tham chiếu ô và URL. Nếu vấn đề vẫn tồn tạ
 **Kiểm thử với:** Aspose.Cells for Java 25.3  
 **Tác giả:** Aspose  
 
-
-
 ## Các hướng dẫn liên quan
 
 - [Tạo một Workbook Excel bằng Aspose.Cells trong Java: Hướng dẫn từng bước](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Cách tạo và định dạng các ô Excel bằng Aspose.Cells cho Java: Hướng dẫn từng bước](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Cách thêm siêu liên kết vào hình ảnh trong Excel bằng Aspose.Cells cho Java](/cells/java/advanced-features/add-image-hyperlinks-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

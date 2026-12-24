@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल फ़ाइल से केवल दृश्यमान शीट लोड करें
 
 ## परिचय
@@ -111,12 +105,3 @@ Aspose.Cells का उपयोग Microsoft Excel को स्थापित
 The [प्रलेखन](https://reference.aspose.com/cells/net/) सभी सुविधाओं पर व्यापक जानकारी प्रदान करता है।
 ### मैं Aspose.Cells कैसे खरीदूं?
 आप आसानी से [Aspose.Cells खरीदें](https://purchase.aspose.com/buy) उनके खरीद पृष्ठ से.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

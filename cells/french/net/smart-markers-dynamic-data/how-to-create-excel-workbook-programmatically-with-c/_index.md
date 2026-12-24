@@ -34,10 +34,6 @@ title: Comment créer un classeur Excel de façon programmatique avec C#
 url: /fr/net/smart-markers-dynamic-data/how-to-create-excel-workbook-programmatically-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un classeur Excel programmatique avec C#
 
 Si vous devez **créer un classeur Excel programmatique**, ce tutoriel vous montre une solution complète utilisant les smart markers d'Aspose.Cells et un objet de données de type JSON. Vous verrez comment insérer un marqueur, lier un tableau JSON, traiter les marqueurs et enregistrer le résultat — le tout dans une seule application console C# exécutable.
@@ -233,8 +229,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Créer un classeur Excel programmatique en utilisant les Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [Créer un classeur Excel à partir de JSON – Guide complet Aspose.Cells](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Comment créer un classeur avec Smart Markers – Guide Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

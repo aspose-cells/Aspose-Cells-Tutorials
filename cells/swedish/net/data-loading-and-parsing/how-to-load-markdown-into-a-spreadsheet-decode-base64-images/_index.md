@@ -22,10 +22,6 @@ title: Hur du laddar Markdown i ett kalkylblad – Avkoda Base64‑bilder
 url: /sv/net/data-loading-and-parsing/how-to-load-markdown-into-a-spreadsheet-decode-base64-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man laddar Markdown i ett kalkylblad – Avkoda Base64‑bilder
 
 **Hur man laddar markdown i ett kalkylblad** är ett vanligt hinder när du behöver omvandla dokumentation till data som kan analyseras, filtreras eller delas med icke‑tekniska intressenter. Om ditt markdown innehåller inbäddade bilder som lagras som Base64‑strängar vill du avkoda Base64‑bilderna under importen så att arbetsboken visar de faktiska bilderna istället för förvrängd text.
@@ -182,8 +178,3 @@ Du vet nu **hur man laddar markdown** i ett kalkylblad, **avkoda Base64‑bilder
 Redo för nästa steg? Prova att lägga till anpassad formatering på de genererade arbetsbladen, experimentera med olika rubriknivåer, eller utforska export av arbetsboken till CSV för efterföljande datapipelines. De koncept du just behärskar – att ladda markdown, hantera Base64‑bilder och räkna arbetsblad – är byggstenar för många automatiseringsscenarier.
 
 Lycka till med kodandet, och tveka inte att lämna en kommentar om du stöter på problem!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

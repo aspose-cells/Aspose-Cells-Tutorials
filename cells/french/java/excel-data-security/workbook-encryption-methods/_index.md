@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Méthodes de chiffrement du classeur
-
 
 ## Introduction aux méthodes de chiffrement du classeur
 
@@ -104,11 +97,3 @@ Non, le décryptage d'un classeur crypté sans le mot de passe correct n'est pas
 ### Aspose.Cells pour Java prend-il en charge le cryptage pour d’autres formats de fichiers ?
 
 Aspose.Cells pour Java est principalement destiné aux classeurs Excel, mais peut également prendre en charge le chiffrement pour d'autres formats de fichiers. Consultez la documentation pour plus de détails.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

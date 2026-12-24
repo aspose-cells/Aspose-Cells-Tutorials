@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment détecter le format des fichiers chiffrés à l'aide d'Aspose.Cells Java
 
 ## Introduction
@@ -201,11 +194,3 @@ Les prochaines étapes incluent l’expérimentation de différents types de fic
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 
 En suivant ce guide, vous serez désormais équipé pour implémenter la détection de format de fichier chiffré avec Aspose.Cells en Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

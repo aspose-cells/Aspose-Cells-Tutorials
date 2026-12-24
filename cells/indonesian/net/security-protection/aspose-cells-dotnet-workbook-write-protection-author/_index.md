@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Amankan Buku Kerja Excel di .NET dengan Aspose.Cells: Terapkan Perlindungan Penulisan dan Atribusi Penulis
 
 ## Bevezetés
@@ -164,11 +157,3 @@ A5: Ya, terintegrasi secara mulus dengan berbagai komponen .NET untuk pengaturan
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda untuk mengamankan dan mengelola buku kerja Excel secara efektif dengan Aspose.Cells .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

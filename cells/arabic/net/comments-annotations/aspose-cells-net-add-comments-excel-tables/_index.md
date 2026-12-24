@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إضافة تعليقات إلى جداول Excel باستخدام Aspose.Cells .NET: دليل خطوة بخطوة
 
 يُعدّ تحسين الوضوح في جداول بيانات Excel أمرًا بالغ الأهمية لإدارة البيانات وإعداد التقارير بفعالية. يرشدك هذا البرنامج التعليمي إلى كيفية إضافة تعليقات إلى الجداول أو عناصر القوائم في ملفات Excel باستخدام Aspose.Cells .NET، مما يضمن عرض بياناتك بوضوح ومعلومات قيّمة.
@@ -135,11 +128,3 @@ workbook.Save(dataDir + "SetCommentOfTableOrListObject_out.xlsx", SaveFormat.Xls
 - [نسخة تجريبية مجانية](https://releases.aspose.com/cells/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

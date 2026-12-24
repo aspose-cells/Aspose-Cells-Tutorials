@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopírování listu z jiného sešitu v Excelu
 
 ## Zavedení
@@ -149,11 +143,3 @@ Podrobnou dokumentaci naleznete [zde](https://reference.aspose.com/cells/net/).
 
 ### Je k dispozici nějaká podpora pro uživatele Aspose.Cells?  
 Rozhodně! Podporu můžete získat prostřednictvím [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

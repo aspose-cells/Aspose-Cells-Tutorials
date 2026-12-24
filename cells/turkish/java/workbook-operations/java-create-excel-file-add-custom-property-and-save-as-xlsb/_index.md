@@ -53,10 +53,6 @@ title: Java ile Excel dosyası oluştur, özel özellik ekle ve XLSB olarak kayd
 url: /tr/java/workbook-operations/java-create-excel-file-add-custom-property-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Excel dosyası oluşturma, özel özellik ekleme ve XLSB olarak kaydetme
 
 Eğer ek meta veriler taşıyan **java create excel file**'a ihtiyacınız varsa, bu rehber tam olarak nasıl yapılacağını gösterir. Aspose.Cells for Java kullanarak bir çalışma sayfasına özel bir özellik ekleyebilir ve ardından sadece üç basit adımla **save workbook as xlsb** yapabilirsiniz.
@@ -218,8 +214,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Excel Çalışma Kitabı Oluşturma ve Kaydetme Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells for Java kullanarak Excel Çalışma Kitabını SVG olarak Oluşturma ve Kaydetme](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Java ile Excel Dosyası Oluşturma ve Aspose.Cells ile Stil Verme](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

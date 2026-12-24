@@ -7,12 +7,6 @@ weight: 13
 url: /net/protect-excel-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protect Excel File
 
 ## Introduction
@@ -45,8 +39,6 @@ One of the best ways to understand any technology is by digging in and getting y
 
 In summary, the world of Aspose.Cells for .NET is rich and varied, teeming with possibilities for enhancing your Excel-related tasks. With our comprehensive tutorials, you’ll find everything you need to enhance your skills, automate processes, and ensure data security. So, what are you waiting for? Dive into our resources, explore each tutorial, and transform the way you work with Excel today! If curiosity strikes, don’t forget to [read more](./protect-excel-worksheet/) about specific functionalities to further enhance your knowledge.
 
-
-
 ## Tutorials 
 | Title | Description |
 | --- | --- |
@@ -59,11 +51,3 @@ In summary, the world of Aspose.Cells for .NET is rich and varied, teeming with 
 | [Protect Specific Cells In A Excel Worksheet](./protect-specific-cells-in-a-excel-worksheet/) | Learn how to protect specific cells in an Excel worksheet using Aspose.Cells for .NET with this step-by-step tutorial. |  
 | [Protect Specific Column In Excel Worksheet](./protect-specific-column-in-excel-worksheet/) | Learn how to protect specific columns in Excel using Aspose.Cells for .NET effectively, ensuring your data remains secure and unchangeable. |  
 | [Protect Specific Row In Excel Worksheet](./protect-specific-row-in-excel-worksheet/) | Learn how to protect specific rows in Excel worksheets using Aspose.Cells for .NET. A step-by-step guide tailored for developers. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

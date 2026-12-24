@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับไฮเปอร์ลิงก์ในช่วงใน .NET
 
 ## การแนะนำ
@@ -113,11 +107,3 @@ Aspose.Cells เป็นไลบรารี .NET สำหรับจัด�
 แนะนำให้มีความรู้พื้นฐานด้านการเขียนโปรแกรมใน C# หรือ .NET เพื่อใช้งานไลบรารีได้อย่างมีประสิทธิภาพ
 ### ฉันจะได้รับการสนับสนุนได้อย่างไรหากฉันมีปัญหาเกี่ยวกับ Aspose.Cells?
 คุณสามารถเข้าถึงฟอรั่มการสนับสนุนได้ [ที่นี่](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master-Pivot-Tabellen in .NET mit Aspose.Cells: Ein umfassender Leitfaden
 
 ## Einführung
@@ -193,12 +186,3 @@ A: Verwenden Sie effiziente Speicherverwaltungsverfahren, z. B. das Entsorgen ni
 ## Ressourcen
 - **Dokumentation:** [Aspose.Cells .NET-Referenz](https://reference.aspose.com/cells/net/)
 - **Herunterladen:** [Aspose.Cells für .NET](https://www.nuget.org/packages/Aspose.Cells/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

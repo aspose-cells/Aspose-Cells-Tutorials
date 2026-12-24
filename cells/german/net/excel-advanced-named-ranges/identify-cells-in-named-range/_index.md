@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identifizieren Sie Zellen im benannten Bereich in Excel
 
 ## Einführung
@@ -135,11 +129,3 @@ Obwohl es nicht zwingend erforderlich ist, können Sie die Funktionen von C# ode
 
 ### Wo finde ich weitere Informationen zu Aspose.Cells?
 Überprüfen Sie die [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) für umfassende Anleitungen und API-Referenzen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

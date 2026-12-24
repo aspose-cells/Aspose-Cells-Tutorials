@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere una casella di controllo in Excel utilizzando Aspose.Cells per Java: una guida completa
 
 ## Introduzione
@@ -223,11 +216,3 @@ Vi invitiamo a implementare queste soluzioni nei vostri progetti. Buona programm
 
 **D4: Come faccio a gestire le caselle di controllo nelle cartelle di lavoro condivise?**
 - Assicuratevi di avere le autorizzazioni appropriate e valutate la possibilità di bloccare celle specifiche per evitare modifiche indesiderate quando utilizzate caselle di controllo in ambienti condivisi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

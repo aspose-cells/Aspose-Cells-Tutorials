@@ -26,10 +26,6 @@ title: Como copiar tabela dinâmica em C# – Converter Excel para PPTX, copiar 
 url: /pt/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Copiar Tabela Dinâmica em C# – Guia Completo de Excel para PPTX
 
 Como copiar uma tabela dinâmica de uma pasta de trabalho para outra é uma pergunta frequente quando você está automatizando relatórios baseados em Excel. Neste tutorial vamos percorrer três cenários reais usando **Aspose.Cells for .NET**: copiar um intervalo de tabela dinâmica, exportar uma planilha para um arquivo PPTX com uma caixa de texto editável e preencher uma única célula com um array JSON via Smart Markers.  
@@ -245,8 +241,3 @@ R: Sim. Percorra cada planilha, chame `Save` com o mesmo `ImageOrPrintOptions` e
 
 **P: E se meu array JSON contiver objetos aninhados?**  
 R: Defina `ArrayAsSingle = false` e use um template customizado que itere sobre os objetos internos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

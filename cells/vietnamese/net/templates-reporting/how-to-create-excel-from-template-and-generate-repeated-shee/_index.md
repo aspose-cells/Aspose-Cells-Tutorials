@@ -36,10 +36,6 @@ title: Cách tạo Excel từ mẫu và tạo các sheet lặp lại
 url: /vi/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo Excel từ mẫu và tạo các sheet lặp lại
 
 Nếu bạn cần **tạo Excel từ mẫu** và tự động sao chép một worksheet cho mỗi hàng trong một `DataSet`, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Sử dụng smart markers của Aspose.Cells, bạn có thể **xuất dataset ra các sheet**, lặp lại worksheet, và có được một workbook chứa **nhiều worksheet** mà không cần viết bất kỳ vòng lặp nào bằng tay.
@@ -230,8 +226,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells Java: Create and Save Excel Workbooks - A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Create and Customize Excel Workbooks Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

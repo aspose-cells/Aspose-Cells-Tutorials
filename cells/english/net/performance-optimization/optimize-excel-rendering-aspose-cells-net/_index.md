@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimize Excel Rendering with Aspose.Cells .NET: Master Text Alignment and Precision
 
 ## Introduction
@@ -211,11 +204,3 @@ Visit the [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/) 
 - **Free Trial**: Explore Aspose.Cells for free with a [trial version](https://releases.aspose.com/cells/net/).
 - **Temporary License**: Obtain a temporary license from [Aspose Temporary Licenses](https://purchase.aspose.com/temporary-license/).
 - **Support**: Engage with the community and get help at [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

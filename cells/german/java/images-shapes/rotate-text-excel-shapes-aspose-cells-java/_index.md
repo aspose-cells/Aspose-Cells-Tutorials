@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java meistern: Text mit Formen in Excel drehen
 
 ## Einführung
@@ -199,11 +192,3 @@ In diesem Tutorial haben wir untersucht, wie Sie Text in Formen in Excel mit Asp
 - Temporäre Lizenz: [Aspose-Lizenz](https://purchase.aspose.com/temporary-license/)
 
 Experimentieren Sie mit diesen Techniken und bringen Sie Ihre Excel-Dokumentmanipulationen mit Aspose.Cells für Java auf die nächste Ebene!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

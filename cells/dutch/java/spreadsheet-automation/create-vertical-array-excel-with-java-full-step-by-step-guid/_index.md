@@ -30,10 +30,6 @@ title: Maak een verticale array in Excel met Java – Volledige stap‑voor‑st
 url: /nl/java/spreadsheet-automation/create-vertical-array-excel-with-java-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak verticale array Excel met Java – Volledige stapsgewijze gids
 
 Heb je je ooit afgevraagd hoe je **verticale array Excel maken** direct vanuit Java-code kunt? Je bent niet de enige—veel ontwikkelaars lopen tegen een muur aan wanneer ze een dynamische lijst met getallen nodig hebben zonder ze handmatig in cellen te typen. Het goede nieuws? Met een paar regels Java en de juiste formule kun je die array in een handomdraai genereren.
@@ -234,8 +230,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak een Excel-werkmap met Aspose.Cells in Java: Een stapsgewijze gids](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Hoe Excel te maken en te exporteren naar HTML met Aspose.Cells Java \| Werkmap‑operaties gids](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Hoe een Excel-werkmap te maken en op te slaan als SVG met Aspose.Cells voor Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

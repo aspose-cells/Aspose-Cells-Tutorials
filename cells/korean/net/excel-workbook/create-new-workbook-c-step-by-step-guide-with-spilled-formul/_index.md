@@ -22,10 +22,6 @@ title: C#로 새 워크북 만들기 – 스필드 수식을 이용한 단계별
 url: /ko/net/excel-workbook/create-new-workbook-c-step-by-step-guide-with-spilled-formul/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 새 워크북 C# – 전체 프로그래밍 워크스루
 
 COM interop과 씨름하지 않고 **create new workbook C#** 하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 프로젝트에서 즉석에서 Excel 파일을 만들고, 동적 배열 수식을 삽입하며, 모든 것이 자동으로 새로 고쳐지길 원합니다.  
@@ -188,8 +184,3 @@ Now that you know how to **create new workbook C#**, you can:
 ---  
 
 *If you found this tutorial helpful, consider starring the repository, sharing with teammates, or leaving a comment below. Your feedback fuels future guides!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

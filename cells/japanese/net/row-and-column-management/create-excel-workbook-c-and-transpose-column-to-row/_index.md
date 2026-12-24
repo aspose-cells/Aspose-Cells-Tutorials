@@ -32,10 +32,6 @@ title: C#でExcelブックを作成し、列を行に転置する
 url: /ja/net/row-and-column-management/create-excel-workbook-c-and-transpose-column-to-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel workbook C# and transpose column to row
 
 **excel workbook c#** を作成し、縦リストを横行に即座に変換したい場合、このチュートリアルで手順をすべて示します。Aspose.Cells を使用した、実行可能な完全なサンプルコードを確認でき、数式の計算を強制し、将来の変更に対して自動計算が有効な状態でブックを保存します。
@@ -229,8 +225,3 @@ Happy coding, and feel free to experiment with different ranges and workbook set
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Mastering Row and Column Styling in Excel with Aspose.Cells .NET&#58; A Comprehensive Guide for Developers](/cells/english/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
 - [Create Excel Workbook with Pie Chart Using Aspose.Cells .NET - Comprehensive Guide](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

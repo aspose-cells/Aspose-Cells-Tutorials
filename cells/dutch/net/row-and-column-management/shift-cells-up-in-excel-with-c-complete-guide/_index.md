@@ -51,10 +51,6 @@ title: Cellen omhoog schuiven in Excel met C# – Complete gids
 url: /nl/net/row-and-column-management/shift-cells-up-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellen omhoog verschuiven in Excel met C# – Complete gids
 
 Heb je je ooit afgevraagd hoe je **cell​en omhoog kunt verschuiven** na het verwijderen van rijen in een Excel‑bestand? Je bent niet de enige. Of je nu geïmporteerde gegevens opschoont of een enorm rapport inkort, de mogelijkheid om de eerste rijen te verwijderen zonder een tabel te breken is een onmisbare vaardigheid voor elke C#‑ontwikkelaar.
@@ -226,8 +222,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Meerdere rijen verwijderen in Excel met Aspose.Cells .NET: Een uitgebreide gids voor gegevensmanipulatie](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [Hoe rijen in Excel in te voegen en te verwijderen met Aspose.Cells voor .NET: Een uitgebreide gids](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Hoe lege rijen te verwijderen in Excel met Aspose.Cells .NET voor gegevensopschoning](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

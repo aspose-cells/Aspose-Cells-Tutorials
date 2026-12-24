@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как применить зачеркнутый текст в Excel с помощью Aspose.Cells .NET с C#
 
 ## Введение
@@ -168,11 +161,3 @@ A: Убедитесь, что ваш проект нацелен на совме
 - **Бесплатная пробная версия**: Попробуйте Aspose.Cells с доступной бесплатной пробной версией [здесь](https://releases.aspose.com/cells/net/).
 - **Временная лицензия**: Подайте заявку на временную лицензию через [временная страница лицензии](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Если у вас есть вопросы, зайдите на сайт [форум поддержки](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

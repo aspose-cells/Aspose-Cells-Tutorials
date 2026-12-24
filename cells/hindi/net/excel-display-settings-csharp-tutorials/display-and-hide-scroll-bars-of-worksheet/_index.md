@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट के स्क्रॉल बार प्रदर्शित करें और छिपाएँ
 
 ## परिचय
@@ -48,7 +42,6 @@ using Aspose.Cells;
 
 यह वह स्थान है जहाँ आप उस Excel फ़ाइल का पथ निर्दिष्ट करते हैं जिसके साथ आप काम करना चाहते हैं।
 
-
 ```csharp
 string dataDir = "YOUR DOCUMENT DIRECTORY";
 ```
@@ -58,7 +51,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 ## चरण 2: फ़ाइल स्ट्रीम बनाएँ
 
 यहां, आप एक्सेल फ़ाइल को पढ़ने के लिए एक फ़ाइल स्ट्रीम बनाते हैं।
-
 
 ```csharp
 FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
@@ -70,7 +62,6 @@ The `FileStream` क्लास आपको फ़ाइलों को प�
 
 इसके बाद, आपको एक बनाना होगा `Workbook` ऑब्जेक्ट जो कोड में आपकी एक्सेल फ़ाइल का प्रतिनिधित्व करता है.
 
-
 ```csharp
 Workbook workbook = new Workbook(fstream);
 ```
@@ -80,7 +71,6 @@ Workbook workbook = new Workbook(fstream);
 ## चरण 4: वर्टिकल स्क्रॉल बार छिपाएँ
 
 अब आता है मज़ेदार हिस्सा! आप एक साफ़ इंटरफ़ेस बनाने के लिए वर्टिकल स्क्रॉल बार को छिपा सकते हैं।
-
 
 ```csharp
 workbook.Settings.IsVScrollBarVisible = false;
@@ -92,7 +82,6 @@ workbook.Settings.IsVScrollBarVisible = false;
 
 ऊर्ध्वाधर स्क्रॉल की तरह, आप क्षैतिज स्क्रॉल बार को भी छिपा सकते हैं।
 
-
 ```csharp
 workbook.Settings.IsHScrollBarVisible = false;
 ```
@@ -103,7 +92,6 @@ workbook.Settings.IsHScrollBarVisible = false;
 
 दृश्यता सेटिंग बदलने के बाद, आपको अपने परिवर्तनों को सहेजना होगा। 
 
-
 ```csharp
 workbook.Save(dataDir + "output.xls");
 ```
@@ -113,7 +101,6 @@ workbook.Save(dataDir + "output.xls");
 ## चरण 7: फ़ाइल स्ट्रीम बंद करें
 
 अंत में, सिस्टम संसाधनों को खाली करने के लिए हमेशा अपनी फ़ाइल स्ट्रीम को बंद करना याद रखें।
-
 
 ```csharp
 fstream.Close();
@@ -141,11 +128,3 @@ Aspose.Cells पूरी तरह से मुफ़्त नहीं ह�
 
 ### यदि मुझे Aspose.Cells का उपयोग करते समय कोई समस्या आती है तो क्या होगा?  
 आप Aspose सहायता फ़ोरम में सहायता मांग सकते हैं या समस्याओं की रिपोर्ट कर सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

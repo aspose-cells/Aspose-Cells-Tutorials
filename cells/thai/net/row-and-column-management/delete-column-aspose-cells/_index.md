@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบคอลัมน์ใน Aspose.Cells .NET
 
 ## การแนะนำ
@@ -91,11 +85,3 @@ fstream.Close();
 การลบคอลัมน์จะทำให้คอลัมน์ที่เหลือไปทางซ้าย ซึ่งอาจส่งผลกระทบต่อการอ้างอิงหรือสูตรต่างๆ
 ### สามารถลบแถวแทนคอลัมน์ได้หรือไม่?  
 แน่นอน! ใช้ `DeleteRow()` เพื่อลบแถวในลักษณะเดียวกัน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

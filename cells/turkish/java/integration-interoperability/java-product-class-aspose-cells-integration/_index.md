@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Entegrasyonu ile Java Ürün Sınıfı Nasıl Uygulanır
 
 ## giriiş
@@ -209,11 +202,3 @@ Java ve Excel entegrasyon becerilerinizi geliştirmeye hazır mısınız? Bu tek
 
 **S4:** Aspose.Cells'i kullanarak Excel'de veri çıktısını nasıl özelleştirebilirim?
 - **A4:** Sayıları, metni ve daha fazlasını biçimlendirmek için Aspose.Cells tarafından sağlanan hücre biçimlendirme seçeneklerini kullanın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

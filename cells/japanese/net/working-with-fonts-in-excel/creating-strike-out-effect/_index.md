@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelでテキストに取り消し線効果を作成する
 
 ## 導入
@@ -125,11 +119,3 @@ Aspose.Cellsのライセンスはウェブサイトから購入できます。 [
 はい、たくさんの例やコードスニペットが見つかります。 [Aspose.Cells ドキュメント](https://reference。aspose.com/cells/net/).
 ### Aspose.Cells のサポートはどこで受けられますか?
 コミュニティのサポートと助けを得ることができます [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

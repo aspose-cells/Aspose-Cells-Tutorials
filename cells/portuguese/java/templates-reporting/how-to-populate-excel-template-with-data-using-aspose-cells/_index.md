@@ -50,10 +50,6 @@ title: Como preencher um modelo Excel com dados usando Aspose.Cells
 url: /pt/java/templates-reporting/how-to-populate-excel-template-with-data-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como preencher um modelo Excel com dados usando Aspose.Cells
 
 Se você precisa **preencher modelo Excel com dados**, este guia mostra exatamente como fazer isso. Você também verá como **gerar relatório Excel a partir do modelo** uma vez que os marcadores sejam resolvidos, para que possa entregar uma pasta de trabalho finalizada aos usuários ou sistemas downstream.
@@ -264,8 +260,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Vinculação de Dados de Modelo no Excel: Preencher Modelos com C#](/cells/english/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
 - [Exportar Dados para Excel: Preencher um Modelo a partir de um Array em C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [repetir dados no excel – Preencher modelo com SmartMarker](/cells/english/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

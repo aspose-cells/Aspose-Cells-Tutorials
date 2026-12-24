@@ -23,10 +23,6 @@ title: 在 Aspose.Cells 中删除表头 – 完整指南
 url: /zh/net/tables-and-lists/remove-table-header-in-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells 中删除表头 – 完整指南
 
 需要在使用 Aspose.Cells 的 Excel 工作表中**删除表头**吗？你并不孤单。许多开发者在尝试从 ListObject **删除行**时会卡住，并最终遇到 `InvalidOperationException`。  
@@ -184,8 +180,3 @@ wb.Save("sample_cleared.xlsx");
 接下来做什么？尝试将这些技巧与 **delete rows excel table** 自动化脚本结合，以处理多个工作表，或探索 `ListObject.Clear()` 实现一行清除操作。你也可以研究基于条件的 **how to delete rows**（例如删除某列值为 null 的行）——相同的原理同样适用。
 
 遇到其他变体吗？留下评论，让我们继续讨论。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

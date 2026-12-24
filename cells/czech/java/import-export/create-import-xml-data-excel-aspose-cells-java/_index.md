@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytváření a import XML dat v Excelu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -171,12 +164,3 @@ Dalšími kroky by mohlo být prozkoumání dalších funkcí Aspose.Cells nebo 
 - Navštivte [Dokumentace Aspose](https://reference.aspose.com/cells/java/) pro komplexní průvodce a reference API.
 
 Ponořte se do vytváření robustních aplikací pro Excel s **Aspose.Cells pro Javu** dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

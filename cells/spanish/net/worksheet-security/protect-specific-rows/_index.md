@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteger filas específicas en una hoja de cálculo usando Aspose.Cells
 
 ## Introducción
@@ -119,11 +113,3 @@ Puedes desbloquear celdas específicas accediendo a su estilo y configurando el 
 Sí, puede proteger toda la hoja de cálculo aplicando protección a todas las celdas y sin dejar ninguna celda desbloqueada.
 ### ¿Cómo puedo desproteger una hoja de cálculo?  
 Puede eliminar la protección llamando al `Unprotect` método en la hoja de trabajo y proporcionar la contraseña de protección (si se configuró una).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

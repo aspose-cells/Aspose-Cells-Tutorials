@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a formatação condicional em pastas de trabalho .NET usando Aspose.Cells para Java
 
 ## Introdução
@@ -206,11 +199,3 @@ Neste tutorial, exploramos como utilizar o Aspose.Cells para Java para automatiz
      ```java
      fcs.addCondition(FormatConditionType.CELL_VALUE, OperatorType.GREATER, "100", null);
      ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Excel'de Ok Uçları Nasıl Eklenir: Adım Adım Kılavuz
 
 ## giriiş
@@ -192,11 +185,3 @@ Sonraki adımlar? Farklı çizgi yapılandırmalarını deneyin ve bu teknikleri
 - **Lisans Satın Al**:Ticari kullanım için tam lisansınızı edinin [Burada](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme**: Özellikleri test etmek için geçici bir sürümü indirin [Aspose Ücretsiz Deneme](https://releases.aspose.com/cells/net/).
 - **Destek**: Sorularınız için Aspose topluluk forumuna katılın: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

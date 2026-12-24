@@ -53,12 +53,6 @@ url: /th/java/basic-excel-functions/excel-sum-formula-guide/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างไฟล์ Excel ด้วย Java – คู่มือสูตร SUM ของ Excel
 
 ## บทนำ
@@ -226,12 +220,3 @@ A: You can access comprehensive documentation and additional resources for Aspos
 - [วิธีทำอัตโนมัติ Excel ด้วย Aspose.Cells for Java - คู่มือเชิงลึก](/cells/java/automation-batch-processing/aspose-cells-java-excel-automation-tutorial/)
 - [เชี่ยวชาญการจัดรูปแบบเซลล์ Excel ใน Java ด้วย Aspose.Cells: คู่มือเชิงลึก](/cells/java/formatting/mastering-cell-styling-aspose-cells-java/)
 - [เชี่ยวชาญแผ่นงาน Excel แบบไดนามิกใน Java ด้วย Aspose.Cells: คู่มือเชิงลึก](/cells/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

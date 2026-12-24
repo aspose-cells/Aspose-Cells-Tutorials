@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # X és Y értéktípusok észlelése .NET diagramokban az Aspose.Cells használatával: Átfogó útmutató
 ## Bevezetés
 A diagram adatpontjainak pontos természetének megértése kulcsfontosságú az adatvizualizációban. Akár üzleti elemző, akár fejlesztő vagy, annak ismerete, hogy a diagram X és Y értékei dátumok, kategóriák vagy számok, befolyásolhatja az elemzési és döntéshozatali folyamatokat. Ez az útmutató végigvezet az Aspose.Cells for .NET használatán, hogy hatékonyan azonosítsd ezeket az értéktípusokat az Excel-diagramokban.
@@ -121,11 +114,3 @@ Látogatás [Aspose támogatói fóruma](https://forum.aspose.com/c/cells/9) ké
 - **Licencek vásárlása**: További információ a licencvásárlásról vagy az ingyenes próbaverzió beszerzéséről a következő címen található: [Aspose vásárlás](https://purchase.aspose.com/buy)
 - **Támogatás és fórumok**További segítségért látogasson el a közösségi támogatási fórumokra és látogasson el hozzánk.
 Ezekkel az erőforrásokkal minden készen állsz arra, hogy fejleszd adatvizualizációs képességeidet az Aspose.Cells használatával .NET alkalmazásokban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

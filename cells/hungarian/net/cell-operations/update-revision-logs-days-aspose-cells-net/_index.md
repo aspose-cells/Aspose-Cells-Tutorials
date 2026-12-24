@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # A megosztott munkafüzetekben található módosítási naplók előzményeinek megőrzésére szolgáló napok frissítése az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -173,11 +166,3 @@ Az útmutató követésével megtanulta, hogyan kezelheti hatékonyan a megoszto
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Ezt az átfogó útmutatót követve hatékonyan kezelheted a megosztott munkafüzetekben található módosítási naplókat az Aspose.Cells for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

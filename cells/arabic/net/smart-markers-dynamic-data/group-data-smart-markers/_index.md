@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تجميع البيانات باستخدام العلامات الذكية في Aspose.Cells .NET
 
 ## مقدمة
@@ -132,11 +126,3 @@ wd.Workbook.Save(dataDir + "output.xlsx");
 بالتأكيد! يمكنك تنزيل النسخة التجريبية المجانية [هنا](https://releases.aspose.com/).
 ### كيف يمكنني الحصول على الدعم لـ Aspose.Cells؟
 لأي استفسار أو مشكلة يمكنك زيارة منتدى الدعم [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentegenskaper
 
 ## Introduktion
@@ -43,22 +39,8 @@ Lär dig hur du sparar en XLSB-fil med anpassade egenskaper i C# med vår steg�
 ### [Hur du lägger till anpassade egenskaper i en Excel-arbetsbok](./how-to-add-custom-properties-to-an-excel-workbook/)
 Lär dig hur du lägger till anpassade egenskaper i en Excel-arbetsbok med Aspose.Cells för .NET i en steg‑för‑steg‑guide.
 
-
-
-
-
-
-
-
 ### [Hur man sparar XLSB – Lägg till anpassad egenskap i C#](./how-to-save-xlsb-add-custom-property-in-c/)
 Lär dig hur du sparar en XLSB-fil och lägger till en anpassad egenskap med C# och Aspose.Cells.
-
-
-
-
-
-
-
 
 ### [Hur man sparar XLSB med en anpassad egenskap – Steg‑för‑steg C#‑guide](./how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
 Lär dig hur du sparar en XLSB-fil med en anpassad egenskap i C# med Aspose.Cells för .NET i en enkel steg‑för‑steg‑guide.
@@ -71,10 +53,3 @@ Lär dig hur du lägger till en anpassad egenskap i ett Excel‑ark med C# och A
 Lär dig hur du sparar en arbetsbok som XLSB och lägger till egna dokumentegenskaper med Aspose.Cells för .NET i C#.
 ### [Hur du hanterar anpassade Excel-egenskaper i C# – en steg-för-steg‑guide](./how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/)
 Lär dig hur du hanterar anpassade egenskaper i Excel med C# i en tydlig steg‑för‑steg‑guide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare e formattare una cartella di lavoro di Excel utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -199,12 +192,3 @@ Esplora altre funzionalità di Aspose.Cells immergendoti in [documentazione](htt
 - **Forum di supporto:** [Supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Con questa guida completa, sei pronto a sfruttare appieno il potenziale di Aspose.Cells per Java nei tuoi progetti. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

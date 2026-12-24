@@ -45,10 +45,6 @@ title: إنشاء مصنف جديد في C# – نسخ جدول محوري
 url: /ar/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف جديد في C# – نسخ جدول محوري
 
 هل احتجت يومًا إلى **إنشاء مصنف جديد** في C# فقط لنقل جزء من البيانات يتضمن جدولًا محوريًا؟ لست وحدك. في العديد من خطوط تقارير البيانات تقوم بأخذ عدد قليل من الصفوف، وربما بعض الأعمدة، وتتوقع أن يبقى الجدول المحوري كما هو تمامًا—بدون مراجع مكسورة، ولا حسابات مفقودة.  
@@ -259,8 +255,3 @@ namespace PivotCopyUtility
 - [إنشاء جدول محوري جديد برمجيًا في .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
 - [كيفية تغيير مصدر بيانات الجدول المحوري باستخدام Aspose.Cells for .NET | دليل تحليل البيانات](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [كيفية إدارة توافق جداول محورية Excel مع Aspose.Cells for .NET | دليل تحليل البيانات](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

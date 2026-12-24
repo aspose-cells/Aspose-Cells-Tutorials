@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Настройка тем Excel с помощью Aspose.Cells .NET: полное руководство для программистов
 
 ## Введение
@@ -156,11 +149,3 @@ workbook.Save(dataDir + "output.out.xlsx");
 - **Бесплатная пробная версия:** Начните с пробной версии, чтобы оценить возможности [Бесплатная пробная версия Aspose](https://releases.aspose.com/cells/net/)
 
 Реализация пользовательских тем в Excel с помощью Aspose.Cells для .NET может преобразить ваше представление данных. Попробуйте и увидите разницу в своих проектах!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

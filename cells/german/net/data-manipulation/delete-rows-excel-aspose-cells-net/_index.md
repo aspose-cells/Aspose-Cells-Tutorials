@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Löschen Sie mehrere Zeilen in Excel mit Aspose.Cells .NET
 
 ## Einführung
@@ -139,11 +132,3 @@ Zum Weiterlesen und Erkunden:
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Implementieren Sie diese Lösung noch heute und sehen Sie, wie Aspose.Cells für .NET Ihre Excel-Datenverarbeitungsfunktionen verbessern kann!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

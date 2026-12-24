@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Calcular a cor escolhida pelo MS Excel programaticamente
 
 ## Introdução
@@ -93,11 +87,3 @@ Sim, o Aspose.Cells está disponível para várias plataformas, incluindo Java, 
 Você pode baixar uma versão de avaliação gratuita do Aspose.Cells para .NET em [aqui](https://releases.aspose.com/).
 ### Como lidar com arquivos grandes do Excel com o Aspose.Cells?
 O Aspose.Cells é otimizado para desempenho, mesmo ao lidar com arquivos grandes. Você pode utilizar APIs de streaming para lidar com grandes volumes de dados com eficiência.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

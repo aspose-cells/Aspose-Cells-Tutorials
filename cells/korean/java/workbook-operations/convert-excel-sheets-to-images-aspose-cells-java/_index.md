@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java에서 Aspose.Cells를 사용하여 Excel 시트를 이미지로 변환하기: 포괄적인 가이드
 
 ## 소개
@@ -219,12 +212,3 @@ sr.toImage(0, outDir + "/CTransparentImage_out.png");
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 지금 당장 Aspose.Cells for Java를 활용하여 Excel에서 이미지로 변환하는 워크플로를 간소화하세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

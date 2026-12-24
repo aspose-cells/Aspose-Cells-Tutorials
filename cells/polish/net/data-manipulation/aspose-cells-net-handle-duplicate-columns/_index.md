@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zarządzanie duplikatami kolumn w programie Excel za pomocą Aspose.Cells .NET
 ## Wstęp
 Efektywne zarządzanie danymi w arkuszach kalkulacyjnych jest niezbędne, zwłaszcza w przypadku duplikatów kolumn w plikach Excela. Automatyzacja procesu tworzenia skoroszytów, pisania nazw kolumn, wstawiania danych i eksportowania przy jednoczesnej obsłudze duplikatów może być trudna. Na szczęście Aspose.Cells dla .NET oferuje potężne rozwiązanie usprawniające te zadania. W tym samouczku przyjrzymy się, jak używać Aspose.Cells do tworzenia skoroszytów, bezproblemowego zarządzania danymi i efektywnego obsługiwania duplikatów kolumn.
@@ -137,11 +130,3 @@ tym samouczku przyjrzeliśmy się, w jaki sposób Aspose.Cells dla .NET może up
 - [Bezpłatna wersja próbna](https://releases.aspose.com/cells/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

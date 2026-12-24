@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel Sayfa Kurulumunda Ustalaşma
 
 Günümüzün veri odaklı dünyasında, bilgileri etkili bir şekilde sunmak hayati önem taşır. İster raporlar oluşturun ister belgeleri baskıya hazırlayın, doğru sayfa düzeni seçeneklerini ayarlamak okunabilirliği ve profesyonelliği önemli ölçüde artırabilir. .NET için Aspose.Cells ile çalışma sayfanızın sayfa yönünü ayarlamak, içeriği birden fazla sayfaya sığdırmak, özel kağıt boyutları belirlemek ve daha fazlası için güçlü yetenekler kazanırsınız. Bu eğitimde, .NET ortamında Aspose.Cells kullanarak Excel belgelerinizi optimize etmek için bu özellikleri nasıl kullanacağınızı keşfedeceğiz.
@@ -175,11 +168,3 @@ C: Hayır, Aspose.Cells çeşitli baskı gereksinimlerine yönelik kapsamlı öz
 - [Ücretsiz Deneme ve Geçici Lisans Bilgileri](https://releases.aspose.com/cells/net/)
 
 Bu kılavuzu izleyerek, Aspose.Cells for .NET'in güçlü sayfa kurulumu özelliklerini kullanarak Excel belgelerinizi geliştirebilirsiniz. Belge hazırlama sürecinizi kolaylaştırmak için bu seçenekleri keşfedin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

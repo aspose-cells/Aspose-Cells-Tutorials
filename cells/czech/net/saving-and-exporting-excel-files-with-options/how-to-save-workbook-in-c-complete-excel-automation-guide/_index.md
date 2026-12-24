@@ -24,10 +24,6 @@ title: Jak uložit sešit v C# – Kompletní průvodce automatizací Excelu
 url: /cs/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit sešit v C# – Kompletní průvodce automatizací Excelu
 
 Už jste se někdy zamysleli, **jak uložit sešit** v C# po zpracování dat? Nejste v tom sami. Většina vývojářů narazí na problém, když vypadá zpráva na obrazovce perfektně, ale odmítá se zapsat zpět na disk. V tomto tutoriálu projdeme plnohodnotný příklad, který vám nejen ukáže **jak uložit sešit**, ale také pokryje **jak načíst Excel**, **jak vytvořit list**, **jak znovu použít list** a **jak vygenerovat report** – vše s Aspose.Cells.
@@ -190,8 +186,3 @@ Právě jsme prošli **jak uložit sešit** v C# od začátku do konce, ukazují
 Připraveni na další výzvu? Zkuste přidat graf, který vizualizuje množství objednávek, nebo přepněte výstupní formát na CSV pro následné zpracování. Stejné principy – načítání, zpracování a ukládání – stále platí, takže tento vzor budete používat v mnoha reportovacích úlohách.
 
 Pokud narazíte na problém nebo máte nápady na rozšíření, neváhejte zanechat komentář. Šťastné kódování a užijte si plynulý zážitek z konečného **uložení sešitu** přesně tak, jak potřebujete!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

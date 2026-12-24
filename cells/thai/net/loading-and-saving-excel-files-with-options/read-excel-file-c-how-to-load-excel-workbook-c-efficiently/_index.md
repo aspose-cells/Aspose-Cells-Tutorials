@@ -47,10 +47,6 @@ title: อ่านไฟล์ Excel ด้วย C# – วิธีโหล�
 url: /th/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อ่านไฟล์ Excel C# – คู่มือเต็มสำหรับการโหลดเวิร์กบุ๊ก Excel
 
 เคยสงสัยไหมว่า **อ่านไฟล์ Excel C#** อย่างไรโดยไม่ต้องต่อสู้กับ COM interop หรือเทคนิค CSV ที่ยุ่งยาก? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—ไม่ว่าจะเป็นตัวสร้างรายงานการเงินหรือเครื่องมือย้ายข้อมูล—คุณจะต้อง **โหลดเวิร์กบุ๊ก Excel C#** อย่างรวดเร็ว ปลอดภัย และคงความสมบูรณ์แบบทั้งหมด  
@@ -282,8 +278,3 @@ namespace ExcelReaderDemo
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Efficient Excel File Handling: Load Files Without Charts Using Aspose.Cells .NET](/cells/english/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

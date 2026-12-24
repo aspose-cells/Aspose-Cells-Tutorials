@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Data Extraction: Använda Aspose.Cells för .NET för att hämta data från Excel-celler
 
 ## Introduktion
@@ -190,12 +183,3 @@ A: Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) och de
 - **Gratis provperiod**: [Aspose.Cells Gratis provperioder](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens**: [Skaffa tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

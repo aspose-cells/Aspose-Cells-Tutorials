@@ -39,10 +39,6 @@ title: Cara menyimpan Excel sebagai PowerPoint dengan Aspose.Cells di C#
 url: /id/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan Excel sebagai PowerPoint dengan Aspose.Cells di C#
 
 Jika Anda perlu **menyimpan Excel sebagai PowerPoint** secara programatis, tutorial ini memberikan solusi lengkap yang siap dijalankan. Baik Anda sedang membangun mesin pelaporan maupun generator slide otomatis, langkah‑langkah di bawah ini memungkinkan Anda mengonversi lembar kerja Excel menjadi slide PPTX yang dapat diedit hanya dengan beberapa baris kode.
@@ -204,17 +200,10 @@ Bereksperimenlah dengan berbagai area cetak, opsi skala, dan tema PowerPoint unt
 
 *Selamat coding! Jika panduan ini membantu Anda **mengonversi Excel ke PowerPoint**, jangan ragu membagikannya kepada rekan kerja atau membuka isu di repositori Aspose.Cells GitHub untuk bantuan lebih lanjut.*
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [How to save Excel as PowerPoint using C# and Aspose.Cells](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
 - [How to Save PPTX from Excel – Complete Guide to Export Excel Sheet PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
 - [Convert Excel to PowerPoint – Full Step‑by‑Step Guide](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

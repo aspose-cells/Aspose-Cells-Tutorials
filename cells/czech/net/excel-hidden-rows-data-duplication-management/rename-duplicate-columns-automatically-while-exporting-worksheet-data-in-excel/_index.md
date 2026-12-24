@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatické přejmenování duplicitních sloupců při exportu dat z Excelu
 
 ## Zavedení
@@ -105,11 +99,3 @@ Můžete si přizpůsobit `RenameStrategy` aby lépe vyhovovaly vašim potřebá
 Fórum komunity Aspose je skvělým zdrojem pro řešení problémů a rady: [Podpora Aspose](https://forum.aspose.com/c/cells/9).
 ### Je k dispozici dočasná licence pro Aspose.Cells?
 Ano! Můžete požádat o dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/) vyzkoušet všechny funkce bez omezení.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

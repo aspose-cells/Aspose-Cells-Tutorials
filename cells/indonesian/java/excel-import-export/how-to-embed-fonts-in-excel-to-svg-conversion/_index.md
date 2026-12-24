@@ -56,10 +56,6 @@ title: Cara menyematkan font dalam konversi Excel ke SVG
 url: /id/java/excel-import-export/how-to-embed-fonts-in-excel-to-svg-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyematkan font dalam konversi Excel ke SVG
 
 Pernah bertanya-tanya **cara menyematkan font** saat mengubah workbook Excel menjadi gambar SVG? Anda tidak sendirian—para pengembang sering mengalami masalah ketika SVG yang dihasilkan kehilangan gaya font asli atau menghilangkan selector variasi. Kabar baiknya, dengan beberapa baris kode Anda dapat mempertahankan setiap glyph persis seperti yang terlihat di spreadsheet.
@@ -174,8 +170,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang di
 - [Convert Excel to SVG Using Aspose.Cells for .NET: Panduan Langkah‑demi‑Langkah](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [Cara Mengekstrak Font dari File Excel Menggunakan Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Cara Mengatur Gaya Font di Excel Menggunakan Aspose.Cells for .NET (Panduan Langkah‑demi‑Langkah)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

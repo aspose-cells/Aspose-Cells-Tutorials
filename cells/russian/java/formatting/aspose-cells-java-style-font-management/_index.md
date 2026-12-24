@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells для Java: расширенное руководство по управлению стилями и шрифтами Excel
 
 ## Введение
@@ -162,12 +155,3 @@ font.setColor(Color.getRed()); // Изменить цвет шрифта на к
 - **Форум поддержки**: [Поддержка Aspose](https://forum.aspose.com/c/cells/9)
 
 Изучите эти ресурсы, чтобы углубить свое понимание и расширить возможности Aspose.Cells в ваших проектах Java. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

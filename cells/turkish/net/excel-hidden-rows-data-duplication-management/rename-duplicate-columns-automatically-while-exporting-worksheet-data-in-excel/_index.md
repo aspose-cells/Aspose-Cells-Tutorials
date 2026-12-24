@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Verilerini Dışa Aktarırken Yinelenen Sütunları Otomatik Olarak Yeniden Adlandır
 
 ## giriiş
@@ -105,11 +99,3 @@ Aspose, erişebileceğiniz ücretsiz bir deneme sürümü sunuyor [Burada](https
 Aspose topluluk forumu sorun giderme ve tavsiyeler için harika bir kaynaktır: [Aspose Desteği](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells için geçici bir lisans mevcut mu?
 Evet! Geçici lisans için başvuruda bulunabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/) Tüm özellikleri kısıtlama olmaksızın denemek için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

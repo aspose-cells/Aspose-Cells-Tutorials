@@ -50,10 +50,6 @@ title: Apply Array Formula Excel in C# – Complete Guide
 url: /net/excel-formulas-and-calculation-options/apply-array-formula-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply Array Formula Excel in C# – Complete Programming Tutorial
 
 Ever needed to **apply array formula excel** but weren’t sure how to do it from C# code? You’re not alone. Many developers hit the wall when they try to generate a spreadsheet that contains dynamic array formulas like `EXPAND` or `COT`.  
@@ -251,17 +247,10 @@ Feel free to experiment—swap `EXPAND` for `SEQUENCE`, try multi‑column spill
 
 Happy coding! 🚀
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Save Excel File Aspose Cells Dotnet](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

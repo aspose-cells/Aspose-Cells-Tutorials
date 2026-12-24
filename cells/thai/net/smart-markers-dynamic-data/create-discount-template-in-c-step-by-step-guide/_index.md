@@ -21,10 +21,6 @@ title: สร้างเทมเพลตส่วนลดใน C# – ค�
 url: /th/net/smart-markers-dynamic-data/create-discount-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเทมเพลตส่วนลด – คู่มือเต็ม C#
 
 เคยต้อง **สร้างเทมเพลตส่วนลด** สำหรับรายงานการขายแต่ไม่แน่ใจว่าจะใส่ตัวเลขลงในสเปรดชีตโดยอัตโนมัติได้อย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในบทเรียนนี้เราจะสาธิตวิธี **สร้างเทมเพลตส่วนลด** อย่างละเอียด จากนั้น **ใช้ส่วนลดในเซลล์สเปรดชีต**, **ใส่ข้อมูลลงในเทมเพลต**, และแม้กระทั่ง **กำหนดคำนำหน้าตัวแปร** สำหรับ smart markers ของคุณ—ทั้งหมดด้วยโค้ด C# ที่สะอาดและกระชับ
@@ -230,8 +226,3 @@ class Program
 การขยายเหล่านี้ยังคงรักษาแนวคิดหลักไว้ในขณะที่เพิ่มประโยชน์ให้กับเทมเพลตส่วนลดของคุณ
 
 มีคำถามหรือกรณีการใช้งานที่น่าสนใจ? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

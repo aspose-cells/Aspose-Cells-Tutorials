@@ -44,10 +44,6 @@ title: Jak použít SEQUENCE v Java Excel sešitu – průvodce krok za krokem
 url: /cs/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít SEQUENCE v Java Excel Workbook – krok‑za‑krokem průvodce
 
 Už jste se někdy zamysleli **jak použít sequence** k vyplnění rozsahu buněk bez psaní smyčky? Nejste v tom sami. V moderním Excelu funkce `SEQUENCE` vytváří spill‑range čísel a pomocí Javy můžete tuto sílu přímo vložit do sešitu.  
@@ -219,8 +215,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Uložit Excel Workbook s Aspose.Cells pro Java – Kompletní průvodce](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [Jak načíst a uložit Excel jako CSV pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Aspose.Cells Java: Jak přidat XML mapy a uložit jako XLSX (průvodce 2023)](/cells/english/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

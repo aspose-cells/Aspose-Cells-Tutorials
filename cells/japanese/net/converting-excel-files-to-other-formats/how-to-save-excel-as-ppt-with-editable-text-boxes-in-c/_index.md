@@ -53,10 +53,6 @@ title: C#で編集可能なテキストボックスを含むExcelをPPTとして
 url: /ja/net/converting-excel-files-to-other-formats/how-to-save-excel-as-ppt-with-editable-text-boxes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel を PPT に保存し、テキストボックスを編集可能にする方法
 
 Excel を **PPT として保存** し、すべてのテキストボックスやシェイプを編集可能な状態にしたい場合は、このガイドが具体的な手順を示します。Aspose.Cells for .NET を使用すれば、数行のコードで **Excel から PowerPoint への変換** が可能になり、元のレイアウトを保持したまま、生成されたプレゼンテーションを PowerPoint でオブジェクトを失うことなく編集できます。
@@ -209,8 +205,3 @@ catch (Exception ex)
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Add and Access Text Boxes in Excel using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

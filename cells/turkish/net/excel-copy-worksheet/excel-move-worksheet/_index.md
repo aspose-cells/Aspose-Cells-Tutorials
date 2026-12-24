@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Taşıma Çalışma Sayfası
 
 ## giriiş
@@ -136,11 +130,3 @@ Ziyaret edebilirsiniz [Aspose destek forumu](https://forum.aspose.com/c/cells/9)
 
 ### Aspose.Cells ile Excel raporları oluşturabilir miyim?
 Evet! Aspose.Cells, karmaşık Excel raporlarını sorunsuz bir şekilde oluşturmak ve üretmek için güçlü işlevler sunar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

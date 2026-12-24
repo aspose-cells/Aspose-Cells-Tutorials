@@ -49,10 +49,6 @@ title: How to Export PPTX from Excel – Complete Java Guide
 url: /java/excel-import-export/how-to-export-pptx-from-excel-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Export PPTX from Excel – Complete Java Guide
 
 Ever wondered **how to export pptx** directly from an Excel workbook without losing editability? You're not the only one. Many developers hit a wall when they need to turn spreadsheets into presentation slides on the fly, especially when charts and shapes must stay editable. In this tutorial we’ll walk through a practical solution using Aspose.Cells and Aspose.Slides, showing you exactly **how to export pptx** while preserving the original layout.
@@ -253,17 +249,10 @@ If you’re hungry for more, consider exploring these adjacent subjects (each co
 - **Batch convert multiple workbooks** – automate large‑scale reporting pipelines.
 - **Customize
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Export Excel Print Area to HTML with Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

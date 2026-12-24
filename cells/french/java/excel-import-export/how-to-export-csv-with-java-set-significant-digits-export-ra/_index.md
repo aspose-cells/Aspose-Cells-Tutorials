@@ -25,10 +25,6 @@ title: Comment exporter un CSV avec Java – définir les chiffres significatifs
 url: /fr/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exporter un CSV avec Java – Définir les chiffres significatifs & exporter une plage vers CSV
 
 Vous vous êtes déjà demandé **comment exporter un csv** depuis un classeur Java sans perdre la précision numérique ? Peut‑être avez‑vous essayé un rapide `toString()` et vous êtes retrouvé avec un tas d’erreurs d’arrondi. C’est un problème fréquent, surtout lorsqu’il faut **définir les chiffres significatifs** pour des données financières ou scientifiques.  
@@ -262,8 +258,3 @@ Vous trouverez également `output/pivot.png` (si un tableau croisé existait) et
 
 - **Et si ma feuille utilise une locale différente pour les nombres ?**  
   Définissez `exportOptions.setCultureInfo(new CultureInfo("fr-FR"))` avant l’exportation ; cela remplacera
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

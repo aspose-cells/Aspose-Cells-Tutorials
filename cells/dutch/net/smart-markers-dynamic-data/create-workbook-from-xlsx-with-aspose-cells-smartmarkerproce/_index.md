@@ -42,10 +42,6 @@ title: Werkmap maken van XLSX met Aspose.Cells SmartMarkerProcessor
 url: /nl/net/smart-markers-dynamic-data/create-workbook-from-xlsx-with-aspose-cells-smartmarkerproce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkmap maken vanuit XLSX met Aspose.Cells SmartMarkerProcessor
 
 Heb je ooit **een werkmap moeten maken vanuit XLSX** maar wist je niet welke API‑aanroep je moest gebruiken? Je bent niet de enige—de meeste ontwikkelaars lopen tegen die muur aan wanneer ze overstappen van een eenvoudige bestandslezing naar een volwaardige sjabloonengine.  
@@ -212,8 +208,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een Excel-werkmap maken en opslaan als ODS met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Hoe werkmap‑specifieke benoemde bereiken maken in Excel met Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Excel‑automatisering: een werkmap maken en een ListBox toevoegen met Aspose.Cells voor .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

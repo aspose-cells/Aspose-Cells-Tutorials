@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení grafického pozadí v souboru ODS
 
 ## Zavedení
@@ -162,12 +156,3 @@ Rozhodně! Kroky můžete opakovat pro každý list v sešitu.
 
 ### Existuje nějaká podpora pro Aspose.Cells?
 Ano, podporu můžete najít na [Fórum Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

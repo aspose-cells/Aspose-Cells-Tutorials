@@ -32,10 +32,6 @@ title: Wie man XLSB speichert und benutzerdefinierte Dokumenteigenschaften in C#
 url: /de/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man XLSB speichert und benutzerdefinierte Dokumenteigenschaften in C# hinzufügt
 
 Haben Sie sich jemals gefragt, **wie man XLSB** speichert, ohne die Metadaten zu verlieren, die Sie mühsam hinzugefügt haben? Sie sind nicht allein. In vielen Reporting‑Pipelines ist das binäre XLSB‑Format ein Muss, weil es blitzschnell und kompakt ist, doch Entwickler stolpern häufig, wenn sie zusätzliche Informationen anhängen wollen – denken Sie an Projekt‑IDs, Prüf‑Flags oder Versions‑Stempel.
@@ -209,8 +205,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man benutzerdefinierte Dokumenteigenschaften in Excel mit Aspose.Cells für .NET verwendet](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Wie man benutzerdefinierte Excel‑Eigenschaften nach PDF exportiert mit Aspose.Cells für Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Benutzerdefinierte Content‑Type‑Eigenschaften zu Excel‑Workbooks mit Aspose.Cells Java hinzufügen](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

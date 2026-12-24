@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells Java: создание и управление именованными диапазонами в файлах Excel
 
 ## Введение
@@ -214,12 +207,3 @@ Aspose.Cells для Java открывает целый мир возможнос
 
 5. **Где я могу найти дополнительные ресурсы или помощь сообщества?**
    - Посетите [Документация Aspose.Cells](https://docs.aspose.com/cells/java/) и присоединиться к их [форумы сообщества](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

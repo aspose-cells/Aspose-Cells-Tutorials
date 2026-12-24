@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تنفيذ فئة معلم Java مع تكامل Aspose.Cells
 
 ## مقدمة
@@ -148,12 +141,3 @@ public void exportStudentData() {
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 بإتقان هذه المفاهيم واستخدام Aspose.Cells، ستكون جاهزًا تمامًا للتعامل مع مهام إدارة البيانات المعقدة في تطبيقات Java. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel OLE-Objekte und Tutorials zu eingebetteten Inhalten für Aspose.Cells Java
 
 Meistern Sie komplexe Dokumentkomponenten mit unseren Aspose.Cells-Tutorials für OLE-Objekte und eingebettete Inhalte in Java. Diese ausführlichen Anleitungen zeigen, wie Sie eingebettete Objekte einfügen, extrahieren und bearbeiten, verknüpfte Dateien verwalten und programmgesteuert mit zusammengesetzten Dokumenten arbeiten. Jedes Tutorial enthält funktionierende Java-Codebeispiele, die zeigen, wie Sie umfangreiche Excel-Dokumente mit eingebetteten Inhalten aus verschiedenen Quellen implementieren und Ihre Tabellenkalkulationen mit Multimedia- und interaktiven Elementen erweitern.
@@ -22,7 +15,6 @@ Meistern Sie komplexe Dokumentkomponenten mit unseren Aspose.Cells-Tutorials fü
 - Schrittweise Implementierung mit vollständigen Codebeispielen
 - Best Practices und Optimierungstechniken
 - Lösungen für häufige Herausforderungen bei OLE-Objekten und eingebetteten Inhalten
-
 
 ## Verfügbare Tutorials
 
@@ -57,12 +49,3 @@ Erfahren Sie, wie Sie Schriftarten in HTML-, XPS- und OLE-Exporten mit Aspose.Ce
 - [Laden Sie Aspose.Cells für Java herunter](https://releases.aspose.com/cells/java/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

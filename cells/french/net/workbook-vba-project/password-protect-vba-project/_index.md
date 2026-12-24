@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protégez par mot de passe le projet VBA du classeur Excel à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -76,12 +70,3 @@ Si vous oubliez le mot de passe, vous ne pourrez pas accéder au projet VBA sans
 Oui, vous pouvez déprotéger le projet VBA en utilisant le `Unprotect` méthode en fournissant le mot de passe correct.
 ### La protection par mot de passe fonctionne-t-elle pour toutes les versions d’Excel ?
 Oui, tant que le fichier Excel est dans un format approprié (.xlsm), la protection par mot de passe devrait fonctionner sur différentes versions d'Excel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

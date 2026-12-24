@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # وضع الصورة (متناسب) في Excel
 
 ## مقدمة
@@ -111,11 +105,3 @@ Aspose.Cells هي مكتبة قوية لـ .NET تتيح للمستخدمين إ
 يدعم Aspose.Cells تنسيقات مختلفة بما في ذلك JPEG، PNG، BMP، GIF، وTIFF.
 ### كيف يمكنني الحصول على الدعم لـ Aspose.Cells؟
 لأي استفسارات، لا تتردد في زيارة [منتدى الدعم](https://forum.aspose.com/c/cells/9) حيث يمكنك طرح أسئلتك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

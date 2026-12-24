@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come impostare e personalizzare le dimensioni della carta in Excel utilizzando Aspose.Cells .NET
 
 Nell'attuale panorama digitale, la personalizzazione dei layout di stampa è essenziale per documenti professionali come report, fatture o presentazioni ricche di dati. Questo tutorial vi mostrerà come impostare e personalizzare i formati carta in Excel utilizzando Aspose.Cells per .NET, una potente libreria per la gestione dei fogli di calcolo.
@@ -202,11 +195,3 @@ In questo tutorial, hai imparato come impostare e visualizzare diversi formati d
 - **Prova gratuita**: [Prova Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea**: [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto**: [Supporto alla comunità Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

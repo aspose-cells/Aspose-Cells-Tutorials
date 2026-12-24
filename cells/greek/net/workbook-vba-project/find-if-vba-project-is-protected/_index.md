@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μάθετε εάν το έργο VBA προστατεύεται χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -81,11 +75,3 @@ Console.WriteLine("IsProtected - After Protecting VBA Project: " + vbaProject.Is
 Το Aspose.Cells προσφέρει μια δωρεάν δοκιμαστική έκδοση, αλλά για μακροχρόνια χρήση πρέπει να αγοράσετε άδεια χρήσης. Μπορείτε να δείτε το [επιλογές τιμολόγησης εδώ](https://purchase.aspose.com/buy).
 ### Πού μπορώ να βρω περαιτέρω υποστήριξη;  
 Μπορείτε να επικοινωνήσετε με την κοινότητα υποστήριξης για το Aspose.Cells [εδώ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

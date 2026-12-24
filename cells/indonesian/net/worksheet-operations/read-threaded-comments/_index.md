@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzászólások olvasása a munkalapban
 
 ## Bevezetés
@@ -92,12 +86,3 @@ Igen! Ingyenesen kipróbálhatod az Aspose.Cells-t. Keresd meg a próbaverziót.
 Természetesen! Kérdéseket tehet fel és segítséget kérhet a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
 ### Hol lehet Aspose.Cells-t vásárolni?
 Ha úgy dönt, hogy megvásárolja az Aspose.Cells-t, megteheti [itt](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

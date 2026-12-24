@@ -56,10 +56,6 @@ title: Como criar uma pasta de trabalho do Excel e dividir dados com WRAPCOLS em
 url: /pt/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar uma pasta de trabalho Excel e dividir dados com WRAPCOLS em C#
 
 Se você precisa **criar uma pasta de trabalho Excel** programaticamente, este guia mostra exatamente como fazer isso e como **dividir dados de array** entre colunas usando a função `WRAPCOLS`. Você obterá um exemplo completo e executável que produz um arquivo `.xlsx` com os dados distribuídos em três colunas.
@@ -256,8 +252,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as
 - [Como usar WRAPCOLS em C# – Criar pasta de trabalho Excel com funções de wrap](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Criar pasta de trabalho Excel – Converter array em matriz com WRAPCOLS](/cells/english/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
 - [Criar pasta de trabalho Excel C# – Guia passo a passo](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

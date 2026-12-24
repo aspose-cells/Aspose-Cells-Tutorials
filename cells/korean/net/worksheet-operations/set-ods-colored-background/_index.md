@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ODS 파일에 색상 배경 설정
 
 ## 소개
@@ -105,11 +99,3 @@ Aspose.Cells는 Excel 스프레드시트를 손쉽게 만들고, 조작하고, �
 물론입니다! Aspose.Cells 무료 체험판을 다음에서 받아보세요. [Aspose.Cells 체험판 페이지](https://releases.aspose.com/).
 ### Aspose.Cells로 어떤 유형의 파일을 만들 수 있나요?
 XLSX, XLS, ODS 등 다양한 스프레드시트 형식을 만들 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ url: /hu/java/automation-batch-processing/automate-excel-aspose-cells-java-guide
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Átfogó útmutató: Excel automatizálása Java-val az Aspose.Cells használatával
 
 ## Bevezetés
@@ -249,11 +245,3 @@ By following this guide, you now have the tools to **excel automation with java*
 - [Excel automatizálás Aspose.Cells Java-val: Munkafüzetek létrehozása és módosítása könnyedén](/cells/java/workbook-operations/excel-automation-aspose-cells-java-create-modify-workbooks/)
 - [Excel automatizálás Aspose.Cells for Java: Munkafüzet és cella formázási útmutató](/cells/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/)
 - [Nagy Excel fájlok kezelése Aspose.Cells for Java-val](/cells/java/automation-batch-processing/master-excel-automation-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

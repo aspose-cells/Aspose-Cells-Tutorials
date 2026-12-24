@@ -20,10 +20,6 @@ title: 如何建立工作表 — 動態 Excel 生成的逐步指南
 url: /zh-hant/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何建立工作表 – 完整 C# 教學
 
 有沒有想過 **如何即時建立工作表**，而不必每次手動開啟 Excel？你並不孤單。許多開發者在需要從資料來源 **產生 Excel 工作表** 且希望每個工作表都有具意義且動態的名稱時，常會卡住。好消息是？使用 Aspose.Cells 只需幾行程式碼，即可自動化整個流程，**處理主工作表**，最後 **將活頁簿儲存為 XLSX**。
@@ -246,8 +242,3 @@ namespace ExcelDynamicSheetsDemo
 我們已完整說明整個流程：從初始化活頁簿、插入智慧標記、設定 **動態工作表名稱**、處理主工作表以 **產生 Excel 工作表**，最後 **將活頁簿儲存為 XLSX**。此範例完整且可執行，展示了效能與可維護性的最佳實踐。
 
 試試看，調整命名模式，輸入真實的業務資料，您將看到 Excel 自動化的威力。如果遇到任何問題，請在下方留言——祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

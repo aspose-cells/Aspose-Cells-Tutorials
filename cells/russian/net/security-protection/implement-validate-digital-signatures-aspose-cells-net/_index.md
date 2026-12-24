@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Внедрение и проверка цифровых подписей в .NET с использованием Aspose.Cells
 
 ## Введение
@@ -155,12 +148,3 @@ foreach (DigitalSignature ds in signedWorkbook.DigitalSignatures)
 - **Форум поддержки:** [Поддержка сообщества Aspose](https://forum.aspose.com/c/cells/9)
 
 Следуя этому всеобъемлющему руководству, вы теперь готовы эффективно внедрять и проверять цифровые подписи в .NET с помощью Aspose.Cells. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

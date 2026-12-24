@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เพิ่มตัวแบ่งหน้าใน Excel โดยใช้ Aspose.Cells สำหรับ Java: คู่มือฉบับสมบูรณ์
 
 ในแวดวงการจัดการข้อมูลและการรายงาน การนำเสนอข้อมูลอย่างชัดเจนถือเป็นสิ่งสำคัญ สเปรดชีตยาวๆ มักจะใช้งานยากหากไม่ได้จัดรูปแบบอย่างเหมาะสม บทช่วยสอนนี้จะกล่าวถึงความท้าทายนี้โดยสาธิตวิธีใช้ Aspose.Cells สำหรับ Java เพื่อเพิ่มตัวแบ่งหน้าทั้งแนวนอนและแนวตั้งในไฟล์ Excel อย่างมีประสิทธิภาพ
@@ -181,12 +174,3 @@ public class AddVerticalPageBreak {
 - [สนับสนุน](https://forum.aspose.com/c/cells/9)
 
 หากปฏิบัติตามคำแนะนำที่ครอบคลุมนี้ คุณจะสามารถใช้ประโยชน์จากความสามารถของ Aspose.Cells สำหรับ Java ในโปรเจ็กต์ที่เกี่ยวข้องกับ Excel ได้เป็นอย่างดี ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

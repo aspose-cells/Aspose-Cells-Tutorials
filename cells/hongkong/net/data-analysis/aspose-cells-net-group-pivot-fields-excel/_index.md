@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 對 Excel 中的資料透視欄位進行分組
 
 ## 介紹
@@ -183,11 +176,3 @@ Aspose.Cells 還可以與其他系統集成，讓您可以無縫地在更大的�
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 立即踏上 Aspose.Cells 之旅，釋放 Excel 資料的全部潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

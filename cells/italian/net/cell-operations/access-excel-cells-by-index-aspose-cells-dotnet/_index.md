@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Accedi alle celle di Excel tramite indice di riga e colonna utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -150,11 +143,3 @@ A5: Supporta un'ampia gamma di formati, tra cui XLS, XLSX, CSV e altri. Visita i
 - **Prova gratuita**: Inizia con la versione di prova da [Sezione Download](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea**: Fai domanda [Qui](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: Unisciti alla community o fai domande su [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

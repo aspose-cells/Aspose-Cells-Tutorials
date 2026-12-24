@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordenar datos en una columna con una lista de ordenación personalizada en Excel
 
 ## Introducción
@@ -144,11 +138,3 @@ Aunque es útil, puedes seguir este tutorial y aprender sobre la marcha. Un cono
 
 ### ¿Puedo descargar ejemplos o documentación para Aspose.Cells?
 ¡Sí! Aspose ofrece amplia documentación y ejemplos de proyectos que pueden ser de gran ayuda. Consulta... [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

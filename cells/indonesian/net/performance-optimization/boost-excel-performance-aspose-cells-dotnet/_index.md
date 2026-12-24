@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tingkatkan Kinerja Excel dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -150,12 +143,3 @@ Jelajahi lebih jauh apa yang dapat dilakukan Aspose.Cells dengan menyelami seran
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah menjelajahi Aspose.Cells hari ini dan revolusikan penanganan file Excel Anda di .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: إنشاء مصنف إكسل C# – إضافة خاصية مخصصة وح
 url: /ar/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل Excel C# – إضافة خاصية مخصصة وحفظ XLSB
 
 هل تحتاج إلى **إنشاء دفتر عمل Excel C#** وإدراج بعض البيانات الوصفية المخصصة؟ في هذا الدليل سنستعرض إضافة خاصية مخصصة، **حفظ دفتر العمل كـ XLSB**، ثم **استرجاع قيمة الخاصية المخصصة**—كل ذلك باستخدام كود مختصر وجاهز للتنفيذ.  
@@ -196,8 +192,3 @@ namespace ExcelCustomPropDemo
 لا تتردد في تعديل المثال، استبدال المعرف الرقمي بـ GUID، أو تجربة صيغ ملفات مختلفة. الـ API بسيط؛ القوة الحقيقية تكمن في كيفية استخدامك للبيانات الوصفية المخفية في منطق عملك.
 
 برمجة سعيدة! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

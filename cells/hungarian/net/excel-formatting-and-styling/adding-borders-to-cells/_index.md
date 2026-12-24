@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szegélyek hozzáadása cellákhoz Excelben
 
 ## Bevezetés
@@ -118,11 +112,3 @@ Támogatásért látogassa meg az Aspose.Cells weboldalt. [támogató fórum](ht
 Igen, kérhet ideiglenes engedélyt [itt](https://purchase.aspose.com/temporary-license/).
 ### Testreszabhatok a szegélyeken kívül többet is az Aspose.Cells segítségével?
 Természetesen! Módosíthatod a cellaszíneket, betűtípusokat, képleteket és sok minden mást. A lehetőségek végtelenek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

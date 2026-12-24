@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 배열 함수를 사용하여 데이터 처리
 
 ## 소개
@@ -120,11 +114,3 @@ Aspose.Cells는 .NET 애플리케이션에서 Excel 파일을 만들고, 조작�
 Aspose 포럼에서 지원을 받을 수 있습니다. [여기](https://forum.aspose.com/c/cells/9) 문제 해결이나 특정 질문이 있으시면 연락주세요.
 ### 자세한 문서는 어디에서 찾을 수 있나요?
 자세한 문서가 제공됩니다. [여기](https://reference.aspose.com/cells/net/) 모든 기능과 기능에 대해서.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

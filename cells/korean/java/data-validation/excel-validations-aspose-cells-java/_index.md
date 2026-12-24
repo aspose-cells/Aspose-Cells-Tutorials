@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 Java에서 Excel 데이터 유효성 검사 마스터하기
 ## 소개
 Excel에서 복잡한 데이터 세트를 관리할 때 데이터 무결성을 유지하는 것은 매우 중요합니다. 잘못되었거나 일관성이 없는 입력은 분석 및 의사 결정에 오류를 초래할 수 있습니다. Aspose.Cells for Java는 Java 애플리케이션에서 직접 Excel 작업을 자동화할 수 있는 강력한 라이브러리입니다. 이 튜토리얼에서는 Aspose.Cells를 사용하여 통합 문서 로드, 워크시트 액세스, 유효성 검사 규칙 관리, 유효성 검사용 셀 영역 정의, 변경 사항 저장 등을 손쉽게 수행하는 방법을 안내합니다.
@@ -147,12 +140,3 @@ Aspose.Cells for Java를 사용하여 Excel 통합 문서를 로드하고, 워�
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 이 가이드는 Java 애플리케이션에서 Aspose.Cells를 사용하여 Excel 유효성 검사를 구현하는 방법을 안내합니다. 추가 문의 사항은 FAQ를 참조하거나 Aspose 지원 커뮤니티에 문의하세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

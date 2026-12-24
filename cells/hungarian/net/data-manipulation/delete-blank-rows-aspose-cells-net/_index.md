@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Üres sorok törlése Excelben az Aspose.Cells .NET használatával az adattisztításhoz
 
 ## Bevezetés
@@ -171,11 +164,3 @@ A5: Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/
 - **Ingyenes próbaverzió**: Ingyenes próbaverzió a weboldalukon, ahol kipróbálhatod a funkciókat.
 - **Ideiglenes engedély**: Igényeljen ideiglenes licencet a teljes funkcionalitás kipróbálásához.
 - **Támogatás**További segítségért látogassa meg az Aspose támogatási fórumot.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

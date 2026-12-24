@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertir les dégradés Excel en HTML avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -146,11 +139,3 @@ A5 : Une version d'essai gratuite ou une licence temporaire suffit pour l'éval
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Commencez dès aujourd'hui à exporter vos fichiers Excel avec des remplissages dégradés en HTML à l'aide d'Aspose.Cells pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

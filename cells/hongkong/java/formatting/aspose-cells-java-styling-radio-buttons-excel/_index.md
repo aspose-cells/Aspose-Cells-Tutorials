@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java：設定 Excel 表格樣式並新增單選按鈕
 
 ## 介紹
@@ -200,11 +193,3 @@ public class SaveWorkbookWithControls {
 
 ## 資源
 - **文件**：可以在以下位置找到綜合指南和 API 參考 [Aspose.Cells文檔](https://reference.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

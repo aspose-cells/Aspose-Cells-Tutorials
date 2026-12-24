@@ -47,10 +47,6 @@ title: คัดลอกแผ่นงานพร้อมตาราง Piv
 url: /th/net/excel-copy-worksheet/copy-worksheet-with-pivot-in-c-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คัดลอกเวิร์กชีตพร้อมพีวิตใน C# โดยใช้ Aspose.Cells
 
 หากคุณต้องการ **copy worksheet with pivot** จากไฟล์ Excel หนึ่งไปยังอีกไฟล์หนึ่ง คู่มือนี้จะให้วิธีแก้ไขที่ครบถ้วน คุณจะได้เห็นวิธี **copy pivot to new workbook**, โหลดไฟล์ต้นฉบับ และรักษาข้อมูลพีวิตทั้งหมดโดยไม่ต้องสร้างใหม่ด้วยตนเอง.
@@ -243,8 +239,3 @@ Copy completed. Open the file to verify the pivot table.
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

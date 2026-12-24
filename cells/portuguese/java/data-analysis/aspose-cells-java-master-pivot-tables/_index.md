@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Tabelas Dinâmicas em Java com Aspose.Cells
 **Crie e modifique tabelas dinâmicas usando Aspose.Cells para Java**
 
@@ -172,11 +165,3 @@ Explore outros recursos do Aspose.Cells, como criação de gráficos, cálculos 
 - **Download:** [Lançamentos da Aspose Cells](https://releases.aspose.com/cells/java/)
 - **Compra e teste:** [Compra e teste gratuito do Aspose](https://purchase.aspose.com/buy)
 - **Licença temporária:** [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

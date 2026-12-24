@@ -63,10 +63,6 @@ title: 如何在 Java 中使用 Grid.js 将 Excel 导出为 HTML
 url: /zh/java/excel-import-export/how-to-export-excel-to-html-with-grid-js-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 中的 Grid.js 将 Excel 导出为 HTML
 
 如果您需要 **将 Excel 导出为 HTML** 以获得可在网页上直接使用的交互式视图，本指南将向您展示如何使用 Java 完成此操作。结合 Aspose.Cells 库和 Grid.js 渲染选项，您可以将标准的 `.xlsx` 工作簿转换为支持排序、分页和协作编辑的完整功能 HTML 页面。
@@ -260,8 +256,3 @@ public class ExcelToHtmlExporter {
 - [使用 Aspose.Cells for Java 导出 Excel 为 HTML 并保留边框样式](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
 - [使用 IStreamProvider 与 Aspose.Cells for Java 导出 Excel 为 HTML：综合指南](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
 - [如何使用 Aspose.Cells Java 将 Excel 数据导出为 HTML5](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

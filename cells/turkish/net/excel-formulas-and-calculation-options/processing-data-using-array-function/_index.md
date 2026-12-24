@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Dizi Fonksiyonunu Kullanarak Veri İşleme
 
 ## giriiş
@@ -120,11 +114,3 @@ Evet, alternatifler arasında EPPlus ve NPOI var, ancak Aspose.Cells kapsamlı �
 Aspose forumundan destek alabilirsiniz [Burada](https://forum.aspose.com/c/cells/9) Herhangi bir sorun giderme veya özel sorularınız için.
 ### Ayrıntılı dokümanları nerede bulabilirim?
 Ayrıntılı dokümantasyon mevcuttur [Burada](https://reference.aspose.com/cells/net/) tüm özellikler ve işlevler için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

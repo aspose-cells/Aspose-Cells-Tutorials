@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET で ODS ワークブックを設定し、グラフィック背景を追加する方法
 
 ## 導入
@@ -174,11 +167,3 @@ A5: `Workbook` 著者名、タイトルなどのさまざまなプロパティ�
 - **無料トライアル**： [Aspose の .NET 向けリリース](https://releases.aspose.com/cells/net/)
 - **一時ライセンス**： [Aspose 一時ライセンスのリクエスト](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム**： [Aspose サポートコミュニティ](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

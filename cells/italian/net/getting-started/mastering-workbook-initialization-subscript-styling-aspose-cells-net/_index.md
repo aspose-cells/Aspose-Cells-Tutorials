@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare l'inizializzazione della cartella di lavoro e lo stile degli indici con Aspose.Cells .NET
 
 Nell'ambito della manipolazione dei dati, la creazione e l'applicazione di stili ai file Excel a livello di codice possono semplificare i flussi di lavoro e migliorare la produttività. Per gli sviluppatori che lavorano nell'ecosistema .NET, Aspose.Cells offre una potente soluzione per automatizzare queste attività. Questo tutorial vi guiderà nell'inizializzazione di una cartella di lavoro e nell'applicazione di stili di indice utilizzando Aspose.Cells per .NET.
@@ -173,11 +166,3 @@ Hai imparato come inizializzare una cartella di lavoro e applicare lo stile di p
 - **Forum di supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Inizia subito a implementare queste tecniche nelle tue applicazioni .NET e migliora le tue capacità di gestione dei file Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

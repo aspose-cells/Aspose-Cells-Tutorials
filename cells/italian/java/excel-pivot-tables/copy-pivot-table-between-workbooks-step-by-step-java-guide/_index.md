@@ -34,10 +34,6 @@ title: Copia Tabella Pivot tra Cartelle di Lavoro – Guida Java Passo‑passo
 url: /it/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copia Tabella Pivot Tra Cartelle di Lavoro – Tutorial Java Completo
 
 Ti è mai capitato di dover **copiare una tabella pivot** da una cartella di lavoro a un'altra e chiederti perché i soliti trucchi di copia‑incolla rompono sempre il layout? Non sei solo. In molti flussi di reporting la pivot vive in un file master, ma i processi a valle richiedono una copia leggera.  
@@ -225,8 +221,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Manipolazione della Tabella Pivot Excel con Aspose.Cells Java: Guida Completa](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [Come Aggiornare la Sorgente della Tabella Pivot Excel con Aspose.Cells per Java: Guida Completa](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Automatizza lo Styling e il Salvataggio della Tabella Pivot Excel con Aspose.Cells per Java: Guida Completa](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

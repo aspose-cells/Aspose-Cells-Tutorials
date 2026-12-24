@@ -5,12 +5,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 範本和報告生成
 
 ## 介紹
@@ -88,11 +82,3 @@ Aspose.Cells Net 代碼教程
 
 ### [如何使用 Aspose.Cells 填充 Excel 範本並生成多個工作表](./how-to-populate-excel-template-and-generate-multiple-sheets)
 說明如何使用 Aspose.Cells 填充 Excel 範本並自動產生多個工作表。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

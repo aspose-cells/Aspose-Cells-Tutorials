@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementace náhledu zalomení stránky v pracovním listu
 
 ## Zavedení
@@ -97,11 +91,3 @@ Ano, můžete! Stačí změnit index listu nebo použít název listu k výběru
 Ano, Aspose.Cells je kompatibilní s .NET Framework a .NET Core, takže je všestranný pro různé .NET aplikace.
 ### Jak mohu získat podporu, pokud narazím na problémy?  
 Aspose poskytuje [fóra podpory](https://forum.aspose.com/c/cells/9) kde můžete získat pomoc s jakýmikoli problémy nebo dotazy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

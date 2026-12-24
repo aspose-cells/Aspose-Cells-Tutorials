@@ -13,12 +13,6 @@ url: /hu/java/cell-operations/aspose-cells-java-split-names-columns/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesteri szintű **aspose cells java**: Nevek oszlopokra bontása
 
 Üdvözöljük átfogó **aspose cells java** oktatóanyagainkban. Ebben az útmutatóban megtanulja, **hogyan bontson szét neveket**, amelyek egyetlen Excel oszlopban vannak tárolva, két külön oszlopba – keresztnév és vezetéknév – a hatékony szöveg‑oszlopokra bontás funkcióval. Akár egy névjegyzék tisztításáról, egy CRM import előkészítéséről, vagy egyszerűen csak egy gyors módjáról van szó a táblázatok átalakításának, ez az oktatóanyag pontosan megmutatja, hogyan **save workbook xlsx** a transzformáció után.
@@ -170,14 +164,6 @@ A: Széles körű Excel fájlformátumot támogat, beleértve az XLSX, XLS, CSV 
 - **Ideiglenes licenc**: [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 
 Boldog kódolást, és élvezze az **aspose cells java** teljes erejének kihasználását projektjeiben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

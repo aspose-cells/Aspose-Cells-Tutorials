@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells .NET : manipulation de fichiers Excel basée sur les flux
 
 ## Introduction
@@ -166,12 +159,3 @@ Pour les prochaines étapes, envisagez d'explorer des fonctionnalités plus avan
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Nous espérons que ce tutoriel vous aura permis d'exploiter la puissance d'Aspose.Cells pour vos projets Excel. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

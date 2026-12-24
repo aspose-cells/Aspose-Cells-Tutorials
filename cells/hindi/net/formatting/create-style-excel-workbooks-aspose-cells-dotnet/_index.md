@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel वर्कबुक कैसे बनाएं और स्टाइल करें (2023 गाइड)
 
 ## परिचय
@@ -215,11 +208,3 @@ A5: द [Aspose.Cells GitHub रिपॉजिटरी](https://github.com/asp
 - **डाउनलोड करना**: नवीनतम संस्करण प्राप्त करें [एस्पोज रिलीज](https://releases.aspose.com/cells/net/)
 - **खरीदना**लाइसेंस खरीदें या ट्रायल प्राप्त करें [Aspose खरीद](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण**: निःशुल्क परीक्षण के साथ आरंभ करें [Aspose डाउनलोड](https://downloads.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

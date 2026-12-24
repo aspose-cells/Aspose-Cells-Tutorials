@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Оптимизация рабочих книг Excel на Java с помощью Aspose.Cells: руководство по производительности
 
 ## Введение
@@ -199,12 +192,3 @@ wb.save(outDir + "/Demo_out.xlsx", opt);
 3. **Могу ли я использовать Aspose.Cells бесплатно?**
    - Да, вы можете загрузить временную лицензию для ознакомительных целей или приобрести полную лицензию для коммерческого использования.
 4. **Каковы основные преимущества?
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

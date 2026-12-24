@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επεξεργασία σχολίων σε νήματα στο φύλλο εργασίας
 
 ## Εισαγωγή
@@ -103,12 +97,3 @@ Console.WriteLine("EditThreadedComments executed successfully.");
 Μπορείτε να έχετε πρόσβαση στην πλήρη τεκμηρίωση [εδώ](https://reference.aspose.com/cells/net/).
 ### Τι γίνεται αν αντιμετωπίσω προβλήματα κατά τη χρήση του Aspose.Cells;
 Για οποιαδήποτε απορία ή βοήθεια, μη διστάσετε να επισκεφθείτε το φόρουμ υποστήριξης [εδώ](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

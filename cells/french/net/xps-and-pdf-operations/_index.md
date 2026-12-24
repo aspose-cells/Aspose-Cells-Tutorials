@@ -7,12 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opérations XPS et PDF
 
 ## Introduction
@@ -54,11 +48,3 @@ Apprenez à convertir un classeur Excel en XPS en C# tout en le chargeant, avec 
 Découvrez comment activer les polices lors de la conversion d'Excel en XPS avec Aspose.Cells, étape par étape.
 ### [Comment convertir Excel en XPS en C# avec Aspose.Cells](./how-to-convert-excel-to-xps-in-c-using-aspose-cells/)
 Apprenez à convertir un classeur Excel en XPS en C# en suivant un guide détaillé avec Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

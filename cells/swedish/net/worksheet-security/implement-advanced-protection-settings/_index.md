@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementera avancerade skyddsinställningar i kalkylblad med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -105,12 +99,3 @@ Aspose.Cells stöder ett brett utbud av format, inklusive XLS, XLSX, CSV och må
 Ja, Aspose.Cells låter dig selektivt låsa och låsa upp celler efter behov.
 ### Var kan jag hitta support för Aspose.Cells?
 Du kan besöka [Aspose-forumet](https://forum.aspose.com/c/cells/9) för samhällsstöd och förfrågningar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

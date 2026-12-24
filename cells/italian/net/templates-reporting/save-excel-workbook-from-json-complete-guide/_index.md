@@ -24,10 +24,6 @@ title: Salva cartella di lavoro Excel da JSON – Guida completa
 url: /it/net/templates-reporting/save-excel-workbook-from-json-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva Cartella di Lavoro Excel da JSON – Guida Completa
 
 Ti è mai capitato di dover **salvare una cartella di lavoro Excel** alimentata da dati JSON dinamici? Non sei l'unico. In molti scenari di reporting i dati risiedono in un servizio web, ma gli utenti business vogliono comunque un file Excel rifinito—completo di un layout di modello e di un foglio di dettaglio separato per ogni record.
@@ -213,8 +209,3 @@ Hai domande o vuoi condividere le tue varianti? Lascia un commento qui sotto—b
 ![Diagramma del flusso SmartMarker che mostra JSON → Processor → Fogli Numerati (salva cartella di lavoro Excel)](image-placeholder.png){alt="esempio di salvataggio della cartella di lavoro Excel"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

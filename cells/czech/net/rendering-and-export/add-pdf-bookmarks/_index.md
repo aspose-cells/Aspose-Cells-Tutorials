@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání záložek PDF s pojmenovanými cíli v Aspose.Cells
 
 ## Zavedení
@@ -117,11 +111,3 @@ Licenci si můžete koupit přímo od nich [stránka nákupu](https://purchase.a
 Dokáže pracovat s různými formáty, včetně XLSX, XLS, CSV, PDF a mnoha dalších.
 ### Kde mohu získat pomoc, pokud narazím na problémy?
 Podporu můžete najít v [Fóra Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

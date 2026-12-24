@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αντιγραφή εικόνων μεταξύ φύλλων στο Excel χρησιμοποιώντας το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -203,11 +196,3 @@ workbook.save(outDir + "CPfOneWToAnother_out.xls");
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Εξερευνώντας αυτούς τους πόρους, μπορείτε να εμβαθύνετε στο Aspose.Cells για Java και να βελτιώσετε τις δυνατότητες αυτοματοποίησης του Excel. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

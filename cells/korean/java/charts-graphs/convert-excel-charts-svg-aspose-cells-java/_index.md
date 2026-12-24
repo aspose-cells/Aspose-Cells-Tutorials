@@ -57,12 +57,6 @@ url: /ko/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Java를 사용하여 Excel 차트에서 SVG 변환하는 방법
 
 ## 소개
@@ -254,12 +248,3 @@ A: [구매 페이지](https://purchase.aspose.com/buy)에서 라이선스를 구
 
 - [Aspose.Cells for Java를 사용한 Excel 차트 PDF 내보내기: 맞춤 페이지 크기 가이드](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
 - [Aspose.Cells Java로 Excel 시트를 SVG로 변환: 종합 가이드](/cells/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

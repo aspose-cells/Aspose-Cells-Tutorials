@@ -5,13 +5,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Fitur Excel Lanjutan di Aspose.Cells untuk .NET
 
 Jika manipulasi spreadsheet dasar tidak cukup, Aspose.Cells untuk .NET menawarkan dukungan komprehensif untuk fitur Excel yang paling canggih. Tutorial ini mengeksplorasi fungsionalitas tingkat lanjut yang mengubah buku kerja standar menjadi alat bisnis yang canggih dengan interaktivitas yang ditingkatkan, konektivitas data, dan kemampuan otomatisasi. Pelajari cara menerapkan solusi Excel tingkat profesional yang memanfaatkan potensi penuh platform spreadsheet Microsoft.
@@ -19,7 +12,6 @@ Jika manipulasi spreadsheet dasar tidak cukup, Aspose.Cells untuk .NET menawarka
 Anda akan menemukan teknik untuk bekerja dengan pemotong untuk membuat dasbor data interaktif, mengelola hyperlink untuk navigasi yang lebih baik, menangani koneksi eksternal untuk memelihara umpan data langsung, memanipulasi makro VBA untuk otomatisasi, dan mengimplementasikan fungsi kustom untuk memperluas kemampuan kalkulasi. Fitur-fitur canggih ini memungkinkan Anda untuk membuat solusi Excel yang lebih canggih yang lebih baik dalam memenuhi persyaratan bisnis yang kompleks dan harapan pengguna.
 
 Apakah Anda perlu meningkatkan penyaringan data dengan pemotong, memelihara hubungan dokumen dengan hyperlink, mengotomatiskan tugas dengan kode VBA, atau memperluas fungsionalitas Excel dengan implementasi khusus, tutorial ini menyediakan panduan yang diperlukan untuk menguasai fitur-fitur canggih ini secara terprogram dengan Aspose.Cells untuk .NET.
-
 
 ## Tutorial Fitur Lanjutan
 
@@ -112,11 +104,3 @@ Pelajari cara memperbarui item pemotong Excel secara terprogram menggunakan Aspo
 
 ### [Cara Menghapus Autofilter dari Tabel dan Menangani Tugas Buku Kerja Lanjutan di C#](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
 Pelajari cara menghapus autofilter dari tabel Excel dan menangani tugas buku kerja lanjutan menggunakan Aspose.Cells untuk .NET dengan C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

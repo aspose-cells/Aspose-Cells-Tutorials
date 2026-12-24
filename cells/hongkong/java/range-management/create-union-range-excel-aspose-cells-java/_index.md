@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells Java 在 Excel 中建立聯合區域
 
 ## 介紹
@@ -173,12 +166,3 @@ workbook.save(outputDir + "CreateUnionRange_out.xlsx");
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過遵循本指南，您可以充分利用 Aspose.Cells Java 在 Excel 中有效地建立聯合範圍。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Aggiungi commento a Excel con Java – Guida completa passo‑passo
 url: /it/java/comments-annotations/add-comment-to-excel-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere commento a Excel con Java – Guida completa passo‑passo
 
 Ti è mai capitato di dover **aggiungere commento a Excel** da un'applicazione Java ma non sapevi da dove cominciare? Non sei l'unico—gli sviluppatori chiedono continuamente, “Come posso scrivere un commento in una cella senza aprire Excel manualmente?” La buona notizia è che con gli Smart Markers di Aspose.Cells per Java puoi automatizzare tutto in poche righe. In questo tutorial percorreremo un esempio completo, eseguibile, che **aggiunge commento a Excel** e spiega ogni sfumatura del codice.
@@ -253,8 +249,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Aggiungere immagine al commento Excel con Aspose.Cells per Java: Guida completa](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Aggiungere immagine al commento Excel Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Aggiungere immagine al commento Excel Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

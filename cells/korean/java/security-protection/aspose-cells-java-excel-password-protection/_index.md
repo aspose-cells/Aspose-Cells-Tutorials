@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java에서 Aspose.Cells를 사용하여 암호로 보호된 Excel 파일을 로드하고 검증하는 방법
 
 ## 소개
@@ -138,11 +131,3 @@ A5: 라이선스 파일 경로가 올바른지, 그리고 애플리케이션에�
 - **무료 체험**: [Aspose.Cells를 무료로 사용해 보세요](https://releases.aspose.com/cells/java/)
 - **임시 면허**: [임시 면허증을 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼 지원](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ title: Comment enregistrer un classeur au format CSV avec un format numérique p
 url: /fr/java/excel-import-export/how-to-save-workbook-as-csv-with-precise-numeric-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un classeur au format CSV avec un format numérique précis en Java
 
 Si vous devez **enregistrer un classeur au format CSV** tout en maîtrisant les valeurs numériques, ce guide vous montre exactement comment procéder. Que vous exportiez Excel vers CSV pour des pipelines de données en aval ou que vous convertissiez un classeur en CSV pour des rapports, les étapes ci‑dessous vous offrent une solution complète, prête à l’emploi.
@@ -220,8 +216,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Enregistrer le classeur au format CSV – Guide complet Java pour exporter Excel en CSV](/cells/english/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
 - [Enregistrer le classeur au format CSV avec Aspose.Cells pour Java – guide étape par étape](/cells/english/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
 - [Comment charger et enregistrer Excel en CSV avec Aspose.Cells pour Java : guide complet](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

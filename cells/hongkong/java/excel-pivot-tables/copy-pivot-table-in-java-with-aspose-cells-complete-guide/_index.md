@@ -74,10 +74,6 @@ title: 在 Java 中使用 Aspose.Cells 複製樞紐分析表 – 完整指南
 url: /zh-hant/java/excel-pivot-tables/copy-pivot-table-in-java-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 Aspose.Cells 複製樞紐分析表 – 完整指南
 
 是否曾需要將 **copy pivot table** 從一個 Excel 檔案複製到另一個檔案，但不知從何開始？你並不孤單。在許多報告流程中，我們必須將以樞紐分析表為基礎的摘要從主工作簿移至輕量檔案以供分發，而手動操作非常麻煩。  
@@ -279,7 +275,6 @@ A: 預設情況下，來源工作簿以讀寫模式開啟。若僅需讀取，�
 
 ![Copy pivot table diagram showing source and destination workbooks](https://example.com/images/copy-pivot-table-diagram.png)
 
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南技術密切相關的主題。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索其他實作方式。
@@ -287,8 +282,3 @@ A: 預設情況下，來源工作簿以讀寫模式開啟。若僅需讀取，�
 - [如何使用 Aspose.Cells for Java 更新 Excel 樞紐分析表來源：完整指南](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [使用 Aspose.Cells 在 Java 中最佳化樞紐分析表載入：完整指南](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
 - [使用 Aspose.Cells Java 操作 Excel 樞紐分析表：完整指南](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

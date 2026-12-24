@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как копировать листы в рабочей книге с помощью Aspose.Cells для .NET
 ## Введение
 Хотите автоматизировать и оптимизировать операции Excel на C#? Независимо от того, управляете ли вы большими наборами данных или автоматизируете отчеты, возможность копировать листы в рабочей книге может значительно повысить производительность. Эта функция имеет решающее значение, когда требуется репликация и организация данных без ручного редактирования электронных таблиц. В этом руководстве мы рассмотрим, как Aspose.Cells for .NET обеспечивает эффективное копирование листов на основе кода.
@@ -127,11 +120,3 @@ wb.Save(dataDir + "CopyWithinWorkbook_out.xls");
 - **Покупка и бесплатная пробная версия**Начните с пробной версии или приобретите лицензию на [Покупка Aspose](https://purchase.aspose.com/buy) и [Бесплатные пробные версии](https://releases.aspose.com/cells/net/).
 - **Поддерживать**: Присоединяйтесь к сообществу на [Форум Aspose](https://forum.aspose.com/c/cells/9) по любым вопросам.
 Начните свой путь по оптимизации операций Excel с помощью Aspose.Cells уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

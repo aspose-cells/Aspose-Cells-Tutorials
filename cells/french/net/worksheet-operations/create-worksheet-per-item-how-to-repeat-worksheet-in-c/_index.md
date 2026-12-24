@@ -59,10 +59,6 @@ title: Créer une feuille de calcul par élément – Comment répéter la feuil
 url: /fr/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une feuille de calcul par élément – Comment répéter une feuille de calcul en C#
 
 Vous vous êtes déjà demandé comment **create worksheet per item** lorsque vous exportez une liste de mois vers Excel ? Vous n'êtes pas seul. La plupart des développeurs se heurtent à un mur en essayant de dupliquer une feuille modèle pour chaque élément d'une collection, et les boucles de copier‑coller habituelles deviennent rapidement un cauchemar de maintenance.
@@ -245,8 +241,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to Split Worksheet Panes in Excel Using Aspose.Cells .NET for Enhanced Data Analysis](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [How to Create and Style Excel Workbooks Using Aspose.Cells for .NET (2023 Guide)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
 - [Generate Excel Worksheet Thumbnails Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

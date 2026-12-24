@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa och formatera namngivna områden i Excel med hjälp av Aspose.Cells för Java: En komplett guide
 
 ## Introduktion
@@ -192,11 +185,3 @@ A5: Använd effektiva minneshanteringsmetoder och överväg att dela upp data i 
 - **Support- och communityforum:** [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att använda Aspose.Cells för Java kan du höja dina automatiseringsuppgifter i Excel till en ny nivå av effektivitet och tydlighet. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

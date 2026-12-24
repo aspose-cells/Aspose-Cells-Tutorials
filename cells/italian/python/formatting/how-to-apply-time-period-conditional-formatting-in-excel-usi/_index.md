@@ -81,10 +81,6 @@ title: Come applicare la formattazione condizionale per periodi di tempo in Exce
 url: /it/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come applicare la formattazione condizionale per periodo di tempo in Excel usando Python
 
 Se hai bisogno di **formattazione condizionale per periodo di tempo** in un file Excel, questo tutorial ti mostra esattamente come farlo con Python. Vedrai un esempio completo e eseguibile che crea una cartella di lavoro, evidenzia le date di ieri e **salva la cartella di lavoro come XLSX** in poche righe di codice.
@@ -257,8 +253,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Guida completa alla formattazione condizionale in Excel con Aspose.Cells .NET : A Comprehensive Guide](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [Master Aspose.Cells .NET : Applicare la formattazione condizionale a righe alternate in Excel](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
 - [Master Conditional Formatting con caratteri personalizzati in Excel usando Aspose.Cells per .NET e C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

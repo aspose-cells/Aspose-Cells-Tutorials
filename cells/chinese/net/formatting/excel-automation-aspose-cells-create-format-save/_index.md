@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握 Excel 自动化：创建、格式化和保存工作簿
 
 ## 介绍
@@ -199,12 +192,3 @@ workbook.Save(outputDir + "output_out.xlsx");
 - **下载**：开始使用 Aspose.Cells [发布页面](https://releases.aspose.com/cells/net/)
 - **购买**：探索许可选项 [购买页面](https://purchase.aspose.com/buy)
 - **免费试用**：下载试用版以测试功能 [Aspose 版本](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

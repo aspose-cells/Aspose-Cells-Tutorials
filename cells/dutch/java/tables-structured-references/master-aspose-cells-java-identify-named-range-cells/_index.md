@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutorial: Aspose.Cells Java onder de knie krijgen om cellen in een benoemd bereik te identificeren
 
 ## Invoering
@@ -198,11 +191,3 @@ Als u de mogelijkheden verder wilt verkennen, kunt u dieper ingaan op de geavanc
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Ga op reis met Aspose.Cells en til uw Java-applicaties naar een hoger niveau!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

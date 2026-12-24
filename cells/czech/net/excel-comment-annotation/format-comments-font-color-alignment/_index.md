@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formátování komentářů - písmo, barva, zarovnání
 
 ## Zavedení
@@ -137,11 +131,3 @@ Ano, Aspose.Cells podporuje různé formáty jako XLSX, XLSM, CSV, ODS a další
 Ano, můžete procházet rozsah buněk a programově přidávat komentáře pomocí podobného přístupu, jaký je popsán v tomto tutoriálu.
 ### Kde mohu získat podporu pro Aspose.Cells?
 Pro podporu můžete navštívit fórum Aspose [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

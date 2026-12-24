@@ -56,10 +56,6 @@ title: Comment forcer le calcul des formules et utiliser lambda dans Excel avec 
 url: /fr/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment forcer le calcul des formules et utiliser lambda dans Excel avec C#
 
 Si vous devez **forcer le calcul des formules** dans un classeur Excel depuis C#, ce guide vous montre une solution complète et exécutable. À la fin du tutoriel, vous saurez également comment **générer une plage de débordement Excel**, **utiliser lambda dans Excel**, et travailler avec **dynamic array functions C#** en utilisant la bibliothèque Aspose.Cells.
@@ -216,8 +212,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Forcer le calcul des formules en C# – Guide complet de l’automatisation Excel](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
 - [Implémenter un moteur de calcul personnalisé avec Aspose.Cells pour .NET | Amélioration des formules Excel](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
 - [Optimiser les classeurs Excel en définissant le calcul manuel des formules dans Aspose.Cells pour .NET](/cells/english/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

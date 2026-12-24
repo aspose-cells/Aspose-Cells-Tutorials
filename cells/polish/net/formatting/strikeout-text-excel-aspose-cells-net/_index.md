@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak stosować tekst przekreślony w programie Excel przy użyciu Aspose.Cells .NET z C#
 
 ## Wstęp
@@ -168,11 +161,3 @@ A: Odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9) aby podzielić si
 - **Bezpłatna wersja próbna**:Wypróbuj Aspose.Cells dzięki dostępnej bezpłatnej wersji próbnej [Tutaj](https://releases.aspose.com/cells/net/).
 - **Licencja tymczasowa**:Złóż wniosek o tymczasową licencję za pośrednictwem [tymczasowa strona licencji](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:W razie pytań prosimy o kontakt pod adresem [forum wsparcia](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

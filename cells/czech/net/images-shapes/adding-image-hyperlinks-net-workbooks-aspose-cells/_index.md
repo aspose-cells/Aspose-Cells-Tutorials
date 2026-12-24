@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat hypertextové odkazy na obrázky do sešitů .NET pomocí Aspose.Cells pro vylepšenou interaktivitu
 
 ## Zavedení
@@ -216,12 +209,3 @@ Pro další zkoumání:
 - **Fóra podpory:** [Fórum komunity Aspose](https://forum.aspose.com/c/cells/9)
 
 Tato komplexní příručka vám poskytne nástroje potřebné k efektivnímu používání Aspose.Cells pro .NET ve vašich aplikacích. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

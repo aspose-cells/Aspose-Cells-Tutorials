@@ -49,10 +49,6 @@ title: Come popolare un modello Excel e generare più fogli con Aspose.Cells
 url: /it/net/templates-reporting/how-to-populate-excel-template-and-generate-multiple-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come popolare un modello Excel e generare più fogli con Aspose.Cells
 
 Se devi **popolare un modello Excel** con dati dinamici, questa guida ti mostra una soluzione completa, pronta all'uso. Utilizzando il motore Smart Marker di Aspose.Cells puoi **generare più fogli**, salvare il **workbook Aspose** e produrre un **report master‑detail** completo senza copie manuali o macro VBA.
@@ -285,8 +281,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Create master detail report in C# – Populate Excel template with SmartMarker](/cells/english/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
 - [How to generate Excel from template with C# and Aspose.Cells](/cells/english/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
 - [Aspose Cells Smart Markers – Populate Excel Template](/cells/english/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

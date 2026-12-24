@@ -74,10 +74,6 @@ title: Màu cột xen kẽ trong Excel – Nhập DataTable với định dạng
 url: /vi/java/excel-import-export/alternating-column-colors-in-excel-import-datatable-with-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Màu Cột Xen Kẽ trong Excel – Nhập DataTable với Định Dạng
 
 Bạn đã bao giờ tự hỏi làm sao để làm cho file Excel xuất ra của mình thêm phần bắt mắt mà không rời khỏi code? **Màu cột xen kẽ** là cách nhanh chóng giúp các bảng lớn dễ đọc hơn, và bạn có thể thực hiện điều này khi **import datatable to excel**. Trong hướng dẫn này, chúng ta sẽ đi qua một giải pháp Java hoàn chỉnh, không chỉ đưa dữ liệu của bạn vào worksheet mà còn áp dụng mẫu màu chữ xanh‑xanh cho từng cột.
@@ -271,8 +267,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Sort Excel Data by Column Color Using Aspose.Cells Java: A Complete Guide](/cells/english/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/)
 - [Master Excel Column Protection Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/security-protection/excel-column-protection-aspose-cells-java/)
 - [How to Insert a Column in Excel Using Aspose.Cells for Java - A Comprehensive Guide](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

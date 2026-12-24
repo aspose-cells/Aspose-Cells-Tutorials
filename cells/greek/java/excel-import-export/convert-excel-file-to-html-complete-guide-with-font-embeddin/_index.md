@@ -58,10 +58,6 @@ title: Μετατροπή αρχείου Excel σε HTML – Πλήρης οδη
 url: /el/java/excel-import-export/convert-excel-file-to-html-complete-guide-with-font-embeddin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή αρχείου Excel σε HTML – Πλήρης Οδηγός με Ενσωμάτωση Γραμματοσειρών
 
 Έχετε χρειαστεί ποτέ να **convert Excel file to HTML** αλλά ανησυχείτε ότι οι γραμματοσειρές θα φαίνονται λανθασμένες στο πρόγραμμα περιήγησης; Δεν είστε μόνοι. Σε πολλές περιπτώσεις αναφοράς η διάταξη είναι τέλεια στο Excel, αλλά η έξοδος HTML καταλήγει με γενικές γραμματοσειρές, σπάζοντας το σχεδιασμό.  
@@ -272,8 +268,3 @@ A: Τυλίξτε τη λογική μετατροπής σε βρόχο, επα
 - [Μετατροπή Excel σε HTML χρησιμοποιώντας Aspose.Cells Java: Οδηγός βήμα‑βήμα](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Μετατροπή Excel σε HTML με Tooltips χρησιμοποιώντας Aspose.Cells for .NET: Οδηγός βήμα‑βήμα](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Εξαγωγή Σχολίων κατά την Αποθήκευση Αρχείου Excel σε HTML](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

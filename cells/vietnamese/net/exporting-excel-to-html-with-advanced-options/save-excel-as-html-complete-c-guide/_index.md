@@ -25,10 +25,6 @@ title: Lưu Excel dưới dạng HTML – Hướng dẫn C# đầy đủ
 url: /vi/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Excel dưới dạng HTML – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **save Excel as HTML** nhưng không chắc nên chọn API nào chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển nhìn chằm chằm vào một tệp `.xlsx`, tự hỏi làm sao để hiển thị nó trên web, và rồi phát hiện rằng hộp thoại “save as” thông thường không khả dụng trong một dịch vụ không giao diện.  
@@ -245,8 +241,3 @@ Bây giờ bạn đã có một công thức **save Excel as HTML** đáng tin c
 Hãy thoải mái thử nghiệm các tùy chọn—có thể tắt hình ảnh nhúng và phục vụ chúng riêng, hoặc điều chỉnh CSS để phù hợp với giao diện site của bạn. Nếu gặp khó khăn, tài liệu Aspose.Cells và các diễn đàn cộng đồng là nguồn tài nguyên tuyệt vời.
 
 Chúc lập trình vui vẻ, và tận hưởng việc biến bảng tính thành các trang web hiện đại!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modificaciones de forma y texto de Excel
 
 ## Introducción
@@ -73,11 +67,3 @@ Aprenda a acceder a formas no primitivas en Excel con Aspose.Cells para .NET. De
 Aprenda a actualizar objetos OLE en Excel usando Aspose.Cells para .NET con una guía paso a paso, mejorando sus habilidades de automatización de Excel sin problemas.
 ### [Poner texto en negrita en un cuadro de texto en Excel con C# – Guía paso a paso](./make-textbox-text-bold-in-excel-with-c-step-by-step-guide/)
 Aprenda a aplicar negrita al texto de un cuadro de texto en Excel usando Aspose.Cells para .NET y C#. Guía paso a paso con ejemplos de código.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

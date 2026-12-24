@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel automatizálás elsajátítása: VBA modul hozzáadása Excel munkafüzetekhez az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -156,11 +149,3 @@ Bár hatékonyak, elengedhetetlen, hogy az összetett VBA-szkripteket alaposan t
 - **Támogatási fórum:** [Aspose sejtek támogatása](https://forum.aspose.com/c/cells/9)
 
 Ezzel az átfogó útmutatóval felkészülhetsz arra, hogy VBA modulokat implementálj Excelben az Aspose.Cells for .NET használatával. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

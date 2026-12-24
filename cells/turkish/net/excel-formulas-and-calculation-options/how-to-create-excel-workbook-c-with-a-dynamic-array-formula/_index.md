@@ -49,10 +49,6 @@ title: Dinamik dizi formülüyle C#'ta Excel çalışma kitabı nasıl oluşturu
 url: /tr/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel çalışma kitabı C# ile dinamik dizi formülü oluşturma
 
 Programlı olarak **create Excel workbook C#** yapmanız gerekiyorsa, bu kılavuz Aspose.Cells kullanarak bunu tam olarak nasıl yapacağınızı gösterir. Ayrıca `SORT` gibi modern Excel işlevleri için **write Excel formula C#** yazmanın en iyi yolunu gösteren bir **dynamic array formula example** alacaksınız.
@@ -278,8 +274,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgi
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Excel Automation with Aspose.Cells .NET: Mastering Workbook & Formula Calculations](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Create Excel Workbook C# – Complete Guide with Aspose.Cells](/cells/english/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

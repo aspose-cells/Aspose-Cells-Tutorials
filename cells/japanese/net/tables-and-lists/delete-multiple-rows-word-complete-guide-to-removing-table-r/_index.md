@@ -27,10 +27,6 @@ title: Wordで複数行を削除 – テーブル行削除の完全ガイド
 url: /ja/net/tables-and-lists/delete-multiple-rows-word-complete-guide-to-removing-table-r/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Delete Multiple Rows Word – Complete Guide to Removing Table Rows
 
 Word 文書で **複数行を削除** したいけど、どの API 呼び出しを使えばいいか分からないことはありませんか？同じ悩みを抱える開発者は多く、ヘッダーは残したままテーブルを削減しようとすると壁にぶつかります。  
@@ -202,8 +198,3 @@ class Program
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Delete Multiple Rows in Excel with Aspose.Cells .NET: A Comprehensive Guide for Data Manipulation](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [Delete Multiple Rows in Aspose.Cells .NET](/cells/english/net/row-and-column-management/delete-multiple-rows-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

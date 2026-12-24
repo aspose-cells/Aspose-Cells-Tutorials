@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel External Links with Aspose.Cells for .NET
 
 ## Introduction
@@ -173,12 +166,3 @@ Ready to dive deeper? Start implementing these techniques in your projects and w
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 This comprehensive guide should help you master the art of managing Excel workbooks with Aspose.Cells for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

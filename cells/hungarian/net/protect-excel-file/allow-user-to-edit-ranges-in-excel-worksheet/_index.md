@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Engedélyezze a felhasználónak a tartományok szerkesztését az Excel munkalapon
 
 ## Bevezetés
@@ -150,11 +144,3 @@ Igen, az Aspose ingyenes próbaverziót biztosít, amelyet a vásárlás előtt 
 
 ### Hol találok további információt az Aspose.Cells-ről?
 Ellenőrizheti a [dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és referenciákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

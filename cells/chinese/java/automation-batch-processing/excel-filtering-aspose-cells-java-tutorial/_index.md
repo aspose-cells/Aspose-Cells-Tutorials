@@ -61,12 +61,6 @@ url: /zh/java/automation-batch-processing/excel-filtering-aspose-cells-java-tuto
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells for Java 过滤 Excel
 
 ## 介绍
@@ -257,11 +251,3 @@ workbook.save(outDir + "/outSourceSampleCountryNames.xlsx");
 - [精通 Aspose.Cells for Java：高效加载和修改 Excel 工作簿](/cells/java/workbook-operations/aspose-cells-java-load-modify-excel/)
 - [Aspose.Cells Java Excel 自动化：工作簿操作全面指南](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-master-workbook-manipulation/)
 - [使用 Aspose.Cells 优化 Java Excel 加载：实现自定义工作表过滤以提升性能](/cells/java/performance-optimization/java-excel-optimization-aspose-cells-filters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

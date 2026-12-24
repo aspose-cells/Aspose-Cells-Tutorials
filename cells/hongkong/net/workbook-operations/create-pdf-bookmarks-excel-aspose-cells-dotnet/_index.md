@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 在 Excel 中建立 PDF 書籤
 
 ## 介紹
@@ -215,11 +208,3 @@ wb.Save(@"YOUR_OUTPUT_DIRECTORY" + "outputCreateMultipleNestedBookmarks.pdf", op
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 探索這些資源以深入了解 Aspose.Cells for .NET 的功能並增強您的文件管理解決方案。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

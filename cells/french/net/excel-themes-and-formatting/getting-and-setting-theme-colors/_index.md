@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir et définir les couleurs du thème dans Excel
 
 ## Introduction
@@ -103,11 +97,3 @@ Oui, vous pouvez manipuler les couleurs de thème des feuilles individuelles du 
 Oui, si vous souhaitez revenir aux couleurs de thème par défaut, vous pouvez les récupérer et les réinitialiser à l'aide des mêmes méthodes GetThemeColor et SetThemeColor.
 ### Puis-je automatiser ce processus pour plusieurs classeurs ?
 Absolument ! Aspose.Cells vous permet d'appliquer par programmation des modifications de thème à plusieurs classeurs par lots.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

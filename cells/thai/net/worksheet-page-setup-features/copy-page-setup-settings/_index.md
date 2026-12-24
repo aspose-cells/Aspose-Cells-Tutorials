@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คัดลอกการตั้งค่าหน้าจากเวิร์กชีตแหล่งที่มาไปยังปลายทาง
 
 ## การแนะนำ
@@ -92,11 +86,3 @@ Aspose.Cells เป็นไลบรารี .NET ที่ทรงพลั�
 ใช่ หากคุณต้องการทดสอบความสามารถทั้งหมดของ Aspose.Cells คุณสามารถสมัครได้ [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) เพื่อใช้บริการห้องสมุดได้ในเวลาจำกัด
 ### ฉันสามารถปรับแต่งตัวเลือกการตั้งค่าหน้าของฉันได้หรือไม่
 แน่นอน! Aspose.Cells นำเสนอตัวเลือกมากมายสำหรับการปรับแต่งการตั้งค่าหน้า รวมถึงระยะขอบ ส่วนหัว ส่วนท้าย และอื่นๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

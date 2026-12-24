@@ -72,10 +72,6 @@ title: Python के साथ Excel वर्कबुक बनाएं – �
 url: /hi/python/import-and-export/create-excel-workbook-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Workbook Python बनाएं – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **create Excel workbook python**‑स्टाइल कैसे बनाया जाए बिना Excel को स्वयं खोले? शायद आपको तुरंत एक सूची में मौजूद सेल्सियस तापमान को फ़ारेनहाइट में बदलना है, और आप फ़ॉर्मूले को मैन्युअल रूप से कॉपी‑पेस्ट नहीं करना चाहते। इस ट्यूटोरियल में हम ठीक यही करेंगे: आप देखेंगे कि कैसे एक Excel फ़ाइल बनाते हैं, उसमें सेल्सियस डेटा की एक कॉलम डालते हैं, और फिर **convert celsius to fahrenheit** को एक ही सुंदर फ़ॉर्मूले के साथ करते हैं जो **MAP function** और **lambda** का उपयोग करता है।
@@ -206,17 +202,10 @@ print(fahrenheit)
 
 कोई अलग रूपांतरण मन में है? कमेंट करें, और साथ में एक्सप्लोर करें। हैप्पी कोडिंग!
 
-
 ## अगला क्या सीखें?
-
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर कर सकें।
 
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteger o desproteger con contraseña un libro de trabajo compartido
 
 ## Introducción
@@ -87,11 +81,3 @@ Si bien este tutorial se centra en .NET, Aspose.Cells también está disponible 
 Puede encontrar más ejemplos y documentación detallada en [Página de documentación de Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### ¿Qué debo hacer si encuentro problemas de soporte?
 Si enfrenta algún desafío, no dude en visitar el [Foro de Aspose](https://forum.aspose.com/c/cells/9) para el apoyo de la comunidad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controleren of het VBA-project beveiligd en vergrendeld is voor weergave
 
 ## Invoering
@@ -72,12 +66,3 @@ Aspose.Cells ondersteunt meerdere programmeertalen, waaronder C#, VB.NET en ande
 U kunt Aspose.Cells kopen door de website te bezoeken [aankooppagina](https://purchase.aspose.com/buy).
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?
 Voor vragen of problemen kunt u terecht op de [Aspose-forums](https://forum.aspose.com/c/cells/9) om professionele hulp te krijgen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

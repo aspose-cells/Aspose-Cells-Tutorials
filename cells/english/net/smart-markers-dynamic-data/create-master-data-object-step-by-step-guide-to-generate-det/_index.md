@@ -22,10 +22,6 @@ title: Create Master Data Object – Step‑by‑Step Guide to Generate Detail S
 url: /net/smart-markers-dynamic-data/create-master-data-object-step-by-step-guide-to-generate-det/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Master Data Object – Complete Tutorial
 
 Ever needed to **create master data object** for an Excel worksheet but weren’t sure how to hook it up to a SmartMarker detail sheet? You’re not alone. In many reporting scenarios the master object drives a dynamic detail sheet, and getting the wiring right can feel like assembling a puzzle without the picture.  
@@ -209,8 +205,3 @@ From here you might explore:
 - Exporting the generated workbook to PDF with `workbook.SaveAsPdf(...)`
 
 Feel free to experiment, break things, and then bring them back together. That’s the fastest way to master worksheet automation. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

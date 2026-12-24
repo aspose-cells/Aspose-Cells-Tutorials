@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alszkripteffektusok használata Excelben
 
 ## Bevezetés
@@ -108,11 +102,3 @@ Az Aspose.Cells ingyenes próbaverziót kínál, de hosszabb távú használatho
 Segítséget kérhet és kérdéseket tehet fel a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9).
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?
 Ideiglenes engedélyt igényelhet a következő címen: [Ideiglenes engedély oldal](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

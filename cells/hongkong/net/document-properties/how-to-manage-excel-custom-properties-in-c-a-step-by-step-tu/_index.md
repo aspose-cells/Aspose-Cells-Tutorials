@@ -54,10 +54,6 @@ title: 如何在 C# 中管理 Excel 自訂屬性 – 一步一步教學
 url: /zh-hant/net/document-properties/how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 自訂屬性教學 – C# 開發者完整指南
 
 如果您需要在 Excel 活頁簿中儲存審閱者名稱、版本號或專案識別碼等中繼資料，這篇 **excel custom properties tutorial** 會一步步示範如何使用 C# 完成。完成本指南後，您將能在 *.xlsb* 檔案中加入、取得並永久保存自訂屬性，使用 Aspose.Cells 函式庫。
@@ -256,8 +252,3 @@ namespace ExcelCustomPropertiesDemo
 - [Create Excel Workbook – Add Custom Properties and Save as XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Master Excel Custom Properties Using Aspose.Cells .NET for Enhanced Data Management](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

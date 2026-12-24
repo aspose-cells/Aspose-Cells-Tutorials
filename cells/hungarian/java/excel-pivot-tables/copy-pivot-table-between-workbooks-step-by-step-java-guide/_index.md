@@ -35,10 +35,6 @@ title: Pivot tábla másolása munkafüzetek között – Lépésről lépésre 
 url: /hu/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot tábla másolása munkafüzetek között – Teljes Java útmutató
 
 Valaha is szükséged volt **pivot tábla** másolására az egyik munkafüzetből a másikba, és azon tűnődtél, miért romlik meg a szokásos másolás‑beillesztés trükkel a megjelenés? Nem vagy egyedül. Sok jelentéskészítési folyamatban a pivot egy mesterfájlban él, de az azt követő lépések egy könnyű másolatot igényelnek.  
@@ -226,8 +222,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Excel Pivot tábla manipuláció Aspose.Cells Java-val: Átfogó útmutató](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [Hogyan frissítsük az Excel Pivot tábla forrását Aspose.Cells for Java-val: Átfogó útmutató](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Excel Pivot tábla stílusának és mentésének automatizálása Aspose.Cells for Java-val: Átfogó útmutató](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して結合された Excel セルにカスタム オブジェクトをインポートする
 ## 導入
 Excelファイルにデータを効率的にインポートする際に、特に結合セルを扱う際に苦労したことはありませんか？適切なツールがないと、この作業は困難を極める可能性があります。しかし、Aspose.Cells for Javaを使えば、このプロセスを簡単に効率化できます。この包括的なガイドでは、Aspose.Cellsを使用してExcelシート内の結合領域にカスタムオブジェクトをインポートする方法を詳しく説明します。この機能を習得することで、Javaアプリケーションにおけるデータ処理能力を強化できます。
@@ -164,12 +157,3 @@ workbook.save(outDir + "sampleMergedTemplate_out.xlsx", SaveFormat.XLSX);
 - **一時ライセンス:** [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポート：** [Asposeフォーラム](https://forum.aspose.com/c/cells/9)
 知識とツールが揃ったので、プロジェクトに取り組み、Aspose.Cells がデータ処理機能をどのように変革できるかを確認してください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

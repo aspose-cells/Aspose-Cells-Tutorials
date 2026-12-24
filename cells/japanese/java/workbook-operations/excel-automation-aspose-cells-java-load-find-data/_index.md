@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java による Excel オートメーションの習得: データの読み込みと検索
 
 ## 導入
@@ -162,12 +155,3 @@ Aspose.Cells の使用を最適化するには:
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java を使用して、今すぐ効率的な Excel 自動化への旅に出ましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

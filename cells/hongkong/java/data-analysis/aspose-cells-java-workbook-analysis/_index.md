@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握 Java 中的工作簿和工作表分析
 
 ## 介紹
@@ -207,11 +200,3 @@ for (int i = 0; i < workbook.getWorksheets().getCount(); i++) {
 
 **問題 2：如何有效率地處理大型工作簿？**
 考慮使用串流 API 並將處理分解為更小的任務以有效地管理記憶體使用情況。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

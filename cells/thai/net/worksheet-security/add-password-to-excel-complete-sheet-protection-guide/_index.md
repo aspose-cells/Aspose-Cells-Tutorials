@@ -21,10 +21,6 @@ title: เพิ่มรหัสผ่านใน Excel – คู่มื�
 url: /th/net/worksheet-security/add-password-to-excel-complete-sheet-protection-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มรหัสผ่านให้กับ Excel – คู่มือการป้องกันชีตอย่างครบถ้วน
 
 เคยสงสัยไหมว่าจะ **เพิ่มรหัสผ่านให้กับไฟล์ Excel** อย่างไรโดยไม่ต้องบิดหัว? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคเมื่อต้องล็อกข้อมูลสำคัญในสเปรดชีต ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ C# และ Aspose.Cells คุณสามารถเปิดใช้งานการป้องกันชีต เลือกตัวเลือกการป้องกัน Excel ที่ต้องการได้อย่างแม่นยำ และแม้กระทั่งอนุญาตให้เลือกเซลล์ที่ปลดล็อกเพื่อประสบการณ์ผู้ใช้ที่ราบรื่นขึ้น
@@ -211,8 +207,3 @@ class ProtectSheetDemo
 ---
 
 *Happy coding! หากคู่มือนี้ช่วยคุณเพิ่มรหัสผ่านให้กับ Excel ได้ โปรดบอกเราผ่านคอมเมนต์หรือแชร์การปรับแต่งของคุณเอง การเรียนรู้ร่วมกันจะทำให้สเปรดชีตของเราปลอดภัยยิ่งขึ้น*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

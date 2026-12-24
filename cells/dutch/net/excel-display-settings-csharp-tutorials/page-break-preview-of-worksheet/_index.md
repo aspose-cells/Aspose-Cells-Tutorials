@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pagina-einde voorbeeld van werkblad
 
 ## Invoering
@@ -47,7 +41,6 @@ using Aspose.Cells;
 ### Een nieuw C#-bestand maken
 
 Open Visual Studio of IDE en maak een nieuw C#-bestand aan als je dat nog niet hebt gedaan. Hier gaan we onze implementatiecode schrijven.
-
 
 Laten we nu stap voor stap de code voor het inschakelen van een voorbeeld van pagina-einden in Excel-bestanden uitleggen.
 
@@ -135,11 +128,3 @@ Absoluut! Je kunt hulp krijgen via de [Aspose-ondersteuningsforum](https://forum
 
 ### Kan ik pagina-eindevoorbeelden op meerdere werkbladen toepassen?
 Ja, u kunt door de werkbladen van uw werkmap heen bladeren en dezelfde eigenschap op elk werkblad afzonderlijk toepassen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

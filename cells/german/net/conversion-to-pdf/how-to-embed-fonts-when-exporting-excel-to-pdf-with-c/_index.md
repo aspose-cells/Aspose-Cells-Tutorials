@@ -62,10 +62,6 @@ title: Wie man Schriftarten beim Exportieren von Excel nach PDF mit C# einbettet
 url: /de/net/conversion-to-pdf/how-to-embed-fonts-when-exporting-excel-to-pdf-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Schriftarten beim Exportieren von Excel nach PDF mit C# einbettet
 
 ## Was Sie erreichen werden
@@ -186,8 +182,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Schriftarten beim Konvertieren von Excel zu PDF einbettet – Komplettanleitung](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
 - [Wie man Schriftarten beim Konvertieren von Excel zu PDF einbettet – Schritt‑für‑Schritt‑Anleitung](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
 - [Wie man PDF aus Excel exportiert – Komplettanleitung zum Speichern der Arbeitsmappe als PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

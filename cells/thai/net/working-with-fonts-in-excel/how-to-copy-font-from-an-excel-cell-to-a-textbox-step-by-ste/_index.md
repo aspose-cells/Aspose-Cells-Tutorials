@@ -23,10 +23,6 @@ title: วิธีคัดลอกฟอนต์จากเซลล์ Exc
 url: /th/net/working-with-fonts-in-excel/how-to-copy-font-from-an-excel-cell-to-a-textbox-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคัดลอกฟอนต์จากเซลล์ Excel ไปยัง TextBox – คำแนะนำ C# ฉบับสมบูรณ์
 
 เคยต้องการ **คัดลอกฟอนต์** จากเซลล์ในสเปรดชีตและทำให้ TextBox ของ UI มีลักษณะเหมือนกันอย่างเต็มที่หรือไม่? คุณไม่ได้เป็นคนเดียวที่ต้องการเช่นนั้น ในเครื่องมือรายงานหรือแดชบอร์ดที่กำหนดเองหลายๆ ตัว คุณมักจะดึงข้อมูลจาก Excel แล้วพยายามรักษาความเหมือนเดิมของการแสดงผล—font family, size, และ colour—ให้คงที่  
@@ -254,8 +250,3 @@ notesTextBox.Style["color"] = hex; // for web‑based grids
 มีคำถามเพิ่มเติมไหม? ฝากคอมเมนต์หรือสำรวจหัวข้อที่เกี่ยวข้องเช่น “dynamic Excel‑to‑UI binding” และ “theme‑aware colour conversion”. โค้ดดิ้งสนุก!
 
 ![ตัวอย่างการคัดลอกฟอนต์](placeholder-image.jpg "การคัดลอกฟอนต์จากเซลล์ Excel ไปยัง TextBox")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

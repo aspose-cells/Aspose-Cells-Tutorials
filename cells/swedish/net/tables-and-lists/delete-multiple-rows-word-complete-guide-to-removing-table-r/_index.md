@@ -30,10 +30,6 @@ title: Ta bort flera rader i Word – Komplett guide för att ta bort tabellrade
 url: /sv/net/tables-and-lists/delete-multiple-rows-word-complete-guide-to-removing-table-r/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort flera rader i Word – Komplett guide för att ta bort tabellrader
 
 Har du någonsin behövt **delete multiple rows word** dokument men varit osäker på vilken API‑anrop du ska använda? Du är inte ensam—de flesta utvecklare stöter på samma problem när de försöker minska en tabell samtidigt som rubriken behålls intakt.  
@@ -205,8 +201,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man infogar och tar bort rader i Excel med Aspose.Cells för .NET: En omfattande guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Ta bort flera rader i Excel med Aspose.Cells .NET: En omfattande guide för datamanipulering](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [Ta bort flera rader i Aspose.Cells .NET](/cells/english/net/row-and-column-management/delete-multiple-rows-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

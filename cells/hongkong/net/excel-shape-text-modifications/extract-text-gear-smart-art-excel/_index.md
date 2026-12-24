@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中從齒輪類型 Smart Art 中提取文本
 
 ## 介紹
@@ -121,11 +115,3 @@ Aspose.Cells 提供免費試用，但需要購買才能長期使用。您可以�
 絕對地！您可以在以下位置找到社區支持 [Aspose.Cells論壇](https://forum。aspose.com/c/cells/9).
 ### 我可以使用此方法提取其他 SmartArt 類型嗎？
 是的，只需稍加修改，您就可以透過更改程式碼中的條件從各種 SmartArt 形狀中提取文字。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إدارة أوراق عمل Excel في .NET باستخدام Aspose.Cells
 
 إن إدارة جداول بيانات Excel بكفاءة تُحدث نقلة نوعية في أسلوبك عند التعامل مع مجموعات بيانات ضخمة أو عمليات أعمال معقدة. سيوضح لك هذا الدليل الشامل كيفية استخدام Aspose.Cells لـ .NET لفتح ملفات Excel والوصول إليها ونقلها وحفظها بسهولة. سواءً كنت تُؤتمت التقارير أو تُدمج سير عمل البيانات، فإن إتقان هذه المهارات سيُبسط سير عملك.
@@ -151,11 +144,3 @@ wb.Save(OutputDir + "MoveWorksheet_out.xls");
 - [تفاصيل الترخيص المؤقت](https://purchase.aspose.com/temporary-license/)
 
 هل أنت مستعد للبدء؟ طبّق هذه التقنيات في مشاريعك واكتشف قوة إدارة Excel الآلية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

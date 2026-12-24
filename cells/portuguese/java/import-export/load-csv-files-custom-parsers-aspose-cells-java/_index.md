@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como carregar arquivos CSV usando analisadores personalizados em Java com Aspose.Cells
 
 ## Introdução
@@ -242,12 +235,3 @@ Para continuar explorando o que o Aspose.Cells pode oferecer, considere explorar
 
 5. **Onde posso encontrar suporte se tiver problemas?**
    - Visite o [Fórum Aspose](https://forum.aspose.com/) para assistência de especialistas da comunidade.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εφαρμόσετε το Aspose.Cells .NET για ταξινόμηση αριθμητικών δεδομένων στο Excel
 
 Η αποτελεσματική ταξινόμηση αριθμητικών δεδομένων είναι ζωτικής σημασίας για την ενίσχυση των γνώσεων και της παραγωγικότητας. Αυτός ο οδηγός θα σας δείξει πώς να χρησιμοποιήσετε το Aspose.Cells για .NET για να ταξινομήσετε δεδομένα αριθμητικά σε αρχεία Excel χρησιμοποιώντας C#. Είτε χειρίζεστε οικονομικά δεδομένα είτε άλλα σύνολα δεδομένων, η τελειοποίηση αυτής της δεξιότητας μπορεί να εξοικονομήσει χρόνο και να βελτιώσει την ακρίβεια.
@@ -170,12 +163,3 @@ workbook.Save(dataDir + "outputSortAsNumber.xlsx");
 - [Δωρεάν δοκιμή](https://releases.aspose.com/cells/net/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

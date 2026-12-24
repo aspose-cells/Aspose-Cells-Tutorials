@@ -66,10 +66,6 @@ title: JSON data do Excelu – Kompletní průvodce převodem JSON pole do Excel
 url: /cs/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # json data to excel – Kompletní průvodce krok za krokem
 
 Už jste se někdy zamysleli, jak **json data to excel** provést bez kopírování a vkládání obrovského řetězce? Nejste v tom sami. Většina vývojářů narazí na stejný problém, když potřebují vložit JSON pole přímo do listu a očekávají, že bude vypadat úhledně.  
@@ -266,8 +262,3 @@ Prozkoumání těchto témat prohloubí vaše pochopení jak práce s JSON, tak 
 - [Import JSON dat do Excelu pomocí Aspose.Cells Java: Komplexní průvodce](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Jak importovat XML data do Excelu s Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
 - [Jak vytvořit seznam pro ověření dat v Excelu s Aspose.Cells pro Java: Průvodce krok za krokem](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

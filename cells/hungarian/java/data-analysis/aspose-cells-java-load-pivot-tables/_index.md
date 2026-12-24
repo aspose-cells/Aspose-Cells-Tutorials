@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java elsajátítása: Pivot táblák hatékony betöltése és elérése Excelben
 
 ## Bevezetés
@@ -199,11 +192,3 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Cells for J
 
 **2. kérdés: Használhatom az Aspose.Cells for Java-t felhőszolgáltatásokkal?**
 A2: Igen, az Aspose.Cells integrálható különféle felhőplatformokon üzemeltetett alkalmazásokba.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

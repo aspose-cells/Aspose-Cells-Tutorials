@@ -47,10 +47,6 @@ title: Come esportare una cartella di lavoro Excel in CSV con Aspose.Cells in C#
 url: /it/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esporta cartella di lavoro Excel in CSV con Aspose.Cells in C#
 
 Se hai bisogno di **esportare una cartella di lavoro Excel in CSV**, questa guida ti mostra come farlo con Aspose.Cells in C#. Vedrai anche come **convertire un file xlsx in CSV** controllando i separatori decimali e le cifre significative.
@@ -319,8 +315,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Esporta Excel in CSV con righe vuote usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Converti Excel in CSV usando Aspose.Cells .NET: Guida completa](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Salva la cartella di lavoro come CSV in C# – Esporta Excel in CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

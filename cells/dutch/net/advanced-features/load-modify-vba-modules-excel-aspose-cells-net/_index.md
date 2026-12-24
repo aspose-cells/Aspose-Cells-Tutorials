@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # VBA-modules laden en wijzigen in Excel met Aspose.Cells voor .NET
 
 ## Invoering
@@ -136,11 +129,3 @@ Probeer deze oplossing te implementeren in een praktijkscenario of experimenteer
 - [Gratis proefversie](https://releases.aspose.com/cells/net/)
 - [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

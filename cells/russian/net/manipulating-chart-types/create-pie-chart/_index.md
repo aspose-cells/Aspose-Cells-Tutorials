@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать круговую диаграмму
 
 ## Введение
@@ -205,11 +199,3 @@ workbook.Save(outputDir + "outputHowToCreatePieChart.xlsx");
 
 ### Можно ли автоматизировать создание нескольких диаграмм в одной рабочей книге?
 Да, вы можете создавать и настраивать столько диаграмм, сколько необходимо, в одном файле Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

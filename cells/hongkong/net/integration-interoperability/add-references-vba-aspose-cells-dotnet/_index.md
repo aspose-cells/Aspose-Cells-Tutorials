@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 在 VBA 專案中新增引用
 
 ## 介紹
@@ -142,11 +135,3 @@ using Aspose.Cells;
 - 免費試用： [開始免費試用](https://releases.aspose.com/cells/net/)
 - 臨時執照： [在此請求](https://purchase.aspose.com/temporary-license/)
 - 支援論壇： [Aspose.Cells社區](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

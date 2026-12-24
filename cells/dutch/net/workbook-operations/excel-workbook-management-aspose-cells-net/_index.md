@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beheer Excel-werkmappen onder de knie met Aspose.Cells voor .NET
 
 ## Invoering
@@ -153,12 +146,3 @@ In deze tutorial heb je geleerd hoe je mappen beheert en Excel-werkmappen maakt,
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Bekijk gerust deze bronnen om uw begrip van Aspose.Cells voor .NET te vergroten. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

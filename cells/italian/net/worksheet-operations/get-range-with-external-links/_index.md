@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni intervallo con collegamenti esterni nel foglio di lavoro
 
 ## Introduzione
@@ -103,12 +97,3 @@ Supporta un'ampia gamma di formati di file, tra cui XLS, XLSX, CSV e altri.
 Sì, puoi usare il `GetReferredAreas` Metodo per accedere ai riferimenti esterni collegati a un intervallo denominato.
 ### Esiste una prova gratuita per Aspose.Cells?
 Sì, puoi iniziare con un [prova gratuita qui](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

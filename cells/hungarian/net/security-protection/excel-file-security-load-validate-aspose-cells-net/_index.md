@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel fájlbiztonság: Jelszavak betöltése és ellenőrzése az Aspose.Cells for .NET segítségével
 ## Bevezetés
 mai adatvezérelt környezetben az érzékeny információk védelme kulcsfontosságú. Akár pénzügyi jelentéseket, akár bizalmas projektdokumentumokat kezel, az Excel-fájlok védelme a jogosulatlan hozzáféréstől kiemelkedő fontosságú. Ez az oktatóanyag végigvezeti Önt a titkosított Excel-munkafüzetek betöltésén és a jelszavak érvényesítésén az Aspose.Cells for .NET használatával a biztonság zökkenőmentes fokozása érdekében.
@@ -122,11 +115,3 @@ Készen áll a megvalósításra? Próbálja ki ezeket a technikákat, és növe
 - **Ingyenes próbaverzió**: [Próbálja ki az Aspose.Cells-t ingyen](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

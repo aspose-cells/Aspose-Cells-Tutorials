@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कस्टम विभाजक के साथ टेक्स्ट फ़ाइल सहेजना
 
 ## परिचय
@@ -87,11 +81,3 @@ wb.Save(dataDir + "output.csv", options);
 अपने फ़ाइल पथ की जाँच करें और सुनिश्चित करें कि आपकी एक्सेल फ़ाइलें किसी अन्य प्रोग्राम में खुली न हों। यदि समस्याएँ बनी रहती हैं, तो आप मदद के लिए यहाँ क्लिक कर सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
 ### क्या मैं CSV के अलावा अन्य प्रारूप में सहेज सकता हूँ?
 बिलकुल! Aspose.Cells XLSX, XLS, और यहां तक कि PDF सहित विभिन्न प्रारूपों का समर्थन करता है। आपको सहेजते समय बस फ़ाइल एक्सटेंशन को तदनुसार बदलना होगा।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

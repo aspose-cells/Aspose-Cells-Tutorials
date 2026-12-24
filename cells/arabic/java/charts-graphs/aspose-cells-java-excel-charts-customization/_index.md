@@ -76,12 +76,6 @@ url: /ar/java/charts-graphs/aspose-cells-java-excel-charts-customization/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان Aspose.Cells Java: إنشاء وتخصيص مخططات Excel
 
 ## مقدمة
@@ -300,17 +294,8 @@ workbook.save(outDir + "/SettingChartLines_out.xls");
 **تم الاختبار مع:** Aspose.Cells 24.10 for Java  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إنشاء مصنف Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [إنشاء مخططات Excel ديناميكية باستخدام Aspose.Cells Java: دليل شامل للمطورين](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [إنشاء مخططات الفقاعات في Excel باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

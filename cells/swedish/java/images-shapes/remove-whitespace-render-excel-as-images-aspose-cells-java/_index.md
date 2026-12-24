@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ta bort blanksteg och rendera Excel-ark som bilder med Aspose.Cells för Java
 
 ## Introduktion
@@ -191,11 +184,3 @@ A2: Varje ark renderas som en individuell bild som standard. Kombinera bilder ef
 
 **F3: Vilka bildformat stöds i Aspose.Cells för Java?**
 A3: Stödda format inkluderar EMF, PNG, JPEG, BMP och GIF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

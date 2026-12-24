@@ -49,10 +49,6 @@ title: How to create Excel workbook in Python and format dates
 url: /ja/python/formatting/how-to-create-excel-workbook-in-python-and-format-dates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでExcelブックを作成し、日付をフォーマットする方法
 
 **PythonでExcelブックを作成**し、日付に基づくビジュアルキューを適用したい場合、このガイドでは正確な手順を示します。Excelセルに日付を挿入し、`mm/dd/yyyy` 形式でセルをフォーマットし、日付に応じてセルの色を付け、最後に **XLSXとしてブックを保存** する方法が分かります。
@@ -229,8 +225,3 @@ def apply_yesterday_highlight(worksheet, address_range):
 - [Create Excel Workbook Python with Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
 - [Create Excel Workbook Python – Step‑by‑Step Guide with Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
 - [Create Excel Workbook Python – Full Guide with Aspose.Cells](/cells/english/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

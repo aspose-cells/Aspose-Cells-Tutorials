@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Lock Cells and Protect Sheets in Excel Using Aspose.Cells for .NET
 
 ## Introduction
@@ -152,11 +145,3 @@ In this tutorial, we've explored how to lock individual cells and protect entire
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Implement these features today and enhance the security of your Excel workbooks using Aspose.Cells for .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: วิธีใช้ฟังก์ชัน expand ใน Excel�
 url: /th/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ฟังก์ชัน expand ใน Excel ด้วย Java และ Aspose.Cells
 
 หากคุณต้องการ **ใช้ฟังก์ชัน expand ใน Excel** ขณะสร้างสเปรดชีตจาก Java คู่มือนี้จะแสดงขั้นตอนที่ชัดเจนให้คุณ คุณจะได้เห็นวิธีสร้าง workbook, แทรกสูตร `EXPAND` แบบอาร์เรย์ไดนามิก, บังคับการคำนวณ, และอ่านผลลัพธ์—ทั้งหมดด้วย Aspose.Cells for Java.
@@ -198,8 +194,3 @@ A1 = 42
 - [ขยายอาร์เรย์ใน Excel ด้วย Java – คู่มือขั้นตอนโดยละเอียด](/cells/english/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
 - [สูตรอาร์เรย์ไดนามิกใน Java: สร้าง Excel Workbook และคำนวณสูตรทั้งหมด](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
 - [วิธีใช้ SEQUENCE ใน Java Excel Workbook – คู่มือขั้นตอนโดยละเอียด](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uzyskaj szerokość i wysokość papieru do drukowania arkuszy kalkulacyjnych
 
 ## Wstęp
@@ -91,12 +85,3 @@ Aspose.Cells oferuje wersję próbną, której możesz użyć do eksploracji jeg
 Aspose.Cells obsługuje różne rozmiary papieru, w tym A2, A3, A4, Letter i wiele innych.
 ### Gdzie mogę znaleźć więcej materiałów lub pomoc dotyczącą Aspose.Cells?
 Możesz sprawdzić [Forum Aspose](https://forum.aspose.com/c/cells/9) w celu uzyskania pomocy społecznej i [dokumentacja](https://reference.aspose.com/cells/net/) w celu uzyskania materiałów instruktażowych i referencyjnych.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

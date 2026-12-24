@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasının Benzersiz Kimliğini Alın
 
 ## giriiş
@@ -85,11 +79,3 @@ Kesinlikle! Aspose.Cells bağımsız olarak çalışır ve makinenizde Excel'in 
 XLSX, XLS, CSV ve daha fazlası dahil olmak üzere çeşitli Excel formatlarıyla çalışabilirsiniz.
 ### Aspose.Cells için ücretsiz deneme sürümü mevcut mu?
 Evet! Lisans satın almadan önce ücretsiz deneyebilirsiniz. Ücretsiz denemeye göz atın [Burada](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

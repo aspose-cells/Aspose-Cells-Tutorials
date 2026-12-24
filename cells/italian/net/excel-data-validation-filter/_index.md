@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convalida e filtro dei dati Excel
 
 ## Introduzione
@@ -32,11 +26,3 @@ Ora, approfondiamo la convalida dei dati. Se hai mai avuto il grattacapo di inse
 Scopri come applicare filtri avanzati in Excel utilizzando C# e Aspose.Cells. Guida dettagliata inclusa per una facile implementazione.
 ### [Aggiungere un'area di convalida alle celle in Excel](./add-validation-area-to-cells-in-excel/)
 Impara ad aggiungere aree di convalida in Excel utilizzando Aspose.Cells per .NET con la nostra guida passo passo. Migliora l'integrità dei tuoi dati.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

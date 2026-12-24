@@ -52,10 +52,6 @@ title: Cómo generar hojas de trabajo con Smart Markers – Guía completa de Ja
 url: /es/java/templates-reporting/how-to-generate-worksheets-with-smart-markers-full-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo generar hojas de cálculo con Smart Markers – Guía completa en Java
 
 ¿Alguna vez te has preguntado **cómo generar hojas de cálculo** automáticamente a partir de una única plantilla de Excel? No eres el único. Muchos desarrolladores se topan con un obstáculo cuando necesitan una hoja separada para cada elemento de una lista —piense en informes de empleados, estados mensuales o catálogos de productos. ¿La buena noticia? Los smart markers te permiten hacerlo con solo unas pocas líneas de código.
@@ -220,7 +216,6 @@ Siéntete libre de experimentar —cambia la lista `Employee` por clientes, pedi
 
 ---
 
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -228,8 +223,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo automatizar Smart Markers de Excel con Aspose.Cells para Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Cómo agregar hojas de cálculo en Excel usando Aspose.Cells para Java: Guía completa](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [Cómo convertir Excel a PDF en Java usando Aspose.Cells: Guía paso a paso](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

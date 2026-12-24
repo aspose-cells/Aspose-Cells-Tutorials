@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan exportálhatunk Excel-megjegyzéseket HTML-be az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -202,11 +195,3 @@ Készen áll a kipróbálásra? Használja még ma ezt a megoldást!
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Ez az átfogó útmutató segít hatékonyan megvalósítani a megjegyzésexportálási funkciót, biztosítva, hogy alkalmazásai fokozott felhasználói élményt nyújtsanak.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

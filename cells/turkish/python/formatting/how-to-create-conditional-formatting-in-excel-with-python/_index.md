@@ -37,10 +37,6 @@ title: Python ile Excel'de koşullu biçimlendirme nasıl oluşturulur
 url: /tr/python/formatting/how-to-create-conditional-formatting-in-excel-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python ile Excel'de Koşullu Biçimlendirme Nasıl Oluşturulur
 
 Python'da çalışırken bir Excel dosyasında **koşullu biçimlendirme oluşturmanız** gerekiyorsa, bu rehber tam olarak nasıl yapılacağını gösterir. **excel workbook python** tarzında bir çalışma kitabı oluşturmayı, bir biçimlendirme aralığı tanımlamayı ve IDE'den çıkmadan tarihleri vurgulamayı öğreneceksiniz.
@@ -209,8 +205,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakın ko
 - [Create Excel workbook Python date conditional formatting](/cells/english/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
 - [How to apply time period conditional formatting in Excel using Python](/cells/english/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
 - [Create Excel Workbook Python – Full Guide to Styling & Conditional Formatting](/cells/english/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

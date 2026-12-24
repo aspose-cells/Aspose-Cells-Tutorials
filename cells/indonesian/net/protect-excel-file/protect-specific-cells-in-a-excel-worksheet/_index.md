@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Melindungi Sel Tertentu Dalam Lembar Kerja Excel
 
 ## Bevezetés
@@ -158,11 +152,3 @@ Anda dapat menyimpan berkas Excel dalam berbagai format, termasuk XLSX, XLS, CSV
 
 ### Di mana saya dapat menemukan dokumentasi yang lebih rinci tentang Aspose.Cells?  
 Anda dapat mempelajari lebih lanjut tentang Aspose.Cells untuk .NET dalam dokumentasi [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

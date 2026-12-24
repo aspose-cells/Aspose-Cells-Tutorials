@@ -23,10 +23,6 @@ title: Tạo Báo Cáo Excel trong C# – Hướng Dẫn Từng Bước
 url: /vi/net/templates-reporting/create-excel-report-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Báo Cáo Excel trong C# – Hướng Dẫn Từng Bước
 
 Cần **tạo báo cáo excel** từ dữ liệu trực tiếp? Bạn không phải là người duy nhất bối rối về vấn đề này. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn **cách điền dữ liệu vào excel** bằng một mẫu hỗ trợ SmartMarker, sau đó **xuất dữ liệu ra excel** dưới dạng một workbook chuyên nghiệp mà bạn có thể giao cho các bên liên quan.  
@@ -234,8 +230,3 @@ Bạn giờ đã có một hướng dẫn đầy đủ, sẵn sàng sao chép‑
 Hãy thử ngay, tùy chỉnh nguồn dữ liệu, và xem báo cáo được tạo lại trong vài giây. Tiếp theo, bạn có thể khám phá việc thêm biểu đồ, định dạng có điều kiện, hoặc thậm chí tạo PDF trực tiếp từ workbook—mỗi thứ đều là phần mở rộng tự nhiên của những khái niệm bạn vừa nắm vững.
 
 Có câu hỏi hoặc tình huống khó khăn? Để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

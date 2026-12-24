@@ -24,10 +24,6 @@ title: Jak osadzić czcionki w PDF – Zapisz skoroszyt jako PDF w C#
 url: /pl/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzić czcionki w PDF – Zapisz skoroszyt jako PDF w C#
 
 Zastanawiałeś się kiedyś **jak osadzić czcionki** przy eksporcie arkusza Excel do PDF? Nie jesteś sam. Wielu programistów napotyka przerażające ostrzeżenie „brak czcionki” po zapisaniu skoroszytu jako PDF, a końcowy plik wygląda niepoprawnie na innym komputerze.  
@@ -221,8 +217,3 @@ Zapisz to jako `Program.cs`, zbuduj projekt i uruchom. PDF pojawi się dokładni
 Omówiliśmy **jak osadzić czcionki** przy **zapisie skoroszytu jako pdf** przy użyciu Aspose.Cells, przeanalizowaliśmy każdy wiersz kodu i wyjaśniliśmy, dlaczego osadzanie ma znaczenie dla niezawodnego **convert excel to pdf** workflow. Teraz wiesz, jak **export spreadsheet to pdf**, jak zweryfikować osadzenie oraz jak radzić sobie z typowymi przypadkami brzegowymi, takimi jak czcionki własne czy duże skoroszyty.  
 
 Następnie możesz zbadać dodawanie nagłówków/stopki, zabezpieczanie PDF hasłem lub przetwarzanie wielu skoroszytów jednocześnie. Każdy
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

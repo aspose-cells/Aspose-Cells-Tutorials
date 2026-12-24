@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ป้องกันโครงการ VBA ของสมุดงาน Excel ด้วยรหัสผ่านโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -76,12 +70,3 @@ Aspose.Cells เสนอให้ทดลองใช้งานฟรี แ
 ใช่ คุณสามารถยกเลิกการป้องกันโครงการ VBA ได้โดยใช้ `Unprotect` วิธีการโดยการระบุรหัสผ่านที่ถูกต้อง
 ### การป้องกันด้วยรหัสผ่านใช้ได้กับ Excel ทุกเวอร์ชันหรือไม่
 ใช่ ตราบใดที่ไฟล์ Excel อยู่ในรูปแบบที่เหมาะสม (.xlsm) การป้องกันด้วยรหัสผ่านจะใช้ได้กับ Excel เวอร์ชันต่างๆ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel चार्ट डेटा स्रोत बदलें
 
 ## परिचय
@@ -175,11 +168,3 @@ wb.Save(outputDir + "/outputWorkbook.xlsx", SaveFormat.Xlsx);
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 अपनी परियोजनाओं में Aspose.Cells की समझ और अनुप्रयोग को बढ़ाने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

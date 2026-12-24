@@ -24,10 +24,6 @@ title: Crear libro de Excel C# – Guía paso a paso
 url: /es/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear Excel Workbook C# – Guía paso a paso
 
 ¿Alguna vez necesitaste **crear Excel workbook C#** código que escribe fórmulas y guarda el archivo, pero no sabías por dónde empezar? No estás solo. En este tutorial recorreremos un ejemplo completo y ejecutable que muestra **cómo usar expand**, **cómo calcular cotangente**, y exactamente **cómo escribir fórmula en una celda** usando la popular biblioteca Aspose.Cells. Al final tendrás un .xlsx que podrás abrir en Excel y ver los resultados al instante.
@@ -212,8 +208,3 @@ A continuación, podrías explorar:
 * Exportar el libro a PDF o CSV para pipelines de informes.
 
 Prueba esas ideas, experimenta con otras funciones de Excel, y deja que la automatización haga el trabajo pesado. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

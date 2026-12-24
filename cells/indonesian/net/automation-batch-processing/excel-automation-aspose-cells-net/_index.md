@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Otomatisasi Excel dengan Aspose.Cells .NET: Membuat Buku Kerja dan Mengatur Tautan Eksternal
 
 ## Bevezetés
@@ -232,12 +225,3 @@ Pastikan semua jalur dan nama lembar sudah benar dan periksa ulang sintaksis rum
 Jelajahi sumber daya ini untuk memperdalam pemahaman Anda tentang kemampuan Aspose.Cells. Untuk bantuan lebih lanjut, bergabunglah dengan [Aspose Fórum](https://forum.aspose.com/c/cells/9) dan terhubung dengan pengguna dan pakar lainnya.
 
 Dengan panduan komprehensif ini, Anda diperlengkapi dengan baik untuk memanfaatkan Aspose.Cells for .NET dalam proyek otomatisasi Excel Anda!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách đọc hiệu ứng màu phát sáng trong Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -158,11 +151,3 @@ Chúng tôi đã khám phá cách đọc các thuộc tính màu hiệu ứng ph
 - **Giấy phép tạm thời**: [Yêu cầu ở đây](https://purchase.aspose.com/temporary-license/)
 
 Hãy bắt đầu hành trình làm chủ khả năng tự động hóa Excel với Aspose.Cells Java ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

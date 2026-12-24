@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Κατανόηση τύπων πινάκων σε .NET με το Aspose.Cells: Ένας ολοκληρωμένος οδηγός
 
 ## Εισαγωγή
@@ -149,11 +142,3 @@ workbook.Save(outputDir + "outputCalculationOfArrayFormula.pdf");
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Cells και ξεκλειδώστε όλες τις δυνατότητες του αυτοματισμού υπολογιστικών φύλλων στο .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

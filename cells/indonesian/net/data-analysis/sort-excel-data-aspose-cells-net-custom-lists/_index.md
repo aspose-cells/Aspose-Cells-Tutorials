@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Judul: Menguasai Penyortiran Data Excel dengan Daftar Kustom Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -193,11 +186,3 @@ Jelajahi fitur-fitur Aspose.Cells lebih lanjut untuk meningkatkan kemampuan pemr
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah menerapkan solusi ini hari ini dan sederhanakan tugas manajemen data Excel Anda dengan Aspose.Cells untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

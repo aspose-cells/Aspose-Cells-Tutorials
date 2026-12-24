@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握 Java 中的資料透視表
 
 ## 介紹
@@ -247,11 +240,3 @@ public class SaveWorkbook {
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過遵循這份全面的指南，您應該能夠在資料驅動的專案中充分利用 Aspose.Cells for Java 的強大功能。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

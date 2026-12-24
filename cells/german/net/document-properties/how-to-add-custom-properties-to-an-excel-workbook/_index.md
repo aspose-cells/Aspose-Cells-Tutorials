@@ -49,10 +49,6 @@ title: Wie man benutzerdefinierte Eigenschaften zu einer Excel‑Arbeitsmappe hi
 url: /de/net/document-properties/how-to-add-custom-properties-to-an-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man benutzerdefinierte Eigenschaften zu einer Excel‑Arbeitsmappe hinzufügt
 
 Wenn Sie **benutzerdefinierte Eigenschaften** zu einer Excel‑Arbeitsmappe hinzufügen müssen, zeigt Ihnen diese Anleitung genau, wie Sie dies mit Aspose.Cells für .NET erledigen. Außerdem erfahren Sie, wie Sie eine Projekt‑ID, einen Prüfer‑Namen festlegen und später **benutzerdefinierte Eigenschaften** aus der Datei **auslesen** können.
@@ -272,17 +268,10 @@ Experimentieren Sie mit verschiedenen Datentypen, kombinieren Sie benutzerdefini
 
 **Bereit, Ihre Excel‑Berichte zu automatisieren?** Fügen Sie den obigen Code zu Ihrem Projekt hinzu, passen Sie die Eigenschaftsnamen an Ihre geschäftlichen Anforderungen an, und Sie erhalten eine selbsterklärende Tabelle, die für nachgelagerte Prozesse bereitsteht.
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Create Excel Workbook – Add Custom Properties and Save as XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Master Excel Custom Properties Using Aspose.Cells .NET for Enhanced Data Management](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

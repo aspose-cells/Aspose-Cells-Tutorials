@@ -22,10 +22,6 @@ title: Recalculate All Formulas in C# – Refresh Excel
 url: /net/excel-formulas-and-calculation-options/recalculate-all-formulas-in-c-refresh-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recalculate All Formulas in C# – Refresh Excel
 
 Ever wondered how to **recalculate all formulas** in an Excel workbook without opening it manually? You’re not the only one—developers constantly need a way to keep dynamic arrays and other calculations up to date from code. In this tutorial we’ll walk through exactly that: loading an Excel file, forcing a full formula refresh, and then saving or opening the workbook again.  
@@ -244,8 +240,3 @@ Got a scenario that isn’t covered here? Drop a comment or ping me on GitHub. H
 <img src="placeholder.png" alt="Recalculate all formulas in Excel workbook using C#" style="display:none;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

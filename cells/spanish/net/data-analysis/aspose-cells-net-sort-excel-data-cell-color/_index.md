@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo implementar la ordenación por color de celda usando Aspose.Cells para .NET
 
 ## Introducción
@@ -165,11 +158,3 @@ Siguiendo esta guía, ha aprendido a implementar la ordenación de datos según 
 - **Licencia temporal:** Obtenga una licencia temporal para pruebas y desarrollo extendidos.
 
 Con estos recursos, tendrás todo lo necesario para empezar a usar Aspose.Cells para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

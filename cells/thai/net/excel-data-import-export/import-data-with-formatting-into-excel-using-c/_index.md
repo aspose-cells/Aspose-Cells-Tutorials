@@ -21,10 +21,6 @@ title: นำเข้าข้อมูลพร้อมการจัดร�
 url: /th/net/excel-data-import-export/import-data-with-formatting-into-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # นำเข้าข้อมูลพร้อมการจัดรูปแบบไปยัง Excel ด้วย C#
 
 เคยต้องการ **import data with formatting** ไปยัง workbook ของ Excel แต่กลับได้แผ่นงานที่ดูธรรมดาและน่าเบื่อหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาส่วนใหญ่มักเจอเมื่อพบว่าการนำเข้ามาตรฐานจะลบสีและสไตล์ทั้งหมดที่คุณตั้งค่าอย่างละเอียดในข้อมูลต้นทาง
@@ -283,8 +279,3 @@ class Program
 ## สรุป
 
 คุณตอนนี้มีพื้นฐานที่มั่นคง, สิ้นสุด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

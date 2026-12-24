@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizando o Excel com Aspose.Cells .NET: Definindo Fórmulas em Intervalos
 
 ## Introdução
@@ -181,12 +174,3 @@ A5: Sim, visite [Fórum Aspose](https://forum.aspose.com/c/cells/9) para apoio d
 - **Apoiar**: Obtenha ajuda no fórum Aspose
 
 Implemente esta solução e descubra como o Aspose.Cells pode transformar suas tarefas de manipulação de dados!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

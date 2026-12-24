@@ -49,10 +49,6 @@ title: Expand Array in Excel with Java – Step‑by‑Step Guide
 url: /java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Expand Array in Excel with Java – Complete Programming Guide
 
 Ever wondered how to **expand array in Excel** without manually dragging cells? You’re not alone. Many developers hit a wall when they need to programmatically generate a dynamic range—especially when the new Excel `EXPAND` function is still fresh. In this guide we’ll show you exactly **how to use EXPAND**, insert the formula into a worksheet, and make the result spill into the rows you want. By the end you’ll be able to **expand array to rows** in a single line of Java code.
@@ -273,17 +269,10 @@ What’s next? Try swapping the static array with a dynamic range pulled from an
 
 Got questions or want to share a cool use‑case? Drop a
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [How to Insert a Column in Excel Using Aspose.Cells for Java - A Comprehensive Guide](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
 - [How to Select Cell Ranges in Excel Using Aspose.Cells for Java (2023 Guide)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

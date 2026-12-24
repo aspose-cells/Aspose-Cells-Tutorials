@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Kitabından Gömülü Mol Dosyasını Çıkarın
 
 ## giriiş
@@ -99,11 +93,3 @@ Evet, dosya biçimi Aspose.Cells tarafından desteklendiği sürece.
 Kesinlikle! Bu süreci, kodu zamanlanmış bir göreve veya bir betiğe yerleştirerek otomatikleştirebilirsiniz.
 ### Aspose.Cells hakkında daha fazla dokümanı nerede bulabilirim?
 Şunu kontrol edebilirsiniz: [Aspose.Cells belgeleri](https://reference.aspose.com/cells/net/) Daha fazla ayrıntı ve örnek için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

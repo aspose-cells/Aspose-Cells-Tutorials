@@ -25,10 +25,6 @@ title: Getal formatteren met scheidingsteken in C# – Complete Aspose.Cells‑g
 url: /nl/net/excel-custom-number-date-formatting/format-number-with-separator-in-c-complete-aspose-cells-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Getal formatteren met scheidingsteken in C# – Complete Aspose.Cells-gids
 
 Heb je ooit moeten **getal formatteren met scheidingsteken** in een spreadsheet, maar wist je niet welke API‑aanroep je moest gebruiken? Je bent niet de enige—ontwikkelaars worstelen voortdurend met duizendtallen scheidingstekens, decimalen en aangepaste patronen bij het exporteren van gegevens.  
@@ -245,8 +241,3 @@ Vervolgens kun je verkennen:
 * De geformatteerde strings integreren in PDF‑rapporten met Aspose.Words.
 
 Probeer het uit, en je wordt snel de go‑to persoon voor spreadsheet‑formattering in je team. Happy coding!   (Image: ![Screenshot showing formatted number with separator in Aspose.Cells](image-placeholder.png){alt="Geformatteerd getal met scheidingsteken weergegeven in Aspose.Cells-uitvoer"} )
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

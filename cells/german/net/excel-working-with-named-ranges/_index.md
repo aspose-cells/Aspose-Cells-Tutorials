@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeiten mit benannten Bereichen in Excel
 
 ## Einführung
@@ -38,11 +32,3 @@ Entfesseln Sie die Leistungsfähigkeit von Excel, indem Sie mit unserer einfache
 Erfahren Sie in diesem umfassenden Schritt-für-Schritt-Tutorial und mit Beispielcode, wie Sie mit Aspose.Cells für .NET auf bestimmte benannte Bereiche in Excel zugreifen.
 ### [Benannten Bereich in Excel mit C# definieren – Arbeitsmappe erstellen](./define-named-range-in-excel-with-c-create-workbook/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET und C# einen benannten Bereich erstellen, indem Sie eine neue Arbeitsmappe anlegen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här tar du bort en Excel-rad med Aspose.Cells .NET: En omfattande guide
 
 ## Introduktion
@@ -194,11 +187,3 @@ För att utforska Aspose.Cells funktioner ytterligare, överväg att fördjupa d
 - **Ladda ner**Hämta den senaste versionen från [Sida med utgåvor](https://releases.aspose.com/cells/net/).
 - **Köp och licensiering**Besök [Aspose köpsida](https://purchase.aspose.com/buy) för mer information.
 - **Gratis provperiod och tillfällig licens**Börja med en gratis provperiod eller skaffa en tillfällig licens på [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertera Excel-filer till PDF med bildomsampling med Aspose.Cells för .NET
 
 ## Introduktion
@@ -150,12 +143,3 @@ Genom att följa den här handledningen har du lärt dig hur du konverterar Exce
 - **Supportforum:** [Aspose.Cells Community Support](https://forum.aspose.com/c/cells/9)
 
 Med den här guiden är du väl rustad för att ta itu med Excel-till-PDF-konverteringar med Aspose.Cells för .NET. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

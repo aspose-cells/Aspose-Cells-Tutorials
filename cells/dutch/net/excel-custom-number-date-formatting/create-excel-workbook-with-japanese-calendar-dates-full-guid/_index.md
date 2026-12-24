@@ -50,10 +50,6 @@ title: Maak een Excel-werkmap met Japanse kalenderdatums – Volledige gids
 url: /nl/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Excel‑werkboek met Japanse kalenderdatums – Volledige gids
 
 Heb je ooit een **Excel‑werkboek** moeten **maken** dat rekening houdt met de Japanse jaartelling? Je bent niet de enige—veel ontwikkelaars lopen vast wanneer ze proberen datums als “令和3年5月1日” te parseren en in een spreadsheet te stoppen. Het goede nieuws? Het is een eitje zodra je de juiste stappen kent.
@@ -250,8 +246,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Excel‑automatisering met Aspose.Cells .NET&#58; Maak werkboek & stel externe koppelingen in](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Hoe een Excel‑werkboek maken en opslaan als ODS met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Hoe een Excel‑werkboek laden & printerformaten instellen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

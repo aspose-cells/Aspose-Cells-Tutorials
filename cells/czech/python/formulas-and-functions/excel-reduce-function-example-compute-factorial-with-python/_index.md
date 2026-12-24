@@ -30,10 +30,6 @@ title: 'Příklad funkce REDUCE v Excelu: Výpočet faktoriálu pomocí Pythonu'
 url: /cs/python/formulas-and-functions/excel-reduce-function-example-compute-factorial-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel REDUCE Function Example: Výpočet faktoriálu v Pythonu
 
 Už jste se někdy zamýšleli, jak získat čistý **Excel REDUCE function example** bez zápasu s VBA makry? Nejste sami. V tomto průvodci vás provedeme používáním funkce REDUCE spolu s funkcí SEQUENCE k výpočtu faktoriálu – vše z Python skriptu, který komunikuje s Excel sešitem.
@@ -156,8 +152,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Use Excel IF Function](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [How To Use Excel If Function](/cells/german/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [How To Use Excel If Function](/cells/french/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

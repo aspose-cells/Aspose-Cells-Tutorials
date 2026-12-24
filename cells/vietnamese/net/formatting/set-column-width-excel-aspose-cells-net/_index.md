@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thiết lập độ rộng cột trong Excel bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -160,12 +153,3 @@ Các bước tiếp theo: Thử nghiệm các cấu hình khác nhau và khám p
 - [Hỗ trợ cộng đồng](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn toàn diện này, giờ đây bạn đã được trang bị để tận dụng toàn bộ tiềm năng của Aspose.Cells cho .NET trong việc quản lý tài liệu Excel hiệu quả. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

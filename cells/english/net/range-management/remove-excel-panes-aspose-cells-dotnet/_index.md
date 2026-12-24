@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Remove Panes in Excel Using Aspose.Cells for .NET (C# Guide)
 
 ## Introduction
@@ -178,12 +171,3 @@ By following this guide, you have learned how to remove panes from Excel sheets 
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 By harnessing the capabilities of Aspose.Cells for .NET, you can elevate your Excel file handling to new heights. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

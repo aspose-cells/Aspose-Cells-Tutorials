@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как форматировать значения ряда диаграмм в Excel с помощью Aspose.Cells .NET
 
 ## Введение
@@ -183,11 +176,3 @@ A5: Изучите подробные руководства и примеры �
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 С этими ресурсами вы хорошо подготовлены к использованию Aspose.Cells for .NET в своих проектах. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

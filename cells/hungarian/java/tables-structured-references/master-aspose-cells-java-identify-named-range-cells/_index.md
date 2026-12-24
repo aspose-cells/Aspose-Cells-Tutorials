@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Oktatóanyag: Az Aspose.Cells Java elsajátítása cellák azonosításához egy elnevezett tartományban
 
 ## Bevezetés
@@ -198,11 +191,3 @@ További felfedezéshez érdemes lehet az Aspose.Cells fejlettebb funkcióinak m
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Indulj el az utazásodra az Aspose.Cells segítségével, és emeld Java alkalmazásaidat új magasságokba!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

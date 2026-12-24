@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 清除 Excel 中的分页符：综合指南
 
 ## 介绍
@@ -149,11 +142,3 @@ workbook.Save(OutputDir + "/ClearAllPageBreaks_out.xls");
 - **支持论坛：** [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 通过利用 Aspose.Cells for .NET，增强您的 Excel 文件管理并确保在您的项目中无缝呈现数据。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

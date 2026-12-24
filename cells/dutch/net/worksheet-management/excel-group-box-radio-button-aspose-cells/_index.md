@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Groepsvak- en keuzerondjebesturingselementen implementeren in Excel met Aspose.Cells voor .NET
 
 Het maken van interactieve formulieren in Excel kan de efficiëntie van gegevensinvoer aanzienlijk verhogen door gestructureerde invoer door gebruikers mogelijk te maken. Met Aspose.Cells voor .NET kunt u naadloos groepsvakbesturingselementen en keuzerondjes toevoegen aan uw Excel-werkbladen. Deze uitgebreide handleiding leidt u door het proces met behulp van C#.
@@ -146,11 +139,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u uw Excel-werkbladen kunt u
 - [Gratis proefversie downloaden](https://releases.aspose.com/cells/net/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

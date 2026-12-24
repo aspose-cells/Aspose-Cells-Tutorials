@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eingebettete Mol-Datei aus Arbeitsmappe extrahieren
 
 ## Einführung
@@ -99,11 +93,3 @@ Ja, solange das Dateiformat von Aspose.Cells unterstützt wird.
 Absolut! Sie können diesen Prozess automatisieren, indem Sie den Code in eine geplante Aufgabe oder ein Skript einfügen.
 ### Wo finde ich weitere Dokumentation zu Aspose.Cells?
 Sie können sich die [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) für weitere Details und Beispiele.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

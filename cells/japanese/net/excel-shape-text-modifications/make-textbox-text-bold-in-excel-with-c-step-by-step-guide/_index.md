@@ -21,10 +21,6 @@ title: C#でExcelのテキストボックスの文字を太字にする – ス�
 url: /ja/net/excel-shape-text-modifications/make-textbox-text-bold-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel のテキストボックスの文字を太字にする – ステップバイステップガイド
 
 C# を使って Excel ファイル内の **テキストボックスの文字を太字に** したいですか？このチュートリアルでは、*Excel ワークブックの読み込み*、**テキストボックスのフォントサイズの変更**、そして Aspose.Cells を使用したシェイプテキストのフォーマット方法を正確にご紹介します。  
@@ -216,8 +212,3 @@ class MakeTextboxBoldDemo
 何か独自の工夫や予期せぬエラーに遭遇しましたか？コメントを残して、会話を続けましょう。コーディングを楽しんでください！ 
 
 ![make textbox text bold in Excel using C#](/images/make-textbox-text-bold-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

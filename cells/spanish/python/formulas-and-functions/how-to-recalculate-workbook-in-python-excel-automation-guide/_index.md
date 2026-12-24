@@ -52,10 +52,6 @@ title: Cómo recalcular un libro de trabajo en Python – Guía de automatizaci�
 url: /es/python/formulas-and-functions/how-to-recalculate-workbook-in-python-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo recalcular un libro de trabajo en Python – Guía de automatización de Excel
 
 ¿Alguna vez te has preguntado **cómo recalcular un libro de trabajo** después de haber insertado una fórmula en una hoja? No estás solo. En muchos proyectos del mundo real, envías datos desde Python, añades una elegante combinación MAP/LAMBDA en Excel, y luego miras una hoja estática porque el motor nunca ejecutó el cálculo.  
@@ -221,8 +217,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo crear y guardar un libro de Excel como ODS usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Cómo cargar un libro de Excel sin nombres definidos usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Cómo cargar un libro de Excel y establecer tamaños de impresora usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

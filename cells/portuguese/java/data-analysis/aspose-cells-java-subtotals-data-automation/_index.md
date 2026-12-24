@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatize subtotais do Excel em Java usando Aspose.Cells
 ## Introdução
 Gerenciar grandes conjuntos de dados frequentemente exige sumarização eficiente dos dados. Aplicar subtotais programaticamente é uma maneira poderosa de conseguir isso, especialmente ao trabalhar com planilhas em Java. Este tutorial irá guiá-lo na automatização do processo de adição de subtotais em arquivos Excel usando **Aspose.Cells para Java**Ao aproveitar a API robusta do Aspose.Cells, simplifique suas tarefas de análise de dados diretamente de seus aplicativos Java.
@@ -150,11 +143,3 @@ Certifique-se de que sua área de célula esteja definida corretamente e que voc
 - **Teste grátis**: [Teste gratuito do Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **Licença Temporária**: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

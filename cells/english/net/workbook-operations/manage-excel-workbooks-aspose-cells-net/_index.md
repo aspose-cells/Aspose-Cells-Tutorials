@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Workbook Management with Aspose.Cells for .NET
 ## A Step-by-Step Guide
 ### Introduction
@@ -158,11 +151,3 @@ Ready to take your Excel management skills to the next level? Start experimentin
 - **Purchase License:** [Buy a License](https://purchase.aspose.com/buy)
 - **Free Trial and Temporary License:** [Get Started with Aspose.Cells](https://releases.aspose.com/cells/net/)
 Explore these resources to deepen your understanding of Aspose.Cells for .NET and enhance your Excel workbook management skills.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

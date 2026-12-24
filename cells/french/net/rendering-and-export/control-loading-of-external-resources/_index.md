@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Contrôler les ressources externes d'Excel vers PDF dans Aspose.Cells
 
 ## Introduction
@@ -115,11 +109,3 @@ Oui ! Vous pouvez obtenir un essai gratuit en visitant le [Page d'essai gratuite
 Pour toute question relative à l'assistance, vous pouvez visiter le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9).
 ### Comment puis-je obtenir une licence temporaire pour Aspose.Cells ?  
 Vous pouvez demander un permis temporaire [ici](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปลดล็อคแผ่นงาน Excel ที่ได้รับการป้องกัน
 
 ## การแนะนำ
@@ -134,11 +128,3 @@ Aspose.Cells เสนอให้ทดลองใช้งานฟรี แ
 
 ### ฉันสามารถหาบทช่วยสอน Aspose.Cells เพิ่มเติมได้ที่ไหน
 คุณสามารถตรวจสอบได้ [เอกสารประกอบ Aspose](https://reference.aspose.com/cells/net/) สำหรับคำแนะนำและตัวอย่างโดยละเอียด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

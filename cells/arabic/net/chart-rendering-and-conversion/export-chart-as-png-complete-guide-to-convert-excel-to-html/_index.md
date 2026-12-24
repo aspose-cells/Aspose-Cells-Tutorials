@@ -54,10 +54,6 @@ title: تصدير المخطط بصيغة PNG – دليل شامل لتحويل
 url: /ar/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير المخطط كـ PNG – دليل كامل لتحويل Excel إلى HTML باستخدام Aspose.Cells
 
 هل تساءلت يومًا كيف يمكنك **تصدير المخطط كـ PNG** مباشرةً من مصنف Excel مع تحويل الورقة بأكملها إلى HTML نظيف ومتجاوب؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى تقرير جاهز للويب يعرض المخططات دون الحاجة إلى التعامل مع ملفات صور منفصلة. الخبر السار هو أن Aspose.Cells يجعل هذا الأمر سهلًا للغاية.
@@ -308,8 +304,3 @@ public static void ConvertExcelToHtmlWithPngCharts(string excelPath, string html
 - [تصدير Excel إلى HTML باستخدام Aspose.Cells لـ .NET: دليل كامل](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [تصدير Excel إلى HTML بدون سكريبتات الإطار باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
 - [كيفية تصدير ورقة عمل Excel إلى PNG باستخدام Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

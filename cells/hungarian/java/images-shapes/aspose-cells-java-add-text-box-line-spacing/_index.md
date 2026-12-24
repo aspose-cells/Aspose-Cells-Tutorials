@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Szövegdoboz hozzáadása és sorköz beállítása Excelben az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -280,12 +273,3 @@ Sikeresen megtanultad, hogyan adhatsz hozzá szövegdobozt és állíthatsz be s
 - "Sorköz beállítása Excelben"
 - "Stílusos szöveggel ellátott Excel-munkafüzet"
 - „Java és Aspose.Cells”
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

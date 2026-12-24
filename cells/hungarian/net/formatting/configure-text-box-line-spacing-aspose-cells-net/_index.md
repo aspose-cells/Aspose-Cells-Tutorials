@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Szövegdoboz sorközének konfigurálása az Aspose.Cells .NET segítségével: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -157,11 +150,3 @@ A következő lépések magukban foglalhatják ezen technikák integrálását n
 
 5. **Hogyan formázhatok szöveget egy alakzaton belül?**
    - Hozzáférés a `TextBody` az alakzat tulajdonságát a szövegtulajdonságok, például a sorköz módosításához, ahogyan azt ebben az oktatóanyagban is bemutatjuk.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

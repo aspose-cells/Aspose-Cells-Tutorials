@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo agregar hipervínculos de imágenes en libros .NET mediante Aspose.Cells para una mayor interactividad
 
 ## Introducción
@@ -216,12 +209,3 @@ Para mayor exploración:
 - **Foros de soporte:** [Foro de la comunidad de Aspose](https://forum.aspose.com/c/cells/9)
 
 Esta guía completa te proporciona las herramientas necesarias para usar Aspose.Cells para .NET eficazmente en tus aplicaciones. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

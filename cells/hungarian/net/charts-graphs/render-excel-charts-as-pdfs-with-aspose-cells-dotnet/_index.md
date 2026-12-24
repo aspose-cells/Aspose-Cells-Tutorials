@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-diagramok PDF-be konvertálása az Aspose.Cells .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -175,11 +168,3 @@ A5: Csak a szükséges adatokat dolgozza fel adott munkalapok vagy tartományok 
 - **Ingyenes próbaverzió**: [Próbálja ki az Aspose.Cells-t ingyen](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum Támogatás](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

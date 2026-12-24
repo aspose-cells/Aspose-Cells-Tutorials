@@ -22,10 +22,6 @@ title: 从Excel创建PPT – 完整的C#自动化指南
 url: /zh/net/converting-excel-files-to-other-formats/create-ppt-from-excel-full-c-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 完整自动化指南从 Excel 创建 PPT
 
 是否曾想过 **在不手动打开 PowerPoint 的情况下创建 PPT**？你并不孤单。许多开发者需要将电子表格即时转换为幻灯片，无论是每周报告、销售仪表盘，还是自动化的电子邮件简报。好消息是，只需几行 C# 代码，你就可以 **将 Excel 转换为 PPT**，甚至在更大的工作流中 **自动化 Excel 到 PPT**。
@@ -267,8 +263,3 @@ largePpt.Save(outputPath, SaveFormat.Pptx);
 
 **问：能否将目标格式设为 PowerPoint 97‑2003（`.ppt`）而不是 `.pptx`？**  
 答：可以——只需更改 `SaveFormat` 枚举，例如：`presentation.Save(output
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

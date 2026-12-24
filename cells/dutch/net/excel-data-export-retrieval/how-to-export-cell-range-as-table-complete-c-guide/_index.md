@@ -36,10 +36,6 @@ title: Hoe een celbereik exporteren als tabel – Complete C#‑gids
 url: /nl/net/excel-data-export-retrieval/how-to-export-cell-range-as-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een celbereik als tabel exporteren – Complete C#-gids
 
 Heb je je ooit afgevraagd **hoe je een celbereik als tabel kunt exporteren** zonder je haar uit te trekken door formatteringsproblemen? Je bent niet de enige. Of je nu gegevens voedt in een rapportage‑pipeline of gewoon een snelle CSV‑achtige dump nodig hebt, het beheersen van het exportproces kan je uren handmatig kopiëren‑plakken besparen.
@@ -210,8 +206,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe zichtbare Excel‑rijen exporteren met Aspose.Cells voor .NET: een stapsgewijze gids](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [Hoe Excel‑bestanden exporteren in .NET met Aspose.Cells: een uitgebreide gids](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [Hoe een Excel‑cel op naam benaderen met Aspose.Cells voor .NET: een stapsgewijze gids](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

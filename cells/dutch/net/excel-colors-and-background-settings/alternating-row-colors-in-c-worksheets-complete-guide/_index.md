@@ -55,10 +55,6 @@ title: Afwisselende rijkleuren in C#-werkbladen – Complete gids
 url: /nl/net/excel-colors-and-background-settings/alternating-row-colors-in-c-worksheets-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afwisselende Rijkleuren in C# Werkbladen – Complete Gids
 
 Heb je je ooit afgevraagd hoe je je Excel-export er gepolijst uit kunt laten zien door **afwisselende rijkleuren** te gebruiken? Je bent niet de enige—ontwikkelaars vragen voortdurend hoe ze *achtergrondkleur toevoegen* aan rijen kunnen *toevoegen* zonder een miljoen regels code te schrijven.  
@@ -226,8 +222,3 @@ Probeer het in je volgende export‑routine—je gebruikers zullen je dankbaar z
 - [Rijhoogte instellen in werkblad met Aspose.Cells voor .NET](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
 - [Excel-celnamen omzetten naar rij‑ en kolomindices met Aspose.Cells voor .NET](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
 - [Werkblad‑tabkleuren instellen in Excel met Aspose.Cells .NET – Een uitgebreide gids](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

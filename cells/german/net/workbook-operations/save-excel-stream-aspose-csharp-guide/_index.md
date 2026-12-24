@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Speichern Sie Excel-Dateien effizient in einem Stream mit Aspose.Cells für .NET
 
 ## Einführung
@@ -159,11 +152,3 @@ Um die Angebote von Aspose.Cells genauer zu erkunden, können Sie tiefer in die 
 - [Kostenlose Testversion](https://releases.aspose.com/cells/net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

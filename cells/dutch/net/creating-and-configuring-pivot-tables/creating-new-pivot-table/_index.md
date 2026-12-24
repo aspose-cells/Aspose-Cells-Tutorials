@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een nieuwe draaitabel programmatisch maken in .NET
 
 ## Invoering
@@ -137,11 +131,3 @@ Je kunt de [documentatie](https://reference.aspose.com/cells/net/) voor uitgebre
 
 ### Hoe krijg ik ondersteuning voor Aspose.Cells?
 U kunt ondersteuning krijgen via de [Aspose-forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

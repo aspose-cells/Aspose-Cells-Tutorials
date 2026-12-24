@@ -76,10 +76,6 @@ url: /pt/java/advanced-excel-charts/trendline-analysis/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar linha de tendência ao gráfico e exportá‑lo como imagem
 
 Neste tutorial você aprenderá como **adicionar linha de tendência ao gráfico**, exibir o valor de R‑quadrado e exportar a visualização para um arquivo PNG ou JPEG usando Aspose.Cells for Java. Você verá por que as linhas de tendência são importantes, como preparar a pasta de trabalho e os passos exatos para gerar uma imagem de alta resolução que pode ser incorporada em relatórios, e‑mails ou páginas da web.
@@ -202,11 +198,3 @@ A: Sim. Você pode especificar o DPI ao chamar `chart.toImage()` e então escala
 - [Adicionar rótulos de dados ao gráfico Excel com Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Como exportar gráficos Excel como SVG usando Aspose.Cells Java para gráficos vetoriais escaláveis](/cells/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Exportar gráficos Excel para PDF usando Aspose.Cells for Java&#58; Guia de tamanhos de página personalizados](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

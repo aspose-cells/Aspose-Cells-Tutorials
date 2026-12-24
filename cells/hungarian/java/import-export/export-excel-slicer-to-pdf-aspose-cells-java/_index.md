@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel szeletelő exportálása PDF-be Aspose.Cells for Java programmal
 
 ### Bevezetés
@@ -136,12 +129,3 @@ Az útmutató követésével megtanultad, hogyan exportálhatsz hatékonyan Exce
 - **Támogatás**További segítségért látogassa meg a következőt: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Ezen irányelvek követésével és az Aspose.Cells for Java használatával hatékonyan alakíthatja át Excel szeletelőket PDF-ekké. Kezdje el bevezetni ezt a megoldást a projektjeiben még ma!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

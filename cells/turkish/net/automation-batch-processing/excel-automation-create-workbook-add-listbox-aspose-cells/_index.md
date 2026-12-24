@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Otomasyonunda Ustalaşma: Aspose.Cells for .NET Kullanarak Bir Çalışma Kitabı Oluşturma ve Bir ListBox Ekleme
 
 ## giriiş
@@ -207,12 +200,3 @@ Daha derine dalmaya hazır mısınız? Bu kavramları bir sonraki projenizde uyg
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET ile Excel otomasyonunda ustalaşma yolculuğunuza bugün başlayın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

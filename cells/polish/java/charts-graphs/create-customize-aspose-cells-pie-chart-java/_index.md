@@ -44,10 +44,6 @@ url: /pl/java/charts-graphs/create-customize-aspose-cells-pie-chart-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć wykres kołowy java z Aspose.Cells
 
 ## Wprowadzenie
@@ -272,12 +268,3 @@ Masz teraz kompletny, od‑a‑do‑końca przepis na **create pie chart java** 
 - [Dostosuj etykiety danych wykresu Excel przy użyciu Aspose.Cells dla Java&#58; Przewodnik krok po kroku](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [Utwórz dynamiczne wykresy Excel przy użyciu Aspose.Cells Java&#58; Kompletny przewodnik dla programistów](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Utwórz i dostosuj skoroszyty Excel przy użyciu Aspose.Cells Java&#58; Przewodnik krok po kroku](/cells/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 載入工作簿時過濾定義的名稱
 
 ## 介紹
@@ -89,12 +83,3 @@ Console.WriteLine("FilterDefinedNamesWhileLoadingWorkbook executed successfully.
 是的！您可以免費試用 Aspose.Cells 的試用版 [這裡](https://releases。aspose.com/).
 ### 在哪裡可以找到對 Aspose.Cells 的支援？  
 您可以在 Aspose 論壇上尋求支持並與社區互動 [這裡](https://forum。aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

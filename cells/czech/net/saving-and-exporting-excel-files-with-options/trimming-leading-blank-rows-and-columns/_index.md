@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ořezávání úvodních prázdných řádků a sloupců při exportu
 
 ## Zavedení
@@ -89,11 +83,3 @@ Můžete exportovat do různých formátů, včetně CSV, XLSX, PDF a dalších.
 Můžete si prohlédnout různé návody a dokumentaci na [Dokumentační stránka Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### Co mám dělat, když mám problémy s Aspose.Cells?
 Můžete vyhledat podporu a radu od [Fórum Aspose](https://forum.aspose.com/c/cells/9) aby získali pomoc od komunity.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

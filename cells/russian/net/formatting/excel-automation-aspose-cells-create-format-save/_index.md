@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение автоматизации Excel с помощью Aspose.Cells .NET: создание, форматирование и сохранение рабочих книг
 
 ## Введение
@@ -199,12 +192,3 @@ workbook.Save(outputDir + "output_out.xlsx");
 - **Скачать**: Начните работу с Aspose.Cells, используя [страница релизов](https://releases.aspose.com/cells/net/)
 - **Покупка**: Изучите варианты лицензирования на [страница покупки](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: Загрузите пробную версию для тестирования функций по адресу [Релизы Aspose](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

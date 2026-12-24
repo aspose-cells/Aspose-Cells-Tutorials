@@ -30,10 +30,6 @@ title: Как экспортировать сводную таблицу в PNG 
 url: /ru/java/excel-pivot-tables/how-to-export-pivot-table-as-png-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать сводную таблицу в PNG – Полное руководство по Java
 
 Когда‑нибудь задумывались **как экспортировать сводные** данные из рабочей книги Excel, не теряя их стилизации? Возможно, вам нужен этот сводный график для отчёта, вложения в письмо или быстрой миниатюры на панели мониторинга. В этом руководстве мы пройдём точные шаги по **сохранению диапазона в PNG** с помощью Aspose.Cells for Java и объясним, почему каждая строка кода важна. Без лишних слов, только готовое решение, которое можно скопировать‑вставить уже сегодня.
@@ -217,17 +213,10 @@ public class ExportPivotAsPng {
 
 ![пример экспорта сводной таблицы](pivot_export_example.png "пример экспорта сводной таблицы – Java Aspose.Cells PNG export")
 
-
 ## Что изучать дальше?
-
 
 В следующих руководствах рассматриваются тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [How to Create Pivot Tables in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

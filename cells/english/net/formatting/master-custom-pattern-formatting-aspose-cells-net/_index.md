@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Custom Pattern Formatting in Aspose.Cells for .NET: Enhance Excel Reports
 
 ## Introduction
@@ -177,12 +170,3 @@ Consider experimenting with other formats, exploring integration options with di
 - [Free Trial and Temporary Licenses](https://releases.aspose.com/cells/net/)
 
 We hope this guide enhances your ability to use Aspose.Cells for .NET effectively. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

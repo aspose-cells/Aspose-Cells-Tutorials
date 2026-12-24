@@ -5,13 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Operasi Sel dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -54,11 +47,3 @@ Pelajari cara menerapkan fungsi pencarian data yang efektif di Excel menggunakan
 ### [Memperbarui Hari Log Revisi di Excel Bersama dengan Aspose.Cells](./update-revision-logs-days-aspose-cells-net)
 ### [Baca Tulis Excel C# – Panduan Lengkap Membaca dan Menulis Sel Excel](./read-write-excel-c-complete-guide-to-reading-and-writing-exc/)
 ### [Cara Menulis Tanggal Excel di C# – Panduan Pemrograman Lengkap](./how-to-write-date-excel-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

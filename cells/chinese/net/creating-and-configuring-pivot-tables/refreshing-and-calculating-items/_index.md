@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中刷新并计算数据透视表中的项目
 
 ## 介绍
@@ -86,11 +80,3 @@ Aspose.Cells for .NET 是一个强大的库，允许开发人员以编程方式�
 Aspose.Cells 支持各种格式，包括 XLSX、XLS、CSV、PDF 等。
 ### 如何获得 Aspose.Cells 的支持？
 您可以在 Aspose.Cells 的社区论坛中寻求帮助 [这里](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

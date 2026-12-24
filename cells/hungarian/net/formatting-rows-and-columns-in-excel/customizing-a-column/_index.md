@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oszlop formátumbeállításainak testreszabása
 
 ## Bevezetés
@@ -127,11 +121,3 @@ A legújabb verziót letöltheted innen: [itt](https://releases.aspose.com/cells
 Igen, az Aspose.Cells for .NET támogatja mind a .NET Framework, mind a .NET Core rendszert.
 ### Kipróbálhatom az Aspose.Cells-t vásárlás előtt?  
 Igen, kaphatsz egy [ingyenes próba](https://releases.aspose.com/) vagy kérjen egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisez la création et la conversion de graphiques dans .NET avec Aspose.Cells
 ## Tableaux et graphiques
 URL SEO ACTUELLE : automate-chart-creation-conversion-aspose-cells-dotnet
@@ -150,11 +143,3 @@ Les graphiques peuvent être exportés vers divers formats d'image tels que EMF,
 - **Soutien**: [Forums Aspose](https://forum.aspose.com/c/cells/9)
 
 Lancez-vous dans la création et la conversion simplifiées de graphiques dans vos applications .NET avec Aspose.Cells. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

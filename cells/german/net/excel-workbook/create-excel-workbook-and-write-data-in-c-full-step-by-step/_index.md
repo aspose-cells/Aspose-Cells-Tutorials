@@ -52,10 +52,6 @@ title: Excel‑Arbeitsmappe erstellen und Daten in C# schreiben – Vollständig
 url: /de/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe erstellen und Daten in C# schreiben – Vollständige Schritt‑für‑Schritt-Anleitung
 
 Haben Sie sich jemals gefragt, wie man **Excel‑Arbeitsmappe erstellen und Daten schreiben** kann, ohne Excel selbst zu öffnen? Sie sind nicht allein – Entwickler müssen ständig JSON, Logs oder berechnete Ergebnisse direkt in ein Tabellenblatt schreiben. Die gute Nachricht? Mit ein paar Zeilen C# können Sie eine Excel‑Datei erzeugen, ein JSON‑Array in eine einzelne Zelle einfügen und die Datei an einem beliebigen Ort speichern.
@@ -264,8 +260,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man eine Excel‑Arbeitsmappe als ODS mit Aspose.Cells für .NET erstellt und speichert](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Excel‑Arbeitsmappe als PDF erstellen und speichern – Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Excel‑Arbeitsmappe erstellen und speichern – Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

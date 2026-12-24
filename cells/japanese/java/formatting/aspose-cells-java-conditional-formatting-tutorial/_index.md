@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java での条件付き書式設定をマスターする: 完全ガイド
 
 ## 導入
@@ -182,11 +175,3 @@ book.save(outDir + "ASToARAC_out.xlsx");
 
 **Q4: ブックを保存するときに、古いバージョンの Excel との互換性を確保するにはどうすればよいですか?**
 さまざまな Excel バージョンとの互換性を維持するために、保存形式（XLS または XLSX など）を指定します。Aspose.Cells は複数の形式をサポートしています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

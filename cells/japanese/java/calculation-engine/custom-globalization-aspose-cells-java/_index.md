@@ -44,12 +44,6 @@ url: /ja/java/calculation-engine/custom-globalization-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose.Cellsを使用したグローバリゼーションの追加方法
 
 ## はじめに
@@ -268,12 +262,3 @@ A: 影響はほとんどありません。ライブラリはセル値をレン�
 - [Aspose.Cells Java: Custom Calculation Engine Guide](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
 - [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/java/calculation-engine/)
 - [Aspose Cells Maven Dependency – Manage Excel Data Connections with Aspose.Cells in Java](/cells/java/advanced-features/aspose-cells-java-excel-external-data-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -47,10 +47,6 @@ title: 在 C# 中複製工作簿 – 將表格匯出至另一工作表
 url: /zh-hant/net/excel-copy-worksheet/copy-workbook-in-c-export-table-to-another-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 複製工作簿於 C# – 匯出表格至另一工作表
 
 有沒有想過如何 **copy workbook in C#** 同時將特定資料範圍移到新工作表？你並不孤單。許多開發者在自動化報告、發票或資料遷移時都會碰到這個問題。好消息是？只要幾行 Aspose.Cells 程式碼，就能同時複製工作簿並 **export table to another worksheet**，一次完成整潔的工作流程。
@@ -197,8 +193,3 @@ static void ExportRangeToWorkbook(Workbook src, string range, Workbook dest, str
 - [從一個工作簿複製工作表至另一工作簿 (使用 Aspose.Cells)](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [在同一工作簿內複製工作表（使用 Aspose.Cells for .NET）- 步驟指南](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [在工作簿內複製資料（使用 Aspose.Cells）](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

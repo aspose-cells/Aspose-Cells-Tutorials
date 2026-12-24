@@ -57,10 +57,6 @@ title: Converter arquivo Excel para HTML – Guia completo com incorporação de
 url: /pt/java/excel-import-export/convert-excel-file-to-html-complete-guide-with-font-embeddin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter Arquivo Excel para HTML – Guia Completo com Incorporação de Fontes
 
 Já precisou **converter um arquivo Excel para HTML** e ficou preocupado que as fontes ficassem diferentes no navegador? Você não está sozinho. Em muitos cenários de relatórios o layout fica perfeito no Excel, mas a saída HTML acaba com fontes genéricas, quebrando o design.  
@@ -264,7 +260,6 @@ Tem um arquivo Excel complicado com o qual está tendo problemas? Deixe um comen
 
 ![Exemplo de saída da conversão de Excel para HTML](https://example.com/images/convert-excel-to-html.png "converter excel para html")
 
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
@@ -272,8 +267,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as
 - [Converter Excel para HTML Usando Aspose.Cells Java: Um Guia Passo a Passo](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Converter Excel para HTML com Dicas de Ferramentas Usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Exportando Comentários ao Salvar Arquivo Excel para HTML](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

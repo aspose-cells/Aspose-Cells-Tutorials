@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 在 HTML 导出过程中禁用框架脚本和文档属性
 
 ## 介绍
@@ -156,11 +149,3 @@ w.save(dataDir + "ModifiedSample_out.xlsx");
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/cells/9)
 
 立即踏上 Aspose.Cells 之旅，通过无缝处理 Excel 数据来增强您的 Java 应用程序！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

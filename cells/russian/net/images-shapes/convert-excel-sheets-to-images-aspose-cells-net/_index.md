@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Преобразование таблиц Excel в изображения с помощью Aspose.Cells .NET: подробное руководство
 
 ## Введение
@@ -192,11 +185,3 @@ bitmap.Save(outputDir + "outputConvertWorksheettoImageFile.jpg");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9) 
 
 В этом руководстве представлено подробное пошаговое руководство по преобразованию рабочих листов Excel в изображения с помощью Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

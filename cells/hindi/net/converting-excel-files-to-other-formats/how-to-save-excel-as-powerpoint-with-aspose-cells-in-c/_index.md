@@ -39,10 +39,6 @@ title: Aspose.Cells के साथ C# में Excel को PowerPoint के
 url: /hi/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells के साथ C# में Excel को PowerPoint के रूप में कैसे सहेजें
 
 यदि आपको प्रोग्रामेटिकली **Excel को PowerPoint के रूप में सहेजना** है, तो यह ट्यूटोरियल आपको एक पूर्ण, तैयार‑चलाने योग्य समाधान देता है। चाहे आप एक रिपोर्टिंग इंजन बना रहे हों या एक स्वचालित स्लाइड जेनरेटर, नीचे दिए गए चरण आपको केवल कुछ कोड लाइनों में Excel वर्कशीट को एक संपादन योग्य PPTX स्लाइड में बदलने की अनुमति देते हैं।
@@ -209,8 +205,3 @@ The following tutorials cover closely related topics that build on the technique
 - [C# और Aspose.Cells का उपयोग करके Excel को PowerPoint के रूप में सहेजें](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
 - [Excel से PPTX सहेजें – Excel शीट को PowerPoint में निर्यात करने की पूर्ण गाइड](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
 - [Excel को PowerPoint में बदलें – पूर्ण चरण‑दर‑चरण गाइड](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

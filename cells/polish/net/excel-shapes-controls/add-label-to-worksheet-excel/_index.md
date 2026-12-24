@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj etykietę do arkusza kalkulacyjnego w programie Excel
 
 ## Wstęp
@@ -104,11 +98,3 @@ Tak, możesz wypróbować Aspose.Cells za darmo z ograniczeniami, ale do pełnej
 Tak, możesz dostosować czcionkę, rozmiar i kolor tekstu etykiety, a także jej tło i style obramowania.
 ### Jak poradzić sobie z błędami podczas zapisywania skoroszytu?
 Upewnij się, że katalog, do którego zapisujesz, istnieje i że masz uprawnienia do zapisu. Możesz również obsługiwać wyjątki w swoim kodzie, aby wyłapać wszelkie problemy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bao quanh văn bản dài trong ô trong Excel
 
 ## Giới thiệu
@@ -109,11 +103,3 @@ Hoàn toàn được! Bạn có thể lặp qua phạm vi ô mong muốn và áp
 Aspose.Cells hỗ trợ nhiều định dạng khác nhau, bao gồm XLSX, CSV và PDF, cùng nhiều định dạng khác.
 ### Tôi có thể tìm tài liệu chi tiết về Aspose.Cells ở đâu?  
 Kiểm tra các [tài liệu](https://reference.aspose.com/cells/net/) để biết thêm thông tin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

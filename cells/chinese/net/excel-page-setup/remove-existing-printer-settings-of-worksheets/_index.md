@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 删除工作表的现有打印机设置
 
 ## 介绍
@@ -167,11 +161,3 @@ Aspose.Cells 是一个功能强大的库，允许开发人员在 .NET 应用程�
 
 ### 有临时执照吗？  
 当然！你可以申请 [临时执照](https://purchase.aspose.com/temporary-license/) 在有限时间内无限制访问所有功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

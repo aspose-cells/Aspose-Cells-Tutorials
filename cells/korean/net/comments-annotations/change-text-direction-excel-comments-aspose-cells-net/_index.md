@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel 주석의 텍스트 방향 변경
 
 ## 소개
@@ -170,12 +163,3 @@ Excel 사용자 지정 기술을 더욱 발전시킬 준비가 되셨나요? 지
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET을 살펴보고 오늘부터 Excel 파일 작업 방식을 바꿔보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

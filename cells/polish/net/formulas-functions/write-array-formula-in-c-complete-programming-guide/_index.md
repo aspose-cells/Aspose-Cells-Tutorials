@@ -47,10 +47,6 @@ title: Tworzenie formuły tablicowej w C# – Kompletny przewodnik programistycz
 url: /pl/net/formulas-functions/write-array-formula-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Write array formula in C# – Complete Programming Guide
 
 Czy kiedykolwiek potrzebowałeś **write array formula** w C#, ale nie byłeś pewien, jak sprawić, by Excel wyświetlił ładnie ułożoną listę? Nie jesteś sam. Wielu programistów napotyka problem, gdy próbują *generate Excel array* bez otwierania interfejsu. W tym samouczku przeprowadzimy Cię przez zwięzły, kompletny przykład, który **writes an array formula**, **calculates Excel cell**, i **wraps list into columns**, aby **create a 2‑column array**, którą możesz zapisać i sprawdzić.
@@ -224,8 +220,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Opanuj formuły tablicowe Excel z Aspose.Cells Java: usprawnij obliczenia i formatowanie](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
 - [Utwórz obiekty list w Excelu przy użyciu Aspose.Cells .NET: przewodnik krok po kroku](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Importuj wielowymiarową tablicę Excel przy użyciu Aspose Cells Java](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel에서 사용자 지정 소계를 구현하는 방법
 
 ## 소개
@@ -166,12 +159,3 @@ Aspose.Cells를 사용할 때 성능을 최적화하기 위해 다음 팁을 고
 - [커뮤니티 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 가이드를 따라 하면 이제 Aspose.Cells for .NET의 강력한 기능을 활용하여 사용자 지정 소계 등을 만드는 방법을 익힐 수 있습니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

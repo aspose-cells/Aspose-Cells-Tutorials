@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل مخططات Excel إلى PDF باستخدام Aspose.Cells لـ .NET: دليل شامل
 
 ## مقدمة
@@ -190,12 +183,3 @@ chart.ToPdf(ms);
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 باستخدام Aspose.Cells لـ .NET، يمكنك دمج بيانات Excel بسلاسة في تطبيقاتك ومشاركتها بتنسيقات متاحة للجميع مثل PDF. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

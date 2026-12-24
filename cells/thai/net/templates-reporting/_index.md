@@ -5,12 +5,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เทมเพลต Excel และการสร้างรายงาน
 
 ## การแนะนำ
@@ -90,11 +84,3 @@ Aspose.Cells สำหรับ .NET มอบเครื่องมืออ�
 
 ### [วิธีสร้าง Excel จากเทมเพลตด้วย C# และ Aspose.Cells](./how-to-generate-excel-from-template-with-c-and-aspose-cells)
 เรียนรู้วิธีสร้างไฟล์ Excel จากเทมเพลตโดยใช้ C# และ Aspose.Cells อย่างละเอียด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

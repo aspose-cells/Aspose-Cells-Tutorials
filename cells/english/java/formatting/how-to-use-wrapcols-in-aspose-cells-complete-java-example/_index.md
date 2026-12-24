@@ -85,10 +85,6 @@ title: How to Use WRAPCOLS in Aspose.Cells – Complete Java Example
 url: /java/formatting/how-to-use-wrapcols-in-aspose-cells-complete-java-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use WRAPCOLS in Aspose.Cells – Complete Java Example
 
 Ever wondered **how to use WRAPCOLS** when you need to reshape a flat list into a tidy column layout in Excel? You're not the only one. Many Java developers hit this exact roadblock when generating reports with Aspose.Cells. The good news? The solution is a handful of lines of code, and you’ll see a full **Excel WRAPCOLS example** right here, plus the companion **WRAPROWS** technique, formula calculation, and how to **save workbook as XLSX**.
@@ -278,17 +274,10 @@ You now know **how to use WRAPCOLS** (and its sibling **WRAPROWS**) with Aspose.
 
 Ready for the next level? Try feeding a real data collection into the array literal, experiment with conditional formatting, or generate multiple sheets in one go. The same pattern applies
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/english/java/calculation-engine/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

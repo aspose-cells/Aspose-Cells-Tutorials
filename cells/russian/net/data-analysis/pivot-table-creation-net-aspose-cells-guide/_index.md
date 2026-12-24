@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создать сводные таблицы в .NET с помощью Aspose.Cells: подробное руководство
 
 ## Введение
@@ -173,12 +166,3 @@ Aspose.Cells для создания сводных таблиц можно ис
 - [Форум поддержки сообщества](https://forum.aspose.com/c/cells/9) 
 
 Используйте эти ресурсы для углубления вашего понимания и улучшения ваших приложений с помощью Aspose.Cells. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak Korumalı Sayfayı Korumayı Kaldır
 
 ## giriiş
@@ -96,12 +90,3 @@ Kesinlikle! Aspose.Cells, VB.NET, F# ve diğer .NET dilleriyle uyumludur. Kütü
 Şifre yanlışsa, yetkisiz erişimi engelleyen bir istisna atılır. Sağlanan şifrenin, sayfayı korumak için kullanılan şifreyle eşleştiğinden emin olun.
 ### Aspose.Cells farklı Excel dosya formatlarıyla uyumlu mudur?  
 Evet, Aspose.Cells XLSX, XLS ve XLSM dahil olmak üzere çeşitli Excel formatlarını destekler ve farklı dosya türleriyle çalışırken size esneklik sağlar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

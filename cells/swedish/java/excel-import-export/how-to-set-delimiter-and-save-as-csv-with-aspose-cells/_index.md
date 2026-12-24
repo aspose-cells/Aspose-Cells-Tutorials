@@ -59,10 +59,6 @@ title: Hur man anger avgränsare och sparar som CSV med Aspose.Cells
 url: /sv/java/excel-import-export/how-to-set-delimiter-and-save-as-csv-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så ställer du in avgränsare och sparar som CSV med Aspose.Cells
 
 Om du behöver **hur man ställer in avgränsare** när du exporterar data från en Excel‑arbetsbok, visar den här guiden en komplett, end‑to‑end‑lösning med Aspose.Cells för Java. Du kommer att lära dig hur du konfigurerar CSV‑avgränsaren, begränsar antalet signifikanta siffror, exporterar en CSV‑sträng och uppdaterar dynamiska‑array‑formler efter att ha laddat en arbetsbok.
@@ -305,8 +301,3 @@ Följande handledningar täcker närliggande ämnen som bygger vidare på teknik
 - [Hur man laddar och sparar Excel som CSV med Aspose.Cells för Java: En omfattande guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Hur man laddar en CSV‑fil med Aspose.Cells för Java: En omfattande guide](/cells/english/java/workbook-operations/load-csv-aspose-cells-java-tutorial/)
 - [Hur man laddar CSV‑filer med anpassade parsers i Java med Aspose.Cells](/cells/english/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

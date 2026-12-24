@@ -7,10 +7,6 @@ weight: 31
 url: /net/excel-data-export-retrieval/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Data Export and Retrieval
 
 ## Introduction
@@ -41,13 +37,6 @@ Learn how to export a specific worksheet range to various formats using Aspose.C
 ### [Custom ExportTableOptions when ExportAsStrin for Excel](./custom-exporttableoptions-when-exportasstrin-for-excel/)
 Learn how to customize ExportTableOptions with ExportAsString for Excel using Aspose.Cells for .NET.
 
-
-
-
-
-
-
-
 ### [Create Workbook C# – Export DataTable to Excel with Formatting](./create-workbook-c-export-datatable-to-excel-with-formatting/)
 Learn how to create a workbook in C# and export a DataTable to Excel with formatting using Aspose.Cells for .NET.
 
@@ -62,10 +51,3 @@ Learn how to generate an Excel worksheet from a DataTable in C# using Aspose.Cel
 
 ### [How to Export Excel Table – Complete Step‑by‑Step Guide](./how-to-export-excel-table-complete-step-by-step-guide/)
 Learn how to export an Excel table using Aspose.Cells for .NET with a detailed step‑by‑step guide for all skill levels.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

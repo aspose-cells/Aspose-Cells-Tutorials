@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Nascondere fogli di lavoro Excel usando Aspose.Cells Java: una guida passo passo
 
 Gestire i fogli di calcolo è essenziale nell'ambiente data-driven odierno, che siate responsabili d'ufficio o sviluppatori software. A volte, per motivi di sicurezza o semplicità, è necessario nascondere determinate informazioni all'interno di un file Excel. Questa guida vi guiderà nella creazione di fogli di lavoro nascosti nei file Excel utilizzando Aspose.Cells Java, fornendovi strumenti e tecniche efficaci.
@@ -145,11 +138,3 @@ Ora hai imparato come nascondere i fogli di lavoro nei file Excel utilizzando As
 - [Prova gratuita](https://releases.aspose.com/cells/java/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

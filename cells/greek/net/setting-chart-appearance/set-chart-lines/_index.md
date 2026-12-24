@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός γραμμών γραφήματος
 
 ## Εισαγωγή
@@ -203,11 +197,3 @@ Console.WriteLine("SettingChartLines executed successfully.");
 
 ### Πώς μπορώ να λάβω μια προσωρινή άδεια χρήσης για το Aspose.Cells;  
 Μπορείτε να υποβάλετε αίτηση για ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) μέσω της ιστοσελίδας Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

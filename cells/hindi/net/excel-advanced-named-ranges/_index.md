@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में नामित श्रेणियों के साथ उन्नत संचालन
 
 ## परिचय
@@ -46,11 +40,3 @@ Aspose.Cells for .NET का उपयोग करके C# में नई Ex
 Aspose.Cells for .NET का उपयोग करके Excel तालिका को नामित करने और नामकरण टकराव को रोकने के चरण‑दर‑चरण गाइड।
 ### [C# में Excel नाम को पुनः नामित करें और टेबल नाम टकराव से बचें](./how-to-rename-excel-name-in-c-and-avoid-table-name-conflicts/)
 C# में Aspose.Cells का उपयोग करके Excel नाम बदलें और टेबल नाम टकराव से बचें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

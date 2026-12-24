@@ -53,10 +53,6 @@ title: Cara membuat PowerPoint dari Excel menggunakan Aspose.Cells
 url: /id/net/converting-excel-files-to-other-formats/how-to-create-powerpoint-from-excel-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat PowerPoint dari Excel menggunakan Aspose.Cells
 
 Jika Anda perlu membuat PowerPoint dari Excel, panduan ini menunjukkan solusi singkat end‑to‑end. Anda akan melihat cara menyalin tabel pivot, mengekspor rentang yang dipilih, dan menyimpan hasilnya sebagai file PPTX dengan hanya beberapa baris C#.
@@ -206,8 +202,3 @@ Tutorial berikut mencakup topik terkait erat yang dibangun di atas teknik yang d
 - [Cara Menyalin Tabel Pivot di C# – Mengonversi Excel ke PPTX, Menyalin Rentang & Membuat Kotak Teks](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Buat Workbook Baru – Cara Menyalin Worksheet dengan Tabel Pivot](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Cara Membuat dan Menyimpan File Excel dengan Aspose.Cells untuk .NET: Panduan Lengkap](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

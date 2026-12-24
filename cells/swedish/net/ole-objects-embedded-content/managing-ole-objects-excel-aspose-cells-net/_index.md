@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guide till att hantera OLE-objekt i Excel med Aspose.Cells för .NET
 
 ## Hur man hämtar och ställer in klassidentifieraren för inbäddade OLE-objekt med hjälp av Aspose.Cells för .NET
@@ -158,11 +151,3 @@ Genom att följa den här guiden har du lärt dig hur du effektivt hanterar inb�
 - **Gratis provperiod**Ladda ner testversioner för att testa Aspose.Cells funktioner [här](https://releases.aspose.com/cells/net/).
 - **Tillfällig licens**Begär en tillfällig licens för utvärderingsändamål [här](https://purchase.aspose.com/temporary-license/).
 - **Stöd**För ytterligare hjälp, besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

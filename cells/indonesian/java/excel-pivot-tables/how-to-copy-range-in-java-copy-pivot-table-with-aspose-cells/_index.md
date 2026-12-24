@@ -53,10 +53,6 @@ title: Cara menyalin rentang di Java – Menyalin Tabel Pivot dengan Aspose.Cell
 url: /id/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyalin rentang di Java – Menyalin Tabel Pivot dengan Aspose.Cells
 
 Pernah bertanya-tanya **bagaimana cara menyalin rentang** dari satu workbook Excel ke workbook lain tanpa kehilangan integritas tabel pivot? Anda bukan satu-satunya. Dalam banyak alur pelaporan, kebutuhan untuk *menyalin rentang Excel* sambil mempertahankan logika pivot menjadi masalah harian. Untungnya, Aspose.Cells untuk Java membuat ini mudah, dan dalam tutorial ini kami akan membahas contoh lengkap yang dapat dijalankan yang juga menunjukkan cara **memuat workbook Excel**, menyalin tabel pivot, dan menyimpan hasilnya.
@@ -257,8 +253,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Mengimplementasikan Named Range dengan Lingkup Workbook di Aspose.Cells Java untuk Manajemen Data Excel yang Ditingkatkan](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Cara Menyalin Beberapa Kolom di Excel Menggunakan Aspose.Cells Java: Panduan Lengkap](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Excel Aspose Cells .NET Menyalin Data Rentang](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

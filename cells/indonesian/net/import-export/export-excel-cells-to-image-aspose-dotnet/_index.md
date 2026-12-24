@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ekspor Sel Excel ke Gambar dengan Aspose.Cells .NET
 
 ## Cara Mengekspor Rentang Sel dari Lembar Kerja Excel ke Gambar Menggunakan Aspose.Cells .NET
@@ -194,12 +187,3 @@ Fedezze fel a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) u
 - **Támogatás**: [Aspose Fórumok](https://forum.aspose.com/c/cells/9)
 
 Dengan menguasai teknik ini, Anda kini siap menangani tugas ekspor data Excel yang terspesialisasi dengan mudah dan tepat. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

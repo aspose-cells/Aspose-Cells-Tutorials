@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Manajemen Rentang Excel dengan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -164,12 +157,3 @@ Untuk bacaan dan sumber daya lebih lanjut:
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Kami harap panduan ini mencerahkan dan mendorong Anda untuk mempelajari lebih dalam kemampuan Aspose.Cells untuk Java. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

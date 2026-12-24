@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Fájlformátum-érzékelés elsajátítása az Aspose.Cells .NET segítségével
 
 ## Bevezetés
@@ -189,11 +182,3 @@ Készen állsz arra, hogy fejlesszd .NET alkalmazásaid színvonalát? Próbáld
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)
 - [Aspose.Cells letöltése .NET-hez](https://releases.aspose.com/cells/net/)
 - [Licenc vásárlása](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

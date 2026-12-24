@@ -51,12 +51,6 @@ url: /hu/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rekurzív cellaszámítás Aspose.Cells Gradle használatával Java-ban
 
 ## Bevezetés
@@ -211,17 +205,8 @@ for (int i = 0; i < 1000000; i++) {
 }
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Java Excel betöltés optimalizálása Aspose.Cells‑szel: egyedi munkalap szűrők implementálása a teljesítmény fokozásához](/cells/java/performance-optimization/java-excel-optimization-aspose-cells-filters/)
 - [Aspose.Cells Java mesterfokon: okos marker‑ek és képletek implementálása Excel automatizáláshoz](/cells/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [Excel automatizálás Aspose.Cells Java‑val: munkafüzet tulajdonságok kezelése és fájlok hatékony mentése](/cells/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

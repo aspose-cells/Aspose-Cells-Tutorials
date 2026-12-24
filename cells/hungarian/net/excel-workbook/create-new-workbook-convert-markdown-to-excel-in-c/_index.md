@@ -25,10 +25,6 @@ title: Új munkafüzet létrehozása – Markdown konvertálása Excelbe C#‑ba
 url: /hu/net/excel-workbook/create-new-workbook-convert-markdown-to-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új munkafüzet létrehozása – Markdown konvertálása Excelbe C#-ban
 
 Szüksége volt már **új munkafüzet** létrehozására egy egyszerű szöveges forrásból, és azon tűnődött, hogyan juttathatja az adatokat Excelbe másolás‑beillesztés nélkül? Nem egyedül van ezzel. Sok projektben – jelentésgenerátorokban, adat‑migrációs szkriptekben vagy egyszerű jegyzetkészítő eszközökben – van egy Markdown fájlunk, és egy rendezett `.xlsx` fájlt szeretnénk a végső kimenetként.  
@@ -200,8 +196,3 @@ Készen áll a következő lépésre? Próbálja meg összekapcsolni ezt a rutin
 Van egy trükk, amit meg szeretne osztani, vagy elakadt? Hagyjon megjegyzést lent, és tartsuk a beszélgetést. Boldog kódolást!  
 
 ![Új munkafüzet létrehozása példa képernyőkép](https://example.com/assets/create-new-workbook.png "Új munkafüzet létrehozása példa képernyőkép")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

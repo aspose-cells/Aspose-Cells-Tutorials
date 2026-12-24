@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में रंग सेटिंग और अनुकूलन
 
 ## परिचय
@@ -28,11 +22,3 @@
 ## एक्सेल ट्यूटोरियल में रंग सेटिंग और अनुकूलन
 ### [MS Excel द्वारा प्रोग्रामेटिक रूप से चुने गए रंग की गणना करें](./compute-color-chosen-by-ms-excel/)
 .NET के लिए Aspose.Cells का उपयोग करके MS Excel द्वारा चुने गए रंग की गणना करना सीखें। प्रोग्रामेटिक रूप से Excel के सशर्त स्वरूपण रंग तक पहुँचने के लिए इस चरण-दर-चरण मार्गदर्शिका का पालन करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

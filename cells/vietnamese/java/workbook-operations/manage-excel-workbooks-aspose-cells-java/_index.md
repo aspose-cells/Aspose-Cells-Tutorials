@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Quản lý sổ làm việc và bộ cắt Excel bằng Aspose.Cells cho Java
 ## Giới thiệu
 Bạn có thấy mệt mỏi khi phải quản lý thủ công các sổ làm việc Excel phức tạp chứa đầy các slicer không? Cho dù bạn là nhà phân tích dữ liệu, chuyên gia kinh doanh hay nhà phát triển phần mềm, việc tự động hóa các tác vụ này có thể giúp bạn tiết kiệm vô số giờ. Hướng dẫn toàn diện này sẽ chỉ cho bạn cách sử dụng thư viện Aspose.Cells for Java mạnh mẽ để quản lý các tệp Excel của bạn theo chương trình.
@@ -185,11 +178,3 @@ Các bước tiếp theo: Triển khai một dự án nhỏ sử dụng các ch�
    - Công cụ cắt cung cấp một phương pháp tương tác để lọc dữ liệu và trực quan hóa dữ liệu trong các bảng tổng hợp.
 3. **Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
    - Có, nhưng có giới hạn. Hãy cân nhắc việc xin giấy phép tạm thời hoặc vĩnh viễn để có đầy đủ tính năng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

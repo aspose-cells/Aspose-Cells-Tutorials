@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer et configurer des graphiques croisés dynamiques dans Excel avec Aspose.Cells .NET
 
 ## Introduction
@@ -188,11 +181,3 @@ Prêt à mettre ces connaissances en pratique ? Essayez une solution personnali
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 N'hésitez pas à explorer ces ressources pour obtenir des informations plus détaillées et un soutien sur votre parcours avec Aspose.Cells pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

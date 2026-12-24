@@ -51,12 +51,6 @@ url: /de/java/advanced-excel-charts/interactive-dashboards/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein interaktives Dashboard in Excel mit einem Button erstellt
 
 In der schnelllebigen Welt der datengetriebenen Entscheidungsfindung ermöglicht **die Erstellung eines interaktiven Dashboards in Excel** die Umwandlung eines statischen Arbeitsblatts in ein Self‑Service‑Reporting‑Hub. Durch das Hinzufügen eines Buttons zum Blatt erhalten Endbenutzer eine vertraute Klick‑zu‑Ausführen‑Steuerung, die Diagramme sofort aktualisiert oder benutzerdefinierte Java‑Logik ausführt – alles, ohne Excel zu verlassen. Dieses Schritt‑für‑Schritt‑Tutorial zeigt, wie man ein leeres Arbeitsbuch einrichtet, Daten importiert, ein Säulendiagramm erstellt, einen Diagramm‑Aktualisierungs‑Button anfügt und schließlich das Dashboard mit Aspose.Cells für Java als PDF exportiert.
@@ -207,11 +201,3 @@ Sie haben nun gelernt, wie man **Button zu Excel hinzufügt**, ein dynamisches S
 - [Excel-Arbeitsmappe mit einem Button erstellen mit Aspose.Cells für Java: Ein umfassender Leitfaden](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Interaktive Diagramme in Excel mit Kontrollkästchen erstellen mit Aspose.Cells für Java](/cells/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/)
 - [Dynamische Excel-Diagramme erstellen mit Aspose.Cells Java: Ein umfassender Leitfaden für Entwickler](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

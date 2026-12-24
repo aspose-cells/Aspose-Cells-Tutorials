@@ -38,10 +38,6 @@ title: Vlastní ExportTableOptions při ExportAsStrin pro Excel
 url: /cs/net/excel-data-export-retrieval/custom-exporttableoptions-when-exportasstrin-for-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vlastní ExportTableOptions při ExportAsStrin – export Excelu jako řetězec v C#
 
 Pokud potřebujete **Custom ExportTableOptions when ExportAsStrin**, abyste získali každou hodnotu buňky jako prostý řetězec, tento návod vám ukáže přesně, jak na to. Ať už budujete pipeline pro import dat nebo potřebujete čistý výstup připravený pro CSV, uvidíte, proč konfigurace možností tímto způsobem zabraňuje neočekávaným konverzím typů.
@@ -140,8 +136,6 @@ Každá buňka ukazuje `String` jako svůj typ, což potvrzuje, že **Custom Exp
 
 Pokud je vaším konečným cílem soubor prostého textu, můžete snadno serializovat `DataTable` do CSV:
 
-
-
 ## What Should You Learn Next?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
@@ -149,8 +143,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Export HTML Strings from Excel to DataTable using Aspose.Cells for .NET: A Step‑by‑Step Guide](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
 - [Export Custom Properties Excel Pdf Aspose Cells Net](/cells/hongkong/net/workbook-operations/export-custom-properties-excel-pdf-aspose-cells-net/)
 - [Aspose Cells Java Custom Load Filters Excel Export](/cells/hongkong/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

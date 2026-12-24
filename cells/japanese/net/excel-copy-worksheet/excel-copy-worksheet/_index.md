@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークシートのコピー
 
 ## 導入
@@ -134,11 +128,3 @@ Aspose.Cellsは、次のような幅広いExcel形式をサポートしていま
 
 ### Aspose.Cells を .NET Core で実行できますか?
 はい、Aspose.Cells は .NET Framework と .NET Core の両方と完全に互換性があるため、クロスプラットフォーム アプリケーションに幅広く使用できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

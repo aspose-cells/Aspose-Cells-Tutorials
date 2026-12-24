@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 러시아어로 된 .NET Excel 통합 문서 글로벌화
 
 ## 소개
@@ -205,11 +198,3 @@ public class ApplyGlobalizationSettingsToWorkbook
 
 5. **Aspose.Cells를 사용하면서 문제가 발생하면 어디에서 지원을 받을 수 있나요?**
    방문하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 공통적인 과제에 대한 지역 사회 및 전문가 지원을 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

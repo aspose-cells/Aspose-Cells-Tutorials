@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells.NET을 사용하여 Excel에서 빈 행을 삭제하고 데이터 정리하는 방법
 
 ## 소개
@@ -171,11 +164,3 @@ A5: 방문하세요 [Aspose.Cells 문서](https://reference.aspose.com/cells/net
 - **무료 체험**: 웹사이트에서 제공되는 무료 체험판을 통해 기능을 테스트해 보세요.
 - **임시 면허**: 전체 기능을 평가하기 위해 임시 라이센스를 신청하세요.
 - **지원하다**: 추가 지원이 필요하면 Aspose 지원 포럼을 방문하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

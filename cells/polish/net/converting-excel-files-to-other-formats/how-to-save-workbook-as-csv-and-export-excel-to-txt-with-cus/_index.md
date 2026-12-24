@@ -38,10 +38,6 @@ title: Jak zapisać skoroszyt jako CSV i wyeksportować Excel do TXT z niestanda
 url: /pl/net/converting-excel-files-to-other-formats/how-to-save-workbook-as-csv-and-export-excel-to-txt-with-cus/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać skoroszyt jako CSV i wyeksportować Excel do TXT z własnym formatowaniem w C#
 
 Jeśli potrzebujesz **zapisać skoroszyt jako CSV**, a jednocześnie wyeksportować arkusz jako zwykły tekst i zastosować własny format liczbowy, ten przewodnik pokaże Ci kompletną, gotową do uruchomienia rozwiązanie. Zobaczysz, jak zachować precyzję liczb, zamienić każdą wartość komórki na wielkie litery oraz obsłużyć daty w japońskim systemie ery — wszystko przy użyciu Aspose.Cells dla .NET.
@@ -253,17 +249,10 @@ Następne kroki, które możesz rozważyć:
 
 ---
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Save Workbook To Text Csv Format](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Save Workbook To Text Csv Format](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Save Workbook To Text Csv Format](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

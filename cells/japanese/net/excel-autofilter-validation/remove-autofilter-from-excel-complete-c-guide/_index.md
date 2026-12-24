@@ -22,10 +22,6 @@ title: ExcelのAutoFilterを削除する – 完全C#ガイド
 url: /ja/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel から AutoFilter を削除 – 完全な C# ガイド
 
 Excel で **remove AutoFilter from Excel** が必要だったが、どの API 呼び出しで実際に無効化できるか分からなかったことはありませんか？ あなただけではありません。多くのレポート パイプラインでは、フィルタ UI が下流処理の邪魔になるため、クリーンにすることが一般的な要件です。このチュートリアルでは、**how to delete AutoFilter** を示すだけでなく、**turn off AutoFilter Excel** スタイルのフィルタを無効にする方法や、**clear Excel table filter** を完全にクリアする方法も解説する、簡潔で本番環境向けのソリューションを順を追って説明します。
@@ -222,8 +218,3 @@ C# を使って **remove autofilter from excel** を実現するために必要�
 ---
 
 ![Excel シートからすべてのフィルタ ドロップダウンが削除されたスクリーンショット – remove autofilter from excel](/images/remove-autofilter-excel.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

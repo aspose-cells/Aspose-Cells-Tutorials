@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportuj zakres komórek do obrazu za pomocą Aspose.Cells
 
 ## Wstęp
@@ -114,11 +108,3 @@ Chociaż Aspose.Cells jest dość solidny, ekstremalnie duże zakresy mogą mie�
 Oczywiście! Możesz zintegrować ten kod z większymi aplikacjami lub skryptami, aby zautomatyzować zadania w programie Excel.
 ### Gdzie mogę uzyskać dodatkową pomoc?
 Aby uzyskać dalszą pomoc, odwiedź stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

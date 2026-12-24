@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать проверку длины текста в Excel с помощью Aspose.Cells для Java: пошаговое руководство
 
 Добро пожаловать в этот всеобъемлющий учебник по использованию библиотеки Aspose.Cells в Java для реализации проверки длины текста в рабочей книге Excel. Это руководство поможет вам эффективно управлять вводом данных, гарантируя, что вводимые пользователем данные соответствуют указанным ограничениям длины текста, тем самым повышая целостность данных и сокращая количество ошибок.
@@ -193,11 +186,3 @@ workbook.save(outDir + "/TLDValidation_out.xls", SaveFormat.EXCEL_97_TO_2003);
 
 **В4: Могу ли я применить несколько типов проверок на одном рабочем листе?**
 - Да, Aspose.Cells поддерживает различные типы проверки данных, позволяя применять различные правила в вашей рабочей книге.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение работы с Excel: копирование высоты строк с помощью Aspose.Cells для .NET
 
 Excel — мощный инструмент, используемый профессионалами по всему миру для эффективного управления данными. Однако сохранение единообразного форматирования на нескольких листах может оказаться сложной задачей. Это руководство поможет вам использовать **Aspose.Cells для .NET** для беспрепятственного копирования высоты строк из одного диапазона в другой в Excel, обеспечивая единообразие и улучшая рабочий процесс.
@@ -198,11 +191,3 @@ workbook.Save(dataDir + "output_out.xlsx", SaveFormat.Xlsx);
 - **Бесплатная пробная версия и временная лицензия**: Оцените продукт с помощью бесплатной пробной версии или временной лицензии [здесь](https://releases.aspose.com/cells/net/).
 
 Начните свой путь к мастерству работы с Excel уже сегодня, используя возможности Aspose.Cells для .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

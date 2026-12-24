@@ -20,10 +20,6 @@ title: Utwórz japoński skoroszyt w C# – Kompletny przewodnik krok po kroku
 url: /pl/net/workbook-settings/create-japanese-workbook-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz japoński skoroszyt w C# – Kompletny przewodnik krok po kroku
 
 Kiedykolwiek potrzebowałeś **create Japanese workbook** w C#, ale nie byłeś pewien, które ustawienia zmienić? Nie jesteś sam; obsługa dat opartych na erze może przypominać labirynt, szczególnie gdy domyślny kalendarz gregoriański po prostu nie wystarcza.  
@@ -230,8 +226,3 @@ Jeśli nie możesz użyć komercyjnej biblioteki, nadal możesz tworzyć pliki w
 - **Pro tip:** Ustaw `workbook.Settings.CultureInfo` **przed** zapisaniem jakichkolwiek ciągów dat. Zmiana później nie zinterpretuje ponownie istniejących komórek.  
 - **Watch out:** Domyślny format `DateTime` w `Console.WriteLine` respektuje bieżącą kulturę wątku. Jeśli potrzebujesz stabilnego formatu ISO, użyj `date:yyyy-MM-dd`.  
 - **Performance note:** Jeśli przetwarzasz tysiące wierszy, ustaw kulturę i kalendarz jednorazowo na poziomie skoroszytu — nie przełączaj ich wielokrotnie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

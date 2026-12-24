@@ -48,10 +48,6 @@ title: 'Flat OPC oktatóanyag Aspose: Excel munkafüzet betöltése Java-ban'
 url: /hu/java/excel-import-export/flat-opc-tutorial-aspose-load-excel-workbook-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flat OPC bemutató Aspose – Excel munkafüzet betöltése Java-ban
 
 Gondolkodtál már azon, hogyan **flat opc tutorial aspose**-val kezelheted az Excel fájljaidat anélkül, hogy a zip archívumokkal küzdenél? Nem vagy egyedül. Sok Java fejlesztőnek szüksége van egy tiszta, csak XML‑ből álló táblázatábrázolásra a verziókezeléshez vagy az automatikus diff-hez, és az Aspose Cells ezt könnyedén megoldja.
@@ -200,8 +196,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Excel munkafüzet létrehozása Aspose.Cells használatával Java-ban: lépésről‑lépésre útmutató](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Hogyan töltsünk be és mentsünk Excel-t CSV-ként Aspose.Cells for Java segítségével: átfogó útmutató](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Hogyan hozzunk létre és exportáljunk Excel-t HTML-be Aspose.Cells Java használatával | Munkafüzet műveletek útmutató](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

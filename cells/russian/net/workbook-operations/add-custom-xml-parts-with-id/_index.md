@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить пользовательские XML-части с идентификатором в рабочую книгу
 
 ## Введение
@@ -113,12 +107,3 @@ Aspose.Cells — это надежная библиотека .NET, котора
 Если вы не знаете идентификаторы, вы можете просмотреть их `CustomXmlParts` коллекция для просмотра имеющихся деталей и их идентификаторов, что упрощает их идентификацию и доступ к ним.
 ### Где я могу найти дополнительные ресурсы или поддержку для Aspose.Cells?  
 Вы можете проверить [документация](https://reference.aspose.com/cells/net/) для получения подробной информации или посетите [форум поддержки](https://forum.aspose.com/c/cells/9) для помощи обществу.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

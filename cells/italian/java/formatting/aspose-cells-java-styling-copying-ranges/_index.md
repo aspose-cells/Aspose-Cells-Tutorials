@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Presentazione dei dati master: stile e copia degli intervalli in Aspose.Cells Java
 
 ## Introduzione
@@ -178,11 +171,3 @@ Hai imparato a creare e formattare intervalli, copiare dati e salvare cartelle d
 - [Prova gratuita](https://releases.aspose.com/cells/java/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: 차트 보존 방법 – PowerPoint C#에서 차트 서식 유지
 url: /ko/net/setting-chart-appearance/how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트 보존 방법 – PowerPoint C#에서 차트 서식 보존
 
 프로그래밍 방식으로 PowerPoint 파일을 내보내거나 조작할 때 **차트를 보존하는 방법**이 궁금했나요? 빠른 저장을 시도했지만 차트가 정적 이미지로 변환되어 편집 가능성을 잃어버린 적이 있을지도 모릅니다.  
@@ -195,8 +191,3 @@ A: 슬라이드 크기는 프레젠테이션 메타데이터에 저장되며 이
 - [Aspose.Cells for .NET을 사용하여 Excel 차트를 PDF로 내보내는 방법: 단계별 가이드](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Aspose.Cells for .NET을 사용하여 Excel 차트를 SVG로 변환하는 방법 (단계별 가이드)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Aspose.Cells for .NET을 사용하여 Excel에서 차트 만들기: 개발자 가이드](/cells/english/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

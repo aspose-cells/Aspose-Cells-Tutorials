@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Seçili Karakterleri Biçimlendirme
 
 ## giriiş
@@ -96,11 +90,3 @@ Evet, Aspose.Cells .NET Core ile uyumludur ve bu sayede çeşitli geliştirme or
 Şunu kontrol edebilirsiniz: [Belgeleme](https://reference.aspose.com/cells/net/) Daha detaylı örnekler ve eğitimler için.
 ### Aspose.Cells için geçici lisansı nasıl alabilirim?
 Bu yolla geçici lisans alabilirsiniz [Geçici lisans bağlantısı](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přizpůsobení popisků dat v Excelu pomocí Aspose.Cells .NET
 
 Odemkněte plný potenciál svých excelových grafů zvládnutím přizpůsobení popisků dat pomocí Aspose.Cells pro .NET. Tento tutoriál vás provede načítáním sešitů, přístupem k pracovním listům a grafům a vylepšováním popisků dat pomocí formátovaného textu pro lepší prezentaci dat.
@@ -167,11 +160,3 @@ A5: Oficiální dokumentace na adrese [Dokumentace k Aspose.Cells .NET](https://
 - **Bezplatná zkušební verze**: [Bezplatná zkušební verze Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

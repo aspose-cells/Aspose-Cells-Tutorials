@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握 Excel 中的正規表示式替換
 
 ## 介紹
@@ -162,12 +155,3 @@ workbook.Save(outputDir + "/RegexReplace_out.xlsx");
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過遵循本指南，您將能夠在 Excel 自動化專案中充分利用 Aspose.Cells for .NET 的強大功能。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

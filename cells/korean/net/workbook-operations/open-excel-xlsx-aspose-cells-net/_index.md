@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Microsoft Excel 2007 XLSX 파일을 열고 조작하는 방법
 
 **소개**
@@ -170,11 +163,3 @@ Aspose.Cells for .NET은 단순히 파일을 여는 데 그치지 않고 다양�
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 지금 Aspose.Cells for .NET을 사용하여 여정을 시작하고 애플리케이션에서 Excel 파일 조작의 모든 잠재력을 활용하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

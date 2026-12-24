@@ -22,10 +22,6 @@ title: วิธีส่งออก Pivot เป็น PNG ใน C# – ค�
 url: /th/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออก pivot เป็น PNG ใน C# – บทเรียนเต็ม
 
 เคยสงสัย **วิธีส่งออก pivot** จากแผ่น Excel เป็นไฟล์ PNG คมชัดหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักต้องการภาพรวดเร็วของตาราง pivot สำหรับรายงาน, แดชบอร์ด, หรือไฟล์แนบอีเมล ข่าวดีคือ? ด้วย Aspose.Cells คุณสามารถโหลด Excel workbook, ดึง pivot table แรก, แปลงเป็นภาพ, และ **save pivot image** เพียงไม่กี่บรรทัดของ C#.
@@ -224,8 +220,3 @@ Pivot exported successfully → YOUR_DIRECTORY\pivot.png
 ลองทำตามและให้ภาพพูดแทนคุณในแดชบอร์ดถัดไปของคุณ.
 
 ![ตัวอย่างผลลัพธ์การส่งออก pivot](assets/pivot-export-example.png "ตัวอย่างผลลัพธ์การส่งออก pivot")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

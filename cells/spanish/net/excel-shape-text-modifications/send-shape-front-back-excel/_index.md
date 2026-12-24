@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enviar forma al frente o al dorso en Excel
 
 ## Introducción
@@ -117,11 +111,3 @@ Puede manipular diversas formas, como rectángulos, círculos, líneas e imágen
 Puede visitar su foro comunitario para cualquier ayuda o consulta. [aquí](https://forum.aspose.com/c/cells/9).
 ### ¿Existe una licencia temporal disponible para Aspose.Cells?  
 Sí, puedes solicitar una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

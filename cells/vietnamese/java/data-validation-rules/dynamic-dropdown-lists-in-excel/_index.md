@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Danh sách thả xuống động trong Excel
-
 
 ## Giới thiệu về danh sách thả xuống động trong Excel
 
@@ -113,11 +106,3 @@ Có, bạn có thể bảo vệ trang tính trong khi vẫn cho phép người d
 ### Có giới hạn nào về số lượng mục trong danh sách thả xuống không?
 
 Số lượng mục trong danh sách thả xuống bị giới hạn bởi kích thước bảng tính tối đa của Excel. Tuy nhiên, tốt nhất là giữ cho danh sách ngắn gọn và phù hợp với ngữ cảnh để nâng cao trải nghiệm của người dùng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके ODS फ़ाइलों से चार्ट उपशीर्षक कैसे निकालें और प्रदर्शित करें
 
 ## परिचय
@@ -148,11 +141,3 @@ Aspose.Cells की क्षमताओं को और अधिक जा�
 - [मुफ्त परीक्षण](https://releases.aspose.com/cells/java/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

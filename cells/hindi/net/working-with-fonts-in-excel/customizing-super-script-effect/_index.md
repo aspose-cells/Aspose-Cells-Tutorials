@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में टेक्स्ट पर सुपर स्क्रिप्ट प्रभाव को अनुकूलित करना
 
 ## परिचय
@@ -112,12 +106,3 @@ Aspose.Cells एक शक्तिशाली लाइब्रेरी ह�
 सहायता के लिए आप सामुदायिक मंच में भाग ले सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
 ### मैं Aspose.Cells कहां से डाउनलोड कर सकता हूं?
 आप इसे वेबसाइट से आसानी से डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

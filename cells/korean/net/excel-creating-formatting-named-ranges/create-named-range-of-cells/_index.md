@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 명명된 셀 범위 만들기
 
 ## 소개
@@ -153,11 +147,3 @@ Aspose.Cells는 주로 C#, VB.NET 등과 같은 .NET 언어를 지원합니다.
 
 ### Aspose.Cells에 대한 추가 문서는 어디에서 찾을 수 있나요?
 광범위한 문서와 예제는 다음에서 찾을 수 있습니다. [Aspose.Cells 문서 페이지](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

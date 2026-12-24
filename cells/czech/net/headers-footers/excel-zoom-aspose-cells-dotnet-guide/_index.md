@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Úprava přiblížení hlavního listu Excelu pomocí Aspose.Cells pro .NET
 
 Chcete vylepšit prezentace v Excelu úpravou přiblížení listu? Tato příručka vám ukáže, jak snadno upravit faktor přiblížení listů pomocí výkonné knihovny Aspose.Cells v prostředí .NET, čímž zpřístupníte data a učiníte je vizuálně atraktivnějšími.
@@ -159,11 +152,3 @@ A5: Úrovně přiblížení se obvykle pohybují od 10 % do 400 %. Pro správné
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

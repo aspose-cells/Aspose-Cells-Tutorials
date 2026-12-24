@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells .NET: Chọn các phần XML tùy chỉnh theo ID
 
 ## Giới thiệu
@@ -200,11 +193,3 @@ A: Thực hiện kiểm tra xác thực trên dữ liệu XML trước khi thêm
 - **Diễn đàn hỗ trợ**:Tham gia cuộc trò chuyện trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Bắt đầu hành trình làm chủ Aspose.Cells cho .NET và mở khóa những khả năng mới trong quản lý dữ liệu Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

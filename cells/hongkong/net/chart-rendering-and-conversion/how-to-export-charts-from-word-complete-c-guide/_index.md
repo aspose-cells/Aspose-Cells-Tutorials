@@ -21,10 +21,6 @@ title: 如何從 Word 匯出圖表 – 完整 C# 教學
 url: /zh-hant/net/chart-rendering-and-conversion/how-to-export-charts-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何從 Word 匯出圖表 – 完整 C# 指南
 
 是否曾經需要從 Word 文件**匯出圖表**卻不知從何著手？你並不孤單；許多開發者在自動化報告時都會碰到這個問題。在本教學中，我們將一步步示範一個實用的端對端解決方案，不僅會告訴你**如何匯出圖表**，還會說明**如何在匯出檔案中包含圖表**。完成後，你只需幾行 C# 程式碼即可從 Word 匯出圖表。
@@ -153,8 +149,3 @@ A: Aspose.Words 為商業函式庫。評估期間可使用臨時授權；正式�
 接下來可以做什麼？試著只擷取特定圖表、將其轉換為 PNG 以供網頁使用，或自動化批次處理，遍歷資料夾中的 Word 檔案一次性匯出所有圖表。這些延伸功能皆建立在你剛掌握的核心技巧之上。
 
 如果遇到任何問題，歡迎留言討論，或分享你如何在自己的專案中套用此模式。祝程式開發順利，願你的圖表永遠完美呈現！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pesan Input dalam Validasi Data
-
 
 ## Pengantar Validasi Data
 
@@ -151,11 +144,3 @@ Ya, Anda dapat mengatur pesan kesalahan yang berbeda untuk aturan validasi yang 
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Cells untuk Java?
 
 Untuk informasi lebih lanjut tentang Aspose.Cells untuk Java dan fitur-fiturnya, Anda dapat mengunjungi dokumentasi di [itt](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

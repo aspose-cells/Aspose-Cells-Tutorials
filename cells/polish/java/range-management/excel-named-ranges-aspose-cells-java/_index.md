@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie zakresów nazwanych w programie Excel z Aspose.Cells dla języka Java
 
 Odblokuj możliwości zakresów nazwanych w programie Excel, używając Aspose.Cells for Java, aby usprawnić zadania związane z zarządzaniem danymi.
@@ -192,11 +185,3 @@ Opanowałeś już tworzenie i używanie nazwanych zakresów za pomocą Aspose.Ce
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, będziesz dobrze wyposażony, aby wykorzystać moc nazwanych zakresów z Aspose.Cells dla Java w swoich projektach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

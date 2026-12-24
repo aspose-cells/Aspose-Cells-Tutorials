@@ -31,10 +31,6 @@ title: Hoe datum naar Excel schrijven in C# – Complete programmeergids
 url: /nl/net/cell-operations/how-to-write-date-excel-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Datum in Excel Schrijven in C# – Complete Programmeergids
 
 Heb je je ooit afgevraagd **hoe je datum in Excel** cellen vanuit C# kunt schrijven zonder te worstelen met tekenreeksformaten? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer de Japanse keizerkalender of andere locale‑specifieke datums hun spreadsheets binnensluipen. Het goede nieuws? Met een paar regels code kun je **celwaarde datum instellen** correct, en kan de hele werkmap worden aangemaakt, geladen en opgeslagen, allemaal vanuit je .NET‑project.
@@ -270,8 +266,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een Excel Werkmap Laden & Printerformaten Instellen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Hoe een Excel Werkmap Maken en Opslaan als ODS met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Beheers Werkmap‑operaties in Aspose.Cells .NET: Excel‑bestanden Laden en Cel‑precedenten Effectief Traceren](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

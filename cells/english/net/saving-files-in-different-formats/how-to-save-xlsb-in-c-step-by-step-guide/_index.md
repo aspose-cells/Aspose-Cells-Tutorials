@@ -22,10 +22,6 @@ title: How to Save XLSB in C# – Step‑by‑Step Guide
 url: /net/saving-files-in-different-formats/how-to-save-xlsb-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Save XLSB in C# – Complete Programming Tutorial
 
 Ever wondered **how to save XLSB in C#** without wrestling with low‑level file streams? You’re not alone. In many corporate apps we need a compact binary workbook, and the quickest way is to let a library handle the heavy lifting.
@@ -158,8 +154,3 @@ We’ve covered everything you need to know about **how to save XLSB in C#**: cr
 Next steps? Try adding more worksheets, populate cells with data, or experiment with other property types (date, number, Boolean). You might also explore **write Excel C#** techniques for charts, formulas, or password protection—all built on the same `Workbook` object we used here.
 
 Got more questions about Excel automation, or want to see how to embed images in an XLSB? Drop a comment, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

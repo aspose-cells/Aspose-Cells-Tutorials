@@ -5,13 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การตรวจสอบข้อมูลด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -136,11 +129,3 @@ Excel มีการตรวจสอบข้อมูลหลายปร�
 4. **กฏเกณฑ์การตรวจสอบเอกสาร**: เก็บเอกสารการตรวจสอบที่ดำเนินการให้ชัดเจน
 
 ด้วยการเชี่ยวชาญเทคนิคการตรวจสอบข้อมูลเหล่านี้ด้วย Aspose.Cells สำหรับ .NET คุณสามารถสร้างสเปรดชีต Excel ที่แนะนำผู้ใช้ให้ป้อนข้อมูลอย่างถูกต้อง ป้องกันข้อผิดพลาด และรักษาคุณภาพข้อมูลให้สูง ทั้งหมดนี้ทำได้ด้วยโปรแกรมโดยไม่ต้องติดตั้ง Excel
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

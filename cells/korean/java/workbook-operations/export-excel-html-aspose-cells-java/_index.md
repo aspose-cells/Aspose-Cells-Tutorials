@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 Excel을 HTML로 내보내기
 ## 통합 문서 작업
 
@@ -168,12 +161,3 @@ Excel 파일을 HTML로 내보내는 것이 유익한 실제 사용 사례는 �
 - **임시 면허**: [임시 면허증을 받으세요](https://purchase.aspose.com/temporary-license/)
 
 이제 모든 정보를 갖추었으니, 이 기술을 실제로 적용하여 Aspose.Cells가 여러분의 데이터 처리 능력을 어떻게 변화시킬 수 있는지 확인해 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

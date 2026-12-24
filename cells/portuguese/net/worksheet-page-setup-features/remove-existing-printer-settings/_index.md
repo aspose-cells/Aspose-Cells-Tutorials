@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remover configurações de impressora existentes de planilhas
 
 ## Introdução
@@ -114,11 +108,3 @@ Sim! Como demonstramos no tutorial, você pode percorrer cada planilha para remo
 Não, remover as configurações da impressora não afeta os dados reais em suas planilhas.
 ### Onde posso encontrar ajuda sobre o Aspose.Cells?
 Você pode encontrar suporte e recursos da comunidade em [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

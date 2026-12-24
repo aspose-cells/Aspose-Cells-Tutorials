@@ -22,10 +22,6 @@ title: 서식이 포함된 Excel 내보내기 방법 – 숫자 서식 유지
 url: /ko/net/number-and-display-formats-in-excel/how-to-export-excel-with-formatting-preserve-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 서식과 함께 내보내는 방법 – 숫자 서식 유지
 
 워크북에서 보는 그대로 모든 셀의 모양을 유지하면서 **Excel을 내보내는 방법**을 궁금해 본 적 있나요? 보고서를 클라이언트에게 전달하거나, 그리드 컨트롤에 데이터를 공급하거나, 데이터베이스에 값을 저장해야 할 수도 있습니다. 대부분의 경우 숫자 서식이 사라지거나 수식이 원시 문자열로 변환되는 문제가 발생합니다.  
@@ -245,8 +241,3 @@ Press any key to exit...
 다양한 서식(통화, 백분율)과 더 큰 데이터 블록을 실험해 보세요. 문제가 발생하면 **일반적인 함정** 표를 다시 참고하십시오 – **서식이 적용된 Excel 내보내기** 시 가장 흔히 겪는 문제들을 정리했습니다.
 
 행복한 코딩 되시길 바라며, 내보낸 스프레드시트가 원본만큼 깔끔하게 보이길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

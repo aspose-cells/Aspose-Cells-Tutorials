@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-afdruktitel instellen
 
 ## Invoering
@@ -141,11 +135,3 @@ Het ondersteunt verschillende formaten, waaronder XLS, XLSX, CSV en meer.
 
 ### Waar kan ik meer informatie vinden?
 U kunt de documentatie bekijken [hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

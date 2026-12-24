@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # فتح وقفل خلايا Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -195,11 +188,3 @@ public class FeatureLockSpecificCells {
 - **نسخة تجريبية مجانية**: [ابدأ بالتجربة المجانية](https://releases.aspose.com/cells/java/)
 - **رخصة مؤقتة**: [التقدم بطلب للحصول على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [منتدى دعم Aspose](https://forum.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

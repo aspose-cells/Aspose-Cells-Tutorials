@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية حماية أوراق عمل Excel باستخدام Aspose.Cells لـ Java: دليل شامل
 
 ## مقدمة
@@ -198,11 +191,3 @@ excel.save(outDir + "EditableWorksheet_out.xls");
 ## موارد
 - **التوثيق**: [توثيق Aspose.Cells في Java](https://reference.aspose.com/cells/java/)
 - **تحميل**:احصل على أحدث إصدار من [إصدارات Aspose](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Đặt Font Đậm Khi Xuất Excel trong Java – Hướng Dẫn Toàn D
 url: /vi/java/formatting/set-font-bold-in-java-excel-export-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Font Đậm trong Xuất Excel bằng Java – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách đặt font đậm** cho các cột cụ thể khi **nhập tệp excel datatable** chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cần một bảng tính được định dạng đẹp mà không phải chỉnh sửa từng ô một cách thủ công. Tin tốt là gì? Chỉ với vài dòng Java, bạn có thể nhập một `DataTable`, áp dụng font đậm, và thậm chí thêm một số **mã định dạng có điều kiện**—tất cả đều được thực hiện bằng chương trình.
@@ -228,8 +224,6 @@ Nếu bạn muốn làm nổi bật các hàng có điểm số vượt quá 90,
 
 ## Kết hợp Tất Cả – Ví dụ Đầy Đủ, Có Thể Chạy
 
-
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, kèm theo giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -237,8 +231,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Tự động Định dạng Có Điều kiện trong Excel bằng Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
 - [Cách triển khai Cài đặt Font tùy chỉnh trong Aspose.Cells Java cho Định dạng Excel](/cells/english/java/formatting/aspose-cells-java-custom-fonts/)
 - [Đặt Kích thước Font trong Excel bằng Aspose.Cells Java - Hướng Dẫn Toàn Diện](/cells/english/java/formatting/aspose-cells-java-set-font-size-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

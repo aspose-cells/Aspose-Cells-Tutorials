@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel draaitabelbeheer onder de knie krijgen met Aspose.Cells Java
 
 ## Invoering
@@ -210,11 +203,3 @@ Door deze handleiding te volgen, beschikt u nu over de tools die u nodig hebt om
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Ontdek vandaag nog de mogelijkheden van Aspose.Cells voor Java en verbeter uw gegevensbeheerprocessen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

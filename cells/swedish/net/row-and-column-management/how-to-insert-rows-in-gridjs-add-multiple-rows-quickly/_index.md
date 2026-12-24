@@ -24,10 +24,6 @@ title: Hur man infogar rader i GridJs – Lägg till flera rader snabbt
 url: /sv/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man infogar rader i GridJs – Lägg till flera rader snabbt
 
 Har du någonsin undrat **how to insert rows** i en GridJs data‑grid utan att skriva en loop som drar på sig för evigt? Du är inte ensam. I många företagsapplikationer kommer du att stöta på en punkt där du behöver göra plats för en massimport, en mall eller bara en platshållare för framtida data. Den goda nyheten? GridJs ger dig en enda metod som gör det tunga lyftet åt dig.
@@ -203,8 +199,3 @@ Vi har gått igenom en tydlig, end‑to‑end‑lösning för **how to insert ro
 Nästa steg? Försök kombinera denna teknik med massimport av data från CSV‑filer, eller experimentera med villkorlig radskapning baserat på användarinmatning. Om du är nyfiken på att ta bort rader, sortera, eller tillämpa villkorlig formatering, är det naturliga utökningar av samma API‑yta.
 
 Lycklig kodning, och må dina grid‑er alltid vara perfekt dimensionerade!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

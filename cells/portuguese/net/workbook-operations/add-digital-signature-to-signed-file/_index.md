@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar assinatura digital ao arquivo Excel assinado
 
 ## Introdução
@@ -111,12 +105,3 @@ Com certeza! Você pode criar um certificado autoassinado para fins de desenvolv
 Se você tentar adicionar uma assinatura digital a um documento que ainda não esteja assinado, funcionará sem problemas, mas a assinatura original não estará presente.
 ### Onde posso encontrar mais informações sobre o Aspose.Cells?
 Você pode verificar o [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/) para guias detalhados e referências de API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

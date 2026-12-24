@@ -20,10 +20,6 @@ title: 创建 Excel 工作簿 – 使用 WRAPCOLS 将数组转换为矩阵
 url: /zh/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 Excel 工作簿 – 使用 WRAPCOLS 将数组转换为矩阵
 
 是否曾经需要从头 **创建 Excel 工作簿**，但在尝试重塑数据时突然遇到瓶颈？你并不孤单。许多开发者会使用一个简单的数组，却发现 Excel 需要一个合适的二维范围。  
@@ -188,8 +184,3 @@ class Program
 ---
 
 **底线：** 现在你拥有一种简洁、全功能的方式来生成 Excel 文件，使用 `WRAPCOLS` 重塑平面数据，确保值已计算，并将结果写入磁盘。拿起代码，修改数组，让你的下一个数据导出任务轻而易举。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

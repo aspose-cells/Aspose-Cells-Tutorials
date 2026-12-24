@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τη μορφοποίηση υπό όρους στο Aspose.Cells Java: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -182,11 +175,3 @@ book.save(outDir + "ASToARAC_out.xlsx");
 
 **Ε4: Πώς μπορώ να διασφαλίσω τη συμβατότητα με παλαιότερες εκδόσεις του Excel κατά την αποθήκευση βιβλίων εργασίας;**
 Καθορίστε την επιθυμητή μορφή αποθήκευσης (π.χ., XLS ή XLSX) για να διατηρήσετε τη συμβατότητα με διάφορες εκδόσεις του Excel. Το Aspose.Cells υποστηρίζει πολλαπλές μορφές.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ομαδοποίηση γραμμών και στηλών στο Excel με το Aspose.Cells
 
 ## Εισαγωγή
@@ -106,12 +100,3 @@ fstream.Close();
 Ναι, ενώ είναι διαθέσιμη μια δοκιμαστική έκδοση, θα χρειαστείτε μια άδεια χρήσης για να ξεκλειδώσετε όλες τις λειτουργίες. Μπορείτε να λάβετε μια προσωρινή άδεια χρήσης. [εδώ](https://purchase.aspose.com/temporary-license/).
 ### Μπορώ να ομαδοποιήσω γραμμές και στήλες με λογική υπό όρους;  
 Ναι! Μπορείτε να δημιουργήσετε ομαδοποίηση υπό όρους ενσωματώνοντας λογική στον κώδικά σας πριν από την ομαδοποίηση, ανάλογα με τα δεδομένα σε κάθε γραμμή ή στήλη.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

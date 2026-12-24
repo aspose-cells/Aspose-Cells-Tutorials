@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة أوراق عمل Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -159,11 +153,3 @@
 تعرّف على كيفية إضافة أوراق عمل إلى ملفات Excel الحالية برمجيًا باستخدام Aspose.Cells .NET. يغطي هذا الدليل الإعداد والتنفيذ والتطبيقات العملية لتحسين قدرات معالجة المستندات.
 
 ### [كيفية إنشاء أوراق متعددة في ملف Excel باستخدام C#](./how-to-create-multiple-sheets-in-an-excel-file-using-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Jak wyeksportować tabelę przestawną jako PNG – Kompletny przewodnik 
 url: /pl/java/excel-pivot-tables/how-to-export-pivot-table-as-png-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyeksportować tabelę przestawną jako PNG – Kompletny przewodnik Java
 
 Zastanawiałeś się kiedyś **jak wyeksportować pivot** z skoroszytu Excel bez utraty formatowania? Być może potrzebujesz wykresu przestawnego do raportu, załącznika e‑mailowego lub szybkiej miniaturki na pulpicie nawigacyjnym. W tym samouczku przeprowadzimy Cię krok po kroku przez **zapis zakresu jako PNG** przy użyciu Aspose.Cells for Java i wyjaśnimy, dlaczego każda linijka ma znaczenie. Bez zbędnych wstępów, tylko działające rozwiązanie, które możesz skopiować‑wkleić już dziś.
@@ -222,8 +218,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [How to Create Pivot Tables in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

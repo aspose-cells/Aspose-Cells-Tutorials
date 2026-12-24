@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Remove ActiveX Controls from Excel Workbooks Using Aspose.Cells Java
 
 ## Introduction
@@ -197,11 +190,3 @@ Why wait? Start implementing these techniques in your projects today!
 - **Support Forum:** [Aspose Support Community](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey with Aspose.Cells Java today and unlock the full potential of Excel file manipulation!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

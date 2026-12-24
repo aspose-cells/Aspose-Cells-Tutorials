@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在工作表中实现边距
 
 ## 介绍
@@ -90,11 +84,3 @@ Aspose.Cells 是一个功能强大的库，旨在在 .NET 应用程序中创建�
 当然！Aspose.Cells 除了提供边距之外，还提供丰富的格式化选项，包括字体、颜色和边框。
 ### 如何购买 Aspose.Cells 的许可证？  
 您可以直接从 [Aspose购买页面](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládněte manipulaci s excelovými soubory pomocí Aspose.Cells .NET: Seskupování řádků a sloupců
 
 ## Zavedení
@@ -194,11 +187,3 @@ Zvládnutím seskupování řádků a sloupců v Aspose.Cells můžete výrazně
 - **Podpora**: Připojte se k fóru komunity Aspose a získejte pomoc.
 
 Jste připraveni posunout své dovednosti ve správě souborů v Excelu na další úroveň? Začněte implementovat tyto výkonné funkce s Aspose.Cells ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

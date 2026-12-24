@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment implémenter la fonction Copier une ligne Excel avec Aspose.Cells pour .NET : guide étape par étape
 
 ## Introduction
@@ -170,11 +163,3 @@ Vous savez maintenant comment copier efficacement des lignes dans Excel avec Asp
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Avec ces ressources et les étapes décrites ci-dessus, vous êtes prêt à exploiter Aspose.Cells pour .NET pour améliorer vos tâches d'automatisation Excel !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: Excel 透视表图像：使用 Java 导出为 PNG
 url: /zh/java/excel-pivot-tables/excel-pivot-table-image-export-to-png-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel pivot table image – Export a Pivot Table as PNG in Java
 
 是否曾需要将 **excel pivot table image** 转换为可共享的 PNG，却不知从何入手？你并不孤单。在许多报告流程中，数据透视表是核心，但团队其他成员只想要一张静态图片。好消息是，只需几行 Java 代码和 Aspose.Cells，即可 **set image format png**，得到正是所需的结果。
@@ -232,7 +228,6 @@ public class PivotTableToPng {
 
 在工作流中遇到特殊需求或卡点？欢迎留言，我们一起排查。祝编码愉快！
 
-
 ## 接下来你可以学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索项目中的替代实现方式，每篇都提供完整可运行的代码示例和逐步解释。
@@ -240,8 +235,3 @@ public class PivotTableToPng {
 - [Export Excel Workbook as Image Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

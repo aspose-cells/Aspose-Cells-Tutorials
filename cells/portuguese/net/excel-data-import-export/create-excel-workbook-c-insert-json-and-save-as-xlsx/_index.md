@@ -23,10 +23,6 @@ title: Criar Pasta de Trabalho Excel C# – Inserir JSON e Salvar como XLSX
 url: /pt/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel C# – Inserir JSON e Salvar como XLSX
 
 Já precisou **criar pasta de trabalho Excel C#** e despejar algum JSON diretamente em uma célula? Você não é o único—os desenvolvedores frequentemente enfrentam o mesmo desafio quando têm payloads de API ou arquivos de configuração que precisam chegar a uma planilha para relatórios ou compartilhamento.  
@@ -245,8 +241,3 @@ Agora você sabe como **criar excel workbook c#**, incorporar um payload JSON e 
 Pronto para o próximo passo? Tente converter o array JSON em uma tabela adequada (defina `ArrayAsSingle = false`) ou explore estilizar a planilha após a inserção. A mesma abordagem funciona para CSV, XML ou até objetos personalizados — basta ajustar o tipo de Smart Marker.
 
 Feliz codificação, e sinta‑se à vontade para experimentar! Se encontrar algum problema, deixe um comentário abaixo ou consulte a documentação oficial da Aspose para aprofundar nos Smart Markers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ title: Definir rango con nombre en Excel con C# – crear libro de trabajo
 url: /es/net/excel-working-with-named-ranges/define-named-range-in-excel-with-c-create-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir rango con nombre en Excel con C# – crear libro de trabajo
 
 Si necesitas **definir un rango con nombre en Excel** desde código C#, este tutorial te muestra exactamente cómo hacerlo. También verás cómo **agregar una tabla a una hoja de cálculo**, crear el libro de trabajo **programáticamente**, y finalmente **guardar el libro de trabajo en un archivo** sin salir del IDE.
@@ -227,8 +223,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Crear rango con nombre de celdas en Excel](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
 - [Cómo implementar fórmulas de rango con nombre en .NET usando Aspose.Cells para automatización de Excel](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [Cómo crear rangos con nombre con alcance de libro de trabajo en Excel usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

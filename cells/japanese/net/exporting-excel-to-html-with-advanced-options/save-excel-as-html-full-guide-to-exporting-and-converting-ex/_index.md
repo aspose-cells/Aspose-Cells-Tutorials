@@ -29,10 +29,6 @@ title: ExcelをHTMLとして保存 – Excelファイルのエクスポートと
 url: /ja/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-full-guide-to-exporting-and-converting-ex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel を HTML として保存 – 完全な C# エクスポートチュートリアル
 
 Excel を **HTML として保存** しようとして、インラインスタイルだらけの乱れたページが出来上がったことはありませんか？ あなただけではありません。レポートダッシュボードや Web ベースのデータビューアなど、多くのプロジェクトで **Excel を HTML にエクスポート** することは日常的な課題です。朗報です！数行の C# と適切なライブラリさえあれば、**Excel を HTML に変換** でき、レイアウト、固定ペイン、数式さえもきれいに保持できます。
@@ -242,8 +238,3 @@ Aspose.Cells を使って **Excel を HTML として保存** する方法を、�
 - [Aspose.Cells for .NET を使用した Excel の HTML エクスポート：完全ガイド](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [Aspose.Cells for .NET でグリッドライン付き HTML にエクスポートする方法](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Aspose.Cells for .NET を使用したツールチップ付き Excel → HTML 変換：ステップバイステップガイド](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

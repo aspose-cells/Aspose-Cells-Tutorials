@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ .NET में Excel फ़ाइल संचालन में महारत हासिल करें
 
 ## परिचय
@@ -135,12 +128,3 @@ using Aspose.Cells;
 - **मुफ्त परीक्षण**: [परीक्षण संस्करण डाउनलोड करें](https://releases.aspose.com/cells/net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**: [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

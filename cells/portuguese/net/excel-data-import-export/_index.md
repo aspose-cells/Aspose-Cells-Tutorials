@@ -7,12 +7,6 @@
 "weight": 39
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Importação e exportação de dados do Excel
 
 ## Introdução
@@ -64,11 +58,3 @@ Aprenda a converter dados JSON em planilhas Excel usando Aspose.Cells para .NET 
 Aprenda a converter uma planilha do Excel em um DataTable usando Aspose.Cells para .NET em C# com este guia completo.
 ### [Converter JSON para XLSX em C# – guia completo passo a passo](./convert-json-to-xlsx-in-c-complete-step-by-step-guide/)
 Aprenda a converter arquivos JSON em planilhas XLSX usando C# e Aspose.Cells, com instruções detalhadas passo a passo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

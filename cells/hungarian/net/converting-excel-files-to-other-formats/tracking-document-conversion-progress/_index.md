@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumkonverziós folyamat követése programozottan .NET-ben
 
 ## Bevezetés
@@ -112,11 +106,3 @@ Igen, visszahívások használatával testreszabhatja az oldalak konverzió köz
 Természetesen! A munkafüzet mentésekor bármilyen nevet megadhat a kimeneti fájlnak.
 ### Hol találok támogatást az Aspose.Cells-hez?
 Támogatást kaphatsz, ha ellátogatsz a következő oldalra: [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

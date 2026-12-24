@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sécurisez vos classeurs Excel avec Aspose.Cells en Java
 
 ## Comment créer et protéger en écriture un classeur avec un auteur à l'aide d'Aspose.Cells Java
@@ -134,11 +127,3 @@ En suivant ce guide, vous avez appris à sécuriser un classeur Excel avec Aspos
 - [Acheter une licence](https://purchase.aspose.com/buy)
 - [Essai gratuit](https://releases.aspose.com/cells/java/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

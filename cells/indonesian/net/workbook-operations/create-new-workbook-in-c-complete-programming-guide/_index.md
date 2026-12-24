@@ -22,10 +22,6 @@ title: Buat buku kerja baru di C# – Panduan Pemrograman Lengkap
 url: /id/net/workbook-operations/create-new-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat workbook baru di C# – Panduan Pemrograman Lengkap
 
 Pernahkah Anda perlu **create new workbook** di C# tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Baik Anda mengotomatisasi pipeline pelaporan atau sekadar bermain dengan formula Excel dalam kode, kemampuan untuk membuat workbook, menyisipkan formula seperti `EXPAND` atau `COT`, dan kemudian **save workbook to file** adalah keterampilan inti bagi setiap pengembang .NET.
@@ -175,8 +171,3 @@ Anda sekarang tahu **how to create new workbook** objek di C#, memanfaatkan keku
 Silakan bereksperimen: ubah nilai array, sesuaikan sudut, atau tulis hasilnya ke lembar lain. Tidak ada batasnya ketika Anda menggabungkan C# dengan mesin formula modern Excel.
 
 Selamat coding, semoga spreadsheet Anda selalu menghitung dengan benar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

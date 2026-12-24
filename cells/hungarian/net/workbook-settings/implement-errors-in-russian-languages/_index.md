@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hibakezelés és logikai érték implementálása orosz vagy más nyelveken
 
 ## Bevezetés
@@ -110,12 +104,3 @@ A meghosszabbításhoz `RussianGlobalization` osztály több hibaérték és log
 Igen, a `GlobalizationSettings` Az osztály egy közös funkció a különböző Aspose termékekben, beleértve az Aspose.Cells for .NET, az Aspose.Cells for .NET és az Aspose.PDF for .NET fájlokat is. Létrehozhat egy hasonló egyéni globalizációs beállítási osztályt, és használhatja azt más Aspose termékekkel, hogy biztosítsa az egységes nyelvi élményt az alkalmazásaiban.
 ### Hol találok további információkat és forrásokat az Aspose.Cells for .NET-ről?
 További információkat és forrásokat az Aspose.Cells for .NET-ről a következő címen talál: [Aspose dokumentációs weboldal](https://reference.aspose.com/cells/net/)Itt részletes API-referenciákat, felhasználói útmutatókat, példákat és egyéb hasznos forrásokat találsz, amelyek segítenek a fejlesztési folyamatban.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

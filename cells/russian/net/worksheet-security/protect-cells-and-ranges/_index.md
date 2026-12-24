@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Защита ячеек и диапазонов на рабочем листе с помощью Aspose.Cells
 
 ## Введение
@@ -104,11 +98,3 @@ book.Save(dataDir + "protectedrange.out.xls");
 Конечно! Вы можете добавить столько редактируемых диапазонов, сколько вам нужно, позвонив `allowRanges.Add()` несколько раз.
 ### Какие еще функции безопасности предлагает Aspose.Cells?
 Aspose.Cells поддерживает различные функции безопасности, такие как шифрование рабочих книг, установка паролей файлов и защита ячеек и листов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

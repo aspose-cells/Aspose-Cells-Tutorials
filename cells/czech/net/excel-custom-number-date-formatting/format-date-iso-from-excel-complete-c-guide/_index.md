@@ -24,10 +24,6 @@ title: Formát ISO data z Excelu – Kompletní C# průvodce
 url: /cs/net/excel-custom-number-date-formatting/format-date-iso-from-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # formátování data iso z Excelu – Kompletní průvodce C#
 
 Už jste někdy potřebovali **format date iso** při získávání dat z listu Excel? Možná pracujete s japonskými daty er, nebo jen chcete čistý řetězec `yyyy‑MM‑dd` pro API payload. V tomto tutoriálu uvidíte přesně, jak **read Excel datetime** buňky, **extract datetime Excel** hodnoty, a převést je do formátu ISO‑8601 – bez hádání.
@@ -195,8 +191,3 @@ Probrali jsme vše, co potřebujete k **format date iso** z Excelového sešitu 
 Další kroky? Zkuste projít celou sloupec dat, zapsat ISO výsledky zpět do nového listu, nebo je přímo vložit do JSON payloadu pro webovou službu. Pokud vás zajímají jiné kalendářní systémy (hebrejský, islámský), Aspose.Cells a .NET `CultureInfo` usnadní i tyto experimenty.
 
 Máte otázky nebo obtížný formát data, který se vám nedaří rozluštit? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

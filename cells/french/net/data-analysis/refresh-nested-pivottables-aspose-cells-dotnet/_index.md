@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment actualiser des tableaux croisés dynamiques imbriqués avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -150,12 +143,3 @@ Visitez le [documentation officielle](https://reference.aspose.com/cells/net/) o
 - **Essai gratuit**: [Commencer](https://releases.aspose.com/cells/net/)
 - **Permis temporaire**: [Demandez ici](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Participer aux discussions](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

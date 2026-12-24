@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Access and Modify Label of an OLE Object Using Aspose.Cells for .NET
 
 ## Introduction
@@ -147,12 +140,3 @@ You've now learned how to access and modify the labels of OLE objects using Aspo
 - **Support Forum**: [Aspose Support](https://forum.aspose.com/c/cells/9)
 
 Start implementing these techniques today to unlock the full potential of Excel automation with Aspose.Cells for .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

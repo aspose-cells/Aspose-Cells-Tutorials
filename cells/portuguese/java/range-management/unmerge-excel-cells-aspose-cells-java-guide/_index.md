@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Desfazer a mesclagem de células do Excel em Java usando Aspose.Cells: um guia passo a passo
 
 ## Introdução
@@ -172,11 +165,3 @@ Pronto para aprimorar suas habilidades? Experimente implementar esta solução n
 - **Teste gratuito:** Comece a experimentar com uma versão de teste de [Teste gratuito do Aspose](https://releases.aspose.com/cells/java/).
 - **Licença temporária:** Solicite testes estendidos por meio do [Página de Licença Temporária](https://purchase.aspose.com/temporary-license/).
 - **Apoiar:** Interaja com a comunidade e obtenha ajuda em [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

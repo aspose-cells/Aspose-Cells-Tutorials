@@ -54,10 +54,6 @@ title: Πώς να ενσωματώσετε γραμματοσειρές κατ�
 url: /el/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-converting-excel-to-html-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενσωματώσετε γραμματοσειρές κατά τη μετατροπή του Excel σε HTML με το Aspose.Cells
 
 Η ενσωμάτωση γραμματοσειρών σε HTML κατά τη μετατροπή ενός βιβλίου εργασίας Excel είναι απαραίτητη για τη διατήρηση της αρχικής εμφάνισης σε όλα τα προγράμματα περιήγησης. Εάν χρειάζεται να μετατρέψετε το Excel σε HTML διατηρώντας τις προσαρμοσμένες γραμματοσειρές, αυτός ο οδηγός παρουσιάζει τη διαδικασία από την αρχή μέχρι το τέλος. Θα δείτε επίσης πώς να εξάγετε το Excel ως HTML και γιατί η ενσωμάτωση γραμματοσειρών σε HTML είναι σημαντική για συνεπή απόδοση.
@@ -240,8 +236,3 @@ class ExcelToHtmlWithEmbeddedFonts
 - [How to Export Excel to HTML – Step‑by‑Step Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [How to Embed Fonts in HTML – Complete C# Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [How to embed fonts when converting Excel to PDF – Step‑by‑Step Guide](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

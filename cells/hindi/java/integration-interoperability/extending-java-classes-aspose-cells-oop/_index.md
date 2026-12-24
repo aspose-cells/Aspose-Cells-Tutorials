@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ जावा क्लास एक्सटेंशन में महारत हासिल करना
 ## परिचय
 जटिल डेटा से निपटते समय, संरचनाओं को कुशलतापूर्वक व्यवस्थित करना महत्वपूर्ण है। यह ट्यूटोरियल जावा में ऑब्जेक्ट-ओरिएंटेड प्रोग्रामिंग (OOP) का उपयोग करके कक्षाओं को विस्तारित करने का प्रदर्शन करता है, जो कि `Person` अनुप्रयोगों के भीतर वर्ग का उपयोग **जावा के लिए Aspose.Cells**OOP सिद्धांतों को Aspose.Cells के साथ संयोजित करके, आप डेटा को प्रभावी ढंग से प्रबंधित और हेरफेर कर सकते हैं।
@@ -143,11 +136,3 @@ A5: आप निःशुल्क परीक्षण के साथ श�
 - **मुफ्त परीक्षण**: [निःशुल्क परीक्षण के साथ आरंभ करें](https://releases.aspose.com/cells/java/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस के लिए आवेदन करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

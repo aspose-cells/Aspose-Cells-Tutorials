@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java をマスターする: セルのスタイル設定とコンボボックス コントロールの追加
 ## 導入
 Excel タスクを自動化したり、Java を使用してスプレッドシートの機能を強化したりするのに苦労していませんか? **Java 用 Aspose.Cells** Excelワークシートをプログラムで作成、スタイル設定、管理できます。このチュートリアルでは、Aspose.Cells for Javaを使用して、セルのスタイル設定やExcelワークシートへのコンボボックスコントロールの追加といった基本的な機能について説明します。
@@ -136,11 +129,3 @@ Aspose.Cells for Java を使用して動的でインタラクティブな Excel 
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java で旅に乗り出し、Excel 自動化の可能性を最大限に引き出しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

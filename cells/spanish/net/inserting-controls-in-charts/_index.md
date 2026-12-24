@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserción de controles en gráficos
 
 ## Introducción
@@ -48,11 +42,3 @@ Aprenda a agregar imágenes fácilmente a gráficos de Excel con Aspose.Cells pa
 Aprenda a agregar un cuadro de texto a gráficos en Excel con Aspose.Cells para .NET. Mejore la visualización de datos fácilmente.
 ### [Insertar casilla de verificación en la hoja de gráficos](./insert-checkbox-in-chart-sheet/)
 Aprenda a insertar fácilmente una casilla de verificación en una hoja de gráfico de Excel usando Aspose.Cells para .NET con este tutorial paso a paso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

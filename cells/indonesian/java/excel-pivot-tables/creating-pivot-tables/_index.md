@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Tabel Pivot
 
 ## Bevezetés
@@ -104,11 +98,3 @@ Dalam tutorial ini, kami telah membahas proses pembuatan Tabel Pivot menggunakan
    Anda dapat mengotomatiskan pembuatan Tabel Pivot di Java menggunakan Aspose.Cells untuk Java API, seperti yang ditunjukkan dalam tutorial ini.
 
 Sekarang Anda memiliki pengetahuan dan kode untuk membuat Tabel Pivot yang canggih di Java menggunakan Aspose.Cells. Bereksperimenlah dengan berbagai sumber data dan konfigurasi untuk menyesuaikan Tabel Pivot dengan kebutuhan spesifik Anda. Selamat menganalisis data!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

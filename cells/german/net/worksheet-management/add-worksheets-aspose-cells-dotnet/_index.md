@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie mit Aspose.Cells für .NET Arbeitsblätter zu einer vorhandenen Excel-Datei hinzu
 
 ## Einführung
@@ -150,11 +143,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Cells für .NET Arbeit
 - [Kostenloser Testdownload](https://releases.aspose.com/cells/net/)
 - [Informationen zur temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

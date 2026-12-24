@@ -23,10 +23,6 @@ title: Lưu Excel dưới dạng HTML với các ô cố định – Hướng d�
 url: /vi/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Excel dưới dạng HTML – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **save Excel as HTML** nhưng lo lắng các hàng hoặc cột đã đóng băng sẽ biến mất? Bạn không phải là người duy nhất. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn **how to export Excel HTML** trong khi giữ nguyên các pane đóng băng tiện lợi, sử dụng thư viện Aspose.Cells phổ biến cho .NET.
@@ -245,8 +241,3 @@ class FullExportDemo
 ```
 
 Chạy chương trình (`dotnet run`) và bạn sẽ có được
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

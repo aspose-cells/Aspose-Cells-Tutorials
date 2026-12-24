@@ -38,10 +38,6 @@ title: Hoe maak je een Excel-werkmap in C# met aangepaste opmaak en sla je deze 
 url: /nl/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Excel‑werkmap C# te maken met aangepaste opmaak en opslaan als XLSX
 
 Als je een **create Excel workbook C#** nodig hebt die gegevens importeert, een aangepast getalformaat toepast en de letterkleur van de cel wijzigt, laat deze tutorial je precies zien hoe. Je krijgt een kant‑en‑klare voorbeeld die een gestylede `StyleArrayImport.xlsx`‑bestand in enkele seconden produceert.
@@ -302,8 +298,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak Excel-werkmap in C# – Pas aangepast getalformaat toe](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
 - [Maak Excel-werkmap met aangepast formaat – C#‑gids](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
 - [Maak Excel-werkmap C# – Stapsgewijze gids om datums te schrijven & opslaan als XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

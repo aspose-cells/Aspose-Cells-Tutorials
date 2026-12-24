@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบแผ่นงาน Excel ตามชื่อ C# บทช่วยสอน
 
 ## การแนะนำ
@@ -117,11 +111,3 @@ Aspose.Cells เสนอให้ทดลองใช้งานฟรี แ
 
 ### ฉันสามารถหาแหล่งข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Cells ได้จากที่ใด
 คุณสามารถตรวจสอบแบบครอบคลุมได้ [เอกสารประกอบ](https://reference.aspose.com/cells/net/) พร้อมให้สำรวจคุณลักษณะและฟังก์ชันเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

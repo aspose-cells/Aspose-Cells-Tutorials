@@ -21,10 +21,6 @@ title: Crie Planilhas Dinâmicas com Marcadores Inteligentes no Aspose.Cells
 url: /pt/net/smart-markers-dynamic-data/create-dynamic-worksheets-with-smart-markers-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie Planilhas Dinâmicas com Marcadores Inteligentes no Aspose.Cells
 
 Já se perguntou como **criar planilhas dinâmicas** que se expandem automaticamente com base nos seus dados? Talvez você já tenha olhado para um modelo estático do Excel e pensado: “Tem que existir uma maneira mais inteligente.” A boa notícia é que você pode **criar planilhas dinâmicas** num instante aproveitando **smart markers aspose.cells**.  
@@ -242,8 +238,3 @@ Executar este programa gerará um arquivo `Output\DynamicReport.xlsx` com uma pl
 Agora você tem uma receita sólida, de ponta a ponta, para **criar planilhas dinâmicas** com os marcadores inteligentes do Aspose.Cells. Ao preparar uma fonte de dados, carregar um template rico em marcadores, ajustar `SmartMarkerOptions` e invocar o processador, você deixa a biblioteca fazer todo o trabalho pesado.  
 
 A partir daqui
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

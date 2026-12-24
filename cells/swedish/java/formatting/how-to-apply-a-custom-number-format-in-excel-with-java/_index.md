@@ -34,10 +34,6 @@ title: Hur man använder ett anpassat talformat i Excel med Java
 url: /sv/java/formatting/how-to-apply-a-custom-number-format-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur du tillämpar ett anpassat talformat i Excel med Java
 
 Om du behöver **custom number format** en kolumn i ett Excel‑blad visar den här guiden exakt hur du gör det med Java. Oavsett om du genererar finansiella rapporter eller exporterar bokföringsdata gör formatering av den första kolumnen som valuta att resultatet blir omedelbart läsbart.
@@ -271,8 +267,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Ställ in talformat i Excel med Java – Komplett guide](/cells/english/java/formatting/set-number-format-excel-in-java-complete-guide/)
 - [Applicera talformat i Excel med Java – Komplett Aspose.Cells‑guide](/cells/english/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
 - [Hur man skapar Excel‑arbetsbok med valutformat och fet stil i Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

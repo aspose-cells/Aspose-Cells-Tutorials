@@ -37,10 +37,6 @@ title: Excel-Arbeitsmappe in C# erstellen und Spalte in Zeile transponieren
 url: /de/net/row-and-column-management/create-excel-workbook-c-and-transpose-column-to-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe in C# erstellen und Spalte in Zeile transponieren
 
 Wenn Sie **Excel-Arbeitsmappe in C# erstellen** müssen und sofort eine vertikale Liste in eine horizontale Zeile umwandeln möchten, zeigt Ihnen dieses Tutorial genau, wie es geht. Sie sehen ein vollständiges, sofort ausführbares Beispiel, das Aspose.Cells verwendet, die Berechnung der Formel erzwingt und die Arbeitsmappe so belässt, dass zukünftige Änderungen automatisch berechnet werden.
@@ -234,8 +230,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Neue Arbeitsmappe in C# erstellen – Formel hinzufügen und Excel-Datei speichern](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Meisterung von Zeilen‑ und Spalten‑Styling in Excel mit Aspose.Cells .NET&#58; Ein umfassender Leitfaden für Entwickler](/cells/english/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
 - [Excel‑Arbeitsmappe mit Kreisdiagramm erstellen mit Aspose.Cells .NET – Umfassender Leitfaden](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

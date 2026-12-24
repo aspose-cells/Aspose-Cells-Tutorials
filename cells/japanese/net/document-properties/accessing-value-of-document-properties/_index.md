@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET でドキュメント プロパティの値にアクセスする
 
 ## 導入
@@ -91,11 +85,3 @@ Aspose.Cells は、Microsoft Excel をインストールしなくても Excel �
 ドキュメント プロパティには、文字列、数値、日付、ブール値など、さまざまな種類があります。
 ### Aspose.Cells の無料トライアルはありますか?
 もちろんです！無料トライアルオプションは [このリンク](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

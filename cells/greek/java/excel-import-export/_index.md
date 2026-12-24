@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή Εξαγωγή Excel
-
 
 ## Εισαγωγή στην εισαγωγή και εξαγωγή του Excel με το Aspose.Cells για Java:
 
@@ -150,11 +143,3 @@
 
 ### [Αποθήκευση βιβλίου εργασίας ως CSV χρησιμοποιώντας Aspose.Cells για Java – οδηγός βήμα‑βήμα](./save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
 Μάθετε πώς να αποθηκεύσετε ένα βιβλίο εργασίας Excel ως CSV με το Aspose.Cells για Java. Βήμα‑βήμα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

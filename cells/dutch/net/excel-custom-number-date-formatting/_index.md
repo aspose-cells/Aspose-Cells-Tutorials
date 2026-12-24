@@ -7,10 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste getal- en datumopmaak in Excel
 
 ## Invoering
@@ -31,7 +27,6 @@ Deze tutorial leert je hoe je je datasets kunt importeren en tegelijkertijd de i
 
 ## Zelfstudies voor aangepaste getal- en datumopmaak in Excel
 ### [How to convert Japanese era date to Gregorian in C#](./how-to-convert-japanese-era-date-to-gregorian-in-c/)
-
 
 ### [Controleren of een celwaarde een specifiek aangepast getalformaat heeft](./check-if-a-cell-value-is-in-a-specific-custom-number-format/)
 Leer hoe u Excel-celwaarden controleert aan de hand van aangepaste getalnotaties met Aspose.Cells voor .NET met deze stapsgewijze zelfstudie.
@@ -65,13 +60,6 @@ Leer hoe u met Aspose.Cells een Excel-werkmap maakt in C# en aangepaste getalopm
 ### [Hoe een Excel-werkmap te maken en Japanse datums te parseren in C#](./how-to-create-excel-workbook-and-parse-japanese-dates-in-c/)
 Leer hoe u met Aspose.Cells voor .NET een Excel-werkmap maakt en Japanse datums parseert in C#.
 
-
-
-
-
-
-
-
 ### [Cel aangepast formaat instellen in C# – Complete gids voor het schrijven en lezen van datums in Excel](./set-cell-custom-format-in-c-complete-guide-to-writing-readin/)
 Leer hoe u met Aspose.Cells voor .NET aangepaste celopmaak instelt en datumwaarden correct schrijft en leest in Excel.
 
@@ -103,10 +91,3 @@ Leer hoe u met Aspose.Cells een datumkolom in Excel opmaakt en een DataTable exp
 Leer hoe u met Aspose.Cells de Japanse kalender converteert in C# met een volledige stap‑voor‑stap gids.
 ### [Parse DateTime met Japanse keizerrege in C# – Complete gids](./parse-datetime-with-japanese-emperor-reign-using-aspose-cell/)
 Leer hoe u met Aspose.Cells datum‑ en tijdwaarden parseert volgens de Japanse keizerrege in C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

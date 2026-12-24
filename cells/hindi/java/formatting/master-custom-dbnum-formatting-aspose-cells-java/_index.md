@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा में Aspose.Cells के साथ कस्टम दशमलव संख्या स्वरूपण में महारत हासिल करना
 Aspose.Cells का उपयोग करके अपने जावा अनुप्रयोगों में एक्सेल-शैली संख्या स्वरूपण की शक्ति को अनलॉक करें। यह व्यापक गाइड आपको कस्टम दशमलव संख्या (DBNum) स्वरूपण को लागू करने के माध्यम से मार्गदर्शन करेगा, जिससे आपका डेटा प्रस्तुतिकरण सटीक और पेशेवर बन जाएगा।
 
@@ -179,11 +172,3 @@ Aspose.Cells का उपयोग करते समय प्रदर्श
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 आज Aspose.Cells के साथ अपनी यात्रा शुरू करें और Java में Excel डेटा को संभालने के तरीके को बेहतर बनाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

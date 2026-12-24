@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till en signaturrad till en bild i Excel med hjälp av Java och Aspose.Cells
 
 ## Introduktion
@@ -175,12 +168,3 @@ Vi uppmuntrar dig att prova att implementera dessa lösningar och se hur de kan 
 - **Dokumentation:** Utforska detaljerade guider på [Aspose-referens](https://reference.aspose.com/cells/java/).
 - **Nedladdningsbibliotek:** Få tillgång till de senaste versionerna från [Sida med utgåvor](https://releases.aspose.com/cells/java/).
 - **Köplicens:** Besök [Köp Aspose-celler](https://purchase.aspose.com/buy) för att få din permanenta licens.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

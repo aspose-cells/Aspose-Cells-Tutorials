@@ -23,10 +23,6 @@ title: Neues Arbeitsbuch erstellen und Excel präzise in TXT exportieren
 url: /de/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Neues Arbeitsbuch erstellen – Excel nach TXT exportieren mit genauer Zahlenformatierung
 
 Haben Sie sich schon einmal gefragt, wie man **neue Arbeitsbuch**‑Objekte in C# erstellt und sie sofort in eine reine Textdatei schreibt? Sie sind nicht allein. In vielen Daten‑Pipeline‑Szenarien müssen wir **Excel nach TXT** exportieren und dabei Zahlen lesbar halten, also die Anzahl der Nachkommastellen begrenzen.  
@@ -217,8 +213,3 @@ Probieren Sie gern herum – ändern Sie den Wert von `SignificantDigits`, füge
 ---
 
 ![Create new workbook example](/images/create-new-workbook.png "Screenshot showing a C# IDE with the create new workbook code")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

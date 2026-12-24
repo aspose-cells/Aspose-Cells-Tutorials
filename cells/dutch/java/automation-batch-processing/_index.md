@@ -8,12 +8,6 @@ url: /nl/java/automation-batch-processing/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-werkmap maken in Java – Verwerking met Aspose.Cells
 
 In deze collectie leer je hoe je **create Excel workbook Java** toepassingen met Aspose.Cells voor Java, waardoor je **generate Excel report Java** kunt en batchverwerking op schaal kunt automatiseren. Deze praktische gidsen leiden je door real‑world scenario's—batch‑processing van tientallen spreadsheets, het opzetten van workflow‑automatisering, en het plannen van terugkerende Excel‑bewerkingen—zodat je robuuste, onderhoudsarme oplossingen kunt bouwen.
@@ -142,11 +136,3 @@ A: Ja—gebruik `PdfSaveOptions options = new PdfSaveOptions(); workbook.save("o
 **Laatst bijgewerkt:** 2026-03-01  
 **Getest met:** Aspose.Cells for Java 24.12  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

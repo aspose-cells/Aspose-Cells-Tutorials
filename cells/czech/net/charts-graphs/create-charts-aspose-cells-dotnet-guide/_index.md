@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládněte Aspose.Cells .NET pro tvorbu grafů: Komplexní průvodce vytvářením grafů v Excelu v C#
 
 ## Zavedení
@@ -198,12 +191,3 @@ Tento tutoriál poskytl podrobný návod k vytváření a správě grafů pomoc�
 
 ## Zdroje
 - **Dokumentace:** Prozkoumejte více na [Oficiální dokumentace Aspose](https://docs.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

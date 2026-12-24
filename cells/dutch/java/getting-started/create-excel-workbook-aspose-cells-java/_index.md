@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een Excel-werkmap maken met Aspose.Cells in Java
 ## Een stapsgewijze handleiding
 
@@ -197,12 +190,3 @@ Door deze handleiding te volgen, beschikt u nu over een robuuste oplossing voor 
 - "Aspose.Cells voor Java"
 - "Automatisering van Excel-werkmappen"
 - "Java Excel-integratie"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

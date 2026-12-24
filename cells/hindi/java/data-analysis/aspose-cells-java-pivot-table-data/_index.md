@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells में महारत हासिल करना: Excel फ़ाइलों में पिवट टेबल डेटा तक पहुँच प्राप्त करना
 
 ## परिचय
@@ -180,11 +173,3 @@ Aspose.Cells की अतिरिक्त सुविधाओं और क
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/cells/java/)
 
 Aspose.Cells में गहराई से गोता लगाएँ, अपने जावा कौशल का विस्तार करें, और एक्सेल डेटा के साथ अपनी बातचीत में क्रांतिकारी बदलाव लाएँ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

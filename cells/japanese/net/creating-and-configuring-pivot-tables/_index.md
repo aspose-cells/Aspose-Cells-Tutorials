@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ピボットテーブルの作成と設定
 
 ## 導入
@@ -92,11 +86,3 @@ Aspose.Cellsを使用して、.NETでピボットテーブルをプログラム�
 ### [.NET におけるピボットテーブルデータの表示形式ランキング](./pivot-table-data-display-format-ranking/)
 このステップバイステップ ガイドでは、Aspose.Cells を使用して .NET でピボット テーブル データ表示形式のランキングを作成および管理する方法を学習します。
 ### [C# でピボットテーブルを作成する方法 – Aspose.Cells 完全ガイド](./how-to-create-pivot-in-c-full-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

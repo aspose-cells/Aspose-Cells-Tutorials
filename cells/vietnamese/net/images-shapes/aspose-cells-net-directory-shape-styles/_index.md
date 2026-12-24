@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc tạo thư mục và định dạng hình dạng trong Excel với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -222,11 +215,3 @@ Trong suốt hướng dẫn này, chúng tôi đã khám phá cách Java có th�
 
 3. **Tôi có thể tùy chỉnh kiểu dấu gạch ngang ngoài các tùy chọn được xác định trước trong Aspose.Cells không?**
    - Mặc dù có các kiểu chuẩn như nét liền hoặc nét đứt, việc tùy chỉnh có thể yêu cầu logic bổ sung bên ngoài các phương thức tích hợp sẵn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

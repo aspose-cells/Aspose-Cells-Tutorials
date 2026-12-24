@@ -23,10 +23,6 @@ title: Hur man skapar en arbetsbok i C# – Skriva värde och formatera tal
 url: /sv/net/excel-workbook/how-to-create-workbook-in-c-write-value-format-number/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du en arbetsbok i C# – Skriv värde & formatera tal
 
 Att skapa en arbetsbok i C# är en vanlig uppgift när du behöver generera Excel‑filer i farten. I den här guiden går vi igenom hur du skriver ett värde till en cell och formaterar cellens tal så att det färdiga bladet ser professionellt ut.
@@ -225,8 +221,3 @@ Du vet nu **hur man skapar arbetsboks**‑objekt i C#, **skriva värde till cell
 Nästa steg kan vara att utforska **format cell number** för datum, procent eller villkorsstyrd formatering – varje del bygger på samma principer som vi gått igenom. Dyka djupare i Aspose.Cells‑dokumentationen för mer avancerade stylingalternativ, eller prova att kombinera flera kalkylblad i en enda arbetsbok för rikare rapporter.
 
 Lycka till med kodningen, och kom ihåg: ett välformaterat kalkylblad är bara
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man läser trådade kommentarer i Excel med hjälp av Aspose.Cells för Java
 
 ## Introduktion
@@ -148,11 +141,3 @@ Redo att dyka djupare? Försök att implementera den här lösningen i dina egna
 - [Gratis provversion](https://releases.aspose.com/cells/java/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

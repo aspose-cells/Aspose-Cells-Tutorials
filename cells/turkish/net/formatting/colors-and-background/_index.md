@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-  
 # Aspose.Cells kullanarak Excel'de Renkleri ve Arkaplanları Uygulayın
   
 .NET için Aspose.Cells, geliştiricilerin hücrelere renk ve arka plan stilleri uygulayarak Excel çalışma sayfalarını programatik olarak biçimlendirmelerine olanak tanır. Bu örnek, bir Excel çalışma kitabı oluşturmayı, bir çalışma sayfası eklemeyi, farklı ön plan ve arka plan renkleriyle hücre stillerini özelleştirmeyi ve dosyayı Excel 97-2003 biçiminde kaydetmeyi gösterir. Geliştiriciler, Aspose.Cells'i kullanarak elektronik tablo estetiğini kolayca geliştirebilir ve veri okunabilirliğini iyileştirebilir.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/colors-and-background" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları  
 Aspose.Cells for .NET'i kullanmaya başlamak için şu adımları izleyin:  
 
@@ -48,11 +37,3 @@ Aspose.Cells for .NET'i kullanmaya başlamak için şu adımları izleyin:
 Lisans satın almak için şuraya gidin: [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy).  
 Tam dokümantasyon için şu adresi ziyaret edin: [Aspose.Cells for .NET Belgeleri](https://docs.aspose.com/cells/net/).  
 Tam API referansını keşfetmek için şuraya göz atın: [Aspose.Cells for .NET API Başvurusu](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

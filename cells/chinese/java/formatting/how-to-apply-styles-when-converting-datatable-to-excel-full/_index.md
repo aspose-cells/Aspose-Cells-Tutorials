@@ -50,10 +50,6 @@ title: 在将 DataTable 转换为 Excel 时如何应用样式 – 完整 Java �
 url: /zh/java/formatting/how-to-apply-styles-when-converting-datatable-to-excel-full/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 DataTable 转换为 Excel 时如何应用样式 – 完整 Java 指南
 
 有没有想过在需要 **将 DataTable 转换为 Excel** 时 **如何应用样式**？你并不是唯一有此疑问的人。在许多内部工具中，我们从数据库中提取数据，放入 `DataTable`，然后期望得到一个漂亮的电子表格而无需额外工作。剧透一下：你必须明确告诉库什么是“漂亮”。
@@ -266,8 +262,3 @@ fc.getStyle().setBackgroundColor(Color.getLightGreen());
 - [如何使用 Aspose.Cells for Java 为 Excel 单元格应用样式 - 完整指南](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 合并单元格并应用样式 - 完整指南](/cells/english/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
 - [如何使用 Aspose.Cells for .NET 将 DataTable 导入 Excel（分步指南）](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

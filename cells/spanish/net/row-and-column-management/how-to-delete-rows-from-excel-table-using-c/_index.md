@@ -64,10 +64,6 @@ title: Cómo eliminar filas de una tabla de Excel usando C#
 url: /es/net/row-and-column-management/how-to-delete-rows-from-excel-table-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar filas de una tabla de Excel en C# – guía completa de programación
 
 Si necesitas **eliminar filas de una tabla de Excel** en un archivo .xlsx, este tutorial te muestra exactamente cómo hacerlo con C#. Verás un ejemplo conciso y ejecutable que carga un libro de Excel, elimina filas específicas de la primera tabla y guarda el resultado. El enfoque funciona con la popular biblioteca Aspose.Cells y puede adaptarse a otras API de Excel para .NET.
@@ -272,8 +268,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cargar archivo Excel C# – Cómo eliminar filas y quitar filas específicas](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
 - [Cómo insertar y eliminar filas en Excel con Aspose.Cells para .NET: Guía completa](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Cómo eliminar filas en blanco en Excel usando Aspose.Cells .NET para limpieza de datos](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

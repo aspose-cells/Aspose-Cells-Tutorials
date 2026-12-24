@@ -22,10 +22,6 @@ title: C#로 Excel 테이블 행 삭제 – 단계별 가이드
 url: /ko/net/row-and-column-management/delete-rows-excel-table-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#로 Excel 테이블 행 삭제 – 완전 프로그래밍 튜토리얼
 
 워크북에서 **delete rows excel table**을 해야 하는데 어떤 API 호출을 사용해야 할지 몰라 고민한 적 있나요? 여러분만 그런 것이 아닙니다—대부분의 개발자는 처음으로 프로그래밍으로 테이블을 정리하려 할 때 같은 벽에 부딪힙니다.  
@@ -236,8 +232,3 @@ C#으로 **delete rows excel table**을 수행하고, **add named range excel**�
 * `foreach (var file in Directory.GetFiles(...))` 루프를 사용해 수십 개의 워크북을 일괄 업데이트 자동화하기.
 
 C#에서 Excel 자동화에 대해 더 궁금한 점이 있나요? 댓글로 알려 주세요. 계속해서 이야기를 나눠요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells Kullanarak Grafikler Olmadan Excel Dosyalarını Verimli Şekilde Yükleme
 
 ## giriiş
@@ -155,12 +148,3 @@ Başlamaya hazır mısınız? Bu çözümü bir sonraki Java projenizde uygulama
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Excel dosya işleme görevlerinizi kolaylaştırmak için Aspose.Cells for Java'nın gücünü hemen benimseyin!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

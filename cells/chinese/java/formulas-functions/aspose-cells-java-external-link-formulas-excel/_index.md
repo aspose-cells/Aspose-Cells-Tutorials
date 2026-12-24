@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 掌握 Excel 中的外部链接公式
 
 ## 介绍
@@ -185,11 +178,3 @@ A5：这个限制取决于 Excel 版本和系统资源。对于较大的数据�
 - [下载 Aspose.Cells for Java](https://releases.aspose.com/cells/java/)
 - [购买许可证](https://purchase.aspose.com/buy)
 - [免费试用和临时许可证信息](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

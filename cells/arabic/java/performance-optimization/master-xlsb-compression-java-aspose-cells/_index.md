@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحسين ضغط ملفات XLSB في Java باستخدام Aspose.Cells
 
 في بيئة اليوم المعتمدة على البيانات، تُعدّ إدارة ملفات Excel الكبيرة بكفاءة أمرًا بالغ الأهمية للشركات والمطورين على حد سواء. سواء كنت تتعامل مع تقارير مالية أو مجموعات بيانات ضخمة، فإن تحسين حجم الملف دون المساس بالأداء يُمكن أن يُحدث نقلة نوعية. سيُرشدك هذا الدليل الشامل خلال استخدام **Aspose.Cells لـ Java** لضبط مستوى ضغط ملفات XLSB (مصنف Excel الثنائي)، مما يضمن معالجة أسرع واحتياجات تخزين أقل.
@@ -193,11 +186,3 @@ workbook.save(outDir + "/LargeSampleFile_level_9_out.xlsb", options);
 - [نسخة تجريبية مجانية](https://releases.aspose.com/cells/java/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

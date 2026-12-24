@@ -24,10 +24,6 @@ title: C# ile Grafiği PowerPoint'e Aktarma – Tam Adım Adım Kılavuz
 url: /tr/net/chart-rendering-and-conversion/export-chart-to-powerpoint-with-c-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'e Grafik Dışa Aktarma – Tam Programlama Öğreticisi
 
 PowerPoint'e **grafik dışa aktarma** işlemini düzenlenebilirliğini kaybetmeden nasıl yapabileceğinizi hiç merak ettiniz mi? Birçok raporlama senaryosunda slayt setinde canlı bir grafik gerekir, ancak kopyala‑yapıştır manuel olarak zahmetlidir. İyi haber şu ki, bunu birkaç satır C# koduyla programatik olarak yapabilirsiniz.
@@ -233,8 +229,3 @@ C# kullanarak **grafik dışa aktarma** işlemini nasıl yapacağınızı, bir E
 Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın ya da en yeni API değişiklikleri için resmi Aspose.Cells belgelerine göz atın. Kodlamanın tadını çıkarın ve sadece birkaç C# satırıyla Excel grafiklerinizi şık PowerPoint sunumlarına dönüştürmenin keyfini yaşayın!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

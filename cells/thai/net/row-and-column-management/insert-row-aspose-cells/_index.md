@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกแถวใน Aspose.Cells .NET
 
 ## การแนะนำ
@@ -94,11 +88,3 @@ Aspose.Cells รองรับรูปแบบไฟล์ Excel ต่าง
 Aspose.Cells เสนอให้ทดลองใช้งานฟรี แต่สำหรับการใช้งานจริง จำเป็นต้องมีใบอนุญาต คุณสามารถขอรับได้ [ที่นี่](https://purchase-aspose.com/buy).
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Cells ได้ที่ไหน
 คุณสามารถรับการสนับสนุนและถามคำถามได้ใน [ฟอรั่ม Aspose.Cells](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

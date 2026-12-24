@@ -65,10 +65,6 @@ url: /zh/java/charts-graphs/create-sparklines-excel-aspose-cells-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells for Java 在 Excel 中创建 sparkline
 
 ## 介绍
@@ -282,10 +278,3 @@ workbook.save(outDir + "/UsingSparklines_out.xls");
 - [使用 Aspose.Cells for Java 创建 Excel 工作簿和图表：全面指南](/cells/java/charts-graphs/aspose-cells-java-excel-workbook-charts/)  
 - [精通 Aspose.Cells Java 的 Excel 图表自定义：完整指南](/cells/java/charts-graphs/aspose-cells-java-excel-charts-customization/)  
 - [使用 Aspose.Cells Java 创建动态图表：开发者综合指南](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

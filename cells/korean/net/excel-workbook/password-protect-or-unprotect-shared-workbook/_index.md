@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 공유 통합 문서 암호 보호 또는 보호 해제
 
 ## 소개
@@ -126,11 +120,3 @@ Aspose.Cells는 주로 .NET을 지원하지만, Java 및 기타 언어용 라이
 
 ### Aspose.Cells에 대한 지원은 어떻게 받을 수 있나요?
 지원 포럼을 통해 도움을 요청할 수 있습니다. [Aspose 지원](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

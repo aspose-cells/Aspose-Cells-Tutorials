@@ -65,12 +65,6 @@ url: /el/java/calculation-engine/aspose-cells-java-manual-calculation-mode/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατακτώντας το Aspose.Cells Java: ορισμός της λειτουργίας υπολογισμού τύπων σε χειροκίνητη
 
 ## Εισαγωγή
@@ -215,17 +209,8 @@ workbook.save("SFCalculationMode_out.xlsx", SaveFormat.XLSX);
 **Δοκιμάστηκε με:** Aspose.Cells 25.3 for Java  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Σεμινάρια
 
 - [Aspose.Cells Java: Οδηγός Προσαρμοσμένης Μηχανής Υπολογισμού](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
 - [Κατακτώντας το Aspose.Cells Java: Πώς να Διακόψετε τον Υπολογισμό Τύπων σε Βιβλία Εργασίας Excel](/cells/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Πώς να Εφαρμόσετε Αναδρομικό Υπολογισμό Κελιών στο Aspose.Cells Java για Βελτιωμένη Αυτοματοποίηση Excel](/cells/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

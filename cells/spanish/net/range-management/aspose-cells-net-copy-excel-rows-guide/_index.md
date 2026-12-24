@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo copiar filas de Excel con Aspose.Cells para .NET: guía paso a paso
 
 ## Introducción
@@ -170,11 +163,3 @@ Ya aprendió a copiar filas eficientemente en Excel con Aspose.Cells para .NET. 
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 Con estos recursos y los pasos descritos anteriormente, ¡está listo para aprovechar Aspose.Cells para .NET para mejorar sus tareas de automatización de Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

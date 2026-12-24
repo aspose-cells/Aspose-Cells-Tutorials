@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vzorec pro přímý výpočet v Excelu programově
 
 ## Zavedení
@@ -93,11 +87,3 @@ když je to užitečné, není to nezbytně nutné. Použití Aspose.Cells umož
 Najdete zde komplexní dokumentaci [zde](https://reference.aspose.com/cells/net/).
 ### Jak mohu získat podporu pro Aspose.Cells?
 Pro podporu se na ně neváhejte obrátit [fórum podpory](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

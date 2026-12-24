@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Sparklines onder de knie krijgen met Aspose.Cells in .NET: lezen en toevoegen
 
 Sparklines in Excel zijn beknopte, grafische weergaven van datatrends binnen cellen. Ze bieden snelle inzichten zonder veel ruimte in beslag te nemen op uw werkblad. Het beheren ervan via een programma kan echter een uitdaging zijn. Deze tutorial begeleidt u bij het lezen en toevoegen van sparklines aan een Excel-werkblad met Aspose.Cells voor .NET, waardoor uw workflow wordt vereenvoudigd en uw productiviteit wordt verhoogd.
@@ -183,11 +176,3 @@ A5: Er bestaan andere bibliotheken, maar Aspose.Cells biedt uitgebreide functies
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Door gebruik te maken van deze bronnen kunt u uw inzicht verdiepen en uw toepassingen met Aspose.Cells verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

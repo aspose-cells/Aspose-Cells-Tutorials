@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός ύψους γραμμής σε φύλλο εργασίας με Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -85,11 +79,3 @@ fstream.Close();
 Απολύτως! Μπορείτε να υπολογίσετε το ύψος με βάση το περιεχόμενο των κελιών και στη συνέχεια να το ορίσετε χρησιμοποιώντας έναν βρόχο για να προσαρμόσετε κάθε γραμμή όπως απαιτείται.
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση;
 Μπορείτε να βρείτε εκτενή τεκμηρίωση [εδώ](https://reference.aspose.com/cells/net/) για να σας βοηθήσουμε με περαιτέρω χειρισμούς στο Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

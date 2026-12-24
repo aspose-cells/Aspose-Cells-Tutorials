@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tab Hiển Thị Của Bảng Tính
 
 ## Giới thiệu
@@ -101,11 +95,3 @@ Có, Aspose.Cells hỗ trợ chuyển đổi các tệp Excel sang nhiều đị
 
 ### Có bản dùng thử miễn phí Aspose.Cells không?
 Vâng, bạn có thể tải xuống [dùng thử miễn phí tại đây](https://releases.aspose.com/) để khám phá đầy đủ các tính năng của Aspose.Cells trước khi mua.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

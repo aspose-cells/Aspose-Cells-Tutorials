@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod Excelu do optimalizovaného PDF pomocí Aspose.Cells v Javě: Podrobný návod
 
 ## Zavedení
@@ -154,11 +147,3 @@ Dodržováním tohoto návodu jste se naučili, jak načíst soubor aplikace Exc
 - [Podpora](https://forum.aspose.com/c/cells/9)
 
 Udělejte další krok ve své vývojářské cestě experimentováním s Aspose.Cells pro Javu a pozvedněte své procesy převodu z Excelu do PDF ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

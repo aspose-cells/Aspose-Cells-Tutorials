@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ochrana konkrétního sloupce v listu aplikace Excel
 
 ## Zavedení
@@ -163,11 +157,3 @@ Aspose.Cells podporuje různé formáty včetně XLSX, XLS, CSV a dalších.
 
 ### Jak získám podporu pro Aspose.Cells?
 Pomoc a podporu komunity můžete najít na [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

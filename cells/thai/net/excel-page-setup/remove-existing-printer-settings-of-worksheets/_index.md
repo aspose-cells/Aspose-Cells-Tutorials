@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบการตั้งค่าเครื่องพิมพ์ที่มีอยู่ของเวิร์กชีต
 
 ## การแนะนำ
@@ -167,11 +161,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังท�
 
 ### มีใบอนุญาตชั่วคราวให้ใช้หรือไม่?  
 แน่นอน! คุณสามารถสมัครได้ [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) เพื่อเข้าถึงคุณสมบัติทั้งหมดได้โดยไม่มีข้อจำกัดในระยะเวลาจำกัด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

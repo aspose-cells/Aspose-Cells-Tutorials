@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จัดรูปแบบตัวแบ่งส่วนใน Aspose.Cells .NET
 
 ## การแนะนำ
@@ -114,11 +108,3 @@ Aspose.Cells คือไลบรารี .NET ที่ช่วยให้�
 แน่นอน! ตัวแบ่งส่วนข้อมูลช่วยให้ผู้ใช้สามารถกรองและสำรวจข้อมูลภายในไฟล์ Excel ของคุณแบบโต้ตอบได้
 ### ฉันสามารถบันทึกสมุดงานของฉันในรูปแบบใดได้บ้าง  
 Aspose.Cells รองรับรูปแบบต่างๆ เช่น XLSX, XLS และ CSV เป็นต้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

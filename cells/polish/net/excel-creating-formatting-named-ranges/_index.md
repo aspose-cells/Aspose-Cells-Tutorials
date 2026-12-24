@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie i formatowanie zakresów nazwanych w programie Excel
 
 ## Wstęp
@@ -44,11 +38,3 @@ Podsumowując, Aspose.Cells for .NET oferuje potężne narzędzia do efektywnego
 Dowiedz się, jak łatwo utworzyć nazwany zakres komórek w programie Excel przy użyciu Aspose.Cells dla .NET dzięki temu przewodnikowi krok po kroku. Usprawnij zarządzanie danymi.
 ### [Formatowanie zakresów w programie Excel](./format-ranges/)
 Opanuj sztukę formatowania zakresów w programie Excel przy użyciu Aspose.Cells dla .NET dzięki naszemu kompleksowemu przewodnikowi krok po kroku. Podnieś poziom prezentacji danych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

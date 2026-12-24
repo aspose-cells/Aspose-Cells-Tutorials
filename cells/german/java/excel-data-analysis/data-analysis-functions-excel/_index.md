@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Datenanalysefunktionen Excel
-
 
 ## Einführung in Datenanalysefunktionen in Excel mit Aspose.Cells für Java
 
@@ -115,11 +108,3 @@ Sie können das Erscheinungsbild Ihrer Pivot-Tabelle anpassen, indem Sie verschi
 ### Wo finde ich fortgeschrittenere Beispiele und Ressourcen?
 
 Für fortgeschrittenere Beispiele, Tutorials und Ressourcen zu Aspose.Cells für Java besuchen Sie bitte die [Aspose.Cells für Java-Dokumentation](https://reference.aspose.com/cells/java/). Sie finden eine Fülle von Informationen, die Ihnen helfen, die Excel-Datenanalyse mit Aspose.Cells zu meistern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

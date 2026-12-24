@@ -23,10 +23,6 @@ title: Create Excel Workbook – Step‑by‑Step Guide to Adding Tables and Nam
 url: /net/excel-advanced-named-ranges/create-excel-workbook-step-by-step-guide-to-adding-tables-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook – Complete C# Guide to Tables and Naming
 
 Ever needed to **create excel workbook** programmatically and wondered why your table name suddenly collides with a named range? You’re not alone. In many automation projects the moment you try to give a table a friendly identifier, Excel throws a *named range error* that stalls the whole process.
@@ -186,8 +182,3 @@ Feel free to experiment—change the range, add more tables, or play with differ
 ---
 
 *Happy coding, and may your workbooks never clash again!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

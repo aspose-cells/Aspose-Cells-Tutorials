@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Stampa di fogli Excel utilizzando Aspose.Cells.NET e SheetRender
 
 ## Introduzione
@@ -202,11 +195,3 @@ A5: Mentre `SheetRender` è progettato per i fogli Excel; puoi provare a convert
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Ci auguriamo che questa guida ti sia utile nel tuo percorso con Aspose.Cells per .NET. Buon lavoro di programmazione e buona stampa!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

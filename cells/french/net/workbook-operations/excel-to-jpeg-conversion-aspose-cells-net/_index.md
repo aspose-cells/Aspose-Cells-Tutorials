@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertir des feuilles Excel en images JPEG avec Aspose.Cells pour .NET
 
 Dans le monde actuel, la conversion efficace de feuilles Excel en images permet de rationaliser les flux de travail et d'améliorer les présentations. Ce tutoriel vous guidera dans la transformation de feuilles de calcul Excel en images JPEG grâce à Aspose.Cells pour .NET, une bibliothèque puissante qui simplifie la manipulation de fichiers.
@@ -148,11 +141,3 @@ Les prochaines étapes incluent l'expérimentation de différentes options de re
 - [Essai gratuit](https://releases.aspose.com/cells/net/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: ลบแถวในตาราง Word – คู่มือ C# ฉ�
 url: /th/net/tables-and-lists/delete-rows-word-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบแถวในตาราง Word – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้อง **ลบแถวในตาราง Word** แต่ไม่รู้ว่าจะเริ่มจากตรงไหนหรือไม่? คุณไม่ได้อยู่คนเดียว; นักพัฒนาหลายคนเจอปัญหานี้เมื่อต้องทำความสะอาดรายงานที่สร้างอัตโนมัติหรือจัดการตารางที่ขับเคลื่อนด้วยข้อมูล ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ C# และ Aspose.Words คุณสามารถลบแถวที่ไม่ต้องการได้อย่างง่ายดาย ไม่ว่าจะเป็นแถวเดียวหรือหลายแถวพร้อมกัน ในคู่มือนี้เราจะพาคุณผ่าน *วิธีลบแถว* และแม้กระทั่งกรณีที่ซับซ้อนของ **ลบหลายแถวใน Word** ในครั้งเดียว
@@ -235,8 +231,3 @@ class TableCleaner
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

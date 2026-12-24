@@ -31,10 +31,6 @@ title: Establecer el número de hilos para el cálculo multihilo de Excel en Pyt
 url: /es/python/formulas-and-functions/set-number-of-threads-for-multi-threaded-excel-calculation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer el número de hilos para el cálculo multihilo de Excel en Python
 
 ¿Alguna vez te has preguntado cómo **establecer el número de hilos** para que tus fórmulas de Excel se procesen más rápido? No eres el único: muchos ingenieros de datos se topan con un cuello de botella cuando los libros de trabajo grandes saturan la CPU. ¿La buena noticia? Con solo unas pocas líneas de Python puedes **activar el cálculo multihilo** y **incrementar la velocidad de cálculo de Excel** de forma notable.
@@ -244,8 +240,3 @@ Los tutoriales siguientes cubren temas estrechamente relacionados que amplían l
 - [Optimizar cálculos de Excel usando Aspose.Cells Java: Dominando cadenas de cálculo para un procesamiento eficiente de libros](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Cómo cargar un libro de Excel y establecer tamaños de impresora usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Establecer el número de página inicial en Excel](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassning av storlek och avstånd
 
 ## Introduktion
@@ -62,11 +56,3 @@ Lås upp kraften i Aspose.Cells för .NET och lär dig hur du ställer in bredde
 Lär dig hur du ställer in bredden på en kolumn i en Excel-fil med hjälp av Aspose.Cells för .NET-biblioteket. Följ vår steg-för-steg-guide för att enkelt integrera den här funktionen i dina applikationer.
 ### [Ange bredd på alla kolumner med Aspose.Cells för .NET](./setting-width-of-all-columns/)
 Lär dig hur du ställer in bredden på alla kolumner i ett Excel-ark med Aspose.Cells för .NET med vår steg-för-steg-handledning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

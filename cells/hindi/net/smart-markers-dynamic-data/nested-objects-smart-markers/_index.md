@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्मार्ट मार्करों के साथ नेस्टेड ऑब्जेक्ट्स को संभालें Aspose.Cells
 
 ## परिचय
@@ -103,11 +97,3 @@ Aspose.Cells में स्मार्ट मार्कर आपको प
 कृपया बेझिझक पहुंचें [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9) किसी भी प्रश्न के लिए.
 ### क्या मैं जटिल नेस्टेड डेटा संरचनाओं को संभाल सकता हूँ?  
 बिल्कुल! Aspose.Cells को जटिल नेस्टेड ऑब्जेक्ट्स को कुशलतापूर्वक संभालने के लिए डिज़ाइन किया गया है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

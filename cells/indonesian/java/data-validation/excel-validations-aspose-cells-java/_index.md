@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Validasi Data Excel di Java dengan Aspose.Cells
 ## Bevezetés
 Memastikan integritas data sangat penting saat mengelola kumpulan data kompleks di Excel. Entri yang tidak valid atau tidak konsisten dapat menyebabkan kesalahan dalam analisis dan pengambilan keputusan. Aspose.Cells untuk Java adalah pustaka canggih yang memungkinkan Anda mengotomatiskan tugas Excel langsung dari aplikasi Java Anda. Tutorial ini memandu Anda menggunakan Aspose.Cells untuk memuat buku kerja, mengakses lembar kerja, mengelola aturan validasi, menentukan area sel untuk validasi, dan menyimpan perubahan—semuanya dengan mudah.
@@ -147,12 +140,3 @@ Anda telah mempelajari cara memuat buku kerja Excel, mengakses lembar kerja, men
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 Panduan ini membantu Anda menerapkan validasi Excel menggunakan Aspose.Cells dalam aplikasi Java. Untuk pertanyaan lebih lanjut, baca FAQ atau hubungi komunitas dukungan Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

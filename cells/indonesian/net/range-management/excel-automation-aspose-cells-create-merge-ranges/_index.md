@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Otomatisasi Excel dengan Aspose.Cells .NET: Membuat dan Menggabungkan Rentang
 
 ## Bevezetés
@@ -181,11 +174,3 @@ Dengan menguasai pembuatan buku kerja dan penggabungan rentang dengan **Aspose.C
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini, Anda akan dapat menguasai otomatisasi Excel dengan Aspose.Cells untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

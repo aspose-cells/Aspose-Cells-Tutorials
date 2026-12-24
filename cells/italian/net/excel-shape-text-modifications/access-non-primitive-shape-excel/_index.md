@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Accedi alle forme non primitive in Excel
 
 ## Introduzione
@@ -128,11 +122,3 @@ Sì, puoi ottenere una prova gratuita dal loro sito web per esplorare le sue fun
 Aspose.Cells offre potenti funzionalità per manipolare i fogli di calcolo Excel a livello di programmazione, senza dover installare Excel sul computer.
 ### Dove posso trovare supporto per Aspose.Cells?
 Puoi ottenere aiuto e supporto dal forum della community Aspose [Qui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

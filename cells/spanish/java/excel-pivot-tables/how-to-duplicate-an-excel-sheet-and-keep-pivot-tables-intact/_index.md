@@ -60,10 +60,6 @@ title: Cómo duplicar una hoja de Excel y mantener intactas las tablas dinámica
 url: /es/java/excel-pivot-tables/how-to-duplicate-an-excel-sheet-and-keep-pivot-tables-intact/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo duplicar una hoja de Excel y mantener intactas las tablas dinámicas en Java
 
 Si necesitas **duplicar una hoja de Excel** mientras mantienes todas las tablas dinámicas activas, esta guía te muestra exactamente cómo hacerlo. Verás una solución concisa que copia una hoja, copia un rango específico e incluso copia una tabla dinámica a otro libro, todo en Java puro usando Aspose.Cells.
@@ -216,8 +212,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to duplicate worksheet and preserve pivot tables in Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
 - [How to Copy Pivot Table in Java – Complete Aspose.Cells Guide](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [How to copy range and preserve a pivot table in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट में पेज ओरिएंटेशन लागू करें
 
 ## परिचय
@@ -83,12 +77,3 @@ Aspose.Cells .NET के कई संस्करणों का समर्�
 सहायता के लिए आप यहां जा सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9) जहां समुदाय और टीम आपकी मदद कर सकती है।
 ### मुझे सम्पूर्ण दस्तावेज कहां मिल सकते हैं?
 आप Aspose.Cells के लिए व्यापक दस्तावेज़ पा सकते हैं [यहाँ](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

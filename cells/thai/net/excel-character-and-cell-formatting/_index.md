@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดรูปแบบอักขระและเซลล์ของ Excel
 
 ## การแนะนำ
@@ -36,11 +30,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีที่�
 เรียนรู้วิธีจัดรูปแบบอักขระที่เลือกใน Excel โดยใช้ Aspose.Cells สำหรับ .NET ด้วยบทช่วยสอนทีละขั้นตอนของเรา
 ### [การสร้างเซลล์ให้ทำงานตามโปรแกรมใน Excel](./making-a-cell-active/)
 เรียนรู้วิธีการตั้งค่าเซลล์ที่ใช้งานอยู่ใน Excel โดยใช้ Aspose.Cells สำหรับ .NET ด้วยคู่มือที่ครอบคลุมนี้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

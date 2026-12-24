@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 将 Excel 工作表转换为 TIFF 图像
 ## 介绍
 将 Excel 工作表转换为图像对于跨平台共享数据并保持格式一致性至关重要。本教程演示如何使用 Aspose.Cells for .NET 将 Excel 工作表转换为高质量的 TIFF 图像。
@@ -147,11 +140,3 @@ sr.ToImage(pageIndex, RunExamples.Get_OutputDirectory() + @"outputWorksheetToAnI
 - [免费试用版](https://releases.aspose.com/cells/net/)
 - [临时许可证申请](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

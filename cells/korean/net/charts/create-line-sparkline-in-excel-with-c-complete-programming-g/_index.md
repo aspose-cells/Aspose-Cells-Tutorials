@@ -29,10 +29,6 @@ title: C#로 Excel에서 라인 스파크라인 만들기 – 완전 프로그�
 url: /ko/net/charts/create-line-sparkline-in-excel-with-c-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Excel에서 라인 스파크라인 만들기 – 완전 프로그래밍 가이드
 
 Excel 파일에서 **create line sparkline**을 C#로 만들고 싶으신가요? 여러분만 그런 것이 아닙니다—개발자들은 “Excel을 직접 열지 않고 보고서에 스파크라인을 추가하려면 어떻게 해야 하나요?” 라는 질문을 자주 합니다. 좋은 소식은 몇 줄의 코드만으로 UI 없이도 워크북 안에 깔끔한 라인 스파크라인을 생성할 수 있다는 것입니다.
@@ -242,8 +238,3 @@ C#를 사용해 Excel 워크북에 **create line sparkline**을 만드는 방법
 - [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/french/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

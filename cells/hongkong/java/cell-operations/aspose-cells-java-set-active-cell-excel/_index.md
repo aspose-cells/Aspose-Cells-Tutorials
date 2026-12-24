@@ -11,12 +11,6 @@ url: /zh-hant/java/cell-operations/aspose-cells-java-set-active-cell-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用 Aspose.Cells for Java 添加資料至儲存格
 
 在當今以資料為驅動的應用程式中，**add data to cell** 操作是自動化 Excel 工作流程的核心部分。無論您是建立財務模型、調查資料匯入器，或是報告引擎，能以程式方式放置值並設定作用儲存格，都能讓使用者體驗更加順暢。本指南將帶您完成 Aspose.Cells for Java 的安裝、向儲存格加入資料，並使用此函式庫設定作用儲存格、儲存活頁簿以及控制初始檢視。
@@ -150,11 +144,3 @@ A: 有，您可以使用 `setFirstVisibleRow` 與 `setFirstVisibleColumn` 調整
 **最後更新：** 2026-03-07  
 **測試版本：** Aspose.Cells 25.3 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

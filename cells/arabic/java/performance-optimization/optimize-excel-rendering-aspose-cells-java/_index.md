@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحسين عرض Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -220,12 +213,3 @@ public class RenderToImage {
 - نسخة تجريبية مجانية: [رابط التجربة المجانية](https://releases.aspose.com/cells/java/)
 - رخصة مؤقتة: [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/)
 - يدعم: [منتدى Aspose.Cells](https://forum.aspose.com/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

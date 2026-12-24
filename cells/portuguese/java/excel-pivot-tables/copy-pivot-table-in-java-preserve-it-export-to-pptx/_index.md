@@ -24,10 +24,6 @@ title: Copiar Tabela Dinâmica em Java – Preservá‑la, Exportar para PPTX
 url: /pt/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar Tabela Dinâmica em Java – Preservá‑la, Exportar para PPTX
 
 Já precisou **copiar tabela dinâmica** de uma pasta de trabalho para outra sem perder a definição subjacente da tabela dinâmica? Você não é o único coçando a cabeça com isso. Em muitos projetos do mundo real, você acabará movendo dados, e a última coisa que deseja é uma tabela dinâmica quebrada que gera erros em tempo de execução.  
@@ -196,8 +192,3 @@ public class CompleteExcelAutomation {
         Workbook srcWb = new Workbook("YOUR_DIRECTORY/src.xlsx");
         Worksheet srcSheet = srcWb.getWorksheets
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

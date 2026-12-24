@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells для Java: полное руководство по созданию и форматированию диаграмм
 
 ## Введение
@@ -243,12 +236,3 @@ public class SavingTheWorkbook {
 
 ## Заключение
 Теперь вы узнали, как настроить Aspose.Cells для Java, создавать и управлять рабочими книгами Excel, вводить данные в ячейки, добавлять диаграммы, настраивать ряды диаграмм, форматировать области построения и легенды и сохранять свою рабочую книгу. Эти навыки помогут вам эффективно создавать динамические и информативные визуализации в ваших приложениях Java.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

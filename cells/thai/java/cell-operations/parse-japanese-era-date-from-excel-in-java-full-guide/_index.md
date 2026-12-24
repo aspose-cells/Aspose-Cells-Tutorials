@@ -53,10 +53,6 @@ title: อ่านวันที่จาก Excel ใน Java ด้วย As
 url: /th/java/cell-operations/parse-japanese-era-date-from-excel-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อ่านวันที่จาก Excel ด้วย Java และ Aspose.Cells – คู่มือเต็ม
 
 หากคุณต้อง **อ่านวันที่จาก Excel** ที่มีสตริงยุคญี่ปุ่นอยู่ คุณมาถูกที่แล้ว ในหลาย ๆ สเปรดชีตบัญชีหรือของรัฐบาลรุ่นเก่า วันที่มักถูกเก็บเป็น “令和3年5月10日” และการแปลงเป็น `LocalDateTime` ของ Gregorian อาจทำให้เกิดข้อผิดพลาดได้ คู่มือฉบับนี้จะแสดงขั้นตอนการเปิดใช้งานการแปลงที่รับรู้ยุคญี่ปุ่น อ่านค่าจากเซลล์ และ **ดึง datetime จาก Excel** ด้วย Aspose.Cells for Java
@@ -278,11 +274,3 @@ A: ต้องมีไลเซนส์ Aspose.Cells ที่ถูกต้
 - [Parse Japanese Era Date From Excel In Java Full Guide](/cells/java/cell-operations/parse-japanese-era-date-from-excel-in-java-full-guide/)
 - [Read Excel File Java with Aspose.Cells – Complete Guide](/cells/java/automation-batch-processing/aspose-cells-java-excel-manipulation/)
 - [Save Excel Workbook with Aspose.Cells for Java – Complete Guide](/cells/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

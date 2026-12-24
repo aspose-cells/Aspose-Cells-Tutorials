@@ -45,10 +45,6 @@ title: Aspose.Cells का उपयोग करके जावा वर्�
 url: /hi/java/workbook-operations/how-to-set-locale-in-a-java-workbook-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके Java वर्कबुक में लोकैल सेट कैसे करें
 
 Java वर्कबुक में लोकैल सेट करना एक सामान्य आवश्यकता है जब आपको अपनी स्प्रेडशीट को विभिन्न क्षेत्रों के अनुसार अनुकूलित करना होता है। इस गाइड में आप सीखेंगे कि कैसे लोकैल सेट करें, वर्कबुक की भाषा बदलें, और Aspose.Cells API का उपयोग करके कैलेंडर को जापानी सेट करें।
@@ -247,8 +243,3 @@ public class FullLocaleExample {
 - [Aspose Cells डेट फ़ॉर्मेट: Java में कस्टम डेट फ़ॉर्मेट कैसे सेट करें](/cells/english/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/)
 - [Aspose.Cells .NET का उपयोग करके Excel फ़ाइलों में भाषा कैसे सेट करें बहुभाषी समर्थन के लिए](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [Aspose.Cells का उपयोग करके C# में सेल नंबर फ़ॉर्मेट सेट करना और जापानी तिथियों को परिवर्तित करना](/cells/english/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

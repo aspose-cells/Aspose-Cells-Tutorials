@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel에 이미지 머리글을 추가하는 방법(머리글 및 바닥글)
 
 ## 소개
@@ -163,11 +156,3 @@ Aspose.Cells for Java를 사용하여 Excel에 이미지 헤더를 추가하는 
 - 무료 체험: [무료 다운로드](https://releases.aspose.com/cells/java/)
 - 임시 면허: [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - 지원 포럼: [Aspose Cells 커뮤니티](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

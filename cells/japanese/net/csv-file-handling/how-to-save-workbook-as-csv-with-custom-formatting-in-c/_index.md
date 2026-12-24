@@ -33,10 +33,6 @@ title: C#でカスタム書式設定を使用してブックをCSVとして保�
 url: /ja/net/csv-file-handling/how-to-save-workbook-as-csv-with-custom-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カスタム書式設定でワークブックをCSVとして保存する方法（C#）
 
 If you need to **save workbook as CSV** while controlling decimal precision, quoting values, and handling Japanese‑era dates, this tutorial shows you how with Aspose.Cells for .NET. You’ll learn to **export Excel to CSV**, **set Excel number format**, and **quote CSV values** so the output matches typical data‑exchange requirements.
@@ -194,8 +190,3 @@ The following tutorials cover closely related topics that build on the technique
 - [ワークブックを CSV として保存 – Excel を CSV にエクスポートする完全ガイド（制御付き）](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
 - [C# でワークブックを CSV として保存 – Excel を CSV にエクスポート](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
 - [Aspose.Cells を使用して ASP.NET で Excel ワークブックを PDF として作成・保存](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός γραφικού φόντου σε αρχείο ODS
 
 ## Εισαγωγή
@@ -162,12 +156,3 @@ Console.WriteLine("SetODSGraphicBackground executed successfully.");
 
 ### Υπάρχει διαθέσιμη υποστήριξη για το Aspose.Cells;
 Ναι, μπορείτε να βρείτε υποστήριξη στο [Φόρουμ Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

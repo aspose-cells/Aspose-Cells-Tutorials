@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان الصفوف المتوافقة تلقائيًا في الخلايا المدمجة باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -209,11 +202,3 @@ Console.WriteLine("AutofitRowsforMergedCells executed successfully.\r\n");
 - **نسخة تجريبية مجانية**:اختبر الميزات من خلال تنزيل النسخة التجريبية المجانية.
 - **رخصة مؤقتة**:تقدم بطلب للحصول على إمكانيات اختبار موسعة.
 - **يدعم**:انضم إلى المناقشات أو اطلب المساعدة على [منتدى أسبوزي](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

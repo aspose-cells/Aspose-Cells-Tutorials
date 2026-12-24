@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells v Javě pro soubory oddělené tabulací
 
 ## Zavedení
@@ -134,11 +127,3 @@ Dalšími kroky je prozkoumání pokročilejších funkcí Aspose.Cells nebo jeh
 - **Bezplatná zkušební verze:** Vyzkoušejte si funkce s bezplatnou zkušební verzí dostupnou na jejich [stránka s vydáním](https://releases.aspose.com/cells/java/).
 - **Dočasná licence:** Požádejte o dočasnou licenci prostřednictvím [Dočasná licence Aspose](https://purchase.aspose.com/temporary-license/).
 - **Podpora:** V případě dotazů navštivte [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

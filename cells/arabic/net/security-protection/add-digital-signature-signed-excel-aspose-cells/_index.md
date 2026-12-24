@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة توقيع رقمي إلى ملف Excel موقّع بالفعل باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -164,12 +157,3 @@ workbook.Save(outputDir + "outputDigitallySignedByCells.xlsx");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 بفضل هذه الموارد، ستكون جاهزًا لبدء دمج التوقيعات الرقمية في ملفات Excel باستخدام Aspose.Cells لـ .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

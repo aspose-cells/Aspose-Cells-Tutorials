@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelデータの依存関係と計算
-
 
 ## 導入
 Excelの自動化において最も重要な側面の一つは、データの依存関係、つまりあるセルの値が他のセルの値にどのような影響を受けるかを理解することです。Aspose.Cells for .NETは、こうしたシナリオに対応するための優れた機能を提供します。単純な計算から複雑なデータ駆動型の依存関係まで、これらのチュートリアルはきっとお役に立ちます。
@@ -26,11 +19,3 @@ Excelの自動化において最も重要な側面の一つは、データの依
 ## Excelデータの依存関係と計算のチュートリアル
 ### [Excelで従属セルをトレースする](./tracing-dependent-cells-in-excel/)
 このわかりやすいチュートリアルで、Aspose.Cells for .NET を使用して Excel の依存セルをトレースする方法を学びます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Rensa alla sidbrytningar
 
 ## Introduktion
@@ -113,11 +107,3 @@ Du kan ansöka om en tillfällig licens för att låsa upp alla funktioner i Asp
 
 ### Vilka format stöder Aspose.Cells?
 Aspose.Cells stöder olika kalkylbladsformat, inklusive XLS, XLSX, CSV och mer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

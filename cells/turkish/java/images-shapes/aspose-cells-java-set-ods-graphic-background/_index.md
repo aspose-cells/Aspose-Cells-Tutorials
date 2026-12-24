@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak ODS Dosyalarında Grafik Arka Planlar Ayarlama
 
 ## giriiş
@@ -192,11 +185,3 @@ C5: Ücretsiz deneme, lisans satın alınarak kaldırılabilen değerlendirme fi
 - **Destek Forumu:** [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells ile görsel olarak çarpıcı ODS dosyaları oluşturmaya bugün başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

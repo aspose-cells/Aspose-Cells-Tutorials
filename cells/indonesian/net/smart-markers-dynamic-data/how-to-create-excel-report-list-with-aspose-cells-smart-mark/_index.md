@@ -56,10 +56,6 @@ title: Cara membuat daftar laporan Excel dengan smart markers Aspose.Cells
 url: /id/net/smart-markers-dynamic-data/how-to-create-excel-report-list-with-aspose-cells-smart-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat daftar laporan excel dengan smart markers Aspose.Cells
 
 Jika Anda perlu **membuat daftar laporan excel** dari data pesanan bersarang, tutorial ini memberikan solusi siap‑jalankan. Anda akan melihat cara **mengekspor pesanan ke excel** dengan memanfaatkan smart markers Aspose.Cells, sehingga seluruh proses selesai dengan satu panggilan metode.
@@ -291,8 +287,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Buat Objek Daftar Excel Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Cara Membuat dan Menata Tabel Excel Menggunakan Aspose.Cells untuk .NET | Panduan Langkah demi Langkah](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
 - [Cara Mengekspor Baris Excel yang Terlihat Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

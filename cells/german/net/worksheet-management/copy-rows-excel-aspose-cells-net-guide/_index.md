@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So kopieren Sie Zeilen in Excel mit Aspose.Cells für .NET: Ein umfassender C#-Leitfaden
 
 ## Einführung
@@ -184,12 +177,3 @@ Wir empfehlen Ihnen, diese Lösung auszuprobieren und zu prüfen, ob sie in Ihre
 - [Lizenz erwerben](https://purchase.aspose.com/buy)
 - [Kostenlose Testversion und temporäre Lizenz](https://releases.aspose.com/cells/net/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

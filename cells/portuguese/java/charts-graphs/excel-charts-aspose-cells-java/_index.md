@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Criação e formatação de gráficos do Excel com Aspose.Cells para Java
 
 ## Introdução
@@ -243,11 +236,3 @@ Pronto para levar suas habilidades em Excel para o próximo nível? Experimente 
 
 - **Documentação**: [Referência do Aspose.Cells para Java](https://reference.aspose.com/cells/java/)
 - **Download**: [Página de download do Aspose.Cells para Java](https://downloads.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

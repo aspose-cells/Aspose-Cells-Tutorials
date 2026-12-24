@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak Excel'de Arka Plan Resmi Ayarlama
 
 ## giriiş
@@ -163,12 +156,3 @@ Bu eğitimde, Aspose.Cells Java kullanarak bir Excel çalışma sayfası için a
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) 
 
 Aspose.Cells Java'ya dalın ve bugün güçlü elektronik tablo düzenleme yeteneklerinin kilidini açın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Jak exportovat Excel – Kompletní průvodce pro vývojáře C#
 url: /cs/net/smart-markers-dynamic-data/how-to-export-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat Excel – Kompletní průvodce pro vývojáře C#
 
 Už jste se někdy zamýšleli **jak exportovat Excel** z aplikace C# bez boje s COM interop nebo nešikovnými CSV hacky? Nejste sami. Mnoho vývojářů narazí na problém, když potřebují za běhu generovat vkusné tabulky, zejména když výstup musí odpovídat předem navržené šabloně.  
@@ -262,8 +258,3 @@ Vyzkoušejte to, upravte datové struktury a budete vytvářet vkusné tabulky r
 --- 
 
 ![how to export excel example](excel-export.png){alt="how to export excel example"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

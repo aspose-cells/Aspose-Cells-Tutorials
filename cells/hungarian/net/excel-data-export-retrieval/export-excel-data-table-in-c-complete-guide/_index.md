@@ -24,10 +24,6 @@ title: Excel adat táblázat exportálása C#-ban – Teljes útmutató
 url: /hu/net/excel-data-export-retrieval/export-excel-data-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Adattábla Exportálása – Teljes C# Bemutató
 
 Szükséged van **excel adat tábla exportálására** egy munkafüzetből egy .NET `DataTable`-be? Jó helyen vagy—ez az útmutató pontosan megmutatja, hogyan teheted meg, hogyan tartsd meg az oszlopfejléceket, hogyan korlátozd a tizedesjegyek számát, és hogyan olvasd be csak az első 100 sort.  
@@ -207,8 +203,3 @@ Futtasd a programot, és látni fogod a munkalap első 100 sorát, szépen kerek
 |----------|--------|
 | **Mi van, ha a munkalap egyesített cellákat tartalmaz?** | `ExportDataTable` egyesített cellákat laposít, a bal‑felső cella értékét veszi. Ha egyedi kezelést igényelsz, először bontsd fel az egyesítést, vagy olvasd a nyers `Cell` objektumokat. |
 | **Exportálhatok egy `DataSet`‑be helyette?** | Igen—használd a `ExportDataTable`-t |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

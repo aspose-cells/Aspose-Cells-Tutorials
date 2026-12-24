@@ -62,10 +62,6 @@ title: Převod Excelu do PDF – Kompletní Java průvodce s Aspose.Cells
 url: /cs/java/excel-import-export/convert-excel-to-pdf-complete-java-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod Excelu do PDF – Kompletní průvodce v Javě s Aspose.Cells
 
 Už jste někdy potřebovali **convert Excel to PDF**, ale stále jste narazili na varování o chybějících fontech nebo na poškozené znaky? Nejste v tom sami. Ať už vytváříte reportingový engine, generátor faktur nebo funkci pro export dat, převod tabulky do věrného PDF je každodenní požadavek mnoha Java vývojářů.
@@ -287,8 +283,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod Excelu do optimalizovaného PDF pomocí Aspose.Cells Java: krok za krokem](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
 - [Převod Excelu do kompatibilního PDF pomocí Aspose.Cells v Javě: komplexní průvodce](/cells/english/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
 - [Převod Excelu do PDF s přizpůsobením sloupců v Javě pomocí Aspose.Cells](/cells/english/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

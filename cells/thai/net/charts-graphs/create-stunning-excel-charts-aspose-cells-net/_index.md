@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การสร้างแผนภูมิ Excel ด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -219,11 +212,3 @@ Aspose นำเสนอเวอร์ชันทดลองใช้งา�
 3. **งานวิจัยเชิงวิชาการ**:นำเสนอผลการวิจัยอย่างมีประสิทธิผลโดยใช้แผนภูมิที่ปรับแต่งให้เหมาะกับเอกสารทางวิชาการหรือการนำเสนอ
 
 4. **การพยากรณ์ทางการเงิน**:พัฒนาแบบจำลองทางการเงินด้วยแผนภูมิแบบไดนามิกเพื่อคาดการณ์แนวโน้มและผลลัพธ์ในอนาคตเพื่อการวางแผนเชิงกลยุทธ์ที่ดีขึ้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanılarak Görünür Excel Satırları Nasıl Dışa Aktarılır: Adım Adım Kılavuz
 
 ## giriiş
@@ -151,11 +144,3 @@ Artık Excel çalışma kitaplarını yüklemek ve görünür satırları veriml
 - **Ücretsiz Deneme**: Ücretsiz denemeyle başlayın [Burada](https://releases.aspose.com/cells/net/).
 - **Geçici Lisans**Sınırlama olmaksızın gelişmiş yeteneklerinizi test etmek için başvurun.
 - **Destek**:Herhangi bir sorunuz varsa resmi destek forumuna ulaşın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertieren Sie Zeichenfolgen in Zahlen in Excel mit Aspose.Cells .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -147,11 +140,3 @@ A5: Aspose.Cells unterstützt verschiedene Gebietsschemas. Stellen Sie für eine
 - **Support-Forum**: [Aspose Support-Community](https://forum.aspose.com/c/cells/9)
 
 Mit dieser Anleitung sind Sie nun in der Lage, String-zu-Zahl-Konvertierungen mit Aspose.Cells für .NET effizient durchzuführen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

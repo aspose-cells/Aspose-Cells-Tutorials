@@ -61,10 +61,6 @@ title: Export tabulky do CSV v C# – Kompletní programovací průvodce
 url: /cs/net/csv-file-handling/export-table-to-csv-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export tabulky do CSV v C# – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **export table to CSV**, ale výchozí výstup vám nevyhovoval? Možná jste chtěli přidat symbol měny, změnit oddělovače nebo vynechat určité sloupce. V tomto tutoriálu vám přesně ukážeme, jak **export table to CSV** pomocí výkonné třídy `TableExportOptions` a vlastního *cell export handler*—bez potřeby externích skriptů.
@@ -295,8 +291,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Načíst CSV a exportovat do JSON pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Export Excel CSV prázdné řádky Aspose Cells .NET](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel CSV prázdné řádky Aspose Cells .NET](/cells/spanish/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

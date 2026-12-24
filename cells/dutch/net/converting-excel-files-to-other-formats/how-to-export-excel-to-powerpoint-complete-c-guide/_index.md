@@ -67,10 +67,6 @@ title: Hoe Excel naar PowerPoint te exporteren – Complete C#‑gids
 url: /nl/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Excel naar PowerPoint exporteren – Complete C# Gids
 
 Heb je je ooit afgevraagd **hoe je Excel**-gegevens rechtstreeks naar een PowerPoint‑presentatie kunt exporteren zonder de opmaak te verliezen? Je bent niet de enige. In veel rapportage‑pijplijnen is de knelpunt het verplaatsen van grafieken en tabellen van een Excel‑werkmap naar een strakke slide‑deck. Het goede nieuws? Met slechts een paar regels C# kun je **Excel naar PowerPoint converteren**, een volledig bewerkbare PPTX genereren, en zelfs de grafiek‑fidelity behouden.
@@ -278,8 +274,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Excel naar PowerPoint converteren met Aspose.Cells voor .NET&#58; Een volledige gids](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Hoe Excel‑grafieken exporteren naar PDF met Aspose.Cells voor .NET&#58; Een stap‑voor‑stap gids](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Hoe Excel exporteren naar HTML met rasterlijnen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

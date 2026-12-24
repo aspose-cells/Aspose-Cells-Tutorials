@@ -75,10 +75,6 @@ url: /pl/java/advanced-features/add-slicers-excel-aspose-cells-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać segmentator do Excela przy użyciu Aspose.Cells dla Javy
 
 ## Wprowadzenie
@@ -275,14 +271,6 @@ A: Użyj `worksheet.getSlicers().removeAt(index)`, gdzie `index` odpowiada pozyc
 **Testowano z:** Aspose.Cells 25.3 dla Javy  
 **Autor:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.cells.*;
 
@@ -360,11 +348,3 @@ public class SaveExcelWorkbookWithSlicer {
 - [Zarządzanie skoroszytami Excel i segmentatorami przy użyciu Aspose.Cells dla Javy: Kompletny przewodnik](/cells/java/workbook-operations/manage-excel-workbooks-aspose-cells-java/)
 - [Mistrzostwo w tabelach przestawnych w Excelu przy użyciu Aspose.Cells dla Javy: Kompletny przewodnik analizy danych](/cells/java/data-analysis/excel-pivot-tables-aspose-cells-java-tutorial/)
 - [Jak efektywnie filtrować dane podczas ładowania skoroszytów Excel przy użyciu Aspose.Cells w Javie](/cells/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

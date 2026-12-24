@@ -25,10 +25,6 @@ title: Ställ in utskriftsområde i Excel och exportera till PowerPoint – Steg
 url: /sv/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in utskriftsområde i Excel och exportera till PowerPoint – Komplett programmeringshandledning
 
 Har du någonsin behövt **set print area** i ett Excel‑ark och sedan omvandla den delen till en PowerPoint‑bild? Du är inte ensam. I många rapporteringsflöden måste samma data som skrivs ut snyggt också visas i en presentation, ofta med den första raden upprepad som en titel. Den goda nyheten? Med några rader C# kan du **convert excel to powerpoint**, behålla alla textrutor redigerbara och till och med **repeat title row** automatiskt.
@@ -177,8 +173,3 @@ Vi har gått igenom hur man **set print area** i ett Excel‑ark, upprepar den f
 Redo för nästa steg? Prova att automatisera en batchkonvertering av dussintals rapporter, eller lägg till anpassade bildlayouter med PowerPoint‑SDK efter exporten. Himlen är gränsen—experimentera, bryt saker och njut av kraften i programmatisk dokumentgenerering.
 
 Om du fann den här tutorialen användbar, dela den, lämna en kommentar med dina egna justeringar, eller utforska våra andra guider om **export excel to pptx** och relaterade automatiseringsteman. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

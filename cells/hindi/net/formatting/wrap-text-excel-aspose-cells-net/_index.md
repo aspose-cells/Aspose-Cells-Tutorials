@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel में रैप टेक्स्ट को कैसे कार्यान्वित करें
 
 ## परिचय
@@ -170,11 +163,3 @@ A5: बिल्कुल। यह विभिन्न .NET फ्रेम�
 - [निःशुल्क परीक्षण डाउनलोड](https://releases.aspose.com/cells/net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

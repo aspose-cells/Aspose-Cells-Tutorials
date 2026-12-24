@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usar el parámetro de fórmula en el campo de marcador inteligente Aspose.Cells
 
 ## Introducción
@@ -114,12 +108,3 @@ Sí, puedes usar Aspose.Cells de forma gratuita accediendo a una versión de pru
 Puede crear, manipular y guardar varios formatos de archivos de Excel, incluidos XLSX, XLS, CSV y más.
 ### ¿Dónde puedo obtener soporte para Aspose.Cells?  
 Para obtener ayuda, visite el sitio [foro de soporte](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

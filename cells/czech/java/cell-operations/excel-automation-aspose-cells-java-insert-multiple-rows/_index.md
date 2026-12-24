@@ -12,12 +12,6 @@ url: /cs/java/cell-operations/excel-automation-aspose-cells-java-insert-multiple
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení více řádků do Excelu pomocí Aspose.Cells pro Java
 
 Excel je široce používaný nástroj pro manipulaci s daty a analýzu, ale ruční úkoly jako **insert multiple rows Excel** mohou být časově náročné a náchylné k chybám. Tento tutoriál ukazuje, jak tento proces efektivně automatizovat pomocí **Aspose.Cells for Java**, což vám poskytne spolehlivý způsob, jak řešit scénáře **excel automation java**.
@@ -165,11 +159,3 @@ A: Přidejte Maven/Gradle závislost, nakonfigurujte licenci jako bean a použij
 - [Free Trial Downloads](https://releases.aspose.com/cells/java/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 - [Community Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: C#에서 피벗 복제하는 방법 – 완전 단계별 가이드
 url: /ko/net/pivot-tables/how-to-duplicate-pivot-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 피벗 복제하는 방법 – 완전 단계별 가이드
 
 Excel에서 직접 끌어다 놓지 않고 프로그래밍으로 **피벗 복제** 테이블을 만들 수 있는지 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 보고 파이프라인에서 동일한 피벗 레이아웃을 새로운 행 집합에 적용해야 하는데, 수작업으로 하는 것은 시간 낭비입니다.  
@@ -180,8 +176,3 @@ worksheet.Cells.CopyRows(sourceStart, sourceEnd, destStart, new CopyOptions { Co
 - 코드를 ASP.NET Core API에 통합해 사용자가 파일을 업로드하면 즉시 복제된 피벗 버전을 받을 수 있도록 하기.
 
 코딩 즐겁게 하시고, Excel 자동화가 언제나 원활하기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

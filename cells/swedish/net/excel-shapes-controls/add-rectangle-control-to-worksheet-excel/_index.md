@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till rektangelkontroll i kalkylblad i Excel
 
 ## Introduktion
@@ -108,11 +102,3 @@ Ja, Aspose.Cells stöder .NET Core, såväl som .NET Framework och andra .NET-ba
 Ja, du kan placera rektangeln inom specifika rader och kolumner, eller använda `PlacementType` att kontrollera hur den är förankrad.
 ### Finns det en gratis provversion av Aspose.Cells?  
 Ja, du kan få en [gratis provperiod](https://releases.aspose.com/) från webbplatsen för att testa bibliotekets funktioner innan du köper.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

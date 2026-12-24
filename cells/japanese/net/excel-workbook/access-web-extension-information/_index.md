@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Web拡張機能情報にアクセスする
 
 ## 導入
@@ -131,11 +125,3 @@ Aspose.Cells は、C#、VB.NET、ASP.NET など複数の言語をサポートし
 
 ### Aspose.Cells を無料で試すことはできますか?
 もちろんです！無料トライアルはこちらをご覧ください [このリンク](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

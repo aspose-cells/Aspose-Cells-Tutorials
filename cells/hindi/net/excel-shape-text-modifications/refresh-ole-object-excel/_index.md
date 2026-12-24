@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में OLE ऑब्जेक्ट को रिफ्रेश करें
 
 ## परिचय
@@ -76,11 +70,3 @@ OLE ऑब्जेक्ट बहुक्रियाशीलता के �
 Aspose.Cells मुफ़्त नहीं है, लेकिन इसका निःशुल्क परीक्षण उपलब्ध है। आप इसे डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/).
 ### मैं Aspose.Cells के लिए समर्थन कहां से प्राप्त कर सकता हूं?
 Aspose समर्थन मंच किसी भी प्रश्न या समस्या निवारण के लिए एक उत्कृष्ट संसाधन है जिसके लिए आपको सहायता की आवश्यकता हो सकती है ([सहयता मंच](https://forum.aspose.com/c/cells/9)).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

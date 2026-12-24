@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les opérations sur les fichiers Excel avec Aspose.Cells .NET : ouvrir, accéder, trier et enregistrer
 
 ## Introduction
@@ -243,11 +236,3 @@ En suivant ce guide, vous avez appris à ouvrir, consulter, trier et enregistrer
 - **Forum d'assistance :** [Prise en charge d'Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 En intégrant Aspose.Cells à vos projets .NET, vous bénéficiez d'outils performants pour la gestion de fichiers Excel, améliorant considérablement votre productivité et vos capacités de traitement des données. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

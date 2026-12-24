@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रोग्रामेटिक रूप से Excel पंक्ति पर फ़ॉर्मेटिंग लागू करना
 
 ## परिचय
@@ -123,12 +117,3 @@ Aspose.Cells कई तरह की क्षमताएं प्रदान
 हां, पंक्तियों के समान, आप कॉलम तक पहुंच सकते हैं `Columns` संग्रह और उन पर शैलियाँ लागू करें.
 ### क्या मैं .NET कोर अनुप्रयोगों के साथ Aspose.Cells का उपयोग कर सकता हूँ?  
 हां, Aspose.Cells .NET Core के साथ पूरी तरह से संगत है, जिससे आप इसे विभिन्न प्लेटफार्मों पर उपयोग कर सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

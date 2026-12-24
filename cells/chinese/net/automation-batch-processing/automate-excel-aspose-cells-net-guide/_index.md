@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 实现 Excel 工作簿自动化
 ## 介绍
 您是否希望简化在 .NET 应用程序中创建和设置 Excel 工作簿的流程？还在为通过编程管理单元格值和样式的复杂性而苦恼吗？别再犹豫了！本指南将指导您使用 Aspose.Cells for .NET，这是一个功能强大的库，可以简化这些任务。利用 Aspose.Cells for .NET，您可以高效地创建工作簿、访问特定单元格、设置单元格值、应用文本缩放以适应屏幕大小，并轻松保存文件。
@@ -149,11 +142,3 @@ A5：参观 [Aspose Cells 文档](https://reference.aspose.com/cells/net/) 以�
 - **下载：** 获取最新版本 [发布页面](https://releases。aspose.com/cells/net/).
 - **购买和免费试用：** 详细了解许可选项 [购买页面](https://purchase.aspose.com/buy) 和 [免费试用版下载](https://releases。aspose.com/cells/net/).
 - **支持：** 加入讨论或寻求帮助 [Aspose 支持论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

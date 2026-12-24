@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Доступ ко всем именованным диапазонам в Excel
 
 ## Введение
@@ -81,11 +75,3 @@ Aspose.Cells предлагает бесплатную пробную верси
 Вы можете посетить [Документация Aspose](https://reference.aspose.com/cells/net/) для более подробной информации.
 ### Что делать, если у меня возникнут проблемы?
 Если у вас возникнут какие-либо проблемы, вы можете обратиться за поддержкой в [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

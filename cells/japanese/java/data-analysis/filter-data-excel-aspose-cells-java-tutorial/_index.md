@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # JavaでAspose.Cellsを使用してExcelブックを読み込みながらデータを効率的にフィルター処理する方法
 
 ## 導入
@@ -153,11 +146,3 @@ workbook.save(dataDir + "sampleFilterDataWhileLoadingWorkbook_out.pdf", SaveForm
 - [無料トライアル](https://releases.aspose.com/cells/java/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

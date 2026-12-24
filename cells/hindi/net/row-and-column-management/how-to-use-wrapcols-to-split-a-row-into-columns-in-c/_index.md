@@ -52,10 +52,6 @@ title: C# में WRAPCOLS का उपयोग करके पंक्त
 url: /hi/net/row-and-column-management/how-to-use-wrapcols-to-split-a-row-into-columns-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में WRAPCOLS का उपयोग करके एक पंक्ति को कॉलम में विभाजित कैसे करें
 
 यदि आपको C# प्रोजेक्ट में **how to use WRAPCOLS** की आवश्यकता है, तो यह गाइड आपको एक पूर्ण, चलाने योग्य समाधान दिखाता है। आप देखेंगे कि कैसे एक पंक्ति को कॉलम में विभाजित किया जाए, Excel वर्कबुक को ऑटोमेट किया जाए, Excel फ़ॉर्मूला की गणना ट्रिगर की जाए, और अंत में Excel फ़ाइल को C# स्टाइल में सहेजा जाए।
@@ -238,17 +234,10 @@ class WrapColsDemo
 
 विभिन्न स्रोत रेंज और कॉलम काउंट के साथ प्रयोग करने में संकोच न करें—फ़ॉर्मूला को समायोजित करें, गणना फिर से चलाएँ, और देखें कि वर्कबुक तुरंत अपडेट हो जाती है। Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [how to use wrapcols in C# – Full Guide with Excel WRAPROWS & Recalculate Formulas](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [How to Use WRAPCOLS – Complete Guide for C# Excel Automation](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
 - [How to Use WRAPCOLS in C# – Reshape an Array to a Matrix in Excel](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ชื่อเรื่อง: การนำเครื่องมือคำนวณแบบกำหนดเองมาใช้ใน Aspose.Cells Java: เพิ่มประสิทธิภาพการทำงานของ SUM ของคุณ
 
 ## การแนะนำ
@@ -219,11 +212,3 @@ public class CustomCalculationEngineDemo {
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 ตอนนี้คุณได้เชี่ยวชาญการใช้เครื่องคำนวณแบบกำหนดเองใน Aspose.Cells Java แล้ว นำทักษะของคุณมาทดสอบและเริ่มปรับแต่งสเปรดชีตของคุณเหมือนไม่เคยมีมาก่อน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

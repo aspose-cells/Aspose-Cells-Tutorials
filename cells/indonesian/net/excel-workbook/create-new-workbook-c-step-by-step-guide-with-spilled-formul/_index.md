@@ -24,10 +24,6 @@ title: Buat workbook baru C# – Panduan Langkah-demi-Langkah dengan Rumus yang 
 url: /id/net/excel-workbook/create-new-workbook-c-step-by-step-guide-with-spilled-formul/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat workbook baru C# – Panduan Pemrograman Lengkap
 
 Pernah bertanya-tanya bagaimana cara **membuat workbook baru C#** tanpa harus berurusan dengan COM interop? Anda tidak sendirian. Dalam banyak proyek Anda perlu membuat file Excel secara dinamis, menambahkan formula array dinamis, dan memastikan semuanya menyegarkan secara otomatis.  
@@ -190,8 +186,3 @@ Siap untuk langkah selanjutnya? Coba ganti angka statis `5` dengan referensi sel
 ---  
 
 *Jika Anda menemukan tutorial ini bermanfaat, pertimbangkan untuk memberi bintang pada repositori, membagikannya dengan rekan tim, atau meninggalkan komentar di bawah. Masukan Anda menggerakkan panduan‑panduan selanjutnya!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

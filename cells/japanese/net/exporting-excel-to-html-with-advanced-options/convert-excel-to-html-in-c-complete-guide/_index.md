@@ -46,10 +46,6 @@ title: C#でExcelをHTMLに変換する – 完全ガイド
 url: /ja/net/exporting-excel-to-html-with-advanced-options/convert-excel-to-html-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でExcelをHTMLに変換する – 完全ガイド
 
 .NETアプリケーションで **ExcelをHTMLに変換** したいと思ったことはありませんか？ でも、どこから始めればいいか分からないことも多いでしょう。重いクライアント側ライブラリを導入せずに、スプレッドシートのデータをウェブページに表示したい開発者は多く、この壁にぶつかります。  
@@ -247,8 +243,3 @@ Aspose.Cells を使って **C# で Excel を HTML に変換** する方法を、
 - [Aspose.Cells for .NET を使用して Excel ファイルを HTML に変換する方法：オーバーレイ コンテンツの非表示](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
 - [Aspose.Cells for .NET を使用してツールチップ付きで Excel を HTML に変換する方法：ステップバイステップ ガイド](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Aspose.Cells .NET を使用して HTML を Excel に変換する方法：包括的ガイド](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

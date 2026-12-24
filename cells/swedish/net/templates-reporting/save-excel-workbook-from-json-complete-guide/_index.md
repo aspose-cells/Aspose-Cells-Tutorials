@@ -22,10 +22,6 @@ title: Spara Excel-arbetsbok från JSON – Komplett guide
 url: /sv/net/templates-reporting/save-excel-workbook-from-json-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara Excel-arbetsbok från JSON – Komplett guide
 
 Har du någonsin behövt **save Excel workbook** som drivs av dynamisk JSON‑data? Du är inte ensam. I många rapporteringsscenarier finns data i en webbtjänst, men affärsanvändarna vill ändå ha en polerad Excel‑fil—fullt utrustad med en malllayout och ett separat detaljblad för varje post.
@@ -211,8 +207,3 @@ Har du frågor eller vill dela dina egna variationer? Lägg en kommentar nedan�
 ![Diagram över SmartMarker‑arbetsflödet som visar JSON → Processor → Numrerade blad (save excel workbook)](image-placeholder.png){alt="save excel workbook exempel"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

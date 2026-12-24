@@ -34,10 +34,6 @@ title: Excelで印刷範囲を設定し、PowerPointにエクスポートする�
 url: /ja/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel の印刷範囲を設定して PowerPoint にエクスポートする方法
 
 スライド資料でデータを共有する前に **set print area excel** が必要な場合、本チュートリアルでその手順を詳しく解説します。印刷範囲の設定方法を確認し、次に **export excel to pptx** を実行してテキストボックスを編集可能なままにすることで、生成された PowerPoint をすぐにさらに編集できる状態にします。
@@ -166,8 +162,3 @@ public class ExportEditableShapesToPptx {
 - [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area Excel Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

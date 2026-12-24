@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lägg till HTML-RTF i Excel med Aspose.Cells för .NET
 
 ## Introduktion
@@ -204,11 +197,3 @@ För att fortsätta utforska vad Aspose.Cells erbjuder, överväg att utforska m
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Med den här guiden är du nu rustad för att förbättra dina Excel-filer med Aspose.Cells för .NET. Utforska möjligheterna och skapa mer dynamiska och visuellt tilltalande dokument idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

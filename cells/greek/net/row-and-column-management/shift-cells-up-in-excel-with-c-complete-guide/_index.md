@@ -51,10 +51,6 @@ title: Μετακίνηση κελιών προς τα πάνω στο Excel μ�
 url: /el/net/row-and-column-management/shift-cells-up-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετακίνηση Κελιών Πάνω σε Excel με C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **μετακινήσετε τα κελιά προς τα πάνω** μετά τη διαγραφή γραμμών σε ένα αρχείο Excel; Δεν είστε οι μόνοι. Είτε καθαρίζετε εισαγόμενα δεδομένα είτε περικόπτετε μια τεράστια αναφορά, η δυνατότητα αφαίρεσης των πρώτων γραμμών χωρίς να σπάσει ένας πίνακας είναι απαραίτητη δεξιότητα για κάθε προγραμματιστή C#.
@@ -244,8 +240,3 @@ class Program
 - [Διαγραφή Πολλαπλών Γραμμών σε Excel με Aspose.Cells .NET&#58; Ένας Πλήρης Οδηγός για Διαχείριση Δεδομένων](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [Πώς να Εισάγετε και να Διαγράψετε Γραμμές σε Excel με Aspose.Cells για .NET&#58; Ένας Πλήρης Οδηγός](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Πώς να Διαγράψετε Κενές Γραμμές σε Excel Χρησιμοποιώντας Aspose.Cells .NET για Καθαρισμό Δεδομένων](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

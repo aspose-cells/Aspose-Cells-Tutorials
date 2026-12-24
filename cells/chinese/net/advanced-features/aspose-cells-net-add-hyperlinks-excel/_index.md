@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells .NET 在 Excel 工作簿中添加超链接
 
 ## 介绍
@@ -158,11 +151,3 @@ Aspose.Cells for .NET 的功能远不止简单的超链接创建。以下是一�
 - **免费试用：** [获取免费试用](https://releases.aspose.com/cells/net/)
 - **临时执照：** [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 论坛 - 细胞](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

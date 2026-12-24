@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตั้งเวลาสร้าง PDF ใน .NET
 
 ## การแนะนำ
@@ -82,11 +76,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังส�
 ใช่ คุณสามารถวนซ้ำผ่านรายการไฟล์และใช้กระบวนการแปลงแบบเดียวกันกับแต่ละไฟล์ได้
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้จากที่ไหน
 คุณสามารถรับการสนับสนุนจากชุมชน Aspose ได้ที่ [ฟอรั่มสนับสนุน](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

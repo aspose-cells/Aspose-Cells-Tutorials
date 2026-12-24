@@ -22,10 +22,6 @@ title: Разбор дат японских эпох в Excel — Полно
 url: /ru/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Разбор дат японских эпох – Полный учебник C#
 
 Когда‑нибудь вам нужно было **разобрать даты японских эпох** из листа Excel и вы задавались вопросом, почему значения превращаются в странные числа? Вы не одиноки. Многие разработчики сталкиваются с этой проблемой, когда стандартный парсер `DateTime` не распознаёт стиль «Reiwa 1/04/01», используемый в японских календарях.  
@@ -238,8 +234,3 @@ Workbook saved as japan_dates_converted.xlsx
 Попробуйте, настройте параметры и позвольте библиотеке выполнить всю тяжёлую работу. Счастливого кодинга!  
 
 ![Скриншот разобранных дат японских эпох в окне консоли – пример parse japanese era dates](/images/parse-japanese-era-dates.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

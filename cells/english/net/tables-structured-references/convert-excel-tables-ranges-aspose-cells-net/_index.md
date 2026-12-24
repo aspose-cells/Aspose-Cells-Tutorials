@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Tables: Converting to Ranges with Aspose.Cells .NET
 
 In the world of data management, converting Excel tables to ranges can be a game-changer when you need greater flexibility or specific functionality that standard table features don't offer. This comprehensive guide will walk you through using Aspose.Cells for .NET to seamlessly convert an Excel table into a range. Whether you're automating reports, integrating with other systems, or simply refining your data manipulation skills in C#, this tutorial is tailored just for you.
@@ -167,11 +160,3 @@ Ready to put your newfound knowledge into practice? Get started by implementing 
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey with Aspose.Cells for .NET today and unlock the full potential of Excel data manipulation!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

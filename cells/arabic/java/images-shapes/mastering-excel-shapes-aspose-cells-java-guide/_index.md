@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان أشكال Excel في Java باستخدام Aspose.Cells: دليل شامل
 
 ## مقدمة
@@ -192,11 +185,3 @@ Aspose.Cells Java متعدد الاستخدامات بشكل لا يصدق. إل
 - **نسخة تجريبية مجانية**:ابدأ بالتجربة المجانية اليوم.
 - **رخصة مؤقتة**:تقدم بطلب للحصول على حق الوصول الكامل المؤقت إلى الميزات.
 - **منتدى الدعم**:انضم إلى المناقشات واطلب المساعدة بشأن [منتدى Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

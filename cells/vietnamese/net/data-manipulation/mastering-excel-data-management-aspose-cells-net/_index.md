@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ quản lý dữ liệu Excel với Aspose.Cells .NET: Hướng dẫn toàn diện dành cho nhà phát triển và nhà phân tích
 
 ## Giới thiệu
@@ -156,11 +149,3 @@ A5: Khám phá API của nó để tích hợp liền mạch với cơ sở dữ
 - **Ủng hộ**: Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để hỗ trợ cộng đồng.
 
 Hãy bắt đầu hành trình của bạn với Aspose.Cells ngay hôm nay và thay đổi cách bạn xử lý dữ liệu Excel trong các ứng dụng .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

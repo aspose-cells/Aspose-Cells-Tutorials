@@ -24,10 +24,6 @@ title: Maak een Excel‑werkmap in C# – Stapsgewijze gids met voorwaardelijke 
 url: /nl/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-werkmap maken C# – Complete programmeertutorial
 
 Heb je ooit **excel workbook c#** moeten maken “on the fly”, maar wist je niet waar te beginnen? Je bent niet de enige—veel ontwikkelaars komen tegen die muur wanneer ze voor het eerst rapporten automatiseren. In deze gids laten we je precies zien hoe je **excel workbook c#** maakt met Aspose.Cells, voorwaardelijke opmaak toepast, een datatable naar Excel importeert en uiteindelijk de werkmap opslaat als xlsx.  
@@ -218,8 +214,3 @@ Voel je vrij om te experimenteren met verschillende voorwaardelijke regels, kleu
 ---
 
 *Klaar om het zelf te proberen? Pak de code, voer hem uit, en open het gegenereerde `SmartMarkersConditional.xlsx`. Als je ergens tegenaan loopt, laat dan een reactie achter—veel plezier met coderen!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

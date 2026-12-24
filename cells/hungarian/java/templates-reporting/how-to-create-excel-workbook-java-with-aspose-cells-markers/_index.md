@@ -70,10 +70,6 @@ title: Hogyan hozzunk létre Excel munkafüzetet Java-val az Aspose.Cells jelöl
 url: /hu/java/templates-reporting/how-to-create-excel-workbook-java-with-aspose-cells-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre Excel munkafüzetet Java-val Aspose.Cells jelölőkkel
 
 Ha **create Excel workbook Java** kódra van szükséged, amely egy JSON tömböt egyetlen cellába ír, ez a tutorial pontosan megmutatja, hogyan. Az Aspose.Cells okos jelölőkkel egy egész tömböt egy értékként kezelhetsz, elkerülve a manuális ciklusokat és a cellán‑kénti írásokat.
@@ -233,8 +229,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step‑by‑Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

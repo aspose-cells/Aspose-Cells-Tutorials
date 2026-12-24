@@ -53,10 +53,6 @@ title: C# में PNG पिवट इमेज बनाएं – पूर�
 url: /hi/net/rendering-and-export/create-png-pivot-image-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PNG पिवट इमेज बनाएं – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आप C# का उपयोग करके Excel वर्कबुक से सीधे **PNG पिवट इमेज** बनाना चाहते हैं? इस ट्यूटोरियल में हम आपको दिखाएंगे कि कैसे **pivot table image निर्यात** करें, **pivot table को PNG में रेंडर** करें, और केवल तीन लाइनों के कोड में **pivot इमेज सहेजें**।
@@ -245,7 +241,6 @@ output/
 
 हैप्पी कोडिंग, और डेटा‑भारी पिवट को हल्के PNG में बदलने का आनंद लें!
 
-
 ## What Should You Learn Next?
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ का अन्वेषण कर सकें।
@@ -253,8 +248,3 @@ output/
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Create Slicer for Pivot Table in Aspose.Cells .NET](/cells/english/net/excel-slicers-management/create-slicer-pivot-table/)
 - [Create a New Pivot Table Programmatically in .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

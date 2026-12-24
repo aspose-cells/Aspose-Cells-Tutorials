@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-oldalakhoz igazítás beállításai
 
 ## Bevezetés
@@ -115,11 +109,3 @@ Az Aspose egy fórumot kínál, ahol támogatást kaphatsz és megbeszélheted a
 
 ### Szerezhetek ideiglenes licencet az Aspose.Cells-hez?
 Igen, az Aspose lehetőséget kínál ideiglenes licencre, amelyet igényelhet. [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

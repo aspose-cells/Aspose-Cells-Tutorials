@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menentukan HTML CrossType dalam Output HTML Secara Terprogram di .NET
 
 ## Bevezetés
@@ -95,11 +89,3 @@ Anda dapat menginstal Aspose.Cells melalui NuGet Package Manager di Visual Studi
 Anda dapat menemukan dokumentasi lengkap di Aspose.Cells [itt](https://reference.aspose.com/cells/net/).
 ### Apa yang harus saya lakukan jika saya menemukan kesalahan saat menyimpan berkas HTML?  
 Pastikan jalur direktori sudah benar dan Anda memiliki izin menulis untuk direktori output. Jika masalah masih berlanjut, periksa forum dukungan Aspose untuk mendapatkan bantuan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

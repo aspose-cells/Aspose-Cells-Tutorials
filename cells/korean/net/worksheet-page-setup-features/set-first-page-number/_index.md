@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트의 첫 페이지 번호 설정
 
 ## 소개
@@ -79,12 +73,3 @@ Aspose.Cells for .NET을 사용하여 Excel 워크시트의 첫 페이지 번호
 네, Aspose.Cells를 사용하면 머리글, 바닥글, 여백 등 다양한 워크시트 속성을 제어할 수 있습니다.
 ### Aspose.Cells에 대한 추가 문서는 어디에서 찾을 수 있나요?  
 자세한 가이드 및 API 참조는 다음을 방문하세요. [Aspose.Cells 문서](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

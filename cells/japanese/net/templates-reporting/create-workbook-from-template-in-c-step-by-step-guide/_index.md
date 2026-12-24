@@ -22,10 +22,6 @@ title: C#でテンプレートからワークブックを作成する – ステ
 url: /ja/net/templates-reporting/create-workbook-from-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # テンプレートからワークブックを作成する（C#） – 完全プログラミングガイド
 
 テンプレートから **create workbook from template** を作成したいと思ったことはありませんか？空白のスプレッドシート、事前にフォーマットされた請求書、あるいは何度も再利用したいデータダンプがあるかもしれません。このチュートリアルでは、既存のテンプレートから新しい Excel ファイルを作成し、Excel 形式で範囲をコピーし、結果を XLSX ファイルとして保存し、さらに PDF にエクスポートする方法を、Aspose.Cells を使って C# で実装する手順を詳しく解説します。
@@ -193,8 +189,3 @@ class Program
 - **Streaming large workbooks**（`Workbook.LoadOptions` の `MemoryOptimization` を利用してメモリ使用量を抑制）
 
 ぜひこれらのアイデアを実験し、コミュニティに結果を共有してください。コーディングを楽しんで、スプレッドシートが常に整然と保たれますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

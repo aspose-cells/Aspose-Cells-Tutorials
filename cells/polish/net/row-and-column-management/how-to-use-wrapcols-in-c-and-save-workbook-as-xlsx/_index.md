@@ -58,10 +58,6 @@ title: Jak używać WRAPCOLS w C# i zapisać skoroszyt jako XLSX
 url: /pl/net/row-and-column-management/how-to-use-wrapcols-in-c-and-save-workbook-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać WRAPCOLS w C# i zapisać skoroszyt jako XLSX
 
 Jeśli potrzebujesz **jak używać WRAPCOLS** do reorganizacji danych w pliku Excel, ten przewodnik pokaże Ci kompletną, gotową do uruchomienia rozwiązanie. Zobaczysz **przykład excel wrapcols**, nauczysz się **dzielić zakres na wiersze** za pomocą WRAPROWS oraz zakończysz **zapisaniem skoroszytu jako XLSX** — wszystko wykonane **programowo**.
@@ -229,8 +225,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [how to use wrapcols in C# – Full Guide with Excel WRAPROWS & Recalculate Formulas](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [How to Use WRAPCOLS in C# – Reshape an Array to a Matrix in Excel](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
 - [How to Use WRAPCOLS – Complete Guide for C# Excel Automation](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Seiteneinrichtung
 
 ## Einführung
@@ -60,7 +54,6 @@ Die korrekte Formatierung Ihrer Excel-Dokumente kann oft den Unterschied zwische
 
 Mit so vielen Tutorials ist die Beherrschung von Aspose.Cells für .NET kein Kinderspiel. Jede Anleitung bietet Ihnen klare und praktische Lösungen, die Ihre Tabellenkalkulationskenntnisse verbessern. Von Druckeinstellungen bis zu Seitenabmessungen – jedes Tutorial bringt Sie Ihrem Weg zum Excel-Profi näher. Sind Sie bereit, Ihre Tabellenkalkulationen zu optimieren? Entdecken Sie noch heute unsere Tutorials und schöpfen Sie das Potenzial Ihres Datenmanagements voll aus! 
 
-
 ## Anleitungen 
 | Titel | Beschreibung |
 | --- | --- |
@@ -82,11 +75,3 @@ Mit so vielen Tutorials ist die Beherrschung von Aspose.Cells für .NET kein Kin
 | [Excel-Druckqualität festlegen](./set-excel-print-quality/) Erfahren Sie in unserer Schritt-für-Schritt-Anleitung, wie Sie die Excel-Druckqualität mit Aspose.Cells für .NET einstellen. Einfache Codiertechniken für bessere Druckergebnisse. |  
 | [Excel-Drucktitel festlegen](./set-excel-print-title/) | Lernen Sie, Excel-Drucktitel mit Aspose.Cells für .NET effizient zu setzen. Optimieren Sie Ihren Druckprozess mit unserer Schritt-für-Schritt-Anleitung. |  
 | [Excel-Skalierungsfaktor festlegen](./set-excel-scaling-factor/) | Lernen Sie, Excel-Dateien einfach zu bearbeiten und den Skalierungsfaktor mit Aspose.Cells für .NET anzupassen. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar arco a la hoja de cálculo en Excel
 
 ## Introducción
@@ -121,11 +115,3 @@ Sí, puedes probar Aspose.Cells usando su [Prueba gratuita](https://releases.asp
 Aspose.Cells admite varios lenguajes, incluidos C#, VB.NET y más.
 ### ¿Dónde puedo obtener soporte para Aspose.Cells?
 Puede obtener ayuda a través de [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pivot mezők csoportosítása Excelben az Aspose.Cells for Java segítségével
 
 ## Bevezetés
@@ -183,11 +176,3 @@ Fedezzen fel többet az Aspose.Cells könyvtár egyéb funkcióinak megismerés�
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

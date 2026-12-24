@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertieren Sie Excel-Diagramme mit Aspose.Cells für .NET in PDF: Ein umfassender Leitfaden
 
 ## Einführung
@@ -190,12 +183,3 @@ In dieser Anleitung erfahren Sie, wie Sie Excel-Diagramme mit Aspose.Cells für 
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Mit Aspose.Cells für .NET können Sie Excel-Daten nahtlos in Ihre Anwendungen integrieren und in universell zugänglichen Formaten wie PDF teilen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

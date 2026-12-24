@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat konvertálása tartományba Excelben
 
 ## Bevezetés
@@ -75,12 +69,3 @@ Természetesen! Új táblázatokat hozhatsz létre az Excel fájlban, még a meg
 Átfogó dokumentációt és példákat talál a következő címen: [Aspose.Cells dokumentációs oldal](https://reference.aspose.com/cells/net/).
 ### Mi van, ha problémába ütközöm az Aspose.Cells használata közben?
 Segítséget és betekintést az Aspose fórumon kérhetsz. [itt](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Cách loại bỏ autofilter khỏi các bảng Excel bằng C#
 url: /vi/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách loại bỏ autofilter khỏi các bảng Excel bằng C#
 
 Nếu bạn cần **loại bỏ autofilter khỏi Excel**, hướng dẫn này sẽ chỉ cho bạn cách thực hiện bằng cách lập trình với C#. Bạn sẽ học cách ẩn mũi tên bộ lọc trong Excel và tắt bộ lọc bảng để trang tính trông sạch sẽ.
@@ -219,8 +215,3 @@ Các tutorial sau đây liên quan chặt chẽ và mở rộng các kỹ thuậ
 - [hide filter arrows excel with C# – Complete Guide](/cells/english/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/)
 - [Clear filter UI in Excel with C# – Remove AutoFilter Button](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [How to Use AutoFilter in C# Excel Automation – Full Step‑by‑Step Guide](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

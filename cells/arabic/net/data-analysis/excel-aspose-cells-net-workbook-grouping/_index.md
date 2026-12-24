@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تجميع المصنفات وتلخيصها في Excel باستخدام Aspose.Cells .NET
 
 يُعدّ Excel أداةً أساسيةً لتحليل البيانات، إلا أن إدارة مجموعات البيانات الكبيرة قد تُشكّل تحديًا. مع Aspose.Cells لـ .NET، يُمكنك بسهولة تهيئة المصنفات، وتجميع الصفوف أو الأعمدة، وتعيين أعمدة التلخيص، وحفظ ملفاتك بكفاءة. سيُرشدك هذا الدليل إلى هذه الميزات لتحسين إدارة ملفات Excel.
@@ -193,11 +186,3 @@ workbook.Save(outputDir + "/output.xls");
 ---
 
 باتباع هذا الدليل، ستكون على الطريق الصحيح لإتقان التعامل مع ملفات Excel باستخدام Aspose.Cells لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

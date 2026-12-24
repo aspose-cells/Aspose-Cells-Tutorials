@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hàng tóm tắt bên phải với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -94,11 +88,3 @@ Aspose.Cells có thể hoạt động với nhiều định dạng Excel khác n
 Bạn có thể nhận được hỗ trợ bằng cách truy cập [Diễn đàn hỗ trợ Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### Tôi có thể tạo biểu đồ bằng Aspose.Cells không?
 Chắc chắn rồi! Aspose.Cells hỗ trợ tạo nhiều loại biểu đồ, cho phép bạn trực quan hóa dữ liệu của mình một cách hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

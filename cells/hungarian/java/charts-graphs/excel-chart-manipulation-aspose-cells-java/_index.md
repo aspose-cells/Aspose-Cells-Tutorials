@@ -65,10 +65,6 @@ url: /hu/java/charts-graphs/excel-chart-manipulation-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel diagramok manipulálásának automatizálása Java-ban az Aspose.Cells segítségével
 
 ## Bevezetés
@@ -261,11 +257,3 @@ A: Látogasd meg a [official documentation](https://reference.aspose.com/cells/j
 - [Excel diagram hozzáférés automatizálása Aspose.Cells Java-val: Lépésről lépésre útmutató](/cells/java/charts-graphs/excel-charts-access-aspose-cells-java/)
 - [Hogyan hozzunk létre Excel diagramot trendvonallal és exportáljuk képként az Aspose.Cells for Java segítségével](/cells/java/advanced-excel-charts/trendline-analysis/)
 - [Dinamikus Excel diagramok létrehozása Aspose.Cells Java-val: Átfogó útmutató fejlesztőknek](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

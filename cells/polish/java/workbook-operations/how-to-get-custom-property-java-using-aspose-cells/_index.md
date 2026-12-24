@@ -60,10 +60,6 @@ title: Jak uzyskać własną właściwość Java przy użyciu Aspose.Cells
 url: /pl/java/workbook-operations/how-to-get-custom-property-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak pobrać własność niestandardową w Javie przy użyciu Aspose.Cells
 
 Jeśli potrzebujesz **pobrać własność niestandardową w Javie** dla skoroszytu XLSB, ten samouczek pokaże Ci kompletne rozwiązanie. Przejdziemy krok po kroku, jak **odczytać wartość własności niestandardowej** z arkusza przy użyciu Aspose.Cells for Java.
@@ -233,8 +229,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [How to Create a Custom Static Value Function in Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

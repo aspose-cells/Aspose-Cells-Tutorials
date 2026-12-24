@@ -31,10 +31,6 @@ title: Встраивание шрифтов в XPS с помощью C# – П
 url: /ru/net/xps-and-pdf-operations/embed-fonts-in-xps-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Встраивание шрифтов в XPS с помощью C# – Полное руководство по программированию
 
 Когда‑то вам нужно **встроить шрифты в XPS**, но вы не знали, какие флаги API включить? Вы не одиноки — многие разработчики сталкиваются с этой проблемой при экспорте PDF или других документов в формат XPS. Хорошая новость: с несколькими строками C# и правильными параметрами вы можете запаковать шрифты прямо в файл XPS и гарантировать одинаковый рендеринг везде.
@@ -219,8 +215,3 @@ class EmbedFontsInXpsDemo
 - [Экспорт Excel в XPS с помощью Aspose.Cells .NET](/cells/english/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [Как извлечь шрифты из файлов Excel с помощью Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Рендеринг Excel в PNG, TIFF, PDF с пользовательскими шрифтами в .NET с использованием Aspose.Cells](/cells/english/net/workbook-operations/render-excel-custom-fonts-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

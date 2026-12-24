@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detener la conversión o la carga mediante el Monitor de interrupciones
 
 ## Introducción
@@ -126,11 +120,3 @@ Sí, modificar el retraso en `WaitForWhileAndThenInterrupt()` a un tiempo más c
 ### ¿El proceso de interrupción afectará el rendimiento?  
 El impacto es mínimo y resulta muy beneficioso para gestionar procesos de larga duración.
 Para obtener más información, consulte la [Documentación de Aspose.Cells para .NET](https://reference.aspose.com/cells/net/)Si necesitas ayuda, consulta la [Foro de soporte](https://forum.aspose.com/c/cells/9) o conseguir uno [Prueba gratuita](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

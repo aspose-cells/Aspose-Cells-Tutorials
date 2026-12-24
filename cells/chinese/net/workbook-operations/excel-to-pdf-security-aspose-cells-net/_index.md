@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 将 Excel 安全地转换为 PDF：分步指南
 
 ## 介绍
@@ -205,11 +198,3 @@ A5：访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求帮�
 - **支持：** 从 Aspose 社区获取帮助 ([关联](https://forum.aspose.com/c/cells/9))
 
 立即使用 Aspose.Cells for .NET 踏上安全文档转换之旅！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

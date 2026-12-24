@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengedit Komentar Berulir Excel Menggunakan Aspose.Cells di Java
 
 Excel sangat penting untuk kolaborasi dan manajemen data, tetapi mengedit komentar berulir secara terprogram dapat menjadi tantangan. Tutorial ini memandu Anda menggunakan pustaka Aspose.Cells untuk mengedit komentar berulir secara efisien dalam file Excel dengan Java.
@@ -161,12 +154,3 @@ Jika Anda merasa tutorial ini bermanfaat, cobalah menerapkan teknik-teknik ini d
 - **Ingyenes próbaverzió**: [Próbálja ki az Aspose.Cells-t ingyen](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

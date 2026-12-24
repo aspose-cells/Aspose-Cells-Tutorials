@@ -22,10 +22,6 @@ title: C#에서 새 워크북 만들기 – 단계별 가이드
 url: /ko/net/excel-workbook/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 새 워크북 만들기 – 완전 프로그래밍 가이드
 
 새 **워크북을 만들**어야 하는데 어떤 객체부터 사용해야 할지 몰라 고민한 적 있나요? 혼자가 아닙니다. 많은 개발자들이 Excel 파일을 자동화할 때 바로 그 지점에서 막히곤 합니다. 이번 튜토리얼에서는 새 워크북을 생성하고, 테이블을 삽입하고, 자동 필터를 토글한 뒤 **워크북을 xlsx 형식으로 저장**하는 과정을 명확하고 실행 가능한 코드와 함께 단계별로 살펴보겠습니다.
@@ -196,8 +192,3 @@ public class WorkbookDemo
 - **기존 워크북 읽기** – `new Workbook()` 대신 `new Workbook("ExistingFile.xlsx")`를 사용해 기존 파일을 수정해 보세요.
 
 이 아이디어들을 자유롭게 실험해 보고, 궁금한 점이 있으면 언제든 댓글로 알려 주세요. 즐거운 코딩 되시고, C#으로 Excel 자동화를 마음껏 즐기세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

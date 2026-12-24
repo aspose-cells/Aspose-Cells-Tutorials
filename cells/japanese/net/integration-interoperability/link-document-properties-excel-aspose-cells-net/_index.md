@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET をマスターする: Excel でドキュメント プロパティをリンクする
 
 **導入**
@@ -197,11 +190,3 @@ Aspose.Cellsの機能をさらに詳しく知りたい場合は、グラフ操�
 - **サポートフォーラム**他のユーザーや専門家と交流しましょう [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET を使用して、さらに探索し、創造的に実装し、Excel ベースのアプリケーションを強化し続けましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

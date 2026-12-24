@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar en arbetsbok och ställer in anpassad pappersstorlek med Aspose.Cells för Java
 
 ## Introduktion
@@ -173,12 +166,3 @@ För att utforska Aspose.Cells funktioner ytterligare, fördjupa dig i [dokument
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Dyk ner i Aspose.Cells för Java och höj dina Excel-automatiseringsprojekt till det yttersta idag!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

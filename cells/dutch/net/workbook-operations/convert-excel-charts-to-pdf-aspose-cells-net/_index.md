@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Converteer Excel-grafieken naar PDF met Aspose.Cells voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -190,12 +183,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Excel-grafieken naar pdf's
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door Aspose.Cells voor .NET te gebruiken, kunt u Excel-gegevens naadloos integreren in uw applicaties en delen in universeel toegankelijke formaten zoals PDF. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

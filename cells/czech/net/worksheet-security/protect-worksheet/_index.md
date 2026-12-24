@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chraňte celý pracovní list pomocí Aspose.Cells
 
 ## Zavedení
@@ -90,11 +84,3 @@ Rozhodně! V závislosti na vašich potřebách můžete použít různé typy o
 Můžete procházet listy v sešitu a na každý z nich jednotlivě aplikovat ochranu.
 ### Jak otestuji, zda je pracovní list chráněný?  
 Zda je pracovní list chráněn, můžete zkontrolovat pomocí `IsProtected` majetek `Worksheet` třída.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

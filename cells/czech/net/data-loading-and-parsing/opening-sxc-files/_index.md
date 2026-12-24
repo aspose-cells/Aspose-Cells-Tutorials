@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otevírání souborů SXC
 
 ## Zavedení
@@ -95,11 +89,3 @@ Aspose.Cells je prémiový produkt a ačkoli jsou k dispozici bezplatné zkušeb
 Ano! Jakmile načtete soubor SXC do objektu Workbook, můžete snadno manipulovat s daty v jeho buňkách.
 ### Kde najdu více informací o Aspose.Cells?
 Pro další podrobnosti a pokročilé funkce se podívejte na [dokumentace](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

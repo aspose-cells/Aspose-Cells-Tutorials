@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bỏ bảo vệ bảng tính Simply Protected bằng Aspose.Cells
 
 ## Giới thiệu
@@ -82,12 +76,3 @@ Không, Aspose.Cells hoạt động độc lập với Microsoft Excel, do đó 
 Có, bạn có thể. Aspose.Cells hỗ trợ nhiều định dạng, bao gồm `XLSX`. Chỉ cần thay đổi định dạng lưu cho phù hợp trong `Save` phương pháp.
 ### Aspose.Cells có khả dụng cho các nền tảng khác ngoài .NET không?
 Có, Aspose.Cells có phiên bản dành cho Java và các nền tảng khác, cho phép sử dụng chức năng tương tự trên nhiều môi trường lập trình khác nhau.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

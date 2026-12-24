@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gegevens rangschikken in .NET-draaitabellen met behulp van Aspose.Cells
 
 ## Invoering
@@ -194,11 +187,3 @@ Ja, Aspose.Cells kan worden geïntegreerd in webapplicaties die zijn geschreven 
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Implementeer deze procedures om Aspose.Cells optimaal te benutten in uw .NET-toepassingen en uw mogelijkheden voor Excel-gegevensbeheer te verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Determinar si una forma es Smart Art en Excel
 
 ## Introducción
@@ -96,11 +90,3 @@ Aunque hay una versión de prueba disponible, Aspose.Cells es una biblioteca de 
 Puedes solicitar ayuda en el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9).
 ### ¿Dónde puedo encontrar más documentación sobre Aspose.Cells?
 Hay documentación completa disponible [aquí](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

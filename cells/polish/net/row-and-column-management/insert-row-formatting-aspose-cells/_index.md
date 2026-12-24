@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw wiersz z formatowaniem w Aspose.Cells .NET
 
 ## Wstęp
@@ -105,12 +99,3 @@ Tak, ważne jest, aby zamknąć strumień pliku w celu zwolnienia wszelkich zaso
 Aspose.Cells obsługuje różne formaty, w tym m.in. XLSX, CSV i PDF.
 ### Jak mogę dowiedzieć się więcej o funkcjach Aspose.Cells?
 Więcej funkcji i funkcjonalności możesz poznać, odwiedzając stronę [dokumentacja](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

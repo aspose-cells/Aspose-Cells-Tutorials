@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelデータの保存と警告
 
 ## 導入
@@ -40,11 +34,3 @@ Excelでデータを並べ替えるのは簡単そうに聞こえますよね？
 この簡単なステップバイステップのチュートリアルで、Aspose.Cells for .NET を使用して Excel セル内の一重引用符のプレフィックスを保持する方法を学びます。
 ### [Excelでデータを並べ替える際に並べ替えの警告を指定する](./specify-sort-warning-while-sorting-data-in-excel/)
 Aspose.Cells for .NET を使えば、Excel データを簡単に並べ替えることができます。この包括的なチュートリアルでは、Excel データを効果的に管理するための方法をステップバイステップで学びます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

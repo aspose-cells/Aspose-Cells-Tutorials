@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कार्यपुस्तिका में ID के साथ कस्टम XML भाग जोड़ें
 
 ## परिचय
@@ -113,12 +107,3 @@ Aspose.Cells एक मजबूत .NET लाइब्रेरी है ज�
 यदि आपको आईडी नहीं पता है, तो आप लूप के माध्यम से जा सकते हैं `CustomXmlParts` उपलब्ध भागों और उनकी आईडी को देखने के लिए संग्रह में जाएं, जिससे उन्हें पहचानना और उन तक पहुंचना आसान हो जाएगा।
 ### मैं Aspose.Cells के लिए अधिक संसाधन या समर्थन कहां पा सकता हूं?  
 आप इसकी जांच कर सकते हैं [प्रलेखन](https://reference.aspose.com/cells/net/) विस्तृत मार्गदर्शन के लिए, या जाएँ [सहयता मंच](https://forum.aspose.com/c/cells/9) सामुदायिक सहायता के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

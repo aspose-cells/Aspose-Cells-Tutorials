@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल पूर्वनिर्धारित शैलियाँ और स्वरूपण का उपयोग करना
 
 ## परिचय
@@ -106,11 +100,3 @@ workbook.Save(dataDir + "book1.out.xlsx");
 आप फ़ॉन्ट, रंग, बॉर्डर और बहुत कुछ को स्टाइल कर सकते हैं, जिससे आपकी स्प्रेडशीट को व्यापक रूप से अनुकूलित किया जा सकता है।
 ### मैं अधिक विस्तृत दस्तावेज कहां पा सकता हूं?
 व्यापक जाँच करें [प्रलेखन](https://reference.aspose.com/cells/net/) अधिक उदाहरणों और सुविधाओं के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

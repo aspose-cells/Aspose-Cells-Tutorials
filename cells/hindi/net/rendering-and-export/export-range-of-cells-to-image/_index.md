@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells के साथ कोशिकाओं की श्रेणी को छवि में निर्यात करें
 
 ## परिचय
@@ -114,11 +108,3 @@ Console.WriteLine("ExportRangeOfCellsInWorksheetToImage executed successfully.\r
 बिल्कुल! आप अपने एक्सेल कार्यों को स्वचालित करने के लिए इस कोड को बड़े अनुप्रयोगों या स्क्रिप्ट में एकीकृत कर सकते हैं।
 ### मुझे अतिरिक्त सहायता कहां मिल सकती है?
 अधिक सहायता के लिए कृपया यहां जाएं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

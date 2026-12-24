@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 创建自定义尺寸表 PDF：分步指南
 
 ## 介绍
@@ -138,11 +131,3 @@ Aspose.Cells 支持各种实际应用，例如：
 - **免费试用：** 从免费试用开始测试功能。
 - **临时执照：** 申请临时访问权限以全面评估 Aspose.Cells。
 - **支持：** 如有任何疑问，请访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

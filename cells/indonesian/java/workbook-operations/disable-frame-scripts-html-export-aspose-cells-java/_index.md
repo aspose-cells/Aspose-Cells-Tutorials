@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menonaktifkan Skrip Bingkai dan Properti Dokumen Selama Ekspor HTML dengan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -156,11 +149,3 @@ Jelajahi lebih banyak fitur Aspose.Cells dengan memeriksa [hivatalos dokumentác
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda dengan Aspose.Cells hari ini dan tingkatkan aplikasi Java Anda dengan menangani data Excel secara mulus!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

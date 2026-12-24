@@ -24,10 +24,6 @@ title: Vytvoření Excel sešitu v C# – krok za krokem průvodce zápisem dat 
 url: /cs/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu C# – Zapsání dat a uložení jako XLSX
 
 Už jste někdy potřebovali **create Excel workbook C#** od nuly a nebyli si jisti, jak do buňky vložit správnou hodnotu data? Nejste v tom sami. V mnoha podnikových aplikacích je první věc, kterou uděláte, vygenerování tabulky, a jakmile se pokusíte vložit datum v japonském éře, API vám hodí křivku.
@@ -235,8 +231,3 @@ Prošli jsme kompletním scénářem **create Excel workbook C#**: inicializace 
 Jste připraveni na další krok? Zkuste exportovat celou datovou tabulku, přidat vzorce nebo generovat grafy – vše pomocí stejného API Aspose.Cells. Pokud narazíte na nečekané chování, komunita kolem Aspose je aktivní a oficiální dokumentace nabízí podrobnější informace o stylování, kontingenčních tabulkách a dalších funkcích.
 
 Šťastné kódování a ať se vaše tabulky vždy otevřou bez varování „Našli jsme problém“! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

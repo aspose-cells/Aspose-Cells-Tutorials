@@ -63,10 +63,6 @@ title: How to copy pivot tables between Excel workbooks in Java
 url: /java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to copy pivot tables between Excel workbooks in Java
 
 If you need to **how to copy pivot** tables from one Excel file to another, this guide gives you a ready‑to‑run solution. By the end of the first two sentences you’ll know exactly which API calls preserve the pivot definition while copying the data range.
@@ -254,17 +250,10 @@ Next, explore related topics such as **updating pivot cache programmatically**, 
 
 Happy coding, and feel free to experiment with larger ranges, multiple pivots, or custom styling – the same pattern applies across all scenarios.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Create Pivot Tables in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [How to Copy Multiple Columns in Excel Using Aspose.Cells Java: A Complete Guide](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Copy Images Between Sheets in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

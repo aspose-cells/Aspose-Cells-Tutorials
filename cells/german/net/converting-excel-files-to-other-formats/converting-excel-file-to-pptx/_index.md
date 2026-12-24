@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmgesteuertes Konvertieren einer Excel-Datei in PPTX in .NET
 
 ## Einführung
@@ -107,11 +101,3 @@ Sie können diesen Code ohne Lizenz ausführen, die Ausgabe enthält jedoch ein 
 
 ### Ist es möglich, die Konvertierung für mehrere Dateien zu automatisieren?
 Ja, Sie können diesen Vorgang automatisieren, indem Sie eine Liste von Excel-Dateien durchlaufen und sie mit denselben Schritten in PPTX konvertieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

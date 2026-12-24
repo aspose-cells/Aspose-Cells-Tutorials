@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจจับประเภทลิงก์ในเวิร์กบุ๊ก
 
 ## การแนะนำ
@@ -90,11 +84,3 @@ Aspose.Cells เป็นไลบรารี .NET อันทรงพลั�
 ตรวจสอบให้แน่ใจว่าไฟล์ Excel ของคุณมีไฮเปอร์ลิงก์และคุณกำลังชี้ไปที่ช่วงที่ถูกต้องในเวิร์กชีต
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Cells ได้จากที่ไหน
 การ [เอกสารประกอบ](https://reference.aspose.com/cells/net/) เป็นแหล่งข้อมูลที่ยอดเยี่ยมสำหรับการเรียนรู้เพิ่มเติมเกี่ยวกับคุณลักษณะต่างๆ ของมัน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

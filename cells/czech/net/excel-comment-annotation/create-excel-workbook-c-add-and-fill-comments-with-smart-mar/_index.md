@@ -22,10 +22,6 @@ title: Vytvořit Excel sešit v C# – Přidat a vyplnit komentáře pomocí chy
 url: /cs/net/excel-comment-annotation/create-excel-workbook-c-add-and-fill-comments-with-smart-mar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu C# – Přidání a vyplnění komentářů pomocí Smart Markers
 
 Už jste někdy potřebovali **create Excel workbook C#** a přemýšleli, jak vložit komentář, který se automaticky aktualizuje? Nejste v tom sami. V mnoha scénářích reportování chcete komentář buňky, který říká *„Created by Alice on 2024‑07‑15“* bez ručního kódování jména nebo data pokaždé.
@@ -236,8 +232,3 @@ A: Získejte cílový list (`workbook.Worksheets["MySheet"]`) a opakujte **Krok�
 Právě jsme prošli celý proces **create excel workbook c#**, **add comment to excel**, a **fill excel comment** pomocí Smart Markerů. Řešení je kompaktní, znovupoužitelné a připravené pro produkci.  
 
 Vyzkoušejte to, upravte zástupné symboly a nechte knihovnu udělat těžkou práci. Pokud narazíte na problémy, zanechte komentář níže – šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

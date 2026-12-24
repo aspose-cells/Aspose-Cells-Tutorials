@@ -25,10 +25,6 @@ title: Hogyan töltsünk be Markdownot Excelbe – Teljes C# útmutató
 url: /hu/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk be Markdown‑t Excelbe – Teljes C# útmutató
 
 Gondolkodtál már azon, **hogyan töltsünk be markdown‑t**, és azonnal Excel‑lapra alakítsuk? Nem vagy egyedül. Sok fejlesztő akad el, amikor dokumentáció‑stílusú markdown‑táblázatokat kell egy táblázatkezelőbe konvertálni jelentés‑ vagy adat‑elemzési feladatokhoz.  
@@ -247,8 +243,3 @@ A következő lépések lehetnek:
 - **Exportálás más formátumokba** (CSV, PDF) ugyanazzal a `Workbook.Save` overload‑dal.
 
 Kísérletezz nyugodtan, és ha elakadsz, írj egy megjegyzést alább. Boldog kódolást, és élvezd a sima szöveges táblázatok elegáns Excel‑dashboardokká alakítását!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

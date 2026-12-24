@@ -23,10 +23,6 @@ title: Exportar rango de hoja de cálculo en C# – Guía completa de programaci
 url: /es/net/excel-data-export-retrieval/export-worksheet-range-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar rango de hoja de cálculo en C# – Guía completa de programación
 
 ¿Alguna vez necesitaste **exportar rango de hoja de cálculo** pero la salida predeterminada simplemente no era lo que querías? No eres el único—muchos desarrolladores se topan con ese obstáculo cuando intentan extraer un bloque de celdas a un archivo CSV o JSON. ¿La buena noticia? Con unas pocas líneas de C# puedes no solo **exportar rango de Excel** sino también **personalizar la exportación de celdas** para que coincida con cualquier formato posterior.
@@ -179,8 +175,3 @@ Hemos cubierto **cómo exportar rango de hoja de cálculo** con control total so
 ¿Próximos pasos? Prueba cambiar el envoltorio de corchetes por un formato amigable con JSON, o experimenta con lógica condicional que omita filas ocultas. También podrías explorar exportar directamente a un `MemoryStream` para respuestas de API web—sin archivos temporales.
 
 Si has seguido el tutorial, ahora tienes un patrón sólido y reutilizable para exportar cualquier rango de hoja de cálculo exactamente como lo necesitas. ¡Feliz codificación, y siéntete libre de dejar un comentario si encuentras algún problema!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

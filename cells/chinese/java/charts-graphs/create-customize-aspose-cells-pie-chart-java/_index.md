@@ -42,10 +42,6 @@ url: /zh/java/charts-graphs/create-customize-aspose-cells-pie-chart-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells 创建 Java 饼图
 
 ## 介绍
@@ -270,12 +266,3 @@ A: 必须，合法许可证可去除评估水印并解锁全部功能。
 - [使用 Aspose.Cells for Java 自定义 Excel 图表数据标签：一步一步指南](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [使用 Aspose.Cells Java 创建动态 Excel 图表：面向开发者的综合指南](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [使用 Aspose.Cells Java 创建并自定义 Excel 工作簿：一步一步指南](/cells/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Workbook Creation and Management with Aspose.Cells .NET
 
 ## Introduction
@@ -196,11 +189,3 @@ Next steps could include exploring advanced features like styling cells or addin
 - **Free Trial**: Test features with a free trial at the [Trial Download](https://releases.aspose.com/cells/net/).
 - **Temporary License**: Obtain a temporary license from [here](https://purchase.aspose.com/temporary-license/).
 - **Support**: Join discussions and seek help on the [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

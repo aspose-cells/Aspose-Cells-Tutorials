@@ -25,10 +25,6 @@ title: Egyéni tulajdonság hozzáadása Excelben C#‑val – Lépésről lép�
 url: /hu/net/document-properties/how-to-add-custom-property-in-excel-with-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá egyedi tulajdonságot az Excelhez C#‑ban – Lépés‑ről‑lépésre útmutató
 
 Kíváncsi voltál már arra, **hogyan adjunk hozzá egyedi tulajdonságot** egy Excel fájlhoz C#‑ban? Ebben az útmutatóban végigvezetünk az Excel munkafüzet betöltésén, az egyedi tulajdonságok elérésén, és az eredmény konzolra írásán. Ez egy gyakori helyzet, amikor egy munkalapot metaadatokkal, például „Department” vagy „Budget” címkével szeretnél ellátni anélkül, hogy a látható adatokat módosítanád.
@@ -228,8 +224,3 @@ Most megmutattuk, **hogyan adjunk hozzá egyedi tulajdonságot** egy Excel munka
 A következő lépésben érdemes lehet a **access custom properties c#** funkciót a munkafüzet szintjén felfedezni, vagy bonyolultabb adattípusokkal, például dátumokkal és logikai értékekkel kísérletezni. Ha érdekel a jelentésgenerálás automatizálása, nézd meg a **write console output c#** útmutatónkat a nagy adathalmazok naplózásához, vagy merülj el a **load excel workbook c#** sorozatban a fejlett lapkezeléshez.
 
 Nyugodtan módosítsd a tulajdonságneveket, adj hozzá saját metaadatokat, és integráld ezt a mintát nagyobb adatfeldolgozó folyamatokba. Boldog kódolást, és legyenek a táblázataid gazdagon annotálva!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: C#でEXPAND関数を使用してExcelブックを作成する方法
 url: /ja/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-with-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でEXPAND関数を使用してExcel workbookを作成する方法
 
 プログラムで **Excel workbook** を作成する必要がある場合、このガイドでは完全な実行可能なソリューションを示します。**populate column with numbers** の方法、**EXPAND** 関数を使用してデータを横方向に展開する方法、**force formula calculation** の方法、そして最終的に **save workbook as XLSX** する方法が分かります。
@@ -206,8 +202,3 @@ class Program
 - [C#でExcelの余接関数を計算する方法 – ワークブック作成、EXPAND使用](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [C#でWRAPCOLSを使用する方法 – ラップ関数でExcelワークブックを作成](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Aspose.Cells for .NET を使用して Excel ワークブックを ODS として作成・保存する方法](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,12 +63,6 @@ url: /vi/java/calculation-engine/aspose-cells-java-manual-calculation-mode/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thành thạo Aspose.Cells Java: đặt chế độ tính công thức thành thủ công
 
 ## Giới thiệu
@@ -224,16 +218,8 @@ A: Khám phá tài liệu chính thức tại [Aspose Documentation](https://ref
 **Kiểm thử với:** Aspose.Cells 25.3 for Java  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Aspose.Cells Java: Hướng dẫn Engine Tính toán Tùy chỉnh](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
 - [Thành thạo Aspose.Cells Java: Cách Ngắt Quá trình Tính công thức trong Workbook Excel](/cells/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Cách triển khai Tính toán Ô Đệ quy trong Aspose.Cells Java để Tự động hóa Excel nâng cao](/cells/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

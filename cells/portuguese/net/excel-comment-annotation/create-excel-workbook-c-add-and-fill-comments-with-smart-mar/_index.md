@@ -25,10 +25,6 @@ title: Criar Pasta de Trabalho Excel C# – Adicionar e Preencher Comentários c
 url: /pt/net/excel-comment-annotation/create-excel-workbook-c-add-and-fill-comments-with-smart-mar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel C# – Adicionar e Preencher Comentários com Marcadores Inteligentes
 
 Já precisou **criar pasta de trabalho Excel C#** e se perguntou como incorporar um comentário que se atualiza automaticamente? Você não está sozinho. Em muitos cenários de relatórios, você quer um comentário de célula que diga *“Created by Alice on 2024‑07‑15”* sem codificar o nome ou a data a cada vez.  
@@ -245,8 +241,3 @@ Experimente os trechos, troque a fonte de dados e você dominará rapidamente **
 Acabamos de percorrer todo o processo de **criar pasta de trabalho excel c#**, **adicionar comentário ao excel** e **preencher comentário do excel** usando Marcadores Inteligentes. A solução é compacta, reutilizável e pronta para produção.  
 
 Teste, ajuste os placeholders e deixe a biblioteca fazer o trabalho pesado. Se encontrar algum obstáculo, deixe um comentário abaixo — feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

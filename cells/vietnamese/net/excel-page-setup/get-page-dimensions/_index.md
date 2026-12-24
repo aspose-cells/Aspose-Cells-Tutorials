@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận Kích thước Trang
 
 ## Giới thiệu
@@ -149,11 +143,3 @@ Có! Bạn có thể nhận phiên bản dùng thử miễn phí từ: [Dùng th
 
 ### Tôi có thể nhận được hỗ trợ cho Aspose.Cells như thế nào?
 Bạn có thể nhận trợ giúp bằng cách truy cập diễn đàn hỗ trợ Aspose: [Hỗ trợ Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

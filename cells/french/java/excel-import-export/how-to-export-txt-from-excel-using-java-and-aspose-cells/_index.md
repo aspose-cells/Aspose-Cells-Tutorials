@@ -57,10 +57,6 @@ title: Comment exporter du txt depuis Excel avec Java et Aspose.Cells
 url: /fr/java/excel-import-export/how-to-export-txt-from-excel-using-java-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exporter du txt depuis Excel avec Java et Aspose.Cells
 
 Si vous avez besoin de **comment exporter du txt** depuis un classeur Excel, ce guide fournit une solution complète. Vous verrez comment définir les chiffres significatifs, conserver les chiffres significatifs, et enfin enregistrer le classeur au format txt en quelques lignes de code Java.
@@ -244,8 +240,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Enregistrer Excel en txt – Guide complet C# pour exporter les nombres avec chiffres significatifs](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
 - [Comment exporter Excel en TXT avec un nombre limité de chiffres significatifs en Java](/cells/english/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
 - [Définir un séparateur de cellule personnalisé – Exporter un tableau Excel en TXT](/cells/english/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

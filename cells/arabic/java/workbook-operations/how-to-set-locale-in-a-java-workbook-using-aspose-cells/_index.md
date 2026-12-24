@@ -44,10 +44,6 @@ title: كيفية تعيين الإعدادات الإقليمية في دفتر
 url: /ar/java/workbook-operations/how-to-set-locale-in-a-java-workbook-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين اللغة المحلية في دفتر عمل Java باستخدام Aspose.Cells
 
 تعيين اللغة المحلية في دفتر عمل Java هو طلب شائع عندما تحتاج إلى تكييف جدول البيانات الخاص بك مع مناطق مختلفة. في هذا الدليل ستتعلم كيفية تعيين اللغة المحلية، تغيير لغة دفتر العمل، وتعيين التقويم إلى اليابانية باستخدام Aspose.Cells API.
@@ -246,8 +242,3 @@ public class FullLocaleExample {
 - [تنسيق تاريخ Aspose Cells: كيفية تعيين تنسيق تاريخ مخصص في Java](/cells/english/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/)
 - [كيفية تعيين اللغة في ملفات Excel باستخدام Aspose.Cells .NET للدعم متعدد اللغات](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [كيفية تعيين تنسيق رقم الخلية وتحويل التواريخ اليابانية في C# باستخدام Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

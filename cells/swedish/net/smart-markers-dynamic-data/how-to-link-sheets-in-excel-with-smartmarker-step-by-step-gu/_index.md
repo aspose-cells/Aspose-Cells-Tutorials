@@ -49,10 +49,6 @@ title: Hur man länkar blad i Excel med SmartMarker – Steg‑för‑steg‑gui
 url: /sv/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man länkar blad i Excel med SmartMarker – Steg‑för‑steg‑guide
 
 Har du någonsin funderat **hur man länkar blad** i Excel utan att manuellt kopiera rader eller skriva oändliga VBA‑loopar? Du är inte ensam. De flesta utvecklare stöter på problem när de behöver en ren master‑detail‑rapport som hålls i synk när data förändras. Den goda nyheten? SmartMarkerProcessor gör det tunga arbetet åt dig och förvandlar några rader C# till en fullständig master‑detail‑arbetsbok.
@@ -202,8 +198,6 @@ processor.Map("MasterId", "Id"); // tells the engine that MasterId maps to Id
 
 När vi sätter ihop allt, här är ett komplett, kopiera‑och‑klistra‑klart program som du kan köra omedelbart.
 
-
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
@@ -211,8 +205,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Mästra externa länkningsformler i Excel med Aspose.Cells för Java](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
 - [Mästra dynamiska Excel‑blad i Java med Aspose.Cells: En omfattande guide](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Mästra dynamiska Excel‑rapporter med Aspose.Cells Java: Namngivna områden & komplexa formler](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

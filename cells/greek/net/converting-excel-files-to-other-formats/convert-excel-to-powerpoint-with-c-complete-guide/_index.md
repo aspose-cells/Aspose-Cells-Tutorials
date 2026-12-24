@@ -34,10 +34,6 @@ title: Μετατροπή Excel σε PowerPoint με C# – Πλήρης Οδη�
 url: /el/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Excel σε PowerPoint με C# – Πλήρης Οδηγός
 
 Κάποτε χρειάστηκε να **μετατρέψετε Excel σε PowerPoint** αλλά δεν ήξερατε από πού να ξεκινήσετε; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν θέλουν να μετατρέψουν ένα φύλλο εργασίας σε παρουσίαση χωρίς να αντιγράψουν τα δεδομένα χειροκίνητα.  
@@ -297,8 +293,3 @@ Added custom title slide and saved final_output.pptx
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Convert Excel To Powerpoint Aspose Cells Dotnet](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Convert Excel To Powerpoint Aspose Cells Dotnet](/cells/french/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

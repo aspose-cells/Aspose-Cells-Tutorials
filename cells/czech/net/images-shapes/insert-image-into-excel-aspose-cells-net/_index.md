@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vkládat obrázky do Excelu pomocí Aspose.Cells pro .NET
 
 V dnešním světě založeném na datech je vylepšování reportů a prezentací obrázky běžnou nutností. Ať už vytváříte prodejní reporty nebo projektové plány v Excelu, vkládání obrázků může výrazně zlepšit kvalitu vašich dokumentů. Tento tutoriál vás provede stažením obrázku z URL adresy pomocí Javy a jeho vložením do sešitu Excelu pomocí Aspose.Cells pro .NET. Dodržováním tohoto návodu se naučíte efektivně automatizovat přizpůsobení dokumentů.
@@ -164,11 +157,3 @@ A3: Rozhodně, Aspose.Cells umožňuje detailní možnosti umístění, včetně
 
 **Q4: Co mám dělat, když se obrázek nepodaří stáhnout nebo vložit?**
 A4: Implementujte do kódu mechanismy pro ošetřování chyb. Před vložením zkontrolujte připojení k síti, zda nedochází ke problémům se stahováním, a ověřte kompatibilitu formátu obrázku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

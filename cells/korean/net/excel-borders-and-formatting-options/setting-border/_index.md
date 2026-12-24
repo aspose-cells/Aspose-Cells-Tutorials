@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 프로그래밍 방식으로 테두리 설정
 
 ## 소개
@@ -157,11 +151,3 @@ NuGet을 통해 Aspose.Cells를 설치하거나 사이트에서 DLL을 다운로
 
 ### 문제가 발생하면 어디에서 지원을 받을 수 있나요?  
 질문이나 문제가 발생하면 Aspose 지원 포럼을 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

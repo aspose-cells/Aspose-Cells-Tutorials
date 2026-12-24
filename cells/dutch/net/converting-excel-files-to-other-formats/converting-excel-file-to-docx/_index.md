@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-bestand programmatisch naar DOCX converteren in .NET
 
 ## Invoering
@@ -125,11 +119,3 @@ Ja, u kunt de uitvoer opslaan in een stream in plaats van als bestand. Dit is ha
 
 ### Heeft de indeling van het Excel-bestand invloed op de DOCX-conversie?
 De lay-out van het Excel-bestand blijft tijdens de conversie zoveel mogelijk behouden. Complexe opmaak kan echter na de conversie handmatige aanpassingen vereisen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

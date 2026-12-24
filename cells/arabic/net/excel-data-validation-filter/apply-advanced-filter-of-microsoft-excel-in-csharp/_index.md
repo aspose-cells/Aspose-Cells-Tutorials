@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق الفلتر المتقدم لبرنامج Microsoft Excel في C#
 
 ## مقدمة
@@ -45,7 +39,6 @@ using Aspose.Cells;
 ```
 
 بمجرد قيامك بذلك، ستكون جاهزًا لبدء الترميز.
-
 
 ## الخطوة 1: تحميل مصنف المصدر الخاص بك
 
@@ -112,11 +105,3 @@ Aspose.Cells هي مكتبة قوية للعمل مع ملفات Excel في تط
 
 ### كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Cells؟
 يمكنك طلب ترخيص مؤقت من صفحة الشراء الخاصة بهم [هنا](https://purchase.aspose.com/temporary-license/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

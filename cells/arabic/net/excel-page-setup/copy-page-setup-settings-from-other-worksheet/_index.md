@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نسخ إعدادات إعداد الصفحة من ورقة عمل أخرى
 
 ## مقدمة
@@ -158,11 +152,3 @@ Aspose.Cells هي مكتبة قوية للعمل مع جداول البيانا�
 
 ### هل يمكنني الحصول على ترخيص مؤقت لـ Aspose.Cells؟  
 بالتأكيد! يمكنك طلب [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) لتقييم المنتج.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

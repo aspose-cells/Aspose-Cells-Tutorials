@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tối ưu hóa cài đặt Workbook AutoRecovery với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -139,11 +132,3 @@ A5: Ghé thăm [Diễn đàn hỗ trợ của Aspose](https://forum.aspose.com/c
 - **Tải xuống Aspose.Cells:** Nhận phiên bản mới nhất từ [Trang phát hành của Aspose](https://releases.aspose.com/cells/net/).
 - **Mua và cấp phép:** Để truy cập đầy đủ, hãy truy cập [Trang mua hàng của Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí và Giấy phép tạm thời:** Bắt đầu với bản dùng thử miễn phí hoặc lấy giấy phép tạm thời tại [Trang cấp phép của Aspose](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

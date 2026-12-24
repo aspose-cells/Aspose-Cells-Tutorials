@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Korzystanie z wykresów Sparkline
 
 ## Wstęp
@@ -175,11 +169,3 @@ Możesz uzyskać dostęp do szczegółowej dokumentacji i przykładów dla Aspos
 
 ### Czy jest dostępna bezpłatna wersja próbna?
 Tak, możesz pobrać bezpłatną wersję próbną Aspose.Cells [Tutaj](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

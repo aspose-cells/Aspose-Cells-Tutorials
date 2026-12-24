@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng Font Underline Type trong Excel
 
 ## Giới thiệu
@@ -124,11 +118,3 @@ Có! Aspose cung cấp bản dùng thử miễn phí và giấy phép tạm th�
 Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm XLS, XLSX, CSV và nhiều định dạng khác nữa.
 ### Tôi có thể tìm trợ giúp hoặc hỗ trợ cho Aspose.Cells ở đâu?
 Bạn có thể truy cập vào diễn đàn và hỗ trợ cộng đồng trên trang web Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

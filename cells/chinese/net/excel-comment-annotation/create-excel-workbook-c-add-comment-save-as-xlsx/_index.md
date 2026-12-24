@@ -20,10 +20,6 @@ title: 使用 C# 创建 Excel 工作簿 – 添加批注并另存为 XLSX
 url: /zh/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 Excel 工作簿 C# – 添加批注并保存为 XLSX
 
 是否曾需要 **create Excel workbook C#** 并在单元格中添加批注，却不知从何入手？你并非唯一的开发者——大家经常询问 *how to add comment*，而无需手动打开 Excel。
@@ -191,8 +187,3 @@ comment.Note = "Directly added comment";
 从 C# 向 Excel 文件添加批注并非繁琐任务。借助 Aspose.Cells 的 Smart Marker 引擎，你可以以简洁、数据驱动的方式 **add excel comment**、**generate excel comment**，并以最少的样板代码 **save workbook as xlsx**。
 
 试一试，修改 JSON，看看如何快速将原始数据转化为精美、批注丰富的电子表格。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

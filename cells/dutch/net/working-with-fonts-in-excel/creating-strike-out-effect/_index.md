@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Het doorhalen van een tekst in Excel-effect creëren
 
 ## Invoering
@@ -125,11 +119,3 @@ U kunt een licentie voor Aspose.Cells aanschaffen via hun website [Koop Aspose.C
 Ja, je kunt talloze voorbeelden en codefragmenten vinden in de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/).
 ### Waar kan ik ondersteuning krijgen voor Aspose.Cells?
 U kunt gemeenschapsondersteuning en hulp krijgen van de [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

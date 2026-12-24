@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเรียนรู้การบูรณาการข้อมูล .NET ด้วย Aspose.Cells: มาร์กเกอร์อัจฉริยะและเทคนิคการโหลด XML
 
 ## การแนะนำ
@@ -209,11 +202,3 @@ Smart Markers เป็นตัวแทนในไฟล์ Excel ที่�
 - [เอกสารประกอบ Aspose.Cells](https://reference.aspose.com/cells/net/)
 - [ดาวน์โหลด Aspose.Cells สำหรับ .NET](https://releases.aspose.com/cells/net/)
 - [ตัวเลือกการซื้อใบอนุญาต](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

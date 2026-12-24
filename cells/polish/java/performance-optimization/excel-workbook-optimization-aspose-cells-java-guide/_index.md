@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanuj optymalizację skoroszytu programu Excel za pomocą Aspose.Cells Java
 
 ## Wstęp
@@ -190,12 +183,3 @@ Eksperymentuj z różnymi funkcjami Aspose.Cells, takimi jak manipulacja wykresa
 - **Kup lub wypróbuj za darmo:** Dowiedz się więcej o opcjach zakupu i bezpłatnych okresach próbnych na stronie [Zakup Aspose](https://purchase.aspose.com/buy) I [Bezpłatne wersje próbne](https://releases.aspose.com/cells/java/)
 
 Ten przewodnik zapewnia solidne podstawy do optymalizacji skoroszytów programu Excel z Aspose.Cells w Javie. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

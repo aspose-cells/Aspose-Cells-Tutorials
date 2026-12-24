@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Regelafstand in tekstvakken configureren met Aspose.Cells .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -157,11 +150,3 @@ Volgende stappen kunnen bestaan uit het integreren van deze technieken in groter
 
 5. **Hoe kan ik tekst in een vorm opmaken?**
    - Toegang tot de `TextBody` eigenschap van de vorm om teksteigenschappen zoals regelafstand te wijzigen, zoals in deze tutorial wordt gedemonstreerd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

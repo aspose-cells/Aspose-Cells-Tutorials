@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schützen Sie das VBA-Projekt der Excel-Arbeitsmappe mit Aspose.Cells mit einem Kennwort
 
 ## Einführung
@@ -76,12 +70,3 @@ Wenn Sie das Kennwort vergessen, können Sie ohne Drittanbietersoftware, die ein
 Ja, Sie können den Schutz des VBA-Projekts aufheben, indem Sie `Unprotect` Methode durch Eingabe des richtigen Passworts.
 ### Funktioniert der Passwortschutz für alle Excel-Versionen?
 Ja, solange die Excel-Datei in einem geeigneten Format (.xlsm) vorliegt, sollte der Kennwortschutz über verschiedene Excel-Versionen hinweg funktionieren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Eksport wykresu do PowerPointa przy użyciu C# – Kompletny przewodnik k
 url: /pl/net/chart-rendering-and-conversion/export-chart-to-powerpoint-with-c-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksport wykresu do PowerPoint – Kompletny samouczek programistyczny
 
 Zastanawiałeś się kiedyś, jak **wyeksportować wykres do PowerPoint** bez utraty możliwości edycji? W wielu scenariuszach raportowych potrzebny jest żywy wykres w prezentacji, a ręczne kopiowanie i wklejanie jest uciążliwe. Dobra wiadomość: możesz to zrobić programowo, używając kilku linijek C#.
@@ -234,8 +230,3 @@ Omówiliśmy, jak **wyeksportować wykres do PowerPoint** przy użyciu C#, przed
 Jeśli napotkasz jakiekolwiek problemy, zostaw komentarz poniżej lub sprawdź oficjalną dokumentację Aspose.Cells pod kątem najnowszych zmian API. Powodzenia w kodowaniu i ciesz się przekształcaniem wykresów Excel w eleganckie prezentacje PowerPoint za pomocą kilku linijek C#!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

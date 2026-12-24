@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Implement Custom Font Settings in Aspose.Cells Java for Excel Formatting
 
 Discover how to seamlessly integrate custom fonts into your Excel documents using Aspose.Cells for Java. This guide will help you set up and configure font sources efficiently, ensuring your applications use the precise typography needed.
@@ -200,12 +193,3 @@ Ready to implement? Begin by setting up your environment and start customizing f
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 With this comprehensive guide, you're now equipped to implement custom font settings in Aspose.Cells for Java effectively. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

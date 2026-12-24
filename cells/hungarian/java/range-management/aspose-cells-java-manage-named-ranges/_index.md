@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java elsajátítása: Elnevezett tartományok létrehozása és kezelése Excel fájlokban
 
 ## Bevezetés
@@ -214,12 +207,3 @@ Most már elsajátítottad az elnevezett tartományok létrehozását, másolás
 
 5. **Hol találok további forrásokat vagy közösségi segítséget?**
    - Látogassa meg a [Aspose.Cells dokumentáció](https://docs.aspose.com/cells/java/) és csatlakozz hozzájuk [közösségi fórumok](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

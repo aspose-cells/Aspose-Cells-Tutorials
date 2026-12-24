@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells Kullanarak Excel Belge Sürümü Nasıl Ayarlanır
 
 ## giriiş
@@ -167,11 +160,3 @@ Aspose.Cells for Java kullanarak bir Excel dosyasında belge sürümünün nası
 - [Ücretsiz Deneme](https://releases.aspose.com/cells/java/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

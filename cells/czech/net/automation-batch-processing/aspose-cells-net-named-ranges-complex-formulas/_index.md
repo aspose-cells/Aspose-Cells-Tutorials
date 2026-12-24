@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytvářejte dynamické sešity Excelu pomocí Aspose.Cells .NET: Pojmenované oblasti a složité vzorce
 
 ## Zavedení
@@ -170,11 +163,3 @@ Další kroky zahrnují prozkoumání dalších funkcí knihovny Aspose.Cells, j
 - **Fórum podpory:** [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Prozkoumejte tyto zdroje a prohloubete si znalosti o Aspose.Cells pro .NET ve svých projektech a jeho implementaci. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

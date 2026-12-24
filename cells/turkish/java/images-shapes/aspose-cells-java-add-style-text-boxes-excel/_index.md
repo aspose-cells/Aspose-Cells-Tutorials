@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Eğitimi: Excel'de Metin Kutuları Ekleme ve Şekillendirme
 
 Veri yönetimi alanında, bilgileri etkili bir şekilde sunmak hayati önem taşır. Ayrıntılı raporlar veya etkileşimli panolar hazırlıyor olun, iyi yapılandırılmış bir Excel dosyası her şeyi değiştirebilir. Bu kılavuz, uygulamalarınızı Microsoft Excel dosyalarıyla sorunsuz bir şekilde birleştiren güçlü bir kitaplık olan Java için Aspose.Cells'i kullanarak metin kutuları ekleme ve biçimlendirme konusunda size yol gösterecektir.
@@ -189,11 +182,3 @@ Bu teknikleri bugün projelerinize uygulamayı deneyin ve sundukları gelişmiş
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)
 - [Java için Aspose.Cells'i indirin](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

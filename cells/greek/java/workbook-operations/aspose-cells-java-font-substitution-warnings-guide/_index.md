@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Διαχείριση προειδοποιήσεων αντικατάστασης γραμματοσειράς στο Aspose.Cells για Java: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -171,11 +164,3 @@ public class FontSubstitutionHandler {
 - **Απόδειξη με έγγραφα:** Εξερευνήστε λεπτομερείς αναφορές API στη διεύθυνση [Τεκμηρίωση για τα κύτταρα Aspose](https://reference.aspose.com/cells/java/).
 - **Λήψη βιβλιοθήκης:** Αποκτήστε πρόσβαση στις πιο πρόσφατες εκδόσεις του Aspose.Cells από [Aspose Releases](https://releases.aspose.com/cells/java/).
 - **Αγορά και Άδεια Χρήσης:** Αποκτήστε την άδειά σας ή δοκιμάστε τη δωρεάν δοκιμαστική περίοδο μέσω [Αγορά Aspose](https://purchase.aspose.com/buy) ή [Δωρεάν δοκιμή Aspose](https://releases.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

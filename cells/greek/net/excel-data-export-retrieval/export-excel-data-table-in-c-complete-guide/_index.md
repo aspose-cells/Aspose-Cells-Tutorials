@@ -24,10 +24,6 @@ title: Εξαγωγή Πίνακα Δεδομένων Excel σε C# – Πλήρ
 url: /el/net/excel-data-export-retrieval/export-excel-data-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Πίνακα Δεδομένων Excel – Πλήρης Οδηγός C#
 
 Χρειάζεστε **εξαγωγή πίνακα δεδομένων excel** από ένα βιβλίο εργασίας σε ένα .NET `DataTable`; Βρίσκεστε στο σωστό σημείο — αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε, να διατηρήσετε τις επικεφαλίδες των στηλών, να περιορίσετε τα δεκαδικά ψηφία και να λάβετε μόνο τις πρώτες 100 γραμμές.  
@@ -207,8 +203,3 @@ class ExportExcelDemo
 |----------|----------|
 | **Τι γίνεται αν το φύλλο μου έχει συγχωνευμένα κελιά;** | Το `ExportDataTable` επίπεδωση (flatten) των συγχωνευμένων κελιών παίρνοντας την τιμή του πάνω‑αριστερού κελιού. Αν χρειάζεστε προσαρμοσμένη διαχείριση, αποσυγχωνεύστε πρώτα ή διαβάστε τα ακατέργαστα αντικείμενα `Cell`. |
 | **Μπορώ να εξάγω σε `DataSet` αντί για `DataTable`;** | Ναι — χρησιμοποιήστε `ExportDataTable` |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

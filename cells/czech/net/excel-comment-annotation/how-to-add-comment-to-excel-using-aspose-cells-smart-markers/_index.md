@@ -51,10 +51,6 @@ title: Jak přidat komentář do Excelu pomocí chytrých značek Aspose.Cells
 url: /cs/net/excel-comment-annotation/how-to-add-comment-to-excel-using-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat komentář do Excelu pomocí smart markerů Aspose.Cells
 
 Pokud potřebujete **přidat komentář do Excelu** programově, tento průvodce ukazuje stručný, připravený pro produkci způsob pomocí smart markerů Aspose.Cells. Ať už generujete zprávy, anotujete data nebo vytváříte auditní stopu, uvidíte přesně, jak vložit komentář do buňky bez ruční úpravy.
@@ -223,8 +219,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Přidat komentář do Excelu – Jak naplnit šablonu Excelu pomocí smart markerů](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Přidat obrázek do komentáře v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Komentář automatizovat Smart Markery Excel s Aspose.Cells pro Java](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

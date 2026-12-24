@@ -28,10 +28,6 @@ title: พิมพ์เวอร์ชันของไลบรารีใ�
 url: /th/python/workbook-operations/print-library-version-in-python-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # พิมพ์เวอร์ชันของไลบรารีใน Python – คู่มือ Aspose.Cells ฉบับสมบูรณ์
 
 เคยสงสัย **how to print library version** ของแพคเกจของบุคคลที่สามโดยไม่ต้องค้นหาในเอกสารหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการคุณต้องยืนยันว่า Aspose.Cells build ที่ถูกต้องได้ถูกติดตั้งแล้ว โดยเฉพาะเมื่อมี CI pipelines หรือหลายสภาพแวดล้อม คู่มือฉบับนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่า **how to print library version** สำหรับ Aspose.Cells ใน Python อย่างไร และในระหว่างทางเราจะครอบคลุม **how to get package version**, **retrieve version info python**, และวิธีที่ถูกต้องในการ **import aspose.cells python**.
@@ -224,8 +220,3 @@ Aspose.Cells version: 23.8.0
 - [วิธีดึงเวอร์ชัน Aspose.Cells ใน Java: คู่มือขั้นตอนโดยละเอียด](/cells/english/java/getting-started/retrieve-aspose-cells-version-java-guide/)
 - [วิธีสร้างตัวตรวจสอบเวอร์ชันสำหรับ Aspose.Cells ใน C# - คู่มือการเพิ่มประสิทธิภาพ](/cells/english/net/performance-optimization/implement-version-checker-aspose-cells-dotnet-csharp/)
 - [วิธีตั้งค่าเวอร์ชันเอกสาร Excel ด้วย Aspose.Cells สำหรับ Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

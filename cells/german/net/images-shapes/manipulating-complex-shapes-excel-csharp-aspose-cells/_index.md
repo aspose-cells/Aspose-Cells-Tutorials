@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Meistern Sie den Zugriff auf und die Bearbeitung nicht-primitiver Formen in Excel mit C# unter Verwendung von Aspose.Cells für .NET
 
 ## Einführung
@@ -167,11 +160,3 @@ Bereit, tiefer einzutauchen? Versuchen Sie noch heute, diese Lösungen in Ihren 
 - [Kostenlose Testversion](https://releases.aspose.com/cells/net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

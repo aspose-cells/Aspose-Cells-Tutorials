@@ -29,10 +29,6 @@ title: إنشاء إكسل من JSON باستخدام C# – دليل خطوة �
 url: /ar/net/data-loading-and-parsing/generate-excel-from-json-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # توليد ملف Excel من JSON باستخدام C# – دليل شامل خطوة بخطوة
 
 هل تساءلت يوماً كيف **تولّد ملف Excel من JSON** دون فتح Excel يدوياً؟ لست وحدك. يحتاج العديد من المطورين إلى تحويل استجابات API أو ملفات التكوين أو تفريغ بيانات بسيطة إلى جداول جاهزة للاستخدام — بسرعة، موثوقية، ودون تفاعل المستخدم.  
@@ -252,8 +248,3 @@ processor.ApplyJson(flatJson);
 - [كيفية إنشاء وحفظ مصنف Excel كملف ODS باستخدام Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [إنشاء وحفظ مصنف Excel كملف PDF في ASP.NET باستخدام Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [استيراد بيانات JSON إلى Excel باستخدام Aspose.Cells Java: دليل شامل](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

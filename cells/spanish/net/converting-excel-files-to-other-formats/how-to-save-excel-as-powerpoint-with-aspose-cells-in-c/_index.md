@@ -39,10 +39,6 @@ title: Cómo guardar Excel como PowerPoint con Aspose.Cells en C#
 url: /es/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar Excel como PowerPoint con Aspose.Cells en C#
 
 Si necesita **guardar Excel como PowerPoint** de forma programática, este tutorial le brinda una solución completa y lista‑para‑ejecutar. Ya sea que esté construyendo un motor de informes o un generador de diapositivas automatizado, los pasos a continuación le permiten convertir una hoja de cálculo de Excel en una diapositiva PPTX editable con solo unas pocas líneas de código.
@@ -211,8 +207,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo guardar Excel como PowerPoint usando C# y Aspose.Cells](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
 - [Cómo guardar PPTX desde Excel – Guía completa para exportar hoja de Excel a PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
 - [Convertir Excel a PowerPoint – Guía completa paso a paso](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

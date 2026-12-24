@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie eine Excel-Arbeitsmappe mit fernöstlichen und lateinischen Schriftarten
 
 Dieses Beispiel zeigt, wie Sie mit Aspose.Cells für .NET eine Excel-Arbeitsmappe erstellen, ein Textfeld zu einem Arbeitsblatt hinzufügen und sowohl fernöstliche als auch lateinische Schriftarten für den Text darin festlegen. Der Code zeigt die Initialisierung des Arbeitsbereichs, die Bearbeitung von Arbeitsblattelementen und das Speichern der Arbeitsmappe mit spezifischer Schriftformatierung, die auf unterschiedliche Sprachanforderungen zugeschnitten ist.
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/specify-far-east-and-latin-name-of-font-in-text-options-of-shape" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen
 1. Installieren Sie Aspose.Cells für .NET: 
    - Verwenden Sie den NuGet-Paket-Manager in Ihrem Visual Studio-Projekt:
@@ -40,11 +29,3 @@ Dieses Beispiel zeigt, wie Sie mit Aspose.Cells für .NET eine Excel-Arbeitsmapp
 Um eine Lizenz zu erwerben, gehen Sie zu [Aspose-Kaufseite](https://purchase.aspose.com/buy).  
 Die vollständige Dokumentation finden Sie unter [Aspose.Cells für .NET-Dokumentation](https://docs.aspose.com/cells/net/).  
 Um die vollständige API-Referenz zu erkunden, schauen Sie sich an [Aspose.Cells für .NET API-Referenz](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

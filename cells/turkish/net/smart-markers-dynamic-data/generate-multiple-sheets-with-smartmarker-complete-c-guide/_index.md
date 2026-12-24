@@ -46,10 +46,6 @@ title: SmartMarker ile Birden Fazla Sayfa Oluşturma – Tam C# Rehberi
 url: /tr/net/smart-markers-dynamic-data/generate-multiple-sheets-with-smartmarker-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartMarker ile Birden Çok Sayfa Oluşturma – Tam C# Kılavuzu
 
 Hiç tek bir şablondan **birden çok sayfa** oluşturmanız gerekti, ancak süreci gerçekten dinamik hâle getirecek yolu bulamadınız mı? Yalnız değilsiniz—birçok geliştirici Excel otomasyonu ile çalışırken bu engelle karşılaşıyor. Neyse ki, Aspose.Cells’in **SmartMarker** motoru, düşük seviyeli döngü kodu yazmadan **dinamik sayfalar** oluşturmayı çocuk oyuncağı haline getiriyor.
@@ -250,17 +246,10 @@ Sorun yaşarsanız, aşağıya yorum bırakın ya da `SmartMarkerOptions` hakkı
 
 ![Veri dizisinden → SmartMarker işleme → birden çok çalışma sayfasına akışı gösteren diyagram](/images/generate-multiple-sheets-diagram.png "SmartMarker kullanarak birden çok sayfa oluşturma")
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [Aspose.Cells for .NET ile Excel Sayfalarını Birleştirme ve Yeniden Adlandırma: Adım Adım Kılavuz](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Aspose.Cells for .NET ile Excel Sayfalarını Tek Metin Dosyasında Birleştirme](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
 - [Aspose.Cells for .NET ile Excel Sayfalarını PDF'ye Dönüştürme: Adım Adım Kılavuz](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

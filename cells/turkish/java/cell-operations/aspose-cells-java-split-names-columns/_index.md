@@ -13,12 +13,6 @@ url: /tr/java/cell-operations/aspose-cells-java-split-names-columns/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustalıkla **aspose cells java**: İsimleri Sütunlara Bölme
 
 Kapsamlı **aspose cells java** öğreticimize hoş geldiniz. Bu rehberde, tek bir Excel sütununda depolanan **isimleri nasıl bölümlendireceğinizi** güçlü metin‑sütunlara‑bölme özelliğiyle iki ayrı sütuna—ilk ad ve soyad—bölmeyi öğreneceksiniz. İster bir iletişim listesini temizliyor olun, ister bir CRM içe aktarma için verileri hazırlıyor olun, ya da sadece elektronik tabloları yeniden yapılandırmak için hızlı bir yol ihtiyacınız olsun, bu öğretici dönüşümden sonra **save workbook xlsx** nasıl yapılacağını tam olarak gösterir.
@@ -172,14 +166,6 @@ A: XLSX, XLS, CSV ve daha fazlası dahil olmak üzere geniş bir Excel dosya for
 - **Geçici Lisans**: [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 
 Kodlamanın tadını çıkarın ve projelerinizde **aspose cells java**'ın tam gücünden yararlanın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

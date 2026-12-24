@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuka Proteksi Lembar Kerja Excel Menggunakan Aspose.Cells untuk Java: Panduan Langkah demi Langkah
 
 ## Bevezetés
@@ -173,12 +166,3 @@ Siap menghadapi tantangan yang lebih besar? Terapkan solusi ini dan lihat bagaim
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

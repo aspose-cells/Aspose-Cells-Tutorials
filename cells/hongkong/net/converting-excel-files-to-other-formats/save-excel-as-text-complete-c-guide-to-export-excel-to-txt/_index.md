@@ -20,10 +20,6 @@ title: 將 Excel 儲存為文字 – 完整 C# 指南：將 Excel 匯出為 TXT
 url: /zh-hant/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Excel 儲存為文字 – 完整 C# 指南
 
 是否曾需要 **將 Excel 儲存為文字**，卻不確定該使用哪個 API 呼叫？你並不孤單。許多開發者在嘗試 **將 Excel 匯出為 txt** 時會卡關，因為預設的 interop 函式庫既笨重又慢。
@@ -213,8 +209,3 @@ Console.WriteLine(lines.Length > 0 ? lines[0] : "File is empty!");
 ---
 
 *快樂寫程式！若遇到任何問題，歡迎在下方留言或前往 Aspose 社群論壇討論。我們一起解決。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

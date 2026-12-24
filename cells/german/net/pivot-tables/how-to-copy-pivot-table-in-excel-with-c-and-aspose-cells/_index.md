@@ -37,10 +37,6 @@ title: Wie man Pivot-Tabellen in Excel mit C# und Aspose.Cells kopiert
 url: /de/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Pivot-Tabellen in Excel mit C# und Aspose.Cells kopiert
 
 Wenn Sie **Pivot-Tabellen** von einer Arbeitsmappe in eine andere **kopieren** müssen, zeigt Ihnen dieses Tutorial eine vollständige, ausführbare Lösung. Sie sehen genau, wie Sie eine Quelldatei laden, den Bereich definieren, der die Pivot-Tabelle enthält, die Zeilen (einschließlich der Pivot-Definition) kopieren und das Ergebnis speichern. Egal, ob Sie eine Reporting‑Pipeline automatisieren oder ein Migrations‑Tool bauen – die nachfolgenden Schritte ermöglichen das Duplizieren einer Pivot‑Tabelle mit nur wenigen Zeilen C#.
@@ -248,17 +244,10 @@ Bereit für den nächsten Schritt? Versuchen Sie, den kopierten Pivot programmge
 
 ---
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu beherrschen und alternative Implementierungsansätze in Ihren Projekten zu erkunden.
 
 - [Pivot‑Tabelle in C# kopieren – Vollständige Schritt‑für‑Schritt‑Anleitung](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
 - [Neue Excel‑Arbeitsmappe erstellen – Pivot‑Tabelle kopieren & duplizieren](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Zeilen in Excel kopieren – Pivot‑Tabelle beim Duplizieren von Zeilen erhalten](/cells/english/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

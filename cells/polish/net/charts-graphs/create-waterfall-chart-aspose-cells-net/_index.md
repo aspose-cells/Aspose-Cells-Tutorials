@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak utworzyć wykres kaskadowy w .NET przy użyciu Aspose.Cells: przewodnik krok po kroku
 
 ## Wstęp
@@ -174,11 +167,3 @@ A: Użyj `chart.NSeries[0].UpBars.Area.ForegroundColor` I `chart.NSeries[0].Down
 
 **P: Czy mogę używać Aspose.Cells dla .NET w aplikacji internetowej?**
 A: Tak, Aspose.Cells dla .NET można zintegrować z różnymi typami aplikacji, w tym aplikacjami internetowymi. Upewnij się, że masz odpowiednie uprawnienia i skonfigurowane konfiguracje.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

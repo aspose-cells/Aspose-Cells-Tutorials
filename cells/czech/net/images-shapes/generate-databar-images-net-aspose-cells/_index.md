@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Generování datových sloupců v .NET pomocí Aspose.Cells
 
 ## Zavedení
@@ -168,11 +161,3 @@ Pro podrobnější informace navštivte následující zdroje:
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu vizualizace dat s Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

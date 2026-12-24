@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fájlok titkosítása .NET-ben
 
 ## Bevezetés
@@ -90,11 +84,3 @@ Igen, letölthetsz egy ingyenes próbaverziót tőlük [weboldal](https://releas
 A támogatás az Aspose fórumon keresztül érhető el a következő címen: [Aspose támogatás](https://forum.aspose.com/c/cells/9).
 ### Hogyan vásárolhatom meg az Aspose.Cells-t?
 Licenc vásárlása a következő címen lehetséges: [vásárlási oldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

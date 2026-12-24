@@ -25,10 +25,6 @@ title: Hogyan másoljunk munkalapot C#-ban az Aspose.Cells segítségével – T
 url: /hu/net/excel-copy-worksheet/how-to-copy-worksheet-in-c-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan másoljuk a munkalapot C#-ban az Aspose.Cells segítségével – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan másoljunk munkalapot** C#-ban anélkül, hogy egyetlen pivot tábla vagy képlet is elveszne? Nem vagy egyedül – sok fejlesztő akad el, amikor egy lapot kell megkettőzni, miközben minden funkciót meg akar tartani. Ebben az útmutatóban egy gyakorlati, vég‑től‑végig megoldást mutatunk be, amely nem csak az adatokat másolja, hanem megőrzi a **copy worksheet pivot table**-t, kezeli a **copy cell range**-t, és bemutatja a szükséges **add new worksheet code**-ot.
@@ -262,8 +258,3 @@ class Program
 
 **Q: Működik ez a .xlsx fájlokkal, amelyeket az Excel 2019 hozott létre?**  
 A: Teljesen. Az Aspose.Cells támogatja az összes modern Excel formátumot, így ugyanaz a kód működik `.xlsx`, `.xlsm`, és még a régebbi `.xls` fájlok esetén is.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

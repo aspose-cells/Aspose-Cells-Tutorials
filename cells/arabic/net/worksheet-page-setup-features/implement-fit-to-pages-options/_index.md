@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ خيارات ملاءمة الصفحات في ورقة العمل
 
 ## مقدمة
@@ -86,12 +80,3 @@ Aspose.Cells هي مكتبة .NET للتعامل مع ملفات Excel، مما 
 بالتأكيد! يمكنك العثور على خيارات الشراء [هنا](https://purchase.aspose.com/buy).
 ### ماذا يجب أن أفعل إذا واجهت مشاكل أثناء استخدام Aspose.Cells؟
 إذا كنت بحاجة إلى مساعدة، يمكنك نشر استفساراتك على Aspose [منتدى الدعم](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

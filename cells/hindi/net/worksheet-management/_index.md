@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Cells के साथ Excel वर्कशीट प्रबंधन
 
 ## परिचय
@@ -156,11 +150,3 @@ Excel में वर्कशीट पैन को विभाजित क
 
 ### [C# का उपयोग करके Excel फ़ाइल में कई शीट्स कैसे बनाएं](./how-to-create-multiple-sheets-in-an-excel-file-using-c/)
 C# के साथ Aspose.Cells का उपयोग करके Excel फ़ाइल में कई कार्यपत्रक बनाने की प्रक्रिया सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

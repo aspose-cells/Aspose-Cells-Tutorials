@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells في Java: إنشاء مثيلات وتكوين مصنفات Excel لإعداد الصفحة
 
 ## مقدمة
@@ -203,11 +196,3 @@ workbook.save(outDir + "ModifiedPageSetupOptions_out.xls");
 - **تحميل:** احصل على أحدث إصدار من [صفحة تنزيل Aspose](https://releases.aspose.com/cells/java/).
 - **شراء:** الحصول على التراخيص مباشرة من خلال [بوابة شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية:** اختبر الميزات من خلال الإصدار التجريبي المجاني.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

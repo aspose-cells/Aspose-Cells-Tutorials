@@ -61,10 +61,6 @@ title: Aspose.Cells ile C#'ta özet tabloları resim olarak nasıl dışa aktar�
 url: /tr/net/image-and-chart-operations/how-to-export-pivot-tables-as-images-using-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak C#'ta pivot tablolarını görüntü olarak dışa aktarma
 
 Pivot verilerini taşınabilir bir resim olarak dışa aktarmanız gerekiyorsa, Aspose.Cells bu süreci basitleştirir. Bu öğreticide, pivot tablolarını PNG dosyaları olarak **pivot'i dışa aktarma** nasıl yapılacağını adım adım gösteriyoruz, böylece raporlara, e-postalara veya belgelere Excel'e ihtiyaç duymadan ekleyebilirsiniz.
@@ -213,8 +209,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [C#'ta pivot'ı PNG olarak dışa aktarma – Adım Adım Kılavuz](/cells/english/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
 - [C# ile Pivot Tablosunu Görüntü Olarak Dışa Aktarma – Tam Kılavuz](/cells/english/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
 - [C#'ta Excel Pivot Tablosunu Yenile – PNG Görüntüsü Olarak Dışa Aktar](/cells/english/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

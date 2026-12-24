@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Add Images and Formulas in Excel Workbooks
 
 ## Introduction
@@ -306,11 +299,3 @@ workbook.save(outDir + "IPCellReference_out.xlsx");
 
 - Ensure code is clean and modular for ease of maintenance.
 - Regularly update Aspose.Cells to leverage the latest features and performance improvements.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

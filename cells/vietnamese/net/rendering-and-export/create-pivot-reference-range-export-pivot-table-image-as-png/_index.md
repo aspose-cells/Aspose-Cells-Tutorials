@@ -23,10 +23,6 @@ title: Tạo Phạm vi Tham chiếu Pivot – Xuất Hình ảnh Bảng Pivot d�
 url: /vi/net/rendering-and-export/create-pivot-reference-range-export-pivot-table-image-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Phạm Vi Tham Chiếu Pivot – Xuất Hình Ảnh Bảng Pivot dưới dạng PNG
 
 Cần **create pivot reference range** trong một workbook Excel bằng C#? Bạn cũng có thể **export pivot table image** và **save Excel range as png** chỉ với vài dòng mã. Theo kinh nghiệm của tôi, chuyển một pivot đang hoạt động thành một hình ảnh tĩnh là cách tiện lợi để nhúng phân tích vào báo cáo, email hoặc bảng điều khiển mà không cần kéo toàn bộ workbook.
@@ -227,8 +223,3 @@ Bạn vừa học cách **create pivot reference range**, **export pivot table i
 Từ đây bạn có thể khám phá xuất hàng loạt, các định dạng ảnh khác (SVG, JPEG), hoặc thậm chí nhúng PNG vào PDF hoặc tài liệu Word. Không gì là không thể khi bạn đã có pivot dưới dạng đồ họa tĩnh.
 
 Có câu hỏi hoặc tình huống khó khăn? Để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

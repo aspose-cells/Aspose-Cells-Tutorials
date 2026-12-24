@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel のペインを削除する方法 (C# ガイド)
 
 ## 導入
@@ -173,12 +166,3 @@ book.Save(dataDir + "output.xls");
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET の機能を活用することで、Excel ファイル処理を新たなレベルに引き上げることができます。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

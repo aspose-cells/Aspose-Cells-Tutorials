@@ -47,10 +47,6 @@ title: 在 Java 中应用 Excel 数字格式 – 完整的 Aspose.Cells 指南
 url: /zh/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中应用 Excel 数字格式 – 完整 Aspose.Cells 指南
 
 是否曾想过直接在 Java 代码中 **apply number format excel**？也许你在生成财务报表，或需要快速为一列金额设置样式而不想手动打开 Excel。好消息是：使用 Aspose.Cells 只需几行代码，你还可以学习如何 **apply currency style excel**、**create excel workbook java**，以及 **import datatable to excel**，全部在一个整洁的例程中完成。
@@ -194,8 +190,3 @@ System.out.println("Workbook saved to " + outputPath);
 - [How to Apply Styles to Excel Cells Using Aspose.Cells for Java - Complete Guide](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
 - [Merge Cells & Apply Styles in Excel using Aspose.Cells for Java - A Complete Guide](/cells/english/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
 - [Aspose.Cells for Java&#58; How to Create and Format Excel Workbooks Efficiently](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

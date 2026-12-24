@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการตรวจสอบรหัสผ่านของไฟล์ Excel ที่เข้ารหัสโดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -201,11 +194,3 @@ finally
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 หากทำตามคำแนะนำนี้ คุณก็พร้อมที่จะจัดการไฟล์ Excel ที่เข้ารหัสภายในแอปพลิเคชัน .NET โดยใช้ Aspose.Cells แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

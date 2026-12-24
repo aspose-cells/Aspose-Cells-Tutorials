@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Kullanarak .NET E-Tablolarında Teklif Önekini Optimize Edin
 
 ## giriiş
@@ -174,11 +167,3 @@ Diğer stil özelliklerini denemeyi ve çeşitli sistemlerle entegrasyon olanakl
 - [Ücretsiz Deneme Lisansı Alın](https://releases.aspose.com/cells/net/)
 - [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

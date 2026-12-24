@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-celvalidatie onder de knie krijgen met Aspose.Cells Java
 
 ## Invoering
@@ -211,11 +204,3 @@ Bij het werken met grote Excel-bestanden of complexe validatieregels kunnen de p
 - Optimaliseer het laden en bewerken van werkmappen door het aantal cellen dat tegelijk wordt verwerkt te beperken.
 - Gebruik efficiënte datastructuren om validatieregels te beheren.
 - Maak een profiel van uw applicatie om knelpunten te identificeren en optimaliseer deze op basis daarvan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

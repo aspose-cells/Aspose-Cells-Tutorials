@@ -32,10 +32,6 @@ title: Java ile Excel'de Birden Fazla Sayfa Oluşturma – Tam Şablon Tabanlı 
 url: /tr/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Excel’de Birden Çok Sayfa Oluşturma – Tam Şablon‑Tabanlı Rehber
 
 Bir Java uygulamasından **birden çok sayfa** oluşturmanız gerektiğinde nereden başlayacağınızı bilemediğiniz oldu mu? Tek başınıza değilsiniz. İster bir raporlama motoru, bir veri‑dışa aktarma aracı ya da sadece sıkıcı bir elektronik tablo görevini otomatikleştirmeye çalışıyor olun, *verileri sayfalara dışa aktarma* konusunu öğrenmek saatlerce manuel işi tasarruf ettirebilir.
@@ -280,8 +276,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak ya
 - [Create & Access Excel Sheets, Add PDF Bookmarks Using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Export Excel Sheets to Images Using Aspose.Cells for Java - A Comprehensive Guide](/cells/english/java/workbook-operations/export-excel-sheets-images-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

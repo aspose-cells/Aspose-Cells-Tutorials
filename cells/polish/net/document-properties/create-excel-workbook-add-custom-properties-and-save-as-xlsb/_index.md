@@ -22,10 +22,6 @@ title: Utwórz skoroszyt Excel – Dodaj własne właściwości i zapisz jako XL
 url: /pl/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel – Dodaj własne właściwości i zapisz jako XLSB
 
 Czy kiedykolwiek potrzebowałeś **utworzyć skoroszyt Excel** programowo, ale także zachować pewne metadane? Być może tworzysz silnik raportujący, który oznacza każdy plik identyfikatorem raportu, nazwą autora lub numerem wersji. W takim wypadku nauka, jak **dodać własne właściwości** podczas **ustawiania nazwy arkusza** i w końcu **zapisać jako XLSB**, zaoszczędzi Ci wiele ręcznego przetwarzania.
@@ -222,8 +218,3 @@ Co dalej? Spróbuj dodać tabelę danych do arkusza „Data”, poeksperymentuj 
 ---  
 
 ![Zrzut ekranu tworzenia skoroszytu Excel](image.png){alt="Utwórz skoroszyt Excel z własnymi właściwościami"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการส่งออกข้อมูลจาก Excel โดยใช้ Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -160,12 +153,3 @@ fstream.Close();
 - **ทดลองใช้งานฟรี**- [เริ่มต้นใช้งาน Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว**- [ขอคำร้องได้ที่นี่](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [ชุมชนอาโพส](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

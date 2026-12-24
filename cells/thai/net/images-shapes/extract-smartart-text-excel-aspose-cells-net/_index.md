@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแยกข้อความจาก SmartArt ใน Excel โดยใช้ Aspose.Cells สำหรับ .NET
 
 ในแวดวงการจัดการและการนำเสนอข้อมูล การแยกข้อความจากรูปทรงที่ซับซ้อน เช่น SmartArt ของ Microsoft Excel อาจเป็นเรื่องท้าทาย บทช่วยสอนนี้จะแนะนำคุณตลอดกระบวนการโดยใช้ Aspose.Cells สำหรับ .NET ซึ่งจะทำให้การเข้าถึงและการจัดการข้อความรูปทรง SmartArt ในไฟล์ Excel ง่ายขึ้น
@@ -167,11 +160,3 @@ Aspose.Cells สำหรับ .NET สามารถใช้ได้ใน�
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 ตอนนี้คุณได้รับความรู้ดังกล่าวแล้ว เริ่มนำ Aspose.Cells สำหรับ .NET ไปใช้ในโครงการของคุณเพื่อปรับปรุงการจัดการข้อมูล Excel ได้เลย!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

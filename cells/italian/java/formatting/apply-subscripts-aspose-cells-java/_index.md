@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Applicare gli indici in Excel utilizzando Aspose.Cells per Java
 
 Nell'attuale mondo basato sui dati, presentare le informazioni in modo chiaro e accurato è fondamentale. Una sfida comune che gli sviluppatori devono affrontare nell'automazione delle attività di Excel è l'applicazione di formattazioni di testo speciali, come pedici o apici, nelle celle a livello di codice. Questa guida completa vi mostrerà come utilizzare la libreria Aspose.Cells in Java per applicare la formattazione a pedici senza sforzo.
@@ -148,11 +141,3 @@ I prossimi passi includono l'esplorazione di altre opzioni di formattazione del 
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Prova Aspose.Cells per Java per sbloccare le potenti funzionalità di automazione di Excel e non esitare a consultare la sua completa documentazione per ulteriori approfondimenti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

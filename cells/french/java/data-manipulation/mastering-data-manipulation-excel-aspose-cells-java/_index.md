@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la manipulation des données dans Excel avec Aspose.Cells Java
 
 ## Introduction
@@ -211,12 +204,3 @@ Pour approfondir vos connaissances, explorez des fonctionnalités plus avancées
 - **Achat et licence**: Explorez les options d'achat et obtenez une licence temporaire sur [Page d'achat d'Aspose](https://purchase.aspose.com/buy).
 
 Expérimentez ce que vous avez appris aujourd'hui et n'hésitez pas à contacter le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) Pour toute question ou assistance, n'hésitez pas à nous contacter. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

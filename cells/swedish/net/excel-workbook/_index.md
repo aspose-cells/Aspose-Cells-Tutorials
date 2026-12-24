@@ -7,10 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-arbetsbok
 
 ## Introduktion
@@ -63,7 +59,6 @@ Sammanfattningsvis öppnar Aspose.Cells för .NET en värld av möjligheter för
 
 Så varför inte ta chansen att förbättra dina Excel-kunskaper? Varje handledning ger inte bara instruktioner utan engagerar dig också i inlärningsprocessen. Med dessa verktyg nära till hands kommer du att vara väl rustad för att ta itu med alla utmaningar som kommer i din väg. 
 
-
 ## Handledningar 
 | Titel | Beskrivning |
 | --- | --- |
@@ -107,9 +102,3 @@ Så varför inte ta chansen att förbättra dina Excel-kunskaper? Varje handledn
 | [Skapa Excel-arbetsbok och skriv data i C# – Fullständig steg‑för‑steg‑guide](./create-excel-workbook-and-write-data-in-c-full-step-by-step/) | Lär dig hur du skapar en Excel-arbetsbok och skriver data med C# i en detaljerad steg‑för‑steg‑guide. |
 
 | [Skapa Excel-arbetsbok och spara den till fil i C#](./create-excel-workbook-and-save-it-to-file-in-c/) | Lär dig hur du skapar en Excel-arbetsbok i C# och sparar den till en fil med Aspose.Cells för .NET. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

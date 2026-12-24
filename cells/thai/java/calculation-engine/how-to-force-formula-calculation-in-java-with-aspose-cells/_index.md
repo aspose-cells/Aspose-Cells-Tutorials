@@ -34,10 +34,6 @@ title: วิธีบังคับให้คำนวณสูตรใน 
 url: /th/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบังคับการคำนวณสูตรใน Java ด้วย Aspose.Cells
 
 หากคุณต้องการ **บังคับการคำนวณสูตร** ในเวิร์กบุ๊ก Java คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจน คุณจะได้เรียนรู้วิธี **ตั้งสูตรในเซลล์**, เรียกใช้ฟังก์ชัน **EXPAND**, และ **เขียนไฟล์ Excel ด้วย Java** ด้วย Aspose.Cells เพียงไม่กี่ขั้นตอน
@@ -177,8 +173,3 @@ Aspose.Cells คำนวณสูตรแบบขี้เกียจเพ�
 - [ทำความเข้าใจ Aspose Cells Java การขัดจังหวะการคำนวณสูตรในเวิร์กบุ๊ก](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [บังคับการคำนวณสูตรใน C# – คู่มือเต็มสำหรับการอัตโนมัติ Excel](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
 - [สร้างเครื่องมือคำนวณแบบกำหนดเองด้วย Aspose.Cells สำหรับ .NET | การปรับปรุงสูตร Excel](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

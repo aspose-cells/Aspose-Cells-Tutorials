@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como adicionar e acessar caixas de texto no Excel usando Aspose.Cells .NET
 
 ## Introdução
@@ -193,11 +186,3 @@ Experimente integrar essas técnicas em seus projetos ou explore mais recursos o
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Com este guia completo, você estará bem equipado para começar a adicionar e gerenciar caixas de texto em suas pastas de trabalho do Excel usando o Aspose.Cells para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

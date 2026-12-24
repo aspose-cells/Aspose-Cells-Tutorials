@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj pole kombi do arkusza kalkulacyjnego w programie Excel
 
 ## Wstęp
@@ -146,11 +140,3 @@ Aspose.Cells obsługuje zapisywanie plików w wielu formatach, takich jak XLSX, 
 Nie, nie ma ścisłego limitu. Możesz dodać tyle pól kombi, ile wymaga Twój projekt.
 ### Jak uzyskać pomoc techniczną dotyczącą Aspose.Cells?
 Możesz uzyskać wsparcie od [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

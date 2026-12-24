@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java elsajátítása: Sorok beszúrása Excel munkafüzetekbe
 
 ## Bevezetés
@@ -199,11 +192,3 @@ Gratulálunk! Megtanultad, hogyan szúrhatsz be hatékonyan sorokat Excel munkaf
 - **Támogatás:** Csatlakozz a beszélgetésekhez és kérj segítséget a [Aspose Fórum](https://forum.aspose.com/c/cells/9).
 
 Indulj el az Aspose.Cells for Java segítségével még ma, és forradalmasítsd az Excel-adatok kezelését!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

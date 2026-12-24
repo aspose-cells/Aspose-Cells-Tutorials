@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí podmíněného formátování v sešitech .NET pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -206,11 +199,3 @@ V tomto tutoriálu jsme prozkoumali, jak využít Aspose.Cells pro Javu k automa
      ```java
      fcs.addCondition(FormatConditionType.CELL_VALUE, OperatorType.GREATER, "100", null);
      ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wdrożyć Aspose.Cells .NET do odczytu komentarzy wątkowych w arkuszach kalkulacyjnych programu Excel
 
 ## Wstęp
@@ -131,11 +124,3 @@ Kolejne kroki mogą obejmować eksplorację innych funkcji pakietu Aspose.Cells 
 - **Zakup**:Aby zapoznać się z opcjami licencjonowania, odwiedź stronę [Strona zakupu Aspose](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**:Rozpocznij od wersji próbnej na [Bezpłatna wersja próbna Aspose](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa**:Złóż wniosek o tymczasową licencję na [Strona licencji](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

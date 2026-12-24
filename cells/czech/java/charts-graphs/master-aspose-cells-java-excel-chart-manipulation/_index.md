@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells v Javě: Zjednodušte manipulaci s grafy v Excelu pro vývojáře a analytiky
 
 ## Zavedení
@@ -193,11 +186,3 @@ Pro další průzkum a podrobné informace:
 - **Fórum podpory:** [Podpora Aspose](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto tutoriálu jste na dobré cestě k tomu, abyste se stali zdatnými v Aspose.Cells pro Javu, což vám usnadní práci s grafy v Excelu ve vašich projektech.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การเริ่มต้นเวิร์กบุ๊กและการกำหนดสไตล์ตัวห้อยด้วย Aspose.Cells .NET
 
 ในขอบเขตของการจัดการข้อมูล การสร้างและจัดรูปแบบไฟล์ Excel ด้วยโปรแกรมสามารถปรับปรุงเวิร์กโฟลว์และเพิ่มประสิทธิภาพการทำงานได้ สำหรับนักพัฒนาที่ทำงานภายในระบบนิเวศ .NET Aspose.Cells มอบโซลูชันอันทรงพลังเพื่อทำให้งานเหล่านี้เป็นอัตโนมัติ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการเริ่มต้นเวิร์กบุ๊กและการใช้รูปแบบตัวห้อยโดยใช้ Aspose.Cells สำหรับ .NET
@@ -173,11 +166,3 @@ workbook.Save(outputDir + "outputSettingSubscriptEffect.xlsx");
 - **ฟอรั่มสนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มนำเทคนิคเหล่านี้ไปใช้ในแอปพลิเคชัน .NET ของคุณ และปรับปรุงความสามารถในการจัดการไฟล์ Excel ของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

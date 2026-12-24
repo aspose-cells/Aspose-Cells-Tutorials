@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bekukan Panel Lembar Kerja
 
 ## Bevezetés
@@ -146,11 +140,3 @@ Anda bisa mendapatkan dukungan melalui [Aspose fórum](https://forum.aspose.com/
 
 ### Bisakah saya menggunakan Aspose.Cells pada platform yang berbeda?
 Aspose.Cells untuk .NET dirancang untuk bekerja dengan .NET Framework, .NET Core, dan .NET Standard, membuatnya serbaguna untuk berbagai aplikasi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

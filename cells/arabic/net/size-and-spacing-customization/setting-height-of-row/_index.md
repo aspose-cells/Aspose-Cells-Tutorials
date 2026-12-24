@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين ارتفاع الصف في Excel باستخدام Aspose.Cells
 
 ## مقدمة
@@ -95,11 +89,3 @@ fstream.Close();
 بالتأكيد! صُمم Aspose.Cells للتعامل مع مجموعة متنوعة من التطبيقات، بما في ذلك المعالجة من جانب الخادم.
 ### أين يمكنني العثور على مزيد من الوثائق؟
 يمكنك الاطلاع على الوثائق التفصيلية لـ Aspose.Cells [هنا](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

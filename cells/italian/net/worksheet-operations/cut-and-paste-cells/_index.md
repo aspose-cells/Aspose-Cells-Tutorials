@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Taglia e incolla le celle nel foglio di lavoro
 
 ## Introduzione
@@ -94,11 +88,3 @@ Assolutamente! Aspose.Cells permette di manipolare facilmente gli intervalli, se
 Puoi trovare una documentazione estesa [Qui](https://reference.aspose.com/cells/net/) per funzionalità ed esempi aggiuntivi.
 ### Come posso ottenere supporto se riscontro dei problemi?  
 Se hai bisogno di aiuto, puoi sempre contattarci su [Forum di Aspose](https://forum.aspose.com/c/cells/9) per l'assistenza della comunità e degli esperti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

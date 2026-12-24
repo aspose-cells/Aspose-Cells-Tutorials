@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Penataan Baris dan Kolom di Excel dengan Aspose.Cells .NET: Panduan Lengkap untuk Pengembang
 ## Bevezetés
 Apakah Anda ingin mengubah cara Anda memformat baris dan kolom dalam file Excel menggunakan C#? Bosan dengan tugas pemformatan manual berulang yang mengurangi produktivitas Anda? Panduan komprehensif ini memecahkan masalah tersebut dengan memanfaatkan kekuatan Aspose.Cells untuk .NET. Dengan menguasai alat ini, Anda dapat mengotomatiskan operasi penataan gaya dengan mudah.
@@ -161,11 +154,3 @@ A5: Gunakan kemampuan pemrosesan data Aspose seperti operasi massal dan caching 
 - **Ingyenes próbaverzió**: [Próbálja ki az Aspose.Cells-t ingyen](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

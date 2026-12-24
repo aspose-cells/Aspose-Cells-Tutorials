@@ -56,12 +56,6 @@ url: /th/java/charts-graphs/aspose-cells-java-workbook-chart-customization/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เชี่ยวชาญการสร้าง Workbook และการปรับแต่งแผนภูมิด้วย Aspose.Cells Java
 
 ## บทนำ
@@ -221,17 +215,8 @@ A: แน่นอน—อ็อบเจกต์ chart มีคุณสม�
 **ทดสอบด้วย:** Aspose.Cells 25.3 for Java  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [สร้าง Excel Workbook ด้วยปุ่มโดยใช้ Aspose.Cells for Java: คู่มือฉบับสมบูรณ์](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [บันทึกไฟล์ Excel Java ด้วย Aspose.Cells – เชี่ยวชาญการอัตโนมัติ Workbook](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [สร้าง Excel Workbooks & Charts ด้วย Aspose.Cells for Java: คู่มือฉบับสมบูรณ์](/cells/java/charts-graphs/aspose-cells-java-excel-workbook-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

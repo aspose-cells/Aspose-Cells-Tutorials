@@ -39,10 +39,6 @@ title: Jak osadzić czcionki przy eksportowaniu Excela do HTML w C#
 url: /pl/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzić czcionki przy eksportowaniu Excela do HTML w C#
 
 Jeśli potrzebujesz **how to embed fonts** w pliku HTML generowanym z skoroszytu Excel, ten samouczek pokazuje dokładne kroki. Eksportowanie Excela do HTML często usuwa niestandardowe czcionki, co psuje wizualną wierność oryginalnego arkusza. Konfigurując odpowiednie opcje, możesz zachować każdy krój pisma bezpośrednio w wyjściowym HTML.
@@ -226,8 +222,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak eksportować Excel do HTML – Kompletny przewodnik programistyczny](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
 - [Jak eksportować Excel do HTML – Przewodnik krok po kroku](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [Jak osadzić czcionki przy konwertowaniu Excela do PDF – Kompletny przewodnik](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

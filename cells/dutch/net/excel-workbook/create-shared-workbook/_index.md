@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gedeelde werkmap maken
 
 ## Invoering
@@ -125,11 +119,3 @@ kunt ondersteuning vinden en vragen stellen op de [Aspose.Cells Ondersteuningsfo
 
 ### Hoe begin ik met het gebruik van Aspose.Cells?
 Begin met het downloaden van de bibliotheek van de [Aspose.Cells-downloads](https://releases.aspose.com/cells/net/) pagina en volg de installatiestappen die in deze handleiding worden beschreven.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

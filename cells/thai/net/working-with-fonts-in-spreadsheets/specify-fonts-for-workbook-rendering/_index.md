@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ระบุแบบอักษรสำหรับการเรนเดอร์เวิร์กบุ๊ก
 
 ## การแนะนำ
@@ -99,11 +93,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีอัน�
 หากคุณไม่ได้ระบุโฟลเดอร์ฟอนต์หรือหากโฟลเดอร์ไม่ถูกต้อง ไฟล์ PDF ที่ได้อาจไม่แสดงฟอนต์ที่ต้องการอย่างถูกต้อง
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้อย่างไร?  
 คุณสามารถเข้าถึงการสนับสนุนหรือถามคำถามได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

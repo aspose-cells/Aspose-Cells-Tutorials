@@ -33,10 +33,6 @@ title: How to create excel workbook and write date to cell using Aspose.Cells in
 url: /java/cell-operations/how-to-create-excel-workbook-and-write-date-to-cell-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create excel workbook and write date to cell using Aspose.Cells in Java
 
 If you need to **create excel workbook** programmatically, this tutorial shows you exactly how. You’ll see a complete Java example that parses a Japanese era date and writes the resulting `DateTime` value into a worksheet cell. By the end of the guide you’ll be able to duplicate the solution in any Java project that uses Aspose.Cells.
@@ -204,17 +200,10 @@ These extensions deepen your mastery of **how to use aspose** for broader docume
 
 *You’ve learned how to programmatically generate an Excel file, parse a culture‑specific date, and store it in a worksheet cell—all with a single, concise Java class.*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to create Excel workbook with Japanese era dates in Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

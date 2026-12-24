@@ -32,10 +32,6 @@ title: Создайте таблицу умножения в Excel с помощ
 url: /ru/python/import-and-export/create-multiplication-table-in-excel-with-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание таблицы умножения в Excel с помощью Python – Полное руководство
 
 Когда‑нибудь задавались вопросом, как **create multiplication table** в Excel без ручного ввода каждой ячейки? Вы не одиноки. Во многих сценариях отчётности вам нужна быстрая сетка 5×5 (или больше) продуктов, а делать это вручную — пустая трата времени.  
@@ -206,8 +202,3 @@ Row5     5    10    15    20    25
 - [Как создать и настроить рабочие книги Excel с Aspose.Cells .NET: пошаговое руководство](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Учебник Aspose.Cells .NET: Как легко создавать и изменять рабочие книги Excel](/cells/english/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
 - [Как создавать и стилизовать именованные диапазоны в Excel с помощью Aspose.Cells .NET | Пошаговое руководство](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

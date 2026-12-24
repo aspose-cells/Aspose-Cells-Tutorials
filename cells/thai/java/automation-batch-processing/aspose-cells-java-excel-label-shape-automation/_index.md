@@ -69,12 +69,6 @@ url: /th/java/automation-batch-processing/aspose-cells-java-excel-label-shape-au
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง Excel Workbook ด้วย Aspose.Cells สำหรับ Java: การเพิ่ม Label Shape
 
 ## บทนำ
@@ -278,11 +272,3 @@ A: เยี่ยมชมฟอรั่มชุมชนที่ [Aspose's 
 - [Aspose.Cells Java: สร้างและบันทึก Excel Workbooks - คู่มือขั้นตอนต่อขั้น](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Create an Excel Workbook with a Button using Aspose.Cells for Java: คู่มือเชิงลึก](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Create Excel Workbook with Aspose.Cells Java - คู่มือเต็ม](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

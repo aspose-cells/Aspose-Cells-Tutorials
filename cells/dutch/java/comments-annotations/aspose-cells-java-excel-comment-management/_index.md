@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java onder de knie krijgen: efficiënt beheer van Excel-opmerkingen
 
 ## Invoering
@@ -172,11 +165,3 @@ In deze tutorial hebben we het gebruik van Aspose.Cells voor Java onderzocht om 
    - Ja, met behulp van methoden zoals `addThreadedComment(String cellName, String text)` op de `CommentCollection`.
 5. **Hoe werk ik efficiënt met grote werkmappen?**
    - Laad alleen de benodigde sheets en optimaliseer het geheugengebruik door gegevens in delen te verwerken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

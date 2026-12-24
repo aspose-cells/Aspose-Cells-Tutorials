@@ -36,10 +36,6 @@ title: Wie man signifikante Stellen in Excel mit Java begrenzt
 url: /de/java/formatting/how-to-limit-significant-digits-excel-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man signifikante Stellen in Excel mit Java begrenzt
 
 Wenn Sie **signifikante Stellen in Excel** für einen großen Datensatz begrenzen müssen, zeigt Ihnen dieser Leitfaden eine vollständige Lösung. Sie sehen, wie Sie Zahlen auf eine feste Anzahl signifikanter Stellen runden, Ihre Arbeitsblätter übersichtlich halten und nachgelagerte Berechnungsfehler vermeiden.
@@ -238,8 +234,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man eine Excel-Datei mit Aspose.Cells für Java öffnet: Ein vollständiger Leitfaden](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [Wie man Arbeitsblätter in Excel mit Aspose.Cells für Java hinzufügt: Ein vollständiger Leitfaden](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [Wie man Excel mit Aspose.Cells für Java als CSV lädt und speichert: Ein umfassender Leitfaden](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

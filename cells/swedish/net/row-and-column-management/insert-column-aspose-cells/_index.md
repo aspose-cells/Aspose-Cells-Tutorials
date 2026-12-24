@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga en kolumn i Aspose.Cells .NET
 
 ## Introduktion
@@ -99,11 +93,3 @@ Ja, du kan formatera kolumner genom att tillämpa format på celler i den kolumn
 Informationen i kolumnerna till höger flyttas en kolumn, vilket bevarar all befintlig data.
 ### Är Aspose.Cells kompatibelt med .NET Core?  
 Ja, Aspose.Cells stöder .NET Core, vilket gör det mångsidigt för olika .NET-applikationer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

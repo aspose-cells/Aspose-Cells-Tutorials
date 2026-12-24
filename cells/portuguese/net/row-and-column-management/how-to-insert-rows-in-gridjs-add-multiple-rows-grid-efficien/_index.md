@@ -24,10 +24,6 @@ title: Como Inserir Linhas no GridJs – Adicionar Várias Linhas ao Grid de For
 url: /pt/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-grid-efficien/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Inserir Linhas no GridJs – Adicionar Várias Linhas ao Grid de Forma Eficiente
 
 Já se perguntou **como inserir linhas** em uma enorme tabela GridJs sem travar a interface? Talvez você tenha se deparado com a dificuldade de **adicionar linhas** uma a uma e o desempenho simplesmente desmorona. A boa notícia é que o GridJs oferece uma API em lote que permite **adicionar múltiplas linhas ao grid** em uma única chamada, mantendo tudo rápido mesmo quando você está lidando com milhões de registros.
@@ -254,8 +250,3 @@ Cobremos **como inserir linhas** no GridJs usando a API em lote, demonstramos **
 Em seguida, você pode querer explorar **como excluir linhas**, implementar **desfazer/refazer** para edições em lote, ou integrar o GridJs com um serviço back‑end que transmite dados sob demanda. Todos esses tópicos se baseiam diretamente nos conceitos que você acabou de aprender.
 
 Sinta‑se à vontade para experimentar – altere o tamanho do lote, tente inserir no início do grid, ou combine vários lotes em uma única transação. Quanto mais você brincar, mais confortável ficará com grandes
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

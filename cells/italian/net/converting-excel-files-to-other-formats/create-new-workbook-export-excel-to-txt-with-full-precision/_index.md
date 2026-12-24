@@ -24,10 +24,6 @@ title: Crea nuovo foglio di lavoro – Esporta Excel in TXT con precisione compl
 url: /it/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea nuovo workbook – Esporta Excel in TXT con Precisione Completa
 
 Ti è mai capitato di **create new workbook** in C# solo per scaricare alcuni dati in un file di testo semplice? Forse stai estraendo un report da un sistema legacy e lo strumento a valle accetta solo un feed `.txt`. La buona notizia? Non devi sacrificare la precisione numerica e non è necessario creare manualmente stringhe CSV.
@@ -201,8 +197,3 @@ Ognuno di questi si basa sullo stesso pattern `Workbook` → `Worksheet` → `Tx
 Se hai seguito la guida, ora sai esattamente come **create new workbook**, popolarlo e **save worksheet as txt** mantenendo ogni cifra decimale di cui hai bisogno. È un piccolo frammento di codice, ma risolve un problema sorprendentemente comune quando le pipeline legacy richiedono input di testo semplice.
 
 Provalo, modifica le opzioni e lascia che i dati fluiscano esattamente come desideri. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

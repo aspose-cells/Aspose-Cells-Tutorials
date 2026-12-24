@@ -48,10 +48,6 @@ title: Πώς να προσθέσετε προσαρμοσμένες ιδιότ�
 url: /el/net/document-properties/how-to-add-custom-properties-to-an-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε προσαρμοσμένες ιδιότητες σε ένα βιβλίο εργασίας Excel
 
 Αν χρειάζεται να **προσθέσετε προσαρμοσμένες ιδιότητες** σε ένα βιβλίο εργασίας Excel, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε με το Aspose.Cells for .NET. Θα μάθετε επίσης πώς να προσθέσετε ένα ID έργου, να ορίσετε το όνομα του ελεγκτή και, αργότερα, **να διαβάσετε τις προσαρμοσμένες ιδιότητες** από το αρχείο.
@@ -278,8 +274,3 @@ namespace ExcelCustomPropertiesDemo
 - [Create Excel Workbook – Add Custom Properties and Save as XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Master Excel Custom Properties Using Aspose.Cells .NET for Enhanced Data Management](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

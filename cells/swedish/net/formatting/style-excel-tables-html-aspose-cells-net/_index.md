@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man utformar Excel-tabeller i HTML med hjälp av Aspose.Cells .NET
 
 ## Introduktion
@@ -133,11 +126,3 @@ Den här handledningen visade hur du använder Aspose.Cells för .NET för att u
 - Gratis provperiod: [Prova Aspose-celler](https://releases.aspose.com/cells/net/)
 - Tillfällig licens: [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - Stöd: [Aspose-forumet](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

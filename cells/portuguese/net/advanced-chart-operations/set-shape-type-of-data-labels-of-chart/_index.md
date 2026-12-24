@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir o tipo de formato dos rótulos de dados do gráfico
 
 ## Introdução
@@ -162,11 +156,3 @@ Aspose.Cells é um produto comercial, mas eles oferecem um teste gratuito, que v
 
 ### Onde posso obter ajuda se tiver problemas com o Aspose.Cells?  
 Se você encontrar algum problema, eles [fórum de suporte](https://forum.aspose.com/c/cells/9) é um ótimo recurso para obter assistência de especialistas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

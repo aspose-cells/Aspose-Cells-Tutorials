@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Load and Access SXC Files with Aspose.Cells in Java: A Comprehensive Guide
 ## Introduction
 Handling legacy spreadsheet formats like SXC, which is native to OpenOffice Calc, can be challenging. With Aspose.Cells for Java, you can efficiently load and manipulate these files using the power of Java. This tutorial provides a step-by-step guide on loading and accessing data from SXC files with Aspose.Cells.
@@ -143,11 +136,3 @@ Aspose.Cells can read macro-enabled files, but executing macros requires additio
 - **Temporary License:** [Request Here](https://purchase.aspose.com/temporary-license/)
 - **Support:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 By following this comprehensive guide, you're now ready to work efficiently with SXC files using Aspose.Cells for Java. Whether you're a developer looking to enhance your applications or an organization aiming to streamline data processing tasks, Aspose.Cells offers the tools necessary to achieve these goals seamlessly.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

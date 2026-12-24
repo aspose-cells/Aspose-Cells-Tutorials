@@ -48,10 +48,6 @@ title: 使用 Aspose.Cells 在 C# 中複製樞紐分析表 – 完整指南
 url: /zh-hant/net/pivot-tables/copy-pivot-table-in-c-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中使用 Aspose.Cells 複製樞紐分析表 – 完整指南
 
 如果您需要在 Excel 活頁簿中使用 C# **copy pivot table** 從一個位置複製到另一個位置，本教學將示範如何操作。您將看到一個簡潔、端對端的解決方案，能載入活頁簿、複製樞紐分析表，並保留所有格式細節。
@@ -202,8 +198,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Efficiently Change Excel Pivot Table Layouts Using Aspose.Cells for .NET](/cells/english/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

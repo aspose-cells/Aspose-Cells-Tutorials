@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exibição de linhas e colunas no Aspose.Cells .NET
 
 ## Introdução
@@ -108,11 +102,3 @@ Com certeza! Você pode baixar uma versão de teste gratuita no [Site Aspose](ht
 Você pode exibir várias linhas em um loop, especificando alturas diferentes conforme necessário. Lembre-se apenas de ajustar os índices das linhas no seu loop.
 ### O que devo fazer se encontrar um erro ao trabalhar com arquivos do Excel?  
 Se tiver problemas, verifique a mensagem de erro para obter dicas. Você também pode buscar ajuda no fórum de suporte do Aspose para solução de problemas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

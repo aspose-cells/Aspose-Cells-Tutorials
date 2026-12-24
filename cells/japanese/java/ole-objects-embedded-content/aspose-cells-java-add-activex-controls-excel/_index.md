@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java を使用して Excel に ActiveX コントロールを追加する方法: 完全ガイド
 
 ## 導入
@@ -199,11 +192,3 @@ A: パフォーマンスは最適化されていますが、複雑な図形や�
 - **購入**ライセンスを購入する [Asposeの購入サイト](https://purchase。aspose.com/buy).
 - **無料トライアルと一時ライセンス**提供されているリンクから無料または一時的なアクセスを開始してください。
 - **サポート**ディスカッションに参加したり、質問したり [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Menambahkan Menu Konteks Kustom ke GridJs – Panduan Lengkap
 url: /id/python/formulas-and-functions/add-custom-context-menu-to-gridjs-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Menu Konteks Kustom ke GridJs – Panduan Lengkap
 
 Ingin **menambahkan menu konteks kustom** ke komponen GridJs? Dalam tutorial ini kami akan memandu Anda langkah demi langkah, dan menunjukkan cara **mengekspor grid ke CSV** menggunakan **download CSV file blob**. Baik Anda sedang membangun panel admin cepat atau dashboard pelaporan lengkap, menu klik kanan yang memungkinkan pengguna mengekspor data sebagai CSV dapat menjadi peningkatan produktivitas yang nyata.
@@ -278,17 +274,10 @@ def index():
     <head>
 ```
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Muat File Csv dengan Parser Kustom Aspose Cells Java](/cells/hindi/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
 - [Kode Ekspor Csv Java](/cells/hindi/java/excel-import-export/csv-export-java-code/)
 - [Ekspor Excel Csv Baris Kosong Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

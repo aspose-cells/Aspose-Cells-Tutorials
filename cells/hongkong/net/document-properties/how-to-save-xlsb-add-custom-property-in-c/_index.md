@@ -20,10 +20,6 @@ title: 如何儲存 XLSB – 在 C# 中新增自訂屬性
 url: /zh-hant/net/document-properties/how-to-save-xlsb-add-custom-property-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中儲存 XLSB – 新增自訂屬性
 
 有沒有想過 **如何儲存 xlsb** 檔案的同時，還能藏入一段 metadata？也許你正在打造一個需要隱藏 ProjectId 的報表引擎，或只是想為工作表加上標籤以供後續處理。**如何儲存 xlsb** 並不是什麼高深技術，但若再加入自訂屬性，會出現許多開發者常忽略的小細節。
@@ -265,8 +261,3 @@ A: 不會直接顯示。使用者可透過 **檔案 → 資訊 → 屬性 → �
 盡情實驗、調整屬性名稱，或在需要時改用 XLSX 以取得更廣的相容性。遇到特殊情境？歡迎留言，我們一起解決。祝開發順利！
 
 ![how to save xlsb example](
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

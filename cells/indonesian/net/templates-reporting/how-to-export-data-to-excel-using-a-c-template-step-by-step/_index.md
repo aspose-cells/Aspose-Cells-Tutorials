@@ -57,10 +57,6 @@ title: Cara mengekspor data ke Excel menggunakan template C# – panduan langkah
 url: /id/net/templates-reporting/how-to-export-data-to-excel-using-a-c-template-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekspor data ke Excel menggunakan template C# – panduan langkah‑demi‑langkah
 
 Jika Anda perlu **mengekspor data ke Excel** dari aplikasi .NET, panduan ini menunjukkan solusi lengkap yang berjalan end‑to‑end. Dengan memuat template Excel yang sudah berisi tag Smart Marker, Anda dapat **mengotomatisasi pembuatan Excel** dan menghasilkan **laporan karyawan Excel** yang rapi tanpa menulis kode sel‑per‑sel.
@@ -282,8 +278,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun pada teknik yang dit
 - [Ekspor Data ke Excel: Isi Template dari Array dalam C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [Ekspor Data ke Excel – Panduan Lengkap Mengisi Template Excel dengan Smart](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/)
 - [Cara Memuat Template dan Membuat Laporan Excel dengan SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

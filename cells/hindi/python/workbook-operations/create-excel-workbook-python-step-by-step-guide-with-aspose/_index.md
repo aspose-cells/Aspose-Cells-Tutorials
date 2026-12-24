@@ -32,10 +32,6 @@ title: Python के साथ Excel वर्कबुक बनाएं – A
 url: /hi/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Workbook Python बनाना – पूर्ण Aspose.Cells ट्यूटोरियल
 
 क्या आपने कभी सोचा है कि **create Excel workbook python** कोड कैसे लिखा जाए जो टेक्स्ट फ़ाइल के लिए स्क्रिप्ट लिखने जितना स्वाभाविक हो? आप अकेले नहीं हैं। चाहे आपको मासिक रिपोर्ट बनानी हो, डेटा‑ड्रिवन डैशबोर्ड निकालना हो, या सिर्फ़ स्प्रेडशीट फ़ॉर्मूले के साथ प्रयोग करना हो, इस कार्य में निपुण होना आपके कई घंटे मैन्युअल कॉपी‑पेस्टिंग से बचा सकता है।
@@ -191,7 +187,6 @@ Aspose.Cells पूरी Excel फ़ंक्शन लाइब्रेर�
 
 ![create excel workbook python screenshot](image.png)
 
-
 ## अगला आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण करने में मदद करती हैं।
@@ -199,8 +194,3 @@ Aspose.Cells पूरी Excel फ़ंक्शन लाइब्रेर�
 - [Aspose.Cells का उपयोग करके जावा में Excel वर्कबुक बनाएं: चरण‑दर‑चरण गाइड](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells for Java का उपयोग करके Excel वर्कबुक बनाना और मर्ज करना | पूर्ण गाइड](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
 - [Aspose.Cells for Java का उपयोग करके Excel शीट्स को इमेजेज़ के रूप में रेंडर करना (वर्कबुक ऑपरेशन्स)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حماية خلايا محددة في ورقة عمل Excel
 
 ## مقدمة
@@ -158,11 +152,3 @@ Aspose.Cells for .NET هي مكتبة قوية للتعامل مع ملفات Ex
 
 ### أين يمكنني العثور على المزيد من الوثائق التفصيلية حول Aspose.Cells؟  
 يمكنك استكشاف المزيد حول Aspose.Cells لـ .NET في الوثائق [هنا](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

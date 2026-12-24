@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Werkboekgroepering en samenvatting in Excel met Aspose.Cells .NET
 
 Excel is een onmisbare tool voor data-analyse, maar het beheren van grote datasets kan een uitdaging zijn. Met Aspose.Cells voor .NET kunt u moeiteloos werkmappen initialiseren, rijen of kolommen groeperen, samenvattingskolommen instellen en uw bestanden efficiënt opslaan. Deze handleiding leidt u door deze functies om uw Excel-bestandsbeheer te verbeteren.
@@ -193,11 +186,3 @@ Klaar om je Excel-vaardigheden naar een hoger niveau te tillen? Probeer deze fun
 ---
 
 Door deze handleiding te volgen, bent u goed op weg om Excel-bestandsmanipulatie met Aspose.Cells voor .NET onder de knie te krijgen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

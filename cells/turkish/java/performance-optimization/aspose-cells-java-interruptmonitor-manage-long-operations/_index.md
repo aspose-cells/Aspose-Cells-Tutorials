@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells InterruptMonitor ile Java'da Uzun İşlemleri Yönetme
 
 ## giriiş
@@ -169,12 +162,3 @@ C5: Gelişmiş işlevsellik için yaygın Java kütüphanelerini ve çerçeveler
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 
 Bu kılavuzla, Aspose.Cells'i kullanarak Java'da uzun işlemleri etkili bir şekilde yönetmeye hazırsınız. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

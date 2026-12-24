@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # عرض جداول البيانات المحورية باستخدام Aspose.Cells Java: النماذج المدمجة والمخططة والجدولية
 
 ## مقدمة
@@ -185,12 +178,3 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/TabularForm.xlsx");
 - **رخصة مؤقتة:** [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/) 
 
 جرّب تطبيق هذه الحلول في مشاريعك واكتشف الإمكانيات الفعّالة لـ Aspose.Cells Java. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحميل مصنفات Excel بتواريخ خاصة بالثقافة باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -184,11 +177,3 @@ class LoadWorkbookWithSpecificCultureInfoDateFormat
 
 5. **أين يمكنني العثور على المزيد من الموارد حول Aspose.Cells؟**
    - قم بزيارة [الوثائق الرسمية](https://reference.aspose.com/cells/net/) للحصول على أدلة شاملة ومراجع API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

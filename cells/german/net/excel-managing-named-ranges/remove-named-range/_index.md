@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benannten Bereich in Excel entfernen
 
 ## Einführung
@@ -222,11 +216,3 @@ Es unterstützt hauptsächlich .NET-Sprachen wie unter anderem C# und VB.NET.
 
 ### Wo kann ich Unterstützung suchen, wenn ich auf Probleme stoße?
 Besuchen Sie die [Aspose-Supportforum](https://forum.aspose.com/c/cells/9) für Hilfe bei allen Fragen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

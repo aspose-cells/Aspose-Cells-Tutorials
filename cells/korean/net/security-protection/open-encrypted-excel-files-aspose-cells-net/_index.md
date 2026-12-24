@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 암호화된 Excel 파일을 여는 방법: 보안 가이드
 
 암호화된 Excel 파일을 여는 것은 민감한 데이터를 처리하는 개발자에게 매우 중요합니다. Aspose.Cells for .NET을 사용하면 이 작업을 효율적으로 안전하게 관리할 수 있습니다. 이 가이드에서는 Aspose.Cells를 사용하여 암호화된 Excel 파일을 여는 방법을 안내합니다.
@@ -126,11 +119,3 @@ Aspose.Cells는 특히 대규모 데이터 세트에 대한 성능에 최적화�
 - **무료 체험**: 무료 체험판을 통해 기능을 테스트해 보세요 [여기](https://releases.aspose.com/cells/net/).
 - **임시 면허**: 임시면허 신청 [여기](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 토론에 참여하고 커뮤니티에서 도움을 받으세요. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

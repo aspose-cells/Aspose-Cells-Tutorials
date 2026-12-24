@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके पिवट टेबल में स्लाइसर कैसे लागू करें: एक व्यापक गाइड
 
 ## परिचय
@@ -210,11 +203,3 @@ class FeatureAddSlicerToPivotTable {
 **स्पष्टीकरण:**
 - **पैरामीटर और वापसी मान:** लिया जाता है एक `Worksheet` और `PivotTable` इनपुट के रूप में कार्यपत्रक को संशोधित करता है और कोई मान नहीं लौटाता है, लेकिन एक स्लाइसर जोड़कर कार्यपत्रक को संशोधित करता है।
 - **उद्देश्य:** पिवट तालिका के भीतर डेटा अन्तरक्रियाशीलता को बढ़ाने के लिए एक स्लाइसर जोड़ता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

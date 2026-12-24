@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir complementos de Office en Excel a PDF con Aspose.Cells
 
 ## Introducción
@@ -80,11 +74,3 @@ Si bien puede usar la versión de prueba, también puede obtener una licencia te
 Comprueba si puedes importar el espacio de nombres Aspose.Cells sin errores. También puedes consultar [documentación](https://reference.aspose.com/cells/net/) Para más detalles.
 ### ¿Dónde puedo encontrar soporte para Aspose.Cells?
 Puede obtener ayuda de la comunidad de Aspose y del foro de soporte ubicado [aquí](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

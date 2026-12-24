@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra data- och diagramintegration i Excel med Aspose.Cells för .NET
 
 ## Introduktion
@@ -209,12 +202,3 @@ Genom den här handledningen har du lärt dig hur du utnyttjar kraften i Aspose.
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Dyk ner i Aspose.Cells för .NET och börja transformera dina Excel-arbetsflöden idag!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

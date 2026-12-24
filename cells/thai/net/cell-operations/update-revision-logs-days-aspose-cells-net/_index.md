@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการอัปเดตวันโดยรักษาประวัติการแก้ไขบันทึกในสมุดงานที่แชร์โดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -173,11 +166,3 @@ wb.Save(outputDir + "outputShared_DaysPreservingHistory.xlsx");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 หากปฏิบัติตามคำแนะนำที่ครอบคลุมนี้ คุณจะสามารถจัดการบันทึกการแก้ไขในเวิร์กบุ๊กที่ใช้ร่วมกันได้อย่างมีประสิทธิภาพโดยใช้ Aspose.Cells สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

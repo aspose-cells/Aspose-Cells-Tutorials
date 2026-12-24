@@ -7,10 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Datenexport und -abruf
 
 ## Einführung
@@ -40,8 +36,6 @@ Erfahren Sie in diesem Schritt-für-Schritt-Tutorial, wie Sie mit Aspose.Cells f
 ### [Benutzerdefinierte ExportTableOptions beim ExportAsString für Excel](./custom-exporttableoptions-when-exportasstrin-for-excel/)
 Erfahren Sie, wie Sie mit Aspose.Cells benutzerdefinierte ExportTableOptions beim Exportieren von Excel als Zeichenfolge verwenden.
 
-
-
 ### [Arbeitsmappe erstellen C# – DataTable mit Formatierung nach Excel exportieren](./create-workbook-c-export-datatable-to-excel-with-formatting/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET eine Arbeitsmappe in C# erstellen und ein DataTable mit Formatierung nach Excel exportieren.
 
@@ -53,10 +47,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells für .NET einen Zellbereich als formatier
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET aus einer DataTable ein Excel-Arbeitsblatt erstellen – ideal für Anfänger und Fortgeschrittene.
 ### [Wie man eine Excel‑Tabelle exportiert – Vollständige Schritt‑für‑Schritt‑Anleitung](./how-to-export-excel-table-complete-step-by-step-guide/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET eine Excel‑Tabelle vollständig exportieren – detaillierte Schritt‑für‑Schritt‑Anleitung für alle Entwickler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java'da Aspose.Cells Kullanarak Excel Sayfa Kenar Boşlukları Nasıl Ayarlanır
 
 ## giriiş
@@ -173,11 +166,3 @@ Bu kılavuz, Aspose.Cells Java kullanarak Excel sayfa kenar boşluklarını prog
    - Yüksek performans ve çeşitli Excel formatlarını destekleyen kapsamlı işlevsellik sunarak farklı ihtiyaçlara yönelik çok yönlülük sağlar.
 5. **Projemde eksik bağımlılıklarla ilgili hataları nasıl çözebilirim?**
    - Yapı yapılandırmanızın (Maven veya Gradle) Aspose.Cells için doğru bağımlılık girişini içerdiğinden emin olun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

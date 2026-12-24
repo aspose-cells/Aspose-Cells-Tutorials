@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tùy chỉnh chủ đề Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện cho lập trình viên
 
 ## Giới thiệu
@@ -156,11 +149,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tùy chỉnh 
 - **Dùng thử miễn phí:** Bắt đầu bằng một thử nghiệm để đánh giá các tính năng tại [Dùng thử miễn phí Aspose](https://releases.aspose.com/cells/net/)
 
 Việc triển khai các chủ đề tùy chỉnh trong Excel bằng Aspose.Cells cho .NET có thể biến đổi cách trình bày dữ liệu của bạn. Hãy thử và xem sự khác biệt trong các dự án của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

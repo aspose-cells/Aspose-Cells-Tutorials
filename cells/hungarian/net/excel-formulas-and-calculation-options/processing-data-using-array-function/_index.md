@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adatfeldolgozás tömbfüggvény használatával Excelben
 
 ## Bevezetés
@@ -120,11 +114,3 @@ Igen, az alternatívák közé tartozik az EPPlus és az NPOI, de az Aspose.Cell
 Segítséget kaphatsz az Aspose fórumon [itt](https://forum.aspose.com/c/cells/9) bármilyen hibaelhárítás vagy konkrét kérdés esetén.
 ### Hol találok részletes dokumentációt?
 Részletes dokumentáció elérhető [itt](https://reference.aspose.com/cells/net/) minden funkcióhoz és funkcióhoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

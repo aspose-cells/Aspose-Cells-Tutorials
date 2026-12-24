@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rádiógomb hozzáadása a munkalaphoz Excelben
 
 ## Bevezetés
@@ -141,11 +135,3 @@ csatolt cella (pl. A1) megjeleníti a kiválasztott választógomb indexét. A c
 Nem, nincs szigorú korlátozás a hozzáadható választógombok számára vonatkozóan. Azonban jó, ha a felület felhasználóbarát marad.
 ### Használhatom az Aspose.Cells-t más programozási nyelvekkel?  
 Igen, az Aspose.Cells több programozási nyelvet is támogat, beleértve a Javát is. De ez az oktatóanyag kifejezetten a .NET-re összpontosít.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

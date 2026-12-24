@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la création et la manipulation de classeurs avec Aspose.Cells .NET
 
 Gérez efficacement vos classeurs Excel dans vos applications .NET grâce à la puissante bibliothèque Aspose.Cells. Ce guide détaillé vous guidera dans la création d'un classeur, l'accès aux feuilles de calcul, l'ajout de données aux cellules, l'insertion d'images avec des références de cellules et l'enregistrement fluide de votre travail.
@@ -168,11 +161,3 @@ Explorez davantage avec ces ressources :
 - **Essai gratuit et licence :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 
 Prêt à faire passer vos applications .NET au niveau supérieur grâce à l'automatisation Excel ? Commencez à expérimenter dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

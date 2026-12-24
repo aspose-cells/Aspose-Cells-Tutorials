@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение сводных таблиц в Java с помощью Aspose.Cells
 **Создание и изменение сводных таблиц с помощью Aspose.Cells для Java**
 
@@ -172,11 +165,3 @@ workbook.save(outDir + "ConsolidationFunctions_out.xlsx");
 - **Скачать:** [Релизы Aspose Cells](https://releases.aspose.com/cells/java/)
 - **Покупка и пробная версия:** [Покупка Aspose и бесплатная пробная версия](https://purchase.aspose.com/buy)
 - **Временная лицензия:** [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Jak přesunout kontingenční tabulku na jiný list v C# pomocí Aspose.C
 url: /cs/net/pivot-tables/how-to-move-pivot-table-to-another-sheet-in-c-using-aspose-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přesunout kontingenční tabulku do jiného listu v C# pomocí Aspose.Cells
 
 Pokud potřebujete **přesunout kontingenční tabulku do jiného listu** v souboru .xlsx, tento průvodce vám ukáže přesné kroky. Také se naučíte, jak **načíst Excel sešit v C#** pomocí Aspose.Cells, zkopírovat související kontingenční tabulku a uložit výsledek bez ztráty jakýchkoli datových spojení.
@@ -282,8 +278,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Kopírovat kontingenční tabulku do jiného listu – Kompletní průvodce C#](/cells/english/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
 - [Jak kopírovat kontingenční tabulku v Excelu pomocí C# a Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [Vytvořit kontingenční tabulku v Excelu pomocí Aspose.Cells pro .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#에서 피벗을 새로 고치는 방법 – 이미지로 내보내고 
 url: /ko/net/pivot-tables/how-to-refresh-pivot-in-c-export-and-insert-as-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 피벗 새로 고침 – 이미지로 내보내고 삽입하기
 
 C#에서 피벗을 새로 고치는 것은 Excel 보고서를 자동화할 때 자주 마주치는 난관입니다. 이 가이드에서는 **피벗을 새로 고치는 방법**을 정확히 보여주고, PNG로 내보낸 뒤 해당 이미지를 워크시트 자리 표시자에 삽입하는 전체 과정을 단일 실행 가능한 프로그램으로 설명합니다.
@@ -256,8 +252,3 @@ class Program
 다음 과제에 도전해 보세요. 예를 들어 **피벗 내보내기**를 여러 파일에 배치 처리하거나, 데이터베이스·CSV와 같은 동적 데이터 소스에 대해 **피벗 테이블 새로 고침 코드**를 적용해 보는 것입니다. 동일한 패턴—로드, 새로 고침, 내보내기, 삽입, 저장—을 그대로 활용할 수 있습니다.
 
 코딩 즐겁게, Excel 자동화가 언제나 최신 상태이면서 그림처럼 선명하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

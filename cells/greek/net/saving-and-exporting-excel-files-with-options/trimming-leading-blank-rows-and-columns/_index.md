@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Περικοπή κορυφαίων κενών γραμμών και στηλών κατά την εξαγωγή
 
 ## Εισαγωγή
@@ -89,11 +83,3 @@ wb.Save(dataDir + "outputTrimBlankColumns.csv", opts);
 Μπορείτε να εξερευνήσετε διάφορα εκπαιδευτικά βίντεο και έγγραφα στο [Ιστότοπος τεκμηρίωσης Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### Τι πρέπει να κάνω εάν αντιμετωπίσω προβλήματα με το Aspose.Cells;
 Μπορείτε να ζητήσετε υποστήριξη και συμβουλές από τον/την [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) να λάβουν βοήθεια από την κοινότητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

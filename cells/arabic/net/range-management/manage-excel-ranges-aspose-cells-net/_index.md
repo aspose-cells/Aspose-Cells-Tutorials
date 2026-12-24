@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء نطاقات Excel وإدارتها بكفاءة باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -178,11 +171,3 @@ workbook.Save(Path.Combine(outputDir, "newWorkbook.xlsx"));
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 استفد من هذه الموارد للتعمق أكثر في Aspose.Cells لـ .NET وتحسين مهاراتك في أتمتة Excel. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

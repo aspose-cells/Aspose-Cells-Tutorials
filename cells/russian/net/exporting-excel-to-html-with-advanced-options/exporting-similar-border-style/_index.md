@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт подобного стиля границы программным способом в Excel
 
 ## Введение
@@ -90,11 +84,3 @@ Aspose.Cells — это мощная библиотека .NET для управ
 Поддержка доступна через [Форум Aspose](https://forum.aspose.com/c/cells/9) для оказания помощи обществу.
 ### Как загрузить Aspose.Cells?
 Вы можете скачать его прямо с сайта [Страница релизов Aspose.Cells](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

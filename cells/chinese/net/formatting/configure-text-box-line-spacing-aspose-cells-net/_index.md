@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 配置文本框行距：分步指南
 
 ## 介绍
@@ -157,11 +150,3 @@ wb.Save(outputDir + "/outputSetTextboxOrShapeParagraphLineSpacing.xlsx", SaveFor
 
 5. **如何设置形状内的文本格式？**
    - 访问 `TextBody` 形状的属性来修改文本属性，如行距，如本教程中演示的那样。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

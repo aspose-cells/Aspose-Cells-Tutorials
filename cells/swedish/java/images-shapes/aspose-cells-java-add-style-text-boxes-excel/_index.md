@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java-handledning: Lägga till och formatera textrutor i Excel
 
 Inom datahantering är det avgörande att presentera information effektivt. Oavsett om du skapar detaljerade rapporter eller interaktiva dashboards kan en välstrukturerad Excel-fil göra hela skillnaden. Den här guiden guidar dig genom hur du lägger till och utformar textrutor med Aspose.Cells för Java – ett kraftfullt bibliotek som sömlöst kopplar samman dina applikationer med Microsoft Excel-filer.
@@ -189,11 +182,3 @@ Testa att implementera dessa tekniker i dina projekt idag och upplev den förbä
 ## Resurser
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/)
 - [Ladda ner Aspose.Cells för Java](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

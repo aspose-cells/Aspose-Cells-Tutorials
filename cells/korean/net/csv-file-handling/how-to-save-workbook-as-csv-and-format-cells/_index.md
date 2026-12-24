@@ -60,10 +60,6 @@ title: 워크북을 CSV 파일로 저장하고 셀 서식을 지정하는 방법
 url: /ko/net/csv-file-handling/how-to-save-workbook-as-csv-and-format-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크북을 CSV로 저장하고 셀 서식 지정하는 방법
 
 숫자 정밀도를 유지하면서 **워크북을 CSV로 저장**해야 하는 경우, 이 가이드에서 정확한 방법을 보여드립니다. 또한 **셀 값 앞에 작은따옴표를 추가**하고 일본 연호 날짜를 위해 **CultureInfo ja-JP를 설정**하는 방법을 Aspose.Cells .NET으로 시연합니다.
@@ -266,8 +262,3 @@ class Program
 
 - [How to save workbook as CSV with precise formatting using Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
 - [How to export Excel workbook to CSV with Aspose.Cells in C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

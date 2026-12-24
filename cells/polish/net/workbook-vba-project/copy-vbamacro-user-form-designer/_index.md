@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiuj magazyn VBAMacro User Form Designer do skoroszytu za pomocą Aspose.Cells
 
 ## Wstęp
@@ -136,11 +130,3 @@ Choć jest to środowisko zdecydowanie zalecane ze względu na przyjazne użytko
 Możesz zbadać [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) aby zobaczyć więcej przykładów i szczegółowych wyjaśnień.
 ### Jak rozwiązywać problemy podczas korzystania z Aspose.Cells?
 Powinieneś odwiedzić [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) Aby uzyskać pomoc od społeczności i personelu pomocniczego Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

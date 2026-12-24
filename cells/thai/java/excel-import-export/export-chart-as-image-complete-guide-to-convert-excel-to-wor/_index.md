@@ -52,10 +52,6 @@ title: ส่งออกแผนภูมิเป็นภาพ – คู�
 url: /th/java/excel-import-export/export-chart-as-image-complete-guide-to-convert-excel-to-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Chart as Image – Complete Guide to Convert Excel to Word
 
 เคยสงสัยไหมว่าจะส่งออกแผนภูมิเป็นรูปภาพจากไฟล์ Excel แล้วแทรกลงในเอกสาร Word ได้อย่างไร? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามว่า “จะส่งออกแผนภูมิจาก XLSX แล้วฝังลงใน DOCX โดยไม่เสียคุณภาพได้อย่างไร?”  
@@ -241,8 +237,3 @@ Interop ดั้งเดิมมักต้องใช้เครื่อ
 - [Convert Excel Chart to Image with Aspose.Cells .NET](/cells/english/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Convert Excel Pie Chart to Image Using Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

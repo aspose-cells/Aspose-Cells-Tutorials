@@ -82,10 +82,6 @@ url: /fr/java/advanced-excel-charts/custom-chart-templates/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modèles de graphiques personnalisés
 
 Dans les applications d'aujourd'hui axées sur les données, **la génération dynamique de graphiques** est la clé pour transformer des nombres bruts en histoires visuelles captivantes. L'**exemple de graphique à barres aspose.cells** montre exactement comment vous pouvez automatiser ce processus en Java. Aspose.Cells for Java vous offre une API complète pour créer, styliser et réutiliser des modèles de graphiques personnalisés directement depuis votre code, vous permettant de **générer un graphique Excel à partir de données** à la volée pour tout scénario de reporting.
@@ -225,11 +221,3 @@ En maîtrisant **la génération dynamique de graphiques** avec Aspose.Cells pou
 - [Maîtriser Excel avec Aspose.Cells Java : création de classeur et personnalisation de graphiques](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Créer des graphiques Excel dynamiques avec Aspose.Cells Java : guide complet pour les développeurs](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [aspose cells java – Créer un graphique Excel avec des annotations](/cells/java/advanced-excel-charts/chart-annotations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

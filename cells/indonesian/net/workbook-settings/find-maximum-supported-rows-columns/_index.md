@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLS és XLSX formátumok által támogatott maximális sor- és oszlopszám megkeresése
 
 ## Bevezetés
@@ -86,12 +80,3 @@ Az XLSX (Excel 2007-es és újabb) formátum által támogatott sorok maximális
 Az XLSX (Excel 2007-es és újabb) formátum által támogatott oszlopok maximális száma 16 384.
 ### Használhatom az Aspose.Cells for .NET könyvtárat más Excel fájlformátumokkal való munkához?
 Igen, az Aspose.Cells for .NET könyvtár számos Excel fájlformátumot támogat, beleértve az XLS, XLSX, ODS és egyebeket. A [dokumentáció](https://reference.aspose.com/cells/net/) hogy megismerje az elérhető funkciókat és funkciókat.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

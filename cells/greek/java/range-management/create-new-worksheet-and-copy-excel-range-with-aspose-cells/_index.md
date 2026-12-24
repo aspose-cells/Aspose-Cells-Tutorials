@@ -52,10 +52,6 @@ title: Δημιουργία νέου φύλλου εργασίας και αντ
 url: /el/java/range-management/create-new-worksheet-and-copy-excel-range-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία νέου φύλλου εργασίας και αντιγραφή περιοχής Excel με Aspose.Cells
 
 Αν χρειάζεστε **create new worksheet** και να μετακινήσετε δεδομένα σε ένα αρχείο Excel, το Aspose.Cells το κάνει απλό. Αυτός ο οδηγός δείχνει ακριβώς πώς να αντιγράψετε μια περιοχή Excel από ένα φύλλο σε άλλο διατηρώντας τυχόν πίνακες Pivot μέσα στην περιοχή.
@@ -221,8 +217,3 @@ public class ExcelRangeCopy {
 - [Αντιγραφή Σχημάτων μεταξύ Φύλλων Excel χρησιμοποιώντας Aspose.Cells για .NET: Πλήρης Οδηγός](/cells/english/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/)
 - [Αντιγραφή Εικόνων μεταξύ Φύλλων στο Excel χρησιμοποιώντας Aspose.Cells για Java: Αναλυτικός Οδηγός](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Excel Aspose Cells Dotnet Αντιγραφή Δεδομένων Περιοχής](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Hur man bearbetar en Excel‑mall och automatiskt namnger blad i C#
 url: /sv/net/templates-reporting/how-to-process-excel-template-and-automatically-name-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så bearbetar du Excel‑mall och automatiskt namnger blad i C#
 
 Om du behöver **process Excel template** i en .NET‑applikation visar den här guiden ett pålitligt sätt att generera arbetsböcker och **automatiskt namnge blad**. Med GroupDocs.Parser's `SmartMarkerProcessor` kan du binda data till en mall, skapa detaljblad i farten och hålla arbetsboken snygg utan manuell namnändring.
@@ -297,8 +293,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Create Excel from Template – Step‑by‑Step Guide for .NET Developers](/cells/english/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Link Sheets in Excel with SmartMarker – Step‑by‑Step Guide](/cells/english/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

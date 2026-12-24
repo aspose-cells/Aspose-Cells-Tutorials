@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके कार्यपुस्तिकाएँ बनाएँ और कॉन्फ़िगर करें
 
 ## परिचय
@@ -251,11 +244,3 @@ Aspose.Cells for Java को कई वास्तविक दुनिया 
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 अब जब आपके पास सभी उपकरण और ज्ञान उपलब्ध हैं, तो जावा अनुप्रयोगों में अपने एक्सेल-संबंधित कार्यों को सरल बनाने के लिए Aspose.Cells for Java के साथ प्रयोग करना शुरू करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: How to embed fonts when exporting Excel to HTML with C#
 url: /net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to embed fonts when exporting Excel to HTML with C#
 
 If you need to **how to embed fonts** in an HTML file generated from an Excel workbook, this tutorial shows the exact steps. Exporting Excel to HTML often strips custom fonts, which breaks the visual fidelity of the original spreadsheet. By configuring the right options you can preserve every typeface directly in the HTML output.
@@ -218,17 +214,10 @@ You now know **how to embed fonts** while performing an **export excel html** op
 
 Feel free to experiment with different fonts, workbook sizes, and browser environments. If you encounter any issues, revisit the edge‑case table above or consult the Aspose.Cells documentation for advanced font‑embedding scenarios. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Export Excel to HTML – Complete Programming Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
 - [How to Export Excel to HTML – Step‑by‑Step Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [How to Embed Fonts When Converting Excel to PDF – Complete Guide](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementing Custom Fonts in Aspose.Cells for Java: Ensuring Consistent Workbook Rendering
 
 ## Introduction
@@ -205,11 +198,3 @@ We encourage you to try implementing these solutions in your projects. If you ha
 
 4. **How do I update Aspose.Cells in Maven?**
    - Change the version number in your `pom.xml` file to the latest release and refresh dependencies.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

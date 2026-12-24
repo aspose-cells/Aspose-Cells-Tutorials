@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Cells .NET: Υλοποίηση έξυπνων δεικτών και προσαρμοσμένων ετικετών για δυναμικές αναφορές Excel
 
 ## Εισαγωγή
@@ -188,12 +181,3 @@ designer.Save(dataDir + "output.xlsx", SaveFormat.Xlsx);
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Είστε έτοιμοι να κάνετε το επόμενο βήμα; Βουτήξτε στο Aspose.Cells για .NET και ξεκινήστε να μεταμορφώνετε τη δημιουργία αναφορών Excel σήμερα!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

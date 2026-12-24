@@ -28,10 +28,6 @@ title: Lấy Địa Chỉ Ô Được Chọn trong GridJs – Hướng Dẫn Jav
 url: /vi/python/integration-and-interoperability/get-selected-cell-address-in-gridjs-full-javascript-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy Địa Chỉ Ô Được Chọn – Hướng Dẫn JavaScript GridJs Toàn Diện
 
 Bạn đã bao giờ cần **lấy địa chỉ ô được chọn** từ một bảng GridJs nhưng không chắc nên gọi API nào? Bạn không phải là người duy nhất. Trong nhiều bảng điều khiển quản trị, người dùng nhấp vào một ô, chỉnh sửa giá trị trong một modal, và mong muốn lưới phản ánh thay đổi ngay lập tức. Hướng dẫn này sẽ chỉ cho bạn cách lấy địa chỉ đó, đọc giá mới từ trường nhập, và **cập nhật giá trị ô trong lưới** mà không cần tải lại trang.
@@ -282,7 +278,6 @@ Dưới đây là toàn bộ mã bạn có thể sao chép‑dán vào một t�
         document.getElementById('editModal').classList
 ```
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -290,8 +285,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Lấy Địa Chỉ, Đếm Ô, và Độ Dịch cho Toàn Bộ Phạm Vi Excel](/cells/english/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [Lấy Địa Chỉ, Đếm Ô và Độ Dịch cho Toàn Bộ Phạm Vi Excel](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [Lấy Địa Chỉ, Đếm Ô và Độ Dịch cho Toàn Bộ Phạm Vi Excel](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

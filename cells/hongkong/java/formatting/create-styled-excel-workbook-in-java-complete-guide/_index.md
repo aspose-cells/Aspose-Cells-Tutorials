@@ -33,10 +33,6 @@ title: 在 Java 中建立樣式化 Excel 工作簿 – 完整指南
 url: /zh-hant/java/formatting/create-styled-excel-workbook-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中建立具樣式的 Excel 工作簿 – 完整指南
 
 是否曾需要從 Java **create styled excel workbook**（建立具樣式的 Excel 工作簿），卻被格式細節搞得頭疼？你並不孤單。無論是從資料庫提取資料或匯出報告，想要取得正確的外觀——貨幣符號、日期格式、粗體標題——都可能感覺像是一項繁瑣的工作。  
@@ -243,8 +239,3 @@ Aspose.Cells 能有效處理數百萬列，但你可能需要增加 JVM 記憶�
 - [使用 Aspose.Cells 在 Java 中建立 Excel 工作簿：逐步指南](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 建立 Excel 工作簿 - 添加標籤形狀](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
 - [使用 Aspose.Cells for Java 建立帶按鈕的 Excel 工作簿：完整指南](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

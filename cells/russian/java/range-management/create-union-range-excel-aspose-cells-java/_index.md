@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создать объединенный диапазон в Excel с помощью Aspose.Cells Java
 
 ## Введение
@@ -173,12 +166,3 @@ The `save` Метод записывает обновленный файл Excel
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Следуя этому руководству, вы будете хорошо подготовлены к использованию Aspose.Cells Java для эффективного создания диапазонов объединений в Excel. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

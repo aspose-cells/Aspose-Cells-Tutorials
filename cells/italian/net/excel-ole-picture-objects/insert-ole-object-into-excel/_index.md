@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci oggetto OLE in Excel
 
 ## Introduzione
@@ -132,11 +126,3 @@ Puoi provare Aspose.Cells gratuitamente scaricando la versione di prova disponib
 Aspose.Cells per .NET è progettato principalmente per la piattaforma .NET. Tuttavia, le funzionalità potrebbero variare a seconda dell'ambiente Windows, Mac o cloud.
 ### Come posso ottenere assistenza se riscontro dei problemi?
 Puoi accedere al supporto tramite [Forum di Aspose](https://forum.aspose.com/c/cells/9) dove gli sviluppatori condividono intuizioni e soluzioni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

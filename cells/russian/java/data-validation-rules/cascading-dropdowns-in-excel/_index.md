@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Каскадные раскрывающиеся списки в Excel
-
 
 ## Введение в каскадные раскрывающиеся списки в Excel
 
@@ -128,11 +121,3 @@ countrySheet.getCells().setCellObserver(new ICellObserver() {
 ### Где я могу найти дополнительные ресурсы и документацию по Aspose.Cells для Java?
 
 Вы можете получить доступ к полной документации и ресурсам по Aspose.Cells для Java по адресу [здесь](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

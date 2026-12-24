@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi tệp Excel sang PNG, TIFF và PDF bằng Aspose.Cells cho Java
 
 Trong môi trường kinh doanh dựa trên dữ liệu ngày nay, việc chuyển đổi các tệp Excel sang các định dạng khác nhau như hình ảnh hoặc PDF là điều cần thiết để cải thiện chất lượng báo cáo được chia sẻ với các bên liên quan. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách chuyển đổi dễ dàng các bảng tính Excel của mình sang các định dạng hình ảnh như PNG và TIFF hoặc lưu chúng dưới dạng PDF bằng Aspose.Cells for Java.
@@ -185,11 +178,3 @@ Bây giờ bạn đã học cách chuyển đổi các tệp Excel thành các �
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose Cells](https://forum.aspose.com/c/cells/9)
 
 Với hướng dẫn này, giờ đây bạn đã có thể chuyển đổi các tệp Excel sang định dạng PNG, TIFF và PDF bằng Aspose.Cells for Java. Nâng cao khả năng chia sẻ dữ liệu của bạn bằng các kỹ thuật chuyển đổi linh hoạt này.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

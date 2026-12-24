@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 在 HTML 中自訂單一 Sheet 選項卡名稱
 
 ## 介紹
@@ -149,12 +142,3 @@ Console.WriteLine("Export executed successfully.");
 - **支持：** [Aspose 論壇支持](https://forum.aspose.com/c/cells/9)
 
 我們希望您發現本指南很有幫助。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

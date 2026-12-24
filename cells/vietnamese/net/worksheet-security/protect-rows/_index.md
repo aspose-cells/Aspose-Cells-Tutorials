@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo vệ các hàng trong bảng tính bằng Aspose.Cells
 
 ## Giới thiệu
@@ -112,11 +106,3 @@ Có! Thay vì mở khóa các cột, bạn có thể mở khóa từng ô bằng
 Khi một hàng được bảo vệ, Excel sẽ ngăn chặn mọi chỉnh sửa được thực hiện trên các ô bị khóa trừ khi bạn bỏ bảo vệ trang tính.
 ### Tôi có thể bảo vệ các phạm vi cụ thể liên tiếp không?  
 Có! Bạn có thể khóa các phạm vi riêng lẻ trong một hàng bằng cách thiết lập `IsLocked` thuộc tính cho các ô cụ thể trong phạm vi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

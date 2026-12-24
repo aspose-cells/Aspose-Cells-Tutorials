@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master-Arbeitsmappenverbindungen mit Aspose.Cells für .NET: Erweiterte Datenverarbeitung in Excel
 
 ## Einführung
@@ -230,11 +223,3 @@ Sie beherrschen nun das Laden von Excel-Arbeitsmappen und die Überprüfung ihre
 - **Kostenlose Testversion**: [Testfunktionen](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz**: [Hier anfordern](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

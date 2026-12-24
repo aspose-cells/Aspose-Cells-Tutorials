@@ -46,10 +46,6 @@ title: Buat Lembar Kerja Baru di C# – Panduan Lengkap untuk Rumus Array Dinami
 url: /id/net/excel-worksheet-csharp-tutorials/create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Lembar Kerja Baru di C# – Panduan Lengkap untuk Rumus Array Dinamis
 
 Pernah bertanya-tanya bagaimana cara **membuat lembar kerja baru** di C# tanpa membuka Excel secara manual? Anda bukan satu-satunya. Banyak pengembang perlu menghasilkan laporan, mengurutkan data secara langsung, dan mengirimkan hasilnya sebagai file .xlsx—semua dari kode.  
@@ -271,8 +267,3 @@ Selamat coding, semoga spreadsheet Anda selalu terurut!
 - [Cara Membuat dan Menyimpan Workbook Excel sebagai ODS Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Buat dan Simpan Workbook Excel sebagai PDF di ASP.NET Menggunakan Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Cara Membuat dan Menata Tabel Excel Menggunakan Aspose.Cells untuk .NET | Panduan Langkah demi Langkah](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

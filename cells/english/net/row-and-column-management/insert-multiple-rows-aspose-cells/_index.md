@@ -7,12 +7,6 @@ weight: 25
 url: /net/row-and-column-management/insert-multiple-rows-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insert Multiple Rows in Aspose.Cells .NET
 
 ## Introduction
@@ -86,11 +80,3 @@ Aspose.Cells is a commercial product, but you can try it for free with a trial v
 You can purchase a license from the [Buy page](https://purchase.aspose.com/buy) or request a temporary license [here](https://purchase.aspose.com/temporary-license/).
 ### Where can I find more information and support?
 You can find detailed documentation [here](https://reference.aspose.com/cells/net/) and ask questions in the support forum [here](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

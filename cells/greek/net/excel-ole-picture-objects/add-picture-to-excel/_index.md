@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη εικόνας σε φύλλο εργασίας Excel
 
 ## Εισαγωγή
@@ -94,11 +88,3 @@ workbook.Save(dataDir + "output.xls"); // Αποθήκευση στον καθο
 Βεβαιωθείτε ότι η διαδρομή της εικόνας είναι σωστή και ότι το αρχείο εικόνας βρίσκεται στον καθορισμένο κατάλογο.
 ### Μπορώ να τοποθετήσω εικόνες σε πολλά κελιά;
 Ναι! Μπορείτε να τοποθετήσετε εικόνες ώστε να καλύπτουν πολλά κελιά καθορίζοντας τους επιθυμητούς δείκτες γραμμών και στηλών.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

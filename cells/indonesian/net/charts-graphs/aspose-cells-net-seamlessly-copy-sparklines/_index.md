@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menyalin Sparklines di Excel Menggunakan Aspose.Cells .NET: Panduan Lengkap untuk Pengembang C#
 ### Bagan & Grafik
 
@@ -160,11 +153,3 @@ Jelajahi fitur Aspose.Cells lainnya, seperti manipulasi bagan atau opsi pemforma
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda dengan Aspose.Cells .NET hari ini dan tingkatkan kemampuan manipulasi file Excel Anda ke tingkat berikutnya!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

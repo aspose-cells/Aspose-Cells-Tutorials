@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí optimalizace kontingenčních tabulek s Aspose.Cells .NET
 
 ## Zavedení
@@ -158,11 +151,3 @@ Jste připraveni vylepšit své schopnosti analýzy dat? Implementujte toto ře�
 - **Nákup**Získejte si řidičský průkaz [Nákupní portál Aspose](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze a dočasná licence**Začněte s bezplatnou zkušební verzí nebo si požádejte o dočasnou licenci na příslušných odkazech.
 - **Podpora**V případě jakýchkoli dotazů navštivte [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

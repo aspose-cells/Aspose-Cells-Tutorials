@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-celopmaak en werkmapbeheer onder de knie krijgen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -199,12 +192,3 @@ A5: U kunt toegang krijgen tot een uitgebreide [ondersteuningsforum](https://for
 - **Steun**: Voor vragen en community-ondersteuning kunt u terecht op de [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Door deze handleiding te volgen, bent u goed toegerust om Excel-gegevens efficiënter te verwerken met Aspose.Cells voor .NET. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

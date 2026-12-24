@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF-bokmärke för diagramblad i Aspose.Cells
 
 ## Introduktion
@@ -126,11 +120,3 @@ Ja, du kan ställa in destinationen för bokmärken till vilken cell som helst i
 Absolut! Du kan skapa bokmärken för så många ark du vill genom att följa en liknande struktur i koden.
 ### Var kan jag hitta mer hjälp?
 Du kan kolla in [Aspose community supportforum](https://forum.aspose.com/c/cells/9) för eventuella problem eller frågor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opties voor aanpassen aan pagina's in werkblad implementeren
 
 ## Invoering
@@ -86,12 +80,3 @@ De [documentatie](https://reference.aspose.com/cells/net/) biedt uitgebreide ric
 Absoluut! Je vindt de aankoopopties [hier](https://purchase.aspose.com/buy).
 ### Wat moet ik doen als ik problemen ondervind tijdens het gebruik van Aspose.Cells?
 Als u hulp nodig heeft, kunt u uw vragen op de Aspose-pagina plaatsen. [ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

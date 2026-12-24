@@ -32,10 +32,6 @@ title: Utwórz skoroszyt Excel w Pythonie przy użyciu Aspose.Cells
 url: /pl/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie skoroszytu Excel w Pythonie przy użyciu Aspose.Cells
 
 Zastanawiałeś się kiedyś, jak **create Excel workbook python** bez walki z obiektami COM czy kombinowania z hackami CSV? Nie jesteś sam. W wielu projektach opartych na danych potrzebny jest czysty, programowy sposób na utworzenie arkusza kalkulacyjnego, wstawienie wierszy liczb i pozwolenie Excelowi na wykonanie ciężkiej roboty — np. sumowanie kolumn jedną formułą.  
@@ -203,8 +199,3 @@ Poniższe tutoriale dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Create Excel Workbook with Pie Chart Using Aspose.Cells .NET - Comprehensive Guide](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
 - [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

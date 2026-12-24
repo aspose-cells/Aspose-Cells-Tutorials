@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การส่งออกสมุดงาน Excel ไปยัง SpreadsheetML โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -143,11 +136,3 @@ SpreadsheetML เป็นรูปแบบไฟล์ที่ใช้ XML �
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 อย่าลังเลที่จะติดต่อเราทางฟอรัมสนับสนุนหากคุณพบปัญหาหรือมีคำถามเพิ่มเติม ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

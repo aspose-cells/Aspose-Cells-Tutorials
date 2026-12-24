@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Υλοποίηση έξυπνων δεικτών Excel με Aspose.Cells για .NET
 
 Ανακαλύψτε πώς να αρχικοποιήσετε εύκολα ένα νέο βιβλίο εργασίας του Excel και να επεξεργαστείτε έξυπνους δείκτες χρησιμοποιώντας το Aspose.Cells για .NET. Αυτό το σεμινάριο θα σας καθοδηγήσει στη ρύθμιση, την παροχή δεδομένων και την αποθήκευση επεξεργασμένων αρχείων Excel.
@@ -182,11 +175,3 @@ workbook.Save(Path.Combine(outputDir, "output.xls"));
 - [Δωρεάν Δοκιμαστική Λήψη](https://releases.aspose.com/cells/net/)
 - [Πληροφορίες Προσωρινής Άδειας Χρήσης](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Κοινότητας](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

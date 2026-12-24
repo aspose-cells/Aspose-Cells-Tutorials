@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αυτοματοποίηση υπολογτικών φύλλων
-
 
 Ανακαλύψτε τη δύναμη του Aspose.Cells για Java στα Tutorials Αυτοματοποίησης Υπολογιστικών Φύλλων. Μάθετε να βελτιστοποιείτε εργασίες δεδομένων, να χειρίζεστε υπολογιστικά φύλλα και να δημιουργείτε αναφορές χωρίς κόπο.
 
@@ -91,11 +84,3 @@
 ### [Πώς να χρησιμοποιήσετε το Aspose.Cells: Προσθήκη προσαρμοσμένης ιδιότητας & αποθήκευση XLSB](./how-to-use-aspose-cells-add-custom-property-save-xlsb/)
 
 ### [Πώς να δημιουργήσετε φύλλα από λίστα σε Java χρησιμοποιώντας Smart Markers](./how-to-create-sheets-from-list-in-java-using-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

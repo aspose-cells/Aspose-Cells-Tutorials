@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-témák programozott testreszabása
 
 ## Bevezetés
@@ -96,11 +90,3 @@ Nem! Annyi egyéni témát hozhatsz létre, amennyire szükséged van. Csak ügy
 Különböző formátumokban mentheted, például XLSX, XLS, CSV és még sok másban!
 ### Hol találok dokumentációt az Aspose.Cells-ről?  
 Átfogó dokumentációt találhat [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

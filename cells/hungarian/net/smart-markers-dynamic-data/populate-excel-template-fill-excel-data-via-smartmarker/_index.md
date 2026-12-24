@@ -44,10 +44,6 @@ title: Excel sablon feltöltése – Excel adatok kitöltése SmartMarkerrel
 url: /hu/net/smart-markers-dynamic-data/populate-excel-template-fill-excel-data-via-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel sablon feltöltése – Excel adatok kitöltése SmartMarker segítségével
 
 Valaha szükséged volt **Excel sablon feltöltésére**, de nem tudtad, hogyan automatizáld a folyamatot? Ebben az útmutatóban megmutatjuk, hogyan **töltsd fel az Excelt adatokkal** az Aspose.Cells SmartMarker használatával – egy eszközzel, amely egy statikus munkafüzetet dinamikus jelentéskészítővé alakít.
@@ -220,15 +216,8 @@ processor.Process(ws, data, new SmartMarkerOptions {
 
 Az alábbiakban a teljes, önálló program látható, amelyet beilleszthetsz egy konzolalkalmazásba. Tartalmazza az összes using direktívát, adat előkészítést, feldolgozást és mentést.
 
-
-
 ## Mit érdemes még megtanulni?
 
 - [Excel adatok feltöltése Aspose.Cells és Smart Markers használatával](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Hogyan töltsd fel az Excel cellákat Aspose.Cells for .NET használatával: Lépésről lépésre útmutató](/cells/english/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
 - [Excel adat export automatizálása Aspose.Cells for .NET használatával: Lépésről lépésre útmutató](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

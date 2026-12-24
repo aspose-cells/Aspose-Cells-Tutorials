@@ -23,10 +23,6 @@ title: كيفية ضبط خيارات PDF في C# – تصدير Excel إلى PD
 url: /ar/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضبط خيارات PDF في C# – تصدير Excel إلى PDF
 
 هل تساءلت يومًا **كيفية ضبط إعدادات PDF** عندما تحتاج إلى تصدير مصنف Excel من C#؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يبدو إخراج PDF الافتراضي جيدًا لكنه يفشل في اختبارات الامتثال أو يفتقد إلى بعض تفاصيل التنسيق.  
@@ -276,8 +272,3 @@ PDF/A‑2b compliant? True
 - أتمتة التحويلات الدفعية لمجلدات كاملة من ملفات Excel
 
 لا تتردد في تجربة الخيارات، وأخبرنا في التعليقات أي تنويعة وفرت لك أكبر قدر من الوقت. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

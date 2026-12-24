@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasından Konulu Yorumları Kaldır
 
 ## giriiş
@@ -92,12 +86,3 @@ Aspose.Cells, Excel'de dizili yorumları ve düzenli yorumları destekler.
 Evet, Aspose.Cells, XLS ve daha yeni XLSX gibi eski formatlar da dahil olmak üzere Excel'in tüm sürümleriyle uyumludur.
 ### Kütüphane çoklu iş parçacığını destekliyor mu?
 Aspose.Cells büyük ölçüde tek iş parçacıklı kullanım için tasarlanmıştır; ancak, gerekirse uygulama mantığınızda iş parçacığı oluşturmayı uygulayabilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

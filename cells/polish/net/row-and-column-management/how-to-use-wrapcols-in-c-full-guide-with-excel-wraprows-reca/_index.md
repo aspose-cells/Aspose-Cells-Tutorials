@@ -60,10 +60,6 @@ title: Jak używać wrapcols w C# – Pełny przewodnik z Excel WRAPROWS i przel
 url: /pl/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać wrapcols w C# – Pełny przewodnik z Excel WRAPROWS i przeliczaniem formuł
 
 Zastanawiałeś się kiedyś **jak używać wrapcols**, gdy potrzebujesz przekształcić długą listę w uporządkowaną siatkę? Być może próbowałeś ręcznego kopiowania‑wklejania, ale jest to wolne, podatne na błędy i szczerze mówiąc, uciążliwe. Dobre wieści? `WRAPCOLS` w Excelu (oraz jego brat `WRAPROWS`) może wykonać ciężką pracę za Ciebie—*i* możesz je sterować z kodu C#.
@@ -284,7 +280,6 @@ Co dalej? Spróbuj eksperymentować z:
 
 ![Diagram przedstawiający, jak wrapcols i wraprows przekształcają pojedynczą kolumnę w siatkę – przykład jak używać wrapcols](wrapcols-wraprows-diagram.png "przykład jak używać wrapcols")
 
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z instrukcjami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -292,8 +287,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak używać Aspose.Cells dla .NET do grupowania wierszy i kolumn w Excelu](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
 - [Jak ukrywać wiersze i kolumny w Excelu przy użyciu Aspose.Cells .NET: Kompletny przewodnik](/cells/english/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
 - [Jak tworzyć i konfigurować skoroszyty Excel przy użyciu Aspose.Cells .NET: Przewodnik krok po kroku](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

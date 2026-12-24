@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel Dosyaları Nasıl Oluşturulur ve Biçimlendirilir
 
 ## giriiş
@@ -201,11 +194,3 @@ Başlamaya hazır mısınız? Programatik olarak yönetilen Excel dosyalarının
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuz, .NET'te Aspose.Cells kullanarak Excel dosyaları oluşturmak ve biçimlendirmek için sağlam bir temel sağlar. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

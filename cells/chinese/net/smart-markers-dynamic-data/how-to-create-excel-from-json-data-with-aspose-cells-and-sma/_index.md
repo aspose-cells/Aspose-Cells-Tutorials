@@ -33,10 +33,6 @@ title: 如何使用 Aspose.Cells 和 Smart Marker 从 JSON 数据创建 Excel
 url: /zh/net/smart-markers-dynamic-data/how-to-create-excel-from-json-data-with-aspose-cells-and-sma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells 和 Smart Marker 从 JSON 数据创建 Excel
 
 如果您需要在 .NET 应用程序中 **从 JSON 数据创建 Excel**，本教程将向您展示一个完整的、可投入生产的解决方案。您将看到如何将 JSON 数组嵌入单元格、使用 **Aspose.Cells** 的 **Smart Marker** 功能，以及在无需手动逐单元格编写代码的情况下生成最终工作簿。
@@ -208,8 +204,3 @@ class SmartMarkerJsonDemo
 - [使用 Aspose.Cells Java 将 JSON 数据导入 Excel：综合指南](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Aspose Cells GridJs 教程 – 使用惰性加载将 Excel 数据导出为 JSON](/cells/english/python/import-and-export/aspose-cells-gridjs-tutorial-export-excel-data-to-json-with/)
 - [使用 Aspose.Cells Smart Marker 从 JSON 创建 Excel（西班牙语）](/cells/spanish/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

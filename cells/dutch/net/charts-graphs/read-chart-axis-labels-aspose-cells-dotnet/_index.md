@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u aslabels van grafieken kunt lezen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -164,11 +157,3 @@ Voor verdere verkenning kunt u de geavanceerdere functies van Aspose.Cells verke
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Ga vandaag nog aan de slag met Aspose.Cells en ontgrendel de mogelijkheden van Excel-bestandsmanipulatie in .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

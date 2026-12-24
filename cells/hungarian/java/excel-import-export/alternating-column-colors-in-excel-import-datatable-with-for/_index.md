@@ -75,10 +75,6 @@ title: Váltakozó oszlopszínek az Excelben – Adattábla importálása formá
 url: /hu/java/excel-import-export/alternating-column-colors-in-excel-import-datatable-with-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oszlopok váltakozó színezése Excelben – DataTable importálása formázással
 
 Gondoltad már, hogyan adhatnál egy kis vizuális csillogást az Excel exportodnak anélkül, hogy a kódot elhagynád? Az **oszlopok váltakozó színezése** gyors módja annak, hogy nagy táblázatokat olvashatóbbá tegyünk, és ezt megteheted a **datatable importálása Excelbe** közben is. Ebben az útmutatóban egy komplett Java megoldáson keresztül mutatjuk be, amely nem csak az adatokat viszi be egy munkalapra, hanem egy kék‑zöld betűszín‑mintát alkalmaz oszloponként.
@@ -272,8 +268,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan sorba rendezheted az Excel adatokat oszlopszín alapján az Aspose.Cells Java segítségével: Teljes útmutató](/cells/english/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/)
 - [Az Excel oszlopvédelem mesterfokon – Aspose.Cells for Java: Átfogó útmutató](/cells/english/java/security-protection/excel-column-protection-aspose-cells-java/)
 - [Hogyan szúrj be egy oszlopot Excelben az Aspose.Cells for Java használatával – Részletes útmutató](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

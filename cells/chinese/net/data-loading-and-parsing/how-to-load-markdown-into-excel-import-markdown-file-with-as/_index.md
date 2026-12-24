@@ -23,10 +23,6 @@ title: 如何将 Markdown 加载到 Excel – 使用 Aspose.Cells 导入 Markdow
 url: /zh/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何将 Markdown 加载到 Excel – 完整 C# 教程
 
 是否曾经想过 **如何将 markdown 加载** 到 Excel 工作簿，而不需要使用第三方转换器？你并不孤单。许多开发者在需要直接将 `.md` 文件导入电子表格进行报告或数据分析时会遇到瓶颈。好消息是？使用 Aspose.Cells，你可以 **一次调用导入 markdown 文件**，随后 **将 markdown 转换** 为 Excel 工作表，保持一切整洁。
@@ -295,8 +291,3 @@ namespace MarkdownToExcelDemo
 ## 结论
 
 我们已经介绍了使用 Aspose.Cells **如何将 markdown 加载** 到 Excel 工作簿的全过程，并演示了 **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

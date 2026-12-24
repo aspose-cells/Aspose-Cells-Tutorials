@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mã hóa các tập tin ODS trong .NET
 
 ## Giới thiệu
@@ -114,11 +108,3 @@ Chắc chắn rồi! Bạn có thể thiết lập một tập lệnh tự độ
 Có, sử dụng cho mục đích thương mại cần phải có giấy phép, nhưng bạn có thể khám phá các tùy chọn dùng thử miễn phí có sẵn.
 ### Tôi có thể tìm hiểu thêm về các tính năng của Aspose.Cells ở đâu?
 Bạn có thể kiểm tra các thông tin chi tiết [tài liệu](https://reference.aspose.com/cells/net/) để biết thêm thông tin về các tính năng và chức năng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

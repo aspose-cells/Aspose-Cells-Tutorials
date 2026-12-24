@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengekspor Data Excel ke HTML5 dengan Aspose.Cells Java
 
 ## Bevezetés
@@ -173,11 +166,3 @@ A: Bergabunglah dengan [Aspose fórum](https://forum.aspose.com/c/cells/9) köz�
 - **Dokumentáció:** Jelajahi panduan penggunaan mendalam di [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/).
 - **Letöltés:** Dapatkan versi terbaru dari [Aspose kiadások](https://releases.aspose.com/cells/java/).
 - **Pembelian & Lisensi:** Pelajari lebih lanjut tentang lisensi dan pembelian di [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

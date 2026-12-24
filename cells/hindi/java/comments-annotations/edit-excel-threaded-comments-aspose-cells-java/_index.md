@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा में Aspose.Cells का उपयोग करके Excel थ्रेडेड टिप्पणियाँ संपादित करें
 
 सहयोग और डेटा प्रबंधन के लिए एक्सेल आवश्यक है, लेकिन थ्रेडेड टिप्पणियों को प्रोग्रामेटिक रूप से संपादित करना चुनौतीपूर्ण हो सकता है। यह ट्यूटोरियल आपको जावा के साथ एक्सेल फ़ाइल में थ्रेडेड टिप्पणियों को कुशलतापूर्वक संपादित करने के लिए Aspose.Cells लाइब्रेरी का उपयोग करने के बारे में मार्गदर्शन करता है।
@@ -161,12 +154,3 @@ Aspose.Cells के साथ काम करते समय, प्रदर�
 - **मुफ्त परीक्षण**: [Aspose.Cells को निःशुल्क आज़माएँ](https://releases.aspose.com/cells/java/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

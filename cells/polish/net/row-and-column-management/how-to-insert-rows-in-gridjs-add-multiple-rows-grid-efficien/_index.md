@@ -24,10 +24,6 @@ title: Jak wstawiać wiersze w GridJs – Efektywne dodawanie wielu wierszy do s
 url: /pl/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-grid-efficien/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wstawiać wiersze w GridJs – Efektywne dodawanie wielu wierszy do siatki
 
 Zastanawiałeś się kiedyś **jak wstawiać wiersze** do ogromnej tabeli GridJs bez zamrażania interfejsu użytkownika? Może natrafiłeś na problem, próbując **dodawać wiersze** pojedynczo i wydajność po prostu spada. Dobrą wiadomością jest to, że GridJs oferuje API wsadowe, które pozwala **dodać wiele wierszy do siatki** w jednym wywołaniu, utrzymując płynność nawet przy milionach rekordów.
@@ -252,8 +248,3 @@ Omówiliśmy **jak wstawiać wiersze** w GridJs przy użyciu API wsadowego, poka
 Następnie możesz chcieć zbadać **jak usuwać wiersze**, zaimplementować **cofnij/ponów** dla edycji wsadowych lub zintegrować GridJs z usługą back‑end, która strumieniuje dane na żądanie. Wszystkie te tematy opierają się bezpośrednio na poznanych właśnie koncepcjach.
 
 Śmiało eksperymentuj — zmieniaj rozmiar partii, próbuj wstawiać na samym początku siatki lub łącz wiele partii w jednej transakcji. Im więcej będziesz się bawić, tym bardziej komfortowo poczujesz się przy dużych
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

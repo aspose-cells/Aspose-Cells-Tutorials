@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera tabell till ODS med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -124,11 +118,3 @@ Du kan köpa en permanent licens direkt från Asposes köpsida, som du hittar [h
 
 ### Vilka typer av filformat kan jag konvertera med Aspose.Cells?
 Med Aspose.Cells kan du konvertera mellan olika format, inklusive XLSX, XLS, ODS, CSV och många fler!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

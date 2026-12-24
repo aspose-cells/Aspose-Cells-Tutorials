@@ -66,10 +66,6 @@ title: Hur man summerar en rad med Aspose.Cells GridJs i Python
 url: /sv/python/workbook-operations/how-to-sum-row-with-aspose-cells-gridjs-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man summerar rad med Aspose.Cells GridJs i Python
 
 Har du någonsin undrat **hur man summerar rad** i ett enormt Excel‑ark utan att få webbläsaren att hänga? Du är inte ensam—stora datagrids kan bli tröga på ett ögonblick. De goda nyheterna? Med Aspose.Cells GridJs kan du ladda rader lat, lägga till en anpassad GridJs‑högerklicksmeny och omedelbart beräkna en radsumma direkt i webbläsaren.  
@@ -282,8 +278,3 @@ De följande handledningarna täcker närliggande ämnen som bygger vidare på t
 - [Hur man tar bort en Excel‑rad med Aspose.Cells .NET: En omfattande guide](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [Hur man döljer rad‑ och kolumnrubriker i Excel med Aspose.Cells för .NET](/cells/english/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
 - [Hur man avgrupperar rader och kolumner i Excel med Aspose.Cells Java: En steg‑för‑steg‑guide](/cells/english/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

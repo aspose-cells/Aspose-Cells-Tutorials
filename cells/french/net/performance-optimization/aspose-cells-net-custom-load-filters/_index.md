@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créez un titre riche en SEO :
 **Optimiser le chargement du classeur avec des filtres personnalisés à l'aide d'Aspose.Cells .NET**
 
@@ -211,11 +204,3 @@ Prochaines étapes :
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide, vous serez bien équipé pour mettre en œuvre un chargement efficace et sélectif de classeurs Excel avec Aspose.Cells pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

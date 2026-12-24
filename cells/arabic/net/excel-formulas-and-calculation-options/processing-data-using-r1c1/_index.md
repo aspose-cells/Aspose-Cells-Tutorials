@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة البيانات باستخدام R1C1 في Excel
 
 ## مقدمة 
@@ -79,11 +73,3 @@ workbook.Save(dataDir + "output.xls");
 قم بزيارة [وثائق Aspose](https://reference.aspose.com/cells/net/) للحصول على أمثلة ودروس تعليمية شاملة.
 ### كيف يمكنني الحصول على الدعم لـ Aspose.Cells؟
 يمكنك طرح الأسئلة وطلب الدعم في [منتدى أسبوزي](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

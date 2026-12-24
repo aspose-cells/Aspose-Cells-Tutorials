@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställa in gränser programmatiskt i Excel
 
 ## Introduktion
@@ -157,11 +151,3 @@ Absolut! Du kan få tillgång till den omfattande dokumentationen [här](https:/
 
 ### Var kan jag få stöd om jag stöter på problem?  
 Du kan besöka Asposes supportforum för eventuella frågor eller problem du stöter på: [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel에 이미지 삽입 및 서명란 추가 방법
 
 오늘날의 디지털 시대에 생산성 향상을 목표로 하는 개발자에게는 문서 워크플로 자동화가 매우 중요합니다. 송장, 보고서 또는 계약서를 생성할 때 Excel 통합 문서에 이미지와 서명란을 포함하면 프로세스를 크게 간소화할 수 있습니다. 이 튜토리얼에서는 강력한 라이브러리인 Aspose.Cells for .NET을 사용하여 통합 문서에 이미지를 삽입하고 디지털 서명란을 효율적으로 추가하는 방법을 안내합니다.
@@ -153,11 +146,3 @@ A: 그림 개체가 올바르게 참조되었는지 확인하고 그림 개체�
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 이 가이드를 따라 하면 Aspose.Cells for .NET을 활용한 문서 자동화를 마스터하는 첫걸음을 내딛게 됩니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

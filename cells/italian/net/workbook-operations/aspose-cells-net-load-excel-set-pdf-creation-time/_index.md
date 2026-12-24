@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells: caricare Excel e impostare il tempo di creazione del PDF
 
 ## Introduzione
@@ -172,11 +165,3 @@ Esplora ulteriori funzionalità di Aspose.Cells approfondendo le opzioni di crea
 - **Acquistare:** Acquisire una licenza tramite [Pagina di acquisto Aspose](https://purchase.aspose.com/buy)
 - **Prova gratuita e licenza temporanea:** Prova Aspose.Cells gratuitamente su [Prova gratuita di Aspose](https://releases.aspose.com/cells/net/) e richiedere una licenza temporanea da [Pagina della licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** Unisciti alla comunità su [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

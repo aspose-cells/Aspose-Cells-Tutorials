@@ -53,10 +53,6 @@ url: /it/java/automation-batch-processing/automate-excel-aspose-cells-java-guide
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guida completa: automatizzare Excel con Java usando Aspose.Cells
 
 ## Introduzione
@@ -244,11 +240,3 @@ Seguendo questa guida, ora hai gli strumenti per **excel automation with java** 
 - [Automazione Excel con Aspose.Cells Java: Creare e modificare cartelle di lavoro senza sforzo](/cells/java/workbook-operations/excel-automation-aspose-cells-java-create-modify-workbooks/)
 - [Automazione Excel con Aspose.Cells per Java: Guida alla formattazione di workbook e celle](/cells/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/)
 - [Gestire file Excel di grandi dimensioni con Aspose.Cells per Java](/cells/java/automation-batch-processing/master-excel-automation-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

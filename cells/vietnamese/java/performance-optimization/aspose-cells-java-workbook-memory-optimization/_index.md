@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tối ưu hóa bộ nhớ Workbook Master với Aspose.Cells cho Java
 
 Quản lý hiệu quả các tập dữ liệu lớn trong bảng tính là một thách thức phổ biến mà các nhà phát triển phải đối mặt. Với Aspose.Cells for Java, bạn có thể tinh chỉnh mức sử dụng bộ nhớ của sổ làm việc để xử lý các hoạt động dữ liệu mở rộng một cách liền mạch. Hướng dẫn này hướng dẫn bạn cách tạo và cấu hình sổ làm việc bằng API Java Aspose.Cells, tập trung vào việc tối ưu hóa cài đặt bộ nhớ.
@@ -137,11 +130,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo và c�
 - **Dùng thử miễn phí:** Thử nghiệm các tính năng bằng cách sử dụng bản dùng thử miễn phí từ [Aspose phát hành](https://releases.aspose.com/cells/java/)
 - **Giấy phép tạm thời:** Nhận quyền truy cập tạm thời vào các tính năng đầy đủ tại [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** Tham gia cộng đồng để được hỗ trợ về [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

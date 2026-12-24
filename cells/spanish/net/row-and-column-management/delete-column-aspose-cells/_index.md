@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar una columna en Aspose.Cells .NET
 
 ## Introducción
@@ -91,11 +85,3 @@ No hay una función de deshacer incorporada, pero puedes crear una copia de segu
 Al eliminar una columna se desplazan las columnas restantes hacia la izquierda, lo que puede afectar las referencias o fórmulas.
 ### ¿Es posible eliminar filas en lugar de columnas?  
 ¡Por supuesto! Usar `DeleteRow()` para eliminar filas de manera similar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

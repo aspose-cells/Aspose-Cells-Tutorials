@@ -47,10 +47,6 @@ title: Lägg till tabell i Excel med C# – Rensa autofilter och spara fil
 url: /sv/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till tabell i Excel med C# – Rensa Autofilter och spara fil
 
 Har du någonsin funderat **hur man lägger till en tabell i Excel** med C# utan att dra i håret? Du är inte ensam. De flesta utvecklare fastnar när de försöker skapa en strukturerad tabell, lägga till ett AutoFilter och sedan inser att de måste rensa filtret innan de sparar. I den här handledningen går vi igenom hela processen – att lägga till en tabell i Excel, applicera ett **excel autofilter example c#**, rensa filtret och slutligen **save excel file c#** utan några rester.
@@ -260,8 +256,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger på tekni
 - [How to Implement AutoFilter in Excel using Aspose.Cells for .NET (Data Analysis Guide)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [How to Add Slicers to Excel Tables Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/advanced-features/add-slicers-excel-aspose-cells-net/)
 - [How to Add Borders to Excel Cells Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

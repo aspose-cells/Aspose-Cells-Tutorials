@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 工作表中鎖定儲存格
 
 ## 介紹
@@ -121,11 +115,3 @@ workbook.Save(dataDir + "output.xlsx");
 
 ### Aspose.Cells 可以免費使用嗎？
 Aspose.Cells 為使用者提供免費試用。但是，為了繼續使用，您需要購買許可證。訪問 [Aspose購買頁面](https://purchase.aspose.com/buy) 了解更多詳情。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

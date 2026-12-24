@@ -54,10 +54,6 @@ title: Δημιουργία Αντικειμένου GridJsOptions – Διαμ�
 url: /el/net/link-and-configuration-operations/create-gridjsoptions-instance-configure-grid-options-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία GridJsOptions Instance – Configure Grid Options JavaScript
 
 Ever wondered how to **create GridJsOptions instance** without hunting through scattered docs? You’re not the only one. When you need a slick, sortable table on a web page, mastering how to configure grid options JavaScript is the first step toward a polished UI.
@@ -246,8 +242,3 @@ Got a use‑case you’re unsure about? Drop a comment, and we’ll explore it t
 - [Πώς να Δημιουργήσετε και Διαμορφώσετε Excel Workbooks με Aspose.Cells .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Πώς να Δημιουργήσετε και Στυλιζάρετε Excel Πίνακες Χρησιμοποιώντας Aspose.Cells για .NET | Οδηγός Βήμα‑Βήμα](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
 - [Πώς να Δημιουργήσετε & Διαμορφώσετε Excel Κελιά Χρησιμοποιώντας Aspose.Cells για Java: Οδηγός Βήμα‑Βήμα](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

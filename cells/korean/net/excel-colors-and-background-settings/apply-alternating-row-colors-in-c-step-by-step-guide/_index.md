@@ -23,10 +23,6 @@ title: C#에서 교차 행 색상 적용 – 단계별 가이드
 url: /ko/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 교차 행 색상 적용 – 전체 튜토리얼
 
 데이터 기반 워크시트에 **교차 행 색상**을 적용해야 하는데 어디서 시작해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다 — 대부분의 개발자는 테이블을 좀 더 친숙하게 보이게 만들고 싶을 때 이 문제에 부딪힙니다. 좋은 소식은? 몇 줄의 C# 코드만으로 **행 배경 색상**을 설정하고 **연한 노란색 배경**을 추가해, 가독성을 즉시 높여주는 깔끔한 그리드를 만들 수 있다는 것입니다.
@@ -244,8 +240,3 @@ A: 네. 라이브러리가 조건부 규칙을 지원한다면 `MOD(ROW(),2)=0` 
 
 **Q: Excel 시트가 아니라 PDF 테이블에서 **행을 교차로 색칠** 해야 한다면 어떻게 하나요?**  
 A: 대부분의 PDF 테이블 생성기(예: iTextSharp, PdfSharp)에서는 행마다 `BackgroundColor` 를 설정할 수 있습니다. 동일한 모듈로 연산을 적용하면 됩니다—
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

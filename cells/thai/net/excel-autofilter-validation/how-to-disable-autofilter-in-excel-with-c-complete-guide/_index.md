@@ -46,10 +46,6 @@ title: วิธีปิดการใช้งาน Autofilter ใน Excel 
 url: /th/net/excel-autofilter-validation/how-to-disable-autofilter-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีปิดการใช้งาน Autofilter ใน Excel ด้วย C# – คู่มือฉบับสมบูรณ์
 
 หากคุณต้องการ **ปิดการใช้งาน autofilter ใน Excel** คู่มือนี้จะแสดงวิธีทำอย่างละเอียดจาก C# ไม่ว่าคุณจะกำลังทำความสะอาดรายงานก่อนเผยแพร่หรืออัตโนมัติการส่งออกข้อมูล การลบฟิลเตอร์จะทำให้แผ่นงานแสดงทุกแถวอย่างครบถ้วน คุณยังจะได้เรียนรู้วิธี **remove autofilter from Excel table** ด้วยการเรียกเดียวที่เชื่อถือได้
@@ -230,8 +226,3 @@ foreach (var tbl in worksheet.Tables)
 - [วิธีลบ autofilter จากตาราง Excel ด้วย C#](/cells/english/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/)
 - [ลบ UI ฟิลเตอร์ใน Excel ด้วย C# – ปุ่ม Remove AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [วิธีใช้ AutoFilter ในการทำ Automation Excel ด้วย C# – คู่มือเต็มขั้นตอน](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

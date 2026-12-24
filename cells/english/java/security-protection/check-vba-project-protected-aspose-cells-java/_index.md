@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Check if a VBA Project is Protected in Excel Using Aspose.Cells for Java
 
 ## Introduction
@@ -155,11 +148,3 @@ A5: Monitor resource usage closely and optimize your code to handle large files 
 - **Free Trial**: Try out features with a free trial available [here](https://releases.aspose.com/cells/java/).
 - **Temporary License**: Request a temporary license via [this link](https://purchase.aspose.com/temporary-license/).
 - **Support**: Need help? Reach out through the [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

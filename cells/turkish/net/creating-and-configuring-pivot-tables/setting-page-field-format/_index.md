@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Sayfa Alanı Biçimini Programatik Olarak Ayarlama
 
 ## giriiş
@@ -116,11 +110,3 @@ Evet, Aspose.Cells Microsoft Excel'in kurulmasını gerektirmeyen bağımsız bi
 Ayrıntılı destek ve forumlara şu adresten ulaşabilirsiniz: [Aspose Desteği](https://forum.aspose.com/c/cells/9).
 ### Geçici ehliyet nasıl alabilirim?
 Geçici bir lisansı şu adresten alabilirsiniz: [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

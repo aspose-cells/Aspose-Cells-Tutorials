@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη προσαρμοσμένων τμημάτων XML με αναγνωριστικό στο βιβλίο εργασίας
 
 ## Εισαγωγή
@@ -113,12 +107,3 @@ Console.WriteLine("AddCustomXMLPartsAndSelectThemByID executed successfully.");
 Αν δεν γνωρίζετε τα αναγνωριστικά, μπορείτε να κάνετε επανάληψη μέσω του `CustomXmlParts` συλλογή για να δείτε τα διαθέσιμα εξαρτήματα και τα αναγνωριστικά τους, διευκολύνοντας την αναγνώριση και την πρόσβαση σε αυτά.
 ### Πού μπορώ να βρω περισσότερους πόρους ή υποστήριξη για το Aspose.Cells;  
 Μπορείτε να δείτε το [απόδειξη με έγγραφα](https://reference.aspose.com/cells/net/) για λεπτομερείς οδηγίες ή επισκεφθείτε την [φόρουμ υποστήριξης](https://forum.aspose.com/c/cells/9) για βοήθεια στην κοινότητα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

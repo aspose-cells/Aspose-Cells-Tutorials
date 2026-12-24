@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nyomtatási terület HTML-be exportálása Excelben programozottan
 
 ## Bevezetés
@@ -104,11 +98,3 @@ Bár az Aspose.Cells ingyenes próbaverziót kínál, a próbaidőszakon túli f
 Abszolút! Az Aspose.Cells robusztus automatizálási lehetőségeket kínál különféle Excel-műveletekhez.
 ### Hol találok további segítséget vagy dokumentációt?
 Nézd meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) vagy látogassa meg a [támogató fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

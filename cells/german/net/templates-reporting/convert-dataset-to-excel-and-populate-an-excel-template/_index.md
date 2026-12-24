@@ -36,10 +36,6 @@ title: Datensatz in Excel konvertieren und eine Excel‑Vorlage ausfüllen
 url: /de/net/templates-reporting/convert-dataset-to-excel-and-populate-an-excel-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Datensatz in Excel konvertieren und eine Excel‑Vorlage ausfüllen
 
 Wenn Sie **Datensatz in Excel konvertieren** und ein vorhandenes Arbeitsbuch automatisch ausfüllen müssen, zeigt Ihnen diese Anleitung, wie Sie dies mit Aspose.Cells für .NET erledigen. Sie lernen, wie Sie **Excel‑Vorlage laden**, Smart Marker mit Daten ersetzen und **Excel aus Vorlage generieren** in nur wenigen Codezeilen.
@@ -208,14 +204,8 @@ Durch das Beherrschen von **Datensatz in Excel konvertieren**, **Excel‑Vorlage
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Excel‑Kommentar hinzufügen – So füllen Sie eine Excel‑Vorlage mit Smart Markern](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [So laden Sie eine Vorlage und erstellen einen Excel‑Bericht mit SmartMarker](/cells/hindi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
 - [Excel‑Vorlagen‑ und Reporting‑Tutorials für Aspose.Cells Java](/cells/english/java/templates-reporting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

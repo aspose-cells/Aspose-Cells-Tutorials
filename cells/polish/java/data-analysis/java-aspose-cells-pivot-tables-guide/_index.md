@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie tabel przestawnych w Javie z Aspose.Cells
 
 ## Wstęp
@@ -218,11 +211,3 @@ A: Załaduj tylko niezbędne arkusze kalkulacyjne lub skorzystaj z interfejsów 
 
 **P: Jakie są najczęstsze pułapki przy konfigurowaniu tabel przestawnych w Javie przy użyciu Aspose.Cells?
 A:** Upewnij się, że indeksy i pozycje są ustawione poprawnie, aby uniknąć błędów obliczeniowych. Zawsze testuj konfiguracje za pomocą danych przykładowych przed zastosowaniem ich w skoroszytach produkcyjnych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: एक्सेल वर्कबुक बनाएं – कस्ट
 url: /hi/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel वर्कबुक बनाएं – कस्टम प्रॉपर्टीज़ जोड़ें और XLSB के रूप में सहेजें
 
 क्या आपको कभी प्रोग्रामेटिकली **Excel वर्कबुक बनाना** पड़ा है लेकिन साथ ही कुछ मेटाडेटा भी संलग्न रखना है? शायद आप एक रिपोर्टिंग इंजन बना रहे हैं जो प्रत्येक फ़ाइल को रिपोर्ट आईडी, लेखक का नाम, या संस्करण संख्या से टैग करता है। ऐसे में, **कस्टम प्रॉपर्टीज़ जोड़ना** सीखना, जबकि आप **वर्कशीट का नाम सेट** करते हैं और अंत में **XLSB के रूप में सहेजते** हैं, आपको बहुत सारा मैनुअल पोस्ट‑प्रोसेसिंग से बचाएगा।
@@ -222,8 +218,3 @@ namespace ExcelDemo
 ---  
 
 ![Create Excel workbook screenshot](image.png){alt="कस्टम प्रॉपर्टीज़ के साथ Excel वर्कबुक बनाएं"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

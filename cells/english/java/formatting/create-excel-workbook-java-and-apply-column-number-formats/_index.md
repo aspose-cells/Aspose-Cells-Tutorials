@@ -35,10 +35,6 @@ title: Create Excel workbook java and apply column number formats
 url: /java/formatting/create-excel-workbook-java-and-apply-column-number-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel workbook java and apply column number formats
 
 If you need to **create Excel workbook java** and style numeric columns, this guide shows you exactly how. You’ll learn to import SQL data into Excel, set a number format for each column, and **save workbook as XLSX** using the Aspose.Cells library.
@@ -261,17 +257,10 @@ Running the program creates a file named **DataTableWithNumberFormat.xlsx** in t
 | **How do I apply different formats per column?** | Modify `buildColumnStyles` to inspect the column name or data type and assign a custom format (e.g., dates, percentages). |
 | **Can I write directly to a `ByteArrayOutputStream`?** | Yes. Replace `workbook.save(filePath, SaveFormat.XLSX);` with
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

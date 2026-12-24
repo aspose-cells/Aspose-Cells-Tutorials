@@ -33,10 +33,6 @@ title: gridjs-tutorial voor beginners – Maak interactieve werkbladen in Python
 url: /nl/python/integration-and-interoperability/gridjs-tutorial-for-beginners-build-interactive-worksheets-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # gridjs tutorial voor beginners – Bouw interactieve werkbladen in Python
 
 Heb je je ooit afgevraagd hoe je een eenvoudige Excel‑achtige sheet kunt omtoveren tot een strakke, web‑klare grid zonder één regel JavaScript te schrijven? **gridjs tutorial voor beginners** helpt je daarbij. In deze gids starten we een `GridJs`‑instantie, koppelen een werkblad, schakelen de handige formule‑uitleg‑functie in, verfijnen de tooltip‑vertraging, en halen tenslotte de client‑side configuratie‑JSON op voor debugging of embedden.
@@ -246,8 +242,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Display Formula Aspose Cells Java Tutorial](/cells/hindi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/)
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

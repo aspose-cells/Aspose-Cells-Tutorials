@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การส่งออกพื้นที่การพิมพ์ไปยัง HTML ด้วย Aspose.Cells สำหรับ .NET: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -195,11 +188,3 @@ workbook.Save("outputInlineCharts.html", saveOptions);
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ด้วยคู่มือนี้ คุณจะพร้อมแล้วสำหรับการเริ่มต้นส่งออกพื้นที่พิมพ์จากไฟล์ Excel ไปยัง HTML โดยใช้ Aspose.Cells สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Как экспортировать Excel в PowerPoint — пошаго�
 url: /ru/java/excel-import-export/how-to-export-excel-to-powerpoint-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать Excel в PowerPoint – пошаговое руководство
 
 Если вам нужно **how to export Excel** в редактируемую презентацию PowerPoint, это руководство предоставляет полное решение. Вы увидите, как конвертировать Excel в PPTX, задать область печати и создать набор слайдов, который можно редактировать непосредственно в PowerPoint.
@@ -205,8 +201,3 @@ pres.save("YOUR_DIRECTORY/FinalPresentation.pptx", SaveFormat.Pptx);
 - [Как установить область печати в Excel с помощью Aspose.Cells для .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Как конвертировать Excel в PowerPoint с помощью Aspose.Cells для .NET: Полное руководство](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Как скопировать сводную таблицу в C# – Конвертировать Excel в PPTX, скопировать диапазон и создать текстовое поле](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

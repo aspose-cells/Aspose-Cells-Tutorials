@@ -53,10 +53,6 @@ title: كيفية استخدام wrapcols في جافا مع Aspose.Cells
 url: /ar/java/range-management/how-to-use-wrapcols-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام wrapcols في Java مع Aspose.Cells
 
 إذا كنت بحاجة إلى **how to use wrapcols** لإعادة تشكيل البيانات في مصنف Excel، فإن هذا الدليل يوضح العملية بالكامل. سترى كيف تقوم صيغة WRAPCOLS بتحويل نطاق عمودي إلى مجموعة من الأعمدة، مما يجعل من السهل عرض القوائم جنبًا إلى جنب.
@@ -213,8 +209,3 @@ public class WrapColsExample {
 - [كيفية استخدام wrapcols لتحويل قائمة إلى عدة أعمدة في Java](/cells/english/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
 - [كيفية استخدام WRAPCOLS في Java – دليل كامل لصيغ مصفوفات Excel](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
 - [كيفية استخدام WRAPCOLS في Java – مثال كامل على WRAPCOLS في Excel](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

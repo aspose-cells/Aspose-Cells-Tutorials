@@ -7,12 +7,6 @@ weight: 17
 url: /net/worksheet-display/hide-or-show-tabs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hide or Show Tabs in Worksheet using Aspose.Cells
 
 ## Introduction
@@ -129,11 +123,3 @@ Absolutely! You can access a [free trial](https://releases.aspose.com/) to explo
 
 ### How can I get support if I run into issues?
 You can seek help from the dedicated support forum found [here](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

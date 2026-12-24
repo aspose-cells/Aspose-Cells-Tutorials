@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 마스터하기: Excel 목록 개체 자동화 및 효율적인 합계 관리
 
 ## 소개
@@ -177,12 +170,3 @@ Aspose.Cells for Java를 마스터하면 복잡한 Excel 작업을 손쉽게 자
 - **무료 체험:** [무료 체험판을 받아보세요](https://releases.aspose.com/cells/java/)
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼:** [Aspose 지원 커뮤니티](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

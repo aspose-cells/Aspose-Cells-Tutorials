@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Эффективное изменение макетов сводных таблиц Excel с помощью Aspose.Cells для .NET
 
 В современном мире, где все основано на данных, эффективное управление и представление сложных наборов данных имеет решающее значение. Независимо от того, являетесь ли вы бизнес-аналитиком или разработчиком программного обеспечения, освоение программной обработки файлов Excel может стать переломным моментом. Это руководство проведет вас через изменение макетов сводных таблиц с помощью Aspose.Cells для .NET в C#. Используя эту мощную библиотеку, вы оптимизируете свои рабочие процессы анализа данных.
@@ -177,11 +170,3 @@ A5: Посетите [Сайт Aspose](https://purchase.aspose.com/temporary-lic
 - **Форум поддержки**: [Поддержка сообщества Aspose](https://forum.aspose.com/c/cells/9)
 
 С этим руководством вы готовы улучшить презентации PivotTable с помощью Aspose.Cells .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

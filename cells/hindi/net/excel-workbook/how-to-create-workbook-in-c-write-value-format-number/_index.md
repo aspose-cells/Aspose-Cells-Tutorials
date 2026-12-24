@@ -23,10 +23,6 @@ title: C# में वर्कबुक कैसे बनाएं – म�
 url: /hi/net/excel-workbook/how-to-create-workbook-in-c-write-value-format-number/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में वर्कबुक कैसे बनाएं – मान लिखें और संख्या फ़ॉर्मेट करें
 
 C# में वर्कबुक बनाना एक सामान्य कार्य है जब आपको ऑन‑द‑फ़्लाई Excel फ़ाइलें जनरेट करनी हों। इस गाइड में हम आपको दिखाएंगे कि कैसे सेल में मान लिखें और सेल संख्या को फ़ॉर्मेट करें ताकि अंतिम शीट प्रोफ़ेशनल दिखे।
@@ -225,8 +221,3 @@ range.ApplyStyle(new Style() { Number = 2 });
 आगे आप **फ़ॉर्मेट सेल नंबर** को डेट्स, प्रतिशत या कंडीशनल फ़ॉर्मेटिंग के लिए एक्सप्लोर कर सकते हैं—हर एक वही सिद्धांतों पर आधारित है जो हमने कवर किए हैं। गहरी स्टाइलिंग विकल्पों के लिए Aspose.Cells डॉक्यूमेंटेशन देखें, या कई वर्कशीट्स को एक ही वर्कबुक में जोड़कर रिचर रिपोर्ट बनाएं।
 
 कोडिंग का आनंद लें, और याद रखें: एक अच्छी तरह फ़ॉर्मेटेड स्प्रेडशीट बस
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

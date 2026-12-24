@@ -34,10 +34,6 @@ title: كيفية إنشاء ملف إكسل من قالب وإنشاء أورا
 url: /ar/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء Excel من قالب وإنشاء أوراق متكررة
 
 إذا كنت بحاجة إلى **إنشاء Excel من قالب** وتكرار ورقة العمل تلقائيًا لكل صف في `DataSet`، يوضح لك هذا الدليل كيفية القيام بذلك بالضبط. باستخدام العلامات الذكية في Aspose.Cells يمكنك **تصدير مجموعة البيانات إلى أوراق**، وتكرار ورقة العمل، والحصول على دفتر عمل يحتوي على **أوراق عمل متعددة** دون كتابة أي كود حلقة بنفسك.
@@ -228,8 +224,3 @@ namespace ExcelTemplateRepeater
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells Java: Create and Save Excel Workbooks - A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Create and Customize Excel Workbooks Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

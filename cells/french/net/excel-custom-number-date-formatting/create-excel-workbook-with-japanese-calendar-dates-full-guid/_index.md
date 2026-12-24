@@ -50,10 +50,6 @@ title: Créer un classeur Excel avec des dates du calendrier japonais – Guide 
 url: /fr/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel avec des dates du calendrier japonais – Guide complet
 
 Vous avez déjà eu besoin de **créer un classeur Excel** qui respecte le calendrier des ères japonaises ? Vous n'êtes pas seul — de nombreux développeurs se heurtent à un mur lorsqu'ils essaient d'analyser des dates comme « 令和3年5月1日 » et de les insérer dans une feuille de calcul. Bonne nouvelle ? C’est du gâteau une fois que vous connaissez les bonnes étapes.
@@ -250,8 +246,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Excel Automation with Aspose.Cells .NET&#58; Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

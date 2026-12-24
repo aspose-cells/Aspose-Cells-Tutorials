@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تكوين تباعد أسطر مربع النص باستخدام Aspose.Cells .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -157,11 +150,3 @@ wb.Save(outputDir + "/outputSetTextboxOrShapeParagraphLineSpacing.xlsx", SaveFor
 
 5. **كيف أقوم بتنسيق النص داخل الشكل؟**
    - الوصول إلى `TextBody` خاصية الشكل لتعديل خصائص النص مثل تباعد الأسطر، كما هو موضح في هذا البرنامج التعليمي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

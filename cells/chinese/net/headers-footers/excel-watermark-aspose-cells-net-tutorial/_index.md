@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 在 Excel 中添加水印
 
 在当今的数字世界中，在共享电子表格等文档时，保护您的敏感数据至关重要。添加水印——一种微妙而强大的视觉提示——可以表明机密性或所有权。本指南将指导您使用 Aspose.Cells for .NET 在 Excel 工作表中添加和自定义水印文本效果。
@@ -171,12 +164,3 @@ workbook.Save("YOUR_OUTPUT_DIRECTORY\output_out.xlsx");
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 现在您已经掌握了知识，是时候将这些技术付诸实践并有效地保护您的 Excel 文档了！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση αρχείου για ροή
 
 ## Εισαγωγή
@@ -93,11 +87,3 @@ stream.Close();
 Μπορείτε να ζητήσετε βοήθεια από το [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
 ### Πώς μπορώ να αποκτήσω μια προσωρινή άδεια χρήσης για το Aspose.Cells;
 Μπορείτε να υποβάλετε αίτηση για ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) αν το χρειάζεστε για σκοπούς αξιολόγησης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

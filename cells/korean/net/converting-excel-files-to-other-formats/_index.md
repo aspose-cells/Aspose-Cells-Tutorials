@@ -7,10 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 파일을 다른 형식으로 변환
 
 ## 소개
@@ -41,7 +37,6 @@ Aspose.Cells for .NET은 문서 변환을 간소화하여 개발자가 프로세
 
 ## Excel 파일을 다른 형식으로 변환하는 방법 튜토리얼
 ### [Create PowerPoint from Excel with Aspose.Cells – step‑by‑step guide](./create-powerpoint-from-excel-with-aspose-cells-step-by-step/)
-
 
 ### [.NET에서 CSV를 JSON으로 프로그래밍 방식으로 변환](./converting-csv-to-json/)
 Aspose.Cells를 사용하여 .NET에서 CSV를 JSON으로 변환하는 방법을 알아보세요. 따라하기 쉬운 코드 예제를 통해 데이터 변환을 위한 단계별 가이드를 제공합니다.
@@ -160,10 +155,3 @@ Aspose.Cells for .NET을 활용해 C# 코드로 Excel 파일을 PowerPoint 프�
 
 ### [Excel 파일을 SVG 및 PowerPoint로 변환할 때 SVG에 글꼴 삽입하는 방법](./how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
 Excel을 SVG 또는 PowerPoint로 변환할 때 글꼴을 포함시키는 방법을 단계별로 안내합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

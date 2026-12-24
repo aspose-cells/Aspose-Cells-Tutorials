@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Eksportuj ciągi HTML z programu Excel do tabeli danych za pomocą Aspose.Cells dla platformy .NET
 ## Wstęp
 Czy chcesz płynnie konwertować dane z arkusza kalkulacyjnego Excel do formatów przyjaznych dla sieci? `Aspose.Cells` library for .NET upraszcza ten proces. Ten przewodnik krok po kroku przeprowadzi Cię przez eksportowanie wartości ciągu HTML komórek w pliku Excel do DataTable przy użyciu Aspose.Cells for .NET. Pod koniec będziesz biegły w transformacji danych między formatami Excel i zgodnymi z siecią.
@@ -130,11 +123,3 @@ Odkryj więcej `ExportTableOptions` ustawienia umożliwiające dostosowanie wyni
 - **Bezpłatna wersja próbna**: [Wersja próbna](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

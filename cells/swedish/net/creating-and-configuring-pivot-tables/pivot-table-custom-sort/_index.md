@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassad sortering av pivottabell programmatiskt i .NET
 
 ## Introduktion
@@ -136,11 +130,3 @@ Ja! Du kan prova det gratis genom att besöka [Länk för gratis provperiod](htt
 Absolut! Du kan lägga till och sortera flera fält baserat på dina behov.
 ### Var kan jag hitta support för Aspose.Cells?
 Communityn är ganska aktiv, och du kan ställa frågor på deras forum [här](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dissocier les lignes et les colonnes dans Excel avec Aspose.Cells
 
 ## Introduction
@@ -102,11 +96,3 @@ Une fois que vous avez enregistré un fichier Excel, l'état précédent ne peut
 Vous pouvez trouver du soutien en visitant le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9), où vous pouvez poser des questions et trouver des solutions.
 ### Puis-je utiliser Aspose.Cells sans licence ?
 Oui, vous pouvez utiliser Aspose.Cells gratuitement avec certaines limitations, et vous pouvez commencer avec un [permis temporaire](https://purchase.aspose.com/temporary-license/) pour une fonctionnalité complète.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

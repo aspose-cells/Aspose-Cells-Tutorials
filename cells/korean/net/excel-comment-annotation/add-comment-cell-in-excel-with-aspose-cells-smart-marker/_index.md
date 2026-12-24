@@ -58,10 +58,6 @@ title: Aspose.Cells 스마트 마커로 Excel에 주석 셀 추가
 url: /ko/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 Aspose.Cells Smart Marker로 주석 셀 추가
 
 프로그래밍으로 **add comment cell** 내용을 추가하고 주석 텍스트를 유연하게 유지하는 방법이 궁금했던 적이 있나요? 여러분만 그런 것이 아닙니다—검토자 메모나 감사 추적이 필요한 보고서를 생성할 때 많은 개발자들이 이 문제에 직면합니다. 좋은 소식은 Aspose.Cells의 **Smart Marker** 기능을 사용하면 **populate Excel comment** 필드를 즉시 쉽게 채울 수 있다는 것입니다.
@@ -224,8 +220,3 @@ workbook.Save("dynamicComment.xlsx");
 - [Aspose.Cells for Java를 사용한 Excel 주석에 이미지 추가: 완전 가이드](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Excel 주석에 이미지 추가 Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Excel 주석에 이미지 추가 Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

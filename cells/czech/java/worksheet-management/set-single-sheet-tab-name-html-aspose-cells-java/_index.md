@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak nastavit název karty jednoho listu v HTML pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -176,11 +169,3 @@ Zvažte vyzkoušení tohoto řešení a zjistěte, jak vám může zefektivnit p
 - **Licence k zakoupení:** Získejte plnou licenci od [Nákup Aspose](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze a dočasná licence:** Začněte s bezplatnou zkušební verzí nebo si požádejte o dočasnou licenci na [Licence Aspose](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** Zapojte se do diskusí a získejte pomoc s [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

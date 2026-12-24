@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить комментарии к ячейкам или фигурам в Excel
 
 ## Введение
@@ -114,11 +108,3 @@ Aspose.Cells предлагает бесплатную пробную верси
 Вы можете получить поддержку, посетив [Форум Aspose](https://forum.aspose.com/c/cells/9).
 ### Как получить временную лицензию для Aspose.Cells?
 Временную лицензию можно получить в [Страница лицензии Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

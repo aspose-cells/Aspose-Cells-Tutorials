@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar marcadores de PDF no Excel usando Aspose.Cells para .NET
 
 ## Introdução
@@ -215,11 +208,3 @@ Considere dar um passo adiante integrando-se a outros sistemas ou automatizando 
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Explore estes recursos para se aprofundar nos recursos do Aspose.Cells para .NET e aprimorar suas soluções de gerenciamento de documentos. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

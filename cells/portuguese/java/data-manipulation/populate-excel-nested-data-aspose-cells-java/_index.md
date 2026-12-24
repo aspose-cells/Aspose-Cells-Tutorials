@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Preencha o Excel com dados aninhados usando Aspose.Cells para Java
 
 ## Introdução
@@ -234,11 +227,3 @@ public class ProcessWorkbook {
 Seguindo este guia, você aprendeu a gerenciar e preencher com eficiência pastas de trabalho do Excel com dados aninhados usando o Aspose.Cells para Java. Essa abordagem não apenas simplifica o manuseio de conjuntos de dados complexos, como também aumenta a flexibilidade dos seus processos de gerenciamento de dados.
 
 Para uma exploração mais aprofundada, considere explorar recursos mais avançados do Aspose.Cells ou experimentar diferentes tipos de estruturas de dados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les tableaux croisés dynamiques en Java avec Aspose.Cells
 
 ## Introduction
@@ -185,12 +178,3 @@ En maîtrisant Aspose.Cells pour Java, vous pouvez automatiser des tâches compl
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide, vous acquerrez les compétences nécessaires pour utiliser efficacement Aspose.Cells pour Java dans vos tâches de traitement de données. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

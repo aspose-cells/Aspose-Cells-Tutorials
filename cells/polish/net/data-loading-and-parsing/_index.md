@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ładowanie i parsowanie plików
 
 ## Wstęp
@@ -77,11 +71,3 @@ Dowiedz się, jak w C# generować pliki Excel z danych JSON przy użyciu Aspose.
 Dowiedz się, jak w C# tworzyć skoroszyt Excel i odczytywać daty z komórek przy użyciu Aspose.Cells.
 ### [Parsowanie japońskiej daty ery w C# – Kompletny przewodnik](./parse-japanese-era-date-in-c-complete-guide/)
 Dowiedz się, jak parsować japońskie daty ery w C# przy użyciu Aspose.Cells, krok po kroku, z przykładami kodu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

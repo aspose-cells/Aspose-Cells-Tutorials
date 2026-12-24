@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detekce formátu šifrovaných souborů v .NET
 
 ## Zavedení
@@ -84,11 +78,3 @@ Bez hesla bohužel nebudete mít přístup k souboru ve formátu.
 Ano, můžete si stáhnout bezplatnou zkušební verzi [zde](https://releases.aspose.com/).
 ### Kde najdu podrobnější dokumentaci?
 Můžete si prohlédnout komplexní dokumentaci na Aspose.Cells [zde](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

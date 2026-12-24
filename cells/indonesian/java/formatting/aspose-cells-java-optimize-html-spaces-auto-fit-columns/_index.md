@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengoptimalkan Spasi HTML & Menyesuaikan Kolom Secara Otomatis di Excel Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -203,11 +196,3 @@ Siap untuk membawa proyek Java Anda ke tingkat berikutnya? Cobalah menerapkan so
 ## Erőforrás
 - [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Unduh Aspose.Cells untuk Java](https://downloads.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

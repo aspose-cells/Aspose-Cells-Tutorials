@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xử lý các tệp Excel lớn hiệu quả với Aspose.Cells trong Java
 
 ## Giới thiệu
@@ -152,11 +145,3 @@ Sẵn sàng áp dụng những kỹ năng này vào dự án tiếp theo của b
 - Ủng hộ: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Với hướng dẫn toàn diện này, giờ đây bạn đã có đủ khả năng xử lý các tệp Excel lớn một cách chuyên nghiệp bằng Aspose.Cells for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

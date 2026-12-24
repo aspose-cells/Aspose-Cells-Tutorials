@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการส่งออกข้อมูล Excel ไปยัง HTML5 ด้วย Aspose.Cells Java
 
 ## การแนะนำ
@@ -173,11 +166,3 @@ A: ต้องมี JDK และเครื่องมือสร้าง
 - **เอกสารประกอบ:** สำรวจคู่มือการใช้งานแบบเจาะลึกได้ที่ [เอกสารประกอบ Aspose.Cells](https://reference-aspose.com/cells/java/).
 - **ดาวน์โหลด:** รับเวอร์ชันล่าสุดได้จาก [การเปิดตัว Aspose](https://releases-aspose.com/cells/java/).
 - **การซื้อและการออกใบอนุญาต:** เรียนรู้เพิ่มเติมเกี่ยวกับใบอนุญาตและการซื้อได้ที่ [หน้าสั่งซื้อ Aspose](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

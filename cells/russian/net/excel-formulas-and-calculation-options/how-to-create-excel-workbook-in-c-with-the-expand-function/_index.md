@@ -38,10 +38,6 @@ title: Как создать рабочую книгу Excel в C# с функц
 url: /ru/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-with-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать Excel‑книгу в C# с функцией EXPAND
 
 Если вам нужно **создать Excel‑книгу** программно, это руководство покажет готовое решение, готовое к запуску. Вы увидите, как **заполнить столбец числами**, применить функцию **EXPAND** для горизонтального «разливания» данных, **принудительно вычислить формулы** и, наконец, **сохранить книгу в формате XLSX**.  
@@ -211,8 +207,3 @@ class Program
 - [How to Calculate Cotangent in Excel with C# – Create Workbook, Use EXPAND,](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

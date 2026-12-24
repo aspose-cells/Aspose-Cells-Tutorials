@@ -55,10 +55,6 @@ title: สร้าง Excel Workbook ด้วย C# – คู่มือเ�
 url: /th/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook ด้วย C# – คู่มือเต็มสำหรับการแทรกอาร์เรย์ลงในเซลล์
 
 เคยต้อง **สร้าง Excel workbook c#** แต่ไม่แน่ใจว่าจะใส่อาร์เรย์ทั้งหมดลงในเซลล์เดียวของ Excel อย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลาย ๆ สถานการณ์การรายงานคุณอาจมีรายการค่า เช่น รหัสสินค้า หรือแท็ก และต้องการให้แสดงเป็น `A, B, C` ภายในเซลล์เดียวแทนที่จะกระจายไปหลายแถว ข่าวดีคือเครื่องมือ SmartMarker ของ Aspose.Cells ทำให้เรื่องนี้ง่ายมาก
@@ -256,8 +252,3 @@ worksheet.Cells["B2"].PutValue(joined);
 - [วิธีสร้างและบันทึก Excel Workbook เป็น ODS ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [สร้างและบันทึก Excel Workbook เป็น PDF ใน ASP.NET ด้วย Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [สร้างและบันทึก Excel Workbook ด้วย Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

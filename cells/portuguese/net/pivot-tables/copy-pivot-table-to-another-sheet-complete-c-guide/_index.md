@@ -30,10 +30,6 @@ title: Copiar Tabela Dinâmica para Outra Planilha – Guia Completo de C#
 url: /pt/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar Tabela Dinâmica para Outra Planilha – Guia Completo em C#
 
 Já precisou **copiar uma tabela dinâmica para outra planilha** mas temia perder os slicers, campos calculados ou a formatação? Você não está sozinho. Muitos desenvolvedores encontram esse obstáculo ao automatizar relatórios Excel, e a frustração é real. Neste guia vamos percorrer uma solução limpa, de ponta a ponta, que **preserva a tabela dinâmica** exatamente como aparece.
@@ -194,7 +190,6 @@ Sinta‑se à vontade para experimentar diferentes intervalos de origem ou combi
 
 ![Captura de tela mostrando a tabela dinâmica copiada em nova planilha](copy-pivot-screenshot.png "exemplo de copiar tabela dinâmica para outra planilha")
 
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui código completo e funcional com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
@@ -202,8 +197,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como Alterar a Fonte de Dados da Tabela Dinâmica Usando Aspose.Cells for .NET | Guia de Análise de Dados](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Domine a Formatação de Tabelas Dinâmicas em .NET Usando Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
 - [Acesse Fontes de Dados Externas de Tabelas Dinâmicas em .NET usando Aspose.Cells](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

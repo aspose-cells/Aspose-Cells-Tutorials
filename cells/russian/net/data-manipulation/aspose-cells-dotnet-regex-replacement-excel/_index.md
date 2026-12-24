@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение замены регулярных выражений в Excel с помощью Aspose.Cells .NET
 
 ## Введение
@@ -162,12 +155,3 @@ workbook.Save(outputDir + "/RegexReplace_out.xlsx");
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Следуя этому руководству, вы будете хорошо подготовлены к использованию мощи Aspose.Cells для .NET в ваших проектах автоматизации Excel. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

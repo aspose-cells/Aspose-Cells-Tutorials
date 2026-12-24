@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření vlastního ověřování dat
-
 
 ## Zavedení
 
@@ -114,11 +107,3 @@ Chybovou zprávu můžete přizpůsobit úpravou `setErrorMessage` metodu v krok
 ### Funguje Aspose.Cells pro Javu s Excelovými soubory v různých formátech?
 
 Ano, Aspose.Cells pro Javu podporuje širokou škálu formátů souborů Excelu, včetně XLS, XLSX, XLSM a dalších.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

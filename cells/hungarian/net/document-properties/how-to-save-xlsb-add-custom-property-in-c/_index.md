@@ -24,10 +24,6 @@ title: Hogyan mentse el az XLSB-t – Egyéni tulajdonság hozzáadása C#-ban
 url: /hu/net/document-properties/how-to-save-xlsb-add-custom-property-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el az XLSB – Egyedi tulajdonság hozzáadása C#-ban
 
 Gondolkodtál már azon, **how to save xlsb** fájlok mentésén, miközben egy darab metaadatot is elrejtesz bennük? Lehet, hogy egy jelentéskészítő motoron dolgozol, amelynek egy rejtett ProjectId-re van szüksége, vagy egyszerűen csak címkézni szeretnéd a munkalapokat az utólagos feldolgozáshoz. **How to save xlsb** nem űrhajózás, de az egyedi tulajdonsággal való kombinálás egy apró csavart ad, amit sok fejlesztő figyelmen kívül hagy.
@@ -269,8 +265,3 @@ Ezután érdemes lehet:
 Nyugodtan kísérletezz, módosítsd a tulajdonságneveket, vagy cseréld le a bináris formátumot XLSX-re, ha szélesebb kompatibilitásra van szükséged. Van egy nehéz helyzeted? Írj egy megjegyzést, és együtt megoldjuk. Boldog kódolást!  
 
 ![how to save xlsb example](
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

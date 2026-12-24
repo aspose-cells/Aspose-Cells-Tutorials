@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Add and Customize Oval Shapes in Excel Using Aspose.Cells Java
 
 ## Introduction
@@ -184,11 +177,3 @@ A: Review memory usage patterns and optimize your code to handle large datasets 
 - **Support:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 By following this guide, you're now equipped to enhance your Excel spreadsheets with custom shapes using Aspose.Cells for Java. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

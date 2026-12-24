@@ -33,10 +33,6 @@ title: Cara menyimpan workbook sebagai CSV di C# – panduan langkah demi langka
 url: /id/net/csv-file-handling/how-to-save-workbook-as-csv-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan workbook sebagai CSV di C# – panduan langkah demi langkah
 
 Jika Anda perlu **menyimpan workbook sebagai CSV** dengan cepat, tutorial ini menunjukkan secara tepat caranya. Anda akan melihat contoh lengkap yang dapat dijalankan yang mengonversi file Excel menjadi file CSV sambil membatasi presisi numerik.  
@@ -238,8 +234,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Simpan Workbook sebagai CSV – Panduan Lengkap untuk Mengekspor Excel ke CSV di C#](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
 - [Cara mengekspor workbook Excel ke CSV dengan Aspose.Cells di C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
 - [Cara menyimpan workbook sebagai CSV dengan format presisi menggunakan Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

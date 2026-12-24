@@ -7,12 +7,6 @@ url: /zh-hant/java/advanced-features/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Freeze Panes Excel Java – 高階 Aspose.Cells 教程
 
 如果您正在使用 **Aspose.Cells for Java** 建立複雜的試算表解決方案，精通 **freeze panes** 等功能——以及了解 **how to freeze panes**——可以大幅提升最終使用者的體驗。本中心彙集了所有您需要的進階 Excel 教程，協助您打造互動、資料驅動的活頁簿——從切片器、超連結到外部資料連接，當然也包括使用 Java 在 Excel 中凍結窗格。
@@ -142,11 +136,3 @@ A: 呼叫 `worksheet.freezePanes(0, 0)` 即可清除任何現有的凍結配置�
 **最後更新：** 2026-02-14  
 **測試環境：** Aspose.Cells for Java（最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 如何在 C# 中使用 WRAPCOLS – 使用换行函数创建 Excel 工作
 url: /zh/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 WRAPCOLS – 使用包装函数创建 Excel 工作簿
 
 是否曾经想过在使用 C# 自动化 Excel 时 **如何使用 WRAPCOLS**？你并不孤单——许多开发者在需要将水平范围转换为垂直数组而不想编写大量代码时会遇到瓶颈。好消息是 Aspose.Cells 让这变得轻而易举。
@@ -183,8 +179,3 @@ sheet["D1"].Formula = "WRAPROWS(A1:B1, 3)";
 * **Pro tip:** 如果你的目标是 .NET Core 3.1+，请在 `using` 块中包装工作簿创建，以确保及时释放所有资源。
 * **Watch out for:** 在大范围内设置相同公式而不调用 `CalculateFormula()` 可能导致性能瓶颈。尽可能批量处理公式。
 * **Tip:** 如果需要在代码中读取计算后的值，请调用 `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

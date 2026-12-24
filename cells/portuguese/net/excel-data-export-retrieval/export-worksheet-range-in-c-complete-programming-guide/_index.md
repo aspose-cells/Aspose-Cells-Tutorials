@@ -23,10 +23,6 @@ title: Exportar intervalo de planilha em C# – Guia completo de programação
 url: /pt/net/excel-data-export-retrieval/export-worksheet-range-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar intervalo de planilha em C# – Guia de Programação Completo
 
 Já precisou **exportar intervalo de planilha** mas a saída padrão não era o que você queria? Você não está sozinho—muitos desenvolvedores encontram esse obstáculo ao tentar extrair um bloco de células para um arquivo CSV ou JSON. A boa notícia? Com algumas linhas de C# você pode não apenas **exportar intervalo do Excel** mas também **personalizar a exportação de células** para corresponder a qualquer formato de destino.
@@ -179,8 +175,3 @@ Cobremos **como exportar intervalo de planilha** com controle total sobre a apar
 Próximos passos? Experimente substituir o envoltório de colchetes por um formato compatível com JSON, ou experimente lógica condicional que pula linhas ocultas. Você também pode explorar a exportação direta para um `MemoryStream` para respostas de web‑API—sem necessidade de arquivos temporários.
 
 Se você acompanhou, agora tem um padrão sólido e reutilizável para exportar qualquer intervalo de planilha exatamente da maneira que precisar. Boa codificação, e sinta‑se à vontade para deixar um comentário se encontrar algum problema!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

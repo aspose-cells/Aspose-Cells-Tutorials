@@ -45,10 +45,6 @@ title: C#でWRAPCOLSを使用してExcel配列とブックの保存を行う方�
 url: /ja/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でWRAPCOLSを使用する方法 – 数式を追加し、計算を強制し、Excelを保存する
 
 C#プロジェクトで **WRAPCOLSの使い方** が必要な場合、このガイドではその方法と重要性を正確に示します。また、**数式の計算を強制** する方法、**C#でExcelファイルを書き込む** 方法、そして Aspose.Cells ライブラリを使用した **ブックをファイルに保存** する方法も学べます。
@@ -239,8 +235,3 @@ class Program
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [How to Calculate Cotangent in Excel with C# – Create Workbook, Use EXPAND,](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

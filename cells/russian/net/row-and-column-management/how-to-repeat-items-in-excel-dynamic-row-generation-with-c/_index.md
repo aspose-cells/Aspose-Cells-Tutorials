@@ -22,10 +22,6 @@ title: Как повторять элементы в Excel – динамиче
 url: /ru/net/row-and-column-management/how-to-repeat-items-in-excel-dynamic-row-generation-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как повторять элементы в Excel – динамическое создание строк с C#
 
 Когда‑то задавались вопросом, **как повторять элементы в Excel** без ручного копирования строк? Возможно, у вас есть список заказов, каждый из которых содержит несколько позиций, и вам нужен аккуратный лист, который расширяется автоматически. В этом руководстве вы увидите именно это: мы будем динамически генерировать строки Excel и **заполнять шаблон Excel C#** с помощью мощной функции Smart Marker библиотеки Aspose.Cells.
@@ -231,8 +227,3 @@ new { Name = "Banana", Price = 0.59M }
 Если руководство оказалось полезным, поставьте звёздочку на GitHub, поделитесь им с коллегами или оставьте комментарий ниже. Приятного кодинга и наслаждайтесь мощью автоматической генерации Excel!
 
 ![Screenshot of generated Excel rows showing how to repeat items in Excel](/images/repeat-items-excel.png "как повторять элементы в Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将单元格的 HTML 字符串值导出到 Excel 中的数据表
 
 ## 介绍
@@ -142,11 +136,3 @@ Console.WriteLine(dt.Rows[2][1].ToString());
 
 ### 在哪里可以找到有关 Aspose.Cells 的更详细文档？  
 您可以找到大量文档 [这里](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

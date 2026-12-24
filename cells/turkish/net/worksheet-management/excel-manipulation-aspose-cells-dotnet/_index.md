@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel Sayfa Düzenlemede Ustalaşma: Çalışma Sayfalarını Çalışma Kitapları İçinde ve Arasında Kopyalama ve Taşıma
 
 ## giriiş
@@ -196,12 +189,3 @@ Projelerinizde Aspose.Cells'in veri işleme ve biçimlendirme yetenekleri gibi d
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/cells/net/)
 - [İndirmeler](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

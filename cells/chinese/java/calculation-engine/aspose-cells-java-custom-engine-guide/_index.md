@@ -72,12 +72,6 @@ url: /zh/java/calculation-engine/aspose-cells-java-custom-engine-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 精通 Aspose.Cells for Java：实现自定义计算引擎
 
 ## 介绍
@@ -290,16 +284,8 @@ public void run() {
 **测试环境：** Aspose.Cells for Java 25.3  
 **作者：** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.Cells Java 的自定义 SUM 函数：提升您的计算](/cells/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 创建和格式化 Excel 单元格：一步步指南](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [在 Aspose.Cells for Java 中实现自定义字体：一致工作簿渲染的完整指南](/cells/java/formatting/custom-fonts-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

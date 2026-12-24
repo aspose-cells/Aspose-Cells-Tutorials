@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크시트에서 특정 열 보호
 
 ## 소개
@@ -163,11 +157,3 @@ Aspose.Cells는 XLSX, XLS, CSV 등 다양한 형식을 지원합니다.
 
 ### Aspose.Cells에 대한 지원은 어떻게 받을 수 있나요?
 도움과 지역 사회 지원을 찾을 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

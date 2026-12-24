@@ -33,10 +33,6 @@ title: Thêm menu ngữ cảnh tùy chỉnh trong Python – Hướng dẫn chi 
 url: /vi/python/integration-and-interoperability/add-custom-context-menu-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Menu Ngữ Cảnh Tùy Chỉnh trong Python – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **thêm các mục menu ngữ cảnh tùy chỉnh** vào lưới bảng tính mà bạn đang phục vụ từ Python chưa? Có thể bạn cần một nút “Đánh dấu đã xem xét” nhanh chóng xuất hiện khi người dùng nhấp chuột phải vào một ô, ghi giá trị vào ô Excel, và sau đó lưu lại workbook đã cập nhật—tất cả mà không rời khỏi giao diện web.  
@@ -268,14 +264,8 @@ if __name__ == "__main__":
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial dưới đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn hoàn chỉnh cùng các giải thích từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Preserve Single Quote Prefix of Cell Value or Range in Excel](/cells/english/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Preserve Single Quote Prefix Of Cell Value Or Range In Excel](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Preserve Single Quote Prefix Of Cell Value Or Range In Excel](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

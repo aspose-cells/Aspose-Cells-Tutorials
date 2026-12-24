@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Java 中的 Aspose.Cells 掌握 Excel 查询表管理
 
 对于使用动态数据源或自动生成报告的开发人员来说，高效地管理 Excel 文件中的查询表至关重要。本教程将指导您使用 Aspose.Cells for Java 读取和写入 Excel 查询表，从而提升您的数据管理技能。
@@ -199,11 +192,3 @@ System.out.println("Preserve Formatting: " + preserveFormatting);
 - **临时执照：** 通过以下方式获取 [Aspose临时许可证](https://purchase.aspose.com/temporary-license/)
 
 快乐编码，并享受使用 Aspose.Cells for Java 像专业人士一样管理 Excel 数据！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

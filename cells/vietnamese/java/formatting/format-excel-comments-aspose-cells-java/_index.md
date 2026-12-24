@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ định dạng chú thích Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -202,12 +195,3 @@ Nếu bạn có bất kỳ câu hỏi hoặc cần hỗ trợ, hãy truy cập [
 
 **3. Làm thế nào để xử lý các tệp Excel lớn một cách hiệu quả?**
 - Tối ưu hóa việc sử dụng bộ nhớ và cấu trúc dữ liệu như mô tả trong phần cân nhắc về hiệu suất.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Buat Workbook Excel dengan Python – Panduan Lengkap tentang Styling & P
 url: /id/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Workbook Excel dengan Python – Panduan Lengkap untuk Styling & Pemformatan Bersyarat
 
 Pernah bertanya-tanya bagaimana cara **create Excel workbook Python** dari awal tanpa membuka Excel secara manual? Anda tidak sendirian. Banyak pengembang perlu menghasilkan laporan, dasbor, atau bahkan log data sederhana secara langsung, dan melakukannya secara programatik menghemat berjam‑jam kerja manual.
@@ -343,7 +339,6 @@ class ConditionalFormatting:
     def get_cell_area_by_name(name:
 ```
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
@@ -351,8 +346,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Otomasi Excel dengan Aspose.Cells .NET: Membuat Workbook & Menetapkan Tautan Eksternal](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Menguasai Pemformatan Sel Excel dan Manajemen Workbook dengan Aspose.Cells untuk .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Otomasi Excel: Membuat Workbook dan Menambahkan ListBox Menggunakan Aspose.Cells untuk .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

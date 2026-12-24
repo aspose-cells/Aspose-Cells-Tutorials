@@ -51,10 +51,6 @@ title: Как использовать WRAPCOLS в Java – Полный при�
 url: /ru/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать WRAPCOLS в Java – Полный пример Excel WRAPCOLS
 
 Когда‑нибудь задавались вопросом **как использовать WRAPCOLS**, когда нужно преобразовать простой массив в аккуратную таблицу в Excel? Вы не одиноки. Многие разработчики сталкиваются с трудностями, впервые увидев функцию `WRAPCOLS` и подумав: «Как же записать эту формулу в ячейку из Java?» Хорошая новость? Всё довольно просто, как только вы знаете правильные шаги.
@@ -238,7 +234,6 @@ public class WrapColsDemo {
 
 ![how to use wrapcols example](/images/wrapcols-demo.png "how to use wrapcols in Java – screenshot of spilled data")
 
-
 ## What Should You Learn Next?
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом пособии. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
@@ -246,8 +241,3 @@ public class WrapColsDemo {
 - [Как выбрать диапазоны ячеек в Excel с помощью Aspose.Cells для Java (руководство 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 - [Как установить активную ячейку в Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Как вставлять строки в рабочие книги Excel с помощью Aspose.Cells для Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ title: スマートマーカーで数式を評価する方法 – 完全ガイ�
 url: /ja/net/smart-markers-dynamic-data/how-to-evaluate-formula-with-smart-markers-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スマートマーカーで数式を評価する方法 – 完全ガイド
 
 Excelテンプレートを手動で開かずに **数式を評価する方法** を考えたことはありませんか？ あなただけではありません。多くのレポートシナリオでは、スプレッドシートにリアルタイムで計算させる必要があり、最も簡単な方法は Aspose.Cells にスマートマーカーを通じて計算を任せることです。
@@ -199,8 +195,3 @@ Aspose.Cells のスマートマーカーを使用して Excel ファイル内で
 - [動的 Excel レポートのための Aspose.Cells スマートマーカーの C# 実装方法](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [スマートマーカーで動的数式を使用する Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
 - [Aspose.Cells のスマートマーカーで IsBlank を評価する](/cells/english/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

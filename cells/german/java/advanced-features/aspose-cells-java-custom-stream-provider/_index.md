@@ -73,10 +73,6 @@ url: /de/java/advanced-features/aspose-cells-java-custom-stream-provider/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel in PNG in Java konvertieren mit einem benutzerdefinierten Stream-Provider
 
 In modernen datengetriebenen Anwendungen ist die **excel to png java**‑Konvertierung ein häufiges Bedürfnis, um web‑freundliche Schnappschüsse von Tabellenkalkulationen zu erzeugen. Egal, ob Sie ein Arbeitsblatt‑Bild in ein Dashboard einbetten, einen statischen Bericht per E‑Mail versenden oder einen visuellen Datensatz archivieren müssen – Aspose.Cells für Java macht den Prozess unkompliziert. Dieses Tutorial zeigt Ihnen, wie Sie einen benutzerdefinierten Stream-Provider implementieren, sodass verknüpfte Bilder aus beliebigen Quellen – Dateisystem, Datenbank oder Cloud‑Speicher – aufgelöst werden, während Sie die Arbeitsmappe als hochwertiges PNG exportieren.
@@ -209,14 +205,6 @@ Wenn Sie weitere Unterstützung benötigen, besuchen Sie das [Aspose‑Support�
 **Getestet mit:** Aspose.Cells 25.3 (Java)  
 **Autor:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import java.io.File;
 import java.io.FileInputStream;
@@ -280,11 +268,3 @@ public class ControlExternalResourcesUsingWorkbookSetting {
 - [Aspose.Cells Java: Wie man einen benutzerdefinierten Stream‑Provider für effizientes Dateimanagement initialisiert](/cells/java/import-export/aspose-cells-java-stream-provider-initialization/)
 - [Aspose.Cells Java: Implementierung benutzerdefinierter Ladefilter und Export von Excel‑Blättern als Bilder](/cells/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
 - [Optimierung des Java‑Excel‑Ladens mit Aspose.Cells: Implementierung benutzerdefinierter Arbeitsblatt‑Filter für verbesserte Leistung](/cells/java/performance-optimization/java-excel-optimization-aspose-cells-filters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

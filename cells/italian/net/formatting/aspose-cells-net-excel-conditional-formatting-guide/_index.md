@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells .NET per la formattazione condizionale di Excel
 
 ## Introduzione
@@ -180,12 +173,3 @@ Congratulazioni! Hai imparato a usare Aspose.Cells per .NET per aggiungere una p
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Inizia subito a utilizzare Aspose.Cells per semplificare i processi di gestione dei dati Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

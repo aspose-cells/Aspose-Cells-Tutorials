@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ID 付きのカスタム XML パーツをワークブックに追加する
 
 ## 導入
@@ -113,12 +107,3 @@ Aspose.Cells は、Microsoft Excel をインストールしなくても開発者
 IDが分からない場合は、 `CustomXmlParts` コレクションでは、使用可能なパーツとその ID が表示されるため、パーツの識別とアクセスが容易になります。
 ### Aspose.Cells に関するその他のリソースやサポートはどこで入手できますか?  
 ぜひチェックしてみてください [ドキュメント](https://reference.aspose.com/cells/net/) 詳しいガイダンスについては、 [サポートフォーラム](https://forum.aspose.com/c/cells/9) コミュニティの支援のため。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

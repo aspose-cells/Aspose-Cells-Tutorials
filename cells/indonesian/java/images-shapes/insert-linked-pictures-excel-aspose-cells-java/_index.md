@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Memasukkan Gambar Terkait ke Excel dengan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -172,11 +165,3 @@ Siap untuk melangkah lebih jauh? Terapkan solusi ini dalam proyek Anda hari ini!
 - [Ingyenes próbaverzió igénylése](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

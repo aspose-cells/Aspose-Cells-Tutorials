@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Otomasyonunda Ustalaşma: Aspose.Cells for .NET Kullanarak Excel Çalışma Kitaplarına VBA Modülü Ekleme
 
 ## giriiş
@@ -156,11 +149,3 @@ Güçlü olsalar da, karmaşık VBA betiklerinin Excel sürümüne ve sistem kay
 - **Destek Forumu:** [Aspose Hücreleri Desteği](https://forum.aspose.com/c/cells/9)
 
 Bu kapsamlı kılavuzla, Aspose.Cells for .NET kullanarak Excel'de VBA modüllerini uygulamak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

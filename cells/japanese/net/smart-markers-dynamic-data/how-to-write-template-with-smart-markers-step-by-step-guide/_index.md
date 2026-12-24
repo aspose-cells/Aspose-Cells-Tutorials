@@ -20,10 +20,6 @@ title: スマートマーカーを使用したテンプレートの書き方 –
 url: /ja/net/smart-markers-dynamic-data/how-to-write-template-with-smart-markers-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smart Markers を使用したテンプレートの書き方 – 完全チュートリアル  
 
 データに基づいて自動的に展開される **テンプレートの書き方** を疑問に思ったことはありませんか？ あなたは一人ではありません—動的な Excel レポートが必要なのに、どの API 機能を使えばよいか分からず壁にぶつかる開発者は多いです。良いニュースは、Aspose.Cells Smart Markers を使えば、単一セルのテンプレートを作成し、階層データをバインドし、ライブラリに行の繰り返しを任せられることです。このガイドでは、**行の繰り返し方法**、**データのバインド方法**、さらには **レポートの生成方法** を、ワークシートを手動でループせずにカバーします。
@@ -286,8 +282,3 @@ ${/Detail}";
 自由に試してみてください—データソースを入れ替えたり、ネストレベルを増やしたり、数式と組み合わせたりできます。Smart Markers の柔軟性により、ループコーディングに費やす時間が減り、価値提供に時間を使えます。
 
 *コーディングを楽しんでください！ 問題があれば下にコメントを残すか、`aspose-cells` タグで Stack Overflow にメッセージを送ってください。会話を続けましょう。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

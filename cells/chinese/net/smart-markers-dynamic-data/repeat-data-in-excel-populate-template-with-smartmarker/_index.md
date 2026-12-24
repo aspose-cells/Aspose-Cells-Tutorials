@@ -21,10 +21,6 @@ title: 在 Excel 中重复数据 – 使用 SmartMarker 填充模板
 url: /zh/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中重复数据 – 使用 SmartMarker 填充模板
 
 是否曾经需要 **在 Excel 中重复数据**，却不知如何避免手动复制粘贴？你并不孤单。在许多报表场景中，你会有一列项目需要自动展开为多行，手工操作极易出错。
@@ -207,8 +203,3 @@ class Program
 ## 结论
 
 现在，你已经掌握了通过 SmartMarkerProcessor 高效 **repeat data in excel** 的方法。只需定义简单的数据对象、加载模板工作簿并调用 `Process`，即可 **populate excel template**、**repeat rows in excel**，并且能够在各种 .NET 项目中轻松复用。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حماية ملف Excel
 
 ## مقدمة
@@ -45,8 +39,6 @@
 
 باختصار، عالم Aspose.Cells لـ .NET غني ومتنوع، يزخر بإمكانيات لتحسين مهامك المتعلقة بـ Excel. مع دروسنا الشاملة، ستجد كل ما تحتاجه لتطوير مهاراتك، وأتمتة العمليات، وضمان أمان البيانات. فماذا تنتظر؟ انغمس في مواردنا، واستكشف كل درس، وغيّر طريقة عملك مع Excel اليوم! إذا أثار فضولك، فلا تنسَ [اقرأ المزيد](./protect-excel-worksheet/) حول وظائف محددة لتعزيز معرفتك بشكل أكبر.
 
-
-
 ## دروس تعليمية 
 | العنوان | الوصف |
 | --- | --- |
@@ -59,11 +51,3 @@
 | [حماية خلايا محددة في ورقة عمل Excel](./protect-specific-cells-in-a-excel-worksheet/) |تعرف على كيفية حماية خلايا محددة في ورقة عمل Excel باستخدام Aspose.Cells for .NET من خلال هذا البرنامج التعليمي خطوة بخطوة. |  
 | [حماية عمود محدد في ورقة عمل Excel](./protect-specific-column-in-excel-worksheet/) |تعرف على كيفية حماية أعمدة محددة في Excel باستخدام Aspose.Cells لـ .NET بشكل فعال، مما يضمن بقاء بياناتك آمنة وغير قابلة للتغيير. |  
 | [حماية صف محدد في ورقة عمل Excel](./protect-specific-row-in-excel-worksheet/) | تعلّم كيفية حماية صفوف محددة في جداول بيانات Excel باستخدام Aspose.Cells لـ .NET. دليل خطوة بخطوة مُصمّم خصيصًا للمطورين. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

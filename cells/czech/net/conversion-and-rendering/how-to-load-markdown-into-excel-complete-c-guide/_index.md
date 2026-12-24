@@ -24,10 +24,6 @@ title: Jak načíst Markdown do Excelu – Kompletní průvodce C#
 url: /cs/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst Markdown do Excelu – Kompletní průvodce v C#
 
 Už jste se někdy zamysleli **jak načíst markdown** a okamžitě jej převést na list Excelu? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují převést tabulky ve stylu dokumentace z markdownu do tabulky pro reportování nebo analýzu dat.  
@@ -246,8 +242,3 @@ Dále můžete:
 - **Exportovat do jiných formátů** (CSV, PDF) pomocí stejných přetížení `Workbook.Save`.
 
 Zkuste si to pohrát a pokud narazíte na problém, zanechte komentář níže. Šťastné kódování a užívejte si převod těchto prostých textových tabulek na elegantní Excel dashboardy!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

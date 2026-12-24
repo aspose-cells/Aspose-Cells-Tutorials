@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Dimensi Halaman
 
 ## Bevezetés
@@ -149,11 +143,3 @@ Ya! Anda bisa mendapatkan versi uji coba gratis dari: [Aspose.Cells ingyenes pr�
 
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Anda bisa mendapatkan bantuan dengan mengunjungi forum dukungan Aspose: [Aspose.Cells támogatás](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

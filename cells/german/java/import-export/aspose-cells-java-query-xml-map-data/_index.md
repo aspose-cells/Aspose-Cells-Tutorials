@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java meistern: XML-Map-Daten in Excel abfragen und bearbeiten
 
 ## Einführung
@@ -149,11 +142,3 @@ Durch die Beherrschung der Aspose.Cells-Bibliothek zur Abfrage von XML-Kartendat
 - **Support-Forum**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Mit diesem Tutorial sind Sie bestens gerüstet, um die Leistungsfähigkeit von Aspose.Cells für Java beim Abfragen von XML-Kartendaten in Excel-Dateien zu nutzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

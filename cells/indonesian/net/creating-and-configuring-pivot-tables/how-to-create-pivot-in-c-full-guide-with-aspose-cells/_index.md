@@ -23,10 +23,6 @@ title: Cara Membuat Pivot di C# – Panduan Lengkap dengan Aspose.Cells
 url: /id/net/creating-and-configuring-pivot-tables/how-to-create-pivot-in-c-full-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Pivot di C# – Tutorial Lengkap Aspose.Cells
 
 Pernah bertanya‑tanya **cara membuat pivot** di C# tanpa harus berurusan dengan COM interop? Anda tidak sendirian. Dalam banyak aplikasi berbasis data, kita membutuhkan cara cepat untuk mengubah data penjualan mentah menjadi rangkuman yang rapi, dan Aspose.Cells menjadikannya sangat mudah.  
@@ -248,8 +244,3 @@ Simpan file, jalankan, dan buka **PivotRefresh.xlsx** yang dihasilkan – Anda b
 ## Penutup
 
 Kami telah membahas **cara membuat pivot** secara programatis, cara **menambahkan data**, cara **mengaktifkan penyegaran**, dan akhirnya cara **menyimpan workbook sebagai xlsx** menggunakan Aspose.Cells. Kode
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

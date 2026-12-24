@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel ListObjects에서 XML 경로 추출
 
 ## 소개
@@ -157,12 +150,3 @@ Aspose.Cells for .NET을 사용하면 다양한 시나리오에서 XML 경로 �
 - **지원 포럼**: [Aspose 지원 커뮤니티](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells와 함께 여정을 시작하고 데이터 관리 작업을 효율적으로 간소화하세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

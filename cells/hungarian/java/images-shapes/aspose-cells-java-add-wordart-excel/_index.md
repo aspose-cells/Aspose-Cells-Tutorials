@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # WordArt hozzáadása Excel fájlokhoz az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -158,11 +151,3 @@ Ezzel az oktatóanyaggal megtanultad, hogyan adhatsz hozzá WordArt szöveget Ex
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

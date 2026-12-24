@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Melindungi Lembar Kerja Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap
 
 ## Bevezetés
@@ -198,11 +191,3 @@ Dalam tutorial ini, kami mengeksplorasi bagaimana Aspose.Cells untuk Java dapat 
 ## Erőforrás
 - **Dokumentáció**: [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Letöltés**: Szerezd meg a legújabb verziót innen: [Aspose kiadások](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

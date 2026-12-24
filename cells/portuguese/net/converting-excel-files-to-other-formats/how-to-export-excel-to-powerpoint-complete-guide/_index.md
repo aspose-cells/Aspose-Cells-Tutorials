@@ -40,10 +40,6 @@ title: Como Exportar Excel para PowerPoint – Guia Completo
 url: /pt/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Exportar Excel para PowerPoint – Guia Completo
 
 Já se perguntou **como exportar excel** dados diretamente para uma apresentação PowerPoint sem perder a editabilidade? Você não está sozinho. Neste tutorial vamos mostrar uma maneira prática de **criar PowerPoint a partir do Excel** mantendo caixas de texto e formas totalmente editáveis.
@@ -221,8 +217,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como Converter Excel para PowerPoint Usando Aspose.Cells para .NET: Um Guia Completo](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Como Adicionar e Acessar Caixas de Texto no Excel usando Aspose.Cells .NET | Guia Passo a Passo](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [Como Exportar Arquivos Excel em .NET Usando Aspose.Cells: Um Guia Abrangente](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

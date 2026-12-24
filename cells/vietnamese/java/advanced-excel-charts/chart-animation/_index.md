@@ -69,12 +69,6 @@ url: /vi/java/advanced-excel-charts/chart-animation/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo hoạt ảnh cho biểu đồ trong Java
 
 Tạo ra các hình ảnh trực quan bắt mắt có thể biến một bảng tính tĩnh thành một câu chuyện hấp dẫn. Trong hướng dẫn này, bạn sẽ học **cách tạo hoạt ảnh cho biểu đồ** với API Aspose.Cells for Java, và xem chính xác cách **thêm hoạt ảnh cho biểu đồ Excel** để dữ liệu của bạn trở nên sống động. Chúng tôi sẽ hướng dẫn từng bước, từ việc thiết lập dự án đến lưu workbook đã được hoạt ảnh, để bạn có thể tích hợp các biểu đồ động vào báo cáo, bảng điều khiển hoặc bản trình bày một cách tự tin.
@@ -186,17 +180,8 @@ Nhờ thực hiện các bước trên, bạn đã biết cách **tạo hoạt �
 **Kiểm tra với:** Aspose.Cells for Java 24.12  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Thêm Nhãn Dữ liệu vào Biểu đồ Excel với Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Tạo Biểu đồ Động với Smart Markers trong Aspose.Cells for Java | Hướng dẫn Từng bước](/cells/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Tạo Biểu đồ Excel Động với Aspose.Cells Java: Hướng dẫn Toàn diện cho Nhà phát triển](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

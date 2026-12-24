@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agrupar filas y columnas en Excel con Aspose.Cells
 
 ## Introducción
@@ -106,12 +100,3 @@ Por supuesto. Llama al `GroupRows` o `GroupColumns` método en cada rango que de
 Sí, aunque hay una versión de prueba disponible, necesitarás una licencia para desbloquear todas las funciones. Puedes obtener una licencia temporal. [aquí](https://purchase.aspose.com/temporary-license/).
 ### ¿Puedo agrupar filas y columnas con lógica condicional?  
 ¡Sí! Puedes crear agrupaciones condicionales incorporando lógica en tu código antes de agrupar, según los datos de cada fila o columna.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak sloučit buňky a aplikovat styly pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -192,11 +185,3 @@ Dalšími kroky je prozkoumání pokročilejších funkcí Aspose.Cells nebo jeh
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/java/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

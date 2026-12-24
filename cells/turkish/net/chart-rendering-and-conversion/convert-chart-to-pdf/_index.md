@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabloyu PDF'ye Dönüştür
 
 ## giriiş
@@ -175,11 +169,3 @@ Ziyaret edin [Aspose.Cells belgeleri](https://reference.aspose.com/cells/net/) A
 
 ### Ücretsiz deneme sürümü mevcut mu?
 Evet! Ücretsiz deneme sürümünü şuradan indirebilirsiniz: [Burada](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

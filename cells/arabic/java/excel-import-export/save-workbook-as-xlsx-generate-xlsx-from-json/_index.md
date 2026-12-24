@@ -65,10 +65,6 @@ title: حفظ المصنف كـ XLSX – إنشاء XLSX من JSON
 url: /ar/java/excel-import-export/save-workbook-as-xlsx-generate-xlsx-from-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ المصنف كـ XLSX – إنشاء XLSX من JSON
 
 هل احتجت يومًا إلى **حفظ المصنف كملف xlsx** لكن كان لديك فقط بيانات JSON؟ لست الوحيد الذي يواجه هذه المشكلة. سواء كنت تستخرج ردود API، أو تقرأ ملف إعدادات، أو مجرد تجربة تقارير Excel المدفوعة بالبيانات، فإن تحويل JSON إلى جدول بيانات منظم هو طلب شائع.
@@ -239,8 +235,3 @@ try (FileOutputStream out = new FileOutputStream("output.xlsx")) {
 - [كيفية حفظ ملفات XLSX باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/english/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
 - [كيفية حفظ مصنف Excel في Java باستخدام Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [كيفية إنشاء وحفظ مصنف Excel كملف SVG باستخدام Aspose.Cells لـ Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

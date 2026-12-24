@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra anpassade egenskaper i Aspose.Cells.NET-arbetsböcker
 
 I dagens datadrivna värld är möjligheten att anpassa och effektivt hantera Excel-arbetsböcker avgörande för både företag och utvecklare. Oavsett om du vill förbättra dataorganisationen eller lägga till specifika metadata i dina kalkylblad, kan det vara revolutionerande att bemästra anpassade egenskaper i .NET-arbetsböcker med Aspose.Cells. I den här handledningen guidar vi dig genom att lägga till enkla och anpassade DateTime-egenskaper i en Excel-arbetsbok med Aspose.Cells för .NET.
@@ -186,11 +179,3 @@ Testa att implementera dessa lösningar idag för att effektivisera dina Excel-a
 - **Stöd**: [Gå med i Aspose-forumet](https://forum.aspose.com/c/cells/9)
 
 Utforska gärna dessa resurser för mer avancerade ämnen och communitysupport. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

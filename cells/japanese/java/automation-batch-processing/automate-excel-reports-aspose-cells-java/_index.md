@@ -11,12 +11,6 @@ url: /ja/java/automation-batch-processing/automate-excel-reports-aspose-cells-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/pf/main-container >}}  
-
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # KPI ダッシュボード Excel の構築 – Aspose.Cells Java を使用したトラフィックライト アイコン  
 
 Excel は KPI ダッシュボードの定番ツールですが、トラフィックライト アイコンの手動追加や列幅の調整、ファイルのパフォーマンス維持は頭痛の種です。このチュートリアルでは **build KPI dashboard Excel** を Aspose.Cells for Java で一から構築し、列幅を動的に設定し、条件付き書式アイコンを適用し、大規模な Excel ファイルを効率的に処理する方法を学びます。最後には、Java のコード一行で保存できる本番環境向けのワークブックが完成します。  
@@ -223,11 +217,3 @@ A5: 各列のセルを走査して最大文字数を算出し、適切な幅で 
 **Last Updated:** 2026-04-21  
 **Tested With:** Aspose.Cells Java 25.3  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-
-{{< /blocks/products/pf/main-container >}}  
-
-{{< /blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/products-backtop-button >}}

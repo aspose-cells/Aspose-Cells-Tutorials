@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Separare le celle unite in Excel
 
 ## Introduzione
@@ -151,11 +145,3 @@ Sì, Aspose.Cells è compatibile con .NET Core, il che lo rende versatile per va
 
 ### Dove posso trovare ulteriore documentazione su Aspose.Cells?  
 Puoi esplorare la documentazione completa su [Pagina di riferimento di Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

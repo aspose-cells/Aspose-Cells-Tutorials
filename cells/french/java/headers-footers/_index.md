@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutoriels sur les en-têtes et pieds de page Excel pour Aspose.Cells Java
 
 Maîtrisez la mise en page et les paramètres d'impression grâce à nos tutoriels Aspose.Cells détaillés sur les en-têtes et pieds de page en Java. Ces guides pratiques expliquent comment créer des documents Excel professionnels prêts à imprimer en configurant l'orientation des pages, les marges, les options de mise à l'échelle et les en-têtes et pieds de page personnalisés. Chaque tutoriel inclut des exemples de code Java fonctionnels qui montrent comment implémenter une pagination et une mise en page cohérentes sur plusieurs feuilles de calcul, garantissant ainsi un rendu parfait à l'écran comme à l'impression.
@@ -22,7 +15,6 @@ Maîtrisez la mise en page et les paramètres d'impression grâce à nos tutorie
 - Mise en œuvre étape par étape avec des exemples de code complets
 - Meilleures pratiques et techniques d'optimisation
 - Solutions aux défis courants dans les en-têtes et les pieds de page
-
 
 ## Tutoriels disponibles
 
@@ -92,8 +84,6 @@ Apprenez à configurer votre fichier Excel pour le format A4 avec Aspose.Cells J
 ### [Configuration du format de papier dans Aspose.Cells Java : configurer facilement les en-têtes et les pieds de page](./set-paper-size-aspose-cells-java-guide/)
 Apprenez à définir et récupérer des formats de papier comme A4, A3, A2 et Lettre avec Aspose.Cells pour Java. Ce guide couvre tous les aspects, de la configuration aux configurations avancées.
 
-
-
 ## Ressources supplémentaires
 
 - [Documentation d'Aspose.Cells pour Java](https://docs.aspose.com/cells/java/)
@@ -101,12 +91,3 @@ Apprenez à définir et récupérer des formats de papier comme A4, A3, A2 et Le
 - [Télécharger Aspose.Cells pour Java](https://releases.aspose.com/cells/java/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

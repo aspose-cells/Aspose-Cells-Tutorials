@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Użyj ICellsDataTableDataSource dla projektanta skoroszytów
 
 ## Wstęp
@@ -141,11 +135,3 @@ Aspose.Cells oferuje bezpłatny okres próbny, ale pełny dostęp wymaga płatne
 Oczywiście! Po prostu wypełnij `CustomerList` z dodatkowymi wpisami przed uruchomieniem programu.
 ### Gdzie mogę uzyskać pomoc, jeśli utknę?  
 Aspose ma [forum wsparcia](https://forum.aspose.com/c/cells/9) gdzie użytkownicy mogą zadawać pytania i otrzymywać pomoc od społeczności i zespołu Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

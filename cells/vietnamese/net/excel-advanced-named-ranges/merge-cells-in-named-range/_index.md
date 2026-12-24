@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gộp các ô trong phạm vi được đặt tên trong Excel
 
 ## Giới thiệu
@@ -185,11 +179,3 @@ Không, một phạm vi được hợp nhất hoạt động như một ô duy n
 
 ### Làm thế nào để truy cập vào ô đã hợp nhất sau khi hợp nhất?  
 Sau khi hợp nhất, bạn vẫn có thể truy cập vào ô đã hợp nhất bằng cách sử dụng tọa độ ở góc trên cùng bên trái của ô đó.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Copy Named Ranges in C# Using Aspose.Cells: A Step-by-Step Guide
 
 ## Introduction
@@ -172,12 +165,3 @@ A5: Implement try-catch blocks around your code to manage exceptions gracefully.
 - **Support Forum**: [Aspose.Cells Community Support](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey with Aspose.Cells and transform how you manage Excel data within .NET applications!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

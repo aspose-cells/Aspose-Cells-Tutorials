@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells v Javě: Nastavení předvoleb obrázků pro konverzi HTML
 
 ## Zavedení
@@ -162,12 +155,3 @@ Pro další zkoumání zvažte ponoření se do dalších možností konverze, k
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu s Aspose.Cells pro Javu ještě dnes a transformujte způsob, jakým pracujete s daty v Excelu v digitálním věku!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

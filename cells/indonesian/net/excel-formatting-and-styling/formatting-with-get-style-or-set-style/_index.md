@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memformat dengan Mendapatkan Gaya atau Mengatur Gaya di Excel
 
 ## Bevezetés
@@ -136,11 +130,3 @@ Aspose.Cells terutama mendukung .NET, Java, dan beberapa bahasa pemrograman lain
 Anda dapat mengulang koleksi sel untuk menerapkan gaya ke beberapa sel secara bersamaan.
 ### Hol találok további dokumentációt az Aspose.Cells-ről?
 Sumber daya dan dokumentasi tambahan dapat ditemukan [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Nastavte formát data v Excelu v C# – Kompletní průvodce krok za krok
 url: /cs/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set excel date format – Complete C# Guide
 
 Už jste někdy narazili na problém **nastavit formát data v Excelu**, když generujete tabulky za běhu? Nejste v tom sami. Mnoho vývojářů narazí na situaci, kdy buňka ukazuje surový řetězec místo správného data, zejména u japonských era dat nebo vlastních řetězců locale.
@@ -178,8 +174,3 @@ Probrali jsme vše, co potřebujete k **nastavení formátu data v Excelu**, **�
 - **Datumy s časovým pásmem:** Kombinujte `DateTimeOffset` se sériovými čísly Excelu pro globální aplikace.
 
 Klidně experimentujte, přidejte podmíněné formátování nebo uložte data do databáze. Pokud narazíte na problémy, zanechte komentář – šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

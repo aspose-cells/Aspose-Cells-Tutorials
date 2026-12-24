@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับรหัสเฉพาะของแผ่นงาน
 
 ## การแนะนำ
@@ -85,11 +79,3 @@ Aspose.Cells คือไลบรารี .NET ที่ช่วยให้�
 คุณสามารถทำงานกับรูปแบบ Excel ต่างๆ ได้ รวมถึง XLSX, XLS, CSV และอื่นๆ อีกมากมาย
 ### มีรุ่นทดลองใช้งานฟรีสำหรับ Aspose.Cells หรือไม่
 ใช่! คุณสามารถทดลองใช้งานฟรีก่อนซื้อใบอนุญาตได้ ดูรุ่นทดลองใช้งานฟรี [ที่นี่](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

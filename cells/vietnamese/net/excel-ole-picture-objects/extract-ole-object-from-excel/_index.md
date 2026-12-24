@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất đối tượng OLE từ Excel
 
 ## Giới thiệu
@@ -120,11 +114,3 @@ Có, Aspose.Cells có thể quản lý nhiều đối tượng OLE khác nhau, b
 Bạn có thể cài đặt Aspose.Cells bằng cách tải xuống từ [trang phát hành](https://releases.aspose.com/cells/net/).
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Cells ở đâu?
 Bạn có thể nhận được hỗ trợ cho Aspose.Cells trên [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

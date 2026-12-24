@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Poznaj skoroszyty programu Excel z Aspose.Cells .NET
 ## Jak tworzyć i zarządzać skoroszytami programu Excel za pomocą Aspose.Cells .NET
 ### Wstęp
@@ -147,12 +140,3 @@ Gotowy na kolejny krok? Spróbuj wdrożyć te rozwiązania w swoich aplikacjach 
    - Oprócz XLSX obsługuje inne formaty, m.in. CSV, PDF i inne, zapewniając elastyczność w opcjach wyjściowych.
 5. **Jak rozwiązywać problemy z formułami, które nie działają prawidłowo?**
    - Upewnij się, że wszystkie odniesienia są poprawne, użyj `book.CalculateFormula()` aby wymusić ponowne obliczenie i sprawdzić, czy składnia formuły nie zawiera błędów.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

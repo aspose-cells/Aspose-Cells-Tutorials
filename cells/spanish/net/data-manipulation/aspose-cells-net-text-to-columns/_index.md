@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo convertir texto en columnas en .NET usando Aspose.Cells
 
 ## Introducción
@@ -161,12 +154,3 @@ estas alturas, ya deberías tener una buena comprensión de cómo dividir column
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Si tienes alguna pregunta o necesitas ayuda con Aspose.Cells, no dudes en contactarnos en el foro de soporte. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

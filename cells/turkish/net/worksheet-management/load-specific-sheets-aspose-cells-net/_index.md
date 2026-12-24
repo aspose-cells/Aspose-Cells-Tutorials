@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Kullanarak Belirli Sayfaları Yükleme
 
 ## giriiş
@@ -175,12 +168,3 @@ Daha fazla bilgi ve kaynak için şuraya göz atın:
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET'te ustalaşma yolculuğunuza bugün başlayın ve uygulamalarınızda Excel veri işlemenin tüm potansiyelini ortaya çıkarın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

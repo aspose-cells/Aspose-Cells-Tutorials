@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Effortlessly Move Excel Sheets in Java with Aspose.Cells: A Comprehensive Guide
 ## Introduction
 In the data-driven world of today, efficiently managing Excel workbooks is essential for developers automating reports or integrating Excel files into applications. This tutorial shows you how to use Aspose.Cells for Java to load, access, move, and save Excel worksheets effectively.
@@ -134,11 +127,3 @@ A5: Yes, you can access support via the [Aspose forum](https://forum.aspose.com/
 - **Purchase:** Buy a license [now](https://purchase.aspose.com/buy)
 - **Free Trial:** Start with a free trial to explore features [here](https://releases.aspose.com/cells/java/)
 - **Temporary License:** Obtain a temporary license for full functionality [here](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

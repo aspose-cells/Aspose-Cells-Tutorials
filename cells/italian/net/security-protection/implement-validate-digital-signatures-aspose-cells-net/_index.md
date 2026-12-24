@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementare e convalidare le firme digitali in .NET utilizzando Aspose.Cells
 
 ## Introduzione
@@ -155,12 +148,3 @@ Altre librerie come EPPlus e NPOI offrono funzionalità simili, ma potrebbero no
 - **Forum di supporto:** [Supporto alla comunità Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida completa, sarai ora in grado di implementare e convalidare firme digitali in .NET utilizzando Aspose.Cells in modo efficace. Buon lavoro!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

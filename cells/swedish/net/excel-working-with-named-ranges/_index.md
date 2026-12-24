@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeta med namngivna områden i Excel
 
 ## Introduktion
@@ -38,11 +32,3 @@ Lås upp kraften i Excel genom att komma åt namngivna områden med vår enkla g
 Lär dig hur du kommer åt specifika namngivna områden i Excel med hjälp av Aspose.Cells för .NET med den här omfattande steg-för-steg-handledningen och exempelkod.
 ### [Definiera namngivet område i Excel med C# – skapa arbetsbok](./define-named-range-in-excel-with-c-create-workbook/)
 Skapa en ny arbetsbok och definiera ett namngivet område i Excel med C# och Aspose.Cells för .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

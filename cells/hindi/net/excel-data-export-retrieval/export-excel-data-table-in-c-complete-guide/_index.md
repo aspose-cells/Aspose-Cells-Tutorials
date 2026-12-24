@@ -23,10 +23,6 @@ title: C# में Excel डेटा टेबल निर्यात – �
 url: /hi/net/excel-data-export-retrieval/export-excel-data-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल डेटा टेबल निर्यात – पूर्ण C# वॉकथ्रू
 
 क्या आपको एक workbook से .NET `DataTable` में **export excel data table** करने की जरूरत है? आप सही जगह पर हैं—यह गाइड आपको ठीक‑ठीक दिखाएगा कि इसे कैसे करें, कॉलम हेडर को कैसे रखें, दशमलव स्थानों को सीमित करें, और केवल पहले 100 पंक्तियों को कैसे निकालें।  
@@ -206,8 +202,3 @@ class ExportExcelDemo
 |----------|--------|
 | **अगर मेरी शीट में मर्ज्ड सेल्स हों तो?** | `ExportDataTable` मर्ज्ड सेल्स को टॉप‑लेफ़्ट सेल का वैल्यू लेकर फ्लैटन करता है। यदि आपको कस्टम हैंडलिंग चाहिए, तो पहले अनमर्ज करें या रॉ `Cell` ऑब्जेक्ट्स पढ़ें। |
 | **क्या मैं `DataSet` में एक्सपोर्ट कर सकता हूँ?** | हाँ—`ExportDataTable` का उपयोग करें |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

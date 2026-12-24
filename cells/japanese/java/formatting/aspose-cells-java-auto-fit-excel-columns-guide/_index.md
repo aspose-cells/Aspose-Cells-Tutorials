@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells を使用して Java で Excel の列を自動調整する
 
 ## フォーマットガイド
@@ -159,12 +152,3 @@ Aspose.Cells for Javaの自動調整機能をマスターすることで、Excel
 - [無料試用版](https://releases.aspose.com/cells/java/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

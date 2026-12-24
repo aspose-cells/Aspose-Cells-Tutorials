@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie wsadowe w programie Excel
-
 
 Obsługa wielu plików Excel w procesie wsadowym może być czasochłonna i podatna na błędy, jeśli jest wykonywana ręcznie. W tym samouczku przyjrzymy się, jak usprawnić zadania przetwarzania wsadowego Excel przy użyciu Aspose.Cells for Java, potężnego API Java do pracy z plikami Excel.
 
@@ -111,11 +104,3 @@ Automatyzacja przetwarzania wsadowego Excela za pomocą Aspose.Cells for Java up
    Zapoznaj się z dokumentacją API na stronie [https://reference.aspose.com/cells/java/](https://reference.aspose.com/cells/java/) aby uzyskać szczegółowe informacje i przykłady.
 
 Zoptymalizuj zadania przetwarzania wsadowego w programie Excel i zwiększ produktywność, korzystając z Aspose.Cells for Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

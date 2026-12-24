@@ -33,10 +33,6 @@ title: Lägg till anpassad kontextmeny i Python – Komplett guide
 url: /sv/python/integration-and-interoperability/add-custom-context-menu-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till anpassad snabbmeny i Python – Komplett guide
 
 Har du någonsin undrat hur man **add custom context menu**-element till ett kalkylblads‑rutnät som du serverar från Python? Kanske du behöver en snabb “Mark as Reviewed”-knapp som dyker upp när en användare högerklickar på en cell, skriver ett värde till Excel‑cellen och sedan sparar den uppdaterade arbetsboken—utan att lämna webb‑UI:n.  
@@ -273,8 +269,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Bevara enkelfnutt‑prefix för cellvärde eller område i Excel](/cells/english/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Bevara enkelfnutt‑prefix för cellvärde eller område i Excel](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Bevara enkelfnutt‑prefix för cellvärde eller område i Excel](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

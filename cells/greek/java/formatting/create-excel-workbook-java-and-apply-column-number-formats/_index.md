@@ -39,10 +39,6 @@ title: Δημιουργία βιβλίου εργασίας Excel με Java κα
 url: /el/java/formatting/create-excel-workbook-java-and-apply-column-number-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία βιβλίου εργασίας Excel java και εφαρμογή μορφοποίησης αριθμών στήλης
 
 Αν χρειάζεστε **create Excel workbook java** και να μορφοποιήσετε αριθμητικές στήλες, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα μάθετε να εισάγετε δεδομένα SQL στο Excel, να ορίσετε μορφή αριθμού για κάθε στήλη, και **save workbook as XLSX** χρησιμοποιώντας τη βιβλιοθήκη Aspose.Cells.
@@ -272,8 +268,3 @@ public class CreateExcelWorkbookJava {
 - [Πώς να Δημιουργήσετε και να Αποθηκεύσετε ένα Βιβλίο Εργασίας Excel ως SVG χρησιμοποιώντας το Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Δημιουργία και Αποθήκευση Βιβλίου Εργασίας Excel Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Δημιουργία και Αποθήκευση Βιβλίου Εργασίας Excel Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

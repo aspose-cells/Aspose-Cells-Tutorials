@@ -48,10 +48,6 @@ title: C# के साथ Excel में एरे कैसे बनाए�
 url: /hi/net/excel-formulas-and-calculation-options/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में C# के साथ Array कैसे बनाएं – पूर्ण गाइड
 
 क्या आपने कभी सोचा है **Excel शीट में UI खोले बिना array कैसे बनाएं**? आप अकेले नहीं हैं—डेवलपर्स अक्सर *प्रोग्रामेटिकली array कैसे बनाएं* पूछते हैं जब उन्हें बड़े डेटा, टेम्पलेटेड रिपोर्ट या डायनामिक डैशबोर्ड की जरूरत होती है। अच्छी खबर? कुछ ही C# लाइनों के साथ आप एक वर्कबुक बना सकते हैं, एक फ़ॉर्मूला डाल सकते हैं जो array में विस्तारित हो, पुनः गणना कर सकते हैं, और फ़ाइल को सहेज सकते हैं—बिना कभी Excel को मैन्युअली खोले।
@@ -230,8 +226,3 @@ class Program
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [How to Create and Style Named Ranges in Excel Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
 - [How to Create and Use Union Ranges in Excel with Aspose.Cells .NET (C# Guide)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

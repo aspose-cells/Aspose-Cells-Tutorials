@@ -49,10 +49,6 @@ url: /cs/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak sloučit soubory Excel pomocí Aspose.Cells pro Java
 
 Aspose.Cells for Java vám umožňuje **how to merge excel** sešity rychle a spolehlivě, aniž byste potřebovali nainstalovaný Microsoft Excel. V tomto průvodci se naučíte, jak nastavit knihovnu, vytvořit nové sešity, přidat data, použít formátování a využít vestavěné API `Workbook.merge` k sloučení několika souborů do jednoho připraveného ke zveřejnění tabulkového dokumentu.
@@ -242,10 +238,3 @@ A: Vytvořte objekt `Validation`, nastavte jeho `Type`, `Operator` a chybové zp
 - [Vytvořit a přistupovat k listům Excel, přidat PDF záložky pomocí Aspose.Cells pro Java](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Mistrovská manipulace s buňkami sešitu pomocí Aspose.Cells v Javě: Kompletní průvodce automatizací Excelu](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Mistrovství Aspose.Cells Java: Vytváření sešitů a využití Smart Markers pro manipulaci s daty](/cells/java/data-manipulation/master-aspose-cells-java-workbook-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

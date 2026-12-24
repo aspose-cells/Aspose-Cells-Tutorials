@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ जावा में पिवट टेबल्स में महारत हासिल करना
 
 ## परिचय
@@ -218,11 +211,3 @@ pivotField.setNumber(10);  // पूर्वनिर्धारित प्�
 
 **प्रश्न: Aspose.Cells का उपयोग करके जावा में पिवट टेबल कॉन्फ़िगर करते समय कुछ सामान्य नुकसान क्या हैं?
 ए:** गणना त्रुटियों से बचने के लिए सुनिश्चित करें कि सही सूचकांक और स्थितियाँ सेट की गई हैं। उत्पादन कार्यपुस्तिकाओं पर लागू करने से पहले हमेशा अपने कॉन्फ़िगरेशन को नमूना डेटा के साथ परीक्षण करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

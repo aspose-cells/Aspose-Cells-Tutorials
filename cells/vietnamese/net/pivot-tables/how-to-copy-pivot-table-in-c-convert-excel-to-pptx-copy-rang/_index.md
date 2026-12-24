@@ -27,10 +27,6 @@ title: Cách sao chép Pivot Table trong C# – Chuyển đổi Excel sang PPTX,
 url: /vi/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sao Chép Pivot Table trong C# – Hướng Dẫn Đầy Đủ Từ Excel tới PPTX
 
 Cách sao chép pivot table từ một workbook sang workbook khác là một câu hỏi thường gặp khi bạn tự động hoá các báo cáo dựa trên Excel. Trong tutorial này chúng ta sẽ đi qua ba kịch bản thực tế sử dụng **Aspose.Cells for .NET**: sao chép một vùng pivot‑table, xuất một worksheet ra file PPTX với textbox có thể chỉnh sửa, và đưa một mảng JSON vào một ô duy nhất bằng Smart Markers.  
@@ -246,8 +242,3 @@ Hãy thoải mái thử nghiệm—đổi khu vực in, thay đổi các tùy ch
 
 **Hỏi: Nếu mảng JSON của tôi chứa các đối tượng lồng nhau thì sao?**  
 Đáp: Đặt `ArrayAsSingle = false` và sử dụng template tùy chỉnh để lặp qua cấu trúc lồng nhau.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

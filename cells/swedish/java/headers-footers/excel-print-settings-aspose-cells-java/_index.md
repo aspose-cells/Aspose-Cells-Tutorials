@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel-utskriftsinställningar med Aspose.Cells Java
 
 ## Introduktion
@@ -183,11 +176,3 @@ Genom att bemästra dessa utskriftsinställningsfunktioner med Aspose.Cells Java
    - Kontrollera dina utskriftsinställningar, såsom sidstorlek, orientering och marginaler, för att säkerställa att de matchar dina förväntningar.
 4. **Är Aspose.Cells lämpligt för storskalig Excel-bearbetning?**
    - Absolut! Den är utformad för att hantera stora datamängder effektivt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

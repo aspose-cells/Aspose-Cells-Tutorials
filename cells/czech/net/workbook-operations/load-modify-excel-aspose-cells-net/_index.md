@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak načíst a upravit soubory aplikace Excel pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -170,12 +163,3 @@ Zvládnutí knihovny Aspose.Cells pro .NET otevírá svět možností automatiza
 - **Fórum podpory:** [Podpora Aspose](https://forum.aspose.com/c/cells/9)
 
 Nyní, když máte znalosti a nástroje, můžete se do toho pustit a zkuste tato řešení implementovat do svých projektů!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 서식 및 스타일
 
 ## 소개
@@ -80,11 +74,3 @@ Aspose.Cells for .NET을 사용하여 Excel에서 텍스트 방향을 변환하�
 Aspose.Cells for .NET을 사용해 DataTable을 가져오면서 셀 스타일을 적용하는 방법을 단계별로 안내합니다.
 ### [C#으로 사용자 지정 서식이 적용된 Excel 워크북 만들고 XLSX로 저장하는 방법](./how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)
 ### [C#으로 Excel 파일 만들기 – 셀 스타일 지정 및 통화 형식 설정](./create-excel-file-c-style-cells-and-set-currency-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

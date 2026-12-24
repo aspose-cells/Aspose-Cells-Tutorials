@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi Excel sang PDF hiệu quả với định dạng ngày tùy chỉnh bằng Aspose.Cells cho Java
 ## Giới thiệu
 Bạn đang gặp khó khăn khi chuyển đổi thủ công các tệp Excel sang PDF để giữ nguyên định dạng ngày tùy chỉnh? Hãy đơn giản hóa quy trình này một cách dễ dàng với **Aspose.Cells cho Java**. Hướng dẫn này trình bày cách tự động chuyển đổi hiệu quả, đảm bảo cách trình bày dữ liệu của bạn vẫn nguyên vẹn.
@@ -139,11 +132,3 @@ A5: Truy cập diễn đàn Aspose để được cộng đồng hỗ trợ ho�
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có thể hợp lý hóa quy trình chuyển đổi tài liệu của mình bằng Aspose.Cells cho Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear una segmentación de datos para una tabla de Excel en Aspose.Cells .NET
 
 ## Introducción
@@ -106,11 +100,3 @@ Aspose.Cells ofrece una prueba gratuita, pero necesitarás comprar una licencia 
   
 ### ¿Cómo puedo buscar soporte para Aspose.Cells?
 Puede obtener ayuda a través de su foro de soporte dedicado disponible [aquí](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

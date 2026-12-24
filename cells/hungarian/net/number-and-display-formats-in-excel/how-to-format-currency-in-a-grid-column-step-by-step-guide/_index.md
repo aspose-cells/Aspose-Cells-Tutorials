@@ -24,10 +24,6 @@ title: Hogyan formázzuk a pénznemet egy rács oszlopban – Lépésről lépé
 url: /hu/net/number-and-display-formats-in-excel/how-to-format-currency-in-a-grid-column-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan formázzuk a pénznemet egy rácsoszlopban – Teljes programozási útmutató
 
 Valaha is elgondolkodtál **hogyan formázzuk a pénznemet** egy rácsoszlopban anélkül, hogy a hajad kihúznád? Nem vagy egyedül. Amikor egy egyszerű számot, például `1234.5` nézel, és azt szeretnéd, hogy varázslatosan megjelenjen `$1,234.50`‑ként, a válasz általában csak néhány sor konfiguráció.  
@@ -228,8 +224,3 @@ Ha készen állsz a továbblépésre, próbáld ki:
 
 - **Dinamikus kultúrák** – a formátum karakterlánc cseréje a felhasználó helyi beállításai alapján.  
 - **Feltételes…
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

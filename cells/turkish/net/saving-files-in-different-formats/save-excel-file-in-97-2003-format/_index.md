@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Dosyasını 97-2003 Formatında Kaydet
 
 ## giriiş
@@ -81,11 +75,3 @@ Evet, ücretsiz deneme sürümüyle deneyebilirsiniz [Burada](https://releases.a
 Excel dosyalarını XLS, XLSX, CSV, PDF ve daha birçok farklı formatta kaydedebilirsiniz.
 ### Aspose.Cells için desteği nereden alabilirim?
 Ziyaret edin [Aspose destek forumu](https://forum.aspose.com/c/cells/9) yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

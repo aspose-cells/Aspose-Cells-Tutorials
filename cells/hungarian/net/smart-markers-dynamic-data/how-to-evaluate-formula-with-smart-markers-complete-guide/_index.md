@@ -44,10 +44,6 @@ title: Hogyan értékelj képleteket okos jelölőkkel – Teljes útmutató
 url: /hu/net/smart-markers-dynamic-data/how-to-evaluate-formula-with-smart-markers-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan értékeljünk képletet okos jelölőkkel – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan értékeljünk képletet** egy Excel sablonban anélkül, hogy manuálisan megnyitnád a fájlt? Nem vagy egyedül. Sok jelentéskészítési helyzetben szükség van arra, hogy a táblázat valós időben számoljon, és a legegyszerűbb módja, ha az Aspose.Cells végzi a számítást okos jelölők segítségével.  
@@ -202,8 +198,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan valósítsuk meg az Aspose.Cells okos jelölőket C#-ban dinamikus Excel jelentéskészítéshez](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Dinamikus képletek használata az Aspose.Cells okos jelölőkkel](/cells/english/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
 - [IsBlank kiértékelése okos jelölőkkel az Aspose.Cells-ben](/cells/english/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

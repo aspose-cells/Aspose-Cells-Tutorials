@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Renderování Excelu do PDF s ošetřením chyb pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -143,12 +136,3 @@ Tento tutoriál poskytl podrobný postup pro zpracování chyb během převodu z
 - **Nákup**: [Koupit Aspose.Cells](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**: [Vyzkoušejte Aspose.Cells zdarma](https://releases.aspose.com/cells/java/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

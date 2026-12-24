@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram képpé konvertálása .NET-ben
 
 ## Bevezetés
@@ -127,11 +121,3 @@ Igen, az Aspose.Cells lehetővé teszi a képfelbontás és -minőség beállít
 Igen, egy munkafüzeten belül több diagramot is végignézhetsz, és néhány sornyi kóddal képpé alakíthatod őket.
 ### Van-e korlátozás a konvertálható diagramok számára?
 Az Aspose.Cells nem szab semmilyen korlátot, de a nagy mennyiségű adat feldolgozása a rendszer memóriájától és teljesítményétől függhet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

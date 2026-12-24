@@ -22,10 +22,6 @@ title: Extrahera datum från Excel och skriv ut datum yyyy‑mm‑dd – Komplet
 url: /sv/net/data-loading-and-parsing/extract-date-from-excel-and-output-date-yyyy-mm-dd-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera datum från Excel – Hur man skriver ut datum yyyy‑mm‑dd i ISO-format
 
 Har du någonsin behövt **extrahera datum från Excel** men varit osäker på hur du hanterar japanska era‑datum eller får en ren `yyyy‑mm‑dd`‑sträng? Du är inte ensam. I många datamigrationsprojekt lagras datum i källarboken med den japanska kejsarkalendern, och det nedströms systemet förväntar sig ett ISO‑kompatibelt datum som `2024-04-01`.  
@@ -224,8 +220,3 @@ Nedan är ett snabbt diagram som illustrerar dataflödet – från Excel‑cell 
 Vi har gått igenom allt du behöver för att **extrahera datum från Excel**, hantera japanska era‑värden och **skriva ut datum yyyy‑mm‑dd** så att det följer **display date iso format** som moderna API:er älskar. Lösningen är fristående, fungerar med alla .NET‑versioner som stöder Aspose.Cells, och kan utökas till andra kalendrar med en enda rad förändring.
 
 Har du en annan kalender i åtanke? Eller kanske drar du datum från flera kolumner? Känn dig fri att justera `ExtractIsoDate`‑hjälparen eller lämna en kommentar nedan. Lycka till med kodningen, och må dina datum alltid hålla sig i perfekt ISO‑synk!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

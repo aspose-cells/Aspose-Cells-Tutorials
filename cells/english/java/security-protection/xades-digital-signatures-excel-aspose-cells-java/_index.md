@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementing XAdES Digital Signatures in Excel using Aspose.Cells for Java
 
 In today's digital age, ensuring the authenticity and integrity of documents is crucial. Whether you're a developer or an organization handling sensitive data, adding a digital signature can provide that extra layer of security. This comprehensive guide will walk you through implementing XAdES (XML Advanced Electronic Signatures) digital signatures in Excel files using Aspose.Cells for Java.
@@ -184,12 +177,3 @@ Ready to enhance your document security? Start implementing today!
 - Temporary License: [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 
 By following this comprehensive guide, you've equipped yourself with the knowledge to enhance your Java applications' security and reliability using digital signatures in Excel files. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

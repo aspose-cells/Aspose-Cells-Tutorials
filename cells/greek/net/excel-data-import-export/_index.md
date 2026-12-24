@@ -7,12 +7,6 @@
 "weight": 39
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή και εξαγωγή δεδομένων Excel
 
 ## Εισαγωγή
@@ -69,11 +63,3 @@
 Μάθετε πώς να μετατρέψετε αρχεία JSON σε φύλλα Excel (XLSX) χρησιμοποιώντας το Aspose.Cells για .NET με αναλυτικές οδηγίες.
 ### [Πώς να εισάγετε DataTable σε φύλλο εργασίας Excel με C#](./how-to-import-datatable-into-an-excel-worksheet-using-c/)
 Μάθετε πώς να εισάγετε DataTable σε ένα φύλλο εργασίας Excel χρησιμοποιώντας C# και Aspose.Cells για .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

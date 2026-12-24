@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestand opslaan in SpreadsheetML-formaat
 
 ## Invoering
@@ -75,11 +69,3 @@ Ja, Aspose.Cells biedt een gratis proefperiode aan, maar voor langdurig gebruik 
 Aspose.Cells ondersteunt voornamelijk .NET-talen, waaronder C# en VB.NET.
 ### Waar kan ik meer informatie en ondersteuning vinden?
 U heeft toegang tot de volledige [documentatie](https://reference.aspose.com/cells/net/), of zoek hulp in de [Aspose-forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

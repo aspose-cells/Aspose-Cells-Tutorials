@@ -74,10 +74,6 @@ url: /tr/java/advanced-features/add-slicers-excel-aspose-cells-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'e Aspose.Cells for Java ile dilimleyici nasıl eklenir
 
 ## Giriş
@@ -276,14 +272,6 @@ A: `worksheet.getSlicers().removeAt(index)` kullanın; burada `index`, koleksiyo
 **Test Edilen:** Aspose.Cells 25.3 for Java  
 **Yazar:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.cells.*;
 
@@ -361,11 +349,3 @@ public class SaveExcelWorkbookWithSlicer {
 - [Aspose.Cells for Java&#58; Excel Çalışma Kitaplarını ve Dilimleyicileri Yönetme - Kapsamlı Bir Rehber](/cells/java/workbook-operations/manage-excel-workbooks-aspose-cells-java/)
 - [Aspose.Cells for Java&#58; Excel'de Pivot Tablolarını Ustalıkla Kullanma - Veri Analizi için Kapsamlı Bir Rehber](/cells/java/data-analysis/excel-pivot-tables-aspose-cells-java-tutorial/)
 - [Aspose.Cells for Java ile Excel Çalışma Kitaplarını Yüklerken Verileri Verimli Bir Şekilde Filtreleme](/cells/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

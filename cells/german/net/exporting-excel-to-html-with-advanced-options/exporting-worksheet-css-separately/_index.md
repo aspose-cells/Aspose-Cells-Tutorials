@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsblatt-CSS separat in Ausgabe-HTML exportieren
 
 ## Einführung
@@ -101,11 +95,3 @@ Ja, Aspose.Cells bietet verschiedene Optionen, um die HTML-Ausgabe Ihren Anforde
 Absolut! Mit Aspose.Cells können Sie Diagramme, Bilder und viele andere Elemente in einer Tabelle bearbeiten.
 ### Wo finde ich zusätzliche Ressourcen?
 Schauen Sie sich die [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) für ausführliche Anleitungen und API-Referenzen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

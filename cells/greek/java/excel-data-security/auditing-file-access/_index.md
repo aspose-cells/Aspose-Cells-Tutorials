@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Έλεγχος πρόσβασης σε αρχεία
-
 
 ## Εισαγωγή στον έλεγχο πρόσβασης σε αρχεία
 
@@ -135,11 +128,3 @@ public class Main {
 ### Ποιες άλλες ενέργειες μπορώ να καταγράψω εκτός από το άνοιγμα και την αποθήκευση αρχείων;
 
 Μπορείτε να επεκτείνετε το `ExcelFileManager` κλάση για την καταγραφή άλλων ενεργειών όπως επεξεργασία, διαγραφή ή κοινή χρήση αρχείων, ανάλογα με τις απαιτήσεις της εφαρμογής σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

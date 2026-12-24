@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Insertar fila con formato usando Aspose.Cells Java
 
 ## Introducción
@@ -158,11 +151,3 @@ En este tutorial, hemos explorado cómo insertar una fila con formato en un arch
 - **Apoyo**: [Foros de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¿Listo para implementar esta solución en tu aplicación Java? ¡Pruébala y descubre cómo Aspose.Cells puede optimizar la manipulación de tus archivos de Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

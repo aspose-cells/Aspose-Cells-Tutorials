@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: Excel-Arbeitsblatttypen laden und identifizieren
 
 ## Einführung
@@ -192,11 +185,3 @@ A: Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/ja
 - **Kostenlose Testversion**: [Kostenlose Testversion von Aspose Cells](https://releases.aspose.com/cells/java/)
 - **Temporäre Lizenz**: [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

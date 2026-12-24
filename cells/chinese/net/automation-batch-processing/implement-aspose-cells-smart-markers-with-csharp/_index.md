@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 C# 实现 Aspose.Cells 智能标记来生成动态 Excel 报告
 
 ## 介绍
@@ -160,11 +153,3 @@ A5：当然可以。您可以根据需要使用 Aspose.Cells 的各种功能来�
 - **支持**： [Aspose 论坛 - 细胞部分](https://forum.aspose.com/c/cells/9)
 
 深入研究 Aspose.Cells .NET 并开始改变您处理 Excel 文档的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

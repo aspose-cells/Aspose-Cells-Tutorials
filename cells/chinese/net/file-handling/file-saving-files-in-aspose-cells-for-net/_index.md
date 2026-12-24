@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells for .NET 中保存文件
 
 ## 介绍
@@ -144,11 +138,3 @@ Aspose.Cells 是一个用于以编程方式操作 Excel 文件的 .NET 库。
 
 ### 在哪里可以找到对 Aspose.Cells 的支持？  
 您可以在 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

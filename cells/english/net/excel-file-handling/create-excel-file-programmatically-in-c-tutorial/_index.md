@@ -35,10 +35,6 @@ title: Create excel file programmatically in C# – tutorial
 url: /net/excel-file-handling/create-excel-file-programmatically-in-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create excel file programmatically in C# – tutorial
 
 If you need to **create excel file programmatically** you can do it in a few lines of C# code. This guide shows you how to generate an Excel workbook with Aspose.Cells, parse a Japanese era date using a **DateTime.ParseExact custom format**, write that date into a worksheet cell, and finally **save the Excel file C#** style. By the end you’ll have a ready‑to‑use *.xlsx* file that contains a correctly converted Gregorian date.
@@ -197,17 +193,10 @@ Feel free to experiment with different era symbols, custom number formats, or mu
 
 ---
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

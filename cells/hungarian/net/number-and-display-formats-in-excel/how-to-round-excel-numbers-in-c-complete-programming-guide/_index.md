@@ -69,10 +69,6 @@ title: Hogyan kerekítsünk Excel számokat C#‑ban – teljes programozási ú
 url: /hu/net/number-and-display-formats-in-excel/how-to-round-excel-numbers-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kerekítsünk Excel számokat C#‑ban – teljes programozási útmutató
 
 Ha egy automatizált munkafolyamatban kell **how to round Excel numbers**, ez az útmutató pontos lépéseket mutat. Az Aspose.Cells for .NET segítségével **load Excel workbook C#**, meghatározhatod a **significant digits Excel** számát, amit meg kell tartani, majd **export Excel with precision** egy új fájlba.  
@@ -256,8 +252,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan töltsünk be HTML‑t Excelbe az Aspose.Cells for .NET segítségével: Precíz útmutató](/cells/english/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
 - [Hogyan töltsünk be egy Excel munkafüzetet és állítsuk be a nyomtató méreteket az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Hogyan töltsünk be egy Excel munkafüzetet definiált nevek nélkül az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

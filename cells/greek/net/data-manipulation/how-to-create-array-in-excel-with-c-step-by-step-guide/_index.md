@@ -24,10 +24,6 @@ title: Πώς να δημιουργήσετε πίνακα στο Excel με C# 
 url: /el/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε πίνακα (array) στο Excel με C# – Οδηγός βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ **πώς να δημιουργήσετε πίνακα** στο Excel χρησιμοποιώντας C# χωρίς να χάνετε ώρες ψάχνοντας στην τεκμηρίωση; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν δυσκολίες όταν χρειάζονται μια δυναμική περιοχή spill, μια γρήγορη τριγωνομετρική τιμή ή απλώς ένα καθαρό αρχείο XLSX αποθηκευμένο στον δίσκο. Σε αυτό το tutorial θα λύσουμε το πρόβλημα αμέσως—χτίζοντας ένα μικρό βιβλίο εργασίας που γράφει έναν επεκτεινόμενο τύπο πίνακα, ενσωματώνει έναν υπολογισμό συνημιτόνου (cotangent) και αποθηκεύει τα πάντα ως αρχείο XLSX.
@@ -210,8 +206,3 @@ worksheet.Cells[0, 0].FormulaR1C1 = "=EXPAND(SEQUENCE(3,1,1,1),5,1)";
 4. Αποθηκεύστε το αποτέλεσμα με `SaveFormat.Xlsx` για ένα αρχείο που διαβάζεται παντού.
 
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε την αντικατάσταση του `COT(PI()/4)`  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

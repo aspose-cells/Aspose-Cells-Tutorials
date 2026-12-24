@@ -36,10 +36,6 @@ title: C#'ta programlı olarak Excel dosyası oluşturma – öğretici
 url: /tr/net/excel-file-handling/create-excel-file-programmatically-in-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile programlı olarak Excel dosyası oluşturma – öğretici
 
 Eğer **programlı olarak excel dosyası oluşturmanız** gerekiyorsa, bunu birkaç satır C# kodu ile yapabilirsiniz. Bu kılavuz, Aspose.Cells ile bir Excel çalışma kitabı oluşturmayı, **DateTime.ParseExact özel formatı** kullanarak Japon dönemi tarihini ayrıştırmayı, bu tarihi bir çalışma sayfası hücresine yazmayı ve sonunda **Excel dosyasını C#** tarzında **kaydetmeyi** gösterir. Sonunda, doğru bir şekilde dönüştürülmüş Gregoryen tarihi içeren hazır bir *.xlsx* dosyanız olacak.
@@ -198,7 +194,6 @@ Farklı dönem sembolleri, özel sayı formatları veya birden çok çalışma s
 
 ---
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
@@ -206,8 +201,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells for .NET kullanarak Excel Çalışma Kitabını ODS olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose.Cells for .NET kullanarak Excel Dosyasının Belirli Sayfalarını PDF olarak Kaydetme](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Aspose.Cells for Java kullanarak Excel Çalışma Kitabını SVG olarak Oluşturma ve Kaydetme](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

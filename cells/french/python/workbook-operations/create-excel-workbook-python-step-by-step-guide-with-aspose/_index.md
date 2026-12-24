@@ -32,10 +32,6 @@ title: Créer un classeur Excel en Python – Guide étape par étape avec Aspos
 url: /fr/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel Python – Tutoriel complet Aspose.Cells
 
 Vous êtes-vous déjà demandé comment **créer un classeur Excel python** avec du code qui se lit aussi naturellement qu’un script pour un fichier texte ? Vous n’êtes pas seul. Que vous ayez besoin de générer des rapports mensuels, de produire des tableaux de bord basés sur des données, ou simplement d’expérimenter avec des formules de feuille de calcul, maîtriser cette tâche vous fait gagner des heures de copier‑coller manuel.
@@ -193,17 +189,10 @@ Essayez‑le — modifiez les formules, remplacez les données par les vôtr
 
 ![create excel workbook python screenshot](image.png)
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
 - [How to Render Excel Sheets as Images Using Aspose.Cells for Java (Workbook Operations)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

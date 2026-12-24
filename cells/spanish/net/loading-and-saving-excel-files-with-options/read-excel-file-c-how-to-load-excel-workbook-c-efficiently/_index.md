@@ -48,10 +48,6 @@ title: Leer archivo Excel C# – Cómo cargar un libro de Excel C# de manera efi
 url: /es/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leer archivo Excel C# – Guía completa para cargar un libro de Excel
 
 ¿Alguna vez te has preguntado cómo **read Excel file C#** sin luchar con la interoperabilidad COM o trucos desordenados de CSV? No estás solo. En muchos proyectos—ya sea un generador de informes financieros o una herramienta de migración de datos—necesitarás **load Excel workbook C#** rápida, segura y con total fidelidad.  
@@ -283,8 +279,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo cargar un libro de Excel sin nombres definidos usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Manejo eficiente de archivos Excel: cargar archivos sin gráficos usando Aspose.Cells .NET](/cells/english/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
 - [Cómo cargar un libro de Excel y establecer tamaños de impresora usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

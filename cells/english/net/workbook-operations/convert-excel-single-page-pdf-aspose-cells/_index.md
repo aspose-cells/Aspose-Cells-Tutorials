@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convert Excel to Single-Page PDF Using Aspose.Cells for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -165,11 +158,3 @@ Next steps include exploring other Aspose.Cells features or integrating them wit
 - **Free Trial**: Test features with a free trial at [Aspose Downloads](https://releases.aspose.com/cells/net/).
 - **Temporary License**: Get one for complete access at [Aspose Temporary Licenses](https://purchase.aspose.com/temporary-license/).
 - **Support**: Join the community on [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ODS 배경 이미지 읽기
 
 ## 소개
@@ -98,11 +92,3 @@ Aspose.Cells는 무료 체험판을 제공하지만, 계속 사용하려면 유�
 물론입니다! Aspose.Cells는 XLS, XLSX, CSV 등 다양한 형식을 지원합니다.
 ### 막히면 어디에서 도움을 받을 수 있나요?
 방문할 수 있습니다 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 커뮤니티와 개발자에게 도움을 요청합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

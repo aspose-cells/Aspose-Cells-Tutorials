@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een digitale handtekening toevoegen aan een reeds ondertekend Excel-bestand met Aspose.Cells voor .NET
 
 ## Invoering
@@ -164,12 +157,3 @@ Klaar om je vaardigheden verder te ontwikkelen? Probeer deze oplossing eens in j
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Met deze hulpmiddelen tot uw beschikking bent u goed toegerust om digitale handtekeningen te integreren in uw Excel-bestanden met Aspose.Cells voor .NET. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

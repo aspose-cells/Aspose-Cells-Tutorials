@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie manipulacji plikami .NET Excel za pomocą Aspose.Cells: podziały strumieni i stron
 
 W dynamicznym obszarze rozwoju oprogramowania opanowanie programowej manipulacji plikami Excela jest niezbędne. Niezależnie od tego, czy generujesz raporty, automatyzujesz przetwarzanie danych, czy integrujesz złożone systemy, wydajna obsługa plików Excela może zaoszczędzić niezliczone godziny. Ten kompleksowy przewodnik przeprowadzi Cię przez używanie Aspose.Cells dla .NET do otwierania pliku Excela za pośrednictwem FileStream i manipulowania podziałami stron arkusza kalkulacyjnego — przekształcając Twoje podejście do automatyzacji Excela.
@@ -149,11 +142,3 @@ Aby jeszcze bardziej zwiększyć swoje możliwości, poznaj dodatkowe funkcje As
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Mamy nadzieję, że ten samouczek pomoże Ci pewnie zająć się manipulacjami plikami Excela. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

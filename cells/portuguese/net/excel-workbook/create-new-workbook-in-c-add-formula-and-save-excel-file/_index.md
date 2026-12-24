@@ -25,10 +25,6 @@ title: Criar Nova Pasta de Trabalho em C# – Adicionar Fórmula e Salvar Arquiv
 url: /pt/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Nova Pasta de Trabalho em C# – Adicionar Fórmula e Salvar Arquivo Excel
 
 Já se perguntou como **create new workbook** objetos a partir do código sem nunca abrir o Excel? Você não está sozinho. Muitos desenvolvedores esbarram em um obstáculo quando precisam gerar uma planilha na hora — talvez para um relatório, uma exportação ou um despejo rápido de dados.  
@@ -231,8 +227,3 @@ Agora você sabe como **create new workbook**, **add formula to cell** e **save 
 Qual o próximo passo? Experimente trocar o array constante por uma referência de intervalo, teste diferentes dimensões do `EXPAND` ou encadeie múltiplas fórmulas entre planilhas. O mesmo padrão funciona para gráficos, estilos e até tabelas dinâmicas — continue explorando.
 
 Se encontrou algum problema, deixe um comentário abaixo. Feliz codificação e aproveite o poder do Excel programático!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

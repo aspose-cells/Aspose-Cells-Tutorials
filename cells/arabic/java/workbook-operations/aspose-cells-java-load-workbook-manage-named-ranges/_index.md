@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان عمليات المصنف باستخدام Aspose.Cells في Java
 
 ## مقدمة
@@ -161,12 +154,3 @@ String refersTo = namedRange.getRefersTo();
 - [معلومات عن النسخة التجريبية المجانية والترخيص المؤقت](https://releases.aspose.com/cells/java/)
 
 يهدف هذا الدليل الشامل إلى تزويدك بالأدوات والمعرفة اللازمة لتحسين تطبيقات جافا الخاصة بك باستخدام Aspose.Cells. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

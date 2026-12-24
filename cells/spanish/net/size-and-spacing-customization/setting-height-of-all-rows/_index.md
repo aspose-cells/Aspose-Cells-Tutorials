@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer la altura de todas las filas en Excel con Aspose.Cells
 
 ## Introducción
@@ -95,11 +89,3 @@ Sí, aunque Aspose.Cells ofrece una prueba gratuita, necesitarás una licencia p
 Sí, Aspose.Cells se puede utilizar en cualquier marco .NET, lo que lo hace versátil para diversos escenarios de aplicación.
 ### ¿Cómo puedo obtener soporte para Aspose.Cells?
 Puede buscar ayuda o hacer preguntas en el [Foro de Aspose](https://forum.aspose.com/c/cells/9) Dedicado a los usuarios de Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

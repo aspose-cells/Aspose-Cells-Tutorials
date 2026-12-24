@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中将复选框添加到工作表
 
 ## 介绍
@@ -109,11 +103,3 @@ Aspose.Cells 是一个功能强大的 .NET 库，允许开发人员以编程方�
 完整文档可供查阅 [这里](https://reference。aspose.com/cells/net/).
 ### 我如何获得 Aspose.Cells 的支持？
 如果您有任何疑问或需要帮助，可以访问 Aspose 支持论坛 [这里](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

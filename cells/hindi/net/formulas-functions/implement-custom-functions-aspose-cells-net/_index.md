@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells में कस्टम फ़ंक्शन कैसे लागू करें: एक व्यापक गाइड
 
 ## परिचय
@@ -192,11 +185,3 @@ Aspose.Cells का उपयोग करते समय इष्टतम �
 
 **प्रश्न: यदि मेरे कस्टम फ़ंक्शन को बाहरी डेटा स्रोतों तक पहुंच की आवश्यकता हो तो क्या होगा?**
 उत्तर: सुनिश्चित करें कि इन स्रोतों तक पहुँचने पर आपका तर्क संभावित विलंबता और त्रुटि प्रबंधन को ध्यान में रखता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

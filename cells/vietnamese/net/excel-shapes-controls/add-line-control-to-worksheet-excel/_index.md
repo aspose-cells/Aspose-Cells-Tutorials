@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm điều khiển dòng vào trang tính trong Excel
 
 ## Giới thiệu
@@ -135,11 +129,3 @@ Aspose.Cells là một thư viện trả phí, nhưng bạn có thể bắt đ�
 Chắc chắn rồi! Bạn có thể thiết lập các thuộc tính màu của các đường bằng cách sử dụng `LineColor` tài sản.
 ### Tôi có thể yêu cầu hỗ trợ kỹ thuật ở đâu?
 Bạn có thể nhận được sự hỗ trợ từ [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) nơi các thành viên cộng đồng và thành viên nhóm Aspose hỗ trợ người dùng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة Excel باستخدام Aspose.Cells .NET: إتقان حسابات المصنفات والصيغ
 
 في عالمنا اليوم الذي يعتمد على البيانات، تُمكّنك أتمتة المهام المتكررة في Excel من توفير الوقت وتقليل الأخطاء، مما يُعزز الإنتاجية في مؤسستك. سواء كنت مطورًا يسعى لدمج وظائف Excel في تطبيقاتك أو محللًا يسعى لتبسيط سير العمل، فإن إتقان أتمتة Excel أمرٌ أساسي. سيرشدك هذا الدليل الشامل خلال إنشاء مصنفات العمل وحساب الصيغ باستخدام Aspose.Cells لـ .NET، مما يُمكّنك من اكتساب المهارات اللازمة لأتمتة مهام Excel بفعالية.
@@ -178,11 +171,3 @@ Console.WriteLine($"Result in A6: {resultA6}");
 أ5: قم بزيارة [الوثائق الرسمية](https://reference.aspose.com/cells/net/) واستكشف المنتديات المجتمعية للحصول على النصائح والدعم.
 
 هل أنت مستعد لأتمتة مهام Excel لديك باستخدام Aspose.Cells؟ انطلق، جرّب، واكتشف مدى الكفاءة التي يمكنك تحقيقها في عمليات إدارة بياناتك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

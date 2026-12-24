@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία κυκλικού γραφήματος
 
 ## Εισαγωγή
@@ -205,11 +199,3 @@ workbook.Save(outputDir + "outputHowToCreatePieChart.xlsx");
 
 ### Μπορώ να αυτοματοποιήσω τη δημιουργία πολλαπλών γραφημάτων σε ένα μόνο βιβλίο εργασίας;
 Ναι, μπορείτε να δημιουργήσετε και να προσαρμόσετε όσα γραφήματα χρειάζεστε μέσα σε ένα μόνο αρχείο Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

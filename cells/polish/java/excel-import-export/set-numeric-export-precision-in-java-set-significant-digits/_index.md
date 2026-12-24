@@ -44,10 +44,6 @@ title: 'Ustaw precyzję eksportu liczb w Javie: ustaw liczbę znaczących cyfr'
 url: /pl/java/excel-import-export/set-numeric-export-precision-in-java-set-significant-digits/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw precyzję eksportu liczb w Javie: ustaw znaczące cyfry
 
 Zastanawiałeś się kiedyś, jak ustawić precyzję eksportu liczb przy generowaniu arkuszy kalkulacyjnych w Javie? Nie jesteś jedyny — programiści często napotykają problem, gdy liczby są zaokrąglane w nieoczekiwany sposób. Dobra wiadomość? Dostosowanie tej precyzji to bułka z masłem, gdy już wiesz, które ustawienie zmienić.
@@ -208,8 +204,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Jak ustawić wersję dokumentu Excel przy użyciu Aspose.Cells dla Javy](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
 - [Aspose.Cells Java: Jak ustawić preferencje obrazu przy konwersji plików Excel do HTML](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
 - [Jak ustawić marginesy strony w Excel przy użyciu Aspose.Cells w Javie: Kompletny przewodnik](/cells/english/java/headers-footers/master-excel-page-margins-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

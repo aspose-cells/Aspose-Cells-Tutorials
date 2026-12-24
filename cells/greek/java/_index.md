@@ -50,10 +50,6 @@ url: /el/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να συγχωνεύσετε αρχεία Excel με το Aspose.Cells για Java
 
 Το Aspose.Cells για Java σας επιτρέπει να **how to merge excel** βιβλία εργασίας γρήγορα και αξιόπιστα, χωρίς να χρειάζεται εγκατεστημένο το Microsoft Excel. Σε αυτόν τον οδηγό θα μάθετε πώς να ρυθμίσετε τη βιβλιοθήκη, να δημιουργήσετε νέα βιβλία εργασίας, να προσθέσετε δεδομένα, να εφαρμόσετε μορφοποίηση και να χρησιμοποιήσετε το ενσωματωμένο API `Workbook.merge` για να συνδυάσετε πολλά αρχεία σε ένα ενιαίο, έτοιμο για δημοσίευση φύλλο εργασίας.
@@ -240,10 +236,3 @@ A: Δημιουργήστε ένα αντικείμενο `Validation`, ορίσ
 - [Δημιουργία & Πρόσβαση σε Φύλλα Excel, Προσθήκη Σελιδοδεικτών PDF με το Aspose.Cells για Java](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Κατακτήστε τη Διαχείριση Κελιών Βιβλίου Εργασίας με το Aspose.Cells σε Java: Ολοκληρωμένος Οδηγός για Αυτοματοποίηση Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Κατακτήστε το Aspose.Cells Java: Δημιουργία Βιβλίων Εργασίας & Χρήση Smart Markers για Διαχείριση Δεδομένων](/cells/java/data-manipulation/master-aspose-cells-java-workbook-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

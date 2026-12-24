@@ -46,10 +46,6 @@ title: Wie man einen Excel‑Bereich mit C# und Aspose.Cells als Bild exportiert
 url: /de/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen Excel‑Bereich als Bild mit C# und Aspose.Cells exportiert
 
 Wenn Sie in einer .NET‑Anwendung **einen Excel‑Bereich als Bild exportieren** müssen, zeigt Ihnen dieser Leitfaden eine vollständige, sofort einsatzbereite Lösung. Egal, ob Sie ein Dashboard veröffentlichen, eine Pivot‑Tabelle in eine Webseite einbetten oder ein Bericht‑Thumbnail erzeugen möchten – Sie können jeden Arbeitsblatt‑Bereich mit nur wenigen Zeilen C#‑Code in ein PNG (oder JPEG) umwandeln.
@@ -269,8 +265,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel‑Zellen als Bild exportieren mit Aspose.Cells .NET: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
 - [Excel‑Arbeitsmappe als Bild exportieren mit Aspose.Cells für Java](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Wie man ein Excel‑Arbeitsblatt mit Aspose.Cells Java nach PNG exportiert](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Cara Menggunakan WRAPCOLS – Panduan Lengkap untuk Otomatisasi Excel den
 url: /id/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan WRAPCOLS – Panduan Lengkap untuk Otomatisasi Excel dengan C#
 
 Pernah bertanya‑tanya **bagaimana cara menggunakan WRAPCOLS** ketika Anda perlu mengubah daftar datar menjadi tabel rapi di dalam file Excel yang dihasilkan dari C#? Anda tidak sendirian. Baik Anda sedang membangun mesin pelaporan, mengekspor hasil survei, atau sekadar bermain‑main dengan data, fungsi WRAPCOLS dapat langsung mengubah sebuah array menjadi jumlah kolom yang Anda tentukan.  
@@ -345,8 +341,3 @@ Tutorial berikut membahas topik terkait yang memperluas teknik yang ditunjukkan 
 - [Aspose.Cells .NET&#58; Cara Membuat & Menata Workbook Excel Secara Programatis](/cells/english/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
 - [Cara Membuat dan Menyimpan Workbook Excel sebagai ODS Menggunakan Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Cara Membuat Named Ranges yang Scoped pada Workbook di Excel Menggunakan Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

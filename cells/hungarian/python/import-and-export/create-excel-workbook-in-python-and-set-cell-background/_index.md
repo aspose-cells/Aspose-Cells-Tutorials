@@ -70,10 +70,6 @@ title: Excel munkafüzet létrehozása Pythonban és a cella háttér beállít�
 url: /hu/python/import-and-export/create-excel-workbook-in-python-and-set-cell-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása Pythonban és cellaháttér beállítása
 
 Excel munkafüzet létrehozása Pythonban és feltételes formázás alkalmazása néhány kódsorral. Ez a bemutató megmutatja, **how to create excel** fájlokat programozott módon, hogyan állítsuk be a cella háttérszínét, hogyan automatikusan méretezzük az Excel oszlopokat, és hogyan töltsünk fel dátumokat Excelbe az Aspose.Cells könyvtár segítségével.
@@ -235,8 +231,3 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Excel munkafüzet létrehozása Python – Teljes útmutató](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
 - [Excel munkafüzet létrehozása Python – Teljes lépésről lépésre útmutató](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
 - [Excel munkafüzet létrehozása Python – Teljes útmutató Lambda-val](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

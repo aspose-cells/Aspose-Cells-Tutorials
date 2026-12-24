@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geef auteur op tijdens schrijfbeveiliging van werkmap met Aspose.Cells
 
 ## Invoering
@@ -85,12 +79,3 @@ U kunt een tijdelijke vergunning aanvragen via de [Aspose-website](https://purch
 Ja, Aspose.Cells is compatibel met diverse .NET-toepassingen, waaronder desktop-, web- en servicegerichte projecten.
 ### Waar kan ik meer documentatie over Aspose.Cells vinden?
 Uitgebreide documentatie is beschikbaar op de [Aspose.Cells referentiehandleiding](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

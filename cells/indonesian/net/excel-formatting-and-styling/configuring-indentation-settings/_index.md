@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonfigurasi Pengaturan Indentasi di Excel
 
 ## Bevezetés
@@ -109,11 +103,3 @@ Anda dapat mengunduh versi uji coba gratis dari [Aspose oldal](https://releases.
 Aspose.Cells mendukung berbagai format Excel, termasuk versi lama seperti Excel 97-2003.
 ### Hol találok további dokumentációt?
 Átfogó dokumentációt találhat a következő címen: [Halaman referensi Aspose](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

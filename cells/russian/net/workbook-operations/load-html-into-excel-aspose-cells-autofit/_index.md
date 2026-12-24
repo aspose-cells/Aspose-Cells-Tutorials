@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Загрузка HTML в Excel с помощью функции автоподбора с использованием Aspose.Cells для .NET
 
 ## Введение
@@ -169,12 +162,3 @@ A5: Для сложных CSS рассмотрите возможность уп
 - [Форумы поддержки](https://forum.aspose.com/c/cells/9)
 
 Изучите эти ресурсы, чтобы углубить свое понимание и мастерство Aspose.Cells для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

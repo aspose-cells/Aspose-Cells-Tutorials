@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用して Excel の行と列をグループ化する
 
 ## 導入
@@ -106,12 +100,3 @@ Aspose.Cells for .NET を使えば、Excel の行と列をグループ化する�
 はい、試用版はご利用いただけますが、全機能を使用するにはライセンスが必要です。一時ライセンスを取得できます。 [ここ](https://purchase。aspose.com/temporary-license/).
 ### 条件付きロジックを使用して行と列をグループ化できますか?  
 はい！各行または列のデータに応じて、グループ化の前にコードにロジックを組み込むことで、条件付きグループ化を作成できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

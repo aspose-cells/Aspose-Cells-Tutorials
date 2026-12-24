@@ -57,10 +57,6 @@ title: Jak przetwarzać szablon Excela i automatycznie nadawać nazwy arkuszom w
 url: /pl/net/templates-reporting/how-to-process-excel-template-and-automatically-name-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przetwarzać szablon Excel i automatycznie nazywać arkusze w C#
 
 Jeśli potrzebujesz **przetwarzać szablon Excel** w aplikacji .NET, ten przewodnik pokaże Ci niezawodny sposób generowania skoroszytów i **automatycznego nazywania arkuszy**. Korzystając z `SmartMarkerProcessor` biblioteki GroupDocs.Parser, możesz powiązać dane z szablonem, tworzyć arkusze szczegółowe w locie i utrzymać porządek w skoroszycie bez ręcznego zmieniania nazw.
@@ -302,8 +298,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Create Excel from Template – Step‑by‑Step Guide for .NET Developers](/cells/english/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Link Sheets in Excel with SmartMarker – Step‑by‑Step Guide](/cells/english/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Importieren benutzerdefinierter Objekte in zusammengeführte Excel-Zellen mit Aspose.Cells für Java
 ## Einführung
 Standen Sie schon einmal vor der Herausforderung, Daten effizient in Excel-Dateien zu importieren, insbesondere bei verbundenen Zellen? Ohne die richtigen Tools kann diese Aufgabe entmutigend sein. Mit Aspose.Cells für Java können Sie diesen Prozess mühelos optimieren. Diese umfassende Anleitung führt Sie durch den Import benutzerdefinierter Objekte in verbundene Bereiche in Excel-Tabellen mit Aspose.Cells. Durch die Beherrschung dieser Funktionalität verbessern Sie Ihre Datenverarbeitungsfähigkeiten in Java-Anwendungen.
@@ -164,12 +157,3 @@ Bereit für den nächsten Schritt? Versuchen Sie, diese Techniken in Ihren Proje
 - **Temporäre Lizenz:** [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 Nachdem Sie nun über das Wissen und die Tools verfügen, können Sie sich in Ihre Projekte stürzen und sehen, wie Aspose.Cells Ihre Datenverarbeitungsfunktionen transformieren kann!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

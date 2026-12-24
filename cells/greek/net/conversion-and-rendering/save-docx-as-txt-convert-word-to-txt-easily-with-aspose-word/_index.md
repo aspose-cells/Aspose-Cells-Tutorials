@@ -26,10 +26,6 @@ title: Αποθήκευση docx ως txt – Μετατροπή Word σε txt �
 url: /el/net/conversion-and-rendering/save-docx-as-txt-convert-word-to-txt-easily-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # αποθήκευση docx ως txt – Πλήρης Οδηγός για τη Μετατροπή Word σε txt με C#
 
 Έχετε ποτέ χρειαστεί να **αποθηκεύσετε docx ως txt** αλλά δεν ήσασταν σίγουροι ποια κλήση API να χρησιμοποιήσετε; Δεν είστε μόνοι. Σε πολλά έργα πρέπει να μετατρέψουμε ένα πλούσιο έγγραφο Word σε ένα αρχείο plain‑text για ευρετηρίαση, καταγραφή ή απλή προβολή, και η σωστή προσέγγιση εξοικονομεί χρόνο και προβλήματα.  
@@ -244,8 +240,3 @@ class Program
 Είτε χρειάζεστε επιστημονική μορφοποίηση αριθμών, υποστήριξη Unicode, ή επεξεργασία σε παρτίδες, τα παραπάνω πρότυπα καλύπτουν τις πιο κοινές περιπτώσεις. Στη συνέχεια, μπορείτε να εξερευνήσετε τη μετατροπή σε άλλες μορφές plain‑text (όπως CSV) ή την ενσωμάτωση αυτής της λογικής σε ένα web API που παρέχει εκδόσεις κειμένου των ανεβασμένων αρχείων DOCX.  
 
 Έχετε κάποιο ιδιαίτερο σενάριο που θέλετε να μοιραστείτε; Ίσως αντιμετωπίσατε μια ιδιότυπη λειτουργία του Word που δεν μεταφράζεται καθαρά σε txt — αφήστε ένα σχόλιο παρακάτω και ας το λύσουμε μαζί. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

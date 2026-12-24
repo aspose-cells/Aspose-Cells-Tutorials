@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till knappkontroller i Excel med hjälp av Aspose.Cells för .NET
 
 I dagens datadrivna värld kan automatisering av uppgifter i Excel-kalkylblad öka produktiviteten avsevärt. Den här handledningen vägleder dig i hur du integrerar dynamiska knappkontroller i dina Excel-ark med hjälp av Aspose.Cells för .NET med C#. Genom att följa dessa steg kan du effektivisera arbetsflöden direkt i dina Excel-filer.
@@ -165,11 +158,3 @@ Redo att testa det? Implementera dessa tekniker i dina projekt och upplev krafte
 - [Gratis provperiod](https://releases.aspose.com/cells/net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

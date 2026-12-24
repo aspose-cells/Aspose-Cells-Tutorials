@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een watervaldiagram maken in .NET met Aspose.Cells: een stapsgewijze handleiding
 
 ## Invoering
@@ -174,11 +167,3 @@ A: Gebruik `chart.NSeries[0].UpBars.Area.ForegroundColor` En `chart.NSeries[0].D
 
 **V: Kan ik Aspose.Cells voor .NET gebruiken in een webapplicatie?**
 A: Ja, Aspose.Cells voor .NET kan worden geïntegreerd in verschillende soorten applicaties, waaronder webapps. Zorg ervoor dat u over de benodigde rechten en configuraties beschikt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

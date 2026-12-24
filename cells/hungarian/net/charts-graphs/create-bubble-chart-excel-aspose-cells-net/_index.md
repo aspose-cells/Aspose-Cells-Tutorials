@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Buborékdiagram létrehozása Excelben az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -182,12 +175,3 @@ Az Aspose.Cells optimális teljesítményének biztosítása érdekében:
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével most már felkészült leszel arra, hogy buborékdiagramokat hozz létre és szerkeszs az Excelben az Aspose.Cells for .NET használatával. Jó programozást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

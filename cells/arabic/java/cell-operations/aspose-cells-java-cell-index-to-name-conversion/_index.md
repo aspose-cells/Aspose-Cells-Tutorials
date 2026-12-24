@@ -70,10 +70,6 @@ url: /ar/java/cell-operations/aspose-cells-java-cell-index-to-name-conversion/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل مؤشرات الخلايا إلى أسماء باستخدام Aspose.Cells للـ Java
 
 ## مقدمة
@@ -261,12 +257,3 @@ public class IndexToName {
 - [الوصول إلى خلايا Excel حسب الفهرس في Aspose.Cells للـ Java : دليل شامل](/cells/java/cell-operations/aspose-cells-java-access-cells-by-index/)
 - [تحويل مؤشرات صف وعمود خلية Excel باستخدام Aspose.Cells Java](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [تحويل CSV إلى Excel باستخدام Aspose.Cells للـ Java – دليل عمليات دفتر العمل والخلية](/cells/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

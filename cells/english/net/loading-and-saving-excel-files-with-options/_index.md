@@ -7,12 +7,6 @@ weight: 34
 url: /net/loading-and-saving-excel-files-with-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Loading and Saving Excel Files with Options
 
 ## Introduction
@@ -36,11 +30,3 @@ Learn how to disable downlevel revealed comments when saving an Excel workbook t
 Learn how to create a new workbook in C# and load an Excel file using the Japanese calendar with Aspose.Cells for .NET. Step-by-step guide.
 ### [Read Excel File C# – How to Load Excel Workbook C# Efficiently](./read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 Learn how to efficiently load an Excel workbook in C# using Aspose.Cells for .NET with clear step-by-step instructions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

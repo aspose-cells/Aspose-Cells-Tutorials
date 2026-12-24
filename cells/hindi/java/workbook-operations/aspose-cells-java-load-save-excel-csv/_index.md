@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java के लिए Aspose.Cells का उपयोग करके Excel को CSV के रूप में कैसे लोड और सेव करें
 ## परिचय
 एक्सेल डेटासेट को CSV जैसे टेक्स्ट फ़ॉर्मेट में बदलना और साथ ही विभाजक जैसे विशिष्ट विवरण को सुरक्षित रखना चुनौतीपूर्ण हो सकता है। यह व्यापक गाइड प्रदर्शित करता है कि एक्सेल वर्कबुक को CSV फ़ाइलों के रूप में कुशलतापूर्वक लोड करने, कॉन्फ़िगर करने और सहेजने के लिए जावा के लिए Aspose.Cells का उपयोग कैसे करें। इस ट्यूटोरियल के अंत तक, आप अपने जावा अनुप्रयोगों में इन प्रक्रियाओं में महारत हासिल कर लेंगे।
@@ -124,11 +117,3 @@ Aspose.Cells for Java ट्रायल और कमर्शियल दो�
 - [मुफ्त परीक्षण](https://releases.aspose.com/cells/java/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

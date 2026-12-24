@@ -59,10 +59,6 @@ title: Cara Menyimpan Workbook di C# – Panduan Pemrograman Lengkap
 url: /id/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan Workbook di C# – Panduan Pemrograman Lengkap
 
 Pernah bertanya-tanya **how to save workbook** setelah melakukan perubahan secara programatis? Mungkin Anda telah memuat lembar Excel, mengubah beberapa sel, dan kini Anda membutuhkan file kembali di disk—*tanpa* kehilangan hasil formula terbaru. Kabar baiknya? Ini cukup sederhana, terutama dengan perpustakaan yang kuat seperti Aspose.Cells.
@@ -208,8 +204,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang di
 - [Cara Menyimpan File Excel dalam Berbagai Format Menggunakan Aspose.Cells .NET (Panduan 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [Cara Memuat Workbook Excel Tanpa Nama Terdefinisi Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Cara Menyimpan Halaman Tertentu dari File Excel sebagai PDF Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

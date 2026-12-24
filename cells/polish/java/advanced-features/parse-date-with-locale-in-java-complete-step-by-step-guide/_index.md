@@ -60,10 +60,6 @@ title: Parsowanie daty z lokalizacją w Javie – Kompletny przewodnik krok po k
 url: /pl/java/advanced-features/parse-date-with-locale-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parsowanie daty z uwzględnieniem lokalizacji w Javie – Kompletny przewodnik krok po kroku
 
 Kiedykolwiek potrzebowałeś **parse date with locale** w Javie, ale nie byłeś pewien, których klas użyć? Nie jesteś sam — radzenie sobie z kalendarzami innymi niż gregoriański czy formatami regionalnymi może przypominać dekodowanie tajnego języka. W tym samouczku przeprowadzimy Cię przez rzeczywisty przykład: przekształcenie japońskiego ciągu epoki, takiego jak `R5/04/01`, w standardowy gregoriański obiekt `Date` `2023‑04‑01`. Po zakończeniu będziesz mieć wielokrotnego użytku wzorzec dla dowolnego formatu daty zależnego od lokalizacji.
@@ -251,8 +247,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Opanowanie prezentacji danych w Excelu: formatowanie liczb i niestandardowych dat przy użyciu Aspose.Cells dla Javy](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Efektywne konwertowanie Excela do PDF z niestandardowymi formatami dat przy użyciu Aspose.Cells dla Javy](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
 - [Opanuj system dat 1904 w Excelu używając Aspose.Cells Java dla efektywnych operacji na komórkach](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

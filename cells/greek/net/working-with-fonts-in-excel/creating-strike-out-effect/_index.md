@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εφέ διαγράμμισης σε κείμενο στο Excel
 
 ## Εισαγωγή
@@ -125,11 +119,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Excel97To2003);
 Ναι, μπορείτε να βρείτε πολλά παραδείγματα και αποσπάσματα κώδικα στο [Τεκμηρίωση Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### Πού μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Μπορείτε να λάβετε υποστήριξη και βοήθεια από την κοινότητα [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

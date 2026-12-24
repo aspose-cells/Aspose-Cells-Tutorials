@@ -62,10 +62,6 @@ title: วิธีทำสำเนาตาราง Pivot ใน Excel ด�
 url: /th/java/excel-pivot-tables/how-to-duplicate-pivot-tables-in-excel-with-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำสำเนาตาราง Pivot ใน Excel ด้วย Java – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **how to duplicate pivot** ตารางในเวิร์กบุ๊กของ Excel, บทแนะนำนี้จะแสดงวิธีแก้ที่สมบูรณ์และพร้อมใช้งาน. ด้วย Aspose.Cells for Java คุณสามารถคัดลอกตาราง Pivot พร้อมข้อมูลต้นทางโดยการคัดลอกช่วงข้อมูลที่อยู่ด้านล่าง, แล้วบันทึกผลลัพธ์เป็นเวิร์กบุ๊กใหม่.
@@ -269,7 +265,6 @@ public class DuplicatePivot {
             destSheet
 ```
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดที่ทำงานสมบูรณ์พร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานแบบอื่นในโครงการของคุณ.
@@ -277,8 +272,3 @@ public class DuplicatePivot {
 - [วิธีคัดลอกตาราง Pivot ใน Java – คู่มือ Aspose.Cells ฉบับสมบูรณ์](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [วิธีสร้างตาราง Pivot ใน Excel ด้วย Aspose.Cells for Java: คู่มือเชิงลึก](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [วิธีอัปเดตแหล่งข้อมูลตาราง Pivot ใน Excel ด้วย Aspose.Cells for Java: คู่มือเชิงลึก](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

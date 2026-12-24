@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otrzymywanie ostrzeżeń podczas ładowania pliku Excel w .NET
 
 ## Wstęp
@@ -92,11 +86,3 @@ Możesz kupić Aspose.Cells bezpośrednio od nich [strona zakupu](https://purcha
 Możesz obsługiwać różne ostrzeżenia, takie jak duplikaty zdefiniowanych nazw, ostrzeżenia dotyczące formuł i ostrzeżenia dotyczące stylu, korzystając z `WarningCallback`.
 ### Gdzie mogę znaleźć dokumentację dotyczącą Aspose.Cells?
 Możesz sprawdzić kompleksowe [dokumentacja tutaj](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

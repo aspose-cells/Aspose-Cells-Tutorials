@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como ocultar linhas e colunas no Excel usando Aspose.Cells .NET
 
 Bem-vindo a este guia completo sobre como usar o Aspose.Cells para .NET para gerenciar a visibilidade de linhas e colunas em uma planilha do Excel. Se você precisa de controle preciso sobre a exibição da sua planilha, este tutorial é perfeito para você. Demonstraremos como manipular arquivos do Excel com eficiência com o Aspose.Cells.
@@ -172,11 +165,3 @@ Pronto para dar o próximo passo? Implemente essas soluções em seus projetos h
 - [Teste grátis](https://releases.aspose.com/cells/net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

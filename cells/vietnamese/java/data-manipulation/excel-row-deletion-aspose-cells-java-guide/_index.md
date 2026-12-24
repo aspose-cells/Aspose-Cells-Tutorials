@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc xóa hàng trong Excel bằng Aspose.Cells Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -180,11 +173,3 @@ Hướng dẫn này sẽ chỉ cho bạn cách xóa nhiều hàng khỏi bảng 
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hướng dẫn này cung cấp hiểu biết sâu sắc về cách xóa hàng trong Excel bằng Aspose.Cells for Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

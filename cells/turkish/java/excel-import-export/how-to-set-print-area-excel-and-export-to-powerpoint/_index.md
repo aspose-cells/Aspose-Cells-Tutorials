@@ -36,10 +36,6 @@ title: Excel'de Yazdırma Alanını Nasıl Ayarlayıp PowerPoint'e Aktarılır
 url: /tr/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Yazdırma Alanı Nasıl Ayarlanır ve PowerPoint'e Aktarılır
 
 If you need to **set print area excel** before sharing the data in a slide deck, this tutorial shows you exactly how. You’ll see how to configure the print area, then **export excel to pptx** while keeping text boxes editable, so the resulting PowerPoint is ready for further editing.
@@ -168,8 +164,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Aspose.Cells for .NET Kullanarak Excel'de Yazdırma Alanı Nasıl Ayarlanır](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Excel'de Yazdırma Alanı Ayarlama Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Excel'de Yazdırma Alanı Ayarlama Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

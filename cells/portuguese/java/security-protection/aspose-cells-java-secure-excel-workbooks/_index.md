@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Proteja pastas de trabalho do Excel com Aspose.Cells para Java: proteção por senha e criptografia
 
 ## Introdução
@@ -157,11 +150,3 @@ Neste tutorial, você aprendeu a proteger suas pastas de trabalho do Excel usand
    - Certifique-se de que todos os caminhos estejam especificados corretamente e que você tenha permissões de gravação para seu diretório de saída.
 5. **O Aspose.Cells é compatível com diferentes versões de arquivos do Excel?**
    - Sim, o Aspose.Cells oferece suporte a uma ampla variedade de formatos de arquivo do Excel, incluindo versões mais antigas, como `.xls` mais novos como `.xlsx`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

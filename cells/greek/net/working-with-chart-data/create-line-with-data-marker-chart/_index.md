@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία γραφήματος Γραμμής με Δείκτες Δεδομένων
 
 ## Εισαγωγή
@@ -204,11 +198,3 @@ workbook.Save(outputDir + @"LineWithDataMarkerChart.xlsx", Aspose.Cells.SaveForm
 
 ### Υποστηρίζει το Aspose.Cells τρισδιάστατα γραφήματα;  
 Ναι, το Aspose.Cells υποστηρίζει ένα ευρύ φάσμα τύπων γραφημάτων, συμπεριλαμβανομένων τρισδιάστατων γραφημάτων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

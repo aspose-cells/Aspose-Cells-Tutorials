@@ -58,12 +58,6 @@ url: /es/java/charts-graphs/aspose-cells-java-workbook-chart-customization/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominando la Creación de Libros de Trabajo y la Personalización de Gráficos con Aspose.Cells Java
 
 ## Introducción
@@ -237,17 +231,8 @@ R: Absolutamente—los objetos de gráfico exponen propiedades para tipo, estilo
 **Probado con:** Aspose.Cells 25.3 para Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales Relacionados
 
 - [Crear un Libro de Trabajo Excel con un Botón usando Aspose.Cells para Java: Guía Completa](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Guardar Archivo Excel Java con Aspose.Cells – Dominando la Automatización de Libros de Trabajo](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Crear Libros de Trabajo y Gráficos Excel con Aspose.Cells para Java: Guía Completa](/cells/java/charts-graphs/aspose-cells-java-excel-workbook-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

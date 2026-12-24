@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak Excel Dosyalarını Oluşturma ve HTML'ye Aktarma
 
 ## giriiş
@@ -172,11 +165,3 @@ Bu eğitimde, Excel çalışma kitaplarını HTML dosyaları olarak oluşturmak 
 - **Belgeler:** Daha fazla bilgi edinmek için [Aspose.Cells dokümantasyon sitesi](https://reference.aspose.com/cells/java/).
 - **Kütüphaneyi İndirin:** En son sürümü şu adresten edinin: [Aspose'un indirme sayfası](https://releases.aspose.com/cells/java/).
 - **Lisans Satın Al:** Lisanslama seçeneklerini keşfedin [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

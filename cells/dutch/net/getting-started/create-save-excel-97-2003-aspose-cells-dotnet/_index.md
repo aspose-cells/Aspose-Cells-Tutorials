@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een werkmap maken en opslaan in Excel 97-2003-indeling met Aspose.Cells .NET
 
 ## Invoering
@@ -242,11 +235,3 @@ Ontdek deze bronnen om uw begrip van Aspose.Cells te verdiepen:
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Door deze handleiding te volgen, bent u goed toegerust om Excel-bestanden te maken en te bewerken met Aspose.Cells in uw .NET-toepassingen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

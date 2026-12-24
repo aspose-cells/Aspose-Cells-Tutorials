@@ -22,10 +22,6 @@ title: 엑셀 시트를 PNG로 – C#에서 피벗 테이블을 PNG로 내보내
 url: /ko/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel sheet to png – 피벗 테이블을 PNG로 내보내기 (C#)
 
 피벗 테이블만 캡처해서 **excel sheet to png** 로 변환하고 싶었지만 방법을 몰라 고민한 적 있나요? 여러분만 그런 것이 아닙니다. 많은 보고 파이프라인에서 피벗 시각화가 핵심이며, 이를 PNG로 내보내면 전체 워크북을 포함하지 않고도 이메일, 대시보드, 문서 등에 삽입할 수 있습니다.
@@ -222,8 +218,3 @@ namespace PivotToPngDemo
 궁금한 점이나 팁이 있으면 댓글로 공유해 주세요. 다음 튜토리얼에서는 **export worksheet to image** 를 전체 시트 스냅샷(차트·조건부 서식 포함)으로 내보내는 방법을 다룰 예정입니다. Happy coding!  
 
 <img src="pivot.png" alt="excel sheet to png example of pivot table export">
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

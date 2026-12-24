@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a extensão de classe Java com Aspose.Cells
 ## Introdução
 Ao lidar com dados complexos, organizar estruturas de forma eficiente é crucial. Este tutorial demonstra a extensão de classes usando Programação Orientada a Objetos (POO) em Java, com foco na `Person` classe dentro de aplicações que utilizam **Aspose.Cells para Java**. Ao combinar os princípios de POO com o Aspose.Cells, você pode gerenciar e manipular dados de forma eficaz.
@@ -143,11 +136,3 @@ R5: Você pode começar com um teste gratuito, mas precisa adquirir uma licença
 - **Teste grátis**: [Comece com o teste gratuito](https://releases.aspose.com/cells/java/)
 - **Licença Temporária**: [Solicitar licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

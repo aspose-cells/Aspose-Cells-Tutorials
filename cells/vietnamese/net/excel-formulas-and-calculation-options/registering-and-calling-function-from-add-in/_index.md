@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đăng ký và gọi hàm từ Add-In trong Excel
 
 ## Giới thiệu
@@ -113,11 +107,3 @@ Bạn có thể ghé thăm họ [trang giấy phép tạm thời](https://purcha
 Có! Bạn có thể đăng ký nhiều chức năng từ cùng một tệp bổ trợ bằng cách sử dụng `RegisterAddInFunction` phương pháp.
 ### Tôi có thể tìm thêm tài liệu về Aspose.Cells ở đâu?  
 Bạn có thể khám phá tài liệu toàn diện của họ trên trang web [đây](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

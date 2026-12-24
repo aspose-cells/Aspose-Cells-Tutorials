@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel में कॉलम की चौड़ाई कैसे सेट करें
 
 ## परिचय
@@ -160,12 +153,3 @@ Aspose.Cells का उपयोग करते समय प्रदर्श
 - [समुदाय का समर्थन](https://forum.aspose.com/c/cells/9)
 
 इस व्यापक गाइड का पालन करके, अब आप Excel दस्तावेज़ों को प्रभावी ढंग से प्रबंधित करने में Aspose.Cells for .NET की पूरी क्षमता का लाभ उठाने के लिए सुसज्जित हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

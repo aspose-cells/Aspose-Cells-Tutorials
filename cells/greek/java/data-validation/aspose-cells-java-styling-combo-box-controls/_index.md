@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Cells Java: Στυλιζάρισμα κελιών και προσθήκη στοιχείων ελέγχου ComboBox
 ## Εισαγωγή
 Δυσκολεύεστε να αυτοματοποιήσετε εργασίες Excel ή να βελτιώσετε τις λειτουργίες των υπολογιστικών φύλλων με Java; **Aspose.Cells για Java** σας επιτρέπει να δημιουργείτε, να διαμορφώνετε και να διαχειρίζεστε φύλλα εργασίας του Excel μέσω προγραμματισμού. Αυτό το σεμινάριο σας καθοδηγεί σε βασικές λειτουργίες, όπως η διαμόρφωση κελιών και η προσθήκη στοιχείων ελέγχου συνδυαστικών πλαισίων σε ένα φύλλο εργασίας του Excel χρησιμοποιώντας το Aspose.Cells για Java.
@@ -136,11 +129,3 @@ comboBox.setShadow(true);
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Cells για Java και ξεκλειδώστε όλες τις δυνατότητες του αυτοματισμού του Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

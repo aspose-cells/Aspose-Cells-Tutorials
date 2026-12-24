@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αυτόματη προσαρμογή γραμμής σε συγκεκριμένο εύρος Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -95,12 +89,3 @@ fstream.Close(); // Κλείσιμο της ροής αρχείων
 Απολύτως! Μπορείτε να αποκτήσετε ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) να εξερευνήσετε πλήρως τις δυνατότητες της βιβλιοθήκης χωρίς περιορισμούς.
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Cells;  
 Για υποστήριξη, μπορείτε να επισκεφθείτε την [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) όπου μπορείτε να κάνετε ερωτήσεις και να μοιραστείτε πληροφορίες με άλλους χρήστες.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: كيفية حفظ المصنف كملف CSV مع تنسيق مخصص في
 url: /ar/net/csv-file-handling/how-to-save-workbook-as-csv-with-custom-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ المصنف كملف CSV مع تنسيق مخصص في C#
 
 إذا كنت بحاجة إلى **حفظ المصنف كملف CSV** مع التحكم في دقة الأرقام العشرية، وإحاطة القيم بعلامات اقتباس، ومعالجة تواريخ العصر الياباني، فإن هذا الدرس يوضح لك الطريقة باستخدام Aspose.Cells for .NET. ستتعلم **تصدير Excel إلى CSV**، **تعيين تنسيق الأرقام في Excel**، و**إحاطة قيم CSV بعلامات اقتباس** بحيث يتطابق الناتج مع متطلبات تبادل البيانات الشائعة.
@@ -193,8 +189,3 @@ Happy coding!
 - [Save Workbook as CSV – Complete Guide to Export Excel to CSV with Controlled](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
 - [Save workbook as CSV in C# – Export Excel to CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

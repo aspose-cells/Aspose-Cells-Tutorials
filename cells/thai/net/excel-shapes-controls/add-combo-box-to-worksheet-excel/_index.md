@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มกล่องคอมโบลงในเวิร์กชีตใน Excel
 
 ## การแนะนำ
@@ -146,11 +140,3 @@ Aspose.Cells รองรับการบันทึกไฟล์ในร�
 ไม่ มีข้อจำกัดที่เข้มงวด คุณสามารถเพิ่มกล่องคอมโบได้มากเท่าที่โครงการของคุณต้องการ
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้อย่างไร
 คุณสามารถรับการสนับสนุนได้จาก [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Wie man den Bereich in Excel mit Java erweitert
 url: /de/java/range-management/how-to-expand-range-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen Bereich in Excel mit Java erweitert
 
 Wenn Sie **how to expand range** in einem Excel-Arbeitsblatt von Java aus benötigen, bietet Ihnen dieser Leitfaden eine vollständige, ausführbare Lösung. Sie sehen, wie Sie Excel‑Berechnungen automatisieren, eine Excel‑Datei Java lesen und die `EXPAND`‑Funktion anwenden, ohne Ihre IDE zu verlassen.
@@ -179,8 +175,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Wie man die Expand‑Funktion in der Java‑Excel‑Verarbeitung verwendet](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
 - [Wie man Expand in Java verwendet – Vollständiger Excel‑Leitfaden](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

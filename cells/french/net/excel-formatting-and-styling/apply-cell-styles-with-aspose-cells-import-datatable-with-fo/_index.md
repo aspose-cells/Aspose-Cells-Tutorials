@@ -59,10 +59,6 @@ title: Appliquer les styles de cellules avec Aspose.Cells – Importer un DataTa
 url: /fr/net/excel-formatting-and-styling/apply-cell-styles-with-aspose-cells-import-datatable-with-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Appliquer des styles de cellule avec Aspose.Cells – Importer DataTable avec mise en forme
 
 Vous vous êtes déjà demandé comment **appliquer des styles de cellule** lorsque vous importez un `DataTable` dans une feuille Excel ? Vous n'êtes pas le seul. Dans de nombreux scénarios de reporting, vous avez besoin que les données soient présentables dès le départ—sans mise en forme manuelle ultérieure. La bonne nouvelle, c’est qu’Aspose.Cells rend l’**importation avec mise en forme** simple, de sorte que vos lignes puissent être rouges ou bleues, en gras, ou tout ce que vous désirez.
@@ -280,8 +276,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment importer DataTable dans Excel avec Aspose.Cells pour .NET (Guide étape par étape)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Comment définir les styles de police dans Excel avec Aspose.Cells pour .NET (Guide étape par étape)]( /cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [Comment appliquer une ombre de texte dans Excel avec Aspose.Cells .NET : Guide étape par étape](/cells/english/net/formatting/apply-text-shadow-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

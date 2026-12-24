@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Beberapa Baris di Aspose.Cells .NET
 
 ## Bevezetés
@@ -98,11 +92,3 @@ Ya, tetapi Anda harus menghapusnya satu per satu atau dalam beberapa panggilan k
 Ya, Anda memerlukan lisensi yang valid untuk penggunaan komersial. Anda dapat membeli satu atau mencoba [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) jika Anda mengevaluasi perpustakaan.
 ### Bagaimana cara membatalkan penghapusan jika saya tidak sengaja menghapus baris yang salah?  
 Tidak ada fungsi undo bawaan di Aspose.Cells. Sebaiknya buat cadangan file asli sebelum melakukan modifikasi apa pun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ title: Aspose.Cells मार्कर्स के साथ जावा म�
 url: /hi/java/templates-reporting/how-to-create-excel-workbook-java-with-aspose-cells-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells मार्कर्स के साथ Java में Excel वर्कबुक कैसे बनाएं
 
 यदि आपको **Java में Excel वर्कबुक बनाना** कोड चाहिए जो एक JSON एरे को एक ही सेल में लिखता है, तो यह ट्यूटोरियल आपको बिल्कुल वही दिखाता है। Aspose.Cells स्मार्ट मार्कर्स का उपयोग करके आप पूरी एरे को एक मान के रूप में ले सकते हैं, जिससे मैन्युअल लूप और सेल‑दर‑सेल लिखने से बचा जा सकता है।
@@ -234,8 +230,3 @@ workbook.save("JsonSingleValue.xlsx");
 - [Aspose.Cells Java का उपयोग करके Excel को HTML में कैसे बनाएं और एक्सपोर्ट करें | वर्कबुक ऑपरेशन्स गाइड](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Aspose.Cells for Java का उपयोग करके Excel वर्कबुक को इमेज के रूप में एक्सपोर्ट करें: चरण‑दर‑चरण गाइड](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Aspose.Cells for Java का उपयोग करके Excel वर्कबुक को SVG के रूप में कैसे बनाएं और सहेजें](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

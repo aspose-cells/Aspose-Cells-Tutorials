@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konwersja XLSB do XLSM przy użyciu Aspose.Cells dla Java: przewodnik krok po kroku
 
 ## Wstęp
@@ -171,12 +164,3 @@ Dalsze informacje i zasoby:
 - **Forum wsparcia:** [Wsparcie Aspose](https://forum.aspose.com/c/cells/9)
 
 Zacznij wdrażać to rozwiązanie już dziś i usprawnij obsługę plików Excel dzięki Javie!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

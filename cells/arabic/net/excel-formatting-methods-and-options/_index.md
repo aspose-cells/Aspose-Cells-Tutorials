@@ -7,12 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # طرق وخيارات التنسيق في Excel
 
 ## مقدمة 
@@ -26,11 +20,3 @@
 ## دروس تعليمية حول طرق التنسيق والخيارات في Excel
 ### [استخدام طريقة النسخ برمجيًا في Excel](./using-copy-method/)
 تعرّف على كيفية استخدام خاصية النسخ في Aspose.Cells لـ .NET لمعالجة ملفات Excel بكفاءة. يتضمن دليلًا خطوة بخطوة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

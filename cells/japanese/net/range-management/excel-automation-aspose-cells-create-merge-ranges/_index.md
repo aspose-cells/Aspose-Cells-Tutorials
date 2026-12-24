@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET による Excel オートメーションの習得: 範囲の作成と結合
 
 ## 導入
@@ -181,11 +174,3 @@ Excelタスクを自動化するための最初のステップは、ワークブ
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 このガイドに従えば、Aspose.Cells for .NET を使った Excel の自動化をマスターできるでしょう。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

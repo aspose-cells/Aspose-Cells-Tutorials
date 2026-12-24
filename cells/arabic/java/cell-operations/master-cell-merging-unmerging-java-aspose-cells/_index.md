@@ -12,12 +12,6 @@ url: /ar/java/cell-operations/master-cell-merging-unmerging-java-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء رأس مدمج في Excel باستخدام Aspose.Cells للـ Java
 
 ## مقدمة
@@ -237,11 +231,3 @@ workbook.save(outDir + "UnMURangeofCells_out.xlsx");
 **آخر تحديث:** 2026-03-28  
 **تم الاختبار مع:** Aspose.Cells 25.3 (Java)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

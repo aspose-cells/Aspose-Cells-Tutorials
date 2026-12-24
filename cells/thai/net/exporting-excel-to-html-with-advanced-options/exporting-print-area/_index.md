@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การส่งออกพื้นที่การพิมพ์ไปยัง HTML ในโปรแกรม Excel
 
 ## การแนะนำ
@@ -104,11 +98,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังท�
 แน่นอน! Aspose.Cells ช่วยให้สามารถทำงานอัตโนมัติได้อย่างมีประสิทธิภาพสำหรับการดำเนินการ Excel ต่างๆ
 ### ฉันสามารถหาความช่วยเหลือหรือเอกสารเพิ่มเติมได้ที่ไหน
 ตรวจสอบออก [เอกสารประกอบ Aspose.Cells](https://reference.aspose.com/cells/net/) หรือเยี่ยมชม [ฟอรั่มสนับสนุน](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

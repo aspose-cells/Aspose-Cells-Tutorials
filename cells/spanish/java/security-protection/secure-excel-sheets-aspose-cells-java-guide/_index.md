@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo proteger hojas de Excel con Aspose.Cells para Java
 
 ## Introducción
@@ -173,12 +166,3 @@ Ya aprendió a proteger hojas de cálculo de Excel con Aspose.Cells para Java. A
 Para obtener apoyo adicional, únase a [Foro de la comunidad de Aspose](https://forum.aspose.com/c/cells/9) para conectar con otros usuarios y expertos.
 
 ¡Embárquese hoy mismo en su viaje para proteger sus libros de Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

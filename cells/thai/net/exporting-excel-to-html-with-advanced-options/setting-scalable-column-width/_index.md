@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตั้งค่าความกว้างของคอลัมน์แบบปรับขนาดได้ด้วยโปรแกรมใน Excel
 
 ## การแนะนำ
@@ -103,11 +97,3 @@ Aspose.Cells เป็นไลบรารีที่ครอบคลุม�
 นอกจาก HTML คุณสามารถแปลงไฟล์ Excel เป็นรูปแบบเช่น XLSX, CSV, PDF และอื่นๆ ได้!
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้อย่างไร?
 คุณสามารถรับการสนับสนุนได้โดยเยี่ยมชม Aspose [ฟอรั่ม](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

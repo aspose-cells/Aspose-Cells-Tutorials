@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастер форматирования таблиц Excel с помощью Aspose.Cells для Java
 
 В современную эпоху эффективное управление и представление данных имеет решающее значение для профессионалов в различных областях. Независимо от того, являетесь ли вы аналитиком или разработчиком, создание структурированных и визуально привлекательных таблиц в Excel может значительно повысить ясность ваших отчетов. Это руководство проведет вас через форматирование ListObjects в Excel с использованием мощной библиотеки Aspose.Cells для Java. Освоив эти методы, вы сможете с легкостью автоматизировать задачи создания и форматирования таблиц.
@@ -218,11 +211,3 @@ workbook.save("FormataListObject_out.xlsx");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните внедрять эти методы в свои проекты и посмотрите, как Aspose.Cells может преобразовать ваши задачи по управлению данными Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

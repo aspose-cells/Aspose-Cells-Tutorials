@@ -78,10 +78,6 @@ title: Cómo repetir hojas de cálculo – Guía completa para la automatizació
 url: /es/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo Repetir Hojas de Cálculo – Guía Completa para la Automatización con Excel
 
 ¿Alguna vez te has preguntado **cómo repetir hojas de cálculo** en un archivo Excel sin copiarlas manualmente una por una? No eres el único. En muchos escenarios de informes tienes una hoja plantilla que necesitas duplicar para cada mes, departamento o cualquier otro segmento de datos. ¿La buena noticia? Con unas pocas líneas de C# puedes **generar hojas de Excel dinámicas** automáticamente, dejando que el libro crezca a medida que lo hacen tus datos.
@@ -244,14 +240,8 @@ Si este guía te resultó útil, dale una estrella, compártela con tus compañe
 
 ## ¿Qué Deberías Aprender a Continuación?
 
-
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Merge Worksheets in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

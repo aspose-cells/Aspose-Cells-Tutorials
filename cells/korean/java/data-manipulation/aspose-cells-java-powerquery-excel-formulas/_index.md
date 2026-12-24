@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 Excel PowerQuery 수식에 액세스하고 처리하기
 
 데이터 관리 및 분석 분야에서 Excel 통합 문서에서 인사이트를 추출하는 것은 매우 중요합니다. 데이터 소스가 점점 더 복잡해짐에 따라 전문가들은 Excel 파일에 포함된 PowerQuery 수식을 처리하는 데 어려움을 겪는 경우가 많습니다. 이 튜토리얼에서는 이러한 작업을 간소화하도록 설계된 강력한 라이브러리인 Aspose.Cells for Java를 사용하여 이러한 수식에 액세스하고 처리하는 방법을 안내합니다.
@@ -170,11 +163,3 @@ Aspose.Cells는 광범위한 기능을 제공하지만 항상 다음을 참조�
 - **선적 서류 비치**: Aspose.Cells 기능에 대해 자세히 알아보세요. [reference.aspose.com](https://reference.aspose.com/cells/java/).
 - **다운로드**: Aspose.Cells의 최신 버전을 받으세요. [릴리스.aspose.com](https://releases.aspose.com/cells/java/).
 - **구입**: 라이센스를 구매하거나 평가판을 요청하세요 [구매.aspose.com](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

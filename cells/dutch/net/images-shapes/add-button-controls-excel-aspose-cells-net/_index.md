@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Knopbesturingselementen toevoegen in Excel met Aspose.Cells voor .NET
 
 In de huidige datagedreven wereld kan het automatiseren van taken in Excel-spreadsheets de productiviteit aanzienlijk verhogen. Deze tutorial begeleidt je bij het integreren van dynamische knoppen in je Excel-spreadsheets met Aspose.Cells voor .NET met C#. Door deze stappen te volgen, kun je workflows rechtstreeks in je Excel-bestanden stroomlijnen.
@@ -165,11 +158,3 @@ Klaar om het uit te proberen? Implementeer deze technieken in uw projecten en er
 - [Gratis proefperiode](https://releases.aspose.com/cells/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,12 +48,6 @@ url: /id/java/basic-excel-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fungsi Dasar Excel
 
 ## Pengantar Fungsi Dasar Excel
@@ -106,8 +100,6 @@ Unlock the secrets of Excel text functions with Aspose.Cells for Java. Learn to 
 ### [Tutorial Fungsi Tanggal Excel](./excel-date-functions-tutorial/)
 Learn Excel Date Functions using Aspose.Cells for Java. Explore step-by-step tutorials with source code.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Pertanyaan yang Sering Diajukan
 
 **Q: Fungsi dasar excel mana yang harus saya gunakan untuk menjumlahkan sebuah kolom angka?**  
@@ -136,10 +128,3 @@ A: No, Aspose.Cells implements its own formula engine, so all basic excel functi
 - [Manipulasi Workbook Excel Efisien di Java Menggunakan Aspose.Cells](/cells/java/workbook-operations/excel-workbook-manipulation-java-aspose-cells/)
 - [Tutorial Manipulasi Data Excel untuk Aspose.Cells Java](/cells/java/data-manipulation/)
 - [Tutorial Otomatisasi Excel dan Pemrosesan Batch untuk Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

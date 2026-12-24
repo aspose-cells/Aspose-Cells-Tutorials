@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skalierbare Spaltenbreite programmgesteuert in Excel festlegen
 
 ## Einführung
@@ -103,11 +97,3 @@ Sie können eine Lizenz direkt von Aspose auf deren [Kaufseite](https://purchase
 Neben HTML können Sie Excel-Dateien in Formate wie XLSX, CSV, PDF und mehr konvertieren!
 ### Wie erhalte ich Support für Aspose.Cells?
 Sie können Unterstützung erhalten, indem Sie die Aspose [Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

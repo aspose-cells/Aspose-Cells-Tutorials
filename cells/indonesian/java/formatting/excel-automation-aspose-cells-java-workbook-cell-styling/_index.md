@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Otomatisasi Excel dengan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -228,11 +221,3 @@ Dalam panduan ini, Anda telah mempelajari cara membuat dan mengonfigurasi buku k
    - Ya, Anda dapat menerapkan gaya ke rentang menggunakan `StyleFlag` osztály.
 3. **Format file apa yang didukung Aspose.Cells untuk Java?**
    - Mendukung berbagai format Excel, termasuk XLSX dan CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

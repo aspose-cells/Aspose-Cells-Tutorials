@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Set Font Size in Excel Using Aspose.Cells Java: A Comprehensive Guide
 
 ## Introduction
@@ -194,12 +187,3 @@ Ready to take your skills to the next level? Try implementing these solutions in
 - **Download:** Access the latest version of Aspose.Cells for Java from the [release page](https://releases.aspose.com/cells/java/).
 - **Purchase:** Buy a license directly from the [purchase page](https://purchase.aspose.com/buy) if you need full access.
 - **Free Trial:** Get started with a free trial by downloading
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

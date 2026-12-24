@@ -33,10 +33,6 @@ title: Hogyan készítsünk Excel munkafüzetet okos jelölőkkel egy dinamikus 
 url: /hu/net/smart-markers-dynamic-data/how-to-create-excel-workbook-with-smart-markers-for-a-dynami/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre Excel munkafüzetet okos jelölőkkel egy dinamikus Excel jelentéshez
 
 Ha **programozottan kell Excel munkafüzetet** létrehoznod, ez az útmutató pontosan megmutatja, hogyan teheted. Okos jelölők használatával **adatokat szúrhatsz be Excelbe** anélkül, hogy celláról‑cellára kódot írnál, ami a **dinamikus Excel jelentés** gyors és karbantartható generálását teszi lehetővé.
@@ -215,8 +211,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Create Excel workbook programmatically using Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [Create Excel Workbook C# – Full Guide to Inserting Arrays into Cells](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
 - [Create Excel Workbook and Write Data in C# – Full Step‑by‑Step Guide](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

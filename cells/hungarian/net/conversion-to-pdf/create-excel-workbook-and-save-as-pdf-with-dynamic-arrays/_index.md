@@ -36,10 +36,6 @@ title: Excel munkafüzet létrehozása és PDF-be mentése dinamikus tömbökkel
 url: /hu/net/conversion-to-pdf/create-excel-workbook-and-save-as-pdf-with-dynamic-arrays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása és PDF‑ként mentése dinamikus tömbökkel
 
 Ha **programozottan szeretne Excel munkafüzetet** létrehozni, majd **PDF‑ként menteni a munkafüzetet**, ez az útmutató egy komplett, vég‑től‑végig megoldást mutat be C#‑ban. Emellett megmutatjuk, hogyan **bontson ki dinamikus tömböt** a **EXPAND függvény** használatával, ami a modern módja a tömbök generálásának VBA nélkül.  
@@ -215,8 +211,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Excel munkafüzet létrehozása és PDF‑ként mentése ASP.NET‑ben az Aspose.Cells használatával](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Excel munkafüzet létrehozása és ODS‑ként mentése Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Excel munkafüzet létrehozása és SVG‑ként mentése Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

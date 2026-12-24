@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में प्रोग्रामेटिक रूप से पिवट टेबल का स्वरूपण और स्वरूप
 
 ## परिचय
@@ -109,11 +103,3 @@ Aspose.Cells विभिन्न पूर्वनिर्धारित �
 आप टूलबार में "इन्सर्ट" टैब का उपयोग करके और विकल्पों में से "पिवटटेबल" का चयन करके एक्सेल में पिवट टेबल बना सकते हैं।
 ### मैं Aspose.Cells के लिए समर्थन कहां से प्राप्त कर सकता हूं?
 आप Aspose फ़ोरम पर सहायता पा सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

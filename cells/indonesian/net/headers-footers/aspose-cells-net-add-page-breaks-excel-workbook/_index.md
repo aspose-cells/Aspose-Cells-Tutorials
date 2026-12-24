@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Hentian Halaman di Excel Menggunakan Aspose.Cells untuk .NET
 
 Dalam dunia yang digerakkan oleh data saat ini, mengelola spreadsheet besar secara efisien sangatlah penting. Laporan dan dokumen sering kali menjadi rumit, sehingga pemisah halaman menjadi penting untuk meningkatkan keterbacaan dan pengaturan. Panduan ini akan menunjukkan kepada Anda cara menggunakan Aspose.Cells untuk .NET untuk menyisipkan pemisah halaman horizontal dan vertikal ke dalam buku kerja Excel Anda, yang akan menyederhanakan alur kerja Anda dan meningkatkan penyajian data.
@@ -177,11 +170,3 @@ Jelajahi lebih jauh dengan bereksperimen dengan fitur lain yang ditawarkan oleh 
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells elsajátítása .NET-hez: Excel fájlok konvertálása PDF-be
 
 ## Bevezetés
@@ -169,11 +162,3 @@ V: A [Aspose fórum](https://forum.aspose.com/c/cells/9) nagyszerű hely, ahol s
 - **Letöltés**Szerezd meg az Aspose.Cells legújabb verzióját innen: [a kiadási oldaluk](https://releases.aspose.com/cells/net/).
 - **Vásárlás**: Szerezzen be licencet a teljes funkciók feloldásához a következőn keresztül: [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió**: Kezdje a tesztelést a következővel: [ingyenes próbaverzió letöltés](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

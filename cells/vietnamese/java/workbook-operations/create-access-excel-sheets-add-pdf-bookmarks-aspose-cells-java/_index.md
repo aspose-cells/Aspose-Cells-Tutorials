@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo và truy cập trang tính Excel & thêm dấu trang PDF bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -198,11 +191,3 @@ Hướng dẫn này đã chỉ ra cách sử dụng Aspose.Cells for Java để 
 - Giấy phép tạm thời: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) 
 
 Hãy bắt đầu hành trình của bạn với Aspose.Cells ngay hôm nay và thay đổi cách bạn tương tác với dữ liệu Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Hur man tar bort en tabell från Excel med C# – steg‑för‑steg‑gu
 url: /sv/net/tables-and-lists/how-to-delete-table-from-excel-using-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man tar bort tabell från Excel med C# – steg‑för‑steg guide
 
 Om du behöver **delete table from Excel** programatiskt, visar den här guiden exakt hur du gör det med C#. Du får ett komplett, körbart exempel som laddar en Excel‑arbetsbok, tar bort den första tabellen och sparar resultatet. Samma mönster täcker också **read excel file c#** och **load excel workbook c#**, så att du kan anpassa det till vilket automatiseringsscenario som helst.
@@ -241,8 +237,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Läs Excel‑fil C# – Hur man laddar Excel‑arbetsbok C# effektivt](/cells/english/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 - [Hur man tar bort rader från en Excel‑tabell och ändrar dess namn i C#](/cells/english/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
 - [Hur man byter namn på tabell i Excel med C# – steg‑för‑steg guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

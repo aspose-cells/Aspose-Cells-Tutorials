@@ -24,10 +24,6 @@ title: A TextBox szövegének félkövérre állítása Excelben C#‑val – L�
 url: /hu/net/excel-shape-text-modifications/make-textbox-text-bold-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegdoboz szövegének félkövérré tétele Excelben C#‑vel – Lépés‑ről‑lépésre útmutató
 
 Szükséged van arra, hogy **szövegdoboz szövegét félkövérre állítsd** egy Excel‑fájlban C#‑vel? Ebben a tutorialban pontosan megmutatjuk, hogyan *tölts be egy Excel‑munkafüzetet*, **módosítsd a szövegdoboz betűméretét**, és formázd a forma szövegét az Aspose.Cells segítségével.  
@@ -213,8 +209,3 @@ Mi a következő lépés? Próbáld meg egy ciklussal végigjárni minden munkal
 Van egy saját trükköd, vagy váratlan hibába ütköztél? Hagyj egy megjegyzést, és tartsuk a beszélgetést. Boldog kódolást! 
 
 ![szövegdoboz szövegének félkövérré tétele Excelben C#‑vel](/images/make-textbox-text-bold-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

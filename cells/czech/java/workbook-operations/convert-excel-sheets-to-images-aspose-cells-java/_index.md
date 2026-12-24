@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod excelových tabulek na obrázky pomocí Aspose.Cells v Javě: Komplexní průvodce
 
 ## Zavedení
@@ -219,12 +212,3 @@ Jste připraveni to sami vyzkoušet? Začněte toto řešení implementovat do s
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Začněte využívat Aspose.Cells pro Javu ještě dnes k zefektivnění vašich pracovních postupů při převodu z Excelu do obrázků!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

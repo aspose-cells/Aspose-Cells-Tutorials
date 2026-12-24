@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Számított mezők a kimutatástáblákban
 
 ## Bevezetés
@@ -85,11 +79,3 @@ Gratulálunk! Megtanultad, hogyan hozhatsz létre számított mezőket a kimutat
 
 ### Hol találok további forrásokat az Aspose.Cells for Java-ról?
    Az API dokumentációját itt tekintheti meg: [Aspose.Cells Java-dokumentációhoz](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

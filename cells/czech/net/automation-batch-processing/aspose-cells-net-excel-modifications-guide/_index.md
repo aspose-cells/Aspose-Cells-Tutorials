@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizujte úpravy v Excelu pomocí Aspose.Cells v .NET
 ## Zavedení
 Chcete zefektivnit svůj pracovní postup automatizací úprav v Excelu pomocí .NET? Ať už jste vývojář pracující na projektech integrace dat, nebo někdo, kdo často aktualizuje tabulky, zvládnutí programové manipulace s excelovými soubory může výrazně zvýšit produktivitu. Tato komplexní příručka vám ukáže, jak načíst existující excelový soubor, vložit sloupce a uložit aktualizovaný sešit – to vše s Aspose.Cells pro .NET.
@@ -140,11 +133,3 @@ Jste připraveni začít automatizovat své úkoly v Excelu? Ponořte se do svě
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Podpora](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

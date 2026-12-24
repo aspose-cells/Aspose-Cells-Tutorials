@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel में टेक्स्ट रैपिंग लागू करें
 
 ## परिचय
@@ -220,11 +213,3 @@ A5: आप Aspose फोरम से सहायता ले सकते ह
 - **सहयता मंच**: [Aspose समर्थन](https://forum.aspose.com/c/cells/9)
 
 अब जब आपके पास सभी उपकरण और ज्ञान है, तो .NET के लिए Aspose.Cells के साथ अपने Excel प्रोजेक्ट्स में टेक्स्ट रैपिंग को लागू करने का प्रयास करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

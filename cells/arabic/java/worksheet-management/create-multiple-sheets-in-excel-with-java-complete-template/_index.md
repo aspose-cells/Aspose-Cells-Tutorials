@@ -31,10 +31,6 @@ title: إنشاء أوراق متعددة في إكسل باستخدام جاف�
 url: /ar/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء أوراق متعددة في Excel باستخدام Java – دليل كامل قائم على القوالب
 
 هل احتجت يومًا إلى **إنشاء أوراق متعددة** في مصنف Excel من تطبيق Java لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك. سواء كنت تبني محرك تقارير، أداة تصدير بيانات، أو مجرد محاولة لأتمتة مهمة جدول بيانات مرهقة، فإن إتقان كيفية *تصدير البيانات إلى الأوراق* يمكن أن يوفر لك ساعات من العمل اليدوي.
@@ -279,8 +275,3 @@ public class MultiSheetExporter {
 - [إنشاء والوصول إلى أوراق Excel، إضافة إشارات PDF باستخدام Aspose.Cells for Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [تصدير أوراق Excel إلى صور باستخدام Aspose.Cells for Java - دليل شامل](/cells/english/java/workbook-operations/export-excel-sheets-images-aspose-cells-java/)
 - [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات المصنف](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

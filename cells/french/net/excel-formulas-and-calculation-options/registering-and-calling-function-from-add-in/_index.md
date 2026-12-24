@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrement et appel d'une fonction à partir d'un complément dans Excel
 
 ## Introduction
@@ -113,11 +107,3 @@ Vous pouvez visiter leur [page de licence temporaire](https://purchase.aspose.co
 Oui ! Vous pouvez enregistrer plusieurs fonctions à partir du même fichier complémentaire en utilisant le `RegisterAddInFunction` méthode.
 ### Où puis-je trouver plus de documentation sur Aspose.Cells ?  
 Vous pouvez explorer leur documentation complète sur le site [ici](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

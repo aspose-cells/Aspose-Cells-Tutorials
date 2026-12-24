@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sblocca il foglio Excel protetto
 
 ## Introduzione
@@ -134,11 +128,3 @@ Assolutamente sì! Dopo averlo sbloccato, puoi salvare la cartella di lavoro in 
 
 ### Dove posso trovare altri tutorial su Aspose.Cells?
 Puoi controllare il [Documentazione di Aspose](https://reference.aspose.com/cells/net/) per guide dettagliate ed esempi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

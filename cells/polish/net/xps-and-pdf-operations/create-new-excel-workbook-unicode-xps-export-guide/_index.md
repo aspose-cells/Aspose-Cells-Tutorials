@@ -62,10 +62,6 @@ title: Utwórz nowy skoroszyt Excel – Przewodnik po eksporcie Unicode i XPS
 url: /pl/net/xps-and-pdf-operations/create-new-excel-workbook-unicode-xps-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie nowego skoroszytu Excel – przewodnik po Unicode i eksporcie XPS
 
 Zastanawiałeś się kiedyś, jak **utworzyć nowy skoroszyt Excel**, który poradzi sobie z ozdobnymi znakami i jednocześnie będzie możliwy do wydrukowania jako plik XPS? Nie jesteś sam. Wielu programistów napotyka problem, gdy muszą przechowywać znak Unicode — na przykład japoński kanji z selektorem wariacji — w komórce Excela, a następnie wyeksportować go jako wysokiej jakości dokument XPS.
@@ -240,14 +236,8 @@ Masz pytanie lub ciekawy przypadek użycia? zostaw komentarz poniżej i powodzen
 
 ![Screenshot of the XPS output showing the special Unicode character – create new excel workbook](/images/xps-unicode-output.png)
 
-
 ## Co warto nauczyć się dalej?
 
 - [Jak utworzyć i wyeksportować Excel do HTML przy użyciu Aspose.Cells Java | Przewodnik po operacjach na skoroszycie](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Utwórz i zapisz skoroszyt Excel jako PDF w ASP.NET przy użyciu Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Eksportuj skoroszyt Excel jako obraz przy użyciu Aspose.Cells for Java: przewodnik krok po kroku](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

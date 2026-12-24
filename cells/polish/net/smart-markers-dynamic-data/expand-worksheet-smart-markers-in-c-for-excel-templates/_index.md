@@ -47,10 +47,6 @@ title: Rozszerz inteligentne znaczniki arkusza w C# dla szablonów Excela
 url: /pl/net/smart-markers-dynamic-data/expand-worksheet-smart-markers-in-c-for-excel-templates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozszerz inteligentne znaczniki arkusza w C# dla szablonów Excel
 
 Jeśli potrzebujesz **rozszerzyć inteligentne znaczniki arkusza** w aplikacji C#, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Nauczysz się **iterować kolekcje arkuszy Excel** i **wypełniać szablony Excel w projektach C#** bez ręcznego pisania pętli lub kodu komórka po komórce.
@@ -248,8 +244,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Automatyzuj skoroszyty Excel przy użyciu Aspose.Cells .NET: Wykorzystaj inteligentne znaczniki do efektywnego przetwarzania danych](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Utwórz szablon Excel z inteligentnymi znacznikami w C# – Kompletny przewodnik](/cells/english/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
 - [Jak tworzyć dane dla inteligentnych znaczników i wypełniać szablon Excel danymi](/cells/english/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: كيفية حفظ المصنف في C# – دليل كامل لأتمتة
 url: /ar/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ دفتر العمل في C# – دليل كامل لأتمتة Excel
 
 هل تساءلت يومًا **كيفية حفظ دفتر العمل** في C# بعد معالجة بعض البيانات؟ لست وحدك. يواجه معظم المطورين عقبة عندما يبدو التقرير مثاليًا على الشاشة لكنه يرفض الكتابة إلى القرص. في هذا الدرس سنستعرض مثالًا كاملاً لا يوضح لك فقط **كيفية حفظ دفتر العمل**، بل يغطي أيضًا **كيفية تحميل Excel**، **كيفية إنشاء ورقة**، **كيفية إعادة استخدام ورقة**، و **كيفية إنشاء تقرير** — كل ذلك باستخدام Aspose.Cells.
@@ -189,8 +185,3 @@ namespace ExcelReportDemo
 هل أنت مستعد للتحدي التالي؟ جرّب إضافة مخطط يوضح كميات الطلبات، أو غيّر صيغة الإخراج إلى CSV للمعالجة اللاحقة. المبادئ نفسها — التحميل، المعالجة، والحفظ — لا تزال سارية، لذا ستجد نفسك تعيد استخدام هذا النمط في العديد من مهام التقارير.
 
 إذا واجهت أي مشكلة أو لديك أفكار لتوسعات، لا تتردد بترك تعليق. برمجة سعيدة، واستمتع بتجربة سلسة حيث يمكنك أخيرًا **حفظ دفتر العمل** بالطريقة التي تحتاجها!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

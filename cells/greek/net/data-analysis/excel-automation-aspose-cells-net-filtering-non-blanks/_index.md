@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αυτοματοποίηση φιλτραρίσματος Excel με Aspose.Cells .NET: Υλοποίηση αυτόματου φιλτραρίσματος μη κενών
 
 **Αυτοματοποίηση Ανάλυσης Κύριων Δεδομένων**Φιλτράρετε αποτελεσματικά τις μη κενές καταχωρήσεις στο Excel χρησιμοποιώντας την ισχυρή βιβλιοθήκη Aspose.Cells για .NET.
@@ -133,11 +126,3 @@ workbook.Save(OutputDir + "/outSampleNonBlank.xlsx"); // Αποθήκευση τ
 - [Δωρεάν δοκιμή του Aspose.Cells](https://releases.aspose.com/cells/net/)
 - [Πληροφορίες Προσωρινής Άδειας Χρήσης](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

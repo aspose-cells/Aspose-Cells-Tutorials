@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come personalizzare il nome della scheda di un singolo foglio in HTML utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -149,12 +142,3 @@ R: Controlla l'output della console e i log per eventuali messaggi di errore. As
 - **Supporto:** [Supporto del forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Speriamo che questa guida ti sia stata utile. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

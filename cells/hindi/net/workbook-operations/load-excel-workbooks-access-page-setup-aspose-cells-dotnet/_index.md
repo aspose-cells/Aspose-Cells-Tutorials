@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel कार्यपुस्तिकाओं में पृष्ठ लोड और एक्सेस सेटअप करें
 
 ## परिचय
@@ -160,11 +153,3 @@ Aspose.Cells के साथ काम करते समय, इन प्र
 - [निःशुल्क परीक्षण संस्करण](https://releases.aspose.com/cells/net/)
 - [अस्थायी लाइसेंस जानकारी](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

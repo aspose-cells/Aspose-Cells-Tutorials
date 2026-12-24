@@ -48,10 +48,6 @@ title: Jak osadzić czcionki przy konwertowaniu Excela do HTML – Kompletny prz
 url: /pl/java/excel-import-export/how-to-embed-fonts-when-converting-excel-to-html-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzić czcionki przy konwertowaniu Excela do HTML – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak osadzić czcionki**, aby HTML wygenerowany z Excela wyglądał dokładnie tak jak oryginalny arkusz? Nie jesteś jedyny. Podczas konwersji pliku Excel do HTML domyślne zachowanie często pomija niestandardowe czcionki, pozostawiając stronę nijaką i niepasującą. Dobre wieści? Kilka linijek Java pozwoli zachować te czcionki, dzięki czemu wynikowy HTML będzie wyglądał idealnie.
@@ -206,8 +202,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak ładować i wyodrębniać czcionki z plików Excel przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Konwertuj Excel do HTML przy użyciu Aspose.Cells Java: Przewodnik krok po kroku](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java: Jak ustawić preferencje obrazów przy konwersji Excel do HTML](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

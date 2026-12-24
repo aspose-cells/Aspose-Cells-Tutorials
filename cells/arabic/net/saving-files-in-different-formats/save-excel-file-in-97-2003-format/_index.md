@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ ملف Excel بتنسيق 97-2003
 
 ## مقدمة
@@ -81,11 +75,3 @@ Aspose.Cells هي مكتبة قوية لـ .NET تتيح للمطورين الع
 يمكنك حفظ ملفات Excel بتنسيقات مختلفة مثل XLS وXLSX وCSV وPDF والمزيد.
 ### أين يمكنني الحصول على الدعم لـ Aspose.Cells؟
 قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9) للحصول على المساعدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

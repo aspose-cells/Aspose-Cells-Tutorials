@@ -24,10 +24,6 @@ title: Munkafüzet számítása C#-ban – Rendezés és képlet útmutató
 url: /hu/net/calculation-engine/how-to-calculate-workbook-in-c-sort-formula-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan számítsuk ki a munkafüzetet C#‑ban – Rendezés és képlet útmutató
 
 Gondoltad már valaha, hogy **hogyan számítsuk ki a munkafüzet** értékeit menet közben anélkül, hogy megnyitnád az Excelt? Nem vagy egyedül. Sok automatizálási helyzetben szükség van egy Excel fájl létrehozására, számok beillesztésére, azok rendezésére, és az eredmények visszahúzására a .NET alkalmazásba – mindezt programozott módon.  
@@ -214,8 +210,3 @@ Mi a következő lépés? Próbáld ki a `FILTER`, `UNIQUE` vagy akár egyedi VB
 Nyugodtan kísérletezz – cseréld ki a számokat, módosítsd a tartományt, vagy láncolj több képletet egymás után. Az automatizálás a gyors iterációról szól, és most már egy stabil alapod van a további fejlesztéshez.
 
 Boldog kódolást, és legyenek a munkafüzetek mindig úgy számolva, ahogy elvárod!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

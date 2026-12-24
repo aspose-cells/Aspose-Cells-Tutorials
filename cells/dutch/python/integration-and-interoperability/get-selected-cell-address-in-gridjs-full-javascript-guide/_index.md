@@ -29,10 +29,6 @@ title: Het adres van de geselecteerde cel ophalen in GridJs – Volledige JavaSc
 url: /nl/python/integration-and-interoperability/get-selected-cell-address-in-gridjs-full-javascript-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geselecteerd Celadres Opvragen – Complete GridJs JavaScript Tutorial
 
 Heb je ooit moeten **get selected cell address** van een GridJs‑tabel, maar wist je niet welke API‑aanroep je moet gebruiken? Je bent niet de enige. In veel admin‑panels klikken gebruikers op een cel, bewerken een waarde in een modal, en verwachten dat het raster de wijziging onmiddellijk weergeeft. Deze tutorial laat je precies zien hoe je dat adres kunt ophalen, de nieuwe prijs uit een invoerveld kunt lezen, en **update grid cell value** zonder een paginavernieuwing.
@@ -291,7 +287,6 @@ Below is the full code you can copy‑paste into a single HTML file. Open it in 
         document.getElementById('editModal').classList
 ```
 
-
 ## Wat kun je hierna leren?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -299,8 +294,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Adres, Celcount en Offset voor het volledige Excel‑bereik ophalen](/cells/english/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [Adres, Celcount en Offset voor het volledige Excel‑bereik ophalen (Duits)](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [Adres, Celcount en Offset voor het volledige Excel‑bereik ophalen (Frans)](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

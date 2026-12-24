@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان صيغ الروابط الخارجية في Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -185,11 +178,3 @@ A4: نعم، يدعم Aspose.Cells تنسيقات ملفات Excel المتعد�
 - [تنزيل Aspose.Cells لـ Java](https://releases.aspose.com/cells/java/)
 - [شراء ترخيص](https://purchase.aspose.com/buy)
 - [معلومات عن النسخة التجريبية المجانية والترخيص المؤقت](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

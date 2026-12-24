@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # グラフシリーズにMicrosoftテーマカラーを適用する
 
 ## 導入
@@ -176,11 +170,3 @@ Aspose.Cellsのドキュメントを参照できます [ここ](https://referenc
 
 ### 問題が発生した場合、サポートを受けることはできますか?
 はい！Asposeフォーラムをご覧ください [ここ](https://forum.aspose.com/c/cells/9) コミュニティのサポートや質問への回答を得るには、こちらをクリックしてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

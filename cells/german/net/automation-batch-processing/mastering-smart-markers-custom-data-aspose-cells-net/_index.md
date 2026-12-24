@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisieren Sie Excel-Berichte mit Smart Markers und Aspose.Cells für .NET
 
 ## Einführung
@@ -199,11 +192,3 @@ Sie beherrschen die Verwendung intelligenter Marker mit einer benutzerdefinierte
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Mit dieser Anleitung können Sie das volle Potenzial von Aspose.Cells für .NET in Ihren Projekten nutzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Crea una cartella di lavoro Excel con la formula EXPAND – Guida complet
 url: /it/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea una cartella di lavoro Excel con la formula EXPAND – Guida completa
 
 Ti sei mai chiesto come **creare una cartella di lavoro Excel** in modo programmatico e far sì che una singola formula riempia un’intera tabella per te? Non sei l’unico. In molti scenari di reporting o di esportazione dati è necessario depositare una cartella di lavoro nella cartella Download dell'utente, spargere una formula nelle celle e farla valutare automaticamente.  
@@ -232,8 +228,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Excel Automation with Aspose.Cells .NET&#58; Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

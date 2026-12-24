@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Regex Nahrazení v sešitu pomocí Aspose.Cells
 
 ## Zavedení
@@ -136,11 +130,3 @@ Aspose.Cells je vytvořen pro .NET; aplikace .NET však můžete spouštět i na
 
 ### Kde najdu podporu pro Aspose.Cells?
 Podporu můžete získat návštěvou [Fórum Aspose](https://forum.aspose.com/c/cells/9) pro pomoc a dotazy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

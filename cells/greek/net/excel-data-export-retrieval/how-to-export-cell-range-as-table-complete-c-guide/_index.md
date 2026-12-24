@@ -37,10 +37,6 @@ title: Πώς να εξάγετε την περιοχή κελιών ως πίν
 url: /el/net/excel-data-export-retrieval/how-to-export-cell-range-as-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε Περιοχή Κελιών ως Πίνακα – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε περιοχή κελιών ως πίνακα** χωρίς να τριβάτε τα μαλλιά σας εξαιτίας των ιδιοτήτων μορφοποίησης; Δεν είστε ο μόνος. Είτε τροφοδοτείτε δεδομένα σε μια αλυσίδα αναφορών είτε χρειάζεστε απλώς μια γρήγορη εξαγωγή τύπου CSV, η εξοικείωση με τη διαδικασία εξαγωγής μπορεί να σας εξοικονομήσει ώρες χειροκίνητης αντιγραφής‑επικόλλησης.
@@ -211,8 +207,3 @@ class ExportCellRangeDemo
 - [Πώς να Εξάγετε Ορατές Γραμμές Excel Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [Πώς να Εξάγετε Αρχεία Excel σε .NET Χρησιμοποιώντας Aspose.Cells: Αναλυτικός Οδηγός](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [Πώς να Πρόσβαση σε Κελί Excel με Όνομα Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

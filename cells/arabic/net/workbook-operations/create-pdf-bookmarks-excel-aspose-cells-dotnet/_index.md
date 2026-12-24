@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء إشارات مرجعية لملفات PDF في Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -215,11 +208,3 @@ wb.Save(@"YOUR_OUTPUT_DIRECTORY" + "outputCreateMultipleNestedBookmarks.pdf", op
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 استكشف هذه الموارد للتعمق أكثر في إمكانيات Aspose.Cells لـ .NET وتحسين حلول إدارة المستندات لديك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

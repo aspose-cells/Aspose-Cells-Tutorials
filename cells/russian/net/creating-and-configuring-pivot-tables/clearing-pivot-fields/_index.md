@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Программная очистка полей сводки в .NET
 
 ## Введение
@@ -156,11 +150,3 @@ Aspose.Cells — платная библиотека, но вы можете н�
 
 ### Есть ли сообщество, которое может оказать помощь по Aspose.Cells?
 Конечно! Поддержку сообщества Aspose можно найти [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

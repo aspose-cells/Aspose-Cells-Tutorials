@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengekstrak Jalur XML dari ListObjects Excel dengan Aspose.Cells .NET
 
 ## Bevezetés
@@ -157,12 +150,3 @@ Siap untuk menerapkan keterampilan baru Anda? Cobalah menerapkan solusi ini dala
 - **Támogatási fórum**: [Aspose támogató közösség](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda dengan Aspose.Cells, dan sederhanakan tugas manajemen data Anda secara efisien!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

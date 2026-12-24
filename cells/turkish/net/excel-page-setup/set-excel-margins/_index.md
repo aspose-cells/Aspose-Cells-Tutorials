@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Kenar Boşluklarını Ayarla
 
 ## giriiş
@@ -147,11 +141,3 @@ Ne yazık ki, kenar boşluğu ayarları genellikle tek tek sayfalar yerine tüm 
 
 ### Excel dosyamı hangi formatlarda kaydedebilirim?
 Aspose.Cells, XLS, XLSX, CSV ve PDF dahil olmak üzere çeşitli formatları destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

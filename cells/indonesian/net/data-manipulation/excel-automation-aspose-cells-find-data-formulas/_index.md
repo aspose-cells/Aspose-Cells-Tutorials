@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengotomatiskan Pencarian Data dan Rumus Excel Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -168,11 +161,3 @@ Cobalah menerapkan teknik ini hari ini dan rasakan sendiri kekuatan pemrosesan E
 - **Ingyenes próbaverzió:** Cobalah Aspose.Cells dengan uji coba gratis yang tersedia di [Aspose kiadások](https://releases.aspose.com/cells/net/).
 - **Ideiglenes engedély:** Dapatkan akses sementara untuk evaluasi melalui [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Támogatás:** Bergabunglah dalam diskusi tentang masalah umum dan solusi di [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

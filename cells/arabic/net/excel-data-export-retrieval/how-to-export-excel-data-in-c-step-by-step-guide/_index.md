@@ -24,10 +24,6 @@ title: كيفية تصدير بيانات إكسل في C# – دليل خطوة
 url: /ar/net/excel-data-export-retrieval/how-to-export-excel-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير بيانات Excel في C# – دليل برمجة كامل
 
 هل تساءلت يومًا **how to export excel** البيانات دون فقدان التنسيق الأصلي؟ ربما جربت النسخ‑اللصق السريع وانتهى بك الأمر بتواريخ تظهر كـ “44728” أو بفقدان رؤوس الأعمدة. هذا محبط، أليس كذلك؟ في هذا الدرس ستتعرف على طريقة نظيفة وشاملة لقراءة ورقة عمل Excel، الحفاظ على تنسيق الأرقام، التصدير مع أسماء الأعمدة، وحتى اختيار الصفوف التي تحتاجها فقط.
@@ -274,8 +270,3 @@ namespace ExcelExportDemo
 هل أنت مستعد للتحدي التالي؟ جرّب التصدير مباشرة إلى CSV مع الحفاظ على تنسيق الأرقام الأصلي، أو ادفع `DataTable` إلى سياق Entity Framework Core لإدخالات قاعدة بيانات جماعية. كلا السيناريوهين يبنيان على الأساسيات نفسها التي غطيناها هنا.
 
 إذا وجدت هذا الدليل مفيدًا
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

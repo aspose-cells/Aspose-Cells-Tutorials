@@ -23,10 +23,6 @@ title: Buat buku kerja baru di C# – Impor Markdown ke Excel
 url: /id/net/conversion-and-rendering/create-new-workbook-in-c-import-markdown-to-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat workbook baru di C# – Impor Markdown ke Excel
 
 Pernah bertanya-tanya bagaimana cara **create new workbook** dari sumber Markdown tanpa membuat Anda stres? Anda tidak sendirian. Banyak pengembang menemui kendala ketika mereka harus mengubah dokumentasi teks biasa menjadi lembar Excel yang terformat rapi, terutama ketika data berada dalam file `.md`.  
@@ -278,8 +274,3 @@ Selanjutnya, Anda dapat menjelajahi:
 Cobalah, sesuaikan formatnya, dan biarkan otomatisasi spreadsheet melakukan pekerjaan berat untuk Anda. Ada pertanyaan atau file Markdown unik yang menolak untuk diimpor? Tinggalkan komentar di bawah—selamat coding!  
 
 ![Diagram illustrating the flow from Markdown file to Excel workbook
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

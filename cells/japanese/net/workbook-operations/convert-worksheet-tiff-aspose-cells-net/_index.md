@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel ワークシートを TIFF 画像に変換する
 ## 導入
 Excelワークシートを画像に変換することは、異なるプラットフォーム間でデータの書式設定の一貫性を維持しながらデータを共有する上で不可欠です。このチュートリアルでは、Aspose.Cells for .NETを使用してExcelワークシートを高品質のTIFF画像に変換する方法を説明します。
@@ -147,11 +140,3 @@ Aspose.Cells for .NET を使用して Excel ワークシートを TIFF 画像に
 - [無料試用版](https://releases.aspose.com/cells/net/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

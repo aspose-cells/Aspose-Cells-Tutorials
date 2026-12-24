@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o gerenciamento de arquivos do Excel em .NET com Aspose.Cells
 
 ## Introdução
@@ -153,11 +146,3 @@ Experimente implementar a solução hoje mesmo para ver como ela simplifica suas
 - **Teste grátis**: Comece com um teste gratuito em [Lançamentos Aspose](https://releases.aspose.com/cells/net/)
 - **Licença Temporária**: Solicite uma licença temporária através de [Licença Temporária Aspose](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte e Comunidade**Participe de discussões e obtenha suporte em [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: 啟用 Aspose.Cells SmartMarker 的巢狀範圍選項
 url: /zh-hant/net/smart-markers-dynamic-data/enable-nested-range-option-in-aspose-cells-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells SmartMarker 中啟用巢狀範圍選項
 
 有沒有想過如何 **啟用巢狀範圍選項** 在 Aspose.Cells SmartMarkerProcessor 中？啟用此功能即可輕鬆處理階層式資料，例如訂單與明細項目。
@@ -243,8 +239,3 @@ class Program
 - [使用 Smart Markers 處理巢狀物件 Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [使用 Aspose.Cells for Java 填充巢狀資料的完整指南](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Aspose Cells Java 填充 Excel 巢狀資料](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

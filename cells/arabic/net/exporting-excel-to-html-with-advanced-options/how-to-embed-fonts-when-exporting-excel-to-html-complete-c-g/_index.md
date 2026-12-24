@@ -49,10 +49,6 @@ title: كيفية تضمين الخطوط عند تصدير Excel إلى HTML �
 url: /ar/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الخطوط عند تصدير Excel إلى HTML – دليل C# كامل
 
 هل تساءلت يومًا **كيف تُضمّن الخطوط** في ملف HTML الذي تُنشئه من مصنف Excel؟ ربما تقوم بإنشاء بوابة تقارير وتحتاج إلى أن تبدو الجداول المُصدَّرة تمامًا كما هي في الجدول الأصلي — بما في ذلك الخطوط المخصصة. في هذا الدرس سنستعرض العملية بالكامل، من تحميل ملف `.xlsx` إلى حفظه كصفحة HTML مع تضمين كل الخطوط داخلها. لا حيل CSS خارجية، ولا أحرف مفقودة.
@@ -221,8 +217,3 @@ public class ExcelExportController : ControllerBase
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

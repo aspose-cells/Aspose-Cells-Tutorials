@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So entsperren und schützen Sie Excel-Arbeitsblätter mit Aspose.Cells für .NET
 Schöpfen Sie das volle Potenzial Ihrer Excel-Tabellen aus, indem Sie lernen, wie Sie mit Aspose.Cells für .NET Spalten entsperren, Zeilen sperren und Arbeitsblätter schützen. Dieser umfassende Leitfaden führt Sie durch die effektive Implementierung dieser Funktionen und gewährleistet so Flexibilität und Sicherheit bei Ihren Datenverwaltungsaufgaben.
 
@@ -191,11 +184,3 @@ Weitere Informationen und Ressourcen:
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich noch heute auf Ihre Reise zur Beherrschung der Excel-Automatisierung mit Aspose.Cells für .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حماية المصنف المشترك بكلمة مرور أو إلغاء حمايته
 
 ## مقدمة
@@ -87,11 +81,3 @@ Aspose.Cells هي مكتبة قوية مصممة لإنشاء جداول بيا�
 يمكنك العثور على المزيد من الأمثلة والوثائق التفصيلية على [صفحة توثيق Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### ماذا يجب أن أفعل إذا واجهت مشاكل في الدعم؟
 إذا واجهت أي تحديات، فلا تتردد في زيارة [منتدى Aspose](https://forum.aspose.com/c/cells/9) لدعم المجتمع.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

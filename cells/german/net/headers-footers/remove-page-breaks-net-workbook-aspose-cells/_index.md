@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So entfernen Sie bestimmte Seitenumbrüche in einer .NET-Arbeitsmappe mit Aspose.Cells
 
 ## Einführung
@@ -174,11 +167,3 @@ A5: Schauen Sie sich ihre umfassende [Dokumentation](https://reference.aspose.co
 - **Kostenlose Testversion:** [Erste Schritte](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz:** [Hier anfordern](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** [Aspose.Cells-Unterstützung](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

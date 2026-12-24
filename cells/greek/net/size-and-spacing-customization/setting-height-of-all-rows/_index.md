@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός ύψους όλων των γραμμών στο Excel με το Aspose.Cells
 
 ## Εισαγωγή
@@ -95,11 +89,3 @@ fstream.Close();
 Ναι, το Aspose.Cells μπορεί να χρησιμοποιηθεί σε οποιοδήποτε .NET framework, γεγονός που το καθιστά ευέλικτο για διάφορα σενάρια εφαρμογών.
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Μπορείτε να ζητήσετε βοήθεια ή να κάνετε ερωτήσεις στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) αφιερωμένο στους χρήστες του Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

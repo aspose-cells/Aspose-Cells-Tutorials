@@ -22,10 +22,6 @@ title: Создание объекта мастер‑данных — поша�
 url: /ru/net/smart-markers-dynamic-data/create-master-data-object-step-by-step-guide-to-generate-det/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание объекта главных данных – Полный учебник
 
 Когда‑нибудь вам нужно было **create master data object** для листа Excel, но вы не знали, как привязать его к листу деталей SmartMarker? Вы не одиноки. Во многих сценариях отчётности главный объект управляет динамическим листом деталей, и правильная настройка может ощущаться как сборка пазла без картинки.  
@@ -209,8 +205,3 @@ SmartMarker эффективно потоково передаёт данные,
 - Экспорт сгенерированной книги в PDF с помощью `workbook.SaveAsPdf(...)`
 
 Не стесняйтесь экспериментировать, ломать вещи, а затем собирать их обратно. Это самый быстрый путь к освоению автоматизации листов. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

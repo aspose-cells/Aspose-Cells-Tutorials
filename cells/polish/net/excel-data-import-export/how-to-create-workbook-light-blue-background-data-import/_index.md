@@ -23,10 +23,6 @@ title: Jak utworzyć skoroszyt – jasnoniebieskie tło, import danych
 url: /pl/net/excel-data-import-export/how-to-create-workbook-light-blue-background-data-import/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć skoroszyt – jasnoniebieskie tło, import danych
 
 Zastanawiałeś się kiedyś **how to create workbook** w C#, które wygląda nieco ładniej od razu po utworzeniu? Być może pobrałeś `DataTable` z bazy danych i masz dość nudnych, domyślnie białych komórek. W tym tutorialu przeprowadzimy Cię przez tworzenie nowego skoroszytu, dodawanie jasnoniebieskiego tła do kolumny oraz importowanie danych z nagłówkami — wszystko przy użyciu domyślnego stylu, jaki oferuje Excel.
@@ -192,8 +188,3 @@ sheet.Cells.ImportDataTable(dataTable, false, 1, 0); // start at row 2 (index 1)
 ```
 
 ## Pełny działający przykład (All
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

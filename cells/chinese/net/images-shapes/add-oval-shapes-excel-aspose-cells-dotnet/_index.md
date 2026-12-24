@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 将椭圆形添加到 Excel 工作表
 
 ## 介绍
@@ -236,12 +229,3 @@ Aspose.Cells 可在 Excel 工作表中添加椭圆形，实现多种实际应用
 ## 资源
 - [Aspose.Cells文档](https://reference.aspose.com/cells/net/)
 - [下载 Aspose.Cells for .NET](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

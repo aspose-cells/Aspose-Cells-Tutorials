@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak odstranit prázdné řádky ze souborů aplikace Excel pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -172,11 +165,3 @@ Experimentujte s dalšími možnostmi, jako je formátování buněk nebo slučo
 - [Stáhnout zkušební verzi zdarma](https://releases.aspose.com/cells/java/)
 - [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

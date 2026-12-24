@@ -53,10 +53,6 @@ title: Establecer formato numérico en Excel con Java – Guía completa
 url: /es/java/formatting/set-number-format-excel-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurar formato de número Excel en Java – Guía completa
 
 ¿Alguna vez te has preguntado cómo **establecer formato de número Excel** desde un programa Java sin volverte loco? No eres el único. Ya sea que estés generando informes financieros o volcando registros de sensores, lograr que esos números enormes se muestren correctamente en un archivo *.xlsx* es una habilidad imprescindible.
@@ -264,17 +260,10 @@ Pruébalos y te convertirás en la persona de referencia para la automatización
 
 *Imagen que ilustra el flujo de trabajo (alt text: “set number format excel workflow diagram showing Java code, scientific notation, and export to xlsx”)*
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java Set Active Cell Excel](/cells/german/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java Set Active Cell Excel](/cells/french/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

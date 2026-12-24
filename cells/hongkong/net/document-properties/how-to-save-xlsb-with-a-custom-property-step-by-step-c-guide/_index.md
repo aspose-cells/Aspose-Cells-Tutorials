@@ -20,10 +20,6 @@ title: 如何儲存含自訂屬性的 XLSB – C# 步驟教學
 url: /zh-hant/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在自訂屬性後儲存 XLSB – 完整 C# 教學
 
 有沒有想過 **如何在工作表附加了一段中繼資料後儲存 XLSB**？也許你正在打造財務儀表板，需要為每個工作表標註所屬部門，或只是想嵌入不屬於儲存格資料的額外資訊。簡而言之，你需要 **開啟 XLSB 檔案**、**建立自訂屬性**，然後 **儲存活頁簿** 而不破壞二進位格式。
@@ -232,8 +228,3 @@ namespace XlsbCustomPropertyDemo
 如果你覺得本教學有幫助，請給予讚賞、分享給同事，或在下方留言分享你的使用情境。祝開發愉快，願你的試算表永遠都有完整註解！
 
 ![顯示開啟 XLSB 檔案、加入自訂屬性並儲存活頁簿流程的圖示 – 如何儲存 xlsb](https://example.com/images/save-xlsb-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

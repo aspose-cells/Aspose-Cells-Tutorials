@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以程式設計方式使用 Excel 顏色
 
 ## 介紹
@@ -158,11 +152,3 @@ Aspose.Cells 是一個功能強大的函式庫，可讓開發人員以程式設�
 
 ### 我可以獲得 Aspose.Cells 的臨時許可證嗎？
 是的，Aspose 允許您獲得臨時許可證以用於評估目的。你可以找到它 [這裡](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

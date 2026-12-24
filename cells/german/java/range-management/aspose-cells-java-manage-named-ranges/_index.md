@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java meistern: Benannte Bereiche in Excel-Dateien erstellen und verwalten
 
 ## Einführung
@@ -214,12 +207,3 @@ Sie beherrschen nun das Erstellen, Kopieren und Entfernen benannter Bereiche mit
 
 5. **Wo finde ich weitere Ressourcen oder Community-Hilfe?**
    - Besuchen Sie die [Aspose.Cells-Dokumentation](https://docs.aspose.com/cells/java/) und schließen Sie sich ihren [Community-Foren](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение управления файлами Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -236,11 +229,3 @@ Aspose.Cells для .NET можно интегрировать в различн
 
 1. **Как работать с большими файлами Excel?**
    - Используйте пакетную обработку и асинхронные методы для эффективного управления большими наборами данных.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

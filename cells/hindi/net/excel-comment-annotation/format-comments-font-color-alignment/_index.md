@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रारूप टिप्पणियाँ - फ़ॉन्ट, रंग, संरेखण
 
 ## परिचय
@@ -137,11 +131,3 @@ Aspose.Cells .NET के लिए एक शक्तिशाली लाइ�
 हां, आप इस ट्यूटोरियल में बताए गए समान दृष्टिकोण का उपयोग करके कक्षों की एक श्रृंखला के माध्यम से लूप कर सकते हैं और प्रोग्रामेटिक रूप से टिप्पणियां जोड़ सकते हैं।
 ### मैं Aspose.Cells के लिए समर्थन कहां से प्राप्त कर सकता हूं?
 सहायता के लिए, आप Aspose फ़ोरम पर जा सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

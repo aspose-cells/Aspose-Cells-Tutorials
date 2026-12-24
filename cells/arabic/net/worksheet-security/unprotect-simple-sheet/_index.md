@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إلغاء حماية ورقة بسيطة باستخدام Aspose.Cells
 
 ## مقدمة
@@ -75,12 +69,3 @@ workbook.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 نعم، يدعم Aspose.Cells مجموعة واسعة من تنسيقات Excel، بما في ذلك XLS، وXLSX، وغيرها الكثير. 
 ### أين يمكنني الحصول على الدعم لـ Aspose.Cells؟
 يمكنك العثور على الدعم على [منتدى Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

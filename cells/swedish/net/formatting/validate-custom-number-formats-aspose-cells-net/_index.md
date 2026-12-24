@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man implementerar och validerar anpassade talformat med Aspose.Cells .NET
 
 ## Introduktion
@@ -184,12 +177,3 @@ För vidare utforskning, kolla in dessa länkar:
 - **Supportforum**: [Aspose Community Support](https://forum.aspose.com/c/cells/9) 
 
 Att implementera Aspose.Cells för .NET förbättrar inte bara dina Excel-filhanteringsfunktioner utan säkerställer också robust validering av anpassade talformat, vilket leder till mer tillförlitliga applikationer. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

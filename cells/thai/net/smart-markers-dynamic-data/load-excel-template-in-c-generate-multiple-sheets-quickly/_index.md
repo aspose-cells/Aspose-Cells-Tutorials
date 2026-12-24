@@ -52,10 +52,6 @@ title: โหลดเทมเพลต Excel ใน C# – สร้างห�
 url: /th/net/smart-markers-dynamic-data/load-excel-template-in-c-generate-multiple-sheets-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดเทมเพลต Excel ใน C# – สร้างหลายแผ่นอย่างรวดเร็ว
 
 เคยสงสัยไหมว่า **load excel template** ใน C# และสร้างเวิร์กบุ๊กที่มีแผ่นงานสำหรับแต่ละพนักงาน, ลูกค้า, หรือธุรกรรมได้ทันที? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์การรายงานคุณเริ่มจากเทมเพลตที่จัดรูปแบบสวยงาม แล้วคุณต้อง **fill excel with data** และ **generate multiple sheets** โดยไม่ต้องเขียนลูปที่ทำสำเนาแผ่นงานด้วยตนเอง  
@@ -222,8 +218,6 @@ Sheet1 (3)   → Carol Lee    | HR      | 63000
 
 ## ตัวอย่างทำงานเต็ม (พร้อมคัดลอก‑วาง)
 
-
-
 ## สิ่งที่คุณควรเรียนต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ.
@@ -231,8 +225,3 @@ Sheet1 (3)   → Carol Lee    | HR      | 63000
 - [วิธีการรวมและเปลี่ยนชื่อแผ่นงาน Excel ด้วย Aspose.Cells for .NET : คู่มือขั้นตอน](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [วิธีการแปลงแผ่นงาน Excel เป็นภาพด้วย Aspose.Cells .NET (คู่มือขั้นตอน)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
 - [วิธีการนำเข้าข้อมูล XML ไปยัง Excel ด้วย Aspose.Cells for .NET : คู่มือขั้นตอน](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

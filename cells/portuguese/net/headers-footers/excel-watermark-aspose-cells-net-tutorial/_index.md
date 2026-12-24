@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como adicionar marcas d'água no Excel usando Aspose.Cells .NET
 
 No mundo digital de hoje, proteger seus dados confidenciais é crucial ao compartilhar documentos como planilhas. Adicionar marcas d'água — um sinal visual sutil, porém poderoso — pode indicar confidencialidade ou propriedade. Este guia completo explica como usar o Aspose.Cells para .NET para adicionar e personalizar efeitos de texto de marca d'água em planilhas do Excel.
@@ -171,12 +164,3 @@ Explore mais opções de personalização no [Documentação do Aspose.Cells](ht
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Agora que você tem o conhecimento, é hora de colocar essas técnicas em prática e proteger seus documentos do Excel de forma eficaz!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

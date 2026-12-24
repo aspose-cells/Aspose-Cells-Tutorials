@@ -23,10 +23,6 @@ title: نسخ جدول محوري في جافا – الحفاظ عليه، تص
 url: /ar/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نسخ جدول محوري في Java – الحفاظ عليه، التصدير إلى PPTX
 
 هل احتجت يوماً إلى **نسخ جدول محوري** من مصنف إلى آخر دون فقدان تعريف الجدول المحوري الأساسي؟ لست وحدك من يحاول حل هذه المشكلة. في العديد من المشاريع الواقعية ستجد نفسك تنقل البيانات، وآخر شيء تريده هو جدول محوري معطوب يسبب أخطاء أثناء التشغيل.  
@@ -195,8 +191,3 @@ public class CompleteExcelAutomation {
         Workbook srcWb = new Workbook("YOUR_DIRECTORY/src.xlsx");
         Worksheet srcSheet = srcWb.getWorksheets
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

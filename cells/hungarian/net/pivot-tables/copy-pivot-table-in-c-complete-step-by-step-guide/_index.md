@@ -25,10 +25,6 @@ title: Pivot tábla másolása C#‑ban – Teljes lépésről‑lépésre útmu
 url: /hu/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot tábla másolása C#‑ban – Teljes lépésről‑lépésre útmutató
 
 Valaha is szükséged volt **pivot tábla másolása**-ra egy munkafüzetből a másikba, és azon tűnődtél, hogy a pivot logika megmarad-e a áthelyezés során? Nem vagy egyedül. Sok jelentéscsővezetékben egy fő munkafüzetet generálunk, majd egy könnyű másolatot küldünk, amely még mindig lehetővé teszi a végfelhasználók számára az adatok szeletelését. A jó hír? Néhány C#‑os sorral és az Aspose.Cells‑szel pontosan ezt megteheted – manuális beavatkozás nélkül.
@@ -232,8 +228,3 @@ Mindezt lefedtük, ami szükséges a **pivot tábla másolásához** C#‑ban é
 Most, hogy tudod, *hogyan másoljuk a pivotot* programozottan, automatizálhatod a jelentés terjesztését, építhetsz sablon generátorokat, vagy beépítheted az Excel analitikát nagyobb .NET szolgáltatásokba. Következő lépésként érdemes lehet a **export pivot table file**-t más formátumokra (PDF, CSV) konvertálni, vagy a munkafüzetet egy web API‑ba ágyazni a valós‑idő analitikához.
 
 Van valami saját trükköd, amit meg szeretnél osztani – például pivotok másolása különböző Excel verziók között vagy PowerPivot modellek kezelése? Írj egy megjegyzést, és tartsuk a beszélgetést. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

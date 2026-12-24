@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So wenden Sie Designfarben in Diagrammreihen mit Aspose.Cells für .NET an
 ## Einführung
 Die Erstellung optisch ansprechender Diagramme ist entscheidend für eine effektive Datenpräsentation. Die Verwendung von Designfarben kann Ihre Excel-Grafiken deutlich verbessern. Wenn Sie schon einmal Schwierigkeiten hatten, die Diagrammästhetik an ein Unternehmens- oder persönliches Farbschema anzupassen, hilft Ihnen dieses Tutorial mit Aspose.Cells für .NET, den Prozess zu optimieren.
@@ -131,11 +124,3 @@ A5: Erwägen Sie für dynamische Updates, die Arbeitsmappe oder bestimmte Diagra
 - **Kostenlose Testversion**: [Beginnen Sie mit einer kostenlosen Testversion](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz**: [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Community-Forum für Support](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

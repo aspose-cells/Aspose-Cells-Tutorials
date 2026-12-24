@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como proteger planilhas do Excel usando Aspose.Cells para Java
 
 ## Introdução
@@ -173,12 +166,3 @@ Pronto para proteger suas planilhas do Excel? Comece testando os trechos de cód
 Para obter suporte adicional, junte-se ao [Fórum da Comunidade Aspose](https://forum.aspose.com/c/cells/9) para se conectar com outros usuários e especialistas.
 
 Embarque hoje mesmo em sua jornada para proteger suas pastas de trabalho do Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

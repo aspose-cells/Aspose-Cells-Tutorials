@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép các cột bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -86,11 +80,3 @@ Không, Aspose.Cells hoạt động độc lập với Excel, do đó bạn khô
 Có, bằng cách tải các bảng tính riêng biệt, bạn có thể dễ dàng sao chép dữ liệu từ trang tính của một bảng tính sang bảng tính khác.
 ### Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?  
 Bạn có thể ghé thăm [Diễn đàn hỗ trợ Aspose.Cells](https://forum.aspose.com/c/cells/9) để được giúp đỡ và hướng dẫn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

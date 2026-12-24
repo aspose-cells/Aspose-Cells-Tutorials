@@ -24,10 +24,6 @@ title: Excel munkafüzet létrehozása – oszlopok sortördelése és mentés X
 url: /hu/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása – Oszlopok becsomagolása és mentés XLSX formátumban
 
 Szükséged volt már arra, hogy **programozottan létrehozz egy Excel munkafüzetet**, és azon tűnődj, hogyan lehet az adatokat szépen elhelyezni egy többoszlopos elrendezésben? Nem vagy egyedül. Ebben az útmutatóban végigvezetünk a munkafüzet létrehozásán, a `WRAPCOLS` képlet alkalmazásán **az oszlopok Excelben való becsomagolásához**, a motor kényszerítésén a számításra, és végül **a munkafüzet XLSX formátumban való mentésére**, hogy bármely táblázatkezelő programmal megnyithasd.
@@ -207,8 +203,3 @@ Most már tudod, hogyan **hozz létre Excel munkafüzet** objektumokat C#‑ban,
 - Integráld ezt a logikát egy ASP.NET Core végpontra, hogy a felhasználók egyetlen kattintással letölthessenek egy testreszabott jelentést.
 
 Nyugodtan módosítsd az oszlopszámot, a forrás tartományt vagy a kimeneti útvonalat, hogy megfeleljen a saját projekted igényeinek. Ha bármilyen problémába ütközöl, hagyj megjegyzést alább — jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

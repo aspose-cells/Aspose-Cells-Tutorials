@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimalizace využití paměti v sešitech aplikace Excel v .NET pomocí Aspose.Cells
 
 ## Zavedení
@@ -160,11 +153,3 @@ Tento tutoriál se zabýval optimalizací využití paměti v sešitech a listec
 - **Bezplatná zkušební verze:** Stáhněte si bezplatnou zkušební verzi z [Aspose Releases](https://releases.aspose.com/cells/net/).
 - **Dočasná licence:** Požádejte o dočasnou licenci prostřednictvím [Nákup Aspose](https://purchase.aspose.com/temporary-license/).
 - **Podpora:** Připojte se ke komunitě a vyhledejte pomoc na [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

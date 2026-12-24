@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Melacak Kemajuan Konversi Dokumen untuk TIFF Secara Terprogram di .NET
 
 ## Bevezetés
@@ -114,11 +108,3 @@ Meskipun Anda dapat mencobanya secara gratis, lisensi diperlukan untuk fungsiona
 Meglátogathatod a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) untuk bantuan dari komunitas dan tim Aspose.
 ### Hogyan kezdjem el az Aspose.Cells használatát?  
 Anda dapat mengunduh perpustakaan dan memeriksa [dokumentáció](https://reference.aspose.com/cells/net/) untuk tutorial dan contoh.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

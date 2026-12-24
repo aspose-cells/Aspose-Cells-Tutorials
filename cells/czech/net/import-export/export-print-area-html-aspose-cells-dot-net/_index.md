@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Export oblasti tisku do HTML pomocí Aspose.Cells pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -195,11 +188,3 @@ Udělejte další krok: zkuste implementovat tato řešení ve svém vlastním p
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 S touto příručkou jste dobře vybaveni k exportu tiskových oblastí ze souborů aplikace Excel do HTML pomocí Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

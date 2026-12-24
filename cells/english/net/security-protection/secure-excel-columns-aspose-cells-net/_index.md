@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Secure Specific Columns in an Excel Worksheet Using Aspose.Cells .NET
 
 Unlock the power of secure data management in your Excel files by learning how to protect specific worksheet columns using Aspose.Cells for .NET. This robust library is perfect for spreadsheet manipulation.
@@ -161,11 +154,3 @@ Visit the [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/) 
 - **Free Trial**: [Try Out Free](https://releases.aspose.com/cells/net/)
 - **Temporary License**: [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Jak rozszerzyć tablicę w Excelu przy użyciu Aspose.Cells
 url: /pl/net/calculation-engine/how-to-expand-array-in-excel-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak rozszerzyć tablicę w Excelu przy użyciu Aspose.Cells
 
 Jeśli potrzebujesz **jak rozszerzyć tablicę** w arkuszu Excel z C#, ten samouczek pokazuje dokładne kroki. Utworzysz skoroszyt Excel, użyjesz dynamicznych funkcji tablicowych takich jak `EXPAND` i `REDUCE`, zastosujesz akumulator **lambda**, a na koniec **zapiszesz plik Excel** na dysku. Podejście działa z Aspose.Cells 23.10 lub nowszym i nie wymaga ręcznej instalacji Excela.
@@ -196,8 +192,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak utworzyć skoroszyt Excel w C# z dynamiczną formułą tablicową](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 - [Jak rozszerzyć tablicę w Excelu i wypełnić szablon](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
 - [Jak rozszerzyć tablicę w C# przy użyciu Aspose.Cells – przewodnik krok po kroku](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

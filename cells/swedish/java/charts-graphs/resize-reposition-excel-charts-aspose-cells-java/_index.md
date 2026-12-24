@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ändra storlek och flytta Excel-diagram med Aspose.Cells för Java
 ## Hur man laddar, ändrar storlek på och flyttar Excel-diagram med hjälp av Aspose.Cells för Java
 ### Introduktion
@@ -148,11 +141,3 @@ Nästa steg kan innefatta att skapa diagram från grunden eller anpassa andra as
 - **Köpa**För att köpa en licens, besök [Köpsida](https://purchase.aspose.com/buy).
 - **Gratis provperiod och tillfällig licens**Testa Aspose.Cells genom att ladda ner en gratis testversion eller skaffa en tillfällig licens via respektive länkar.
 Fördjupa dig i dessa resurser för att bemästra diagrammanipulationer i Excel-filer med Aspose.Cells för Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

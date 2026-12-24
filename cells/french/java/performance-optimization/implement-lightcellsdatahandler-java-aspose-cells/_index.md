@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment implémenter LightCellsDataHandler en Java avec Aspose.Cells
 
 ## Introduction
@@ -200,11 +193,3 @@ Dans ce guide, vous avez appris à mettre en œuvre `LightCellsDataHandler` en J
 - [Demande de permis temporaire](https://purchase.aspose.com/temporary-license/)
 
 En suivant ce guide, vous serez sur la bonne voie pour maîtriser le traitement de fichiers Excel en Java avec Aspose.Cells. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

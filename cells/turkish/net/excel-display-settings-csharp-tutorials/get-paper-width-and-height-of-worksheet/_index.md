@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasının Kağıt Genişliğini ve Yüksekliğini Alın
 
 ## giriiş
@@ -114,11 +108,3 @@ Temel kodlama bilgisi yardımcı olur, ancak daha kolay anlamak için eğitimler
 
 ### Daha fazla örneği nerede bulabilirim?
 The [Aspose.Cells belgeleri](https://reference.aspose.com/cells/net/) zengin örnekler ve öğretici materyaller sunuyor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

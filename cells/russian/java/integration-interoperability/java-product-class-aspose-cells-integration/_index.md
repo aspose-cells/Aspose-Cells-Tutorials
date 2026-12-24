@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать класс продукта Java с интеграцией Aspose.Cells
 
 ## Введение
@@ -209,11 +202,3 @@ class Product implements Serializable {
 
 **В4:** Как настроить вывод данных в Excel с помощью Aspose.Cells?
 - **А4:** Используйте параметры стиля ячеек, предоставляемые Aspose.Cells, для форматирования чисел, текста и многого другого.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

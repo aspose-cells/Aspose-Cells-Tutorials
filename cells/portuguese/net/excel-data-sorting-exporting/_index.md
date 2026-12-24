@@ -7,12 +7,6 @@
 "weight": 38
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Classificação e exportação de dados do Excel
 
 ## Introdução
@@ -36,11 +30,3 @@ Com o [Tutorial de exportação de valores de string HTML de células para DataT
 Aprenda a classificar dados no Excel usando uma lista de classificação personalizada com o Aspose.Cells para .NET neste tutorial abrangente.
 ### [Exportar valor de string HTML de células para DataTable no Excel](./export-html-string-value-of-cells-to-datatable-in-excel/)
 Aprenda como exportar valores de string HTML de células do Excel para uma DataTable usando o Aspose.Cells para .NET em um tutorial passo a passo simples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

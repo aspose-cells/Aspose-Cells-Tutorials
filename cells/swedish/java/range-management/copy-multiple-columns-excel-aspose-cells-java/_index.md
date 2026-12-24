@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man kopierar flera kolumner i ett Excel-arbetsblad med hjälp av Aspose.Cells Java
 ## Introduktion
 Arrangera om data effektivt i Excel med Aspose.Cells för Java. Den här omfattande guiden visar hur du automatiserar kopiering av flera kolumner i ett kalkylblad, vilket sparar tid och minskar fel.
@@ -126,11 +119,3 @@ Den här guiden behandlade hur man kopierar flera kolumner i ett kalkylblad med 
 - [Gratis nedladdningar av provversioner](https://releases.aspose.com/cells/java/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

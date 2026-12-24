@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Definir tamanho da fonte no Excel usando Aspose.Cells Java: um guia completo
 
 ## Introdução
@@ -189,12 +182,3 @@ Pronto para levar suas habilidades ao próximo nível? Experimente implementar e
 - **Download:** Acesse a versão mais recente do Aspose.Cells para Java em [página de lançamento](https://releases.aspose.com/cells/java/).
 - **Comprar:** Compre uma licença diretamente do [página de compra](https://purchase.aspose.com/buy) se você precisar de acesso total.
 - **Teste gratuito:** Comece com um teste gratuito baixando
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

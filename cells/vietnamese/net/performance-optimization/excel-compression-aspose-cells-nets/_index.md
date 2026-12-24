@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tối ưu hóa kích thước tệp Excel với mức nén Aspose.Cells .NET
 
 ## Giới thiệu
@@ -184,12 +177,3 @@ A5: Hoàn toàn có thể, hãy sử dụng tập lệnh hoặc tích hợp vào
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Nâng cao khả năng quản lý tệp Excel của bạn lên một tầm cao mới với Aspose.Cells .NET và tận hưởng hiệu suất liền mạch, tối ưu. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

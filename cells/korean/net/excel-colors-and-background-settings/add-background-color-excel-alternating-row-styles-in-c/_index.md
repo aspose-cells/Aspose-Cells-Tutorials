@@ -23,10 +23,6 @@ title: Excel에 배경색 추가 – C#에서 교대 행 스타일
 url: /ko/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에 배경색 추가 – C#에서 교대 행 스타일
 
 Ever needed to **add background color excel** rows but weren't sure how to do it without a thousand lines of fiddly code? You're not alone—most developers hit that wall when they first try to make their spreadsheets look more than just a raw dump of data.  
@@ -285,8 +281,3 @@ class Program
 ```
 
 Run the program, open `Report.xlsx`, and you’ll see the alternating background exactly as described.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

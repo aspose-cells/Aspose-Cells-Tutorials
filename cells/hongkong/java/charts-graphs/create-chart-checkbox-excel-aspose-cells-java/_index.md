@@ -44,10 +44,6 @@ url: /zh-hant/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用核取方塊建立互動式 Excel 圖表
 
 ## 簡介
@@ -339,11 +335,3 @@ A: 實務上可加入數十個；在一般伺服器硬體上，每個工作表�
 - [如何在 Excel 中使用 Aspose.Cells for Java 新增核取方塊：逐步指南](/cells/java/data-validation/add-checkbox-excel-aspose-cells-java/)
 - [使用 Aspose.Cells Java 建立動態 Excel 圖表：開發者完整指南](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [使用 Aspose.Cells Java 為 Excel 圖表新增資料標籤](/cells/java/advanced-excel-charts/chart-interactivity/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

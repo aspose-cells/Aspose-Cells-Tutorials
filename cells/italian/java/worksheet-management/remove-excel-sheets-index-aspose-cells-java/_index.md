@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rimozione efficiente di fogli Excel tramite indice con Aspose.Cells per Java
 ## Introduzione
 Gestire le cartelle di lavoro di Excel a livello di programmazione può essere complicato, soprattutto quando è necessario rimuovere in modo efficiente i fogli non necessari. Questo tutorial illustra come utilizzare **Aspose.Cells per Java** per rimuovere i fogli di lavoro in base al loro indice in modo rapido ed efficace.
@@ -135,11 +128,3 @@ Per guide e documentazione più complete:
 - **Licenza temporanea**: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto**: [Supporto alla comunità Aspose](https://forum.aspose.com/c/cells/9)
 Ci auguriamo che questo tutorial ti permetta di sfruttare appieno il potenziale di Aspose.Cells per Java nelle tue attività di gestione dati. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

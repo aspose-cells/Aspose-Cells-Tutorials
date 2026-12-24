@@ -24,10 +24,6 @@ title: Comment créer un classeur en C# – Guide étape par étape
 url: /fr/net/excel-workbook/how-to-create-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un classeur en C# – Tutoriel complet de programmation
 
 Vous vous êtes déjà demandé **comment créer un classeur** en C# sans passer des heures à chercher des exemples ? Vous n'êtes pas seul. Dans de nombreux projets — que vous construisiez un moteur de reporting, un générateur de factures ou un outil d'exportation de données — pouvoir créer un fichier Excel à la volée est un véritable gain de productivité.
@@ -257,8 +253,3 @@ La boucle manuelle vous oblige à créer des feuilles, copier les styles et gér
 * **Astuce pro :** Utilisez des noms de feuilles significatifs (`Detail_${MasterId}`) pour faciliter la navigation des utilisateurs finaux.  
 * **Attention à :** Les noms de feuilles en double lorsque deux lignes maître partagent le même ID. Assurez‑vous que votre clé maître soit réellement unique.  
 * **Astuce de performance :** Si vous générez des milliers de lignes, appelez `Workbook.BeginUpdate()` avant le traitement et `Workbook.EndUpdate
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

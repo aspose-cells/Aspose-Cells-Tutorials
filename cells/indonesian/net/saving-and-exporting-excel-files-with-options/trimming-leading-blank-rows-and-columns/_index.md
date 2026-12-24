@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memangkas Baris dan Kolom Kosong Terkemuka saat Mengekspor
 
 ## Bevezetés
@@ -89,11 +83,3 @@ Anda dapat mengekspor ke berbagai format, termasuk CSV, XLSX, PDF, dan banyak la
 Anda dapat menjelajahi berbagai tutorial dan dokumentasi di [Situs Dokumentasi Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### Apa yang harus saya lakukan jika saya menghadapi masalah dengan Aspose.Cells?
 Anda dapat mencari dukungan dan saran dari [Aspose Fórum](https://forum.aspose.com/c/cells/9) untuk mendapatkan bantuan dari masyarakat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

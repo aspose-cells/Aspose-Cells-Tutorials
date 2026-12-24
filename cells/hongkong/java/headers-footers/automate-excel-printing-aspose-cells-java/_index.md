@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 在 Java 中自動執行 Excel 列印
 
 釋放 Aspose.Cells for Java 的強大功能，輕鬆自動執行 Excel 列印任務。本綜合指南將引導您使用 Aspose.Cells（一個專為輕鬆處理 Excel 文件而設計的頂級庫）從 Excel 文件建立工作簿、存取工作表以及列印工作簿和單一工作表。
@@ -211,11 +204,3 @@ Aspose.Cells for Java 提供了多種功能。以下是一些實際用例：
 - **購買**： [購買 Aspose.Cells](https://purchase.aspose.com/buy)
 - **免費試用**： [免費試用 Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **臨時執照**：[申請臨時許可證]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

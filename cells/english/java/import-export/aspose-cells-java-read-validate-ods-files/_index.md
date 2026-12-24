@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Tutorial: How to Read and Validate ODS Files Effectively
 
 In today's fast-paced business environment, efficiently handling spreadsheet data is crucial for decision-making and reporting. OpenDocument Spreadsheet (ODS) files can be complex to manage without the right tools. This tutorial will guide you through using Aspose.Cells for Java to read and validate ODS files seamlessly.
@@ -197,11 +190,3 @@ Explore more advanced features of Aspose.Cells by diving into its comprehensive 
 - **Free Trial:** [Aspose Cells Free Trial](https://releases.aspose.com/cells/java/)
 - **Temporary License:** [Request Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum:** [Aspose Support](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

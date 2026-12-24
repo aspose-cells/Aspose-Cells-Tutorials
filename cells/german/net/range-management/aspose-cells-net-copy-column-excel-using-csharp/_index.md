@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So kopieren Sie eine einzelne Spalte in Excel mit C# und Aspose.Cells .NET
 
 ## Einführung
@@ -152,12 +145,3 @@ Um Ihr Verständnis zu vertiefen, experimentieren Sie mit verschiedenen von Aspo
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Erkunden Sie diese Ressourcen, während Sie Ihre Fähigkeiten mit Aspose.Cells für .NET erweitern. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

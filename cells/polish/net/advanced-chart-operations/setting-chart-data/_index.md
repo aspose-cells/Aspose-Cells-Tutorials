@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawianie danych wykresu
 
 ## Wstęp
@@ -166,11 +160,3 @@ Oczywiście! Możesz uzyskać dostęp do bezpłatnej wersji próbnej [Tutaj](htt
 
 ### Jak uzyskać pomoc techniczną dotyczącą Aspose.Cells?  
 Aby uzyskać pomoc, możesz odwiedzić stronę [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

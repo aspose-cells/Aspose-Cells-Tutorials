@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man kopierar en enda kolumn i Excel med hjälp av C# med Aspose.Cells .NET
 
 ## Introduktion
@@ -152,12 +145,3 @@ För att ytterligare förstå, prova att experimentera med olika metoder som til
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Utforska gärna dessa resurser när du utökar dina kunskaper med Aspose.Cells för .NET. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

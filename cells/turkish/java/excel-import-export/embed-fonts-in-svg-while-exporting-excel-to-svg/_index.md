@@ -53,10 +53,6 @@ title: Excel'i SVG olarak dışa aktarırken SVG'ye yazı tiplerini göm
 url: /tr/java/excel-import-export/embed-fonts-in-svg-while-exporting-excel-to-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i SVG'ye dışa aktarırken SVG'ye yazı tiplerini gömme
 
 Eğer **Excel'i SVG'ye dışa aktarırken SVG'ye yazı tiplerini gömmeniz** gerekiyorsa, bu öğretici Aspose.Cells for Java ile bunu tam olarak nasıl yapacağınızı gösterir. Ayrıca **yazdırma alanını ayarlama**, **yazdırma seçeneklerini ayarlama** ve **WRAPCOLS işlevini kullanma** konularını da kapsayarak verileri düzeni kaybetmeden biçimlendireceksiniz.
@@ -225,8 +221,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells for .NET Kullanarak Excel'de Yazdırma Alanı Nasıl Ayarlanır](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Excel'de Yazdırma Alanı Ayarlama – Aspose Cells .NET](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Excel'de Yazdırma Alanı Ayarlama – Aspose Cells .NET](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

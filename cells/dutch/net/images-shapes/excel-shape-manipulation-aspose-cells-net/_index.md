@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vormmanipulatie in Excel onder de knie krijgen met Aspose.Cells .NET
 
 ## Invoering
@@ -177,11 +170,3 @@ Klaar om de visuele aspecten van uw Excel-document onder controle te krijgen? Pr
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door deze handleiding te volgen, bent u goed op weg om Excel-documentbewerking met Aspose.Cells voor .NET onder de knie te krijgen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

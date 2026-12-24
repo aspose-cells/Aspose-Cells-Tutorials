@@ -79,10 +79,6 @@ title: Comment répéter les feuilles de calcul – Guide complet pour l’autom
 url: /fr/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment répéter des feuilles de calcul – Guide complet pour l'automatisation Excel
 
 Vous vous êtes déjà demandé **comment répéter des feuilles de calcul** dans un fichier Excel sans les copier manuellement une par une ? Vous n'êtes pas le seul. Dans de nombreux scénarios de reporting, vous avez une feuille modèle que vous devez dupliquer pour chaque mois, département ou toute autre tranche de données. La bonne nouvelle ? En quelques lignes de C#, vous pouvez **générer des feuilles Excel dynamiques** automatiquement, laissant le classeur croître avec vos données.
@@ -248,8 +244,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Générer des rapports Excel dynamiques en utilisant Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Comment fusionner et renommer des feuilles Excel en utilisant Aspose.Cells pour .NET : guide étape par étape](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Comment fusionner des feuilles de calcul Excel en utilisant Aspose.Cells pour .NET : guide complet](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

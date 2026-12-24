@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách lưu tệp Excel ở nhiều định dạng bằng Aspose.Cells .NET (Hướng dẫn năm 2023)
 
 ## Giới thiệu
@@ -187,11 +180,3 @@ Bạn đã sẵn sàng triển khai giải pháp này chưa? Hãy dùng thử ng
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Đơn xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

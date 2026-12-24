@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wdrożyć sprawdzanie wersji dla Aspose.Cells w C#: kompleksowy przewodnik
 
 ## Wstęp
@@ -147,11 +140,3 @@ W tym samouczku omówiono konfigurację i używanie sprawdzania wersji dla Aspos
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Dzięki temu kompleksowemu przewodnikowi możesz bezproblemowo zintegrować Aspose.Cells dla .NET ze swoimi projektami i utrzymać solidny system. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # さまざまな形式でファイルを保存する
 
 ## 導入
@@ -65,11 +59,3 @@ Aspose.Cells for .NET を使用して XLSX ファイルを保存する方法を�
 ### [C#でXLSBを保存する方法 – ステップバイステップガイド](./how-to-save-xlsb-in-c-step-by-step-guide/)
 ### [C# で Aspose.Cells を使用したフラット OPC チュートリアルの完了方法](./how-to-complete-a-flat-opc-tutorial-with-aspose-cells-in-c/)
 C# で Aspose.Cells を使用してフラット OPC チュートリアルを完了する方法を学びます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

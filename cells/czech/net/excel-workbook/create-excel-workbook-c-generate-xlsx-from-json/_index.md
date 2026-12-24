@@ -23,10 +23,6 @@ title: Vytvořte Excel sešit v C# – Generujte XLSX z JSON
 url: /cs/net/excel-workbook/create-excel-workbook-c-generate-xlsx-from-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte Excel sešit C# – Generujte XLSX z JSONu
 
 Už jste někdy potřebovali **create excel workbook c#** z JSON payloadu a přemýšleli, proč je proces nešikovný? Nejste v tom sami. V tomto tutoriálu projdeme čisté, end‑to‑end řešení, které **generates excel from json** a umožní vám **save workbook as xlsx** pomocí několika řádků kódu.
@@ -207,8 +203,3 @@ Nyní už víte, jak **create excel workbook c#**, naplnit jej JSON a **save wor
 Dále zkuste přidat řádek záhlaví, aplikovat styly buněk nebo načíst předpřipravenou šablonu, aby výstup vypadal profesionálně. Můžete také zkusit exportovat více listů tím, že předáte JSON objekt obsahující pole pro každý list – ideální pro úlohy **convert json to spreadsheet**, které zahrnují vztahy master‑detail.
 
 Klidně upravujte kód, experimentujte s většími datovými sadami a sdílejte své výsledky. Šťastné programování a užívejte si převod JSON do krásných Excel sešitů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como adicionar planilhas a um arquivo Excel existente usando Aspose.Cells para .NET
 
 ## Introdução
@@ -150,11 +143,3 @@ Neste guia, você aprendeu a usar o Aspose.Cells para .NET para adicionar planil
 - [Download de teste gratuito](https://releases.aspose.com/cells/net/)
 - [Informações sobre licença temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

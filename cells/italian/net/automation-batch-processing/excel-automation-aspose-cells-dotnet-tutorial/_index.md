@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare l'automazione di Excel con Aspose.Cells .NET: un tutorial completo
 
 ## Introduzione
@@ -242,12 +235,3 @@ Ora hai imparato come automatizzare le attività ripetitive in Excel utilizzando
 - "Automazione di Excel con Aspose.Cells"
 - "Aspose.Cells .NET"
 - "Elaborazione intelligente dei marcatori in Excel"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

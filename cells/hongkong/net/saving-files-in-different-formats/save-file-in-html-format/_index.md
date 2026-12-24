@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以 HTML 格式儲存文件
 
 ## 介紹
@@ -85,11 +79,3 @@ Aspose.Cells for .NET 是一個 .NET 函式庫，允許使用者建立、操作�
 絕對地！您可以在 [Aspose 支援論壇](https://forum。aspose.com/c/cells/9).
 ### 如何取得臨時執照？
 您可以透過此連結申請臨時許可證： [臨時執照](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

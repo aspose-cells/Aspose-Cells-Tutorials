@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skydda specifik rad i Excel-arbetsblad
 
 ## Introduktion
@@ -158,11 +152,3 @@ Nej, Aspose.Cells är ett .NET-bibliotek och kan fungera offline när du väl ha
 
 ### Var kan jag få support för Aspose.Cells?  
 För eventuella frågor eller support kan du besöka [Aspose supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

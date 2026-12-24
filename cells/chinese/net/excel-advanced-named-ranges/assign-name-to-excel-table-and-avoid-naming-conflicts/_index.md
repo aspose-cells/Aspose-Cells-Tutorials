@@ -29,10 +29,6 @@ title: 为 Excel 表格指定名称并避免命名冲突
 url: /zh/net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 为 Excel 表分配名称并避免命名冲突
 
 如果您需要在 C# 项目中 **assign name to Excel table**，本指南将向您展示具体步骤。您还将看到 **how to define named range** 的正确用法，并了解在 **add table to worksheet** 时的影响。
@@ -225,8 +221,3 @@ static void AddTableWithUniqueName(Worksheet ws, string baseName, int rows, int 
 - [如何使用 C# 重命名 Excel 表 – 步骤指南](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [将表转换为范围](/cells/english/net/tables-and-lists/converting-table-to-range/)
 - [如何在 C# 中复制透视表 – 将 Excel 转换为 PPTX、复制范围并创建文本框](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

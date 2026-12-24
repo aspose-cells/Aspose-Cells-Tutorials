@@ -60,10 +60,6 @@ title: Dátum és idő feldolgozása japán császári uralkodás szerint az Asp
 url: /hu/net/excel-custom-number-date-formatting/parse-datetime-with-japanese-emperor-reign-using-aspose-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dátum és idő elemzése japán császári uralkodás alapján az Aspose.Cells használatával
 
 Ha egy .NET alkalmazásban **dátum és idő elemzésére japán császári uralkodás alapján** van szükséged, ez az útmutató pontosan megmutatja, hogyan teheted ezt meg az Aspose.Cells segítségével. A japán era naptár engedélyezésével, egy era‑alapú karakterlánc írásával és a kapott `DateTime` érték kiolvasásával megbízható, kultúrára érzékeny dátumokat kapsz manuális karakterlánc‑manipuláció nélkül.
@@ -257,8 +253,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Japán era dátumok elemzése Excelben – Teljes útmutató C# fejlesztőknek](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
 - [Hogyan elemezzünk japán dátumokat C#‑ban – Teljes útmutató](/cells/english/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
 - [Hogyan valósítsunk meg dátumvalidációt .NET‑ben az Aspose.Cells használatával: Átfogó útmutató](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

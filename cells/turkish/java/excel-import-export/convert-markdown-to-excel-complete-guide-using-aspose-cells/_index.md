@@ -55,10 +55,6 @@ title: Markdown'ı Excel'e Dönüştür – Aspose.Cells Kullanarak Tam Rehber
 url: /tr/java/excel-import-export/convert-markdown-to-excel-complete-guide-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown'ı Excel'e Dönüştür – Aspose.Cells Kullanarak Tam Kılavuz
 
 Hiç **convert markdown to excel** yapmanız gerekti ama gömülü resimleri korumanın nasıl olacağını bilmiyor muydunuz? Yalnız değilsiniz—birçok geliştirici rapor hatlarını otomatikleştirirken bu soruna takılıyor. Bu öğreticide, sadece **convert markdown to excel** yapmakla kalmayıp aynı zamanda **load markdown with images** ve sonunda **save workbook as xlsx** yaparak tek bir piksel bile kaybetmeden bir çözüm üzerinden adım adım ilerleyeceğiz.
@@ -228,8 +224,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells for Java Kullanarak Excel'i Markdown Olarak Yükleme ve Kaydetme](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
 - [Aspose.Cells .NET ile Excel'i Markdown'a Dönüştürme: Kapsamlı Kılavuz](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
 - [Aspose Cells Java Excel'den Markdown'a](/cells/german/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

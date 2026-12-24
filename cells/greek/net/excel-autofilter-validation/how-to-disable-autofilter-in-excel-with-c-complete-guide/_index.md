@@ -48,10 +48,6 @@ title: Πώς να απενεργοποιήσετε το autofilter στο Excel
 url: /el/net/excel-autofilter-validation/how-to-disable-autofilter-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να απενεργοποιήσετε το autofilter στο Excel με C# – πλήρης οδηγός
 
 Αν χρειάζεστε να **απενεργοποιήσετε το autofilter στο Excel**, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε από C#. Είτε καθαρίζετε μια αναφορά πριν τη δημοσίευση είτε αυτοματοποιείτε μια διαδικασία εξαγωγής δεδομένων, η αφαίρεση του φίλτρου εξασφαλίζει ότι το φύλλο εργασίας εμφανίζει κάθε γραμμή. Θα μάθετε επίσης πώς να **αφαιρέσετε το autofilter από πίνακα Excel** με μία ενιαία, αξιόπιστη κλήση.
@@ -232,8 +228,3 @@ foreach (var tbl in worksheet.Tables)
 - [How to remove autofilter from Excel tables using C#](/cells/english/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/)
 - [Clear filter UI in Excel with C# – Remove AutoFilter Button](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [How to Use AutoFilter in C# Excel Automation – Full Step‑by‑Step Guide](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

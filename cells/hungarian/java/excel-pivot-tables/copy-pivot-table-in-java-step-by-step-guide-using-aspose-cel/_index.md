@@ -52,10 +52,6 @@ title: Pivot tábla másolása Java-ban – lépésről‑lépésre útmutató a
 url: /hu/java/excel-pivot-tables/copy-pivot-table-in-java-step-by-step-guide-using-aspose-cel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot tábla másolása Java-ban – lépésről lépésre útmutató az Aspose.Cells használatával
 
 Ha **pivot táblát** kell másolnia egy munkalapról egy másikra Java-ban, ez az útmutató pontosan megmutatja, hogyan teheti ezt meg az Aspose.Cells segítségével. Akár programozottan generál jelentéseket, akár adatátviteli eszközt épít, egy teljes, futtatható példát fog látni, amely megőrzi a pivot tábla definícióját és adatait.
@@ -202,8 +198,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan frissítsük az Excel Pivot Table forrást az Aspose.Cells for Java segítségével: Átfogó útmutató](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Excel Pivot Table manipuláció Aspose Cells Java](/cells/hongkong/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [Új Excel munkafüzet létrehozása – Pivot tábla másolása és duplikálása](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

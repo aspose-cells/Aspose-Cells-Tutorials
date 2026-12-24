@@ -24,10 +24,6 @@ title: Új munkafüzet létrehozása C#-ban – képlet hozzáadása és Excel-f
 url: /hu/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új munkafüzet létrehozása C#-ban – Képlet hozzáadása és Excel fájl mentése
 
 Gondolkodtál már azon, hogyan lehet **create new workbook** objektumokat kódolásból létrehozni anélkül, hogy valaha megnyitnád az Excelt? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy táblázatot kell gyorsan generálni – lehet ez egy jelentés, egy export, vagy egy gyors adatkiíratás.  
@@ -230,8 +226,3 @@ Most már tudod, hogyan kell **create new workbook**, **add formula to cell**, �
 Mi a következő? Próbáld meg kicserélni a konstans tömböt egy tartományhivatkozásra, kísérletezz különböző `EXPAND` dimenziókkal, vagy láncolj több képletet a munkalapok között. Ugyanez a minta működik diagramoknál, stílusoknál és még a pivot tábláknál is – ezért folytasd a felfedezést.
 
 Ha bármilyen problémába ütköztél, hagyj megjegyzést alább. Boldog kódolást, és élvezd a programozott Excel erejét!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

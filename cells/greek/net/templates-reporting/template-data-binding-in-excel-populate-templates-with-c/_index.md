@@ -24,10 +24,6 @@ title: 'Δεσμευση δεδομένων προτύπου στο Excel: Συ�
 url: /el/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δεσμεύση Δεδομένων Προτύπου σε Excel – Συμπλήρωση Προτύπων με C#
 
 Έχετε αναρωτηθεί ποτέ πώς να κάνετε **δεσμεύση δεδομένων προτύπου** σε Excel χωρίς ατελείωτους βρόχους VBA; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν εμπόδιο όταν πρέπει να γεμίσουν μια αναφορά Excel από κώδικα, ειδικά όταν η διάταξη είναι ήδη σχεδιασμένη. Τα καλά νέα; Με μερικές γραμμές C# μπορείτε να συμπληρώσετε ένα πρότυπο Excel, να αυτοματοποιήσετε την αναφορά Excel και να δημιουργήσετε μια αναφορά από πρότυπο σε δευτερόλεπτα.
@@ -252,8 +248,3 @@ namespace ExcelTemplateBindingDemo
 Έχετε ερωτήσεις ή δύσκολο σενάριο; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
 
 ![παράδειγμα δεσμεύσης δεδομένων προτύπου σε Excel](https://example.com/images/template-data-binding.png "παράδειγμα δεσμεύσης δεδομένων προτύπου σε Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

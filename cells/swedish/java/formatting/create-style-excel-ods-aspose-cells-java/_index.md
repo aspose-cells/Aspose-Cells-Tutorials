@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa och formatera Excel/ODS-filer med Aspose.Cells för Java: En omfattande guide
 
 ## Introduktion
@@ -170,12 +163,3 @@ Utforska mer avancerade funktioner i Aspose.Cells, som att skapa diagram, formel
 - **Gratis provperiod**: [Aspose.Cells Gratis provperiod](https://releases.aspose.com/cells/java/)
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose Forum Support](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

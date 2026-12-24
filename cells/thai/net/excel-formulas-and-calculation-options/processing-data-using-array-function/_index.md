@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผลข้อมูลโดยใช้ฟังก์ชันอาร์เรย์ใน Excel
 
 ## การแนะนำ
@@ -120,11 +114,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังส�
 คุณสามารถรับการสนับสนุนจากฟอรั่ม Aspose [ที่นี่](https://forum.aspose.com/c/cells/9) สำหรับการแก้ไขปัญหาหรือข้อสงสัยเฉพาะใดๆ
 ### ฉันสามารถหาเอกสารโดยละเอียดได้ที่ไหน
 เอกสารรายละเอียดมีให้ [ที่นี่](https://reference.aspose.com/cells/net/) สำหรับคุณสมบัติและฟังก์ชันทั้งหมด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

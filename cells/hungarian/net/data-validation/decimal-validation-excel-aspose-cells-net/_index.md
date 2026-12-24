@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Decimális validáció implementálása Excel cellákban az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -172,11 +165,3 @@ A következő lépések magukban foglalhatják az Aspose.Cells fejlettebb funkci
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje el alkalmazni ezeket a technikákat még ma, hogy egyszerűsítse Excel adatkezelési folyamatait az Aspose.Cells for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή μορφοποίησης σε μια γραμμή του Excel μέσω προγραμματισμού
 
 ## Εισαγωγή
@@ -123,12 +117,3 @@ workbook.Save(dataDir + "book1.out.xls");
 Ναι, όπως και με τις γραμμές, μπορείτε να αποκτήσετε πρόσβαση στις στήλες χρησιμοποιώντας το `Columns` συλλογή και να εφαρμόσετε στυλ σε αυτά.
 ### Μπορώ να χρησιμοποιήσω το Aspose.Cells με εφαρμογές .NET Core;  
 Ναι, το Aspose.Cells είναι πλήρως συμβατό με το .NET Core, επιτρέποντάς σας να το χρησιμοποιείτε σε διαφορετικές πλατφόρμες.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

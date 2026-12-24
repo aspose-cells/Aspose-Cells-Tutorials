@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kết xuất Excel thành PDF với Xử lý lỗi bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -143,12 +136,3 @@ Hướng dẫn này cung cấp cách tiếp cận chi tiết để xử lý lỗ
 - **Mua**: [Mua Aspose.Cells](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Dùng thử Aspose.Cells miễn phí](https://releases.aspose.com/cells/java/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Excel을 PowerPoint로 내보내기 – 완전한 C# 가이드
 url: /ko/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 PowerPoint로 내보내기 – 완전한 C# 가이드
 
 Excel을 **PowerPoint로 내보내**야 하나요? 올바른 곳에 오셨습니다. 주간 영업 프레젠테이션을 만들든 보고 파이프라인을 자동화하든, Excel 워크시트를 PowerPoint 슬라이드 데크로 변환하면 복사‑붙여넣기 작업에 소요되는 시간을 크게 절약할 수 있습니다.  
@@ -239,8 +235,3 @@ A: 전혀 문제 없습니다. Aspose.Cells는 순수 .NET 라이브러리이며
 코드를 실행해 보고 인쇄 영역을 조정하면 Excel 데이터가 마법처럼 PowerPoint에 나타나는 것을 확인할 수 있습니다—수동 복사‑붙여넣기가 필요 없습니다. 문제가 발생하면 Aspose.Cells 문서를 확인하거나 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!  
 
 ![Diagram showing export excel to powerpoint workflow](/images/export-excel-to-powerpoint.png "export excel to powerpoint workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

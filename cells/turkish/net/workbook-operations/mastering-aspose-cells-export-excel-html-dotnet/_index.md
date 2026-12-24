@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells ile Excel'i .NET'te HTML'ye Aktarma: Adım Adım Kılavuz
 
 Veri yönetimi alanında, karmaşık Excel dosyalarını HTML gibi erişilebilir biçimlere dönüştürmek erişilebilirliği ve kullanılabilirliği önemli ölçüde artırabilir. İster Excel işlevlerini .NET uygulamalarınıza entegre eden bir geliştirici olun, ister sorunsuz çapraz platform veri sunumu hedefleyen bir yönetici olun, Aspose.Cells for .NET güçlü çözümler sunar. Bu kapsamlı kılavuz, Aspose.Cells lisansını kurma ve Excel sayfalarını zahmetsizce HTML'ye aktarma konusunda size yol gösterecektir.
@@ -214,12 +207,3 @@ Sonraki adımlar olarak, Aspose.Cells içinde koşullu biçimlendirme dışa akt
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET ile Excel veri manipülasyonunda ustalaşma yolculuğunuza bugün başlayın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

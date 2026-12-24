@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปกป้องคอลัมน์ในเวิร์กชีตโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -118,12 +112,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 ใช่ คุณสามารถส่งรหัสผ่านเป็นพารามิเตอร์ได้ `sheet.Protect("yourPassword")` เพื่อให้แน่ใจว่าผู้ใช้ที่ได้รับอนุญาตเท่านั้นที่สามารถยกเลิกการป้องกันแผ่นงานได้
 ### เป็นไปได้ไหมที่จะปกป้องเซลล์แต่ละเซลล์แทนที่จะเป็นคอลัมน์ทั้งหมด?  
 ใช่ คุณสามารถล็อคเซลล์แต่ละเซลล์ได้โดยการเข้าถึงรูปแบบของแต่ละเซลล์และใช้คุณสมบัติล็อคกับเซลล์เหล่านั้น
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Autoriser l'apostrophe initiale
 
 ## Introduction
@@ -162,11 +156,3 @@ Aspose.Cells prend en charge une variété de formats, tels que XLS, XLSX, CSV e
 
 ### Comment acheter une licence pour Aspose.Cells ?
 Vous pouvez acheter une licence pour Aspose.Cells directement depuis leur page d'achat [ici](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

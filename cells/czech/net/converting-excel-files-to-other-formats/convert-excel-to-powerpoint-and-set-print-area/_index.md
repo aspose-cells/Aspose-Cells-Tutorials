@@ -35,10 +35,6 @@ title: Převést Excel do PowerPointu a nastavit oblast tisku
 url: /cs/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod Excelu do PowerPointu a nastavení tiskové oblasti
 
 Pokud potřebujete **convert Excel to PowerPoint**, tento průvodce vám přesně ukáže, jak to provést v C#. Definováním tiskové oblasti nejprve, řídíte, které buňky se zobrazí na každém snímku, a výsledný soubor PPTX odpovídá vašim očekáváním rozvržení. Řešení také odpovídá na otázky „how to export Excel“ a „how to set print area“ pomocí stejné základny kódu.
@@ -245,8 +241,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area in Excel and Export to PowerPoint – Step‑by‑Step Guide](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Set Print Area Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

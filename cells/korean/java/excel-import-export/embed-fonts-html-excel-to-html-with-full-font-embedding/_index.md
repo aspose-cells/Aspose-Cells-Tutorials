@@ -59,10 +59,6 @@ title: 글꼴 포함 HTML – Excel을 HTML로 전체 글꼴 포함
 url: /ko/java/excel-import-export/embed-fonts-html-excel-to-html-with-full-font-embedding/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Embed Fonts HTML – Excel 워크북을 HTML로 변환하는 완전 가이드
 
 브라우저에서 Excel 시트가 정확히 동일하게 보이도록 **embed fonts HTML** 하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. Excel에서 HTML을 생성할 때 글꼴을 임베드하지 않으면, 특히 원본 워크북이 사용자 정의 글꼴이나 시스템에 없는 글꼴을 사용할 경우 결과가 들쭉날쭉하게 보이는 경우가 많습니다.  
@@ -256,17 +252,10 @@ We’ve covered everything you need to **embed fonts HTML** when performing an *
 
 Give it a try with your own Excel files, experiment with selective font embedding, and watch your web pages retain the exact look
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert Excel to HTML Using Aspose.Cells Java : A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java : How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells Java : A Comprehensive Guide](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

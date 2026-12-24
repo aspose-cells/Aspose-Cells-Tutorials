@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat validaci časových dat pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -181,11 +174,3 @@ A5: Rozhodně. Iterujte přes každý list `Validations` kolekce pro nastavení 
 - **Podpora**: [Fórum komunity](https://forum.aspose.com/c/cells/9)
 
 Tato komplexní příručka vás vybaví znalostmi a nástroji pro implementaci validace časových dat v Excelu pomocí Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

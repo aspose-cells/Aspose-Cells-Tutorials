@@ -6,14 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
 # Skrýt mřížku v Excelu pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -151,12 +143,3 @@ Díky tomuto tutoriálu jste se naučili, jak pomocí Aspose.Cells for .NET skr�
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Začněte experimentovat s Aspose.Cells ještě dnes a posuňte manipulaci s excelovými soubory na další úroveň!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

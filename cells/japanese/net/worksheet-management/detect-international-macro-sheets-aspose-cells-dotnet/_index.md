@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して国際マクロシートを検出する方法
 
 ## 導入
@@ -184,12 +177,3 @@ Aspose.Cells の使用中にパフォーマンスを最適化するには:
 - [サポートとコミュニティフォーラム](https://forum.aspose.com/c/cells/9)
 
 この包括的なガイドに従うことで、Aspose.Cells を使用した .NET アプリケーションに国際的なマクロシート検出を実装できるようになります。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

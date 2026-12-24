@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dagen bijwerken met behoud van de geschiedenis van revisielogboeken in gedeelde werkmappen met Aspose.Cells .NET
 
 ## Invoering
@@ -173,11 +166,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u revisielogboeken in gedeel
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door deze uitgebreide handleiding te volgen, bent u goed toegerust om revisielogboeken in gedeelde werkmappen effectief te beheren met Aspose.Cells voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

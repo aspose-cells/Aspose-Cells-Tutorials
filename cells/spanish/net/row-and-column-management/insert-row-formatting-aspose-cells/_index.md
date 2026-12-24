@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar fila con formato en Aspose.Cells .NET
 
 ## Introducción
@@ -105,12 +99,3 @@ Sí, es importante cerrar la secuencia de archivos para liberar cualquier recurs
 Aspose.Cells admite varios formatos, incluidos XLSX, CSV y PDF, entre otros.
 ### ¿Cómo puedo obtener más información sobre las características de Aspose.Cells?
 Puede explorar más características y funcionalidades visitando el [documentación](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

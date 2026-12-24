@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tùy chỉnh nhãn biểu đồ Excel với Aspose.Cells cho .NET: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -152,12 +145,3 @@ Bước tiếp theo? Khám phá thêm những gì Aspose.Cells cung cấp bằng
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/cells/net/)
 
 Khám phá thế giới giải pháp Excel tự động với Aspose.Cells và nâng cao khả năng trình bày dữ liệu của bạn ngay hôm nay!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

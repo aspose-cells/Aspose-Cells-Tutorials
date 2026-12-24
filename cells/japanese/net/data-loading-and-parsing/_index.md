@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ファイルの読み込みと解析
 
 ## 導入
@@ -75,11 +69,3 @@ Aspose.Cells for .NET を使用して、JSON データから Excel ファイル�
 このステップバイステップガイドでは、Aspose.Cells for .NET を使用して、セル内の日付を読み取る方法を学びます。
 ### [C#で和暦日付を解析する – 完全ガイド](./parse-japanese-era-date-in-c-complete-guide/)
 C#で和暦（元号）の日付文字列をDateTimeに変換する方法をステップバイステップで解説します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

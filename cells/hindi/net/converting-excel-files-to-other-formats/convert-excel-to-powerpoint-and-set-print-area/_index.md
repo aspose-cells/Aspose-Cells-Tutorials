@@ -37,10 +37,6 @@ title: एक्सेल को पॉवरपॉइंट में बदल
 url: /hi/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को PowerPoint में परिवर्तित करें और प्रिंट एरिया सेट करें
 
 यदि आपको **Excel को PowerPoint में परिवर्तित करना** है, तो यह गाइड आपको C# में इसे कैसे करना है, बिल्कुल दिखाता है। पहले प्रिंट एरिया निर्धारित करके, आप नियंत्रित करते हैं कि प्रत्येक स्लाइड पर कौन‑से सेल दिखेंगे, और अंतिम PPTX फ़ाइल आपके लेआउट अपेक्षाओं से मेल खाती है। यह समाधान “how to export Excel” और “how to set print area” दोनों प्रश्नों का उत्तर उसी कोड बेस का उपयोग करके देता है।
@@ -247,8 +243,3 @@ namespace ExcelToPowerPointDemo
 - [Aspose.Cells for .NET का उपयोग करके Excel में प्रिंट एरिया कैसे सेट करें](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Excel में प्रिंट एरिया सेट करें और PowerPoint में एक्सपोर्ट करें – चरण‑दर‑चरण गाइड](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Excel में प्रिंट एरिया सेट करें – Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

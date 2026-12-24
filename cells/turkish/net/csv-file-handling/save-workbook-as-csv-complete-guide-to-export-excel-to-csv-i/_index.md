@@ -59,10 +59,6 @@ title: Çalışma Kitabını CSV Olarak Kaydet – C#'ta Excel'i CSV'ye Aktarmak
 url: /tr/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Kitabını CSV Olarak Kaydet – C#'ta Excel'i CSV'ye Aktarmanın Tam Kılavuzu
 
 Hiç **çalışma kitabını CSV olarak kaydet**menin hassasiyeti kaybetmeden nasıl yapılacağını merak ettiniz mi? Belki bir Excel dosyasını bir metin düzenleyicisine sürükleyip sayıları bozulmuş bir şekilde gördünüz. Bu hayal kırıklığı gerçek, özellikle bilimsel gösterimin (scientific notation) aşağı akış analizleri için bozulmadan kalması gerektiğinde. Bu öğreticide **Excel'i CSV'ye aktarma** adımlarını C# kullanarak adım adım gösterecek, çıktıyı sayılar beş anlamlı basamak doğruluğunu koruyacak şekilde yapılandıracağız ve “Excel'i CSV olarak nasıl kaydederim” sorusuna kesin bir yanıt vereceğiz.
@@ -269,14 +265,8 @@ Bu kılavuzu faydalı bulduysanız GitHub'da yıldız verin, ekip arkadaşların
 
 ## Bir Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Aspose Cells Java Load Save Excel Csv](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Trim Save Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

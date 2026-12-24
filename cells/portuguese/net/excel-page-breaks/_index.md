@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quebras de página do Excel
 
 ## Introdução
@@ -35,11 +29,3 @@ se você quiser remover apenas algumas quebras de página? É aí que entra o no
 | [Adicionar quebras de página no Excel](./excel-add-page-breaks/) | Aprenda a adicionar quebras de página facilmente no Excel usando o Aspose.Cells para .NET neste guia passo a passo. Simplifique suas planilhas. |  
 | [Excel Limpar todas as quebras de página](./excel-clear-all-page-breaks/) | Descubra um guia simples para limpar todas as quebras de página no Excel usando o Aspose.Cells para .NET. Siga nosso tutorial passo a passo para obter resultados rápidos. |  
 | [Excel Remover Quebra de Página Específica](./excel-remove-specific-page-break/) | Aprenda facilmente como remover quebras de página específicas de arquivos do Excel usando o Aspose.Cells para .NET neste guia abrangente passo a passo. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

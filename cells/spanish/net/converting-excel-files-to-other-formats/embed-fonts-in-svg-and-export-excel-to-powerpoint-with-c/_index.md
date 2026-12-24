@@ -48,10 +48,6 @@ title: Incrustar fuentes en SVG y exportar Excel a PowerPoint con C#
 url: /es/net/converting-excel-files-to-other-formats/embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incrustar fuentes en SVG y exportar Excel a PowerPoint con C#
 
 Si necesitas **incrustar fuentes en SVG** mientras trabajas con archivos Excel en C#, esta guía te muestra una solución completa, de extremo a extremo. También aprenderás a **exportar Excel a PowerPoint**, **guardar el libro como SVG** y **poblar Excel desde JSON** usando Aspose.Cells para .NET.
@@ -229,8 +225,6 @@ Smart Marker escanea la plantilla en busca de marcadores rodeados por `${}`. Cua
 
 A continuación se muestra una aplicación de consola mínima que demuestra los cuatro escenarios en un solo ejecutable. Puedes ejecutarla después de ajustar las rutas de archivo.
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -238,8 +232,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo incrustar fuentes en SVG al convertir archivos Excel a SVG y PowerPoint](/cells/english/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
 - [Guardar libro de Excel como PDF con fuentes personalizadas usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Incrustar fuentes en HTML – Exportar libro de Excel a HTML con Aspose.Cells](/cells/english/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Decimális adatérvényesítés Excelben
 
 ## Bevezetés
@@ -78,7 +72,6 @@ Workbook workbook = new Workbook();
 Gondoljon a munkafüzetre úgy, mint egy üres vászonra az adatai számára. Ezen a ponton még nincs tartalma, de készen áll a festésre.
 
 ## 4. lépés: A munkalap létrehozása és elérése
-
 
 Most hozzunk létre egy munkalapot, és nyissuk meg a munkafüzet első lapját:
 
@@ -218,11 +211,3 @@ Az Aspose.Cells segítségével különféle adattípusokat validálhatsz, bele�
 
 ### Hol találok további Aspose.Cells dokumentációt?
 Böngészheted a kiterjedt dokumentációt [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

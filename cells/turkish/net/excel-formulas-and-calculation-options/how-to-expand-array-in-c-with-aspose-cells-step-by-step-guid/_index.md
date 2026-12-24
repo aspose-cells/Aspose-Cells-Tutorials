@@ -24,10 +24,6 @@ title: Aspose.Cells ile C#'ta Diziyi Genişletme – Adım Adım Rehber
 url: /tr/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose.Cells Kullanarak Dizi Nasıl Genişletilir – Adım Adım Kılavuz
 
 Excel sayfasındaki bir diziyi C# ile karışık döngüler kullanmadan **diziyi nasıl genişleteceğinizi** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, küçük bir sabit diziyi daha büyük bir sütun ya da satır haline getirmesi gerektiğinde bir çıkmaza giriyor. İyi haber? Aspose.Cells bunu bir espri gibi kolaylaştırıyor ve tek bir Excel formülüyle yapabiliyorsunuz.
@@ -218,8 +214,3 @@ Aspose.Cells ile daha karmaşık senaryolar hakkında sorularınız mı var? Aş
 Kodlamanın tadını çıkarın ve küçük dizileri güçlü sütunlara dönüştürmenin keyfini yaşayın! 
 
 ![C# programının bir çalışma kitabı oluşturduğunu, EXPAND formülünü uyguladığını ve sonuçları yazdırdığını gösteren diyagram – diziyi nasıl genişleteceğinizi Aspose.Cells ile gösterir](https://example.com/expand-array-diagram.png "Aspose.Cells ile C#’ta diziyi nasıl genişleteceğinizi gösteren diyagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

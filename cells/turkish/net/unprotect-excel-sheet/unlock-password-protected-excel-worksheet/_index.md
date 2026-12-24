@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Şifre Korumalı Excel Çalışma Sayfasını Aç
 
 ## giriiş
@@ -154,11 +148,3 @@ NuGet üzerinden kurabilir veya doğrudan şu adresten indirebilirsiniz: [Burada
 
 ### Aspose.Cells için desteği nereden alabilirim?  
 Topluluk odaklı desteği şu adreste bulabilirsiniz: [Aspose forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

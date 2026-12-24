@@ -38,10 +38,6 @@ title: Πώς να ορίσετε την περιοχή εκτύπωσης στ�
 url: /el/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε την print area excel και να εξάγετε σε PowerPoint
 
 Αν χρειάζεται να **set print area excel** πριν μοιραστείτε τα δεδομένα σε μια παρουσίαση, αυτό το tutorial σας δείχνει ακριβώς πώς. Θα δείτε πώς να διαμορφώσετε την print area, στη συνέχεια **export excel to pptx** διατηρώντας τα πλαίσια κειμένου επεξεργάσιμα, ώστε το προκύπτον PowerPoint να είναι έτοιμο για περαιτέρω επεξεργασία.
@@ -170,8 +166,3 @@ public class ExportEditableShapesToPptx {
 - [Πώς να ορίσετε μια Print Area στο Excel χρησιμοποιώντας το Aspose.Cells για .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area Excel Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

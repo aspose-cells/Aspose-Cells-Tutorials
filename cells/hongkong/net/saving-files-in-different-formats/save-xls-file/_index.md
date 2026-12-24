@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保存 XLS 文件
 
 ## 介紹
@@ -104,11 +98,3 @@ if (response != null)
 是的，Aspose.Cells 針對效能進行了最佳化，可以有效地處理大型資料集。
 ### 在哪裡可以找到更詳細的文件？
 您可以參考文檔 [這裡](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

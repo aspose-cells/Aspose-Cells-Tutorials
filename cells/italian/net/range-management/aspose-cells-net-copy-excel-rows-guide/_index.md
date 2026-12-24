@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come implementare la funzione Copia riga Excel con Aspose.Cells per .NET: una guida passo passo
 
 ## Introduzione
@@ -170,11 +163,3 @@ Ora hai imparato come copiare in modo efficiente le righe in Excel utilizzando A
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Grazie a queste risorse e ai passaggi descritti sopra, sarai pronto a sfruttare Aspose.Cells per .NET per migliorare le tue attività di automazione di Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

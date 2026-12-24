@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Penanda Cerdas Aspose.Cells dengan C# untuk Pelaporan Excel Dinamis
 
 ## Bevezetés
@@ -160,11 +153,3 @@ A5: Tentu saja. Anda dapat menggunakan berbagai fitur Aspose.Cells untuk menata 
 - **Támogatás**: [Forum Aspose - Bagian Sel](https://forum.aspose.com/c/cells/9)
 
 Pelajari Aspose.Cells .NET dan mulailah mengubah cara Anda menangani dokumen Excel hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

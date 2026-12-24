@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση παραθύρων από το φύλλο εργασίας
 
 ## Εισαγωγή
@@ -128,11 +122,3 @@ book.Save(dataDir + "output.xls");
 
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Για υποστήριξη, μπορείτε να επισκεφθείτε το φόρουμ Aspose στη διεύθυνση [σύνδεσμος](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

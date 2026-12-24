@@ -46,10 +46,6 @@ title: SmartMarkerProcessor を使ってシート名を動的に付ける方法
 url: /ja/java/worksheet-management/how-to-use-smartmarkerprocessor-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartMarkerProcessor を使用した動的シート命名の方法
 
 テンプレートから多数の詳細シートを出力する際に、**SmartMarkerProcessor の使い方**を疑問に思ったことはありませんか？ あなただけではありません—開発者はデータが何十行も生成される中でシート名を整えるのに苦労しています。 良いニュースは、数行の Java コードで SmartMarkerProcessor に重い処理を任せ、生成された各ワークシートに自動的に意味のある名前を付けられることです。
@@ -227,8 +223,3 @@ processor.setDetailSheetNewName("Report_{0}_{1}");
 - [Java で Aspose.Cells を使用した Excel スライサー自動化の方法](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
 - [Java で Aspose を使用して Excel ハイパーリンクを管理する方法](/cells/english/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
 - [Aspose.Cells を使用した Java での Excel から PDF への変換：ステップバイステップガイド](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: PythonでExcelワークブックを作成する – 完全ステップバ
 url: /ja/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークブックを Python で作成 – 完全ステップバイステップガイド
 
 Excel workbook python を作成する必要がありますか？このチュートリアルでは、ゼロからワークブックを構築し、**add formula to cell**、**concatenate a range with commas**、**calculate workbook formulas**、そして最後に**read cell value python** を行う方法を解説します。  
@@ -246,8 +242,3 @@ python excel_textjoin.py
 - [Excel 自動化: Aspose.Cells for .NET を使用してワークブックを作成し ListBox を追加](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Aspose.Cells Java を使用して Excel を HTML にエクスポートする方法 | Workbook Operations ガイド](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Excel 自動化: ワークブック作成と ListBox 追加 Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

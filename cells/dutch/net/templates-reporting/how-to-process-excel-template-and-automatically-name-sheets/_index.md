@@ -56,10 +56,6 @@ title: Hoe een Excel‑sjabloon te verwerken en werkbladen automatisch te benoem
 url: /nl/net/templates-reporting/how-to-process-excel-template-and-automatically-name-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Excel-sjabloon verwerken en automatisch werkbladen benoemen in C#
 
 Als je een **Excel-sjabloon moet verwerken** in een .NET‑applicatie, laat deze gids je een betrouwbare manier zien om werkmappen te genereren en **automatisch werkbladen te benoemen**. Met `SmartMarkerProcessor` van GroupDocs.Parser kun je gegevens aan een sjabloon binden, detail‑werkbladen on‑the‑fly maken en de werkmap netjes houden zonder handmatig hernoemen.
@@ -299,8 +295,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Create Excel from Template – Step‑by‑Step Guide for .NET Developers](/cells/english/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Link Sheets in Excel with SmartMarker – Step‑by‑Step Guide](/cells/english/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

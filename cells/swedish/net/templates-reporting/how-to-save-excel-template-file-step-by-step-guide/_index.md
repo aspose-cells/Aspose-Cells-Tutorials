@@ -52,10 +52,6 @@ title: Hur man sparar Excel‑mallfil – Steg‑för‑steg‑guide
 url: /sv/net/templates-reporting/how-to-save-excel-template-file-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar Excel‑mallfil – Komplett C#‑handledning
 
 Har du någonsin undrat **hur man sparar Excel‑mallfil** så att du kan återanvända samma layout om och om igen? Du är inte ensam. Många utvecklare behöver ett rent sätt att leverera ett kalkylblad som senare fylls med verkliga data, och tricket är att bädda in platshållare direkt i arbetsboken.
@@ -262,8 +258,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Hur man skapar och sparar Excel‑filer med Aspose.Cells för .NET: En komplett guide](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Hur man sparar Excel‑filer i flera format med Aspose.Cells .NET (2023‑guide)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [Hur man sparar Excel‑arbetsbok i Java med Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

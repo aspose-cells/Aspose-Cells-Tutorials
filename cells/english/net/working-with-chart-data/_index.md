@@ -7,18 +7,11 @@ weight: 25
 url: /net/working-with-chart-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Working with Chart Data
 
 ## Introduction
 
 Explore a comprehensive collection of tutorials focused on working with chart data in Aspose.Cells for .NET. This article provides you with an easy-to-follow guide on creating, customizing, and extracting chart data in Excel. Whether you are a novice or an experienced developer, our tutorials break down complex processes into manageable steps. By diving into these tutorials, you'll unlock the potential of Aspose.Cells, making your charting tasks simpler and more efficient. Join us as we delve into creating a Line with Data Markers chart, finding the types of X and Y values in chart series, and extracting chart subtitles from ODS files. Each section offers detailed explanations, tips, and tricks, ensuring you can apply these techniques in your projects seamlessly.
-
 
 ## Create Line with Data Marker Chart
 Creating charts in Excel can sometimes feel like trying to solve a puzzle without knowing what the picture looks like. But with Aspose.Cells for .NET, you can easily create a Line with Data Markers chart that not only displays your data but does so in a visually appealing way. Imagine being able to showcase trends over time with clarity! This tutorial guides you step-by-step through the process, ensuring you understand each part, from initializing your chart to customizing its appearance. It’s like having a personal guide through a maze, making the journey much more enjoyable. [Read more](./create-line-with-data-marker-chart/).
@@ -36,11 +29,3 @@ Learn how to create a Line with Data Markers chart in Excel using Aspose.Cells f
 Learn to find the types of X and Y values in chart series using Aspose.Cells for .NET with this detailed, easy-to-follow guide.
 ### [Get Chart Subtitle for ODS File](./get-chart-subtitle-for-ods-file/)
 Explore how to extract chart subtitles from ODS files using Aspose.Cells for .NET with this detailed step-by-step guide. Perfect for developers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

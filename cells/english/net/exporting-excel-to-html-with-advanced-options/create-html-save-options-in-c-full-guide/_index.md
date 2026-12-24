@@ -54,10 +54,6 @@ title: Create HTML Save Options in C# – Full Guide
 url: /net/exporting-excel-to-html-with-advanced-options/create-html-save-options-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create HTML Save Options in C# – Complete Tutorial
 
 Ever wondered how to **create HTML save options** that keep every font looking exactly as it does in Excel? You're not alone. Many developers hit a snag when the exported HTML drops custom fonts, leaving the page looking bland. The good news? With a couple of lines of C# you can **embed all fonts in HTML** and **save workbook as HTML** without a hitch.
@@ -223,17 +219,10 @@ You now know exactly how to **create HTML save options** in C# that **embed all 
 
 Ready for the next step? Try exporting a workbook that contains charts, or experiment with different `HtmlSaveOptions` properties such as `ExportImagesAsBase64` or `CssClassPrefix`. The same pattern applies—create the options, tweak the flags, and call `wb.Save`. Happy coding, and may your HTML exports always look exactly like the original Excel sheets!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Prefixing Table Elements Styles with Html Save Options](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
 - [Set Default Font in Excel-to-HTML Conversion with Aspose.Cells for .NET | Workbook Operations Guide](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

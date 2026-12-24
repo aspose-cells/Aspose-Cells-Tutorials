@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit obrázek do záhlaví a zápatí
 
 ## Zavedení
@@ -157,11 +151,3 @@ Ujistěte se, že cesta k obrázku je správná a soubor existuje. Zkontrolujte 
 
 ### Kde najdu další dokumentaci k Aspose.Cells?
 Podrobnou dokumentaci naleznete [zde](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

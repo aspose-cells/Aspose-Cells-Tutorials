@@ -25,10 +25,6 @@ title: Cách Nhúng Phông chữ vào HTML từ Excel – Hướng Dẫn Toàn d
 url: /vi/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nhúng Phông chữ vào HTML từ Excel – Hướng Dẫn Toàn diện
 
 Bạn đã bao giờ tự hỏi **cách nhúng phông chữ** vào một tệp HTML được tạo từ một workbook Excel chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp rắc rối khi HTML xuất ra trông ổn trên máy của họ nhưng mất kiểu chữ gốc trên thiết bị khác. Tin tốt? Giải pháp khá đơn giản với Aspose.Cells, và bạn có thể nhúng phông chữ ngay vào đầu ra HTML.
@@ -196,8 +192,3 @@ In this guide we covered **how to embed fonts** in HTML when you **export Excel 
 - **Dynamic HTML generation in ASP.NET Core** – stream the HTML directly to the browser without touching the file system.
 
 Feel free to experiment with the options, drop a comment if you hit a snag, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 建立新工作簿 – 在 C# 中將 Markdown 轉換為 Excel
 url: /zh-hant/net/excel-workbook/create-new-workbook-convert-markdown-to-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立新活頁簿 – 在 C# 中將 Markdown 轉換為 Excel
 
 曾經需要從純文字來源 **create new workbook**，卻想知道如何在不複製貼上的情況下將資料匯入 Excel 嗎？你並非唯一有此需求的人。在許多專案——報表產生器、資料遷移腳本或簡易筆記工具——中，我們會有一個 Markdown 檔案，想要把它轉成整齊的 `.xlsx` 檔案作為最終交付成果。  
@@ -198,8 +194,3 @@ A: 有的，許多函式庫提供 `ExportToMarkdown` 反向功能。這是 **how
 有任何想法想分享，或遇到問題嗎？在下方留下評論，讓我們持續討論。祝開發愉快！  
 
 ![建立新活頁簿範例截圖](https://example.com/assets/create-new-workbook.png "建立新活頁簿範例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

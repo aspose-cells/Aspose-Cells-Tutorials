@@ -54,10 +54,6 @@ title: C#에서 편집 가능한 텍스트 상자를 포함하여 Excel을 PPT�
 url: /ko/net/converting-excel-files-to-other-formats/how-to-save-excel-as-ppt-with-editable-text-boxes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 PPT로 저장하고 C#에서 편집 가능한 텍스트 상자를 유지하는 방법
 
 If you need to **save Excel as PPT** and keep every textbox and shape editable, this guide shows you exactly how. Using Aspose.Cells for .NET you can **convert Excel to PowerPoint** in a few lines of code, preserving the original layout so the resulting presentation can be edited in PowerPoint without losing any objects.
@@ -210,8 +206,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Cells for .NET를 사용하여 Excel을 PowerPoint로 변환하는 방법: 완전 가이드](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Aspose.Cells .NET를 사용하여 Excel에 텍스트 상자를 추가하고 접근하는 방법 | 단계별 가이드](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [Aspose.Cells .NET를 사용하여 Excel 시트를 이미지로 변환하는 방법 (단계별 가이드)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

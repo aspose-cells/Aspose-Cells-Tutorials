@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So filtern Sie Diagramme aus Excel-Arbeitsmappen mit Aspose.Cells .NET für eine verbesserte Datenverarbeitung
 
 ## Einführung
@@ -165,11 +158,3 @@ Besuchen Sie regelmäßig die [Aspose-Dokumentation](https://reference.aspose.co
 - **Dokumentation:** Entdecken Sie Anleitungen unter [Aspose-Dokumentation](https://reference.aspose.com/cells/net/).
 - **Herunterladen:** Holen Sie sich die neueste Aspose.Cells-Version von [Aspose-Veröffentlichungen](https://releases.aspose.com/cells/net/).
 - **Kaufen & Testen:** Erwägen Sie einen Kauf oder eine kostenlose Testversion über [Aspose Kauf](https://purchase.aspose.com/buy) Und [Kostenlose Testversion](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

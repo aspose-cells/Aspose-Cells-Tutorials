@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Xóa Tất Cả Các Ngắt Trang
 
 ## Giới thiệu
@@ -113,11 +107,3 @@ Bạn có thể đăng ký giấy phép tạm thời để mở khóa đầy đ�
 
 ### Aspose.Cells hỗ trợ những định dạng nào?
 Aspose.Cells hỗ trợ nhiều định dạng bảng tính khác nhau, bao gồm XLS, XLSX, CSV, v.v.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

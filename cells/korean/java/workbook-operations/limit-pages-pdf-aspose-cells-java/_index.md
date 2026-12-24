@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 Java에서 PDF 페이지를 제한하는 방법: 단계별 가이드
 
 ## 소개
@@ -140,11 +133,3 @@ PDF 페이지를 제한하면 다음과 같은 경우에 유용할 수 있습니
 - **무료 체험**: [Aspose.Cells 무료 체험판](https://releases.aspose.com/cells/java/)
 - **임시 면허**: [임시 면허증을 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [세포를 위한 Aspose 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

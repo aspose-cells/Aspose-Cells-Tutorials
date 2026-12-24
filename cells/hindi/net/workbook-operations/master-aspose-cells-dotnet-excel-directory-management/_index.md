@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel कार्यपुस्तिका और निर्देशिका प्रबंधन के लिए Aspose.Cells .NET में महारत हासिल करना
 
 ## परिचय
@@ -194,12 +187,3 @@ A5: निःशुल्क परीक्षण या खरीद के �
 अधिक जानकारी के लिए देखें [Aspose.Cells संसाधन](https://reference.aspose.com/cells/net/). 
 
 हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

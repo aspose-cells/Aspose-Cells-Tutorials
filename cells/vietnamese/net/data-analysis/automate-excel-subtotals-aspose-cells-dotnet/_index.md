@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tự động hóa tổng phụ Excel bằng Aspose.Cells trong .NET
 
 ## Giới thiệu
@@ -172,11 +165,3 @@ Hãy thử triển khai giải pháp này ngay hôm nay và xem bạn có thể 
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) 
 
 Bằng cách khám phá các tài nguyên này, bạn có thể hiểu sâu hơn và mở rộng chức năng của Aspose.Cells để đáp ứng nhu cầu xử lý dữ liệu phức tạp hơn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

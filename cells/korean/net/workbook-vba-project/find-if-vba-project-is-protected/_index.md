@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 VBA 프로젝트가 보호되는지 확인하세요
 
 ## 소개
@@ -81,11 +75,3 @@ Visual Studio에서 NuGet을 통해 Aspose.Cells를 설치하거나 직접 다�
 Aspose.Cells는 무료 체험판을 제공하지만, 장기 사용을 위해서는 라이선스를 구매해야 합니다. [가격 옵션은 여기를 참조하세요](https://purchase.aspose.com/buy).
 ### 추가 지원은 어디에서 받을 수 있나요?  
 Aspose.Cells 지원 커뮤니티에 문의할 수 있습니다. [여기](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

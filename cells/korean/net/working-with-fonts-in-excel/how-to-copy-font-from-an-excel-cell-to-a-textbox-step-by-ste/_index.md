@@ -23,10 +23,6 @@ title: Excel 셀의 글꼴을 TextBox에 복사하는 방법 – 단계별 가�
 url: /ko/net/working-with-fonts-in-excel/how-to-copy-font-from-an-excel-cell-to-a-textbox-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 셀에서 폰트를 복사하여 TextBox에 적용하는 방법 – 완전한 C# 튜토리얼
 
 스프레드시트 셀에서 **폰트를 복사**해서 UI 텍스트 박스를 정확히 동일하게 만들고 싶었던 적이 있나요? 여러분만 그런 것이 아닙니다. 많은 보고서 도구나 맞춤형 대시보드에서 Excel에서 데이터를 가져오면서 시각적 일관성—폰트 패밀리, 크기, 색상—을 유지하려고 합니다.  
@@ -276,8 +272,3 @@ notesTextBox.Style["color"] = hex; // for web‑based grids
 ---
 
 ![how to copy font example](placeholder-image.jpg "how to copy font from Excel cell to TextBox")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

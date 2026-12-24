@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 從 Excel 工作簿中排除 VBA 巨集：安全指南
 
 ## 介紹
@@ -198,11 +191,3 @@ public class ExcludeVbaMacros {
 
 3. **如果我的工作簿在過濾後仍然包含 VBA 怎麼辦？**
    - 確保檔案路徑正確並驗證 `LoadOptions` 已正確配置。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

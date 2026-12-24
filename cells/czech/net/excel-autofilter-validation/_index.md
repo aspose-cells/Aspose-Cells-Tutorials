@@ -7,10 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatický filtr a ověření v Excelu
 
 ## Zavedení
@@ -43,13 +39,6 @@ Naučte se, jak pomocí Aspose.Cells v .NET získat první tabulku z Excel seši
 ### [Jak používat AutoFilter v C# automatizaci Excelu – Kompletní krok za krokem průvodce](./how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
 Podrobný návod, jak v C# pomocí Aspose.Cells implementovat funkci AutoFilter pro efektivní filtrování dat v Excelu.
 
-
-
-
-
-
-
-
 ### [Odstranění automatického filtru v Excelu v C# – Kompletní krok‑za‑krokem průvodce](./remove-autofilter-excel-in-c-complete-step-by-step-guide/)
 Naučte se, jak pomocí Aspose.Cells v .NET odstranit automatický filtr v Excelu pomocí podrobného krok‑za‑krokem průvodce.
 
@@ -66,10 +55,3 @@ Naučte se, jak přidat tabulku, vymazat automatický filtr a uložit soubor v E
 Naučte se, jak pomocí Aspose.Cells v .NET kompletně odstranit automatický filtr v Excelu a upravit uživatelské rozhraní.
 ### [Odstranění AutoFiltru v Excelu pomocí C# – krok‑za‑krokem průvodce](./remove-autofilter-in-excel-with-c-step-by-step-guide/)
 Naučte se, jak pomocí Aspose.Cells v .NET odstranit AutoFilter v Excelu pomocí podrobného krok‑za‑krokem průvodce.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

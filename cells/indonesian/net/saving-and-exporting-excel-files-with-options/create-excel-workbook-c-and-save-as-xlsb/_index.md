@@ -51,10 +51,6 @@ title: Buat workbook Excel dengan C# dan simpan sebagai XLSB
 url: /id/net/saving-and-exporting-excel-files-with-options/create-excel-workbook-c-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Buku Kerja Excel C# dan Simpan sebagai XLSB
 
 Jika Anda perlu **create Excel workbook C#** untuk rutinitas pelaporan, Anda mungkin juga ingin file tersebut menyimpan metadata tambahan seperti pemilik laporan. Tutorial ini menunjukkan cara **set worksheet custom property** dan kemudian **save workbook as XLSB** dalam satu alur kerja yang dapat direproduksi.
@@ -220,8 +216,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Buat Excel Workbook C# – Tambahkan Properti Kustom & Simpan XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
 - [Buat Excel Workbook – Tambahkan Properti Kustom dan Simpan sebagai XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [Cara membuat Excel workbook C# dengan format khusus dan simpan sebagai XLSX](/cells/english/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

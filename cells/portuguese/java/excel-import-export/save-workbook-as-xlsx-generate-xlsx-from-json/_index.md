@@ -66,10 +66,6 @@ title: Salvar Pasta de Trabalho como XLSX – Gerar XLSX a partir de JSON
 url: /pt/java/excel-import-export/save-workbook-as-xlsx-generate-xlsx-from-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar Pasta de Trabalho como XLSX – Gerar XLSX a partir de JSON
 
 Já precisou **salvar pasta de trabalho como xlsx** mas só tinha dados JSON à mão? Você não é o único a encontrar essa barreira. Seja consumindo respostas de API, lendo um arquivo de configuração ou apenas experimentando relatórios Excel orientados a dados, transformar JSON em uma planilha organizada é uma demanda frequente.
@@ -240,8 +236,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to Save XLSX Files Using Aspose.Cells for .NET: A Step‑by‑Step Guide](/cells/english/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

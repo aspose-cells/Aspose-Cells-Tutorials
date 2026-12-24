@@ -46,10 +46,6 @@ title: วิธีใช้ Expand ใน Java – คู่มือ Excel ฉ
 url: /th/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ Expand ใน Java – คู่มือ Excel ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีใช้ expand** เมื่อต้องทำอัตโนมัติ Excel ด้วย Java หรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามวิธีขยาย array เป็นแถวโดยไม่ต้องเขียนลูปที่ไม่มีที่สิ้นสุด ข่าวดีคือคุณทำได้ด้วยสูตรเดียว และโค้ด Java ที่ใส่สูตรนั้นลงใน workbook นั้นสั้นกว่าที่คิด
@@ -267,8 +263,3 @@ public class ExpandDemoFull {
 - [วิธีแทรกแถวลงใน Workbook Excel ด้วย Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [วิธีลบแถวใน Excel ด้วย Aspose.Cells for Java | คู่มือ & บทเรียน](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [วิธีบันทึกไฟล์ Excel ในรูปแบบต่าง ๆ ด้วย Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

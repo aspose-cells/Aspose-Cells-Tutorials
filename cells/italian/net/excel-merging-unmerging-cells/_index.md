@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unire e separare le celle in Excel
 
 ## Introduzione
@@ -28,11 +22,3 @@ Nel nostro tutorial su [separare le celle unite in Excel](./unmerge-merged-cells
 ## Tutorial su come unire e separare le celle in Excel
 ### [Separare le celle unite in Excel](./unmerge-merged-cells/)
 Separa facilmente le celle unite in Excel utilizzando Aspose.Cells per .NET. Segui la nostra guida passo passo per creare fogli di calcolo migliori.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

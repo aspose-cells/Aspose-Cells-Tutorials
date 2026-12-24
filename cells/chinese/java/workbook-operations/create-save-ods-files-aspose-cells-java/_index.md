@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 创建并保存 ODS 文件
 
 ## 如何使用 Aspose.Cells for Java 创建和保存 ODS 文件：开发人员指南
@@ -210,11 +203,3 @@ A5：是的，Aspose.Cells 可以与各种 Java 框架和库无缝集成。
 - **支持论坛**： [Aspose 支持](https://forum.aspose.com/c/cells/9)
 
 立即开始使用 Aspose.Cells for Java 之旅并简化您的电子表格管理任务！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

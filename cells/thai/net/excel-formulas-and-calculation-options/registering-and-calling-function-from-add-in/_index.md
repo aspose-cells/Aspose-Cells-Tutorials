@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การลงทะเบียนและการเรียกใช้ฟังก์ชันจาก Add-In ใน Excel
 
 ## การแนะนำ
@@ -113,11 +107,3 @@ Add-In ของ Excel คือโปรแกรมที่เพิ่มค
 ใช่! คุณสามารถลงทะเบียนฟังก์ชันต่างๆ มากมายจากไฟล์ Add-in เดียวกันได้โดยใช้ `RegisterAddInFunction` วิธี.
 ### ฉันสามารถหาเอกสารเพิ่มเติมเกี่ยวกับ Aspose.Cells ได้จากที่ใด  
 คุณสามารถสำรวจเอกสารประกอบที่ครอบคลุมของพวกเขาได้บนเว็บไซต์ [ที่นี่](https://reference-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

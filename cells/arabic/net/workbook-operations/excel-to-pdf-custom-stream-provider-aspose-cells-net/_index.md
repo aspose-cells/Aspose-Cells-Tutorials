@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ IStreamProvider مخصص في Aspose.Cells .NET لتحويل Excel إلى PDF
 
 ## مقدمة
@@ -212,11 +205,3 @@ class ConvertExcelToPdfWithCustomProvider
 - **يدعم**:التواصل مع المجتمع وفريق الدعم على [منتدى أسبوزي](https://forum.aspose.com/c/cells/9). 
 
 باتباع هذا الدليل، أصبحتَ الآن جاهزًا لتطبيق موفري تدفقات مخصصة لإدارة الموارد بكفاءة في تحويلات Excel إلى PDF باستخدام Aspose.Cells لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แบ่งบานหน้าต่างของแผ่นงาน
 
 ## การแนะนำ
@@ -114,11 +108,3 @@ book.Save(dataDir + "output.xls");
 
 ### ฉันสามารถใช้ Aspose.Cells โดยไม่ต้องมีใบอนุญาตได้หรือไม่?  
 ใช่ แต่มาพร้อมกับข้อจำกัด หากต้องการประสบการณ์ที่ครบถ้วน ควรใช้ [ชั่วคราว](https://purchase.aspose.com/tempหรือary-license/) or [ใบอนุญาตแบบชำระเงินแล้ว](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

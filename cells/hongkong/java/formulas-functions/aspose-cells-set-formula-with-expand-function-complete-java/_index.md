@@ -33,10 +33,6 @@ title: Aspose.Cells 使用 EXPAND 函數設定公式 – 完整 Java 指南
 url: /zh-hant/java/formulas-functions/aspose-cells-set-formula-with-expand-function-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells 設定公式與 EXPAND 函數 – 完整 Java 教學
 
 如果您需要以程式方式 **aspose cells set formula**，本教學將完整示範。您將學習如何使用 EXPAND 函數，從起始儲存格向下與向右各擴展五列與五欄，全部透過 Java 程式碼完成。
@@ -229,8 +225,3 @@ public class ExpandFunctionDemo {
 - [精通 Aspose.Cells Java：如何在 Excel 中中斷公式計算](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [使用 Aspose.Cells Java 將 Excel 表格轉換為範圍&#58; 步驟指南](/cells/english/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 設定 Excel 文件版本](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

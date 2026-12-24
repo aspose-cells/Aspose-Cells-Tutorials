@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak stosować efekty 3D w programie Excel za pomocą Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -191,11 +184,3 @@ Gotowy, aby spróbować? Pobierz najnowszą wersję Aspose.Cells i zacznij uleps
 - **Forum wsparcia**: [Społeczność wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Dzięki temu kompleksowemu przewodnikowi będziesz dobrze przygotowany do stosowania efektów 3D w programie Excel za pomocą pakietu Aspose.Cells dla platformy .NET, co pozwoli Ci rozszerzyć możliwości prezentacji i wizualizacji danych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

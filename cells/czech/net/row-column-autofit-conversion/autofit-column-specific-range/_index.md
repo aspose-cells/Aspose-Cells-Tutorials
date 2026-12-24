@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatické přizpůsobení sloupce v určitém rozsahu Aspose.Cells .NET
 
 ## Zavedení
@@ -105,12 +99,3 @@ Aspose.Cells můžete používat zdarma během zkušební doby, ale pro produkč
 Nejlepší praxí je zabalit kód do bloků try-catch, aby se zvládly případné výjimky, které mohou nastat při práci se souborovými streamy nebo operacemi v Excelu.
 ### Kam mohu hledat pomoc, pokud narazím na problémy?
 Aspose má rozsáhlé fórum podpory. Můžete ho navštívit pro řešení problémů a dotazy. [zde](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

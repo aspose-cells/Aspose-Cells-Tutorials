@@ -21,10 +21,6 @@ title: إنشاء دفتر عمل مرخص – دليل Aspose.Cells الكام�
 url: /ar/java/getting-started/create-licensed-workbook-full-aspose-cells-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل مرخص – دليل كامل لـ Aspose.Cells Java
 
 هل تساءلت يومًا كيف **create licensed workbook** دون الوقوع في أخطاء الترخيص؟ لست وحدك — فالكثير من المطورين يواجهون هذه المشكلة عندما يتعاملون لأول مرة مع Aspose.Cells. الخبر السار؟ الحل بسيط، وهذا الدليل سيقودك خطوة بخطوة.
@@ -213,8 +209,3 @@ public class LicenseChecker {
 - التعامل مع مجموعات بيانات كبيرة — استخدم `WorkbookDesigner` للقوالب.
 
 لا تتردد في التجربة، وإذا واجهت أي مشاكل، اترك تعليقًا أدناه. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

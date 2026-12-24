@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvářet a upravovat styl souborů aplikace Excel pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -201,11 +194,3 @@ Jste připraveni začít? Ponořte se s jistotou do světa programově spravovan
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Tato příručka poskytuje solidní základ pro vytváření a stylování souborů aplikace Excel pomocí Aspose.Cells v .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

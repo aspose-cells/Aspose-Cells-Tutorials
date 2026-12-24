@@ -30,10 +30,6 @@ title: Créer un nouveau classeur en Java – Guide étape par étape
 url: /fr/java/workbook-operations/create-new-workbook-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un nouveau classeur en Java – Guide complet de programmation
 
 Vous êtes-vous déjà demandé comment **créer un nouveau classeur** en Java sans vous battre avec des flux de fichiers de bas niveau ? Vous n'êtes pas seul. Que vous construisiez un moteur de reporting ou que vous deviez livrer un fichier Excel propre à un projet, la capacité de générer un classeur Excel de façon programmatique est une compétence indispensable.  
@@ -199,17 +195,10 @@ Fort de cette base, vous pouvez maintenant automatiser la génération d’Excel
 
 N’hésitez pas à expérimenter : changez le nom de la propriété, ajoutez des graphiques, ou passez le format de sortie à `XLSX` pour une version lisible par l’homme. En cas de problème, la documentation Aspose et les forums communautaires sont d’excellentes ressources. Bon codage !
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

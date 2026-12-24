@@ -38,10 +38,6 @@ title: Excel için ExportAsStrin sırasında Özel ExportTableOptions
 url: /tr/net/excel-data-export-retrieval/custom-exporttableoptions-when-exportasstrin-for-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Custom ExportTableOptions when ExportAsStrin – Excel'i C#'ta string olarak dışa aktar
 
 Eğer **Custom ExportTableOptions when ExportAsStrin** kullanarak her hücre değerini düz bir string olarak elde etmeniz gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Veri içe aktarma hattı oluşturuyor olun ya da temiz bir CSV hazır dökümüne ihtiyacınız olsun, seçenekleri bu şekilde yapılandırmanın tip dönüşümü sürprizlerinden nasıl kaçındığını göreceksiniz.
@@ -140,8 +136,6 @@ Her hücre tip olarak `String` gösterir, bu da **Custom ExportTableOptions when
 
 Eğer nihai hedefiniz düz metin bir dosya ise, `DataTable`'ı kolayca CSV'ye serileştirebilirsiniz:
 
-
-
 ## Sonraki Öğrenmeniz Gerekenler?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla birlikte tam çalışan kod örnekleri içerir ve ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olur.
@@ -149,8 +143,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells for .NET kullanarak Excel'ten DataTable'a HTML String'leri Dışa Aktarma: Adım Adım Kılavuz](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
 - [Excel PDF Özel Özelliklerini Dışa Aktarma – Aspose Cells Net](/cells/hongkong/net/workbook-operations/export-custom-properties-excel-pdf-aspose-cells-net/)
 - [Aspose Cells Java Özel Yükleme Filtreleri ile Excel Dışa Aktarma](/cells/hongkong/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

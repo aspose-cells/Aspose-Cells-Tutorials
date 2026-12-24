@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークシートの高度な保護設定
 
 ## 導入
@@ -166,11 +160,3 @@ Aspose.Cells は、.NET でプログラムによって Excel ファイルを作�
 
 ### Aspose.Cells のサポート フォーラムはありますか?
 もちろんです！コミュニティのサポートやリソースは [Aspose サポートフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

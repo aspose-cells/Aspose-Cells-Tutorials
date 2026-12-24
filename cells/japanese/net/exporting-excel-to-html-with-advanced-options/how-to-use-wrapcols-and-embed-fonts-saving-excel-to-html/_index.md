@@ -33,10 +33,6 @@ title: ExcelをHTMLに保存する際のwrapcolsの使い方とフォント埋�
 url: /ja/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # wrapcols の使用方法とフォント埋め込みで Excel を HTML に保存する方法
 
 Aspose.Cells の数式で **wrapcols の使用方法** が必要な場合、このガイドでは正確な手順を示します。また、**HTML にフォントを埋め込む** 方法と **Excel を HTML として保存する** 方法も学び、出力がブラウザ間で同一に表示されるようにします。  
@@ -141,8 +137,3 @@ class HtmlExportDemo
 - [C# で WRAPCOLS を使用する方法 – ラップ関数で Excel ワークブックを作成](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [HTML にフォントを埋め込む方法 – C# で Excel を HTML に変換](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
 - [Aspose.Cells for .NET を使用して Excel ファイルを HTML に変換する方法 – 重なったコンテンツを非表示にする](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Excel-Arbeitsmappe in C# erstellen – JSON einfügen und als XLSX speich
 url: /de/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe in C# erstellen – JSON einfügen und als XLSX speichern
 
 Haben Sie jemals **Excel-Arbeitsmappe in C# erstellen** und JSON direkt in eine Zelle einfügen müssen? Sie sind nicht der Einzige – Entwickler stehen häufig vor demselben Problem, wenn sie API‑Payloads oder Konfigurationsdateien haben, die für Berichte oder zum Teilen in eine Tabellenkalkulation gelangen müssen.  
@@ -242,8 +238,3 @@ Sie wissen jetzt, wie man **Excel‑Arbeitsmappe in C# erstellt**, ein JSON‑Pa
 Bereit für den nächsten Schritt? Versuchen Sie, das JSON‑Array in eine richtige Tabelle zu konvertieren (setzen Sie `ArrayAsSingle = false`) oder experimentieren Sie mit der Formatierung des Blatts nach dem Einfügen. Der gleiche Ansatz funktioniert für CSV, XML oder sogar benutzerdefinierte Objekte – passen Sie einfach den Smart‑Marker‑Typ an.
 
 Viel Spaß beim Coden und fühlen Sie sich frei zu experimentieren! Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar oder schauen Sie in die offiziellen Aspose‑Dokumente für tiefergehende Informationen zu Smart Markers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

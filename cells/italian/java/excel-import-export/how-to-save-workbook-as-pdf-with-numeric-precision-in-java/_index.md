@@ -34,10 +34,6 @@ title: Come salvare una cartella di lavoro come PDF con precisione numerica in J
 url: /it/java/excel-import-export/how-to-save-workbook-as-pdf-with-numeric-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come salvare una cartella di lavoro come PDF con precisione numerica in Java
 
 Se hai bisogno di **save workbook as PDF** mantenendo il formato numerico esatto, questa guida ti mostra esattamente come fare. Imparerai a **export Excel to PDF**, controllare il numero di cifre significative e garantire che il PDF risultante corrisponda alla precisione del tuo foglio di calcolo.
@@ -159,8 +155,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come esportare PDF da Excel – Guida completa per salvare la cartella di lavoro come PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
 - [Come impostare le opzioni PDF in C# – Export Excel to PDF con pieno controllo](/cells/english/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
 - [Salva cartella di lavoro come PDF in C# – Export Excel to PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

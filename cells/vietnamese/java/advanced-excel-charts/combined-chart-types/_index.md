@@ -87,10 +87,6 @@ url: /vi/java/advanced-excel-charts/combined-chart-types/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất biểu đồ ra PNG và thêm chuỗi dữ liệu cho biểu đồ kết hợp
 
 Trong hướng dẫn này bạn sẽ **thêm chuỗi dữ liệu** vào một workbook Excel, **kết hợp các yếu tố biểu đồ đường và cột**, và học cách **xuất biểu đồ ra PNG** bằng Aspose.Cells for Java. Chúng tôi sẽ hướng dẫn từng bước — từ thiết lập workbook, thêm biểu đồ vào worksheet, tùy chỉnh chú giải, đến **lưu workbook dưới dạng XLSX** và tạo ảnh PNG của biểu đồ. Khi hoàn thành, bạn sẽ có một biểu đồ kết hợp sẵn sàng để nhúng vào báo cáo hoặc bảng điều khiển.
@@ -238,11 +234,3 @@ chart.toImage("CombinedChart.png", ImageFormat.getPng());
 - [Cách Thêm Nhãn vào Biểu Đồ Excel Sử Dụng Aspose.Cells for Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
 - [Cách Tạo Biểu Đồ Excel với Đường Xu hướng và Xuất ra Ảnh Sử Dụng Aspose.Cells for Java](/cells/java/advanced-excel-charts/trendline-analysis/)
 - [Xuất Biểu Đồ Excel ra PDF Bằng Aspose.Cells for Java: Hướng Dẫn Kích Thước Trang Tùy Chỉnh](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

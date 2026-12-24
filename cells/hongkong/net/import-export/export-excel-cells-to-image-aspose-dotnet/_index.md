@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 將 Excel 儲存格匯出為映像
 
 ## 如何使用 Aspose.Cells .NET 將 Excel 工作表中的儲存格區域匯出為映像
@@ -194,12 +187,3 @@ Aspose.Cells 支援多種格式，包括 JPEG、PNG、BMP 和 TIFF。
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 
 透過掌握這項技術，您現在可以輕鬆、精確地處理專門的 Excel 資料匯出任務。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

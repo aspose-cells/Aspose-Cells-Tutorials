@@ -54,10 +54,6 @@ title: Excel을 SVG로 변환할 때 글꼴을 삽입하는 방법
 url: /ko/java/excel-import-export/how-to-embed-fonts-in-excel-to-svg-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 SVG로 변환할 때 폰트 포함 방법
 
 Excel 워크북을 SVG 이미지로 변환하면서 **폰트를 포함하는 방법**이 궁금하셨나요? 여러분만 그런 것이 아닙니다—개발자들은 종종 변환된 SVG가 원본 폰트 스타일을 잃어버리거나 variation selector가 누락되는 문제에 직면합니다. 좋은 소식은 몇 줄의 코드만으로 스프레드시트에 표시된 모든 글리프를 정확히 보존할 수 있다는 것입니다.
@@ -167,14 +163,8 @@ Java 프로그램을 실행한 뒤 최신 브라우저나 벡터 편집기(Inksc
 
 ## 다음에 배워야 할 내용은?
 
-
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하는 관련 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하고 있어 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Convert Excel to SVG Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

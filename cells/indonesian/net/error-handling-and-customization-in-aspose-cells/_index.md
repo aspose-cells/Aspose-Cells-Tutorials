@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penanganan Kesalahan dan Kustomisasi di Aspose.Cells
 
 ## Bevezetés
@@ -36,11 +30,3 @@ Untuk mempelajari cara mengabaikan kesalahan dalam rendering Excel ke PDF, jelaj
 Pelajari cara mengubah add-in Office di Excel menjadi PDF menggunakan Aspose.Cells untuk .NET. Ikuti tutorial langkah demi langkah kami untuk konversi dokumen yang efisien.
 ### [Abaikan Kesalahan dalam Rendering Excel ke PDF dengan Aspose.Cells](./ignore-errors-while-rendering/)
 Konversi Excel ke PDF dengan mudah di C# menggunakan Aspose.Cells, sambil mengabaikan kesalahan konversi, dan menyederhanakan alur kerja Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

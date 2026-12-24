@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET で外部接続データソースを指定する
 
 ## 導入
@@ -90,11 +84,3 @@ Aspose.Cellsは有料ライブラリですが、無料試用版を利用でき�
 はい！Aspose.Cells は、ピボット テーブルの読み取り、変更、作成機能や、外部データ ソースとのやり取り機能を提供します。
 ### Aspose.Cells の一時ライセンスを取得するにはどうすればよいですか?  
 申請することができます [仮免許証はこちら](https://purchase.aspose.com/temporary-license/) 評価目的のため。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

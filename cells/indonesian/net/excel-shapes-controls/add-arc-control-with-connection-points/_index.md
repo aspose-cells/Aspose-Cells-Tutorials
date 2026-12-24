@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Kontrol Busur dengan Titik Koneksi
 
 ## Bevezetés
@@ -115,11 +109,3 @@ Anda dapat menggunakan berbagai kelas yang tersedia di namespace Aspose.Cells.Dr
 Anda dapat membuat dan memanipulasi berbagai format Excel termasuk XLS, XLSX, CSV, dan banyak lagi.
 ### Apakah dukungan teknis tersedia untuk Aspose.Cells?
 Tentu saja! Anda dapat mengakses [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

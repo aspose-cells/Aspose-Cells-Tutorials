@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Oblicz współczynnik skalowania ustawień strony za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -163,11 +156,3 @@ Spróbuj wdrożyć to rozwiązanie samodzielnie i zobacz, jak usprawni ono proce
 - **Bezpłatna wersja próbna**:Rozpocznij bezpłatny okres próbny na [Wydania Aspose](https://releases.aspose.com/cells/net/).
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję na rozszerzone testy od [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:Dołącz do społeczności i uzyskaj wsparcie pod adresem [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

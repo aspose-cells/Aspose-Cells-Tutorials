@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiển thị tùy chọn trang lọc báo cáo trong .NET
 
 ## Giới thiệu
@@ -110,11 +104,3 @@ Có, bạn có thể dùng thử Aspose.Cells với bản dùng thử miễn ph�
 Bạn có thể nhận được hỗ trợ thông qua [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
 ### Tôi có thể mua Aspose.Cells ở đâu?
 Bạn có thể mua giấy phép trực tiếp trên [trang web](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn hình ảnh với các đánh dấu hình ảnh trong Aspose.Cells
 
 ## Giới thiệu
@@ -120,12 +114,3 @@ Bạn có thể lặn vào [Tài liệu Aspose.Cells](https://reference.aspose.c
 Có, để sử dụng cho mục đích sản xuất, bạn sẽ cần giấy phép. Bạn có thể xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
 ### Làm thế nào để tôi nhận được hỗ trợ kỹ thuật cho Aspose.Cells?
 Đối với các thắc mắc về kỹ thuật, bạn có thể truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

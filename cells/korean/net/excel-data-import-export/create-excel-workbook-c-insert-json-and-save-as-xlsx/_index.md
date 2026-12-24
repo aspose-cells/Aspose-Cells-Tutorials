@@ -22,10 +22,6 @@ title: C#로 Excel 워크북 만들기 – JSON 삽입 및 XLSX로 저장
 url: /ko/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크북 만들기 C# – JSON 삽입 및 XLSX로 저장
 
 Excel 워크북을 C#으로 **create Excel workbook C#**하고 JSON을 바로 셀에 넣어야 했던 적이 있나요? 당신만 그런 것이 아닙니다—개발자들은 종종 API 페이로드나 설정 파일을 보고서나 공유를 위해 스프레드시트에 넣어야 할 때 같은 문제에 직면합니다.  
@@ -244,8 +240,3 @@ workbook.Save("JsonSingleCell.xls", SaveFormat.Excel97To2003);
 다음 단계에 도전해 보세요: `ArrayAsSingle = false`로 설정해 JSON 배열을 표 형태로 변환하거나, 삽입 후 시트 스타일을 적용해 보세요. 동일한 접근 방식은 CSV, XML, 혹은 사용자 정의 객체에도 적용할 수 있습니다—Smart Marker 유형만 적절히 바꾸면 됩니다.
 
 즐거운 코딩 되시고, 궁금한 점이 있으면 댓글을 남기거나 Aspose 공식 문서를 참고해 깊이 있게 파고들어 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

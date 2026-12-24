@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteggi l'intero foglio di lavoro utilizzando Aspose.Cells
 
 ## Introduzione
@@ -90,11 +84,3 @@ Assolutamente! Puoi applicare diversi tipi di protezione (come disabilitare la m
 È possibile scorrere i fogli di lavoro nella cartella di lavoro e applicare la protezione a ciascuno di essi singolarmente.
 ### Come faccio a verificare se un foglio di lavoro è protetto?  
 È possibile verificare se un foglio di lavoro è protetto utilizzando `IsProtected` proprietà del `Worksheet` classe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

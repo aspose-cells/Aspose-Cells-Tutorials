@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастер Aspose.Cells .NET для проверки данных ячеек Excel
 
 ## Введение
@@ -196,12 +189,3 @@ System.out.println("Is 12345678901 a Valid Value for this Cell: " + cell2.getVal
 - [Бесплатная пробная загрузка](https://releases.aspose.com/cells/net/)
 - [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

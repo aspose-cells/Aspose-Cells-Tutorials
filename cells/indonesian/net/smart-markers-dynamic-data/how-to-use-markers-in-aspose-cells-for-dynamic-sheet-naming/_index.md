@@ -56,10 +56,6 @@ title: Cara Menggunakan Penanda di Aspose.Cells untuk Penamaan Lembar Dinamis di
 url: /id/net/smart-markers-dynamic-data/how-to-use-markers-in-aspose-cells-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan Marker di Aspose.Cells untuk Penamaan Sheet Dinamis di Excel
 
 Pernah bertanya-tanya **bagaimana cara menggunakan marker** untuk mengubah templat Excel statis menjadi workbook master‑detail yang lengkap? Anda tidak sendirian. Banyak pengembang menemui kendala ketika mereka membutuhkan kemampuan *dynamic sheet naming excel*, terutama ketika nama sheet harus mencerminkan nilai data yang berasal dari JSON atau basis data.  
@@ -284,8 +280,3 @@ Dari sini Anda dapat menjelajahi skenario yang lebih maju—menambahkan tabel, m
 - [Cara Menerapkan Aspose.Cells Smart Markers di C# untuk Pelaporan Excel Dinamis](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Hasilkan Laporan Excel Dinamis Menggunakan Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Menguasai Aspose.Cells .NET: Menerapkan Smart Markers dan Label Kustom untuk Laporan Excel Dinamis](/cells/english/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

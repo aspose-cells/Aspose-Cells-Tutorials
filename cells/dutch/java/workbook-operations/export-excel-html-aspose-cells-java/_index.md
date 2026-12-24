@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exporteer Excel naar HTML met Aspose.Cells Java
 ## Werkboekbewerkingen
 
@@ -168,12 +161,3 @@ Voor meer informatie kunt u de volgende bronnen raadplegen:
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 
 Nu u alle informatie hebt, is het tijd om deze vaardigheden in de praktijk te brengen en te ontdekken hoe Aspose.Cells uw mogelijkheden voor gegevensverwerking kan transformeren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

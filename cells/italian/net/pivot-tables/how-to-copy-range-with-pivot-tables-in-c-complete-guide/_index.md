@@ -24,10 +24,6 @@ title: Come copiare un intervallo con tabelle pivot in C# – Guida completa
 url: /it/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come copiare un intervallo con tabelle pivot in C# – Guida completa
 
 Ti sei mai chiesto **come copiare un intervallo** che contiene una tabella pivot senza interrompere il collegamento ai dati di origine? Non sei l'unico. In molti progetti reali ho incontrato questo stesso ostacolo: i file Excel arrivano con tabelle pivot sofisticate e la necessità è spostarle o duplicare i dati altrove.  
@@ -197,8 +193,3 @@ Provalo con i tuoi file, modifica l'indirizzo di destinazione e sperimenta con d
 ![Diagramma che mostra l'intervallo di origine A1:G20 copiato in A25 nello stesso foglio di lavoro – come copiare un intervallo con tabelle pivot](/images/how-to-copy-range-diagram.png "come copiare un intervallo con tabelle pivot")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: วิธีเพิ่มคอมเมนต์ใน Excel ด้ว
 url: /th/net/excel-comment-annotation/how-to-add-comment-to-excel-using-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มคอมเมนต์ใน Excel ด้วย Aspose.Cells smart markers
 
 หากคุณต้องการ **เพิ่มคอมเมนต์ใน Excel** อย่างอัตโนมัติ คู่มือนี้จะแสดงวิธีที่กระชับและพร้อมใช้งานในระดับ production ด้วย Aspose.Cells smart markers ไม่ว่าคุณจะสร้างรายงาน, ทำหมายเหตุข้อมูล, หรือสร้าง audit trail คุณจะได้เห็นขั้นตอนการใส่คอมเมนต์ลงในเซลล์โดยไม่ต้องแก้ไขด้วยตนเอง
@@ -222,8 +218,3 @@ Comment in A1: Reviewed on 9/27/2026
 - [เพิ่มคอมเมนต์ใน Excel – วิธีเติมข้อมูลในเทมเพลต Excel ด้วย Smart Markers](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [เพิ่มรูปภาพในคอมเมนต์ Excel ด้วย Aspose.Cells for Java: คู่มือฉบับสมบูรณ์](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Comment automatiser les Smart Markers Excel avec Aspose.Cells pour Java](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

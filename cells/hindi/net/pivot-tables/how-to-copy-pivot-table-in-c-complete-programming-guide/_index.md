@@ -68,10 +68,6 @@ title: C# में पिवट टेबल को कॉपी करने �
 url: /hi/net/pivot-tables/how-to-copy-pivot-table-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Pivot Table कैसे कॉपी करें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपने कभी सोचा है **how to copy pivot table** को एक Excel फ़ाइल से दूसरी में बिना मूल डेटा मॉडल खोए कैसे कॉपी किया जाए? आप अकेले नहीं हैं। कई रिपोर्टिंग पाइपलाइन में आपको एक Pivot Table को डुप्लिकेट करना, क्लाइंट को भेजना, या आर्काइव में रखना पड़ता है—आधारभूत रूप से वह सभी परिदृश्य जहाँ वही विश्लेषण अलग वर्कबुक में रहता है।
@@ -260,8 +256,3 @@ Pivot table successfully copied! File saved at: YOUR_DIRECTORY/CopyWithPivot.xls
 - [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

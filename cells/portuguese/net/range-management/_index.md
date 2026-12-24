@@ -5,13 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gerenciamento de intervalo com Aspose.Cells para .NET
 
 ## Introdução
@@ -164,11 +157,3 @@ Gerencie o que os usuários podem ver:
 - **Permitir intervalos de edição**: Defina áreas editáveis específicas em planilhas protegidas
 
 Ao dominar essas técnicas avançadas de gerenciamento de intervalo, você pode criar soluções de automação do Excel mais eficientes que funcionam com grupos lógicos de dados em vez de células individuais, reduzindo a complexidade do código e melhorando o desempenho.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

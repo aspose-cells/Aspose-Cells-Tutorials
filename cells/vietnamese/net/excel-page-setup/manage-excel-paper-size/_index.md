@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý kích thước giấy Excel
 
 ## Giới thiệu
@@ -128,11 +122,3 @@ Bạn có thể gói mã của mình trong khối try-catch để xử lý mọi
 
 ### Tôi có thể tìm thêm tài nguyên và hỗ trợ cho Aspose.Cells ở đâu?
 Bạn có thể tìm thêm thông tin trong [tài liệu](https://reference.aspose.com/cells/net/) hoặc ghé thăm [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

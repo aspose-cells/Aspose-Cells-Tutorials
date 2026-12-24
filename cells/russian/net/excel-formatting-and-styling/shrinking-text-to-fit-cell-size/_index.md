@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Уменьшение текста до размера ячейки в Excel
 
 ## Введение
@@ -112,11 +106,3 @@ Aspose.Cells — мощная библиотека .NET для программ�
 Вы можете получить поддержку через [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9).
 ### Могу ли я приобрести временную лицензию на Aspose.Cells?  
 Да, вы можете получить [временная лицензия](https://purchase.aspose.com/temporary-license/) если вы хотите использовать его после окончания пробного периода.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

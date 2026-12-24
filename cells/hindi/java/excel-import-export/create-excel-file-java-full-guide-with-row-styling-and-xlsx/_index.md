@@ -50,10 +50,6 @@ title: जावा में एक्सेल फ़ाइल बनाना
 url: /hi/java/excel-import-export/create-excel-file-java-full-guide-with-row-styling-and-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel File Java – Full Guide with Row Styling and XLSX Export
 
 क्या आपने कभी सोचा है कि **create excel file java** को बॉक्स से बाहर निकलते ही कैसे पॉलिश्ड दिखाया जाए? आप अकेले नहीं हैं—डेवलपर्स अक्सर बिना Excel को मैन्युअली खोले टेबलर डेटा को एक सुंदर फ़ॉर्मेटेड स्प्रेडशीट में बदलने का तेज़ तरीका चाहते हैं। इस ट्यूटोरियल में हम एक पूर्ण समाधान पर चलेंगे: `DataTable` से डेटा निकालना, **alternating row shading excel** लागू करना, और अंत में **save workbook as xlsx**। अंत तक आपके पास एक पुन: उपयोग योग्य स्निपेट होगा जिसे आप किसी भी Java प्रोजेक्ट में डाल सकते हैं।
@@ -245,17 +241,10 @@ fc.setStyle(conditionStyle);
 
 *Happy coding! यदि आपको कोई समस्या आती है या आगे के सुधारों के लिए आइडिया है, तो नीचे कमेंट करें। चलिए बातचीत जारी रखें।*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Set Excel Row Heights Using Aspose.Cells for Java - A Complete Guide](/cells/english/java/formatting/mastering-excel-row-heights-aspose-cells-java/)
 - [How to Create Excel File Java and Style It with Aspose.Cells](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

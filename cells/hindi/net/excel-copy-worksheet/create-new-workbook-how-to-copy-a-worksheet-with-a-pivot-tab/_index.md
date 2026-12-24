@@ -22,10 +22,6 @@ title: नया वर्कबुक बनाएं – पिवट टे�
 url: /hi/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # नया वर्कबुक बनाएं – वर्कशीट और पिवट टेबल को C# में कॉपी करें
 
 क्या आपको कभी **create new workbook** बनाने की ज़रूरत पड़ी है जिसमें तैयार‑निर्मित पिवट टेबल हो, बिना इसे शून्य से बनाये? आप अकेले नहीं हैं। कई रिपोर्टिंग परिदृश्यों में आपके पास एक मास्टर फ़ाइल (`src.xlsx`) होती है जिसमें जटिल पिवट होता है, और आप एक साफ़ कॉपी (`dest.xlsx`) क्लाइंट या किसी अन्य सिस्टम को भेजना चाहते हैं। अच्छी ख़बर? आप इसे सिर्फ दो पंक्तियों के C# कोड से कर सकते हैं—और यह गाइड आपको बिल्कुल वही दिखाएगा।
@@ -253,8 +249,3 @@ namespace CopyPivotDemo
 - टेम्प्लेट‑आधारित रिपोर्ट जनरेशन के लिए Aspose.Cells के `WorkbookDesigner` में गहराई से देखें।
 
 इसे आज़माएँ, पाथ्स को बदलें, और देखें कि साफ़, पिवट‑रेडी वर्कबुक्स को शिप करना कितना आसान है। एज केस या लाइसेंसिंग के बारे में प्रश्न हैं? नीचे टिप्पणी छोड़ें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

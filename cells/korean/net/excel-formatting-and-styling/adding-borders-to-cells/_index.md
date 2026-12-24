@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 셀에 테두리 추가
 
 ## 소개
@@ -118,11 +112,3 @@ Aspose.Cells는 개발자가 Microsoft Excel을 설치하지 않고도 Excel 파
 네, 임시 면허를 신청할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Cells를 사용하면 테두리 외에 다른 것도 사용자 정의할 수 있나요?
 물론입니다! 셀 색상, 글꼴, 수식 등 다양한 설정을 변경할 수 있습니다. 가능성은 무궁무진합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

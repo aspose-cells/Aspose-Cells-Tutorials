@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hyperlinks in een bereik ophalen in .NET
 
 ## Invoering
@@ -113,11 +107,3 @@ Er kunnen enkele functionaliteitsbeperkingen gelden voor de proefversie, zoals w
 Om de bibliotheek effectief te kunnen gebruiken, wordt basiskennis van programmeren in C# of .NET aanbevolen.
 ### Hoe kan ik ondersteuning krijgen als ik problemen heb met Aspose.Cells?
 U kunt toegang krijgen tot het ondersteuningsforum [hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

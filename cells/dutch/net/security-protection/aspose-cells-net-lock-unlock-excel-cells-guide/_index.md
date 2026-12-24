@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ontgrendel de kracht van Aspose.Cells .NET: een handleiding voor het vergrendelen en ontgrendelen van cellen in Excel-werkmappen
 
 ## Invoering
@@ -229,11 +222,3 @@ Klaar om deze oplossingen te implementeren? Probeer het uit en ontdek hoe Aspose
 - [Gratis proefversie](https://releases.aspose.com/cells/net/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

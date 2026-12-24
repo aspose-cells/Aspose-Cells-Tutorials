@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vereinigung von Bereichen in Excel mit Aspose.Cells für .NET
 
 ## Einführung
@@ -159,11 +152,3 @@ Bereit für den nächsten Schritt? Implementieren Sie diese Techniken noch heute
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich mit Aspose.Cells für .NET auf Ihre Reise und verändern Sie die Art und Weise, wie Sie Excel-Dateien in Ihren Anwendungen verarbeiten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

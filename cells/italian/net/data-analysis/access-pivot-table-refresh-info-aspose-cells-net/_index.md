@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come accedere alle informazioni di aggiornamento della tabella pivot con Aspose.Cells .NET per l'analisi dei dati
 
 ## Introduzione
@@ -149,12 +142,3 @@ Pronti a provarlo? Implementate queste soluzioni nei vostri progetti oggi stesso
 - [Accesso di prova gratuito](https://releases.aspose.com/cells/net/)
 - [Richiesta di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

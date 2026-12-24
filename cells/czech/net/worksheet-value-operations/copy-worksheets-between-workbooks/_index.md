@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopírování pracovních listů mezi dvěma sešity pomocí Aspose.Cells
 
 ## Zavedení
@@ -92,11 +86,3 @@ Ano, list můžete zkopírovat do existujícího sešitu zadáním indexu listu 
 Samozřejmě! Po zkopírování použijte `destinationWorkbook.Worksheets[0].Name = "NewSheetName";` přejmenovat pracovní list.
 ### Potřebuji licenci k používání Aspose.Cells?  
 Můžete vyzkoušet Aspose.Cells s [bezplatná dočasná licence](https://purchase.aspose.com/temporary-license/) nebo si zakupte plnou licenci pro neomezený přístup.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

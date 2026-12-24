@@ -43,10 +43,6 @@ title: hur du sparar PDF med teckensnittsvariationsväljare – komplett guide
 url: /sv/net/conversion-to-pdf/how-to-save-pdf-with-font-variation-selectors-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man sparar pdf med teckensnittvariationselektorer – komplett guide
 
 Har du någonsin undrat **hur man sparar pdf** samtidigt som du bevarar varje liten typografisk detalj? I den här handledningen går vi igenom de exakta stegen för att **spara pdf** med Aspose.Words, med *font variation selectors* aktiverade så att det exporterade dokumentet till pdf ser pixel‑perfekt ut.  
@@ -229,8 +225,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man sparar specifika sidor i en Excel‑fil som PDF med Aspose.Cells för .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Spara Excel‑arbetsbok som PDF med anpassade teckensnitt med Aspose.Cells för .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Skapa och spara Excel‑arbetsbok som PDF i ASP.NET med Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

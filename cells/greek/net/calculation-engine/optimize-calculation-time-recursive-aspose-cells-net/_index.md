@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Βελτιστοποίηση του χρόνου υπολογισμού του Excel χρησιμοποιώντας αναδρομικές επιλογές στο Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -188,11 +181,3 @@ public static void Run()
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ακολουθώντας αυτό το σεμινάριο, θα πρέπει να είστε άρτια εξοπλισμένοι για να χειρίζεστε αποτελεσματικά τους υπολογισμούς του Excel με το Aspose.Cells για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

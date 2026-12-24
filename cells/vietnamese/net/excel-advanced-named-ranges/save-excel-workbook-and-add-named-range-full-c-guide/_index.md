@@ -29,10 +29,6 @@ title: Lưu Sổ làm việc Excel và Thêm Phạm vi Đặt tên – Hướng 
 url: /vi/net/excel-advanced-named-ranges/save-excel-workbook-and-add-named-range-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Sổ làm việc Excel và Thêm Phạm vi Được Đặt Tên – Hướng dẫn đầy đủ C#
 
 Bạn đã bao giờ cần **lưu sổ làm việc Excel** sau khi thêm một vài tên tùy chỉnh vào các ô chưa? Bạn không phải là người duy nhất. Trong nhiều công cụ báo cáo hoặc ứng dụng dựa trên dữ liệu, chúng ta thường tạo một phạm vi được đặt tên, sau đó tham chiếu nó trong công thức, và cuối cùng lưu các thay đổi trở lại đĩa.
@@ -208,8 +204,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Tạo và Lưu Sổ làm việc Excel Aspose Cells .NET](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Cách Tạo và Lưu Sổ làm việc Excel dưới dạng ODS bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Tạo và Lưu Sổ làm việc Excel dưới dạng PDF Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

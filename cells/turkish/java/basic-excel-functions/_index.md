@@ -48,12 +48,6 @@ url: /tr/java/basic-excel-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Temel Excel Fonksiyonları
 
 ## Temel Excel Fonksiyonlarına Giriş
@@ -108,8 +102,6 @@ Unlock the secrets of Excel text functions with Aspose.Cells for Java. Learn to 
 ### [Excel Tarih Fonksiyonları Eğitimi](./excel-date-functions-tutorial/)
 Learn Excel Date Functions using Aspose.Cells for Java. Explore step-by-step tutorials with source code.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Sıkça Sorulan Sorular
 
 **S: Bir sayı sütununu toplamak için hangi temel excel fonksiyonunu kullanmalıyım?**  
@@ -138,9 +130,3 @@ C: Hayır, Aspose.Cells kendi formül motorunu uygular, bu yüzden tüm temel ex
 - [Java'da Aspose.Cells Kullanarak Verimli Excel Çalışma Kitabı Manipülasyonu](/cells/java/workbook-operations/excel-workbook-manipulation-java-aspose-cells/)
 - [Aspose.Cells Java için Excel Veri Manipülasyonu Eğitimleri](/cells/java/data-manipulation/)
 - [Aspose.Cells Java için Excel Otomasyonu ve Toplu İşlem Eğitimleri](/cells/java/automation-batch-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

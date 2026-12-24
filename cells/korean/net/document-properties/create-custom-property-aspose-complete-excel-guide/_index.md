@@ -46,10 +46,6 @@ title: Aspose로 사용자 정의 속성 만들기 – 완전한 Excel 가이드
 url: /ko/net/document-properties/create-custom-property-aspose-complete-excel-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 사용자 정의 속성 Aspose 만들기 – 완전한 Excel 가이드
 
 Excel 워크북에서 VBA 없이 **사용자 정의 속성 aspose**를 만들고 싶으신가요? 많은 보고 시나리오에서 시트에 *ReportId* 같은 메타데이터를 파일 내부에 바로 태그해야 할 때가 있습니다. 다행히 Aspose.Cells를 사용하면 이 작업이 매우 간단해지며, 이번 튜토리얼에서는 사용자 정의 속성 excel을 추가하고, 사용자 정의 속성 값을 가져오며, 몇 줄의 C# 코드로 excel 파일 aspose를 읽는 방법을 정확히 보여드립니다.
@@ -194,8 +190,3 @@ After reload – ReportId: 12345
 - [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Excel Workbook Property Management Aspose Cells Net](/cells/hindi/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

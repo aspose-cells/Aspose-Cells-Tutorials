@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Membuat dan Menata Sel Tabel Pivot dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -186,11 +179,3 @@ Cobalah menerapkan solusi ini dalam proyek Anda berikutnya, dan lihat bagaimana 
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini, Anda dapat menggunakan Aspose.Cells for .NET secara efektif untuk meningkatkan presentasi dan fungsionalitas tabel pivot Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

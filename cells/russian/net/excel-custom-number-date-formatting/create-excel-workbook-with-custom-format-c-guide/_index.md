@@ -77,10 +77,6 @@ title: Создание рабочей книги Excel с пользовате�
 url: /ru/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel рабочей книги с пользовательским форматом – Руководство C#
 
 Когда‑нибудь вам нужно было **создать Excel рабочую книгу** с нуля, поместить число в ячейку и затем отправить этот файл как CSV? Вы не одиноки. Во многих конвейерах отчетности цель создания файла Excel — передать его другой системе, которая понимает только CSV, а правильное форматирование может быть проблемой.  
@@ -224,8 +220,3 @@ workbook.Save(outputPath, options);
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/hindi/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/hindi/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

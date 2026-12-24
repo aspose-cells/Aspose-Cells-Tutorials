@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Şifre Koruması
-
 
 ## Excel Parola Korumasına Giriş
 
@@ -131,11 +124,3 @@ Evet, zaten korunan bir Excel dosyasının şifresini, dosyayı yükleyip, yeni 
 ### Excel dosyalarında parola korumasının herhangi bir sınırlaması var mı?
 
 Excel dosyalarında parola koruması güçlü bir güvenlik önlemidir, ancak güvenliği en üst düzeye çıkarmak için güçlü parolalar seçmek ve bunları gizli tutmak önemlidir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

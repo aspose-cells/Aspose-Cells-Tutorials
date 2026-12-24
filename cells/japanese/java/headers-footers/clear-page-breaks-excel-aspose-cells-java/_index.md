@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して Excel の改ページをクリアする
 
 ## 導入
@@ -194,11 +187,3 @@ Excel でページ区切りをクリアすると、次のようないくつか�
 **次のステップ:**
 - さまざまなワークシートやワークブックを試して、これらのテクニックを練習してください。
 - Aspose.Cells for Java の追加機能を調べて、Excel ドキュメントの処理機能をさらに強化します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

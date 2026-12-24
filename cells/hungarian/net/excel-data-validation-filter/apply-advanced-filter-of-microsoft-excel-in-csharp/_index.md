@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Microsoft Excel speciális szűrőjének alkalmazása C#-ban
 
 ## Bevezetés
@@ -45,7 +39,6 @@ using Aspose.Cells;
 ```
 
 Ha ezzel megvagy, máris elkezdheted a kódolást.
-
 
 ## 1. lépés: A forrásmunkafüzet betöltése
 
@@ -112,11 +105,3 @@ Természetesen! Közösségi támogatást kaphatsz a következő oldalon: [Aspos
 
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?
 Ideiglenes licencet igényelhet a vásárlási oldalukról. [itt](https://purchase.aspose.com/temporary-license/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

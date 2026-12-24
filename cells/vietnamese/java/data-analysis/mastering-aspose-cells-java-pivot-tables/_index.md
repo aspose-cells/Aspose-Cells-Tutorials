@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells Java để tối ưu hóa các bảng Pivot
 
 Trong bối cảnh dữ liệu hiện đại, quản lý dữ liệu hiệu quả là điều cần thiết. Cho dù bạn là nhà phân tích dữ liệu hay nhà phát triển phần mềm, việc thành thạo các bảng trục có thể chuyển đổi dữ liệu thô thành thông tin chi tiết có thể hành động một cách nhanh chóng. Hướng dẫn này hướng dẫn bạn cách tối ưu hóa các bảng trục bằng thư viện Aspose.Cells trong Java, tập trung vào các tính năng làm mới và sắp xếp.
@@ -194,11 +187,3 @@ Sẵn sàng thử chưa? Triển khai các giải pháp này và kiểm soát vi
 - **Mua:** Để có quyền truy cập đầy đủ, hãy mua giấy phép tại [Trang mua hàng của Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí:** Kiểm tra các tính năng với bản dùng thử miễn phí có sẵn tại [Các thử nghiệm của Aspose](https://releases.aspose.com/cells/java/).
 - **Giấy phép tạm thời:** Khám phá tất cả các khả năng bằng cách xin giấy phép tạm thời từ [Đặt ra](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

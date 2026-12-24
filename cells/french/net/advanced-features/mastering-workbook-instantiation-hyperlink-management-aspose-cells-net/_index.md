@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser l'instanciation des classeurs et la gestion des hyperliens avec Aspose.Cells .NET
 
 Dans un monde où les données sont omniprésentes, gérer et manipuler efficacement des fichiers Excel par programmation est une véritable révolution pour les entreprises comme pour les développeurs. Grâce à la puissance d'Aspose.Cells pour .NET, simplifiez ces tâches en toute simplicité. Ce guide complet vous guidera dans la création de classeurs, l'obtention de références de feuilles de calcul, l'ajout d'hyperliens et l'enregistrement de votre travail avec Aspose.Cells. À la fin de ce tutoriel, vous maîtriserez les fonctionnalités essentielles pour améliorer vos capacités de gestion de fichiers Excel.
@@ -167,11 +160,3 @@ Explorez des fonctionnalités plus avancées dans le [Documentation d'Aspose.Cel
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 
 Lancez-vous dès aujourd'hui dans votre voyage avec Aspose.Cells pour .NET et libérez tout le potentiel de l'automatisation des fichiers Excel !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

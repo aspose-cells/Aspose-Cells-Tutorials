@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sormagasság beállítása a munkalapon az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -85,11 +79,3 @@ Igen, az Aspose.Cells kereskedelmi célú felhasználásához licenc szükséges
 Természetesen! A cellák tartalma alapján kiszámíthatod a magasságot, majd egy ciklus segítségével beállíthatod, hogy szükség szerint módosítsd az egyes sorokat.
 ### Hol találok további dokumentációt?
 Bőséges dokumentációt találhat [itt](https://reference.aspose.com/cells/net/) hogy segítsen a további Excel-manipulációkban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

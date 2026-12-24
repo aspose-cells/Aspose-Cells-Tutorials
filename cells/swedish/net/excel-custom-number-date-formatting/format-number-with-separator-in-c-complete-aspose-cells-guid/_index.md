@@ -24,10 +24,6 @@ title: Formatera tal med avgränsare i C# – Komplett Aspose.Cells-guide
 url: /sv/net/excel-custom-number-date-formatting/format-number-with-separator-in-c-complete-aspose-cells-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatera tal med avgränsare i C# – Komplett Aspose.Cells-guide
 
 Har du någonsin behövt **formatera tal med avgränsare** i ett kalkylblad men varit osäker på vilken API‑anrop du ska använda? Du är inte ensam—utvecklare kämpar ständigt med tusentalsavgränsare, decimaler och anpassade mönster när de exporterar data.  
@@ -228,8 +224,3 @@ Nästa steg du kan utforska:
 * Integrera de formaterade strängarna i PDF‑rapporter med Aspose.Words.
 
 Prova dem, så blir du snabbt go‑to‑personen för kalkylbladsformatering i ditt team. Lycka till med kodandet!   (Image: ![Screenshot showing formatted number with separator in Aspose.Cells](image-placeholder.png){alt="Formaterat tal med avgränsare visas i Aspose.Cells‑utdata"} )
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

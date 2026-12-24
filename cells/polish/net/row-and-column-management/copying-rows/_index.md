@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiuj wiersze za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -81,11 +75,3 @@ Absolutnie! `CopyRow` Metoda ta umożliwia kopiowanie danych, formatowania, obra
 Tak, Aspose.Cells obsługuje .NET Framework, .NET Core i .NET Standard, zapewniając elastyczność w różnych środowiskach .NET.
 ### Czy potrzebuję licencji, aby używać Aspose.Cells dla .NET?  
 Chociaż dostępna jest bezpłatna wersja próbna, [licencja tymczasowa lub pełna](https://purchase.aspose.com/buy) Zalecane jest w celu zapewnienia pełnej funkcjonalności i usunięcia wszelkich ograniczeń.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

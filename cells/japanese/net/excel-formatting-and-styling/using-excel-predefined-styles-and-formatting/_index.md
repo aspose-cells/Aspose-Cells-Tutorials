@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelの定義済みスタイルと書式設定の使用
 
 ## 導入
@@ -106,11 +100,3 @@ workbook.Save(dataDir + "book1.out.xlsx");
 フォント、色、境界線などのスタイルを設定できるため、スプレッドシートを幅広くカスタマイズできます。
 ### より詳細なドキュメントはどこで見つかりますか?
 包括的な [ドキュメント](https://reference.aspose.com/cells/net/) その他の例と機能については、こちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Elnevezett tartományok létrehozása és formázása Excelben az Aspose.Cells for Java használatával: Teljes útmutató
 
 ## Bevezetés
@@ -192,11 +185,3 @@ A5: Használjon hatékony memóriakezelési gyakorlatokat, és fontolja meg az a
 - **Támogatási és közösségi fórum:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Az Aspose.Cells for Java kihasználásával az Excel automatizálási feladatait a hatékonyság és az áttekinthetőség új szintjére emelheti. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

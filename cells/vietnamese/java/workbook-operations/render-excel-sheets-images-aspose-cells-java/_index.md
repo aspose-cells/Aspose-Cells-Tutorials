@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách kết xuất bảng tính Excel dưới dạng hình ảnh bằng Aspose.Cells cho Java
 ## Giới thiệu
 Bạn có đang gặp khó khăn khi trực quan hóa dữ liệu Excel trong các ứng dụng Java của mình không? Hướng dẫn này sẽ hướng dẫn bạn cách kết xuất các bảng tính Excel thành hình ảnh bằng thư viện Aspose.Cells for Java mạnh mẽ. Cho dù bạn là nhà phát triển đang cải thiện chức năng báo cáo hay muốn tích hợp trực quan Excel một cách liền mạch, hướng dẫn này sẽ hướng dẫn bạn từng bước.
@@ -145,11 +138,3 @@ Bạn đã học cách hiển thị các trang tính Excel dưới dạng hình 
 - **Dùng thử miễn phí:** [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/cells/java/)
 - **Giấy phép tạm thời:** [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 Với các công cụ và mẹo này, bạn đang trên đường thành thạo việc hiển thị bảng tính Excel trong Java với Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

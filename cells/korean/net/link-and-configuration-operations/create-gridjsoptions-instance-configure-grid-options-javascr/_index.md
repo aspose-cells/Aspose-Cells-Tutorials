@@ -52,10 +52,6 @@ title: GridJsOptions 인스턴스 만들기 – Grid 옵션 JavaScript 구성
 url: /ko/net/link-and-configuration-operations/create-gridjsoptions-instance-configure-grid-options-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GridJsOptions 인스턴스 만들기 – Grid Options JavaScript 구성
 
 여러분은 **GridJsOptions 인스턴스**를 만들기 위해 흩어져 있는 문서를 뒤져 본 적이 있나요? 혼자가 아닙니다. 웹 페이지에 깔끔하고 정렬 가능한 테이블이 필요할 때, grid options JavaScript를 구성하는 방법을 마스터하는 것이 세련된 UI를 만들기 위한 첫걸음입니다.
@@ -258,8 +254,3 @@ HTML 파일을 브라우저에서 열면 다음과 같은 화면이 나타납니
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [How to Create and Style Excel Tables Using Aspose.Cells for .NET | Step‑By‑Step Guide](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CSV Dosyalarını Tercih Edilen Ayrıştırıcı ile Açma
 
 ## giriiş
@@ -134,11 +128,3 @@ Ayarlayabilirsiniz `Encoding` mülkiyeti `TxtLoadOptions` UTF-8, ASCII vb. gibi 
 Özel bir ayrıştırıcı kullanarak belirli tarih biçimini tanımlayabilir, böylece tarih değerlerinin doğru şekilde ayrıştırılmasını sağlayabilirsiniz.
 ### Çalışma kitabını başka formatlarda kaydedebilir miyim?
 Evet, Aspose.Cells çalışma kitabını XLSX, CSV, PDF ve daha birçok formatta kaydetmenize olanak tanır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

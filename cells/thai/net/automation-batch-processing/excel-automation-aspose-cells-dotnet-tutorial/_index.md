@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells .NET: บทช่วยสอนที่ครอบคลุม
 
 ## การแนะนำ
@@ -242,12 +235,3 @@ Workbook workbook = new Workbook();
 - "การทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells"
 - "เซลล์ Aspose .NET"
 - "การประมวลผลมาร์กเกอร์อัจฉริยะใน Excel"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

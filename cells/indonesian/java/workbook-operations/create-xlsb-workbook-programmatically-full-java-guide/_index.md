@@ -30,10 +30,6 @@ title: Buat Workbook XLSB Secara Programatik – Panduan Java Lengkap
 url: /id/java/workbook-operations/create-xlsb-workbook-programmatically-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Workbook XLSB Secara Programatis – Panduan Lengkap Java
 
 Pernah bertanya-tanya bagaimana **membuat workbook XLSB secara programatis** tanpa harus membuka Excel terlebih dahulu? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mereka membutuhkan file Excel biner yang membawa metadata tambahan—misalnya ID proyek, pemilik, atau flag khusus apa pun—sementara tetap sepenuhnya berbasis kode.  
@@ -185,17 +181,10 @@ Siap untuk tantangan berikutnya? Coba tambahkan worksheet kedua dengan set prope
 
 Selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Create Workbook and Set Custom Paper Size Using Aspose.Cells for Java](/cells/english/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak utworzyć i zapisać skoroszyt programu Excel jako plik SVG przy użyciu Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -164,11 +157,3 @@ W tym samouczku opisano, jak tworzyć i manipulować skoroszytami za pomocą Asp
 - [Bezpłatna wersja próbna](https://releases.aspose.com/cells/java/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

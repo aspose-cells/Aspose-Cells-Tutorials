@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Afbeeldingen toevoegen aan Excel met Aspose.Cells .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -167,12 +160,3 @@ Voor verdere verkenning:
 - **Steun**: [Aspose Forums](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog aan uw reis en benut de kracht van Aspose.Cells voor .NET om uw Excel-documentverwerking naar een hoger niveau te tillen. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

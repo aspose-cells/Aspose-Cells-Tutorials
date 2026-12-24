@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi tệp Excel sang Markdown theo chương trình trong .NET
 
 ## Giới thiệu
@@ -96,11 +90,3 @@ Aspose.Cells cung cấp bản dùng thử miễn phí, nhưng để có đầy �
 Hoàn toàn có thể. Bạn có thể lặp qua nhiều tệp Excel trong một thư mục và chuyển đổi chúng sang Markdown hoặc bất kỳ định dạng nào khác.
 ### Thư viện có hỗ trợ các định dạng Excel cũ hơn không?  
 Có, nó hỗ trợ các định dạng cũ hơn như `.xls` cũng như những cái mới hơn như `.xlsx`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

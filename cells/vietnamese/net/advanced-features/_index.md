@@ -5,13 +5,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Các tính năng nâng cao của Excel trong Aspose.Cells cho .NET
 
 Khi thao tác bảng tính cơ bản là chưa đủ, Aspose.Cells for .NET cung cấp hỗ trợ toàn diện cho các tính năng tinh vi nhất của Excel. Các hướng dẫn này khám phá chức năng nâng cao giúp biến sổ làm việc tiêu chuẩn thành các công cụ kinh doanh mạnh mẽ với khả năng tương tác, kết nối dữ liệu và tự động hóa được cải thiện. Tìm hiểu cách triển khai các giải pháp Excel chuyên nghiệp tận dụng toàn bộ tiềm năng của nền tảng bảng tính của Microsoft.
@@ -19,7 +12,6 @@ Khi thao tác bảng tính cơ bản là chưa đủ, Aspose.Cells for .NET cung
 Bạn sẽ khám phá các kỹ thuật làm việc với các slicer để tạo bảng dữ liệu tương tác, quản lý siêu liên kết để cải thiện điều hướng, xử lý các kết nối bên ngoài để duy trì nguồn cấp dữ liệu trực tiếp, thao tác macro VBA để tự động hóa và triển khai các hàm tùy chỉnh để mở rộng khả năng tính toán. Các tính năng nâng cao này cho phép bạn tạo các giải pháp Excel tinh vi hơn, giải quyết tốt hơn các yêu cầu kinh doanh phức tạp và kỳ vọng của người dùng.
 
 Cho dù bạn cần cải thiện khả năng lọc dữ liệu bằng các bộ lọc, duy trì mối quan hệ tài liệu bằng siêu liên kết, tự động hóa các tác vụ bằng mã VBA hay mở rộng chức năng của Excel bằng các triển khai tùy chỉnh, các hướng dẫn này sẽ cung cấp hướng dẫn cần thiết để thành thạo các tính năng nâng cao này theo cách lập trình với Aspose.Cells cho .NET.
-
 
 ## Hướng dẫn tính năng nâng cao
 
@@ -112,11 +104,3 @@ Tìm hiểu cách cập nhật các mục trong trình cắt Excel theo chương
 
 ### [Cách xóa autofilter khỏi bảng và xử lý các tác vụ sổ làm việc nâng cao trong C#](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
 Tìm hiểu cách loại bỏ autofilter khỏi bảng và thực hiện các tác vụ sổ làm việc nâng cao trong C# bằng Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

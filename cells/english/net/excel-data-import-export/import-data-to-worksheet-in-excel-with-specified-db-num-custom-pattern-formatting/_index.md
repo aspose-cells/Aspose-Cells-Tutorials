@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-data-import-export/import-data-to-worksheet-in-excel-with-specified-db-num-custom-pattern-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Import Data to Excel with Custom DB Num Pattern Formatting
 
 ## Introduction
@@ -170,11 +164,3 @@ Aspose.Cells supports a variety of formats including XLSX, XLS, CSV, PDF, and ma
 
 ### Where can I find more support?  
 If you need assistance, visit their [support forum](https://forum.aspose.com/c/cells/9) for help from the community and experts.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

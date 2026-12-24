@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Kullanarak Java'da Excel Görüntüleme Aralıklarını Öğrenme
 
 ## giriiş
@@ -198,11 +191,3 @@ Daha fazla araştırma için Aspose.Cells'in daha gelişmiş özelliklerini ince
 
 **S4: Veri setim JVM belleği için çok büyükse ne olur?**
 - Veri akışı veya kodunuzu optimize etme gibi teknikleri kullanmayı düşünün.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

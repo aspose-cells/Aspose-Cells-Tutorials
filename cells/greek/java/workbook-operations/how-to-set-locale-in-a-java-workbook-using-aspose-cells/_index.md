@@ -47,10 +47,6 @@ title: Πώς να ορίσετε την τοπική ρύθμιση σε ένα
 url: /el/java/workbook-operations/how-to-set-locale-in-a-java-workbook-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε το locale σε ένα βιβλίο εργασίας Java χρησιμοποιώντας το Aspose.Cells
 
 Η ρύθμιση του locale σε ένα βιβλίο εργασίας Java είναι μια συνηθισμένη απαίτηση όταν χρειάζεται να προσαρμόσετε το λογιστικό φύλλο σας σε διαφορετικές περιοχές. Σε αυτόν τον οδηγό θα μάθετε πώς να ορίσετε το locale, να αλλάξετε τη γλώσσα του βιβλίου εργασίας και να ορίσετε το ημερολόγιο στα Ιαπωνικά χρησιμοποιώντας το API του Aspose.Cells.
@@ -251,8 +247,3 @@ public class FullLocaleExample {
 - [Aspose Cells Date Format: Πώς να ορίσετε προσαρμοσμένη μορφή ημερομηνίας σε Java](/cells/english/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/)
 - [Πώς να ορίσετε γλώσσα σε αρχεία Excel χρησιμοποιώντας Aspose.Cells .NET για πολυγλωσσική υποστήριξη](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [Πώς να ορίσετε μορφή αριθμού κελιού και να μετατρέψετε Ιαπωνικές ημερομηνίες σε C# χρησιμοποιώντας Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

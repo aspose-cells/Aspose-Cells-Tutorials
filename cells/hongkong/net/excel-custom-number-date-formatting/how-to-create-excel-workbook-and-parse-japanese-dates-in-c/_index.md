@@ -32,10 +32,6 @@ title: 如何在 C# 中建立 Excel 活頁簿並解析日本日期
 url: /zh-hant/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中建立 Excel 活頁簿並解析日文日期
 
 如果你需要 **從頭建立 Excel 活頁簿**，本教學將一步步示範。你將學會 **以日文年號字串設定儲存格值**、**套用能辨識年號的自訂格式**，最後 **讀取日期儲存格** 以取得 .NET `DateTime`。完整範例使用最新的 Aspose.Cells for .NET，你可以直接把程式碼貼到任何 C# 專案中。
@@ -192,8 +188,3 @@ class JapaneseDateExample
 - [在 C# 中建立 Excel 活頁簿 – 套用自訂數字格式](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
 - [使用自訂格式建立 Excel 活頁簿 – C# 指南](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
 - [Aspose.Cells .NET Excel 自動化：建立活頁簿與設定外部連結](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

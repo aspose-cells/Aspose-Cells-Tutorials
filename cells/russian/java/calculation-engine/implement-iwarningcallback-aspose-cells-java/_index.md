@@ -78,10 +78,6 @@ url: /ru/java/calculation-engine/implement-iwarningcallback-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как обрабатывать предупреждения с IWarningCallback в Aspose.Cells Java
 
 ## Введение
@@ -269,11 +265,3 @@ A: Изучите [Документацию Aspose.Cells Java](https://reference
 - [Aspose.Cells Java: Руководство по пользовательскому движку вычислений](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
 - [Освоение режима ручных вычислений в Aspose.Cells Java](/cells/java/calculation-engine/aspose-cells-java-manual-calculation-mode/)
 - [Освоение Aspose.Cells Java: Как прервать вычисление формул в рабочих книгах Excel](/cells/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

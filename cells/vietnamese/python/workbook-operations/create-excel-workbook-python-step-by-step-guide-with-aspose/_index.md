@@ -31,10 +31,6 @@ title: Tạo sổ làm việc Excel bằng Python – Hướng dẫn từng bư�
 url: /vi/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Excel Workbook bằng Python – Hướng Dẫn Đầy Đủ Aspose.Cells
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create Excel workbook python** một cách tự nhiên như viết một script cho file văn bản chưa? Bạn không phải là người duy nhất. Dù bạn cần tạo báo cáo hàng tháng, xuất dữ liệu cho các bảng điều khiển, hay chỉ đơn giản là thử nghiệm các công thức bảng tính, việc thành thạo nhiệm vụ này sẽ tiết kiệm cho bạn hàng giờ sao chép‑dán thủ công.
@@ -192,7 +188,6 @@ Hãy thử ngay—tùy chỉnh công thức, thay dữ liệu của bạn, và �
 
 ![create excel workbook python screenshot](image.png)
 
-
 ## What Should You Learn Next?
 
 Các tutorial dưới đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ cùng các giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -200,8 +195,3 @@ Các tutorial dưới đây đề cập đến các chủ đề liên quan chặ
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
 - [How to Render Excel Sheets as Images Using Aspose.Cells for Java (Workbook Operations)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ title: 使用自訂格式建立 Excel 活頁簿 – C# 指南
 url: /zh-hant/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立自訂格式的 Excel 活頁簿 – C# 教學
 
 是否曾需要 **從頭建立 Excel 活頁簿**、在儲存格中放入數字，然後將檔案以 CSV 形式匯出？你並不是唯一有此需求的人。在許多報表流程中，產生 Excel 檔的唯一目的，就是交給只能讀取 CSV 的其他系統，而要把格式弄對常常很頭痛。  
@@ -222,8 +218,3 @@ A: Aspose.Cells 支援 .NET Standard 2.0 及以上版本，.NET 6 完全�
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/hindi/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/hindi/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как задать текст легенды диаграммы в Aspose.Cells Java
 ## Диаграммы и графики
 
@@ -150,11 +143,3 @@ public class Feature_SetTextOfChartLegend {
 - **Покупка**: Купить лицензию на использование в производстве на [Покупка Aspose](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия и временная лицензия**: Оцените возможности с помощью бесплатной пробной версии или временной лицензии.
 - **Поддерживать**Для получения помощи посетите [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

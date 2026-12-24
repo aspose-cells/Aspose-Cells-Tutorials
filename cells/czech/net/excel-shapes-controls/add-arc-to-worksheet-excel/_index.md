@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání oblouku do listu v Excelu
 
 ## Zavedení
@@ -121,11 +115,3 @@ Ano, můžete vyzkoušet Aspose.Cells pomocí jejich [Bezplatná zkušební verz
 Aspose.Cells podporuje více jazyků, včetně C#, VB.NET a dalších.
 ### Kde mohu získat podporu pro Aspose.Cells?
 Podporu můžete získat prostřednictvím [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

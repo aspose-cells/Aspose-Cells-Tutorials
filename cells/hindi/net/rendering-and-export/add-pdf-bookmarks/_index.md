@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells में नामित गंतव्यों के साथ PDF बुकमार्क जोड़ें
 
 ## परिचय
@@ -117,11 +111,3 @@ Aspose.Cells एक्सेल फाइलों के साथ काम �
 यह XLSX, XLS, CSV, PDF और कई अन्य सहित विभिन्न प्रारूपों के साथ काम कर सकता है।
 ### यदि मुझे कोई समस्या आती है तो मुझे सहायता कहां से मिल सकती है?
 आप यहाँ सहायता पा सकते हैं [Aspose फ़ोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

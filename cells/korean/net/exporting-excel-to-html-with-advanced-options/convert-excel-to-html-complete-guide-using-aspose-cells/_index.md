@@ -62,10 +62,6 @@ title: Excel을 HTML로 변환 – Aspose.Cells를 사용한 완전 가이드
 url: /ko/net/exporting-excel-to-html-with-advanced-options/convert-excel-to-html-complete-guide-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 HTML로 변환 – Aspose.Cells를 사용한 완전 가이드
 
 원본 시트의 모양과 느낌을 잃지 않고 **Excel을 HTML로 변환**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 특히 고정 창고(frozen panes)와 같은 기능을 유지하면서 스프레드시트를 웹 준비 페이지로 바꾸는 신뢰할 수 있는 방법을 필요로 합니다.
@@ -274,8 +270,3 @@ A: `ExportCssSeparately = true` 와 `ExportImagesAsBase64 = false` 를 사용하
 - [Aspose.Cells for .NET을 사용해 그리드 라인과 함께 Excel을 HTML로 내보내는 방법](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Aspose.Cells for .NET을 사용해 툴팁이 포함된 Excel을 HTML로 변환하는 단계별 가이드](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Aspose.Cells .NET을 사용해 HTML을 Excel로 변환하는 포괄적인 가이드](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Manipulering av huvudarbetsböcker och kopiering av former med Aspose.Cells för Java
 
 ## Introduktion
@@ -183,11 +176,3 @@ Aspose.Cells för Java kan användas i olika scenarier:
 När du arbetar med stora arbetsböcker eller komplexa former:
 - Optimera minnesanvändningen genom att utnyttja Aspose.Cells streaming-API:er för att hantera stora filer effektivt.
 - Minimera antalet formoperationer genom att gruppera dem där det är möjligt, vilket minskar bearbetningstid och resursförbrukning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

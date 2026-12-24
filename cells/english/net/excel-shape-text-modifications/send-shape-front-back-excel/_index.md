@@ -7,12 +7,6 @@ weight: 16
 url: /net/excel-shape-text-modifications/send-shape-front-back-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Send Shape Front or Back in Excel
 
 ## Introduction
@@ -117,11 +111,3 @@ You can manipulate various shapes such as rectangles, circles, lines, and images
 You can visit their community forum for any support or queries [here](https://forum.aspose.com/c/cells/9).
 ### Is there a temporary license available for Aspose.Cells?  
 Yes, you can request a temporary license [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

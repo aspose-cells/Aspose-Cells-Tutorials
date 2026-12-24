@@ -7,12 +7,6 @@ weight: 13
 url: /net/saving-and-exporting-excel-files-with-options/trimming-leading-blank-rows-and-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trimming Leading Blank Rows and Columns while Exporting
 
 ## Introduction
@@ -89,11 +83,3 @@ You can export to various formats, including CSV, XLSX, PDF, and more.
 You can explore various tutorials and documentation on the [Aspose.Cells Documentation site](https://reference.aspose.com/cells/net/).
 ### What should I do if I face issues with Aspose.Cells?
 You can seek support and advice from the [Aspose Forum](https://forum.aspose.com/c/cells/9) to get help from the community.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

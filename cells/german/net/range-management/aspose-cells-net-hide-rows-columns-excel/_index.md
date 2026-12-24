@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So verbergen Sie Zeilen und Spalten in Excel mit Aspose.Cells .NET
 
 Willkommen zu dieser umfassenden Anleitung zur Verwendung von Aspose.Cells für .NET zur Verwaltung der Sichtbarkeit von Zeilen und Spalten in einem Excel-Arbeitsblatt. Wenn Sie die Anzeige Ihrer Tabelle präzise steuern möchten, ist dieses Tutorial genau das Richtige für Sie. Wir zeigen Ihnen, wie Sie Excel-Dateien mit Aspose.Cells effizient bearbeiten.
@@ -172,11 +165,3 @@ Bereit für den nächsten Schritt? Implementieren Sie diese Lösungen noch heute
 - [Kostenlose Testversion](https://releases.aspose.com/cells/net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแทรกวัตถุ OLE โดยใช้ Aspose.Cells .NET: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -198,11 +191,3 @@ workbook.Save(dataDir + "output.out.xls");
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 บทช่วยสอนนี้ได้รับการออกแบบมาเพื่อแนะนำคุณเกี่ยวกับรายละเอียดต่างๆ ของการแทรกวัตถุ OLE โดยใช้ Aspose.Cells สำหรับ .NET โดยให้ทั้งข้อมูลเชิงลึกทางเทคนิคและข้อมูลเชิงลึกในทางปฏิบัติ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

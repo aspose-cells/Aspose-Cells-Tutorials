@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Копировать именованные диапазоны в Excel
 
 ## Введение
@@ -121,11 +115,3 @@ Aspose.Cells предлагает различные версии для раз�
 Вы можете посетить [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9) за помощью или задать вопросы.
 ### Где я могу найти документацию?
 The [Документация Aspose.Cells](https://reference.aspose.com/cells/net/) предоставляет исчерпывающую информацию обо всех доступных классах и методах.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

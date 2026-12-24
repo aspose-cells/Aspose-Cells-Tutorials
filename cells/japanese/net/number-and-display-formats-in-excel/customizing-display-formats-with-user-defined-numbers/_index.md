@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ユーザー定義の数値による表示形式のカスタマイズ
 
 ## 導入
@@ -126,12 +120,3 @@ Aspose.CellsはXLSX、CSV、PDFなど、多くの形式をサポートしてい�
 もちろんです！カスタム数値形式を使用すると、負の数値を異なる色や記号で表示できます。
 ### Aspose.Cells for .NET は無料ですか?
 Aspose.Cellsは無料トライアルを提供していますが、すべての機能を使用するには有効なライセンスが必要です。 [仮免許証はこちら](https://purchase。aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

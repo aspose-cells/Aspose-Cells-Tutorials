@@ -24,10 +24,6 @@ title: Word létrehozása Excelből – Gyors C# útmutató
 url: /hu/net/converting-excel-files-to-other-formats/create-word-from-excel-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word létrehozása Excelből – Teljes programozási útmutató
 
 Valaha szükséged volt **create word from excel**-re, de nem tudtad, melyik API-t kellene használnod? Nem vagy egyedül – sok fejlesztő ütközik ugyanabba a falba, amikor egy táblázatot kifinomult Word jelentéssé akar átalakítani.  
@@ -173,8 +169,3 @@ Mi a következő? Fontold meg ezeket a további ötleteket:
 - **Exportálás PDF‑be** a DOCX lépés után egy csak olvasható verzióhoz (`doc.Save(pdfPath, SaveFormat.Pdf)`).  
 
 Nyugodtan kísérletezz, és ne habozz megjegyzést írni, ha olyan helyzettel találkozol, amit nem fedtünk le. Boldog kódolást, és élvezd a táblázatok kifinomult Word jelentésekké alakítását!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

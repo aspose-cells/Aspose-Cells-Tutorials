@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a criação e o gerenciamento de pastas de trabalho do Excel com Aspose.Cells .NET
 
 ## Introdução
@@ -191,11 +184,3 @@ Os próximos passos podem incluir explorar recursos avançados, como estilizar c
 - **Teste grátis**: Teste os recursos com uma avaliação gratuita no [Download de teste](https://releases.aspose.com/cells/net/).
 - **Licença Temporária**: Obtenha uma licença temporária de [aqui](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**: Participe de discussões e busque ajuda no [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

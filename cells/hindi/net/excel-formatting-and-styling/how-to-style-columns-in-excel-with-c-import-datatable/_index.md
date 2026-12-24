@@ -24,10 +24,6 @@ title: C# के साथ Excel में कॉलम को स्टाइ�
 url: /hi/net/excel-formatting-and-styling/how-to-style-columns-in-excel-with-c-import-datatable/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में C# के साथ कॉलम कैसे स्टाइल करें – Import DataTable
 
 क्या आपने कभी सोचा है **कॉलम को कैसे स्टाइल करें** Excel वर्कशीट में जब डेटा सीधे एक `DataTable` से खींचा जाए? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है जब उन्हें जल्दी से रंग जोड़ने की जरूरत होती है—शायद पहली कॉलम के लिए लाल, दूसरी के लिए नीला—बिना आयात के बाद प्रत्येक सेल को मैन्युअली बदलें।  
@@ -262,8 +258,3 @@ class Program
 - **conditional formatting** का उपयोग करके मानों को डायनामिक रूप से हाइलाइट करें (जो “color second column excel” से जुड़ा है)।  
 - एक ही `DataTable` सेट से कई वर्कशीट्स एक्सपोर्ट करें (मासिक डैशबोर्ड के लिए बेहतरीन)।  
 - इसे **CSV → DataTable** कन्वर्ज़न के साथ मिलाकर एक एंड‑टू‑
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

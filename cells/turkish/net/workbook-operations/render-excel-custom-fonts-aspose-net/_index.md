@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel Dosyalarını Özel Yazı Tipleriyle PNG, TIFF ve PDF'ye Dönüştürün
 
 ## giriiş
@@ -190,12 +183,3 @@ Belge işleme yeteneklerini daha da geliştirmek için Aspose.Cells tarafından 
 - **Satın almak**: [Aspose.Cells'i satın alın](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: [Aspose.Cells'i Ücretsiz Deneyin](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment définir et personnaliser les formats de papier dans Excel avec Aspose.Cells .NET
 
 Dans le paysage numérique actuel, personnaliser la mise en page des documents d'impression est essentiel pour les documents professionnels tels que les rapports, les factures ou les présentations riches en données. Ce tutoriel vous montrera comment définir et personnaliser les formats de papier dans Excel grâce à Aspose.Cells pour .NET, une puissante bibliothèque de gestion de feuilles de calcul.
@@ -202,11 +195,3 @@ Dans ce tutoriel, vous avez appris à définir et afficher différents formats d
 - **Essai gratuit**: [Essayez Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Permis temporaire**: [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Soutien communautaire Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

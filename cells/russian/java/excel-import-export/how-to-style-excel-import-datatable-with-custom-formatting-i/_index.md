@@ -34,10 +34,6 @@ title: Как стилизовать Excel – импортировать DataTa
 url: /ru/java/excel-import-export/how-to-style-excel-import-datatable-with-custom-formatting-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как стилизовать Excel – импорт DataTable с пользовательским форматированием в Java
 
 Когда‑то задумывались **how to style Excel** листы программно без ручного открытия файла? Вы не одиноки. Многие разработчики нуждаются в генерации отчетов, где первый столбец жирный, второй отображает даты, а остальные имеют чистый макет. В этом руководстве мы пройдем полный, исполняемый пример, который **imports a DataTable into Excel**, применяет жирный заголовок, форматирует столбец даты и, наконец, **exports DataTable to XLSX**.  
@@ -225,8 +221,3 @@ System.out.println("Header bold? " + isBold);
 - [Как создавать и форматировать ячейки Excel с помощью Aspose.Cells for Java: пошаговое руководство](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Как стилизовать ячейки Excel и добавлять гиперссылки с помощью Aspose.Cells for Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
 - [Aspose.Cells for Java: как эффективно создавать и форматировать книги Excel](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

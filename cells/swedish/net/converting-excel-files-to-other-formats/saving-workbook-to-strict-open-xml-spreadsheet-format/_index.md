@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara arbetsboken till Strict Open XML-kalkylbladsformat i .NET
 
 ## Introduktion
@@ -94,11 +88,3 @@ Du kan kontrollera dokumentationen för detaljerade guider och API-referenser [h
 Om du har frågor eller behöver hjälp kan du besöka supportforumet [här](https://forum.aspose.com/c/cells/9).
 ### Kan jag spara arbetsboken i olika format?
 Absolut! Med Aspose.Cells kan du spara din arbetsbok i olika format som PDF, CSV och mer, beroende på dina behov.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

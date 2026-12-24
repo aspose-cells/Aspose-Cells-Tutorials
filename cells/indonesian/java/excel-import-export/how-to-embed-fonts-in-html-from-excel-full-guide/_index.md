@@ -47,10 +47,6 @@ title: Cara Menyematkan Font di HTML dari Excel – Panduan Lengkap
 url: /id/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyematkan Font di HTML dari Excel – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara menyematkan font** ketika Anda perlu membagikan spreadsheet sebagai halaman web? Anda bukan satu-satunya. Saat Anda mengekspor workbook Excel ke HTML, perilaku default sering menghilangkan jenis huruf asli, meninggalkan Anda dengan font sistem generik yang tidak mirip dengan sumbernya.  
@@ -218,8 +214,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang di
 - [Cara Memuat dan Mengekstrak Font dari File Excel Menggunakan Aspose.Cells Java: Panduan Lengkap](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Ekspor Excel ke HTML menggunakan Aspose.Cells Java: Panduan Langkah‑per‑Langkah](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
 - [Cara Menonaktifkan Skrip Frame dan Properti Dokumen dalam Ekspor HTML Menggunakan Aspose.Cells untuk Java](/cells/english/java/workbook-operations/disable-frame-scripts-html-export-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

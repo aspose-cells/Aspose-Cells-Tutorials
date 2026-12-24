@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Data Formatting in Java with Aspose.Cells
 
 Welcome to a comprehensive guide designed to help you harness the power of Aspose.Cells for Java, focusing on data formatting capabilities. Whether you're preparing financial reports, generating invoices, or analyzing datasets, mastering these techniques will streamline your workflow and enhance productivity.
@@ -216,11 +209,3 @@ With Aspose.Cells, you can transform the way you handle Excel data in Java. By m
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey to Excel mastery with Aspose.Cells for Java today and revolutionize how you manage data!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

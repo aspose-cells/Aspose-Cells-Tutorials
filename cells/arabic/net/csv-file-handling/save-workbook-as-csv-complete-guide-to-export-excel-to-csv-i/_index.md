@@ -57,10 +57,6 @@ title: حفظ المصنف كملف CSV – دليل شامل لتصدير Excel
 url: /ar/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ دفتر العمل كملف CSV – دليل كامل لتصدير Excel إلى CSV باستخدام C#
 
 هل تساءلت يومًا كيف **تحفظ دفتر العمل كملف CSV** دون فقدان الدقة؟ ربما جرّبت سحب ملف Excel إلى محرر نصوص وانتهى بك الأمر بأرقام مشوهة. هذا الإحباط حقيقي، خاصة عندما تحتاج إلى الحفاظ على الصيغة العلمية للبيانات للتحليلات اللاحقة. في هذا الدرس سنستعرض الخطوات الدقيقة **لتصدير Excel إلى CSV** باستخدام C#، ونضبط الإخراج بحيث تحتفظ الأرقام بدقة خمسة أرقام ذات دلالة، ونجيب على سؤال “كيف أحفظ Excel كملف CSV” مرة واحدة وإلى الأبد.
@@ -265,7 +261,6 @@ using (var ms = new MemoryStream())
 
 ![رسم توضيحي لحفظ دفتر العمل كملف CSV](https://example.com/images/save-workbook-as-csv.png "حفظ دفتر العمل كملف CSV")
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم استعراضها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -273,8 +268,3 @@ using (var ms = new MemoryStream())
 - [تحميل حفظ Excel CSV Aspose Cells .NET](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Aspose Cells Java تحميل حفظ Excel CSV](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java تقليم حفظ CSV](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

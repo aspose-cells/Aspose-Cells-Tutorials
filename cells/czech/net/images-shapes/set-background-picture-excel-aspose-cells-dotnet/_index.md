@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak nastavit obrázek na pozadí v excelovém listu pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -196,11 +189,3 @@ Další informace a zdroje o Aspose.Cells pro .NET:
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Tato komplexní příručka by vám měla pomoci úspěšně implementovat funkci nastavení obrázku na pozadí v excelovém listu pomocí Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

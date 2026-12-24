@@ -49,10 +49,6 @@ title: Копирование листа с сводной таблицей в
 url: /ru/net/excel-copy-worksheet/copy-worksheet-with-pivot-in-c-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Копирование листа с сводной таблицей в C# с помощью Aspose.Cells
 
 Если вам нужно **скопировать лист с сводной таблицей** из одного файла Excel в другой, это руководство предоставляет полное решение. Вы увидите, как **скопировать сводную таблицу в новую книгу**, загрузить исходный файл и сохранить все данные сводной без ручного воссоздания.
@@ -245,8 +241,3 @@ Copy completed. Open the file to verify the pivot table.
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

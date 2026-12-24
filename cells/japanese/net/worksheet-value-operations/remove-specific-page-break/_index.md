@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用してワークシートから特定の改ページを削除する
 
 ## 導入
@@ -81,11 +75,3 @@ workbook.Save(dataDir + "RemoveSpecificPageBreak_out.xls");
 はい！無料体験版は以下からダウンロードできます。 [Aspose.Cells リリースページ](https://releases。aspose.com/cells/net/).
 ### 問題が発生した場合、どうすればサポートを受けられますか?
 ご連絡は [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9) ご質問や問題がある場合は、お問い合わせください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

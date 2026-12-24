@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertieren von Excel-Dateien in andere Formate
 
 ## Einführung
@@ -146,10 +140,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells für .NET Excel‑Arbeitsblätter program
 Erfahren Sie, wie Sie Excel-Arbeitsblätter programmgesteuert in tab‑getrennte Textdateien exportieren.
 ### [PowerPoint aus Excel mit Aspose.Cells erstellen](./how-to-create-powerpoint-from-excel-using-aspose-cells/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET PowerPoint‑Präsentationen aus Excel‑Dateien programmgesteuert erzeugen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

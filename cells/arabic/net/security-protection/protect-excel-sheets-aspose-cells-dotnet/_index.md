@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ إعدادات حماية ورقة العمل في .NET باستخدام Aspose.Cells
 ## مقدمة
 تُعد إدارة البيانات الحساسة في جداول البيانات أمرًا بالغ الأهمية لمنع أي تعديلات أو عمليات حذف غير مقصودة. سيوضح لك هذا الدليل الشامل كيفية استخدام **Aspose.Cells لـ .NET** لتأمين جداول بيانات Excel الخاصة بك بشكل فعال، والتأكد من أن المستخدمين المصرح لهم فقط يمكنهم إجراء التغييرات مع السماح بإجراءات محددة.
@@ -137,11 +130,3 @@ A5: قم بتنفيذ كتل try-catch حول عمليات الملف لإدار
 - [الوصول إلى النسخة التجريبية المجانية](https://releases.aspose.com/cells/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

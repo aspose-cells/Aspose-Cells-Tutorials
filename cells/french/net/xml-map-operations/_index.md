@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opérations de mappage XML
 
 ## Introduction
@@ -38,11 +32,3 @@ Recherchez et affichez facilement le nom de l'élément racine d'une carte XML d
 Découvrez comment obtenir le chemin XML d'une table d'objets de liste dans Excel avec Aspose.Cells pour .NET. Guide étape par étape pour les développeurs .NET.
 ### [Requête sur les zones de cellules mappées au chemin de mappage XML à l'aide d'Aspose.Cells](./query-cell-areas-mapped-to-xml-map-path/)
 Découvrez comment interroger des zones de cellules mappées en XML dans Excel avec Aspose.Cells pour .NET. Ce guide étape par étape vous aide à extraire facilement des données XML structurées.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: Konvertera Excel till PowerPoint – Fullständig steg‑för‑steg‑gu
 url: /sv/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera Excel till PowerPoint – Fullständig steg‑för‑steg‑guide
 
 Har du någonsin funderat på hur man **konverterar Excel till PowerPoint** utan att manuellt kopiera varje diagram? Du är inte ensam – utvecklare som bygger rapporterings‑dashboards eller automatiserade presentations‑pipelines stöter på detta hinder hela tiden. Den goda nyheten är att några rader Java‑kod kan göra det tunga arbetet åt dig och omvandla en hel arbetsbok till en elegant PPTX‑fil på några sekunder.
@@ -248,17 +244,10 @@ Redo för nästa utmaning? Prova att kombinera den här konverteringen med **Asp
 
 Om du fann den här guiden hjälpsam, ge den ett stjärnmärke på GitHub, dela den med en kollega, eller lämna en kommentar nedan med dina egna varianter. Lycka till med kodandet!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Hur man konverterar Excel‑diagram till SVG med Aspose.Cells i Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
 - [Exportera Excel‑diagram till PDF med Aspose.Cells for Java&#58; Guide för anpassade sidstorlekar](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

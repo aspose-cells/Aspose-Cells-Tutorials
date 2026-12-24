@@ -30,10 +30,6 @@ title: เพิ่มเมนูบริบทแบบกำหนดเอ�
 url: /th/python/formulas-and-functions/add-custom-context-menu-to-gridjs-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มเมนูคลิกขวาที่กำหนดเองให้ GridJs – คู่มือเต็ม
 
 ต้องการ **เพิ่มเมนูคลิกขวาที่กำหนดเอง** ให้กับคอมโพเนนต์ GridJs หรือไม่? ในบทแนะนำนี้เราจะพาคุณผ่านขั้นตอนนั้นอย่างละเอียด และแสดงวิธี **ส่งออกกริดเป็น CSV** โดยใช้ **download CSV file blob**. ไม่ว่าคุณจะสร้างแผงผู้ดูแลระบบแบบเร็วหรือแดชบอร์ดรายงานที่เต็มรูปแบบ เมนูคลิกขวาที่ช่วยให้ผู้ใช้ดึงข้อมูลออกเป็น CSV สามารถเพิ่มประสิทธิภาพการทำงานได้จริง.
@@ -200,8 +196,6 @@ def index():
 
 **`app.py`**
 
-
-
 ## สิ่งที่คุณควรเรียนต่อไป
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ.
@@ -209,8 +203,3 @@ def index():
 - [โหลดไฟล์ CSV ด้วยตัวแยกแบบกำหนดเอง Aspose Cells Java](/cells/hindi/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
 - [โค้ดการส่งออก CSV ด้วย Java](/cells/hindi/java/excel-import-export/csv-export-java-code/)
 - [ส่งออก Excel CSV แถวว่าง Aspose Cells .NET](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

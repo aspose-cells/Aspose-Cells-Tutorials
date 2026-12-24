@@ -33,10 +33,6 @@ title: Samouczek gridjs dla początkujących – Tworzenie interaktywnych arkusz
 url: /pl/python/integration-and-interoperability/gridjs-tutorial-for-beginners-build-interactive-worksheets-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # gridjs tutorial dla początkujących – Tworzenie interaktywnych arkuszy w Pythonie
 
 Zastanawiałeś się kiedyś, jak zamienić zwykły arkusz w stylu Excel w elegancką, gotową do użycia w sieci siatkę, nie pisząc ani jednej linii JavaScriptu? **gridjs tutorial for beginners** ma wszystko, czego potrzebujesz. W tym przewodniku uruchomimy instancję `GridJs`, podłączymy arkusz, włączymy przydatną funkcję wyjaśniania formuł, dopasujemy opóźnienie podpowiedzi i w końcu pobierzemy konfigurację JSON po stronie klienta do debugowania lub osadzania.
@@ -246,8 +242,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wyświetlanie formuły Aspose Cells Java Tutorial](/cells/hindi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/)
 - [Jak usunąć wiersze w Excelu przy użyciu Aspose.Cells dla Java \| Przewodnik i samouczek](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Jak tworzyć pola wyboru w Excelu przy użyciu Aspose.Cells dla .NET \| Samouczek walidacji danych](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

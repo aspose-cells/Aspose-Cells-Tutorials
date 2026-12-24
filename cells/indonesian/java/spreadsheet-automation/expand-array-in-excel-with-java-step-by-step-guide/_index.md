@@ -51,10 +51,6 @@ title: Perluas Array di Excel dengan Java – Panduan Langkah demi Langkah
 url: /id/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memperluas Array di Excel dengan Java – Panduan Pemrograman Lengkap
 
 Pernah bertanya-tanya bagaimana **memperluas array di Excel** tanpa harus menyeret sel secara manual? Anda tidak sendirian. Banyak pengembang menemui kebuntuan ketika harus menghasilkan rentang dinamis secara programatik—terutama ketika fungsi Excel `EXPAND` yang baru masih segar. Dalam panduan ini kami akan menunjukkan secara tepat **cara menggunakan EXPAND**, menyisipkan rumus ke dalam lembar kerja, dan membuat hasilnya menumpah ke baris yang Anda inginkan. Pada akhir tutorial Anda akan dapat **memperluas array ke baris** dalam satu baris kode Java.
@@ -275,17 +271,10 @@ Apa selanjutnya? Cobalah mengganti array statis dengan rentang dinamis yang diam
 
 Punya pertanyaan atau ingin berbagi kasus penggunaan keren? Tinggalkan komentar di bawah.
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [How to Insert a Column in Excel Using Aspose.Cells for Java - A Comprehensive Guide](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
 - [How to Select Cell Ranges in Excel Using Aspose.Cells for Java (2023 Guide)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

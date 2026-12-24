@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Suporte a XAdESSignature na pasta de trabalho usando Aspose.Cells
 
 ## Introdução
@@ -106,11 +100,3 @@ Sim, o Aspose.Cells funciona principalmente com arquivos do Excel, mas também o
 Com certeza! Você pode obter um teste gratuito [aqui](https://releases.aspose.com/).
 ### Onde posso encontrar mais exemplos e tutoriais?
 Você pode explorar mais exemplos e documentação detalhada no [Site Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

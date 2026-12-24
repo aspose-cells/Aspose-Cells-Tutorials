@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare l'eliminazione delle righe di Excel con Aspose.Cells Java: una guida completa
 
 ## Introduzione
@@ -180,11 +173,3 @@ In questo tutorial ti abbiamo mostrato come eliminare in modo efficiente più ri
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Questa guida fornisce una panoramica approfondita sull'eliminazione di righe in Excel utilizzando Aspose.Cells per Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

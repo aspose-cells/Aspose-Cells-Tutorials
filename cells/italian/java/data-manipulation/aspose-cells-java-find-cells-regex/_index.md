@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells Java: trovare celle usando espressioni regolari
 
 ### Introduzione
@@ -159,11 +152,3 @@ Pronti a fare il passo successivo? Provate a implementare queste tecniche nei vo
 - **Prova gratuita:** Inizia la tua prova gratuita scaricandola da [Prove gratuite di Aspose](https://releases.aspose.com/cells/java/).
 - **Licenza temporanea:** Richiedi una licenza temporanea [Qui](https://purchase.aspose.com/temporary-license/).
 - **Supporto:** Unisciti al forum della community Aspose su [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

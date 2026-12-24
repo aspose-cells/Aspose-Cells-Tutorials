@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το βιβλίο εργασίας και τον χειρισμό συγκεντρωτικών πινάκων με το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -208,12 +201,3 @@ license.setLicense("Path to your Aspose.Cells license file");
    - Απολύτως! Ενσωματώνεται άψογα σε διάφορα περιβάλλοντα και πλαίσια Java.
 
 Εξερευνήστε περισσότερα στο [Επίσημοι πόροι της Aspose](https://releases.aspose.com/cells/java/) και αν χρειάζεστε βοήθεια, μη διστάσετε να ρωτήσετε την κοινότητα στο δικό τους [φόρουμ υποστήριξης](https://forum.aspose.com/c/cells/9)Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

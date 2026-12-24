@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Penataan Buku Kerja dan Ekspor HTML dengan Aspose.Cells untuk Java
 Dalam dunia pengembangan perangkat lunak, mengelola file Excel secara terprogram dapat menjadi tugas yang rumit. Baik Anda membuat laporan atau menangani analisis data, memiliki alat yang tepat sangatlah penting. Masukkan **Aspose.Cells untuk Java**—pustaka canggih yang dirancang untuk menyederhanakan manipulasi berkas Excel dalam aplikasi Java. Tutorial ini akan memandu Anda dalam mengambil informasi versi, menata buku kerja, dan mengekspor lembar kerja sebagai HTML dengan gaya CSS yang dipisahkan. Di akhir panduan ini, Anda akan memahami fitur-fitur ini dengan baik, yang memungkinkan Anda untuk mengintegrasikan fungsionalitas Excel yang canggih ke dalam proyek Java Anda.
 
@@ -189,11 +182,3 @@ Dalam tutorial ini, Anda telah mempelajari cara memanfaatkan kekuatan Aspose.Cel
 ### Következő lépések
 - Bereksperimenlah dengan fitur-fitur tambahan yang ditawarkan oleh Aspose.Cells.
 - Jelajahi implementasi praktis dalam proyek Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser l'intégration des données : utilisation des marqueurs intelligents Aspose.Cells .NET
 
 Dans le contexte économique actuel, où tout évolue rapidement, gérer et présenter efficacement les données est crucial. Que vous soyez développeur souhaitant automatiser la génération de rapports ou analyste à la recherche de workflows simplifiés, l'intégration de données dans des feuilles de calcul Excel peut s'avérer complexe, surtout avec des ensembles de données volumineux. Ce tutoriel vous guidera dans l'utilisation d'Aspose.Cells pour .NET afin d'intégrer facilement des données dans Excel grâce aux marqueurs intelligents.
@@ -173,11 +166,3 @@ Félicitations ! Vous disposez désormais de bases solides pour intégrer des d
 - **Soutien**: Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
 
 En suivant ce guide, vous serez désormais équipé pour exploiter efficacement les marqueurs intelligents Aspose.Cells .NET dans vos projets. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

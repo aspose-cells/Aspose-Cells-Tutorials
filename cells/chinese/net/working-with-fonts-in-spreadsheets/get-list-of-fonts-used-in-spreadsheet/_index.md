@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取电子表格中使用的字体列表
 
 ## 介绍
@@ -75,12 +69,3 @@ for (int i = 0; i < fnts.Length; i++)
 如果您需要帮助， [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 是一项宝贵的资源。
 ### Aspose.Cells 与 .NET Core 兼容吗？
 是的，Aspose.Cells 也与 .NET Core 项目兼容。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

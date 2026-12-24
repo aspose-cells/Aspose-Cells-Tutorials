@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod excelových tabulek na obrázky pomocí Aspose.Cells .NET: Komplexní průvodce
 
 ## Zavedení
@@ -192,11 +185,3 @@ Experimentujte s různými `ImageOrPrintOptions` nastavení nebo integrovat tuto
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) 
 
 Tato příručka poskytuje komplexní návod, jak převést excelové listy do obrázků pomocí Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка параметров формата сводной таблицы в .NET
 
 ## Введение
@@ -112,11 +106,3 @@ workbook.Save(dataDir + "output.xls");
 Aspose.Cells — платная библиотека, но доступна бесплатная пробная версия.
 ### Где я могу найти дополнительную документацию по Aspose.Cells?
 Проверьте [Документация Aspose.Cells](https://reference.aspose.com/cells/net/) для получения подробных руководств и примеров.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

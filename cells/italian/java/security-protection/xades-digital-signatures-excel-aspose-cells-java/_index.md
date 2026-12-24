@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementazione di firme digitali XAdES in Excel utilizzando Aspose.Cells per Java
 
 Nell'era digitale odierna, garantire l'autenticità e l'integrità dei documenti è fondamentale. Che siate uno sviluppatore o un'organizzazione che gestisce dati sensibili, aggiungere una firma digitale può fornire un ulteriore livello di sicurezza. Questa guida completa vi guiderà nell'implementazione di firme digitali XAdES (XML Advanced Electronic Signatures) nei file Excel utilizzando Aspose.Cells per Java.
@@ -179,12 +172,3 @@ Pronti a migliorare la sicurezza dei vostri documenti? Iniziate a implementarla 
 - Licenza temporanea: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 
 Seguendo questa guida completa, avrai acquisito le conoscenze necessarie per migliorare la sicurezza e l'affidabilità delle tue applicazioni Java utilizzando le firme digitali nei file Excel. Buon lavoro!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

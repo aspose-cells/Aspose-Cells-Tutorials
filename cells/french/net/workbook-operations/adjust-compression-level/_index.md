@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajuster le niveau de compression dans le classeur
 
 ## Introduction
@@ -104,11 +98,3 @@ Aspose.Cells prend en charge plusieurs niveaux de compression allant du niveau 1
 Oui ! Vous pouvez essayer Aspose.Cells gratuitement. [ici](https://releases.aspose.com/).
 ### Où puis-je trouver du support pour Aspose.Cells ?  
 Pour toute question ou assistance, vous pouvez visiter le forum d'assistance Aspose [ici](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

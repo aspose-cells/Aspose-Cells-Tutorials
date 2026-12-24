@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifier l'alignement des cellules Excel sans perte de formatage
 
 ## Introduction
@@ -184,11 +178,3 @@ Pour toute question ou problème lié à l'assistance, visitez le [forum d'assis
 
 ### Puis-je appliquer plusieurs styles à la fois ?
 Oui, vous pouvez créer plusieurs objets Style et les appliquer de manière séquentielle ou conditionnelle selon vos besoins.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

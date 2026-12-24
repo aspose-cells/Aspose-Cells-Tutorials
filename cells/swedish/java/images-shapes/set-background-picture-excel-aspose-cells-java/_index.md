@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ställa in en bakgrundsbild i Excel med hjälp av Aspose.Cells Java
 
 ## Introduktion
@@ -163,12 +156,3 @@ I den här handledningen har vi utforskat hur man ställer in en bakgrundsbild f
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9) 
 
 Dyk ner i Aspose.Cells Java och lås upp kraftfulla funktioner för kalkylbladshantering idag!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

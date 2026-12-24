@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中為工作表新增文字框
 
 ## 介紹
@@ -158,11 +152,3 @@ Aspose.Cells for .NET 是一個功能強大的程式庫，可讓開發人員輕�
 絕對地！如果您需要協助，請前往 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 尋求幫助。
 ### 我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？
 雖然您可以使用免費試用版，但要存取全部功能，您需要購買授權。查看價格 [這裡](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

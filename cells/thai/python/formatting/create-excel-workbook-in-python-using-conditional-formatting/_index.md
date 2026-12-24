@@ -34,10 +34,6 @@ title: สร้างเวิร์กบุ๊ก Excel ด้วย Python �
 url: /th/python/formatting/create-excel-workbook-in-python-using-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างไฟล์ Excel workbook ใน Python ด้วยการจัดรูปแบบตามเงื่อนไข
 
 หากคุณต้องการ **สร้าง Excel workbook python** ที่ไฮไลต์วันที่โดยอัตโนมัติ คำแนะนำนี้จะแสดงวิธีทำอย่างละเอียด คุณจะได้เรียนรู้วิธี **ตั้งค่าสีพื้นหลังของเซลล์**, เพิ่มกฎ “Yesterday”, และบันทึกไฟล์—ทั้งหมดด้วย Aspose.Cells for Python
@@ -251,8 +247,3 @@ print(f"Workbook saved to: {output_path}")
 - [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Excel Automation with Aspose.Cells .NET&#58; Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

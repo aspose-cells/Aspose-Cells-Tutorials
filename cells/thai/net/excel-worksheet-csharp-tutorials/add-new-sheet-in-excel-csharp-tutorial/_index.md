@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มแผ่นงานใหม่ใน Excel C# บทช่วยสอน
 
 ## การแนะนำ
@@ -134,11 +128,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีอัน�
 
 ### ฉันสามารถหาข้อมูลและการสนับสนุนเพิ่มเติมได้ที่ไหน  
 คุณสามารถสำรวจได้ [เอกสารประกอบ](https://reference.aspose.com/cells/net/) เพื่อรับคำแนะนำโดยละเอียดและเข้าร่วมการสนับสนุนชุมชน [ฟอรั่ม](https://forum-aspose.com/c/cells/9). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

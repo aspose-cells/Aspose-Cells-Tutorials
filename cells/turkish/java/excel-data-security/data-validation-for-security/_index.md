@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Güvenlik için Veri Doğrulaması
-
 
 ## giriiş
 
@@ -154,11 +147,3 @@ Evet, Java için Aspose.Cells'i kullanarak özel veri doğrulama kuralları olu�
 ### Gelişmiş veri doğrulama teknikleri nelerdir?
 
 Gelişmiş teknikler arasında basamaklı açılır listeler ve doğrulama için formüller kullanımı yer alır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells cho Java: Hướng dẫn toàn diện về cách tạo và định dạng biểu đồ
 
 ## Giới thiệu
@@ -243,12 +236,3 @@ public class SavingTheWorkbook {
 
 ## Phần kết luận
 Bây giờ bạn đã học cách thiết lập Aspose.Cells cho Java, tạo và thao tác sổ làm việc Excel, nhập dữ liệu vào ô, thêm biểu đồ, cấu hình chuỗi biểu đồ, định dạng vùng vẽ và chú giải, và lưu sổ làm việc của bạn. Những kỹ năng này sẽ giúp bạn tạo hiệu quả các hình ảnh động và thông tin trong các ứng dụng Java của mình.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

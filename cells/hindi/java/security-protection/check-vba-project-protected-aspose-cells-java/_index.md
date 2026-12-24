@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel में VBA प्रोजेक्ट सुरक्षित है या नहीं, इसकी जांच कैसे करें
 
 ## परिचय
@@ -150,11 +143,3 @@ A5: संसाधन उपयोग पर बारीकी से नज�
 - **मुफ्त परीक्षण**: निःशुल्क परीक्षण के साथ सुविधाओं को आज़माएँ [यहाँ](https://releases.aspose.com/cells/java/).
 - **अस्थायी लाइसेंस**: के माध्यम से एक अस्थायी लाइसेंस का अनुरोध करें [इस लिंक](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: मदद चाहिए? संपर्क करें [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add Borders to an Excel Range Using Aspose.Cells .NET
 
 ## Introduction
@@ -169,12 +162,3 @@ A5: Yes, you can use the trial version to explore features before purchasing.
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Explore these resources to deepen your understanding and harness the full power of Aspose.Cells for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat kontrolu verzí Aspose.Cells v C#: Komplexní průvodce
 
 ## Zavedení
@@ -147,11 +140,3 @@ Tento tutoriál se zabýval nastavením a používáním kontroly verzí Aspose.
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto komplexního průvodce můžete bez problémů integrovat Aspose.Cells pro .NET do svých projektů a udržovat robustní systém. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

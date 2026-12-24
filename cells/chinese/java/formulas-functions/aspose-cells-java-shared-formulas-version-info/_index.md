@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells for Java：管理共享公式和显示版本信息
 
 在当今数据驱动的世界中，高效管理复杂的 Excel 工作簿对许多开发人员来说至关重要。无论您处理的是海量数据集还是复杂的公式，利用 Aspose.Cells for Java 等强大的库都可以显著简化您的工作流程。本指南将指导您如何使用 Aspose.Cells 管理共享公式并显示版本信息，确保您的 Excel 操作高效有效。
@@ -204,12 +197,3 @@ Aspose.Cells for Java 提供了广泛的可能性：
 - **免费试用**：免费试用测试功能 [Aspose 版本](https://releases.aspose.com/cells/java/)
 - **临时执照**：申请临时驾照 [Aspose 临时许可证页面](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**：在支持论坛中获取其他用户和 Aspose 专家的帮助
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

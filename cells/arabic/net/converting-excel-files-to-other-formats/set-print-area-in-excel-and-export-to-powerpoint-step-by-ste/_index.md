@@ -23,10 +23,6 @@ title: تحديد منطقة الطباعة في إكسل وتصديرها إل�
 url: /ar/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين منطقة الطباعة في Excel وتصديرها إلى PowerPoint – دليل برمجة كامل
 
 هل احتجت يومًا إلى **set print area** في ورقة عمل Excel ثم تحويل تلك القطعة إلى شريحة PowerPoint؟ لست وحدك. في العديد من خطوط تقارير البيانات، نفس البيانات التي تُطبع بشكل جيد تحتاج أيضًا إلى الظهور في عرض تقديمي، غالبًا مع تكرار الصف الأول كعنوان. الخبر السار؟ ببضع أسطر من C# يمكنك **convert excel to powerpoint**، الحفاظ على قابلية تحرير جميع مربعات النص، وحتى **repeat title row** تلقائيًا.
@@ -175,8 +171,3 @@ namespace ExcelToPowerPointDemo
 هل أنت مستعد للخطوة التالية؟ جرّب أتمتة تحويل دفعي لعشرات التقارير، أو أضف تخطيطات شرائح مخصصة باستخدام PowerPoint SDK بعد التصدير. السماء هي الحد—جرب، واختبر، واستمتع بقوة توليد المستندات برمجيًا.
 
 إذا وجدت هذا الدرس مفيدًا، شاركه، اترك تعليقًا بتعديلاتك الخاصة، أو استكشف أدلتنا الأخرى حول **export excel to pptx** ومواضيع الأتمتة ذات الصلة. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

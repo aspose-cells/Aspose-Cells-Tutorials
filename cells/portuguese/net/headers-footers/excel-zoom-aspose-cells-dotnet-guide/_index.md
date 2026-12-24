@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine o ajuste de zoom da planilha do Excel usando Aspose.Cells para .NET
 
 Deseja aprimorar suas apresentações em Excel ajustando o zoom da planilha? Este guia mostrará como modificar facilmente o fator de zoom das planilhas usando a poderosa biblioteca Aspose.Cells em um ambiente .NET, tornando seus dados mais acessíveis e visualmente atraentes.
@@ -159,11 +152,3 @@ R5: Os níveis de zoom normalmente variam de 10% a 400%. Certifique-se de que o 
 - [Versão de teste gratuita](https://releases.aspose.com/cells/net/)
 - [Solicitação de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

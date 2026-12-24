@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werken met lettertypen in spreadsheets
 
 ## Invoering
@@ -43,11 +37,3 @@ Leer hoe u aangepaste lettertypen kunt specificeren voor werkmapweergave met Asp
 
 ### [Lettertype van tekstvak in een raster wijzigen – Complete stapsgewijze handleiding](./change-textbox-font-in-a-grid-complete-step-by-step-guide/)
 Leer hoe u het lettertype van een tekstvak in een raster kunt wijzigen met Aspose.Cells voor .NET, stap voor stap uitgelegd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

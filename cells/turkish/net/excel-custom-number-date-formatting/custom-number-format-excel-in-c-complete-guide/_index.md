@@ -26,10 +26,6 @@ title: C#'ta Excel Özel Sayı Formatı – Tam Kılavuz
 url: /tr/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Özel Sayı Biçimi Excel – Full‑Stack C# Öğreticisi
 
 C#'tan doğrudan **custom number format excel** stilini uygulamayı hiç merak ettiniz mi? Belki bir DataTable'ı bir elektronik tabloya döküp sadece düz sayılar, renksiz hücreler ve para birimi biçimlendirmesi görmüşsünüzdür. Bu, özellikle paydaşlar için şık bir rapor gerektiğinde yaygın bir sıkıntıdır.
@@ -271,8 +267,3 @@ Evet—içe aktarmadan sonra `worksheet.AutoFitColumns();` çağırın. Hücre i
 ## Sonuç
 
 C#'tan **custom number format excel** dosyaları oluşturmak için ihtiyacınız olan her şeyi ele aldık: bir `DataTable`'dan veri çekmek, **import datatable to excel**, **set column background color** uygulamak, **format column as currency** kullanmak ve sonunda **save workbook as x
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

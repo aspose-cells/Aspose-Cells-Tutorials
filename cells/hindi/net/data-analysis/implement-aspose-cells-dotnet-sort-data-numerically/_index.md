@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel में संख्यात्मक डेटा सॉर्टिंग के लिए Aspose.Cells .NET को कैसे लागू करें
 
 संख्यात्मक डेटा को कुशलतापूर्वक सॉर्ट करना अंतर्दृष्टि और उत्पादकता बढ़ाने के लिए महत्वपूर्ण है। यह मार्गदर्शिका आपको दिखाएगी कि C# का उपयोग करके Excel फ़ाइलों में डेटा को संख्यात्मक रूप से सॉर्ट करने के लिए Aspose.Cells for .NET का उपयोग कैसे करें। चाहे वित्तीय डेटा या अन्य डेटासेट को संभालना हो, इस कौशल में महारत हासिल करने से समय की बचत हो सकती है और सटीकता में सुधार हो सकता है।
@@ -170,12 +163,3 @@ workbook.Save(dataDir + "outputSortAsNumber.xlsx");
 - [मुफ्त परीक्षण](https://releases.aspose.com/cells/net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

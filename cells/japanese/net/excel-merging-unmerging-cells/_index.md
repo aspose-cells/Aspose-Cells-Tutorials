@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel でのセルの結合と結合解除
 
 ## 導入
@@ -28,11 +22,3 @@ Excelでセルを結合・結合解除する基本から始めましょう。デ
 ## Excel チュートリアルでセルを結合および結合解除する
 ### [Excelで結合されたセルの結合を解除する](./unmerge-merged-cells/)
 Aspose.Cells for .NET を使えば、Excel の結合セルを簡単に解除できます。ステップバイステップのガイドに従って、より優れたスプレッドシートを作成しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

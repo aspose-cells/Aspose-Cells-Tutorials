@@ -59,12 +59,6 @@ url: /hi/java/automation-batch-processing/aspose-cells-java-excel-automation-tut
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Workbook Java बनाना – Aspose.Cells for Java के साथ Excel को स्वचालित कैसे करें
 
 **परिचय**
@@ -287,16 +281,8 @@ Aspose.Cells for Java बहुमुखी है। यहाँ कुछ व
 **परीक्षित संस्करण:** Aspose.Cells 25.3 for Java  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Cells for Java का उपयोग करके Excel सेल बनाना और स्वरूपित करना: चरण-दर-चरण मार्गदर्शिका](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Aspose.Cells Java का उपयोग करके Excel को HTML में बनाना और निर्यात करना | Workbook ऑपरेशन्स गाइड](/cells/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Aspose.Cells for Java का उपयोग करके Excel में पंक्तियों को हटाना | गाइड और ट्यूटोरियल](/cells/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

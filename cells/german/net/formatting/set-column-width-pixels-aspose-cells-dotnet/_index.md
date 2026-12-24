@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So legen Sie die Spaltenbreite in Pixeln mit Aspose.Cells .NET fest
 
 ## Einführung
@@ -173,11 +166,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie die Spaltenbreite in Pixeln festl
 - **Unterstützung**: Treten Sie dem Community-Forum für Support und Diskussionen bei.
 
 Mit dieser umfassenden Anleitung können Sie die Spaltenbreite in Ihren Excel-Dateien mithilfe von Aspose.Cells .NET sicher in Pixeln festlegen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

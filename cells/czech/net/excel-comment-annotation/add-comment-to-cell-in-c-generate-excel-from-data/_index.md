@@ -30,10 +30,6 @@ title: Přidat komentář do buňky v C# – Generovat Excel z dat
 url: /cs/net/excel-comment-annotation/add-comment-to-cell-in-c-generate-excel-from-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání komentáře do buňky v C# – Generování Excelu z dat
 
 Už jste někdy potřebovali **přidat komentář do buňky** při automatickém vytváření souboru Excel v C#? Nejste jediní, kdo balancuje zprávy založené na datech a chce, aby se ty malé poznámky objevily přesně tam, kde patří. Dobrou zprávou je, že s několika řádky kódu můžete zároveň **generovat Excel z dat** a **uložit sešit jako xlsx** bez potíží.
@@ -180,8 +176,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Přidání listu Excel do existujícího sešitu C# Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [Vytvoření Excel sešitu s grafy pomocí Aspose.Cells .NET | Krok za krokem](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Vytvoření a uložení Excel sešitu jako PDF v ASP.NET pomocí Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

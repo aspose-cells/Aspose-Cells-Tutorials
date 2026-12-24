@@ -88,10 +88,6 @@ url: /sv/java/advanced-excel-charts/combined-chart-types/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera diagram till PNG och lägg till dataserier för kombinerat diagram
 
 I den här handledningen kommer du att **lägga till dataserier** i en Excel-arbetsbok, **kombinera linje- och stapeldiagram**-element och lära dig hur du **exporterar diagram till PNG** med Aspose.Cells för Java. Vi går igenom varje steg — från att konfigurera arbetsboken, lägga till diagrammet i ett kalkylblad, anpassa förklaringen, till att **spara arbetsboken som XLSX** och generera en PNG-bild av diagrammet. I slutet har du ett färdigt kombinerat diagram som du kan bädda in i rapporter eller instrumentpaneler.
@@ -237,10 +233,3 @@ A: Omfattande dokumentation och ytterligare exempel finns på Aspose referenssid
 - [Hur man lägger till etiketter i Excel-diagram med Aspose.Cells för Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
 - [Hur man skapar Excel-diagram med trendlinje och exporterar till bild med Aspose.Cells för Java](/cells/java/advanced-excel-charts/trendline-analysis/)
 - [Exportera Excel-diagram till PDF med Aspose.Cells för Java: Guide för anpassade sidstorlekar](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

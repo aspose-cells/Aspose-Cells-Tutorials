@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Gambar ke Lembar Kerja Excel
 
 ## Bevezetés
@@ -94,11 +88,3 @@ Ya! Anda dapat mencoba Aspose.Cells secara gratis sebelum melakukan pembelian. C
 Pastikan jalur gambar sudah benar dan berkas gambar berada di direktori yang ditentukan.
 ### Bisakah saya menempatkan gambar pada beberapa sel?
 Ya! Anda dapat memposisikan gambar untuk menutupi beberapa sel dengan menentukan indeks baris dan kolom yang diinginkan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

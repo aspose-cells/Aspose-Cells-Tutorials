@@ -22,10 +22,6 @@ title: Crear un nuevo libro de Excel en C# – Guía paso a paso
 url: /es/net/excel-workbook/create-new-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear nuevo libro de Excel en C# – Guía completa de programación
 
 ¿Alguna vez necesitaste **crear un nuevo libro de Excel** desde código y no sabías por dónde empezar? No estás solo; muchos desarrolladores se topan con ese obstáculo al automatizar informes o construir canalizaciones de datos. En este tutorial te mostraremos exactamente cómo crear un nuevo libro de Excel, escribir un par de fórmulas interesantes y luego **guardar el libro en archivo** para inspección posterior.  
@@ -196,8 +192,3 @@ Todo esto es autónomo, se ejecuta en cualquier runtime .NET reciente y solo req
 Siéntete libre de experimentar—cambia el argumento de `SEQUENCE`, prueba diferentes ángulos para `COT`, o combina generación de gráficos. El cielo es el límite cuando puedes **crear nuevo libro de Excel** programáticamente.
 
 *¡Feliz codificación! Si te encontraste con algún problema, deja un comentario abajo o envíame un mensaje en Twitter @YourHandle. Estaré encantado de ayudar.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

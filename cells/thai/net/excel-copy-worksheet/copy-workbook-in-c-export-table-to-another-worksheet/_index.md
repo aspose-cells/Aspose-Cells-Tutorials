@@ -49,10 +49,6 @@ title: คัดลอกเวิร์กบุ๊กใน C# – ส่ง�
 url: /th/net/excel-copy-worksheet/copy-workbook-in-c-export-table-to-another-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คัดลอก Workbook ใน C# – ส่งออกตารางไปยัง Worksheet อื่น
 
 เคยสงสัยไหมว่า **คัดลอก workbook ใน C#** พร้อมกับย้ายช่วงข้อมูลเฉพาะไปยังแผ่นงานใหม่ได้อย่างไร? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้เมื่อต้องทำอัตโนมัติรายงาน ใบแจ้งหนี้ หรือการย้ายข้อมูล ข่าวดีคือ? ด้วยไม่กี่บรรทัดของโค้ด Aspose.Cells คุณสามารถทำการทำสำเนา workbook และ **ส่งออกตารางไปยัง worksheet อื่น** ได้ในขั้นตอนเดียวที่เรียบร้อย
@@ -194,17 +190,10 @@ static void ExportRangeToWorkbook(Workbook src, string range, Workbook dest, str
 
 ![Copy workbook in C# example diagram](https://example.com/images/copy-workbook-diagram.png "Copy workbook in C# example showing source, export, and destination steps")
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
-
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
 - [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step-by-Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Copy Data Within Workbook using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

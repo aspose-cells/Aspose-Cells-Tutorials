@@ -24,10 +24,6 @@ title: Форматирование чисел с разделителем в C#
 url: /ru/net/excel-custom-number-date-formatting/format-number-with-separator-in-c-complete-aspose-cells-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Форматирование числа с разделителем в C# – Полное руководство Aspose.Cells
 
 Когда‑то вам нужно было **format number with separator** в таблице, но вы не знали, какой вызов API использовать? Вы не одиноки — разработчики постоянно сталкиваются с тысячными разделителями, десятичными знаками и пользовательскими шаблонами при экспорте данных.  
@@ -244,8 +240,3 @@ A: Конечно. После установки формата в каждой 
 * Интеграцию отформатированных строк в PDF‑отчёты с помощью Aspose.Words.
 
 Попробуйте, и вы быстро станете экспертом по форматированию таблиц в своей команде. Happy coding!   ![Screenshot showing formatted number with separator in Aspose.Cells](image-placeholder.png){alt="Отформатированное число с разделителем, отображаемое в выводе Aspose.Cells"} 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการประเภทแผนภูมิ
 
 ## การแนะนำ
@@ -55,11 +49,3 @@
 เรียนรู้วิธีปรับเปลี่ยนแผนภูมิเส้นใน Excel โดยใช้ Aspose.Cells สำหรับ .NET ด้วยคู่มือทีละขั้นตอนโดยละเอียดนี้
 ### [ปรับเปลี่ยนแผนภูมิวงกลม](./modify-pie-chart/)
 ปลดล็อกพลังของ Aspose.Cells สำหรับ .NET เพื่อปรับเปลี่ยนแผนภูมิวงกลม Excel ของคุณได้อย่างง่ายดาย ทำตามบทช่วยสอนนี้เพื่อดูคำแนะนำทีละขั้นตอน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

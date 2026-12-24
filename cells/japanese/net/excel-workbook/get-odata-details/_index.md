@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odataの詳細を取得する
 
 ## 導入
@@ -135,11 +129,3 @@ Power Query 数式を使用すると、ユーザーは Excel 内のさまざま�
 
 ### Aspose.Cells はどこで購入できますか?
 Aspose.Cellsは以下から購入できます。 [購入ページ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

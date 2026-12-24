@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Tabel Pivot di Java dengan Aspose.Cells
 
 ## Bevezetés
@@ -185,12 +178,3 @@ Dengan menguasai Aspose.Cells untuk Java, Anda dapat mengotomatiskan tugas-tugas
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini, Anda akan memperoleh keterampilan yang dibutuhkan untuk menggunakan Aspose.Cells for Java secara efektif dalam tugas pemrosesan data Anda. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

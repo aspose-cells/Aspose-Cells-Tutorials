@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ thao tác tệp Excel với Aspose.Cells .NET
 
 ## Giới thiệu
@@ -157,11 +150,3 @@ A5: Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để �
 - **Mua:** Để mua giấy phép, hãy truy cập [Cổng thông tin mua hàng Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí:** Bắt đầu với bản dùng thử miễn phí tại [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời:** Xin giấy phép tạm thời từ [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

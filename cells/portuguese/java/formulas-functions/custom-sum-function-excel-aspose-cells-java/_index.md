@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Função SUM personalizada no Excel usando Aspose.Cells Java: aprimore seus cálculos
 
 ## Introdução
@@ -139,11 +132,3 @@ Para explorar ainda mais os recursos do Aspose.Cells, considere experimentar out
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Comece a experimentar o Aspose.Cells para Java hoje mesmo e descubra novos potenciais em suas tarefas de processamento de dados!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

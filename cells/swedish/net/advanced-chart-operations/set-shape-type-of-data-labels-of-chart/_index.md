@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange formtyp för dataetiketter i diagrammet
 
 ## Introduktion
@@ -162,11 +156,3 @@ Aspose.Cells är en kommersiell produkt, men de erbjuder en gratis provperiod, s
 
 ### Var kan jag få hjälp om jag stöter på problem med Aspose.Cells?  
 Om du stöter på några problem, deras [supportforum](https://forum.aspose.com/c/cells/9) är en utmärkt resurs för att få hjälp från experter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

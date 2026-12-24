@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So legen Sie den Diagrammlegendentext in Aspose.Cells Java fest
 ## Diagramme und Grafiken
 
@@ -150,11 +143,3 @@ Sie sollten nun mit der Anpassung von Diagrammlegenden mit Aspose.Cells für Jav
 - **Kaufen**: Kaufen Sie eine Lizenz für den Produktionseinsatz bei [Aspose Kauf](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion und temporäre Lizenz**: Testen Sie die Funktionen mit einer kostenlosen Testversion oder einer temporären Lizenz.
 - **Unterstützung**Hilfe erhalten Sie auf der [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

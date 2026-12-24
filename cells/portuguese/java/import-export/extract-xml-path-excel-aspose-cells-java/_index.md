@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como extrair o caminho XML de uma tabela do Excel usando Aspose.Cells Java
 
 ## Introdução
@@ -152,11 +145,3 @@ Explorar o [Documentação do Aspose.Cells](https://reference.aspose.com/cells/j
 - **Teste grátis**: [Experimente o Aspose.Cells gratuitamente](https://releases.aspose.com/cells/java/)
 - **Licença Temporária**: [Solicitar uma Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: [Comunidade de Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

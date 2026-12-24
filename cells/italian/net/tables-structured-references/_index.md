@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabelle e riferimenti strutturati in Excel
 
 Tabelle e riferimenti strutturati sono potenti funzionalità di Excel che trasformano i dati grezzi in informazioni organizzate, dinamiche e facilmente gestibili. Aspose.Cells per .NET consente agli sviluppatori di automatizzare complesse operazioni sulle tabelle, creare intervalli denominati dinamici e implementare sofisticate strategie di gestione dei dati. Questi tutorial ti guideranno nell'utilizzo dei riferimenti strutturati per migliorare i flussi di lavoro di analisi dei dati, reporting e business intelligence. Scopri come creare, applicare stili e manipolare tabelle di Excel a livello di codice, implementare intervalli di dati personalizzati e sfruttare appieno il potenziale delle funzionalità di organizzazione dei dati di Excel con il minimo sforzo di programmazione.    
@@ -40,13 +34,3 @@ Scopri come implementare e ottimizzare tabelle dati personalizzate in Excel util
 
 ### [Come recuperare i risultati della tabella delle query utilizzando Aspose.Cells per .NET: una guida completa](./retrieve-query-table-results-aspose-cells-net)
 Scopri come recuperare in modo efficiente i risultati delle tabelle delle query dai file Excel utilizzando Aspose.Cells per .NET con questa guida completa.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

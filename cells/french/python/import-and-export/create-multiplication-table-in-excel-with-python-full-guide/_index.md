@@ -32,10 +32,6 @@ title: Créer un tableau de multiplication dans Excel avec Python – Guide comp
 url: /fr/python/import-and-export/create-multiplication-table-in-excel-with-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une table de multiplication dans Excel avec Python – Guide complet
 
 Vous êtes-vous déjà demandé comment **créer une table de multiplication** dans Excel sans taper chaque cellule à la main ? Vous n'êtes pas seul. Dans de nombreux scénarios de reporting, il faut rapidement une grille 5×5 (ou plus grande) de produits, et le faire manuellement fait perdre du temps.  
@@ -201,14 +197,8 @@ Si ce guide vous a été utile, donnez‑lui une étoile sur GitHub, partagez‑
 
 ## Que devriez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Aspose.Cells .NET Tutorial: How to Create and Modify Excel Workbooks Easily](/cells/english/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
 - [How to Create and Style Named Ranges in Excel Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

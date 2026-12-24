@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat Lembar Excel sebagai Gambar Menggunakan Aspose.Cells .NET untuk Visualisasi Data yang Mulus
 
 Dalam dunia yang digerakkan oleh data saat ini, mengomunikasikan wawasan dari kumpulan data yang kompleks secara efektif sangatlah penting. Representasi visual data, seperti bagan dan gambar, memudahkan penyampaian temuan. Jika Anda bekerja dengan file Excel dalam aplikasi .NET dan memerlukan cara yang mudah untuk mengubah lembar kerja menjadi gambar, tutorial ini cocok untuk Anda. Di sini, kita akan membahas cara memanfaatkan Aspose.Cells for .NET untuk merender lembar Excel sebagai gambar dengan opsi yang dapat disesuaikan.
@@ -216,11 +209,3 @@ A: Ya, dengan mengatur `OnlyArea` dalam konfigurasi rendering gambar Anda, Anda 
 - **Ingyenes próbaverzió:** [Aspose ingyenes próbaverziók](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Forum Aspose untuk .Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

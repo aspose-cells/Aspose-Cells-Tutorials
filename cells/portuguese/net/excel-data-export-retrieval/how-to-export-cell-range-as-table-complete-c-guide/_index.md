@@ -36,10 +36,6 @@ title: Como Exportar Intervalo de Células como Tabela – Guia Completo de C#
 url: /pt/net/excel-data-export-retrieval/how-to-export-cell-range-as-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Exportar Intervalo de Células como Tabela – Guia Completo em C#
 
 Já se perguntou **como exportar intervalo de células como tabela** sem perder a cabeça com peculiaridades de formatação? Você não está sozinho. Seja alimentando dados em um pipeline de relatórios ou apenas precisando de um despejo rápido no estilo CSV, dominar o processo de exportação pode economizar horas de cópia‑e‑cola manual.
@@ -210,8 +206,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [How to Export Excel Files in .NET Using Aspose.Cells&#58; A Comprehensive Guide](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

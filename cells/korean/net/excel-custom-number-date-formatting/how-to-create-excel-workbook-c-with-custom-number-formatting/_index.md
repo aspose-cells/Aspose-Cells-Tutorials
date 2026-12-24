@@ -51,10 +51,6 @@ title: C#에서 사용자 지정 숫자 서식을 사용하여 Excel 워크북 �
 url: /ko/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-c-with-custom-number-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create Excel workbook C# with custom number formatting
 
 If you need to **create excel workbook c#** that displays numbers exactly the way you want, this guide shows you how to do it in a few clear steps. You’ll learn to apply a custom number format, set cell decimal places, and finally **save workbook as xlsx** for downstream consumption.
@@ -275,17 +271,10 @@ From here you can:
 
 Feel free to experiment with different format strings, decimal counts, or export options to match your specific reporting needs. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Excel Workbook C# – Apply Currency Format and Import DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
 - [Create Excel Workbook C# – Step‑by‑Step Guide with Conditional Formatting](/cells/english/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
 - [Create Excel Workbook C# – Add Comment & Save as XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: C#での力の式計算 – Excel自動化の完全ガイド
 url: /ja/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# での数式強制計算 – Excel 自動化完全ガイド
 
 Excel ファイルを C# で生成し、**数式の強制計算**が必要だったけど、どこから始めればいいか分からないことはありませんか？同じ悩みを抱える開発者は多いです。特に `REDUCE` のような最新の Office‑365 関数や、Markdown ドキュメントをスプレッドシートに変換したい場合、*Excel の数式を計算*するのは壁にぶつかりがちです。
@@ -253,8 +249,3 @@ dotnet run
 ![force formula calculation diagram](force-formula-calculation.png "Diagram illustrating force formula calculation process")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

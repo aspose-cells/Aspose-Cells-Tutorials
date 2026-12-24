@@ -65,10 +65,6 @@ title: Cách xuất các hình dạng từ Excel sang PowerPoint – Hướng d�
 url: /vi/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất các hình dạng từ Excel sang PowerPoint – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách xuất các hình dạng** từ một tệp Excel và giữ chúng có thể chỉnh sửa trong một bản trình chiếu PowerPoint chưa? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một pipeline báo cáo hay chỉ cần một cách nhanh chóng để chuyển một bảng tính thành bản trình bày, khả năng **chuyển đổi worksheet sang PowerPoint** mà không mất khả năng chỉnh sửa hình dạng có thể tiết kiệm cho bạn hàng giờ công việc thủ công.
@@ -274,8 +270,3 @@ Những hướng dẫn sau đây bao phủ các chủ đề liên quan chặt ch
 - [Cách xuất một Worksheet Excel sang PNG bằng Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Cách xuất các ô Excel dưới dạng hình ảnh bằng Aspose.Cells cho Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
 - [Cách xuất biểu đồ Excel dưới dạng SVG bằng Aspose.Cells Java cho Đồ họa Vector có thể mở rộng](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Java’da Çalışma Kitabını XLSX Olarak Kaydet – Tam Programlama Re
 url: /tr/java/workbook-operations/save-workbook-as-xlsx-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da XLSX Olarak Çalışma Kitabı Kaydet – Tam Programlama Rehberi
 
 Java uygulamasından **save workbook as XLSX** kaydetmeniz gerektiğinde nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz—birçok geliştirici Excel raporlarını otomatikleştirmeye ilk kez çalıştıklarında aynı duvara çarpar.  
@@ -257,8 +253,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Java’da Aspose.Cells Kullanarak Excel Çalışma Kitabını Kaydetme](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [Aspose.Cells for Java Kullanarak Excel Çalışma Kitabını SVG Olarak Oluşturma ve Kaydetme](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Excel Çalışma Kitabı Oluştur ve Kaydet Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

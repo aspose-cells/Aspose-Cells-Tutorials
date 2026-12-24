@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Besturingselementen in grafieken invoegen
 
 ## Invoering
@@ -48,11 +42,3 @@ Leer hoe u eenvoudig afbeeldingen aan Excel-grafieken kunt toevoegen met Aspose.
 Leer hoe u een tekstvak toevoegt aan grafieken in Excel met Aspose.Cells voor .NET. Verbeter uw datavisualisatie moeiteloos.
 ### [Selectievakje in grafiekblad invoegen](./insert-checkbox-in-chart-sheet/)
 Leer hoe u eenvoudig een selectievakje in een Excel-grafiekblad kunt invoegen met Aspose.Cells voor .NET met deze stapsgewijze zelfstudie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

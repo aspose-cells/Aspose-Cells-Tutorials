@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Pivot Table trong .NET với Aspose.Cells: Hướng dẫn toàn diện
 
 Quản lý các tập dữ liệu phức tạp và nhu cầu báo cáo động trong Excel có thể là một thách thức, đặc biệt là khi làm việc với các bảng trục. Tuy nhiên, Aspose.Cells for .NET cung cấp các tính năng mạnh mẽ để đơn giản hóa các tác vụ này. Trong hướng dẫn toàn diện này, bạn sẽ tìm hiểu cách tải tệp Excel, truy cập và cấu hình các thuộc tính của bảng trục, đặt các trang lọc báo cáo theo chỉ mục và tên, và lưu các thay đổi của bạn một cách hiệu quả bằng Aspose.Cells.
@@ -151,11 +144,3 @@ A: Có, Aspose.Cells hỗ trợ nhiều định dạng như CSV, ODS, v.v.
 - [Tải xuống dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Đơn xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

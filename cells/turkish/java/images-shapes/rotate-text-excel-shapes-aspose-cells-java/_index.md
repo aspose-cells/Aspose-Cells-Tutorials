@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'da Ustalaşma: Excel'de Şekillerle Metni Döndürme
 
 ## giriiş
@@ -199,11 +192,3 @@ Bu eğitimde, Aspose.Cells for Java kullanarak Excel'de şekillerin içindeki me
 - Geçici lisans: [Aspose Lisansı](https://purchase.aspose.com/temporary-license/)
 
 Bu teknikleri deneyin ve Aspose.Cells for Java'yı kullanarak Excel belge düzenlemelerinizi bir üst seviyeye taşıyın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

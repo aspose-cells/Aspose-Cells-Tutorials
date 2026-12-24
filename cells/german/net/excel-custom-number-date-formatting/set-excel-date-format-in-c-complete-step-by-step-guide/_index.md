@@ -24,10 +24,6 @@ title: Excel‑Datumsformat in C# festlegen – Vollständige Schritt‑für‑S
 url: /de/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set excel date format – Complete C# Guide
 
 Haben Sie schon einmal Schwierigkeiten gehabt, **set excel date format** zu setzen, wenn Sie Tabellenkalkulationen on the fly erzeugen? Sie sind nicht allein. Viele Entwickler stoßen auf ein Problem, wenn die Zelle einen rohen String anstatt eines richtigen Datums anzeigt, besonders bei japanischen Ära‑Datumsangaben oder benutzerdefinierten Locale‑Strings.  
@@ -179,8 +175,3 @@ Wir haben alles behandelt, was Sie benötigen, um **set excel date format** zu s
 - **Time‑zone aware dates:** Combine `DateTimeOffset` with Excel’s serial numbers for global applications.
 
 Fühlen Sie sich frei zu experimentieren, bedingte Formatierungen hinzuzufügen oder die Daten in eine Datenbank zu schreiben. Wenn Sie auf Probleme stoßen, hinterlassen Sie einen Kommentar — happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

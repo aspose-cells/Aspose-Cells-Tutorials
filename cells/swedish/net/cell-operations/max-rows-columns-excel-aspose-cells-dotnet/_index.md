@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Upptäck maximalt antal rader och kolumner i Excel med hjälp av Aspose.Cells .NET
 
 ## Introduktion
@@ -172,11 +165,3 @@ Med Aspose.Cells kan du dynamiskt växla mellan filformat, vilket gör det enkel
 ## Resurser
 - **Dokumentation:** [Aspose.Cells för .NET-dokumentation](https://reference.aspose.com/cells/net/)
 - **Ladda ner:** [Hämta den senaste utgåvan](https://releases.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

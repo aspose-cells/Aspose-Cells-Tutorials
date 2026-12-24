@@ -56,10 +56,6 @@ title: วิธีคัดลอก Pivot ใน Aspose.Cells – คัดล
 url: /th/java/excel-pivot-tables/how-to-copy-pivot-in-aspose-cells-copy-range-to-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคัดลอกพีโวตใน Aspose.Cells – คัดลอกช่วงไปยังเวิร์กบุ๊ก
 
 หากคุณต้องการ **how to copy pivot** ในไฟล์ Excel ด้วย Aspose.Cells คู่มือนี้จะแสดงขั้นตอนที่แน่นอนให้คุณ เมื่อจบบทเรียนคุณจะสามารถ **copy range to workbook** พร้อมคงการกำหนดตารางพีโวตไว้ได้
@@ -205,8 +201,3 @@ Aspose.Cells จะเขียนทับเซลล์เป้าหมา�
 - [How to Create Pivot Tables in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [How to Implement Slicers in Pivot Tables Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

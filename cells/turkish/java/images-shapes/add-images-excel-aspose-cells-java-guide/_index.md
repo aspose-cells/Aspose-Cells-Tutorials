@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java ile Aspose.Cells Kullanarak Excel'e Resim Ekleme
 
 ## giriiş
@@ -186,12 +179,3 @@ A: Kodunuzun etrafına try-catch bloklarını uygulayın ve belirli hata işleme
 - **Destek:** [Aspose Forum Desteği](https://forum.aspose.com/c/cells/9)
 
 Bu çözümü bir sonraki projenizde uygulamayı deneyin ve Aspose.Cells for Java ile Excel dosyalarına resim eklemeyi otomatikleştirerek ne kadar zaman kazanabileceğinizi görün!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

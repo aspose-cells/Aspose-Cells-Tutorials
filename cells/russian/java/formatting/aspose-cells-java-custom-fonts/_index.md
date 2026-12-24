@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать пользовательские настройки шрифтов в Aspose.Cells Java для форматирования Excel
 
 Узнайте, как легко интегрировать пользовательские шрифты в документы Excel с помощью Aspose.Cells для Java. Это руководство поможет вам эффективно настроить и сконфигурировать источники шрифтов, гарантируя, что ваши приложения будут использовать точную типографику, необходимую для работы.
@@ -195,12 +188,3 @@ Aspose.Cells может легко интегрироваться с разли�
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Благодаря этому всеобъемлющему руководству вы теперь готовы эффективно реализовать пользовательские настройки шрифтов в Aspose.Cells для Java. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

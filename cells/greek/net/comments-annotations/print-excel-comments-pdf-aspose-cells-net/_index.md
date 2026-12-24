@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εκτύπωση σχολίων Excel σε PDF χρησιμοποιώντας το Aspose.Cells για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -145,12 +138,3 @@ Console.WriteLine("PrintCommentWhileSavingToPdf executed successfully.");
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ενσωματώνοντας το Aspose.Cells στα έργα .NET σας, μπορείτε να ξεκλειδώσετε ισχυρές δυνατότητες για επεξεργασία Excel και δημιουργία PDF. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

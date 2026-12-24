@@ -61,10 +61,6 @@ title: Xuất bảng sang CSV trong C# – Hướng dẫn lập trình toàn di�
 url: /vi/net/csv-file-handling/export-table-to-csv-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất bảng sang CSV trong C# – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ cần **export table to CSV** nhưng đầu ra mặc định không đáp ứng được yêu cầu? Có thể bạn muốn thêm ký hiệu tiền tệ vào trước giá trị, thay đổi ký tự phân cách, hoặc bỏ qua một số cột. Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách **export table to CSV** chính xác bằng cách sử dụng lớp mạnh mẽ `TableExportOptions` và một *cell export handler* tùy chỉnh—không cần script bên ngoài.
@@ -307,8 +303,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ 
 - [Tải CSV & Xuất sang JSON bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Xuất Excel Csv Hàng Trống Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Xuất Excel Csv Hàng Trống Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

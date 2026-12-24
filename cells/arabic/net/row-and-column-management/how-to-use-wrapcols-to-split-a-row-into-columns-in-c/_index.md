@@ -50,10 +50,6 @@ title: كيفية استخدام WRAPCOLS لتقسيم صف إلى أعمدة ف
 url: /ar/net/row-and-column-management/how-to-use-wrapcols-to-split-a-row-into-columns-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام WRAPCOLS لتقسيم صف إلى أعمدة في C#
 
 إذا كنت بحاجة إلى **how to use WRAPCOLS** في مشروع C#، فإن هذا الدليل يوضح لك حلاً كاملاً وقابلاً للتنفيذ. ستتعرف على كيفية تقسيم صف إلى أعمدة، أتمتة مصنف Excel، تشغيل حساب صيغ Excel، وأخيرًا حفظ ملف Excel بأسلوب C#.
@@ -243,8 +239,3 @@ class WrapColsDemo
 - [how to use wrapcols in C# – Full Guide with Excel WRAPROWS & Recalculate Formulas](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [How to Use WRAPCOLS – Complete Guide for C# Excel Automation](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
 - [How to Use WRAPCOLS in C# – Reshape an Array to a Matrix in Excel](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

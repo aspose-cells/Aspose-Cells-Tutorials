@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поворот и изменение направления текста в Excel
 
 ## Введение
@@ -127,11 +121,3 @@ Aspose.Cells поддерживает различные форматы, так�
 В ваш проект необходимо добавить только библиотеку Aspose.Cells.
 ### Где я могу найти более подробную информацию об Aspose.Cells?  
 Вы можете проверить [документация](https://reference.aspose.com/cells/net/) для получения подробных руководств и справок по API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel Hücrelerini Görüntüye Aktarma
 
 ## Aspose.Cells .NET Kullanarak Bir Excel Çalışma Sayfasındaki Hücre Aralığını Bir Görüntüye Nasıl Aktarabilirsiniz
@@ -194,12 +187,3 @@ Keşfedin [Aspose Belgeleri](https://reference.aspose.com/cells/net/) Ayrıntıl
 - **Destek**: [Aspose Forumları](https://forum.aspose.com/c/cells/9)
 
 Bu tekniğe hakim olarak, artık özel Excel veri dışa aktarma görevlerini kolaylıkla ve hassasiyetle halletmeye hazırsınız. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

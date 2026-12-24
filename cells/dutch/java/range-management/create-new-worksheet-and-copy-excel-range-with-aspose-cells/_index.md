@@ -51,10 +51,6 @@ title: Maak een nieuw werkblad en kopieer Excel‑bereik met Aspose.Cells
 url: /nl/java/range-management/create-new-worksheet-and-copy-excel-range-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nieuwe werkblad maken en Excel‑bereik kopiëren met Aspose.Cells
 
 Als je **een nieuw werkblad moet maken** en gegevens in een Excel‑bestand wilt verplaatsen, maakt Aspose.Cells het eenvoudig. Deze gids laat precies zien hoe je een Excel‑bereik van het ene blad naar het andere kopieert, terwijl eventuele draaitabellen in het bereik behouden blijven.
@@ -222,8 +218,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Copy Shapes Between Excel Sheets Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/)
 - [Copy Images Between Sheets in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

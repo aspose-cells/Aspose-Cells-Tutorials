@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci riga con formattazione in Aspose.Cells .NET
 
 ## Introduzione
@@ -105,12 +99,3 @@ Sì, è importante chiudere il flusso di file per liberare tutte le risorse cont
 Aspose.Cells supporta vari formati, tra cui XLSX, CSV e PDF, tra gli altri.
 ### Come posso saperne di più sulle funzionalità di Aspose.Cells?
 Puoi esplorare altre caratteristiche e funzionalità visitando il [documentazione](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

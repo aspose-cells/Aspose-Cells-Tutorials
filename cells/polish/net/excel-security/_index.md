@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bezpieczeństwo programu Excel
 
 ## Wstęp
@@ -35,18 +29,9 @@ Twój skoroszyt może zawierać poufne informacje i jest całkowicie rozsądne, 
 
 Podsumowując, moi towarzysze entuzjaści Excela, świat Aspose.Cells dla .NET jest pełen potencjału czekającego na odblokowanie. Nasze starannie opracowane samouczki są kluczem do opanowania tych narzędzi. Miłej nauki i nie zapomnij sprawdzić linków, aby uzyskać bardziej szczegółowe instrukcje!
 
-
 ## Samouczki 
 | Tytuł | Opis |
 | --- | --- |
 | [Zaawansowane ustawienia ochrony dla arkusza kalkulacyjnego programu Excel](./advanced-protection-settings-for-excel-worksheet/) Zabezpiecz swoje dane w programie Excel za pomocą zaawansowanych ustawień ochrony przy użyciu Aspose.Cells dla .NET! Naucz się implementować kontrolki krok po kroku w tym kompleksowym samouczku. |  
 | [Zablokuj komórkę w arkuszu kalkulacyjnym programu Excel](./lock-cell-in-excel-worksheet/) | Dowiedz się, jak blokować komórki w arkuszach kalkulacyjnych programu Excel za pomocą Aspose.Cells dla .NET. Łatwy samouczek krok po kroku dotyczący bezpiecznego zarządzania danymi. |  
 | [Określ autora podczas ochrony zapisu skoroszytu programu Excel](./specify-author-while-write-protecting-excel-workbook/) | Dowiedz się, jak zabezpieczyć skoroszyt programu Excel przed zapisem, określając jednocześnie autora za pomocą Aspose.Cells for .NET, korzystając z tego przewodnika krok po kroku. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

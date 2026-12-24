@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykryj typy linków w skoroszycie
 
 ## Wstęp
@@ -90,11 +84,3 @@ Tak, możesz tworzyć zakresy obejmujące całe arkusze kalkulacyjne, konkretne 
 Upewnij się, że plik Excela zawiera hiperłącza i że wskazuje właściwy zakres w arkuszu kalkulacyjnym.
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.Cells?
 Ten [dokumentacja](https://reference.aspose.com/cells/net/) jest fantastycznym źródłem wiedzy na temat jego funkcji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

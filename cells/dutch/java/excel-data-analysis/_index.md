@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-gegevensanalyse
-
 
 ## Inleiding tot Excel-gegevensanalyse met Aspose.Cells voor Java
 
@@ -39,11 +32,3 @@ Leer gegevensanalyse in Excel met Aspose.Cells voor Java: stapsgewijze handleidi
 Optimaliseer uw data-analyse met Aspose.Cells voor Java. Maak verbluffende Excel-grafieken en -rapporten.
 ### [Excel-formules voor gegevensanalyse](./data-analysis-excel-formulas/)
 Ontdek de kracht van data-analyse in Excel met Aspose.Cells voor Java. Leer essentiële formules en technieken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengotomatiskan Pembaruan Teks SmartArt di Buku Kerja Excel menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -165,12 +158,3 @@ Langkah selanjutnya termasuk menjelajahi lebih banyak fitur Aspose.Cells dan men
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman dan penerapan Aspose.Cells for .NET dalam proyek Anda. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

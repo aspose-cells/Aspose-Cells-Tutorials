@@ -40,10 +40,6 @@ title: Jak exportovat Excel do PowerPointu – kompletní průvodce
 url: /cs/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat Excel do PowerPointu – Kompletní průvodce
 
 Už jste se někdy zamýšleli, **jak exportovat excel** data přímo do prezentace PowerPoint, aniž byste ztratili možnost úprav? Nejste v tom sami. V tomto tutoriálu vám ukážeme praktický způsob, jak **vytvořit PowerPoint z Excelu**, přičemž textová pole a tvary zůstanou plně upravitelná.
@@ -219,8 +215,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak převést Excel na PowerPoint pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Jak přidat a přistupovat k textovým polím v Excelu pomocí Aspose.Cells .NET | Průvodce krok za krokem](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [Jak exportovat Excel soubory v .NET pomocí Aspose.Cells: Kompletní průvodce](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

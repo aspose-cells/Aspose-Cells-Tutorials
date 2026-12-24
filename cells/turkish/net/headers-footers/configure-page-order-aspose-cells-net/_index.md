@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel'de Sayfa Sırası Nasıl Yapılandırılır
 
 Excel belgesinin sayfa sırasını yapılandırmak, özellikle raporlar veya sunumlar hazırlarken istenen düzenleri elde etmek için önemlidir. Aspose.Cells for .NET, bu süreci uygulamalarınız içinde sorunsuz hale getiren güçlü araçlar sunar. Bu kılavuz, çalışma kitabınızın yazdırma düzeni üzerinde kesin kontrol sağlamak için Aspose.Cells for .NET kullanarak sayfa sırası ayarlarını yapılandırma konusunda size yol gösterecektir.
@@ -164,11 +157,3 @@ Aspose.Cells for .NET kullanarak sayfa sırası ayarlarının nasıl yapılandı
 - **Ücretsiz Deneme ve Geçici Lisans**: [Burada Talep Edin](https://releases.aspose.com/cells/net/)
 
 Destek için lütfen bizimle iletişime geçmekten çekinmeyin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

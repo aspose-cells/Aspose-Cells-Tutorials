@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells v Javě: Nastavení šířky sloupce v pixelech
 
 ## Zavedení
@@ -177,12 +170,3 @@ Jste připraveni tyto techniky implementovat? Pusťte se do svých projektů s d
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Využijte sílu Aspose.Cells pro Javu a transformujte práci s dokumenty v Excelu ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

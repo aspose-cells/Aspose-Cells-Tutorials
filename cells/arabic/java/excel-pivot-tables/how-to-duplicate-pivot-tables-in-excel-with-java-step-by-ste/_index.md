@@ -62,10 +62,6 @@ title: كيفية تكرار الجداول المحورية في إكسل با�
 url: /ar/java/excel-pivot-tables/how-to-duplicate-pivot-tables-in-excel-with-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تكرار جداول Pivot في Excel باستخدام Java – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **كيفية تكرار Pivot** في مصنف Excel، فإن هذا الدليل يوضح لك حلاً كاملاً وجاهزًا للتنفيذ. باستخدام Aspose.Cells for Java يمكنك نسخ جدول Pivot مع بياناته المصدر عن طريق نسخ النطاق الأساسي، ثم حفظ النتيجة كمصنف جديد.
@@ -226,8 +222,6 @@ destSheet.getCells().copyRange(srcRange, "A1", options);
 
 ## القائمة الكاملة للمصدر (جاهزة للترجمة)
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك الخاصة.
@@ -235,8 +229,3 @@ destSheet.getCells().copyRange(srcRange, "A1", options);
 - [كيفية نسخ جدول Pivot في Java – دليل Aspose.Cells الكامل](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [كيفية إنشاء جداول Pivot في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [كيفية تحديث مصدر جدول Pivot في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

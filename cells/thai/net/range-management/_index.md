@@ -5,13 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การจัดการช่วงด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -164,11 +157,3 @@
 - **อนุญาตให้แก้ไขช่วง**: กำหนดพื้นที่แก้ไขเฉพาะในแผ่นงานที่ได้รับการป้องกัน
 
 การเชี่ยวชาญเทคนิคการจัดการช่วงขั้นสูงเหล่านี้ จะช่วยให้คุณสร้างโซลูชันอัตโนมัติของ Excel ที่มีประสิทธิภาพมากขึ้น ซึ่งทำงานกับกลุ่มข้อมูลเชิงตรรกะแทนที่จะทำงานกับเซลล์แต่ละเซลล์ ทำให้ลดความซับซ้อนของโค้ดและปรับปรุงประสิทธิภาพการทำงาน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

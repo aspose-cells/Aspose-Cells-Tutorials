@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 在 Excel 中設定字體樣式
 
 ## 介紹
@@ -173,11 +166,3 @@ workbook.Save(outputPath, SaveFormat.Excel97To2003);
 - **免費試用**：無限制地測試功能。 [從這裡開始](https://releases.aspose.com/cells/net/)
 - **臨時執照**：使用臨時許可證延長您的試用期。 [立即申請](https://purchase.aspose.com/temporary-license/)
 - **支援**：加入社群提出問題並進行討論。 [訪問論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

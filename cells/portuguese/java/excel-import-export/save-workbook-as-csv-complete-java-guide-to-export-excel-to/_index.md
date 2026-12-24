@@ -55,10 +55,6 @@ title: Salvar a Pasta de Trabalho como CSV – Guia Completo em Java para Export
 url: /pt/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar Pasta de Trabalho como CSV – Guia Completo em Java para Exportar Excel para CSV
 
 Já precisou **salvar pasta de trabalho como csv** mas ficou preso em problemas de arredondamento? Você não está sozinho. Ao exportar Excel para CSV, aqueles decimais extras podem transformar um relatório limpo em uma bagunça de números.  
@@ -275,8 +271,3 @@ Os tutoriais abaixo abordam tópicos intimamente relacionados que ampliam as té
 - [Como Carregar e Salvar Excel como CSV Usando Aspose.Cells para Java: Um Guia Abrangente](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Trim Save Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [Salvar Pasta de Trabalho para Formato Texto Csv](/cells/hongkong/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

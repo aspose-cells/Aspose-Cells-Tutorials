@@ -5,13 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Výukové programy pro zabezpečení a ochranu Excelu pro Aspose.Cells v Javě
 
 Naučte se zabezpečit dokumenty Excelu s našimi komplexními bezpečnostními tutoriály Aspose.Cells pro vývojáře v Javě. Tyto podrobné průvodce ukazují, jak implementovat ochranu heslem, používat digitální podpisy, spravovat šifrování dokumentů a programově řídit uživatelská oprávnění. Každý tutoriál poskytuje funkční příklady kódu Java pro běžné bezpečnostní scénáře a pomáhá vám vytvářet aplikace, které zachovávají důvěrnost a integritu dat a zároveň podporují vhodnou spolupráci na obsahu tabulek.
@@ -22,7 +15,6 @@ Naučte se zabezpečit dokumenty Excelu s našimi komplexními bezpečnostními 
 - Podrobná implementace s kompletními příklady kódu
 - Nejlepší postupy a optimalizační techniky
 - Řešení běžných problémů v oblasti bezpečnosti a ochrany
-
 
 ## Dostupné tutoriály
 
@@ -116,8 +108,6 @@ Naučte se, jak ověřovat digitální podpisy v souborech Excelu pomocí Aspose
 ### [Implementace digitálních podpisů XAdES v Excelu pomocí Aspose.Cells pro Javu: Komplexní průvodce](./xades-digital-signatures-excel-aspose-cells-java/)
 Naučte se, jak zabezpečit dokumenty Excelu digitálními podpisy XAdES pomocí Aspose.Cells pro Javu. Tato příručka se zabývá nastavením, příklady kódu a praktickými aplikacemi.
 
-
-
 ## Další zdroje
 
 - [Dokumentace k Aspose.Cells pro Javu](https://docs.aspose.com/cells/java/)
@@ -125,12 +115,3 @@ Naučte se, jak zabezpečit dokumenty Excelu digitálními podpisy XAdES pomocí
 - [Stáhněte si Aspose.Cells pro Javu](https://releases.aspose.com/cells/java/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

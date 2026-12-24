@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีปิดใช้งานเฟรมสคริปต์และคุณสมบัติเอกสารระหว่างการส่งออก HTML ด้วย Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -156,11 +149,3 @@ w.save(dataDir + "ModifiedSample_out.xlsx");
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Cells วันนี้ และปรับปรุงแอปพลิเคชัน Java ของคุณด้วยการจัดการข้อมูล Excel ได้อย่างราบรื่น!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

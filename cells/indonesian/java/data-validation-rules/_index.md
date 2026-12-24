@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aturan Validasi Data
-
 
 ## Memahami Aturan Validasi Data
 Aturan Validasi Data merupakan aspek penting dalam pembuatan dan pengelolaan lembar Excel. Dengan Aspose.Cells untuk Java, Anda dapat meningkatkan keterampilan Excel dan memastikan keakuratan data dengan mudah. Dalam rangkaian tutorial ini, kami akan membahas lebih mendalam tentang Aturan Validasi Data, yang akan memandu Anda melalui setiap langkah prosesnya.
@@ -44,11 +37,3 @@ Pelajari Validasi Data di Excel menggunakan Aspose.Cells untuk Java. Terapkan at
 Pelajari cara menerapkan validasi data bersyarat menggunakan Aspose.Cells untuk Java. Panduan langkah demi langkah dengan kode sumber untuk penanganan data yang akurat dalam lembar kerja Excel.
 ### [Pesan Input dalam Validasi Data](./input-message-in-data-validation/)
 Pelajari cara meningkatkan validasi data di Excel menggunakan Aspose.Cells untuk Java. Panduan langkah demi langkah dengan contoh kode untuk meningkatkan akurasi data dan panduan pengguna.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

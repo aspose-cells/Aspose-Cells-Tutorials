@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení zobrazení v Excelu
 
 ## Zavedení
@@ -69,11 +63,3 @@ Klíčem je najít přístup, který vám nejlépe vyhovuje. Ponořte se do tuto
 | [Náhled zalomení stránky v pracovním listu](./page-break-preview-of-worksheet/) | Naučte se používat Aspose.Cells pro .NET k povolení náhledů zalomení stránek v listech aplikace Excel pomocí jednoduchého podrobného tutoriálu. |  
 | [Odebrat panely pracovního listu](./remove-panes-of-worksheet/) Zjistěte, jak snadno odstranit panely z listu aplikace Excel pomocí Aspose.Cells pro .NET s naším podrobným návodem. |  
 | [Rozdělené panely pracovního listu](./split-panes-of-worksheet/) | Naučte se, jak rozdělit panely pracovního listu v Aspose.Cells pro .NET s naším podrobným návodem. Vylepšete navigaci v souborech Excelu s tímto jednoduchým tutoriálem. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

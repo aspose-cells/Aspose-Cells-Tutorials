@@ -5,13 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ सेल ऑपरेशन
 
 ## परिचय
@@ -104,11 +97,3 @@ Excel सेल सामग्री, स्वरूपण और गुणो
 
 ### [Read Write Excel C# – Excel सेल पढ़ने और लिखने का पूर्ण गाइड](./read-write-excel-c-complete-guide-to-reading-and-writing-exc/)
 ### [C# में Excel में तिथि लिखना – पूर्ण प्रोग्रामिंग गाइड](./how-to-write-date-excel-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: How to Create Workbook – Light Blue Background, Data Import
 url: /net/excel-data-import-export/how-to-create-workbook-light-blue-background-data-import/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create Workbook – Light Blue Background, Data Import
 
 Ever wondered **how to create workbook** in C# that looks a little prettier straight out of the box? Maybe you’ve pulled a `DataTable` from a database and you’re tired of the bland, default‑white cells. In this tutorial we’ll walk through creating a new workbook, adding a light‑blue background to a column, and importing data with headers—all while using the default style Excel provides.
@@ -192,8 +188,3 @@ sheet.Cells.ImportDataTable(dataTable, false, 1, 0); // start at row 2 (index 1)
 ```
 
 ## Full Working Example (All
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

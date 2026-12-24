@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizzare la manipolazione dei grafici Excel con Aspose.Cells .NET: una guida completa
 
 ## Introduzione
@@ -173,12 +166,3 @@ Per approfondire le funzionalità di Aspose.Cells:
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Immergiti in queste risorse per approfondire la tua conoscenza e migliorare le tue applicazioni con Aspose.Cells. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

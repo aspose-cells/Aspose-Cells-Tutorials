@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimiser les classeurs Excel en Java avec Aspose.Cells : Guide des performances
 
 ## Introduction
@@ -199,12 +192,3 @@ Prêt à vous lancer ? Implémentez cette solution dans votre prochain projet e
 3. **Puis-je utiliser Aspose.Cells gratuitement ?**
    - Oui, vous pouvez télécharger une licence temporaire à des fins d’évaluation ou acheter une licence complète pour une utilisation commerciale.
 4. **Quels sont les principaux avantages
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

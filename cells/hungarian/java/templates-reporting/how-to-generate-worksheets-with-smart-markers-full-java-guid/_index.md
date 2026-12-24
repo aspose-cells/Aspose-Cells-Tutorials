@@ -52,10 +52,6 @@ title: Hogyan generáljunk munkalapokat Smart Markerekkel – Teljes Java útmut
 url: /hu/java/templates-reporting/how-to-generate-worksheets-with-smart-markers-full-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk munkalapokat okos jelölőkkel – Teljes Java útmutató
 
 Gondolkodtál már azon, **hogyan generáljunk munkalapokat** automatikusan egyetlen Excel sablonból? Nem vagy egyedül. Sok fejlesztő akad el, amikor minden listaelemhez külön munkalapra van szükség – gondoljunk csak alkalmazotti jelentésekre, havi kimutatásokra vagy termékkatalógusokra. A jó hír? Az okos jelölők lehetővé teszik ezt néhány kódsorral.
@@ -225,8 +221,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan automatizáljuk az Excel okos jelölőket az Aspose.Cells for Java-val](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Hogyan adjunk hozzá munkalapokat Excelhez az Aspose.Cells for Java használatával: Teljes útmutató](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [Hogyan konvertáljuk az Excelt PDF‑be Java-ban az Aspose.Cells használatával: Lépésről‑lépésre útmutató](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

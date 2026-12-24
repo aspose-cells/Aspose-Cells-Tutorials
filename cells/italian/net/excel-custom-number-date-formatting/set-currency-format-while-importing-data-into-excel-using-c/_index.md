@@ -52,10 +52,6 @@ title: Imposta il formato valuta durante l'importazione dei dati in Excel usando
 url: /it/net/excel-custom-number-date-formatting/set-currency-format-while-importing-data-into-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta il formato valuta durante l'importazione dei dati in Excel con C#
 
 Se hai bisogno di **impostare il formato valuta** in un foglio di lavoro Excel, questa guida ti mostra come **impostare il formato numerico** e formattare le colonne durante un **importazione di foglio di lavoro Excel**. Vedrai un esempio completo e eseguibile che assegna il formato numerico corretto a ciascuna colonna di un `DataTable` e importa i dati con lo stile desiderato.
@@ -216,8 +212,6 @@ columnStyles[1].HorizontalAlignment = TextAlignmentType.Center;
 
 ## Esempio completo e eseguibile
 
-
-
 ## Cosa dovresti imparare dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -225,8 +219,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Crea file excel c# – formatta celle e imposta formato valuta](/cells/english/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
 - [Come formattare le colonne Excel in C# – Guida completa](/cells/english/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
 - [Crea cartella di lavoro Excel C# – Applica formato valuta e importa DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

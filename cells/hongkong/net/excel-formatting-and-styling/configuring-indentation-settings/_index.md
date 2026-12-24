@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中配置縮排設定
 
 ## 介紹
@@ -109,11 +103,3 @@ Aspose.Cells 是一個 .NET 函式庫，用於以程式設計方式建立、修�
 Aspose.Cells 支援多種 Excel 格式，包括 Excel 97-2003 等舊版本。
 ### 在哪裡可以找到更多文件？
 您可以找到有關 [Aspose 的參考頁面](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

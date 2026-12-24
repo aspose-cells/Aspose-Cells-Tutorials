@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Benutzerdefinierte Dezimal- und Gruppentrennzeichen in .NET Excel mit Aspose.Cells beherrschen
 
 ## Einführung
@@ -148,11 +141,3 @@ Die Anpassung von Dezimal- und Gruppentrennzeichen mit Aspose.Cells für .NET is
 - [Kostenlose Testversion und temporäre Lizenz](https://releases.aspose.com/cells/net/)
 
 Dieser umfassende Leitfaden soll Sie in die Lage versetzen, Dezimal- und Gruppentrennzeichen in Excel-Dateien mithilfe von Aspose.Cells für .NET effektiv anzupassen und so Ihre Datenverwaltungsfunktionen zu verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

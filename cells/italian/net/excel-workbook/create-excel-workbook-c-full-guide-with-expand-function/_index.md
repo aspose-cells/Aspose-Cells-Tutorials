@@ -63,10 +63,6 @@ title: Creare una cartella di lavoro Excel in C# – Guida completa con la funzi
 url: /it/net/excel-workbook/create-excel-workbook-c-full-guide-with-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un workbook Excel con C# – Guida completa con la funzione EXPAND
 
 Ti sei mai chiesto come **creare un workbook Excel C#** senza dover combattere con COM interop o armeggiare con XML? Non sei l'unico. In molti progetti .NET dobbiamo generare un foglio di calcolo, riempirlo con formule e consegnarlo a utenti non tecnici. La buona notizia? Con una libreria moderna come **Aspose.Cells** l'intero processo è un gioco da ragazzi.
@@ -240,8 +236,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [How to Create and Use Union Ranges in Excel with Aspose.Cells .NET (C# Guide)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

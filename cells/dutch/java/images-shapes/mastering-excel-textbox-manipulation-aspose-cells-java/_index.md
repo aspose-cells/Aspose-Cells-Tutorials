@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Het beheersen van tekstvakmanipulatie in Excel met Aspose.Cells voor Java
 
 ## Invoering
@@ -190,12 +183,3 @@ Overweeg om extra functionaliteiten te verkennen, zoals grafiekmanipulatie of he
 
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde gidsen en 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

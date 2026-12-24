@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Cells .NET: Κατάργηση προστασίας και αποθήκευση βιβλίων εργασίας Excel
 
 ## Εισαγωγή
@@ -172,11 +165,3 @@ workbook.Save(outputDir + "/output.out.xls", SaveFormat.Excel97To2003);
 - **Προσωρινή Άδεια:** Αίτημα προσωρινής άδειας χρήσης για πρόσβαση σε πλήρεις λειτουργίες [εδώ](https://purchase.aspose.com/temporary-license/)
 
 Με αυτόν τον οδηγό, είστε πλέον εξοπλισμένοι για να χειρίζεστε αρχεία Excel με σιγουριά χρησιμοποιώντας το Aspose.Cells για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

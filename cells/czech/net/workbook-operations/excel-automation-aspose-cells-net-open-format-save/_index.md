@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí automatizace Excelu s Aspose.Cells pro .NET: Efektivní otevírání, formátování, ukládání a správa souborů
 
 ## Zavedení
@@ -172,11 +165,3 @@ Prošli jsme si otevírání, úpravy a ukládání souborů aplikace Excel pomo
 - **Bezplatná zkušební verze:** Začněte s bezplatnou zkušební verzí na [Asposeův web](https://releases.aspose.com/cells/net/)
 - **Dočasná licence:** Získejte dočasnou licenci od [zde](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** Připojte se ke komunitě Aspose na jejich [fórum podpory](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

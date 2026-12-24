@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET でプログラム的にピボットテーブルを ODS 形式で保存する
 
 ## 導入
@@ -133,11 +127,3 @@ XLSX、XLS、ODS、PDF など、多数の形式をサポートしています。
 ヘルプは以下からご覧いただけます。 [Aspose サポートフォーラム](https://forum。aspose.com/c/cells/9).
 ### 一時ライセンスはありますか?
 はい、Asposeサイトから一時ライセンスを申請できます。 [ここ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

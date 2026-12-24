@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Microsoft Excel의 고급 필터 적용
 
 ## 소개
@@ -45,7 +39,6 @@ using Aspose.Cells;
 ```
 
 그러면 코딩을 시작할 준비가 된 것입니다.
-
 
 ## 1단계: 소스 통합 문서 로드
 
@@ -112,11 +105,3 @@ Aspose.Cells는 .NET 애플리케이션에서 Excel 파일을 작업하기 위�
 
 ### Aspose.Cells에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?
 구매 페이지에서 임시 라이센스를 요청할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

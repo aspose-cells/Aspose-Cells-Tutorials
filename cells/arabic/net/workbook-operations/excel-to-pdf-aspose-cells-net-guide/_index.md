@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل Excel إلى PDF باستخدام Aspose.Cells .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -175,11 +168,3 @@ t2.Join();
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 بدمج Aspose.Cells في مشاريعك، ستُطلق العنان لقدرات معالجة مستندات فعّالة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

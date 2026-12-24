@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erweitern Sie Excel mit Aspose.Cells: Registrieren und Aufrufen benutzerdefinierter Funktionen (UDFs) in .NET
 
 ## Einführung
@@ -148,12 +141,3 @@ Sie können nun die Excel-Funktionen mit Aspose.Cells erweitern, um UDFs von Add
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Mit dieser umfassenden Anleitung sind Sie bestens gerüstet, um die Leistungsfähigkeit von UDFs in Excel-Arbeitsmappen mit Aspose.Cells für .NET zu nutzen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

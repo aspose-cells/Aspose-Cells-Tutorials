@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Planilha de Ocultar e Reexibir
 
 ## Introdução
@@ -150,11 +144,3 @@ Com certeza! Você pode implementar lógica condicional no seu código para dete
 
 ### Como obtenho suporte para o Aspose.Cells?
 Você pode acessar o suporte através do [Fórum Aspose](https://forum.aspose.com/c/cells/9) para quaisquer dúvidas ou problemas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

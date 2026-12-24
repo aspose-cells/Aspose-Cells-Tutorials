@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 調整 Excel 儲存格大小（以像素為單位）
 
 歡迎閱讀本指南，了解如何使用 Aspose.Cells for .NET 調整儲存格大小（以像素為單位）。透過掌握動態調整大小，完善簡報或報告的電子表格佈局。
@@ -147,11 +140,3 @@ A：合併儲存格可能會影響計算；考慮計算合併組中主儲存格�
 - [免費試用](https://releases.aspose.com/cells/net/)
 - [臨時許可證申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

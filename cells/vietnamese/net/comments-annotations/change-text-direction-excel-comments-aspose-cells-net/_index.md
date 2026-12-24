@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thay đổi hướng văn bản trong bình luận Excel bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -170,12 +163,3 @@ Bạn đã sẵn sàng nâng cao kỹ năng tùy chỉnh Excel của mình chưa
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hãy khám phá Aspose.Cells dành cho .NET và thay đổi cách bạn làm việc với các tệp Excel ngay hôm nay!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

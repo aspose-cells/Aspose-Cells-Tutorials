@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 保護 Excel 工作簿：綜合指南
 使用 Aspose.Cells for .NET 輕鬆解鎖保護共享 Excel 工作簿的功能。在本指南中，您將了解如何保護和取消保護工作簿、管理屬性以及最佳化效能。
 
@@ -148,11 +141,3 @@ wb.Save(outputDir + "/WorkbookProperties.xlsx");
 - **下載：** 造訪 Aspose.Cells for .NET 的最新版本 [這裡](https://releases。aspose.com/cells/net/).
 - **購買許可證：** 購買完整許可證即可無限制解鎖所有功能。
 - **免費試用：** 從免費試用開始評估 Aspose.Cells 的功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

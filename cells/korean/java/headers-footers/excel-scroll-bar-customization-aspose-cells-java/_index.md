@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel에서 스크롤 막대 사용자 지정
 
 ## 소개
@@ -168,12 +161,3 @@ Aspose.Cells for Java를 활용하면 Excel 통합 문서의 스크롤 막대 �
 - [무료 체험판 액세스](https://releases.aspose.com/cells/java/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [커뮤니티 지원](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

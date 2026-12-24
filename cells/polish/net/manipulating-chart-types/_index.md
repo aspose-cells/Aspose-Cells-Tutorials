@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulowanie typami wykresów
 
 ## Wstęp
@@ -55,11 +49,3 @@ Naucz się stosować kolory motywu Microsoft w seriach wykresów przy użyciu As
 Dowiedz się, jak modyfikować wykresy liniowe w programie Excel za pomocą Aspose.Cells dla platformy .NET, korzystając ze szczegółowego przewodnika krok po kroku.
 ### [Modyfikuj wykres kołowy](./modify-pie-chart/)
 Odblokuj moc Aspose.Cells dla .NET, aby bez wysiłku modyfikować wykresy kołowe w programie Excel. Postępuj zgodnie z tym samouczkiem, aby uzyskać wskazówki krok po kroku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

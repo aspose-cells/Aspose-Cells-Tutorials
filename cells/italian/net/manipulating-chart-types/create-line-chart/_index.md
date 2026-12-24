@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea grafico a linee
 
 ## Introduzione
@@ -164,11 +158,3 @@ Assolutamente! Puoi trovare risposte e porre domande su [Forum di Aspose.Cells](
 
 ### Come posso acquistare una licenza?  
 Le licenze possono essere acquistate facilmente tramite [pagina di acquisto](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

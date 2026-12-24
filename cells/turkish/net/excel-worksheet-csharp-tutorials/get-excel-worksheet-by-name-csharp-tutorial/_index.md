@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Sayfasını Adına Göre Alın C# Eğitimi
 
 ## giriiş
@@ -127,11 +121,3 @@ Bir şey varken [ücretsiz deneme](https://releases.aspose.com/) Mevcut olduğun
 
 ### Aspose.Cells için desteği nereden bulabilirim?
 Onların aracılığıyla destek alabilirsiniz [destek forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

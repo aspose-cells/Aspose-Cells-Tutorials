@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelのアドインから関数を登録して呼び出す
 
 ## 導入
@@ -113,11 +107,3 @@ Excel アドインは、Excel にカスタム機能、関数、またはコマ�
 はい！同じアドインファイルから複数の関数を登録するには、 `RegisterAddInFunction` 方法。
 ### Aspose.Cells に関する詳細なドキュメントはどこで入手できますか?  
 サイトで包括的なドキュメントを閲覧できます [ここ](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

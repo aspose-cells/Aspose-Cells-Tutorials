@@ -30,10 +30,6 @@ title: 'Aspose Cells Smart Markery: Načíst šablonu Excel a vygenerovat Excel 
 url: /cs/java/templates-reporting/aspose-cells-smart-markers-load-excel-template-generate-exce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Smart Markers: Načtení Excel šablony a generování Excelu ze šablony
 
 Už jste se někdy zamýšleli, jak **načíst excel šablonu** a okamžitě ji naplnit daty bez psaní nečistých smyček? Nejste v tom sami. S **Aspose Cells Smart Markers** můžete vzít statický sešit, svázat jej s datovým zdrojem a nechat knihovnu rozšířit řádky, přepočítat vzorce a vytvořit zcela nový soubor – a to vše během několika řádků kódu.
@@ -212,8 +208,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Mistrovství Aspose.Cells Java : Implementace Smart Markers & Formulí pro Excel automatizaci](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [Jak automatizovat Excel Smart Markery s Aspose.Cells pro Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Vytváření dynamických Excel reportů pomocí Aspose.Cells Java a Smart Markers](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

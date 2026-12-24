@@ -7,12 +7,6 @@
 "weight": 39
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhập và xuất dữ liệu Excel
 
 ## Giới thiệu
@@ -67,11 +61,3 @@ Hướng dẫn chi tiết cách chuyển Worksheet thành DataTable trong C# b�
 Hướng dẫn chi tiết cách nhập dữ liệu JSON vào tệp Excel bằng Aspose.Cells cho .NET.
 ### [Chuyển đổi JSON sang XLSX trong C# – hướng dẫn chi tiết từng bước](./convert-json-to-xlsx-in-c-complete-step-by-step-guide/)
 Hướng dẫn chi tiết cách chuyển đổi dữ liệu JSON thành file XLSX bằng C# và Aspose.Cells cho .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

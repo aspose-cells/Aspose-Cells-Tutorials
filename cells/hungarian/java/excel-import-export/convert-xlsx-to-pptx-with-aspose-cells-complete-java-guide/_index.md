@@ -59,10 +59,6 @@ title: xlsx konvertálása pptx-re az Aspose.Cells segítségével – teljes Ja
 url: /hu/java/excel-import-export/convert-xlsx-to-pptx-with-aspose-cells-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # xlsx konvertálása pptx formátumba Aspose.Cells használatával – teljes Java útmutató
 
 Ha **xlsx‑t pptx‑re** kell konvertálni, miközben a szerkeszthető diagramok megmaradnak, ez az útmutató pontosan megmutatja, hogyan. Az Aspose.Cells for Java segítségével **Excel‑t PowerPoint‑ként menthet** egyetlen kódsorral, így a diagram és minden beágyazott OLE‑objektum teljesen szerkeszthető lesz PowerPointban.
@@ -207,8 +203,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan mentsünk PPTX‑t Excelből – Teljes útmutató az Excel munkalap PowerPointba exportálásához](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
 - [Hogyan konvertáljunk Excel‑t PowerPointba az Aspose.Cells for Java segítségével](/cells/english/java/integration-interoperability/how-to-convert-excel-to-powerpoint-with-aspose-cells-for-jav/)
 - [Hogyan exportáljunk Excel munkalapot PowerPointba Aspose.Cells használatával Java-ban](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

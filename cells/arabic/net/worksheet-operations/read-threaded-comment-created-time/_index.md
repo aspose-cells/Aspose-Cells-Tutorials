@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة وقت إنشاء التعليقات المترابطة في ورقة العمل
 
 ## مقدمة
@@ -92,11 +86,3 @@ Aspose.Cells for .NET هي مكتبة قوية تسمح للمطورين بإن�
 بالتأكيد! يمكنك تعديل مرجع الخلية في `GetThreadedComments` طريقة للوصول إلى التعليقات من أي خلية.
 ### أين يمكنني الحصول على الدعم لـ Aspose.Cells؟
 للحصول على الدعم، يمكنك زيارة [منتدى Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

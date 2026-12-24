@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Настройка меток сводной таблицы в .NET с помощью Aspose.Cells
 
 ## Введение
@@ -207,11 +200,3 @@ A5: Обратитесь в службу поддержки Aspose и сообщ
 - **Скачать:** [Загрузки Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Покупка:** [Купить Aspose.Cells](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия:** [Начать бесплатную пробную версию](https://www.aspose.com/purchase/pricing.aspx?k=aspose.cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

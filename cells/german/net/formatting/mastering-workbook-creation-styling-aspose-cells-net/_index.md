@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen und Gestalten von Arbeitsmappen mit Aspose.Cells .NET meistern
 
 Möchten Sie das volle Potenzial der Tabellenkalkulation in Ihren .NET-Anwendungen nutzen? Aspose.Cells für .NET bietet eine leistungsstarke Lösung, mit der Entwickler Excel-Arbeitsmappen programmgesteuert erstellen, bearbeiten und formatieren können. Dieses Tutorial führt Sie durch die Initialisierung einer neuen Arbeitsmappe, den Zugriff auf Arbeitsblätter, das Erstellen benannter Bereiche, das Anwenden von Formatvorlagen und das Speichern Ihres Meisterwerks – alles mit Aspose.Cells. Am Ende dieses Leitfadens sind Sie in der Lage, diese Funktionen für verschiedene Anwendungen zu nutzen.
@@ -171,11 +164,3 @@ Bereit, weiter zu gehen? Tauchen Sie ein in [Asposes Dokumentation](https://refe
 - **Unterstützung:** [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Mit dieser Anleitung können Sie Aspose.Cells nahtlos in Ihre .NET-Projekte integrieren und Ihre Excel-Manipulationsmöglichkeiten verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

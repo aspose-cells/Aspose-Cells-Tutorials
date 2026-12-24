@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak nastavit faktor přiblížení pracovního listu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -146,12 +139,3 @@ Další kroky by mohly zahrnovat prozkoumání složitějších manipulací s Ex
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Pusťte se do vylepšení práce s excelovými soubory ještě dnes s využitím výkonných funkcí Aspose.Cells pro Javu!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

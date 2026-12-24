@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj pole listy do arkusza kalkulacyjnego w programie Excel
 
 ## Wstęp
@@ -115,11 +109,3 @@ Możesz uzyskać dostęp do pola listy i usunąć je z niego. `Shapes` kolekcja 
 Tak, po prostu zmień `LinkedCell` właściwość do dowolnej innej komórki, w której chcesz wyświetlić wybraną wartość.
 ### Jak dodać więcej elementów do pola listy?  
 Wystarczy zaktualizować zakres wejściowy, wstawiając więcej wartości do określonych komórek, a lista rozwijana zostanie automatycznie zaktualizowana.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

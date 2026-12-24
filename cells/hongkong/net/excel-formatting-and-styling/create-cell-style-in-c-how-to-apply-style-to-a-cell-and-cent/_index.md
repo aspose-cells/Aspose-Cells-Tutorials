@@ -20,10 +20,6 @@ title: 在 C# 中建立儲存格樣式 – 如何套用樣式至儲存格並置�
 url: /zh-hant/net/excel-formatting-and-styling/create-cell-style-in-c-how-to-apply-style-to-a-cell-and-cent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立儲存格樣式 – 完整指南：套用樣式與文字置中
 
 是否曾需要在 Excel 工作表中 **create cell style**，卻不知從何下手？你並不孤單。在許多自動化專案中，**apply style to cell** 物件的能力是讓試算表從平淡無奇變成精緻報告的關鍵。
@@ -242,8 +238,3 @@ class Program
 記住，樣式不只關乎美觀，更影響可讀性。多實驗、多迭代，你的試算表將如同程式碼般專業。
 
 *Happy coding!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

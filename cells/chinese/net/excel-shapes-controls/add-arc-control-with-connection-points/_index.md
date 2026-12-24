@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 添加带连接点的圆弧控制
 
 ## 介绍
@@ -115,11 +109,3 @@ Aspose.Cells 是一个功能强大的 .NET 库，允许开发人员以编程方�
 您可以创建和操作各种 Excel 格式，包括 XLS、XLSX、CSV 等。
 ### Aspose.Cells 是否提供技术支持？
 当然！您可以访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como carregar e validar arquivos do Excel protegidos por senha usando Aspose.Cells em Java
 
 ## Introdução
@@ -138,11 +131,3 @@ R5: Certifique-se de que o caminho para o seu arquivo de licença esteja correto
 - **Teste grátis**: [Experimente o Aspose.Cells gratuitamente](https://releases.aspose.com/cells/java/)
 - **Licença Temporária**: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Suporte do Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells .NET for Excel 工作簿和目錄管理
 
 ## 介紹
@@ -194,12 +187,3 @@ A5：透過免費試用或購買取得許可證，然後在應用程式啟動時
 欲了解更多信息，請參閱 [Aspose.Cells 資源](https://reference。aspose.com/cells/net/). 
 
 編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

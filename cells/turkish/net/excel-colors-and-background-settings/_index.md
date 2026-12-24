@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Renkleri ve Arka Plan Ayarları
 
 ## giriiş
@@ -44,11 +38,3 @@ Aspose.Cells for .NET ile C# çalışma sayfalarında satırları otomatik olara
 Aspose.Cells for .NET kullanarak C# ile Excel dosyalarında satırları otomatik olarak farklı renklerle biçimlendirerek okunabilirliği artırın.
 ### [C# ile Excel'de Alternatif Sütun Renkleri Ekleme](./how-to-add-alternating-column-colors-in-excel-using-c/)
 Aspose.Cells for .NET kullanarak C# ile Excel'de alternatif sütun renkleri ekleyerek tablo görünümünü iyileştirin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

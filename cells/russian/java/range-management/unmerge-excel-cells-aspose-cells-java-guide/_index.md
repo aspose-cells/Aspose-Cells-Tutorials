@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Разделение ячеек Excel в Java с помощью Aspose.Cells: пошаговое руководство
 
 ## Введение
@@ -172,11 +165,3 @@ workbook.save("path/to/your/output/file.xlsx");
 - **Бесплатная пробная версия:** Начните экспериментировать с пробной версией [Бесплатная пробная версия Aspose](https://releases.aspose.com/cells/java/).
 - **Временная лицензия:** Подайте заявку на расширенное тестирование через [Страница временной лицензии](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать:** Взаимодействуйте с сообществом и получайте помощь по адресу [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

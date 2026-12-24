@@ -31,10 +31,6 @@ title: Meerdere rijen verwijderen in Word – Complete gids voor het verwijderen
 url: /nl/net/tables-and-lists/delete-multiple-rows-word-complete-guide-to-removing-table-r/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meerdere rijen verwijderen in Word – Complete gids voor het verwijderen van tabelrijen
 
 Heb je ooit meerdere rijen in Word‑documenten moeten **verwijderen**, maar wist je niet welke API‑aanroep je moest gebruiken? Je bent niet de enige—de meeste ontwikkelaars lopen tegen hetzelfde probleem aan wanneer ze een tabel willen inkorten terwijl de kop intact blijft.  
@@ -206,8 +202,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe rijen in Excel in te voegen en te verwijderen met Aspose.Cells voor .NET: Een uitgebreide gids](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Meerdere rijen in Excel verwijderen met Aspose.Cells .NET: Een uitgebreide gids voor gegevensmanipulatie](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [Meerdere rijen verwijderen in Aspose.Cells .NET](/cells/english/net/row-and-column-management/delete-multiple-rows-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

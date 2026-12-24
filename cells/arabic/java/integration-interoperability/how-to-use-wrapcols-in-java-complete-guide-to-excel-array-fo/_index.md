@@ -43,10 +43,6 @@ title: كيفية استخدام WRAPCOLS في جافا – دليل كامل ل
 url: /ar/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام WRAPCOLS في Java – دليل شامل لصيغ المصفوفات في Excel
 
 هل تساءلت يومًا **كيف تستخدم WRAPCOLS** عندما تقوم بأتمتة جداول البيانات من Java؟ لست وحدك. سواءً كنت تحول قائمة مسطحة من القيم إلى جدول منظم مكوّن من 3 أعمدة أو تحتاج فقط إلى طريقة سريعة لإعادة تشكيل البيانات، فإن دالة WRAPCOLS هي منقذك.
@@ -225,8 +221,3 @@ public class FullWrapExample {
 - [Aspose.Cells for Java: كيفية إنشاء وتنسيق مصنفات Excel بفعالية](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [كيفية إنشاء قائمة تحقق بيانات في Excel باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [كيفية تطبيق الأنماط على خلايا Excel باستخدام Aspose.Cells for Java - دليل شامل](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automate Excel Blank Cell Filtering with Aspose.Cells for .NET
 
 ## Introduction
@@ -146,11 +139,3 @@ A: Provide the password when loading the workbook using `Workbook` constructor p
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey with Aspose.Cells for .NET and enhance your data management capabilities today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

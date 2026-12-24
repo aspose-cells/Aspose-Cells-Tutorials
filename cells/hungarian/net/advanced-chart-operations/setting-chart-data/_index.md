@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázatadatok beállítása
 
 ## Bevezetés
@@ -166,11 +160,3 @@ Természetesen! Ingyenes próbaverziót is igénybe vehet. [itt](https://release
 
 ### Hogyan kaphatok technikai támogatást az Aspose.Cells-hez?  
 Támogatásért látogassa meg a következőt: [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

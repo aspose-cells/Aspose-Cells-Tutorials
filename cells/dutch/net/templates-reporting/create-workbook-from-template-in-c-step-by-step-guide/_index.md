@@ -23,10 +23,6 @@ title: Werkboek maken vanuit sjabloon in C# – Stapsgewijze gids
 url: /nl/net/templates-reporting/create-workbook-from-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkmap maken vanuit sjabloon in C# – Complete Programmeergids
 
 Heb je ooit **een werkmap vanuit een sjabloon moeten maken** maar wist je niet waar te beginnen? Misschien heb je een lege spreadsheet, een vooraf opgemaakte factuur, of een gegevensdump die je keer op keer wilt hergebruiken. In deze tutorial lopen we precies dat door—hoe je een nieuw Excel‑bestand maakt op basis van een bestaand sjabloon, een bereik Excel‑achtig kopieert, het resultaat opslaat als een XLSX‑bestand, en het zelfs exporteert naar PDF—alles met Aspose.Cells in C#.
@@ -194,8 +190,3 @@ Vervolgens kun je verkennen:
 - **Grote werkmappen streamen** om hoog geheugenverbruik te vermijden (`Workbook.LoadOptions` met `MemoryOptimization`)
 
 Voel je vrij om met die ideeën te experimenteren, en laat de community weten hoe het voor jou werkt. Veel programmeerplezier, en moge je spreadsheets altijd netjes blijven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

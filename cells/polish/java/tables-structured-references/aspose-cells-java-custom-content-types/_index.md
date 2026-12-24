@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodać niestandardowe właściwości typu zawartości do skoroszytów programu Excel przy użyciu Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -192,11 +185,3 @@ Odwiedź ich [dokumentacja](https://reference.aspose.com/cells/java/) aby uzyska
 - **Bezpłatna wersja próbna**: https://releases.aspose.com/cells/java/
 - **Licencja tymczasowa**: https://purchase.aspose.com/temporary-license/
 - **Wsparcie**: https://forum.aspose.com/c/cells/9
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

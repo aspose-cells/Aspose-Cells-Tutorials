@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schaalbare kolombreedte programmatisch instellen in Excel
 
 ## Invoering
@@ -103,11 +97,3 @@ U kunt een licentie rechtstreeks bij Aspose kopen op hun website. [aankooppagina
 Naast HTML kunt u Excel-bestanden ook converteren naar formaten als XLSX, CSV, PDF en meer!
 ### Hoe kan ik ondersteuning krijgen voor Aspose.Cells?
 U kunt ondersteuning krijgen door de Aspose te bezoeken [forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

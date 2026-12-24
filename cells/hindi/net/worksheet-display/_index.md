@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट प्रदर्शन
 
 ## परिचय
@@ -80,11 +74,3 @@ Aspose.Cells द्वारा लाया गया एक और महत�
 चरण-दर-चरण मार्गदर्शिका में .NET के लिए Aspose.Cells का उपयोग करके वर्कशीट पैन को विभाजित करना सीखें। बेहतर डेटा विश्लेषण और दृश्य अनुकूलन के लिए बिल्कुल सही।
 ### [वर्कशीट पर ज़ूम फैक्टर लागू करें](./apply-zoom-factor/)
 .NET के लिए Aspose.Cells का उपयोग करके Excel वर्कशीट के ज़ूम फैक्टर को समायोजित करना सीखें। बेहतर पठनीयता और डेटा प्रस्तुति के लिए चरण-दर-चरण मार्गदर्शिका।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

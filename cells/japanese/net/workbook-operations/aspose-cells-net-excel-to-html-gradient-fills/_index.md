@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel のグラデーション塗りつぶしを HTML に変換する
 
 ## 導入
@@ -146,11 +139,3 @@ A5: 評価には無料トライアルまたは一時ライセンスで十分で�
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 今すぐ Aspose.Cells for .NET を使用して、グラデーション塗りつぶしを含む Excel ファイルを HTML にエクスポートしましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

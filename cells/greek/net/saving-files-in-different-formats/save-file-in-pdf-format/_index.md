@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση αρχείου σε μορφή PDF
 
 ## Εισαγωγή
@@ -90,11 +84,3 @@ if (Respose != null)
 Μπορείτε να επικοινωνήσετε μέσω αυτών [φόρουμ υποστήριξης](https://forum.aspose.com/c/cells/9) για βοήθεια.
 ### Πού μπορώ να βρω περισσότερα παραδείγματα χρήσης του Aspose.Cells;
 Ο [Τεκμηρίωση Aspose](https://reference.aspose.com/cells/net/) είναι ένας εξαιρετικός πόρος για διάφορα παραδείγματα κώδικα και εκπαιδευτικά βίντεο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

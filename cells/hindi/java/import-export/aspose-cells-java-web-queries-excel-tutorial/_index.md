@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel में वेब क्वेरीज़ के लिए Aspose.Cells Java में महारत हासिल करना
 
 ## परिचय
@@ -177,11 +170,3 @@ if (connection instanceof WebQueryConnection) {
 - **मुफ्त परीक्षण:** [कोशिश करके देखो](https://releases.aspose.com/cells/java/)
 - **अस्थायी लाइसेंस:** [यहां अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच:** [समुदाय में शामिल हों](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

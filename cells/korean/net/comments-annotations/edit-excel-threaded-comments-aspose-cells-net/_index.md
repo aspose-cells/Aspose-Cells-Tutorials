@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel 스레드 주석을 편집하는 방법
 
 오늘날처럼 빠르게 변화하는 비즈니스 환경에서는 효과적인 협업이 필수적입니다. 팀원들이 공유 Excel 파일에 데이터 포인트를 명확히 하거나 변경 사항을 제안하기 위해 댓글을 남기는 경우가 많은데, 이로 인해 중요한 셀에 스레드 댓글이 산만하게 쌓이게 됩니다. 이러한 스레드 댓글을 프로그래밍 방식으로 효율적으로 관리하고 편집할 방법을 찾고 있다면 Aspose.Cells .NET이 강력한 솔루션을 제공합니다. 이 튜토리얼에서는 Aspose.Cells for .NET을 사용하여 Excel에서 스레드 댓글을 편집하는 방법을 안내합니다.
@@ -192,11 +185,3 @@ Aspose.Cells를 사용하여 Excel에서 스레드된 댓글을 편집하면 협
 - **지원하다:** 다른 개발자와 협력하여 지원을 받으세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
 
 이 가이드를 따라 하면 Aspose.Cells .NET을 활용하여 Excel 기반 애플리케이션을 더욱 효과적으로 개선할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

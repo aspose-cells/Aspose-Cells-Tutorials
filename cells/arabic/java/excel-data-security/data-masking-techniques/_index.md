@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقنيات إخفاء البيانات
-
 
 ## مقدمة
 
@@ -131,11 +124,3 @@ rangeToShuffle.shuffle();
 ### كيف يمكنني معرفة المزيد عن أفضل ممارسات إخفاء البيانات؟
 
 لاستكشاف أفضل الممارسات لإخفاء البيانات وأمان البيانات، فكر في الرجوع إلى الإرشادات الخاصة بالصناعة والتشاور مع خبراء أمن البيانات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

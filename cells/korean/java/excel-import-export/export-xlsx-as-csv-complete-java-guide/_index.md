@@ -30,10 +30,6 @@ title: XLSX를 CSV로 내보내기 – 완전한 Java 가이드
 url: /ko/java/excel-import-export/export-xlsx-as-csv-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSX를 CSV로 내보내기 – 완전한 Java 가이드
 
 수동 복사‑붙여넣기 없이 **export XLSX as CSV** 하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 레거시 시스템에 데이터를 전달하거나, 데이터‑웨어하우스 파이프라인에 넣어야 하거나, 비기술적인 동료에게 간단한 텍스트 파일을 제공해야 할 때, Excel을 CSV로 변환하는 일은 많은 개발자에게 일상적인 작업입니다.
@@ -249,8 +245,3 @@ java -cp ".:path/to/aspose-cells-24.10.jar" ExcelToCsvDemo
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Trim & Save Excel Files as CSV Using Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [Convert Excel to CSV using Aspose.Cells .NET: A Complete Guide](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Как загрузить Markdown в Excel – импортироват
 url: /ru/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как загрузить Markdown в Excel – Полный учебник C#  
 
 Когда‑нибудь задавались вопросом **как загрузить markdown** в книгу Excel без использования сторонних конвертеров? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно импортировать файл `.md` напрямую в таблицу для отчётов или анализа данных. Хорошая новость? С Aspose.Cells вы можете **импортировать markdown‑файл** одним вызовом, затем **конвертировать markdown** в лист Excel и всё будет аккуратно.
@@ -296,8 +292,3 @@ A: В текущей версии Aspose.Cells поддерживается то
 ## Заключение
 
 Мы рассмотрели **как загрузить markdown** в книгу Excel с помощью Aspose.Cells, продемонстрировали **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

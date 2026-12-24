@@ -7,12 +7,6 @@ weight: 11
 url: /net/file-handling/file-saving-file-to-some-location/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Saving File to Some Location
 
 ## Introduction
@@ -111,12 +105,3 @@ Yes, you can try Aspose.Cells for free by accessing a limited trial version [her
 Absolutely! You can find assistance on the [Aspose Forum](https://forum.aspose.com/c/cells/9).
 ### Where can I purchase Aspose.Cells?
 You can buy Aspose.Cells licenses [here](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменить линейный график
 
 ## Введение
@@ -166,11 +160,3 @@ Console.WriteLine("ModifyLineChart executed successfully.");
 
 ### Что делать, если у меня возникнут проблемы при использовании Aspose.Cells?
 Обязательно обратитесь за помощью на форум поддержки Aspose. [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Sorok másolása egy munkalapról a másikra – Teljes C# útmutató
 url: /hu/net/row-and-column-management/copy-rows-from-one-worksheet-to-another-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sorok másolása egy munkalapról a másikra – Teljes C# útmutató
 
 Valaha is szükséged volt **sorok másolására egy munkalapról a másikra**, de nem tudtad, hogyan tartsd meg a képleteket és a kimutatásokat érintetlenül? Nem vagy egyedül. Sok jelentéskészítő folyamatban egy mesterlap egy szeletét kell kinyernünk, és egy friss munkafüzetbe helyeznünk a további feldolgozáshoz. A jó hír? Az Aspose.Cells segítségével programozottan megteheted, és az egész művelet csak néhány sor kódot igényel.
@@ -226,8 +222,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to Copy Rows in Excel Using Aspose.Cells for .NET&#58; A C# Guide](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
 - [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

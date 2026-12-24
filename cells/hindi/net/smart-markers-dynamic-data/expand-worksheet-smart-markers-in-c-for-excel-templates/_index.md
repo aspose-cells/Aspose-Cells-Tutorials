@@ -47,10 +47,6 @@ title: Excel टेम्प्लेट्स के लिए C# में व
 url: /hi/net/smart-markers-dynamic-data/expand-worksheet-smart-markers-in-c-for-excel-templates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Excel टेम्प्लेट्स के लिए वर्कशीट स्मार्ट मार्कर्स का विस्तार करें
 
 यदि आपको C# एप्लिकेशन में **वर्कशीट स्मार्ट मार्कर्स का विस्तार** करना है, तो यह गाइड आपको बिल्कुल बताता है कि इसे कैसे किया जाए। आप **Excel शीट्स को लूप** करना और **C# में Excel टेम्प्लेट भरें** प्रोजेक्ट्स को बिना मैन्युअल लूप या सेल‑दर‑सेल कोड लिखे सीखेंगे।
@@ -246,8 +242,3 @@ public class SheetInfo
 - [Aspose.Cells .NET के साथ Excel वर्कबुक को स्वचालित करें: कुशल डेटा प्रोसेसिंग के लिए स्मार्ट मार्कर्स का उपयोग करें](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [C# में स्मार्ट मार्कर्स के साथ Excel टेम्प्लेट बनाएं – पूर्ण गाइड](/cells/english/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
 - [स्मार्ट मार्कर डेटा कैसे बनाएं और Excel टेम्प्लेट डेटा भरें](/cells/english/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

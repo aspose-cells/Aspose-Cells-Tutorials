@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # XML adatok exportálása Excelből Aspose.Cells segítségével Java-ban
 
 ## Bevezetés
@@ -153,11 +146,3 @@ Fontolja meg további funkciók felfedezését, például az Excel-fájlok kül�
 - **Vásárlás**Kereskedelmi licenc beszerzése a következőn keresztül: [Aspose vásárlás](https://purchase.aspose.com/buy) a termék teljes körű eléréséhez.
 - **Ingyenes próbaverzió**: Kezdje egy ingyenes próbaverzióval, hogy kiértékelhesse a funkciókat a következő címen: [Aspose ingyenes próbaverziók](https://releases.aspose.com/cells/java/).
 - **Ideiglenes engedély**Szerezzen be egy ideiglenes engedélyt [Aspose ideiglenes engedélyek](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

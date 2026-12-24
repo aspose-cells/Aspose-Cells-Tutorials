@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 워크시트에 고급 보호 설정 구현
 
 ## 소개
@@ -105,12 +99,3 @@ Aspose.Cells는 XLS, XLSX, CSV 등 다양한 형식을 지원합니다.
 네, Aspose.Cells를 사용하면 필요에 따라 셀을 선택적으로 잠그거나 잠금 해제할 수 있습니다.
 ### Aspose.Cells에 대한 지원은 어디에서 찾을 수 있나요?
 방문할 수 있습니다 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 지역사회 지원 및 문의사항.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

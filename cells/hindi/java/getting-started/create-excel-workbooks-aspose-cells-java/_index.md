@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel वर्कबुक कैसे बनाएं और स्टाइल करें
 
 ## परिचय
@@ -199,12 +192,3 @@ Aspose.Cells की अधिक विशेषताओं का अन्व
 - **सहयता मंच:** [Aspose समर्थन](https://forum.aspose.com/c/cells/9)
 
 इस व्यापक गाइड के साथ, अब आप अपनी परियोजनाओं में Aspose.Cells for Java की पूरी क्षमता का उपयोग करने के लिए तैयार हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

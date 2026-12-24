@@ -50,10 +50,6 @@ url: /ru/java/charts-graphs/create-chart-workbook-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать файл xlsx java с диаграммами Aspose.Cells
 
 ## Введение
@@ -266,11 +262,3 @@ A: Просмотрите полную справку в [официальной
 - [Освойте Aspose.Cells в Java: настройка книги и визуализация данных с диаграммами](/cells/java/charts-graphs/aspose-cells-java-setup-data-visualization/)
 - [Освойте Excel с Aspose.Cells Java: создание книги и настройка диаграмм](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Добавление подписей данных к диаграмме Excel с Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutoriels de validation des données Excel pour Aspose.Cells Java
 
 Nos tutoriels de validation de données expliquent comment garantir l'intégrité des données dans des feuilles de calcul Excel avec Aspose.Cells pour Java. Ces guides pas à pas vous expliquent comment créer différentes règles de validation, personnaliser les messages de saisie, configurer les alertes d'erreur et contrôler le comportement de validation par programmation. Chaque tutoriel inclut des exemples de code Java complets pour des scénarios de validation courants, vous permettant de créer des applications qui guident les utilisateurs vers une saisie correcte des données tout en évitant les saisies invalides.
@@ -22,7 +15,6 @@ Nos tutoriels de validation de données expliquent comment garantir l'intégrit�
 - Mise en œuvre étape par étape avec des exemples de code complets
 - Meilleures pratiques et techniques d'optimisation
 - Solutions aux défis courants en matière de validation des données
-
 
 ## Tutoriels disponibles
 
@@ -56,8 +48,6 @@ Apprenez à gérer les options de vérification des erreurs dans Excel avec Aspo
 ### [Comment valider les listes déroulantes Excel avec Aspose.Cells pour Java](./validate-excel-dropdowns-aspose-cells-java/)
 Apprenez à valider les listes déroulantes dans les cellules Excel avec Aspose.Cells pour Java. Simplifiez votre processus de validation des données grâce à notre guide complet.
 
-
-
 ## Ressources supplémentaires
 
 - [Documentation d'Aspose.Cells pour Java](https://docs.aspose.com/cells/java/)
@@ -65,12 +55,3 @@ Apprenez à valider les listes déroulantes dans les cellules Excel avec Aspose.
 - [Télécharger Aspose.Cells pour Java](https://releases.aspose.com/cells/java/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

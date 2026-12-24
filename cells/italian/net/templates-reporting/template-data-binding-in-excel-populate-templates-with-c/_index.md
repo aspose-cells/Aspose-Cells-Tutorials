@@ -24,10 +24,6 @@ title: 'Associazione dei dati del modello in Excel: Popola i modelli con C#'
 url: /it/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Associazione di Dati al Template in Excel – Popolare i Template con C#
 
 Ti sei mai chiesto come fare **template data binding** in Excel senza scrivere interminabili cicli VBA? Non sei solo. Molti sviluppatori si trovano in difficoltà quando devono riempire un report Excel dal codice, soprattutto quando il layout è già stato progettato. La buona notizia? Con poche righe di C# puoi popolare un template Excel, automatizzare la generazione di report e creare un report da template in pochi secondi.
@@ -252,8 +248,3 @@ Sperimenta, rompi le cose e poi riparale—perché è così che si padroneggia d
 Hai domande o uno scenario complesso? Lascia un commento qui sotto, e buona programmazione! 
 
 ![template data binding example in Excel](https://example.com/images/template-data-binding.png "template data binding example in Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

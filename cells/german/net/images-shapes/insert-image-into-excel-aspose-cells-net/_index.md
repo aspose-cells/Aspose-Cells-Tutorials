@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie Bilder mit Aspose.Cells für .NET in Excel ein
 
 In der heutigen datengetriebenen Welt ist die Verbesserung von Berichten und Präsentationen mit Bildern eine alltägliche Notwendigkeit. Ob Sie Verkaufsberichte oder Projektpläne in Excel erstellen – das Einbetten von Bildern kann die Qualität Ihrer Dokumente deutlich verbessern. Dieses Tutorial führt Sie durch das Herunterladen eines Bildes von einer URL mit Java und das Einfügen in eine Excel-Arbeitsmappe mit Aspose.Cells für .NET. Mit dieser Anleitung lernen Sie, die Dokumentanpassung effizient zu automatisieren.
@@ -164,11 +157,3 @@ A3: Absolut, Aspose.Cells ermöglicht detaillierte Platzierungsoptionen, einschl
 
 **F4: Was soll ich tun, wenn das Herunterladen oder Einfügen eines Bildes fehlschlägt?**
 A4: Implementieren Sie Fehlerbehandlungsmechanismen in Ihren Code. Überprüfen Sie die Netzwerkverbindung auf Download-Probleme und die Kompatibilität des Bildformats vor dem Einfügen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

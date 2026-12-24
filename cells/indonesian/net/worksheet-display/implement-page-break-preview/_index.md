@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldaltörés előnézetének megvalósítása a munkalapon
 
 ## Bevezetés
@@ -97,11 +91,3 @@ Igen, megteheti! Csak módosítsa a munkalap indexét, vagy használja a munkala
 Igen, az Aspose.Cells kompatibilis a .NET Framework és a .NET Core rendszerekkel, így sokoldalúan használható különféle .NET alkalmazásokhoz.
 ### Hogyan kaphatok támogatást, ha problémákba ütközöm?  
 Az Aspose biztosítja [támogatási fórumok](https://forum.aspose.com/c/cells/9) ahol segítséget kaphatsz bármilyen problémával vagy kérdéssel kapcsolatban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

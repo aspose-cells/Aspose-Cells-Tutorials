@@ -55,10 +55,6 @@ title: Embed Fonts in PDF – Complete C# Guide to Export Excel to PDF
 url: /net/conversion-to-pdf/embed-fonts-in-pdf-complete-c-guide-to-export-excel-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Embed Fonts in PDF – Complete C# Guide to Export Excel to PDF
 
 Ever wondered how to **embed fonts in PDF** when you’re turning an Excel sheet into a PDF from C#? You’re not alone. Many developers hit a snag when the generated PDF falls back to default fonts, breaking the layout they worked so hard on.  
@@ -237,17 +233,10 @@ Ready for the next challenge? Try adding watermarks, protecting the PDF with a p
 
 Happy coding, and may your PDFs always stay true to the source!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

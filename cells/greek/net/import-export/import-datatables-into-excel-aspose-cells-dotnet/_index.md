@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εισαγάγετε πίνακες δεδομένων στο Excel χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -204,11 +197,3 @@ workbook.Save(outputDir + "/DataImport.out.xls"); // Αποθηκεύστε το
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Τώρα που έχετε όλα τα απαραίτητα εργαλεία και γνώσεις, γιατί να μην το δοκιμάσετε; Εφαρμόστε αυτήν τη λύση στα έργα σας για να βελτιώσετε την αποτελεσματικότητα της διαχείρισης δεδομένων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

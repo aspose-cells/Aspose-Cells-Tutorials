@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera kalkylblad till SVG i .NET
 
 ## Introduktion
@@ -133,11 +127,3 @@ Ja, Aspose.Cells kräver en licens för produktionsanvändning. Du kan få en ti
 
 ### Kan jag anpassa SVG-utdata?
 Ja, du kan justera `ImageOrPrintOptions` för att anpassa olika aspekter av SVG-utdata, såsom upplösning och skalning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

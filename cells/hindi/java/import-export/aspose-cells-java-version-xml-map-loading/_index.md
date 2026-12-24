@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java में महारत हासिल करना: संस्करणों की जाँच करना और XML मैप्स लोड करना
 
 ## परिचय
@@ -215,11 +208,3 @@ A2: सुनिश्चित करें कि फ़ाइल पथ स�
 
 **प्रश्न 3: क्या मैं उत्पादन वातावरण के लिए लाइसेंस के बिना Aspose.Cells का उपयोग कर सकता हूं?**
 A3: उत्पादन सेटिंग्स में मूल्यांकन सीमाओं को हटाने के लिए एक अस्थायी या खरीदा गया लाइसेंस आवश्यक है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

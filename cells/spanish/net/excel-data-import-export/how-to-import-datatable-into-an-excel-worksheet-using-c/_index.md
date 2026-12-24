@@ -36,10 +36,6 @@ title: Cómo importar DataTable en una hoja de Excel usando C#
 url: /es/net/excel-data-import-export/how-to-import-datatable-into-an-excel-worksheet-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo importar DataTable a una hoja de Excel usando C#
 
 Si necesitas **cómo importar datatable** a una hoja de Excel, esta guía muestra los pasos exactos en C#. Ya sea que estés construyendo un motor de informes o exportando datos de una cuadrícula, verás cómo mantener los encabezados de columna y los estilos de celda intactos con Aspose.Cells. La solución funciona con .NET 6+ y requiere solo unas pocas líneas de código.
@@ -241,8 +237,3 @@ Los tutoriales siguientes cubren temas estrechamente relacionados que amplían l
 - [How to Import Arrays into Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
 - [How to Import XML Data into Excel with Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
 - [How to Import HTML-Formatted DataTables into Excel Using Aspose.Cells for .NET](/cells/english/net/import-export/aspose-cells-net-data-table-import-html-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

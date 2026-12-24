@@ -23,10 +23,6 @@ title: Aspose Cells Διαγραφή Γραμμών – Προστασία τη�
 url: /el/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Delete Rows – Προστασία Γραμμής Κεφαλίδας στο Excel
 
 Έχετε προσπαθήσει ποτέ να **aspose cells delete rows** από έναν πίνακα και να διαπιστώσετε ότι η κεφαλίδα έσβησε; Αυτό είναι ένα κοινό λάθος όταν χειρίζεστε φύλλα Excel προγραμματιστικά. Σε αυτόν τον οδηγό θα περάσουμε βήμα‑βήμα από μια πλήρη, εκτελέσιμη λύση που **προστατεύει τη γραμμή κεφαλίδας**, δείχνει πώς να **retrieve first table**, και διαγράφει με ασφάλεια **Excel table rows** χωρίς να σπάσει η δομή.
@@ -274,8 +270,3 @@ class AsposeDeleteRowsDemo
 ---
 
 ![Aspose Cells Delete Rows Example – Header Row Protected](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

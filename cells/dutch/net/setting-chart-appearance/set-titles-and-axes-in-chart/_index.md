@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Titels en assen in grafiek instellen
 
 ## Invoering
@@ -221,11 +215,3 @@ Uitgebreide documentatie vindt u op de [Aspose.Cells referentiepagina](https://r
 
 ### Hoe krijg ik ondersteuning voor Aspose.Cells?
 U kunt gemeenschapsondersteuning krijgen bij de [Aspose-forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

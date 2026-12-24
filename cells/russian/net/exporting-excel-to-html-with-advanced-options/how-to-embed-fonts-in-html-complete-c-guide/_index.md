@@ -22,10 +22,6 @@ title: Как внедрить шрифты в HTML – полное руков
 url: /ru/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как встроить шрифты в HTML – Полное руководство на C#
 
 Когда‑то задумывались **как встроить шрифты в HTML** при экспорте книги Excel? Вы не одиноки. Многие разработчики сталкиваются с тем, что сгенерированный HTML выглядит отлично на их машине, но теряет типографику на другом устройстве. Хорошая новость? С Aspose.Cells for .NET вы можете встроить точные файлы шрифтов прямо в HTML‑вывод — никаких недостающих глифов.
@@ -212,8 +208,3 @@ Aspose.Cells встроит только те шрифты, которые *до
 Готовы к следующему шагу? Попробуйте заменить встроенный шрифт на фирменный типографический шрифт или поэкспериментировать с режимом `Subset`, чтобы ваш HTML оставался лёгким. Та же схема работает для PDF, изображений и даже CSV‑экспорта — просто поменяйте класс `SaveOptions`.
 
 Есть вопросы о встраивании шрифтов, работе с формулами или трюках с областью печати? Оставляйте комментарий ниже или пишите в форумы сообщества Aspose. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

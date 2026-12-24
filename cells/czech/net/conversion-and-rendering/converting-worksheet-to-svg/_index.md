@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod pracovního listu do SVG v .NET
 
 ## Zavedení
@@ -133,11 +127,3 @@ Ano, Aspose.Cells vyžaduje licenci pro produkční použití. Můžete získat 
 
 ### Mohu si přizpůsobit SVG výstup?
 Ano, můžete to upravit `ImageOrPrintOptions` pro přizpůsobení různých aspektů SVG výstupu, jako je rozlišení a škálování.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

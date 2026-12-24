@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak generovat excelovské sestavy pomocí Aspose.Cells .NET s inteligentními značkami
 
 ## Zavedení
@@ -215,11 +208,3 @@ V tomto tutoriálu jste se naučili, jak využít Aspose.Cells pro .NET s inteli
 - [Stáhnout zkušební verzi zdarma](https://releases.aspose.com/cells/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

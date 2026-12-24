@@ -34,10 +34,6 @@ title: How to apply a custom number format in Excel with Java
 url: /java/formatting/how-to-apply-a-custom-number-format-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to apply a custom number format in Excel with Java
 
 If you need to **custom number format** a column in an Excel worksheet, this guide shows you exactly how to do it using Java. Whether you are generating financial reports or exporting accounting data, formatting the first column as currency makes the output instantly readable.
@@ -264,17 +260,10 @@ Next, try:
 
 * Using `setDataFormat` with locale‑specific patterns to **set currency format
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Set Number Format Excel in Java – Complete Guide](/cells/english/java/formatting/set-number-format-excel-in-java-complete-guide/)
 - [Apply Number Format Excel in Java – Complete Aspose.Cells Guide](/cells/english/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
 - [How to create excel workbook with currency format and bold font in Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में गियर टाइप स्मार्ट आर्ट से टेक्स्ट निकालें
 
 ## परिचय
@@ -121,11 +115,3 @@ Aspose.Cells निःशुल्क परीक्षण प्रदान �
 बिल्कुल! आप समुदाय का समर्थन यहाँ पा सकते हैं [Aspose.Cells फ़ोरम](https://forum.aspose.com/c/cells/9).
 ### क्या मैं इस विधि का उपयोग करके अन्य स्मार्टआर्ट प्रकार निकाल सकता हूँ?
 हां, थोड़े से संशोधन के साथ, आप अपने कोड में स्थितियों को बदलकर विभिन्न स्मार्टआर्ट आकृतियों से पाठ निकाल सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

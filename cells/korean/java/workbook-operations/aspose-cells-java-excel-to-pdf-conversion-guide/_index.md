@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 마스터하기: Excel 통합 문서를 PDF로 로드하고 변환하기
 
 ## 소개
@@ -172,11 +165,3 @@ A: 물론입니다! 여러 Excel 파일 모음에 동일한 부하, 계산 및 �
 
 **질문: PDF로 변환할 때 다양한 로케일이나 숫자 형식을 어떻게 처리해야 합니까?**
 A: Aspose.Cells는 다양한 로캘 설정을 지원하며, 저장 작업 중에 구성할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

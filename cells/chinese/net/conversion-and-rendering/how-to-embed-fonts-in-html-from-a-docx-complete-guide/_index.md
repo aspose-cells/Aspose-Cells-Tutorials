@@ -55,10 +55,6 @@ title: 如何从 DOCX 将字体嵌入 HTML – 完整指南
 url: /zh/net/conversion-and-rendering/how-to-embed-fonts-in-html-from-a-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 HTML 中嵌入字体（来自 DOCX）——完整指南
 
 是否曾经想过 **如何在将 DOCX 文件转换为 HTML 时嵌入字体**？你并不是唯一有此困惑的人。许多开发者在转换后发现，HTML 在自己的机器上显示正常，但在其他机器上却因为缺少所需字体而出现乱码。好消息是，只需几行代码，就可以将所有字体直接嵌入 HTML，使其渲染效果与原始 Word 文档完全一致——无需外部字体文件。
@@ -262,8 +258,3 @@ foreach (var file in docxFiles)
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 Excel을 최적화된 PDF로 변환: 단계별 가이드
 
 ## 소개
@@ -154,11 +147,3 @@ try {
 - [지원하다](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java를 사용하여 개발 여정의 다음 단계를 밟고, 오늘부터 Excel을 PDF로 변환하는 프로세스를 한 단계 업그레이드하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

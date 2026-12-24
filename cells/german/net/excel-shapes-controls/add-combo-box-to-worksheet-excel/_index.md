@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kombinationsfeld zum Arbeitsblatt in Excel hinzufügen
 
 ## Einführung
@@ -146,11 +140,3 @@ Aspose.Cells unterstützt das Speichern von Dateien in mehreren Formaten wie XLS
 Nein, es gibt keine strikte Begrenzung. Sie können so viele Kombinationsfelder hinzufügen, wie Ihr Projekt erfordert.
 ### Wie erhalte ich Support für Aspose.Cells?
 Unterstützung erhalten Sie von der [Aspose-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ url: /ar/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة ارتباط تشعبي Excel باستخدام Aspose.Cells for Java – دليل خطوة بخطوة
 
 ## المقدمة
@@ -237,10 +233,3 @@ workbook.save(outDir + "/AddingLinkToURL_out.xls");
 - [إنشاء مصنف Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [كيفية إنشاء وتنسيق خلايا Excel باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [كيفية إضافة ارتباط تشعبي إلى الصور في Excel باستخدام Aspose.Cells for Java](/cells/java/advanced-features/add-image-hyperlinks-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

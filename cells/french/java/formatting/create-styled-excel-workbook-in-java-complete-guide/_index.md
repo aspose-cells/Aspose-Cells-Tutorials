@@ -35,10 +35,6 @@ title: Créer un classeur Excel stylisé en Java – Guide complet
 url: /fr/java/formatting/create-styled-excel-workbook-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel stylisé en Java – Guide complet
 
 Vous avez déjà eu besoin de **create styled excel workbook** depuis Java mais vous êtes submergé par les détails de formatage ? Vous n'êtes pas seul. Que vous extrayiez des données d'une base de données ou exportiez un rapport, obtenir le bon rendu — symboles monétaires, masques de date, en‑têtes en gras — peut sembler une corvée.  
@@ -255,8 +251,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Créer un classeur Excel avec Aspose.Cells en Java : guide étape par étape](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Comment créer un classeur Excel avec Aspose.Cells pour Java - Ajout d'une forme d'étiquette](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
 - [Créer un classeur Excel avec un bouton en utilisant Aspose.Cells pour Java : guide complet](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

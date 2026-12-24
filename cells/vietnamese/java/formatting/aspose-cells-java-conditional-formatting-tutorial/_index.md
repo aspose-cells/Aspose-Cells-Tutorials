@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Định dạng có điều kiện trong Aspose.Cells Java: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -182,11 +175,3 @@ Có, bạn có thể tham chiếu các ô trên các trang tính khác nhau bằ
 
 **Câu hỏi 4: Làm thế nào để đảm bảo khả năng tương thích với các phiên bản Excel cũ hơn khi lưu bảng tính?**
 Chỉ định định dạng lưu mong muốn (ví dụ: XLS hoặc XLSX) để duy trì khả năng tương thích với nhiều phiên bản Excel khác nhau. Aspose.Cells hỗ trợ nhiều định dạng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelスライサー管理
 
 ## 導入
@@ -51,11 +45,3 @@ Aspose.Cells for .NET を使って Excel スライサーを強化しましょう
 Aspose.Cells for .NETでスライサーのレンダリングをマスターしましょう。詳細なガイドに従って、視覚的に魅力的なExcelプレゼンテーションを簡単に作成しましょう。
 ### [Aspose.Cells .NET のスライサーを更新する](./update-slicers/)
 このステップバイステップ ガイドで、Aspose.Cells for .NET を使用して Excel のスライサーを更新する方法を学習し、データ分析スキルを向上させます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

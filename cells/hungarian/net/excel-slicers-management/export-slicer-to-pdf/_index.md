@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szeletelő exportálása PDF-be Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -73,11 +67,3 @@ Az Aspose.Cells különféle formátumokat támogat, beleértve az XLSX, XLS, CS
 Az Aspose.Cells kompatibilis a .NET szabvánnyal, ami azt jelenti, hogy különféle .NET implementációkon működik.
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Támogatást kaphatsz az elérhető Aspose fórumokon keresztül [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

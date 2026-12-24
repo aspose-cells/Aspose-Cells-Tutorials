@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحميل مصنف بتنسيق رقمي محدد في CultureInfo باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -167,11 +160,3 @@ using (var workbook = new Workbook(inputStream, options))
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك مع Aspose.Cells لـ .NET اليوم وتغلب على تحديات التنسيق الإقليمية بثقة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

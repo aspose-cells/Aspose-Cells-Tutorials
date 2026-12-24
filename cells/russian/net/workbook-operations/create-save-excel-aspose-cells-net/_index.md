@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Руководство по созданию и сохранению файлов Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -165,11 +158,3 @@ A: Извлеките данные из баз данных или API и зап
 - **Покупка:** Хотите получить полную лицензию? Посетите [Страница покупки Aspose](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия:** Начните с бесплатной пробной версии на [Бесплатные пробные версии Aspose](https://releases.aspose.com/cells/net/)
 - **Временная лицензия:** Запросите временную лицензию для расширенной оценки по адресу [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

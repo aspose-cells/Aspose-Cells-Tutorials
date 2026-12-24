@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderizar suplementos do Office no Excel para PDF com Aspose.Cells
 
 ## Introdução
@@ -80,11 +74,3 @@ Embora você possa usar a versão de teste, uma licença temporária também pod
 Verifique se você consegue importar o namespace Aspose.Cells sem erros. Você também pode consultar o [documentação](https://reference.aspose.com/cells/net/) para mais detalhes.
 ### Onde posso encontrar suporte para o Aspose.Cells?
 Você pode obter assistência da comunidade Aspose e do fórum de suporte localizado [aqui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

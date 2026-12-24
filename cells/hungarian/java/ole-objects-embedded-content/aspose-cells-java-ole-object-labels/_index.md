@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # OLE objektumcímkék módosítása és ellenőrzése Excelben az Aspose.Cells Java segítségével
 
 ## Bevezetés
@@ -239,11 +232,3 @@ Az Aspose.Cells Java-ban történő használatakor az optimális teljesítmény 
 ## Következtetés
 
 Az útmutató követésével megtanultad, hogyan módosíthatod és ellenőrizheted az OLE objektumcímkéket az Aspose.Cells for Java használatával. Ezek a készségek segítenek majd hatékonyabban kezelni az Excel fájlokat különféle professzionális helyzetekben. További információkért érdemes lehet az Aspose.Cells egyéb funkcióit is megismerni, hogy még nagyobb lehetőségeket tárhass fel adatkezelési feladataidban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai PivotTable Excel dengan Aspose.Cells di .NET: Memuat, Mengurutkan & Menyimpan
 
 ## Bevezetés
@@ -186,11 +179,3 @@ Anda telah mempelajari cara menggunakan Aspose.Cells for .NET untuk mengelola Pi
 - Ingyenes próbaverzió: [Próbáld ki az Aspose.Cells-t](https://releases.aspose.com/cells/net/)
 - Ideiglenes engedély: [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - Támogatás: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

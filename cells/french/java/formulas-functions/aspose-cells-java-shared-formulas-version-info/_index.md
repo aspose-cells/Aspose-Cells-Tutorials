@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells pour Java : gestion des formules partagées et affichage des informations de version
 
 Dans un monde où les données sont omniprésentes, gérer efficacement des classeurs Excel complexes est essentiel pour de nombreux développeurs. Que vous manipuliez des ensembles de données volumineux ou des formules complexes, l'utilisation de bibliothèques puissantes comme Aspose.Cells pour Java peut considérablement simplifier votre flux de travail. Ce guide complet vous explique comment utiliser Aspose.Cells pour gérer les formules partagées et afficher les informations de version, garantissant ainsi l'efficacité de vos manipulations Excel.
@@ -204,12 +197,3 @@ Pour continuer à explorer, envisagez d'approfondir les nombreuses fonctionnalit
 - **Essai gratuit**Testez les fonctionnalités avec un essai gratuit sur [Sorties d'Aspose](https://releases.aspose.com/cells/java/)
 - **Permis temporaire**:Demander un permis temporaire sur le [Page de licence temporaire Aspose](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: Obtenez de l'aide auprès d'autres utilisateurs et d'experts Aspose dans le forum d'assistance
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

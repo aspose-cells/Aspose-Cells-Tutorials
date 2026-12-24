@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládání vnořených objektů pomocí inteligentních značek Aspose.Cells
 
 ## Zavedení
@@ -103,11 +97,3 @@ Můžete zkusit [bezplatná zkušební verze zde](https://releases.aspose.com/) 
 Neváhejte a získejte přístup k [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) pro jakékoli dotazy.
 ### Mohu zpracovat složité vnořené datové struktury?  
 Rozhodně! Aspose.Cells je navržen tak, aby efektivně zpracovával složité vnořené objekty.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

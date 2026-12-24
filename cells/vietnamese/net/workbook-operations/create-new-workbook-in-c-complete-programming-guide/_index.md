@@ -22,10 +22,6 @@ title: Tạo sổ làm việc mới trong C# – Hướng dẫn lập trình to�
 url: /vi/net/workbook-operations/create-new-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo workbook mới trong C# – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ cần **tạo workbook mới** trong C# nhưng không biết bắt đầu từ đâu chưa? Bạn không phải là người duy nhất. Dù bạn đang tự động hoá quy trình báo cáo hay chỉ đang thử nghiệm các công thức Excel trong mã, khả năng khởi tạo một workbook, chèn các công thức như `EXPAND` hoặc `COT`, và sau đó **lưu workbook vào tệp** là một kỹ năng cốt lõi cho bất kỳ nhà phát triển .NET nào.
@@ -175,8 +171,3 @@ Bạn giờ đã biết **cách tạo workbook mới** trong C#, tận dụng s�
 Hãy thoải mái thử nghiệm: thay đổi giá trị mảng, điều chỉnh góc, hoặc ghi kết quả vào một sheet khác. Khi bạn kết hợp C# với engine công thức hiện đại của Excel, khả năng chỉ có trời mới giới hạn.
 
 Chúc lập trình vui vẻ, và mong bảng tính của bạn luôn tính toán chính xác!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Práce s fonty v Excelu
 
 ## Zavedení
@@ -75,11 +69,3 @@ Naučte se, jak přizpůsobit horní index v Excelu pomocí Aspose.Cells pro .NE
 Naučte se, jak pomocí Aspose.Cells pro .NET vložit vlastní písma do exportovaných souborů Excel v C# a zajistit správné zobrazení na všech zařízeních.
 ### [Jak zkopírovat písmo z buňky Excel do TextBoxu – krok za krokem](./how-to-copy-font-from-an-excel-cell-to-a-textbox-step-by-ste/)
 Naučte se, jak pomocí Aspose.Cells pro .NET zkopírovat formát písma z buňky Excel do TextBoxu v C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

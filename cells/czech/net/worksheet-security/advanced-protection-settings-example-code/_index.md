@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementace nastavení pokročilé ochrany s ukázkovým kódem pomocí Aspose.Cells
 
 ## Zavedení
@@ -137,12 +131,3 @@ Ano! Můžete získat [bezplatná zkušební verze](https://releases.aspose.com/
 Aspose.Cells podporuje řadu formátů včetně XLS, XLSX, CSV a dalších.
 ### Kde najdu podporu pro Aspose.Cells?
 Komunitní podporu můžete získat prostřednictvím [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

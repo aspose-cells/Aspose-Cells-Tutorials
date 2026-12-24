@@ -88,10 +88,6 @@ url: /java/advanced-excel-charts/combined-chart-types/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export chart to PNG and add data series for combined chart
 
 In this tutorial you’ll **add data series** to an Excel workbook, **combine line and column chart** elements, and learn how to **export chart to PNG** using Aspose.Cells for Java. We'll walk through every step—from setting up the workbook, adding the chart to a worksheet, customizing the legend, to **save workbook as XLSX** and generate a PNG image of the chart. By the end, you’ll have a ready‑to‑use combined chart that you can embed in reports or dashboards.
@@ -239,11 +235,3 @@ A: Comprehensive documentation and additional samples are available at the Aspos
 - [How to Add Labels to Excel Charts Using Aspose.Cells for Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/java/advanced-excel-charts/trendline-analysis/)
 - [Export Excel Charts to PDF Using Aspose.Cells for Java: Custom Page Sizes Guide](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

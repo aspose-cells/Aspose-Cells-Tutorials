@@ -27,10 +27,6 @@ title: Lägg till kommentar i Excel – Så här fyller du i en Excel‑mall med
 url: /sv/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till kommentar i Excel – Komplett guide för att fylla i en Excel-mall med C#
 
 Har du någonsin behövt **add comment Excel** filer i farten men var osäker på hur du ska injicera anpassad text i ett fördesignat kalkylblad? Du är inte ensam. I många rapporterings- eller QA‑arbetsflöden är den enklaste lösningen att lägga till en kommentar i en cell utan att öppna Excel manuellt.  
@@ -217,8 +213,3 @@ Vi har just gått igenom ett konkret sätt att programatiskt **add comment Excel
 Vad blir nästa steg? Prova att kedja flera markörer — kommentarer, cellvärden, bilder — i en enda mall, eller integrera denna rutin i en bakgrundstjänst som producerar dagliga QA‑rapporter. Mönstret skalar, och samma principer gäller oavsett hur komplext ditt arbetsbok blir.
 
 Har du ett scenario som inte täcks här? Lämna en kommentar så utforskar vi det tillsammans. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

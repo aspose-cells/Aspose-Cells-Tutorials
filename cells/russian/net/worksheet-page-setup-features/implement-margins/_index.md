@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Реализовать поля на рабочем листе
 
 ## Введение
@@ -90,11 +84,3 @@ Aspose.Cells — мощная библиотека, предназначенна
 Конечно! Aspose.Cells предоставляет обширные возможности форматирования помимо полей, включая шрифты, цвета и границы.
 ### Как приобрести лицензию на Aspose.Cells?  
 Вы можете купить лицензию напрямую у [Страница покупки Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

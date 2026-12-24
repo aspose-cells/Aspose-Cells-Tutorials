@@ -35,10 +35,6 @@ title: Comment enregistrer un classeur au format CSV en C# – guide étape par 
 url: /fr/net/csv-file-handling/how-to-save-workbook-as-csv-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un classeur au format CSV en C# – guide étape par étape
 
 Si vous devez **enregistrer un classeur au format CSV** rapidement, ce tutoriel vous montre exactement comment faire. Vous verrez un exemple complet et exécutable qui convertit un fichier Excel en fichier CSV tout en limitant la précision numérique.  
@@ -240,8 +236,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Enregistrer un classeur au format CSV – Guide complet pour exporter Excel en CSV en C#](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
 - [Comment exporter un classeur Excel en CSV avec Aspose.Cells en C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
 - [Comment enregistrer un classeur au format CSV avec un formatage précis en utilisant Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

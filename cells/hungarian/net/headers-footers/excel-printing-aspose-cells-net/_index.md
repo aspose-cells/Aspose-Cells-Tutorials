@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel nyomtatási funkcióinak elsajátítása az Aspose.Cells .NET segítségével
 
 ## Bevezetés
@@ -236,11 +229,3 @@ Ezek a nyomtatási funkciók különösen hasznosak az alábbi esetekben:
 4. **Oktatási anyag**Oktatási célú, áttekinthető nyomtatott anyagok készítése.
 
 Ezen funkciók elsajátításával jelentősen javíthatja Excel-dokumentumbemutatóinak minőségét és hatékonyságát.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

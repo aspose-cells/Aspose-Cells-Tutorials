@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 透過串流開啟文件
 
 ## 介紹
@@ -78,11 +72,3 @@ Aspose.Cells 是一個 .NET 函式庫，可讓開發人員讀取、寫入和修�
 絕對地！您可以查看 [免費試用](https://releases.aspose.com/) 看看它是否滿足您的需求。
 ### 如何購買 Aspose.Cells？
 您可以直接從 [購買連結](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

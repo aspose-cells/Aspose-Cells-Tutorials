@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Régebbi szintű felfedett megjegyzések letiltása HTML-be mentéskor
 
 ## Bevezetés
@@ -87,11 +81,3 @@ Ideiglenes jogosítványért egyszerűen folyamodhat, ha ellátogat a következ�
 Nem, az alacsonyabb szintű felfedett megjegyzések letiltása nem befolyásolja a HTML-kimenet vizuális megjelenését. Csak a régebbi böngészők számára szánt extra információk megjelenítését akadályozza meg.
 ### Menthetem a munkafüzetet HTML-en kívül más formátumban is?
 Igen, az Aspose.Cells számos kimeneti formátumot támogat, például PDF-et, CSV-t és TXT-t. További lehetőségeket a következő helyen talál: [dokumentáció](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,12 +48,6 @@ url: /ru/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calc
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение Aspose.Cells Java: Как прервать вычисление формул в Excel‑книгах
 
 ## Введение
@@ -212,12 +206,3 @@ A: Посетите [Aspose documentation](https://reference.aspose.com/cells/ja
 - [Оптимизация Excel‑книги с Aspose.Cells Java: Производительность и улучшения VBA](/cells/java/performance-optimization/excel-workbook-optimization-aspose-cells-java-guide/)
 - [Сохранение Excel‑файла Java с Aspose.Cells — Освоение автоматизации книг](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Освоение операций с Excel‑книгой с Aspose.Cells Java: Полное руководство для разработчиков](/cells/java/workbook-operations/aspose-cells-java-excel-workbook-creation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

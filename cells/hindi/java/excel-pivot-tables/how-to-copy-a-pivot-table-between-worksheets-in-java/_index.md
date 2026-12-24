@@ -54,10 +54,6 @@ title: जावा में वर्कशीट्स के बीच प�
 url: /hi/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में वर्कशीट्स के बीच पिवट टेबल कॉपी कैसे करें
 
 यदि आपको एक ही वर्कबुक में एक शीट से दूसरी शीट पर **पिवट टेबल कॉपी करने का तरीका** चाहिए, तो यह गाइड एक पूर्ण, तैयार‑से‑चलाने वाला समाधान प्रदान करता है। आप देखेंगे कि पिवट टेबल वाले स्रोत रेंज को कैसे कॉपी किया जाए, उसकी कार्यक्षमता को कैसे बनाए रखा जाए, और परिणाम को कैसे सत्यापित किया जाए—सभी Aspose.Cells for Java का उपयोग करके।
@@ -227,8 +223,3 @@ Pivot table copied successfully.
 - [Java में रेंज कॉपी कैसे करें – Aspose.Cells के साथ पिवट टेबल कॉपी](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
 - [Java में पिवट टेबल कॉपी कैसे करें – पूर्ण Aspose.Cells गाइड](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [पिवट टेबल एक्सेल कॉपी – Java का उपयोग करके चरण‑बद्ध गाइड](/cells/english/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

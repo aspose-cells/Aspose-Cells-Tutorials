@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analisis Data Excel
-
 
 ## Pengantar Analisis Data Excel dengan Aspose.Cells untuk Java
 
@@ -39,11 +32,3 @@ Pelajari Analisis Data di Excel dengan Aspose.Cells untuk Java: Panduan langkah 
 Dapatkan Keunggulan Analisis Data dengan Aspose.Cells untuk Java. Buat Bagan & Laporan Excel yang Menakjubkan.
 ### [Rumus Excel Analisis Data](./data-analysis-excel-formulas/)
 Manfaatkan Kekuatan Analisis Data di Excel dengan Aspose.Cells untuk Java. Pelajari Rumus dan Teknik Penting.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

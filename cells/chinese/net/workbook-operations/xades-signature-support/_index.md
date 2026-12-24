@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 在工作簿中支持 XAdESSignature
 
 ## 介绍
@@ -106,11 +100,3 @@ XAdES（XML 高级电子签名）是一种电子签名标准，可确保电子�
 当然！您可以免费试用 [这里](https://releases。aspose.com/).
 ### 在哪里可以找到更多示例和教程？
 您可以在 [Aspose.Cells网站](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

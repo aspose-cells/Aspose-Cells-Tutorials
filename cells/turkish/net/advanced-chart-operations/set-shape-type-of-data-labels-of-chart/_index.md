@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafik Veri Etiketlerinin Şekil Türünü Ayarla
 
 ## giriiş
@@ -162,11 +156,3 @@ Aspose.Cells ticari bir üründür, ancak ücretsiz deneme sürümü sunarlar; b
 
 ### Aspose.Cells ile ilgili sorunlar yaşarsam nereden yardım alabilirim?  
 Herhangi bir sorunla karşılaşırsanız, [destek forumu](https://forum.aspose.com/c/cells/9) Uzmanlardan yardım almak için harika bir kaynaktır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

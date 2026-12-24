@@ -72,10 +72,6 @@ title: إنشاء دفتر عمل إكسل بايثون – دليل كامل
 url: /ar/python/import-and-export/create-excel-workbook-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل Excel باستخدام Python – دليل شامل
 
 هل تساءلت يوماً كيف يمكنك **create Excel workbook python**‑style دون فتح Excel بنفسك؟ ربما تحتاج إلى تحويل قائمة درجات الحرارة من سيلسيوس إلى فهرنهايت في الوقت الفعلي، ولا ترغب في نسخ‑لصق الصيغ يدوياً. في هذا الدرس سنحل هذه المشكلة بالضبط: ستتعلم كيفية إنشاء ملف Excel، وإدخال عمود من بيانات السيلسيوس، ثم **convert celsius to fahrenheit** باستخدام صيغة أنيقة تعتمد على **دالة MAP** و**lambda**.
@@ -213,8 +209,3 @@ print(fahrenheit)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

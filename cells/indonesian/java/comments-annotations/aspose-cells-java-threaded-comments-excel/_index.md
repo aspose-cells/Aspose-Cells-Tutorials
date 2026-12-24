@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengelola Komentar Berulir Secara Efisien di Excel dengan API Java Aspose.Cells
 
 ## Bevezetés
@@ -165,11 +158,3 @@ A1: Ini adalah pustaka yang memungkinkan pengembang untuk membuat, memodifikasi,
 A2: Gunakan dependensi Maven atau Gradle seperti yang ditunjukkan sebelumnya, dan pastikan Anda memiliki pengaturan JDK yang tepat.
 **Q3: Dapatkah saya menambahkan beberapa penulis untuk komentar?**
 A3: Ya, Anda dapat menambahkan beberapa penulis untuk menangani berbagai pemberi komentar di buku kerja Excel Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

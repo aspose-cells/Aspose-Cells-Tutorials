@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java-hoz: Verzió- és Excel-korlátok ellenőrzése
 
 ## Bevezetés
@@ -185,12 +178,3 @@ Látogassa meg a hivatalos [Aspose dokumentáció](https://reference.aspose.com/
 ## Erőforrás
 - **Dokumentáció**: [Aspose Cells Java referencia](https://reference.aspose.com/cells/java/)
 - **Letöltés**: [Aspose sejtek kibocsátásai](https://releases.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

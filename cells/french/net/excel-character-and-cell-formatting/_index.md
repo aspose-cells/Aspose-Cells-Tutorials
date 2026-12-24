@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatage des caractères et des cellules dans Excel
 
 ## Introduction
@@ -36,11 +30,3 @@ Imaginez que vous travaillez sur un rapport de ventes et que vous souhaitez que 
 Apprenez à formater des caractères sélectionnés dans Excel à l’aide d’Aspose.Cells pour .NET avec notre didacticiel étape par étape.
 ### [Rendre une cellule active par programmation dans Excel](./making-a-cell-active/)
 Apprenez à définir par programmation une cellule active dans Excel à l’aide d’Aspose.Cells pour .NET avec ce guide complet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

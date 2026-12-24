@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controleren of het papierformaat van het werkblad automatisch is
 
 ## Invoering
@@ -94,11 +88,3 @@ U kunt een licentie kopen via hun aankooppagina die u hier kunt vinden [hier](ht
 U kunt met verschillende Excel-indelingen werken, waaronder XLS, XLSX, CSV en vele andere.
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?
 U kunt ondersteuningsforums en bronnen vinden [hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

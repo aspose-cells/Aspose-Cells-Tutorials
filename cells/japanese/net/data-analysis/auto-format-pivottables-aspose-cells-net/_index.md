@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET で Excel のピボットテーブルを自動フォーマットする
 
 ## 導入
@@ -130,11 +123,3 @@ Aspose.Cells for .NET のピボットテーブルの自動書式設定機能を�
 - **サポート**： [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 これらのリソースを試して、Aspose.Cells for .NET を使用して Excel ファイルをプログラムで処理することについての理解と能力を深めてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

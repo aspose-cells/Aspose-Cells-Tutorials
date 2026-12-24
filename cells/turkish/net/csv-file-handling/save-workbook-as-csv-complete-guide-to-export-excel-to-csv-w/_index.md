@@ -39,10 +39,6 @@ title: Çalışma Kitabını CSV Olarak Kaydet – Kontrol Edilen Rakamlarla Exc
 url: /tr/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Kitabını CSV Olarak Kaydet – Excel’i Kontrollü Hanelerle CSV’ye Dönüştürme Rehberi
 
 Excel çalışma kitabını dışa aktarırken **CSV çıktısını nasıl sınırlayacağınızı** hiç merak ettiniz mi? Belki **sayıyı hücreye yaz** denediniz ve ortaya çıkan CSV, ihtiyacınız olmayan ondalık hanelerle dolu bir duvar gibi göründü. İyi haber şu ki, Aspose.Cells ile **çalışma kitabını CSV olarak kaydedebilir** ve anlamlı hanelerin sayısını tam olarak kontrol edebilirsiniz. Bu öğreticide, bir çalışma kitabı oluşturma, `CsvSaveOptions` yapılandırma ve dosyanın tam istediğiniz veriyi içermesini sağlama adımlarını adım adım inceleyeceğiz.
@@ -206,8 +202,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak ya
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

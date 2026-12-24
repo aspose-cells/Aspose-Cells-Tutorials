@@ -52,10 +52,6 @@ title: Carica modello Excel in C# – Genera rapidamente più fogli
 url: /it/net/smart-markers-dynamic-data/load-excel-template-in-c-generate-multiple-sheets-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carica modello Excel in C# – Genera più fogli rapidamente
 
 Ti sei mai chiesto come **load excel template** in C# e produrre istantaneamente una cartella di lavoro con un foglio per ogni dipendente, cliente o transazione? Non sei l'unico. In molti scenari di reporting si parte da un modello ben formattato, poi è necessario **fill excel with data** e **generate multiple sheets** senza scrivere un ciclo che clona manualmente i fogli di lavoro.
@@ -224,7 +220,6 @@ namespace ExcelSmartMarkerDemo
         public string Department { get; set
 ```
 
-
 ## Cosa dovresti imparare dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -232,8 +227,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come unire e rinominare i fogli Excel usando Aspose.Cells per .NET : Guida passo‑passo](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Come convertire i fogli Excel in immagini usando Aspose.Cells .NET (Guida passo‑passo)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
 - [Come importare dati XML in Excel con Aspose.Cells per .NET : Guida passo‑passo](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

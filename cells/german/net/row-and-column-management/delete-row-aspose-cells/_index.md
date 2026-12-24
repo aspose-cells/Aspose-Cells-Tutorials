@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Löschen einer Zeile in Aspose.Cells .NET
 
 ## Einführung
@@ -87,12 +81,3 @@ Verwenden `worksheet.Cells.DeleteColumn(columnIndex)` Wo `columnIndex` ist der n
 Absolut. Sie können bedingte Anweisungen verwenden, um Zeilen basierend auf Daten oder Werten in bestimmten Zellen zu identifizieren und zu löschen.
 ### Wie kann ich Aspose.Cells kostenlos erhalten?  
 Sie können Aspose.Cells kostenlos testen, indem Sie eine [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/) oder das Herunterladen der [kostenlose Testversion](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: 從 JSON 建立 Excel – 完整逐步指南
 url: /zh-hant/java/excel-import-export/create-excel-from-json-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 JSON 建立 Excel – 完整逐步指南
 
 有沒有想過如何在不手寫 CSV 解析器的情況下 **從 JSON 建立 Excel**？你並不是唯一有此需求的人。在許多資料驅動的應用程式中，你會從 Web 服務取得 JSON 資料，並需要一個整齊的試算表來進行報表或進一步分析。
@@ -275,8 +271,3 @@ public class JsonToExcelDemo {
 - [使用 Aspose.Cells Java 匯入 JSON 資料至 Excel：完整指南](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [使用 Aspose Cells Java 匯入 JSON 資料至 Excel](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [使用 Aspose Cells Java 匯入 JSON 資料至 Excel](/cells/french/java/import-export/import-json-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

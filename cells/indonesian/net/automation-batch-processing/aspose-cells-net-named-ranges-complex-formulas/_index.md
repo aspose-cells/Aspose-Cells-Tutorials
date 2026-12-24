@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Buat Buku Kerja Excel Dinamis dengan Aspose.Cells .NET: Rentang Bernama dan Rumus Kompleks
 
 ## Bevezetés
@@ -170,11 +163,3 @@ Langkah selanjutnya termasuk mengeksplorasi fitur Aspose.Cells lebih lanjut, sep
 - **Támogatási fórum:** [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman dan penerapan Aspose.Cells for .NET dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

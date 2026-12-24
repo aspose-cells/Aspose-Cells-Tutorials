@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用してディレクトリを設定し、ワークブックを作成する方法
 
 現代のソフトウェア開発において、ファイルディレクトリの効率的な管理とExcelブックの作成自動化は、データ処理タスクに不可欠なスキルです。このチュートリアルでは、プログラムでディレクトリを作成し、Aspose.Cells for .NETを使用してMicrosoft OfficeをインストールすることなくExcelブックを作成および操作する方法を説明します。
@@ -244,11 +237,3 @@ Aspose.Cells for .NET を使用してディレクトリを設定し、Excel ワ�
 - **無料トライアル**： [Aspose.Cells 無料トライアル](https://releases.aspose.com/cells/net/)
 - **一時ライセンス**： [一時ライセンスを申請する](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム**： [Aspose サポート](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

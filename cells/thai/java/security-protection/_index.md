@@ -5,13 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # บทช่วยสอนการรักษาความปลอดภัยและการป้องกัน Excel สำหรับ Aspose.Cells Java
 
 เรียนรู้การรักษาความปลอดภัยเอกสาร Excel ด้วยบทช่วยสอนด้านความปลอดภัย Aspose.Cells สำหรับนักพัฒนา Java ของเรา คำแนะนำโดยละเอียดเหล่านี้แสดงให้เห็นถึงวิธีการนำการป้องกันด้วยรหัสผ่านมาใช้ การใช้ลายเซ็นดิจิทัล การจัดการการเข้ารหัสเอกสาร และการควบคุมสิทธิ์ของผู้ใช้ในเชิงโปรแกรม บทช่วยสอนแต่ละบทมีตัวอย่างโค้ด Java ที่ใช้งานได้สำหรับสถานการณ์ความปลอดภัยทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันที่รักษาความลับและความสมบูรณ์ของข้อมูลในขณะที่รองรับการทำงานร่วมกันอย่างเหมาะสมในเนื้อหาสเปรดชีต
@@ -22,7 +15,6 @@
 - การนำไปใช้ทีละขั้นตอนพร้อมตัวอย่างโค้ดที่สมบูรณ์
 - แนวทางปฏิบัติที่ดีที่สุดและเทคนิคการเพิ่มประสิทธิภาพ
 - โซลูชันสำหรับความท้าทายทั่วไปในด้านความปลอดภัยและการป้องกัน
-
 
 ## บทช่วยสอนที่พร้อมใช้งาน
 
@@ -116,8 +108,6 @@
 ### [การนำลายเซ็นดิจิทัล XAdES ไปใช้งานใน Excel โดยใช้ Aspose.Cells สำหรับ Java: คู่มือฉบับสมบูรณ์](./xades-digital-signatures-excel-aspose-cells-java/)
 เรียนรู้วิธีรักษาความปลอดภัยเอกสาร Excel ของคุณด้วยลายเซ็นดิจิทัล XAdES โดยใช้ Aspose.Cells สำหรับ Java คู่มือนี้ครอบคลุมถึงการตั้งค่า ตัวอย่างโค้ด และการใช้งานจริง
 
-
-
 ## แหล่งข้อมูลเพิ่มเติม
 
 - [เอกสารประกอบ Aspose.Cells สำหรับ Java](https://docs.aspose.com/cells/java/)
@@ -125,12 +115,3 @@
 - [ดาวน์โหลด Aspose.Cells สำหรับ Java](https://releases.aspose.com/cells/java/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

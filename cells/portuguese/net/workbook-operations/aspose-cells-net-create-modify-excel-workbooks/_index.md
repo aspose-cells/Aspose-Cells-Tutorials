@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutorial Aspose.Cells .NET: Como criar e modificar pastas de trabalho do Excel
 
 ## Introdução
@@ -175,11 +168,3 @@ Ao dominar os recursos e técnicas descritos neste guia, você poderá usar o As
 - [Opções de teste gratuito e licença temporária](https://releases.aspose.com/cells/net/)
 
 Com este guia, você estará no caminho certo para dominar a manipulação de arquivos do Excel com o Aspose.Cells para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

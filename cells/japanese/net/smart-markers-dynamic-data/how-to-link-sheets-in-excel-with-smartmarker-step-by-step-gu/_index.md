@@ -48,10 +48,6 @@ title: SmartMarkerでExcelのシートをリンクする方法 – ステップ�
 url: /ja/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelでシートをリンクする方法 – SmartMarkerによるステップバイステップガイド
 
 Excelで手動で行をコピーしたり、無限に続くVBAループを書いたりせずに、**シートをリンクする方法**を考えたことはありませんか？ あなただけではありません。データが変化しても同期したままのクリーンなマスタ‑デティールレポートが必要になると、多くの開発者が壁にぶつかります。良いニュースは、SmartMarkerProcessorがその面倒な作業を代行し、数行のC#コードで完全なマスタ‑デティールブックを作成できることです。
@@ -199,8 +195,6 @@ processor.Map("MasterId", "Id"); // tells the engine that MasterId maps to Id
 
 すべてをまとめると、すぐに実行できる完全なコピー＆ペースト可能なプログラムが以下です。
 
-
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
@@ -208,8 +202,3 @@ processor.Map("MasterId", "Id"); // tells the engine that MasterId maps to Id
 - [Aspose.Cells for Java を使用した Excel の外部リンク数式のマスター](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
 - [Aspose.Cells を使用した Java の動的 Excel シートのマスター：包括的ガイド](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Aspose.Cells Java を使用した動的 Excel レポートのマスター：名前付き範囲と複雑な数式](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

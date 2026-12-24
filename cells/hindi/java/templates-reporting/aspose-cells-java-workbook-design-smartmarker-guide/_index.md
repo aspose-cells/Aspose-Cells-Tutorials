@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java के साथ वर्कबुक डिज़ाइन और स्मार्टमार्कर प्रोसेसिंग में महारत हासिल करना
 
 वर्कबुक डिज़ाइन करने और स्मार्ट मार्कर को कुशलतापूर्वक प्रोसेस करने के लिए Aspose.Cells for Java का लाभ उठाने के बारे में निर्णायक गाइड में आपका स्वागत है! यदि आप एक्सेल ऑटोमेशन कार्यों को सुव्यवस्थित करना चाहते हैं, खासकर जब डेटा-संचालित रिपोर्ट से निपटते हैं, तो यह ट्यूटोरियल आपको वह सब कुछ बताएगा जिसकी आपको ज़रूरत है। इस यात्रा के अंत तक, आप स्मार्टमार्कर तकनीक का उपयोग करके गतिशील एक्सेल रिपोर्ट बनाने में माहिर हो जाएँगे।
@@ -202,11 +195,3 @@ report.process();
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 
 Java के लिए Aspose.Cells की शक्ति को अपनाएं और अपने डेटा प्रोसेसिंग कार्यों को आसानी से रूपांतरित करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como implementar a cópia de linha do Excel com Aspose.Cells para .NET: um guia passo a passo
 
 ## Introdução
@@ -170,11 +163,3 @@ Agora você aprendeu a copiar linhas com eficiência no Excel usando o Aspose.Ce
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Com esses recursos e as etapas descritas acima, você está pronto para aproveitar o Aspose.Cells for .NET para aprimorar suas tarefas de automação do Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

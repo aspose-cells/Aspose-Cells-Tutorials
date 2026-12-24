@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vinculando células do Excel a dados XML com Aspose.Cells .NET
 ## Introdução
 Integrar dados dinâmicos de uma fonte XML em suas planilhas do Excel pode ser desafiador, especialmente quando atualizações em tempo real são necessárias. Com o Aspose.Cells para .NET, você pode vincular facilmente células do Excel a elementos de mapa XML, aprimorando a automação em seus fluxos de trabalho de dados. Este tutorial o guiará pelo uso do Aspose.Cells para vincular células do Excel a dados XML de forma eficaz.
@@ -127,11 +120,3 @@ R: Utilize práticas eficientes de gerenciamento de memória e simplifique as ro
 - **Licença Temporária**: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum Aspose - Suporte para Células](https://forum.aspose.com/c/cells/9)
 Seguindo este guia completo, você estará bem equipado para integrar o Aspose.Cells aos seus aplicativos .NET para aprimorar a automação do Excel. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

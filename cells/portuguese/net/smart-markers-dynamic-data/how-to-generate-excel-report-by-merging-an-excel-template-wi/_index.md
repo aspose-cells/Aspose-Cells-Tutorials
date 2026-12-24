@@ -80,10 +80,6 @@ title: Como gerar um relatório Excel mesclando um modelo Excel com Smart Marker
 url: /pt/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como gerar relatório Excel mesclando um modelo Excel com Smart Markers
 
 Se você precisa **gerar relatório Excel** a partir de uma planilha reutilizável, os Smart Markers permitem mesclar dados de forma rápida e confiável. Ao usar a abordagem de **mesclar modelo Excel**, você mantém o layout separado da lógica de negócios, e o mesmo modelo pode servir a dezenas de relatórios.
@@ -256,17 +252,10 @@ Após executar o programa, abra `GeneratedReport.xlsx`. Você deverá ver:
 
 ![Generated Excel report after merging template with Smart Markers](generated-report.png "Generated Excel report after merging template
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Aspose Cells Smart Markers: Load Excel Template & Generate Excel from Template](/cells/english/java/templates-reporting/aspose-cells-smart-markers-load-excel-template-generate-exce/)
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Aspose Cells Smart Markers: Generate Excel from Model in C#](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

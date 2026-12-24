@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET 마스터하기: Excel 행을 효율적으로 삽입하고 삭제하기
 
 ## 소개
@@ -167,11 +160,3 @@ Aspose.Cells for .NET은 다양한 애플리케이션에 통합될 수 있습니
 - **라이센스 구매:** 상업적 용도로 사용하려면 라이센스 구매를 고려하세요. [여기](https://purchase.aspose.com/buy).
 - **무료 체험판 및 임시 라이센스:** 무료 체험판으로 시작하거나 임시 라이선스를 요청하세요 [여기](https://releases.aspose.com/cells/net/) 그리고 [여기](https://purchase.aspose.com/temporary-license/)각각.
 - **지원하다:** 도움이 필요하면 Aspose 포럼을 방문하세요. [Aspose 지원](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

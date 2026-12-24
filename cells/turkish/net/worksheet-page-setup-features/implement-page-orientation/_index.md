@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasında Sayfa Yönlendirmesini Uygula
 
 ## giriiş
@@ -83,12 +77,3 @@ Aspose.Cells, .NET Framework, .NET Core ve .NET Standard dahil olmak üzere .NET
 Destek için şu adresi ziyaret edebilirsiniz: [Aspose destek forumu](https://forum.aspose.com/c/cells/9) Topluluğun ve ekibin size yardımcı olabileceği yer.
 ### Tüm dokümanları nerede bulabilirim?
 Aspose.Cells için kapsamlı belgeler bulabilirsiniz [Burada](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

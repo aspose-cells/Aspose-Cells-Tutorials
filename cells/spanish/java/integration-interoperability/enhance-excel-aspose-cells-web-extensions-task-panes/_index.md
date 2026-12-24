@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo mejorar sus libros de Excel con Aspose.Cells Java: Cómo agregar una extensión web y un panel de tareas
 
 ## Introducción
@@ -206,12 +199,3 @@ Consulta Aspose [foro de soporte](https://forum.aspose.com/c/cells/9) para soluc
 - **Prueba gratuita y licencia temporal**:Evaluar y probar con las licencias disponibles en [Descargas de Aspose](https://releases.aspose.com/cells/java/) y [Licencia temporal](https://purchase.aspose.com/temporary-license/).
 
 Esta guía le permite integrar potentes extensiones web y paneles de tareas en sus libros de Excel, mejorando la funcionalidad y la eficiencia del flujo de trabajo utilizando Aspose.Cells para Java.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Radyo Düğmeleriyle Excel Çalışma Kitapları Nasıl Oluşturulur
 
 ## giriiş
@@ -199,11 +192,3 @@ A: Evet, ihtiyaçlarınıza bağlı olarak açılır listeleri veya onay kutular
 Daha fazla bilgi ve kaynak için aşağıdaki bağlantıları ziyaret edin:
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net)
 - [Aspose.Cells .NET API Başvurusu](https://apireference.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

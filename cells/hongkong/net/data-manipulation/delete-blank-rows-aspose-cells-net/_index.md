@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 進行資料清理，刪除 Excel 中的空白行
 
 ## 介紹
@@ -171,11 +164,3 @@ A5：訪問 [Aspose.Cells 文檔](https://reference.aspose.com/cells/net/) 並�
 - **免費試用**：透過其網站上提供的免費試用版來測試其功能。
 - **臨時執照**：申請臨時許可證來評估全部功能。
 - **支援**：如需進一步協助，請造訪 Aspose 支援論壇。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

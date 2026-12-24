@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Laden Sie Excel-Arbeitsmappen mit kulturspezifischen Daten mithilfe von Aspose.Cells für .NET
 
 ## Einführung
@@ -184,11 +177,3 @@ Zu den nächsten Schritten gehört das Erkunden weiterer Funktionen von Aspose.C
 
 5. **Wo finde ich weitere Ressourcen zu Aspose.Cells?**
    - Besuchen Sie die [offizielle Dokumentation](https://reference.aspose.com/cells/net/) für umfassende Anleitungen und API-Referenzen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

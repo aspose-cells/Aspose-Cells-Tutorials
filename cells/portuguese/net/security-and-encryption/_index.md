@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Segurança e Criptografia
 
 ## Introdução
@@ -38,11 +32,3 @@ Aprenda a detectar com eficiência o formato de arquivos criptografados no .NET 
 Proteja seus arquivos do Excel com senha usando o Aspose.Cells para .NET. Este guia explica a criptografia passo a passo.
 ### [Criptografando arquivos ODS no .NET](./encrypting-ods-files/)
 Aprenda a criptografar e descriptografar arquivos ODS usando o Aspose.Cells para .NET. Um guia passo a passo para proteger seus dados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

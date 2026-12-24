@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java에서 Aspose.Cells 구현: 라이선스 설정 및 Excel 작업 가이드
 
 ## 소개
@@ -217,11 +210,3 @@ Java에서 Aspose.Cells를 사용하는 동안 최적의 성능을 보장하려�
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 가이드를 따르면 Java 애플리케이션에서 Aspose.Cells를 활용하여 강력한 Excel 자동화를 구현하는 데 큰 도움이 될 것입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

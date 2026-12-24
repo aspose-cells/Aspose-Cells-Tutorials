@@ -39,10 +39,6 @@ title: Hogyan engedélyezzük a GridJS-t egy Java Excel munkafolyamatban, és sz
 url: /hu/java/integration-interoperability/how-to-enable-gridjs-in-a-java-excel-workflow-and-serve-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük a GridJS-t egy Java Excel munkafolyamatban, és szolgáljuk ki a fájlokat a weben
 
 Ha **how to enable GridJS**-re van szükséged egy olyan táblázathoz, amelyet a böngészőben jelenítenek meg, ez az útmutató pontosan megmutatja, hogyan. Megtanulod, hogyan **load Excel workbook Java**, bekapcsolni a GridJS együttműködési jelzőt, és **save Excel for web** egy olyan formátumban, amelyet a GridJS azonnal fel tud használni.
@@ -213,8 +209,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan hozzunk létre és exportáljunk Excel-t HTML-be az Aspose.Cells Java segítségével | Munkafüzet Műveletek Útmutató](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Hogyan mentsünk Excel fájlokat különböző formátumokba az Aspose.Cells Java segítségével](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [Hogyan töltsünk be és mentsünk Excel-t CSV-ként az Aspose.Cells for Java&#58; Átfogó útmutató](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dinamik Veri Filtreleme için Aspose.Cells .NET Kullanarak Excel Dilimleyici Özelliklerini Nasıl Optimize Edebilirsiniz
 
 ## giriiş
@@ -205,12 +198,3 @@ Bu eğitimde, Aspose.Cells for .NET kullanarak Excel dilimleyici özelliklerini 
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kaynakları keşfetmekten çekinmeyin ve herhangi bir zorlukla karşılaşırsanız Aspose topluluğuna ulaşın. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

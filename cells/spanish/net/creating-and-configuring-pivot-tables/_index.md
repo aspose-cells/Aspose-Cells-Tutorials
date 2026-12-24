@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creación y configuración de tablas dinámicas
 
 ## Introducción
@@ -92,11 +86,3 @@ Aprenda a ordenar tablas dinámicas mediante programación en .NET con Aspose.Ce
 ### [Clasificación del formato de visualización de datos de tablas dinámicas en .NET](./pivot-table-data-display-format-ranking/)
 Aprenda a crear y administrar clasificaciones de formatos de visualización de datos de tablas dinámicas en .NET usando Aspose.Cells con esta guía paso a paso.
 ### [Cómo crear una tabla dinámica en C# – Guía completa con Aspose.Cells](./how-to-create-pivot-in-c-full-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: C# में डेटा को बाइंड कैसे करे�
 url: /hi/net/excel-data-import-export/how-to-bind-data-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में डेटा बाइंड करना – Excel वर्कबुक बनाना
 
 क्या आपने कभी **डेटा बाइंड करने** के बारे में सोचा है ताकि C# में चार्ट को बिना सिर दर्द के बनाया जा सके? आप अकेले नहीं हैं। कई डेवलपर्स को तब रुकावट आती है जब उन्हें प्रोग्रामेटिकली ऐसे Excel फ़ाइलें जेनरेट करनी होती हैं जो वास्तव में *वही* दिखें जैसा कि वे मैन्युअली बनाते हैं।  
@@ -190,8 +186,3 @@ class WaterfallDemo
 अगला कदम तैयार है? कई सीरीज़ जोड़ें, स्टैक्ड चार्ट के साथ प्रयोग करें, या मासिक रिपोर्ट्स को ऑटोमेट करें जो स्टेकहोल्डर्स को ईमेल की जाएँ। Excel ऑटोमेशन के बेसिक्स में महारत हासिल करने के बाद संभावनाएँ असीम हैं।
 
 Happy coding, and may your spreadsheets always render perfectly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

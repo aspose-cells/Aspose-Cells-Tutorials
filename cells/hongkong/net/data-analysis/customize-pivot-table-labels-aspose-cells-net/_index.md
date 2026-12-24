@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 在 .NET 中自訂資料透視表標籤
 
 ## 介紹
@@ -207,11 +200,3 @@ A5：聯絡 Aspose 支援並提供您目前的許可證詳細資訊以探索更�
 - **下載：** [Aspose.Cells 下載](https://releases.aspose.com/cells/net/)
 - **購買：** [購買 Aspose.Cells](https://purchase.aspose.com/buy)
 - **免費試用：** [開始免費試用](https://www.aspose.com/purchase/pricing.aspx?k=aspose.cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

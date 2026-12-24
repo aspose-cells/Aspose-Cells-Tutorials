@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके क्वेरी तालिका परिणाम कैसे प्राप्त करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -161,11 +154,3 @@ Aspose.Cells का उपयोग करते समय इष्टतम �
 - **अस्थायी लाइसेंस आवेदन**: अस्थायी लाइसेंस के लिए आवेदन करें [Aspose अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Cells .NET के साथ अपनी यात्रा शुरू करें, और Excel डेटा हेरफेर में नई संभावनाओं को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

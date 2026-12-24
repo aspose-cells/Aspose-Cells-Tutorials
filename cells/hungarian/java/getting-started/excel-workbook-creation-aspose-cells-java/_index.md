@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel munkafüzetek létrehozásának és formázásának elsajátítása Aspose.Cells for Java segítségével
 A mai adatvezérelt világban a táblázatok hatékony kezelése kulcsfontosságú. Ha Java használatával szeretné automatizálni vagy fejleszteni Excel-feladatait, az "Aspose.Cells for Java" hatékony eszközkészletet biztosít. Ez az oktatóanyag végigvezeti Önt Excel-munkafüzetek létrehozásán és formázásán szövegdobozok hozzáadásával és konfigurálásával előre beállított WordArt-stílusokkal.
 
@@ -168,11 +161,3 @@ A további feltáráshoz érdemes lehet ezeket a technikákat nagyobb alkalmazá
 - **Ingyenes próbaverzió**: [Próbálja ki az Aspose.Cells-t ingyen](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

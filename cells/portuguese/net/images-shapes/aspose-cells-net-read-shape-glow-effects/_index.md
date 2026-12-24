@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como ler efeitos de brilho de formas no Excel com Aspose.Cells .NET: um guia completo
 
 No mundo atual, impulsionado por dados, criar apresentações visualmente atraentes é crucial para transmitir informações de forma eficaz. Extrair e manipular propriedades visuais, como efeitos de brilho de formas, de arquivos do Excel programaticamente pode ser desafiador. Este tutorial guia você pelo uso do Aspose.Cells para .NET para ler a cor dos efeitos de brilho de formas em C#. Ao final, você utilizará habilmente esta poderosa biblioteca para aprimorar suas tarefas de automação do Excel.
@@ -144,12 +137,3 @@ R5: Sim, o fórum Aspose é um excelente recurso para buscar ajuda de colegas e 
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Embarque hoje mesmo em sua jornada para dominar a automação do Excel com o Aspose.Cells para .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

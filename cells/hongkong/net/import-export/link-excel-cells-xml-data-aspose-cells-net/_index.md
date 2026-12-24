@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 將 Excel 儲存格連結到 XML 數據
 ## 介紹
 將 XML 來源中的動態資料整合到 Excel 電子表格中可能具有挑戰性，尤其是在需要即時更新時。使用 Aspose.Cells for .NET，您可以輕鬆地將 Excel 儲存格連結到 XML 映射元素，從而增強資料工作流程的自動化。本教學將指導您使用 Aspose.Cells 將 Excel 儲存格有效地連結到 XML 資料。
@@ -127,11 +120,3 @@ Console.WriteLine("LinkCellsToXmlMapElements executed successfully.");
 - **臨時執照**： [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 論壇 - 細胞支持](https://forum.aspose.com/c/cells/9)
 透過遵循這份綜合指南，您可以將 Aspose.Cells 整合到您的 .NET 應用程式中，以增強 Excel 自動化。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

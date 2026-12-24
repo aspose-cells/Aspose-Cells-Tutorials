@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как получить SQL-подключения в Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -183,12 +176,3 @@ private static void ProcessDBConnection(DBConnection dbConn)
 - **Бесплатная пробная версия**: [Получите бесплатную пробную версию](https://releases.aspose.com/cells/net/)
 - **Временная лицензия**: [Подать заявку на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

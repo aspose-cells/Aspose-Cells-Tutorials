@@ -56,10 +56,6 @@ title: Izgara'da Metin Kutusu Yazı Tipini Değiştir – Tam Adım Adım Kılav
 url: /tr/net/working-with-fonts-in-spreadsheets/change-textbox-font-in-a-grid-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bir Grid'de Metin Kutusu Yazı Tipini Değiştirme – Tam Adım‑Adım Kılavuz
 
 Veri ızgarasında **metin kutusu yazı tipini** değiştirmeniz gerektiğinde ama hangi özelliği ayarlamanız gerektiğinden emin olmadığınız oldu mu? Yalnız değilsiniz—çoğu geliştirici, düzenlenebilir tablolar veya panolar oluştururken bu soruna takılır. Bu öğreticide, metin kutusu yazı tipini nasıl değiştireceğinizi, rengini programlı olarak nasıl ayarlayacağınızı ve hatta yazı tipi boyutunu hücre‑hücre nasıl ayarlayacağınızı adım adım göstereceğiz. Ayrıca **metin kutusunu nasıl stilize ederiz** öğeleri hakkında ipuçları ekleyecek, **hücrede yazı tipi boyutunu değiştirme** senaryolarını ele alacak ve **yazı tipi rengini programlı olarak ayarlama** konusunda saçınızı yolmadan nasıl yapacağınızı göstereceğiz. Sonunda, `getCell` API'sini sunan herhangi bir grid bileşeniyle çalışan yeniden kullanılabilir bir kod parçacığına sahip olacaksınız.
@@ -295,8 +291,3 @@ Bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsaya
 - [How to Change Font Color in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Change Font Color Aspose Cells Java Tutorial](/cells/german/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Change Font Color Aspose Cells Java Tutorial](/cells/french/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

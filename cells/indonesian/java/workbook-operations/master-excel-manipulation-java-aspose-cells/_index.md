@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Manipulasi Excel di Java: Mengelola Bentuk dan Kontrol ActiveX dengan Aspose.Cells
 
 ## Bevezetés
@@ -220,11 +213,3 @@ Coba terapkan solusi ini di proyek Anda berikutnya, dan jelajahi lebih banyak fu
 - **Támogatási fórum**: [Aspose támogató közösség](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda untuk menguasai manipulasi Excel di Java dengan Aspose.Cells hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

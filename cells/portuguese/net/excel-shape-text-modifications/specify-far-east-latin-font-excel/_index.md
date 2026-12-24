@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Especificar fonte do Extremo Oriente e Latina no Excel
 
 ## Introdução
@@ -107,11 +101,3 @@ Sim, o Aspose oferece um teste gratuito. Você pode [baixe aqui](https://release
 Você pode pedir suporte e encontrar recursos valiosos no [Fóruns Aspose](https://forum.aspose.com/c/cells/9).
 ### Onde posso comprar o Aspose.Cells?
 Você pode comprar Aspose.Cells diretamente do [Site Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

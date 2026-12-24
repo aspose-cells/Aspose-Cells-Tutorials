@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как открывать и обрабатывать файлы Microsoft Excel 2007 XLSX с помощью Aspose.Cells для .NET
 
 **Введение**
@@ -170,11 +163,3 @@ Aspose.Cells for .NET — это не просто открытие файлов
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Начните свое путешествие с Aspose.Cells для .NET уже сегодня и раскройте весь потенциал обработки файлов Excel в своих приложениях!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

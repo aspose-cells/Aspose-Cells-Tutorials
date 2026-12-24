@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteren naar XPS in .NET
 
 ## Invoering
@@ -91,11 +85,3 @@ Ja, u kunt de code aanpassen zodat deze door meerdere bestanden in de directory 
 kunt de index van het blad dat u wilt in de `SheetRender` object zoals getoond in onze stappen.
 ### Waar kan ik meer informatie vinden over Aspose.Cells?
 Je kunt de [documentatie](https://reference.aspose.com/cells/net/) voor meer geavanceerde functies en opties die beschikbaar zijn in de bibliotheek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

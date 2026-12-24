@@ -52,10 +52,6 @@ title: एक वर्कशीट से दूसरी वर्कशीट
 url: /hi/net/row-and-column-management/copy-rows-from-one-worksheet-to-another-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक वर्कशीट से दूसरी वर्कशीट में पंक्तियों को कॉपी करना – पूर्ण C# गाइड
 
 क्या आपको कभी **एक वर्कशीट से दूसरी वर्कशीट में पंक्तियों को कॉपी करना** पड़ा है, लेकिन फ़ॉर्मूले और पिवट टेबल्स को बरकरार रखने का तरीका नहीं पता था? आप अकेले नहीं हैं। कई रिपोर्टिंग पाइपलाइनों में हमें मास्टर शीट से डेटा का एक हिस्सा निकालकर उसे एक नई वर्कबुक में डालना पड़ता है ताकि आगे की प्रोसेसिंग की जा सके। अच्छी खबर? Aspose.Cells की मदद से आप इसे प्रोग्रामेटिकली कर सकते हैं, और पूरा काम कुछ ही लाइनों में हो जाता है।
@@ -226,8 +222,3 @@ Rows successfully copied! Check C:\Data\Destination.xlsx
 - [Aspose.Cells for .NET का उपयोग करके Excel में पंक्तियों को कॉपी करने का तरीका&#58; C# गाइड](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
 - [एक वर्कबुक से दूसरी वर्कबुक में वर्कशीट कॉपी करना Aspose.Cells के साथ](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Aspose.Cells for .NET का उपयोग करके दृश्यमान Excel पंक्तियों को एक्सपोर्ट करने का चरण‑दर‑चरण गाइड](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

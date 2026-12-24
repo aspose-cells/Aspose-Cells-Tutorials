@@ -22,10 +22,6 @@ title: كيفية إنشاء مصنف باستخدام العلامات الذك
 url: /ar/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء دفتر عمل باستخدام العلامات الذكية – دليل Aspose.Cells
 
 هل تساءلت يومًا **كيفية إنشاء دفتر عمل** يملأ البيانات تلقائيًا من مصدر JSON؟ لست وحدك—المطورون يطرحون باستمرار سؤالًا حول كيفية إضافة علامات تسحب القيم من المصفوفات، خاصةً عند العمل مع Aspose.Cells. الخبر السار؟ الأمر بسيط جدًا بمجرد أن تفهم مفهوم العلامة الذكية. في هذا الدرس سنستعرض إنشاء دفتر عمل، إضافة العلامات، استخدام مصفوفة JSON، وتكوين العلامات الذكية في Aspose.Cells حتى تتمكن من توليد ملفات Excel في الوقت الفعلي.
@@ -202,8 +198,3 @@ class SmartMarkerDemo
 جرّب الكود، عدّل JSON، واختبر علامات إضافية. عندما تتقن هذه اللبنات الأساسية، يصبح إنشاء تقارير Excel متقدمة أمرًا سهلًا. هل لديك أسئلة أو تريد مشاركة حالة استخدام مميزة؟ اترك تعليقًا أدناه—برمجة سعيدة! 
 
 ![Diagram showing how to create workbook with smart markers in Aspose.Cells](https://example.com/images/create-workbook-smart-markers.png "how to create workbook with Aspose.Cells smart markers")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

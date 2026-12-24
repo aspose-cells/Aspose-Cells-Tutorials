@@ -61,10 +61,6 @@ title: Állítsa be a cella számformátumát, és konvertálja a japán dátumo
 url: /hu/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellaszám formátum beállítása és japán dátumok konvertálása C#-ban
 
 Ha egy C# Excel automatizálási projektben **cellaszám formátumot kell beállítania**, ez az útmutató megmutatja, hogyan **alkalmazzon Excel dátumformátumot**, és hogyan hajtson végre **C# Excel dátumkonvertálást** japán korszak dátumok esetén. Egy teljes, futtatható példát kap, amely a Reiwa‑korszak stringet (pl. `R3/04/01`) a gregorián `2021‑04‑01` dátummá alakítja.
@@ -236,7 +232,6 @@ Most már tudja, hogyan **állítsa be a cella számformátumát** C#‑ban az A
 
 * Fedezze fel a további beépített formátum ID‑kat
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsék az API további funkcióinak elsajátítását és alternatív megvalósítási megközelítések felfedezését saját projektjeiben.
@@ -244,8 +239,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Excel dátumformátum beállítása C#-ban – Teljes lépésről‑lépésre útmutató](/cells/english/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/)
 - [Hogyan alkalmazz számformátumot Excelben az Aspose.Cells segítségével](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
 - [Hogyan alkalmazz egyedi számformátumot Excelben C#-ban](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

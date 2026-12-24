@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET 中的数据透视表数据显示格式排名
 
 ## 介绍
@@ -107,11 +101,3 @@ Aspose.Cells 提供免费试用，但完整功能需购买。您可以查看 [�
 您可以参考 [Aspose.Cells 文档](https://reference.aspose.com/cells/net/) 以获得详细的指导和 API 参考。
 ### 如果我遇到问题怎么办？
 如果您遇到任何问题，请随时联系社区并获得支持 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

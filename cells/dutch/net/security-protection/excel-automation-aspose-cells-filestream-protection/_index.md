@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-automatisering in .NET onder de knie krijgen met Aspose.Cells: bestandsstroom- en werkbladbeveiliging
 
 **Invoering**
@@ -158,11 +151,3 @@ In deze tutorial hebben we onderzocht hoe Aspose.Cells voor .NET Excel-bestandsb
 - **Gratis proefperiode**: [Ontvang een gratis proefperiode](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

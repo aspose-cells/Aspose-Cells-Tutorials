@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء نطاقات مُسمّاة وتنسيقها في Excel باستخدام Aspose.Cells لـ Java: دليل شامل
 
 ## مقدمة
@@ -192,11 +185,3 @@ A2: يمكنك تحديد كائنات نمط منفصلة لكل جزء وتط�
 - **منتدى الدعم والمجتمع:** [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 باستخدام Aspose.Cells لجافا، يمكنك الارتقاء بمهام أتمتة Excel إلى مستوى جديد من الكفاءة والوضوح. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

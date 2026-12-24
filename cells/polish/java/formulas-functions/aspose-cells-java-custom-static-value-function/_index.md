@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak utworzyć niestandardową funkcję wartości statycznej w Aspose.Cells Java
 
 ## Wstęp
@@ -179,12 +172,3 @@ tym samouczku pokażemy, jak rozszerzyć `AbstractCalculationEngine` w Aspose.Ce
 ## Sekcja FAQ
 1. **Czym jest Aspose.Cells dla Java?**
    - Biblioteka umożliwiająca programistom programowe tworzenie, modyfikowanie i konwertowanie plików Excel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

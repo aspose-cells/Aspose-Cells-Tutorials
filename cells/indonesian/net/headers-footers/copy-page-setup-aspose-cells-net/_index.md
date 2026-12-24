@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menyalin Pengaturan Penyetelan Halaman dari Lembar Kerja Sumber ke Lembar Kerja Tujuan Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -201,12 +194,3 @@ Kami menganjurkan Anda untuk mencoba menerapkan solusi ini dalam proyek Anda sen
 - **Licenc vásárlása:** [Vásároljon most](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió:** [Kezdés](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély:** [Jelentkezzen itt](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

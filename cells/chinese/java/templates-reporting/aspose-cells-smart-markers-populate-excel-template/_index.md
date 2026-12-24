@@ -42,10 +42,6 @@ title: Aspose Cells 智能标记 – 填充 Excel 模板
 url: /zh/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Smart Markers – 填充 Excel 模板
 
 Ever wondered how to **populate excel template** without writing endless loops and cell‑by‑cell assignments? The answer is often **Aspose Cells Smart Markers**, a declarative way to bind your Java objects straight into an Excel workbook. In this tutorial we’ll walk through loading a workbook, defining a master‑detail smart‑marker template, feeding it a data model, and finally saving the result as a fully‑filled **generate excel report** file.
@@ -219,8 +215,6 @@ Notice how the master‑detail rows are automatically generated—no loops, no m
 ### 1. 处理大数据集
 When you need to generate a report with tens of thousands of rows, enable streaming:
 
-
-
 ## 接下来您应该学习什么？
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -228,8 +222,3 @@ The following tutorials cover closely related topics that build on the technique
 - [如何使用 Aspose.Cells for Java 自动化 Excel Smart Markers](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [精通 Aspose.Cells Java：实现 Smart Markers 与公式进行 Excel 自动化](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [使用 Aspose.Cells 和 Smart Markers 填充 Excel 数据](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

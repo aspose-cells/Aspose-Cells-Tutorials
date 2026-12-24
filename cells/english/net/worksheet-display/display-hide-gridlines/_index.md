@@ -7,12 +7,6 @@ weight: 11
 url: /net/worksheet-display/display-hide-gridlines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Display or Hide Gridlines in Worksheet
 
 ## Introduction
@@ -86,12 +80,3 @@ Aspose.Cells offers a free trial, but for extensive use or advanced features, a 
 Absolutely! Aspose.Cells is highly versatile and provides a wide array of properties for manipulating worksheets, such as formatting cells, adding formulas, and much more.
 ### Where can I get support for using Aspose.Cells?
 For support and questions regarding Aspose.Cells, you can visit the [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

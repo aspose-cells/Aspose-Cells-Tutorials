@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Настройка параметров сводной таблицы с помощью Aspose.Cells для Java: подробное руководство
 
 ## Введение
@@ -167,11 +160,3 @@ wb.save("SettingPivotTableOption_out.xlsx");
 - **Бесплатная пробная версия**: Тестовые функции с [бесплатная пробная версия](https://releases.aspose.com/cells/java/)
 
 Это руководство должно помочь вам использовать весь потенциал Aspose.Cells для Java для эффективной настройки PivotTables. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

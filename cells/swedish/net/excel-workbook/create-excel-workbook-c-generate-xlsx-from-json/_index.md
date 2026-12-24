@@ -23,10 +23,6 @@ title: Skapa Excel-arbetsbok C# – Generera XLSX från JSON
 url: /sv/net/excel-workbook/create-excel-workbook-c-generate-xlsx-from-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok C# – Generera XLSX från JSON
 
 Har du någonsin behövt **create excel workbook c#** från en JSON‑payload och undrat varför processen känns klumpig? Du är inte ensam. I den här handledningen går vi igenom en ren, end‑to‑end‑lösning som **generates excel from json** och låter dig **save workbook as xlsx** med bara några rader kod.
@@ -207,8 +203,3 @@ Du vet nu hur du **create excel workbook c#**, matar den med JSON, och **save wo
 Nästa steg, prova att lägga till en rubrikrad, applicera cellstilar eller ladda en fördesignad mall för att göra utskriften polerad. Du kan också utforska att exportera flera kalkylblad genom att mata in ett JSON‑objekt som innehåller arrayer för varje blad—perfekt för **convert json to spreadsheet**‑uppgifter som involverar master‑detail‑relationer.
 
 Känn dig fri att justera koden, experimentera med större dataset och dela dina resultat. Lycka till med kodandet, och njut av att förvandla JSON till vackra Excel‑arbetsböcker!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

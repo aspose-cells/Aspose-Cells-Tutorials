@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie właściwości dokumentu programu Excel za pomocą Aspose.Cells dla platformy .NET
 
 dzisiejszym świecie opartym na danych zarządzanie właściwościami dokumentów w programie Excel może znacznie poprawić organizację i dostępność. Ten samouczek nauczy Cię, jak dodawać i pobierać niestandardowe właściwości dokumentów za pomocą **Aspose.Cells dla .NET**—potężna biblioteka zaprojektowana w celu usprawnienia zarządzania plikami Excela.
@@ -176,11 +169,3 @@ A5: Chociaż ten przewodnik koncentruje się na właściwościach niestandardowy
 - **Wsparcie**Dołącz do [Forum Aspose](https://forum.aspose.com/c/cells/9) w celu uzyskania wsparcia i wskazówek ze strony społeczności.
 
 Po opanowaniu tych możliwości będziesz dobrze przygotowany do obsługi zaawansowanych zadań związanych z zarządzaniem plikami programu Excel przy użyciu Aspose.Cells z platformą .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

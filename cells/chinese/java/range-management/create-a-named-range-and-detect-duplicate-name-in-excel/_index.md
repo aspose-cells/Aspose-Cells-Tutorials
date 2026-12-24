@@ -31,10 +31,6 @@ title: 在 Excel 中创建命名范围并检测重复名称
 url: /zh/java/range-management/create-a-named-range-and-detect-duplicate-name-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中创建命名范围并检测重复名称
 
 如果您需要在 Excel 工作簿中 **创建命名范围** 并且想避免命名冲突，本指南将向您展示如何使用 Aspose.Cells for Java 完成此操作。您将学习 **添加命名范围**、**创建 Excel 表**、**设置表名称**以及 **检测重复名称** 错误的完整示例。
@@ -216,8 +212,3 @@ Table renamed to: MyRange_1
 - [创建样式命名范围 Excel Aspose Cells Java](/cells/hindi/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [创建样式命名范围 Excel Aspose Cells Java](/cells/german/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [创建样式命名范围 Excel Aspose Cells Java](/cells/french/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

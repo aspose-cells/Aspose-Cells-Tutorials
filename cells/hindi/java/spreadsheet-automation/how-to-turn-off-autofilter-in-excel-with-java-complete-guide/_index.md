@@ -47,10 +47,6 @@ title: जावा के साथ एक्सेल में ऑटोफ�
 url: /hi/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में AutoFilter को Java के साथ कैसे बंद करें – पूर्ण गाइड
 
 क्या आपने कभी **Excel में AutoFilter को कैसे बंद करें** इस बारे में सोचा है जब आप Java से स्प्रेडशीट्स को ऑटोमेट कर रहे हों? शायद आपने एक वर्कबुक इम्पोर्ट की, लेकिन हर टेबल पर वह परेशान करने वाला फ़िल्टर ड्रॉप‑डाउन बटन अभी भी दिख रहा है, और आप शीट को अंतिम उपयोगकर्ताओं के लिए साफ़ रखना चाहेंगे। इस ट्यूटोरियल में हम ठीक वही करेंगे—Excel टेबल से फ़िल्टर बटन को हटाते हुए आपको **Java के साथ Excel वर्कबुक लोड करने** का सबसे अच्छा तरीका दिखाएंगे। कोई फालतू बात नहीं, सिर्फ़ एक व्यावहारिक, चलाने योग्य समाधान।
@@ -253,7 +249,6 @@ Workbook largeWb = new Workbook(inputPath, opts);
 
 ![Excel में फ़िल्टर बटन के बिना शीट का चित्र](/images/turn-off-autofilter.png "फ़िल्टर बटन के बिना Excel शीट का चित्र")
 
-
 ## अगला आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
@@ -261,8 +256,3 @@ Workbook largeWb = new Workbook(inputPath, opts);
 - [Aspose.Cells for Java के साथ Excel वर्कबुक लोड करते समय डेटा को प्रभावी ढंग से फ़िल्टर कैसे करें](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [Aspose.Cells for Java के साथ चार्ट्स के बिना Excel फ़ाइलें कैसे लोड करें : एक व्यापक गाइड](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [Aspose.Cells for Java के साथ Excel को CSV के रूप में लोड और सेव कैसे करें : एक व्यापक गाइड](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

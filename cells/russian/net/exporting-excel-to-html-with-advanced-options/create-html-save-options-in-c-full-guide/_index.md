@@ -56,10 +56,6 @@ title: Создание параметров сохранения HTML в C# �
 url: /ru/net/exporting-excel-to-html-with-advanced-options/create-html-save-options-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание параметров сохранения HTML в C# – Полный учебник
 
 Вы когда‑нибудь задумывались, как **создать параметры сохранения HTML**, которые сохраняют каждый шрифт точно таким же, как в Excel? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда экспортированный HTML теряет пользовательские шрифты, делая страницу скучной. Хорошая новость? Пара строк кода на C# позволяют **встроить все шрифты в HTML** и **сохранить книгу как HTML** без проблем.
@@ -232,8 +228,3 @@ Directory.CreateDirectory(Path.GetDirectoryName(outputPath));
 - [Добавление префикса к стилям элементов таблицы с помощью параметров сохранения HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
 - [Установка шрифта по умолчанию при конвертации Excel в HTML с Aspose.Cells для .NET \| Руководство по операциям с книгой](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [Экспорт свойств книги и листа Excel в HTML с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

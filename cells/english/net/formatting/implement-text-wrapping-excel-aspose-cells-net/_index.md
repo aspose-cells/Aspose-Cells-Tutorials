@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implement Text Wrapping in Excel with Aspose.Cells for .NET
 
 ## Introduction
@@ -225,11 +218,3 @@ A5: You can seek help from the Aspose forum where community members and experts 
 - **Support Forum**: [Aspose Support](https://forum.aspose.com/c/cells/9)
 
 Now that you have all the tools and knowledge, try implementing text wrapping in your Excel projects with Aspose.Cells for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

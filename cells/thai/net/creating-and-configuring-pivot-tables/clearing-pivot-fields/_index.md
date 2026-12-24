@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การล้างข้อมูล Pivot Field ในโปรแกรม .NET
 
 ## การแนะนำ
@@ -156,11 +150,3 @@ Aspose.Cells เป็นไลบรารีที่ต้องชำระ�
 
 ### มีชุมชนที่สามารถช่วยเหลือเกี่ยวกับ Aspose.Cells ได้หรือไม่
 แน่นอน! สามารถพบการสนับสนุนชุมชน Aspose ได้ [ที่นี่](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

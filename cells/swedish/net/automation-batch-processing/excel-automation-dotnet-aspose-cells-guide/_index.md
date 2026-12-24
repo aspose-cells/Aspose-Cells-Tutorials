@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel-automation i .NET med Aspose.Cells: En omfattande guide
 
 ## Introduktion
@@ -192,12 +185,3 @@ För vidare läsning och stöd:
 - ".NET Excel batchbehandling"
 - "Automatisera kalkylblad med .NET"
 - "Fryser rutor i Aspose.Cells"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostosowywanie efektu Super Script w tekście w programie Excel
 
 ## Wstęp
@@ -112,12 +106,3 @@ Tak! Aspose.Cells jest kompatybilny zarówno z .NET Framework, jak i .NET Core.
 Możesz wziąć udział w forum społeczności, aby uzyskać pomoc [Tutaj](https://forum.aspose.com/c/cells/9).
 ### Gdzie mogę pobrać Aspose.Cells?
 Można go łatwo pobrać ze strony internetowej [Tutaj](https://releases.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

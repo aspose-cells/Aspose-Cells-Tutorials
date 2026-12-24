@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menyesuaikan Label Data Excel Menggunakan Aspose.Cells .NET
 
 Manfaatkan sepenuhnya potensi bagan Excel Anda dengan menguasai kustomisasi label data dengan Aspose.Cells for .NET. Tutorial ini memandu Anda dalam memuat buku kerja, mengakses lembar kerja dan bagan, serta menyempurnakan label data dengan teks kaya untuk meningkatkan presentasi data.
@@ -167,11 +160,3 @@ A5: Dokumentasi resmi di [Aspose.Cells .NET dokumentáció](https://reference.as
 - **Ingyenes próbaverzió**: [Aspose.Cells ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

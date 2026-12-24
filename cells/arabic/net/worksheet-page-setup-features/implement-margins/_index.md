@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ الهوامش في ورقة العمل
 
 ## مقدمة
@@ -90,11 +84,3 @@ Aspose.Cells هي مكتبة قوية مصممة لإنشاء وتعديل وإ�
 بالتأكيد! يتيح Aspose.Cells خيارات تنسيق شاملة تتجاوز الهوامش، بما في ذلك الخطوط والألوان والحدود.
 ### كيف يمكنني شراء ترخيص لـ Aspose.Cells؟  
 يمكنك شراء الترخيص مباشرة من [صفحة شراء Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

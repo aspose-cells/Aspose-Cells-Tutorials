@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel में पाई चार्ट बनाएं
 ## परिचय
 Excel में आकर्षक और जानकारीपूर्ण पाई चार्ट बनाने से कच्चे डेटा को शक्तिशाली अंतर्दृष्टि में बदला जा सकता है, जिससे आप तेजी से सूचित व्यावसायिक निर्णय ले सकते हैं। Microsoft Excel की अंतर्निहित सुविधाओं से जूझ रहे हैं या एक स्केलेबल समाधान की तलाश कर रहे हैं जो आपके Java अनुप्रयोगों के साथ सहजता से एकीकृत हो? Aspose.Cells for Java आपकी मदद के लिए मौजूद है।
@@ -178,11 +171,3 @@ workbook.save(outDir + "/HTCPChart_out.xls", SaveFormat.EXCEL_97_TO_2003);
    - बिल्कुल! आप सेटिंग समायोजित करके बार चार्ट, लाइन ग्राफ़ और बहुत कुछ बना सकते हैं `ChartType`.
 3. **मैं जावा के साथ एक्सेल में बड़े डेटासेट को कैसे संभालूँ?**
    - कुशल डेटा लोडिंग तकनीकों का उपयोग करें और बहुत बड़ी फ़ाइलों के लिए स्ट्रीमिंग पर विचार करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

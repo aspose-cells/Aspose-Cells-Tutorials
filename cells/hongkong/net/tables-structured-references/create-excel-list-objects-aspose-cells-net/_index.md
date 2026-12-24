@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 建立 Excel 清單對象
 
 建立動態和互動式 Excel 工作表對於有效的資料分析、報告和自動化任務至關重要。使用 Aspose.Cells for .NET，您可以以程式設計方式將清單物件（例如帶有總計和篩選器的表格）有效地新增至您的 Excel 檔案。本逐步指南將向您展示如何使用 Aspose.Cells 在 Excel 中建立和操作清單物件。
@@ -167,12 +160,3 @@ workbook.Save(dataDir + "output.xls");
 - [免費試用和臨時許可證](https://releases.aspose.com/cells/net/)
 
 探索這些資源以進一步增強您對 Aspose.Cells 的理解和能力。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

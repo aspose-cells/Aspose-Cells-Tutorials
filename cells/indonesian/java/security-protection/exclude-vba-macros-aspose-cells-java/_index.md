@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengecualikan Makro VBA dari Buku Kerja Excel Menggunakan Aspose.Cells untuk Java: Panduan Keamanan
 
 ## Bevezetés
@@ -198,11 +191,3 @@ Siap menerapkan solusi ini? Mulailah dengan uji coba gratis hari ini!
 
 3. **Bagaimana jika buku kerja saya masih menyertakan VBA setelah pemfilteran?**
    - Pastikan jalur file yang benar dan verifikasi bahwa `LoadOptions` dikonfigurasikan dengan benar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Excel'i HTML'ye dışa aktarırken fontları nasıl gömülür – Tam C#
 url: /tr/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i HTML'e Dışa Aktarırken Yazı Tiplerini Nasıl Gömersiniz – Tam C# Rehberi
 
 Hiç **yazı tiplerini** Excel çalışma kitabından ürettiğiniz HTML'e nasıl gömeceğinizi merak ettiniz mi? Belki bir raporlama portalı oluşturuyorsunuz ve dışa aktarılan tabloların, orijinal elektronik tabloda olduğu gibi, özel tipografileriyle tam aynı görünmesini istiyorsunuz. Bu öğreticide, bir `.xlsx` dosyasını yüklemekten, tüm yazı tiplerinin içinde yer aldığı bir HTML sayfası olarak kaydetmeye kadar tüm süreci adım adım inceleyeceğiz. Harici CSS hileleri yok, eksik karakterler yok.
@@ -223,8 +219,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak ya
 - [Aspose.Cells for .NET ile Izgara Çizgileriyle Excel'i HTML'e Dışa Aktarma](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Aspose.Cells for .NET ile Benzer Kenar Stillerini Excel'den HTML'e Dışa Aktarma](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [Aspose.Cells for .NET ile Araç İpuçlarıyla Excel'i HTML'e Dönüştürme: Adım‑Adım Kılavuz](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

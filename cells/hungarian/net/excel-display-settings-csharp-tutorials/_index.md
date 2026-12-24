@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel megjelenítési beállításai
 
 ## Bevezetés
@@ -69,11 +63,3 @@ A legfontosabb, hogy megtaláld a számodra legmegfelelőbb megközelítést. Me
 | [Munkalap oldaltörés előnézete](./page-break-preview-of-worksheet/) | Tanulja meg az Aspose.Cells for .NET használatát az oldaltörések előnézetének engedélyezéséhez Excel-munkafüzetekben egy egyszerű, lépésről lépésre haladó oktatóanyag segítségével. |  
 | [Munkalap paneljeinek eltávolítása](./remove-panes-of-worksheet/) Fedezze fel, hogyan távolíthat el könnyedén ablaktáblákat egy Excel-munkalapról az Aspose.Cells for .NET használatával lépésről lépésre bemutató útmutatónkkal. |  
 | [Munkalap paneljeinek felosztása](./split-panes-of-worksheet/) | Tanulja meg, hogyan oszthatja fel a munkalappaneleket az Aspose.Cells for .NET programban lépésről lépésre bemutató útmutatónkkal. Javítsa az Excel-fájlok navigációját ezzel az egyszerű oktatóanyaggal. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

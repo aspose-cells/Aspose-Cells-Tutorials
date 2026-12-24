@@ -32,10 +32,6 @@ title: Лист Excel в PNG – Полное руководство на C#
 url: /ru/net/conversion-and-rendering/excel-worksheet-to-png-complete-c-guide-for-saving-excel-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Лист Excel в PNG – Полное руководство C# по сохранению Excel как изображения
 
 Когда‑нибудь задавались вопросом, как превратить **excel worksheet to png** без создания скриншота? Вы не одиноки. Многие разработчики нуждаются в **save excel as image** для отчётов, вложений в письма или ответов API, и делать это программно на C# гораздо чище, чем возиться с буфером обмена.
@@ -233,8 +229,3 @@ for (int i = 0; i < pageCount; i++)
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Render Excel Worksheet Image Aspose Cells Net](/cells/german/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
 - [Render Excel Worksheet Image Aspose Cells Net](/cells/french/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

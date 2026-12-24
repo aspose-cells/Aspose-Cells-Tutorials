@@ -35,10 +35,6 @@ title: Aspose.Cells에서 EXPAND 함수로 수식 설정 – 완전 Java 가이�
 url: /ko/java/formulas-functions/aspose-cells-set-formula-with-expand-function-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells set formula with EXPAND function – 완전한 Java 가이드
 
 프로그램matically **aspose cells set formula** 를 설정해야 한다면, 이 튜토리얼이 정확히 어떻게 하는지 보여줍니다. EXPAND 함수를 사용하여 시작 셀을 기준으로 5행 5열까지 동적으로 확장되는 범위를 Java 코드만으로 만드는 방법을 배울 수 있습니다.
@@ -231,8 +227,3 @@ public class ExpandFunctionDemo {
 - [Aspose.Cells Java 마스터하기: Excel에서 수식 계산 중단 방법](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Aspose.Cells Java를 사용한 Excel 테이블을 범위로 변환하기: 단계별 가이드](/cells/english/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용해 Excel 문서 버전 설정하기](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

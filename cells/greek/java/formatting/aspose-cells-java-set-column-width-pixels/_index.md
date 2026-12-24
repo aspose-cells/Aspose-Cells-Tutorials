@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Cells Java: Ορισμός πλάτους στήλης σε pixel
 
 ## Εισαγωγή
@@ -177,12 +170,3 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/SetColumnViewWidthInPixels_Out.xlsx");
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Αγκαλιάστε τη δύναμη του Aspose.Cells για Java και μεταμορφώστε τον χειρισμό εγγράφων Excel σήμερα!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

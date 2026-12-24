@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Åtkomst till värden för dokumentegenskaper i .NET
 
 ## Introduktion
@@ -91,11 +85,3 @@ Ja, du kan komma åt både anpassade och inbäddade egenskaper med hjälp av dok
 Dokumentegenskaper kan vara av olika typer, inklusive sträng, nummer, datum och booleska egenskaper.
 ### Finns det en gratis provperiod för Aspose.Cells?
 Absolut! Du hittar den kostnadsfria provperioden på [den här länken](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

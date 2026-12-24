@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spåra prejudikat i Excel
 
 ## Introduktion
@@ -94,12 +88,3 @@ Ja, det kan du; bara gå igenom `ReferredAreaCollection` för att komma åt ark.
 Ja, Aspose.Cells stöder .NET Core, så du kan använda det i olika .NET-ramverk.
 ### Var kan jag hitta support för Aspose.Cells?  
 Du kan få hjälp på [Aspose supportforum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

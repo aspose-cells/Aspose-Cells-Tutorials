@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells Java: Dostęp do komórek według nazwy w programie Excel
 
 ## Wstęp
@@ -149,11 +142,3 @@ Poznaj dodatkowe funkcjonalności pakietu Aspose.Cells, takie jak tworzenie wykr
 - [Bezpłatna wersja próbna](https://releases.aspose.com/cells/java/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

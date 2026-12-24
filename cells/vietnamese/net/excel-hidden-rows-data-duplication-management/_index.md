@@ -7,12 +7,6 @@
 "weight": 42
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý hàng ẩn và dữ liệu trùng lặp trong Excel
 
 ## Giới thiệu
@@ -36,11 +30,3 @@ Tiếp theo, chúng ta hãy nói về sự trùng lặp dữ liệu, một vấn
 Khám phá cách lấy chỉ mục hàng ẩn sau khi làm mới Bộ lọc tự động trong Excel bằng Aspose.Cells cho .NET. Đơn giản hóa việc quản lý dữ liệu của bạn.
 ### [Tự động đổi tên các cột trùng lặp khi xuất dữ liệu Excel](./rename-duplicate-columns-automatically-while-exporting-worksheet-data-in-excel/)
 Tự động đổi tên các cột trùng lặp trong Excel bằng Aspose.Cells cho .NET! Hãy làm theo hướng dẫn từng bước của chúng tôi để sắp xếp hợp lý việc xuất dữ liệu của bạn một cách dễ dàng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

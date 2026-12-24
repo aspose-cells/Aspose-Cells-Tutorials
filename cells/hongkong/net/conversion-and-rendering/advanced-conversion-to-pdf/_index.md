@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET 中的進階 PDF 轉換
 
 ## 介紹
@@ -138,11 +132,3 @@ Aspose.Cells 是一個功能強大的程式庫，可在 .NET 應用程式中處�
 
 ### Aspose.Cells 有免費版本嗎？
 是的，你可以先免費試用一下，探索一下功能 [這裡](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

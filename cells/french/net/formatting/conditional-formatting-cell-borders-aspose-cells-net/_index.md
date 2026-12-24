@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Définir des bordures de cellules conditionnelles dans .NET à l'aide d'Aspose.Cells
 
 Dans le domaine de la gestion des données, la clarté de la présentation des informations est essentielle. La mise en forme conditionnelle vous permet de distinguer visuellement des données spécifiques sans effort grâce à Aspose.Cells pour .NET. Que ce soit pour la préparation de rapports ou l'analyse de feuilles de calcul, définir des bordures de cellules conditionnelles améliore l'efficacité et l'esthétique.
@@ -152,11 +145,3 @@ Vous avez appris à appliquer une mise en forme conditionnelle avec des bordures
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide, vous pouvez utiliser efficacement Aspose.Cells pour améliorer vos fichiers Excel avec une mise en forme conditionnelle, améliorant à la fois la visibilité des données et les processus de prise de décision.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

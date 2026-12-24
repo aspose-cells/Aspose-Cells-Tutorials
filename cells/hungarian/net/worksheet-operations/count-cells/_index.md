@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A munkalap celláinak száma
 
 ## Bevezetés
@@ -83,12 +77,3 @@ Használhatod a `CountLarge` tulajdonság a 2 milliárdnál nagyobb cellaszámú
 További információkat a következő oldalon találhatsz: [Aspose dokumentációs oldal](https://reference.aspose.com/cells/net/).
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Segítséget találhatsz a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

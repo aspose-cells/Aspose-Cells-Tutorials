@@ -69,10 +69,6 @@ title: Jak zaokrouhlit čísla z Excelu v C# – kompletní programovací průvo
 url: /cs/net/number-and-display-formats-in-excel/how-to-round-excel-numbers-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zaokrouhlit čísla v Excelu v C# – kompletní programovací průvodce
 
 Pokud potřebujete **jak zaokrouhlit čísla v Excelu** v automatizovaném pracovním postupu, tento průvodce vám ukáže přesné kroky. Pomocí Aspose.Cells pro .NET můžete **načíst Excel sešit C#**, definovat počet **signifikantních číslic v Excelu**, které má zachovat, a poté **exportovat Excel s přesností** do nového souboru.  
@@ -262,8 +258,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak načíst HTML do Excelu pomocí Aspose.Cells pro .NET: Průvodce přesností](/cells/english/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
 - [Jak načíst Excel sešit a nastavit velikosti tiskárny pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Jak načíst Excel sešit bez definovaných názvů pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

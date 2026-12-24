@@ -55,10 +55,6 @@ title: Como usar marcadores inteligentes do Aspose para converter JSON em Excel 
 url: /pt/java/excel-import-export/how-to-use-aspose-smart-markers-to-convert-json-to-excel-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como usar aspose smart markers para converter JSON em Excel em Java
 
 Se você precisar de **aspose smart markers** para converter JSON em Excel, este tutorial mostra uma solução pronta‑para‑executar. Você verá como escrever JSON em Excel, preencher uma pasta de trabalho Excel a partir de JSON e gerar um arquivo com uma única linha de código.
@@ -262,8 +258,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 - [Criar uma pasta de trabalho Excel usando Aspose.Cells em Java: Um guia passo a passo](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Criando relatórios Excel dinâmicos usando Aspose.Cells Java e Smart Markers](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
 - [Dominando Aspose.Cells Java: Implementar Smart Markers e Fórmulas para automação do Excel](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แปลงไฟล์ Excel เป็น HTML แบบโต้ตอบพร้อมคำอธิบายเครื่องมือโดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -149,11 +142,3 @@ workbook.Save(outputDir + "AddTooltipToHtmlSample_out.html", options);
 - **ทดลองใช้งานฟรี**:ทดสอบคุณสมบัติด้วยความสามารถที่จำกัดที่ [การทดลอง Aspose](https://releases-aspose.com/cells/net/).
 - **ใบสมัครใบอนุญาตชั่วคราว**:สมัครขอรับสิทธิเข้าใช้งานฟีเจอร์เต็มรูปแบบชั่วคราว
 - **ฟอรั่มสนับสนุน**:เข้าร่วมการสนทนาและรับความช่วยเหลือจากชุมชนบน [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

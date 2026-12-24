@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用してグラフのデータラベルの形状の種類を設定する方法
 
 ## 導入
@@ -151,11 +144,3 @@ Aspose.Cells for .NET を使って、Excel グラフのデータラベルの図�
 - **無料トライアル**今すぐ無料トライアルを始めましょう [Aspose 無料トライアル](https://releases。aspose.com/cells/net/).
 - **一時ライセンス**Aspose.Cellsを完全に評価するには、一時ライセンスを取得してください。 [Aspose 一時ライセンス](https://purchase。aspose.com/temporary-license/).
 - **サポート**ディスカッションに参加したり、ヘルプを求めたり [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

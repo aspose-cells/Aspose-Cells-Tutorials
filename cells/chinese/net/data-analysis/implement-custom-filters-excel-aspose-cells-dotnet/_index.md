@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 在 Excel 中实现自定义过滤器
 
 ## 介绍
@@ -165,11 +158,3 @@ A5：过滤大型数据集可能会耗费大量资源。请通过缩小范围并
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/cells/9)
 
 立即开始使用 Aspose.Cells for .NET 掌握 Excel 自动化的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

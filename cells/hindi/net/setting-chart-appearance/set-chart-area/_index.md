@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट क्षेत्र सेट करें
 
 ## परिचय
@@ -183,11 +177,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जो एक्स�
 
 ### मैं लाइसेंस कैसे खरीद सकता हूं?
 आप सीधे Aspose वेबसाइट से लाइसेंस खरीद सकते हैं [यहाँ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

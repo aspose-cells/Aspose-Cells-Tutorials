@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeiten mit Schriftarten in Excel
 
 ## Einführung
@@ -74,11 +68,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells für .NET Schriftarten in Excel-Exporten 
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET die Schriftart einer Excel‑Zelle in ein TextBox‑Steuerelement übertragen.
 ### [Fettgedruckte Schrift auf ein Textfeld anwenden – Schritt‑für‑Schritt C#‑Leitfaden](./apply-bold-font-to-a-textbox-step-by-step-c-guide/)
 Erfahren Sie in dieser einfachen Schritt-für-Schritt-Anleitung, wie Sie mit Aspose.Cells für .NET fetten Text in einem Textfeld anwenden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

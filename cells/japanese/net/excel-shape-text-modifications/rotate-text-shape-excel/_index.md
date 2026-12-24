@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelで図形に合わせてテキストを回転する
 
 ## 導入
@@ -116,11 +110,3 @@ Aspose.Cells は、XLS、XLSX、CSV など、さまざまな Excel 形式をサ�
 包括的な [ドキュメント](https://reference.aspose.com/cells/net/) さらに詳しい情報をご覧ください。
 ### Aspose.Cells のサポートを受けるにはどうすればよいですか?
 サポートをご希望の場合は、 [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

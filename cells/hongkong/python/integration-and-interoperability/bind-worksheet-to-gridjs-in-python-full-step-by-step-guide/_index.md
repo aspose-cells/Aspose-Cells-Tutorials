@@ -28,10 +28,6 @@ title: 在 Python 中將工作表綁定至 GridJS – 完整逐步指南
 url: /zh-hant/python/integration-and-interoperability/bind-worksheet-to-gridjs-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中將工作表綁定至 GridJS – 完整步驟指南
 
 有沒有想過 **在不需要寫 JavaScript 雜技** 的情況下把工作表綁定到 GridJS？你並不孤單。許多 Python 開發者都需要一個快速的方法，將 Excel 工作表變成流暢的客戶端表格，而 `cells` 工作簿搭配 `gridjs` Python 包裝器正好能輕鬆做到這一點。
@@ -221,8 +217,3 @@ print(config_json)   # In a real app, you’d send this to your template or API
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

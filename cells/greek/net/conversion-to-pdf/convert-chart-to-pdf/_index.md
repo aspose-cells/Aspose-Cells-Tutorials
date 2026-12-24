@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή γραφήματος σε PDF σε .NET
 
 ## Εισαγωγή
@@ -104,11 +98,3 @@ chart.ToPdf(ms);
 Ναι, εκτός από τα XLS/XLSX, το Aspose.Cells υποστηρίζει μια ποικιλία μορφών, όπως CSV, PDF, HTML και άλλα.
 ### Μπορώ να αγοράσω μια άδεια χρήσης για το Aspose.Cells;
 Απολύτως! Μπορείς [αγοράστε μια άδεια χρήσης](https://purchase.aspose.com/buy) στον ιστότοπο Aspose για τα οφέλη της πλήρους έκδοσης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

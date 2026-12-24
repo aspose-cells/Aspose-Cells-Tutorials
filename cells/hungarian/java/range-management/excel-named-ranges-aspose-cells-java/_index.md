@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Elnevezett tartományok elsajátítása Excelben az Aspose.Cells for Java segítségével
 
 Használja ki az elnevezett tartományok erejét az Excelben az Aspose.Cells for Java segítségével, hogy egyszerűsítse adatkezelési feladatait.
@@ -192,11 +185,3 @@ Most már elsajátítottad az elnevezett tartományok létrehozását és haszn�
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével felkészült leszel arra, hogy kihasználd az Aspose.Cells for Java nevű tartományainak erejét a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

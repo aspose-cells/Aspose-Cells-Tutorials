@@ -66,10 +66,6 @@ title: Hogyan exportáljunk alakzatokat az Excelből a PowerPointba – Teljes �
 url: /hu/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk alakzatokat az Excelből a PowerPointba – Teljes útmutató
 
 Valaha is elgondolkodtál **how to export shapes** egy Excel-fájlból, és arról, hogyan tarthatók szerkeszthetőek egy PowerPoint prezentációban? Nem vagy egyedül. Akár jelentéskészítő csővezeték építésén dolgozol, akár csak gyors módra van szükséged egy táblázat prezentációvá alakításához, a **convert worksheet to PowerPoint** képesség, az alakzatok szerkeszthetőségének elvesztése nélkül, órákat takaríthat meg a manuális munkában.
@@ -275,8 +271,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan exportáljunk egy Excel munkalapot PNG-be az Aspose.Cells Java használatával](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Hogyan exportáljunk Excel cellákat képként az Aspose.Cells for Java használatával](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
 - [Hogyan exportáljunk Excel diagramokat SVG-be az Aspose.Cells Java használatával a méretezhető vektorgrafikához](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

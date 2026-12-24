@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thiết lập kích thước giấy A4 trong Excel bằng Aspose.Cells Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -189,11 +182,3 @@ Bây giờ bạn đã biết cách đặt kích thước giấy của bảng tí
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình với Aspose.Cells Java ngay hôm nay và khai thác toàn bộ tiềm năng của việc thao tác với tệp Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

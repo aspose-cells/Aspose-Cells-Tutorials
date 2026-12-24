@@ -21,10 +21,6 @@ title: ExcelシートをPNGに変換 – C#でピボットテーブルをPNGと�
 url: /ja/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excelシートをpngへ – C#でピボットテーブルをPNGとしてエクスポート
 
 Ever needed to turn an **excel sheet to png** but weren’t sure how to capture just the pivot table? You’re not alone. In many reporting pipelines the visual of a pivot is the star, and exporting it as a PNG lets you embed it in emails, dashboards, or documentation without pulling the whole workbook along.
@@ -217,8 +213,3 @@ namespace PivotToPngDemo
 何か独自の工夫がありますか？ コメントを残すか、次回のチュートリアルで **export worksheet to image** を使ったシート全体のスナップショット（チャートや条件付き書式を含む）を探求しましょう。コーディングを楽しんでください！  
 
 <img src="pivot.png" alt="excel sheet to png example of pivot table export">
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

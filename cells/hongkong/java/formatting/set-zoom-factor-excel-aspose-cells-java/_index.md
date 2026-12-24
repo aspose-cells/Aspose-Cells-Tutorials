@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 設定工作表的縮放比例
 
 ## 介紹
@@ -146,12 +139,3 @@ workbook.save(outDir + "ZoomFactor_out.xls");
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 
 立即利用 Aspose.Cells for Java 的強大功能來增強您的 Excel 檔案處理能力！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

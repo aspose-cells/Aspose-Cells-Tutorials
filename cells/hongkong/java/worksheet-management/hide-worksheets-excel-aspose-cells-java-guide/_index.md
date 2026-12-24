@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 隱藏 Excel 工作表：逐步指南
 
 無論您是辦公室經理還是軟體開發人員，在當今的數據驅動環境中，管理電子表格都至關重要。有時出於安全或簡單原因，需要隱藏 Excel 檔案中的某些資訊。本指南將指導您使用 Aspose.Cells Java 隱藏 Excel 檔案中的工作表，為您提供強大的工具和技術。
@@ -145,11 +138,3 @@ workbook.save(outDir + "/HideUnhideWorksheet_out.xls");
 - [免費試用](https://releases.aspose.com/cells/java/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

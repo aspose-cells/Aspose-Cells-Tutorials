@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come convertire fogli Excel in immagini utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -209,11 +202,3 @@ Il formato EMF (Enhanced Metafile) mantiene un'elevata qualità e supporta la gr
 
 ### 3. Posso regolare la risoluzione dell'immagine durante il rendering?
 Sì, puoi impostare il `Resolution` proprietà in `ImageOrPrintOptions` per personalizzare la risoluzione di output.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,12 +51,6 @@ url: /hu/java/charts-graphs/automate-excel-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá diagramot az Excelhez az Aspose.Cells for Java-val: Átfogó útmutató
 
 ## Bevezetés
@@ -221,17 +215,8 @@ A: Az [Aspose Forum](https://forum.aspose.com/c/cells/9) egy aktív közösség,
 **Tesztelve:** Aspose.Cells for Java 25.3  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó tutorialok
 
 - [Munkafüzet létrehozása és diagramok hozzáadása az Aspose.Cells for Java-val: Átfogó útmutató](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Mesteri Excel az Aspose.Cells Java-val: Munkafüzet létrehozása és diagram testreszabása](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Hogyan adjunk címkéket az Excel diagramokhoz az Aspose.Cells for Java használatával](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

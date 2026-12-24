@@ -13,12 +13,6 @@ url: /it/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestire file Excel di grandi dimensioni – Estrarre le etichette degli assi con Aspose
 
 ## Introduzione
@@ -179,11 +173,3 @@ R: La documentazione ufficiale e i progetti di esempio contengono molti scenari 
 **Ultimo aggiornamento:** 2026-04-08  
 **Testato con:** Aspose.Cells 25.3 per Java  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

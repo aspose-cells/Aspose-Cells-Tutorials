@@ -45,10 +45,6 @@ title: Como Adicionar Metadados ao Excel – Guia Completo de Pasta de Trabalho 
 url: /pt/net/document-properties/how-to-add-excel-metadata-complete-c-workbook-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Adicionar Metadados ao Excel – Guia Completo de Workbook em C#
 
 Já se perguntou **como adicionar metadados ao Excel** a um arquivo sem abrir a planilha manualmente? Você não é o único a ficar coçando a cabeça com isso. Em muitas aplicações empresariais, é necessário marcar um workbook com coisas como ID do projeto, nome do proprietário ou número da versão, e fazer isso programaticamente economiza horas de trabalho repetitivo.
@@ -223,7 +219,6 @@ Feliz codificação, e que suas planilhas sempre carreguem os metadados corretos
 
 ![Screenshot showing Excel file properties with custom metadata – how to add excel metadata](/images/excel-metadata-screenshot.png "como adicionar metadados ao excel")
 
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo‑a‑passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
@@ -231,8 +226,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Adicionar Planilha Excel a Workbook Existente Tutorial C#](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [Como Criar e Salvar um Workbook Excel como ODS Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Como Criar e Salvar um Workbook Excel como SVG usando Aspose.Cells para Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

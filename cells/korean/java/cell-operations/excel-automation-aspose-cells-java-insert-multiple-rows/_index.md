@@ -11,14 +11,6 @@ url: /ko/java/cell-operations/excel-automation-aspose-cells-java-insert-multiple
 weight: 1
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java를 사용한 Excel 다중 행 삽입
 
 Excel은 데이터 조작 및 분석에 널리 사용되는 도구이지만, **insert multiple rows Excel**와 같은 수동 작업은 시간 소모가 크고 오류가 발생하기 쉽습니다. 이 튜토리얼에서는 **Aspose.Cells for Java**를 사용하여 이 프로세스를 효율적으로 자동화하는 방법을 보여주며, **excel automation java** 시나리오를 처리할 신뢰할 수 있는 방법을 제공합니다.
@@ -167,11 +159,3 @@ A: Maven/Gradle 의존성을 포함하고, 라이선스를 빈으로 구성한 �
 - [Free Trial Downloads](https://releases.aspose.com/cells/java/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 - [Community Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

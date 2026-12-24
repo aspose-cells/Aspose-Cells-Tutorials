@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการเวิร์กบุ๊กใน Java ด้วย Aspose.Cells
 
 ## การแนะนำ
@@ -190,11 +183,3 @@ Aspose.Cells มีความหลากหลายและสามาร�
 - [ฟอรั่มการสนับสนุนชุมชน](https://forum.aspose.com/c/cells/9)
 
 ร่วมออกเดินทางกับ Aspose.Cells และสำรวจศักยภาพทั้งหมดของการทำงานอัตโนมัติของ Excel ใน Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

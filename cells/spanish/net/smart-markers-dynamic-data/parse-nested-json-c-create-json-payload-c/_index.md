@@ -20,10 +20,6 @@ title: Analizar JSON anidado en C# – Crear carga JSON en C#
 url: /es/net/smart-markers-dynamic-data/parse-nested-json-c-create-json-payload-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analizar JSON Anidado C# – Crear Payload JSON C#  
 
 ¿Alguna vez necesitaste **parse nested JSON C#** pero no sabías por dónde empezar? No estás solo—muchos desarrolladores se topan con un obstáculo cuando sus datos contienen matrices dentro de objetos. La buena noticia es que con unas pocas líneas de código puedes tanto **create JSON payload C#** como permitir que SmartMarkers recorra la estructura anidada por ti.  
@@ -181,8 +177,3 @@ Hemos recorrido un ejemplo completo de **parse nested json c#**, desde **create 
 Siéntete libre de experimentar—cambia la matriz `Orders` por clientes, facturas o cualquier dato jerárquico que necesites **parse nested json c#**. El patrón sigue siendo el mismo.
 
 ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

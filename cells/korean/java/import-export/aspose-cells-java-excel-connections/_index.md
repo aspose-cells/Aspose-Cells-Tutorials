@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 마스터하기: Excel 통합 문서 연결 관리
 
 ## 소개
@@ -205,11 +198,3 @@ public class PrintRelatedListObjects {
 - 사용되지 않는 객체를 즉시 닫아 메모리 사용을 최적화합니다.
 - 방대한 데이터 세트를 다루는 경우 데이터를 청크로 처리합니다.
 - 성능 향상과 버그 수정을 위해 Java용 Aspose.Cells를 정기적으로 업데이트하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

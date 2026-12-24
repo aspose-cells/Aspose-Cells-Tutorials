@@ -23,10 +23,6 @@ title: How to Substitute Variables in JSON with SmartMarker – Complete Guide
 url: /net/smart-markers-dynamic-data/how-to-substitute-variables-in-json-with-smartmarker-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Substitute Variables in JSON with SmartMarker – Complete Guide
 
 Ever wondered **how to substitute variables** inside a JSON payload without writing a custom parser? You're not alone. In many integration scenarios—think invoices, pricing engines, or dynamic configuration files—you need to inject runtime values, apply simple conditionals, and maybe even do a quick multiplication. This tutorial shows you exactly **how to substitute variables** using the SmartMarker library, all while keeping the JSON clean and readable.
@@ -250,8 +246,3 @@ Give it a spin—tweak the variables, add more conditions, or wrap the whole thi
 - Explore other templating libraries (e.g., Handlebars.NET) for comparison, especially if you need richer syntax.
 
 Got questions or a particular use‑case you’re wrestling with? Drop a comment below, and let’s troubleshoot together. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

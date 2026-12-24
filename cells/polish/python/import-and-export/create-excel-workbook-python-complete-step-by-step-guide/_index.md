@@ -55,10 +55,6 @@ title: Tworzenie skoroszytu Excel w Pythonie – Kompletny przewodnik krok po kr
 url: /pl/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel w Pythonie – Kompletny przewodnik krok po kroku
 
 Potrzebujesz **create Excel workbook python**? W tym samouczku przeprowadzimy Cię przez tworzenie skoroszytu od podstaw, **add formula to cell**, **concatenate a range with commas**, **calculate workbook formulas**, i w końcu **read cell value python**.  
@@ -250,8 +246,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

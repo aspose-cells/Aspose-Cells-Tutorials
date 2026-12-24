@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание и импорт XML-данных в Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -171,12 +164,3 @@ workbook.save(dataDir + "/ImportedXMLData.xlsx");
 - Посетите [Документация Aspose](https://reference.aspose.com/cells/java/) для получения подробных руководств и справок по API.
 
 Погрузитесь в создание надежных приложений Excel с помощью **Aspose.Cells для Java** сегодня!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

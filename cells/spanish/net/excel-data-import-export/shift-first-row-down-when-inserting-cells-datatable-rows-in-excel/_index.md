@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Desplazar la primera fila hacia abajo al insertar filas de DataTable en Excel
 
 ## Introducción
@@ -182,11 +176,3 @@ Puede crear una variedad de formatos de archivos Excel, incluidos XLSX, XLS, CSV
 
 ### ¿Dónde puedo obtener soporte para Aspose.Cells?
 Puede hacer preguntas o encontrar ayuda en el [Foros de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

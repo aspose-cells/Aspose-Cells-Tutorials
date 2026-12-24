@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementace okrajů v pracovním listu
 
 ## Zavedení
@@ -90,11 +84,3 @@ Podporu můžete najít na fóru Aspose věnovaném [Aspose.Cells](https://forum
 Rozhodně! Aspose.Cells umožňuje rozsáhlé možnosti formátování nad rámec okrajů, včetně písem, barev a ohraničení.
 ### Jak si mohu zakoupit licenci pro Aspose.Cells?  
 Licenci si můžete zakoupit přímo od [Nákupní stránka Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

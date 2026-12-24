@@ -21,10 +21,6 @@ title: 在 C# 中使用分隔符格式化數字 – 完整 Aspose.Cells 指南
 url: /zh-hant/net/excel-custom-number-date-formatting/format-number-with-separator-in-c-complete-aspose-cells-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中使用分隔符格式化數字 – 完整 Aspose.Cells 指南
 
 是否曾經需要在試算表中 **format number with separator**，卻不確定該使用哪個 API 呼叫？你並非唯一遇到此問題的人——開發人員在匯出資料時，常常要與千位分隔符、小數位數和自訂格式模式奮戰。  
@@ -225,8 +221,3 @@ A: 完全可以。在每個儲存格設定格式後，使用 `Workbook.Save("out
 * 將格式化字串整合至使用 Aspose.Words 的 PDF 報告中。
 
 試試看這些範例，你將很快成為團隊中負責試算表格式化的首選人物。祝開發愉快！   (Image: ![Screenshot showing formatted number with separator in Aspose.Cells](image-placeholder.png){alt="Formatted number with separator displayed in Aspose.Cells output"} )
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

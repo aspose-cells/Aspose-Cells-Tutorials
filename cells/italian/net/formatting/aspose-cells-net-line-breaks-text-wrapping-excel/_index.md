@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementare interruzioni di riga e interruzione di testo in Excel utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -163,11 +156,3 @@ Per approfondire ulteriormente, sperimenta i diversi stili e formati disponibili
 - **Acquista licenza:** Esplora le opzioni di licenza su di loro [pagina di acquisto](https://purchase.aspose.com/buy).
 - **Prova gratuita e licenza temporanea:** Prova le funzionalità senza impegno su [Sezione della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/).
 - **Supporto:** Unisciti al forum della community per supporto e discussioni relative ad Aspose.Cells presso il loro [pagina del forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

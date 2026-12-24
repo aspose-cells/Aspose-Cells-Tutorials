@@ -60,12 +60,6 @@ url: /ko/java/basic-excel-functions/excel-vlookup-tutorial/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java를 사용한 VLOOKUP 수행 방법
 
 ## 소개
@@ -192,17 +186,8 @@ A: VLOOKUP은 첫 번째 일치를 반환하지만, `CellsHelper.findAll`을 사
 **테스트 환경:** Aspose.Cells for Java 23.12  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Cells Java를 사용한 Excel 셀 데이터 검색 방법: 포괄적인 가이드](/cells/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
 - [Aspose.Cells를 사용한 Java에서 Excel 데이터 정렬 자동화: 포괄적인 가이드](/cells/java/data-analysis/excel-data-sorting-aspose-cells-java/)
 - [Aspose.Cells for Java로 Excel에서 URL 추출 – 데이터 연결 로드](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

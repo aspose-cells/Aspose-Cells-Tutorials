@@ -23,10 +23,6 @@ title: สร้างสมุดงานใหม่ใน C# – คู่�
 url: /th/net/excel-workbook/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Workbook ใหม่ใน C# – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยต้องการ **สร้าง workbook ใหม่** ใน C# แต่ไม่แน่ใจว่าจะต้องใช้วัตถุใดก่อนหรือไม่? คุณไม่ได้เป็นคนเดียว; นักพัฒนาจำนวนมากเจออุปสรรคนี้เมื่อทำอัตโนมัติไฟล์ Excel ในบทแนะนำนี้ เราจะพาคุณผ่านขั้นตอนการสร้าง workbook ใหม่, แทรกตาราง, เปิด/ปิด auto‑filter, และสุดท้าย **บันทึก workbook เป็น xlsx**—ทั้งหมดด้วยโค้ดที่ชัดเจนและสามารถรันได้
@@ -195,8 +191,3 @@ public class WorkbookDemo
 - **Read existing workbooks** – แทนที่ `new Workbook()` ด้วย `new Workbook("ExistingFile.xlsx")` เพื่อแก้ไขไฟล์ที่มีอยู่ได้ทันที
 
 อย่าลังเลที่จะทดลองไอเดียเหล่านี้ และหากมีส่วนใดไม่ชัดเจนก็แสดงความคิดเห็นได้เลย ขอให้เขียนโค้ดสนุกและเพลิดเพลินกับการทำอัตโนมัติ Excel ด้วย C#!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

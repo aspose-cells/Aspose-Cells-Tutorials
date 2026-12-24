@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Отображение строк и столбцов в Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -124,11 +117,3 @@ A: Рассмотрите возможность разбиения задач �
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните свое путешествие с Aspose.Cells для .NET уже сегодня и раскройте весь потенциал автоматизации Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

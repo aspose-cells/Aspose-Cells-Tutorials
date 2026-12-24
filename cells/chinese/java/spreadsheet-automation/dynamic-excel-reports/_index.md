@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 动态 Excel 报告
-
 
 动态 Excel 报表是一种强大的数据呈现方式，它可以随着数据的变化而调整和更新。在本指南中，我们将探讨如何使用 Aspose.Cells for Java API 创建动态 Excel 报表。 
 
@@ -88,7 +81,6 @@ worksheet.calculateFormula(true);
 
 现在，您已掌握创建满足特定需求的动态报表的基础。尝试不同的功能，您将能够构建功能强大、数据驱动的 Excel 报表。
 
-
 ## 常见问题解答
 
 ### 1. 使用 Aspose.Cells for Java 有什么优势？
@@ -110,12 +102,3 @@ Aspose.Cells for Java 提供了一套全面的功能，可帮助您以编程方�
 ### 5. 我可以将动态报告导出为其他格式吗？
 
 是的，Aspose.Cells for Java 允许您将动态 Excel 报告导出为各种格式，包括 PDF、HTML 等，以便于共享和分发。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

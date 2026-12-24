@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thema's toepassen op Excel-grafieken met Aspose.Cells .NET
 
 ## Invoering
@@ -154,11 +147,3 @@ Begin vandaag nog met het toepassen van deze technieken!
 - **Download**: Download de nieuwste versie van [Aspose-releases](https://releases.aspose.com/cells/net/).
 - **Aankoop**: Zorg voor een licentie voor voortgezet gebruik via [Aspose Aankoop](https://purchase.aspose.com/buy).
 - **Gratis proefversie en tijdelijke licentie**: Probeer Aspose.Cells met een gratis proefversie of tijdelijke licentie op [Aspose gratis proefperiode](https://releases.aspose.com/cells/net/) En [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

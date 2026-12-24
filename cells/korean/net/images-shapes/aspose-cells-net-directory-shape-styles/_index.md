@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel에서 디렉터리 생성 및 모양 스타일 지정 마스터하기
 
 ## 소개
@@ -222,11 +215,3 @@ Aspose.Cells를 사용하여 최적의 성능을 얻으려면:
 
 3. **Aspose.Cells에서 미리 정의된 옵션 외에 대시 스타일을 사용자 정의할 수 있나요?**
    - 실선이나 점선과 같은 표준 스타일이 있지만, 사용자 정의에는 기본 제공 메서드 외에 추가 논리가 필요할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

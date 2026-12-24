@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET: Creating an Excel Workbook with Charts and Data
 
 ## Introduction
@@ -219,11 +212,3 @@ A5: Use `PlotArea.Area.FillFormat.ImageData` property, ensuring you provide a va
 ## Resources
 - **Documentation**: [Aspose.Cells .NET Reference](https://reference.aspose.com/cells/net/)
 - **Download**: [Get the Latest Release](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

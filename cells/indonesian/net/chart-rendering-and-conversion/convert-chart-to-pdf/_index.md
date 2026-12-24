@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Bagan ke PDF
 
 ## Bevezetés
@@ -175,11 +169,3 @@ Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cell
 
 ### Apakah ada versi uji coba gratis yang tersedia?
 Ya! Anda dapat mengunduh uji coba gratis dari [itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

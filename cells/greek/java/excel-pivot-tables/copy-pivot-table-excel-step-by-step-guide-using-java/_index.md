@@ -51,10 +51,6 @@ title: Αντιγραφή Πίνακα Pivot στο Excel – Οδηγός Βή�
 url: /el/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντιγραφή Πίνακα Pivot Excel – Java Tutorial
 
 Έχετε ποτέ αναρωτηθεί πώς να **copy pivot table excel** αρχεία χωρίς να χάσετε τις υποκείμενες συνδέσεις δεδομένων; Δεν είστε ο μόνος. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν προσπαθούν να μεταφέρουν έναν πίνακα pivot από ένα βιβλίο εργασίας σε άλλο, μόνο για να καταλήξουν με μια στατική περιοχή ή μια σπασμένη αναφορά.  
@@ -265,8 +261,3 @@ public class CopyPivotTableExcel {
 - [Πώς να Ενημερώσετε την Πηγή του Πίνακα Pivot Excel με Aspose.Cells for Java: Ένας Πλήρης Οδηγός](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Αυτοματοποιήστε το Στυλ και την Αποθήκευση του Πίνακα Pivot Excel με Aspose.Cells for Java: Ένας Πλήρης Οδηγός](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
 - [Διαχείριση Πίνακα Pivot Excel με Aspose.Cells Java: Ένας Πλήρης Οδηγός](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

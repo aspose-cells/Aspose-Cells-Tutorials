@@ -51,10 +51,6 @@ title: Rozszerzanie tablicy w Excelu przy użyciu Javy – przewodnik krok po kr
 url: /pl/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozszerzanie tablicy w Excelu przy użyciu Javy – Kompletny przewodnik programistyczny
 
 Zastanawiałeś się kiedyś, jak **rozszerzyć tablicę w Excelu** bez ręcznego przeciągania komórek? Nie jesteś sam. Wielu programistów napotyka problem, gdy muszą programowo wygenerować dynamiczny zakres — szczególnie gdy nowa funkcja Excel `EXPAND` jest jeszcze nowa. W tym przewodniku pokażemy dokładnie **jak używać EXPAND**, wstawić formułę do arkusza i sprawić, by wynik rozlał się na żądane wiersze. Po zakończeniu będziesz w stanie **rozszerzyć tablicę do wierszy** w jednej linii kodu Java.
@@ -280,8 +276,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak wstawiać wiersze do skoroszytów Excel przy użyciu Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [Jak wstawiać kolumnę w Excel przy użyciu Aspose.Cells for Java – Kompletny przewodnik](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
 - [Jak wybierać zakresy komórek w Excel przy użyciu Aspose.Cells for Java (przewodnik 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

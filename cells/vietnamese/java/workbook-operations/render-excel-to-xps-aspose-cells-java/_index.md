@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chuyển đổi bảng tính Excel sang định dạng XPS bằng Aspose.Cells Java
 
 ## Giới thiệu
@@ -190,11 +183,3 @@ A5: Ghé thăm [Trang giấy phép tạm thời của Aspose](https://purchase.a
 - **Mua:** Mua giấy phép trực tiếp thông qua [Trang mua hàng Aspose](https://purchase.aspose.com/buy) nếu cần.
 - **Dùng thử miễn phí:** Bắt đầu với bản dùng thử miễn phí để đánh giá khả năng của phần mềm tại [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/cells/java/).
 - **Ủng hộ:** Tham gia thảo luận và tìm kiếm sự giúp đỡ trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

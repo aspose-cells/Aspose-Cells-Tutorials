@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีตั้งค่าระยะขอบหน้ากระดาษใน Excel โดยใช้ Aspose.Cells ใน Java
 
 ## การแนะนำ
@@ -173,11 +166,3 @@ workbook.save(dataDir);
    - มีฟังก์ชันครบครันพร้อมประสิทธิภาพสูงและรองรับรูปแบบ Excel ต่างๆ ทำให้มีความยืดหยุ่นสำหรับความต้องการที่แตกต่างกัน
 5. **ฉันจะแก้ไขข้อผิดพลาดที่เกี่ยวข้องกับการขาดการอ้างอิงในโครงการของฉันได้อย่างไร**
    - ตรวจสอบให้แน่ใจว่าการกำหนดค่าการสร้างของคุณ (Maven หรือ Gradle) มีรายการการอ้างอิงที่ถูกต้องสำหรับ Aspose.Cells
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

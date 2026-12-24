@@ -10,12 +10,6 @@ url: /zh/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 综合教程：使用 Aspose Cells for Java 为 Excel 图表添加标签
 
 ## 介绍
@@ -177,11 +171,3 @@ system.out.println("Label added to chart successfully.");
 **最后更新：** 2026-03-31  
 **测试版本：** Aspose Cells 25.3 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

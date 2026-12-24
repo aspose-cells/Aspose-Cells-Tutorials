@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar och konfigurerar pivotdiagram i Excel med hjälp av Aspose.Cells .NET
 
 ## Introduktion
@@ -188,11 +181,3 @@ Redo att omsätta denna kunskap i praktiken? Försök att implementera en anpass
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Utforska gärna dessa resurser för mer detaljerad information och stöd på din resa med Aspose.Cells för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

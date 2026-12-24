@@ -24,10 +24,6 @@ title: Jak załadować szablon i utworzyć raport Excel przy użyciu SmartMarker
 url: /pl/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak załadować szablon i utworzyć raport Excel przy użyciu SmartMarker
 
 Zastanawiałeś się kiedyś **jak załadować szablon** i przekształcić go w dopracowany raport Excel w zaledwie kilku linijkach C#? Nie jesteś jedyny — wielu programistów napotyka ten problem, gdy po raz pierwszy próbuje zautomatyzować raportowanie. Dobrą wiadomością jest to, że dzięki Aspose.Cells SmartMarker możesz **przetwarzać szablon Excel**, automatycznie zmieniać nazwy arkuszy w razie potrzeby i wygenerować gotowy skoroszyt bez otwierania Excela.
@@ -243,8 +239,3 @@ Gotowy na kolejne wyzwanie? Spróbuj podać procesorowi `DataTable` pobrany z za
 Masz pytania lub zauważyłeś trudny przypadek? Dodaj komentarz poniżej — kontynuujmy dyskusję. Szczęśliwego kodowania! 
 
 ![How to load template in Excel using SmartMarker](/images/how-to-load-template-excel.png "how to load template")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

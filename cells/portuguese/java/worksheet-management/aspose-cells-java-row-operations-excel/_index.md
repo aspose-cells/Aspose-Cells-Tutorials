@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando operações de linha no Excel com Aspose.Cells para Java
 
 ## Introdução
@@ -162,11 +155,3 @@ Como próximos passos, considere explorar outros recursos do Aspose.Cells, como 
 - [Acesso de teste gratuito](https://releases.aspose.com/cells/java/)
 - [Solicitar licença temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 控制 Excel 捲軸
 
 ## 介紹
@@ -173,11 +166,3 @@ using (FileStream fstream = new FileStream(SourceDir + "/book1.xls", FileMode.Op
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 立即開始使用 Aspose.Cells 優化您的 Excel 工作流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

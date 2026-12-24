@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ρυθμίσεις βιβλίου εργασίας
 
 ## Εισαγωγή
@@ -54,11 +48,3 @@
 Μάθετε πώς να δημιουργήσετε ένα βιβλίο εργασίας στα Ιαπωνικά χρησιμοποιώντας C# και Aspose.Cells, ακολουθώντας βήμα‑βήμα οδηγίες.
 ### [Ενεργοποίηση ανάλυσης ιαπωνικής εποχής σε C# με Aspose.Cells](./enable-japanese-era-parsing-in-c-with-aspose-cells/)
 Μάθετε πώς να ενεργοποιήσετε την ανάλυση ιαπωνικής εποχής σε αρχεία Excel χρησιμοποιώντας Aspose.Cells για .NET σε C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

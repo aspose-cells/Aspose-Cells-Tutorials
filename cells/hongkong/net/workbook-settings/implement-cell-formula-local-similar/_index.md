@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 實現類似於本地範圍公式的本機單元格公式
 
 ## 介紹
@@ -89,12 +83,3 @@ Console.WriteLine("Formula Local: " + cell.FormulaLocal);
 不， `GlobalizationSettings` 該類別旨在覆蓋內建 Excel 函數的行為，而不是建立自訂函數。如果需要建立自訂函數，可以使用 `UserDefinedFunction` Aspose.Cells 中的類別。
 ### 所有版本的 Aspose.Cells for .NET 都提供此功能嗎？
 是的， `GlobalizationSettings` 類別和自訂函數名稱的功能在 Aspose.Cells for .NET 的所有版本中均可使用。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

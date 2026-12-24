@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells.NET と SheetRender を使用して Excel シートを印刷する
 
 ## 導入
@@ -202,11 +195,3 @@ A5: 一方 `SheetRender` は Excel シート用に設計されているため、
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 このガイドがAspose.Cells for .NETのご利用に役立つことを願っています。コーディングと印刷をぜひお楽しみください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

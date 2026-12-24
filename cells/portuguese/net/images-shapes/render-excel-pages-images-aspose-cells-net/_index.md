@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Renderizar páginas do Excel como imagens com Aspose.Cells para .NET
 No mundo atual, impulsionado por dados, apresentar informações de forma visualmente atraente é crucial. Converter planilhas do Excel em imagens melhora a legibilidade e a acessibilidade, tornando-as ideais para compartilhar relatórios ou apresentações. Este guia completo mostrará como renderizar páginas específicas de um arquivo do Excel como imagens usando a poderosa biblioteca Aspose.Cells para .NET.
 
@@ -168,11 +161,3 @@ Pronto para começar? Implemente estas etapas e veja como elas podem agilizar su
 - [Teste grátis](https://releases.aspose.com/cells/net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

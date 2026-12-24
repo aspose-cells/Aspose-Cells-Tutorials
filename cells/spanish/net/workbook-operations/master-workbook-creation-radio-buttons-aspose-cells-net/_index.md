@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo crear libros de Excel con botones de opción usando Aspose.Cells .NET
 
 ## Introducción
@@ -199,11 +192,3 @@ R: Sí, considere usar listas desplegables o casillas de verificación según su
 Para obtener más información y recursos, visite los siguientes enlaces:
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net)
 - [Referencia de la API de Aspose.Cells .NET](https://apireference.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

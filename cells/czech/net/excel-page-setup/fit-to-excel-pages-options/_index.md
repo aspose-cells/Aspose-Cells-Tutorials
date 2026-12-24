@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Možnosti přizpůsobení stránkám aplikace Excel
 
 ## Zavedení
@@ -115,11 +109,3 @@ Aspose nabízí fórum, kde můžete získat podporu a diskutovat o problémech 
 
 ### Mohu získat dočasnou licenci pro Aspose.Cells?
 Ano, Aspose nabízí možnost dočasné licence, o kterou si můžete požádat. [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

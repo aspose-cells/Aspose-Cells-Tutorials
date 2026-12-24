@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการเวิร์กชีต Excel ใน .NET ด้วย Aspose.Cells
 
 การจัดการเวิร์กชีต Excel อย่างมีประสิทธิภาพสามารถเปลี่ยนวิธีการของคุณเมื่อต้องจัดการกับชุดข้อมูลขนาดใหญ่หรือกระบวนการทางธุรกิจที่ซับซ้อน คู่มือที่ครอบคลุมนี้จะแสดงให้คุณเห็นถึงวิธีการใช้ Aspose.Cells สำหรับ .NET เพื่อเปิด เข้าถึง ย้าย และบันทึกไฟล์ Excel ได้อย่างง่ายดาย ไม่ว่าจะเป็นการสร้างรายงานอัตโนมัติหรือบูรณาการเวิร์กโฟลว์ข้อมูล การเชี่ยวชาญทักษะเหล่านี้จะทำให้เวิร์กโฟลว์ของคุณมีประสิทธิภาพมากขึ้น
@@ -151,11 +144,3 @@ wb.Save(OutputDir + "MoveWorksheet_out.xls");
 - [รายละเอียดใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 พร้อมที่จะเริ่มต้นหรือยัง นำเทคนิคเหล่านี้ไปใช้ในโครงการของคุณและสัมผัสกับพลังของการจัดการ Excel อัตโนมัติ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

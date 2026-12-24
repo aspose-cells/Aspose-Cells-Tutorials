@@ -24,10 +24,6 @@ title: 将 docx 保存为 txt – 使用 Aspose.Words 轻松将 Word 转换为 t
 url: /zh/net/conversion-and-rendering/save-docx-as-txt-convert-word-to-txt-easily-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 docx 保存为 txt – 使用 C# 将 Word 转换为 txt 的完整指南
 
 是否曾经需要 **save docx as txt**，但不确定该使用哪个 API 调用？你并不孤单。在许多项目中，我们必须将丰富的 Word 文档转换为纯文本文件，以便索引、记录或简单显示，而正确的做法可以节省时间并避免头疼。  
@@ -242,8 +238,3 @@ class Program
 无论是需要科学计数格式、Unicode 支持，还是批量处理，上述模式都覆盖了最常见的场景。接下来，你可以尝试将文档转换为其他纯文本格式（如 CSV），或将此逻辑集成到 Web API 中，为上传的 DOCX 文件提供文本版本。
 
 有什么新技巧想分享？或者遇到 Word 中的奇怪特性导致 txt 转换不理想？欢迎在下方留言，一起讨论解决。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

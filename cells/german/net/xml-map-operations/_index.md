@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML-Map-Operationen
 
 ## Einführung
@@ -38,11 +32,3 @@ Mit diesem Schritt-für-Schritt-Tutorial können Sie mit Aspose.Cells für .NET 
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET den XML-Pfad aus einer Listenobjekttabelle in Excel abrufen. Schritt-für-Schritt-Anleitung für .NET-Entwickler.
 ### [Abfragen von Zellbereichen, die mit Aspose.Cells dem XML-Map-Pfad zugeordnet sind](./query-cell-areas-mapped-to-xml-map-path/)
 Erfahren Sie, wie Sie XML-zugeordnete Zellbereiche in Excel mit Aspose.Cells für .NET abfragen. Diese Schritt-für-Schritt-Anleitung hilft Ihnen, strukturierte XML-Daten nahtlos zu extrahieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

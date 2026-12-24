@@ -46,10 +46,6 @@ title: 'Számok exportálási pontosságának beállítása Java-ban: jelentős 
 url: /hu/java/excel-import-export/set-numeric-export-precision-in-java-set-significant-digits/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Numerikus export pontosság beállítása Java-ban: jelentős számjegyek beállítása
 
 Gondolkodtál már azon, hogyan állítható be a numerikus export pontossága, amikor Java‑ból generálsz táblázatokat? Nem vagy egyedül – a fejlesztők gyakran ütköznek falba, amikor a számok olyan módon kerekítenek, ahogy nem várták. A jó hír? A pontosság beállítása gyerekjáték, amint tudod, melyik beállítást kell módosítani.
@@ -208,8 +204,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan állítsuk be az Excel dokumentum verzióját Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
 - [Aspose.Cells Java&#58; Hogyan állítsuk be a képelőnybenyújtásokat az Excel fájlok HTML konverziójához](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
 - [Hogyan állítsuk be az Excel oldal margókat Aspose.Cells Java használatával&#58; Átfogó útmutató](/cells/english/java/headers-footers/master-excel-page-margins-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

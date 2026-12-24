@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách phát hiện hình dạng SmartArt trong Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -179,11 +172,3 @@ Trong hướng dẫn này, bạn đã học cách phát hiện hình dạng Smar
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - [Thông tin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

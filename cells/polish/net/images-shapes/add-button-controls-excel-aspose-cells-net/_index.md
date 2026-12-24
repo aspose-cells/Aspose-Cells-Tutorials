@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodać kontrolki przycisków w programie Excel za pomocą Aspose.Cells dla .NET
 
 W dzisiejszym świecie opartym na danych automatyzacja zadań w arkuszach kalkulacyjnych programu Excel może znacznie zwiększyć produktywność. Ten samouczek poprowadzi Cię przez proces integrowania dynamicznych kontrolek przycisków z arkuszami programu Excel przy użyciu Aspose.Cells dla .NET z C#. Wykonując te kroki, będziesz w stanie usprawnić przepływy pracy bezpośrednio w plikach programu Excel.
@@ -165,11 +158,3 @@ Gotowy, aby to wypróbować? Wdróż te techniki w swoich projektach i poznaj mo
 - [Bezpłatna wersja próbna](https://releases.aspose.com/cells/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

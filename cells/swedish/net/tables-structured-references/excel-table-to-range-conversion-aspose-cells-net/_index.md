@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertera Excel-tabeller till områden med Aspose.Cells för .NET: En omfattande guide
 
 **Lås upp kraften i datamanipulation: Bemästra Excel-tabellkonvertering med Aspose.Cells för .NET**
@@ -192,12 +185,3 @@ Utforska ytterligare funktioner i Aspose.Cells genom att fördjupa dig i dokumen
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Den här omfattande guiden bör ge dig kunskapen för att effektivt implementera konverteringar av Excel-tabeller. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

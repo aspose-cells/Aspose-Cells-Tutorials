@@ -49,10 +49,6 @@ title: Jak vytvořit Excel sešit v C# s dynamickým poleovým vzorcem
 url: /cs/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit Excel sešit v C# s dynamickým polem vzorce
 
 Pokud potřebujete **create Excel workbook C#** programově, tento průvodce vám přesně ukáže, jak to provést pomocí Aspose.Cells. Také získáte **dynamic array formula example**, který demonstruje nejlepší způsob, jak **write Excel formula C#** pro moderní funkce Excelu jako `SORT`.
@@ -278,8 +274,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Excel Automation with Aspose.Cells .NET: Mastering Workbook & Formula Calculations](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Create Excel Workbook C# – Complete Guide with Aspose.Cells](/cells/english/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

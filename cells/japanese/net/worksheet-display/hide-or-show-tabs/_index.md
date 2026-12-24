@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用してワークシートのタブを表示または非表示にする
 
 ## 導入
@@ -129,11 +123,3 @@ workbook.Save(dataDir + "output.xls");
 
 ### 問題が発生した場合、どうすればサポートを受けることができますか?
 専用のサポートフォーラムから助けを求めることができます [ここ](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Tạo Sổ làm việc Excel – Chuyển mảng thành ma trận bằng 
 url: /vi/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Excel Workbook – Chuyển Mảng Thành Ma trận với WRAPCOLS
 
 Bạn đã bao giờ cần **tạo Excel workbook** từ đầu và gặp khó khăn khi muốn định dạng lại dữ liệu chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển chỉ dùng một mảng đơn giản, rồi phát hiện Excel yêu cầu một vùng 2‑D hợp lệ.  
@@ -190,8 +186,3 @@ Những mở rộng này vẫn giữ nguyên ý tưởng cốt lõi—**tạo Ex
 ---
 
 **Kết luận:** Bạn đã có một cách ngắn gọn, đầy đủ chức năng để tạo file Excel, định dạng lại dữ liệu phẳng bằng `WRAPCOLS`, đảm bảo các giá trị đã được tính, và ghi kết quả ra đĩa. Lấy mã nguồn, chỉnh sửa mảng, và để nhiệm vụ xuất dữ liệu tiếp theo của bạn trở nên đơn giản. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

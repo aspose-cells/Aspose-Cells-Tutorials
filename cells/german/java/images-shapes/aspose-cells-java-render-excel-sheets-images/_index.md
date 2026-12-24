@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So rendern Sie Excel-Tabellen als Bilder mit Aspose.Cells für Java: Eine umfassende Anleitung
 
 ## Einführung
@@ -175,11 +168,3 @@ Mit Aspose.Cells für Java verbessern Sie Ihre Datenvisualisierung, indem Sie Ex
 - [Kostenlose Testversion](https://releases.aspose.com/cells/java/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

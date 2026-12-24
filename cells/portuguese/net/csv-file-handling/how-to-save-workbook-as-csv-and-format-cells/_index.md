@@ -62,10 +62,6 @@ title: Como salvar a planilha como CSV e formatar células
 url: /pt/net/csv-file-handling/how-to-save-workbook-as-csv-and-format-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como salvar a pasta de trabalho como CSV e formatar células
 
 Se você precisar **salvar a pasta de trabalho como CSV** preservando a precisão numérica, este guia mostra exatamente como fazer. Também demonstraremos como **prefixar apóstrofo às células** e **definir CultureInfo ja-JP** para datas da era japonesa, tudo com Aspose.Cells .NET.
@@ -268,8 +264,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 
 - [Como salvar a pasta de trabalho como CSV com formatação precisa usando Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
 - [Como exportar pasta de trabalho Excel para CSV com Aspose.Cells em C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

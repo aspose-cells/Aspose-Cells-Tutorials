@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách Thêm Nút Điều Khiển Trong Excel Sử Dụng Aspose.Cells Cho .NET
 
 Trong thế giới dữ liệu ngày nay, việc tự động hóa các tác vụ trong bảng tính Excel có thể tăng đáng kể năng suất. Hướng dẫn này sẽ hướng dẫn bạn cách tích hợp các nút điều khiển động vào bảng tính Excel của mình bằng Aspose.Cells cho .NET với C#. Bằng cách làm theo các bước này, bạn sẽ có thể hợp lý hóa quy trình làm việc trực tiếp trong các tệp Excel của mình.
@@ -165,11 +158,3 @@ Sẵn sàng thử chưa? Hãy áp dụng các kỹ thuật này vào dự án c�
 - [Dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

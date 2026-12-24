@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwersja arkusza kalkulacyjnego do formatu SVG w .NET
 
 ## Wstęp
@@ -133,11 +127,3 @@ Tak, Aspose.Cells wymaga licencji do użytku produkcyjnego. Możesz uzyskać tym
 
 ### Czy mogę dostosować plik wyjściowy SVG?
 Tak, możesz to zmienić `ImageOrPrintOptions` aby dostosować różne aspekty wyjścia SVG, takie jak rozdzielczość i skalowanie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells Java : charger et accéder efficacement aux tableaux croisés dynamiques dans Excel
 
 ## Introduction
@@ -199,11 +192,3 @@ A1 : Pour les fichiers volumineux, pensez à optimiser l’utilisation de la m�
 
 **Q2 : Puis-je utiliser Aspose.Cells pour Java avec des services cloud ?**
 A2 : Oui, Aspose.Cells peut être intégré dans des applications hébergées sur différentes plateformes cloud.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

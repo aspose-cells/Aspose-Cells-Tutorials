@@ -24,10 +24,6 @@ title: Pivot‑Tabelle in Java kopieren – beibehalten, nach PPTX exportieren
 url: /de/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot‑Tabelle in Java kopieren – beibehalten, nach PPTX exportieren
 
 Haben Sie jemals eine **Pivot‑Tabelle** von einer Arbeitsmappe in eine andere kopieren müssen, ohne die zugrunde liegende Pivot‑Definition zu verlieren? Sie sind nicht der Einzige, der darüber nachdenkt. In vielen realen Projekten werden Sie Daten verschieben, und das Letzte, was Sie wollen, ist ein kaputter Pivot, der zur Laufzeit Fehler wirft.  
@@ -196,8 +192,3 @@ public class CompleteExcelAutomation {
         Workbook srcWb = new Workbook("YOUR_DIRECTORY/src.xlsx");
         Worksheet srcSheet = srcWb.getWorksheets
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Jak osadzić czcionki w PDF przy użyciu C# – Kompletny przewodnik
 url: /pl/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzić czcionki w PDF przy użyciu C# – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak osadzić czcionki w PDF** podczas eksportowania skoroszytu Excel z C#? Nie jesteś jedyny. Brakujące glify, nieoczekiwane zamienniki i te niechciane ostrzeżenia „czcionka nie znaleziona” mogą zamienić dopracowany raport w bałagan.  
@@ -278,8 +274,3 @@ Jeśli napotkasz problemy, zostaw komentarz poniżej lub sprawdź dokumentację 
 - [Zapisz skoroszyt Excel jako PDF z niestandardowymi czcionkami przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Jak wyeksportować wykresy Excel do PDF przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Zapisz skoroszyt Excel PDF z niestandardowymi czcionkami Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells .NET per aggiungere collegamenti ipertestuali nelle cartelle di lavoro di Excel
 
 ## Introduzione
@@ -158,11 +151,3 @@ Prova a implementare queste soluzioni nei tuoi progetti per vedere la potenza di
 - **Prova gratuita:** [Ottieni una prova gratuita](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea:** [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum Aspose - Cellule](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

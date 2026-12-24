@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 모양에 텍스처로 타일 그림 적용
 
 ## 소개
@@ -92,11 +86,3 @@ Aspose.Cells는 Microsoft Excel이 없어도 Excel 파일을 만들고, 조작�
 문제나 궁금한 점이 있으면 Aspose 지원 포럼에서 도움을 요청하세요.
 ### Aspose.Cells 라이선스는 어디에서 구매할 수 있나요?
 라이센스는 다음에서 직접 구매할 수 있습니다. [Aspose 구매 페이지](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

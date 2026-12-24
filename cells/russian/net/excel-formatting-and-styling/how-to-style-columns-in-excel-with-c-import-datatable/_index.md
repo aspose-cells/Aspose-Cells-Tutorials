@@ -24,10 +24,6 @@ title: Как стилизовать столбцы в Excel с помощью C
 url: /ru/net/excel-formatting-and-styling/how-to-style-columns-in-excel-with-c-import-datatable/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как стилизовать столбцы в Excel с помощью C# – Import DataTable
 
 Задумывались ли вы когда‑нибудь **how to style columns** в листе Excel, получая данные напрямую из `DataTable`? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужен быстрый цветовой акцент — возможно, красный для первого столбца, синий для второго — без ручного изменения каждой ячейки после импорта.  
@@ -258,8 +254,3 @@ class Program
 - Использовать **conditional formatting** для динамического выделения значений (связано с “color second column excel”).  
 - Экспортировать несколько листов из одного набора `DataTable` (отлично для ежемесячных дашбордов).  
 - Скомбинировать это с конвертацией **CSV → DataTable**, чтобы построить конец‑к‑
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

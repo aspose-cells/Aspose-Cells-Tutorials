@@ -7,12 +7,6 @@ weight: 23
 url: /net/worksheet-page-setup-features/implement-margins/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implement Margins in Worksheet
 
 ## Introduction
@@ -90,11 +84,3 @@ You can find support through the Aspose forum dedicated to [Aspose.Cells](https:
 Absolutely! Aspose.Cells allows for extensive formatting options beyond margins, including fonts, colors, and borders.
 ### How do I purchase a license for Aspose.Cells?  
 You can buy a license directly from the [Aspose purchase page](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

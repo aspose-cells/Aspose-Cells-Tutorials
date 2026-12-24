@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak Excel'de Satır ve Sütunların Grubunu Nasıl Ayırırsınız
 
 ## giriiş
@@ -166,12 +159,3 @@ Aspose.Cells'in yeteneklerini daha fazla keşfetmek veya projelerinize daha geli
 - [Ücretsiz Deneme ve Geçici Lisans](https://releases.aspose.com/cells/java/)
 
 Bize ulaşmaktan çekinmeyin [Aspose Forum](https://forum.aspose.com/c/cells/9) daha fazla sorunuz varsa veya yardıma ihtiyacınız varsa. Bu çözümleri bugün uygulamaya başlayın ve Excel veri yönetiminizi Aspose.Cells Java ile kolaylaştırın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

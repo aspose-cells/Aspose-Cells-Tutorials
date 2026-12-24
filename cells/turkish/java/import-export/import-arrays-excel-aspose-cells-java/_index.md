@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells Kullanarak Dizileri Excel Çalışma Kitabına Verimli Şekilde Nasıl Aktarabilirsiniz
 
 ## giriiş
@@ -191,11 +184,3 @@ A: Temel Java kavramlarına aşina olun ve bir geliştirme ortamı kurun. Eğiti
 - [Aspose.Cells'i indirin](https://releases.aspose.com/cells/java/)
 - [Lisans Satın Alın](https://purchase.aspose.com/buy)
 - [Ücretsiz Deneme ve Geçici Lisans Bilgileri](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

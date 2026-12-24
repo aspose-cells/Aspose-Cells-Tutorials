@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dölj och visa arbetsblad
 
 ## Introduktion
@@ -150,11 +144,3 @@ Absolut! Du kan implementera villkorlig logik i din kod för att avgöra om ett 
 
 ### Hur får jag support för Aspose.Cells?
 Du kan få tillgång till support via [Aspose-forumet](https://forum.aspose.com/c/cells/9) för eventuella frågor eller problem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

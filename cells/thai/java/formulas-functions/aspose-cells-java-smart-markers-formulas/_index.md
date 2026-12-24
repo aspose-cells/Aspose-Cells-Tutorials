@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้ Aspose.Cells ใน Java: การนำ Smart Markers และสูตรไปใช้งานในระบบอัตโนมัติของ Excel
 
 ## การแนะนำ
@@ -205,11 +198,3 @@ Aspose.Cells สำหรับ Java สามารถรวมเข้าก�
 - **ดาวน์โหลด:** รับเวอร์ชันล่าสุดได้จาก [การเปิดตัว Aspose](https://releases-aspose.com/cells/java/).
 - **ซื้อ:** เข้าถึงตัวเลือกการออกใบอนุญาตที่แตกต่างกันผ่านทาง [การซื้อ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว:** เริ่มต้นด้วยการทดลองใช้ฟรีหรือรับใบอนุญาตชั่วคราวได้ที่ [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/cells/java/) และ [ใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

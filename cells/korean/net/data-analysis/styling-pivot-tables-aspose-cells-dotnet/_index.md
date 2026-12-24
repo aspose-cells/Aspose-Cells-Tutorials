@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 피벗 테이블 셀 만들기 및 스타일 지정
 
 ## 소개
@@ -186,11 +179,3 @@ workbook.save(outputDir + "/outputFormatPivotTableCells.xlsx");
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 가이드를 따르면 Aspose.Cells for .NET을 효과적으로 활용하여 피벗 테이블의 표현과 기능을 향상시킬 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: Создание японской рабочей книги в C# – П
 url: /ru/net/workbook-settings/create-japanese-workbook-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание японской рабочей книги в C# – Полное пошаговое руководство
 
 Когда‑нибудь вам нужно было **create Japanese workbook** в C#, но вы не знали, какие настройки изменить? Вы не одиноки; работа с датами, основанными на эпохах, может ощущаться как лабиринт, особенно когда стандартный григорианский календарь просто не подходит.  
@@ -230,8 +226,3 @@ else
 - **Pro tip:** Установите `workbook.Settings.CultureInfo` **до** записи любых строк дат. Изменение позже не переинтерпретирует уже существующие ячейки.  
 - **Watch out:** Формат `DateTime` по умолчанию в `Console.WriteLine` учитывает текущую культуру потока. Если нужен стабильный ISO‑формат, используйте `date:yyyy-MM-dd`.  
 - **Performance note:** При обработке тысяч строк задавайте культуру и настройки календаря один раз на уровне рабочей книги — не переключайте их постоянно.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

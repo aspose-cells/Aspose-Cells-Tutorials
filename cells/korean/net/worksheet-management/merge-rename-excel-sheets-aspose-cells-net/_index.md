@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 시트를 병합하고 이름을 바꾸는 방법: 단계별 가이드
 
 ## 소개
@@ -176,11 +169,3 @@ workbook.Save(YOUR_OUTPUT_DIRECTORY + "/outputMergeFiles.xls");
 - **무료 체험판 및 임시 라이센스**: 각 페이지에서 무료 체험판을 이용하고 테스트를 위한 임시 라이선스를 요청하세요.
 
 이 튜토리얼을 따라 하면 이제 Aspose.Cells for .NET을 사용하여 복잡한 Excel 파일 작업을 쉽게 처리할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

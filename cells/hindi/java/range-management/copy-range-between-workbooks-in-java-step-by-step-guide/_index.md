@@ -37,10 +37,6 @@ title: जावा में वर्कबुक्स के बीच र�
 url: /hi/java/range-management/copy-range-between-workbooks-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में वर्कबुक्स के बीच रेंज कॉपी करना – चरण‑दर‑चरण गाइड
 
 यदि आपको Java में **वर्कबुक्स के बीच रेंज कॉपी** करनी है, तो Aspose.Cells एक साफ़ API प्रदान करता है जो पिवट टेबल और चित्र जैसी जटिल वस्तुओं को संभालता है। यह ट्यूटोरियल दिखाता है कि कैसे **पिवट टेबल वर्कबुक कॉपी** करें, **चित्र को PowerPoint में एक्सपोर्ट** करें, और **Excel टेबल से AutoFilter हटाएँ** जबकि कोड को पढ़ने और बनाए रखने में आसान रखें।
@@ -234,8 +230,3 @@ Aspose.Cells एक चित्र को संपादन योग्य Po
 - [Aspose.Cells for Java का उपयोग करके Excel में शीट्स के बीच चित्र कॉपी करना: एक व्यापक गाइड](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Aspose.Cells Java का उपयोग करके Excel में वर्कशीट्स के बीच पेज सेटअप सेटिंग्स कॉपी करना](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
 - [वर्कबुक्स के बीच Excel वर्कशीट कॉपी करना](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

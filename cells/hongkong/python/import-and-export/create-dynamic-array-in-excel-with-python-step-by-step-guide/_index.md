@@ -30,10 +30,6 @@ title: 使用 Python 在 Excel 中建立動態陣列 – 逐步指南
 url: /zh-hant/python/import-and-export/create-dynamic-array-in-excel-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 在 Excel 中建立動態陣列 – 完整指南
 
 有沒有想過在不離開 Python 程式碼的情況下 **建立動態陣列** 公式？你並不是唯一有此需求的人。無論是自動化月報還是打造輕量級資料引擎，能夠直接在活頁簿中寫入 `SEQUENCE` 公式、重新計算，然後把溢位範圍（spill range）拉回 Python，都是顛覆性的改變。
@@ -212,8 +208,3 @@ Matrix values:
 - [Processing Data Using Array Function in Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
 - [Create Dynamic Line Charts in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
 - [Create Dynamic Excel Charts with Aspose.Cells Java&#58; A Comprehensive Guide for Developers](/cells/english/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

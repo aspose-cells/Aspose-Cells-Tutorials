@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ovládání posuvníků v Excelu pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -173,11 +166,3 @@ Nyní jste zvládli ovládání viditelnosti posuvníku v Excelu pomocí Aspose.
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Začněte optimalizovat své pracovní postupy v Excelu ještě dnes s Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

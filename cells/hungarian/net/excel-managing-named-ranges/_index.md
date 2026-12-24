@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elnevezett tartományok kezelése Excelben
 
 ## Bevezetés
@@ -32,11 +26,3 @@ Előfordulhat, hogy az elnevezett tartományok elavulttá válnak, vagy egyszer�
 Tanuld meg, hogyan másolhatsz elnevezett tartományokat Excelben az Aspose.Cells for .NET használatával részletes, lépésről lépésre szóló útmutatónkkal. Tökéletes kezdőknek.
 ### [Elnevezett tartomány eltávolítása az Excelben](./remove-named-range/)
 Tanulja meg, hogyan távolíthat el elnevezett tartományokat Excelben az Aspose.Cells for .NET használatával részletes, lépésről lépésre szóló utasításokkal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

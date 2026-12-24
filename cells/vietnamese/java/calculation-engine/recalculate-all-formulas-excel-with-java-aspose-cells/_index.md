@@ -58,10 +58,6 @@ title: Tính lại tất cả công thức Excel bằng Java Aspose.Cells
 url: /vi/java/calculation-engine/recalculate-all-formulas-excel-with-java-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tính lại tất cả công thức excel bằng Java Aspose.Cells
 
 Nếu bạn cần **tính lại tất cả công thức excel** sau khi thay đổi dữ liệu trong một workbook, hướng dẫn này sẽ chỉ cho bạn cách thực hiện trong Java. Bằng cách tải tệp Excel bằng Aspose.Cells, gọi một phương thức duy nhất và lưu kết quả, bạn có thể làm mới các mảng động và bất kỳ phép tính phụ thuộc nào trong vài giây.
@@ -260,8 +256,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Calculate Excel Formulas Java: Optimize with Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Excel Automation in Java: Load Workbooks & Apply Shared Formulas with Aspose.Cells](/cells/english/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/)
 - [Detect and Find Formulas in Excel Using Aspose.Cells for Java](/cells/english/java/formulas-functions/detect-formulas-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Промежуточный итог и расчет Excel
 
 ## Введение
@@ -34,11 +28,3 @@
 Узнайте, как создавать промежуточные итоги в Excel с помощью Aspose.Cells для .NET, с помощью этого простого пошагового руководства.
 ### [Отслеживание прецедентов в Excel](./tracing-precedents-in-excel/)
 Узнайте, как отслеживать прецеденты в Excel с помощью Aspose.Cells для .NET! Откройте для себя пошаговые руководства по коду, которые улучшат ваши навыки работы с электронными таблицами.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

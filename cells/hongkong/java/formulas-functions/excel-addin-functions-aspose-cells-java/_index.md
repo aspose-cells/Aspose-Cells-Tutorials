@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握使用 Aspose.Cells Java 註冊 Excel 外掛函數
 
 ## 介紹
@@ -210,11 +203,3 @@ workbook.save(outDir + "/test_udf.xlsx", com.aspose.cells.SaveFormat.XLSX);
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 踏上旅程，利用 Aspose.Cells 充分發揮 Java 中 Excel 函數的強大功能。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Cómo crear un libro de Excel programáticamente con C#
 url: /es/net/smart-markers-dynamic-data/how-to-create-excel-workbook-programmatically-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un libro de Excel programáticamente con C#
 
 Si necesita **crear un libro de Excel programáticamente**, este tutorial le muestra una solución completa usando marcadores inteligentes de Aspose.Cells y un objeto de datos estilo JSON. Verá cómo insertar un marcador, enlazar una matriz JSON, procesar los marcadores y guardar el resultado, todo en una única aplicación de consola C# ejecutable.
@@ -234,8 +230,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Crear libro de Excel programáticamente usando Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [Crear libro de Excel desde JSON – Guía completa de Aspose.Cells](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Cómo crear un libro de trabajo con Smart Markers – Guía de Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

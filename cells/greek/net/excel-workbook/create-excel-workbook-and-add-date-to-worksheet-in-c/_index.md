@@ -37,10 +37,6 @@ title: Δημιουργία βιβλίου εργασίας Excel και προ�
 url: /el/net/excel-workbook/create-excel-workbook-and-add-date-to-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία βιβλίου εργασίας Excel και προσθήκη ημερομηνίας σε φύλλο εργασίας σε C#
 
 Αν χρειάζεστε να **create excel workbook** προγραμματιστικά, αυτός ο οδηγός σας δείχνει πώς να **write date to excel** και **save excel file** ως βιβλίο εργασίας *.xlsx*. Θα δείτε ένα πλήρες, εκτελέσιμο παράδειγμα που αναλύει μια συμβολοσειρά ιαπωνικής αυτοκρατορικής περιόδου και αποθηκεύει το αποτέλεσμα `DateTime` στο κελί A1.
@@ -227,8 +223,3 @@ class Program
 - [Δημιουργία Βιβλίου Εργασίας Excel C# – Προσθήκη Σχολίου & Αποθήκευση ως XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [Δημιουργία Νέου Βιβλίου Εργασίας σε C# – Προσθήκη Τύπου και Αποθήκευση Αρχείου Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Δημιουργία Βιβλίου Εργασίας Excel – Αναδίπλωση Στηλών και Αποθήκευση ως XLSX](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

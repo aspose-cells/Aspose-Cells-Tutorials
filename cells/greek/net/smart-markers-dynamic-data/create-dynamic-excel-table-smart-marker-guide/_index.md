@@ -32,10 +32,6 @@ title: Δημιουργία Δυναμικού Πίνακα Excel – Οδηγό
 url: /el/net/smart-markers-dynamic-data/create-dynamic-excel-table-smart-marker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Δυναμικού Πίνακα Excel – Οδηγός Smart Marker
 
 Έχετε ποτέ χρειαστεί να **create dynamic excel table** που επεκτείνεται αυτόματα για κάθε εγγραφή στο σύνολο δεδομένων σας; Δεν είστε ο μόνος. Είτε δημιουργείτε έναν μηνιαίο πίνακα ελέγχου πωλήσεων είτε ένα πακέτο τιμολογίων ανά πελάτη, η δυνατότητα να **populate excel from json** χωρίς να γράφετε ατέλειωτους βρόχους μπορεί να εξοικονομήσει ώρες.
@@ -226,8 +222,3 @@ namespace DynamicExcelDemo
 - [Δημιουργία Πίνακα Pivot στο Excel χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Δημιουργία Δυναμικών Γραμμικών Διαγραμμάτων στο Excel χρησιμοποιώντας Aspose.Cells για .NET&#58; Οδηγός βήμα‑βήμα](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
 - [Πώς να Δημιουργήσετε Πλαίσια Ελέγχου στο Excel χρησιμοποιώντας Aspose.Cells για .NET | Tutorial Επικύρωσης Δεδομένων](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

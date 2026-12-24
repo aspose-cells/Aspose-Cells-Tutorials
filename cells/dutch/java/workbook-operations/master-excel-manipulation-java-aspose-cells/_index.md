@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-manipulatie in Java onder de knie krijgen: vormen en ActiveX-besturingselementen beheren met Aspose.Cells
 
 ## Invoering
@@ -220,11 +213,3 @@ Probeer deze oplossingen in uw volgende project te implementeren en verken verde
 - **Ondersteuningsforum**: [Aspose Ondersteuningscommunity](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog aan uw reis om Excel-manipulatie in Java onder de knie te krijgen met Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

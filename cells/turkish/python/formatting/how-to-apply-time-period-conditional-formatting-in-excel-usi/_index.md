@@ -79,10 +79,6 @@ title: Python kullanarak Excel'de zaman dilimi koşullu biçimlendirme nasıl uy
 url: /tr/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Python kullanarak zaman periyodu koşullu biçimlendirmeyi nasıl uygularsınız
 
 Bir Excel dosyasında **time period conditional formatting**'e ihtiyacınız varsa, bu öğretici Python ile bunu tam olarak nasıl yapacağınızı gösterir. Bir çalışma kitabı oluşturan, dünün tarihlerini vurgulayan ve sadece birkaç satır kodla **save workbook as XLSX** yapan eksiksiz, çalıştırılabilir bir örnek göreceksiniz.
@@ -255,8 +251,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells .NET Kullanarak Excel'de Koşullu Biçimlendirmeyi Ustalıkla Öğrenin: Kapsamlı Bir Rehber](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [Aspose.Cells .NET Ustalığı: Excel'de Alternatif Satırlara Koşullu Biçimlendirme Uygulama](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
 - [Aspose.Cells for .NET ve C# Kullanarak Excel'de Özel Yazı Tipleriyle Koşullu Biçimlendirmeyi Ustalıkla Öğrenin](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

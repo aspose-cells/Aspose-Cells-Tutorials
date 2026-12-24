@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Batas pada Sel di Excel
 
 ## Bevezetés
@@ -118,11 +112,3 @@ Untuk dukungan, Anda dapat mengunjungi Aspose.Cells [támogató fórum](https://
 Ya, Anda dapat meminta lisensi sementara [itt](https://purchase.aspose.com/temporary-license/).
 ### Bisakah saya menyesuaikan lebih dari sekadar batas menggunakan Aspose.Cells?
 Tentu saja! Anda dapat mengubah warna sel, font, rumus, dan banyak lagi. Kemungkinannya tidak terbatas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

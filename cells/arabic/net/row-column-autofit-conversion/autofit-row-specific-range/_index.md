@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ملاءمة الصف تلقائيًا في نطاق محدد Aspose.Cells .NET
 
 ## مقدمة
@@ -95,12 +89,3 @@ Aspose.Cells عبارة عن مكتبة .NET قوية لإدارة مستندا�
 بالتأكيد! يمكنك الحصول على [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) لاستكشاف قدرات المكتبة بشكل كامل دون قيود.
 ### كيف يمكنني الحصول على الدعم لـ Aspose.Cells؟  
 للحصول على الدعم، يمكنك زيارة [منتديات Aspose](https://forum.aspose.com/c/cells/9) حيث يمكنك طرح الأسئلة ومشاركة الأفكار مع مستخدمين آخرين.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Как использовать лямбда‑выражения в C# �
 url: /ru/net/formulas-functions/how-to-use-lambda-in-c-with-excel-formulas-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать Lambda в C# с формулами Excel – Полное руководство
 
 Когда‑то задавались вопросом **как использовать lambda**, когда автоматизируете Excel из C#? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно объединить мощь новых динамических функций массивов Excel с возможностью `LAMBDA` в C#. Хорошая новость? На самом деле всё довольно просто, как только вы видите, как части сочетаются.
@@ -250,8 +246,3 @@ Hyperbolic cotangent of 1: 1.31303528549933
 - **Edge case:** Когда в книге есть формулы, зависящие от волатильных функций (например, `NOW()`), вызывайте `workbook.Calculate()` после установки всех формул, чтобы всё было актуально.  
 - **Performance note:** Для огромных разливов рекомендуется ограничить размер в вызове `EXPAND`; иначе можно выделить больше памяти, чем требуется.  
 - **Compatibility:** The `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

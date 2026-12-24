@@ -22,10 +22,6 @@ title: إنشاء دفتر عمل C# – تصدير DataTable إلى Excel مع 
 url: /ar/net/excel-data-export-retrieval/create-workbook-c-export-datatable-to-excel-with-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل C# – تصدير DataTable إلى Excel مع التنسيق
 
 هل احتجت يوماً إلى **create workbook C#** وتفريغ `DataTable` إلى Excel مع تنسيق مخصص؟ لست وحدك. في العديد من تطبيقات الأعمال، المتطلب هو إخراج جدول بيانات منسق بشكل جميل يمكن للمستخدم غير التقني فتحه وفهمه على الفور.  
@@ -285,8 +281,3 @@ class ExcelExporter
         // Optional polish
         worksheet.AutoFitColumns();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

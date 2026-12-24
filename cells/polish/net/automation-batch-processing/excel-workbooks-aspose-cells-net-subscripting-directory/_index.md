@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak tworzyć skoroszyty programu Excel za pomocą Aspose.Cells .NET: Indeksowanie komórek i zarządzanie katalogami
 
 dzisiejszym świecie opartym na danych automatyzacja tworzenia skoroszytów programu Excel może znacznie zwiększyć produktywność i zapewnić spójność formatowania dokumentów. Jeśli chcesz wykorzystać te korzyści, używając języka C# i Aspose.Cells dla platformy .NET, ten kompleksowy przewodnik jest tutaj, aby Ci pomóc. Ten samouczek przeprowadzi Cię przez proces tworzenia skoroszytu programu Excel od podstaw, konfigurowania stylów komórek i wydajnego zarządzania katalogami.
@@ -188,11 +181,3 @@ Gotowy na głębsze zanurzenie? Spróbuj wdrożyć te techniki w swoich projekta
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Ten przewodnik wyposażył Cię w wiedzę, aby opanować tworzenie i manipulację skoroszytem Excela przy użyciu Aspose.Cells dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

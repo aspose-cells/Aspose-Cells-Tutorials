@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Cancella tutte le interruzioni di pagina
 
 ## Introduzione
@@ -113,11 +107,3 @@ Puoi richiedere una licenza temporanea per sbloccare tutte le funzionalità di A
 
 ### Quali formati supporta Aspose.Cells?
 Aspose.Cells supporta vari formati di fogli di calcolo, tra cui XLS, XLSX, CSV e altri.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ajouter des filigranes WordArt aux graphiques Excel avec Aspose.Cells .NET : guide étape par étape
 
 ## Introduction
@@ -191,11 +184,3 @@ Dans ce tutoriel, nous avons découvert comment ajouter des filigranes WordArt �
 - [Informations sur l'essai gratuit et la licence temporaire](https://releases.aspose.com/cells/net/)
 
 En suivant ce guide, vous devriez désormais maîtriser l'utilisation d'Aspose.Cells pour ajouter des filigranes WordArt dans des graphiques Excel avec .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

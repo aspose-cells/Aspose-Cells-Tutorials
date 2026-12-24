@@ -57,10 +57,6 @@ title: 如何在 Java 中建立具有貨幣格式及粗體字的 Excel 工作簿
 url: /zh-hant/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中建立具貨幣格式與粗體字體的 Excel 活頁簿
 
 如果您需要 **程式化建立 Excel 活頁簿**，本教學將一步步示範。 我們會說明如何建立活頁簿、套用貨幣格式、加入粗體字體，並使用 Aspose.Cells 的 **how to import style** 功能，讓每個匯入的儲存格都保持一致的樣式。
@@ -246,7 +242,6 @@ public class StyleArrayImportTutorial {
 
 準備好接受下一個挑戰了嗎？試著加入條件格式、嵌入圖表，或將活頁簿匯出為 PDF——同時仍可重複使用相同的 style‑array 技巧。 Happy coding！
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南的技巧密切相關，能幫助您進一步掌握 API 功能並探索其他實作方式：
@@ -254,8 +249,3 @@ public class StyleArrayImportTutorial {
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [How to Style Excel Cells and Add Hyperlinks Using Aspose.Cells for Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

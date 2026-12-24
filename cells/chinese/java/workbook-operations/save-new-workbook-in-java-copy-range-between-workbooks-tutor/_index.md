@@ -33,10 +33,6 @@ title: 在 Java 中保存新工作簿 – 工作簿之间复制范围教程
 url: /zh/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中保存新工作簿 – 工作簿之间复制范围教程
 
 是否曾经需要在将数据从一个 Excel 文件移动到另一个文件后 **保存新工作簿**，但不确定如何保留原始样式？您并不孤单。在许多企业应用中，我们必须将 **Excel 范围** 从模板转移到用户生成的文件，而关键是确保格式在传输过程中保持不变。
@@ -207,8 +203,3 @@ Destination workbook saved successfully.
 - [如何在 Aspose.Cells Java 中使用工作簿范围实现命名范围，以增强 Excel 数据管理](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 保存 Excel 工作簿 – 完整指南](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [使用 Aspose.Cells 的 Java 保存 Excel 文件 – 精通工作簿自动化](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

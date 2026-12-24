@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 工作表页面设置功能
 
 ## 介绍
@@ -82,11 +76,3 @@ Aspose.Cells 的一项重要功能是能够将页面设置从一个工作表复�
 本指南简单易懂，助您了解如何在 Aspose.Cells for .NET 中实现工作表的打印质量。非常适合高效管理 Excel 文档。
 ### [在工作表中实现打印标题](./implement-print-title/)
 通过这个简单的分步教程，了解如何使用 Aspose.Cells for .NET 在 Excel 工作表中实现打印标题。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

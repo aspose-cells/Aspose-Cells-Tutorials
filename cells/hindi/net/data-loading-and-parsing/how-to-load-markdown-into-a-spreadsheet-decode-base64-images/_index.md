@@ -22,10 +22,6 @@ title: मार्कडाउन को स्प्रेडशीट मे�
 url: /hi/net/data-loading-and-parsing/how-to-load-markdown-into-a-spreadsheet-decode-base64-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Load Markdown into a Spreadsheet – Decode Base64 Images
 
 **How to load markdown into a spreadsheet** एक आम चुनौती है जब आपको दस्तावेज़ को ऐसे डेटा में बदलना होता है जिसे विश्लेषण, फ़िल्टर या गैर‑तकनीकी हितधारकों के साथ साझा किया जा सके। यदि आपके markdown में एम्बेडेड चित्र Base64 स्ट्रिंग्स के रूप में संग्रहीत हैं, तो आयात के दौरान base64 छवियों को डिकोड करना आवश्यक है ताकि वर्कबुक में वास्तविक चित्र दिखें, न कि गड़बड़ टेक्स्ट।
@@ -182,8 +178,3 @@ foreach (Picture pic in workbook.Worksheets[0].Pictures)
 अगला कदम तैयार है? जेनरेटेड worksheets में कस्टम स्टाइलिंग जोड़ें, विभिन्न हेडिंग लेवल्स के साथ प्रयोग करें, या workbook को CSV में एक्सपोर्ट करके डाउनस्ट्रीम डेटा पाइपलाइन बनाएं। आपने अभी‑अभी जो अवधारणाएँ सीखीं—markdown लोड करना, Base64 इमेज हैंडल करना, और worksheets गिनना—वे कई ऑटोमेशन परिदृश्यों के बिल्डिंग ब्लॉक्स हैं।
 
 Happy coding, and feel free to drop a comment if you hit any snags!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

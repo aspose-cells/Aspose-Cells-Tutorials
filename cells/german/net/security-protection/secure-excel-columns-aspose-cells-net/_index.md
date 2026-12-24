@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So sichern Sie bestimmte Spalten in einem Excel-Arbeitsblatt mit Aspose.Cells .NET
 
 Nutzen Sie die Vorteile der sicheren Datenverwaltung in Ihren Excel-Dateien, indem Sie lernen, wie Sie bestimmte Arbeitsblattspalten mit Aspose.Cells für .NET schützen. Diese robuste Bibliothek eignet sich perfekt für die Tabellenkalkulation.
@@ -156,11 +149,3 @@ Besuchen Sie die [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells
 - **Kostenlose Testversion**: [Kostenlos testen](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz**: [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

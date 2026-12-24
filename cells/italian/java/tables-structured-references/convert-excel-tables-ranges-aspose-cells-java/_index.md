@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertire le tabelle di Excel in intervalli utilizzando Aspose.Cells Java: una guida completa
 
 ## Introduzione
@@ -174,12 +167,3 @@ Approfondisci con queste risorse:
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Sfrutta Aspose.Cells per i tuoi progetti Java e semplifica subito la gestione dei file Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

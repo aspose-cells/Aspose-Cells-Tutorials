@@ -65,12 +65,6 @@ url: /id/java/advanced-excel-charts/data-labeling/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF dari Buku Kerja Excel dan Tambahkan Label dengan Aspose.Cells untuk Java
 
 Dalam tutorial ini Anda akan belajar **cara membuat PDF dari file Excel** secara programatis menggunakan Aspose.Cells untuk Java. Kami akan memandu Anda membuat buku kerja Excel baru, menambahkan baris header, memberi label pada kolom, menyisipkan gambar, dan akhirnya mengekspor lembar ke dokumen PDF. Penambahan label yang tepat mengubah angka mentah menjadi informasi yang berarti, membuat spreadsheet Anda lebih mudah dibaca, dianalisis, dan dibagikan kepada pemangku kepentingan.
@@ -250,12 +244,3 @@ Anda kini memiliki panduan lengkap end‑to‑end untuk **membuat PDF dari file 
 - [Buat & Akses Lembar Excel, Tambahkan Bookmark PDF Menggunakan Aspose.Cells untuk Java](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Cara Membuat dan Menyimpan Buku Kerja Excel sebagai SVG menggunakan Aspose.Cells untuk Java](/cells/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Simpan File Excel Java dengan Aspose.Cells – Menguasai Otomasi Buku Kerja](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

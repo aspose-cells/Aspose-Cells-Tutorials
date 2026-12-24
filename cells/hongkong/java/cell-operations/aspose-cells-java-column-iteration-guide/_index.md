@@ -67,10 +67,6 @@ url: /zh-hant/java/cell-operations/aspose-cells-java-column-iteration-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 處理大型 Excel 檔案的 Aspose.Cells Java 迭代
 釋放使用 Aspose.Cells for Java 操作 Excel 試算表的資料處理威力！本完整指南將帶領您逐步了解如何在 Excel 檔案中迭代欄位，展示如何有效運用此功能——尤其在您需要**處理大型 Excel 檔案**時。
 
@@ -253,10 +249,3 @@ A: 確保 JAR 已加入專案相依性，且沒有版本衝突。
 - [如何在不載入圖表的情況下使用 Aspose.Cells for Java 載入 Excel 檔案：完整指南](/cells/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [在 Java 中使用 Aspose.Cells 載入並迭代 Excel 列：完整指南](/cells/java/workbook-operations/excel-manipulation-aspose-cells-java/)
 - [精通 Java 工作簿操作：使用 Aspose.Cells 載入 Excel 檔案與管理命名範圍](/cells/java/workbook-operations/aspose-cells-java-load-workbook-manage-named-ranges/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

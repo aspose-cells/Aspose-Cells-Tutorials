@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java を使用して Excel セル内のテキストを回転する方法
 
 ## 導入
@@ -145,11 +138,3 @@ A: をご覧ください [Aspose.Cells ドキュメント](https://reference.asp
 - **無料トライアル:** [Aspose.Cells 無料トライアル](https://releases.aspose.com/cells/java/)
 - **一時ライセンス:** [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート：** [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

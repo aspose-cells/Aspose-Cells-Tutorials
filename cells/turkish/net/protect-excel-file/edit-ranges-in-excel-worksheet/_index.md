@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Sayfasındaki Aralıkları Düzenle
 
 ## giriiş
@@ -158,11 +152,3 @@ Bu eğitim .NET'e odaklansa da Aspose.Cells, Java ve Cloud API'leri de dahil olm
 
 ### Aspose.Cells hakkında daha fazla bilgiyi nerede bulabilirim?  
 Tam dokümantasyonu inceleyebilirsiniz [Burada](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel에서 정규식 바꾸기를 수행하는 방법: 포괄적인 가이드
 
 ## 소개
@@ -171,11 +164,3 @@ Excel 자동화 기능을 더욱 향상시키려면 데이터 검증이나 차�
 - 무료 체험: [무료 체험판 받기](https://releases.aspose.com/cells/java/)
 - 임시 면허: [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - 지원하다: [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

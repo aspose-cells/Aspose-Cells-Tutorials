@@ -59,10 +59,6 @@ title: Udostępnij port kontenera w Dockerze – Kompletny przewodnik po Dockerf
 url: /pl/python/import-and-export/expose-container-port-in-docker-full-dockerfile-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Udostępnianie portu kontenera w Docker – Pełny przewodnik po Dockerfile
 
 Zastanawiałeś się kiedyś, jak **udostępnić port kontenera**, gdy konteneryzujesz API w Pythonie? Nie jesteś sam. Większość programistów napotyka ten sam problem: aplikacja działa lokalnie, ale po umieszczeniu w Dockerze nie jest dostępna z zewnątrz. W tym tutorialu przejdziemy przez kompletny Dockerfile, który nie tylko **udostępnia port kontenera**, ale także **ustawia katalog roboczy docker**, **dockerfile copy app**, oraz **kopiuje źródła do kontenera** — wszystkie elementy potrzebne do **dockerize python api** bez problemów.
@@ -288,17 +284,10 @@ Zaczęliśmy od prostej aplikacji Flask, wybraliśmy solidny obraz bazowy, **doc
 - **Wdrożenie logowania** na stdout, aby Docker mógł je przechwytywać.
 - **Zabezpiecz API** przy użyciu HTTPS
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz krok‑po‑kroku wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i eksplorować alternatywne podejścia w własnych projektach.
 
 - [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step-by-Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Copy Data in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

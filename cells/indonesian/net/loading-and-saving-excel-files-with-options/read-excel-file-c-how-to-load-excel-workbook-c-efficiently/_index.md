@@ -48,10 +48,6 @@ title: Membaca File Excel C# – Cara Memuat Workbook Excel C# Secara Efisien
 url: /id/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baca File Excel C# – Panduan Lengkap Memuat Workbook Excel
 
 Pernah bertanya-tanya bagaimana cara **read Excel file C#** tanpa berurusan dengan COM interop atau trik CSV yang berantakan? Anda tidak sendirian. Dalam banyak proyek—baik itu pembuat laporan keuangan atau alat migrasi data—Anda akan perlu **load Excel workbook C#** dengan cepat, aman, dan dengan fidelitas penuh.  
@@ -283,8 +279,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara Memuat Workbook Excel Tanpa Nama Terdefinisi Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Penanganan File Excel Efisien: Memuat File Tanpa Grafik Menggunakan Aspose.Cells .NET](/cells/english/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
 - [Cara Memuat Workbook Excel & Menetapkan Ukuran Printer Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So rendern Sie ein leeres Arbeitsblatt als PNG-Bild mit Aspose.Cells für .NET
 
 ## Einführung
@@ -160,12 +153,3 @@ Sind Sie bereit, die Lösung zu implementieren? Tauchen Sie tiefer ein und entde
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Nutzen Sie diese Ressourcen, um Ihr Verständnis und Ihre Anwendung von Aspose.Cells für .NET zu vertiefen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

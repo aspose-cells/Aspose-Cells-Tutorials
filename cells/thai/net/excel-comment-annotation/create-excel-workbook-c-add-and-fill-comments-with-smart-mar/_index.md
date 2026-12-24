@@ -22,10 +22,6 @@ title: สร้าง Excel Workbook ด้วย C# – เพิ่มแล�
 url: /th/net/excel-comment-annotation/create-excel-workbook-c-add-and-fill-comments-with-smart-mar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook C# – เพิ่มและเติมคอมเมนต์ด้วย Smart Markers
 
 เคยต้องการ **create Excel workbook C#** และสงสัยว่าจะฝังคอมเมนต์ที่อัปเดตอัตโนมัติได้อย่างไร? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์การรายงานคุณต้องการคอมเมนต์ในเซลล์ที่บอกว่า *“Created by Alice on 2024‑07‑15”* โดยไม่ต้องเขียนชื่อหรือวันที่แบบคงที่ทุกครั้ง  
@@ -242,8 +238,3 @@ A: ดึง worksheet เป้าหมาย (`workbook.Worksheets["MySheet"]
 เราได้เดินผ่านกระบวนการทั้งหมดของ **create excel workbook c#**, **add comment to excel**, และ **fill excel comment** ด้วย Smart Markers. โซลูชันนี้กระชับ, ใช้ซ้ำได้, และพร้อมสำหรับการผลิต  
 
 ลองใช้งาน, ปรับ placeholder ตามต้องการ, แล้วให้ไลบรารีจัดการงานหนักให้คุณ. หากเจออุปสรรคใด ๆ, ทิ้งคอมเมนต์ไว้ด้านล่าง—Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

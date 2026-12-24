@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Afficher des tableaux croisés dynamiques avec Aspose.Cells Java : formes compactes, hiérarchiques et tabulaires
 
 ## Introduction
@@ -185,12 +178,3 @@ Explorez des fonctionnalités plus avancées d'Aspose.Cells en plongeant dans so
 - **Licence temporaire :** [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/) 
 
 Essayez d'implémenter ces solutions dans vos projets et explorez les puissantes fonctionnalités d'Aspose.Cells Java. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

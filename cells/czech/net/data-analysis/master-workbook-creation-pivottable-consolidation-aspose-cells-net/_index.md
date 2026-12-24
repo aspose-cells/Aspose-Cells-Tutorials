@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí tvorby sešitů a konsolidace kontingenčních tabulek pomocí Aspose.Cells .NET pro analýzu dat
 
 Odemkněte potenciál Aspose.Cells .NET vytvářením sešitů z existujících souborů aplikace Excel a použitím výkonných konsolidačních funkcí, jako jsou Average a DistinctCount. Tato komplexní příručka vás provede každým krokem a zdokonalí vaše dovednosti v manipulaci s daty v prostředí .NET.
@@ -196,11 +189,3 @@ Jste připraveni posunout automatizaci Excelu na další úroveň? Vyzkoušejte 
 - **Stáhnout:** [Vydání Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Zakoupení licence:** [Koupit Aspose.Cells](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze a dočasná licence:** [Bezplatná zkušební verze Aspose](https://releases.aspose.com/cells/net/), [Dočasná licence](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

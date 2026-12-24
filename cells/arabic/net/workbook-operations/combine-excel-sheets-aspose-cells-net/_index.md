@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية دمج جداول بيانات Excel في ملف نصي واحد باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -188,12 +181,3 @@ A1: نعم، يدعم Aspose.Cells مجموعة واسعة من التنسيقا
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 جرّب هذه الأدوات والتقنيات لإتقان إدارة بيانات Excel في تطبيقات .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

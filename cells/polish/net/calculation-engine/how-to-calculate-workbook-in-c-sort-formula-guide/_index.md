@@ -23,10 +23,6 @@ title: Jak obliczyć skoroszyt w C# – Przewodnik po sortowaniu i formułach
 url: /pl/net/calculation-engine/how-to-calculate-workbook-in-c-sort-formula-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak obliczyć skoroszyt w C# – Przewodnik po Sort i Formułach
 
 Zastanawiałeś się kiedyś **jak obliczyć wartości w skoroszycie** w locie, bez otwierania Excela? Nie jesteś sam. W wielu scenariuszach automatyzacji musisz utworzyć plik Excel, wstawić kilka liczb, posortować je i pobrać wyniki z powrotem do swojej aplikacji .NET — wszystko programowo.  
@@ -213,8 +209,3 @@ Co dalej? Spróbuj połączyć to z innymi funkcjami, takimi jak `FILTER`, `UNIQ
 Śmiało eksperymentuj — zamień liczby, zmień zakres lub połącz ze sobą wiele formuł. Automatyzacja polega na szybkim iterowaniu, a teraz masz solidną podstawę do dalszego rozwoju.
 
 Miłego kodowania i niech Twoje skoroszyty zawsze obliczają dokładnie tak, jak oczekujesz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

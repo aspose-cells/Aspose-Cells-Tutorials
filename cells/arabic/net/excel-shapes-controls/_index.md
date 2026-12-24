@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # أشكال وعناصر التحكم في Excel
 
 ## مقدمة
@@ -50,7 +44,6 @@ Aspose.Cells لـ .NET هي مكتبتك المفضلة للتعامل مع مل
 مع Aspose.Cells، يمكنك إنجاز أكثر بكثير من مجرد إدخال بيانات أساسية. هل تريد إضافة [صندوق المجموعة](./add-group-box-to-worksheet-excel/) للحفاظ على عناصر التحكم ذات الصلة معًا أو [مربع الاختيار](./add-checkbox-to-worksheet-excel/) لتمييز المهام بأنها منجزة؟ كل ذلك يتطلب بضعة أسطر من التعليمات البرمجية. وإذا كنت بحاجة إلى إنشاء نماذج تفاعلية، [زر الراديو](./add-radio-button-to-worksheet-excel/) سوف يوضح لك البرنامج التعليمي كيفية إضافة خيارات الاختيار الفردي بسلاسة.
 
 ## تبسيط تفاعل البيانات المعقدة
-
 
 ال [شريط التمرير](./add-scroll-bar-to-worksheet-excel/) هذه الميزة مثالية لمجموعات البيانات الكبيرة، حيث يحتاج المستخدمون إلى التنقل بسرعة دون فقدان موقعهم. ومع دروس تعليمية مفصلة لكل عنصر تحكم، بدءًا من الأشكال الأساسية مثل [السهام](./add-arrow-head-to-shape-excel/) إلى أشياء معقدة مثل [عناصر التحكم المستطيلة](./add-rectangle-control-to-worksheet-excel/)ستتعلم كيفية تحسين كل جانب من جوانب ملفات Excel الخاصة بك.
 
@@ -97,11 +90,3 @@ Aspose.Cells لـ .NET هي مكتبتك المفضلة للتعامل مع مل
 تعلم كيفية إضافة عناصر التحكم في السطر وتخصيصها في أوراق عمل Excel باستخدام Aspose.Cells لـ .NET في هذا البرنامج التعليمي الشامل.
 ### [إضافة التحكم بالقوس مع نقاط الاتصال](./add-arc-control-with-connection-points/)
 اكتشف كيفية إضافة عناصر التحكم بالقوس مع نقاط الاتصال باستخدام Aspose.Cells لـ .NET في هذا الدليل المفصل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # JavaでAspose.Cellsを使用してExcelのスレッドコメントを編集する
 
 Excelはコラボレーションとデータ管理に不可欠ですが、スレッド化されたコメントをプログラムで編集するのは難しい場合があります。このチュートリアルでは、Aspose.Cellsライブラリを使用して、JavaでExcelファイル内のスレッド化されたコメントを効率的に編集する方法を説明します。
@@ -161,12 +154,3 @@ Aspose.Cells for Java を使用して Excel のスレッドコメントを編集
 - **無料トライアル**： [Aspose.Cellsを無料でお試しください](https://releases.aspose.com/cells/java/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

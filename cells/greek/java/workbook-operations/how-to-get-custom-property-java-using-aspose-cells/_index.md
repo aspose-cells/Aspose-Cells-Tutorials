@@ -60,10 +60,6 @@ title: Πώς να αποκτήσετε προσαρμοσμένη ιδιότη�
 url: /el/java/workbook-operations/how-to-get-custom-property-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να λάβετε προσαρμοσμένη ιδιότητα java χρησιμοποιώντας Aspose.Cells
 
 Αν χρειάζεστε **να λάβετε προσαρμοσμένη ιδιότητα java** για ένα βιβλίο εργασίας XLSB, αυτό το tutorial σας παρουσιάζει μια πλήρη λύση. Θα περάσουμε βήμα‑βήμα πώς να **ανακτήσετε την τιμή μιας προσαρμοσμένης ιδιότητας** από ένα φύλλο εργασίας χρησιμοποιώντας Aspose.Cells για Java.
@@ -233,8 +229,3 @@ for (int i = 0; i < workbook.getWorksheets().getCount(); i++) {
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [How to Create a Custom Static Value Function in Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

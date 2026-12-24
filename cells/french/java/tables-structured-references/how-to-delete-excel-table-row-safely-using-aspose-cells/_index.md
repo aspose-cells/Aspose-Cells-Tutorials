@@ -49,10 +49,6 @@ title: Comment supprimer en toute sécurité une ligne de tableau Excel à l'aid
 url: /fr/java/tables-structured-references/how-to-delete-excel-table-row-safely-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment supprimer en toute sécurité une ligne de tableau Excel avec Aspose.Cells
 
 Si vous avez besoin de **supprimer une ligne de tableau Excel** sans rompre la structure du tableau, ce guide montre une approche fiable avec Aspose.Cells pour Java. Vous verrez un exemple complet et exécutable qui capture l’exception de sécurité et enregistre le classeur après la tentative de suppression.
@@ -287,8 +283,3 @@ Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient s
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [How to Delete a Column in Excel Using Aspose.Cells .NET in C# - A Comprehensive Guide](/cells/english/net/worksheet-management/delete-column-aspose-cells-dotnet-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

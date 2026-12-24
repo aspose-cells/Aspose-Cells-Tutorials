@@ -7,10 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة الصفوف والأعمدة
 
 ## مقدمة
@@ -112,10 +108,3 @@
 ### [كيفية استخدام WRAPCOLS لتقسيم صف إلى أعمدة في C#](./how-to-use-wrapcols-to-split-a-row-into-columns-in-c/)
 دليل خطوة بخطوة لاستخدام دالة WRAPCOLS لتقسيم صف إلى أعمدة متعددة في Excel باستخدام C#.
 ### [نقل الخلايا للأعلى في Excel باستخدام C# – دليل كامل](./shift-cells-up-in-excel-with-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

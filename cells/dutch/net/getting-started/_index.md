@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aan de slag met Aspose.Cells voor .NET
 
 ## Invoering
@@ -65,12 +58,3 @@ Ontdek gespecialiseerde technieken voor het initialiseren van Excel-werkmappen e
 
 ### [Mappen instellen en werkmappen maken met Aspose.Cells .NET](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 Leer hoe u uw projectmappen correct structureert en programmatisch Excel-werkmappen maakt met Aspose.Cells voor .NET. Deze tutorial demonstreert best practices voor bestandsorganisatie en werkmapbeheer in .NET-toepassingen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

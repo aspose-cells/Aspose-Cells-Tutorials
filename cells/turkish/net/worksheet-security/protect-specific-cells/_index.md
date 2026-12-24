@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells'i kullanarak Çalışma Sayfasındaki Belirli Hücreleri Koruyun
 
 ## giriiş
@@ -106,11 +100,3 @@ Evet, Aspose.Cells, tüm satırları veya sütunları, `IsLocked` satırlar veya
 Bir çalışma sayfasının korumasını kaldırmak için şunu kullanın: `Unprotect()` koruma sırasında bir parola belirlenmişse isteğe bağlı olarak parolanın sağlanması yöntemi.
 ### Formül veya grafik eklemek gibi diğer Excel işlemlerinde Aspose.Cells'i kullanabilir miyim?
 Kesinlikle! Aspose.Cells, formül ekleme, grafik oluşturma ve daha fazlası dahil olmak üzere çok çeşitli Excel işlemlerini gerçekleştirmenize olanak tanıyan güçlü bir kütüphanedir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

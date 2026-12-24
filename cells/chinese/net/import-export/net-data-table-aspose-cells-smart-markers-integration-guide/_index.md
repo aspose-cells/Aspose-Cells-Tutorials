@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 将 .NET DataTable 与 Aspose.Cells 智能标记集成：分步指南
 
 ## 介绍
@@ -176,12 +169,3 @@ workbook.Save(System.IO.Path.Combine(outputDir, "output.xlsx"), SaveFormat.Xlsx)
 - **下载**： [Aspose.Cells 发布](https://releases.aspose.com/cells/net/)
 - **购买许可证**： [购买 Aspose.Cells](https://purchase.aspose.com/buy)
 - **免费试用**： [获取免费试用](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

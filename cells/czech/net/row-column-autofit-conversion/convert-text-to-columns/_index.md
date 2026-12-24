@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod textu do sloupců v Aspose.Cells .NET
 
 ## Zavedení
@@ -100,12 +94,3 @@ V případě jakýchkoli dotazů nebo problémů můžete navštívit [Fórum po
 Rozhodně! Díky srozumitelným příkladům a rozsáhlé dokumentaci se s tím rychle zorientují i začátečníci.
 ### Jaké další funkce nabízí Aspose.Cells?
 Kromě manipulace s textem podporuje Aspose.Cells tvorbu grafů, ověřování dat, výpočty vzorců a mnoho dalšího!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

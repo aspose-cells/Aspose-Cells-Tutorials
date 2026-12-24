@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Classeurs Excel dynamiques avec Aspose.Cells .NET
 
 ## Introduction
@@ -182,11 +175,3 @@ Ce tutoriel propose un guide complet sur la création de classeurs dynamiques av
    - Une bibliothèque puissante qui permet aux développeurs de travailler avec des feuilles de calcul Excel dans un environnement .NET, offrant des fonctionnalités telles que la création de classeurs, la manipulation de données et les calculs de formules.
 2. **Comment installer Aspose.Cells pour .NET ?**
    - Utilisez les commandes .NET CLI ou Package Manager Console fournies ci-dessus.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

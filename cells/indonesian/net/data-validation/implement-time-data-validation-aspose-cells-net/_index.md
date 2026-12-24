@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Validasi Data Waktu Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -181,11 +174,3 @@ A5: Tentu saja. Ulangi setiap lembar kerja `Validations` koleksi untuk menetapka
 - **Támogatás**: [Közösségi fórum](https://forum.aspose.com/c/cells/9)
 
 Panduan komprehensif ini membekali Anda dengan pengetahuan dan alat untuk mengimplementasikan validasi data waktu di Excel menggunakan Aspose.Cells for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

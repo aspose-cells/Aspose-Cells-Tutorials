@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-tablonun Görüntüleme Sekmesi
 
 ## giriiş
@@ -101,11 +95,3 @@ Evet, Aspose.Cells Excel dosyalarını PDF, HTML, CSV ve daha birçok formata d�
 
 ### Aspose.Cells için ücretsiz deneme sürümü var mı?
 Evet, indirebilirsiniz [ücretsiz deneme burada](https://releases.aspose.com/) Satın almadan önce Aspose.Cells'in tüm özelliklerini keşfetmek için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

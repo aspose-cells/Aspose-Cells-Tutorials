@@ -48,10 +48,6 @@ title: Bädda in teckensnitt i HTML – Konvertera Excel till HTML och spara arb
 url: /sv/java/excel-import-export/embed-fonts-in-html-convert-excel-to-html-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bädda in teckensnitt i HTML – Konvertera Excel till HTML & Spara arbetsbok
 
 Har du någonsin behövt **bädda in teckensnitt i HTML** när du *konverterar Excel till HTML*? Kanske bygger du en rapportportal och standardwebbteckensnitten räcker inte till. Den goda nyheten är att du inte behöver nöja dig med den tråkiga, generiska looken—Aspose.Cells låter dig packa exakt de teckensnitt du använde i kalkylbladet rakt in i den genererade HTML‑filen.
@@ -224,8 +220,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger på tekni
 - [Konvertera Excel till HTML i Java med Aspose.Cells: En steg‑för‑steg‑guide](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Exportera Excel till HTML med Aspose.Cells för Java: En komplett guide](/cells/english/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
 - [Exportera Excel till HTML med IStreamProvider & Aspose.Cells för Java: En omfattande guide](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

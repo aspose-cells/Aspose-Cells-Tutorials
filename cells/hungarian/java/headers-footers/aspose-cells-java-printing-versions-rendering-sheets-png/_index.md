@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cím: Aspose.Cells Java elsajátítása: Nyomtatási verziók és üres lapok renderelése PNG formátumban
 
 ## Bevezetés
@@ -176,11 +169,3 @@ Készen állsz kipróbálni az Aspose.Cells teljes potenciálját? Kezdd el a me
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

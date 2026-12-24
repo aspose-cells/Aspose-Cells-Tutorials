@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Display Formulas in Excel with Aspose.Cells .NET
 ## Introduction
 Struggling with manually checking formulas in Excel? Whether you’re a data analyst, financial manager, or developer, accurate spreadsheet calculations are crucial. Switching between viewing cell values and their underlying formulas is essential for accuracy and transparency.
@@ -180,12 +173,3 @@ Ready to take your Excel management skills to the next level? Try implementing t
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Explore these resources to deepen your understanding and enhance your skills in handling Excel files with Aspose.Cells .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

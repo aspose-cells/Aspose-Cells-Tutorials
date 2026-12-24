@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een benoemd celbereik maken in Excel
 
 ## Invoering
@@ -153,11 +147,3 @@ Aspose.Cells ondersteunt voornamelijk .NET-talen zoals C#, VB.NET en meer.
 
 ### Waar kan ik aanvullende documentatie voor Aspose.Cells vinden?
 Uitgebreide documentatie en voorbeelden vindt u op de [Aspose.Cells Documentatiepagina](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

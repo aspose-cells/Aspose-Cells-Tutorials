@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestire gli oggetti annidati con i marcatori intelligenti Aspose.Cells
 
 ## Introduzione
@@ -103,11 +97,3 @@ Puoi provare un [prova gratuita qui](https://releases.aspose.com/) prima di effe
 Sentiti libero di accedere al [Forum di supporto di Aspose](https://forum.aspose.com/c/cells/9) per qualsiasi domanda.
 ### Posso gestire strutture dati annidate complesse?  
 Assolutamente! Aspose.Cells è progettato per gestire in modo efficiente oggetti nidificati complessi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

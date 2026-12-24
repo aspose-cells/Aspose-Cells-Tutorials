@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come rimuovere interruzioni di pagina specifiche in una cartella di lavoro .NET utilizzando Aspose.Cells
 
 ## Introduzione
@@ -174,11 +167,3 @@ A5: Scopri la loro completa [documentazione](https://reference.aspose.com/cells/
 - **Prova gratuita:** [Per iniziare](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea:** [Richiedi qui](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto:** [Supporto Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

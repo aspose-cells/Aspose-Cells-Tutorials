@@ -39,10 +39,6 @@ title: Créer un classeur Excel avec des propriétés personnalisées en Java �
 url: /fr/java/workbook-operations/create-excel-workbook-with-custom-properties-in-java-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel avec des propriétés personnalisées en Java – guide étape par étape
 
 Si vous devez **créer un classeur Excel** de manière programmatique, ce tutoriel vous montre exactement comment procéder. Vous verrez comment ajouter une propriété personnalisée telle qu'un auteur, enregistrer le fichier en tant que classeur XLSB, et vérifier que la propriété persiste.  
@@ -241,8 +237,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Create Excel Workbook and Add Labels with Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Add Worksheets in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anzeigen und Ausblenden von Zeilen- und Spaltenüberschriften des Arbeitsblatts
 
 ## Einführung
@@ -133,11 +127,3 @@ Ja, Aspose bietet Support über seine Foren, auf die Sie zugreifen können [Hier
 
 ### Wie kann ich eine temporäre Lizenz für Aspose.Cells erhalten?  
 Eine temporäre Lizenz zu Evaluierungszwecken können Sie beantragen unter [dieser Link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

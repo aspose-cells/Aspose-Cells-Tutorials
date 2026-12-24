@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertera Excel-gradientfyllningar till HTML med Aspose.Cells för .NET
 
 ## Introduktion
@@ -146,11 +139,3 @@ A5: En gratis provperiod eller tillfällig licens räcker för utvärdering. En 
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Börja exportera dina Excel-filer med gradientfyllningar till HTML med Aspose.Cells för .NET idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

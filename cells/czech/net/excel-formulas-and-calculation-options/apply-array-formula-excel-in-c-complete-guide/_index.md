@@ -51,10 +51,6 @@ title: Použít pole vzorců v Excelu v C# – Kompletní průvodce
 url: /cs/net/excel-formulas-and-calculation-options/apply-array-formula-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití pole vzorce v Excelu v C# – Kompletní programovací tutoriál
 
 Už jste někdy potřebovali **apply array formula excel**, ale nebyli jste si jisti, jak to udělat z C# kódu? Nejste v tom sami. Mnoho vývojářů narazí na problém, když se snaží vygenerovat tabulku, která obsahuje dynamické pole vzorců jako `EXPAND` nebo `COT`.  
@@ -245,8 +241,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit a uložit Excel soubor Aspose Cells .NET](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Jak uložit konkrétní stránky Excel souboru jako PDF pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Jak vytvořit a uložit Excel sešit jako ODS pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

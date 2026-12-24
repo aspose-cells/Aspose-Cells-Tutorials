@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استخراج ملفات الجزيئات المضمنة من Excel باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -171,12 +164,3 @@ foreach (Worksheet sheet in workbook.Worksheets)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 نأمل أن يكون هذا الدليل مفيدًا. جرّب تطبيق الحل واستكشف المزيد لتحسين قدرات معالجة بياناتك باستخدام Aspose.Cells لـ .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

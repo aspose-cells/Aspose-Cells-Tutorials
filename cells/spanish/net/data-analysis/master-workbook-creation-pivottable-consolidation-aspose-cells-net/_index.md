@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar la creación de libros de trabajo y la consolidación de tablas dinámicas con Aspose.Cells .NET para el análisis de datos
 
 Descubra el potencial de Aspose.Cells .NET creando libros de trabajo a partir de archivos de Excel existentes y aplicando potentes funciones de consolidación como Average y DistinctCount. Esta guía completa le guiará paso a paso, mejorando sus habilidades de manipulación de datos en un entorno .NET.
@@ -196,11 +189,3 @@ Ya domina la creación de libros a partir de archivos de Excel y la aplicación 
 - **Descargar:** [Lanzamientos de Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Comprar una licencia:** [Comprar Aspose.Cells](https://purchase.aspose.com/buy)
 - **Prueba gratuita y licencia temporal:** [Prueba gratuita de Aspose](https://releases.aspose.com/cells/net/), [Licencia temporal](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

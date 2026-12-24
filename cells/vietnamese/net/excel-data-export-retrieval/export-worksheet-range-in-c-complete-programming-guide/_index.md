@@ -22,10 +22,6 @@ title: Xuất phạm vi worksheet trong C# – Hướng dẫn lập trình chi t
 url: /vi/net/excel-data-export-retrieval/export-worksheet-range-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất phạm vi worksheet trong C# – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ cần **xuất phạm vi worksheet** nhưng kết quả mặc định không phải là những gì bạn muốn? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi cố gắng lấy một khối ô vào tệp CSV hoặc JSON. Tin tốt là gì? Chỉ với vài dòng C# bạn không chỉ **xuất phạm vi excel** mà còn **tùy chỉnh việc xuất ô** để phù hợp với bất kỳ định dạng nào phía sau.
@@ -178,8 +174,3 @@ Chúng ta đã khám phá **cách xuất phạm vi worksheet** với kiểm soá
 Bước tiếp theo? Thử thay đổi vòng bao dấu ngoặc thành định dạng thân thiện JSON, hoặc thử nghiệm logic điều kiện để bỏ qua các hàng ẩn. Bạn cũng có thể khám phá việc xuất trực tiếp tới một `MemoryStream` cho các phản hồi API web—không cần tệp tạm thời.
 
 Nếu bạn đã theo dõi đến đây, bạn đã có một mẫu mẫu vững chắc để xuất bất kỳ phạm vi worksheet nào đúng cách bạn cần. Chúc lập trình vui vẻ, và đừng ngại để lại bình luận nếu gặp khó khăn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

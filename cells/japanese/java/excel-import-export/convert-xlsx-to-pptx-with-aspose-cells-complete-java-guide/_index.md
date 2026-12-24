@@ -56,10 +56,6 @@ title: Aspose.Cellsでxlsxをpptxに変換 – 完全なJavaガイド
 url: /ja/java/excel-import-export/convert-xlsx-to-pptx-with-aspose-cells-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用した xlsx から pptx への変換 – 完全な Java ガイド
 
 編集可能なチャートを保持したまま **xlsx を pptx に変換** したい場合は、このチュートリアルで具体的な手順を示します。Aspose.Cells for Java を使用すれば、**Excel を PowerPoint として保存** でき、チャートや埋め込み OLE オブジェクトが PowerPoint で完全に編集可能になります。
@@ -204,8 +200,3 @@ public class EditableChartToPptx {
 - [How to Save PPTX from Excel – Complete Guide to Export Excel Sheet PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
 - [How to convert Excel to PowerPoint with Aspose.Cells for Java](/cells/english/java/integration-interoperability/how-to-convert-excel-to-powerpoint-with-aspose-cells-for-jav/)
 - [How to export Excel sheet to PowerPoint with Aspose.Cells in Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

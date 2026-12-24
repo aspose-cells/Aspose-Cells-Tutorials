@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verschachtelte Objekte mit intelligenten Markierungen behandeln Aspose.Cells
 
 ## Einführung
@@ -103,11 +97,3 @@ Sie können versuchen, [kostenlose Testversion hier](https://releases.aspose.com
 Greifen Sie gerne auf die [Aspose-Supportforum](https://forum.aspose.com/c/cells/9) für alle Fragen.
 ### Kann ich mit komplexen verschachtelten Datenstrukturen umgehen?  
 Absolut! Aspose.Cells ist für die effiziente Verarbeitung komplexer verschachtelter Objekte konzipiert.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

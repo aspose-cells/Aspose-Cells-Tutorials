@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Apple Numbers को PDF में बदलें: एक व्यापक गाइड
 
 ## परिचय
@@ -181,12 +174,3 @@ wb.save(outDir + "/outputNumbersByAppleInc.pdf", com.aspose.cells.SaveFormat.PDF
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/cells/java/)
 
 आगे की शिक्षा और सहायता के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

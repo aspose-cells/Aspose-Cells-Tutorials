@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 刷新和計算巢狀資料透視表的綜合指南
 
 ## 介紹
@@ -201,11 +194,3 @@ for (int idx = 0; idx < ptChildren.length; idx++) {
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 
 透過遵循這份綜合指南，您將能夠使用 Aspose.Cells for Java 處理複雜的 Excel 資料管理任務。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

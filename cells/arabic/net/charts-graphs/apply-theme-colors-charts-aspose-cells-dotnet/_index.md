@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تطبيق ألوان السمة في سلسلة المخططات باستخدام Aspose.Cells لـ .NET
 ## مقدمة
 يُعد إنشاء مخططات بيانية جذابة بصريًا أمرًا بالغ الأهمية لعرض البيانات بفعالية، كما أن استخدام ألوان السمات يُحسّن بشكل ملحوظ من مظهر Excel. إذا واجهت صعوبة في مطابقة جماليات المخططات البيانية مع نظام ألوان مؤسسي أو شخصي، فسيساعدك هذا البرنامج التعليمي على تبسيط العملية باستخدام Aspose.Cells لـ .NET.
@@ -131,11 +124,3 @@ A5: للحصول على تحديثات ديناميكية، فكر في تحدي
 - **نسخة تجريبية مجانية**: [ابدأ بإصدار تجريبي مجاني](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى مجتمع Aspose للدعم](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

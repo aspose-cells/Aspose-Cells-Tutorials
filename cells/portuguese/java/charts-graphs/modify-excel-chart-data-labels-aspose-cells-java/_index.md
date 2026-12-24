@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como modificar rótulos de dados de gráficos do Excel usando Aspose.Cells Java
 
 ## Introdução
@@ -202,11 +195,3 @@ Explore recursos adicionais fornecidos pelo Aspose.Cells, como criar gráficos d
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Ao utilizar o Aspose.Cells para Java, você pode automatizar e aprimorar seus fluxos de trabalho relacionados ao Excel com precisão e facilidade. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

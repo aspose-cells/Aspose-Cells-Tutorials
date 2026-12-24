@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # In bình luận Excel trong PDF bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -145,12 +138,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách in chú thíc
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách tích hợp Aspose.Cells vào các dự án .NET của bạn, bạn có thể mở khóa các khả năng mạnh mẽ để xử lý Excel và tạo PDF. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

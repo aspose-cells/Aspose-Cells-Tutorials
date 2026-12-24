@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแยกบานหน้าต่างเวิร์กชีตใน Excel โดยใช้ Aspose.Cells .NET
 
 **เพิ่มประสิทธิภาพการวิเคราะห์ข้อมูลของคุณด้วยการแยกแผงเวิร์กชีตด้วย Aspose.Cells สำหรับ .NET**
@@ -181,11 +174,3 @@ Aspose.Cells ไม่จำเป็นต้องติดตั้ง Micros
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Cells สำหรับ .NET และปฏิวัติวิธีการจัดการข้อมูล Excel ของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

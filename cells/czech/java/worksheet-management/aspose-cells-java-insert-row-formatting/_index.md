@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vložení řádku s formátováním pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -158,11 +151,3 @@ tomto tutoriálu jsme prozkoumali, jak vložit řádek s formátováním do soub
 - **Podpora**: [Fóra Aspose](https://forum.aspose.com/c/cells/9)
 
 Jste připraveni implementovat toto řešení ve vaší Java aplikaci? Vyzkoušejte si ho a uvidíte, jak vám Aspose.Cells může zefektivnit manipulaci s excelovými soubory!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

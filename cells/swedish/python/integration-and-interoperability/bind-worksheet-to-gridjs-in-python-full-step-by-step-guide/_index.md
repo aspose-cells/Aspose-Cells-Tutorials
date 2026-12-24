@@ -30,10 +30,6 @@ title: Koppla kalkylblad till GridJS i Python – Fullständig steg‑för‑ste
 url: /sv/python/integration-and-interoperability/bind-worksheet-to-gridjs-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Koppla kalkylblad till GridJS i Python – Fullständig steg‑för‑steg‑guide
 
 Har du någonsin undrat hur man **bind worksheet to GridJS** utan att kämpa med JavaScript‑akrobatik? Du är inte ensam. Många Python‑utvecklare behöver ett snabbt sätt att förvandla ett Excel‑ark till en snygg, klient‑sidig tabell, och kombinationen av en `cells`‑arbetsbok och `gridjs`‑Python‑wrapper gör det till en barnlek.
@@ -223,8 +219,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man laddar en Excel‑arbetsbok utan definierade namn med Aspose.Cells för .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Hur man laddar en Excel‑arbetsbok & ställer in skrivstorlekar med Aspose.Cells för .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Exportera Excel‑arbetsbok och kalkylblads‑egenskaper till HTML med Aspose.Cells för .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

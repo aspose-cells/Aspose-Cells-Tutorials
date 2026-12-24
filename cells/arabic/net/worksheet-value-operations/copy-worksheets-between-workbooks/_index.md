@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نسخ أوراق العمل بين مصنفين باستخدام Aspose.Cells
 
 ## مقدمة
@@ -92,11 +86,3 @@ destinationWorkbook.Save(dataDir + "CopyWorksheetsBetweenWorkbooks_out.xls");
 بالطبع! بعد النسخ، استخدم `destinationWorkbook.Worksheets[0].Name = "NewSheetName";` لإعادة تسمية ورقة العمل.
 ### هل أحتاج إلى ترخيص لاستخدام Aspose.Cells؟  
 يمكنك تجربة Aspose.Cells مع [رخصة مؤقتة مجانية](https://purchase.aspose.com/temporary-license/) أو شراء ترخيص كامل للوصول غير المقيد.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment charger des feuilles spécifiques avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -175,12 +168,3 @@ Pour plus d'informations et de ressources, consultez :
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Lancez-vous dès aujourd'hui dans votre parcours vers la maîtrise d'Aspose.Cells pour .NET et libérez tout le potentiel de la manipulation des données Excel dans vos applications !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

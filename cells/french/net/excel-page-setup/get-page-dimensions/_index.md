@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir les dimensions de la page
 
 ## Introduction
@@ -149,11 +143,3 @@ Oui ! Vous pouvez obtenir une version d'essai gratuite sur : [Essai gratuit d'
 
 ### Comment puis-je obtenir de l'aide pour Aspose.Cells ?
 Vous pouvez obtenir de l'aide en visitant le forum d'assistance Aspose : [Prise en charge d'Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

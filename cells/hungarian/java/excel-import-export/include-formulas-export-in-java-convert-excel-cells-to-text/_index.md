@@ -64,10 +64,6 @@ title: Formulák exportálása Java-ban – Excel cellák szöveggé konvertál�
 url: /hu/java/excel-import-export/include-formulas-export-in-java-convert-excel-cells-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képletek exportálásának beillesztése Java-ban – Excel cellák szöveggé konvertálása
 
 Valaha szükséged volt **include formulas export** funkcióra, amikor adatot nyertél ki egy Excel munkafüzetből? Lehet, hogy egy jelentési szolgáltatást építesz, amelynek meg kell őriznie az eredeti képleteket, miközben egy rendezett szöveges adatblokkot ad vissza. Ebben az esetben jó helyen vagy. Ez az útmutató végigvezet a Excel cellák egyszerű szöveggé konvertálásán—*beleértve* minden beágyazott képletet—az Aspose.Cells for Java használatával.
@@ -276,8 +272,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

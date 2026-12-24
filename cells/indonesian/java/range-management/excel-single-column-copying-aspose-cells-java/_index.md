@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menyalin Satu Kolom Secara Efisien di Excel Menggunakan Aspose.Cells Java
 
 ## Bevezetés
@@ -144,12 +137,3 @@ Langkah selanjutnya dapat mencakup penjelajahan fitur Aspose.Cells yang lebih ca
 - Ideiglenes engedély: [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 
 Selami dunia otomatisasi Excel terprogram dengan Aspose.Cells Java dan sederhanakan tugas penanganan data Anda seperti belum pernah sebelumnya!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

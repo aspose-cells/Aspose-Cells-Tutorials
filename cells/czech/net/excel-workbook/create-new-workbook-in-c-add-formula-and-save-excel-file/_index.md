@@ -22,10 +22,6 @@ title: Vytvořte nový sešit v C# – Přidejte vzorec a uložte soubor Excel
 url: /cs/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit nový sešit v C# – Přidat vzorec a uložit Excel soubor
 
 Už jste se někdy zamýšleli, jak **vytvořit nový sešit** objektů z kódu, aniž byste otevírali Excel? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují za běhu vygenerovat tabulku – třeba pro report, export nebo rychlé vypsání dat.  
@@ -228,8 +224,3 @@ Nyní víte, jak **vytvořit nový sešit**, **přidat vzorec do buňky** a **ul
 Co dál? Zkuste nahradit konstantní pole odkazem na oblast, experimentujte s různými rozměry `EXPAND` nebo propojte více vzorců napříč listy. Stejný vzor funguje i pro grafy, stylování a dokonce kontingenční tabulky – tak pokračujte v objevování.
 
 Pokud narazíte na problémy, zanechte komentář níže. Šťastné programování a užívejte si sílu programového Excelu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Δημιουργία βιβλίου εργασίας Excel με τον τ
 url: /el/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Βιβλίου Εργασίας Excel με Τύπο EXPAND – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **create excel workbook** προγραμματιστικά και να αφήσετε έναν τύπο να γεμίσει ολόκληρο πίνακα για εσάς; Δεν είστε μόνοι. Σε πολλές περιπτώσεις αναφοράς ή εξαγωγής δεδομένων χρειάζεται να τοποθετήσετε ένα βιβλίο εργασίας στον φάκελο Λήψεις του χρήστη, να διασκορπίσετε έναν τύπο στα κελιά και να τον αξιολογηθεί αυτόματα.  
@@ -212,8 +208,3 @@ class Program
 - [Πώς να Δημιουργήσετε Named Ranges Εντός Βιβλίου Εργασίας στο Excel Χρησιμοποιώντας Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Αυτοματοποίηση Excel με Aspose.Cells .NET&#58; Δημιουργία Workbook & Ορισμός Εξωτερικών Συνδέσμων](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Πώς να Φορτώσετε ένα Excel Workbook & Ορίσετε Μεγέθη Εκτυπωτή Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

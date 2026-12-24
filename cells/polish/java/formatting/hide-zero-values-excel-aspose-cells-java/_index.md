@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kompleksowy przewodnik: ukrywanie wartości zerowych w programie Excel za pomocą Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -171,11 +164,3 @@ Gotowy, aby spróbować? Wdróż te kroki i zobacz, jak usprawniają prezentacj�
 - **Pobierać**:Uzyskaj dostęp do najnowszych wydań na [Pobieranie Aspose](https://releases.aspose.com/cells/java/)
 - **Zakup i licencja**:Opcje dostępne na [Zakup Aspose](https://purchase.aspose.com/buy) I [Licencje tymczasowe](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**:Skontaktuj się z forami społeczności Aspose, aby uzyskać pomoc pod adresem [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

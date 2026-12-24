@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment combiner des classeurs Excel avec Aspose.Cells pour .NET : guide étape par étape
 
 ## Introduction
@@ -166,11 +159,3 @@ Pour améliorer davantage votre expertise, explorez davantage de fonctionnalité
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 En explorant ces ressources, vous pourrez approfondir votre compréhension et votre maîtrise d'Aspose.Cells pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

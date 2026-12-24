@@ -7,12 +7,6 @@
 "weight": 42
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerenciamento de linhas ocultas e duplicação de dados do Excel
 
 ## Introdução
@@ -36,11 +30,3 @@ A seguir, vamos falar sobre duplicação de dados, um problema comum, mas freque
 Descubra como recuperar índices de linhas ocultos após atualizar o Filtro Automático no Excel usando o Aspose.Cells para .NET. Simplifique seu gerenciamento de dados.
 ### [Renomear colunas duplicadas automaticamente ao exportar dados do Excel](./rename-duplicate-columns-automatically-while-exporting-worksheet-data-in-excel/)
 Renomeie colunas duplicadas automaticamente no Excel com o Aspose.Cells para .NET! Siga nosso guia passo a passo para otimizar suas exportações de dados sem esforço.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

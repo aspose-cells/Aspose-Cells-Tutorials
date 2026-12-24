@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel'i Aspose.Cells for .NET ile PowerPoint'e Nasıl Dönüştürürsünüz
 
 ## giriiş
@@ -187,12 +180,3 @@ Daha fazla okuma ve indirme için:
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells ve yetenekleri hakkında daha derin bir anlayış kazanmak için bu kaynakları keşfedin. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

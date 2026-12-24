@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la manipulation multiligne dans Excel avec Aspose.Cells Java
 
 ## Introduction
@@ -195,11 +188,3 @@ A5 : Enregistrez et ouvrez votre classeur dans Excel pour inspecter visuellemen
 - **Soutien**: Pour tout problème, contactez-nous via le [Forum Aspose](https://forum.aspose.com/c/cells/9).
 
 Explorez ces ressources pour approfondir votre compréhension et vos compétences avec Aspose.Cells pour Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

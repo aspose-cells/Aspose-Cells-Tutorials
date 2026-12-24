@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un ovale à une feuille de calcul dans Excel
 
 ## Introduction
@@ -118,11 +112,3 @@ Aspose.Cells prend en charge plusieurs formats tels que XLSX, CSV et PDF, entre 
 Oui, vous pouvez modifier la couleur de la ligne de l'ovale en utilisant le `Line.Color` propriété.
 ### Est-il nécessaire d'avoir une licence pour Aspose.Cells ?
 Bien que vous puissiez essayer Aspose.Cells avec un essai gratuit, vous aurez besoin d'un [licence](https://purchase.aspose.com/buy) pour une utilisation à long terme ou pour accéder à des fonctionnalités avancées.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

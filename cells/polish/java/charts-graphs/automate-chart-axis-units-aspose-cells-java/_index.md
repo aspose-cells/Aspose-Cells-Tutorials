@@ -55,12 +55,6 @@ url: /pl/java/charts-graphs/automate-chart-axis-units-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksport wykresu do PDF i automatyzacja jednostek osi w Javie
 
 ## Wprowadzenie
@@ -218,9 +212,3 @@ A: Wywołaj `chart.getCategoryAxis().setMajorUnit(10.0)` (lub `setMinorUnit`), a
 - [Eksport wykresów Excel do PDF przy użyciu Aspose.Cells for Java: Przewodnik po niestandardowych rozmiarach stron](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
 - [Jak tworzyć i eksportować wykresy w Javie przy użyciu Aspose.Cells: Kompletny przewodnik](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)
 - [Wyodrębnianie etykiet osi wykresu Excel przy użyciu Aspose.Cells Java: Kompleksowy przewodnik](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

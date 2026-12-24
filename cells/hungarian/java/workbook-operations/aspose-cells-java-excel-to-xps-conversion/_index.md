@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel konvertálása XPS-be Aspose.Cells Java segítségével
 
 ## Bevezetés
@@ -144,11 +137,3 @@ további felfedezéshez érdemes lehet kipróbálni az Aspose.Cells által támo
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

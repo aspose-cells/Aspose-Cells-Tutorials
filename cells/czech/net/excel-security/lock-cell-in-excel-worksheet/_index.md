@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zamknout buňku v listu aplikace Excel
 
 ## Zavedení
@@ -121,11 +115,3 @@ Rozhodně! Buňky můžete odemknout nastavením `IsLocked` majetek `false` a od
 
 ### Je Aspose.Cells zdarma k použití?
 Aspose.Cells nabízí uživatelům bezplatnou zkušební verzi. Pro nepřetržité používání je však nutné zakoupit licenci. Navštivte [Nákupní stránka Aspose](https://purchase.aspose.com/buy) pro více informací.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

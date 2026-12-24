@@ -20,10 +20,6 @@ title: 在 C# 中设置单元格自定义格式 – Excel 日期写入与读取�
 url: /zh/net/excel-custom-number-date-formatting/set-cell-custom-format-in-c-complete-guide-to-writing-readin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 设置单元格自定义格式 – 使用 C# 在 Excel 中写入和读取日期
 
 是否曾需要在 C# 中 **设置单元格自定义格式** 到 Excel 文件，但不确定从何入手？你并不孤单。在许多报表工具或数据导出实用程序中，日期必须以特定地区格式显示——比如日本纪元日期、财政日历或 ISO‑8601 字符串。
@@ -196,8 +192,3 @@ foreach (var culture in cultures)
 - 尝试 **读取大型 CSV 文件** 并使用相同的日期处理逻辑转换为 Excel。  
 
 欢迎尝试不同的地区、自定义模式，甚至时区。如果遇到任何问题，欢迎在下方留言——祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

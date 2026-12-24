@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells voor Java: versie- en Excel-limieten controleren
 
 ## Invoering
@@ -185,12 +178,3 @@ Bezoek de officiële [Aspose-documentatie](https://reference.aspose.com/cells/ja
 ## Bronnen
 - **Documentatie**: [Aspose-cellen voor Java-referentie](https://reference.aspose.com/cells/java/)
 - **Download**: [Aspose Cells Releases](https://releases.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

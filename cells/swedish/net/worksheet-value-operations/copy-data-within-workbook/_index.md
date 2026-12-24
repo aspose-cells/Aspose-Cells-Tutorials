@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiera data inom arbetsboken med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -80,11 +74,3 @@ Absolut! Aspose.Cells stöder både .NET Framework- och .NET Core-miljöer.
 De `AddCopy` Metoden bevarar allt innehåll och all formatering, så ditt kopierade ark kommer att se precis ut som originalet.
 ### Vad händer om jag vill kopiera ett ark till en annan arbetsbok?
 Du kan använda `Copy` metod med en referens till en annan arbetsbok, som `sheets.Add().Copy(wb.Worksheets["Sheet1"]);`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

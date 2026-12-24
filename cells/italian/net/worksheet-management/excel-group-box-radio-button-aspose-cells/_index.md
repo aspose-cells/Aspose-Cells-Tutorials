@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementazione di controlli Group Box e Radio Button in Excel tramite Aspose.Cells per .NET
 
 La creazione di moduli interattivi in Excel può aumentare significativamente l'efficienza dell'inserimento dati consentendo un input strutturato da parte degli utenti. Con Aspose.Cells per .NET, è possibile aggiungere facilmente controlli per caselle di gruppo e pulsanti di opzione ai fogli di lavoro Excel. Questa guida completa vi guiderà attraverso il processo utilizzando C#.
@@ -146,11 +139,3 @@ Seguendo questa guida, hai imparato come migliorare i tuoi fogli di lavoro Excel
 - [Download di prova gratuito](https://releases.aspose.com/cells/net/)
 - [Richiesta di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

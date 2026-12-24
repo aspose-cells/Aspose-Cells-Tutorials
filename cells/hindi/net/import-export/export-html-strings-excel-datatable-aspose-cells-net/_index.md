@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel से DataTable में HTML स्ट्रिंग्स निर्यात करें
 ## परिचय
 क्या आप एक्सेल स्प्रेडशीट से डेटा को वेब-फ्रेंडली फॉर्मेट में आसानी से बदलना चाहते हैं? `Aspose.Cells` .NET के लिए लाइब्रेरी इस प्रक्रिया को सरल बनाती है। यह चरण-दर-चरण मार्गदर्शिका आपको .NET के लिए Aspose.Cells का उपयोग करके Excel फ़ाइल में सेल के HTML स्ट्रिंग मानों को DataTable में निर्यात करने के बारे में बताएगी। अंत तक, आप Excel और वेब-संगत प्रारूपों के बीच डेटा को बदलने में कुशल हो जाएँगे।
@@ -130,11 +123,3 @@ Aspose.Cells सूत्रों का मूल्यांकन करत�
 - **मुफ्त परीक्षण**: [परीक्षण संस्करण](https://releases.aspose.com/cells/net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

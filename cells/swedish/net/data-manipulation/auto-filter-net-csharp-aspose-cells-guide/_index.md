@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementera AutoFilter i .NET C# med Aspose.Cells: En omfattande guide
 
 ## Introduktion
@@ -150,11 +143,3 @@ Redo att testa dina färdigheter? Försök att implementera dessa steg i ett exe
 - **Tillfällig licens:** [Begär här](https://purchase.aspose.com/temporary-license/)
 
 Dyk ner i automatiserad Excel-datahantering och öka din produktivitet idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

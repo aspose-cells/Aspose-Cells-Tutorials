@@ -14,13 +14,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Create an SEO-rich Title:
 **Optimize Workbook Loading with Custom Filters Using Aspose.Cells .NET**
 
@@ -219,11 +212,3 @@ Next Steps:
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 By following this guide, you should be well-equipped to implement efficient and selective loading of Excel workbooks using Aspose.Cells for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

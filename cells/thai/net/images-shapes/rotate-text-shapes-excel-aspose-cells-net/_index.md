@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการหมุนข้อความด้วยรูปร่างใน Excel โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -138,11 +131,3 @@ A: ใช่แล้ว ได้รับการออกแบบมาเ�
 - **สนับสนุน**: หากมีข้อสงสัยใด ๆ โปรดไปที่ฟอรัมสนับสนุนที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
 
 เริ่มต้นการปรับปรุงเอกสาร Excel ของคุณวันนี้โดยใช้ประโยชน์จาก Aspose.Cells สำหรับ .NET และค้นพบความเป็นไปได้ใหม่ๆ ในการนำเสนอข้อมูล!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cirkeldiagram maken
 
 ## Invoering
@@ -205,11 +199,3 @@ Ja, u kunt verschillende kleuren op elk segment toepassen door de `IsColorVaried
 
 ### Kan ik het genereren van meerdere grafieken in één werkmap automatiseren?
 Ja, u kunt zoveel grafieken maken en aanpassen als u nodig hebt in één Excel-bestand.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

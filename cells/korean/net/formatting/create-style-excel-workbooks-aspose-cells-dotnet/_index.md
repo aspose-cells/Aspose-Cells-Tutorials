@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 통합 문서를 만들고 스타일을 지정하는 방법(2023년 가이드)
 
 ## 소개
@@ -215,11 +208,3 @@ A5: 그 [Aspose.Cells GitHub 저장소](https://github.com/aspose-cells) 포괄�
 - **다운로드**: 최신 버전을 받으세요 [Aspose 릴리스](https://releases.aspose.com/cells/net/)
 - **구입**라이센스를 구매하거나 평가판을 받으세요 [Aspose 구매](https://purchase.aspose.com/buy)
 - **무료 체험**: 무료 체험판으로 시작하세요 [Aspose 다운로드](https://downloads.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

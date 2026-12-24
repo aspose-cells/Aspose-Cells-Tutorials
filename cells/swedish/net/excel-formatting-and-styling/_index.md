@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-formatering och styling
 
 ## Introduktion
@@ -79,11 +73,3 @@ Lär dig hur du radbryter lång text i Excel-celler med Aspose.Cells för .NET i
 ### [Hur man skapar Excel-arbetsbok i C# med anpassad formatering och sparar som XLSX](./how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)
 ### [Skapa Excel-fil i C# – formatera celler och ange valutformat](./create-excel-file-c-style-cells-and-set-currency-format/)
 Lär dig hur du skapar en Excel-fil i C#, formaterar celler och ställer in valutformat med Aspose.Cells för .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

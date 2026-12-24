@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-cellen samenvoegen met Aspose.Cells .NET: een handleiding voor ontwikkelaars
 
 Excel is een onmisbaar hulpmiddel voor gegevensbeheer en -analyse. Het samenvoegen van cellen kan de presentatie van gegevens verbeteren, waardoor deze beter leesbaar en overzichtelijker wordt. Deze handleiding begeleidt u bij het samenvoegen van cellen in een Excel-werkblad met Aspose.Cells voor .NET, een krachtige bibliotheek die het werken met spreadsheets via een programma vereenvoudigt.
@@ -163,11 +156,3 @@ A: Aspose.Cells ondersteunt verschillende formaten, waaronder XLSX, CSV, HTML, P
 - **Ondersteuningsforum**: Doe mee aan discussies en krijg hulp op de [Aspose Forums](https://forum.aspose.com/c/cells/9)
 
 Klaar om het uit te proberen? Download Aspose.Cells vandaag nog en begin met het programmatisch verbeteren van uw Excel-bestanden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

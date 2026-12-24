@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gruppieren von Daten in Pivot-Tabellen
-
 
 Pivot-Tabellen sind ein leistungsstarkes Tool zum Analysieren und Zusammenfassen von Daten in Tabellenkalkulationen. Sie ermöglichen das Gruppieren und Kategorisieren von Daten, um wertvolle Erkenntnisse zu gewinnen. In diesem Artikel erfahren Sie, wie Sie Daten in Pivot-Tabellen mithilfe von Aspose.Cells für Java effektiv gruppieren und erhalten Quellcodebeispiele.
 
@@ -110,11 +103,3 @@ Sie können die Gruppierung der Daten in einer Pivot-Tabelle anpassen, indem Sie
 ### 3. Kann ich die Erstellung von Pivot-Tabellen mit Aspose.Cells für Java automatisieren?
 
 Ja, Sie können die Erstellung von Pivot-Tabellen in Excel mit Aspose.Cells für Java automatisieren, wie in den bereitgestellten Quellcodebeispielen gezeigt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

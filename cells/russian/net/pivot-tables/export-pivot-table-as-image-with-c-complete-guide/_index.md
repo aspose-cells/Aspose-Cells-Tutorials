@@ -59,10 +59,6 @@ title: Экспорт сводной таблицы в изображение с
 url: /ru/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт сводной таблицы как изображения с C# – Полное руководство
 
 Когда‑нибудь задумывались, как **экспортировать сводную таблицу как изображение** напрямую из книги Excel без скриншота? Вы не одиноки. Во многих сценариях отчётности — например, автоматические дашборды или вложения в письма — наличие чёткого изображения сводной таблицы гораздо удобнее, чем сырый файл `.xlsx`.
@@ -261,8 +257,3 @@ class ExportPivotImage
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Master Pivot Table Formatting in .NET Using Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

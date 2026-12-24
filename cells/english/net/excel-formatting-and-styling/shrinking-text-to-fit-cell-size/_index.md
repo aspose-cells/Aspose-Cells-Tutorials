@@ -7,12 +7,6 @@ weight: 19
 url: /net/excel-formatting-and-styling/shrinking-text-to-fit-cell-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Shrinking Text to Fit Cell Size in Excel
 
 ## Introduction
@@ -112,11 +106,3 @@ Primarily, Aspose.Cells supports .NET languages like C# and VB.NET.
 You can access support through the [Aspose support forum](https://forum.aspose.com/c/cells/9).
 ### Can I purchase a temporary license for Aspose.Cells?  
 Yes, you can obtain a [temporary license](https://purchase.aspose.com/temporary-license/) if you want to use it beyond the trial period.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

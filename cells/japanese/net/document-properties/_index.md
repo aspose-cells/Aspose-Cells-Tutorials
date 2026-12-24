@@ -7,10 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントのプロパティ
 
 ## 導入
@@ -40,22 +36,8 @@ Aspose.Cells for .NET を使用して、カスタム プロパティを含む XL
 ### [Excel ワークブックにカスタム プロパティを追加する方法](./how-to-add-custom-properties-to-an-excel-workbook/)
 Aspose.Cells for .NET を使用して、Excel ワークブックにカスタム プロパティを追加する手順をステップバイステップで解説します。
 
-
-
-
-
-
-
-
 ### [C# でカスタム プロパティを追加して XLSB を保存する方法](./how-to-save-xlsb-add-custom-property-in-c/)
 Aspose.Cells for .NET を使用して、C# で XLSB ファイルを保存し、カスタム プロパティを追加する手順を解説します。
-
-
-
-
-
-
-
 
 ### [.NET でカスタム プロパティ付き XLSB を保存する方法 – ステップバイステップ C# ガイド](./how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
 Aspose.Cells for .NET を使用して、カスタム プロパティを設定したまま XLSB ファイルを保存する手順をステップバイステップで解説します。
@@ -73,10 +55,3 @@ Aspose.Cells for .NET を使用して、C# で Excel のメタデータを追加
 Aspose.Cells for .NET を使用して、Excel ファイルにカスタム プロパティを作成する手順をステップバイステップで解説します。
 ### [C# で XLSB を保存し、カスタム ドキュメント プロパティを追加する方法](./how-to-save-xlsb-and-add-custom-document-properties-in-c/)
 Aspose.Cells for .NET を使用して、C# で XLSB ファイルを保存し、カスタム ドキュメント プロパティを追加する手順を解説します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

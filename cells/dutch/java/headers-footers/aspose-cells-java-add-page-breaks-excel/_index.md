@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pagina-einden toevoegen in Excel met Aspose.Cells voor Java: een uitgebreide handleiding
 
 Op het gebied van gegevensbeheer en rapportage is het helder presenteren van informatie essentieel. Lange spreadsheets kunnen vaak onhandig worden als ze niet goed zijn opgemaakt. Deze tutorial pakt deze uitdaging aan door te laten zien hoe je Aspose.Cells voor Java gebruikt om efficiënt zowel horizontale als verticale pagina-einden in Excel-bestanden toe te voegen.
@@ -181,12 +174,3 @@ Door de pagina-eindefuncties van Aspose.Cells voor Java onder de knie te krijgen
 - [Steun](https://forum.aspose.com/c/cells/9)
 
 Door deze uitgebreide handleiding te volgen, bent u goed op weg om de kracht van Aspose.Cells voor Java te benutten in uw Excel-gerelateerde projecten. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

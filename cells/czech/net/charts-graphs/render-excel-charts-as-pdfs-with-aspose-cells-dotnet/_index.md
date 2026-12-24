@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod grafů z Excelu do PDF pomocí Aspose.Cells .NET: Komplexní průvodce
 
 ## Zavedení
@@ -175,11 +168,3 @@ A5: Zpracovávejte pouze nezbytná data přístupem ke konkrétním listům nebo
 - **Bezplatná zkušební verze**: [Vyzkoušejte Aspose.Cells zdarma](https://releases.aspose.com/cells/net/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Podpora fóra Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

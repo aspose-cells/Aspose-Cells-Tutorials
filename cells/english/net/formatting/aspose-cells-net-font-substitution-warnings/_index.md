@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Implement Font Substitution Warnings Using Aspose.Cells for .NET
 
 ## Introduction
@@ -164,12 +157,3 @@ Ready to start? Try implementing this solution in your next project!
 - **Free Trial:** Explore features with a [free trial](https://releases.aspose.com/cells/net/)
 - **Temporary License:** Obtain a [temporary license](https://purchase.aspose.com/temporary-license/)
 - **Support Forum:** Get assistance on the [Aspose forum](https://forum.aspose.com/c/cells/) for additional help and discussions.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

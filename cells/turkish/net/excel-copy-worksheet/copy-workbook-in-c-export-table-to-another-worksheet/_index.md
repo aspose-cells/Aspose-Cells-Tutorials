@@ -51,10 +51,6 @@ title: C#'ta Çalışma Kitabını Kopyala – Tabloyu Başka Bir Çalışma Say
 url: /tr/net/excel-copy-worksheet/copy-workbook-in-c-export-table-to-another-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Kitabını C#'ta Kopyala – Tabloyu Başka Bir Çalışma Sayfasına Aktar
 
 Hiç **C#'ta çalışma kitabını kopyalama** sırasında belirli bir veri aralığını yeni bir sayfaya taşımayı düşündünüz mü? Yalnız değilsiniz. Birçok geliştirici rapor, fatura veya veri taşıma işlemlerini otomatikleştirirken bu sorunu yaşıyor. İyi haber? Birkaç satır Aspose.Cells kodu ile hem çalışma kitabını çoğaltabilir hem de **tabloyu başka bir çalışma sayfasına aktarabilirsiniz** tek ve düzenli bir iş akışı içinde.
@@ -196,17 +192,10 @@ Deneyin, aralığı değiştirin ve bu tekniğin Excel otomasyon hatlarınızı 
 
 ![C#'ta çalışma kitabı kopyalama örnek diyagramı](https://example.com/images/copy-workbook-diagram.png "C#'ta çalışma kitabı kopyalama örnek diyagramı, kaynak, dışa aktarım ve hedef adımları gösteriyor")
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [Bir Çalışma Kitabından Başka Birine Çalışma Sayfası Kopyalama (Aspose.Cells kullanarak)](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Aspose.Cells for .NET ile Çalışma Kitabı İçinde Sayfaları Kopyalama – Adım Adım Kılavuz](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Aspose.Cells ile Çalışma Kitabı İçinde Veri Kopyalama](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

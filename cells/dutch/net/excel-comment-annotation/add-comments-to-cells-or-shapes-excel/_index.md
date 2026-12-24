@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opmerkingen toevoegen aan cellen of vormen in Excel
 
 ## Invoering
@@ -114,11 +108,3 @@ Aspose.Cells biedt een gratis proefperiode aan, maar voor alle functies moet u m
 U kunt ondersteuning krijgen door de [Aspose-forum](https://forum.aspose.com/c/cells/9).
 ### Hoe kan ik een tijdelijke licentie voor Aspose.Cells verkrijgen?
 Een tijdelijke vergunning kunt u verkrijgen bij de [Aspose licentiepagina](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

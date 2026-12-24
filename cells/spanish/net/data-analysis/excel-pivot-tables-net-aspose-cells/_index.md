@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Análisis eficiente de tablas dinámicas de Excel en .NET con Aspose.Cells
 
 ## Introducción
@@ -163,12 +156,3 @@ A5: Analice su código para identificar cuellos de botella. Utilice herramientas
 - **Prueba gratuita:** [Comience con una prueba gratuita](https://releases.aspose.com/cells/net/)
 - **Licencia temporal:** [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo:** [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

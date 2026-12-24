@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lindungi File Excel
 
 ## Bevezetés
@@ -45,8 +39,6 @@ Salah satu cara terbaik untuk memahami teknologi apa pun adalah dengan mencobany
 
 Singkatnya, dunia Aspose.Cells untuk .NET sangat kaya dan beragam, penuh dengan kemungkinan untuk meningkatkan tugas-tugas terkait Excel Anda. Dengan tutorial komprehensif kami, Anda akan menemukan semua yang Anda butuhkan untuk meningkatkan keterampilan Anda, mengotomatiskan proses, dan memastikan keamanan data. Jadi, tunggu apa lagi? Pelajari sumber daya kami, jelajahi setiap tutorial, dan ubah cara Anda bekerja dengan Excel hari ini! Jika rasa ingin tahu muncul, jangan lupa untuk [Baca selengkapnya](./protect-excel-worksheet/) tentang fungsi spesifik untuk lebih meningkatkan pengetahuan Anda.
 
-
-
 ## Oktatóanyagok 
 | Cím | Leírás |
 | --- | --- |
@@ -59,11 +51,3 @@ Singkatnya, dunia Aspose.Cells untuk .NET sangat kaya dan beragam, penuh dengan 
 | [Melindungi Sel Tertentu Dalam Lembar Kerja Excel](./protect-specific-cells-in-a-excel-worksheet/) | Pelajari cara melindungi sel tertentu dalam lembar kerja Excel menggunakan Aspose.Cells untuk .NET dengan tutorial langkah demi langkah ini. |  
 | [Lindungi Kolom Tertentu di Lembar Kerja Excel](./protect-specific-column-in-excel-worksheet/) | Pelajari cara melindungi kolom tertentu di Excel menggunakan Aspose.Cells for .NET secara efektif, memastikan data Anda tetap aman dan tidak dapat diubah. |  
 | [Lindungi Baris Tertentu di Lembar Kerja Excel](./protect-specific-row-in-excel-worksheet/) | Pelajari cara melindungi baris tertentu dalam lembar kerja Excel menggunakan Aspose.Cells untuk .NET. Panduan langkah demi langkah yang dirancang khusus untuk pengembang. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

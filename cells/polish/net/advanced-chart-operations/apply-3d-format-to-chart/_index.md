@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosuj format 3D do wykresu
 
 ## Wstęp
@@ -220,11 +214,3 @@ Tak, możesz stosować różne efekty, takie jak cienie, gradienty i różne sty
 
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.Cells?
 Aby uzyskać pomoc, możesz odwiedzić stronę [Forum Aspose](https://forum.aspose.com/c/cells/9) w celu uzyskania pomocy i wsparcia społecznego.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

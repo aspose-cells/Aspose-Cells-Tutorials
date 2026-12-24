@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells を使用して .NET でピボット テーブル ラベルをカスタマイズする
 
 ## 導入
@@ -207,11 +200,3 @@ A5: 更新オプションを検討するには、現在のライセンスの詳�
 - **ダウンロード：** [Aspose.Cells のダウンロード](https://releases.aspose.com/cells/net/)
 - **購入：** [Aspose.Cellsを購入する](https://purchase.aspose.com/buy)
 - **無料トライアル:** [無料トライアルを始める](https://www.aspose.com/purchase/pricing.aspx?k=aspose.cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

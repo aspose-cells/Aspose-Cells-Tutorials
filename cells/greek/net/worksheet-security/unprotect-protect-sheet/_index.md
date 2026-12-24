@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατάργηση προστασίας φύλλου προστασίας χρησιμοποιώντας Aspose.Cells
 
 ## Εισαγωγή
@@ -96,12 +90,3 @@ workbook.Save(dataDir + "output.out.xls");
 Εάν ο κωδικός πρόσβασης είναι λανθασμένος, δημιουργείται μια εξαίρεση, η οποία αποτρέπει την μη εξουσιοδοτημένη πρόσβαση. Βεβαιωθείτε ότι ο κωδικός πρόσβασης που παρέχεται ταιριάζει με αυτόν που χρησιμοποιείται για την προστασία του φύλλου.
 ### Είναι το Aspose.Cells συμβατό με διαφορετικές μορφές αρχείων Excel;  
 Ναι, το Aspose.Cells υποστηρίζει διάφορες μορφές Excel, συμπεριλαμβανομένων των XLSX, XLS και XLSM, παρέχοντάς σας ευελιξία στην εργασία με διαφορετικούς τύπους αρχείων.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: 使用 Aspose.Cells 在 C# 中复制数据透视表 – 完整指南
 url: /zh/net/pivot-tables/copy-pivot-table-in-c-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中使用 Aspose.Cells 复制数据透视表 – 完整指南
 
 如果您需要在 Excel 工作簿中使用 C# 将 **copy pivot table** 从一个位置复制到另一个位置，本教程将向您展示如何操作。您将看到一个简洁的、端到端的解决方案，它加载工作簿、复制数据透视表，并保留所有格式细节。
@@ -200,8 +196,3 @@ class CopyPivotTableDemo
 - [创建新 Excel 工作簿 – 复制与重复数据透视表](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [使用 Aspose.Cells for .NET 在 Excel 中创建数据透视表](/cells/english/net/pivot-tables/create-pivot-table/)
 - [使用 Aspose.Cells for .NET 高效更改 Excel 数据透视表布局](/cells/english/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

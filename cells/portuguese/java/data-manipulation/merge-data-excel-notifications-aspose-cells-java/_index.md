@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como implementar Aspose.Cells Java para mesclar dados com notificações
 
 ## Introdução
@@ -221,12 +214,3 @@ Aqui estão alguns cenários do mundo real onde a mesclagem de dados com notific
 ## Conclusão
 
 Seguindo este guia, você aprendeu a usar o Aspose.Cells para Java de forma eficaz para mesclar dados em modelos do Excel e receber notificações em tempo real. Essa funcionalidade é inestimável em cenários que exigem atualizações dinâmicas de conteúdo com supervisão em cada etapa.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

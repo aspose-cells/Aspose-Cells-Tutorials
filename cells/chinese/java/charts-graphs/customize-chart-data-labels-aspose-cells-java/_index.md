@@ -69,10 +69,6 @@ url: /zh/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握 Java 中 Aspose.Cells 的图表自定义：修改数据标签形状
 
 ## 介绍
@@ -229,8 +225,6 @@ Aspose.Cells 提供免费试用许可证，您可以从 [Aspose 临时许可证�
 **测试环境：** Aspose.Cells 25.3 for Java  
 **作者：** Aspose  
 
-
-
 ```java
 Workbook wb = new Workbook("YOUR_DATA_DIRECTORY/sampleSetShapeTypeOfDataLabelsOfChart.xlsx");
 ```
@@ -251,11 +245,3 @@ wb.save("YOUR_OUTPUT_DIRECTORY/outputSetShapeTypeOfDataLabelsOfChart.xlsx");
 - [使用 Aspose.Cells Java 修改 Excel 图表数据标签](/cells/java/charts-graphs/modify-excel-chart-data-labels-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 调整 Excel 图表标签大小](/cells/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/)
 - [使用 Aspose Cells for Java 为 Excel 图表添加标签](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

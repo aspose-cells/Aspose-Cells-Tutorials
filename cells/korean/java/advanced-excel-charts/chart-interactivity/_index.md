@@ -47,12 +47,6 @@ url: /ko/java/advanced-excel-charts/chart-interactivity/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 차트에 데이터 레이블 추가 및 차트 유형 변경 – Aspose.Cells Java
 
 대화형 차트는 Excel 보고서에 새로운 수준의 인사이트를 제공하며, **툴팁 추가 방법**은 정보를 즉시 읽을 수 있게 합니다. 이 튜토리얼에서는 **Excel 차트에 데이터 레이블 추가**, **차트 유형 변경**, 그리고 Aspose.Cells를 사용한 대화형 Java 솔루션을 만드는 방법을 배웁니다. 또한 툴팁을 추가하고 간단한 드릴‑다운 하이퍼링크를 제공하여 청중이 데이터를 깊이 탐색할 수 있도록 보여드립니다.
@@ -209,12 +203,3 @@ A: 차트 관련 클래스와 메서드 전체 목록은 [Aspose.Cells Java API 
 - [Aspose.Cells for Java를 사용하여 Excel 차트 및 데이터 레이블 수정하는 방법](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Aspose.Cells Java를 사용하여 Excel 차트 축 레이블 추출하기: 종합 가이드](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
 - [Aspose.Cells for Java를 사용하여 Excel에서 버블 차트 만들기: 단계별 가이드](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

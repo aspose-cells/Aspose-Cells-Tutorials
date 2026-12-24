@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีปรับระยะขอบรูปร่างใน Excel โดยใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -209,12 +202,3 @@ public class SaveExcelFile {
 - **เอกสารประกอบ**:สำรวจคำแนะนำโดยละเอียดได้ที่ [เอกสาร Java ของ Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **ดาวน์โหลด**: รับเวอร์ชันล่าสุดได้จาก [การเปิดตัว Aspose](https://releases.aspose.com/cells/java/)
 - **ซื้อ**:หากต้องการซื้อใบอนุญาต กรุณาไปที่เว็บไซต์อย่างเป็นทางการของ Aspose
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

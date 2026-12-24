@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přistupovat k buňce v Excelu podle názvu pomocí Aspose.Cells pro .NET: Podrobný návod
 
 ## Zavedení
@@ -167,12 +160,3 @@ Prozkoumejte pokročilejší funkce knihovny Aspose.Cells nebo ji integrujte do 
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto průvodce budete dobře vybaveni k implementaci Aspose.Cells pro .NET ve vašich projektech a vylepšíte tak způsob programově interakce se soubory aplikace Excel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

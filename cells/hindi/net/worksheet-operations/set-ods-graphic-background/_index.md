@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ODS फ़ाइल में ग्राफ़िक पृष्ठभूमि सेट करें
 
 ## परिचय
@@ -162,12 +156,3 @@ Aspose.Cells एक निःशुल्क परीक्षण प्रद�
 
 ### क्या Aspose.Cells के लिए कोई समर्थन उपलब्ध है?
 हां, आप यहां सहायता पा सकते हैं [Aspose.Cells फ़ोरम](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

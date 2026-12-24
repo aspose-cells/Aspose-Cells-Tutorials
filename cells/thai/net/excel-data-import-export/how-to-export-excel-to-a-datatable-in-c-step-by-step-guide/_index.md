@@ -24,10 +24,6 @@ title: วิธีส่งออก Excel ไปยัง DataTable ใน C# 
 url: /th/net/excel-data-import-export/how-to-export-excel-to-a-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการส่งออก Excel ไปยัง DataTable ใน C# – คู่มือขั้นตอนโดยละเอียด
 
 เคยสงสัย **วิธีการส่งออกข้อมูล Excel** ไปยัง `DataTable` โดยไม่สูญเสียรูปแบบหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาต้องดึงส่วนหนึ่งของสเปรดชีตเข้าสู่หน่วยความจำเพื่อการรายงาน, การตรวจสอบ, หรือการแทรกข้อมูลแบบ bulk‑insert อยู่เสมอ ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ C# คุณสามารถส่งออกช่วงที่ต้องการอย่างแม่นยำ (เช่น *A1:F11*), บังคับให้ทุกเซลล์ถูกจัดเป็นสตริง, และแม้แต่กำหนดรูปแบบตัวเลขแบบกำหนดเองได้
@@ -288,8 +284,3 @@ Aspose.Cells ไม่รองรับช่วงไม่ต่อเนื�
 - **Formatting cells on export** – สำรวจ `ExportTableOptions` เพิ่มเติมสำหรับรูปแบบวันที่, การตั้งค่าภูมิภาคแบบกำหนดเอง, และอื่น ๆ  
 
 มีคำถามหรือกรณีการใช้งานอื่น? แสดงความคิดเห็นได้เลย แล้วเราจะต่อเนื่องสนทนากันต่อ Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

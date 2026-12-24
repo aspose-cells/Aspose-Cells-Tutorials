@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแทรกตัวควบคุมในแผนภูมิ
 
 ## การแนะนำ
@@ -48,11 +42,3 @@ TextBox และ Checkbox เป็นวิธีปฏิบัติใน�
 เรียนรู้วิธีการเพิ่ม TextBox ลงในแผนภูมิใน Excel โดยใช้ Aspose.Cells สำหรับ .NET ปรับปรุงการแสดงภาพข้อมูลของคุณได้อย่างง่ายดาย
 ### [แทรกช่องกาเครื่องหมายในแผ่นงานแผนภูมิ](./insert-checkbox-in-chart-sheet/)
 เรียนรู้วิธีแทรกช่องกาเครื่องหมายในแผ่นงานแผนภูมิ Excel ได้อย่างง่ายดายโดยใช้ Aspose.Cells สำหรับ .NET ด้วยบทช่วยสอนทีละขั้นตอนนี้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java elsajátítása: SmartMarkerek implementálása a Person osztállyal dinamikus Excel-jelentésekhez
 
 ## Bevezetés
@@ -200,12 +193,3 @@ Készen állsz a továbbiakra? Fedezz fel olyan fejlett funkciókat, mint a diag
 - [Támogatás](https://forum.aspose.com/c/cells/9)
 
 Tedd meg a következő lépést, és kezdd el implementálni az Aspose.Cells-t a projektjeidben még ma!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

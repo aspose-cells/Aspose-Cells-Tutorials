@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Преобразование листа Excel в изображение с помощью Aspose.Cells для .NET
 
 Excel — мощный инструмент, но иногда вам нужны рабочие листы в виде изображений для презентаций или отчетов. В этом подробном руководстве мы покажем вам, как преобразовать рабочий лист Excel в изображение с помощью Aspose.Cells для .NET. К концу этого руководства вы будете знать, как использовать Aspose.Cells для улучшения возможностей визуализации данных.
@@ -167,11 +160,3 @@ bmp.Save(outputDir + "outputRenderWorksheetToGraphicContext.png", System.Drawing
 - **Бесплатная пробная версия**: [Попробуйте бесплатную версию](https://releases.aspose.com/cells/net/)
 
 Мы надеемся, что этот урок поможет вам эффективно использовать Aspose.Cells для .NET для улучшения возможностей обработки данных Excel. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

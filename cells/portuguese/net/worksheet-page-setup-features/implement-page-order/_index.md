@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementar ordem de páginas na planilha
 
 ## Introdução
@@ -75,12 +69,3 @@ Alguns recursos podem ser limitados sem uma licença. Você pode tentar [Aspose.
 Embora o Aspose.Cells permita a configuração de impressão, você precisará abrir o arquivo salvo no Excel para visualizá-lo, pois não há visualização direta no Aspose.
 ### Esta configuração de ordem de páginas é compatível com outros formatos, como PDF?
 Sim, uma vez definida, a ordem das páginas será aplicada às exportações de PDF ou outros formatos suportados, garantindo um fluxo de página consistente.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwalten benannter Bereiche in Excel
 
 ## Einführung
@@ -32,11 +26,3 @@ Manchmal sind benannte Bereiche obsolet oder überladen Ihre Arbeitsmappe. Dank 
 Erfahren Sie in unserer detaillierten Schritt-für-Schritt-Anleitung, wie Sie benannte Bereiche in Excel mit Aspose.Cells für .NET kopieren. Perfekt für Anfänger.
 ### [Benannten Bereich in Excel entfernen](./remove-named-range/)
 Erfahren Sie anhand detaillierter Schritt-für-Schritt-Anleitungen, wie Sie mit Aspose.Cells für .NET benannte Bereiche in Excel entfernen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

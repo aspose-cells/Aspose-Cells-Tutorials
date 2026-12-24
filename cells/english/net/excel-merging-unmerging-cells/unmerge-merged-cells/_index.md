@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-merging-unmerging-cells/unmerge-merged-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unmerge Merged Cells in Excel
 
 ## Introduction
@@ -151,11 +145,3 @@ Yes, Aspose.Cells is compatible with .NET Core, making it versatile for various 
 
 ### Where can I find more documentation on Aspose.Cells?  
 You can explore the complete documentation on the [Aspose.Cells Reference Page](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

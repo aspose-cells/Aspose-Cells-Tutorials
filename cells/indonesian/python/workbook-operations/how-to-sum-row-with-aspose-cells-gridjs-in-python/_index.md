@@ -68,10 +68,6 @@ title: Cara Menjumlah Baris dengan Aspose.Cells GridJs di Python
 url: /id/python/workbook-operations/how-to-sum-row-with-aspose-cells-gridjs-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menjumlah Baris dengan Aspose.Cells GridJs di Python
 
 Pernah bertanya-tanya **bagaimana cara menjumlahkan baris** dalam lembar Excel yang besar tanpa membuat browser melambat? Anda tidak sendirian—grid data besar dapat menjadi lambat dalam sekejap. Kabar baiknya? Dengan Aspose.Cells GridJs Anda dapat memuat baris secara lazy, menambahkan menu konteks GridJs khusus, dan menghitung total baris secara instan langsung di browser.  
@@ -277,17 +273,10 @@ Dengan pola ini Anda dapat memperluas grid dengan perhitungan tingkat‑baris la
 
 Ada variasi yang ingin Anda coba? Mungkin menjumlahkan hanya baris yang terlihat setelah filter, atau mengelompokkan baris sebelum menjumlahkan? Tinggalkan komentar di bawah, dan mari teruskan diskusi. Selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang erat yang membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Cara Menghapus Baris Excel Menggunakan Aspose.Cells .NET: Panduan Komprehensif](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [Cara Menyembunyikan Header Baris dan Kolom di Excel Menggunakan Aspose.Cells untuk .NET](/cells/english/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
 - [Cara Membatalkan Pengelompokan Baris & Kolom di Excel menggunakan Aspose.Cells Java: Panduan Langkah‑per‑Langkah](/cells/english/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

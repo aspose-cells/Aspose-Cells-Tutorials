@@ -56,10 +56,6 @@ title: C# ile Excel'de Alternatif Satır Renkleri Uygulama – Tam Kılavuz
 url: /tr/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de C# ile Alternatif Satır Renkleri Uygulama – Tam Kılavuz
 
 Bir C# `DataTable`'ı Excel'e dışa aktarırken **alternatif satır renkleri uygulamak** gerektiğinde hiç yalnız değilsiniz—geliştiriciler, bu elektronik tabloların elle düzenlenmeden şık görünmesini sürekli soruyor. İyi haber? Bunu sadece birkaç satır kodla programatik olarak yapabilirsiniz.
@@ -301,8 +297,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayalı olarak 
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Apply Colors & Backgrounds in Excel using Aspose.Cells for .NET](/cells/english/net/formatting/colors-and-background/)
 - [Automate Excel Theme Colors Using Aspose.Cells .NET for Efficient Formatting](/cells/english/net/formatting/automate-excel-theme-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

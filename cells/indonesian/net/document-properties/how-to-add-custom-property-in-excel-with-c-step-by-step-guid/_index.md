@@ -25,10 +25,6 @@ title: Cara Menambahkan Properti Kustom di Excel dengan C# – Panduan Langkah d
 url: /id/net/document-properties/how-to-add-custom-property-in-excel-with-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Custom Property di Excel dengan C# – Panduan Langkah‑by‑Step
 
 Pernah bertanya‑tanya **how to add custom property** ke file Excel menggunakan C#? Dalam tutorial ini kami akan menjelaskan cara memuat workbook Excel, mengakses custom properties, dan mencetak hasilnya ke console. Ini adalah skenario yang cukup umum ketika Anda perlu menandai sebuah sheet dengan metadata seperti “Department” atau “Budget” tanpa mengubah data yang terlihat.
@@ -248,8 +244,3 @@ Kami baru saja membahas **how to add custom property** ke worksheet Excel menggu
 Selanjutnya, Anda dapat mengeksplor **access custom properties c#** pada level workbook, atau bereksperimen dengan tipe data yang lebih kompleks seperti tanggal dan boolean. Jika Anda tertarik mengotomatisasi pembuatan laporan, lihat panduan kami tentang **write console output c#** untuk logging dataset besar, atau selami seri **load excel workbook c#** untuk manipulasi sheet tingkat lanjut.
 
 Silakan ubah nama properti, tambahkan metadata Anda sendiri, dan integrasikan pola ini ke dalam pipeline pemrosesan data yang lebih besar. Selamat coding, dan semoga spreadsheet Anda tetap kaya anotasi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

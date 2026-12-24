@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق سمة نمط النسخ في علامات Aspose.Cells الذكية
 
 ## مقدمة
@@ -96,12 +90,3 @@ Aspose.Cells هي واجهة برمجة تطبيقات .NET تُتيح الوص�
 نعم، صُمم Aspose.Cells ليتوافق مع مجموعة واسعة من إصدارات Excel، من Excel 97 إلى أحدث الإصدارات. تستطيع واجهة برمجة التطبيقات قراءة ملفات Excel وكتابتها ومعالجتها بتنسيقات مختلفة، بما في ذلك XLS وXLSX وCSV وغيرها.
 ### هل يمكنني استخدام Aspose.Cells في بيئة الإنتاج؟
 بالتأكيد! Aspose.Cells واجهة برمجة تطبيقات (API) عريقة ومتطورة، يستخدمها المطورون حول العالم في بيئات الإنتاج. تشتهر بموثوقيتها وأدائها القوي ومجموعة ميزاتها القوية، مما يجعلها خيارًا موثوقًا به للتطبيقات بالغة الأهمية.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

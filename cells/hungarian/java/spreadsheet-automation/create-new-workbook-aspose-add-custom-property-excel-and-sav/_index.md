@@ -57,10 +57,6 @@ title: Új munkafüzet létrehozása Aspose‑val – egyéni tulajdonság hozz�
 url: /hu/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új munkafüzet létrehozása Aspose – egyedi tulajdonság hozzáadása Excelhez és mentés XLSB‑ként
 
 Ha Java‑alkalmazásban **új munkafüzetet kell létrehozni Aspose‑szal**, ez az útmutató pontosan megmutatja, hogyan teheted meg. Megtanulod, hogyan **adj hozzá egyedi tulajdonságot Excelhez**, hogyan olvasd ki az értéket, és hogyan **mentsd a munkafüzetet XLSB‑ként**, anélkül, hogy bármilyen metaadatot elveszítenél.
@@ -229,8 +225,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Munkafüzet létrehozása és mentése Aspose Cells Java‑val](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Excel munkafüzet létrehozása és mentése SVG‑ként Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Excel munkafüzet létrehozása és címkék hozzáadása Aspose.Cells for Java‑val](/cells/english/java/advanced-excel-charts/data-labeling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

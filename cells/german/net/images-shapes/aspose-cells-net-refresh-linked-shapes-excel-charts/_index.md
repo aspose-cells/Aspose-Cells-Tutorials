@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET meistern: Excel-Diagramme und verknüpfte Formen effizient mit C# aktualisieren
 
 ## Einführung
@@ -183,11 +176,3 @@ Sind Sie bereit, Ihre Excel-Kenntnisse zu verbessern? Setzen Sie diese Techniken
 - [Laden Sie Aspose.Cells für .NET herunter](https://releases.aspose.com/cells/net/)
 - [Erwerben Sie eine Aspose.Cells-Lizenz](https://purchase.aspose.com/buy)
 - [Kostenlose Testversion und temporäre Lizenz](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

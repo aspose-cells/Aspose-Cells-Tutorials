@@ -69,10 +69,6 @@ title: วิธีสร้างข้อมูล Smart Marker และก�
 url: /th/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างข้อมูล smart marker และเติมข้อมูลเทมเพลต Excel
 
 หากคุณต้องการ **สร้างข้อมูล smart marker** สำหรับเวิร์กบุ๊ก Excel, Smart Markers ของ Aspose.Cells ทำให้ทำได้ง่ายดาย บทเรียนนี้จะแสดงวิธี **เติมข้อมูลเทมเพลต Excel** โดยใช้ smart markers เพียงไม่กี่บรรทัดของโค้ด C#.
@@ -269,8 +265,3 @@ namespace SmartMarkerDemo
 - [Automate Excel Workbooks with Aspose.Cells .NET: Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Master Aspose.Cells .NET Smart Markers & DataTable Integration for Efficient Data Management in Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
 - [excel data merging in C# – Complete Smart Marker Guide](/cells/english/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel 통합 문서에 하이퍼링크를 추가하기 위한 Aspose.Cells .NET 마스터하기
 
 ## 소개
@@ -158,11 +151,3 @@ Aspose.Cells for .NET의 강력함을 확인하려면 프로젝트에 이러한 
 - **무료 체험:** [무료 체험판을 받아보세요](https://releases.aspose.com/cells/net/)
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** [Aspose 포럼 - 세포](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

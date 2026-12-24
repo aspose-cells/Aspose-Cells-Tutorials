@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra skapande av arbetsböcker och implementering av pivottabeller med Aspose.Cells för Java
 
 ## Introduktion
@@ -176,11 +169,3 @@ Som nästa steg, utforska ytterligare funktioner i Aspose.Cells, såsom att skap
 ## Resurser
 - **Dokumentation:** [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/)
 - **Nedladdningar:** Hämta den senaste versionen av Aspose.Cells för Java från deras officiella webbplats.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Nagyméretű Excel-fájlok betöltésének összehasonlítása az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -192,12 +185,3 @@ Fedezze fel az Aspose.Cells további funkcióit az adatfeldolgozási képessége
 - **Támogatási fórum:** [Látogassa meg az Aspose ügyfélszolgálatát](https://forum.aspose.com/c/cells/9)
 
 Most, hogy felvértezve van a nagyméretű Excel-fájlok teljesítményértékeléséhez az Aspose.Cells for .NET segítségével, próbálja ki, és nézze meg, hogyan egyszerűsítheti az adatfeldolgozási feladatait!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

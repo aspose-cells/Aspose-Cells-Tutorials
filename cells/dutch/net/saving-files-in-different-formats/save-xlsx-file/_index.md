@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSX-bestand opslaan
 
 ## Invoering
@@ -89,11 +83,3 @@ Absoluut! Je kunt bestaande XLSX-bestanden laden door het bestandspad door te ge
 Als u zich niet in een webomgeving bevindt, kunt u de werkmap eenvoudig opslaan in een bestandspad zonder de `HttpResponse`.
 ### Waar kan ik extra ondersteuning vinden?
 U kunt toegang krijgen tot de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor vragen of problemen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

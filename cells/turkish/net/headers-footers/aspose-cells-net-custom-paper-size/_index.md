@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF Oluşturma için Aspose.Cells .NET'te Özel Kağıt Boyutu Nasıl Ayarlanır
 ## giriiş
 .NET kütüphanelerini kullanarak çalışma sayfalarını PDF'lere dönüştürürken varsayılan kağıt boyutlarıyla mı mücadele ediyorsunuz? Aspose.Cells for .NET ile belirli iş veya baskı gereksinimlerini karşılamak için kağıt boyutlarını özelleştirebilirsiniz. Bu eğitim, çalışma sayfası oluşturma için özel bir kağıt boyutu ayarlama konusunda size rehberlik eder.
@@ -144,11 +137,3 @@ Kendiniz denemeye hazır mısınız? Bugün özel kağıt boyutu ayarlarınızı
 - **Geçici Lisans**: [Burada Talep Edin](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 Aspose.Cells ile belgelerinizin işlenmesini kontrol altına alın ve iş akışınızı bugünden itibaren optimize etmeye başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Άνοιγμα αρχείων CSV
 
 ## Εισαγωγή
@@ -76,11 +70,3 @@ Console.WriteLine("CSV file opened successfully!");
 Μπορείτε να περιηγηθείτε σε αυτούς [φόρουμ υποστήριξης](https://forum.aspose.com/c/cells/9) για βοήθεια ή για να συνδεθείτε με άλλους χρήστες. Είναι μια εξαιρετική κοινότητα για να είσαι μέλος!
 ### Πού μπορώ να αγοράσω το Aspose.Cells αν αποφασίσω να το χρησιμοποιήσω;
 Για να αγοράσετε το Aspose.Cells, απλώς επισκεφθείτε την ιστοσελίδα [αυτός ο σύνδεσμος](https://purchase.aspose.com/buy) για διαφορετικές επιλογές αδειοδότησης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie mit Aspose.Cells .NET eine Spalte in Excel ein: Eine umfassende Anleitung
 
 In der schnelllebigen Geschäftswelt kann die Automatisierung von Aufgaben Zeit sparen und Fehler reduzieren. Die programmgesteuerte Bearbeitung von Excel-Dateien ist eine wichtige Fähigkeit, insbesondere für die Berichterstellung oder die Aktualisierung von Finanzdaten. Diese umfassende Anleitung zeigt Ihnen, wie Sie mit Aspose.Cells für .NET effektiv Spalten in eine Excel-Datei einfügen.
@@ -159,12 +152,3 @@ Sie haben gelernt, wie Sie mit Aspose.Cells für .NET eine Spalte in eine Excel-
 - **Unterstützung**: Treten Sie der [Aspose Forum](https://forum.aspose.com/c/cells/9) für die Unterstützung der Gemeinschaft. 
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Cells und schalten Sie leistungsstarke Excel-Automatisierungsfunktionen frei!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

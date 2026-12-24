@@ -39,10 +39,6 @@ title: Cara menyematkan font saat mengekspor Excel ke HTML dengan C#
 url: /id/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyematkan font saat mengekspor Excel ke HTML dengan C#
 
 Jika Anda perlu **how to embed fonts** dalam file HTML yang dihasilkan dari workbook Excel, tutorial ini menunjukkan langkah‑langkah tepatnya. Mengekspor Excel ke HTML sering menghilangkan font khusus, yang merusak kesetiaan visual spreadsheet asli. Dengan mengonfigurasi opsi yang tepat Anda dapat mempertahankan setiap jenis huruf langsung dalam output HTML.
@@ -226,8 +222,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Mengekspor Excel ke HTML – Panduan Pemrograman Lengkap](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
 - [Cara Mengekspor Excel ke HTML – Panduan Langkah‑per‑Langkah](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [Cara Menyematkan Font Saat Mengonversi Excel ke PDF – Panduan Lengkap](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

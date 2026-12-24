@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schützen Sie bestimmte Spalten im Arbeitsblatt mit Aspose.Cells
 
 ## Einführung
@@ -109,12 +103,3 @@ Ja, Sie können Schutz auf einzelne Zellen anwenden, indem Sie den Zellenstil ä
 Ja, Sie können einen Zell- oder Spaltenbereich durchlaufen und diese auf ähnliche Weise entsperren, wie wir alle Spalten im Arbeitsblatt entsperrt haben.
 ### Kann ich auf verschiedene Spalten unterschiedliche Schutzeinstellungen anwenden?
 Ja, Sie können unterschiedliche Schutzeinstellungen auf unterschiedliche Spalten oder Zellen anwenden, indem Sie eine Kombination aus Stilen und Schutzflags verwenden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

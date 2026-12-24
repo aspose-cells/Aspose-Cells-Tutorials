@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Referenzbildzelle in Excel
 
 ## Einführung
@@ -112,11 +106,3 @@ Absolut! Sie erhalten eine kostenlose Testversion von [Kostenlose Testseite von 
 Aspose.Cells unterstützt verschiedene Formate, darunter XLSX, XLS, CSV, PDF und mehr.
 ### Wie kann ich Unterstützung erhalten, wenn ich auf Probleme stoße?
 Unterstützung erhalten Sie durch die [Aspose Support Forum](https://forum.aspose.com/c/cells/9), wo Ihnen die Community und die Mitarbeiter von Aspose bei Ihren Fragen behilflich sein können.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

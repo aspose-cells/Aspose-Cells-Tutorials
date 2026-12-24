@@ -47,10 +47,6 @@ title: Arbeitsblatt‑Smartmarker in C# für Excel‑Vorlagen erweitern
 url: /de/net/smart-markers-dynamic-data/expand-worksheet-smart-markers-in-c-for-excel-templates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsblatt‑Smart‑Marker in C# für Excel‑Vorlagen erweitern
 
 Wenn Sie **Arbeitsblatt‑Smart‑Marker** in einer C#‑Anwendung erweitern müssen, zeigt Ihnen diese Anleitung genau, wie Sie das tun. Sie lernen, **Excel‑Blätter**‑Sammlungen zu **durchlaufen** und **Excel‑Vorlagen in C#** zu füllen, ohne manuelle Schleifen oder Zelle‑für‑Zelle‑Code zu schreiben.
@@ -248,8 +244,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel-Arbeitsmappen mit Aspose.Cells .NET automatisieren: Smart‑Marker für effiziente Datenverarbeitung](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Excel‑Vorlage mit Smart‑Markern in C# erstellen – Komplett‑Leitfaden](/cells/english/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
 - [Wie man Smart‑Marker‑Daten erstellt und Excel‑Vorlagendaten füllt](/cells/english/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

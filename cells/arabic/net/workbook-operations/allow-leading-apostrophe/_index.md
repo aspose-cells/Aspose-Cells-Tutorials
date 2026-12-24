@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # السماح باستخدام علامة اقتباس بادئة في المصنف باستخدام Aspose.Cells
 
 ## مقدمة
@@ -120,11 +114,3 @@ Aspose.Cells for .NET هي مكتبة قوية مصممة لإنشاء ملفا�
 أ `WorkbookDesigner` هي فئة في Aspose.Cells تُستخدم للعمل مع ملفات Excel القالبية التي تحتوي على علامات ذكية لربط البيانات.
 ### أين يمكنني العثور على الدعم إذا كان لدي أسئلة؟  
 يمكنك زيارة منتدى دعم Aspose [هنا](https://forum.aspose.com/c/cells/9) للحصول على المساعدة بشأن أي أسئلة أو مشكلات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

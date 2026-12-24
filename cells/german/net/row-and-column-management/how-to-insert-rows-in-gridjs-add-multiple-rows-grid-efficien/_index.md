@@ -24,10 +24,6 @@ title: So fügen Sie Zeilen in GridJs ein – Mehrere Zeilen effizient zum Grid 
 url: /de/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-grid-efficien/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Zeilen in GridJs einfügt – Mehrere Zeilen im Grid effizient hinzufügen
 
 Haben Sie sich jemals gefragt, **wie man Zeilen einfügt** in eine riesige GridJs‑Tabelle, ohne die Benutzeroberfläche zum Einfrieren zu bringen? Vielleicht sind Sie an eine Grenze gestoßen, wenn Sie versuchen, **Zeilen** einzeln hinzuzufügen, und die Leistung einfach zusammenbricht. Die gute Nachricht ist, dass GridJs eine Batch‑API bietet, die es Ihnen ermöglicht, **mehrere Zeilen im Grid** in einem einzigen Aufruf hinzuzufügen, sodass alles schnell bleibt, selbst wenn Sie mit Millionen von Einträgen arbeiten.
@@ -261,8 +257,3 @@ We’ve covered **how to insert rows** in GridJs using the batch API, demonstrat
 Next, you might want to explore **how to delete rows**, implement **undo/redo** for batch edits, or integrate GridJs with a back‑end service that streams data on demand. All of those topics build directly on the concepts you’ve just learned.
 
 Feel free to experiment—change the batch size, try inserting at the very beginning of the grid, or combine multiple batches in a single transaction. The more you play, the more comfortable you’ll become with großen
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

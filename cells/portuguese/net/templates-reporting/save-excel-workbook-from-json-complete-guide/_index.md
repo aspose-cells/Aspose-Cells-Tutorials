@@ -24,10 +24,6 @@ title: Salvar Pasta de Trabalho do Excel a partir de JSON – Guia Completo
 url: /pt/net/templates-reporting/save-excel-workbook-from-json-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar Pasta de Trabalho Excel a partir de JSON – Guia Completo
 
 Já precisou **salvar uma pasta de trabalho Excel** que é alimentada por dados JSON dinâmicos? Você não está sozinho. Em muitos cenários de relatórios os dados vivem em um serviço web, mas os usuários de negócio ainda querem um arquivo Excel bem formatado — completo com um layout de modelo e uma planilha de detalhes separada para cada registro.
@@ -229,8 +225,3 @@ Tem perguntas ou quer compartilhar suas próprias variações? Deixe um comentá
 ![Diagrama do fluxo de trabalho SmartMarker mostrando JSON → Processador → Planilhas Numeradas (save excel workbook)](image-placeholder.png){alt="exemplo de salvar pasta de trabalho excel"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

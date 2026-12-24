@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 자동 필터를 새로 고친 후 숨겨진 행 인덱스 가져오기
 
 ## 소개
@@ -138,11 +132,3 @@ Aspose 커뮤니티를 통해 지원을 요청할 수 있습니다. [Aspose 포�
 
 ### Aspose.Cells에 대한 설명서는 어디에서 찾을 수 있나요?
 전체 문서를 사용할 수 있습니다 [여기](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

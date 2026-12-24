@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan testreszabhatunk egy szövegdobozt az Excel-diagramokban az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -156,12 +149,3 @@ További kutatáshoz:
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Ezen lépések végrehajtásával jó úton haladsz majd az Aspose.Cells for .NET hatékony használatához, hogy testreszabott szövegdoboz-vezérlőkkel kiegészítsd Excel-diagram-bemutatóidat. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment mettre à jour l'historique des révisions des classeurs partagés à l'aide d'Aspose.Cells .NET
 
 ## Introduction
@@ -173,11 +166,3 @@ En suivant ce guide, vous avez appris à gérer efficacement les journaux de ré
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide complet, vous serez bien équipé pour gérer efficacement les journaux de révision des classeurs partagés avec Aspose.Cells pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

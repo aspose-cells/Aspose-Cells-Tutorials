@@ -53,12 +53,6 @@ url: /vi/java/basic-excel-functions/excel-sum-formula-guide/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tệp Excel bằng Java – Hướng Dẫn Công Thức SUM trong Excel
 
 ## Giới thiệu
@@ -227,12 +221,3 @@ A: Bạn có thể truy cập tài liệu đầy đủ và các tài nguyên b�
 - [Cách tự động hoá Excel với Aspose.Cells cho Java - Hướng dẫn toàn diện](/cells/java/automation-batch-processing/aspose-cells-java-excel-automation-tutorial/)
 - [Thành thạo định dạng ô Excel trong Java với Aspose.Cells&#58; Hướng dẫn toàn diện](/cells/java/formatting/mastering-cell-styling-aspose-cells-java/)
 - [Thành thạo các sheet Excel động trong Java với Aspose.Cells&#58; Hướng dẫn toàn diện](/cells/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

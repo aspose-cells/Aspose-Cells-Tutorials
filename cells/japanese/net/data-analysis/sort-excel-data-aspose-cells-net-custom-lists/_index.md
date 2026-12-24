@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # タイトル: Aspose.Cells .NET を使用してカスタム リストで Excel データを並べ替える方法をマスターする
 
 ## 導入
@@ -193,11 +186,3 @@ Aspose.Cells のさらなる機能を活用して、データ処理能力を強�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/cells/9)
 
 今すぐこれらのソリューションの実装を開始し、Aspose.Cells for .NET を使用して Excel データ管理タスクを効率化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

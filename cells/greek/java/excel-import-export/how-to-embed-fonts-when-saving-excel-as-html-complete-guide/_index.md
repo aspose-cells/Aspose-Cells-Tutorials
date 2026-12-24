@@ -58,10 +58,6 @@ title: Πώς να ενσωματώσετε γραμματοσειρές κατ�
 url: /el/java/excel-import-export/how-to-embed-fonts-when-saving-excel-as-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενσωματώσετε γραμματοσειρές κατά την αποθήκευση του Excel ως HTML – πλήρης οδηγός
 
 Αν χρειάζεστε **πώς να ενσωματώσετε γραμματοσειρές** κατά την εξαγωγή ενός βιβλίου εργασίας Excel σε HTML, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Η ενσωμάτωση γραμματοσειρών εγγυάται ότι το παραγόμενο αρχείο HTML εμφανίζει την ίδια τυπογραφία με το αρχικό βιβλίο εργασίας, ακόμη και σε συστήματα που δεν διαθέτουν τις απαιτούμενες γραμματοσειρές. Θα μάθετε επίσης πώς να **ενεργοποιήσετε την ενσωμάτωση γραμματοσειρών** χρησιμοποιώντας το Aspose.Cells for Java, έναν αξιόπιστο τρόπο για **αποθήκευση Excel HTML** με πλήρη οπτική πιστότητα.
@@ -226,8 +222,3 @@ public class ExcelHtmlFontEmbedding {
 - [Πώς να ενσωματώσετε γραμματοσειρές κατά την αποθήκευση του Excel σε HTML με Aspose.Cells για C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
 - [Πώς να χρησιμοποιήσετε wrapcols και να ενσωματώσετε γραμματοσειρές κατά την αποθήκευση του Excel σε HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
 - [Πώς να ενσωματώσετε γραμματοσειρές σε HTML κατά την αποθήκευση ενός βιβλίου εργασίας](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

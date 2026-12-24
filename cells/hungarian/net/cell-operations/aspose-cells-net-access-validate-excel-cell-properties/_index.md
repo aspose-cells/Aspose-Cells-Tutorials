@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan érhetők el és érvényesíthetők a cellatulajdonságok Excelben az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -168,11 +161,3 @@ V: Igen, létrehozhat és alkalmazhat újakat `Validation` objektumokat sejtekhe
 - [Közösségi Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Ha további segítségre van szükséged, nyugodtan merülj el a dokumentációban vagy a közösségi fórumokon. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

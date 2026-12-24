@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oszlop törlése az Aspose.Cells .NET-ben
 
 ## Bevezetés
@@ -91,11 +85,3 @@ Nincs beépített visszavonási funkció, de a módosítások elvégzése előtt
 Egy oszlop törlése a többi oszlopot balra tolja el, ami hatással lehet a hivatkozásokra vagy a képletekre.
 ### Lehetséges sorokat törölni oszlopok helyett?  
 Feltétlenül! Használd `DeleteRow()` sorok eltávolításához hasonló módon.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

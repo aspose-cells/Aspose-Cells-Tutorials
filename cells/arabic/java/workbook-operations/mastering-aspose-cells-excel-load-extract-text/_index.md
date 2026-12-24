@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان استخدام Aspose.Cells في Java: تحميل واستخراج النصوص بكفاءة من مصنفات Excel
 
 ## مقدمة
@@ -198,11 +191,3 @@ for (int i = 0; i < shps.length; i++) {
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك مع Aspose.Cells for Java اليوم واكتشف الإمكانات الكاملة لمعالجة ملفات Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

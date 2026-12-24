@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية نسخ أعمدة Excel بكفاءة باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -176,12 +169,3 @@ excelWorkbook.save(outDir + "CopyingColumns_out.xls");
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل، ستكون جاهزًا تمامًا لتنفيذ نسخ الأعمدة في Excel باستخدام Aspose.Cells لجافا. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

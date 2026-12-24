@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシートのセキュリティ
 
 ## 導入
@@ -77,11 +71,3 @@ Aspose.Cells for .NET を使用して、Excel で高度な保護設定を実装�
 Aspose.Cells for .NET を使用し、C# で Excel のヘッダー行をロックし、データの改ざんを防止する手順を解説します。
 ### [Aspose.Cells を使用してワークブックの書き込み保護時に作成者を指定する](./specify-author-write-protect-workbook/)
 このステップバイステップのチュートリアルでは、Aspose.Cells for .NET を使用して Excel ブックを書き込み保護しながら作成者を指定する方法を学習します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

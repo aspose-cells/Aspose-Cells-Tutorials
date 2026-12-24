@@ -44,10 +44,6 @@ title: Tạo tệp OPC dạng phẳng bằng C# – Hướng dẫn đầy đủ
 url: /vi/net/saving-and-exporting-excel-files-with-options/create-flat-opc-file-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tệp Flat OPC bằng C# – Hướng dẫn toàn diện
 
 Bạn đã bao giờ tự hỏi làm thế nào **tạo tệp flat OPC** mà không phải vật lộn với XML thủ công? Bạn không phải là người duy nhất. Dù bạn cần một biểu diễn nhẹ của một workbook Excel để kiểm soát phiên bản, kiểm thử tự động, hay chỉ đơn giản là tò mò, định dạng Flat OPC là một công cụ hữu ích.  
@@ -243,8 +239,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Tạo và Lưu Tệp Excel Aspose Cells .NET](/cells/german/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Tạo và Lưu Tệp Excel Aspose Cells .NET](/cells/french/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Tạo và Lưu Tệp Excel Aspose Cells .NET](/cells/spanish/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

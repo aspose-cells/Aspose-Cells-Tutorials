@@ -73,10 +73,6 @@ title: تلوين الأعمدة المتناوبة في إكسل – استير
 url: /ar/java/excel-import-export/alternating-column-colors-in-excel-import-datatable-with-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ألوان الأعمدة المتناوبة في Excel – استيراد DataTable مع التنسيق
 
 هل تساءلت يومًا كيف تضيف لمسة بصرية إلى تصدير Excel الخاص بك دون مغادرة الشيفرة؟ **Alternating column colors** طريقة سريعة لجعل الجداول الكبيرة قابلة للقراءة، ويمكنك القيام بذلك أثناء **import datatable to excel**. في هذا الدرس سنستعرض حلًا كاملاً بلغة Java لا ينقل بياناتك إلى ورقة عمل فحسب، بل يطبق أيضًا نمط خط أزرق‑أخضر عمودًا بعمود.
@@ -262,8 +258,3 @@ public class ExcelAlternatingColorsExport {
 - [كيفية فرز بيانات Excel حسب لون العمود باستخدام Aspose.Cells Java: دليل كامل](/cells/english/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/)
 - [إتقان حماية أعمدة Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/security-protection/excel-column-protection-aspose-cells-java/)
 - [كيفية إدراج عمود في Excel باستخدام Aspose.Cells for Java - دليل شامل](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

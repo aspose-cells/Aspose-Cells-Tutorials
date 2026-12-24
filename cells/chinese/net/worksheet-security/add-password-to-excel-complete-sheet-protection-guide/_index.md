@@ -20,10 +20,6 @@ title: 为 Excel 添加密码 – 完整的工作表保护指南
 url: /zh/net/worksheet-security/add-password-to-excel-complete-sheet-protection-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 为 Excel 添加密码 – 完整工作表保护指南
 
 有没有想过如何 **为 Excel 添加密码** 而不抓狂？你并不是唯一的——许多开发者在需要锁定电子表格中的敏感数据时都会碰壁。好消息是，只需几行 C# 代码和 Aspose.Cells，就能启用工作表保护，挑选所需的 Excel 工作表保护选项，甚至允许选中解锁的单元格，从而提供更流畅的用户体验。
@@ -210,8 +206,3 @@ class ProtectSheetDemo
 ---
 
 *祝编码愉快！如果本指南帮助你 **为 Excel 添加密码**，欢迎在评论区留言或分享你的改进。我们共同学习，电子表格将会更加安全。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

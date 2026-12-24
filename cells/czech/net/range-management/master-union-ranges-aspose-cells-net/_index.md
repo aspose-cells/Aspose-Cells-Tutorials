@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sjednocení rozsahů v Excelu s Aspose.Cells pro .NET
 
 ## Zavedení
@@ -159,11 +152,3 @@ Jste připraveni udělat další krok? Implementujte tyto techniky ve svých pro
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu s Aspose.Cells pro .NET a transformujte způsob, jakým ve svých aplikacích pracujete se soubory Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

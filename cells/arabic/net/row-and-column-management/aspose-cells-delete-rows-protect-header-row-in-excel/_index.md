@@ -21,10 +21,6 @@ title: Aspose Cells حذف الصفوف – حماية صف العنوان في 
 url: /ar/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Delete Rows – حماية صف العنوان في Excel
 
 هل سبق لك أن حاولت **aspose cells delete rows** من جدول واكتشفت أن العنوان اختفى؟ هذا هو الخطأ الشائع عند التعامل مع أوراق Excel برمجياً. في هذا الدليل سنستعرض حلاً كاملاً قابلاً للتنفيذ **يحمي صف العنوان**، يوضح لك كيفية **retrieve first table**، ويحذف **Excel table rows** بأمان دون كسر البنية.
@@ -272,8 +268,3 @@ class AsposeDeleteRowsDemo
 ---
 
 ![Aspose Cells Delete Rows Example – Header Row Protected](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

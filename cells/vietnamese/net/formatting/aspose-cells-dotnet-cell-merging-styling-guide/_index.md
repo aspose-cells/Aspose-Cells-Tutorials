@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc hợp nhất và định dạng ô trong Aspose.Cells cho .NET: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -224,11 +217,3 @@ A4: Mặc dù không có bản xem trước trực tiếp, bạn có thể lưu 
 
 **Câu hỏi 5: Làm thế nào để xử lý hiệu quả các tập dữ liệu lớn bằng Aspose.Cells?**
 A5: Để có hiệu suất tối ưu với các tập dữ liệu lớn, hãy cân nhắc sử dụng các kỹ thuật tiết kiệm bộ nhớ như xử lý dữ liệu phát trực tuyến.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

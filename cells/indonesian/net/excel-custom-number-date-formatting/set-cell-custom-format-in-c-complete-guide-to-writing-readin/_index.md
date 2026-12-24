@@ -25,10 +25,6 @@ title: Mengatur Format Kustom Sel di C# – Panduan Lengkap Menulis & Membaca Ta
 url: /id/net/excel-custom-number-date-formatting/set-cell-custom-format-in-c-complete-guide-to-writing-readin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Format Kustom Sel – Menulis & Membaca Tanggal di Excel Menggunakan C#
 
 Pernah membutuhkan untuk **set cell custom format** dalam file Excel dari C# tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Dalam banyak alat pelaporan atau utilitas ekspor data, tanggal harus muncul dalam locale tertentu—misalnya tanggal era Jepang, kalender fiskal, atau string ISO‑8601.
@@ -201,8 +197,3 @@ Kami telah menunjukkan cara **set cell custom format** di C# untuk menampilkan t
 - Coba **reading large CSV files** dan mengonversinya ke Excel dengan logika penanganan tanggal yang sama.  
 
 Silakan bereksperimen dengan locale yang berbeda, pola kustom, atau bahkan zona waktu. Jika Anda mengalami kendala, tinggalkan komentar di bawah—selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

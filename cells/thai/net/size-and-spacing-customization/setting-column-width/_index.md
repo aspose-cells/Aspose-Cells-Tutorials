@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าความกว้างของคอลัมน์เป็นพิกเซลด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -90,12 +84,3 @@ Console.WriteLine("SetColumnWidthInPixels executed successfully.");
 Aspose.Cells ได้รับการออกแบบมาโดยเฉพาะสำหรับภาษา .NET แต่ยังมีเวอร์ชันสำหรับ Java, Android และแพลตฟอร์มอื่นๆ อีกด้วย
 ### มีวิธีย้อนกลับการเปลี่ยนแปลงที่ฉันได้ทำหรือไม่
 หากคุณบันทึกการเปลี่ยนแปลงลงในไฟล์ใหม่ ไฟล์ต้นฉบับจะยังคงไม่เปลี่ยนแปลง ควรสำรองข้อมูลไว้เสมอเมื่อทำการแก้ไข
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

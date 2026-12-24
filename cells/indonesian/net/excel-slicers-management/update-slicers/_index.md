@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memperbarui Slicer di Aspose.Cells .NET
 
 ## Bevezetés
@@ -111,11 +105,3 @@ Tentu saja! Anda dapat mengulang melalui `Slicers` koleksi dan terapkan perubaha
 Ya, Anda dapat menemukan dukungan dan terhubung dengan komunitas melalui [Aspose fórum](https://forum.aspose.com/c/cells/9).
 ### Dalam format apa saya dapat menyimpan buku kerja saya?
 Aspose.Cells mendukung berbagai format termasuk XLS, XLSX, CSV, dan banyak lagi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

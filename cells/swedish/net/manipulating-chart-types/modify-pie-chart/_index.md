@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra cirkeldiagram
 
 ## Introduktion
@@ -183,11 +177,3 @@ Du kan hitta stöd i Aspose-forumen, där medlemmar i communityn och Aspose-pers
 
 ### Behöver jag ha Microsoft Excel installerat för att använda Aspose.Cells?  
 Nej, Aspose.Cells fungerar oberoende av Microsoft Excel. Du behöver inte ha det installerat på ditt system.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

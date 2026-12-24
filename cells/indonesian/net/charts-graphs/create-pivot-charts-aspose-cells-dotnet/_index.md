@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat dan Mengonfigurasi Bagan Pivot di Excel Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -188,11 +181,3 @@ Siap untuk mempraktikkan pengetahuan ini? Cobalah menerapkan solusi khusus yang 
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Jangan ragu untuk menjelajahi sumber daya ini untuk informasi lebih rinci dan dukungan dalam perjalanan Anda dengan Aspose.Cells untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

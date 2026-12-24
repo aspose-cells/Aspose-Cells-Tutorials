@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng ngày tháng và số tùy chỉnh trong Excel
 
 ## Giới thiệu
@@ -93,10 +87,3 @@ Tìm hiểu cách chuyển đổi ngày theo lịch Nhật trong C# bằng Aspos
 
 ### [Đặt định dạng số cho ô và chuyển đổi ngày Nhật trong C#](./set-cell-number-format-and-convert-japanese-dates-in-c/)
 Hướng dẫn cách đặt định dạng số cho ô và chuyển đổi ngày theo lịch Nhật Bản trong Excel bằng C# với Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

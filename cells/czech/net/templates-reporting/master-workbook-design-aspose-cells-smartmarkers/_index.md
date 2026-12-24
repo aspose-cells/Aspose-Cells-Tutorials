@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí návrhu sešitu pomocí SmartMarkers v Aspose.Cells .NET
 
 ## Zavedení
@@ -205,11 +198,3 @@ Zvažte zpracování sešitů v menších dávkách a použití efektivních dat
 
 **Q3: Mohu používat SmartMarkers pro soubory ve formátech jiných než Excel?**
 Aspose.Cells je primárně určen pro soubory aplikace Excel; před použitím funkcí SmartMarkers však můžete do aplikace Excel převést i jiné formáty souborů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

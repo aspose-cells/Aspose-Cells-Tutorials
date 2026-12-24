@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Odblokuj i chroń arkusze Excela za pomocą Aspose.Cells w C#: kompletny przewodnik
 
 ## Wstęp
@@ -200,11 +193,3 @@ W kolejnym kroku zapoznaj się z bardziej zaawansowanymi funkcjami Aspose.Cells 
 - [Kup licencję](https://purchase.aspose.com/buy)
 - [Oferta bezpłatnego okresu próbnego](https://releases.aspose.com/cells/net/)
 - [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

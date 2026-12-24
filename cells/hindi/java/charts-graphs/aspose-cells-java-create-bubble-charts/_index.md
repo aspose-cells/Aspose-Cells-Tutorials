@@ -11,12 +11,6 @@ url: /hi/java/charts-graphs/aspose-cells-java-create-bubble-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट कैसे बनाएं: Aspose.Cells Java के साथ Excel बबल चार्ट
 
 Aspose.Cells for Java का उपयोग करके गतिशील बबल चार्ट के साथ अपने Excel रिपोर्ट को बेहतर बनाएं। इस ट्यूटोरियल में, आप **चार्ट कैसे बनाएं** ऑब्जेक्ट्स सीखेंगे जो डेटा को बबल चार्ट के रूप में दर्शाते हैं, जिससे आपकी प्रस्तुतियां अधिक सूचनात्मक और इंटरैक्टिव बनेंगी। हम हर चरण को समझाएंगे—विकास वातावरण सेटअप करने से लेकर चार्ट डेटा को कॉन्फ़िगर करने और अंत में वर्कबुक को सहेजने तक।
@@ -202,11 +196,3 @@ A: एक ट्रायल लाइसेंस के लिए अनुर
 **अंतिम अपडेट:** 2026-04-02  
 **परीक्षण किया गया:** Aspose.Cells 25.3 for Java  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

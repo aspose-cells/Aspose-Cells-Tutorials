@@ -26,10 +26,6 @@ title: Hogyan készítsünk munkafüzetet C#‑ban – Lépésről‑lépésre �
 url: /hu/net/excel-workbook/how-to-create-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre munkafüzetet C#‑ban – Teljes programozási útmutató
 
 Gondolkodtál már azon, **hogyan hozzunk létre munkafüzetet** C#‑ban anélkül, hogy órákat töltenél példák keresésével? Nem vagy egyedül. Sok projektben – legyen szó jelentéskészítő motorról, számlagenerátorról vagy adat‑exportáló eszközről – az, hogy pillanatnyilag létrehozzunk egy Excel‑fájlt, valódi termelékenységnövelő.
@@ -263,8 +259,3 @@ A kézi bejárás során neked kell létrehozni a lapokat, másolni a stílusoka
 * **Pro tip:** Használj értelmes lapneveket (`Detail_${MasterId}`), hogy a végfelhasználók számára könnyebb legyen a navigáció.  
 * **Vigyázz:** Duplikált lapnevekre, ha két master sor ugyanazzal az azonosítóval rendelkezik. Győződj meg arról, hogy a master kulcs valóban egyedi.  
 * **Teljesítmény tip:** Ha több ezer sort generálsz, hívd a `Workbook.BeginUpdate()`‑t a feldolgozás előtt és a `Workbook.EndUpdate`‑t után  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

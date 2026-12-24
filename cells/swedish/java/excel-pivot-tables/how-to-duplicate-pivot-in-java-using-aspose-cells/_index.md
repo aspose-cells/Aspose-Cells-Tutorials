@@ -56,10 +56,6 @@ title: Hur man duplicerar pivottabell i Java med Aspose.Cells
 url: /sv/java/excel-pivot-tables/how-to-duplicate-pivot-in-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur du duplicerar en pivot i Java med Aspose.Cells
 
 Om du behöver **duplicera en pivot** i en Java‑applikation visar den här guiden dig de exakta stegen. Genom att läsa in en Excel‑arbetsbok, definiera pivotens cellområde och kopiera det området till en ny arbetsbok kan du flytta en pivottabell utan att förlora dess definition eller data.
@@ -240,8 +236,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur du skapar pivottabeller i Excel med Aspose.Cells för Java: En omfattande guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Hur du uppdaterar Excel‑pivottabellens källa med Aspose.Cells för Java: En omfattande guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Gruppera pivotfält i Excel‑arbetsböcker med Aspose.Cells för Java – Omfattande guide](/cells/english/java/data-analysis/aspose-cells-java-group-pivot-fields-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

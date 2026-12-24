@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kakla bild som textur i form i Excel
 
 ## Introduktion
@@ -92,11 +86,3 @@ Absolut! Du kan upprepa stegen för att tillämpa olika texturer på olika forme
 Du kan söka hjälp från Asposes supportforum för att lösa eventuella problem eller frågor du kan ha.
 ### Var kan jag köpa en licens för Aspose.Cells?
 Du kan köpa en licens direkt från [Aspose köpsida](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

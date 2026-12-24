@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak exportovat slicery z Excelu do PDF pomocí Aspose.Cells pro .NET
 ## Zavedení
 Máte potíže s efektivním exportem slicerů z Excelu do formátu PDF? Tento průvodce vám s tím pomůže! Díky knihovně Aspose.Cells v .NET je export slicerů z Excelu do PDF snadnou záležitostí. V tomto tutoriálu se podíváme na to, jak pomocí knihovny Aspose.Cells pro .NET zefektivnit proces převodu dokumentů.
@@ -100,11 +93,3 @@ Jste připraveni začít s implementací? Vyzkoušejte si řešení ještě dnes
 - **Bezplatná zkušební verze**: [Vyzkoušejte Aspose.Cells zdarma](https://releases.aspose.com/cells/net/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

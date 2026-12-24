@@ -45,10 +45,6 @@ title: C#에서 WRAPCOLS 사용 방법 – 배열을 행렬로 변환하기
 url: /ko/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-reshape-arrays-to-matrices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 WRAPCOLS 사용 방법 – 배열을 행렬로 변환하기
 
 평평한 숫자 목록을 깔끔한 표로 바꾸어야 할 때 **WRAPCOLS를 어떻게 사용하는지** 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 1차원 리스트를 2차원 그리드로 변환하려고 할 때 많은 루프 코드를 작성하지 않고는 어려움을 겪습니다. 좋은 소식은? WRAPCOLS 함수(때때로 wrap columns 함수라고도 함)는 한 줄로 무거운 작업을 처리해 주며, C#에서 바로 Excel 워크북에 적용할 수 있습니다.
@@ -203,15 +199,8 @@ workbook.CalculateFormula();
 
 ## 전체 작업 예제 (복사‑붙여넣기 가능)
 
-
-
 ## 관련 튜토리얼
 
 - [Aspose.Cells for .NET을 사용하여 차트에서 셀 범위를 데이터 레이블로 표시하는 방법](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
 - [Aspose.Cells for .NET을 사용하여 Excel에서 행 및 열 그룹화하는 방법](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
 - [Excel IF 함수 사용 방법](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

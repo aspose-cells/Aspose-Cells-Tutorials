@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-táblázatok létrehozása és elérése, valamint PDF-könyvjelzők hozzáadása az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -198,11 +191,3 @@ Ez az oktatóanyag bemutatta, hogyan használható az Aspose.Cells Java-ban Exce
 - Ideiglenes jogosítvány: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/) 
 
 Kezdje el utazását még ma az Aspose.Cells segítségével, és alakítsa át az Excel-adatokkal való interakcióját!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

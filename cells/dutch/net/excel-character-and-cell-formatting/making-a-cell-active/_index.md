@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een cel programmatisch actief maken in Excel
 
 ## Invoering
@@ -115,12 +109,3 @@ Absoluut! Aspose.Cells is ontworpen om grote Excel-bestanden efficiënt te verwe
 Nee, Aspose.Cells werkt onafhankelijk van Microsoft Excel, waardoor u Excel-bestanden op elke server of in elke omgeving kunt maken en bewerken.
 ### Hoe kan ik ondersteuning krijgen voor Aspose.Cells?
 U kunt ondersteuning voor Aspose.Cells krijgen via de [Aspose Forum](https://forum.aspose.com/c/cells/9), waar u vragen kunt stellen en ervaringen kunt delen met andere gebruikers.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

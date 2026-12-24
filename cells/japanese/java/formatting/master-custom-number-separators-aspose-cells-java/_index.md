@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java で Excel のカスタム数値区切り記号をマスターする
 ## 導入
 Excelファイルで大規模なデータセットを扱う場合、特に数値の書式設定においては、明瞭性を維持することが不可欠です。デフォルト設定では、小数点の区切りとしてカンマ、千単位の区切りとしてピリオドが使用されることが多く、異なる書式に慣れた国際的なユーザーを混乱させる可能性があります。Aspose.Cells for Javaを使用してカスタム数値区切りを習得することで、Excelファイルを様々な地域の標準にシームレスに適合させることができます。
@@ -125,12 +118,3 @@ Aspose.Cells で大規模なデータセットを操作する場合は、次の�
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose コミュニティ サポート](https://forum.aspose.com/c/cells/9)
 このチュートリアルでは、Excelベースのアプリケーションにカスタム数値書式を設定することで、あらゆるユーザーにとって最も明確で適切な形式でデータを表示できるようになります。ぜひ今日からお試しください！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java で用紙サイズの設定をマスター: ヘッダーとフッターを簡単に設定
 
 ## Aspose.Cells Java を使用して用紙サイズを設定する方法: 開発者ガイド
@@ -222,11 +215,3 @@ JavaでAspose.Cellsを使用してワークシートの用紙サイズを設定�
 **さらに読む:**
 - [Aspose.Cells ドキュメント](https://docs.aspose.com/cells/java/)
 - [Javaプログラミングの基礎](https://docs.oracle.com/javase/tutorial/index.html)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

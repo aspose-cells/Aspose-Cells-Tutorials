@@ -35,10 +35,6 @@ title: Come esportare Excel in PNG – guida completa passo passo
 url: /it/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come esportare Excel in PNG – guida completa passo‑paso
 
 Se hai bisogno di **come esportare Excel in PNG**, questa guida ti accompagna attraverso l’intero processo usando Aspose.Cells per .NET. Che tu voglia **salvare un intervallo di Excel come immagine**, incorporare un’immagine di foglio di lavoro in un report, o **esportare l’immagine della tabella pivot** per una dashboard, i passaggi seguenti ti forniscono una soluzione pronta all’uso.
@@ -228,8 +224,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [How to Export Excel Cells as Images Using Aspose.Cells for Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

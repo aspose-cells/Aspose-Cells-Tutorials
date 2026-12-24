@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة البيانات باستخدام دالة المصفوفة في Excel
 
 ## مقدمة
@@ -120,11 +114,3 @@ Aspose.Cells هي مكتبة قوية لإنشاء ملفات Excel ومعالج
 يمكنك الحصول على الدعم من منتدى Aspose [هنا](https://forum.aspose.com/c/cells/9) لأي استكشاف الأخطاء وإصلاحها أو استفسارات محددة.
 ### أين يمكنني العثور على وثائق مفصلة؟
 الوثائق التفصيلية متاحة [هنا](https://reference.aspose.com/cells/net/) لجميع الميزات والوظائف.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

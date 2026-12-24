@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skydda Excel-kalkylblad med Aspose.Cells för .NET: En omfattande guide
 
 ## Introduktion
@@ -196,11 +189,3 @@ För vidare utforskning och detaljerad dokumentation om Aspose.Cells:
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Vi hoppas att den här guiden ger dig möjlighet att implementera robusta säkerhetsåtgärder för dina Excel-filer med Aspose.Cells. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

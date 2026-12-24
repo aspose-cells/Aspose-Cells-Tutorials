@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET에서 SmartMarkers를 활용한 워크북 디자인 마스터하기
 
 ## 소개
@@ -205,11 +198,3 @@ SmartMarkers를 사용하면 Excel 템플릿 셀을 데이터 소스 필드와 �
 
 **질문 3: Excel이 아닌 파일 형식에도 SmartMarkers를 사용할 수 있나요?**
 Aspose.Cells는 기본적으로 Excel 파일용으로 설계되었지만 SmartMarkers를 적용하기 전에 다른 파일 형식을 Excel로 변환할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

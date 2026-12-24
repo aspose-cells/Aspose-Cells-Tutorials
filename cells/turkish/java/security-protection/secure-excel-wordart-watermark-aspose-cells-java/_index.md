@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java Kullanarak Excel Belgelerinizi WordArt Filigranıyla Nasıl Güvence Altına Alırsınız
 
 ## giriiş
@@ -186,11 +179,3 @@ Sonraki adımlar arasında Aspose.Cells tarafından sunulan daha gelişmiş işl
 - [Ücretsiz Deneme Lisansı](https://releases.aspose.com/cells/java/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

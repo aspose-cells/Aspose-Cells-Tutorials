@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트에 3D 형식 적용
 
 ## 소개
@@ -220,11 +214,3 @@ Aspose.Cells for .NET은 개발자가 차트와 다이어그램을 만드는 것
 
 ### Aspose.Cells에 대한 지원은 어디에서 찾을 수 있나요?
 지원을 받으려면 다음을 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9) 지역사회 지원 및 도움을 위해.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

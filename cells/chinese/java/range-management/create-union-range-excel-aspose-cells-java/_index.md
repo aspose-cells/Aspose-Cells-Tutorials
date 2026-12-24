@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells Java 在 Excel 中创建联合区域
 
 ## 介绍
@@ -173,12 +166,3 @@ workbook.save(outputDir + "CreateUnionRange_out.xlsx");
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 按照本指南操作，您将能够熟练使用 Aspose.Cells Java 在 Excel 中高效创建并集区域。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

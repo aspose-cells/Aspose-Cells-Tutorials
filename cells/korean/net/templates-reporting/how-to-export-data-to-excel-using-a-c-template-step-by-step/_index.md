@@ -55,10 +55,6 @@ title: C# 템플릿을 사용하여 데이터를 Excel로 내보내는 방법 �
 url: /ko/net/templates-reporting/how-to-export-data-to-excel-using-a-c-template-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 템플릿을 사용하여 Excel로 데이터 내보내기 – 단계별 가이드
 
 .NET 애플리케이션에서 **Excel로 데이터를 내보내야** 할 때, 이 가이드는 처음부터 끝까지 실행되는 완전한 솔루션을 보여줍니다. Smart Marker 태그가 이미 포함된 Excel 템플릿을 로드하면 **Excel 생성 자동화**가 가능해지며, 셀‑별 코드를 작성하지 않고도 깔끔한 **직원 보고서 Excel**을 만들 수 있습니다.
@@ -280,8 +276,3 @@ namespace ExcelExportDemo
 - [Export Data to Excel: Populate a Template from an Array in C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [Export Data to Excel – Complete Guide to Populate Excel Template with Smart](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/)
 - [How to Load Template and Create Excel Report with SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

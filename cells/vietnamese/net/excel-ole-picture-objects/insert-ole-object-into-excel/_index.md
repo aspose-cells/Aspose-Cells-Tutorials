@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn Đối tượng OLE vào Excel
 
 ## Giới thiệu
@@ -132,11 +126,3 @@ Bạn có thể sử dụng nhiều định dạng khác nhau bao gồm hình �
 Aspose.Cells for .NET chủ yếu được thiết kế cho nền tảng .NET. Tuy nhiên, chức năng có thể khác nhau giữa các môi trường Windows, Mac hoặc đám mây khác nhau.
 ### Tôi có thể nhận được trợ giúp như thế nào nếu gặp vấn đề?
 Bạn có thể truy cập hỗ trợ thông qua [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) nơi các nhà phát triển chia sẻ hiểu biết và giải pháp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

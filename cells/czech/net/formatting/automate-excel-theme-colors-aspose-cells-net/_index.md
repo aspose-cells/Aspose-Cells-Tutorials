@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizace barev motivů Excelu pomocí Aspose.Cells .NET
 ## Zvládnutí Aspose.Cells pro automatizaci barev v Excelu
 ### Zavedení
@@ -132,11 +125,3 @@ Implementujte bloky try-catch pro správu výjimek, které mohou nastat během o
 - **Bezplatná zkušební verze**: [Začít](https://releases.aspose.com/cells/net/)
 - **Dočasná licence**: [Přihlaste se zde](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Zapojte se do diskuse](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

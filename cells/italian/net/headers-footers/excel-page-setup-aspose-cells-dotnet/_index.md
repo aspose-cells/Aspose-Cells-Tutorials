@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare l'impostazione della pagina di Excel con Aspose.Cells .NET
 
 Nell'attuale mondo basato sui dati, presentare le informazioni in modo efficace è fondamentale. Che si tratti di creare report o di preparare documenti per la stampa, impostare le giuste opzioni di impostazione pagina può migliorare significativamente la leggibilità e la professionalità. Con Aspose.Cells per .NET, è possibile ottenere potenti funzionalità per regolare l'orientamento della pagina del foglio di lavoro, adattare il contenuto su più pagine, impostare formati di carta personalizzati e altro ancora. In questo tutorial, esploreremo come utilizzare queste funzionalità per ottimizzare i documenti Excel utilizzando Aspose.Cells in un ambiente .NET.
@@ -175,11 +168,3 @@ R: No, Aspose.Cells offre ampie possibilità di personalizzazione per soddisfare
 - [Informazioni sulla prova gratuita e sulla licenza temporanea](https://releases.aspose.com/cells/net/)
 
 Seguendo questa guida, puoi migliorare i tuoi documenti Excel utilizzando le potenti funzionalità di impostazione pagina di Aspose.Cells per .NET. Esplora queste opzioni per semplificare il processo di preparazione dei documenti!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

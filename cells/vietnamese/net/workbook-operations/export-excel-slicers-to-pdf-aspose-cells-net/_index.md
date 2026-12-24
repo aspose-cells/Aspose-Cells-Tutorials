@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xuất Slicer Excel sang PDF bằng Aspose.Cells cho .NET
 ## Giới thiệu
 Bạn đang gặp khó khăn trong việc xuất các slicer Excel sang định dạng PDF một cách hiệu quả? Hướng dẫn này sẽ giúp ích! Với thư viện Aspose.Cells trong .NET, việc xuất các slicer Excel sang PDF rất đơn giản. Trong hướng dẫn này, chúng ta sẽ khám phá cách sử dụng Aspose.Cells cho .NET để hợp lý hóa quy trình chuyển đổi tài liệu của bạn.
@@ -100,11 +93,3 @@ Sẵn sàng triển khai chưa? Hãy thử giải pháp ngay hôm nay và xem n�
 - **Dùng thử miễn phí**: [Dùng thử Aspose.Cells miễn phí](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

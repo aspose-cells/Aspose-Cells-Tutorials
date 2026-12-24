@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u de eigenschappen van Excel Slicers kunt optimaliseren met Aspose.Cells .NET voor dynamische gegevensfiltering
 
 ## Invoering
@@ -205,12 +198,3 @@ In deze tutorial heb je geleerd hoe je de eigenschappen van Excel-slicers kunt o
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Voel je vrij om deze bronnen te verkennen en neem contact op met de Aspose-community als je tegen uitdagingen aanloopt. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

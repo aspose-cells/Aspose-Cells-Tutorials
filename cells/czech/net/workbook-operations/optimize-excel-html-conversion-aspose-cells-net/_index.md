@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat Aspose.Cells .NET pro optimalizaci Excelu do HTML se škálovatelnými sloupci
 
 ## Zavedení
@@ -178,11 +171,3 @@ Jste připraveni to vyzkoušet? Implementace těchto kroků může výrazně vyl
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu s Aspose.Cells pro .NET ještě dnes a odemkněte si výkonné funkce správy souborů v Excelu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

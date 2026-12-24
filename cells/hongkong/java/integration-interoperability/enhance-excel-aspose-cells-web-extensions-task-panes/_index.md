@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells Java 增強您的 Excel 工作簿：新增 Web 擴充功能和任務窗格
 
 ## 介紹
@@ -206,12 +199,3 @@ workbook.save(outDir + "AddWebExtension_Out.xlsx");
 - **免費試用和臨時許可證**：使用可用的許可證進行評估和測試 [Aspose 下載](https://releases.aspose.com/cells/java/) 和 [臨時執照](https://purchase。aspose.com/temporary-license/).
 
 本指南可讓您將強大的 Web 擴充功能和任務窗格整合到您的 Excel 工作簿中，從而使用 Aspose.Cells for Java 增強功能和工作流程效率。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

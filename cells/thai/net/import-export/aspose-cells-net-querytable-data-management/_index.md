@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้ Aspose.Cells .NET: การอ่านและการเขียนข้อมูลตารางด้วย QueryTable DataSource
 
 ## การแนะนำ
@@ -173,11 +166,3 @@ workbook.Save(outputDir + "SampleTableWithQueryTable_out.xls");
 - [การสนับสนุนชุมชน](https://forum.aspose.com/c/cells/9)
 
 หากทำตามคำแนะนำนี้ คุณจะสามารถใช้ประโยชน์จาก Aspose.Cells สำหรับ .NET ในการจัดการไฟล์ Excel ด้วยแหล่งข้อมูลแบบสอบถามได้อย่างเต็มที่ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

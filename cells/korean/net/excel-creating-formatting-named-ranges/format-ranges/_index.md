@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 범위 서식 지정
 
 ## 소개
@@ -200,11 +194,3 @@ Aspose.Cells는 .NET Core 및 .NET Standard를 포함한 .NET Framework 4.0 이�
 
 ### Aspose.Cells를 사용하는 동안 문제가 발생하면 어떻게 해야 하나요?
 어떤 어려움에 직면하게 되면 언제든지 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 커뮤니티와 Aspose 전문가에게 도움을 요청하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

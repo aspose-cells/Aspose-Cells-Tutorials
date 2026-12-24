@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přizpůsobit názvy konsolidací v Aspose.Cells v Javě
 
 ## Zavedení
@@ -188,11 +181,3 @@ Vyzkoušejte to a uvidíte, jak vám přizpůsobené názvy konsolidací mohou v
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Prohlédněte si tyto zdroje, kde najdete další pokyny a podporu k používání Aspose.Cells v Javě. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

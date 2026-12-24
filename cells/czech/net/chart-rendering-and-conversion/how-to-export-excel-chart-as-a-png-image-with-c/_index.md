@@ -34,10 +34,6 @@ title: Jak exportovat graf z Excelu jako PNG obrázek pomocí C#
 url: /cs/net/chart-rendering-and-conversion/how-to-export-excel-chart-as-a-png-image-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat graf z Excelu jako PNG obrázek v C#
 
 Pokud potřebujete **how to export Excel chart** do přenosného obrázku, tento průvodce ukazuje kompletní, připravené řešení. Pomocí Aspose.Cells můžete **save Excel chart image** ve formátu PNG pomocí pouhých tří řádků kódu a tutoriál také vysvětluje, jak **set image format png** a **save Excel picture file** bezpečně.
@@ -210,8 +206,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod koláčového grafu z Excelu na obrázek pomocí Aspose.Cells .NET: Průvodce krok za krokem](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
 - [Export grafu jako PNG – Kompletní průvodce převodem Excelu do HTML s Aspose.Cells](/cells/english/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/)
 - [Export buněk Excelu na obrázek pomocí Aspose.Cells .NET: Průvodce krok za krokem](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

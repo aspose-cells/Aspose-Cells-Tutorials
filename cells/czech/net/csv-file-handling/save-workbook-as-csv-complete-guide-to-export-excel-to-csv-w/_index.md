@@ -37,10 +37,6 @@ title: Uložení sešitu jako CSV – Kompletní průvodce exportem Excelu do CS
 url: /cs/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte sešit jako CSV – Kompletní průvodce exportem Excelu do CSV s řízeným počtem číslic
 
 Už jste se někdy zamýšleli **jak omezit výstup CSV** při exportu sešitu Excel? Možná jste se pokusili **zapsat číslo do buňky** a výsledný CSV vypadá nepořádek, s hromadou desetinných míst, která nepotřebujete. Dobrou zprávou je, že s Aspose.Cells můžete **uložit sešit jako CSV** a přesně řídit počet významných číslic. V tomto tutoriálu vás provedeme každým krokem, od vytvoření sešitu až po nastavení `CsvSaveOptions`, aby soubor obsahoval přesně data, která chcete.
@@ -202,8 +198,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Načíst a uložit Excel CSV Aspose Cells .NET](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Načíst a uložit Excel CSV Aspose Cells .NET](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Načíst a uložit Excel CSV Aspose Cells .NET](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

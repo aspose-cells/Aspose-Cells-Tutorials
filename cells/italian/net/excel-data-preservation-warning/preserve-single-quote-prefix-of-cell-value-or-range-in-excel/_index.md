@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mantieni il prefisso a virgoletta singola del valore della cella o dell'intervallo in Excel
 
 ## Introduzione
@@ -205,11 +199,3 @@ Puoi visitare il [forum di supporto](https://forum.aspose.com/c/cells/9) per ric
 
 ### Posso provare Aspose.Cells senza acquistarlo?  
 Assolutamente! Puoi accedere a una prova gratuita. [Qui](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

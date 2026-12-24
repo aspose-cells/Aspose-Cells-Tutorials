@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare una cartella di lavoro e aggiungere una mappa XML al suo interno utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -185,11 +178,3 @@ Seguendo questo tutorial, hai imparato a creare una nuova cartella di lavoro di 
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Utilizzando queste risorse, puoi esplorare ulteriormente le funzionalità di Aspose.Cells e migliorare le tue capacità di gestione dei dati nelle applicazioni .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

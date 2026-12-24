@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kaskádové rozbalovací nabídky v Excelu
-
 
 ## Úvod do kaskádových rozbalovacích nabídek v Excelu
 
@@ -128,11 +121,3 @@ I když je základní znalost Javy užitečná, Aspose.Cells pro Javu poskytuje 
 ### Kde najdu další zdroje a dokumentaci k Aspose.Cells pro Javu?
 
 Komplexní dokumentaci a zdroje pro Aspose.Cells pro Javu naleznete na adrese [zde](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

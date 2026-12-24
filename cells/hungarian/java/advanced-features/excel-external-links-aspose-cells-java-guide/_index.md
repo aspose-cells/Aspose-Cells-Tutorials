@@ -65,10 +65,6 @@ url: /hu/java/advanced-features/excel-external-links-aspose-cells-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan frissítsük az Excel külső hivatkozásait az Aspose.Cells for Java segítségével
 
 ## Bevezetés
@@ -235,11 +231,3 @@ V: Hívja meg a `setAbsolutePath()`‑t a helyes alapútvonallal, hogy minden hi
 - [How to Find Hidden External Links in Excel Workbooks Using Aspose.Cells for Java](/cells/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-java/)
 - [Modify Excel Data Connections with Aspose.Cells for Java – Step‑by‑Step Guide](/cells/java/advanced-features/master-excel-data-connections-aspose-cells-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

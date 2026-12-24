@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells 마스터하기: 동적 피벗 테이블로 Excel 통합 문서 강화
 
 ## 소개
@@ -212,11 +205,3 @@ A5: 방문하세요 [Aspose.Cells 문서](https://reference.aspose.com/cells/jav
 - **지원하다**: [커뮤니티 포럼](https://forum.aspose.com/c/cells/9)
 
 즐거운 코딩을 하시고, Aspose.Cells for Java를 통해 더욱 다양한 기능을 탐험해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh kiểu bảng Pivot
-
 
 Pivot table là công cụ mạnh mẽ để tóm tắt và phân tích dữ liệu trong bảng tính. Với Aspose.Cells for Java API, bạn không chỉ có thể tạo pivot table mà còn có thể tùy chỉnh kiểu của chúng để làm cho bản trình bày dữ liệu của bạn hấp dẫn về mặt trực quan. Trong hướng dẫn từng bước này, chúng tôi sẽ chỉ cho bạn cách thực hiện điều này bằng các ví dụ về mã nguồn.
 
@@ -89,11 +82,3 @@ Tùy chỉnh kiểu bảng trục trong Aspose.Cells for Java API rất đơn gi
    Bạn có thể tham khảo tài liệu API tại [Tài liệu tham khảo API Aspose.Cells cho Java](https://reference.aspose.com/cells/java/) để biết thông tin chi tiết.
 
 Bây giờ bạn đã có kiến thức để tạo và tùy chỉnh các kiểu bảng trục trong Aspose.Cells for Java. Khám phá thêm và làm cho các bài thuyết trình dữ liệu của bạn thực sự đặc biệt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

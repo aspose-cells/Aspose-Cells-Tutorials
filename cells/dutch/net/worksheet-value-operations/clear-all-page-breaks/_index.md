@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alle pagina-einden uit een werkblad verwijderen met Aspose.Cells
 
 ## Invoering
@@ -75,12 +69,3 @@ Voor volledige functionaliteit zonder beperkingen heb je een licentie nodig. Je 
 Absoluut! Met Aspose.Cells kunt u pagina-einden opnieuw toevoegen wanneer dat nodig is, met behulp van methoden zoals `AddHorizontalPageBreak` En `AddVerticalPageBreak`.
 ### Ondersteunt Aspose.Cells andere opmaakwijzigingen?  
 Ja, Aspose.Cells biedt een robuuste API voor het bewerken van Excel-bestanden, inclusief styling, opmaak en het werken met complexe formules.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การผสานและการแยกเซลล์ใน Excel
 
 ## การแนะนำ
@@ -28,11 +22,3 @@
 ## บทช่วยสอนเกี่ยวกับการผสานและการแยกเซลล์ใน Excel
 ### [ยกเลิกการผสานเซลล์ที่ผสานใน Excel](./unmerge-merged-cells/)
 ยกเลิกการผสานเซลล์ที่ผสานกันใน Excel ได้อย่างง่ายดายโดยใช้ Aspose.Cells สำหรับ .NET ปฏิบัติตามคำแนะนำทีละขั้นตอนของเราเพื่อสร้างสเปรดชีตที่ดีขึ้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

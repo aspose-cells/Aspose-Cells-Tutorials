@@ -67,10 +67,6 @@ title: 在 Python 中建立 Excel 工作簿並設定儲存格背景
 url: /zh-hant/python/import-and-export/create-excel-workbook-in-python-and-set-cell-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中建立 Excel 工作簿並設定儲存格背景
 
 在 Python 中建立 Excel 工作簿，僅需幾行程式碼即可套用條件格式化。本教學示範如何以程式方式 **建立 Excel** 檔案、設定儲存格背景顏色、自動調整 Excel 欄寬，並使用 Aspose.Cells 函式庫在 Excel 中填入日期。
@@ -232,8 +228,3 @@ Workbook saved to: YOUR_DIRECTORY/TimePeriodDemo.xlsx
 - [Create Excel Workbook Python – Full Guide](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
 - [Create Excel Workbook Python – Complete Step‑by‑Step Guide](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
 - [Create Excel Workbook Python – Complete Guide with Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

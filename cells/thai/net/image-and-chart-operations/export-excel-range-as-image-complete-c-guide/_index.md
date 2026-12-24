@@ -55,10 +55,6 @@ title: ส่งออกช่วง Excel เป็นภาพ – คู่�
 url: /th/net/image-and-chart-operations/export-excel-range-as-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกช่วง Excel เป็นภาพ – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้องการ **export Excel range as image** แต่ไม่แน่ใจว่าจะใช้ API ใด? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะสร้างแดชบอร์ดรายงานหรือจำเป็นต้องจับภาพตาราง Pivot สำหรับสไลด์ PowerPoint การแปลงบล็อกเซลล์เป็น PNG เป็นเทคนิคที่สะดวก
@@ -306,8 +302,3 @@ Worksheet exported to: YOUR_DIRECTORY/FullSheet.png
 - [ส่งออกเซลล์ Excel เป็นภาพโดยใช้ Aspose.Cells .NET: คู่มือขั้นตอนโดยขั้นตอน](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
 - [ส่งออกเวิร์กบุ๊ก Excel เป็นภาพโดยใช้ Aspose.Cells สำหรับ Java: คู่มือขั้นตอนโดยขั้นตอน](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [ส่งออกเวิร์กบุ๊ก Excel เป็นภาพโดยใช้ Aspose Cells สำหรับ Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

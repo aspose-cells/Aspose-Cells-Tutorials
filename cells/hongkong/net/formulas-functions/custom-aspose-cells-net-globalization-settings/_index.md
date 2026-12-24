@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 自訂單元格公式
 在當今數據驅動的世界中，客製化和在地化電子表格公式對於跨不同地區運營的企業至關重要。本教學探討如何利用 Aspose.Cells .NET 自訂單元格公式的全球化設置，這對於從事多語言應用程式的開發人員來說是一項強大的功能。
 
@@ -149,11 +142,3 @@ A5：查看官方文件和社群論壇以獲取更多見解和程式碼範例。
 - **支援論壇：** [Aspose 社區支持](https://forum.aspose.com/c/cells/9)
 
 現在，您應該對如何在 Aspose.Cells .NET 中實現和利用自訂全球化設定有深入的了解。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

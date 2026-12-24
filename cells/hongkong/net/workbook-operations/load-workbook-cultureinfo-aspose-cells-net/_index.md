@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 載入具有特定 CultureInfo 數位格式的工作簿
 
 ## 介紹
@@ -167,11 +160,3 @@ using (var workbook = new Workbook(inputStream, options))
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 立即踏上 Aspose.Cells for .NET 之旅，自信地應對區域格式挑戰！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

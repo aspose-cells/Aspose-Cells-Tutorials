@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कार्यपुस्तिका एन्क्रिप्शन विधियाँ
-
 
 ## कार्यपुस्तिका एन्क्रिप्शन विधियों का परिचय
 
@@ -104,11 +97,3 @@ Aspose.Cells for Java आपकी कार्यपुस्तिकाओं
 ### क्या Aspose.Cells for Java अन्य फ़ाइल स्वरूपों के लिए एन्क्रिप्शन का समर्थन करता है?
 
 Aspose.Cells for Java मुख्य रूप से Excel वर्कबुक पर केंद्रित है, लेकिन यह अन्य फ़ाइल स्वरूपों के लिए भी एन्क्रिप्शन समर्थन प्रदान कर सकता है। अधिक जानकारी के लिए दस्तावेज़ देखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

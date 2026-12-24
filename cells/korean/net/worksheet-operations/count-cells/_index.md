@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트의 셀 개수 세기
 
 ## 소개
@@ -83,12 +77,3 @@ Aspose.Cells는 .NET 애플리케이션에서 Excel 파일을 만들고 조작�
 더 많은 내용을 탐색할 수 있습니다 [Aspose 문서 페이지](https://reference.aspose.com/cells/net/).
 ### Aspose.Cells에 대한 지원은 어떻게 받을 수 있나요?
 다음에서 도움을 받을 수 있습니다. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

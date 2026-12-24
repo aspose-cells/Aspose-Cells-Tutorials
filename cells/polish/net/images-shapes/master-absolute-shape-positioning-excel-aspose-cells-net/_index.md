@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie absolutnego pozycjonowania kształtów w skoroszytach programu Excel za pomocą Aspose.Cells dla platformy .NET
 
 **Wstęp**
@@ -134,12 +127,3 @@ Gotowy, aby rozwinąć swoje umiejętności? Wdróż te rozwiązania w swoim kol
 - [Bezpłatna wersja próbna](https://releases.aspose.com/cells/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

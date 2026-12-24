@@ -24,10 +24,6 @@ title: Definir formato de data do Excel em C# – Guia completo passo a passo
 url: /pt/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # definir formato de data no Excel – Guia Completo em C#
 
 Já teve dificuldade em **definir o formato de data no Excel** ao gerar planilhas dinamicamente? Você não está sozinho. Muitos desenvolvedores se deparam com o problema quando a célula exibe uma string bruta em vez de uma data correta, especialmente com datas de era japonesa ou strings de localidade personalizadas.  
@@ -179,8 +175,3 @@ Cobrimos tudo o que você precisa para **definir o formato de data no Excel**, *
 - **Datas sensíveis a fuso horário:** Combine `DateTimeOffset` com os números seriais do Excel para aplicações globais.
 
 Sinta‑se à vontade para experimentar, adicionar formatação condicional ou inserir as datas em um banco de dados. Se encontrar algum problema, deixe um comentário — feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimaliseer Excel-bestanden met Aspose.Cells Java: ongebruikte stijlen verwijderen voor betere prestaties
 
 ## Invoering
@@ -192,11 +185,3 @@ A5: Bezoek [Officiële documentatie van Aspose](https://reference.aspose.com/cel
 - **Gratis proefperiode**Test functies met een gratis proefperiode op [Aspose gratis proefperiode](https://releases.aspose.com/cells/java/).
 - **Tijdelijke licentie**: Vraag een tijdelijke vergunning aan op hun [tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
 - **Steun**Sluit je aan bij het communityforum voor ondersteuning op [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

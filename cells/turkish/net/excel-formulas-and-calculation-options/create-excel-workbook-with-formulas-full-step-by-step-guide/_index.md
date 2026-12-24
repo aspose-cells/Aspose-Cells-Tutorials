@@ -49,10 +49,6 @@ title: Formüllerle Excel Çalışma Kitabı Oluşturma – Tam Adım Adım Rehb
 url: /tr/net/excel-formulas-and-calculation-options/create-excel-workbook-with-formulas-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Kitabı Oluşturma ve Formüller – Tam Kılavuz
 
 Programmatically **excel workbook** oluşturup dosyayı açtığınızda formüllerin hâlâ aktif olmasını hiç merak ettiniz mi? Tek başınıza değilsiniz. İster bir raporlama motoru, bir fatura oluşturucu ya da sadece günlük bir veri dökümünü otomatikleştiriyor olun, hücre formülü ayarlayabilmek, pi formülünü hesaplayabilmek ve ardından **export excel with formulas** yapabilmek saatlerce manuel ayarlamayı tasarruf ettirir.
@@ -237,8 +233,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells .NET ile Excel Otomasyonu: Çalışma Kitabı ve Formül Hesaplamalarını Ustalıkla Kullanma](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Aspose.Cells .NET ile Excel Otomasyonu: Çalışma Kitabı Oluşturma ve Dış Bağlantılar Ayarlama](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Aspose.Cells for .NET Kullanarak Excel Çalışma Kitabını ODS Olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

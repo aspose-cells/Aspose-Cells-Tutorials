@@ -53,10 +53,6 @@ title: Vytvořte duplikované detailní listy v Excelu pomocí C#
 url: /cs/net/excel-copy-worksheet/create-duplicated-detail-sheets-in-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření duplicitních detailních listů v Excelu pomocí C#
 
 Pokud potřebujete **vytvořit duplicitní detailní listy** v sešitu Excel, tento návod vás provede celým procesem. Uvidíte, jak **generovat více listů** z master‑detail datové sady a vytvořit vylepšenou Excel zprávu přímo z tabulek.
@@ -303,7 +299,6 @@ namespace ExcelDetailSheetsDemo
             processor.Options.KeepTemplate
 ```
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich vlastních projektech.
@@ -311,8 +306,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak automaticky pojmenovat listy – Generovat více listů v C#](/cells/english/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
 - [Jak vytvořit listy – Krok‑za‑krokem průvodce pro dynamické generování Excelu](/cells/english/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
 - [Jak generovat Excel zprávu v C# – Kompletní průvodce s použitím SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

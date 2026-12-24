@@ -53,12 +53,6 @@ url: /id/java/automation-batch-processing/excel-automation-aspose-cells-java-mas
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Workbook Excel dengan Aspose.Cells Java – Panduan Lengkap
 
 ## Pendahuluan
@@ -243,12 +237,3 @@ J: Anda dapat memilih lisensi evaluasi sementara, lisensi permanen, atau model b
 - [Menguasai Manipulasi Sel Workbook dengan Aspose.Cells di Java: Panduan Lengkap Otomatisasi Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Menguasai Styling Workbook di Excel dengan Aspose.Cells Java: Panduan Komprehensif untuk Pengembang](/cells/java/formatting/excel-workbook-styling-aspose-cells-java/)
 - [Tutorial Otomatisasi Excel dan Pemrosesan Batch untuk Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

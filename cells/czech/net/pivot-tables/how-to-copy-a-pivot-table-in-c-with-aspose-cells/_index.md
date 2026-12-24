@@ -37,10 +37,6 @@ title: Jak zkopírovat kontingenční tabulku v C# pomocí Aspose.Cells
 url: /cs/net/pivot-tables/how-to-copy-a-pivot-table-in-c-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zkopírovat kontingenční tabulku v C# pomocí Aspose.Cells
 
 Pokud potřebujete **zkopírovat kontingenční tabulku** z jednoho listu do druhého, naučení se **jak zkopírovat kontingenční tabulku** v C# s Aspose.Cells vám může ušetřit hodiny ruční práce. Tento přístup vám také umožní **zkopírovat řádky s formátováním**, zachovat pivotní cache a dokonce **exportovat kontingenční tabulku do nového sešitu**, když potřebujete samostatný soubor.
@@ -247,7 +243,6 @@ namespace PivotTableCopyDemo
 
 Nyní víte **jak zkopírovat kontingenční tabulku** v C# pomocí
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobným vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
@@ -255,8 +250,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Copy Pivot Table in C# – Complete Step‑by‑Step Guide](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
 - [How to copy range with pivot tables in C# – Complete Guide](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Benutzerdefinierte Musterformatierung in Aspose.Cells für .NET beherrschen: Excel-Berichte verbessern
 
 ## Einführung
@@ -172,12 +165,3 @@ Experimentieren Sie mit anderen Formaten, erkunden Sie Integrationsoptionen mit 
 - [Kostenlose Testversion und temporäre Lizenzen](https://releases.aspose.com/cells/net/)
 
 Wir hoffen, dass dieser Leitfaden Ihre Fähigkeiten zur effektiven Nutzung von Aspose.Cells für .NET verbessert. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

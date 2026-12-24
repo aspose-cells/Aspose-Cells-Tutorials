@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuka File SXC
 
 ## Bevezetés
@@ -95,11 +89,3 @@ Aspose.Cells adalah produk premium, dan meskipun tersedia uji coba gratis, lisen
 Ya! Setelah Anda memuat berkas SXC ke dalam objek Buku Kerja, Anda dapat dengan mudah memanipulasi data di dalam selnya.
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Cells?
 Untuk rincian lebih lanjut dan fungsi lanjutan, lihat [dokumentáció](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

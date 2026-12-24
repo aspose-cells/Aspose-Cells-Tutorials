@@ -42,10 +42,6 @@ title: 폰트 변형 선택자를 사용하여 PDF 저장하는 방법 – 완�
 url: /ko/net/conversion-to-pdf/how-to-save-pdf-with-font-variation-selectors-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 글꼴 변형 선택자를 사용한 PDF 저장 방법 – 완전 가이드
 
 모든 작은 타이포그래피 세부 사항을 보존하면서 **PDF 저장 방법**을 궁금해 본 적 있나요? 이 튜토리얼에서는 Aspose.Words를 사용하여 **PDF 저장**하는 정확한 단계들을 안내합니다. *글꼴 변형 선택자*를 활성화하여 PDF로 내보낸 문서가 픽셀 단위로 완벽하게 보이도록 합니다.  
@@ -228,8 +224,3 @@ Aspose.Words를 사용해 글꼴 변형 선택자를 포함한 **how to save pdf
 - [Aspose.Cells for .NET를 사용하여 Excel 파일의 특정 페이지를 PDF로 저장하는 방법](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Aspose.Cells for .NET를 사용해 사용자 정의 글꼴로 Excel 워크북을 PDF로 저장하는 방법](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Aspose.Cells를 이용해 ASP.NET에서 Excel 워크북을 PDF로 만들고 저장하는 방법](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

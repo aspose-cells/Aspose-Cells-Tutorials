@@ -31,10 +31,6 @@ title: Excel létrehozása sablonból – Adatok, kép hozzáadása, XLSX menté
 url: /hu/net/templates-reporting/create-excel-from-template-add-data-image-save-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel létrehozása sablonból – Teljes C# útmutató
 
 Excel-t szeretne **sablonból létrehozni** C#-ban? Nem egyedül van – sok fejlesztő találkozik ezzel a problémával jelentések, számlák vagy műszerfalak automatizálásakor. Ebben az útmutatóban egy gyakorlati, vég‑től‑végig megoldást mutatunk be, amely bemutatja, hogyan töltsünk be egy sablont, **adatokat adjunk hozzá Excelhez**, **képet helyezzünk el Excelben**, és végül **mentsük a munkafüzetet XLSX formátumban**, hogy a fájlt felhasználóknak vagy downstream rendszereknek továbbíthassa.
@@ -100,15 +96,8 @@ A sablon lehetővé teszi a tervezők számára, hogy az Excel felületén dolgo
 
 Miután a munkafüzet a memóriában van, a következő logikus lépés a **adatok hozzáadása Excelhez**. Képzelje el, hogy van egy értékesítési adatok listája, amelyet a `A2` cellában kezdődő táblázatba szeretne beilleszteni. Íme egy tömör megoldás:
 
-
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan illesszünk képeket Excelbe az Aspose.Cells for .NET használatával: Lépés‑ről‑lépésre útmutató](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Excel munkafüzet létrehozása diagramokkal az Aspose.Cells .NET használatával | Lépés‑ről‑lépésre útmutató](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Excel munkafüzet létrehozása és mentése PDF-ként ASP.NET-ben az Aspose.Cells használatával](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

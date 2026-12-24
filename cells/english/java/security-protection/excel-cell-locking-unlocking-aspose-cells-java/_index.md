@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Unlocking and Locking Excel Cells with Aspose.Cells for Java
 
 ## Introduction
@@ -200,11 +193,3 @@ Explore further functionalities of the Aspose.Cells library to enhance your data
 - **Free Trial**: [Get Started with Free Trial](https://releases.aspose.com/cells/java/)
 - **Temporary License**: [Apply for Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: [Aspose Support Forum](https://forum.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

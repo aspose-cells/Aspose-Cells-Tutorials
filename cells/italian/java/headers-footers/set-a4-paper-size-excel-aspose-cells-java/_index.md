@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Impostare il formato carta A4 in Excel utilizzando Aspose.Cells Java: una guida completa
 
 ## Introduzione
@@ -189,11 +182,3 @@ Per ampliare ulteriormente le tue competenze:
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Intraprendi oggi stesso il tuo viaggio con Aspose.Cells Java e scopri tutte le potenzialità della manipolazione dei file Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

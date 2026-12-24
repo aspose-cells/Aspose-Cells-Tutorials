@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ thao tác phạm vi Excel với Aspose.Cells .NET
 ## Giới thiệu
 Tận dụng sức mạnh của Microsoft Excel theo chương trình trong các ứng dụng .NET của bạn bằng Aspose.Cells for .NET—một thư viện mạnh mẽ được thiết kế để hợp lý hóa các hoạt động phức tạp của Excel. Cho dù bạn đang tự động hóa các tác vụ xử lý dữ liệu hay xây dựng một công cụ báo cáo động, việc hiểu cách thao tác các phạm vi Excel là rất quan trọng.
@@ -149,11 +142,3 @@ Hãy thử triển khai giải pháp này vào các dự án của bạn ngay h�
 - **Mua và dùng thử miễn phí**: [Mua và dùng thử Aspose.Cells](https://purchase.aspose.com/buy)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Cộng đồng hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak extrahovat rovnice trendových linií grafu pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -187,11 +180,3 @@ Rozhodně! Celý pracovní postup můžete skriptovat tak, aby efektivně zpraco
 - **Podpora**V případě dotazů navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto návodu budete dobře vybaveni k vylepšení automatizačních možností Excelu pomocí Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

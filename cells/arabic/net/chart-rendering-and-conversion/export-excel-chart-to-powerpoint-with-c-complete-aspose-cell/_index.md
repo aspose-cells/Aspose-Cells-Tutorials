@@ -56,10 +56,6 @@ title: تصدير مخطط Excel إلى PowerPoint باستخدام C# – دل�
 url: /ar/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير مخطط Excel إلى PowerPoint باستخدام C# – دليل كامل لـ Aspose.Cells
 
 إذا كنت بحاجة إلى **تصدير مخطط Excel إلى PowerPoint**، يوضح لك هذا البرنامج التعليمي كيفية القيام بذلك باستخدام Aspose.Cells و Aspose.Slides في C#. ستحصل على ملف PPTX قابل للتحرير بالكامل يحافظ على بيانات المخطط والأشكال، مما يجعل التحويل جاهزًا لمزيد من أعمال التصميم.
@@ -277,8 +273,3 @@ license.SetLicense("Aspose.Cells.lic");
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Export Excel Cells to Image Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

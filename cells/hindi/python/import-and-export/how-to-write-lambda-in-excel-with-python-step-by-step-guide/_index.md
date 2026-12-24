@@ -49,10 +49,6 @@ title: Python के साथ Excel में लैम्ब्डा कै�
 url: /hi/python/import-and-export/how-to-write-lambda-in-excel-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में Python के साथ Lambda कैसे लिखें – चरण‑दर‑चरण गाइड
 
 क्या आपने कभी **how to write lambda** को Excel फ़ॉर्मूला में Python से स्प्रेडशीट ऑटोमेट करते समय उपयोग करने के बारे में सोचा है? आप अकेले नहीं हैं। कई डेवलपर्स को Excel के नए डायनामिक एरे फ़ंक्शन्स को Python‑ड्रिवेन वर्कफ़्लो के साथ मिलाने में दिक्कत होती है। इस ट्यूटोरियल में हम एक पूर्ण, रन‑एबल उदाहरण के माध्यम से यह दिखाएंगे — साथ ही **create excel workbook python**, **how to read cells**, और उपयोगी **how to use byrow** पैटर्न को भी छुएँगे।
@@ -217,8 +213,3 @@ Row averages: [20.0, 15.0, 12.0, 0.0, 200.0]
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

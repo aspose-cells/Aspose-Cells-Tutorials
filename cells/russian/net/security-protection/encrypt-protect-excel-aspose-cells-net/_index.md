@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Шифрование и защита файлов Excel с помощью Aspose.Cells для .NET: полное руководство по защите данных
 
 ## Введение
@@ -159,11 +152,3 @@ A5: Aspose.Cells поддерживает надежные пароли длин
 - **Бесплатная пробная версия:** [Попробуйте Aspose.Cells бесплатно](https://releases.aspose.com/cells/net/)
 - **Временная лицензия:** [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

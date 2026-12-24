@@ -64,10 +64,6 @@ title: كيفية تصدير الأشكال من إكسل إلى باوربوي�
 url: /ar/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير الأشكال من Excel إلى PowerPoint – دليل كامل
 
 هل تساءلت يومًا **how to export shapes** من ملف Excel وكيفية الحفاظ عليها قابلة للتحرير في عرض PowerPoint؟ أنت لست الوحيد. سواء كنت تبني خط أنابيب تقارير أو تحتاج ببساطة إلى طريقة سريعة لتحويل جدول بيانات إلى عرض تقديمي، فإن القدرة على **convert worksheet to PowerPoint** دون فقدان قابلية تحرير الأشكال يمكن أن توفر لك ساعات من العمل اليدوي.
@@ -271,8 +267,3 @@ Exported worksheet with editable shapes.
 - [كيفية تصدير ورقة عمل Excel إلى PNG باستخدام Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [كيفية تصدير خلايا Excel كصور باستخدام Aspose.Cells for Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
 - [كيفية تصدير مخططات Excel كـ SVG باستخدام Aspose.Cells Java للرسومات المتجهة القابلة للتوسيع](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení okrajů pro komentář nebo tvar v Excelu
 
 ## Zavedení
@@ -114,11 +108,3 @@ Licenci Aspose.Cells si můžete zakoupit na této stránce [odkaz na nákup](ht
 Rozhodně! Aspose.Cells se snadno integruje do .NET projektů a jeho API je přímočaré.
 ### Kde najdu podporu pro Aspose.Cells?
 Podporu můžete získat prostřednictvím Aspose [forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

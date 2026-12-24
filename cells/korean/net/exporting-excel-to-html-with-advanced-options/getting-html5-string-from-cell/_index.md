@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 프로그래밍 방식으로 셀에서 HTML5 문자열 가져오기
 
 ## 소개
@@ -92,11 +86,3 @@ Aspose.Cells는 C#, Java, Python을 포함한 여러 프로그래밍 언어를 �
 Aspose.Cells는 성능에 최적화되어 있으며 대규모 스프레드시트를 효율적으로 처리할 수 있어 엔터프라이즈급 애플리케이션에 적합합니다.
 ### Aspose.Cells를 사용한 더 많은 예는 어디에서 볼 수 있나요?  
 전체 내용을 참조할 수 있습니다. [Aspose.Cells 문서](https://reference.aspose.com/cells/net/) 더 많은 예제와 심도 있는 튜토리얼을 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells .NET pour ajouter des hyperliens dans les classeurs Excel
 
 ## Introduction
@@ -158,11 +151,3 @@ Essayez d’implémenter ces solutions dans vos projets pour voir la puissance d
 - **Essai gratuit :** [Obtenez un essai gratuit](https://releases.aspose.com/cells/net/)
 - **Licence temporaire :** [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum Aspose - Cellules](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

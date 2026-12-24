@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Caricare file Excel senza macro VBA utilizzando Aspose.Cells per .NET | Guida alle operazioni della cartella di lavoro
 
 ## Introduzione
@@ -169,12 +162,3 @@ Per ulteriori approfondimenti e strumenti, esplora questi link:
 - **Prova gratuita e licenza temporanea:** [Pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/)
 
 Coinvolgi la comunità e fornisci supporto attraverso il [Forum Aspose](https://forum.aspose.com/c/cells/9) Per qualsiasi domanda o per condividere le vostre esperienze. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

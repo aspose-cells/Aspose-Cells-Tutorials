@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Festlegen der Diagrammdarstellung
 
 ## Einführung
@@ -52,11 +46,3 @@ Erfahren Sie in unserer ausführlichen Schritt-für-Schritt-Anleitung, wie Sie D
 Erfahren Sie in dieser Schritt-für-Schritt-Anleitung mit Codebeispielen und Tipps, wie Sie mit Aspose.Cells für .NET Titel und Achsen in Diagrammen festlegen.
 ### [Diagramme beibehalten – Diagrammformatierung in PowerPoint C#](./how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/)
 Erfahren Sie, wie Sie mit Aspose.Slides für .NET die Formatierung von Diagrammen in PowerPoint‑Präsentationen in C# erhalten und schützen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

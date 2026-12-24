@@ -47,10 +47,6 @@ url: /zh/java/charts-graphs/create-chart-workbook-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 图表创建 xlsx 文件（Java）
 
 ## 介绍
@@ -265,11 +261,3 @@ A: 请访问 [official documentation](https://docs.aspose.com/cells/java/) 查�
 - [掌握 Aspose.Cells Java：设置工作簿并使用图表可视化数据](/cells/java/charts-graphs/aspose-cells-java-setup-data-visualization/)
 - [掌握 Aspose.Cells Java Excel：工作簿创建与图表定制](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [使用 Aspose.Cells Java 为 Excel 图表添加数据标签](/cells/java/advanced-excel-charts/chart-interactivity/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

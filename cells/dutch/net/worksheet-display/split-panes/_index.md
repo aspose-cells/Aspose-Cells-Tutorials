@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gesplitste deelvensters in werkbladen met Aspose.Cells
 
 ## Invoering
@@ -81,12 +75,3 @@ Absoluut! Door verschillende actieve cellen in te stellen, kunt u verticale, hor
 Ja, gebruik de `RemoveSplit()` Methode om de gesplitste deelvensters uit uw werkblad te verwijderen.
 ### Heb ik een licentie nodig om Aspose.Cells te gebruiken?  
 Ja, hoewel u Aspose.Cells gratis kunt uitproberen, is een licentie vereist voor onbeperkte toegang. U kunt een tijdelijke licentie aanschaffen. [hier](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ställ in Excel-kolumnbredder i pixlar med Aspose.Cells för .NET
 
 ## Introduktion
@@ -185,12 +178,3 @@ Redo att fördjupa dig i Excel-automatisering? Försök att implementera dessa s
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Vi hoppas att den här handledningen har varit informativ och hjälper dig att utnyttja kraften i Aspose.Cells för .NET i dina projekt. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

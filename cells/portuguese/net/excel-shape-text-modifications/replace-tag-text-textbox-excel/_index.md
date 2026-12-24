@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Substituir tag por texto em TextBox no Excel
 
 ## Introdução
@@ -128,11 +122,3 @@ O Aspose.Cells lida principalmente com texto. No entanto, você pode manipular i
 Você pode salvá-lo em vários formatos, incluindo XLSX, PDF, CSV, etc.
 ### Onde posso encontrar suporte para o Aspose.Cells?
 Você pode encontrar suporte e fazer perguntas no [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí správy adresářů .NET a sešitů Excelu pomocí Aspose.Cells
 
 Správa adresářů a vytváření složitých sešitů aplikace Excel jsou běžné úkoly ve vývoji softwaru, zejména při práci s aplikacemi s velkým množstvím dat. Tento tutoriál vás provede procesem kontroly existence adresářů, v případě potřeby vytváření adresářů a správy sešitů aplikace Excel pomocí Aspose.Cells pro .NET.
@@ -202,11 +195,3 @@ Pro další zkoumání:
 - [Fórum podpory komunity](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu k ovládnutí správy adresářů a sešitů aplikace Excel ještě dnes s Aspose.Cells pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

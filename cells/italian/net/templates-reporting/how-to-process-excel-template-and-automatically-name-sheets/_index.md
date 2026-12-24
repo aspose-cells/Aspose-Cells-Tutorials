@@ -57,10 +57,6 @@ title: Come elaborare un modello Excel e rinominare automaticamente i fogli in C
 url: /it/net/templates-reporting/how-to-process-excel-template-and-automatically-name-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come elaborare un modello Excel e rinominare automaticamente i fogli in C#
 
 Se hai bisogno di **processare un modello Excel** in un'applicazione .NET, questa guida ti mostra un modo affidabile per generare cartelle di lavoro e **rinominare automaticamente i fogli**. Utilizzando `SmartMarkerProcessor` di GroupDocs.Parser puoi associare dati a un modello, creare fogli di dettaglio al volo e mantenere il workbook ordinato senza rinominare manualmente.
@@ -297,14 +293,8 @@ Buon coding e goditi l'automazione Excel semplificata!
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Create Excel from Template – Step‑by‑Step Guide for .NET Developers](/cells/english/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Link Sheets in Excel with SmartMarker – Step‑by‑Step Guide](/cells/english/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

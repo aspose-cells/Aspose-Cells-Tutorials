@@ -25,10 +25,6 @@ title: Új munkafüzet létrehozása és CSV-be exportálás – Lépésről lé
 url: /hu/net/csv-file-handling/create-new-workbook-and-export-to-csv-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új munkafüzet létrehozása és exportálása CSV‑be – Teljes C# oktatóanyag
 
 Volt már szükséged **új munkafüzet létrehozására** C#‑ban, csak hogy azon tűnődj, *hogyan exportáljunk CSV‑t* anélkül, hogy pontosságot veszítenénk? Nem vagy egyedül. Sok adatcsővezeték‑projektben az utolsó lépés egy tiszta CSV‑fájl, és a helyes formázás elérése fejfájást okozhat.  
@@ -213,8 +209,3 @@ Mindent lefedtünk, amire szükséged van **új munkafüzet létrehozásához**,
 Kísérletezz ezekkel az ötletekkel, és hagyj megjegyzést, ha elakadsz. Boldog kódolást, és legyenek a CSV exportjaid mindig a megfelelő számú jelentős számjeggyel! 
 
 ![Illusztráció egy C# munkafüzetről, amely CSV fájlba mentésre kerül – új munkafüzet létrehozása](/images/create-new-workbook-csv.png "új munkafüzet illusztráció")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

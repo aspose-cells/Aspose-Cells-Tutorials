@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Очистить все разрывы страниц
 
 ## Введение
@@ -113,11 +107,3 @@ Aspose.Cells для .NET — это мощная библиотека, кото�
 
 ### Какие форматы поддерживает Aspose.Cells?
 Aspose.Cells поддерживает различные форматы электронных таблиц, включая XLS, XLSX, CSV и другие.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

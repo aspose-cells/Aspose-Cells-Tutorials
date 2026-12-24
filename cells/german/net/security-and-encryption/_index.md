@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sicherheit und Verschlüsselung
 
 ## Einführung
@@ -38,11 +32,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells das Dateiformat verschlüsselter Dateien 
 Schützen Sie Ihre Excel-Dateien mit einem Passwortschutz mit Aspose.Cells für .NET. Diese Anleitung führt Sie Schritt für Schritt durch die Verschlüsselung.
 ### [Verschlüsseln von ODS-Dateien in .NET](./encrypting-ods-files/)
 Erfahren Sie, wie Sie ODS-Dateien mit Aspose.Cells für .NET verschlüsseln und entschlüsseln. Eine Schritt-für-Schritt-Anleitung zum Schutz Ihrer Daten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

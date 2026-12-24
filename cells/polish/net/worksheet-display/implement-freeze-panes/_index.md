@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wdrażanie funkcji zamrażania okien w arkuszu kalkulacyjnym
 
 ## Wstęp
@@ -102,11 +96,3 @@ Oczywiście! Po prostu zadzwoń `FreezePanes` ponownie stosujemy tę metodę, po
 Tak, okienka zamrożenia zostaną zachowane w większości formatów programu Excel (np. XLS, XLSX) obsługiwanych przez Aspose.Cells.
 ### Czy mogę odmrozić szyby?
 Aby usunąć szyby mrozoodporne, wystarczy zadzwonić `UnfreezePanes()` na arkuszu kalkulacyjnym.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

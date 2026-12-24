@@ -16,12 +16,6 @@ url: /el/java/advanced-features/aspose-cells-java-excel-db-connections/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση Συνδέσεων Excel DB για Ένα Δυναμικό Πίνακα Ελέγχου Excel με το Aspose.Cells για Java
 
 Στις σημερινές εφαρμογές που βασίζονται στα δεδομένα, η **διαχείριση συνδέσεων Excel DB** είναι μια κρίσιμη δεξιότητα, ειδικά όταν θέλετε να δημιουργήσετε έναν **δυναμικό πίνακα ελέγχου Excel** που ανανεώνεται αυτόματα από ζωντανές βάσεις δεδομένων. Αυτό το tutorial σας καθοδηγεί στη χρήση του Aspose.Cells για Java για **απαρίθμηση συνδέσεων δεδομένων Excel**, ανάκτηση **λεπτομερειών σύνδεσης DB**, και **τροποποίηση παραμέτρων σύνδεσης Excel DB** ώστε οι πίνακες ελέγχου σας να παραμένουν ενημερωμένοι χωρίς χειροκίνητη παρέμβαση.
@@ -206,11 +200,3 @@ for (int i = 0; i < connectionCount; i++) {
 **Τελευταία Ενημέρωση:** 2026-03-17  
 **Δοκιμασμένο Με:** Aspose.Cells for Java 25.3  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

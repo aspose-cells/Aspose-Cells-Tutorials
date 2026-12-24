@@ -5,13 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Samouczki dotyczące zarządzania zakresami w programie Excel z Aspose.Cells dla języka Java
 
 Odkryj, jak skutecznie manipulować zakresami komórek w programie Excel dzięki naszym kompleksowym samouczkom Aspose.Cells Java. Te przewodniki krok po kroku nauczą Cię, jak zaznaczać, kopiować, przenosić i formatować wiele komórek jednocześnie, wdrażać obliczenia oparte na zakresie i automatyzować operacje w blokach komórek. Każdy samouczek zawiera praktyczne przykłady kodu Java dla typowych zadań manipulacji zakresem, pomagając Ci tworzyć wydajniejsze aplikacje, które mogą przetwarzać dane arkusza kalkulacyjnego zbiorczo, a nie komórka po komórce.
@@ -22,7 +15,6 @@ Odkryj, jak skutecznie manipulować zakresami komórek w programie Excel dzięki
 - Implementacja krok po kroku z kompletnymi przykładami kodu
 - Najlepsze praktyki i techniki optymalizacji
 - Rozwiązania typowych problemów w zarządzaniu zasięgiem
-
 
 ## Dostępne samouczki
 
@@ -113,12 +105,3 @@ Dowiedz się, jak używać funkcji expand w Aspose.Cells for Java, aby dynamiczn
 - [Pobierz Aspose.Cells dla Java](https://releases.aspose.com/cells/java/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में सुदूर पूर्व और लैटिन फ़ॉन्ट निर्दिष्ट करें
 
 ## परिचय
@@ -107,11 +101,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जो आपके 
 आप सहायता मांग सकते हैं और मूल्यवान संसाधन पा सकते हैं [Aspose फ़ोरम](https://forum.aspose.com/c/cells/9).
 ### मैं Aspose.Cells कहां से खरीद सकता हूं?
 आप Aspose.Cells को सीधे से खरीद सकते हैं [Aspose वेबसाइट](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

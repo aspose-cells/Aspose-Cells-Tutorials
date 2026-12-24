@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить файл в формате ODS
 
 ## Введение
@@ -77,11 +71,3 @@ ODS означает Open Document Spreadsheet. Это формат файла, 
 Да, вы можете получить бесплатную пробную версию Aspose.Cells от [сайт](https://releases.aspose.com/).
 ### Как получить временную лицензию для Aspose.Cells?  
 Вы можете получить временную лицензию в [Страница покупки Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

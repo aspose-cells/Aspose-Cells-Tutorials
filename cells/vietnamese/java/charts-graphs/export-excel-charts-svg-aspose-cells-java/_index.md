@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xuất biểu đồ Excel dưới dạng SVG bằng Aspose.Cells Java
 
 ## Giới thiệu
@@ -153,11 +146,3 @@ Hãy thử triển khai tính năng này ngay hôm nay và nâng cao khả năng
 - **Mua giấy phép:** [Mua Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí và Giấy phép tạm thời:** [Phiên tòa Aspose](https://releases.aspose.com/cells/java/)
 - **Diễn đàn hỗ trợ:** [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

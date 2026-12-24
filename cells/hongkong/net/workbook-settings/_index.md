@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 工作簿設定
 
 ## 介紹
@@ -54,11 +48,3 @@
 本教學逐步說明如何使用 Aspose.Cells for .NET 在 C# 中建立支援日文語系的 Excel 工作簿。
 ### [在 C# 中使用 Aspose.Cells 啟用日本年號解析](./enable-japanese-era-parsing-in-c-with-aspose-cells/)
 了解如何在 C# 中使用 Aspose.Cells 啟用日本年號解析，正確處理和顯示和曆日期。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

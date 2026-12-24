@@ -60,10 +60,6 @@ title: แปลง XLSX เป็น PPTX – คู่มือครบถ้
 url: /th/java/excel-import-export/convert-xlsx-to-pptx-complete-guide-to-export-editable-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง XLSX เป็น PPTX – คู่มือฉบับสมบูรณ์สำหรับการส่งออกรูปร่างที่แก้ไขได้
 
 เคยสงสัยไหมว่า **แปลง XLSX เป็น PPTX** อย่างไรโดยไม่ทำให้แผนภูมิและไดอะแกรมสวยงามของคุณกลายเป็นภาพแบน? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาจำนวนมากเจออุปสรรคเมื่อต้องการสไลด์ PowerPoint ที่ยังให้ผู้รับปรับแต่งรูปร่าง, ปรับขนาดกล่องข้อความ, หรือปรับการเชื่อมต่อได้ ข่าวดีคือ Aspose ทำให้เรื่องนี้ง่ายดาย และในบทแนะนำนี้เราจะสาธิต **วิธีส่งออกรูปร่าง** และ **วิธีทำให้รูปร่างแก้ไขได้** ระหว่างการแปลง
@@ -255,8 +251,3 @@ Aspose.Slides มีฟลัก `setSaveEditableShape` เมื่อกำห
 - [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Convert SmartArt to Group Shapes in Java using Aspose.Cells&#58; A Comprehensive Guide](/cells/english/java/images-shapes/convert-smartart-group-shapes-java/)
 - [How to Add and Style Shapes in Excel Using Aspose.Cells Java](/cells/english/java/images-shapes/aspose-cells-java-add-styling-shapes-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

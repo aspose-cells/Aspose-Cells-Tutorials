@@ -22,10 +22,6 @@ title: Jak použít WRAPCOLS v C# – Vytvořte Excel sešit s funkcemi pro zala
 url: /cs/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat WRAPCOLS v C# – Vytvořit Excel sešit s funkcemi Wrap
 
 Už jste se někdy zamysleli **jak používat WRAPCOLS**, když automatizujete Excel pomocí C#? Nejste sami – mnoho vývojářů narazí na problém, když potřebují převést vodorovný rozsah na vertikální pole, aniž by museli psát spoustu kódu. Dobrou zprávou je, že Aspose.Cells to dělá hračkou.
@@ -203,8 +199,3 @@ Tak uvidíte sloupec hodnot začínající v **C1** a řádek hodnot začínají
 * **Pro tip:** Zabalte vytvoření sešitu do `using` bloku, pokud cílíte na .NET Core 3.1+, aby byly všechny prostředky uvolněny okamžitě.
 * **Watch out for:** Nastavení stejného vzorce v rozsáhlém rozsahu bez volání `CalculateFormula()` může způsobit úzká místa ve výkonu. Kde je to možné, zpracovávejte vzorce po dávkách.
 * **Tip:** Pokud potřebujete načíst vypočtené hodnoty zpět v kódu, zavolejte `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

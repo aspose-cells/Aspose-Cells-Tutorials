@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके नामित श्रेणी में कोशिकाओं की पहचान कैसे करें
 
 ## परिचय
@@ -173,12 +166,3 @@ Aspose.Cells को अन्य प्रणालियों के साथ
 - **सहयता मंच:** [Aspose समर्थन समुदाय](https://forum.aspose.com/c/cells/9)
 
 इस गाइड के साथ, आप अपने .NET अनुप्रयोगों में Aspose.Cells की शक्ति का उपयोग करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

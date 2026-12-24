@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment faire pivoter du texte dans des cellules Excel avec Aspose.Cells Java
 
 ## Introduction
@@ -145,11 +138,3 @@ A : Visitez le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells
 - **Essai gratuit :** [Essai gratuit d'Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

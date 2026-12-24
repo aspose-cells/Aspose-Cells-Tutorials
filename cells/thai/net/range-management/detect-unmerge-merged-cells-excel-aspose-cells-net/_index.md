@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ตรวจจับและแยกเซลล์ที่ผสานใน Excel ด้วย Aspose.Cells สำหรับ .NET
 ## คู่มือการจัดการช่วง
 
@@ -149,11 +142,3 @@ Console.WriteLine("Successfully detected and unmerged merged cells.");
 - **ฟอรั่มสนับสนุน**- [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ยกระดับการจัดการไฟล์ Excel ของคุณด้วย Aspose.Cells สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

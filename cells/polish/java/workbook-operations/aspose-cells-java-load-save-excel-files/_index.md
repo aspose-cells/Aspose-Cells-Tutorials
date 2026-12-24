@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells dla Java: wydajne ładowanie i zapisywanie plików Excel
 
 ## Wstęp
@@ -224,13 +217,3 @@ Aby lepiej poznać możliwości pakietu Aspose.Cells, zapoznaj się z jego obsze
    - Zalecany jest JDK 8 lub nowszy.
 2. **Czy mogę zapisać plik Excela w różnych formatach, używając Aspose.Cells?**
    - Tak, Aspose.Cells obsługuje wiele formatów wyjściowych, w tym XLSX, PDF, CSV i inne.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

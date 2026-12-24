@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-munkafüzetek fejlesztése az Aspose.Cells Java segítségével: Webbővítmény és Feladatpanel hozzáadása
 
 ## Bevezetés
@@ -206,12 +199,3 @@ Nézd meg az Aspose-t [támogató fórum](https://forum.aspose.com/c/cells/9) me
 - **Ingyenes próbaverzió és ideiglenes licenc**: Értékelés és tesztelés elérhető licencekkel a következő címen: [Aspose letöltések](https://releases.aspose.com/cells/java/) és [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 
 Ez az útmutató lehetővé teszi, hogy hatékony webbővítményeket és feladatpaneleket integráljon Excel-munkafüzeteibe, növelve a funkcionalitást és a munkafolyamatok hatékonyságát az Aspose.Cells for Java használatával.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

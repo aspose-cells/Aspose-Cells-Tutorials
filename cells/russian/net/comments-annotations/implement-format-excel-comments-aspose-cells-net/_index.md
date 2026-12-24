@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать и отформатировать комментарии Excel с помощью Aspose.Cells для .NET: пошаговое руководство
 
 Программное управление файлами Excel может быть сложным, особенно когда дело касается добавления комментариев, которые одновременно функциональны и визуально привлекательны. С Aspose.Cells for .NET вы можете легко создавать рабочие книги, добавлять рабочие листы и управлять комментариями с точностью. Это руководство проведет вас через процесс внедрения и форматирования комментариев Excel с помощью Aspose.Cells for .NET.
@@ -165,11 +158,3 @@ Workbook workbook = new Workbook();
 - **Скачать**: [Последние релизы](https://releases.aspose.com/cells/net/)
 - **Покупка и пробная версия**: Изучите варианты на [Страница покупки](https://purchase.aspose.com/buy) и [Бесплатная пробная загрузка](https://releases.aspose.com/cells/net/).
 - **Управление лицензиями**: Получите временную лицензию от [Страница временной лицензии](https://purchase.aspose.com/temporary-license/)..
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

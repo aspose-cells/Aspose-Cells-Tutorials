@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Java Aspose.Cells untuk File ODS: Panduan Lengkap untuk Operasi Buku Kerja
 
 ## Bevezetés
@@ -234,11 +227,3 @@ Saat bekerja dengan Aspose.Cells di Java, pertimbangkan tips berikut untuk mengo
 ## Következtetés
 
 Anda kini telah menguasai pemuatan dan manipulasi file ODS dengan Aspose.Cells untuk Java. Mulai dari mengakses lembar kerja hingga mengekstrak detail latar belakang, Anda siap untuk menyempurnakan aplikasi Anda dengan kemampuan pemrosesan spreadsheet yang canggih.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

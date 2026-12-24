@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel'de Aspose.Cells for .NET ile Aralıkların Birleştirilmesi
 
 ## giriiş
@@ -159,11 +152,3 @@ Bir sonraki adımı atmaya hazır mısınız? Bu teknikleri bugün projelerinize
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET ile yolculuğunuza başlayın ve uygulamalarınızda Excel dosyalarını işleme şeklinizi değiştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@ weight: 15
 url: "/java/headers-footers/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Headers and Footers Tutorials for Aspose.Cells Java
 
 Master page layout and print settings with our detailed Aspose.Cells tutorials for headers and footers in Java. These practical guides demonstrate how to create professional print-ready Excel documents by configuring page orientation, margins, scaling options, and custom headers and footers. Each tutorial includes working Java code examples that show how to implement consistent pagination and layout across multiple worksheets, ensuring your spreadsheets look perfect both on screen and in print.
@@ -22,7 +15,6 @@ Master page layout and print settings with our detailed Aspose.Cells tutorials f
 - Step-by-step implementation with complete code examples
 - Best practices and optimization techniques
 - Solutions to common challenges in headers & footers
-
 
 ## Available Tutorials
 
@@ -92,8 +84,6 @@ Learn how to configure your Excel file for A4 paper size using Aspose.Cells Java
 ### [Master Paper Size Setup in Aspose.Cells Java&#58; Configure Headers & Footers Easily](./set-paper-size-aspose-cells-java-guide/)
 Learn how to set and retrieve paper sizes like A4, A3, A2, and Letter using Aspose.Cells for Java. This guide covers everything from setup to advanced configurations.
 
-
-
 ## Additional Resources
 
 - [Aspose.Cells for Java Documentation](https://docs.aspose.com/cells/java/)
@@ -101,12 +91,3 @@ Learn how to set and retrieve paper sizes like A4, A3, A2, and Letter using Aspo
 - [Download Aspose.Cells for Java](https://releases.aspose.com/cells/java/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Excel aus Vorlage erstellen – Daten, Bild hinzufügen, XLSX speichern
 url: /de/net/templates-reporting/create-excel-from-template-add-data-image-save-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel aus Vorlage erstellen – Vollständiger C#‑Leitfaden
 
 Möchten Sie **Excel aus einer Vorlage** in C# erstellen? Sie sind nicht allein – vielen Entwicklern begegnet dieses Problem, wenn sie Berichte, Rechnungen oder Dashboards automatisieren. In diesem Tutorial führen wir Sie Schritt für Schritt durch eine praxisnahe End‑to‑End‑Lösung, die zeigt, wie Sie eine Vorlage laden, **Daten zu Excel hinzufügen**, ein **Bild in Excel einfügen** und schließlich **die Arbeitsmappe als XLSX speichern**, damit Sie die Datei an Benutzer oder nachgelagerte Systeme weitergeben können.
@@ -100,15 +96,8 @@ Eine Vorlage ermöglicht es Designern, in der Excel‑Benutzeroberfläche Styles
 
 Nachdem die Arbeitsmappe im Speicher ist, ist der nächste logische Schritt, **Daten zu Excel hinzuzufügen**. Stellen Sie sich vor, Sie haben eine Liste von Verkaufszahlen, die Sie in eine Tabelle einfügen möchten, die bei Zelle `A2` beginnt. So geht es kompakt:
 
-
-
 ## Verwandte Tutorials
 
 - [Wie man Bilder in Excel mit Aspose.Cells für .NET einfügt: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Excel-Arbeitsmappe mit Diagrammen erstellen mit Aspose.Cells .NET | Schritt‑für‑Schritt‑Anleitung](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Excel-Arbeitsmappe als PDF in ASP.NET mit Aspose.Cells erstellen und speichern](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

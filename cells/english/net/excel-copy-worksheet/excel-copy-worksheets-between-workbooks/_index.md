@@ -7,12 +7,6 @@ weight: 30
 url: /net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Copy Worksheets Between Workbooks
 
 ## Introduction
@@ -39,7 +33,6 @@ using Aspose.Cells;
 ```
 
 This simple line of code imports the Aspose.Cells library, which is your gateway to all the Excel magic we’re about to work on.
-
 
 Now that you’ve got everything set up, let’s walk through the process of copying worksheets between Excel workbooks. Each step is broken down for easy understanding. So, even if you're new to Aspose.Cells, you'll be able to follow along.
 
@@ -127,11 +120,3 @@ Yes! Aspose.Cells fully supports copying worksheets that contain charts, images,
 ### How do I copy a worksheet to a specific position in the new workbook?
 
 You can specify the index where the copied worksheet should be placed using the `Worksheets.AddCopy` method, allowing more control over where the sheet goes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

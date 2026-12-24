@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان أتمتة Excel باستخدام Aspose.Cells لـ .NET
 
 في عالمنا اليوم الذي يعتمد على البيانات، يمكن لأتمتة مهام Excel أن توفر عليك ساعات لا تُحصى من الجهد اليدوي. سواءً كنتَ تُنشئ تقارير أو تُدير مجموعات بيانات ضخمة، فإن امتلاك الأدوات المناسبة أمرٌ بالغ الأهمية. سيساعدك هذا الدليل الشامل على الاستفادة من قوة Aspose.Cells for .NET لتحميل مصنف موجود وحساب عرض النص في خلايا Excel بكفاءة.
@@ -168,11 +161,3 @@ Workbook workbook = new Workbook("your-file-path.xlsx");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 مع Aspose.Cells لـ .NET، أصبحت أتمتة مهام Excel أسهل من أي وقت مضى. جرّب تطبيق هذه الميزات في مشروعك القادم وجرّب الكفاءة التي توفرها!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

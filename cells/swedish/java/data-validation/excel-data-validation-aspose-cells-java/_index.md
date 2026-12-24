@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar en Excel-datavalideringslista med Aspose.Cells för Java
 
 ## Introduktion
@@ -203,11 +196,3 @@ Den här guiden har utrustat dig med hur du skapar en datavalideringslista i ett
 - **Köpa:** Skaffa en licens via [Aspose köpportal](https://purchase.aspose.com/buy).
 - **Gratis provperiod:** Testa funktioner med en gratis provperiod på Asposes webbplats.
 - **Tillfällig licens:** Begär en tillfällig licens för utökad utvärdering hos [Licenssida](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel-filoperationer i .NET med Aspose.Cells
 
 ## Introduktion
@@ -135,12 +128,3 @@ Med den här guiden har du öppnat upp potentialen att effektivt ladda och spara
 - **Gratis provperiod**: [Ladda ner testversion](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

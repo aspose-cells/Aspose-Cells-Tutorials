@@ -53,10 +53,6 @@ title: Добавить комментарий к ячейке Excel с испо
 url: /ru/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление комментария в ячейку Excel с помощью Aspose.Cells C#
 
 Задумывались ли вы когда‑нибудь, как **добавить комментарий в ячейку Excel** без ручного открытия файла? Вы не одиноки — многие разработчики сталкиваются с этой проблемой при автоматизации генерации отчетов или листов контроля качества. Хорошие новости? С помощью движка Smart Marker от Aspose.Cells вы можете добавить комментарий в любую ячейку одной строкой кода C#.
@@ -219,8 +215,3 @@ sm.Apply(new { Comment = "Line 1\nLine 2\nLine 3" });
 - [Добавление изображения в комментарий Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Добавление изображения в комментарий Excel Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Добавление изображения в комментарий Excel Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

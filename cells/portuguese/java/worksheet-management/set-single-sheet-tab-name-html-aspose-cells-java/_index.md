@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como definir um único nome de guia de planilha em HTML usando Aspose.Cells Java
 
 ## Introdução
@@ -176,11 +169,3 @@ Considere experimentar esta solução para ver como ela pode otimizar seus fluxo
 - **Licença de compra:** Obtenha uma licença completa de [Aspose Compra](https://purchase.aspose.com/buy)
 - **Teste gratuito e licença temporária:** Comece com um teste gratuito ou solicite uma licença temporária em [Licenças Aspose](https://purchase.aspose.com/temporary-license/)
 - **Fórum de suporte:** Participe de discussões e obtenha ajuda sobre [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

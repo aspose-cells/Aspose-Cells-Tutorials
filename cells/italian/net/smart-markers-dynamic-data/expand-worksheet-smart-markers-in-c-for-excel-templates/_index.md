@@ -48,10 +48,6 @@ title: Espandi i marker intelligenti del foglio di lavoro in C# per i modelli Ex
 url: /it/net/smart-markers-dynamic-data/expand-worksheet-smart-markers-in-c-for-excel-templates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Espandi i marker intelligenti del foglio di lavoro in C# per i modelli Excel
 
 Se hai bisogno di **espandere i marker intelligenti del foglio di lavoro** in un'applicazione C#, questa guida ti mostra esattamente come farlo. Imparerai a **iterare le collezioni di fogli Excel** e a **riempire i progetti di modelli Excel C#** senza scrivere loop manuali o codice cella‑per‑cella.
@@ -249,8 +245,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Automatizza le cartelle di lavoro Excel con Aspose.Cells .NET&#58; utilizza i marker intelligenti per una gestione efficiente dei dati](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Crea un modello Excel con marker intelligenti in C# – Guida completa](/cells/english/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
 - [Come creare dati per marker intelligenti e riempire il modello Excel](/cells/english/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

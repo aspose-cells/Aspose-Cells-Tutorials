@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Java 中的 Aspose.Cells 保護 Excel VBA 項目
 
 ## 介紹
@@ -211,12 +204,3 @@ wb.save(outDir + "/outputPasswordProtectVBAProject.xlsm");
 
 ## 資源
 - **文件**： [Aspose.Cells Java文檔](https://docs.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

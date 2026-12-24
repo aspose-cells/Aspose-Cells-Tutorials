@@ -30,10 +30,6 @@ title: Uložení sešitu jako CSV v C# – Kompletní programovací průvodce
 url: /cs/net/csv-file-handling/save-workbook-as-csv-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení sešitu jako CSV v C# – Kompletní programovací průvodce
 
 Už jste se někdy zamýšleli, jak **save workbook as CSV** bez ztráty cenné číselné přesnosti? Nejste v tom sami. V mnoha reportovacích pipelinech se denně objevuje potřeba **export worksheet to CSV** a vývojáři často bojují, aby zachovali desetinná místa.  
@@ -287,7 +283,6 @@ Total,9876.54
 
 ## Závěr
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
@@ -295,8 +290,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Načtení a uložení Excel CSV Aspose Cells .NET](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Uložení sešitu do textového CSV formátu](/cells/hongkong/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Aspose Cells Java načtení a uložení Excel CSV](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

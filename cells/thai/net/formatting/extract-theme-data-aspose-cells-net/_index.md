@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แยกและจัดการข้อมูลธีม Excel โดยใช้ Aspose.Cells สำหรับ .NET ใน C# | คำแนะนำทีละขั้นตอน
 
 ในโลกปัจจุบันที่ข้อมูลถูกขับเคลื่อน การรักษารูปลักษณ์ที่สอดคล้องและเป็นมืออาชีพสำหรับไฟล์ Excel ของคุณถือเป็นสิ่งสำคัญ ไม่ว่าจะเป็นการสร้างรายงานหรือการแบ่งปันสเปรดชีตกับเพื่อนร่วมงาน การจัดการรูปแบบจะช่วยเพิ่มความสามารถในการอ่านและความสวยงาม คู่มือนี้สาธิตวิธีการดึงข้อมูลธีมจากสมุดงาน Excel โดยใช้ Aspose.Cells สำหรับ .NET ใน C# เมื่ออ่านบทช่วยสอนนี้จบ คุณจะผสานเทคนิคเหล่านี้เข้ากับโปรเจ็กต์ของคุณได้อย่างราบรื่น
@@ -168,12 +161,3 @@ Aspose.Cells สำหรับ .NET ช่วยให้บูรณากา�
 - **ทดลองใช้งานฟรี:** [ทดลองใช้ Aspose.Cells ฟรี](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว:** [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

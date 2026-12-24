@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงตารางเป็นช่วงใน Excel
 
 ## การแนะนำ
@@ -75,12 +69,3 @@ Aspose.Cells เป็นไลบรารี .NET อันทรงพลั�
 คุณสามารถค้นหาเอกสารและตัวอย่างที่ครอบคลุมได้ที่ [หน้าเอกสาร Aspose.Cells](https://reference-aspose.com/cells/net/).
 ### จะเกิดอะไรขึ้นหากฉันพบปัญหาขณะใช้ Aspose.Cells?
 คุณสามารถขอความช่วยเหลือและข้อมูลเชิงลึกได้จากการเยี่ยมชมฟอรัม Aspose [ที่นี่](https://forum-aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

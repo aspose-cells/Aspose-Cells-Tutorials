@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين منطقة الرسم البياني
 
 ## مقدمة
@@ -183,11 +177,3 @@ Aspose.Cells هي مكتبة .NET لإدارة ملفات Excel برمجيًا. 
 
 ### كيف يمكنني شراء ترخيص؟
 يمكنك شراء الترخيص مباشرة من موقع Aspose [هنا](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

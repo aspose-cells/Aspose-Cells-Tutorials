@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εμφάνιση φύλλου εργασίας
 
 ## Εισαγωγή
@@ -80,11 +74,3 @@
 Μάθετε πώς να διαχωρίζετε τμήματα φύλλων εργασίας χρησιμοποιώντας το Aspose.Cells για .NET σε έναν αναλυτικό οδηγό. Ιδανικό για βελτιωμένη ανάλυση δεδομένων και προσαρμογή προβολών.
 ### [Εφαρμογή συντελεστή ζουμ στο φύλλο εργασίας](./apply-zoom-factor/)
 Μάθετε να προσαρμόζετε τον συντελεστή ζουμ των φύλλων εργασίας του Excel χρησιμοποιώντας το Aspose.Cells για .NET. Οδηγός βήμα προς βήμα για βελτιωμένη αναγνωσιμότητα και παρουσίαση δεδομένων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

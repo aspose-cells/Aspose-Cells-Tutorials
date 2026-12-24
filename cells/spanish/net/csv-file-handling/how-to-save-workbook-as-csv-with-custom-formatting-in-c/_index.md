@@ -36,10 +36,6 @@ title: Cómo guardar el libro de trabajo como CSV con formato personalizado en C
 url: /es/net/csv-file-handling/how-to-save-workbook-as-csv-with-custom-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar el libro de trabajo como CSV con formato personalizado en C#
 
 Si necesitas **guardar el libro de trabajo como CSV** mientras controlas la precisión decimal, citas los valores y manejas fechas del calendario japonés, este tutorial te muestra cómo hacerlo con Aspose.Cells para .NET. Aprenderás a **exportar Excel a CSV**, **establecer el formato numérico de Excel** y **citar los valores CSV** para que la salida cumpla con los requisitos típicos de intercambio de datos.
@@ -195,8 +191,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Guardar libro de trabajo como CSV – Guía completa para exportar Excel a CSV con control](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
 - [Guardar libro de trabajo como CSV en C# – Exportar Excel a CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
 - [Crear y guardar libro de Excel como PDF en ASP.NET usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

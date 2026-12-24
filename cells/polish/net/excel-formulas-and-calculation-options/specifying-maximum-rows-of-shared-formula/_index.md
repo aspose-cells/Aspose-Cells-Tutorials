@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Określanie maksymalnej liczby wierszy współdzielonej formuły w programie Excel
 
 ## Wstęp
@@ -105,11 +99,3 @@ Aspose.Cells oferuje bezpłatną wersję próbną, ale aby kontynuować korzysta
 Aspose.Cells umożliwia bezproblemową manipulację plikami Excela, w tym tworzenie, modyfikowanie i konwertowanie plików, bez konieczności instalowania programu Microsoft Excel.
 ### Gdzie mogę znaleźć więcej dokumentacji dla Aspose.Cells?
 Możesz zapoznać się z kompleksową dokumentacją [Tutaj](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

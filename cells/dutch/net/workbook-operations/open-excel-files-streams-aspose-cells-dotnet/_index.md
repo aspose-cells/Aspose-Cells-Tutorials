@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Open Excel-bestanden efficiënt met behulp van streams in .NET met Aspose.Cells
 
 ## Invoering
@@ -138,11 +131,3 @@ Klaar om er dieper in te duiken? Implementeer deze oplossing in uw volgende proj
 - [Gratis proefperiode](https://releases.aspose.com/cells/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

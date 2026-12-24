@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells v Javě: Efektivní správa sešitů v paměti
 
 ## Zavedení
@@ -188,11 +181,3 @@ Doporučujeme vám, abyste tato řešení dále prozkoumali a implementovali je 
 - [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Stáhnout Aspose.Cells](https://releases.aspose.com/cells/java/)
 - [Zakoupit licenci](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

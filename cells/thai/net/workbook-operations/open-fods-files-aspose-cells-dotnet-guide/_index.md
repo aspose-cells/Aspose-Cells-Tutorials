@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการไฟล์ FODS ใน .NET ด้วย Aspose.Cells: คู่มือฉบับสมบูรณ์
 ## การแนะนำ
 การจัดการไฟล์ Flat OPC Document Structure (FODS) อาจเป็นเรื่องท้าทายในแอปพลิเคชัน .NET โดยเฉพาะอย่างยิ่งเมื่อมีความต้องการระบบอัตโนมัติในอุตสาหกรรมเพิ่มมากขึ้น คู่มือนี้จะให้คำแนะนำโดยละเอียดเกี่ยวกับการใช้ Aspose.Cells สำหรับ .NET เพื่อเปิดและจัดการไฟล์ FODS อย่างมีประสิทธิภาพ
@@ -105,11 +98,3 @@ Workbook workbook = new Workbook(filePath);
 - **ทดลองใช้งานฟรี**- [ทดลองใช้ Aspose.Cells ฟรี](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) 
 เมื่อทำตามคำแนะนำนี้แล้ว คุณจะพร้อมเปิดและจัดการไฟล์ FODS ด้วย Aspose.Cells สำหรับ .NET ได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

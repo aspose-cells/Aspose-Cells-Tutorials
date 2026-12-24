@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un libro de trabajo compartido usando Aspose.Cells
 
 ## Introducción
@@ -89,11 +83,3 @@ Aspose.Cells ofrece una prueba gratuita. Sin embargo, para continuar usándola, 
 ¡Por supuesto! Aspose.Cells está diseñado para gestionar grandes conjuntos de datos de forma eficiente.
 ### ¿Dónde puedo obtener soporte para Aspose.Cells?  
 Puedes acceder al foro de soporte [aquí](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

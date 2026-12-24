@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-pivottabeller
 
 Excels pivottabeller är kraftfulla verktyg för dataanalys och rapportering. Med Aspose.Cells för Java kan du frigöra deras fulla potential och bli expert på pivottabeller. I den här handledningen guidar vi dig genom de viktigaste koncepten och operationerna.
@@ -95,11 +89,3 @@ Lär dig hur du kopierar en pivottabell till en ny arbetsbok i Java med Aspose.C
 Lär dig hur du kopierar en pivottabell i Java med Aspose.Cells.
 ### [Hur man duplicerar pivottabeller med Aspose.Cells Java](./how-to-duplicate-pivot-tables-using-aspose-cells-java/)
 Lär dig hur du duplicerar pivottabeller i Java med Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

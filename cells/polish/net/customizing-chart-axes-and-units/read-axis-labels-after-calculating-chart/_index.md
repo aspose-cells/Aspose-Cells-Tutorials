@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odczytaj etykiety osi po obliczeniu wykresu
 
 ## Wstęp
@@ -153,11 +147,3 @@ W celu uzyskania pomocy możesz odwiedzić forum Aspose [Tutaj](https://forum.as
 
 ### Czy mogę otrzymać tymczasową licencję?
 Tak! Aspose oferuje tymczasową licencję, o którą możesz poprosić [ten link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

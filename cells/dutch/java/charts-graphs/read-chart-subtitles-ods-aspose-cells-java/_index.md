@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Grafiekondertitels uit ODS-bestanden extraheren en weergeven met Aspose.Cells voor Java
 
 ## Invoering
@@ -148,11 +141,3 @@ Als u de mogelijkheden van Aspose.Cells verder wilt verkennen, kunt u ook dieper
 - [Gratis proefperiode](https://releases.aspose.com/cells/java/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

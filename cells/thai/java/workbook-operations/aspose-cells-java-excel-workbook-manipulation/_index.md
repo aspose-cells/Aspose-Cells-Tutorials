@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้ Aspose.Cells Java สำหรับการจัดการสมุดงาน Excel
 
 ## วิธีการใช้ Aspose.Cells Java สำหรับการจัดการสมุดงาน Excel
@@ -161,11 +154,3 @@ Aspose.Cells สำหรับ Java สามารถรวมเข้าก�
 - **ฟอรั่มสนับสนุน**- [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ตอนนี้ ไปทดสอบทักษะใหม่ของคุณโดยการสร้างหรือแก้ไขเวิร์กบุ๊ก Excel โดยใช้ Aspose.Cells สำหรับ Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

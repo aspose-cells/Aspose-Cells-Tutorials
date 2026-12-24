@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentversie van Excel-bestand programmatisch specificeren in .NET
 
 ## Invoering
@@ -81,11 +75,3 @@ Je kunt Aspose.Cells verkennen met een [gratis proefperiode](https://releases.as
 Ja, Aspose.Cells kan worden gebruikt in zowel desktop- als webapplicaties. Het is zeer veelzijdig en integreert goed met .NET-webframeworks.
 ### Waar kan ik ondersteuning krijgen voor Aspose.Cells?  
 Je kunt toegang krijgen tot de community en ondersteuning via de [Aspose.Cells ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

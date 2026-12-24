@@ -50,10 +50,6 @@ title: Aspose.Cells를 사용하여 Excel에 주석 삽입하는 방법
 url: /ko/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Insert Comment in Excel using Aspose.Cells
 
 Excel 파일을 직접 열지 않고 **주석을 삽입하는 방법**이 궁금하신가요? 혼자가 아닙니다. 많은 개발자들이 템플릿 파일에서 Excel을 생성하고, 주석을 추가한 뒤 최종 사용자가 받을 수 있도록 코딩만으로 처리해야 합니다. 이번 튜토리얼에서는 **주석을 삽입하는 방법**을 보여줄 뿐만 아니라, 템플릿으로부터 Excel을 생성하고, Excel 워크북 템플릿을 만들며, Aspose.Cells 스마트 마커를 사용해 Excel 템플릿 데이터를 채우는 과정을 실습합니다.
@@ -262,17 +258,10 @@ excelComment.IsVisible = false; // hide by default
 
 *Image: ![how to insert comment in Excel using Aspose.Cells
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [How to Automate Excel Smart Markers with Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [How to Implement Aspose.Cells Smart Markers in C# for Dynamic Excel Reporting](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

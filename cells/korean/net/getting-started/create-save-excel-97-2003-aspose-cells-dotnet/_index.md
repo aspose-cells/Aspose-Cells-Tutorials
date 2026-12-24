@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel 97-2003 형식으로 통합 문서를 만들고 저장하는 방법
 
 ## 소개
@@ -242,11 +235,3 @@ Aspose.Cells에 대한 이해를 심화하려면 다음 리소스를 살펴보�
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 이 가이드를 따라 하면 .NET 애플리케이션에서 Aspose.Cells를 사용하여 Excel 파일을 생성하고 조작하는 데 필요한 모든 기능을 갖추게 됩니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

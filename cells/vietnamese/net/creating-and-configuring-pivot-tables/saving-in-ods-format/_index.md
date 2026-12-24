@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Pivot Table theo Định dạng ODS theo Chương trình trong .NET
 
 ## Giới thiệu
@@ -133,11 +127,3 @@ Nó hỗ trợ nhiều định dạng, bao gồm XLSX, XLS, ODS, PDF và nhiều
 Bạn có thể tìm thấy sự trợ giúp trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
 ### Có giấy phép tạm thời không?
 Có, bạn có thể đăng ký giấy phép tạm thời thông qua trang web Aspose [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

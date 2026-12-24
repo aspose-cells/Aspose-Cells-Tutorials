@@ -75,10 +75,6 @@ title: C# के साथ Excel में टिप्पणी डालें
 url: /hi/net/excel-comment-annotation/insert-comment-into-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ Excel में टिप्पणी डालें – चरण-दर-चरण गाइड
 
 यदि आपको **Excel में टिप्पणी डालें** C# एप्लिकेशन से, तो यह गाइड आपको एक पूर्ण, तुरंत चलाने योग्य समाधान दिखाता है। एक पुन: उपयोग योग्य वर्कबुक टेम्पलेट का उपयोग करके आप **Excel टेम्पलेट भरें** की कोशिकाओं को भर सकते हैं, एक स्मार्ट मार्कर के साथ टिप्पणी जोड़ सकते हैं, और अंत में **Excel फ़ाइल C# को सेव करें**‑स्टाइल में बिना मैनुअल एडिटिंग के **सेव** कर सकते हैं।
@@ -300,8 +296,3 @@ using (var stream = new FileStream(outputPath, FileMode.Create, FileAccess.Write
 - [Excel में टिप्पणी जोड़ें – स्मार्ट मार्कर्स के साथ Excel टेम्पलेट कैसे भरें](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Aspose.Cells for .NET का उपयोग करके Excel में इमेज कैसे डालें: एक चरण-दर-चरण गाइड](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Aspose.Cells .NET का उपयोग करके Excel में लिंक्ड पिक्चर कैसे डालें](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

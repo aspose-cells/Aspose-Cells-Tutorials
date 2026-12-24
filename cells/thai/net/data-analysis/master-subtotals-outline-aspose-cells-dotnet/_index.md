@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้งาน Subtotal และการควบคุมโครงร่างด้วย Aspose.Cells .NET
 
 ## การแนะนำ
@@ -171,12 +164,3 @@ workbook.Save(outputDir + "outputApplyingSubtotalChangeSummaryDirection.xlsx");
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มใช้ Aspose.Cells ในโปรเจ็กต์ .NET ของคุณวันนี้และสัมผัสกับประโยชน์ของการจัดการข้อมูล Excel อัตโนมัติ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

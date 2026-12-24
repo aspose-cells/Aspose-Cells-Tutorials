@@ -7,17 +7,9 @@ weight: 18
 url: /java/spreadsheet-automation/excel-automation-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Automation with Java
 
-
 Excel automation in Java becomes effortless with Aspose.Cells, a versatile library that allows you to manipulate Excel files programmatically. In this guide, we will cover various Excel automation tasks with source code examples.
-
 
 ## 1. Introduction
 
@@ -126,11 +118,3 @@ Aspose.Cells for Java empowers you to automate Excel tasks efficiently. With the
 ---
 
 This step-by-step guide with source code examples should give you a solid foundation for Excel automation in Java using Aspose.Cells. Happy coding and automating your Excel tasks!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

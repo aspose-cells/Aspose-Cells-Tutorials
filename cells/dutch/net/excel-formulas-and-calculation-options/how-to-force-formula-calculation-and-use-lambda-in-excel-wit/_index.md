@@ -56,10 +56,6 @@ title: Hoe formuleberekening afdwingen en lambda gebruiken in Excel met C#
 url: /nl/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe formuleberekening te forceren en lambda te gebruiken in Excel met C#
 
 Als je **formuleberekening moet forceren** in een Excel-werkmap vanuit C#, laat deze gids je een complete, uitvoerbare oplossing zien. Aan het einde van de tutorial weet je ook hoe je **spill range Excel kunt genereren**, **lambda in Excel kunt gebruiken**, en kunt werken met **dynamic array functions C#** met behulp van de Aspose.Cells-bibliotheek.
@@ -216,8 +212,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Force Formula Calculation in C# – Complete Guide to Excel Automation](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
 - [Implement a Custom Calculation Engine Using Aspose.Cells for .NET | Excel Formula Enhancement](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
 - [Optimize Excel Workbooks by Setting Manual Formula Calculation in Aspose.Cells for .NET](/cells/english/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

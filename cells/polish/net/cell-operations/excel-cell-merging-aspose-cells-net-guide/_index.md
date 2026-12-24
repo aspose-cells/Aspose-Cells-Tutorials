@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak połączyć komórki programu Excel z Aspose.Cells .NET: Podręcznik programisty
 
 Excel jest niezastąpionym narzędziem do zarządzania danymi i ich analizy. Scalanie komórek może ulepszyć prezentację danych, czyniąc ją bardziej czytelną i uporządkowaną. Ten przewodnik przeprowadzi Cię przez proces scalania komórek w arkuszu kalkulacyjnym programu Excel przy użyciu Aspose.Cells dla .NET, potężnej biblioteki, która upraszcza programową pracę z arkuszami kalkulacyjnymi.
@@ -163,11 +156,3 @@ A: Aspose.Cells obsługuje różne formaty, w tym XLSX, CSV, HTML, PDF itp. Zapo
 - **Forum wsparcia**:Dołącz do dyskusji i uzyskaj pomoc na temat [Fora Aspose](https://forum.aspose.com/c/cells/9)
 
 Gotowy, aby to wypróbować? Pobierz Aspose.Cells już dziś i zacznij programowo ulepszać swoje pliki Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

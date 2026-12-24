@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till pilspetsar i Excel med Aspose.Cells för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -192,11 +185,3 @@ Nästa steg? Experimentera med olika linjekonfigurationer och integrera dessa te
 - **Köplicens**Skaffa din fullständiga licens för kommersiellt bruk [här](https://purchase.aspose.com/buy).
 - **Gratis provperiod**Ladda ner en tillfällig version för att testa funktioner på [Aspose Gratis Provperiod](https://releases.aspose.com/cells/net/).
 - **Stöd**För frågor, gå med i Aspose communityforum på [Aspose Supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

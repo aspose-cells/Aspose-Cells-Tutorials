@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق السمات في الرسم البياني
 
 ## مقدمة
@@ -170,11 +164,3 @@ Aspose.Cells هي مكتبة قوية لـ .NET تسمح للمطورين بال
 
 ### أين يمكنني الحصول على الدعم لـ Aspose.Cells؟
 يمكنك الحصول على الدعم والتفاعل مع مجتمع المستخدمين [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

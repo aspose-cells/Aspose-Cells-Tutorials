@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การสร้างแผนภูมิใน .NET ด้วย Aspose.Cells: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -210,11 +203,3 @@ Workbook workbook = new Workbook();
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 ด้วยคู่มือที่ครอบคลุมนี้ คุณจะพร้อมปรับปรุงแอปพลิเคชันที่ใช้ Excel ของคุณให้มีประสิทธิภาพยิ่งขึ้นด้วยความสามารถในการสร้างแผนภูมิโดยใช้ Aspose.Cells ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

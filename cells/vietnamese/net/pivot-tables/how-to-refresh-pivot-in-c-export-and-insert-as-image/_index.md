@@ -22,10 +22,6 @@ title: Cách làm mới Pivot trong C# – Xuất và chèn dưới dạng hình
 url: /vi/net/pivot-tables/how-to-refresh-pivot-in-c-export-and-insert-as-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách làm mới Pivot trong C# – Xuất và Chèn dưới dạng Hình ảnh
 
 Cách làm mới pivot trong C# là một rào cản thường gặp khi bạn tự động hoá các báo cáo Excel. Trong hướng dẫn này, bạn sẽ thấy **cách làm mới pivot**, xuất nó dưới dạng PNG, và chèn hình ảnh đó vào một vị trí giữ chỗ trong worksheet — tất cả chỉ bằng một chương trình có thể chạy được.
@@ -256,8 +252,3 @@ Bây giờ bạn đã biết **cách làm mới pivot** trong C#, xuất view đ
 Sẵn sàng cho thử thách tiếp theo? Hãy thử kết hợp **cách xuất pivot** với việc xử lý hàng loạt nhiều file, hoặc khám phá **mã làm mới pivot table** cho các nguồn dữ liệu động như cơ sở dữ liệu hoặc feed CSV. Mẫu pattern vẫn giống: tải, làm mới, xuất, chèn, lưu.
 
 Chúc lập trình vui vẻ, và mong các tự động hoá Excel của bạn luôn tươi mới và hoàn hảo như ảnh!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

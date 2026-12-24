@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Werkmapbewerkingen in Aspose.Cells .NET: een uitgebreide handleiding voor het laden van werkmappen en het traceren van celprecedenten
 
 ## Invoering
@@ -148,11 +141,3 @@ In deze handleiding hebben we besproken hoe Aspose.Cells voor .NET Excel-bewerki
 - [Gratis proeflicentie](https://releases.aspose.com/cells/net/)
 - [Informatie over tijdelijke licenties](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

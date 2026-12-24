@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak Çalışma Sayfasında Gelişmiş Koruma Ayarlarını Uygulayın
 
 ## giriiş
@@ -105,12 +99,3 @@ Aspose.Cells, XLS, XLSX, CSV ve daha birçok formatı destekler.
 Evet, Aspose.Cells gerektiğinde hücreleri seçerek kilitlemenize ve kilidini açmanıza olanak tanır.
 ### Aspose.Cells için desteği nereden bulabilirim?
 Ziyaret edebilirsiniz [Aspose Forum](https://forum.aspose.com/c/cells/9) Topluluk desteği ve sorularınız için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

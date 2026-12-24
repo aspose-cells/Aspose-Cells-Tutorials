@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-former och kontroller
 
 ## Introduktion
@@ -50,7 +44,6 @@ Tänk dig ett typiskt Excel-kalkylblad. Det är funktionellt men förmodligen li
 Med Aspose.Cells kan du göra mycket mer än grundläggande datainmatning. Vill du lägga till en [Gruppruta](./add-group-box-to-worksheet-excel/) för att hålla relaterade kontroller tillsammans eller en [Kryssruta](./add-checkbox-to-worksheet-excel/) för att markera uppgifter som klara? Det är bara några rader kod bort. Och om du behöver skapa interaktiva formulär, [Radioknapp](./add-radio-button-to-worksheet-excel/) Handledningen visar dig hur du sömlöst lägger till alternativ med ett enda val.
 
 ## Förenkla komplex datainteraktion
-
 
 De [Rullningslist](./add-scroll-bar-to-worksheet-excel/) Funktionen är perfekt för stora datamängder, där användare behöver navigera snabbt utan att tappa bort sin position. Och med detaljerade handledningar för varje kontroll, från grundläggande former som [Pilar](./add-arrow-head-to-shape-excel/) till komplexa objekt som [Rektangelkontroller](./add-rectangle-control-to-worksheet-excel/), lär du dig hur du förbättrar alla aspekter av dina Excel-filer.
 
@@ -97,11 +90,3 @@ Lär dig hur du lägger till en rektangelkontroll i ett Excel-kalkylblad med hj�
 Lär dig att lägga till och anpassa linjekontroller i Excel-kalkylblad med hjälp av Aspose.Cells för .NET i den här omfattande handledningen.
 ### [Lägg till bågkontroll med anslutningspunkter](./add-arc-control-with-connection-points/)
 Upptäck hur du lägger till bågkontroller med kopplingspunkter med Aspose.Cells för .NET i den här detaljerade guiden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

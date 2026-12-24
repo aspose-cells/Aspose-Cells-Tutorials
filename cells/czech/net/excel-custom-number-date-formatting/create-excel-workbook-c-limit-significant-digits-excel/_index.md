@@ -28,10 +28,6 @@ title: Vytvořit Excel sešit v C# – Omezit významné číslice v Excelu
 url: /cs/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit Excel sešit C# – Omezit významné číslice v Excelu
 
 Už jste někdy potřebovali **create excel workbook c#**, ale nebyli jste si jisti, jak udržet čísla přehledná? Nejste v tom sami. Když vložíte surové double do buňky, Excel má rád, že zobrazí každé desetinné místo – skvělé pro vědce, ale ne tak vhodné pro obchodní zprávy.  
@@ -151,8 +147,3 @@ Probrali jsme, jak **create excel workbook c#**, vložit hodnotu, použít vlast
 - [Vytvořit a uložit Excel sešit jako PDF v ASP.NET pomocí Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Jak vytvořit a uložit Excel sešit jako ODS pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Vytvořit Excel sešit s grafy pomocí Aspose.Cells .NET | Průvodce krok za krokem](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

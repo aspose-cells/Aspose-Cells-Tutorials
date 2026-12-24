@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells .NET 将切片器导出为 PDF
 
 ## 介绍
@@ -73,11 +67,3 @@ Aspose.Cells 支持各种格式，包括 XLSX、XLS、CSV、PDF 等。
 Aspose.Cells 与 .NET 标准兼容，这意味着它适用于各种 .NET 实现。
 ### 我如何获得 Aspose.Cells 的支持？
 您可以通过 Aspose 论坛获得支持 [这里](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

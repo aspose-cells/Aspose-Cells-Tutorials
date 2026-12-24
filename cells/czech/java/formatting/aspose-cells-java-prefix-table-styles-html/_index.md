@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat prefixy stylů tabulek v HTML pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -180,12 +173,3 @@ Tento tutoriál ukázal, jak pomocí Aspose.Cells pro Javu formátovat buňky se
 - **Bezplatná zkušební verze:** [Začněte s bezplatnou zkušební verzí](https://releases.aspose.com/cells/java/)
 - **Dočasná licence:** [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Připojte se k fóru Aspose a získejte pomoc](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

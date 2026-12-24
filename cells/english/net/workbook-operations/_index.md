@@ -7,12 +7,6 @@ weight: 21
 url: /net/workbook-operations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Workbook Operations
 
 ## Introduction
@@ -602,13 +596,3 @@ A code tutorial for Aspose.Cells Net
 
 ### [Create new workbook in C# – Complete Programming Guide](./create-new-workbook-in-c-complete-programming-guide/)
 Learn how to create a new Excel workbook in C# using Aspose.Cells, with step‑by‑step code examples and best practices.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Excel-fájl létrehozása programozottan C#‑ban – útmutató
 url: /hu/net/excel-file-handling/create-excel-file-programmatically-in-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel fájl létrehozása programozott módon C# – útmutató
 
 Ha **excel fájlt szeretnél programozott módon létrehozni**, néhány C# sorral megteheted. Ez az útmutató megmutatja, hogyan generálj egy Excel munkafüzetet az Aspose.Cells segítségével, hogyan dolgozz fel egy japán era dátumot **DateTime.ParseExact egyedi formátummal**, hogyan írd be ezt a dátumot egy munkalap cellájába, és végül **mentsd el az Excel fájlt C#** stílusban. A végére egy használatra kész *.xlsx* fájlod lesz, amely helyesen konvertált gregorián dátumot tartalmaz.
@@ -202,8 +198,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan hozzunk létre és mentsünk egy Excel munkafüzetet ODS formátumban az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Hogyan mentsünk egy Excel fájl adott oldalait PDF‑ként az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Hogyan hozzunk létre és mentsünk egy Excel munkafüzetet SVG formátumban az Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

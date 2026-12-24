@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Slicer di Pivot Table Menggunakan Aspose.Cells untuk Java: Panduan Lengkap
 
 ## Bevezetés
@@ -210,11 +203,3 @@ Mengakses slicer memungkinkan penyesuaian atau pemeriksaan lebih lanjut.
 **Magyarázat:**
 - **Parameter & Nilai Pengembalian:** Membutuhkan waktu `Worksheet` és `PivotTable` sebagai input dan tidak mengembalikan nilai namun memodifikasi lembar kerja dengan menambahkan pemotong.
 - **Cél:** Menambahkan pemotong untuk meningkatkan interaktivitas data dalam tabel pivot.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Εκμάθηση Java: Προσθήκη και διαμόρφωση πλαισίων κειμένου στο Excel
 
 Στον τομέα της διαχείρισης δεδομένων, η αποτελεσματική παρουσίαση πληροφοριών είναι ζωτικής σημασίας. Είτε δημιουργείτε λεπτομερείς αναφορές είτε διαδραστικούς πίνακες ελέγχου, ένα καλά δομημένο αρχείο Excel μπορεί να κάνει τη διαφορά. Αυτός ο οδηγός θα σας καθοδηγήσει στην προσθήκη και τη διαμόρφωση πλαισίων κειμένου χρησιμοποιώντας το Aspose.Cells για Java—μια ισχυρή βιβλιοθήκη που γεφυρώνει άψογα τις εφαρμογές σας με αρχεία Microsoft Excel.
@@ -189,11 +182,3 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/AddingTextBoxControl_out3.xls");
 ## Πόροι
 - [Τεκμηρίωση Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Λήψη Aspose.Cells για Java](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

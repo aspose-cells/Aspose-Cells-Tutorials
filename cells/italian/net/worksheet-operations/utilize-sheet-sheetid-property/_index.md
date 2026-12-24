@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilizzare la proprietà Sheet_SheetId di OpenXml nel foglio di lavoro
 
 ## Introduzione
@@ -97,12 +91,3 @@ No, ma avere una conoscenza di OpenXml può migliorare la tua esperienza quando 
 Puoi ottenere supporto su [Forum di supporto di Aspose](https://forum.aspose.com/c/cells/9).
 ### Posso creare file Excel da zero utilizzando Aspose.Cells?
 Assolutamente sì! Aspose.Cells consente di creare, modificare e convertire file Excel in modo programmatico.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 마스터하기: Excel 통합 문서 인스턴스화 및 액세스
 
 ## 소개
@@ -217,11 +210,3 @@ Aspose.Cells for Java를 사용하여 Workbook 객체를 인스턴스화하고 �
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

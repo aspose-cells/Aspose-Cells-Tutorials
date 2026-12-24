@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java ile Excel Grafiklerini Yeniden Boyutlandırma ve Konumlandırma
 ## Java için Aspose.Cells Kullanarak Excel Grafikleri Nasıl Yüklenir, Yeniden Boyutlandırılır ve Yeniden Konumlandırılır
 ### giriiş
@@ -148,11 +141,3 @@ Sonraki adımlar arasında sıfırdan grafikler oluşturmak veya Aspose.Cells il
 - **Satın almak**: Lisans satın almak için şu adresi ziyaret edin: [Satın Alma Sayfası](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme ve Geçici Lisans**: Aspose.Cells'i ücretsiz deneme sürümünü indirerek veya ilgili bağlantılardan geçici bir lisans edinerek deneyin.
 Excel dosyalarında grafik manipülasyonlarında ustalaşmak için Aspose.Cells for Java ile bu kaynaklara göz atın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tối ưu hóa sổ làm việc Excel với Aspose.Cells .NET: Quản lý kiểu và xuất HTML
 
 ## Giới thiệu
@@ -206,11 +199,3 @@ A: Hoàn toàn đúng. Tính linh hoạt của nó cho phép tích hợp vào nh
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu tối ưu hóa các tệp Excel của bạn với Aspose.Cells cho .NET ngay hôm nay và nâng cao khả năng quản lý dữ liệu của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

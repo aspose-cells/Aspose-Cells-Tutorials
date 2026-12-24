@@ -21,10 +21,6 @@ title: 如何在 C# 中保存工作簿 – 完整的 Excel 自动化指南
 url: /zh/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中保存工作簿 – 完整的 Excel 自动化指南
 
 有没有想过在处理完数据后，**如何在 C# 中保存工作簿**？你并不孤单。大多数开发者都会遇到报告在屏幕上看起来完美，却无法写回磁盘的情况。在本教程中，我们将演示一个完整的示例，不仅展示**如何保存工作簿**，还涵盖**如何加载 Excel**、**如何创建工作表**、**如何复用工作表**以及**如何生成报告**——全部使用 Aspose.Cells。
@@ -187,8 +183,3 @@ namespace ExcelReportDemo
 准备好迎接下一个挑战了吗？可以尝试添加一个可视化订单数量的图表，或将输出格式切换为 CSV 以便后续处理。加载、处理、保存的相同原则依然适用，你会在许多报表任务中反复使用此模式。
 
 如果遇到问题或有扩展想法，欢迎留言。祝编码愉快，尽情享受终于能够**按需保存工作簿**的顺畅体验！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Datenerhaltung und Warnung
 
 ## Einführung
@@ -40,11 +34,3 @@ Dieses Tutorial führt Sie durch die Festlegung von Sortierwarnungen mit Aspose.
 Erfahren Sie in diesem einfachen Schritt-für-Schritt-Tutorial, wie Sie mit Aspose.Cells für .NET einfache Anführungszeichen in Excel-Zellen beibehalten.
 ### [Geben Sie beim Sortieren von Daten in Excel eine Sortierwarnung an](./specify-sort-warning-while-sorting-data-in-excel/)
 Sortieren Sie Excel-Daten mühelos mit Aspose.Cells für .NET. In diesem umfassenden Tutorial lernen Sie Schritt für Schritt Strategien zur effektiven Verwaltung von Excel-Daten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

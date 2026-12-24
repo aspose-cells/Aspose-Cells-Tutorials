@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen und Exportieren von Excel-Diagrammen mit Aspose.Cells für .NET meistern
 
 ## Einführung
@@ -223,12 +216,3 @@ Experimentieren Sie mit zusätzlichen Diagrammstilen und erkunden Sie andere Fun
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Mit dieser Anleitung haben Sie sich das Wissen angeeignet, um mit Aspose.Cells für .NET überzeugende Excel-Diagramme zu erstellen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

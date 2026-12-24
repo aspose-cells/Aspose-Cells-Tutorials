@@ -62,10 +62,6 @@ title: Hoe lettertypen in SVG vanuit Excel inbedden – Complete Java-gids
 url: /nl/java/excel-import-export/how-to-embed-fonts-in-svg-from-excel-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe lettertypen in SVG vanuit Excel insluiten – Complete Java-gids
 
 Hoe lettertypen in SVG vanuit een Excel-werkmap in te sluiten is een veelgestelde vraag onder ontwikkelaars die scherpe, schaalbare graphics voor het web nodig hebben. Of je nu een verkoopsdashboard omzet in een vectorillustratie of je simpelweg wilt dat je Excel‑gebaseerde grafieken er identiek uitzien in een browser, het correct instellen van de lettertypen is cruciaal. In deze tutorial lopen we **export Excel to SVG** door terwijl we ervoor zorgen dat elk glyph wordt ingesloten, zodat het uiteindelijke bestand echt zelf‑voorzienend is.
@@ -236,8 +232,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Excel naar SVG converteren met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [Excel-bladen naar SVG converteren met Aspose.Cells Java: Een uitgebreide gids](/cells/english/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
 - [Hoe Excel‑grafieken naar SVG converteren met Aspose.Cells voor .NET (stapsgewijze gids)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

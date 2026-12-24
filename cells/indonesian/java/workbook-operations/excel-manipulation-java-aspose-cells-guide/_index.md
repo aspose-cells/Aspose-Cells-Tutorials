@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Manipulasi Excel di Java dengan Aspose.Cells
 
 ## Bevezetés
@@ -235,11 +228,3 @@ Saat bekerja dengan kumpulan data besar atau buku kerja yang rumit, pertimbangka
 - **Párhuzamos feldolgozás**: Memanfaatkan fitur konkurensi Java untuk memproses kumpulan data besar secara lebih efisien.
 
 Dengan menguasai teknik-teknik ini, Anda dapat meningkatkan kinerja dan keandalan tugas-tugas otomatisasi Excel Anda menggunakan Aspose.Cells di Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

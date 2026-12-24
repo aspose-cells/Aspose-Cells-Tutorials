@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells में महारत हासिल करना: उन्नत एक्सेल शैली और फ़ॉन्ट प्रबंधन गाइड
 
 ## परिचय
@@ -162,12 +155,3 @@ Aspose.Cells का उपयोग निम्न के लिए करे�
 - **सहयता मंच**: [Aspose समर्थन](https://forum.aspose.com/c/cells/9)
 
 अपनी समझ को गहरा करने और अपने जावा प्रोजेक्ट में Aspose.Cells की क्षमताओं को व्यापक बनाने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

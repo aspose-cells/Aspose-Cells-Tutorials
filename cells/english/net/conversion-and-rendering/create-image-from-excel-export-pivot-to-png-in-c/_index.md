@@ -22,10 +22,6 @@ title: Create Image from Excel – Export Pivot to PNG in C#
 url: /net/conversion-and-rendering/create-image-from-excel-export-pivot-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Image from Excel – Export Pivot to PNG in C#
 
 Ever needed to **create image from Excel** but weren't sure which API to pull? You're not alone—many devs hit that roadblock when they try to turn a live pivot table into a sharable PNG.  
@@ -247,8 +243,3 @@ You now have a solid, end‑to‑end recipe to **create image from Excel**, spec
 Next steps? Try chaining this exporter with an email service to send the PNG automatically, or experiment with `ImageOrPrintOptions` to generate PDFs instead of PNGs. The same pattern works for **convert excel to image** tasks across many formats.
 
 Got more questions? Drop a comment, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

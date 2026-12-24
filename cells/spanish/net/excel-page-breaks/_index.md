@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Saltos de página de Excel
 
 ## Introducción
@@ -35,11 +29,3 @@ Nuestra colección de tutoriales desglosa procesos complejos en lecciones breves
 | [Excel Agregar saltos de página](./excel-add-page-breaks/) Aprenda a agregar fácilmente saltos de página en Excel con Aspose.Cells para .NET con esta guía paso a paso. Optimice sus hojas de cálculo.  
 | [Excel Borrar todos los saltos de página](./excel-clear-all-page-breaks/) Descubra una guía sencilla para borrar todos los saltos de página en Excel con Aspose.Cells para .NET. Siga nuestro tutorial paso a paso para obtener resultados rápidos.  
 | [Excel Eliminar salto de página específico](./excel-remove-specific-page-break/) | Aprenda fácilmente cómo eliminar saltos de página específicos de archivos de Excel usando Aspose.Cells para .NET en esta guía completa paso a paso. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

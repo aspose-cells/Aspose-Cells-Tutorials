@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการแถวและคอลัมน์
 
 ## การแนะนำ
@@ -110,10 +104,3 @@
 เรียนรู้วิธีใช้ WRAPCOLS ใน C# เพื่อบันทึกเวิร์กบุ๊กเป็นไฟล์ XLSX อย่างละเอียด
 ### [วิธีใช้ WRAPCOLS เพื่อแยกแถวเป็นคอลัมน์ใน C#](./how-to-use-wrapcols-to-split-a-row-into-columns-in-c/)
 เรียนรู้วิธีใช้ WRAPCOLS เพื่อแยกแถวเป็นคอลัมน์ใน C# อย่างละเอียดด้วยตัวอย่างโค้ด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

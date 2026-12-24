@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크시트에서 셀 보호
 
 ## 소개
@@ -165,11 +159,3 @@ Aspose.Cells는 무료 체험판을 제공하지만, 계속 사용하려면 라�
 
 ### Excel 파일은 어떤 파일 형식으로 저장할 수 있나요?
 Aspose.Cells는 XLSX, XLS, CSV 등 다양한 형식을 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

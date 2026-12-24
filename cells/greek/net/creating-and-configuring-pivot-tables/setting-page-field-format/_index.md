@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ρύθμιση μορφής πεδίου σελίδας μέσω προγραμματισμού στο .NET
 
 ## Εισαγωγή
@@ -116,11 +110,3 @@ workbook.Save(dataDir + "output.xls");
 Μπορείτε να αποκτήσετε πρόσβαση σε λεπτομερή υποστήριξη και φόρουμ στη διεύθυνση [Υποστήριξη Aspose](https://forum.aspose.com/c/cells/9).
 ### Πώς μπορώ να αποκτήσω προσωρινή άδεια οδήγησης;
 Μπορείτε να αποκτήσετε προσωρινή άδεια από [εδώ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

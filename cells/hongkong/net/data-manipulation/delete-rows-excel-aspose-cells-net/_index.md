@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 在 Excel 中刪除多行
 
 ## 介紹
@@ -139,11 +132,3 @@ fstream.Close();
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 立即實作此解決方案，看看 Aspose.Cells for .NET 如何增強您的 Excel 資料處理能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

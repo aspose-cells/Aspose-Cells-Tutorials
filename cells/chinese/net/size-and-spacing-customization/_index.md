@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 尺寸和间距定制
 
 ## 介绍
@@ -62,11 +56,3 @@ Aspose.Cells for .NET 为希望以编程方式操作 Excel 文件的开发人员
 了解如何使用 Aspose.Cells for .NET 库设置 Excel 文件中列的宽度。按照我们的分步指南，轻松将此功能集成到您的应用程序中。
 ### [使用 Aspose.Cells for .NET 设置所有列的宽度](./setting-width-of-all-columns/)
 通过我们的分步教程学习如何使用 Aspose.Cells for .NET 设置 Excel 表中所有列的宽度。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

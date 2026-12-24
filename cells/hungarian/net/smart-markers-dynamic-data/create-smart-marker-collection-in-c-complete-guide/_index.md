@@ -22,10 +22,6 @@ title: Intelligens jelölőgyűjtemény létrehozása C#-ban – Teljes útmutat
 url: /hu/net/smart-markers-dynamic-data/create-smart-marker-collection-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smart Marker gyűjtemény létrehozása – Teljes C# útmutató
 
 Valaha szükséged volt már **create smart marker collection** létrehozására egy táblázatban, de nem tudtad, hol kezdj? Nem vagy egyedül – sok fejlesztő ütközik ugyanabba a problémába, amikor változókat és képleteket próbál beilleszteni egy Excel munkalapba programozott módon.  
@@ -249,8 +245,3 @@ Most már tudod, hogyan **create smart marker collection**-t kell létrehozni C#
 Készen állsz a következő lépésre? Próbálj meg feltételes formázást hozzáadni a kedvezményes ár alapján, vagy olvasd be a kedvezmény mértékét egy JSON konfigurációs fájlból. Az ilyen variációk felfedezése elmélyíti az Aspose.Cells smart markerek használatában szerzett tudásodat, és valóban rugalmasá teszi az Excel automatizálást.  
 
 Boldog kódolást, és nyugodtan kísérletezz – nincs határa annak, amit a smart markerekkel automatizálhatsz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

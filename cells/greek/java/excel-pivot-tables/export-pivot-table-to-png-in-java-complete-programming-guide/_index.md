@@ -29,10 +29,6 @@ title: Εξαγωγή συγκεντρωτικού πίνακα σε PNG στη 
 url: /el/java/excel-pivot-tables/export-pivot-table-to-png-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export pivot table to PNG in Java – Complete Programming Guide
 
 Ποτέ χρειάστηκε να **εξάγετε έναν πίνακα pivot** από ένα βιβλίο εργασίας Excel αλλά δεν ήξερες πώς να πάρεις ένα καθαρό αρχείο εικόνας; Δεν είσαι μόνος – πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν δημιουργούν πίνακες αναφορών. Τα καλά νέα είναι ότι με μερικές γραμμές κώδικα Java μπορείς να μετατρέψεις οποιονδήποτε πίνακα pivot σε μια καθαρή **εικόνα pivot Excel** αποθηκευμένη ως PNG.  
@@ -261,8 +257,3 @@ public class PivotTableExporter {
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Automate Excel Pivot Table Styling and Saving with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
 - [Excel Pivot Table Manipulation with Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

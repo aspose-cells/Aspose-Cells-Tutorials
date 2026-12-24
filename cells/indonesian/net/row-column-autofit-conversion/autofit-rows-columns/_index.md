@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyesuaikan Baris dan Kolom Secara Otomatis di Aspose.Cells .NET
 
 ## Bevezetés
@@ -87,11 +81,3 @@ Tentu saja! Anda dapat memulai dengan uji coba gratis Aspose.Cells dengan mengun
 Anda dapat menjelajahi semua fungsi Aspose.Cells secara detail di [dokumentációs oldal](https://reference.aspose.com/cells/net/).
 ### Bagaimana jika saya menemui masalah saat menggunakan Aspose.Cells?
 Untuk pertanyaan atau masalah apa pun, Anda bisa mendapatkan dukungan dari forum Aspose [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

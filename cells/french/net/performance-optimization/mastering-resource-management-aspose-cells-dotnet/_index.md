@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimiser la gestion des ressources .NET avec Aspose.Cells : un guide complet
 
 ## Introduction
@@ -150,12 +143,3 @@ Explorez d'autres fonctionnalités d'Aspose.Cells en vous plongeant dans sa docu
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Implémentez ces techniques de gestion des ressources dans vos projets .NET dès aujourd'hui et constatez la différence que cela fait sur l'efficacité et la stabilité de votre application !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

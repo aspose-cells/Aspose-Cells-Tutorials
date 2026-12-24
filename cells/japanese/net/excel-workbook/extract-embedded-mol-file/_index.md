@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 埋め込まれたMolファイルの抽出
 
 ## 導入
@@ -68,7 +62,6 @@ string outputDir = "Your Document Directory";
 ```
 
 これにより、埋め込まれた MOL ファイルを含む Excel ファイルを使用してワークブックが初期化されます。
-
 
 抽出プロセスをわかりやすい手順に分解してみましょう。
 
@@ -147,11 +140,3 @@ Aspose.Cells for .NET は、.NET アプリケーション内で Excel ファイ�
 
 ### Aspose.Cells のサポートはどこで見つかりますか?  
 アクセスできます [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9) ガイダンスとトラブルシューティングのため。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

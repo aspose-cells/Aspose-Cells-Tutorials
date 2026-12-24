@@ -56,10 +56,6 @@ title: Convert xlsx to pptx with Aspose.Cells – complete Java guide
 url: /java/excel-import-export/convert-xlsx-to-pptx-with-aspose-cells-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert xlsx to pptx with Aspose.Cells – complete Java guide
 
 If you need to **convert xlsx to pptx** while preserving editable charts, this tutorial shows you exactly how. Using Aspose.Cells for Java you can **save Excel as PowerPoint** in a single line of code, making the chart and any embedded OLE objects fully editable in PowerPoint.
@@ -193,17 +189,10 @@ You now know how to **convert xlsx to pptx** using Aspose.Cells for Java, keepin
 
 Next, explore related topics such as **export chart to PowerPoint** with custom themes, or automate bulk conversions of multiple workbooks using the same pattern. Experiment with `PptxSaveOptions` to fine‑tune slide size, image quality, and layout, and you’ll have a production‑ready pipeline for Excel‑to‑PowerPoint transformations.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Save PPTX from Excel – Complete Guide to Export Excel Sheet PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
 - [How to convert Excel to PowerPoint with Aspose.Cells for Java](/cells/english/java/integration-interoperability/how-to-convert-excel-to-powerpoint-with-aspose-cells-for-jav/)
 - [How to export Excel sheet to PowerPoint with Aspose.Cells in Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

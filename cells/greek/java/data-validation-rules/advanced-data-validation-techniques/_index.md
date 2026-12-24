@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προηγμένες Τεχνικές Επικύρωσης Δεδομένων
-
 
 ## Εισαγωγή
 
@@ -111,11 +104,3 @@ dataValidation.setFormula2("12/31/2023");
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση για το Aspose.Cells για Java;
 
 Μπορείτε να βρείτε λεπτομερή τεκμηρίωση και αναφορές στη διεύθυνση [Aspose.Cells για αναφορές API Java](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

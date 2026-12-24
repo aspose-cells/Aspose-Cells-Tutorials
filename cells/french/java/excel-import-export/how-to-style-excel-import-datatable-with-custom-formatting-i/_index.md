@@ -33,10 +33,6 @@ title: Comment styliser Excel – Importer DataTable avec un formatage personnal
 url: /fr/java/excel-import-export/how-to-style-excel-import-datatable-with-custom-formatting-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment styliser Excel – Importer DataTable avec un formatage personnalisé en Java
 
 Vous vous êtes déjà demandé **comment styliser Excel** de façon programmatique sans ouvrir le fichier manuellement ? Vous n'êtes pas seul. De nombreux développeurs doivent générer des rapports où la première colonne est en gras, la deuxième affiche des dates, et le reste suit une mise en page épurée. Dans ce guide, nous parcourrons un exemple complet et exécutable qui **importe un DataTable dans Excel**, applique un en‑tête en gras, formate une colonne de dates, puis **exporte le DataTable vers XLSX**.  
@@ -219,14 +215,8 @@ Testez‑le : modifiez le tableau de styles, ajoutez d’autres colonnes, ou b
 
 ## Que devriez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [How to Style Excel Cells and Add Hyperlinks Using Aspose.Cells for Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
 - [Aspose.Cells for Java: How to Create and Format Excel Workbooks Efficiently](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

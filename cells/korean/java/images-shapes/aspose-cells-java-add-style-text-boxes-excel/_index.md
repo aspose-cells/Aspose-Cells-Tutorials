@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 튜토리얼: Excel에서 텍스트 상자 추가 및 스타일 지정
 
 데이터 관리 분야에서는 정보를 효과적으로 표현하는 것이 매우 중요합니다. 상세 보고서든 인터랙티브 대시보드든, 잘 구성된 Excel 파일은 큰 차이를 만들어낼 수 있습니다. 이 가이드에서는 Aspose.Cells for Java를 사용하여 텍스트 상자를 추가하고 스타일을 지정하는 방법을 안내합니다. Aspose.Cells for Java는 애플리케이션과 Microsoft Excel 파일을 원활하게 연결하는 강력한 라이브러리입니다.
@@ -189,11 +182,3 @@ Aspose.Cells를 사용할 때 최적의 성능을 위해 다음 팁을 고려하
 ## 자원
 - [Aspose.Cells 문서](https://reference.aspose.com/cells/java/)
 - [Java용 Aspose.Cells 다운로드](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

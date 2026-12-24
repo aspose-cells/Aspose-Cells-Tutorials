@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí správy adresářů a Excelu s Aspose.Cells pro .NET
 
 ## Zavedení
@@ -180,11 +173,3 @@ Prozkoumejte pokročilé funkce Aspose.Cells, jako je vytváření grafů, impor
 - **Stáhnout:** [Získejte Aspose.Cells pro .NET](https://releases.aspose.com/cells/net/)
 - **Nákup a zkušební verze:** Prozkoumejte možnosti nákupu nebo si stáhněte bezplatnou zkušební verzi na adrese [Nákupní stránka Aspose](https://purchase.aspose.com/buy)
 - **Dočasná licence:** Požádejte o dočasnou licenci dne [Asposeův web](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

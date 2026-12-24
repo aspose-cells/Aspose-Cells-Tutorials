@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Decimale gegevensvalidatie in Excel
 
 ## Invoering
@@ -78,7 +72,6 @@ Workbook workbook = new Workbook();
 Beschouw een werkmap als een leeg canvas voor je gegevens. Op dit moment heeft het nog geen inhoud, maar is het klaar om geschilderd te worden.
 
 ## Stap 4: Het werkblad maken en openen
-
 
 Laten we nu een werkblad maken en het eerste werkblad in de werkmap openen:
 
@@ -218,11 +211,3 @@ Met Aspose.Cells kunt u verschillende gegevenstypen valideren, waaronder gehele 
 
 ### Waar kan ik meer Aspose.Cells-documentatie vinden?
 U kunt de uitgebreide documentatie verkennen [hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

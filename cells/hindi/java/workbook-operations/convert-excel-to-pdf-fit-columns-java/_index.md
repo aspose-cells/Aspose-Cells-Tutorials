@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells का उपयोग करके जावा में फिट कॉलम के साथ एक्सेल को पीडीएफ में बदलें
 
 ## परिचय
@@ -194,11 +187,3 @@ book.save(outDir + "/FAWorksheetColumns_out.pdf", saveOptions);
 - [निःशुल्क परीक्षण संस्करण](https://releases.aspose.com/cells/java/)
 - [अस्थायी लाइसेंस अनुरोध](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

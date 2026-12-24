@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как ранжировать данные в сводных таблицах .NET с помощью Aspose.Cells
 
 ## Введение
@@ -194,11 +187,3 @@ Aspose.Cells поддерживает широкий спектр формато
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Внедрите эти методы, чтобы в полной мере использовать Aspose.Cells в своих приложениях .NET и расширить возможности управления данными Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

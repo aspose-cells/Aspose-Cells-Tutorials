@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение функций печати Excel с помощью Aspose.Cells .NET
 
 ## Введение
@@ -236,11 +229,3 @@ workbook.Save(OutputDir + "/PrintCellErrorsAsNA_out.xls");
 4. **Образовательный материал**: Производство четких печатных материалов для образовательных целей.
 
 Освоив эти функции, вы сможете значительно улучшить качество и эффективность презентаций ваших документов Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: Hoe cotangens te berekenen in C# met de EXPAND-functie
 url: /nl/net/formulas-functions/how-to-calculate-cotangent-in-c-using-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe cotangens te berekenen in C# met de EXPAND-functie
 
 Als je **cotangens wilt berekenen** in een .xlsx‑bestand vanuit C#, biedt deze gids een complete, kant‑klaar oplossing. Je ziet hoe je **formule aan cel toevoegt**, de **EXPAND**‑functie gebruikt om dynamische arrays te genereren, en uiteindelijk **alle formules evalueert** zodat de werkmap de berekende resultaten bevat.
@@ -242,8 +238,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe cotangens te berekenen in Excel met C# – Stapsgewijze gids](/cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
 - [Hoe formules te evalueren in C# – Complete Aspose.Cells‑gids](/cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
 - [Hoe een array uit te breiden in C# met Aspose.Cells – Stapsgewijze gids](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells .NET: Liên kết Thuộc tính Tài liệu trong Excel
 
 **Giới thiệu**
@@ -197,11 +190,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách liên kết h
 - **Diễn đàn hỗ trợ**: Tương tác với những người dùng và chuyên gia khác tại [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Khám phá sâu hơn, triển khai sáng tạo và tiếp tục cải tiến các ứng dụng dựa trên Excel của bạn với Aspose.Cells cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: Cách Xóa Tiêu Đề Bảng trong Excel bằng Java – Hướng Dẫn 
 url: /vi/java/spreadsheet-automation/how-to-delete-table-header-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Xóa Tiêu Đề Bảng trong Excel bằng Java – Hướng Dẫn Đầy Đủ
 
 **How to delete table header in Excel using Java** là một câu hỏi thường xuất hiện khi bạn bắt đầu tự động hoá bảng tính. Có thể bạn đang tạo báo cáo và tiêu đề mặc định chỉ là tiếng ồn, hoặc bạn cần **delete multiple rows Excel** để loại bỏ dữ liệu cũ. Dù sao, bạn sẽ tìm thấy hướng đi rõ ràng ngay tại đây, và chúng tôi sẽ chỉ cho bạn cách **remove first data row** mà không phá vỡ cấu trúc bảng.
@@ -239,8 +235,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Efficient Row Management in Excel using Aspose.Cells for Java: Insert and Delete Rows](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [How to Remove Blank Rows from Excel Files using Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

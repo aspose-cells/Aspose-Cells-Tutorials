@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells في Java: إدارة الصيغ المشتركة وعرض معلومات الإصدار
 
 في عالمنا اليوم الذي يعتمد على البيانات، تُعدّ إدارة مصنفات Excel المعقدة بكفاءة مهمةً بالغة الأهمية للعديد من المطورين. سواءً كنت تتعامل مع مجموعات بيانات ضخمة أو صيغ معقدة، فإن الاستفادة من مكتبات قوية مثل Aspose.Cells لـ Java يُمكن أن يُبسّط سير عملك بشكل كبير. يُرشدك هذا الدليل الشامل إلى كيفية استخدام Aspose.Cells لإدارة الصيغ المشتركة وعرض معلومات الإصدار، مما يضمن فعالية وكفاءة عملياتك في Excel.
@@ -204,12 +197,3 @@ compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 - **نسخة تجريبية مجانية**:اختبر الميزات من خلال نسخة تجريبية مجانية على [إصدارات Aspose](https://releases.aspose.com/cells/java/)
 - **رخصة مؤقتة**:تقدم بطلب للحصول على ترخيص مؤقت على [صفحة ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**:احصل على المساعدة من مستخدمين آخرين وخبراء Aspose في منتدى الدعم
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

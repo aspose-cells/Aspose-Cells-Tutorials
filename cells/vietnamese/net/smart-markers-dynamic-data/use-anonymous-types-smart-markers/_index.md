@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng các loại ẩn danh với các dấu hiệu thông minh Aspose.Cells
 
 ## Giới thiệu
@@ -120,12 +114,3 @@ Aspose.Cells là sản phẩm trả phí, nhưng bạn có thể bắt đầu b�
 Nó hỗ trợ nhiều định dạng tệp khác nhau, bao gồm XLS, XLSX, CSV, v.v.
 ### Tôi có thể tìm thêm thông tin về Aspose.Cells ở đâu?
 Để biết thêm chi tiết, hãy xem [tài liệu](https://reference.aspose.com/cells/net/) hoặc ghé thăm [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

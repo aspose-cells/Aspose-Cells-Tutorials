@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo editar comentarios encadenados de Excel con Aspose.Cells .NET
 
 En el dinámico entorno empresarial actual, la colaboración eficaz es fundamental. A menudo, los miembros del equipo dejan comentarios en archivos de Excel compartidos para aclarar datos o sugerir cambios, lo que genera un cúmulo de comentarios encadenados en celdas cruciales. Si busca una forma eficiente de gestionar y editar estos comentarios encadenados mediante programación, Aspose.Cells .NET ofrece una solución eficaz. Este tutorial le guiará en la edición de comentarios encadenados en Excel con Aspose.Cells para .NET.
@@ -192,11 +185,3 @@ Editar comentarios encadenados en Excel con Aspose.Cells simplifica la colaborac
 - **Apoyo:** Interactúe con otros desarrolladores y obtenga soporte en el [Foro de Aspose](https://forum.aspose.com/c/cells/9).
 
 Siguiendo esta guía, estará bien preparado para aprovechar Aspose.Cells .NET y optimizar sus aplicaciones basadas en Excel. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

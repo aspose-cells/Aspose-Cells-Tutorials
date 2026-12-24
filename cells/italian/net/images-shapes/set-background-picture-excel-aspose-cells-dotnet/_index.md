@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come impostare un'immagine di sfondo in un foglio Excel utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -196,11 +189,3 @@ Per ulteriori informazioni e risorse su Aspose.Cells per .NET:
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Questa guida completa ti aiuterà a implementare con successo la funzionalità di impostazione di un'immagine di sfondo in un foglio Excel utilizzando Aspose.Cells per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

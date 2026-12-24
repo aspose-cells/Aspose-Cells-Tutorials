@@ -59,10 +59,6 @@ title: Cách sao chép một sheet Excel và giữ nguyên các bảng pivot tro
 url: /vi/java/excel-pivot-tables/how-to-duplicate-an-excel-sheet-and-keep-pivot-tables-intact/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sao chép một sheet Excel và giữ nguyên các bảng pivot trong Java
 
 Nếu bạn cần **duplicate Excel sheet** trong khi giữ nguyên mọi bảng pivot, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ thấy một giải pháp ngắn gọn sao chép một sheet, sao chép một phạm vi cụ thể, và thậm chí sao chép một bảng pivot sang một workbook khác—tất cả bằng Java thuần sử dụng Aspose.Cells.
@@ -213,8 +209,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách sao chép worksheet và giữ nguyên bảng pivot trong Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
 - [Cách sao chép bảng Pivot trong Java – Hướng dẫn đầy đủ Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [Cách sao chép phạm vi và giữ nguyên bảng pivot trong Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un graphique à secteurs
 
 ## Introduction
@@ -205,11 +199,3 @@ Oui, vous pouvez appliquer des couleurs différentes à chaque tranche en défin
 
 ### Puis-je automatiser la génération de plusieurs graphiques dans un seul classeur ?
 Oui, vous pouvez créer et personnaliser autant de graphiques que nécessaire dans un seul fichier Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

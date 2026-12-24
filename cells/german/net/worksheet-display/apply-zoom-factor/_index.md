@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoomfaktor auf Arbeitsblatt anwenden
 
 ## Einführung
@@ -137,13 +131,3 @@ Während Sie eine kostenlose Testversion nutzen können, ist für die kontinuier
 
 ### Wo finde ich zusätzliche Unterstützung?  
 Support finden Sie im Aspose-Forum [Hier](https://forum.aspose.com/c/cells/9).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

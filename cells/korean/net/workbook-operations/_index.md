@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells 통합 문서 작업
 
 ## 소개
@@ -599,13 +593,3 @@ Aspose.Cells for .NET을 사용하여 C#에서 새 통합 문서를 만드는 �
 
 ### [C#에서 Aspose.Cells를 사용하여 새 통합 문서 만들기 – 완전 프로그래밍 가이드](./create-new-workbook-in-c-complete-programming-guide/)
 C#을 사용해 Aspose.Cells로 새 Excel 통합 문서를 만드는 전체 단계별 가이드입니다.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

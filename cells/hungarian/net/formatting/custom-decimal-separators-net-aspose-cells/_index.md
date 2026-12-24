@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Egyéni tizedesjelek és csoportelválasztók elsajátítása .NET Excelben az Aspose.Cells segítségével
 
 ## Bevezetés
@@ -148,11 +141,3 @@ A tizedesjelek és csoportelválasztók testreszabása az Aspose.Cells for .NET 
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/cells/net/)
 
 Ez az átfogó útmutató lehetővé teszi, hogy hatékonyan testreszabd a tizedesjeleket és a csoportelválasztókat az Excel-fájlokban az Aspose.Cells for .NET használatával, javítva ezzel az adatkezelési képességeidet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

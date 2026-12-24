@@ -48,10 +48,6 @@ title: Cách Tạo Mảng trong Excel bằng C# – Hướng Dẫn Từng Bướ
 url: /vi/net/excel-formulas-and-calculation-options/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Mảng trong Excel bằng C# – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách tạo mảng** trong một sheet Excel mà không cần mở giao diện người dùng chưa? Bạn không phải là người duy nhất—các nhà phát triển thường xuyên hỏi *cách tạo mảng* một cách lập trình khi họ cần dữ liệu hàng loạt, báo cáo mẫu, hoặc bảng điều khiển động. Tin tốt là gì? Chỉ với vài dòng C# bạn có thể tạo một workbook, chèn một công thức mở rộng thành mảng, tính lại, và lưu file—tất cả mà không cần chạm vào Excel bằng tay.
@@ -226,8 +222,3 @@ Bạn có thể thoải mái thử nghiệm, điều chỉnh công thức, hoặ
 - [Cách Tạo Dải Tên Có Phạm Vi Workbook trong Excel Sử Dụng Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Cách Tạo và Định Dạng Dải Tên trong Excel Sử Dụng Aspose.Cells .NET | Hướng Dẫn Từng Bước](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
 - [Cách Tạo và Sử Dụng Dải Union trong Excel với Aspose.Cells .NET (Hướng Dẫn C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel fájlok kezelésének mesteri lépései az Aspose.Cells .NET segítségével: Sorok és oszlopok csoportosítása
 
 ## Bevezetés
@@ -194,11 +187,3 @@ Az Aspose.Cells sor- és oszlopcsoportosításának elsajátításával jelentő
 - **Támogatás**Csatlakozz az Aspose közösségi fórumhoz segítségért.
 
 Készen állsz arra, hogy Excel fájlkezelési készségeidet a következő szintre emeld? Kezdd el bevezetni ezeket a hatékony funkciókat az Aspose.Cells segítségével még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

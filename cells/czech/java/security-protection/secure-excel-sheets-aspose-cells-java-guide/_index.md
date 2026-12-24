@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zabezpečit excelovské tabulky pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -173,12 +166,3 @@ Jste připraveni chránit své excelovské listy? Začněte vyzkoušením poskyt
 Pro další podporu se připojte k [Fórum komunity Aspose](https://forum.aspose.com/c/cells/9) spojit se s ostatními uživateli a odborníky.
 
 Vydejte se na cestu k zabezpečení svých excelových sešitů ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar las modificaciones de validación de libros de trabajo en Excel con Aspose.Cells para .NET
 
 ## Introducción
@@ -164,12 +157,3 @@ Explore más con estos valiosos recursos:
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Al aprovechar Aspose.Cells para .NET, podrá gestionar de forma fluida la manipulación y validación de archivos de Excel en sus aplicaciones. ¡Que disfrute programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

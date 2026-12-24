@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des feuilles de calcul à un nouveau fichier Excel à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -109,11 +103,3 @@ Oui, mais la version d'essai comporte des limitations. Pour bénéficier de tout
 Utiliser `worksheet.Name = "New Name";` pour donner à chaque feuille de calcul un nom personnalisé.
 ### 5. Où puis-je obtenir de l’aide si je rencontre des problèmes ?
 Pour tout problème, consultez le [Forum d'assistance Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

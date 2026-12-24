@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la gestione delle cartelle di lavoro con Aspose.Cells per Java: creare istanze e salvare file Excel senza sforzo
 
 ## Introduzione
@@ -201,11 +194,3 @@ Prova a implementare la soluzione oggi stesso e scopri di più su cosa Aspose.Ce
 - **Prova gratuita:** [Prova gratuita di Aspose](https://releases.aspose.com/cells/java/)
 - **Licenza temporanea:** [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать объект списка в Excel с помощью Aspose.Cells
 
 ## Введение
@@ -140,11 +134,3 @@ Aspose.Cells — это мощный API для программного соз�
 
 ### Где я могу найти дополнительную документацию?  
 Для получения более подробной информации и документации посетите сайт [здесь](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

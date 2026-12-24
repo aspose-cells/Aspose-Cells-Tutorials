@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استبعاد وحدات ماكرو VBA من مصنفات Excel باستخدام Aspose.Cells لـ Java: دليل الأمان
 
 ## مقدمة
@@ -198,11 +191,3 @@ public class ExcludeVbaMacros {
 
 3. **ماذا لو كان المصنف الخاص بي لا يزال يتضمن VBA بعد التصفية؟**
    - تأكد من مسار الملف الصحيح وتحقق من ذلك `LoadOptions` تم تكوينها بشكل صحيح.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

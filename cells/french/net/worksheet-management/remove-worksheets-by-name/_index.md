@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer les feuilles de calcul par nom à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -85,11 +79,3 @@ Une fois une feuille de calcul supprimée et enregistrée, vous ne pouvez plus l
 ### Comment obtenir une licence temporaire pour Aspose.Cells ?
 Vous pouvez obtenir une licence temporaire auprès du [Page d'achat Aspose](https://purchase.aspose.com/temporary-license/).
 Avec Aspose.Cells pour .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

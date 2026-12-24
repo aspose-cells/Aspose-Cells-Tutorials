@@ -35,10 +35,6 @@ title: Hur man skapar en Excel-arbetsbok och skriver datum till en cell med Aspo
 url: /sv/java/cell-operations/how-to-create-excel-workbook-and-write-date-to-cell-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar excel workbook och skriver datum till cell med Aspose.Cells i Java
 
 Om du behöver **create excel workbook** programatiskt, visar den här handledningen exakt hur. Du kommer att se ett komplett Java‑exempel som parsar ett japanskt era‑datum och skriver det resulterande `DateTime`‑värdet till en arbetsblads‑cell. I slutet av guiden kommer du att kunna duplicera lösningen i vilket Java‑projekt som helst som använder Aspose.Cells.
@@ -206,17 +202,10 @@ Dessa utökningar fördjupar din behärskning av **how to use aspose** för bred
 
 *Du har lärt dig hur du programatiskt genererar en Excel‑fil, parsar ett kultur‑specifikt datum och lagrar det i en arbetsblads‑cell – allt med en enda, koncis Java‑klass.*
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to create Excel workbook with Japanese era dates in Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

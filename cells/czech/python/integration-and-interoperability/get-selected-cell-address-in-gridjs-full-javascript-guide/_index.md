@@ -29,10 +29,6 @@ title: Získat adresu vybrané buňky v GridJs – Kompletní průvodce JavaScri
 url: /cs/python/integration-and-interoperability/get-selected-cell-address-in-gridjs-full-javascript-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání adresy vybrané buňky – Kompletní GridJs JavaScript tutoriál
 
 Už jste někdy potřebovali **získat adresu vybrané buňky** z tabulky GridJs, ale nebyli jste si jisti, kterou API metodu použít? Nejste v tom sami. V mnoha administrativních panelech uživatelé kliknou na buňku, upraví hodnotu v modálním okně a očekávají, že se změna projeví v gridu okamžitě. Tento tutoriál vám přesně ukáže, jak tuto adresu získat, přečíst novou cenu z vstupního pole a **aktualizovat hodnotu buňky v gridu** bez nutnosti znovu načítat stránku.
@@ -291,7 +287,6 @@ Níže je celý kód, který můžete zkopírovat do jediného HTML souboru. Ote
         document.getElementById('editModal').classList
 ```
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
@@ -299,8 +294,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Získat adresu, počet buněk a offset pro celý Excel rozsah](/cells/english/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [Získat adresu, počet buněk a offset pro celý Excel rozsah](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [Získat adresu, počet buněk a offset pro celý Excel rozsah](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurera indragningsinställningar i Excel
 
 ## Introduktion
@@ -109,11 +103,3 @@ Du kan ladda ner den kostnadsfria testversionen från [Aspose-plats](https://rel
 Aspose.Cells stöder en mängd olika Excel-format, inklusive äldre versioner som Excel 97-2003.
 ### Var kan jag hitta mer dokumentation?
 Du kan hitta omfattande dokumentation på [Asposes referenssida](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

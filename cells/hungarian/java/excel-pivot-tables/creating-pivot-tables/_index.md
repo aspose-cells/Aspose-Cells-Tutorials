@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot táblák létrehozása
 
 ## Bevezetés
@@ -104,11 +98,3 @@ Ebben az oktatóanyagban végigvezettük a pivot táblák létrehozásának foly
    A Java nyelven a Pivot táblák létrehozását automatizálhatod az Aspose.Cells for Java API használatával, ahogy az ebben az oktatóanyagban is látható.
 
 Most már rendelkezel a szükséges tudással és kóddal ahhoz, hogy hatékony Java pivot táblákat hozz létre az Aspose.Cells segítségével. Kísérletezz különböző adatforrásokkal és konfigurációkkal, hogy a pivot tábláidat a saját igényeidhez igazítsd. Jó adatelemzést!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

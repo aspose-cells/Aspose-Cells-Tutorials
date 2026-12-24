@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-sidbrytningar
 
 ## Introduktion
@@ -35,11 +29,3 @@ Vad händer om du bara vill ta bort vissa sidbrytningar? Där finns vår handled
 | [Lägg till sidbrytningar i Excel](./excel-add-page-breaks/) | Lär dig hur du enkelt lägger till sidbrytningar i Excel med Aspose.Cells för .NET i den här steg-för-steg-guiden. Effektivisera dina kalkylblad. |  
 | [Excel Rensa alla sidbrytningar](./excel-clear-all-page-breaks/) | Upptäck en enkel guide för att rensa alla sidbrytningar i Excel med Aspose.Cells för .NET. Följ vår steg-för-steg-handledning för snabba resultat. |  
 | [Excel Ta bort specifik sidbrytning](./excel-remove-specific-page-break/) | Lär dig enkelt hur du tar bort specifika sidbrytningar från Excel-filer med hjälp av Aspose.Cells för .NET i den här omfattande steg-för-steg-guiden. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Objektumhatárok rajzolása az Aspose.Cells segítségével
-
 
 ## Bevezetés
 
@@ -162,11 +155,3 @@ További példákat és részletes dokumentációt találhat a weboldalukon: [As
 
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Támogatásért látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/cells/9) ahol kérdéseket tehet fel és segítséget kaphat a közösségtől.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akıllı İşaretleyici Alanında Formül Parametresini Kullanın Aspose.Cells
 
 ## giriiş
@@ -114,12 +108,3 @@ Evet, deneme sürümüne erişerek Aspose.Cells'i ücretsiz kullanabilirsiniz [B
 XLSX, XLS, CSV ve daha fazlası dahil olmak üzere çeşitli Excel dosya biçimlerini oluşturabilir, düzenleyebilir ve kaydedebilirsiniz.
 ### Aspose.Cells için desteği nereden alabilirim?  
 Destek için şu adresi ziyaret edin: [destek forumu](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

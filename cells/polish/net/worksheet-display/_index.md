@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyświetlanie arkusza kalkulacyjnego
 
 ## Wstęp
@@ -80,11 +74,3 @@ Dowiedz się, jak usuwać panele z arkuszy kalkulacyjnych za pomocą Aspose.Cell
 Dowiedz się, jak dzielić panele arkusza kalkulacyjnego za pomocą Aspose.Cells dla .NET w przewodniku krok po kroku. Idealne do ulepszonej analizy danych i dostosowywania widoku.
 ### [Zastosuj współczynnik powiększenia do arkusza kalkulacyjnego](./apply-zoom-factor/)
 Dowiedz się, jak dostosować współczynnik powiększenia arkuszy kalkulacyjnych programu Excel za pomocą Aspose.Cells dla .NET. Przewodnik krok po kroku, który poprawi czytelność i prezentację danych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

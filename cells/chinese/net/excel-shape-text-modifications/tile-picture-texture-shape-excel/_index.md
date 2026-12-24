@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中将图片平铺为形状中的纹理
 
 ## 介绍
@@ -92,11 +86,3 @@ Aspose.Cells 是一个 .NET 库，用于创建、操作和转换 Excel 文件，
 您可以从 Aspose 的支持论坛寻求帮助来解决您可能遇到的任何问题或疑问。
 ### 我可以在哪里购买 Aspose.Cells 的许可证？
 您可以直接从 [Aspose购买页面](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

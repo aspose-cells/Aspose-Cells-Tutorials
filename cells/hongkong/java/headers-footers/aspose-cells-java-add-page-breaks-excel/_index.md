@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 在 Excel 中新增分頁符號：綜合指南
 
 在資料管理和報告領域，清晰地呈現資訊是關鍵。通常，如果格式不正確，長電子表格會變得難以處理。本教學透過示範如何使用 Aspose.Cells for Java 在 Excel 檔案中有效地新增水平和垂直分頁符號來解決這項挑戰。
@@ -181,12 +174,3 @@ public class AddVerticalPageBreak {
 - [支援](https://forum.aspose.com/c/cells/9)
 
 透過遵循這份全面的指南，您可以在與 Excel 相關的專案中充分利用 Aspose.Cells for Java 的強大功能。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

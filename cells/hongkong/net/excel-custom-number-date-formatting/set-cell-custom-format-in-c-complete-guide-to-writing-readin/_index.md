@@ -20,10 +20,6 @@ title: 在 C# 中設定儲存格自訂格式 – 完整指南：在 Excel 中寫
 url: /zh-hant/net/excel-custom-number-date-formatting/set-cell-custom-format-in-c-complete-guide-to-writing-readin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定儲存格自訂格式 – 使用 C# 在 Excel 中寫入與讀取日期
 
 是否曾需要在 C# 中 **設定儲存格自訂格式** 於 Excel 檔案，但不知從何下手？你並不孤單。在許多報表工具或資料匯出工具中，日期必須以特定語系顯示——例如日本元號日期、財政年度或 ISO‑8601 字串。
@@ -196,8 +192,3 @@ foreach (var culture in cultures)
 - 嘗試 **讀取大型 CSV 檔**，並以相同的日期處理邏輯轉換為 Excel。  
 
 歡迎自行實驗不同語系、自訂樣式，甚至時區。若遇到任何問題，請在下方留言——祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

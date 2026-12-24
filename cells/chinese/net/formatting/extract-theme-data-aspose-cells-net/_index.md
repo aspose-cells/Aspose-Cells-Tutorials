@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 C# 中的 Aspose.Cells for .NET 提取和管理 Excel 主题数据 | 分步指南
 
 在当今数据驱动的世界中，保持 Excel 文件一致且专业的外观至关重要。无论是生成报告还是与同事共享电子表格，管理样式都能提升可读性和美观度。本指南演示如何使用 C# 中的 Aspose.Cells for .NET 从 Excel 工作簿中提取主题数据。完成本教程后，您将能够将这些技术无缝集成到您的项目中。
@@ -168,12 +161,3 @@ Aspose.Cells for .NET 可以与各种系统无缝集成，提供众多实际应�
 - **免费试用：** [免费试用 Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **临时执照：** [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 论坛](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

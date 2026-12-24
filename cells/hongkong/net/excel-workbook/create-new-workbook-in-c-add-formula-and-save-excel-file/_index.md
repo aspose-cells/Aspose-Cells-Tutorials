@@ -20,10 +20,6 @@ title: 在 C# 中建立新工作簿 – 加入公式並儲存 Excel 檔案
 url: /zh-hant/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 用 C# 建立新 Workbook – 新增公式並儲存 Excel 檔案
 
 有沒有想過 **從程式碼建立新 workbook**，卻不需要開啟 Excel？你並不是唯一有這個需求的人。許多開發者在需要即時產生試算表（例如報表、匯出或快速資料傾印）時，常會卡住。
@@ -226,8 +222,3 @@ Workbook saved to C:\Temp\ExpandFormula.xlsx
 接下來可以嘗試把常數陣列換成範圍參照、變換 `EXPAND` 的維度，或在多張工作表間串接多個公式。同樣的模式也適用於圖表、樣式，甚至樞紐分析表——持續探索吧。
 
 如果在實作過程中遇到任何問題，歡迎在下方留言。祝開發順利，盡情享受程式化 Excel 的威力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

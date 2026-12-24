@@ -5,13 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 的 Excel 图像和形状教程
 
 我们的图像和形状教程将向您展示如何使用 Java 中的 Aspose.Cells 为 Excel 电子表格添加可视化元素。这些实用指南将指导您如何插入和格式化图片、创建自定义形状、实现图表以及如何在工作表中管理绘图对象。每个教程都包含针对常见视觉增强场景的详细 Java 代码示例，帮助您构建更具吸引力的电子表格应用程序，有效地将数据与图形元素相结合。
@@ -22,7 +15,6 @@
 - 完整的代码示例逐步实现
 - 最佳实践和优化技术
 - 图像和形状常见问题的解决方案
-
 
 ## 可用教程
 
@@ -148,12 +140,3 @@ Aspose.Words Java 代码教程
 - [下载 Aspose.Cells for Java](https://releases.aspose.com/cells/java/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

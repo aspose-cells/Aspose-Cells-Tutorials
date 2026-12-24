@@ -29,10 +29,6 @@ title: วิธีจัดรูปแบบคอลัมน์ Excel ใน
 url: /th/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจัดรูปแบบคอลัมน์ Excel ใน C# – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีจัดรูปแบบคอลัมน์ Excel** ใน C# โดยไม่ต้องบิดผมจนเสียไหม? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังสร้างรายงานการขายหรือดึงข้อมูลฐานข้อมูลลงสเปรดชีต การทำให้คอลัมน์ดูเรียบร้อยสามารถสร้างความแตกต่างระหว่าง “ธรรมดา” กับ “ว้าว” ได้อย่างชัดเจน
@@ -221,8 +217,3 @@ Console.WriteLine($"Workbook saved to: {outputPath}");
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [How to Create and Style Excel Tables Using Aspose.Cells for .NET | Step‑By‑Step Guide](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

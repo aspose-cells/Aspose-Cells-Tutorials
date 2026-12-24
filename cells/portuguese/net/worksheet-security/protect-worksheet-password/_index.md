@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteja a planilha inteira com senha usando Aspose.Cells
 
 ## Introdução
@@ -112,11 +106,3 @@ Você pode restringir ações como modificar a estrutura, formatar células ou a
 Com certeza! Você pode facilmente ligar para o `Unprotect` método na planilha quando você quiser levantar a proteção.
 ### Posso testar o Aspose.Cells antes de comprar?
 Sim! Aspose.Cells oferece uma [teste gratuito](https://releases.aspose.com/) para que você possa explorar suas capacidades.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

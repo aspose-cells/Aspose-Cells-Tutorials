@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 设置 Excel 中的列宽
 
 ## 介绍
@@ -77,12 +71,3 @@ fstream.Close();
 要设置行宽，可以使用 `SetRowHeight` 方法而不是 `SetColumnWidth` 方法。
 ### 有没有办法使用 Aspose.Cells 隐藏 Excel 文件中的某一列？
 是的，你可以使用 `SetColumnWidth` 方法。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Alle pagina-einden wissen
 
 ## Invoering
@@ -113,11 +107,3 @@ kunt een tijdelijke licentie aanvragen om de volledige functies van Aspose.Cells
 
 ### Welke formaten ondersteunt Aspose.Cells?
 Aspose.Cells ondersteunt verschillende spreadsheetformaten, waaronder XLS, XLSX, CSV en meer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

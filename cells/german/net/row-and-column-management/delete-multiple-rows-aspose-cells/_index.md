@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Löschen mehrerer Zeilen in Aspose.Cells .NET
 
 ## Einführung
@@ -98,11 +92,3 @@ Ja, aber Sie müssen sie einzeln oder in mehreren Aufrufen löschen, um `DeleteR
 Ja, Sie benötigen eine gültige Lizenz für die kommerzielle Nutzung. Sie können eine erwerben oder eine [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/) wenn Sie die Bibliothek auswerten.
 ### Wie kann ich eine Löschung rückgängig machen, wenn ich versehentlich die falschen Zeilen entfernt habe?  
 Aspose.Cells verfügt über keine integrierte Rückgängig-Funktion. Es empfiehlt sich, vor Änderungen eine Sicherungskopie der Originaldatei zu erstellen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

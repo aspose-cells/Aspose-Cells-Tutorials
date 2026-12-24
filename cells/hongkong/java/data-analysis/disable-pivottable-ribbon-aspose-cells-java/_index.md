@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 停用 Excel 中的資料透視表功能區
 
 在當今數據驅動的環境中，管理和分析大型數據集至關重要。通常，這涉及使用包含資料透視表（一種用於匯總複雜資訊的強大工具）的 Excel 檔案。但是，有時您可能希望透過使用 Aspose.Cells for Java 停用資料透視表功能區來簡化 Excel 介面。本教程將引導您完成實現該目標的過程。
@@ -163,12 +156,3 @@ A5：參觀 [Aspose的官方文檔](https://reference.aspose.com/cells/java/) �
 - **免費試用：** [Aspose Cells 免費試用](https://releases.aspose.com/cells/java/)
 - **臨時執照：** [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援論壇：** [在 Aspose 論壇上提問](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

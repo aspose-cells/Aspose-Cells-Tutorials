@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Especificar autor al proteger contra escritura un libro de Excel
 
 ## Introducción
@@ -119,11 +113,3 @@ Puedes comprar Aspose.Cells a través de su [página de compra](https://purchase
 
 ### ¿Qué debo hacer si necesito ayuda?  
 Para preguntas y resolución de problemas, la comunidad de Aspose es muy útil. Puedes visitar su [foro de soporte](https://forum.aspose.com/c/cells/9) para obtener ayuda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

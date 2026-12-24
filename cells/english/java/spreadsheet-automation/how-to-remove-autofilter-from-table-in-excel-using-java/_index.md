@@ -34,10 +34,6 @@ title: How to remove autofilter from table in Excel using Java
 url: /java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to remove autofilter from table in Excel using Java
 
 If you need to **remove autofilter from table** in an Excel workbook, this guide shows you exactly how. You’ll learn to **disable autofilter in Excel**, load the workbook with Java, and optionally hide the filter arrows for a cleaner look.
@@ -144,17 +140,10 @@ This tutorial demonstrated how to **remove autofilter from table** in an Excel f
 
 Next, you might explore related topics such as **how to hide autofilter in excel** for specific rows, applying conditional formatting with Aspose.Cells, or automating chart generation from the same workbook. Experiment with different table selections and combine this technique with other Excel automation tasks to build robust data‑processing pipelines.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Remove Autofilter from Excel with Java – Complete Guide](/cells/english/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/)
 - [How to Clear AutoFilter in Excel Using Java – Complete Guide](/cells/english/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/)
 - [How to Turn Off AutoFilter in Excel with Java – Complete Guide](/cells/english/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

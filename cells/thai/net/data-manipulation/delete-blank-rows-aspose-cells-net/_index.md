@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการลบแถวว่างใน Excel โดยใช้ Aspose.Cells .NET สำหรับการล้างข้อมูล
 
 ## การแนะนำ
@@ -171,11 +164,3 @@ A5: เยี่ยมชม [เอกสารประกอบ Aspose.Cells]
 - **ทดลองใช้งานฟรี**:ทดสอบคุณสมบัติต่าง ๆ ด้วยการทดลองใช้ฟรีบนเว็บไซต์ของพวกเขา
 - **ใบอนุญาตชั่วคราว**:สมัครขอใบอนุญาตชั่วคราว เพื่อประเมินการทำงานเต็มรูปแบบ
 - **สนับสนุน**:สำหรับความช่วยเหลือเพิ่มเติม โปรดไปที่ฟอรัมสนับสนุน Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 차트 없이 Excel 파일을 효율적으로 로드하기
 
 ## 소개
@@ -179,11 +172,3 @@ Excel 처리 최적화를 시작할 준비가 되셨나요? 지금 바로 솔루
 - **선적 서류 비치**: 자세한 가이드를 탐색하세요 [Aspose.Cells .NET 설명서](https://reference.aspose.com/cells/net/).
 - **Aspose.Cells 다운로드**: 최신 버전을 받으세요 [출시 페이지](https://releases.aspose.com/cells/net/).
 - **라이센스 구매**: 전체 액세스를 위한 라이센스를 구매하세요 [Aspose 구매 페이지](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

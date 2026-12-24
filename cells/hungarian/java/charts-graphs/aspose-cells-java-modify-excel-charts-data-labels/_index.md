@@ -65,12 +65,6 @@ url: /hu/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan módosítsuk a diagram adatcímkéket és változtassuk meg az Excel diagramokat az Aspose.Cells for Java segítségével
 
 ## Bevezetés
@@ -271,16 +265,8 @@ Fedezze fel ezeket a linkeket, hogy mélyítse tudását, és további diagram�
 **Tested With:** Aspose.Cells 24.12 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan automatikusan átméretezze a diagram adatcímkéket Excelben az Aspose.Cells for Java használatával](/cells/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/)
 - [Hogyan adjon címkéket az Excel diagramokhoz az Aspose.Cells for Java segítségével](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
 - [Mesteri Aspose.Cells Java Excel diagram testreszabás: Teljes útmutató](/cells/java/charts-graphs/aspose-cells-java-excel-charts-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

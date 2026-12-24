@@ -45,10 +45,6 @@ title: Πώς να αξιολογήσετε τύπο με έξυπνα σημε�
 url: /el/net/smart-markers-dynamic-data/how-to-evaluate-formula-with-smart-markers-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αξιολογήσετε Τύπο με Smart Markers – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί **πώς να αξιολογήσετε τύπο** μέσα σε ένα πρότυπο Excel χωρίς να ανοίξετε το αρχείο χειροκίνητα; Δεν είστε μόνοι. Σε πολλές περιπτώσεις αναφοράς χρειάζεται το φύλλο εργασίας να υπολογίζει αριθμούς άμεσα, και ο πιο εύκολος τρόπος είναι να αφήσετε το Aspose.Cells να διαχειριστεί τον υπολογισμό μέσω smart markers.  
@@ -205,8 +201,3 @@ namespace SmartMarkerFormulaDemo
 - [How to Implement Aspose.Cells Smart Markers in C# for Dynamic Excel Reporting](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Use Dynamic Formulas in Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
 - [Evaluate IsBlank with Smart Markers in Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

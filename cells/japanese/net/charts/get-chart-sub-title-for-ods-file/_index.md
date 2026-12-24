@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用して ODS ファイルからチャートのサブタイトルを取得する  
 この例では、Aspose.Cells for .NET を使用して ODS ファイルを読み込み、ワークシート内の特定のグラフにアクセスし、そのサブタイトルを取得する方法を示します。このガイドに従うことで、開発者は C# を使用して ODS スプレッドシートからグラフ情報を効率的に読み取り、抽出できるようになります。この例では、Excel ファイル内のグラフを操作するための明確な手順が示されており、.NET アプリケーションへのスムーズな実装を実現します。  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/get-chart-sub-title-for-ods-file" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順:  
 この例を使用するには、次の手順に従います。  
 
@@ -40,11 +29,3 @@
 ライセンスを購入するには、 [Aspose 購入ページ](https://purchase。aspose.com/buy).  
 完全なドキュメントについては、 [Aspose.Cells for .NET ドキュメント](https://docs。aspose.com/cells/net/).  
 完全なAPIリファレンスについては、 [Aspose.Cells for .NET API リファレンス](https://reference。aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

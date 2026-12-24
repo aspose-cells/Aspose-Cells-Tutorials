@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells .NET 中为数据透视表创建切片器
 
 ## 介绍
@@ -107,11 +101,3 @@ Aspose.Cells 是一个付费库，但您可以在试用期内免费试用。
 您可以检查 [Aspose.Cells 文档](https://reference.aspose.com/cells/net/) 了解更多详情。
 ### 有没有办法获得 Aspose.Cells 的支持？
 当然！您可以通过以下方式寻求支持 [Aspose 的论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

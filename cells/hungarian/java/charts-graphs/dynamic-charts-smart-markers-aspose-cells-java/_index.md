@@ -80,10 +80,6 @@ url: /hu/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dinamikus diagramok létrehozása Java-ban az Aspose.Cells könyvtár segítségével
 
 ## Bevezetés
@@ -317,11 +313,3 @@ A: Igen, az Aspose.Cells for Java támogatja a Java 8 és újabb verziókat, b
 - [Dinamikus Excel diagramok létrehozása Aspose.Cells Java-val: átfogó útmutató fejlesztőknek](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Pivot diagramok elsajátítása Java-ban: dinamikus Excel vizualizációk létrehozása Aspose.Cells segítségével](/cells/java/charts-graphs/aspose-cells-java-pivot-charts-excel-tutorial/)
 - [Dinamikus Excel jelentések létrehozása Aspose.Cells Java és okos jelölők használatával](/cells/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

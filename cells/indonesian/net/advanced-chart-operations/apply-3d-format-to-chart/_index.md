@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terapkan Format 3D ke Bagan
 
 ## Bevezetés
@@ -220,11 +214,3 @@ Ya, Anda dapat menerapkan berbagai efek seperti bayangan, gradien, dan gaya berb
 
 ### Hol találok támogatást az Aspose.Cells-hez?
 Támogatásért látogassa meg a következőt: [Aspose Fórum](https://forum.aspose.com/c/cells/9) untuk bantuan dan pertolongan masyarakat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

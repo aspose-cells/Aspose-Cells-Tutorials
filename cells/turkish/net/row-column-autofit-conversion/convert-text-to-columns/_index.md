@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET'te Metni Sütunlara Dönüştürme
 
 ## giriiş
@@ -100,12 +94,3 @@ Herhangi bir soru veya sorun için şu adresi ziyaret edebilirsiniz: [Aspose des
 Kesinlikle! Basit örnekler ve kapsamlı dokümantasyonla, yeni başlayanlar bile hızla kavrayabilir.
 ### Aspose.Cells başka hangi özellikleri sunuyor?
 Metin düzenlemenin ötesinde, Aspose.Cells grafik oluşturma, veri doğrulama, formül hesaplamaları ve çok daha fazlasını destekler!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

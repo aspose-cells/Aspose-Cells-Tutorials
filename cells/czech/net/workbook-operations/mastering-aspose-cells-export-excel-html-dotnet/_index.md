@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Export Excelu do HTML v .NET s Aspose.Cells: Podrobný návod
 
 oblasti správy dat může převod složitých souborů aplikace Excel do přístupných formátů, jako je HTML, výrazně zlepšit přístupnost a použitelnost. Ať už jste vývojář integrující funkce aplikace Excel do svých aplikací .NET, nebo administrátor usilující o bezproblémovou prezentaci dat napříč platformami, Aspose.Cells pro .NET nabízí výkonná řešení. Tato komplexní příručka vás provede nastavením licence Aspose.Cells a snadným exportem listů aplikace Excel do formátu HTML.
@@ -214,12 +207,3 @@ Jako další kroky prozkoumejte další funkce, jako je export podmíněného fo
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu k zvládnutí manipulace s daty v Excelu s Aspose.Cells pro .NET ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

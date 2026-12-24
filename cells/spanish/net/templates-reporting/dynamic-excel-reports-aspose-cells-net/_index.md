@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine los informes dinámicos de Excel con marcadores inteligentes y gráficos mediante Aspose.Cells para .NET
 
 ## Introducción
@@ -183,11 +176,3 @@ A3: Los desafíos incluyen el consumo de memoria y un rendimiento lento. Optimic
 - **Apoyo**:Para preguntas, visite el [Foro de Aspose](https://forum.aspose.com/c/cells/9).
 
 ¡Ahora que cuenta con este conocimiento, implemente estas funciones en sus proyectos para optimizar los informes de datos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

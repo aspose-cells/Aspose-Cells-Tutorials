@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τη διαχείριση βιβλίων εργασίας και φύλλων εργασίας με το Aspose.Cells .NET: Εντοπισμός μορφής αρχείου και κρυπτογράφησης
 
 ## Εισαγωγή
@@ -158,11 +151,3 @@ public static void CheckEncryption(string filePath)
 - [Δωρεάν Δοκιμαστική Λήψη](https://releases.aspose.com/cells/net/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

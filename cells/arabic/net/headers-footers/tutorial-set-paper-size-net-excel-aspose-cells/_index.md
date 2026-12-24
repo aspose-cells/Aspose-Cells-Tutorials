@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تعيين حجم الورق في .NET Excel باستخدام Aspose.Cells
 
 ## مقدمة
@@ -160,12 +153,3 @@ workbook.Save(dataDir + "ManagePaperSize_out.xls");
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 استكشف هذه الموارد لمزيد من المعلومات والدعم المتعمق. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

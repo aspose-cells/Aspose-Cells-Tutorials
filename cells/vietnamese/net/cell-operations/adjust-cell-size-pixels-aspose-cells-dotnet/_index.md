@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách điều chỉnh kích thước ô Excel theo pixel bằng Aspose.Cells cho .NET
 
 Chào mừng bạn đến với hướng dẫn toàn diện này về cách điều chỉnh kích thước ô theo pixel với Aspose.Cells cho .NET. Hoàn thiện bố cục bảng tính của bạn cho các bài thuyết trình hoặc báo cáo bằng cách thành thạo việc thay đổi kích thước động.
@@ -147,11 +140,3 @@ A: Trong khi Aspose.Cells xử lý hiệu quả các văn bản lớn thì các 
 - [Truy cập dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

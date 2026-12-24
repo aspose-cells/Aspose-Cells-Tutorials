@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 在 Excel 中设置文本对齐方式
 
 ## 介绍
@@ -165,11 +158,3 @@ workbook.Save(dataDir + "formatted_book1.xls", SaveFormat.Excel97To2003);
 - **支持论坛：** [Aspose 细胞论坛](https://forum.aspose.com/c/cells/9)
 
 现在您已经掌握了使用 Aspose.Cells for .NET 在 Excel 中进行文本对齐的知识，请将这些技能应用到您的项目中！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

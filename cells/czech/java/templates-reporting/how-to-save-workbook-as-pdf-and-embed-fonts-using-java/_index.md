@@ -37,10 +37,6 @@ title: Jak uložit sešit jako PDF a vložit písma pomocí Javy
 url: /cs/java/templates-reporting/how-to-save-workbook-as-pdf-and-embed-fonts-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit sešit jako PDF a vložit písma pomocí Javy
 
 Pokud potřebujete **uložit sešit jako PDF** a zajistit, aby výsledný soubor zobrazoval stejná písma na jakémkoli zařízení, tento tutoriál vám přesně ukáže, jak na to. Vkládání písem zabraňuje problémům s chybějícími glyfy, když je PDF otevřeno na systému, který nemá nainstalovány původní typy písma. V tomto průvodci se také naučíte **jak vložit písma do PDF**, zatímco **převádíte Excel sešit do PDF** pomocí pouhých tří řádků kódu.
@@ -244,8 +240,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vložit písma do PDF – Uložit sešit jako PDF v C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
 - [jak vložit písma při převodu Excelu do PDF s Javou](/cells/english/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
 - [Jak exportovat PDF z Excelu – Kompletní průvodce uložením sešitu jako PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

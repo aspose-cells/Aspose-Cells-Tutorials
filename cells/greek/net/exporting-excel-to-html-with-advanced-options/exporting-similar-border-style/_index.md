@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή παρόμοιου στυλ περιγράμματος μέσω προγραμματισμού στο Excel
 
 ## Εισαγωγή
@@ -90,11 +84,3 @@ Console.WriteLine("ExportSimilarBorderStyle executed successfully.");
 Η υποστήριξη είναι διαθέσιμη μέσω του [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) για κοινοτική βοήθεια.
 ### Πώς μπορώ να κατεβάσω το Aspose.Cells;
 Μπορείτε να το κατεβάσετε απευθείας από το [Σελίδα κυκλοφοριών Aspose.Cells](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # العمل مع الخطوط في جداول البيانات
 
 ## مقدمة
@@ -40,11 +34,3 @@
 تعرّف على كيفية تحديد خطوط مخصصة لعرض مصنفات العمل باستخدام Aspose.Cells لـ .NET. دليل خطوة بخطوة لضمان إخراج مثالي لملفات PDF.
 ### [تغيير خط مربع النص في شبكة – دليل شامل خطوة بخطوة](./change-textbox-font-in-a-grid-complete-step-by-step-guide/)
 تعرف على كيفية تغيير خط مربع النص داخل شبكة باستخدام Aspose.Cells لـ .NET عبر دليل شامل خطوة بخطوة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

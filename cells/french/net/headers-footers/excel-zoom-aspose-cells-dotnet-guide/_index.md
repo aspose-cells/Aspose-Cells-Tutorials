@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser le réglage du zoom des feuilles de calcul Excel avec Aspose.Cells pour .NET
 
 Vous souhaitez améliorer la présentation de vos fichiers Excel en ajustant le zoom de vos feuilles de calcul ? Ce guide vous explique comment modifier facilement le facteur de zoom de vos feuilles de calcul grâce à la puissante bibliothèque Aspose.Cells dans un environnement .NET, rendant ainsi vos données plus accessibles et visuellement plus attrayantes.
@@ -159,11 +152,3 @@ A5 : Les niveaux de zoom varient généralement de 10 % à 400 %. Assurez-vou
 - [Version d'essai gratuite](https://releases.aspose.com/cells/net/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

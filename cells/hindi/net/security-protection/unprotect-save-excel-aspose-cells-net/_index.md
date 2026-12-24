@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET में महारत हासिल करना: Excel कार्यपुस्तिकाओं को असुरक्षित करना और सहेजना
 
 ## परिचय
@@ -172,11 +165,3 @@ Aspose.Cells के साथ काम करते समय प्रदर�
 - **अस्थायी लाइसेंस:** पूर्ण-सुविधा पहुँच के लिए अस्थायी लाइसेंस का अनुरोध करें [यहाँ](https://purchase.aspose.com/temporary-license/)
 
 इस गाइड के साथ, अब आप .NET के लिए Aspose.Cells का उपयोग करके आत्मविश्वास के साथ Excel फ़ाइलों को संभालने में सक्षम हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

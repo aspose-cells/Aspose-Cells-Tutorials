@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste eigenschappen vanuit Excel naar PDF exporteren
 
 ## Invoering
@@ -100,11 +94,3 @@ Voor commercieel gebruik is een licentie vereist, maar u kunt het product ook ee
 Je kunt community-ondersteuning vinden en vragen stellen in het Aspose-forum [hier](https://forum.aspose.com/c/cells/9).
 ### Kan ik de opgeslagen PDF-uitvoer aanpassen?
 Absoluut! De `PdfSaveOptions` klasse biedt verschillende eigenschappen waarmee u de PDF-uitvoer tot in detail kunt aanpassen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

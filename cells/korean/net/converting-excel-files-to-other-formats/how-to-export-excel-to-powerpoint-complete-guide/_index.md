@@ -40,10 +40,6 @@ title: Excel을 PowerPoint로 내보내는 방법 – 완전 가이드
 url: /ko/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 PowerPoint로 내보내는 방법 – 완전 가이드
 
 Excel 데이터를 편집 가능한 상태로 바로 PowerPoint 슬라이드에 **내보내는 방법**이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 이 튜토리얼에서는 **Excel에서 PowerPoint 만들기**를 실현하면서 텍스트 상자와 도형을 완전히 편집 가능하게 유지하는 실용적인 방법을 보여드립니다.
@@ -214,17 +210,10 @@ File saved as PowerPoint: C:\Data\output.pptx
 
 궁금한 점이 있거나 진행 중에 어려움이 발생하면 댓글로 알려 주세요. 여러분만의 프로젝트에 이 패턴을 어떻게 확장했는지 공유해 주셔도 좋습니다. 즐거운 코딩 되시고, Excel과 PowerPoint 사이의 매끄러운 연결을 만끽하세요!
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 기반으로 하여 연관된 주제를 깊이 있게 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Add and Access Text Boxes in Excel using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [How to Export Excel Files in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: Nastavte formát data v Excelu pomocí C# – Kompletní průvodce formá
 url: /cs/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení formátu data v Excelu pomocí C# – Kompletní průvodce importním formátováním
 
 Už jste někdy potřebovali **nastavit formát data** v listu Excelu generovaném z C# kódu a zároveň chtěli, aby sloupec měl vlastní pozadí nebo barvu textu? Nejste v tom sami. V mnoha scénářích reportování načtete `DataTable` z databáze, vložíte ho do listu a pak se snažíte, aby data vypadala správně a sloupce vynikly požadovanými barvami.  
@@ -272,8 +268,6 @@ Pak upravte styl tak, aby zobrazoval vlastní formát, který pro sentinel hodno
 
 Níže je kompletní, připravený k zkopírování program. Spusťte jej jako konzolovou aplikaci a získáte pěkně naformátovaný Excel soubor.
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
@@ -281,8 +275,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Set Font Color in Excel Cells using Aspose.Cells for .NET](/cells/english/net/formatting/setting-font-color/)
 - [Set Font Color in .NET Excel with Aspose.Cells](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
 - [Set Excel Column Widths in Pixels Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

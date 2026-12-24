@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan másolhatunk hatékonyan Excel oszlopokat az Aspose.Cells for Java használatával?
 
 ## Bevezetés
@@ -176,12 +169,3 @@ Ez az oktatóanyag végigvezetett az oszlopmásolás automatizálásán Excelben
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Ezt az útmutatót követve felkészült leszel az oszlopmásolás Excelben történő megvalósítására az Aspose.Cells for Java használatával. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

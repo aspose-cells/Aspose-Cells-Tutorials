@@ -25,10 +25,6 @@ title: Simpan buku kerja sebagai PDF dengan Aspose.Cells – Panduan Lengkap Lan
 url: /id/net/conversion-to-pdf/save-workbook-as-pdf-with-aspose-cells-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan workbook sebagai pdf – Panduan Langkah‑per‑Langkah Lengkap
 
 Pernah perlu **save workbook as pdf** tetapi tidak yakin perpustakaan mana yang akan menjaga angka Anda tetap akurat? Anda tidak sendirian. Dalam banyak proyek kami harus mengubah data Excel menjadi PDF yang rapi, dan melakukannya dengan cara yang tepat menghemat berjam‑jam debugging.  
@@ -240,8 +236,3 @@ Ada variasi yang ingin Anda coba? Mungkin Anda perlu melindungi PDF dengan kata 
 *Selamat coding! Jika Anda mengalami kendala, tinggalkan komentar di bawah dan kami akan membantu memecahkan masalah bersama.*
 
 ![tangkapan layar save workbook as pdf](/images/save-workbook-as-pdf.png){alt="contoh save workbook as pdf yang menunjukkan file PDF yang dihasilkan"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

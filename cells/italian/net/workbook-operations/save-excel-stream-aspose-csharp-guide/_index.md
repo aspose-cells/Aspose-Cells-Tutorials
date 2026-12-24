@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Salvataggio efficiente dei file Excel in un flusso utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -159,11 +152,3 @@ Per esplorare ulteriormente le potenzialità di Aspose.Cells, ti consigliamo di 
 - [Prova gratuita](https://releases.aspose.com/cells/net/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

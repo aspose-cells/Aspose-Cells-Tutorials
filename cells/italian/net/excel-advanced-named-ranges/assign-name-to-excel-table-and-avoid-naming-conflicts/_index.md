@@ -32,10 +32,6 @@ title: Assegna un nome alla tabella di Excel ed evita i conflitti di denominazio
 url: /it/net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Assegna un nome alla tabella Excel e evita conflitti di denominazione
 
 Se hai bisogno di **assign name to Excel table** in un progetto C#, questa guida ti mostra i passaggi esatti. Vedrai anche **how to define named range** correttamente e comprenderai l'impatto quando **add table to worksheet**.
@@ -221,7 +217,6 @@ Sperimenta con diversi schemi di denominazione, più worksheet o intervalli dina
 
 *Pronto a automatizzare più attività Excel? Esplora argomenti correlati come “working with charts in Aspose.Cells”, “exporting workbook to PDF” e “using formulas programmatically”.*
 
-
 ## Cosa dovresti imparare dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -229,8 +224,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come rinominare una tabella in Excel con C# – Guida passo‑passo](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Converti tabella in intervallo in Excel](/cells/english/net/tables-and-lists/converting-table-to-range/)
 - [Come copiare una tabella pivot in C# – Converti Excel in PPTX, copia intervallo e crea casella di testo](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

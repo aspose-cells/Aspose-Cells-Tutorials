@@ -23,10 +23,6 @@ title: Új munkafüzet létrehozása C#-ban – Pivot tábla megőrzése
 url: /hu/net/pivot-tables/create-new-workbook-in-c-preserve-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új munkafüzet létrehozása C#‑ban – Pivot tábla megőrzése
 
 Valaha is szükséged volt **új munkafüzet** létrehozására C#‑ban, amely pontos másolata egy másik fájlban lévő pivot táblának? Nem vagy egyedül. Sok jelentéskészítési folyamatban a pivot tábla a elemzés szíve, és az adat áthelyezésekor a definíció elvesztése rémálom.
@@ -189,8 +185,3 @@ Megmutattuk, hogyan **hozhatsz létre új munkafüzetet** C#‑ban és **másolh
 Mi a következő lépés? Próbáld meg módosítani a másolt tartományt, hogy diagramokat is tartalmazzon, amelyek ugyanarra a pivot táblára hivatkoznak, vagy kísérletezz a `PasteOptions`‑szel a formázás pontos megtartásához. Ugyanez a minta működik más Aspose.Cells objektumokra is, például táblákra és névvel ellátott tartományokra, szóval bátran bővítsd.
 
 Van egy sajátos helyzeted – például egy pivot, amely külső adatbázisból húz, vagy egy felhőben élő munkafüzet? Írj egy megjegyzést alább, és együtt megoldjuk. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

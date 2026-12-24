@@ -25,10 +25,6 @@ title: Excel-Arbeitsmappe in C# erstellen – Benutzerdefinierte Eigenschaft hin
 url: /de/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe in C# erstellen – Benutzerdefinierte Eigenschaft hinzufügen & als XLSB speichern
 
 Möchten Sie **eine Excel-Arbeitsmappe in C# erstellen** und benutzerdefinierte Metadaten einbetten? In diesem Leitfaden zeigen wir, wie Sie eine benutzerdefinierte Eigenschaft hinzufügen, **die Arbeitsmappe als XLSB speichern** und später **den Wert der benutzerdefinierten Eigenschaft abrufen** – alles mit kompaktem, sofort ausführbarem Code.  
@@ -200,8 +196,3 @@ Sie wissen jetzt, wie man **eine Excel‑Arbeitsmappe in C# erstellt**, eine ben
 Passen Sie das Beispiel gern an, ersetzen Sie die numerische ID durch eine GUID oder experimentieren Sie mit anderen Dateiformaten. Die API ist unkompliziert; die eigentliche Stärke liegt darin, wie Sie die versteckten Metadaten in Ihrer Geschäftslogik nutzen.
 
 Viel Spaß beim Coden! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

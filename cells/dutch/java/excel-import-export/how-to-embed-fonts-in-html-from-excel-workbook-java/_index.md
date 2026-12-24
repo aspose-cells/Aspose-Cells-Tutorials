@@ -55,10 +55,6 @@ title: Hoe lettertypen in HTML insluiten vanuit een Excel‑werkmap – Java
 url: /nl/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-workbook-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe lettertypen in HTML insluiten vanuit Excel-werkmap – Java
 
 Heb je je ooit afgevraagd **hoe je lettertypen kunt insluiten** in HTML wanneer je een Excel-werkmap converteert met Java? Je bent niet de enige—veel ontwikkelaars lopen tegen een probleem aan wanneer de gegenereerde HTML terugvalt op generieke lettertypen, waardoor het ontwerp dat ze zorgvuldig in Excel hebben gemaakt, wordt verbroken.  
@@ -198,8 +194,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe lettertypen te laden en te extraheren uit Excel‑bestanden met Aspose.Cells Java&#58; Een volledige gids](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Excel naar HTML converteren met Aspose.Cells Java&#58; Een stap‑voor‑stap gids](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Hoe Excel‑gegevens te exporteren naar HTML5 met Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

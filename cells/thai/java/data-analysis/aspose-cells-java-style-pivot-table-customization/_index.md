@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้ Aspose.Cells สำหรับ Java: การปรับแต่งสไตล์และตารางสรุปข้อมูล
 ## การแนะนำ
 เมื่อทำงานกับข้อมูลในสเปรดชีต Excel โดยใช้ Java การจัดรูปแบบและปรับแต่งตารางสรุปข้อมูลสามารถเปลี่ยนรายงานของคุณจากที่ซ้ำซากจำเจให้กลายเป็นรายงานที่น่าสนใจได้ คู่มือนี้จะแนะนำคุณถึงวิธีการใช้ประโยชน์จาก Aspose.Cells สำหรับ Java เพื่อสร้างรูปแบบที่กำหนดเองและนำไปใช้กับตารางสรุปข้อมูล เพื่อเพิ่มความสามารถในการอ่านและรูปลักษณ์ที่เป็นมืออาชีพ
@@ -177,11 +170,3 @@ wb.save(outDir + "/ModifyPivotTableQuickStyle_out.xlsx");
 ## ทรัพยากร
 - [เอกสารประกอบ Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [ดาวน์โหลด Aspose.Cells สำหรับ Java](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

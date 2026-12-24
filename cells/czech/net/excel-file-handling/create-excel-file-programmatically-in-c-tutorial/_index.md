@@ -35,10 +35,6 @@ title: Vytvoření souboru Excel programově v C# – návod
 url: /cs/net/excel-file-handling/create-excel-file-programmatically-in-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel souboru programově v C# – tutoriál
 
 Pokud potřebujete **vytvořit excel soubor programově**, můžete to udělat v několika řádcích C# kódu. Tento průvodce vám ukáže, jak vygenerovat Excel sešit pomocí Aspose.Cells, parsovat japonské datum éry pomocí **DateTime.ParseExact vlastního formátu**, zapsat toto datum do buňky listu a nakonec **uložit Excel soubor v C#** stylu. Na konci budete mít připravený *.xlsx* soubor, který obsahuje správně převedené gregoriánské datum.
@@ -202,8 +198,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit a uložit Excel sešit jako ODS pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Jak uložit konkrétní stránky Excel souboru jako PDF pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Jak vytvořit a uložit Excel sešit jako SVG pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

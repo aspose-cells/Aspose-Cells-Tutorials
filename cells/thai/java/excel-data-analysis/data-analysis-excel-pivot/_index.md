@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การวิเคราะห์ข้อมูล Excel Pivot
-
 
 ## บทนำสู่ Aspose.Cells สำหรับ Java
 
@@ -118,11 +111,3 @@ pivotTable.getField(1).setDisplayAutomaticSubtotals(false); // ปิดใช�
 ### มีข้อกำหนดการออกใบอนุญาตสำหรับ Aspose.Cells สำหรับ Java หรือไม่
 
 ใช่ Aspose.Cells สำหรับ Java เป็นไลบรารีเชิงพาณิชย์ และคุณต้องมีใบอนุญาตที่ถูกต้องจึงจะใช้ในโปรเจ็กต์ของคุณได้ เข้าไปที่เว็บไซต์ Aspose เพื่อดูรายละเอียดใบอนุญาตและข้อมูลราคา
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,12 +20,6 @@ All good.
 
 Now produce final content with same markdown structure.
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Workbook dengan Aspose.Cells untuk Java: Menyematkan HTML di Sel
 
 ## Pendahuluan
@@ -220,14 +214,6 @@ A: Tentu saja. Perpustakaan ini murni Java dan berfungsi di lingkungan apa pun y
 - [Unduhan Percobaan Gratis](https://releases.aspose.com/cells/java/)
 - [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Komunitas](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

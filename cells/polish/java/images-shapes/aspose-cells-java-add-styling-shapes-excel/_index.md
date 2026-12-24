@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodawać i stylizować kształty w programie Excel za pomocą Aspose.Cells Java
 
 ## Wstęp
@@ -176,11 +169,3 @@ Eksperymentuj z różnymi typami i stylami kształtów lub zintegruj bibliotekę
 - **Pobierać:** Dostęp do wersji Aspose.Cells z [Tutaj](https://releases.aspose.com/cells/java/).
 - **Zakup:** Aby uzyskać dostęp do pełnej funkcjonalności, rozważ zakup licencji [Tutaj](https://purchase.aspose.com/buy).
 - **Wsparcie:** Poszukaj pomocy w [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

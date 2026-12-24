@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aangepaste eigenschappen in Excel onder de knie krijgen met Aspose.Cells .NET
 
 ## Invoering
@@ -161,11 +154,3 @@ A5: Controleer altijd de `Type` kenmerken van een eigenschap voordat u de waarde
 - **Gratis proefperiode**: [Aspose.Cells gratis proefversies](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

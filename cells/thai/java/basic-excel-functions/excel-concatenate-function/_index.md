@@ -84,12 +84,6 @@ url: /th/java/basic-excel-functions/excel-concatenate-function/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รวมสตริงข้อความใน Excel ด้วย Aspose.Cells for Java
 
 ในบทแนะนำนี้คุณจะได้เรียนรู้วิธี **รวมสตริงข้อความใน Excel** โดยใช้ไลบรารี **Aspose.Cells for Java** ที่มีประสิทธิภาพ เราจะอธิบายขั้นตอนการสร้าง workbook Excel ใน Java, การเขียนสูตร `CONCATENATE`, การใช้ฟังก์ชัน, การคำนวณสูตรใหม่, และสุดท้ายการบันทึกไฟล์ เมื่อเสร็จคุณจะมีโค้ดสั้นที่นำกลับมาใช้ใหม่ได้ซึ่งสามารถใส่ลงในโปรเจกต์ Java ใดก็ได้ที่ต้องการจัดการข้อความใน Excel
@@ -210,11 +204,3 @@ worksheet.getCells().get("D1").putValue(concatenatedText);
 - [บทแนะนำสูตรและฟังก์ชัน Excel สำหรับ Aspose.Cells Java](/cells/java/formulas-functions/)
 - [คำนวณสูตร Excel Java: ปรับประสิทธิภาพด้วย Aspose.Cells](/cells/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [สร้าง Excel Workbook ด้วย Aspose.Cells ใน Java: คู่มือขั้นตอนโดยละเอียด](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

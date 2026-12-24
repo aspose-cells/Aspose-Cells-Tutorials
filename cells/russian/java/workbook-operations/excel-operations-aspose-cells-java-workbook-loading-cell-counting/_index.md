@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Эффективные операции Excel на Java: загрузка книги и подсчет ячеек с помощью Aspose.Cells
 
 ## Введение
@@ -153,12 +146,3 @@ long largeCellCount = worksheet.getCells().getCountLarge();
 - **Покупка и лицензирование**: Изучите варианты лицензирования через [страница покупки](https://purchase.aspose.com/buy).
 
 Начните свой путь к освоению работы с электронными таблицами с помощью Aspose.Cells и улучшите свои приложения Java уже сегодня!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

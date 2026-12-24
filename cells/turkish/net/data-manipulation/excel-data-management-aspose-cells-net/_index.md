@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Verimli Excel Veri Yönetimi: ODS Dosyalarındaki Verileri Yükleyin, Erişin ve Doğrulayın
 
 ## giriiş
@@ -149,11 +142,3 @@ Aspose.Cells'in özelliklerini daha fazla keşfetmek için, bunlara göz atmayı
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 
 Bu kılavuzu takip ederek, Aspose.Cells for .NET ile Excel veri yönetiminde ustalaşma yolunda iyi bir mesafe kat etmiş olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

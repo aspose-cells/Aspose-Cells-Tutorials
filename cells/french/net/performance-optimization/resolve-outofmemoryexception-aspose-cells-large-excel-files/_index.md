@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment résoudre l'exception OutOfMemoryException lors du chargement de fichiers Excel volumineux avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -165,12 +158,3 @@ Nous vous encourageons à mettre en œuvre ces stratégies et à constater la di
 - **Permis temporaire**:Postulez pour plus de temps d'évaluation à [Page de licence temporaire](https://purchase.aspose.com/temporary-license/)
 
 Avec ce guide, vous êtes désormais équipé pour gérer des fichiers Excel volumineux dans .NET en toute confiance !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

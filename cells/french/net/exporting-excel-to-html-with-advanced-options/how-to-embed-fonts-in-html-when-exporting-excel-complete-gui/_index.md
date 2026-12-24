@@ -27,10 +27,6 @@ title: Comment intégrer des polices dans le HTML lors de l’exportation d’Ex
 url: /fr/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-exporting-excel-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment intégrer des polices dans le HTML lors de l'exportation d'Excel – Guide complet
 
 Vous vous êtes déjà demandé **comment intégrer des polices dans le HTML** lors de la conversion d'un classeur Excel en page prête pour le web ? Vous n'êtes pas le seul. De nombreux développeurs se heurtent à un mur lorsque le HTML généré a l'air correct sur leur machine mais s'affiche avec des polices de secours génériques dans le navigateur. La bonne nouvelle ? Avec quelques lignes de C# et les bonnes options d'enregistrement, vous pouvez livrer exactement la typographie que vous avez conçue dans Excel.
@@ -196,8 +192,3 @@ R : Absolument. Les formules sont évaluées avant la génération du HTML, do
 R : Oui. Définissez `htmlOptions.ExportToSingleFile = false` et Aspose.Cells créera un dossier contenant des fichiers CSS et de police séparés, ce que certaines équipes préfèrent pour le contrôle de version.
 
 **Q : Et si je dois intégrer**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

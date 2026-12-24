@@ -53,10 +53,6 @@ title: 将 Excel 区域导出为图像 – 完整 C# 指南
 url: /zh/net/image-and-chart-operations/export-excel-range-as-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Excel 区域导出为图像 – 完整 C# 指南
 
 是否曾经需要 **将 Excel 区域导出为图像**，却不确定该使用哪个 API 调用？你并不孤单。无论是构建报表仪表盘，还是需要将透视表的快照放入 PowerPoint 幻灯片，将单元格块转换为 PNG 都是一个实用技巧。
@@ -297,7 +293,6 @@ Worksheet exported to: YOUR_DIRECTORY/FullSheet.png
 
 欢迎根据自己的工作流调整代码——无论是将图像喂给 Web API、嵌入邮件，还是生成可打印报表。祝编码愉快，让图像为你的 Excel 数据发声！
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式。每篇资源都提供完整可运行的代码示例和逐步解释。
@@ -305,8 +300,3 @@ Worksheet exported to: YOUR_DIRECTORY/FullSheet.png
 - [Export Excel Cells to Image Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Export Excel Workbook As Image Using Aspose Cells For Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

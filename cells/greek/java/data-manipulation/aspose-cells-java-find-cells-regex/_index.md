@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Cells Java: Εύρεση κελιών χρησιμοποιώντας κανονικές εκφράσεις
 
 ### Εισαγωγή
@@ -159,11 +152,3 @@ cells.find("abc[\\s]*$", null, opt); // Αναζητά τον όρο 'abc' ακ�
 - **Δωρεάν δοκιμή:** Ξεκινήστε τη δωρεάν δοκιμή σας κατεβάζοντας από [Δωρεάν δοκιμές Aspose](https://releases.aspose.com/cells/java/).
 - **Προσωρινή Άδεια:** Υποβάλετε αίτηση για προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη:** Γίνετε μέλος του φόρουμ της κοινότητας Aspose στη διεύθυνση [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

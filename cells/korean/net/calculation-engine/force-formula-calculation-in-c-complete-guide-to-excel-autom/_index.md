@@ -22,10 +22,6 @@ title: C#에서 Force 수식 계산 – Excel 자동화 완전 가이드
 url: /ko/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 수식 강제 계산 – Excel 자동화 완전 가이드
 
 C#에서 생성된 Excel 파일에서 **수식 강제 계산**이 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 특히 `REDUCE`와 같은 최신 Office‑365 함수나 Markdown 문서를 스프레드시트로 변환할 때 *Excel 수식 계산*을 실시간으로 하려고 할 때 벽에 부딪힙니다.  
@@ -232,8 +228,3 @@ Excel에서 파일을 열어 다음을 확인하십시오:
 ![수식 강제 계산 다이어그램](force-formula-calculation.png "수식 강제 계산 프로세스를 보여주는 다이어그램")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

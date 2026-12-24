@@ -47,10 +47,6 @@ title: Több munkalap generálása SmartMarkerrel – Teljes C# útmutató
 url: /hu/net/smart-markers-dynamic-data/generate-multiple-sheets-with-smartmarker-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Több munkalap generálása SmartMarker‑rel – Teljes C# útmutató
 
 Valaha is szükséged volt **több munkalap** generálására egyetlen sablonból, de nem tudtad, hogyan teheted a folyamatot valóban dinamikussá? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába az Excel automatizálás során. Szerencsére az Aspose.Cells **SmartMarker** motorja gyerekjáték, hogy **dinamikus munkalapokat** hozz létre menet közben, anélkül, hogy alacsony szintű cikluskódot írnál.
@@ -258,8 +254,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan egyesíts és nevezd át az Excel munkalapokat az Aspose.Cells for .NET: lépésről‑lépésre útmutató](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Hogyan kombinálj Excel munkalapokat egyetlen szövegfájlba az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
 - [Excel munkalapok PDF‑vé konvertálása az Aspose.Cells for .NET: lépésről‑lépésre útmutató](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

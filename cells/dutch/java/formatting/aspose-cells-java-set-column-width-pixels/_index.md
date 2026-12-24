@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java onder de knie krijgen: kolombreedte instellen in pixels
 
 ## Invoering
@@ -177,12 +170,3 @@ Klaar om deze technieken te implementeren? Duik vol vertrouwen in uw projecten!
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Omarm de kracht van Aspose.Cells voor Java en transformeer vandaag nog uw Excel-documentverwerking!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

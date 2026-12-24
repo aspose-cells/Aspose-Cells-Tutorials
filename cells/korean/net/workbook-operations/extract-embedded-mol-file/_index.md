@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 통합 문서에서 내장된 Mol 파일 추출
 
 ## 소개
@@ -99,11 +93,3 @@ Aspose.Cells는 상업용 라이브러리이지만 [기간 한정으로 무료�
 물론입니다! 예약된 작업이나 스크립트에 코드를 삽입하면 이 과정을 자동화할 수 있습니다.
 ### Aspose.Cells에 대한 추가 문서는 어디에서 찾을 수 있나요?
 당신은 확인할 수 있습니다 [Aspose.Cells 문서](https://reference.aspose.com/cells/net/) 자세한 내용과 예를 보려면 클릭하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Cách tách cột trong Java bằng Aspose.Cells – hướng dẫn từn
 url: /vi/java/data-manipulation/how-to-split-columns-in-java-with-aspose-cells-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn chi tiết cách tách cột trong Java với Aspose.Cells
 
 Nếu bạn cần **cách tách cột** trong một worksheet Excel một cách lập trình, hướng dẫn này sẽ chỉ cho bạn quy trình hoàn chỉnh với Aspose.Cells cho Java. Bạn cũng sẽ học cách **tách chuỗi thành các cột**, **tự động tính toán công thức Excel**, và **ghi công thức vào ô** bằng mã ngắn gọn, sẵn sàng cho môi trường production.
@@ -223,8 +219,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [aspose cells java – Tách Tên thành Cột](/cells/english/java/cell-operations/aspose-cells-java-split-names-columns/)
 - [Auto-Fit Excel Columns in Java Using Aspose.Cells](/cells/english/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
 - [How to Delete Blank Columns in Excel Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/worksheet-management/delete-blank-columns-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

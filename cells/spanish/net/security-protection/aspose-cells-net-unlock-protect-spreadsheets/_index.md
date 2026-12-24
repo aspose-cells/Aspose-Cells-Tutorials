@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo desbloquear y proteger hojas de cálculo de Excel con Aspose.Cells para .NET
 Desbloquee todo el potencial de sus hojas de cálculo de Excel dominando cómo desbloquear columnas, bloquear filas y proteger hojas de cálculo con Aspose.Cells para .NET. Esta guía completa le guiará en la implementación eficaz de estas funciones, garantizando flexibilidad y seguridad en sus tareas de gestión de datos.
 
@@ -191,11 +184,3 @@ Para más lecturas y recursos:
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Embárquese hoy mismo en su viaje hacia el dominio de la automatización de Excel con Aspose.Cells para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kreisdiagramm erstellen
 
 ## Einführung
@@ -205,11 +199,3 @@ Ja, Sie können jedem Segment eine andere Farbe zuweisen, indem Sie die `IsColor
 
 ### Kann ich die Generierung mehrerer Diagramme in einer einzigen Arbeitsmappe automatisieren?
 Ja, Sie können in einer einzigen Excel-Datei beliebig viele Diagramme erstellen und anpassen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

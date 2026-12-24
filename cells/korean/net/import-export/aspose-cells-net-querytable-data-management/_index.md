@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET 마스터하기: QueryTable DataSource를 사용하여 테이블 데이터 읽기 및 쓰기
 
 ## 소개
@@ -173,11 +166,3 @@ Aspose.Cells를 사용할 때 최적의 성능을 보장하려면:
 - [커뮤니티 지원](https://forum.aspose.com/c/cells/9)
 
 이 가이드를 따라 하면 쿼리 데이터 소스를 사용하여 Excel 파일을 관리하는 데 Aspose.Cells for .NET의 모든 기능을 활용할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ผลรวมย่อยและการคำนวณของ Excel
 
 ## การแนะนำ
@@ -34,11 +28,3 @@
 เรียนรู้วิธีการสร้างผลรวมย่อยใน Excel โดยใช้ Aspose.Cells สำหรับ .NET ด้วยบทช่วยสอนทีละขั้นตอนง่ายๆ นี้
 ### [การติดตามบรรทัดฐานใน Excel](./tracing-precedents-in-excel/)
 เรียนรู้วิธีการติดตามบรรทัดฐานใน Excel ด้วย Aspose.Cells สำหรับ .NET! ค้นพบบทช่วยสอนการเขียนโค้ดแบบทีละขั้นตอนที่จะช่วยเสริมทักษะการใช้สเปรดชีตของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

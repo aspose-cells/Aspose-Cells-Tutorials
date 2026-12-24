@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как проверить пароль зашифрованного файла Excel с помощью Aspose.Cells .NET
 
 ## Введение
@@ -201,11 +194,3 @@ finally
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Следуя этому руководству, вы теперь должны быть хорошо подготовлены к работе с зашифрованными файлами Excel в ваших приложениях .NET с помощью Aspose.Cells. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

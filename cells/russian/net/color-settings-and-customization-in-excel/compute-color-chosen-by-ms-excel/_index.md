@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вычислить цвет, выбранный MS Excel программным способом
 
 ## Введение
@@ -93,11 +87,3 @@ The `ToArgb()` Метод дает нам цвет в формате ARGB (Ал�
 Вы можете загрузить бесплатную пробную версию Aspose.Cells для .NET с сайта [здесь](https://releases.aspose.com/).
 ### Как обрабатывать большие файлы Excel с помощью Aspose.Cells?
 Aspose.Cells оптимизирован для производительности, даже при работе с большими файлами. Вы можете использовать потоковые API для эффективной обработки больших данных.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

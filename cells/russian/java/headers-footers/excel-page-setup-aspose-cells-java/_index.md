@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение настройки страницы Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -233,12 +226,3 @@ public class SetupWorkbook {
 - Временная лицензия: [Запросить здесь](https://purchase.aspose.com/temporary-license/)
 
 Изучите эти ресурсы, чтобы углубить свои знания и расширить свои возможности с Aspose.Cells для Java. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

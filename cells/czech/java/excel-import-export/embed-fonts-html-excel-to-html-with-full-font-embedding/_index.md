@@ -60,10 +60,6 @@ title: Vložení fontů do HTML – Excel do HTML s úplným vložením fontů
 url: /cs/java/excel-import-export/embed-fonts-html-excel-to-html-with-full-font-embedding/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Embed Fonts HTML – Kompletní průvodce konverzí sešitů Excel do HTML
 
 Už jste se někdy zamysleli, jak **embed fonts HTML**, aby váš list Excel vypadal v prohlížeči naprosto stejně? Nejste v tom sami. Když generujete HTML z Excelu bez vložení typů písma, výsledek často vypadá zubatě, zejména pokud původní sešit používá vlastní nebo nesystémová písma.  
@@ -262,8 +258,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Convert Excel to HTML Using Aspose.Cells Java : A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java : How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells Java : A Comprehensive Guide](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

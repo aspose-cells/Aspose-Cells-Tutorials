@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # डेटा निष्कर्षण में निपुणता: Excel कक्षों से डेटा प्राप्त करने के लिए .NET के लिए Aspose.Cells का उपयोग करना
 
 ## परिचय
@@ -190,12 +183,3 @@ Excel फ़ाइलों से डेटा पुनर्प्राप�
 - **मुफ्त परीक्षण**: [Aspose.Cells निःशुल्क परीक्षण](https://releases.aspose.com/cells/net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skydda celler i Excel-arbetsblad
 
 ## Introduktion
@@ -165,11 +159,3 @@ Dokumentationen kan hittas [här](https://reference.aspose.com/cells/net/).
 
 ### I vilka filformat kan jag spara Excel-filer?
 Aspose.Cells stöder flera format, inklusive XLSX, XLS, CSV och fler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

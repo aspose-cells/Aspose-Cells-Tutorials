@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αποτελεσματική αφαίρεση αναλυτών από αρχεία Excel χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -167,11 +160,3 @@ Console.WriteLine("RemovingSlicer executed successfully.");
 - **Δωρεάν δοκιμή**: [Αποκτήστε Δωρεάν Δοκιμή](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια**: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

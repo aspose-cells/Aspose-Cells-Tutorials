@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xóa ngắt trang trong Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -194,11 +187,3 @@ Trong suốt hướng dẫn này, chúng tôi đã khám phá cách xóa ngắt 
 **Các bước tiếp theo:**
 - Thử nghiệm với nhiều phiếu bài tập và sổ bài tập khác nhau để thực hành các kỹ thuật này.
 - Khám phá các tính năng bổ sung của Aspose.Cells for Java để nâng cao hơn nữa khả năng xử lý tài liệu Excel của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

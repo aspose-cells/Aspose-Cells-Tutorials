@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 프로그래밍 방식으로 ODS 형식으로 피벗 테이블 저장
 
 ## 소개
@@ -133,11 +127,3 @@ Aspose.Cells는 .NET 애플리케이션에서 Excel 파일을 만들고 조작�
 도움말은 다음에서 찾을 수 있습니다. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
 ### 임시면허가 있나요?
 네, Aspose 사이트를 통해 임시 라이센스를 신청할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

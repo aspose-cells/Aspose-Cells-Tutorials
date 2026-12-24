@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java をマスターする: Excel シートのスタイル設定とラジオボタンの追加
 
 ## 導入
@@ -200,11 +193,3 @@ Aspose.Cells for Java を使用する場合は、次のヒントを考慮して�
 
 ## リソース
 - **ドキュメント**包括的なガイドとAPIリファレンスは以下にあります。 [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

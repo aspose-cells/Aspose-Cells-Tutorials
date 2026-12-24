@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So legen Sie mit Aspose.Cells .NET ein Hintergrundbild in einem Excel-Blatt fest
 
 ## Einführung
@@ -196,11 +189,3 @@ Weitere Informationen und Ressourcen zu Aspose.Cells für .NET:
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Diese umfassende Anleitung soll Ihnen dabei helfen, die Funktion zum Festlegen eines Hintergrundbilds in einem Excel-Tabellenblatt mit Aspose.Cells für .NET erfolgreich zu implementieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

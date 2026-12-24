@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementace lokálního vzorce buňky podobně jako lokální vzorec rozsahu
 
 ## Zavedení
@@ -89,12 +83,3 @@ Ano, názvy funkcí můžete resetovat buď odstraněním vlastních `Globalizat
 Ne, ten `GlobalizationSettings` Třída je navržena tak, aby přepsala chování vestavěných funkcí aplikace Excel, nikoliv k vytváření vlastních funkcí. Pokud potřebujete vytvořit vlastní funkce, můžete použít `UserDefinedFunction` třída v Aspose.Cells.
 ### Je tato funkce dostupná ve všech verzích Aspose.Cells pro .NET?
 Ano, `GlobalizationSettings` Třída a možnost úpravy názvů funkcí je k dispozici ve všech verzích Aspose.Cells pro .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

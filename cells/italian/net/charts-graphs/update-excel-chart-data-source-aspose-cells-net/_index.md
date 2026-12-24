@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Modificare l'origine dati del grafico Excel utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -175,11 +168,3 @@ Pronto ad applicare ciò che hai imparato? Implementa queste soluzioni nei tuoi 
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Esplora queste risorse per migliorare la tua comprensione e applicazione di Aspose.Cells nei tuoi progetti. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

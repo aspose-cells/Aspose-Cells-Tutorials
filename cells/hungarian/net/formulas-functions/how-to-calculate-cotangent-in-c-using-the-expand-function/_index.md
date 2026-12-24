@@ -68,10 +68,6 @@ title: Hogyan számítsuk ki a kotangenset C#‑ban az EXPAND függvény segíts
 url: /hu/net/formulas-functions/how-to-calculate-cotangent-in-c-using-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan számítsuk ki a kotangenset C#‑ban az EXPAND függvény használatával
 
 Ha C#‑ból kell **hogyan számítsuk ki a kotangenset** egy .xlsx fájlban, ez az útmutató egy teljes, azonnal futtatható megoldást nyújt. Megmutatjuk, hogyan **képlet hozzáadása cellához**, hogyan használjuk az **EXPAND** függvényt dinamikus tömbök generálásához, és végül hogyan **összes képlet kiértékelése**, hogy a munkafüzet a kiszámított eredményeket tartalmazza.
@@ -244,8 +240,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Calculate Cotangent in Excel with C# – Step‑by‑Step Guide](/cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
 - [How to Evaluate Formulas in C# – Complete Aspose.Cells Guide](/cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
 - [How to Expand Array in C# with Aspose.Cells – Step‑by‑Step Guide](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

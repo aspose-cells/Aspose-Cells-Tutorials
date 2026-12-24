@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rijen verwijderen in Excel onder de knie krijgen met Aspose.Cells Java: een uitgebreide handleiding
 
 ## Invoering
@@ -180,11 +173,3 @@ In deze zelfstudie leert u hoe u met Aspose.Cells voor Java op efficiënte wijze
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Deze handleiding biedt een grondige uitleg over het verwijderen van rijen in Excel met behulp van Aspose.Cells voor Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

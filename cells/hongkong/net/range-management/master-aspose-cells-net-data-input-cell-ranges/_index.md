@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 在 Excel 中有效率地輸入數據
 ## 介紹
 您是否為手動將資料輸入大型電子表格而苦惱？無論是匯入聯絡人清單、處理財務記錄或管理庫存，高效率的資料輸入都是提高生產力的關鍵。使用 Aspose.Cells .NET，可以輕鬆自動化和簡化此流程。本教學將指導您使用 Aspose.Cells 在單元格範圍內輸入資料並建立命名範圍，從而節省時間並減少錯誤。
@@ -128,11 +121,3 @@ Aspose.Cells for .NET 可以應用在各種實際場景：
 - 免費試用： [Aspose.Cells 下載](https://releases.aspose.com/cells/net/)
 - 臨時執照： [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 遵循這份全面的指南，您可以在專案中充分利用 Aspose.Cells for .NET 的強大功能。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

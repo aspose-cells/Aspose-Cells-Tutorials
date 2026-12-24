@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # XLSX fájlokból származó fájlnevek megnyitása és lekérése az Aspose.Cells használatával Java-ban
 ## Bevezetés
 Microsoft Excel fájlok kezelése Java alkalmazásokban kihívást jelenthet, különösen összetett formátumok, például XLSX esetén. Ez az oktatóanyag bemutatja a hatékony Aspose.Cells Java könyvtárat, amely végigvezet egy Excel 2007 (XLSX) fájl megnyitásán és a fájlnév lekérésén.
@@ -133,11 +126,3 @@ Készen állsz a továbblépésre? Kísérletezz az Aspose.Cells különböző k
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

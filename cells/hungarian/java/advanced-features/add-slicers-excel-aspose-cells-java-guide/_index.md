@@ -75,10 +75,6 @@ url: /hu/java/advanced-features/add-slicers-excel-aspose-cells-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjon hozzá szeletelőt az Excelhez az Aspose.Cells for Java segítségével
 
 ## Bevezetés
@@ -277,14 +273,6 @@ A: Használja a `worksheet.getSlicers().removeAt(index)`-et, ahol az `index` a s
 **Tesztelve ezzel:** Aspose.Cells 25.3 for Java  
 **Szerző:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.cells.*;
 
@@ -362,11 +350,3 @@ public class SaveExcelWorkbookWithSlicer {
 - [Excel munkafüzetek és szeletelők kezelése az Aspose.Cells for Java&#58; Átfogó útmutató](/cells/java/workbook-operations/manage-excel-workbooks-aspose-cells-java/)
 - [Pivot táblák elsajátítása Excelben az Aspose.Cells for Java&#58; Átfogó útmutató az adatelemzéshez](/cells/java/data-analysis/excel-pivot-tables-aspose-cells-java-tutorial/)
 - [Hogyan szűrje hatékonyan az adatokat Excel munkafüzetek betöltése közben az Aspose.Cells Java‑ban](/cells/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

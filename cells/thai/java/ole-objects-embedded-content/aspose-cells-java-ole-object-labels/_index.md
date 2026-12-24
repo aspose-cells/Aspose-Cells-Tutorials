@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ปรับเปลี่ยนและตรวจสอบป้ายชื่อวัตถุ OLE ใน Excel ด้วย Aspose.Cells Java
 
 ## การแนะนำ
@@ -239,11 +232,3 @@ Aspose.Cells สำหรับ Java ไม่ใช่แค่เพียง�
 ## บทสรุป
 
 หากทำตามคำแนะนำนี้ คุณจะได้เรียนรู้วิธีการปรับเปลี่ยนและตรวจสอบป้ายชื่อวัตถุ OLE โดยใช้ Aspose.Cells สำหรับ Java ทักษะเหล่านี้จะช่วยให้คุณจัดการไฟล์ Excel ได้อย่างมีประสิทธิภาพมากขึ้นในสถานการณ์การทำงานต่างๆ หากต้องการศึกษาเพิ่มเติม โปรดพิจารณาเจาะลึกฟีเจอร์อื่นๆ ของ Aspose.Cells เพื่อปลดล็อกศักยภาพที่ยิ่งใหญ่กว่าในงานการจัดการข้อมูลของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

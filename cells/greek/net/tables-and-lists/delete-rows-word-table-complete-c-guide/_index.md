@@ -58,10 +58,6 @@ title: Διαγραφή γραμμών πίνακα Word – Πλήρης οδη
 url: /el/net/tables-and-lists/delete-rows-word-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαγραφή γραμμών πίνακα Word – Πλήρης Οδηγός C#
 
 Έχετε ποτέ χρειαστεί να **delete rows word table** αλλά δεν ήξερατε από πού να ξεκινήσετε; Δεν είστε μόνοι· πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν καθαρίζουν δημιουργημένες αναφορές ή περικοπούν πίνακες που βασίζονται σε δεδομένα. Τα καλά νέα; Με λίγες γραμμές C# και Aspose.Words μπορείτε εύκολα να αφαιρέσετε ανεπιθύμητες γραμμές, είτε είναι μία μόνο γραμμή είτε μια δέσμη από αυτές. Σε αυτόν τον οδηγό θα περάσουμε από *how to delete rows* και θα καλύψουμε ακόμη και την πιο δύσκολη περίπτωση του **delete multiple rows word** σε μία ενέργεια.
@@ -235,8 +231,3 @@ A: Ανακτήστε τον μέσω της συλλογής `doc.FirstSection.
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

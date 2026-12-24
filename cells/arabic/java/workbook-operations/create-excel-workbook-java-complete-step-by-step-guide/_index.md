@@ -32,10 +32,6 @@ title: إنشاء مصنف إكسل في جافا – دليل خطوة بخطو
 url: /ar/java/workbook-operations/create-excel-workbook-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل Excel Java – دليل خطوة بخطوة كامل
 
 هل تساءلت يومًا كيف **create Excel workbook Java** التطبيقات دون التعامل مع تدفقات الملفات منخفضة المستوى؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى إنشاء جداول بيانات في الوقت الفعلي، خاصةً عندما تكون الصيغ مثل `WRAPCOLS` متضمنة.  
@@ -269,8 +265,3 @@ Workbook saved to: YOUR_DIRECTORY/wrapcols.xlsx
 - [كيفية إنشاء وحفظ دفتر عمل Excel كملف SVG باستخدام Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [إنشاء وحفظ دفتر عمل Excel Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [إنشاء وحفظ دفتر عمل Excel Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

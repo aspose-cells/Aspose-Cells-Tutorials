@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как объединить ячейки Excel с помощью Aspose.Cells .NET: руководство разработчика
 
 Excel — незаменимый инструмент для управления данными и их анализа. Объединение ячеек может улучшить представление данных, сделав их более читаемыми и организованными. Это руководство проведет вас через объединение ячеек на листе Excel с помощью Aspose.Cells для .NET, мощной библиотеки, которая упрощает работу с электронными таблицами программным способом.
@@ -163,11 +156,3 @@ A: Aspose.Cells поддерживает различные форматы, вк
 - **Форум поддержки**: Присоединяйтесь к обсуждениям и получайте помощь по [Форумы Aspose](https://forum.aspose.com/c/cells/9)
 
 Готовы попробовать? Загрузите Aspose.Cells сегодня и начните программно улучшать свои файлы Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontrol Faktor Zoom Lembar Kerja
 
 ## Bevezetés
@@ -160,11 +154,3 @@ Letöltheted innen [ezt a linket](https://releases.aspose.com/cells/net/).
 
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Dukungan tersedia dari forum komunitas [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

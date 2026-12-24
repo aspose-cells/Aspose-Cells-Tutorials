@@ -23,10 +23,6 @@ title: คัดลอก Pivot Table ใน C# – คู่มือแบบ�
 url: /th/net/pivot-tables/copy-pivot-table-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คัดลอก Pivot Table ใน C# – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยต้องการ **คัดลอก Pivot Table** จากส่วนหนึ่งของเวิร์กบุ๊กไปยังอีกส่วนหนึ่ง แต่ไม่แน่ใจว่าจะทำอย่างไรโดยไม่ทำให้การเชื่อมต่อข้อมูลพื้นฐานหายไปหรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องอัตโนมัติรายงาน Excel โดยเฉพาะเมื่อ Pivot อยู่ภายในบล็อกข้อมูลที่ใหญ่กว่า ข่าวดีคือ? ด้วย Aspose.Cells คุณสามารถคัดลอก Pivot Table **ได้อย่างตรงตามที่แสดง** และคุณยังจะได้เรียนรู้วิธี **คัดลอก Excel Range**, **ทำซ้ำ Excel Pivot**, และแม้กระทั่ง **คัดลอก Pivot ไปยังแผ่นงาน** เพียงไม่กี่บรรทัดของ C# อีกด้วย
@@ -235,8 +231,3 @@ worksheet.Cells.CopyRange(
 ลองทดลองเปลี่ยนพิกัดเป้าหมาย, คัดลอกไปยังเวิร์กบุ๊กใหม่, หรือแม้กระทั่งวนลูปผ่านหลายแผ่นงานเพื่อสร้างรายงานสรุป ความเป็นไปได้ไม่มีที่สิ้นสุด และด้วยพื้นฐานที่คุณมีอยู่ตอนนี้ คุณจะสามารถปรับโค้ดให้เข้ากับงานอัตโนมัติของ Excel ใด ๆ ได้อย่างง่ายดาย
 
 Happy coding, and may your pivots always stay perfectly in sync!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

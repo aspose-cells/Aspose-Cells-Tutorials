@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipuler les contrôles de zone de texte dans Excel
 
 ## Introduction
@@ -100,11 +94,3 @@ Oui, Aspose.Cells vous permet d'ajouter de nouvelles zones de texte à l'aide de
 Oui, vous devrez acheter une licence, mais Aspose propose également une [essai gratuit](https://releases.aspose.com/).
 ### Puis-je utiliser Aspose.Cells avec d’autres langages de programmation en plus de C# ?
 Oui, Aspose.Cells peut être utilisé avec n’importe quel langage pris en charge par .NET, tel que VB.NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

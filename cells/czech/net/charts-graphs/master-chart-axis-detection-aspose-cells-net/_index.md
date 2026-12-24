@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí detekce os grafu pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -152,11 +145,3 @@ A: Zvažte žádost o dočasnou licenci nebo obnovení stávající licence pros
 - **Podpora:** [Fóra Aspose](https://forum.aspose.com/c/cells/9)
 
 Přeji vám příjemné programování a správu grafů s Aspose.Cells pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

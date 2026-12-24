@@ -34,10 +34,6 @@ title: 'Jak używać Aspose.Cells: dodaj własną właściwość i zapisz jako X
 url: /pl/java/spreadsheet-automation/how-to-use-aspose-cells-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać Aspose.Cells – Dodaj własną właściwość i zapisz jako XLSB
 
 Zastanawiałeś się kiedyś **jak używać Aspose.Cells**, aby dodać trochę metadanych do swoich arkuszy kalkulacyjnych, a następnie wysłać je jako skompresowany plik binarny? Nie jesteś jedyny. W wielu scenariuszach korporacyjnych musimy oznaczyć skoroszyt identyfikatorem projektu, a następnie przekazać go systemowi downstream, który rozumie tylko format XLSB.  
@@ -224,8 +220,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak utworzyć i zapisać skoroszyt Excel jako SVG przy użyciu Aspose.Cells dla Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Jak utworzyć i wyeksportować Excel do HTML przy użyciu Aspose.Cells Java \| Przewodnik po operacjach skoroszytu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Jak zapisać skoroszyt Excel w Javie przy użyciu Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

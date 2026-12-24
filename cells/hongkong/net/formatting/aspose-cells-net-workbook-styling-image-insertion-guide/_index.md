@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 實現 Excel 自動化：工作簿樣式和圖片插入
 
 ## 掌握 Aspose.Cells .NET：工作簿樣式和圖片插入的綜合指南
@@ -198,11 +191,3 @@ workbook.Save(outputDir + "/AddPictureToCell.xlsx");
 - **支援論壇**： [Aspose 支援](https://forum.aspose.com/c/cells/9)
 
 現在，繼續使用 Aspose.Cells for .NET 實作您的解決方案！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 활용한 Excel 외부 링크 마스터하기
 
 ## 소개
@@ -168,12 +161,3 @@ Excel 통합 문서에서 외부 링크를 관리하는 방법을 이해하면 �
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 종합 가이드는 Aspose.Cells for .NET을 사용하여 Excel 통합 문서를 관리하는 기술을 익히는 데 도움이 될 것입니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

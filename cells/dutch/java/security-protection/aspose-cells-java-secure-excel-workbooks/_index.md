@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beveilig Excel-werkmappen met Aspose.Cells voor Java: wachtwoordbeveiliging en encryptie
 
 ## Invoering
@@ -157,11 +150,3 @@ In deze tutorial heb je geleerd hoe je je Excel-werkmappen kunt beveiligen met A
    - Zorg ervoor dat alle paden correct zijn opgegeven en dat u schrijfrechten hebt voor de uitvoermap.
 5. **Is Aspose.Cells compatibel met verschillende versies van Excel-bestanden?**
    - Ja, Aspose.Cells ondersteunt een breed scala aan Excel-bestandsindelingen, inclusief oudere versies zoals `.xls` en nieuwere zoals `.xlsx`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

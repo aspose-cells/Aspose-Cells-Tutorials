@@ -25,10 +25,6 @@ title: Extraire une date depuis Excel en C# – Guide complet étape par étape
 url: /fr/net/data-loading-and-parsing/extract-date-from-excel-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire une date depuis Excel – Guide complet de programmation
 
 Vous avez déjà eu besoin d'**extraire une date depuis Excel** mais vous ne saviez pas comment gérer les formats spécifiques à une culture ? Vous n'êtes pas seul. Que vous extrayiez une période fiscale d'une feuille de calcul japonaise ou que vous normalisiez simplement des dates pour un pipeline de reporting, l'astuce consiste à charger correctement le classeur, lire la bonne cellule et indiquer à .NET quelle culture utiliser.
@@ -215,8 +211,3 @@ Bon codage, et que chaque feuille de calcul que vous rencontrez vous fournisse d
 ---  
 
 ![Exemple d'extraction de date depuis Excel](image.png "Extraction de date depuis Excel"){: alt="extraction de date depuis excel"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

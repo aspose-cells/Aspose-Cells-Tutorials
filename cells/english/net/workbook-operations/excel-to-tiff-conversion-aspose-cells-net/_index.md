@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficient Excel to TIFF Conversion with Aspose.Cells for .NET
 In today's digital landscape, converting Excel worksheets to images can greatly enhance data sharing and presentation consistency. This tutorial will guide you through the process of transforming Excel sheets into high-quality TIFF images using **Aspose.Cells for .NET**.
 
@@ -141,11 +134,3 @@ For further exploration, check out the [Aspose.Cells Documentation](https://refe
 - **Temporary License**: [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 
 Now that you've mastered the basics, why not implement this conversion in your projects? Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

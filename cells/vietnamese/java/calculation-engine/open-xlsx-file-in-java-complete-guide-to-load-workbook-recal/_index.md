@@ -44,10 +44,6 @@ title: Mở tệp XLSX trong Java – Hướng dẫn đầy đủ để tải Wo
 url: /vi/java/calculation-engine/open-xlsx-file-in-java-complete-guide-to-load-workbook-recal/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mở Tệp XLSX trong Java – Hướng Dẫn Đầy Đủ để Tải Workbook & Tính Lại Công Thức
 
 Bạn đã bao giờ cần **mở tệp XLSX** trong Java nhưng không chắc thư viện nào nên dùng hoặc làm sao để các công thức tự động cập nhật? Bạn không đơn độc. Nhiều nhà phát triển gặp khó khăn này khi họ muốn *đọc tệp Excel trong Java* cho các nhiệm vụ báo cáo hoặc di chuyển dữ liệu.
@@ -241,8 +237,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Master Excel File Manipulation Using Aspose.Cells for Java | Workbook Operations Guide](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Master Excel File Operations in Java Using Aspose.Cells](/cells/english/java/workbook-operations/excel-file-operations-aspose-cells-java/)
 - [Master Excel XLSB File Management in Java with Aspose.Cells: Load and Modify DB Connections](/cells/english/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

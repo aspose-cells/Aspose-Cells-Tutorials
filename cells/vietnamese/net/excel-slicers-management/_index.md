@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý Excel Slicers
 
 ## Giới thiệu
@@ -51,11 +45,3 @@ Tìm hiểu cách dễ dàng xóa các lát cắt khỏi tệp Excel bằng Aspo
 Làm chủ các slicer dựng hình với Aspose.Cells cho .NET. Làm theo hướng dẫn chi tiết của chúng tôi và tạo các bài thuyết trình Excel hấp dẫn về mặt hình ảnh một cách dễ dàng.
 ### [Cập nhật Slicer trong Aspose.Cells .NET](./update-slicers/)
 Tìm hiểu cách cập nhật bộ lọc trong Excel bằng Aspose.Cells cho .NET với hướng dẫn từng bước này và nâng cao kỹ năng phân tích dữ liệu của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

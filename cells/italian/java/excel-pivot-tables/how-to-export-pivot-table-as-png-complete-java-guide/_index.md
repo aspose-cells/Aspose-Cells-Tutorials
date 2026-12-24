@@ -30,10 +30,6 @@ title: Come esportare la tabella pivot in PNG – Guida completa Java
 url: /it/java/excel-pivot-tables/how-to-export-pivot-table-as-png-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come esportare una tabella pivot come PNG – Guida completa Java
 
 Ti sei mai chiesto **come esportare i dati pivot** da una cartella di lavoro Excel senza perdere lo stile? Forse ti serve quel grafico pivot per un report, un allegato email o una miniatura veloce su una dashboard. In questo tutorial percorreremo i passaggi esatti per **salvare l'intervallo come PNG** usando Aspose.Cells per Java, e spiegheremo perché ogni riga è importante. Niente fronzoli, solo una soluzione eseguibile che puoi copiare‑incollare subito.
@@ -202,8 +198,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Come esportare un foglio di lavoro Excel in PNG usando Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Esportare una cartella di lavoro Excel come immagine usando Aspose.Cells per Java: Guida passo‑passo](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Come creare tabelle pivot in Excel usando Aspose.Cells per Java: Guida completa](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

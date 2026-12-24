@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Genera barre dati in .NET utilizzando Aspose.Cells
 
 ## Introduzione
@@ -168,11 +161,3 @@ Per informazioni più dettagliate, visitare le seguenti risorse:
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Intraprendi il tuo viaggio nella visualizzazione dei dati con Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

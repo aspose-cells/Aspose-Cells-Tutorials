@@ -29,10 +29,6 @@ title: 使用 Aspose.Cells 嵌入字体到 PDF – 完整 C# 指南
 url: /zh/net/xps-and-pdf-operations/embed-fonts-pdf-with-aspose-cells-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 嵌入字体 PDF – 完整 C# 指南
 
 有没有想过在使用 Aspose.Cells 将 Excel 工作簿转换为 PDF 时如何 **embed fonts PDF**？你并不孤单——许多开发者在生成的 PDF 在没有安装源字体的机器上显示错误时会卡住。
@@ -225,8 +221,6 @@ workbook.Worksheets[0].Cells.CopyRows(sourceRow: 0, destinationRow: 0, totalRows
 
 将所有内容整合在一起，以下是可以直接放入控制台应用并立即运行的完整程序：
 
-
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，基于本指南演示的技术。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能，并在自己的项目中探索替代实现方案。
@@ -234,8 +228,3 @@ workbook.Worksheets[0].Cells.CopyRows(sourceRow: 0, destinationRow: 0, totalRows
 - [使用 Aspose.Cells for .NET 将 Excel 工作簿保存为带自定义字体的 PDF](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [使用 Aspose.Cells for .NET 将 Excel 图表导出为 PDF：一步步指南](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [使用 Aspose.Cells for .NET 将 Excel 切片器导出为 PDF](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

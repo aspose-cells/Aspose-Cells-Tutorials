@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Panduan Lengkap: Manipulasi Data dengan Aspose.Cells .NET
 
 ## Bevezetés
@@ -226,11 +219,3 @@ Untuk mengeksplorasi lebih jauh kemampuan Aspose.Cells, pertimbangkan:
 
 4. **Bisakah saya menyesuaikan format keluaran laporan saya?**
    - Tentu saja! Aspose.Cells menawarkan opsi pemformatan yang luas untuk menyesuaikan laporan Anda sesuai kebutuhan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

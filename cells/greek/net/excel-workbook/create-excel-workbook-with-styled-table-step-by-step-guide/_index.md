@@ -24,10 +24,6 @@ title: Δημιουργία βιβλίου εργασίας Excel με μορφ�
 url: /el/net/excel-workbook/create-excel-workbook-with-styled-table-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Excel Workbook – Πλήρης Προγραμματιστική Εκπαίδευση
 
 Κάποτε χρειάστηκε να **δημιουργήσετε excel workbook** που να φαίνεται επαγγελματικό κατευθείαν από τον κώδικα; Ίσως αντλείτε δεδομένα από μια βάση και θέλετε οι ημερομηνίες να εμφανίζονται στη σωστή μορφή χωρίς να παίζετε με το Excel αργότερα. Αυτό είναι ένα συχνό πρόβλημα—ειδικά όταν το αποτέλεσμα φτάνει στο inbox ενός πελάτη και αυτός αναμένει ότι όλα είναι έτοιμα προς χρήση.
@@ -262,8 +258,3 @@ workbook.CalculateFormula();
 Τώρα έχετε μια πλήρη, άκρη‑σε‑άκρη συνταγή για **δημιουργία excel workbook**, **εισαγωγή datatable σε excel**, **ρύθμιση στυλ στήλης**, **εξαγωγή δεδομένων σε excel**, και **μορφοποίηση excel cells date**—όλα σε λιγότερο από μια δέκα γραμμές κώδικα C#. Η προσέγγιση είναι γρήγορη, αξιόπιστη και κρατά τις ανησυχίες μορφοποίησης μέσα στον κώδικα, ώστε το τελικό φύλλο να είναι έτοιμο για τους επιχειρηματικούς χρήστες τη στιγμή που το ανοίγουν.
 
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε να προσθέσετε conditional formatting, να ενσωματώσετε γραφήματα, ή να μετατρέψετε το
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

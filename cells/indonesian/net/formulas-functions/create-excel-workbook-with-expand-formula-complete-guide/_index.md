@@ -35,10 +35,6 @@ title: Buat Buku Kerja Excel dengan Rumus EXPAND – Panduan Lengkap
 url: /id/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Workbook Excel dengan Rumus EXPAND – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **create excel workbook** secara programatis dan membiarkan satu rumus mengisi seluruh tabel untuk Anda? Anda tidak sendirian. Dalam banyak skenario pelaporan atau ekspor data, Anda perlu menaruh sebuah workbook ke folder Unduhan pengguna, menyebarkan sebuah rumus ke sel‑sel, dan membiarkannya menghitung secara otomatis.  
@@ -212,8 +208,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Membuat Named Ranges Berjangkauan Workbook di Excel Menggunakan Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Otomasi Excel dengan Aspose.Cells .NET&#58; Buat Workbook & Atur Tautan Eksternal](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Cara Memuat Workbook Excel & Mengatur Ukuran Printer Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

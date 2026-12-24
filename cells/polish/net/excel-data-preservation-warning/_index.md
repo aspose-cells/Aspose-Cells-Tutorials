@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zachowywanie i ostrzeganie danych w programie Excel
 
 ## Wstęp
@@ -40,11 +34,3 @@ Ten samouczek przeprowadzi Cię przez proces określania ostrzeżeń sortowania 
 Dowiedz się, jak zachować prefiksy pojedynczych cudzysłowów w komórkach programu Excel za pomocą Aspose.Cells dla platformy .NET, korzystając z tego prostego samouczka krok po kroku.
 ### [Określ ostrzeżenie sortowania podczas sortowania danych w programie Excel](./specify-sort-warning-while-sorting-data-in-excel/)
 Bezproblemowo sortuj dane Excela za pomocą Aspose.Cells dla .NET. Poznaj strategie krok po kroku, aby skutecznie zarządzać danymi Excela w tym kompleksowym samouczku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

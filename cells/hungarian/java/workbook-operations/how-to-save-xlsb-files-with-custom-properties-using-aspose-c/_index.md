@@ -58,10 +58,6 @@ title: Hogyan menthetünk xlsb fájlokat egyedi tulajdonságokkal az Aspose.Cell
 url: /hu/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el az xlsb fájlokat egyedi tulajdonságokkal az Aspose.Cells for Java használatával
 
 Ha tudni szeretné, **hogyan mentse el az xlsb**-t, miközben megőrzi a további metaadatokat, ez az útmutató egy teljes, azonnal futtatható megoldást nyújt. Megtanulja, hogyan hozzon létre egy munkafüzetet, adjon hozzá egy egyedi tulajdonságot, és írja ezt a tulajdonságot úgy, hogy túlélje az XLSB konverziót.
@@ -271,8 +267,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek az ebb
 - [Hogyan mentse el az Excel fájlokat különböző formátumokban az Aspose.Cells Java használatával](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [Hogyan mentse el az Excel munkafüzetet Java-ban az Aspose.Cells segítségével](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [Hogyan mentse el az XLSB-t egy egyedi tulajdonsággal – Lépésről‑lépésre C# útmutató](/cells/english/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

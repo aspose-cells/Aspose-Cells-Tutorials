@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تعيين حجم ورق مخصص في Aspose.Cells .NET لعرض ملفات PDF
 ## مقدمة
 هل تواجه صعوبة في استخدام أحجام الورق الافتراضية عند تحويل أوراق العمل إلى ملفات PDF باستخدام مكتبات .NET؟ باستخدام Aspose.Cells لـ .NET، يمكنك تخصيص أبعاد الورق لتلبية متطلبات العمل أو الطباعة المحددة. يرشدك هذا البرنامج التعليمي إلى كيفية تعيين حجم ورق مخصص لتحويل أوراق العمل.
@@ -144,11 +137,3 @@ wb.Save(outputDir + "outputCustomPaperSize.pdf");
 - **رخصة مؤقتة**: [اطلب هنا](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 قم بالتحكم في عرض مستنداتك باستخدام Aspose.Cells وابدأ في تحسين سير عملك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

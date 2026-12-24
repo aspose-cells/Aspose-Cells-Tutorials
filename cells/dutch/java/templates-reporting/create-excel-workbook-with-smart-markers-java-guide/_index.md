@@ -64,10 +64,6 @@ title: Maak Excel-werkmap met slimme markers – Java-gids
 url: /nl/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Excel‑werkmap met Smart Markers – Java‑gids
 
 Heb je ooit een **Excel‑werkmap** vanaf nul moeten **maken** maar wist je niet hoe je dynamische gegevens kon injecteren zonder eindeloze cel‑voor‑cel‑code? Je bent niet de enige. In veel enterprise‑projecten herhaalt zich hetzelfde patroon: een sjabloon staat op een gedeelde schijf, een lijst objecten komt van een service, en het uiteindelijke Excel‑bestand moet binnen enkele seconden klaar zijn voor download.  
@@ -270,8 +266,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

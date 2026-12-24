@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Configure PivotTable Options with Aspose.Cells for Java: A Comprehensive Guide
 
 ## Introduction
@@ -172,11 +165,3 @@ Next steps could include exploring other features like chart integration or adva
 - **Free Trial**: Test features with a [free trial version](https://releases.aspose.com/cells/java/)
 
 This guide should empower you to harness the full potential of Aspose.Cells for Java in configuring PivotTables effectively. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak stosować style do komórek programu Excel za pomocą Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -204,12 +197,3 @@ Aby nadal rozwijać swoje umiejętności, zapoznaj się z dodatkowymi funkcjonal
 - **Forum wsparcia:** [Wsparcie Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Mamy nadzieję, że ten samouczek był pouczający i pomocny. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

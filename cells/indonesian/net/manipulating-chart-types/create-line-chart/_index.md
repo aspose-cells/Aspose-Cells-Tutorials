@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Bagan Garis
 
 ## Bevezetés
@@ -164,11 +158,3 @@ Tentu saja! Anda dapat menemukan jawaban dan mengajukan pertanyaan di [Aspose.Ce
 
 ### Bagaimana cara membeli lisensi?  
 Lisensi dapat dibeli dengan mudah melalui [vásárlási oldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε αιχμές βελών στο Excel με το Aspose.Cells για .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -192,11 +185,3 @@ workbook.Save(dataDir + "EnhancedReport.xlsx");
 - **Αγορά Άδειας Χρήσης**Αποκτήστε την πλήρη άδεια χρήσης για εμπορική χρήση [εδώ](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή**: Κατεβάστε μια προσωρινή έκδοση για να δοκιμάσετε τις λειτουργίες στη διεύθυνση [Δωρεάν δοκιμή Aspose](https://releases.aspose.com/cells/net/).
 - **Υποστήριξη**Για ερωτήσεις, εγγραφείτε στο φόρουμ της κοινότητας Aspose στη διεύθυνση [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

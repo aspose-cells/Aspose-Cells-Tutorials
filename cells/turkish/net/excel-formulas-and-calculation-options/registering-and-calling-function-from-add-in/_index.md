@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Eklentiden Fonksiyon Kaydetme ve Çağırma
 
 ## giriiş
@@ -113,11 +107,3 @@ Onları ziyaret edebilirsiniz [geçici lisans sayfası](https://purchase.aspose.
 Evet! Aynı eklenti dosyasından birden fazla işlevi kaydedebilirsiniz. `RegisterAddInFunction` yöntem.
 ### Aspose.Cells hakkında daha fazla dokümanı nerede bulabilirim?  
 Sitede kapsamlı dokümantasyonlarını inceleyebilirsiniz [Burada](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

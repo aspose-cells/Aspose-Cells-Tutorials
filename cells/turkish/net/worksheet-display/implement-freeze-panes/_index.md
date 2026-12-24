@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasında Bölmeleri Dondur'u Uygula
 
 ## giriiş
@@ -102,11 +96,3 @@ Kesinlikle! Sadece arayın `FreezePanes` Ayarları güncellemek için yeni param
 Evet, dondurma bölmeleri Aspose.Cells tarafından desteklenen çoğu Excel biçiminde (örneğin, XLS, XLSX) korunacaktır.
 ### Camları çözebilir miyim?
 Dondurulmuş bölmeleri kaldırmak için, sadece arayın `UnfreezePanes()` çalışma kağıdında.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

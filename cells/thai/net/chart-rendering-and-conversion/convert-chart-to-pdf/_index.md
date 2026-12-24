@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงแผนภูมิเป็น PDF
 
 ## การแนะนำ
@@ -175,11 +169,3 @@ Aspose.Cells รองรับ .NET หลายเวอร์ชัน รว
 
 ### มีเวอร์ชันทดลองใช้งานฟรีหรือไม่?
 ใช่! คุณสามารถดาวน์โหลดรุ่นทดลองใช้งานฟรีได้จาก [ที่นี่](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Excel-Datei in C# lesen – Wie man ein Excel-Arbeitsbuch in C# effizient
 url: /de/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Datei in C# lesen – Vollständige Anleitung zum Laden einer Excel-Arbeitsmappe
 
 Haben Sie sich jemals gefragt, wie man **Excel-Datei in C# liest** ohne sich mit COM-Interop oder unordentlichen CSV-Tricks herumzuschlagen? Sie sind nicht allein. In vielen Projekten – sei es ein Finanzberichtsgenerator oder ein Daten‑Migrations‑Tool – müssen Sie **Excel-Arbeitsmappe in C# laden** schnell, sicher und mit voller Treue.
@@ -283,8 +279,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man eine Excel-Arbeitsmappe ohne definierte Namen mit Aspose.Cells für .NET lädt](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Effiziente Excel-Dateiverarbeitung: Dateien ohne Diagramme mit Aspose.Cells .NET laden](/cells/english/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
 - [Wie man eine Excel-Arbeitsmappe lädt und Druckgrößen festlegt mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

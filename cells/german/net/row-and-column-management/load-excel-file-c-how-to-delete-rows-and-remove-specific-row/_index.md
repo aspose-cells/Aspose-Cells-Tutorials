@@ -24,10 +24,6 @@ title: Excel-Datei laden C# – Wie man Zeilen löscht und bestimmte Zeilen entf
 url: /de/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Datei laden C# – Wie man Zeilen löscht und bestimmte Zeilen entfernt
 
 Haben Sie jemals **Excel-Datei laden C#** gebraucht und danach Zeilen entfernen müssen, die Sie nicht benötigen? Vielleicht bereinigen Sie einen Daten-Dump, oder Sie haben eine Vorlage, bei der bestimmte Zeilen verschwinden müssen, bevor Sie die Arbeitsmappe an einen Kunden senden. In jedem Fall ist das Problem dasselbe: Sie haben eine `.xlsx`‑Datei auf der Festplatte, wollen sie in .NET öffnen und **Zeilen löschen**, ohne versteckte Tabellen oder ListObjects zu beschädigen.
@@ -215,8 +211,3 @@ Wir haben ein praktisches Szenario von **load excel file c#** durchgegangen, gez
 Probieren Sie es an einem echten Datensatz aus – vielleicht bereinigen Sie einen Verkaufsbericht oder entfernen Testzeilen aus einer Vorlage. Sobald Sie sich sicher fühlen, experimentieren Sie mit bedingten Löschungen und tabellen‑bewussten Operationen. Die API ist robust genug für einfache Skripte und für unternehmensweite Batch‑Prozessoren.
 
 Viel Spaß beim Coden, und hinterlassen Sie gern einen Kommentar, falls Sie auf Probleme stoßen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

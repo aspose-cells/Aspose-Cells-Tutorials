@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí podmíněného formátování v Aspose.Cells v Javě: Kompletní průvodce
 
 ## Zavedení
@@ -182,11 +175,3 @@ Ano, na buňky v různých listech můžete odkazovat pomocí standardních odka
 
 **Q4: Jak zajistím kompatibilitu se staršími verzemi Excelu při ukládání sešitů?**
 Zadejte požadovaný formát uložení (např. XLS nebo XLSX), aby byla zachována kompatibilita s různými verzemi aplikace Excel. Aspose.Cells podporuje více formátů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

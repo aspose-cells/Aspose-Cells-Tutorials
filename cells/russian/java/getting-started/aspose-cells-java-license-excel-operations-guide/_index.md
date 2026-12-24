@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Реализация Aspose.Cells в Java: Руководство по настройке лицензии и работе с Excel
 
 ## Введение
@@ -217,11 +210,3 @@ workbook.save(outDir + "OpeningExistingFile_out.ods", SaveFormat.ODS);
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Следуя этому руководству, вы будете полностью готовы использовать Aspose.Cells в своих приложениях Java для надежной автоматизации Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

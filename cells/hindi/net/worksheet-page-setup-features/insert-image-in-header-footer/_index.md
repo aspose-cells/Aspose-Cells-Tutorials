@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट के हेडर फ़ुटर में छवि डालें
 
 ## परिचय
@@ -106,11 +100,3 @@ Aspose.Cells निःशुल्क परीक्षण प्रदान �
 हां, जब तक आपके पास .NET रनटाइम वातावरण है, आप किसी भी .NET संगत विकास वातावरण में Aspose.Cells का उपयोग कर सकते हैं।
 ### यदि मुझे कोई समस्या आए तो मुझे क्या करना चाहिए?
 यदि आपको कोई समस्या आती है या सहायता की आवश्यकता है, तो जाँच करें [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9) समुदाय और डेवलपर्स से सहायता के लिए संपर्क करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

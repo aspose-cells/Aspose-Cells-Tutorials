@@ -5,13 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 的 Excel 数据验证教程
 
 我们的数据验证教程演示了如何使用 Aspose.Cells for Java 确保 Excel 电子表格中的数据完整性。这些分步指南将教您如何创建各种验证规则、自定义输入消息、配置错误警报以及以编程方式控制验证行为。每个教程都包含常见验证场景的完整 Java 代码示例，帮助您构建引导用户正确输入数据并防止无效输入的应用程序。
@@ -22,7 +15,6 @@
 - 完整的代码示例逐步实现
 - 最佳实践和优化技术
 - 数据验证中常见挑战的解决方案
-
 
 ## 可用教程
 
@@ -56,8 +48,6 @@
 ### [如何使用 Aspose.Cells for Java 验证 Excel 下拉菜单](./validate-excel-dropdowns-aspose-cells-java/)
 学习如何使用 Aspose.Cells for Java 验证 Excel 单元格中的下拉列表。使用我们全面的指南简化您的数据验证流程。
 
-
-
 ## 其他资源
 
 - [Aspose.Cells for Java文档](https://docs.aspose.com/cells/java/)
@@ -65,12 +55,3 @@
 - [下载 Aspose.Cells for Java](https://releases.aspose.com/cells/java/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

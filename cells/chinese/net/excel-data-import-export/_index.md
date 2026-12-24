@@ -7,12 +7,6 @@
 "weight": 39
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 数据导入和导出
 
 ## 介绍
@@ -65,11 +59,3 @@
 本教程详细演示如何使用 Aspose.Cells for .NET 将 JSON 数据转换为 XLSX 文件，步骤完整。
 ### [在 C# 中将 DataTable 导入 Excel 工作表 – 步骤指南](./how-to-import-datatable-into-an-excel-worksheet-using-c/)
 学习如何使用 Aspose.Cells for .NET 在 C# 中将 DataTable 导入 Excel 工作表，完整的步骤演示。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

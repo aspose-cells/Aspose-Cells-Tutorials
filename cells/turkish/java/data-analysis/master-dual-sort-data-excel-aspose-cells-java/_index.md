@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java Kullanarak Excel'de Verimli Çift Sıralama Verileri: Adım Adım Kılavuz
 
 ## giriiş
@@ -192,12 +185,3 @@ Aspose.Cells'in yeteneklerini daha ayrıntılı keşfetmek için kapsamlı belge
 - [Ücretsiz Deneme İndirmeleri](https://releases.aspose.com/cells/java/)
 - [Geçici Lisans Bilgileri](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

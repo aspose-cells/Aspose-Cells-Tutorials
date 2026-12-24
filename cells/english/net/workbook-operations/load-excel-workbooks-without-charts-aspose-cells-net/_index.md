@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET: Load Workbooks Without Chart Data
 
 In today's data-driven world, efficiently managing Excel workbooks is crucial for businesses looking to streamline their data processing workflows. However, loading large Excel files can sometimes be resource-intensive and unnecessary, especially when you don't need every element of the workbook, like charts. This tutorial will guide you through leveraging Aspose.Cells for .NET to load Excel workbooks while excluding chart data—a feature that significantly enhances performance and efficiency.
@@ -172,11 +165,3 @@ Ready to give it a try? Implement this solution and see how it optimizes your da
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Implement these steps to enhance your application's data handling capabilities using Aspose.Cells for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

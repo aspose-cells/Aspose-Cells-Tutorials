@@ -57,10 +57,6 @@ title: Cách sao chép bảng pivot sang workbook mới trong Java
 url: /vi/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sao chép pivot table sang một workbook mới trong Java
 
 Nếu bạn cần **copy pivot table** từ một tệp Excel sang tệp khác, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, có thể chạy được. Bạn sẽ thấy cách bảo tồn định nghĩa pivot, giữ mọi định dạng, và tránh các lỗi thường gặp khi sao chép một phạm vi Excel.
@@ -190,8 +186,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Tạo Workbook Mới trong Java – Hướng Dẫn Toàn Diện để Sao Chép Pivot Table](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
 - [Sao Chép Pivot Table Giữa Các Workbook – Hướng Dẫn Java Từng Bước](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
 - [Cách sao chép phạm vi và bảo tồn pivot table trong Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

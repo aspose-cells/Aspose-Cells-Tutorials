@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحسين حجم ملف Excel باستخدام مستويات ضغط Aspose.Cells .NET
 
 ## مقدمة
@@ -184,12 +177,3 @@ A4: استخدم الإصدار التجريبي المجاني من Aspose.Cell
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 ارتقِ بإدارة ملفات Excel لديك إلى مستوى جديد مع Aspose.Cells .NET، واستمتع بأداء سلس ومُحسَّن. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

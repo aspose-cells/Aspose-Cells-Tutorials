@@ -22,10 +22,6 @@ title: วิธีเขียนเทมเพลตด้วย Smart Marker
 url: /th/net/smart-markers-dynamic-data/how-to-write-template-with-smart-markers-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเขียนเทมเพลตด้วย Smart Markers – บทเรียนเต็ม  
 
 เคยสงสัย **how to write template** ที่ขยายอัตโนมัติตามข้อมูลของคุณหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาจำนวนมากเจออุปสรรคเมื่อจำเป็นต้องสร้างรายงาน Excel แบบไดนามิกแต่ไม่รู้ว่าจะใช้ฟีเจอร์ API ใด ข่าวดีคือ? ด้วย Aspose.Cells Smart Markers คุณสามารถสร้างเทมเพลตในเซลล์เดียว, ผูกข้อมูลแบบลำดับชั้น, และให้ไลบรารีทำการทำซ้ำแถวให้คุณ ในคู่มือนี้เราจะครอบคลุม **how to repeat rows**, **how to bind data**, และแม้กระทั่ง **how to generate report** ไฟล์โดยไม่ต้องวนลูปผ่านแผ่นงานด้วยตนเอง  
@@ -288,8 +284,3 @@ ${/Detail}";
 ลองทดลองได้—เปลี่ยนแหล่งข้อมูล, เพิ่มระดับการซ้อนเพิ่มเติม, หรือรวมกับสูตร ความยืดหยุ่นของ Smart Markers ทำให้คุณใช้เวลาน้อยลงในการเขียนลูปและใช้เวลามากขึ้นในการส่งมอบคุณค่า  
 
 *ขอให้เขียนโค้ดอย่างสนุก! หากคุณเจอปัญหาใด ๆ ฝากคอมเมนต์ด้านล่างหรือทักมาที่ Stack Overflow ด้วยแท็ก `aspose-cells`. มาต่อเนื่องการสนทนากันต่อ.*  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

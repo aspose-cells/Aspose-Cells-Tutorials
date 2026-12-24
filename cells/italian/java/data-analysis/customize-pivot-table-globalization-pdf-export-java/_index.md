@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Personalizzazione della globalizzazione delle tabelle pivot e dell'esportazione PDF in Java con Aspose.Cells
 
 ## Introduzione
@@ -188,12 +181,3 @@ Pronti a implementare queste soluzioni? Iniziate subito a sperimentare un sempli
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Fai il passo successivo nel tuo percorso di gestione dei dati con Aspose.Cells per Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

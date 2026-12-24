@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان اتجاه نص التعليق في Excel باستخدام Aspose.Cells لـ Java
 
 في إدارة البيانات، يُعدّ العرض عنصرًا أساسيًا. يُمكن لتغيير اتجاه النص في تعليقات Excel تحسين سهولة القراءة وضمان الوضوح عبر مختلف الخلفيات اللغوية. يُرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells لـ Java لضبط اتجاه نص التعليقات، مع دعم اللغات التي تُكتب من اليمين إلى اليسار مثل العربية والعبرية.
@@ -154,12 +147,3 @@ wb.save(dataDir + "CTDOfComment_out.xlsx");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 ابدأ بتجربة Aspose.Cells for Java اليوم وقم بتغيير الطريقة التي تتعامل بها مع مستندات Excel في تطبيقاتك!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

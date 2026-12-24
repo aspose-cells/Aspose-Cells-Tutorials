@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение динамических отчетов Excel с помощью Aspose.Cells Java
 
 ## Введение
@@ -179,11 +172,3 @@ range.setRefersTo(
 - **Форум поддержки:** [Задавайте вопросы](https://forum.aspose.com/c/cells/9)
 
 Погрузитесь в мир динамических отчетов Excel с Aspose.Cells для Java и откройте новые возможности в управлении данными!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

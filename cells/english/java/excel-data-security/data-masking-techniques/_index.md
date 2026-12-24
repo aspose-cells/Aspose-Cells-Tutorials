@@ -7,14 +7,7 @@ weight: 13
 url: /java/excel-data-security/data-masking-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Data Masking Techniques
-
 
 ## Introduction
 
@@ -131,11 +124,3 @@ The performance impact of data masking largely depends on the complexity of your
 ### How can I learn more about data masking best practices?
 
 To explore best practices for data masking and data security, consider referring to industry-specific guidelines and consulting with data security experts.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Excelで印刷範囲を設定し、PNGとしてエクスポートする�
 url: /ja/net/rendering-and-export/how-to-set-print-area-in-excel-and-export-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelで印刷範囲を設定しPNGとしてエクスポートする方法
 
 画像を作成する前に **set print area excel** が必要な場合、このガイドではその手順を正確に示します。また、特定の範囲から **how to export png** ファイルをエクスポートし、**save range as image**、**add picture to worksheet** を単一の繰り返し可能なワークフローで実行する方法も学べます。
@@ -192,8 +188,3 @@ PNG exported successfully to YOUR_DIRECTORY\selected_range.png
 - [Excelで印刷範囲を設定しPowerPointへエクスポート – ステップバイステップガイド](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Aspose.Cells Java で Excel の印刷範囲を HTML にエクスポート](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
 - [Aspose.Cells for .NET で Excel の印刷範囲を設定する方法](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

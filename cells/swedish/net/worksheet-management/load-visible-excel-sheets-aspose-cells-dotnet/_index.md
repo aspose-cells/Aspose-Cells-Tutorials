@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här laddar du endast synliga ark i Excel med hjälp av Aspose.Cells för .NET
 ## Introduktion
 Att hantera stora Excel-arbetsböcker kan vara besvärligt när man inte behöver all data. Att bara ladda synliga ark förbättrar prestanda och effektivitet avsevärt. Den här handledningen guidar dig genom hur du använder **Aspose.Cells för .NET** för att uppnå detta, ett kraftfullt bibliotek som möjliggör sömlös interaktion med Excel-filer i .NET-miljöer.
@@ -130,11 +123,3 @@ Besök [Asposes tillfälliga licenssida](https://purchase.aspose.com/temporary-l
 - [Gratis provperiod](https://releases.aspose.com/cells/net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

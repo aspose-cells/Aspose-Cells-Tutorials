@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τη μορφοποίηση υπό όρους με προσαρμοσμένα στυλ γραμματοσειράς χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -182,12 +175,3 @@ license.SetLicense("Path to your license file");
 - **Δωρεάν δοκιμή:** [Δοκιμάστε το Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια:** [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

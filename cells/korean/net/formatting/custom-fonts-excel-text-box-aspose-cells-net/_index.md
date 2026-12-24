@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 텍스트 상자에 사용자 지정 글꼴 사용: 포괄적인 가이드
 
 ## 소개
@@ -183,12 +176,3 @@ Aspose.Cells를 사용하여 사용자 정의 글꼴 이름을 설정하는 몇 
 - **지원 포럼**: 커뮤니티와 교류하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 튜토리얼이 유익했기를 바라며, 여러분의 프로젝트에서 Aspose.Cells를 효과적으로 활용하는 데 도움이 되기를 바랍니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

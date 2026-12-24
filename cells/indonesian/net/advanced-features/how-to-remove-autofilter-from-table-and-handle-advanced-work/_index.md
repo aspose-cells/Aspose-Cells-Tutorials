@@ -37,10 +37,6 @@ title: Cara menghapus autofilter dari tabel dan menangani tugas workbook lanjuta
 url: /id/net/advanced-features/how-to-remove-autofilter-from-table-and-handle-advanced-work/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghapus autofilter dari tabel dan menangani tugas workbook lanjutan di C#
 
 Jika Anda perlu **remove autofilter from table** dalam file Excel, panduan ini menunjukkan langkah‑langkah tepat menggunakan Aspose.Cells untuk .NET. Anda juga akan melihat cara **copy range to workbook**, **export charts to Powerpoint**, dan **save workbook as pptx** sambil menjaga bentuk tetap dapat diedit. Kode lengkap yang dapat dijalankan disertakan sehingga Anda dapat menambahkannya ke proyek Anda dan melihat hasilnya segera.
@@ -244,8 +240,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara menghapus autofilter dari tabel di Excel menggunakan Java](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
 - [Cara menyalin rentang dari Excel dan mengekspornya ke PowerPoint menggunakan Java](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
 - [Cara Menyimpan PPTX dari Excel – Panduan Lengkap untuk Mengekspor Sheet Excel ke PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

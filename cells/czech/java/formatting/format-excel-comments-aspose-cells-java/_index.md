@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí formátování komentářů v Excelu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -202,12 +195,3 @@ Pokud máte jakékoli dotazy nebo potřebujete pomoc, navštivte [Fórum podpory
 
 **3. Jak efektivně zpracovat velké soubory aplikace Excel?**
 - Optimalizujte využití paměti a datové struktury, jak je popsáno v části věnované aspektům výkonu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

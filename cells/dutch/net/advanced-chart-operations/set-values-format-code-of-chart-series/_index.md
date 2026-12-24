@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Waarden instellen Formaatcode van grafiekreeks
 
 ## Invoering
@@ -157,11 +151,3 @@ U kunt toegang krijgen tot de [Aspose.Cells-documentatie](https://reference.aspo
 
 ### Welke formaten worden ondersteund bij het opslaan van Excel-bestanden?
 Aspose.Cells ondersteunt een breed scala aan formaten, waaronder XLSX, XLS, CSV, PDF en meer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

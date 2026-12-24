@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التحقق من صحة خلايا Excel باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -211,11 +204,3 @@ public class ValidateCellD1 {
 - قم بتحسين تحميل المصنف ومعالجته عن طريق الحد من عدد الخلايا التي تتم معالجتها مرة واحدة.
 - استخدم هياكل البيانات الفعالة لإدارة قواعد التحقق.
 - قم بإنشاء ملف تعريف لتطبيقك لتحديد الاختناقات وتحسينه وفقًا لذلك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

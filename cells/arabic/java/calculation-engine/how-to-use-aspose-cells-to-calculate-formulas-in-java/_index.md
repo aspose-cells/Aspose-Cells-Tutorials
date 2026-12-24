@@ -47,10 +47,6 @@ title: كيفية استخدام Aspose.Cells لحساب الصيغ في جاف�
 url: /ar/java/calculation-engine/how-to-use-aspose-cells-to-calculate-formulas-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام Aspose.Cells لحساب الصيغ في Java
 
 إذا كنت بحاجة إلى **aspose cells calculate formulas** أثناء بناء تطبيق Java، يوضح لك هذا الدليل حلاً كاملاً قابلاً للتنفيذ. ستتعرف على كيفية إنشاء دفتر عمل، تطبيق دالتي `EXPAND` و `COT`، إعادة حساب الورقة، و **save workbook as xlsx** دون مغادرة بيئة التطوير المتكاملة الخاصة بك.
@@ -215,7 +211,6 @@ public class NewFunctionsDemo {
 
 ---
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -223,8 +218,3 @@ public class NewFunctionsDemo {
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/spanish/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

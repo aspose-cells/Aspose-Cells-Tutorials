@@ -34,10 +34,6 @@ title: إدراج عنصر نائب للعلامة الذكية في Excel با�
 url: /ar/net/smart-markers-dynamic-data/insert-smart-marker-placeholder-in-excel-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج عنصر نائب للعلامة الذكية في Excel باستخدام C#
 
 إذا كنت بحاجة إلى **إدراج عنصر نائب للعلامة الذكية** في ورقة عمل Excel، فإن هذا الدليل يوضح الخطوات الدقيقة باستخدام C#. سواء كنت تولد فواتير، تقارير، أو جداول بيانات مخصصة، تسمح لك العلامات الذكية بربط البيانات بالخلايا دون كتابة صيغ يدوية. سنستخدم **Aspose.Cells** و **SmartMarkerProcessor** لعرض حل نظيف وقابل للتكرار.
@@ -233,8 +229,3 @@ class Program
 - [كيفية إدراج تعليق Excel باستخدام العلامات الذكية في Aspose.Cells](/cells/english/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
 - [كيفية إدراج صور في Excel باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [إنشاء Excel من JSON باستخدام العلامة الذكية في Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

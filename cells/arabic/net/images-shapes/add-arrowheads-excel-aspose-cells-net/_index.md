@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة رؤوس أسهم في Excel باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -192,11 +185,3 @@ workbook.Save(dataDir + "EnhancedReport.xlsx");
 - **شراء الترخيص**:احصل على ترخيصك الكامل للاستخدام التجاري [هنا](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية**:قم بتنزيل إصدار مؤقت لاختبار الميزات في [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/cells/net/).
 - **يدعم**:للاستفسارات، انضم إلى منتدى مجتمع Aspose على [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Salva la cartella di lavoro popolata programmaticamente con Aspose.Cells
 url: /it/net/templates-reporting/save-populated-workbook-programmatically-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # salva cartella di lavoro popolata programmaticamente – Guida completa C#
 
 Ti sei mai chiesto come **salvare una cartella di lavoro popolata programmaticamente** senza aprire Excel manualmente? Non sei l’unico: molti sviluppatori hanno bisogno di un modo affidabile per **generare un report Excel da modello** per fatture, dashboard o log di audit.  
@@ -276,8 +272,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

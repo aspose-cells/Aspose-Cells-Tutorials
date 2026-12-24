@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 在 Excel 中設定水平文字對齊
 
 ## 介紹
@@ -190,11 +183,3 @@ workbook.save("TAHorizontal_out.xls");
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 開始探索這些資源以增強您在 Java 應用程式中的 Excel 處理能力。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

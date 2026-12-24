@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Calcular o fator de escala de configuração de página com Aspose.Cells .NET
 
 ## Introdução
@@ -163,11 +156,3 @@ Experimente implementar a solução você mesmo e veja como ela melhora seus pro
 - **Teste grátis**: Comece com um teste gratuito em [Lançamentos Aspose](https://releases.aspose.com/cells/net/).
 - **Licença Temporária**: Obtenha uma licença temporária para testes prolongados de [Licença Temporária Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**: Junte-se à comunidade e obtenha suporte em [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

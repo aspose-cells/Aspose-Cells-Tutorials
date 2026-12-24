@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 글꼴 이름 설정
 
 ## 소개
@@ -124,11 +118,3 @@ Aspose.Cells는 상업용 제품이지만 다음과 같이 시작할 수 있습�
 물론입니다! 반복할 수 있습니다. `workbook.Worksheets` 동일한 통합 문서 내에서 여러 워크시트에 액세스하고 수정합니다.
 ### 문제가 발생하면 어디에서 도움을 받을 수 있나요?  
 방문할 수 있습니다 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 질문이나 문제가 있을 경우 도움을 드리겠습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

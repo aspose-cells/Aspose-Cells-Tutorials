@@ -64,10 +64,6 @@ title: Excel in HTML konvertieren – Vollständige Anleitung mit Aspose.Cells
 url: /de/net/exporting-excel-to-html-with-advanced-options/convert-excel-to-html-complete-guide-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel in HTML konvertieren – Vollständiger Leitfaden mit Aspose.Cells
 
 Haben Sie sich schon einmal gefragt, wie Sie **Excel in HTML konvertieren** können, ohne das Aussehen Ihrer ursprünglichen Tabelle zu verlieren? Sie sind nicht allein. Viele Entwickler benötigen eine zuverlässige Methode, um Tabellenkalkulationen in web‑fertige Seiten zu verwandeln, insbesondere wenn sie Funktionen wie eingefrorene Bereiche beibehalten wollen.
@@ -269,17 +265,10 @@ Jetzt können Sie Tabellen in Dashboards einbetten, druckbare Berichte erzeugen 
 
 Viel Spaß beim Coden und mögen Ihre Konvertierungen stets fehlerfrei rendern!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Features meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Convert HTML to Excel Using Aspose.Cells .NET&#58; A Comprehensive Guide](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

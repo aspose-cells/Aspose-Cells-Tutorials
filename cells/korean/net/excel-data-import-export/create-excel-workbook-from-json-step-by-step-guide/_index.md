@@ -23,10 +23,6 @@ title: JSON에서 Excel 워크북 만들기 – 단계별 가이드
 url: /ko/net/excel-data-import-export/create-excel-workbook-from-json-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JSON에서 Excel 워크북 만들기 – 완전 C# 튜토리얼
 
 JSON 페이로드에서 **Excel 워크북을 만들**어야 하는데 어디서 시작해야 할지 몰라 고민한 적 있나요? 혼자가 아닙니다. 많은 개발자들이 API 데이터를 깔끔한 스프레드시트로 변환하려다 벽에 부딪히곤 합니다. 좋은 소식은? 몇 줄의 C# 코드와 Aspose.Cells만 있으면 **json을 xlsx로 내보내기**, **json으로 Excel 생성**, **json으로 Excel 채우기**를 서드‑파티 변환기를 쓰지 않고도 할 수 있다는 것입니다.
@@ -260,8 +256,3 @@ chart.Title.Text = "Scores by Name";
 다음 단계는? 정적 JSON을 API 호출로 교체하고, 점수에 따라 조건부 서식을 적용하거나, 서로 다른 데이터 도메인에 대해 여러 시트를 생성해 보세요. 동일한 패턴을 CSV, XML, 혹은 데이터베이스 결과 집합에도 적용할 수 있습니다—소스 문자열만 바꾸고 SmartMarker 토큰을 조정하면 됩니다.
 
 즐거운 코딩 되시고, 스프레드시트가 언제나 깔끔하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

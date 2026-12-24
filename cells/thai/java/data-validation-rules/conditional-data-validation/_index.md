@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตรวจสอบข้อมูลแบบมีเงื่อนไข
-
 
 ## บทนำสู่ Aspose.Cells สำหรับ Java
 
@@ -114,11 +107,3 @@ workbook.save("ConditionalValidationExample.xlsx");
 ### มีข้อจำกัดใด ๆ ในการตรวจสอบข้อมูลแบบมีเงื่อนไขใน Aspose.Cells สำหรับ Java หรือไม่
 
 แม้ว่า Aspose.Cells สำหรับ Java จะมีคุณลักษณะการตรวจสอบข้อมูลที่แข็งแกร่ง แต่การตรวจสอบเอกสารเพื่อดูข้อจำกัดหรือข้อควรพิจารณาเฉพาะใดๆ เมื่อใช้กฎการตรวจสอบที่ซับซ้อน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल वर्कशीट C# ट्यूटोरियल
 
 ## परिचय
@@ -40,11 +34,3 @@
 | [नाम से एक्सेल वर्कशीट प्राप्त करें C# ट्यूटोरियल](./get-excel-worksheet-by-name-csharp-tutorial/) | बेहतर कोड दक्षता के लिए .NET के लिए Aspose.Cells का उपयोग करके, चरण-दर-चरण मार्गदर्शन के साथ C# में नाम से Excel कार्यपत्रकों तक पहुँचें। |  
 | [C# में नई वर्कशीट बनाएं – डायनामिक एरे फ़ॉर्मूले की पूरी गाइड](./create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/) | Aspose.Cells के साथ C# में डायनामिक एरे फ़ॉर्मूले का उपयोग करके नई वर्कशीट बनाने की पूरी प्रक्रिया सीखें। |  
 | [सूची से वर्कशीट बनाएं – C# Excel टेम्पलेट गाइड](./create-worksheets-from-list-c-excel-template-guide/) | Aspose.Cells का उपयोग करके C# में सूची से कई वर्कशीट बनाना सीखें। |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

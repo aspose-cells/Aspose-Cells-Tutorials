@@ -35,10 +35,6 @@ title: วิธีสร้างกฎการจัดรูปแบบต�
 url: /th/python/formatting/how-to-create-conditional-formatting-rule-for-dates-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างกฎการจัดรูปแบบตามเงื่อนไขสำหรับวันที่ใน Python
 
 หากคุณต้องการ **create conditional formatting rule** ที่ตอบสนองต่อวันที่ คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่าทำอย่างไรด้วย Aspose.Cells for Python ไม่ว่าคุณจะสร้างแดชบอร์ดรายงานหรือสเปรดชีตอัตโนมัติ คุณจะได้เห็นวิธีไฮไลต์วันที่ของเมื่อวาน, ใช้สีพื้นหลังแบบกำหนดเอง, และ **auto fit column** ความกว้างเพื่อให้ผลลัพธ์ดูเรียบหรู.
@@ -225,8 +221,3 @@ The following tutorials cover closely related topics that build on the technique
 - [ทำความเข้าใจการจัดรูปแบบตามเงื่อนไขใน Excel ด้วย Aspose.Cells .NET: คู่มือครบถ้วน](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [วิธีดึงสีการจัดรูปแบบตามเงื่อนไขโดยใช้ Aspose.Cells for .NET](/cells/english/net/formatting/extract-conditional-formatting-colors-aspose-cells-net/)
 - [ทำความเข้าใจการจัดรูปแบบตามเงื่อนไขด้วยฟอนต์กำหนดเองใน Excel โดยใช้ Aspose.Cells for .NET และ C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

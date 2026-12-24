@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hiển thị công thức trong Excel với Aspose.Cells .NET
 ## Giới thiệu
 Bạn đang gặp khó khăn khi kiểm tra thủ công các công thức trong Excel? Cho dù bạn là nhà phân tích dữ liệu, giám đốc tài chính hay nhà phát triển, thì các phép tính bảng tính chính xác là rất quan trọng. Việc chuyển đổi giữa việc xem các giá trị ô và các công thức cơ bản của chúng là điều cần thiết để đảm bảo tính chính xác và minh bạch.
@@ -175,12 +168,3 @@ Bạn đã sẵn sàng nâng cao kỹ năng quản lý Excel của mình chưa? 
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và nâng cao kỹ năng xử lý tệp Excel bằng Aspose.Cells .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

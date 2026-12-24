@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo evitar páginas en blanco en archivos PDF de salida en Aspose.Cells
 
 ## Introducción
@@ -90,11 +84,3 @@ Sí, Aspose.Cells está diseñado para manejar libros de trabajo grandes de mane
 Puedes descargarlo desde [sitio web](https://releases.aspose.com/cells/net/).
 ### ¿Cómo uso Aspose.Cells en mi proyecto?
 Después de la descarga, puede incluir Aspose.Cells en su proyecto a través del Administrador de paquetes NuGet o agregando referencias directamente a las DLL.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

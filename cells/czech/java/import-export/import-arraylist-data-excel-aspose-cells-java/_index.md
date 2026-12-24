@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak importovat data z ArrayList do Excelu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -175,11 +168,3 @@ Pro další zkoumání zvažte experimentování s pokročilejšími funkcemi As
 - **Dočasná licence:** Požádejte o rozšířené hodnocení prostřednictvím [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 
 Tato příručka by vám měla pomoci efektivně používat Aspose.Cells pro Javu ve vašich projektech, a tím zlepšit práci s daty a produktivitu. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

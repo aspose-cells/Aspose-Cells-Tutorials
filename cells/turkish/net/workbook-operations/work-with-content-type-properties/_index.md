@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Kitabının İçerik Türü Özellikleriyle Çalışma
 
 ## giriiş
@@ -85,11 +79,3 @@ Aspose.Cells'i şu adresten satın alabilirsiniz: [satın alma bağlantısı bur
 Kesinlikle! Ücretsiz denemeyi şuradan kontrol edebilirsiniz: [bu bağlantı](https://releases.aspose.com/).
 ### Aspose.Cells için desteği nereden bulabilirim?
 Herhangi bir destek sorunuz varsa bize ulaşabilirsiniz [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

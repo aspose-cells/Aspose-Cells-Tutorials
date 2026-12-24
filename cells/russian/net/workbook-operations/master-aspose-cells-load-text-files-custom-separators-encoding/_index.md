@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Загрузка текстовых файлов с пользовательскими разделителями с помощью Aspose.Cells для .NET: подробное руководство
 
 ## Введение
@@ -173,12 +166,3 @@ using Aspose.Cells;
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните свое путешествие с Aspose.Cells для .NET уже сегодня и раскройте потенциал эффективной обработки текстовых файлов в своих приложениях!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

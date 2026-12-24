@@ -64,12 +64,6 @@ url: /zh/java/automation-batch-processing/aspose-cells-java-excel-manipulation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 读取 Excel 文件 Java 使用 Aspose.Cells – 完整指南
 
 ## 介绍
@@ -247,17 +241,8 @@ workbook.save(outDir + "/ManipulatedWorksheetCells_out.xls");
 **测试环境：** Aspose.Cells for Java 25.3（或更高）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.Cells 在 Java 中创建 Excel 工作簿：分步指南](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [使用 Aspose.Cells Java 进行 Excel 自动化：工作簿操作综合指南](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-master-workbook-manipulation/)
 - [如何使用 Aspose.Cells Java 创建并导出 Excel 为 HTML | 工作簿操作指南](/cells/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

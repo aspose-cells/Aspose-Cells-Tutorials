@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la création et le style de classeurs avec Aspose.Cells pour Java
 
 ## Introduction
@@ -165,12 +158,3 @@ Vous maîtrisez désormais la création et la mise en forme de classeurs Excel a
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Explorez ces ressources pour approfondir votre compréhension et optimiser l'utilité d'Aspose.Cells dans vos projets. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: c# tạo file excel – Hướng dẫn từng bước với logic điều
 url: /vi/net/excel-formulas-and-calculation-options/c-create-excel-file-step-by-step-guide-with-conditional-logi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# create excel file – Hướng dẫn đầy đủ với biểu thức điều kiện
 
 Bạn đã bao giờ cần **c# create excel file** tự động gắn nhãn giá là “High” hoặc “Low” mà không cần viết macro chưa? Bạn không phải là người duy nhất. Trong nhiều tình huống báo cáo, bạn có một danh sách các số, nhưng quy tắc kinh doanh—price > 100 → “High”, nếu không thì “Low”—phải được nhúng trực tiếp vào bảng tính.  
@@ -192,8 +188,3 @@ Các bước tiếp theo có thể bao gồm:
 - Kết hợp Smart Markers với biểu đồ để có dashboard phong phú hơn.
 
 Hãy thử nghiệm, điều chỉnh các điều kiện, và xem bạn có thể nhanh chóng biến các con số thô thành báo cáo Excel chuyên nghiệp như thế nào. Nếu gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dưới—chúc lập trình vui!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

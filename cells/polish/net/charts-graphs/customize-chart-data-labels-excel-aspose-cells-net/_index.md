@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ustawić typ kształtu etykiet danych na wykresach przy użyciu Aspose.Cells .NET
 
 ## Wstęp
@@ -151,11 +144,3 @@ Wypróbuj to rozwiązanie już dziś i odmień swoje prezentacje danych!
 - **Bezpłatna wersja próbna**:Rozpocznij bezpłatny okres próbny już dziś na [Bezpłatne wersje próbne Aspose](https://releases.aspose.com/cells/net/).
 - **Licencja tymczasowa**:Możesz w pełni ocenić Aspose.Cells, nabywając tymczasową licencję od [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:Dołącz do dyskusji lub poszukaj pomocy w [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

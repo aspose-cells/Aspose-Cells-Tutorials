@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rastreando precedentes no Excel
 
 ## Introdução
@@ -94,12 +88,3 @@ Sim, você pode; basta percorrer o `ReferredAreaCollection` para acessar planilh
 Sim, o Aspose.Cells oferece suporte ao .NET Core, então você pode usá-lo em vários frameworks .NET.
 ### Onde posso encontrar suporte para o Aspose.Cells?  
 Você pode obter ajuda no [Fórum de suporte Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

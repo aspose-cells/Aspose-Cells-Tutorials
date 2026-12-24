@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie prezentacji danych w programie Excel: stosowanie formatów liczb i niestandardowych formatów dat za pomocą Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -174,11 +167,3 @@ Teraz nauczyłeś się, jak stosować formaty liczb i niestandardowych dat za po
 - [Bezpłatny dostęp próbny](https://releases.aspose.com/cells/java/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

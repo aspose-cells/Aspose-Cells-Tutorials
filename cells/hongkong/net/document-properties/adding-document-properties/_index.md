@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中新增文件屬性
 
 ## 介紹
@@ -79,11 +73,3 @@ Aspose.Cells 提供免費試用。要獲得全部功能，需要購買。查看 
 您可以找到全面的文檔 [這裡](https://reference。aspose.com/cells/net/).
 ### 如果我在使用 Aspose.Cells 時需要協助怎麼辦？
 您可以訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 向社區和支持團隊尋求協助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Paper Size Setup in Aspose.Cells Java: Configure Headers & Footers Easily
 
 ## How to Set Paper Size Using Aspose.Cells Java: A Developer's Guide
@@ -227,11 +220,3 @@ Next, explore more features of Aspose.Cells or dive into advanced configurations
 **Further Reading:**
 - [Aspose.Cells Documentation](https://docs.aspose.com/cells/java/)
 - [Java Programming Fundamentals](https://docs.oracle.com/javase/tutorial/index.html)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

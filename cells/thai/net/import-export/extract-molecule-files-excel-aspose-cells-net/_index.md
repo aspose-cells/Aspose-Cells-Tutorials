@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแยกไฟล์โมเลกุลที่ฝังตัวจาก Excel โดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -171,12 +164,3 @@ Aspose นำเสนอเอกสารประกอบที่ครอ�
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 เราหวังว่าคู่มือนี้จะเป็นประโยชน์ ลองใช้โซลูชันนี้และศึกษาเพิ่มเติมเพื่อปรับปรุงความสามารถในการประมวลผลข้อมูลของคุณโดยใช้ Aspose.Cells สำหรับ .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

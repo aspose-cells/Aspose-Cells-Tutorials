@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إنشاء المصنفات وتنسيقها باستخدام Aspose.Cells .NET
 
 هل تتطلع إلى الاستفادة القصوى من إمكانيات معالجة جداول البيانات في تطبيقات .NET؟ يوفر Aspose.Cells for .NET حلاً فعّالاً، يُمكّن المطورين من إنشاء مصنفات Excel وتعديلها وتصميمها برمجيًا. سيرشدك هذا الدليل خلال خطوات تهيئة مصنف جديد، والوصول إلى أوراق العمل، وإنشاء نطاقات مُسمّاة، وتطبيق الأنماط، وحفظ عملك الفني - كل ذلك باستخدام Aspose.Cells. بنهاية هذا الدليل، ستتقن استخدام هذه الميزات في تطبيقات متنوعة.
@@ -171,11 +164,3 @@ workbook.Save(outputDir + "outputFormatRanges1.xlsx");
 - **يدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل، يمكنك دمج Aspose.Cells بسلاسة في مشاريع .NET الخاصة بك، وتحسين قدراتك في التعامل مع Excel. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

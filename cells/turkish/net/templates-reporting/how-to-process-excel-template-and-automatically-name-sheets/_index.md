@@ -56,10 +56,6 @@ title: Excel şablonunu işlemek ve C#'ta sayfaları otomatik olarak adlandırma
 url: /tr/net/templates-reporting/how-to-process-excel-template-and-automatically-name-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel şablonunu işleme ve C#'ta sayfaları otomatik olarak adlandırma
 
 Bir .NET uygulamasında **Excel şablonunu işlemek** istiyorsanız, bu kılavuz size çalışma kitapları oluşturmanın ve **sayfaları otomatik olarak adlandırmanın** güvenilir bir yolunu gösterir. GroupDocs.Parser'ın `SmartMarkerProcessor`'ını kullanarak verileri bir şablona bağlayabilir, detay sayfalarını anında oluşturabilir ve çalışma kitabını manuel yeniden adlandırma yapmadan düzenli tutabilirsiniz.
@@ -301,8 +297,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Şablondan Excel Oluşturma – .NET Geliştiricileri için Adım Adım Kılavuz](/cells/english/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
 - [Aspose.Cells for .NET Kullanarak Excel Sayfalarını Birleştirme ve Yeniden Adlandırma: Adım Adım Kılavuz](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [SmartMarker ile Excel Sayfalarını Bağlama – Adım Adım Kılavuz](/cells/english/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

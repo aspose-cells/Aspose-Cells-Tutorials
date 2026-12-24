@@ -56,10 +56,6 @@ title: Comment créer un PowerPoint à partir d'Excel en utilisant Aspose.Cells
 url: /fr/net/converting-excel-files-to-other-formats/how-to-create-powerpoint-from-excel-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un PowerPoint à partir d'Excel avec Aspose.Cells
 
 Si vous devez créer un PowerPoint à partir d'Excel, ce guide vous montre une solution concise, de bout en bout. Vous verrez comment copier un tableau croisé dynamique, exporter une plage sélectionnée et enregistrer le résultat sous forme de fichier PPTX en quelques lignes de C#.
@@ -202,17 +198,10 @@ Ensuite, explorez **comment exporter Excel vers PPTX** pour plusieurs feuilles d
 
 Bon codage, et profitez de la transformation de vos feuilles de calcul en présentations soignées !
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [How to Create and Save Excel Files with Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

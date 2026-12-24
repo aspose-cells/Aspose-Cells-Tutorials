@@ -37,10 +37,6 @@ title: Hogyan hozzunk létre Excel munkafüzetet és írjunk dátumot cellába a
 url: /hu/java/cell-operations/how-to-create-excel-workbook-and-write-date-to-cell-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása és dátum írása cellába az Aspose.Cells Java segítségével
 
 Ha **excel workbook**‑ot kell programozottan létrehoznod, ez a bemutató pontosan megmutatja, hogyan. Egy komplett Java példát láthatsz, amely egy japán korszak dátumot elemez, és az eredményül kapott `DateTime` értéket egy munkalap cellájába írja. A útmutató végére képes leszel a megoldást bármely Java projektben megvalósítani, amely az Aspose.Cells‑t használja.
@@ -215,8 +211,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to create Excel workbook with Japanese era dates in Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

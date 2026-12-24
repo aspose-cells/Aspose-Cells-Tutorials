@@ -37,10 +37,6 @@ title: Hur man ställer in utskriftsområde i Excel och exporterar till PowerPoi
 url: /sv/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ställer in utskriftsområde i Excel och exporterar till PowerPoint
 
 Om du behöver **set print area excel** innan du delar data i en bildspel, visar den här handledningen exakt hur du gör. Du kommer att se hur du konfigurerar utskriftsområdet och sedan **export excel to pptx** samtidigt som textrutorna förblir redigerbara, så att den resulterande PowerPoint‑presentationen är klar för vidare redigering.
@@ -169,8 +165,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man ställer in ett utskriftsområde i Excel med Aspose.Cells för .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Ställ in utskriftsområde Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Ställ in utskriftsområde Excel Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

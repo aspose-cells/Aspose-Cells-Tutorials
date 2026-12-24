@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak stosować kolory motywu w seriach wykresów przy użyciu Aspose.Cells dla .NET
 ## Wstęp
 Tworzenie atrakcyjnych wizualnie wykresów jest kluczowe dla skutecznej prezentacji danych, a stosowanie kolorów motywu może znacznie ulepszyć wizualizacje w programie Excel. Jeśli kiedykolwiek miałeś problem z dopasowaniem estetyki wykresu do korporacyjnego lub osobistego schematu kolorów, ten samouczek pomoże usprawnić ten proces za pomocą Aspose.Cells dla .NET.
@@ -131,11 +124,3 @@ A5: W przypadku dynamicznych aktualizacji należy rozważyć odświeżenie skoro
 - **Bezpłatna wersja próbna**: [Zacznij od bezpłatnego okresu próbnego](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum społeczności Aspose w celu uzyskania wsparcia](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

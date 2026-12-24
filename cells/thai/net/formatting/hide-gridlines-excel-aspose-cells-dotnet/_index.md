@@ -6,14 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
 # ซ่อนเส้นตารางใน Excel ด้วย Aspose.Cells .NET
 
 ## การแนะนำ
@@ -151,12 +143,3 @@ using Aspose.Cells;
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 เริ่มทดลองใช้ Aspose.Cells วันนี้ และยกระดับการจัดการไฟล์ Excel ของคุณไปสู่อีกระดับ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

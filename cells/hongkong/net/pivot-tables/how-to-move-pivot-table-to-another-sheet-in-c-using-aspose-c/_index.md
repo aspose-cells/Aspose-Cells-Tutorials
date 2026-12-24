@@ -56,10 +56,6 @@ title: 如何在 C# 中使用 Aspose.Cells 將樞紐分析表移至其他工作�
 url: /zh-hant/net/pivot-tables/how-to-move-pivot-table-to-another-sheet-in-c-using-aspose-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.Cells 將樞紐分析表移至另一個工作表
 
 如果您需要在 .xlsx 檔案中**將樞紐分析表移至另一個工作表**，本指南將為您示範完整步驟。您還將學習如何使用 Aspose.Cells **在 C# 中載入 Excel 工作簿**、複製相關的樞紐分析表，並在不遺失任何資料連結的情況下儲存結果。
@@ -279,8 +275,3 @@ sourceSheet.CopyRows(0, 40, pivotRange, true, destSheet, destStartRow);
 - [將樞紐分析表複製至另一工作表 – 完整 C# 指南](/cells/english/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
 - [如何在 Excel 中使用 C# 與 Aspose.Cells 複製樞紐分析表](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [使用 Aspose.Cells for .NET 在 Excel 中建立樞紐分析表](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

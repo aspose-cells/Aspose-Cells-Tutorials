@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získat excelový list podle názvu v C# tutoriálu
 
 ## Zavedení
@@ -127,11 +121,3 @@ I když existuje [bezplatná zkušební verze](https://releases.aspose.com/) k d
 
 ### Kde najdu podporu pro Aspose.Cells?
 Podporu můžete získat prostřednictvím jejich [fórum podpory](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 实现复制 Excel 行：分步指南
 
 ## 介绍
@@ -170,11 +163,3 @@ workbook.Save(outputDir + "/outputCopyingSingleRow.xlsx");
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 有了这些资源和上面概述的步骤，您就可以利用 Aspose.Cells for .NET 来增强您的 Excel 自动化任务！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

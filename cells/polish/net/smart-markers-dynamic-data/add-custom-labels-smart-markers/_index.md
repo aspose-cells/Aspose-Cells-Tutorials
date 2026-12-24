@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie niestandardowych etykiet za pomocą inteligentnych znaczników w Aspose.Cells
 
 ## Wstęp
@@ -91,11 +85,3 @@ Możesz zainstalować Aspose.Cells dla .NET przy użyciu menedżera pakietów Nu
 Tak, Aspose.Cells dla .NET oferuje [bezpłatny okres próbny](https://releases.aspose.com/) co pozwala ocenić funkcje i funkcjonalność biblioteki przed dokonaniem zakupu.
 ### Gdzie mogę znaleźć więcej informacji i pomoc dotyczącą Aspose.Cells dla .NET?
 Możesz znaleźć [dokumentacja](https://reference.aspose.com/cells/net/) I [wsparcie forum](https://forum.aspose.com/c/cells/9) dla Aspose.Cells dla .NET na stronie internetowej Aspose. Dodatkowo możesz zakupić [licencja](https://purchase.aspose.com/buy) Lub [poproś o tymczasową licencję](https://purchase.aspose.com/temporary-license/) jeśli musisz użyć biblioteki w projekcie komercyjnym.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

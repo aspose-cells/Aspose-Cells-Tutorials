@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μηνύματα σφάλματος επικύρωσης δεδομένων
-
 
 ## Εισαγωγή στα μηνύματα σφάλματος επικύρωσης δεδομένων: Ένας πλήρης οδηγός
 
@@ -109,11 +102,3 @@ validation.setErrorMessage("Please enter a number between 1 and 100.");
 ### Πώς μπορώ να χειριστώ με ομαλό τρόπο τα σφάλματα επικύρωσης στην εφαρμογή μου;
 
 Μπορείτε να εντοπίσετε σφάλματα επικύρωσης και να εμφανίσετε προσαρμοσμένα μηνύματα σφάλματος στους χρήστες, καθοδηγώντας τους να διορθώσουν τα δεδομένα που εισήγαγαν.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

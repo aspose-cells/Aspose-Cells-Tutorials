@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中將微調控制項新增至工作表
 
 ## 介紹
@@ -128,11 +122,3 @@ Aspose.Cells 提供免費試用，但生產使用需要付費許可證。查看 
 如需支持，請訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 您可以在這裡提出問題並找到答案。
 ### 是否可以將多個 Spinners 加入到同一張工作表？
 絕對地！您可以按照與每個控制項相同的步驟添加所需數量的 Spinners。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

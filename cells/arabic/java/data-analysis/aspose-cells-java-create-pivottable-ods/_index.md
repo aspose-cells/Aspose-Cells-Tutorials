@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء جدول محوري وحفظه باستخدام Aspose.Cells Java بتنسيق ODS
 ## أدوات تحليل البيانات
 في عالم تحليل البيانات سريع التطور، يُعدّ امتلاك أدوات فعّالة لإدارة وتفسير مجموعات البيانات الضخمة أمرًا بالغ الأهمية. سواء كنت تعمل على التقارير المالية أو تُحلّل اتجاهات التسويق، فإن إنشاء جداول محورية ثاقبة يُحوّل البيانات الخام إلى رؤى عملية. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells for Java - وهي مكتبة فعّالة تُبسّط أتمتة Excel في تطبيقات Java - لإنشاء جدول محوري وحفظه كملف ODS.
@@ -155,11 +148,3 @@ workbook.save(YOUR_OUTPUT_DIRECTORY + "/PivotTableSaveInODS_out.ods"); // حفظ
 - [الوصول إلى النسخة التجريبية المجانية](https://releases.aspose.com/cells/java/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

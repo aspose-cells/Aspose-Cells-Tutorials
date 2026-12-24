@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận các đường lưới chính của biểu đồ
 
 ## Giới thiệu
@@ -173,11 +167,3 @@ Bạn có thể tìm thấy tài liệu toàn diện về [Trang tham khảo c�
 
 ### Có bản dùng thử miễn phí cho Aspose.Cells không?
 Có! Bạn có thể dùng thử bằng cách tải xuống từ [đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

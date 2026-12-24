@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Pivot Tablo Optimizasyonunda Ustalaşma
 
 ## giriiş
@@ -158,11 +151,3 @@ Veri analizi yeteneklerinizi geliştirmeye hazır mısınız? Çözümü bir son
 - **Satın almak**: Lisansınızı şu şekilde alın: [Aspose Satın Alma Portalı](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme ve Geçici Lisans**: Ücretsiz denemeye başlayın veya ilgili bağlantılardan geçici bir lisans talep edin.
 - **Destek**: Herhangi bir sorunuz varsa, şu adresi ziyaret edin: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

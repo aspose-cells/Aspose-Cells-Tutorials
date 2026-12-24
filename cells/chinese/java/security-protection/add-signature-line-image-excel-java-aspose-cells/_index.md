@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Java 和 Aspose.Cells 在 Excel 中向图像添加签名行
 
 ## 介绍
@@ -175,12 +168,3 @@ workbook.save(dataDir + "CSignatureLine_out.xlsx");
 - **文档：** 详细指南请见 [Aspose 参考](https://reference。aspose.com/cells/java/).
 - **下载库：** 访问最新版本 [发布页面](https://releases。aspose.com/cells/java/).
 - **购买许可证：** 访问 [购买 Aspose Cells](https://purchase.aspose.com/buy) 获得永久执照。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

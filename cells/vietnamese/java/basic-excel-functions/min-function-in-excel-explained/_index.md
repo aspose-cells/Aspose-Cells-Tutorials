@@ -72,12 +72,6 @@ url: /vi/java/basic-excel-functions/min-function-in-excel-explained/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cú pháp hàm MIN trong Excel được giải thích
 
 ## Giới thiệu về hàm MIN trong Excel được giải thích bằng cách sử dụng Aspose.Cells cho Java
@@ -183,16 +177,8 @@ double minValue = cell.getDoubleValue();
 System.out.println("The minimum value is: " + minValue);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Tạo một Workbook Excel bằng Aspose.Cells trong Java: Hướng dẫn từng bước](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Cách Tạo & Định dạng các ô Excel bằng Aspose.Cells cho Java: Hướng dẫn từng bước](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Cách Tạo danh sách xác thực dữ liệu Excel với Aspose.Cells cho Java: Hướng dẫn từng bước](/cells/java/data-validation/excel-data-validation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τις περιοχές εμφάνισης του Excel σε Java χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -198,11 +191,3 @@ public class UsingDisplayRange {
 
 **Ε4: Τι γίνεται αν το σύνολο δεδομένων μου είναι πολύ μεγάλο για τη μνήμη JVM;**
 - Εξετάστε το ενδεχόμενο χρήσης τεχνικών όπως η ροή δεδομένων ή η βελτιστοποίηση του κώδικά σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

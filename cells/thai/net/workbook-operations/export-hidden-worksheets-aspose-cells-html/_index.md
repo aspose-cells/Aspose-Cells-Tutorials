@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การส่งออกเวิร์กชีตที่ซ่อนอยู่ไปยัง HTML ด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -164,11 +157,3 @@ A5: ตรวจสอบให้แน่ใจว่าการตั้ง�
 - **ทดลองใช้งานฟรี:** [ลองใช้ Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว:** [สมัครที่นี่](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

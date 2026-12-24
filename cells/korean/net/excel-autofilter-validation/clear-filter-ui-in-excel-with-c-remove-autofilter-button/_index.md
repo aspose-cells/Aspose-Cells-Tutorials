@@ -23,10 +23,6 @@ title: C#로 Excel 필터 UI 지우기 – 자동 필터 버튼 제거
 url: /ko/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#로 Excel에서 필터 UI 지우기 – AutoFilter 버튼 제거
 
 Excel 시트에서 **필터 UI를 지우는** 방법을 찾고 있었지만, 실제로 작은 드롭‑다운 화살표를 숨기는 코드 라인이 어떤 것인지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 보고서를 최종 사용자에게 전달할 때, 사용자가 뷰를 변경할 필요가 없는데도 필터 버튼이 눈에 거슬릴 수 있습니다.  
@@ -226,8 +222,3 @@ namespace ExcelFilterCleaner
 ## 결론
 
 이번 글에서는 C#을 사용해 Excel 워크북에서 **AutoFilter를 제거하고** **필터 UI를 지우는** 방법을 보여드렸습니다. 핵심 3줄(`AutoFilter = null;`, `ShowHeader = true;`)이 주요 작업을 수행하고, 주변 보일러플레이트가 솔루션을 완전하게 만들어 줍니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

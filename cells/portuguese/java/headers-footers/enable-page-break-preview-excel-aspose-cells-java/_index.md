@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como habilitar a visualização de quebra de página no Excel usando Aspose.Cells para Java
 
 ## Introdução
@@ -192,11 +185,3 @@ Seguindo este tutorial, você aprendeu a habilitar a visualização de quebras d
 - **Teste gratuito e licença temporária:** Teste os recursos com uma avaliação gratuita ou licença temporária em [este link](https://releases.aspose.com/cells/java/)
 
 Com este guia completo, você estará bem equipado para utilizar o Aspose.Cells para Java e habilitar visualizações de quebras de página de forma eficaz. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

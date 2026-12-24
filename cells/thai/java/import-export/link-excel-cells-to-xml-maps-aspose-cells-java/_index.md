@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีเชื่อมโยงเซลล์ Excel กับแผนที่ XML โดยใช้ Aspose.Cells Java
 
 ## การแนะนำ
@@ -156,11 +149,3 @@ A5: ใช่ หลังจากซื้อใบอนุญาตแล้
 - **ทดลองใช้งานฟรี:** [ดาวน์โหลดเวอร์ชันฟรี](https://releases.aspose.com/cells/java/)
 - **ใบอนุญาตชั่วคราว:** [รับใบอนุญาตชั่วคราวของคุณ](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน:** [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

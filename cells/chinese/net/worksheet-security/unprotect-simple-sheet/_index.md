@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 取消对简单工作表的保护
 
 ## 介绍
@@ -75,12 +69,3 @@ Aspose.Cells 提供免费试用，但试用期结束后您需要许可证才能�
 是的，Aspose.Cells 支持多种 Excel 格式，包括 XLS、XLSX 等等。 
 ### 我可以在哪里获得 Aspose.Cells 的支持？
 您可以在 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

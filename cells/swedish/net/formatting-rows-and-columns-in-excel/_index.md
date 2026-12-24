@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatera rader och kolumner i Excel
 
 ## Introduktion
@@ -27,7 +21,6 @@ Tänk dig att du har ett Excel-ark fyllt med försäljningsdata. Du måste se ti
 
 Nu när dina kolumner ser snygga ut, låt oss inte glömma raderna! Formatering av rader kan ge liv åt dina data och hjälpa till att lyfta fram trender eller viktiga mätvärden. Med Aspose.Cells är det enkelt att tillämpa formatering på en Excel-rad programmatiskt – med bara några få rader kod kan du uppnå fantastiska resultat. Vår handledning om [tillämpa formatering på en Excel-rad programmatiskt](./applying-formatting-to-an-excel-row/) är utformad för att vägleda dig genom denna process sömlöst. 
 
-
 ## Formatera rader och kolumner i Excel-handledningar
 ### [Anpassa en kolumns formatinställningar](./customizing-a-column/)
 Lär dig hur du anpassar formatet för en kolumn i Excel med hjälp av Aspose.Cells för .NET med den här steg-för-steg-guiden. Perfekt för utvecklare som automatiserar Excel-uppgifter.
@@ -39,11 +32,3 @@ Lär dig hur du skapar en Excel-arbetsbok, wrappar kolumner och sparar den som X
 Lär dig steg-för-steg hur du formaterar kolumner i Excel med C# och Aspose.Cells för .NET för att förbättra dina kalkylblad.
 ### [Hur man använder wrapcols i C# för att radbryta data i Excel](./how-to-use-wrapcols-in-c-to-wrap-data-in-excel/)
 Lär dig hur du använder wrapcols-funktionen i C# för att automatiskt radbryta cellinnehåll i Excel med Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 將 Excel 匯出為具有網格線的 HTML
 
 ## 介紹
@@ -181,12 +174,3 @@ wb.Save("YOUR_OUTPUT_DIRECTORY/outputExportToHTMLWithGridLines.html", opts);
 - **支援論壇**： [Aspose 社區支持](https://forum.aspose.com/c/cells/9)
 
 快樂編碼，享受 Aspose.Cells for .NET 的強大功能！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

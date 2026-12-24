@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握 .NET 資料整合：智慧標記與 XML 載入技術
 
 ## 介紹
@@ -209,11 +202,3 @@ Aspose.Cells for .NET 是一個強大的程式庫，可讓開發人員以程式�
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)
 - [下載 Aspose.Cells for .NET](https://releases.aspose.com/cells/net/)
 - [購買許可證選項](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

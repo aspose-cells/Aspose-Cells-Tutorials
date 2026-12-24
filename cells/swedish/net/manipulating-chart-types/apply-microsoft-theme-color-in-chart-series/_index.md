@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använd Microsoft Theme Color i diagramserier
 
 ## Introduktion
@@ -176,11 +170,3 @@ Du kan utforska Aspose.Cells-dokumentationen [här](https://reference.aspose.com
 
 ### Finns det support tillgänglig om jag stöter på problem?
 Ja! Du kan besöka Aspose-forumet [här](https://forum.aspose.com/c/cells/9) för stöd från samhället och för att få hjälp med dina frågor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

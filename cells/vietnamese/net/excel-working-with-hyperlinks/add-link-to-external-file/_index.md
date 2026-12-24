@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm liên kết đến tệp bên ngoài trong Excel
 
 ## Giới thiệu
@@ -94,11 +88,3 @@ Bạn có thể nộp đơn xin giấy phép tạm thời [đây](https://purcha
 Bạn có thể tham khảo tài liệu để biết hướng dẫn và ví dụ toàn diện [đây](https://reference.aspose.com/cells/net/).
 ### Người dùng Aspose.Cells có được hỗ trợ kỹ thuật không?
 Có, bạn có thể tìm kiếm sự trợ giúp trên diễn đàn hỗ trợ Aspose [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Sembunyikan panah filter di Excel dengan C# – Panduan Lengkap
 url: /id/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hide filter arrows excel – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **hide filter arrows excel** tanpa harus mengklik setiap kolom secara manual? Anda tidak sendirian—panah dropdown kecil itu bisa mengganggu ketika Anda menyematkan lembar kerja ke dalam laporan atau membagikan file kepada pengguna non‑teknis. Kabar baiknya, Anda dapat mematikannya secara programatis hanya dengan beberapa baris kode C#.
@@ -261,8 +257,3 @@ Selanjutnya, Anda dapat mengeksplorasi topik terkait seperti **load excel file c
 Selamat coding, semoga spreadsheet Anda tetap rapi! 
 
 ![hide filter arrows excel example](https://example.com/images/hide-filter-arrows-excel.png "hide filter arrows excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

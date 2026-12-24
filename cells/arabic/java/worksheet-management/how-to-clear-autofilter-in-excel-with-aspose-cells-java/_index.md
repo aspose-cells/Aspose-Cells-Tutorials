@@ -54,10 +54,6 @@ title: كيفية مسح الفلتر التلقائي في Excel باستخدا
 url: /ar/java/worksheet-management/how-to-clear-autofilter-in-excel-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية مسح الفلتر التلقائي في Excel باستخدام Aspose.Cells (Java)
 
 مسح الفلتر التلقائي في Excel باستخدام Aspose.Cells for Java هو احتياج شائع عند إنشاء التقارير برمجياً. يوضح هذا الدليل كيفية إزالة الفلتر التلقائي من أوراق Excel بسرعة وأمان، بحيث يبدو الملف النهائي نظيفاً للمستخدمين النهائيين.
@@ -232,8 +228,3 @@ java -cp ".:path/to/aspose-cells-25.11.jar" RemoveAutoFilter
 - [أتمتة تصفية Excel باستخدام Aspose.Cells في Java: دليل شامل لتطبيق AutoFilter Implementation](/cells/english/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
 - [تنفيذ AutoFilter 'يبدأ بـ' في Excel باستخدام Aspose.Cells Java](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
 - [تنفيذ AutoFilter 'ينتهي بـ' في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

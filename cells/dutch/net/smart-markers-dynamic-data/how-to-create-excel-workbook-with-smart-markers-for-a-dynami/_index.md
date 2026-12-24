@@ -31,10 +31,6 @@ title: Hoe een Excel-werkmap met slimme markers te maken voor een dynamisch Exce
 url: /nl/net/smart-markers-dynamic-data/how-to-create-excel-workbook-with-smart-markers-for-a-dynami/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Excel-werkmap te maken met smart markers voor een dynamisch Excel-rapport
 
 Als je programmatically een **excel workbook** moet **maken**, laat deze gids je precies zien hoe. Door smart markers te gebruiken kun je **data in excel invoegen** zonder cel‑voor‑cel code te schrijven, waardoor het genereren van een **dynamisch excel rapport** snel en onderhoudbaar is.
@@ -209,8 +205,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Create Excel workbook programmatically using Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [Create Excel Workbook C# – Full Guide to Inserting Arrays into Cells](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
 - [Create Excel Workbook and Write Data in C# – Full Step‑by‑Step Guide](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,14 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
 # Aspose.Cells .NET ile Excel'de Izgara Çizgilerini Gizle
 
 ## giriiş
@@ -151,12 +143,3 @@ Bu öğreticiyi takip ederek, C# kullanarak Excel sayfalarındaki kılavuz çizg
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells ile denemeler yapmaya bugün başlayın ve Excel dosya düzenleme becerilerinizi bir üst seviyeye taşıyın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

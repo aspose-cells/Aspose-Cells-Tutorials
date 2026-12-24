@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rijen en kolommen zichtbaar maken in Excel met Aspose.Cells voor .NET
 
 ## Invoering
@@ -124,11 +117,3 @@ A: Ontdek de [Aspose.Cells GitHub-repository](https://github.com/aspose-cells) v
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met Aspose.Cells voor .NET en ontgrendel het volledige potentieel van Excel-automatisering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,12 +62,6 @@ url: /ko/java/advanced-excel-charts/data-labeling/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java를 사용하여 Excel 워크북에서 PDF 만들기 및 레이블 추가
 
 이 튜토리얼에서는 Aspose.Cells for Java를 사용하여 **Excel에서 PDF를 만드는 방법**을 프로그래밍 방식으로 배우게 됩니다. 새 Excel 워크북을 만들고, 헤더 행을 추가하고, 열에 레이블을 지정하고, 이미지를 삽입한 다음, 시트를 PDF 문서로 내보내는 과정을 단계별로 안내합니다. 적절한 레이블링은 원시 숫자를 의미 있는 정보로 전환하여 스프레드시트를 더 쉽게 읽고, 분석하고, 이해관계자와 공유할 수 있게 합니다.
@@ -247,12 +241,3 @@ A: 물론 가능합니다. `worksheet.getPictures().add(row, column, "imagePath"
 - [Aspose.Cells for Java를 사용하여 Excel 시트 만들기 및 액세스, PDF 북마크 추가](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용하여 Excel 워크북을 SVG로 만들고 저장하는 방법](/cells/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Aspose.Cells와 함께 Java에서 Excel 파일 저장 – 워크북 자동화 마스터](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

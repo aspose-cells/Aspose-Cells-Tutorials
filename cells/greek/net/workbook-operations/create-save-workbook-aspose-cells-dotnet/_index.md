@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργία και αποθήκευση βιβλίου εργασίας Excel με Aspose.Cells για .NET
 
 Η δημιουργία και η διαχείριση βιβλίων εργασίας του Excel μέσω προγραμματισμού είναι ζωτικής σημασίας για τους προγραμματιστές που ασχολούνται με εργασίες διαχείρισης δεδομένων. **Aspose.Cells για .NET** απλοποιεί αυτήν τη διαδικασία, επιτρέποντάς σας να αυτοματοποιήσετε εύκολα τη δημιουργία και τον χειρισμό βιβλίων εργασίας. Αυτό το σεμινάριο θα σας καθοδηγήσει στη χρήση του Aspose.Cells για να δημιουργήσετε ένα νέο βιβλίο εργασίας, να προσθέσετε στοιχεία ελέγχου ετικετών, να διαμορφώσετε ιδιότητες και να αποθηκεύσετε το έγγραφό σας αποτελεσματικά.
@@ -161,11 +154,3 @@ workbook.Save(System.IO.Path.Combine(SourceDir, "book1.xlsx"));
 - [Αποκτήστε μια δωρεάν δοκιμή](https://releases.aspose.com/cells/net/)
 - [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

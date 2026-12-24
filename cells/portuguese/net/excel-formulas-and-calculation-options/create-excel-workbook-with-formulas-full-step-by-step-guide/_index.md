@@ -49,10 +49,6 @@ title: Criar Pasta de Trabalho do Excel com Fórmulas – Guia Completo Passo a 
 url: /pt/net/excel-formulas-and-calculation-options/create-excel-workbook-with-formulas-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel com Fórmulas – Guia Completo
 
 Já se perguntou como **create excel workbook** programaticamente e fazer com que as fórmulas permaneçam ativas ao abrir o arquivo? Você não está sozinho. Seja construindo um motor de relatórios, um gerador de faturas ou apenas automatizando um dump diário, poder definir set cell formula, calculate pi formula e então **export excel with formulas** economiza horas de ajustes manuais.
@@ -237,8 +233,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as
 - [Automação Excel com Aspose.Cells .NET: Dominando Cálculos de Pasta de Trabalho e Fórmulas](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Automação Excel com Aspose.Cells .NET: Criar Pasta de Trabalho e Definir Links Externos](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Como Criar e Salvar uma Pasta de Trabalho Excel como ODS Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

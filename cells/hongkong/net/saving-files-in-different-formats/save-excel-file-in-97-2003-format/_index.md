@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以 97-2003 格式儲存 Excel 文件
 
 ## 介紹
@@ -81,11 +75,3 @@ Aspose.Cells 是一個功能強大的 .NET 程式庫，它讓開發人員無需�
 您可以將 Excel 檔案儲存為各種格式，如 XLS、XLSX、CSV、PDF 等。
 ### 我可以在哪裡獲得 Aspose.Cells 的支援？
 訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求幫助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: XLSB ワークブックをプログラムで作成する – 完全 Java 
 url: /ja/java/workbook-operations/create-xlsb-workbook-programmatically-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プログラムでXLSBワークブックを作成 – 完全なJavaガイド
 
 Excelを開かずに **プログラムでXLSBワークブックを作成** したいと思ったことはありませんか？ あなただけではありません。多くの開発者が、プロジェクトIDや所有者、カスタムフラグなどの追加メタデータを保持したバイナリExcelファイルが必要になる場面で壁にぶつかりますが、すべてコードファーストで実現したいと考えています。
@@ -190,8 +186,3 @@ Happy coding!
 - [Create Workbook and Set Custom Paper Size Using Aspose.Cells for Java](/cells/english/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

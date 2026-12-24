@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดรูปแบบเลขทศนิยมแบบกำหนดเองด้วย Aspose.Cells ใน Java
 ปลดล็อกพลังของการจัดรูปแบบตัวเลขแบบ Excel ในแอปพลิเคชัน Java ของคุณโดยใช้ Aspose.Cells คู่มือที่ครอบคลุมนี้จะแนะนำคุณเกี่ยวกับการใช้การจัดรูปแบบตัวเลขทศนิยม (DBNum) ที่กำหนดเอง ทำให้การนำเสนอข้อมูลของคุณแม่นยำและเป็นมืออาชีพ
 
@@ -179,11 +172,3 @@ Aspose.Cells ช่วยให้สามารถใช้งานจริ�
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 ร่วมออกเดินทางกับ Aspose.Cells วันนี้ และปรับปรุงวิธีการจัดการข้อมูล Excel ใน Java ของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

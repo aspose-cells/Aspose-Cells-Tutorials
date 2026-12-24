@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 .NET에서 폭포형 차트를 만드는 방법: 단계별 가이드
 
 ## 소개
@@ -174,11 +167,3 @@ A: 사용 `chart.NSeries[0].UpBars.Area.ForegroundColor` 그리고 `chart.NSerie
 
 **질문: 웹 애플리케이션에서 Aspose.Cells for .NET을 사용할 수 있나요?**
 A: 네, Aspose.Cells for .NET은 웹앱을 포함한 다양한 유형의 애플리케이션에 통합될 수 있습니다. 필요한 권한과 구성이 설정되어 있는지 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

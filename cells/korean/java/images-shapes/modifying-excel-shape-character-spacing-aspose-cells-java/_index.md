@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel 도형의 문자 간격 조절하기
 
 ## 소개
@@ -180,11 +173,3 @@ wb.save(outDir + "/CCSpacing_out.xlsx", SaveFormat.XLSX);
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 Java용 Aspose.Cells를 완벽하게 활용하는 다음 단계로 넘어가 Excel 파일 조작에서 새로운 잠재력을 발견하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chargement et enregistrement de fichiers Excel avec options
 
 ## Introduction
@@ -36,11 +30,3 @@ Découvrez comment désactiver les commentaires révélés de niveau inférieur 
 Apprenez à créer un classeur C# et à charger un fichier Excel en utilisant le calendrier japonais avec Aspose.Cells pour .NET.
 ### [Lire un fichier Excel C# – Comment charger efficacement un classeur Excel en C#](./read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 Apprenez à charger efficacement un classeur Excel en C# avec Aspose.Cells pour .NET. Guide étape par étape inclus.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

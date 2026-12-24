@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用迷你图
 
 ## 介绍
@@ -175,11 +169,3 @@ Console.WriteLine("UsingSparklines executed successfully.");
 
 ### 有免费试用吗？
 是的，您可以下载 Aspose.Cells 的免费试用版 [这里](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

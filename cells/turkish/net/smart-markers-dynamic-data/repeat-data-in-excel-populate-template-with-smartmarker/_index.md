@@ -24,10 +24,6 @@ title: Excel'de verileri tekrarlama – SmartMarker ile şablonu doldur
 url: /tr/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de veri tekrarı – SmartMarker ile şablonu doldurma
 
 Hiç **Excel'de veri tekrarlama** ihtiyacı duydunuz mu ama manuel kopyala‑yapıştırdan nasıl kaçınacağınızı bilemediniz mi? Yalnız değilsiniz. Birçok raporlama senaryosunda, otomatik olarak satırlara genişlemesi gereken bir öğe listesi vardır ve bunu elle yapmak hata kaynağıdır.
@@ -210,8 +206,3 @@ class Program
 ## Sonuç
 
 Artık **excel'de veri tekrarlama** işlemini SmartMarkerProcessor sayesinde verimli bir şekilde yapmayı biliyorsunuz. Basit bir veri nesnesi tanımlayarak, bir şablon çalışma kitabı yükleyerek ve `Process` metodunu çağırarak **excel şablonunu doldurabilir**, **excel'de satırları tekrarlayabilir** ve genel olarak **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

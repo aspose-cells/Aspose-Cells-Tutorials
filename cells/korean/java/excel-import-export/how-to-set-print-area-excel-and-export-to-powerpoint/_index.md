@@ -34,10 +34,6 @@ title: Excel에서 인쇄 영역 설정하고 PowerPoint로 내보내는 방법
 url: /ko/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 인쇄 영역 설정 및 PowerPoint로 내보내기
 
 슬라이드 데크에 데이터를 공유하기 전에 **Excel 인쇄 영역 설정**이 필요하다면, 이 튜토리얼에서 정확히 어떻게 하는지 보여드립니다. 인쇄 영역을 구성하고, **Excel을 PPTX로 내보내기**하면서 텍스트 상자를 편집 가능하게 유지하는 방법을 확인할 수 있습니다. 결과물인 PowerPoint는 추가 편집이 바로 가능합니다.
@@ -159,17 +155,10 @@ public class ExportEditableShapesToPptx {
 
 ---
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area Excel Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

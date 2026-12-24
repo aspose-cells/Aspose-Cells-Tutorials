@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-lijstobjecten maken met Aspose.Cells .NET
 
 Het maken van dynamische en interactieve Excel-werkbladen is essentieel voor effectieve data-analyse, rapportage en automatiseringstaken. Met Aspose.Cells voor .NET kunt u lijstobjecten, zoals tabellen met totalen en filters, efficiënt programmatisch toevoegen aan uw Excel-bestanden. Deze stapsgewijze handleiding laat zien hoe u Aspose.Cells gebruikt om lijstobjecten in Excel te maken en te bewerken.
@@ -167,12 +160,3 @@ In deze tutorial heb je geleerd hoe je Excel-lijstobjecten kunt maken en configu
 - [Gratis proefversie en tijdelijke licentie](https://releases.aspose.com/cells/net/)
 
 Ontdek deze bronnen om je kennis en vaardigheden met Aspose.Cells verder te vergroten. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

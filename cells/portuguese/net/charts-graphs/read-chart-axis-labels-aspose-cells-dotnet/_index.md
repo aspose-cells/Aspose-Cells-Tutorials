@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como ler rótulos de eixos de gráficos usando Aspose.Cells para .NET
 
 ## Introdução
@@ -164,11 +157,3 @@ Para uma exploração mais aprofundada, considere explorar recursos mais avança
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Embarque em sua jornada com o Aspose.Cells hoje mesmo e libere o potencial da manipulação de arquivos do Excel no .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إعدادات الطباعة في Excel باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -183,11 +176,3 @@ workbook.save(outDir + "HandlingPrintErrors_andPageOrder_out.xls");
    - تحقق من تكوينات إعدادات الطباعة، مثل حجم الصفحة، والاتجاه، والهوامش، للتأكد من أنها تتطابق مع توقعاتك.
 4. **هل Aspose.Cells مناسب لمعالجة Excel على نطاق واسع؟**
    - بالتأكيد! صُمم للتعامل مع مجموعات البيانات الكبيرة بكفاءة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

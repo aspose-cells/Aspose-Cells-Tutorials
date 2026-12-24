@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Укажите совместимость файла Excel программным способом в .NET
 
 ## Введение
@@ -248,11 +242,3 @@ Aspose.Cells — это библиотека .NET, призванная помо
 
 ### Могу ли я настроить форматирование ячеек, выходящее за рамки высоты и ширины строки?  
 Конечно! Aspose.Cells позволяет расширенное форматирование ячеек. Вы можете изменить стили шрифтов, цвета, границы, форматы чисел и многое другое через `Style` сорт.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

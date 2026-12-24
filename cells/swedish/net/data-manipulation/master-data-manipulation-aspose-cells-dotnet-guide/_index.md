@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Omfattande guide: Datamanipulation med Aspose.Cells .NET
 
 ## Introduktion
@@ -226,11 +219,3 @@ För att utforska Aspose.Cells funktioner ytterligare, överväg:
 
 4. **Kan jag anpassa utdataformatet för mina rapporter?**
    - Absolut! Aspose.Cells erbjuder omfattande formateringsalternativ för att skräddarsy dina rapporter efter behov.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

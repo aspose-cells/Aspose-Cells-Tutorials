@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimize Excel Operations in .NET with Aspose.Cells: Mastering Shared Formulas
 
 ## Introduction
@@ -174,12 +167,3 @@ By mastering shared formulas in Aspose.Cells for .NET, you empower your applicat
 - Support Forum: [Aspose Community Support](https://forum.aspose.com/c/cells/9)
 
 Start implementing these techniques in your next project to see how Aspose.Cells can enhance your data processing capabilities!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

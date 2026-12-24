@@ -31,10 +31,6 @@ title: Как создать книгу Excel с умными маркерами
 url: /ru/net/smart-markers-dynamic-data/how-to-create-excel-workbook-with-smart-markers-for-a-dynami/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать рабочую книгу excel с smart markers для динамического excel‑отчёта
 
 Если вам нужно **создать рабочую книгу excel** программно, это руководство покажет, как именно. Используя smart markers, вы можете **вставлять данные в excel** без написания кода построчно по ячейкам, что делает генерацию **динамического excel‑отчёта** быстрой и удобной в обслуживании.
@@ -211,8 +207,3 @@ Smart markers требуют источник данных, структура �
 - [Создать рабочую книгу Excel программно с использованием Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [Создать рабочую книгу Excel C# – Полное руководство по вставке массивов в ячейки](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
 - [Создать рабочую книгу Excel и записать данные в C# – Полное пошаговое руководство](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

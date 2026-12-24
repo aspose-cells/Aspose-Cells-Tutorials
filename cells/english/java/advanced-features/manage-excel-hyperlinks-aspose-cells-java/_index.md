@@ -64,10 +64,6 @@ url: /java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to manage Excel hyperlinks with aspose cells java
 
 ## Introduction
@@ -266,12 +262,3 @@ These examples illustrate **how to use aspose cells java** to streamline Excel�
 - [How to Add Hyperlink Excel Using Aspose.Cells for Java – Step‑By‑Step Guide](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [How to Find Hidden External Links in Excel Workbooks Using Aspose.Cells for Java](/cells/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-java/)
 - [Handling Large Excel Files Efficiently in Java with Aspose.Cells](/cells/java/performance-optimization/aspose-cells-java-large-excel-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

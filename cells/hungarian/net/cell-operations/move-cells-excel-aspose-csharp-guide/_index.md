@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan lehet cellatartományt áthelyezni Excelben az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -196,11 +189,3 @@ Fedezze fel az Aspose.Cells egyéb funkcióit, például a képletszámításoka
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével most már képes leszel hatékonyan használni az Aspose.Cells for .NET-et a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

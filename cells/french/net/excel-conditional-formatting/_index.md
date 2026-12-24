@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mise en forme conditionnelle Excel
 
 ## Introduction
@@ -25,8 +19,6 @@ Avec Aspose.Cells pour .NET, appliquer une mise en forme conditionnelle est incr
 
 Envie d'explorer plus d'exemples ? Plongez dans le [application de la mise en forme conditionnelle à l'exécution dans Excel](./applying-conditional-formatting-at-runtime/) guide pour maîtriser cette fonctionnalité.
 
-
-
 ## Tutoriels de mise en forme conditionnelle Excel
 ### [Application de la mise en forme conditionnelle à l'exécution dans Excel](./applying-conditional-formatting-at-runtime/)
 Découvrez comment appliquer la mise en forme conditionnelle au moment de l'exécution dans Excel avec Aspose.Cells pour .NET dans ce guide complet étape par étape.
@@ -35,11 +27,3 @@ Apprenez à créer une mise en forme conditionnelle dans Excel à l'aide d'Aspos
 
 ### [Créer un classeur Excel C# – Guide étape par étape avec mise en forme conditionnelle](./create-excel-workbook-c-step-by-step-guide-with-conditional/)
 Apprenez à créer un classeur Excel en C# et à appliquer la mise en forme conditionnelle grâce à un guide détaillé pas à pas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

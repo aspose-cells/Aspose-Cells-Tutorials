@@ -23,10 +23,6 @@ title: 'Ràng buộc dữ liệu mẫu trong Excel: Điền mẫu bằng C#'
 url: /vi/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ràng buộc dữ liệu mẫu trong Excel – Điền mẫu bằng C#
 
 Bạn đã bao giờ tự hỏi làm thế nào để **ràng buộc dữ liệu mẫu** trong Excel mà không phải viết vô số vòng lặp VBA? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần điền một báo cáo Excel từ mã, đặc biệt khi bố cục đã được thiết kế sẵn. Tin tốt? Chỉ với vài dòng C# bạn có thể điền một mẫu Excel, tự động hoá báo cáo Excel, và tạo báo cáo từ mẫu trong vài giây.
@@ -251,8 +247,3 @@ Thử nghiệm, gặp lỗi, rồi sửa chúng—bởi vì đó là cách bạn
 Có câu hỏi hoặc kịch bản khó khăn? Để lại bình luận bên dưới, và chúc bạn coding vui vẻ! 
 
 ![ví dụ ràng buộc dữ liệu mẫu trong Excel](https://example.com/images/template-data-binding.png "ví dụ ràng buộc dữ liệu mẫu trong Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

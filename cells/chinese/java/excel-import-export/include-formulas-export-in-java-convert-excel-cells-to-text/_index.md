@@ -60,10 +60,6 @@ title: 在 Java 中包含公式导出 – 将 Excel 单元格转换为文本
 url: /zh/java/excel-import-export/include-formulas-export-in-java-convert-excel-cells-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中包含公式导出 – 将 Excel 单元格转换为文本
 
 是否曾在从 Excel 工作簿提取数据时需要 **include formulas export**？也许您正在构建一个报告服务，需要在提供整洁的文本块的同时保留原始公式。在这种情况下，您来对地方了。本指南将教您如何使用 Aspose.Cells for Java 将 Excel 单元格转换为纯文本——*包括*任何嵌入的公式。
@@ -272,8 +268,3 @@ eto.setSeparator(',');
 - [如何使用 Aspose.Cells Java 创建并导出 Excel 为 HTML | 工作簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [如何使用 Aspose.Cells 将 Excel 转换为 PDF（Java）&#58; 步骤指南](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 将 Excel 工作簿导出为图像&#58; 步骤指南](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

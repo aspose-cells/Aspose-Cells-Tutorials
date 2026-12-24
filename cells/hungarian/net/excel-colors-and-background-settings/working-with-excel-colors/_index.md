@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programozott munka az Excel színeivel
 
 ## Bevezetés
@@ -158,11 +152,3 @@ Abszolút! Támogatást kaphatsz az Aspose fórumon, amelyhez hozzáférhetsz. [
 
 ### Kaphatok ideiglenes licencet az Aspose.Cells-hez?
 Igen, az Aspose lehetővé teszi ideiglenes licenc beszerzését értékelési célokra. Megtalálhatja [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

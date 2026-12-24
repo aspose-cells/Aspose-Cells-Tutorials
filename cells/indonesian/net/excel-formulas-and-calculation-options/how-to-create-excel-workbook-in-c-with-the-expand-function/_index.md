@@ -38,10 +38,6 @@ title: Cara membuat workbook Excel di C# dengan fungsi EXPAND
 url: /id/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-with-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Workbook Excel di C# dengan Fungsi EXPAND
 
 Jika Anda perlu **membuat workbook Excel** secara programatis, panduan ini menunjukkan solusi lengkap yang siap dijalankan. Anda akan melihat cara **mengisi kolom dengan angka**, menerapkan fungsi **EXPAND** untuk menyebarkan data secara horizontal, **memaksa perhitungan formula**, dan akhirnya **menyimpan workbook sebagai XLSX**.  
@@ -211,8 +207,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Menghitung Cotangent di Excel dengan C# – Buat Workbook, Gunakan EXPAND](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [Cara Menggunakan WRAPCOLS di C# – Buat Workbook Excel dengan Fungsi Wrap](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Cara Membuat dan Menyimpan Workbook Excel sebagai ODS Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

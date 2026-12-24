@@ -51,10 +51,6 @@ title: Hur man skapar arbetsblad med Smart Markers – Fullständig Java‑guide
 url: /sv/java/templates-reporting/how-to-generate-worksheets-with-smart-markers-full-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så genererar du kalkylblad med Smart Markers – Fullständig Java‑guide
 
 Har du någonsin undrat **hur man genererar kalkylblad** automatiskt från en enda Excel‑mall? Du är inte ensam. Många utvecklare stöter på problem när de behöver ett separat blad för varje objekt i en lista—tänk anställdarapporter, månatliga uttalanden eller produktkataloger. Den goda nyheten? Smart markers låter dig göra det med bara några rader kod.
@@ -219,7 +215,6 @@ Känn dig fri att experimentera—byt ut `Employee`‑listan mot kunder, order e
 
 ---
 
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -227,8 +222,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [How to Automate Excel Smart Markers with Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [How to Add Worksheets in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

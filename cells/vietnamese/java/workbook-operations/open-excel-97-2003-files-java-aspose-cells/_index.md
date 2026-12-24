@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách mở tệp Microsoft Excel 97/2003 trong Java bằng Aspose.Cells
 
 ## Giới thiệu
@@ -146,11 +139,3 @@ A: Ghé thăm chính thức [Tài liệu Aspose](https://reference.aspose.com/ce
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Bắt đầu quản lý các tệp Excel trong Java với Aspose.Cells ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

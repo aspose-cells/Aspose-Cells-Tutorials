@@ -55,10 +55,6 @@ title: Jak eksportować wykresy – Kompletny przewodnik PowerPoint C#
 url: /pl/net/chart-rendering-and-conversion/how-to-export-charts-complete-powerpoint-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak eksportować wykresy – Kompletny przewodnik PowerPoint C#
 
 Zastanawiałeś się kiedyś **jak eksportować wykresy** z prezentacji PowerPoint bez utraty możliwości ich późniejszej edycji? Nie jesteś jedyny. W wielu przepływach raportowania dane wykresów znajdują się wewnątrz pliku PPTX, a po przekazaniu pliku odbiorca często musi zmienić wartość lub etykietę. Dobrą wiadomością jest to, że kilka linii C# pozwala zachować możliwość edycji, a jednocześnie można wyeksportować osadzone obiekty OLE.
@@ -231,8 +227,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak eksportować wykresy Excel do PDF przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Jak konwertować wykresy Excel do SVG przy użyciu Aspose.Cells dla .NET (Przewodnik krok po kroku)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Jak zastosować motywy do wykresów Excel przy użyciu Aspose.Cells .NET: Przewodnik krok po kroku](/cells/english/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

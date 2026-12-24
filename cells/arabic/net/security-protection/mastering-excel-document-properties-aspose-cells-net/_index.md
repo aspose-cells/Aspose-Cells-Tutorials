@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان خصائص مستندات Excel باستخدام Aspose.Cells لـ .NET
 
 في عالمنا اليوم الذي يعتمد على البيانات، تُحسّن إدارة خصائص المستندات في Excel تنظيمها وإمكانية الوصول إليها بشكل كبير. سيُعلّمك هذا البرنامج التعليمي كيفية إضافة خصائص مستندات مخصصة واسترجاعها باستخدام **Aspose.Cells لـ .NET**—مكتبة قوية مصممة لتحسين قدرات إدارة ملفات Excel الخاصة بك.
@@ -176,11 +169,3 @@ A5: في حين يركز هذا الدليل على الخصائص المخصص�
 - **يدعم**:انضم إلى [منتدى أسبوزي](https://forum.aspose.com/c/cells/9) للحصول على الدعم والتوجيه المجتمعي.
 
 من خلال إتقان هذه القدرات، ستكون مجهزًا بشكل جيد للتعامل مع مهام إدارة ملفات Excel المتقدمة باستخدام Aspose.Cells مع .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

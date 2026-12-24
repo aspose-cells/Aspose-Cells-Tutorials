@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel 시트를 이미지로 변환하는 방법
 
 ## 소개
@@ -209,11 +202,3 @@ EMF(Enhanced Metafile) 형식은 높은 품질을 유지하고 벡터 그래픽�
 
 ### 3. 렌더링할 때 이미지 해상도를 조정할 수 있나요?
 네, 설정할 수 있습니다 `Resolution` 에 있는 재산 `ImageOrPrintOptions` 출력 해상도를 사용자 정의합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

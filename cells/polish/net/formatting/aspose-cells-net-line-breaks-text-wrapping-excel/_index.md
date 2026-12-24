@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementacja podziałów wierszy i zawijania tekstu w programie Excel przy użyciu Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -163,11 +156,3 @@ W celu dalszego eksplorowania możesz eksperymentować z różnymi stylami i for
 - **Kup licencję:** Zapoznaj się z opcjami licencjonowania na ich stronie [strona zakupu](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna i licencja tymczasowa:** Wypróbuj funkcje bez zobowiązań na [Sekcja tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie:** Dołącz do forum społeczności, aby uzyskać wsparcie i dyskusje na temat Aspose.Cells na ich stronie [strona forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

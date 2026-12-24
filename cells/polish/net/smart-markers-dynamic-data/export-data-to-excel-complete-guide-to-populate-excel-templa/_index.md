@@ -45,10 +45,6 @@ title: Eksport danych do Excela – Kompletny przewodnik po wypełnianiu szablon
 url: /pl/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksport danych do Excela – Pełny przewodnik ze Smart Markers
 
 Zastanawiałeś się kiedyś, jak **eksportować dane do Excela** bez pisania setek linii kodu szablonowego? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy muszą wypełnić istniejący szablon arkusza kalkulacyjnego danymi hierarchicznymi — pomyśl o raportach master‑detail, fakturach czy podsumowaniach zamówień. Dobra wiadomość? Dzięki Smart Markers w Aspose.Cells możesz **wypełnić szablon Excela** jednym wywołaniem, automatycznie **dodać arkusz szczegółowy**, a na koniec **zapisz skoroszyt xlsx** bez żadnych problemów.
@@ -212,8 +208,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Automate Excel Workbooks with Aspose.Cells .NET: Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Master Aspose.Cells .NET Smart Markers for Data Integration in Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

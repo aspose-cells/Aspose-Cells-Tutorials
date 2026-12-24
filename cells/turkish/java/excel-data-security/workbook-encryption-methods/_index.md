@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Kitabı Şifreleme Yöntemleri
-
 
 ## Çalışma Kitabı Şifreleme Yöntemlerine Giriş
 
@@ -104,11 +97,3 @@ Hayır, doğru şifre olmadan şifrelenmiş bir çalışma kitabının şifresin
 ### Aspose.Cells for Java diğer dosya formatları için şifrelemeyi destekliyor mu?
 
 Java için Aspose.Cells öncelikle Excel çalışma kitaplarına odaklanır, ancak diğer dosya biçimleri için de şifreleme desteği sunabilir. Daha fazla ayrıntı için belgelere bakın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

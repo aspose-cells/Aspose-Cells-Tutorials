@@ -12,12 +12,6 @@ url: /nl/java/cell-operations/aspose-cells-java-data-retrieval-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose cells performance: Excel-celgegevens ophalen met Java
 
 ## Introductie
@@ -231,11 +225,3 @@ A: Gebruik `LoadOptions.setLoadFilter(new LoadFilter())` om de rijen/kolommen di
 **Laatst bijgewerkt:** 2026-03-07  
 **Getest met:** Aspose.Cells 25.3  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

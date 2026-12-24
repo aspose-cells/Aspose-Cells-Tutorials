@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm liên kết vào URL trong Excel
 
 ## Giới thiệu
@@ -107,11 +101,3 @@ Aspose.Cells cung cấp một bộ tính năng mạnh mẽ để tạo, xử lý
 Chắc chắn rồi! Bạn có thể thiết lập các thuộc tính định dạng ô để thay đổi phông chữ, màu sắc hoặc kiểu bằng thư viện Aspose.Cells.
 ### Có cộng đồng nào hỗ trợ Aspose.Cells không?  
 Vâng! Hãy xem thử [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9) để được trợ giúp và tư vấn từ cộng đồng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

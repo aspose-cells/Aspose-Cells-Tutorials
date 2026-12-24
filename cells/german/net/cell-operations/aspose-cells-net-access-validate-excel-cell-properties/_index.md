@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So greifen Sie mit Aspose.Cells für .NET auf Zelleneigenschaften in Excel zu und validieren sie
 
 ## Einführung
@@ -168,11 +161,3 @@ A: Ja, Sie können neue erstellen und anwenden `Validation` Objekte nach Bedarf 
 - [Community-Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Wenn Sie weitere Hilfe benötigen, können Sie gerne in die Dokumentation oder die Community-Foren eintauchen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

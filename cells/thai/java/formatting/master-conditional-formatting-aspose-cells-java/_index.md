@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การใช้งาน Aspose.Cells ใน Java: เรียนรู้การจัดรูปแบบตามเงื่อนไขด้วยสูตร
 
 ## การแนะนำ
@@ -232,11 +225,3 @@ A: แม้ว่าจะครอบคลุม แต่ฟังก์ช�
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 หากปฏิบัติตามขั้นตอนและทรัพยากรเหล่านี้ คุณจะพร้อมนำ Aspose.Cells สำหรับ Java ไปใช้กับโปรเจ็กต์ของคุณได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

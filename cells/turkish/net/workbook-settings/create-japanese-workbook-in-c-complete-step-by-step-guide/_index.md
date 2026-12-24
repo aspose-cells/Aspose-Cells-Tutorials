@@ -20,10 +20,6 @@ title: C#'ta Japon Çalışma Kitabı Oluşturma – Tam Adım Adım Rehber
 url: /tr/net/workbook-settings/create-japanese-workbook-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Japon Çalışma Kitabı Oluşturma – Tam Adım‑Adım Kılavuz
 
 C#'ta **Japanese workbook** oluşturmanız gerektiğinde ama hangi ayarları değiştirmeniz gerektiğinden emin olmadığınız oldu mu? Yalnız değilsiniz; dönem‑tabanlı tarihleri yönetmek bir labirentte dolaşmak gibi hissettirebilir, özellikle varsayılan Gregoryen takvim yeterli gelmediğinde.  
@@ -230,8 +226,3 @@ Ticari bir kütüphane kullanamıyorsanız, OpenXML ve özel bir dönem ayrışt
 - **Pro tip:** `workbook.Settings.CultureInfo` ayarını tarih dizeleri yazmadan **önce** yapın. Daha sonra değiştirmek mevcut hücreleri geriye dönük olarak yeniden yorumlamaz.  
 - **Watch out:** `Console.WriteLine` içindeki varsayılan `DateTime` formatı mevcut iş parçacığı kültürüne saygı gösterir. Sabit bir ISO formatına ihtiyacınız varsa `date:yyyy-MM-dd` kullanın.  
 - **Performance note:** Binlerce satır işliyorsanız, kültür ve takvim ayarlarını workbook seviyesinde bir kez toplu olarak ayarlayın—her seferinde değiştirmeyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

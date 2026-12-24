@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके वर्कशीट में विशिष्ट कॉलम सुरक्षित करें
 
 ## परिचय
@@ -109,12 +103,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 हां, आप कई कक्षों या स्तंभों में लूप कर सकते हैं और उन्हें उसी तरह अनलॉक कर सकते हैं, जैसे हमने वर्कशीट में सभी स्तंभों को अनलॉक किया था।
 ### क्या मैं अलग-अलग कॉलमों पर अलग-अलग सुरक्षा सेटिंग्स लागू कर सकता हूँ?
 हां, आप शैलियों और सुरक्षा झंडों के संयोजन का उपयोग करके विभिन्न स्तंभों या कक्षों पर अलग-अलग सुरक्षा सेटिंग्स लागू कर सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Aspose ile adlandırılmış aralık oluşturma ve Java çalışma kitab�
 url: /tr/java/tables-structured-references/how-to-create-named-range-aspose-and-manage-tables-in-a-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose ile adlandırılmış aralık oluşturma ve Java çalışma kitabında tabloları yönetme
 
 Java'da Excel dosyalarıyla çalışırken **create named range aspose**'a ihtiyacınız varsa, bu öğretici size çalıştırmaya hazır bir çözüm gösterir. Bir tablo eklemeyi, tabloya bir görüntüleme adı vermeyi, ayrı bir adlandırılmış aralık tanımlamayı, ad çakışmasını ele almayı ve sonunda **save workbook xlsx**'i göreceksiniz. Sonunda, projenize kopyalayabileceğiniz işlevsel bir **aspose workbook example** elde edeceksiniz.
@@ -195,8 +191,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells Java ile Çalışma Kitabı Kapsamında Adlandırılmış Aralık Uygulama Rehberi – Gelişmiş Excel Veri Yönetimi](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Stil Adlandırılmış Aralık Oluşturma – Excel Aspose Cells Java](/cells/english/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Aspose.Cells for Java ile Excel Çalışma Kitabını SVG Olarak Oluşturma ve Kaydetme](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

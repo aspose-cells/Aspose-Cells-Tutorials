@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implémenter la validation des données de nombres entiers dans Excel avec Aspose.Cells pour Java
 
 ## Introduction
@@ -187,11 +180,3 @@ Les prochaines étapes pourraient inclure l’exploration d’autres types de va
 - **Essai gratuit :** https://releases.aspose.com/cells/java/
 - **Licence temporaire :** https://purchase.aspose.com/temporary-license/
 - **Soutien:** https://forum.aspose.com/c/cells/9
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

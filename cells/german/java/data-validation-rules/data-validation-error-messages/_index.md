@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fehlermeldungen zur Datenvalidierung
-
 
 ## Einführung in Fehlermeldungen zur Datenvalidierung: Ein umfassender Leitfaden
 
@@ -109,11 +102,3 @@ Ja, Sie können den Prozess der Generierung von Fehlermeldungen basierend auf be
 ### Wie kann ich Validierungsfehler in meiner Anwendung ordnungsgemäß behandeln?
 
 Sie können Validierungsfehler erkennen und den Benutzern benutzerdefinierte Fehlermeldungen anzeigen, die sie bei der Korrektur ihrer Eingaben unterstützen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

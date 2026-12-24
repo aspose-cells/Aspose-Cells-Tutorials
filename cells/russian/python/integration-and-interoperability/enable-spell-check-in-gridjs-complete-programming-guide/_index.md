@@ -62,10 +62,6 @@ title: Включить проверку орфографии в GridJs – П�
 url: /ru/python/integration-and-interoperability/enable-spell-check-in-gridjs-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Включение проверки орфографии в GridJs – Полное руководство по программированию
 
 Когда‑нибудь задавались вопросом **как включить проверку орфографии** для листа GridJs, не копаясь в бесконечных документах? Вы не одиноки. В этом руководстве мы пройдем пошагово, как включить spell‑check, активировать проверку синтаксиса, задать язык для проверки орфографии и, наконец, получить JSON конфигурации клиента, чтобы вы могли изучить или сохранить настройки.
@@ -285,7 +281,6 @@ python gridjs_helpers.py
 
 ![Скриншот панели настроек GridJs с включённой проверкой орфографии](https://example.com/images/enable-spell-check.png "Включить проверку орфографии в настройках GridJs")
 
-
 ## Что вам следует изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
@@ -293,8 +288,3 @@ python gridjs_helpers.py
 - [Как установить язык в файлах Excel с использованием Aspose.Cells .NET для поддержки нескольких языков](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [Как проверить защиту паролем листа в Excel с помощью Aspose.Cells для .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
 - [Как проверить блокировки проекта VBA в файлах Excel с использованием Aspose.Cells для .NET](/cells/english/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

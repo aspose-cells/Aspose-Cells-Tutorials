@@ -36,10 +36,6 @@ title: Πώς να εξάγετε το Excel σε HTML διατηρώντας τ
 url: /el/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-while-preserving-frozen-panes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Excel σε HTML με διατήρηση των παγωμένων περιοχών
 
 Αν χρειάζεστε να εξάγετε το Excel σε HTML και να διατηρήσετε τις παγωμένες περιοχές ορατές, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε. Θα μάθετε πώς να μετατρέψετε το Excel σε HTML, να αποθηκεύσετε το βιβλίο εργασίας ως HTML και να διατηρήσετε τις παγωμένες περιοχές χωρίς επιπλέον επεξεργασία.
@@ -187,8 +183,3 @@ class Program
 - [Αποθήκευση Excel ως HTML με Παγωμένες Περιοχές – Πλήρης Οδηγός C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
 - [Πώς να Εξάγετε Excel σε HTML – Διατήρηση Παγωμένων Περιοχών σε C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Εξαγωγή Excel σε HTML – Διατήρηση Παγωμένων Γραμμών σε C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

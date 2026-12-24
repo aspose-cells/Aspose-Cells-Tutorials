@@ -49,12 +49,6 @@ url: /java/advanced-excel-charts/chart-interactivity/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add data labels to Excel chart and change chart type – Aspose.Cells Java
 
 Interactive charts give your Excel reports a new level of insight, and **how to add tooltips** makes the information instantly readable. In this tutorial you’ll learn how to **add data labels to Excel chart**, **change the chart type**, and create interactive Java solutions with Aspose.Cells. We’ll also show you how to add tooltips and a simple drill‑down hyperlink so your audience can explore the data in depth.
@@ -211,12 +205,3 @@ You now know how to **add data labels to Excel chart**, **change Excel chart typ
 - [How to Modify Excel Charts and Data Labels Using Aspose.Cells for Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Extract Excel Chart Axis Labels Using Aspose.Cells Java: A Comprehensive Guide](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
 - [Create Bubble Charts in Excel Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

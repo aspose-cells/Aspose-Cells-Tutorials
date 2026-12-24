@@ -68,10 +68,6 @@ title: Jak sumować wiersz przy użyciu Aspose.Cells GridJs w Pythonie
 url: /pl/python/workbook-operations/how-to-sum-row-with-aspose-cells-gridjs-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak sumować wiersz przy użyciu Aspose.Cells GridJs w Pythonie
 
 Zastanawiałeś się kiedyś **jak sumować wiersz** w ogromnym arkuszu Excel bez obciążania przeglądarki? Nie jesteś sam — siatki danych o dużej objętości mogą stać się powolne w mgnieniu oka. Dobra wiadomość? Dzięki Aspose.Cells GridJs możesz leniwie ładować wiersze, dodać własne menu kontekstowe GridJs i natychmiast obliczyć sumę wiersza bezpośrednio w przeglądarce.  
@@ -277,17 +273,10 @@ Mając ten wzorzec, możesz rozszerzyć siatkę o inne obliczenia na poziomie wi
 
 Masz pomysł, który chciałbyś wypróbować? Może sumowanie tylko widocznych wierszy po filtracji, albo grupowanie wierszy przed sumowaniem? Dodaj komentarz poniżej i kontynuujmy dyskusję. Szczęśliwego kodowania!
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [How to Delete an Excel Row Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [How to Hide Row and Column Headers in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
 - [How to Ungroup Rows & Columns in Excel using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

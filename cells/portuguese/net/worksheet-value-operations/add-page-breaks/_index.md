@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar quebras de página na planilha usando Aspose.Cells
 
 ## Introdução
@@ -80,12 +74,3 @@ Você pode remover uma quebra de página usando o `HouizontalPageBreaks.RemoveAt
 O Aspose.Cells não fornece um recurso automático para adicionar quebras de página com base no tamanho do conteúdo, mas você pode calcular programaticamente onde as quebras devem ocorrer com base na contagem de linhas/colunas.
 ### Posso definir quebras de página com base em um intervalo específico de células?
 Sim, você pode especificar quebras de página para qualquer célula ou intervalo fornecendo a referência de célula correspondente, como "A1" ou "B15".
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

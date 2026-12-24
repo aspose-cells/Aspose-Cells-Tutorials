@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как применить стили ячеек в Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -187,11 +180,3 @@ workbook.Save("StyledExcelFile.xls", SaveFormat.Excel97To2003);
 - **Поддерживать**: [Форум сообщества](https://forum.aspose.com/c/cells/9)
 
 Следуя этому руководству, вы на пути к освоению применения стилей ячеек в Excel с использованием Aspose.Cells для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,12 +66,6 @@ url: /id/java/automation-batch-processing/automate-excel-tasks-aspose-cells-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengotomatiskan Excel dengan Aspose.Cells untuk Java
 
 ## Pendahuluan
@@ -236,17 +230,8 @@ Kelas `WorkbookOptions` mengonfigurasi perilaku workbook, dan enum `MemorySettin
 **Diuji Dengan:** Aspose.Cells for Java 25.3  
 **Penulis:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Tutorial Otomatisasi Excel dan Pemrosesan Batch untuk Aspose.Cells Java](/cells/java/automation-batch-processing/)
 - [Menguasai Otomatisasi Excel dengan Aspose.Cells untuk Java: Membuat dan Melindungi Workbook dengan Mudah](/cells/java/automation-batch-processing/master-excel-automation-aspose-cells-java/)
 - [Menangani File Excel Besar Secara Efisien di Java dengan Aspose.Cells](/cells/java/performance-optimization/aspose-cells-java-large-excel-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Учебное пособие по Java Aspose.Cells: как эффективно читать и проверять файлы ODS
 
 В сегодняшней быстро меняющейся бизнес-среде эффективная обработка данных электронных таблиц имеет решающее значение для принятия решений и отчетности. Файлы OpenDocument Spreadsheet (ODS) могут быть сложными для управления без правильных инструментов. Это руководство проведет вас через использование Aspose.Cells для Java для беспрепятственного чтения и проверки файлов ODS.
@@ -192,11 +185,3 @@ if (cell.getValidation() != null) {
 - **Бесплатная пробная версия:** [Бесплатная пробная версия Aspose Cells](https://releases.aspose.com/cells/java/)
 - **Временная лицензия:** [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки:** [Поддержка Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

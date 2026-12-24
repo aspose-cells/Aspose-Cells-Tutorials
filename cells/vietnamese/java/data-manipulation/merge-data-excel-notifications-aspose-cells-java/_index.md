@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai Aspose.Cells Java để hợp nhất dữ liệu với thông báo
 
 ## Giới thiệu
@@ -221,12 +214,3 @@ Sau đây là một số tình huống thực tế có thể áp dụng việc h
 ## Phần kết luận
 
 Bằng cách làm theo hướng dẫn này, bạn đã học cách sử dụng Aspose.Cells for Java hiệu quả để hợp nhất dữ liệu vào các mẫu Excel trong khi nhận thông báo theo thời gian thực. Chức năng này vô cùng hữu ích trong các tình huống yêu cầu cập nhật nội dung động với sự giám sát ở từng bước.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

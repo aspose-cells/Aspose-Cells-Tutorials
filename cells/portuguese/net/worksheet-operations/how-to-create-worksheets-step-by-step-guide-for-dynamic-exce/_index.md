@@ -22,10 +22,6 @@ title: Como Criar Planilhas – Guia Passo a Passo para Geração Dinâmica de E
 url: /pt/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Criar Planilhas – Tutorial Completo em C#
 
 Já se perguntou **como criar planilhas** rapidamente sem abrir o Excel manualmente toda vez? Você não está sozinho. Muitos desenvolvedores encontram dificuldades quando precisam **gerar planilhas Excel** a partir de fontes de dados e desejam que cada planilha tenha um nome significativo e dinâmico. A boa notícia? Com Aspose.Cells você pode automatizar todo o processo, **processar a planilha mestre**, e finalmente **salvar a pasta de trabalho como XLSX** em apenas algumas linhas de código.
@@ -266,8 +262,3 @@ Cada uma dessas extensões se baseia no mesmo conceito de **process master sheet
 Abordamos todo o pipeline: desde a inicialização de uma pasta de trabalho, inserção de um smart‑marker, configuração de **nomes de planilhas dinâmicos**, processamento da planilha mestre para **gerar planilhas Excel**, e finalmente **salvar a pasta de trabalho como XLSX**. O exemplo está completo, executável e demonstra as melhores práticas tanto de desempenho quanto de manutenção.  
 
 Experimente, ajuste o padrão de nomenclatura, alimente-o com dados reais de negócios e veja sua automação Excel decolar. Se encontrar algum problema, deixe um comentário abaixo — feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการเวิร์กชีต Excel ด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -157,11 +151,3 @@
 
 ### [วิธีสร้างหลายแผ่นงานในไฟล์ Excel ด้วย C#](./how-to-create-multiple-sheets-in-an-excel-file-using-c/)
 เรียนรู้วิธีสร้างหลายแผ่นงานในไฟล์ Excel ด้วย C# โดยใช้ Aspose.Cells สำหรับ .NET อย่างง่ายและรวดเร็ว
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

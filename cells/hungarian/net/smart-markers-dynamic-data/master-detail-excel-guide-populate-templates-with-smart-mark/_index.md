@@ -74,10 +74,6 @@ title: Mester‑részlet Excel útmutató – sablonok kitöltése okos jelölő
 url: /hu/net/smart-markers-dynamic-data/master-detail-excel-guide-populate-templates-with-smart-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # master detail excel – Excel sablon feltöltése Smart Markerekkel
 
 Gondolkodtál már azon, hogyan készíthetsz **master detail excel** jelentést anélkül, hogy a manuális másolás‑beillesztésben fulladoznál? Nem vagy egyedül. Sok vállalkozásban naponta szükség van egy master‑detail jelentésre – gondolj csak a tételes számlákra vagy a termékkatalógusra a specifikációkkal. A jó hír? Néhány C# sorral **populate excel template** fájlokat tölthetsz fel automatikusan, hagyva, hogy a Smart Markerek végezzék a nehéz munkát.
@@ -244,8 +240,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódnak a bemutatóban bemutatott techn
 - [Dinamikus Excel jelentések generálása Aspose.Cells .NET Smart Markerekkel](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Mesteri dinamikus Excel jelentés: Smart Markerek és diagramok Aspose.Cells for .NET használatával](/cells/english/net/templates-reporting/dynamic-excel-reports-aspose-cells-net/)
 - [Mesteri Aspose.Cells .NET Smart Markerek adatintegrációhoz Excelben](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

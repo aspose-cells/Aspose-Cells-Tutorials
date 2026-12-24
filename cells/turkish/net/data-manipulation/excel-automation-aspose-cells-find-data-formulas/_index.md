@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel Veri ve Formül Aramalarını Otomatikleştirin
 
 ## giriiş
@@ -168,11 +161,3 @@ Bu teknikleri bugün uygulamaya çalışın ve otomatik Excel işlemlerinin güc
 - **Ücretsiz Deneme:** Aspose.Cells'i ücretsiz deneme sürümüyle deneyin [Aspose Sürümleri](https://releases.aspose.com/cells/net/).
 - **Geçici Lisans:** Değerlendirme için geçici erişim elde edin [Geçici Lisans](https://purchase.aspose.com/temporary-license/).
 - **Destek:** Ortak sorunlar ve çözümler hakkında tartışmaya katılın [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

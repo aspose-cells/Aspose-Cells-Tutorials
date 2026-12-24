@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells Kullanarak Excel Yorum Metni Yönünü Belirleme
 
 Veri yönetiminde sunum anahtardır. Excel yorumlarındaki metin yönünü değiştirmek okunabilirliği artırabilir ve farklı dilsel geçmişlerde netlik sağlayabilir. Bu eğitim, Arapça veya İbranice gibi sağdan sola dilleri destekleyerek yorum metni yönünü ayarlamak için Java için Aspose.Cells'i kullanmanıza rehberlik eder.
@@ -154,12 +147,3 @@ Daha ayrıntılı bilgi için resmi Aspose belgelerini ziyaret edin ve ek özell
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java'yı bugün denemeye başlayın ve uygulamalarınızda Excel belgelerini işleme şeklinizi değiştirin!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

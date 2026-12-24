@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ocultar filas y columnas en Aspose.Cells .NET
 
 ## Introducción
@@ -102,11 +96,3 @@ No, ocultar filas o columnas solo las hace invisibles. Los datos permanecen inta
 Sí, haciendo un bucle a través de la `Worksheets` Colección en el libro de trabajo, puede aplicar acciones de ocultar y mostrar a varias hojas.
 ### ¿Necesito una licencia para usar Aspose.Cells para .NET?  
 Aspose ofrece una opción de licencia temporal [aquí](https://purchase.aspose.com/temporary-license/) Si quieres probarlo. Para obtener una licencia completa, consulta la [detalles de precios](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

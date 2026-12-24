@@ -24,10 +24,6 @@ title: Odstranění AutoFiltru z Excelu – Kompletní průvodce C#
 url: /cs/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odstranění AutoFilter z Excelu – Kompletní průvodce v C#  
 
 Už jste někdy potřebovali **remove AutoFilter from Excel**, ale nebyli jste si jisti, který API volání jej skutečně vypne? Nejste v tom sami. V mnoha reportingových pipelinech UI filtrů překáží následnému zpracování, takže jejich odstranění je častý požadavek. V tomto tutoriálu projdeme stručné, připravené pro produkci řešení, které nejen ukazuje **how to delete AutoFilter**, ale také vysvětluje **turn off AutoFilter Excel** stylové filtry a jak **clear Excel table filter** úplně.
@@ -202,8 +198,3 @@ Jste připraveni na další výzvu? Zkuste automatizovat přidání podmíněné
 Máte otázky, nebo jste narazili na scénář, který jsme neprobírali? Zanechte komentář níže – šťastné programování!
 
 ![Snímek obrazovky ukazující list Excelu bez jakýchkoli rozbalovacích filtrů – remove autofilter from excel](/images/remove-autofilter-excel.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

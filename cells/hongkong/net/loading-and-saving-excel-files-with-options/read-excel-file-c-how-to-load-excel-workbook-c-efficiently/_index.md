@@ -47,10 +47,6 @@ title: 讀取 Excel 檔案 C# – 如何在 C# 中有效載入 Excel 工作簿
 url: /zh-hant/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 讀取 Excel 檔案 C# – 完整的 Excel 工作簿載入指南
 
 有沒有想過如何 **read Excel file C#** 而不必與 COM interop 糾纏或使用雜亂的 CSV 技巧？你並不孤單。在許多專案中——無論是財務報表產生器或資料遷移工具——你都需要 **load Excel workbook C#** 快速、可靠且完整地載入。  
@@ -282,8 +278,3 @@ namespace ExcelReaderDemo
 - [如何在 .NET 使用 Aspose.Cells 載入未定義名稱的 Excel 工作簿](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [高效 Excel 檔案處理：使用 Aspose.Cells .NET 載入不含圖表的檔案](/cells/english/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
 - [如何載入 Excel 工作簿並設定列印尺寸（使用 Aspose.Cells for .NET）](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

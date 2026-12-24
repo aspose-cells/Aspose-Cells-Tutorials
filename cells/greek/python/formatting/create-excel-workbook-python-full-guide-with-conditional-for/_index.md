@@ -39,10 +39,6 @@ title: Δημιουργία Φύλλου Εργασίας Excel με Python – 
 url: /el/python/formatting/create-excel-workbook-python-full-guide-with-conditional-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Excel Workbook Python – Πλήρης Οδηγός με Μορφοποίηση υπό Συνθήκη
 
 Έχετε αναρωτηθεί ποτέ πώς να **create excel workbook python** σενάρια που φαίνονται επαγγελματικά χωρίς να ανοίγετε το Excel χειροκίνητα; Δεν είστε μόνοι. Σε πολλά έργα που βασίζονται σε δεδομένα, πρέπει να δημιουργούμε λογιστικά φύλλα, να χρωματίζουμε κελιά και ακόμη να επισημαίνουμε ημερομηνίες που εμπίπτουν σε συγκεκριμένο εύρος — όλα από καθαρό κώδικα Python.
@@ -212,8 +208,3 @@ print(f"Workbook saved to: {output_path}")
 - [Αυτοματοποίηση Excel με Aspose.Cells .NET: Δημιουργία Workbook & Ορισμός Εξωτερικών Συνδέσμων](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Δημιουργία & Αποθήκευση Excel Workbook Aspose Cells Java](/cells/hongkong/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Δημιουργία & Αποθήκευση Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

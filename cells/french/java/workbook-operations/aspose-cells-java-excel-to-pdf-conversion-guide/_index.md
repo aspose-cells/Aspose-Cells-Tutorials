@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells Java : chargement et conversion de classeurs Excel au format PDF
 
 ## Introduction
@@ -172,11 +165,3 @@ R : Absolument ! Vous pouvez facilement parcourir un ensemble de fichiers Excel 
 
 **Q : Comment gérer les différents paramètres régionaux ou formats de nombres lors de la conversion au format PDF ?**
 R : Aspose.Cells prend en charge divers paramètres régionaux, que vous pouvez configurer pendant l’opération d’enregistrement.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

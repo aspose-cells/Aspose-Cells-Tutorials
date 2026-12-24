@@ -23,10 +23,6 @@ title: วิธีส่งออกข้อมูล Excel ด้วย C# �
 url: /th/net/excel-data-export-retrieval/how-to-export-excel-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการส่งออกข้อมูล Excel ใน C# – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยสงสัย **how to export excel** ข้อมูลโดยไม่สูญเสียรูปแบบเดิมหรือไม่? บางทีคุณอาจลองคัดลอก‑วางอย่างรวดเร็วแล้วได้วันที่แสดงเป็น “44728” หรือหัวคอลัมน์หายไป นั่นทำให้หงุดหงิดใช่ไหม? ในบทเรียนนี้คุณจะได้เห็นวิธีที่สะอาดและครบวงจรในการอ่าน Worksheet ของ Excel, รักษาฟอร์แมตตัวเลข, ส่งออกพร้อมชื่อคอลัมน์, และแม้แต่เลือกแถวที่ต้องการเท่านั้น
@@ -273,8 +269,3 @@ namespace ExcelExportDemo
 พร้อมรับความท้าทายต่อไปหรือยัง? ลองส่งออกเป็น CSV โดยยังคงฟอร์แมตตัวเลขเดิม หรือส่ง `DataTable` ไปยัง Entity Framework Core เพื่อทำการแทรกข้อมูลจำนวนมาก ทั้งสองกรณีใช้พื้นฐานเดียวกับที่เราเรียนในที่นี้
 
 ถ้าคุณพบว่าคู่มือเล่มนี้เป็นประโยชน์
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

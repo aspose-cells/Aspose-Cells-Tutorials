@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET में महारत हासिल करना: Excel वर्कबुक को लोड और संशोधित करना ट्यूटोरियल
 
 ## परिचय
@@ -173,12 +166,3 @@ tworkbook.Save(outputDir + "output_with_formula.xls");
 - **सहयता मंच**: [Aspose समर्थन](https://forum.aspose.com/c/cells/9)
 
 .NET के लिए Aspose.Cells के साथ आज ही अपने Excel कार्यों को स्वचालित करना शुरू करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

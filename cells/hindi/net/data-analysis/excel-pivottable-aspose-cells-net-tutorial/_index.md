@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET में Aspose.Cells के साथ Excel PivotTables में महारत हासिल करना: लोड, सॉर्ट और सेव करें
 
 ## परिचय
@@ -186,11 +179,3 @@ Aspose.Cells के साथ इष्टतम प्रदर्शन सु
 - मुफ्त परीक्षण: [Aspose.Cells आज़माएँ](https://releases.aspose.com/cells/net/)
 - अस्थायी लाइसेंस: [यहां अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - सहायता: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

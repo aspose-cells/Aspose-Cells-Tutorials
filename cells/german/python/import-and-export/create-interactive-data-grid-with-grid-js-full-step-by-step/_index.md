@@ -44,10 +44,6 @@ title: Interaktives Datenraster mit Grid.js – Vollständige Schritt‑für‑S
 url: /de/python/import-and-export/create-interactive-data-grid-with-grid-js-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Interaktives Datenraster mit Grid.js erstellen – Vollständige Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie sich jemals gefragt, wie man ein **interaktives Datenraster** erstellt, das Benutzern das Sortieren, Suchen und Durchblättern von Zeilen ermöglicht, ohne ein Backend zu schreiben? Sie sind nicht allein. In vielen Dashboards ist das größte Problem, einen statischen JSON‑Dump in eine elegante, durchsuchbare Tabelle zu verwandeln – etwas, das sich so geschmeidig anfühlt wie eine Tabellenkalkulation, aber vollständig im Browser läuft.
@@ -208,8 +204,6 @@ Das frühzeitige Beheben dieser Probleme spart Ihnen später Stunden an Fehlersu
 
 Unten finden Sie die komplette HTML‑Datei, die Sie als `index.html` speichern können. Öffnen Sie sie in einem Browser, und Sie sehen eine voll funktionsfähige **create interactive data grid**‑Demo, die **display JSON data table** mit Sortierung, Suche und einem Hilfeknopf zeigt.
 
-
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -217,8 +211,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man eine Excel‑Datenvalidierungsliste mit Aspose.Cells für Java erstellt: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [Wie man Kontrollkästchen in Excel mit Aspose.Cells für .NET erstellt | Datenvalidierungstutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [XML‑Daten in Excel erstellen & importieren mit Aspose.Cells für Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

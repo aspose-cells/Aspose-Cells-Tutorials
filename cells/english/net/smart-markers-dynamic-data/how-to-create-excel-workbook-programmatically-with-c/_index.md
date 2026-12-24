@@ -33,10 +33,6 @@ title: How to create Excel workbook programmatically with C#
 url: /net/smart-markers-dynamic-data/how-to-create-excel-workbook-programmatically-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create Excel workbook programmatically with C#
 
 If you need to **create Excel workbook programmatically**, this tutorial shows you a complete solution using Aspose.Cells smart markers and a JSON‑style data object. You’ll see how to insert a marker, bind a JSON array, process the markers, and save the result—all in a single, runnable C# console app.
@@ -229,17 +225,10 @@ You now know how to **create Excel workbook programmatically** using C#, Aspose.
 
 Next, explore related topics such as **C# Excel automation with formulas**, **exporting to PDF**, or **using data tables for richer formatting**. Each of these builds on the same smart‑marker foundation and helps you deliver fully automated reporting solutions.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Excel workbook programmatically using Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [Create Excel Workbook from JSON – Complete Aspose.Cells Guide](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [How to Create Workbook with Smart Markers – Aspose.Cells Guide](/cells/english/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

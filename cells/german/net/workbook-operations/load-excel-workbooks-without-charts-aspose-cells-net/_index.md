@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET meistern: Arbeitsmappen ohne Diagrammdaten laden
 
 In der heutigen datengetriebenen Welt ist die effiziente Verwaltung von Excel-Arbeitsmappen für Unternehmen, die ihre Datenverarbeitungs-Workflows optimieren möchten, von entscheidender Bedeutung. Das Laden großer Excel-Dateien kann jedoch manchmal ressourcenintensiv und unnötig sein, insbesondere wenn Sie nicht alle Elemente der Arbeitsmappe, wie z. B. Diagramme, benötigen. Dieses Tutorial führt Sie durch die Nutzung von Aspose.Cells für .NET zum Laden von Excel-Arbeitsmappen unter Ausschluss von Diagrammdaten – eine Funktion, die Leistung und Effizienz deutlich steigert.
@@ -165,11 +158,3 @@ Bereit, es auszuprobieren? Implementieren Sie diese Lösung und sehen Sie, wie s
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Implementieren Sie diese Schritte, um die Datenverarbeitungsfunktionen Ihrer Anwendung mit Aspose.Cells für .NET zu verbessern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

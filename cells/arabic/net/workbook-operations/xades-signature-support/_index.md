@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دعم XAdESSignature في المصنف باستخدام Aspose.Cells
 
 ## مقدمة
@@ -106,11 +100,3 @@ XAdES (التوقيعات الإلكترونية المتقدمة XML) هو مع
 بالتأكيد! يمكنك الحصول على نسخة تجريبية مجانية [هنا](https://releases.aspose.com/).
 ### أين يمكنني العثور على المزيد من الأمثلة والبرامج التعليمية؟
 يمكنك استكشاف المزيد من الأمثلة والوثائق التفصيلية على [موقع Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

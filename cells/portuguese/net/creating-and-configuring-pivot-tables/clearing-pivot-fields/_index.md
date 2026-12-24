@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Limpando campos dinâmicos programaticamente no .NET
 
 ## Introdução
@@ -156,11 +150,3 @@ Você pode trabalhar com vários formatos do Excel, como XLS, XLSX, CSV e muitos
 
 ### Existe uma comunidade para ajudar com o Aspose.Cells?
 Com certeza! O suporte da comunidade Aspose pode ser encontrado [aqui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

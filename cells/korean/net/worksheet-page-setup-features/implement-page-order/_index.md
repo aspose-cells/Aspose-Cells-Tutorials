@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트에서 페이지 순서 구현
 
 ## 소개
@@ -75,12 +69,3 @@ workbook.Save(dataDir + "SetPageOrder_out.xls");
 Aspose.Cells에서는 인쇄 설정이 가능하지만, Aspose에서는 직접 미리 볼 수 있는 기능이 없으므로 저장된 파일을 Excel에서 열어서 미리 봐야 합니다.
 ### 이 페이지 순서 설정은 PDF 등 다른 형식과 호환되나요?
 네, 일단 설정하면 페이지 순서가 PDF 내보내기나 다른 지원되는 형식에 적용되어 일관된 페이지 흐름이 보장됩니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

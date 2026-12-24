@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การทำงานกับสไตล์และการจัดรูปแบบวัตถุ
 
 ## การแนะนำ
@@ -233,11 +227,3 @@ Aspose.Cells เป็นผลิตภัณฑ์ที่ต้องชำ�
 
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Cells ได้ที่ไหน  
 คุณสามารถรับการสนับสนุนได้ผ่านทาง [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) หากคุณพบปัญหาหรือมีคำถามใดๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

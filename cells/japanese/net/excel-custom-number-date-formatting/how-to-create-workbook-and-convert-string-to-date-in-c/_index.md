@@ -21,10 +21,6 @@ title: C#でブックを作成し、文字列を日付に変換する方法
 url: /ja/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でワークブックを作成し文字列を日付に変換する方法
 
 プレーンテキストの `"R3-04-01"` を実際の `DateTime` 値に変換できる **ワークブックの作成方法** を考えたことはありますか？ あなただけではありません。レガシーシステムやユーザー入力からデータを取得する際に、多くの開発者が同じ壁にぶつかります。朗報です！ C# と Aspose.Cells を数行書くだけで、手動でパースすることなく瞬時に実現できます。
@@ -184,8 +180,3 @@ targetCell.PutValue(cleaned);
 さらにステップアップしたい方は、カスタム数値形式（例: `Number = 22`）で `yyyy-mm-dd` 表示に挑戦したり、Aspose.Cells の `DateTimeConversion` ユーティリティを使ってより複雑なシナリオに対応してみてください。
 
 Happy coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sor- és oszlopfejlécek megjelenítése vagy elrejtése a munkalapon
 
 ## Bevezetés
@@ -140,11 +134,3 @@ Az Aspose.Cells-szel kapcsolatos további részleteket és metódusokat a követ
 
 ### Mi van, ha problémákba vagy hibákba ütközöm?
 Ha bármilyen problémába ütközik az Aspose.Cells használata során, kérjen segítséget a dedikált elérhetőségeiken. [Támogatási fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

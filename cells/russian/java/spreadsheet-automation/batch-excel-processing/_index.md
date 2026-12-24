@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пакетная обработка Excel
-
 
 Обработка нескольких файлов Excel в пакетном процессе может быть трудоемкой и подверженной ошибкам, если выполняется вручную. В этом руководстве мы рассмотрим, как оптимизировать задачи пакетной обработки Excel с помощью Aspose.Cells для Java, мощного API Java для работы с файлами Excel.
 
@@ -111,11 +104,3 @@ fileWorkbook.save("output.pdf", SaveFormat.PDF);
    Изучите документацию API по адресу [https://reference.aspose.com/cells/java/](https://reference.aspose.com/cells/java/) для получения подробной информации и примеров.
 
 Оптимизируйте задачи пакетной обработки Excel и повысьте производительность с помощью Aspose.Cells для Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

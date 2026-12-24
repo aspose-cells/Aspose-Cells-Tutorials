@@ -8,12 +8,6 @@ url: /it/java/advanced-features/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Freeze Panes Excel Java – Tutorial avanzati Aspose.Cells
 
 Se stai creando soluzioni di fogli di calcolo sofisticate con **Aspose.Cells for Java**, padroneggiare funzionalità come **freeze panes**—e sapere **come congelare i riquadri**—può migliorare notevolmente l'esperienza dell'utente finale. Questo hub raccoglie tutti i tutorial avanzati di Excel di cui hai bisogno per creare cartelle di lavoro interattive e basate sui dati—dalle slicer e hyperlink alle connessioni dati esterne e, naturalmente, al congelamento dei riquadri in Excel usando Java.
@@ -141,11 +135,3 @@ R: Chiama `worksheet.freezePanes(0, 0)` per cancellare qualsiasi configurazione 
 **Ultimo aggiornamento:** 2026-02-14  
 **Testato con:** Aspose.Cells for Java (latest)  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

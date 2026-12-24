@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí mezer mezi znaky v Excelových tvarech pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -180,11 +173,3 @@ Zkuste tyto techniky implementovat ve svých projektech ještě dnes!
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Udělejte další krok k ovládnutí Aspose.Cells pro Javu a odemkněte nové možnosti v manipulaci se soubory Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Tạo mẫu Excel với Smart Markers trong C# – Hướng dẫn đầy 
 url: /vi/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo mẫu Excel với Smart Markers trong C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create excel template** có thể phản hồi dữ liệu ngay lập tức? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi họ cần một bảng tính có thể tái sử dụng và thay đổi nội dung dựa trên các giá trị đầu vào.
@@ -239,8 +235,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tự động Excel: Tạo Workbook và Thêm ListBox bằng Aspose.Cells cho .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Tạo và Lưu Workbook Excel dưới dạng PDF trong ASP.NET bằng Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Đổ dữ liệu vào Excel bằng Aspose.Cells và Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Draaitabellen maken en opmaken met Aspose.Cells voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -214,12 +207,3 @@ Je hebt succesvol geleerd hoe je draaitabellen maakt en opmaakt met Aspose.Cells
 - "Maak draaitabellen met Aspose.Cells"
 - "Excel-gegevens opmaken met Aspose.Cells"
 - "Analyseer gegevens in .NET-toepassingen met Aspose.Cells"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

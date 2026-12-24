@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Borrar todos los saltos de página de la hoja de cálculo usando Aspose.Cells
 
 ## Introducción
@@ -75,12 +69,3 @@ Para disfrutar de una funcionalidad completa sin limitaciones, necesitará una l
 ¡Por supuesto! Aspose.Cells te permite agregar saltos de página cuando sea necesario usando métodos como `AddHorizontalPageBreak` y `AddVerticalPageBreak`.
 ### ¿Aspose.Cells admite otros cambios de formato?  
 Sí, Aspose.Cells proporciona una API sólida para manipular archivos de Excel, incluido el estilo, el formato y el trabajo con fórmulas complejas.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

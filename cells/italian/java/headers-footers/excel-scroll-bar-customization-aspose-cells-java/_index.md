@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Personalizzazione delle barre di scorrimento in Excel con Aspose.Cells per Java
 
 ## Introduzione
@@ -168,12 +161,3 @@ Sfruttando Aspose.Cells per Java, è possibile personalizzare facilmente le impo
 - [Accesso di prova gratuito](https://releases.aspose.com/cells/java/)
 - [Richiesta di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Supporto alla comunità](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

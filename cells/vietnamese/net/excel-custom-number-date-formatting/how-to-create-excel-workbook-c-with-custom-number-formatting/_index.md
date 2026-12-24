@@ -53,10 +53,6 @@ title: Cách tạo workbook Excel bằng C# với định dạng số tùy chỉ
 url: /vi/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-c-with-custom-number-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo workbook Excel bằng C# với định dạng số tùy chỉnh
 
 Nếu bạn cần **tạo workbook Excel bằng C#** mà hiển thị số chính xác như mong muốn, hướng dẫn này sẽ chỉ cho bạn cách thực hiện trong vài bước rõ ràng. Bạn sẽ học cách áp dụng định dạng số tùy chỉnh, thiết lập số chữ số thập phân cho ô, và cuối cùng **lưu workbook dưới dạng xlsx** để sử dụng tiếp.
@@ -284,8 +280,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Create Excel Workbook C# – Apply Currency Format and Import DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
 - [Create Excel Workbook C# – Step‑by‑Step Guide with Conditional Formatting](/cells/english/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
 - [Create Excel Workbook C# – Add Comment & Save as XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

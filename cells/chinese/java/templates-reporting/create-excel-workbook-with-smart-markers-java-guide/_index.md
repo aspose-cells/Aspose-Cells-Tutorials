@@ -62,10 +62,6 @@ title: 使用智能标记创建 Excel 工作簿 – Java 指南
 url: /zh/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Smart Markers 创建 Excel 工作簿 – Java 指南
 
 是否曾经需要从头 **create Excel workbook**（创建 Excel 工作簿），但不确定如何在不编写无尽的逐单元格代码的情况下注入动态数据？你并不孤单。在许多企业项目中，同样的模式会重复出现：模板存放在共享驱动器上，对象列表来自某个服务，最终的 Excel 文件必须在几秒钟内准备好供下载。  
@@ -252,8 +248,3 @@ Smart Markers 是处理器识别并替换为真实数据的占位符。这里我
 - [使用 Aspose.Cells 在 Java 中创建 Excel 工作簿：一步步指南](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 将 Excel 工作簿创建并保存为 SVG](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [如何使用 Aspose.Cells Java 将 Excel 导出为 HTML | 工作簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

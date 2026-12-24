@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Veri Bağımlılığı ve Hesaplaması
-
 
 ## giriiş
 Excel otomasyonunun en önemli yönlerinden biri veri bağımlılıklarını anlamaktır; bir hücrenin değerinin diğerleri tarafından nasıl etkilenebileceği. .NET için Aspose.Cells bu senaryoları ele almak için mükemmel işlevsellik sağlar. İster basit hesaplamalar ister karmaşık veri odaklı bağımlılıklar üzerinde çalışıyor olun, bu eğitimler size yardımcı olabilir.
@@ -26,11 +19,3 @@ Belirli bir hücrenin değerine hangi hücrelerin bağımlı olduğunu nasıl ta
 ## Excel Veri Bağımlılığı ve Hesaplama Eğitimleri
 ### [Excel'de Bağımlı Hücreleri İzleme](./tracing-dependent-cells-in-excel/)
 Bu kolay takip edilebilir eğitimle Aspose.Cells for .NET'i kullanarak Excel'de bağımlı hücreleri nasıl izleyeceğinizi öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

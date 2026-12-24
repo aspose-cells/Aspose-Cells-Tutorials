@@ -27,10 +27,6 @@ title: 在 C# 中向单元格添加注释 – 从数据生成 Excel
 url: /zh/net/excel-comment-annotation/add-comment-to-cell-in-c-generate-excel-from-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中向单元格添加注释 – 从数据生成 Excel
 
 是否曾经需要在 C# 自动生成 Excel 文件的同时 **向单元格添加注释**？如果你也在处理数据驱动的报表并希望这些小备注恰好出现在对应位置，那么好消息来了：只需几行代码，就能 **从数据生成 Excel** 并 **将工作簿保存为 xlsx**，轻松搞定。
@@ -177,8 +173,3 @@ class Program
 - [Add Excel Worksheet To Existing Workbook Csharp Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

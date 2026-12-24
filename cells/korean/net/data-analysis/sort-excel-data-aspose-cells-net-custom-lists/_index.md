@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 제목: Aspose.Cells .NET을 사용하여 사용자 지정 목록을 사용하여 Excel 데이터 정렬 마스터하기
 
 ## 소개
@@ -193,11 +186,3 @@ Aspose.Cells의 추가 기능을 살펴보고 데이터 처리 능력을 향상�
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 오늘부터 이러한 솔루션 구현을 시작하고 Aspose.Cells for .NET으로 Excel 데이터 관리 작업을 간소화하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

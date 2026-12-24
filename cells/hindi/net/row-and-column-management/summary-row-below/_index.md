@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Cells के साथ नीचे सारांश पंक्ति बनाएं
 
 ## परिचय
@@ -80,12 +74,3 @@ Aspose.Cells for .NET एक .NET लाइब्रेरी है जो ड�
 यह XLSX, XLS, CSV आदि सहित विभिन्न प्रारूपों का समर्थन करता है।
 ### मैं Aspose.Cells पर अधिक जानकारी कहां पा सकता हूं?  
 आप यहां जा सकते हैं [प्रलेखन](https://reference.aspose.com/cells/net/) विस्तृत मार्गदर्शिका और API संदर्भ के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

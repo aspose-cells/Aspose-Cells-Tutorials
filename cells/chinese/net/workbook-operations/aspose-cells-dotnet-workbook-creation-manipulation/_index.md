@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握使用 Aspose.Cells .NET 创建和操作工作簿
 
 使用强大的 Aspose.Cells 库，在 .NET 应用程序中高效管理 Excel 工作簿。本指南将指导您如何创建新工作簿、访问工作表、向单元格添加数据、插入带有单元格引用的图像以及无缝保存工作。
@@ -168,11 +161,3 @@ Aspose.Cells for .NET 是一款多功能工具，具有多种应用：
 - **免费试用和许可：** [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 
 准备好利用 Excel 自动化将您的 .NET 应用程序提升到新的水平了吗？立即开始尝试吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

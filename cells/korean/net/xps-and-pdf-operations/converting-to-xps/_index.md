@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 XPS로 변환
 
 ## 소개
@@ -91,11 +85,3 @@ Aspose.Cells의 무료 체험판을 사용해 보세요. [여기](https://releas
 원하는 시트의 인덱스를 지정할 수 있습니다. `SheetRender` 우리의 단계에서 보여준 대로 객체입니다.
 ### Aspose.Cells에 대한 자세한 정보는 어디에서 찾을 수 있나요?
 당신은 탐험할 수 있습니다 [선적 서류 비치](https://reference.aspose.com/cells/net/) 라이브러리에서 제공하는 더욱 고급 기능과 옵션에 대해서는 여기를 참조하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /ar/java/automation-batch-processing/automate-excel-aspose-cells-java-guide
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل شامل: أتمتة Excel باستخدام Java باستخدام Aspose.Cells
 
 ## المقدمة
@@ -242,11 +238,3 @@ Aspose.Cells for Java مرن ويمكن استخدامه في العديد من 
 - [أتمتة Excel باستخدام Aspose.Cells Java: إنشاء وتعديل دفاتر العمل بسهولة](/cells/java/workbook-operations/excel-automation-aspose-cells-java-create-modify-workbooks/)
 - [أتمتة Excel باستخدام Aspose.Cells لـ Java: دليل تنسيق دفتر العمل والخلية](/cells/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/)
 - [معالجة ملفات Excel الكبيرة باستخدام Aspose.Cells لـ Java](/cells/java/automation-batch-processing/master-excel-automation-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

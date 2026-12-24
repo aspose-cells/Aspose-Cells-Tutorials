@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET で Excel ファイルの操作をマスター: 行と列のグループ化
 
 ## 導入
@@ -194,11 +187,3 @@ Aspose.Cells の行と列のグループ化をマスターすることで、Exce
 - **サポート**サポートが必要な場合は、Aspose コミュニティ フォーラムに参加してください。
 
 Excel ファイル管理スキルを次のレベルに引き上げる準備はできていますか? 今すぐ Aspose.Cells でこれらの強力な機能を実装してみましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

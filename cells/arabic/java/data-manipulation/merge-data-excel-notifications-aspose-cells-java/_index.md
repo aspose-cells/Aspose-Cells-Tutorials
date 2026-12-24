@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ Aspose.Cells Java لدمج البيانات مع الإشعارات
 
 ## مقدمة
@@ -221,12 +214,3 @@ public class GetNotificationsWhileMergingData {
 ## خاتمة
 
 باتباع هذا الدليل، ستتعلم كيفية استخدام Aspose.Cells لجافا بفعالية لدمج البيانات في قوالب Excel مع تلقي إشعارات فورية. هذه الميزة قيّمة للغاية في الحالات التي تتطلب تحديثات ديناميكية للمحتوى مع مراقبة كل خطوة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

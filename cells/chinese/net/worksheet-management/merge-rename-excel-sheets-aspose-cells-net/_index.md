@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 合并和重命名 Excel 工作表：分步指南
 
 ## 介绍
@@ -176,11 +169,3 @@ workbook.Save(YOUR_OUTPUT_DIRECTORY + "/outputMergeFiles.xls");
 - **免费试用和临时许可证**：在各自的页面上访问免费试用版并申请临时许可证进行测试。
 
 通过学习本教程，您现在可以使用 Aspose.Cells for .NET 轻松处理复杂的 Excel 文件操作。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

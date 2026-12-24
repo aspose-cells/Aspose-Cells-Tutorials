@@ -50,10 +50,6 @@ title: Spara en ifylld arbetsbok programatiskt med Aspose.Cells
 url: /sv/net/templates-reporting/save-populated-workbook-programmatically-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # spara ifylld arbetsbok programatiskt – Komplett C# Guide
 
 Har du någonsin undrat hur man **save populated workbook programmatically** utan att öppna Excel manuellt? Du är inte ensam—många utvecklare behöver ett pålitligt sätt att **generate Excel report from template** för fakturor, instrumentpaneler eller revisionsloggar.  
@@ -275,8 +271,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar och sparar en Excel‑arbetsbok som ODS med Aspose.Cells för .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Skapa och spara Excel‑arbetsbok som PDF i ASP.NET med Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Spara Excel‑arbetsbok som PDF med anpassade teckensnitt med Aspose.Cells för .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

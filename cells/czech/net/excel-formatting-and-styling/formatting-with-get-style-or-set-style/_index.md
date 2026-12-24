@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formátování pomocí funkce Získat styl nebo Nastavit styl v Excelu
 
 ## Zavedení
@@ -136,11 +130,3 @@ Aspose.Cells primárně podporuje .NET, Javu a několik dalších programovacíc
 Procházením kolekcí buněk můžete aplikovat styly na více buněk současně.
 ### Kde najdu další dokumentaci k Aspose.Cells?
 Další zdroje a dokumentaci lze nalézt [zde](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

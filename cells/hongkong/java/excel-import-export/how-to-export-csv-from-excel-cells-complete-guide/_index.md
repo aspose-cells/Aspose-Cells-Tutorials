@@ -44,10 +44,6 @@ title: 如何從 Excel 儲存格匯出 CSV – 完整指南
 url: /zh-hant/java/excel-import-export/how-to-export-csv-from-excel-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何從 Excel 儲存格匯出 CSV – 完整指南
 
 如何從 Excel 工作表匯出 CSV 是每當資料管線需要平面檔案時都會出現的問題。在本教學中，我們將示範 **如何匯出 CSV**，使用 Aspose.Cells for Java，並說明 **如何設定位數**，讓數字保留所需的精度。無論你是想 **匯出 excel data csv**、**匯出 excel cells csv**，或是 **匯出 selected cells csv**，以下步驟都能讓你順利完成。
@@ -189,7 +185,6 @@ Bob,88.34,2023-01-16
 
 祝開發順利，願你的 CSV 檔永遠格式完美！
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能進一步深化你所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在專案中探索其他實作方式。
@@ -197,8 +192,3 @@ Bob,88.34,2023-01-16
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -76,10 +76,6 @@ url: /vi/java/calculation-engine/implement-iwarningcallback-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xử lý cảnh báo với IWarningCallback trong Aspose.Cells Java
 
 ## Giới thiệu
@@ -258,7 +254,6 @@ Bây giờ bạn đã biết **cách xử lý cảnh báo** trong Aspose.Cells c
 
 ---
 
-
 **Cập nhật lần cuối:** 2026-09-12  
 **Kiểm thử với:** Aspose.Cells for Java 24.10  
 **Tác giả:** Aspose
@@ -267,10 +262,3 @@ Bây giờ bạn đã biết **cách xử lý cảnh báo** trong Aspose.Cells c
 - [Aspose.Cells Java: Hướng dẫn Engine tính toán tùy chỉnh](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
 - [Thành thạo chế độ tính toán thủ công trong Aspose.Cells Java](/cells/java/calculation-engine/aspose-cells-java-manual-calculation-mode/)
 - [Thành thạo Aspose.Cells Java: Cách ngắt tính toán công thức trong workbook Excel](/cells/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

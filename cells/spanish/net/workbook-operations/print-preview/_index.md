@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vista previa de impresión del libro de trabajo usando Aspose.Cells
 
 ## Introducción
@@ -93,11 +87,3 @@ Sí, puedes comenzar con una prueba gratuita disponible [aquí](https://releases
 No, Aspose.Cells funciona de forma independiente y no requiere Excel.
 ### ¿Dónde puedo encontrar soporte para Aspose.Cells?
 El soporte está disponible en su [foro](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

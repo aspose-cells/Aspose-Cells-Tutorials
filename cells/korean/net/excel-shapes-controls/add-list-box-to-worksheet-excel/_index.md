@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크시트에 목록 상자 추가
 
 ## 소개
@@ -115,11 +109,3 @@ workbook.Save(dataDir + "book1.out.xls");
 네, 간단히 변경하세요 `LinkedCell` 선택한 값을 표시하려는 다른 셀에 속성을 추가합니다.
 ### 목록 상자에 항목을 더 추가하려면 어떻게 해야 하나요?  
 지정된 셀에 더 많은 값을 삽입하여 입력 범위를 업데이트하면 목록 상자가 자동으로 업데이트됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

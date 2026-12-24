@@ -34,10 +34,6 @@ title: 如何使用 C# 在 Excel 中加入交替列顏色
 url: /zh-hant/net/excel-colors-and-background-settings/how-to-add-alternating-column-colors-in-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中使用 C# 添加交替欄位顏色
 
 如果您需要在應用程式產生的報告中加入 **alternating column colors excel**，本指南將提供完整解決方案。您將會看到如何從 `DataTable` 建立 Excel 檔案、以 C# 方式設定儲存格背景顏色，並在匯入資料表至 Excel 時為每個欄位套用不同的樣式。
@@ -250,8 +246,3 @@ class Program
 - [Set Column Background in Excel with C# – Complete Guide](/cells/english/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
 - [Add background color excel – Alternating Row Styles in C#](/cells/english/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
 - [Create Workbook C# – Import DataTable to Excel with Styles](/cells/english/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

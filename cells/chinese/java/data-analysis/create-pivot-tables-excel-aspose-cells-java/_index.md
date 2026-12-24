@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 在 Excel 中创建数据透视表
 
 ## 介绍
@@ -211,11 +204,3 @@ workbook.save("output.xlsx");
 - [免费试用版下载](https://releases.aspose.com/cells/java/)
 - [临时执照申请](https://purchase.aspose.com/temporary-license)
 - [Aspose 购买页面](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

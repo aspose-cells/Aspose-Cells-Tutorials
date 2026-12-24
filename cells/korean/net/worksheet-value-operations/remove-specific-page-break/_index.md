@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 워크시트에서 특정 페이지 나누기 제거
 
 ## 소개
@@ -81,11 +75,3 @@ workbook.Save(dataDir + "RemoveSpecificPageBreak_out.xls");
 네! 무료 체험판을 다운로드할 수 있습니다. [Aspose.Cells 릴리스 페이지](https://releases.aspose.com/cells/net/).
 ### 문제가 발생하면 어떻게 지원을 받을 수 있나요?
 당신은에 연락할 수 있습니다 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 질문이나 문제가 있으면 도움을 받으세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

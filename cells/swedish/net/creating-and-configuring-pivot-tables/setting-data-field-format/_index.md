@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställa in datafältsformat programmatiskt i .NET
 
 ## Introduktion
@@ -119,11 +113,3 @@ Den stöder olika format inklusive XLS, XLSX, CSV och mer.
 Du har ett par alternativ! Du kan köpa en licens på [Köpsida](https://purchase.aspose.com/buy)Alternativt, en [Tillfällig licens](https://purchase.aspose.com/temporary-license/) finns också tillgänglig.
 ### Var kan jag hitta stöd om jag har problem?
 Du kan hitta stöd på deras [Supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

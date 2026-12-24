@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Edit Rentang Dalam Lembar Kerja Excel
 
 ## Bevezetés
@@ -158,11 +152,3 @@ Meskipun tutorial ini berfokus pada .NET, Aspose.Cells tersedia untuk beberapa b
 
 ### Hol találok több információt az Aspose.Cells-ről?  
 Anda dapat menjelajahi dokumentasi lengkapnya [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

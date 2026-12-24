@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 특정 페이지 나누기 제거
 
 ## 소개
@@ -126,11 +120,3 @@ workbook.Save(dataDir + "RemoveSpecificPageBreak_out.xls");
 
 ### Aspose.Cells는 무료 도구인가요?  
 Aspose.Cells는 무료 체험판을 제공하지만, 모든 기능을 사용하려면 라이선스를 구매해야 합니다. 지금 바로 확인해 보세요. [여기](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

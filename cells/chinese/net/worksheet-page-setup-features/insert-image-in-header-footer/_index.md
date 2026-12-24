@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在工作表的页眉页脚中插入图像
 
 ## 介绍
@@ -106,11 +100,3 @@ Aspose.Cells 提供免费试用，但如需继续使用，则需要购买许可�
 是的，只要您有.NET运行环境，您就可以在任何.NET兼容的开发环境中使用Aspose.Cells。
 ### 如果遇到问题该怎么办？
 如果您遇到任何问题或需要支持，请查看 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求社区和开发人员的帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

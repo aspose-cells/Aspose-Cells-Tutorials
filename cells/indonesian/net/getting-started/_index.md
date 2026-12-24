@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Memulai dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -65,12 +58,3 @@ Temukan teknik khusus untuk menginisialisasi buku kerja Excel dan menerapkan gay
 
 ### [Menyiapkan Direktori dan Membuat Buku Kerja dengan Aspose.Cells .NET](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 Pelajari cara menyusun direktori proyek Anda dengan benar dan membuat buku kerja Excel secara terprogram menggunakan Aspose.Cells untuk .NET. Tutorial ini menunjukkan praktik terbaik untuk pengorganisasian berkas dan manajemen buku kerja dalam aplikasi .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

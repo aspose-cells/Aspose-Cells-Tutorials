@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmień główne linie siatki na wykresie
 
 ## Wstęp
@@ -199,11 +193,3 @@ Aspose.Cells obsługuje wiele formatów plików, w tym XLSX, XLS, CSV i inne.
 
 ### Gdzie mogę znaleźć dokumentację Aspose.Cells?  
 Szczegółową dokumentację można znaleźć pod adresem [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

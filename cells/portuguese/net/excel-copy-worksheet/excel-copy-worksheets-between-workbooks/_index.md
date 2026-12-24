@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar planilhas do Excel entre pastas de trabalho
 
 ## Introdução
@@ -39,7 +33,6 @@ using Aspose.Cells;
 ```
 
 Esta linha simples de código importa a biblioteca Aspose.Cells, que é sua porta de entrada para toda a mágica do Excel na qual estamos prestes a trabalhar.
-
 
 Agora que você configurou tudo, vamos explicar o processo de cópia de planilhas entre pastas de trabalho do Excel. Cada etapa está detalhada para facilitar a compreensão. Assim, mesmo que você seja novo no Aspose.Cells, poderá acompanhar.
 
@@ -127,11 +120,3 @@ Sim! O Aspose.Cells oferece suporte total à cópia de planilhas que contêm gr�
 ### Como copio uma planilha para uma posição específica na nova pasta de trabalho?
 
 Você pode especificar o índice onde a planilha copiada deve ser colocada usando o `Worksheets.AddCopy` método, permitindo maior controle sobre onde a folha vai.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

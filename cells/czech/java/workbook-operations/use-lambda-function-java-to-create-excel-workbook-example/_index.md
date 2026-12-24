@@ -36,10 +36,6 @@ title: Použití lambda funkce v Javě k vytvoření Excel sešitu – příklad
 url: /cs/java/workbook-operations/use-lambda-function-java-to-create-excel-workbook-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použijte lambda funkci Java k vytvoření příkladu sešitu Excel
 
 Chcete **use lambda function java** k vytvoření sešitu Excel? V tomto tutoriálu projdeme kompletním příkladem pomocí Aspose.Cells, který nejen vytvoří soubor, ale také ukáže, jak **use expand function excel**, **use reduce function excel** a **calculate array functions excel** v jediném, snadno sledovatelném skriptu.
@@ -171,8 +167,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak používat Aspose Cells – Tutoriály Excel Engine pro Java](/cells/english/java/calculation-engine/)
 - [Vlastní funkce SUM v Excelu pomocí Aspose.Cells Java: Vylepšete své výpočty](/cells/english/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
 - [Jak používat Aspose.Cells pro automatizaci Excel Slicer v Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

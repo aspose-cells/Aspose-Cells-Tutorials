@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skydda rader i kalkylblad med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -112,11 +106,3 @@ Ja! Istället för att låsa upp kolumner kan du låsa upp enskilda celler genom
 När en rad är skyddad förhindrar Excel att redigeringar görs i de låsta cellerna om du inte avskyddar bladet.
 ### Kan jag skydda specifika intervall i rad?  
 Ja! Du kan låsa enskilda intervall i rad genom att ställa in `IsLocked` egenskap för specifika celler inom intervallet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

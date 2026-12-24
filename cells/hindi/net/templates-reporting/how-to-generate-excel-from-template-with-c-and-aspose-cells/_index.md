@@ -34,10 +34,6 @@ title: C# और Aspose.Cells के साथ टेम्पलेट से E
 url: /hi/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टेम्प्लेट से Excel जेनरेट करें C# में – पूर्ण चरण‑दर‑चरण गाइड
 
 यदि आपको .NET प्रोजेक्ट में **टेम्प्लेट से Excel जेनरेट** करने की आवश्यकता है, तो यह ट्यूटोरियल एक तैयार‑से‑चलाने वाला समाधान दिखाता है। Aspose.Cells Smart Markers का उपयोग करके आप प्री‑डिज़ाइन किए गए वर्कबुक को मास्टर‑डिटेल डेटा से भर सकते हैं और बिना कोई Excel‑विशिष्ट फ़ॉर्मूला लिखे एक परिष्कृत रिपोर्ट बना सकते हैं।
@@ -296,8 +292,3 @@ namespace ExcelTemplateDemo
 - [Smart Markers के साथ Excel टेम्प्लेट को मर्ज करके Excel रिपोर्ट कैसे जेनरेट करें](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/)
 - [C# में Excel रिपोर्ट कैसे जेनरेट करें – SmartMarker का उपयोग करके पूर्ण गाइड](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
 - [Aspose Cells Smart Markers: C# में मॉडल से Excel जेनरेट करें](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

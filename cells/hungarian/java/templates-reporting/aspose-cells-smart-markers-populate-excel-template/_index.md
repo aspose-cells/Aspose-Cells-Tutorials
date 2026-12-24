@@ -46,10 +46,6 @@ title: Aspose Cells okos jelölők – Excel sablon kitöltése
 url: /hu/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Smart Markers – Excel sablon feltöltése
 
 Gondolkodtál már azon, hogyan lehet **excel sablont feltölteni** anélkül, hogy végtelen ciklusokat és celláról‑cellára értékadást írnál? A válasz gyakran **Aspose Cells Smart Markers**, egy deklaratív módja annak, hogy Java objektumaidat közvetlenül egy Excel munkafüzethez kötöd. Ebben az útmutatóban végigvezetünk a munkafüzet betöltésén, egy master‑detail smart‑marker sablon definiálásán, az adatmodell betáplálásán, és végül az eredmény mentésén egy teljesen kitöltött **excel jelentés generálása** fájlként.
@@ -223,8 +219,6 @@ Vedd észre, hogy a master‑detail sorok automatikusan generálódnak – nincs
 ### 1. Nagy adathalmazok kezelése
 Amikor egy jelentést kell generálni tízezrek sorával, engedélyezd a streaming-et:
 
-
-
 ## Mit tanulj meg legközelebb?
 
 A következő útmutatók olyan szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -232,8 +226,3 @@ A következő útmutatók olyan szorosan kapcsolódó témákat fednek le, amely
 - [Hogyan automatizáljuk az Excel Smart Markereket az Aspose.Cells for Java segítségével](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Az Aspose.Cells Java elsajátítása: Smart Markerek és képletek implementálása az Excel automatizáláshoz](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [Excel feltöltése adatokkal az Aspose.Cells és Smart Markerek használatával](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

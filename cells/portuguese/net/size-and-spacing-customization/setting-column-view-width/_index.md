@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir largura da exibição de coluna em pixels com Aspose.Cells para .NET
 
 ## Introdução
@@ -85,11 +79,3 @@ Sim! O Aspose.Cells foi projetado para lidar com arquivos grandes do Excel com e
 Com certeza! Você pode obter uma avaliação gratuita do Aspose.Cells [aqui](https://releases.aspose.com/).
 ### Onde posso encontrar ajuda ou suporte?
 Para obter suporte, consulte o fórum Aspose [aqui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguraikan Rekaman Pivot yang Disimpan dalam Cache saat Memuat File Excel dalam .NET
 
 ## Bevezetés
@@ -131,11 +125,3 @@ Ya! Aspose menawarkan [ingyenes próba](https://releases.aspose.com/) sehingga A
 Anda dapat menemukan dokumentasi terperinci [itt](https://reference.aspose.com/cells/net/).
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Untuk dukungan, Anda dapat mengunjungi forum Aspose untuk mendapatkan bantuan [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Créer un classeur Excel à partir de JSON – Guide complet d'Aspose.Cel
 url: /fr/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel à partir de JSON – Guide complet Aspose.Cells
 
 Vous avez déjà eu besoin de **créer un classeur Excel** à partir d'un morceau de JSON mais vous ne saviez pas par où commencer ? Vous n'êtes pas seul. De nombreux développeurs rencontrent le même problème lorsqu'ils disposent d'une charge JSON et ont besoin d'une feuille de calcul propre pour le reporting ou l'échange de données.  
@@ -254,8 +250,3 @@ Prêt pour l'étape suivante ? Essayez d'alimenter un tableau JSON imbriqué d
 Si vous avez des questions ou rencontrez un problème, laissez un commentaire ci‑dessous. Bon codage, et profitez de la transformation du JSON en magnifiques feuilles de calcul ! 
 
 ![Créer un classeur Excel avec des données JSON](/images/create-excel-workbook-json.png "Illustration d'un tableau JSON transformé en feuille Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ title: Excel sablon feltöltése adatokkal – Excel jelentés készítése sabl
 url: /hu/java/templates-reporting/populate-excel-template-with-data-create-excel-report-from-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel sablon feltöltése adatokkal – Excel jelentés létrehozása sablonból
 
 Valaha szükséged volt **Excel sablon feltöltésére adatokkal**, de nem tudtad, melyik könyvtár tudja elvégezni a nehéz munkát? Nem vagy egyedül. Amikor havi műszerfalakat, számlákat vagy bármilyen adat‑vezérelt táblázatot építesz, a kézi megoldás gyorsan rémálommá válik.  
@@ -303,8 +299,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Excel kitöltése beágyazott adatokkal az Aspose.Cells for Java segítségével: Átfogó útmutató](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [XML adatok exportálása Excelből az Aspose.Cells Java segítségével: Lépésről‑lépésre útmutató](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
 - [Hogyan hozzunk létre és formázzunk Excel cellákat az Aspose.Cells for Java segítségével: Lépésről‑lépésre útmutató](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

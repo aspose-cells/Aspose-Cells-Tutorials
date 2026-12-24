@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ページ設定をソースワークシートからコピー先ワークシートにコピーする
 
 ## 導入
@@ -92,11 +86,3 @@ Aspose.Cells は、Excel ファイルを管理するための強力な .NET ラ�
 はい、Aspose.Cellsの全機能をテストしたい場合は、 [一時ライセンス](https://purchase.aspose.com/temporary-license/) 限られた時間内で図書館を利用することができます。
 ### ページ設定オプションをカスタマイズできますか?
 もちろんです！Aspose.Cells には、余白、ヘッダー、フッターなど、ページ設定をカスタマイズするための幅広いオプションが用意されています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

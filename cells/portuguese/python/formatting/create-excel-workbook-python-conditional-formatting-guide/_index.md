@@ -49,10 +49,6 @@ title: Criar Pasta de Trabalho do Excel em Python – Guia de Formatação Condi
 url: /pt/python/formatting/create-excel-workbook-python-conditional-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Excel Workbook Python – Guia de Formatação Condicional
 
 Já se perguntou como **criar Excel workbook Python** do zero e deixá‑lo com aparência profissional sem abrir a interface? Você não está sozinho. Muitos desenvolvedores encontram dificuldades quando precisam **definir cor de fundo da célula** ou aplicar estilos baseados em datas programaticamente.  
@@ -266,8 +262,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

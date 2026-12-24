@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion des erreurs et personnalisation dans Aspose.Cells
 
 ## Introduction
@@ -36,11 +30,3 @@ Pour savoir comment ignorer les erreurs dans le rendu Excel vers PDF, explorez n
 Apprenez à convertir des compléments Office Excel en PDF avec Aspose.Cells pour .NET. Suivez notre tutoriel étape par étape pour une conversion efficace de vos documents.
 ### [Ignorer les erreurs de rendu d'Excel vers PDF avec Aspose.Cells](./ignore-errors-while-rendering/)
 Convertissez sans effort Excel en PDF en C# à l'aide d'Aspose.Cells, tout en ignorant les erreurs de conversion, et rationalisez votre flux de travail.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

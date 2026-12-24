@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Komplexní průvodce převodem sešitů do PDF pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -194,11 +187,3 @@ Jste připraveni posunout své dovednosti dále? Ponořte se do toho [Dokumentac
 - **Stáhnout:** Získejte přístup k nejnovějším vydáním od [Stránka ke stažení Aspose](https://releases.aspose.com/cells/java)
 - **Licence k zakoupení:** Možnosti přímého nákupu jsou k dispozici na [Nákup Aspose](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze a dočasná licence:** Prozkoumejte funkce s bezplatnou zkušební verzí nebo si požádejte o dočasnou licenci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

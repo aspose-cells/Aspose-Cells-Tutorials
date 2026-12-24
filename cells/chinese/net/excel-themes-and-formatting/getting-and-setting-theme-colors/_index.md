@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中获取和设置主题颜色
 
 ## 介绍
@@ -103,11 +97,3 @@ workbook.Save(dataDir + "output.out.xlsx");
 是的，如果您想恢复默认主题颜色，您可以使用相同的 GetThemeColor 和 SetThemeColor 方法检索和重置它们。
 ### 我可以针对多个工作簿自动执行此过程吗？
 当然！Aspose.Cells 允许您以编程方式批量更改多个工作簿的主题。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

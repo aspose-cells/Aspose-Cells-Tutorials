@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisera Excel-arbetsböcker med Aspose.Cells för .NET: Skapa och hantera ActiveX-kontroller
 
 ## Introduktion
@@ -166,11 +159,3 @@ Absolut! Med Aspose.Cells kan du läsa in, ändra och spara befintliga Excel-fil
 - [Gratis provperiod](https://releases.aspose.com/cells/net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

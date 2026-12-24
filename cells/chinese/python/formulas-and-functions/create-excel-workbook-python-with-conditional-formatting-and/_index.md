@@ -53,10 +53,6 @@ title: 使用 Python 创建 Excel 工作簿并添加条件格式和单元格背�
 url: /zh/python/formulas-and-functions/create-excel-workbook-python-with-conditional-formatting-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 创建 Excel 工作簿并添加条件格式及单元格背景颜色
 
 如果你需要 **create Excel workbook python**，本指南将一步步演示完整可运行的示例，展示如何添加 **excel conditional formatting python**、更改 **cell background color python**，以及为 “Yesterday” 高亮设置 **format cells date python**。
@@ -286,8 +282,3 @@ Workbook saved to YOUR_DIRECTORY/TimePeriodDemo.xlsx
 - [Create Excel Workbook Python – Complete Guide with Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

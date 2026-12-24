@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा में Aspose.Cells के साथ कार्यपुस्तिका संचालन में निपुणता प्राप्त करना
 
 ## परिचय
@@ -161,12 +154,3 @@ String refersTo = namedRange.getRefersTo();
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस की जानकारी](https://releases.aspose.com/cells/java/)
 
 इस व्यापक गाइड का उद्देश्य आपको Aspose.Cells का उपयोग करके अपने जावा अनुप्रयोगों को बेहतर बनाने के लिए आवश्यक उपकरण और ज्ञान प्रदान करना है। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

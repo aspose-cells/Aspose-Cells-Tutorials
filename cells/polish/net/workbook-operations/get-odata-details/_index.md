@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz szczegóły OData z skoroszytu za pomocą Aspose.Cells
 
 ## Wstęp
@@ -86,11 +80,3 @@ Tak! Możesz wypróbować Aspose.Cells za darmo. Wystarczy przejść do [strona 
 Jeśli potrzebujesz pomocy, najlepszym miejscem do odwiedzenia jest [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9), gdzie możesz zadawać pytania i nawiązywać kontakt z innymi użytkownikami.
 ### Czy mogę używać Aspose.Cells w celach komercyjnych?  
 Tak, możesz! Pamiętaj tylko, że musisz kupić licencję. Możesz sprawdzić opcje cenowe na [kup stronę](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

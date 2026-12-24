@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 인터럽트 모니터를 사용하여 변환 또는 로딩 중지
 
 ## 소개
@@ -126,11 +120,3 @@ Thread.Sleep()은 인터럽트를 트리거하기 전에 지연 시간을 생성
 ### 인터럽트 프로세스가 성능에 영향을 미칠까요?  
 영향은 미미하며, 장기 실행 프로세스를 관리하는 데 매우 유용합니다.
 자세한 내용은 다음을 참조하세요. [.NET용 Aspose.Cells 문서](https://reference.aspose.com/cells/net/)도움이 필요하면 다음을 확인하세요. [지원 포럼](https://forum.aspose.com/c/cells/9) 또는 얻을 [무료 체험](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

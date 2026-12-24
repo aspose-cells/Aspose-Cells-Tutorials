@@ -22,10 +22,6 @@ title: Excel 데이터를 내보내는 방법 – 단계별 C# 가이드
 url: /ko/net/excel-data-export-retrieval/how-to-export-excel-data-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 데이터 내보내기 방법 – 완전 C# 가이드
 
 스프레드시트를 직접 열지 않고 **Excel 데이터를 내보내는 방법**이 궁금하셨나요? 레거시 시스템을 위해 테이블을 간단한 텍스트 파일로 덤프해야 하거나, 데이터‑분석 파이프라인을 위한 빠른 CSV 내보내기가 필요할 때가 있죠. 이 튜토리얼에서는 **문자열을 파일에 쓰기**와 **Excel 테이블을 구분 텍스트 형식으로 변환**하는 실용적인 엔드‑투‑엔드 솔루션을 단계별로 살펴보겠습니다.
@@ -243,8 +239,3 @@ using (StreamWriter writer = new StreamWriter(outputPath))
 다른 시나리오가 있나요? 예를 들어 **비동기적으로 문자열을 파일에 쓰기**하거나, 출력 파일을 즉시 압축하고 싶다면 *C# 비동기 파일 I/O*와 *.NET에서 파일 압축*에 관한 다음 튜토리얼을 확인해 보세요.
 
 행복한 코딩 되세요! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumtulajdonságok értékének elérése .NET-ben
 
 ## Bevezetés
@@ -91,11 +85,3 @@ Igen, a dokumentumtulajdonság-gyűjtemény segítségével mind az egyéni, min
 A dokumentum tulajdonságai különféle típusúak lehetnek, beleértve a karakterláncot, a számot, a dátumot és a logikai értéket.
 ### Van ingyenes próbaverzió az Aspose.Cells-hez?
 Természetesen! Az ingyenes próbaverziót itt találod: [ezt a linket](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

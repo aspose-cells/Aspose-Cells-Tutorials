@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Export komentářů z Excelu do HTML pomocí Aspose.Cells pro .NET
 
 **Kategorie**Dovoz a vývoz
@@ -156,11 +149,3 @@ Nyní jste se naučili, jak exportovat komentáře ze souboru aplikace Excel do 
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

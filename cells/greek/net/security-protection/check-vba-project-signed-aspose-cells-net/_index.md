@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να επαληθεύσετε την υπογραφή έργου VBA σε αρχεία Excel χρησιμοποιώντας το Aspose.Cells .NET για βελτιωμένη ασφάλεια
 
 ## Εισαγωγή
@@ -170,12 +163,3 @@ Console.WriteLine("VBA Project is Signed: " + isSigned);
 - **Φόρουμ υποστήριξης:** [Κοινότητα Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ελπίζουμε ότι αυτό το σεμινάριο θα σας δώσει τη δυνατότητα να βελτιώσετε τις δυνατότητες χειρισμού αρχείων Excel με το Aspose.Cells για .NET. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

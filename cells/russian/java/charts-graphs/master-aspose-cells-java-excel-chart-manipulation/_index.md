@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells Java: упрощение работы с диаграммами Excel для разработчиков и аналитиков
 
 ## Введение
@@ -193,11 +186,3 @@ Aspose.Cells для Java предлагает широкий спектр при
 - **Форум поддержки:** [Поддержка Aspose](https://forum.aspose.com/c/cells/9)
 
 Следуя этому руководству, вы станете опытным пользователем Aspose.Cells для Java, что значительно упростит работу с диаграммами Excel в ваших проектах.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Integrate Access Database with Excel Using Aspose.Cells .NET
 
 ## Introduction
@@ -204,12 +197,3 @@ Ready to get started? Try implementing the solution today and see how it transfo
 
 - **Documentation**: [Aspose.Cells .NET Documentation](https://reference.aspose.com/cells/net/)
 - **Download**: [Aspose.Cells Releases](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定圖表外觀
 
 ## 介紹
@@ -52,11 +46,3 @@
 透過本逐步指南（包括程式碼範例和提示），了解如何使用 Aspose.Cells for .NET 設定圖表中的標題和軸。
 ### [在 PowerPoint C# 中保留圖表格式](./how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/)
 透過本教學學習如何使用 Aspose.Slides for .NET 在 PowerPoint C# 中保留圖表的格式設定。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

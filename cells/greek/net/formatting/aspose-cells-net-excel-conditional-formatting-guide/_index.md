@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET για μορφοποίηση υπό όρους Excel
 
 ## Εισαγωγή
@@ -180,12 +173,3 @@ workbook.Save(outputDir + "output.xls");
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε να χρησιμοποιείτε το Aspose.Cells σήμερα για να βελτιστοποιήσετε τις διαδικασίες χειρισμού δεδομένων του Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

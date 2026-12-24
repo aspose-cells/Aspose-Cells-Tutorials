@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkblad van de ene werkmap naar de andere kopiëren met Aspose.Cells
 
 ## Invoering
@@ -120,12 +114,3 @@ Je kunt de `Cells` eigenschap om toegang te krijgen tot specifieke cellen in een
 U kunt aangepaste code gebruiken om waarden cel voor cel te kopiëren als u de opmaak liever uitsluit.
 ### Kan ik deze functie testen zonder licentie?  
 Ja, Aspose biedt een [gratis proefperiode](https://releases.aspose.com/) om de mogelijkheden ervan onbeperkt te verkennen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

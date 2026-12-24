@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как экспортировать диаграммы Excel в формате SVG с помощью Aspose.Cells Java
 
 ## Введение
@@ -153,11 +146,3 @@ chart.toImage(outDir + "ECharttoSVG_out.svg", opts);
 - **Лицензия на покупку:** [Покупка Aspose](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия и временная лицензия:** [Пробная версия Aspose](https://releases.aspose.com/cells/java/)
 - **Форум поддержки:** [Поддержка сообщества Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

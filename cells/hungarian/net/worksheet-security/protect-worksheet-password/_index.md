@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Védje a teljes munkalapot jelszóval az Aspose.Cells használatával
 
 ## Bevezetés
@@ -112,11 +106,3 @@ Korlátozhatja az olyan műveleteket, mint a struktúra módosítása, a cellák
 Természetesen! Könnyen felhívhatod a `Unprotect` metódust a munkalapon, amikor fel szeretné oldani a védelmet.
 ### Kipróbálhatom az Aspose.Cells-t vásárlás előtt?
 Igen! Az Aspose.Cells kínál egy [ingyenes próba](https://releases.aspose.com/) így felfedezheted a képességeit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

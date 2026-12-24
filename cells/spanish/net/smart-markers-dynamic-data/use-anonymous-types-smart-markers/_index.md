@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilice tipos anónimos con marcadores inteligentes Aspose.Cells
 
 ## Introducción
@@ -120,12 +114,3 @@ Aspose.Cells es un producto pago, pero puedes comenzar con una prueba gratuita p
 Admite una amplia gama de formatos de archivos, incluidos XLS, XLSX, CSV y más.
 ### ¿Dónde puedo encontrar más información sobre Aspose.Cells?
 Para más detalles, consulte el [documentación](https://reference.aspose.com/cells/net/) o visite el [foro de soporte](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

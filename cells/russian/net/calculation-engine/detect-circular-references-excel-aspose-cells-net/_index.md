@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Обнаружение циклических ссылок в Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -196,11 +189,3 @@ The `CircularMonitor` класс может отслеживать циклич�
 
 **В4: Что такое итеративные вычисления в Aspose.Cells?**
 Итерационные вычисления позволяют многократно оценивать формулы, зависящие от других вычисляемых ячеек, пока результат не станет стабильным или не будет достигнуто максимальное количество итераций.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

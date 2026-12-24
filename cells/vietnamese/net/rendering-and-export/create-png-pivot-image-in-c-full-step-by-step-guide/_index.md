@@ -54,10 +54,6 @@ title: Tạo ảnh Pivot PNG trong C# – Hướng dẫn chi tiết từng bư�
 url: /vi/net/rendering-and-export/create-png-pivot-image-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Ảnh Pivot PNG trong C# – Hướng Dẫn Toàn Diện Từng Bước
 
 Bạn muốn **tạo ảnh pivot PNG** trực tiếp từ một workbook Excel bằng C#? Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách **xuất ảnh bảng pivot**, render một **bảng pivot thành PNG**, và **lưu ảnh pivot** chỉ trong ba dòng mã.  
@@ -248,14 +244,8 @@ Chúc lập trình vui vẻ, và tận hưởng việc biến những pivot nặ
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có ví dụ mã hoàn chỉnh và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Create Slicer for Pivot Table in Aspose.Cells .NET](/cells/english/net/excel-slicers-management/create-slicer-pivot-table/)
 - [Create a New Pivot Table Programmatically in .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

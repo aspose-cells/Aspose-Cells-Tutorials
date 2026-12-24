@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ละเว้นข้อผิดพลาดในการเรนเดอร์ Excel เป็น PDF ด้วย Aspose.Cells
 
 ## การแนะนำ
@@ -84,11 +78,3 @@ Aspose.Cells คือไลบรารีสำหรับ .NET ที่ช�
 หากเกิดพฤติกรรมที่ไม่คาดคิด โปรดปรึกษา [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9) เพื่อขอคำแนะนำหรือความช่วยเหลือ
 ### มี Aspose.Cells เวอร์ชันทดลองใช้งานฟรีหรือไม่
 ใช่! คุณสามารถทดลองใช้ Aspose.Cells ได้ฟรีโดยดาวน์โหลด [ที่นี่](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

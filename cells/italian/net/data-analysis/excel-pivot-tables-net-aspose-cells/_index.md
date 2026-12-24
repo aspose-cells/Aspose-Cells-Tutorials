@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Analisi efficiente delle tabelle pivot di Excel in .NET con Aspose.Cells
 
 ## Introduzione
@@ -163,12 +156,3 @@ A5: Analizza il codice per identificare i colli di bottiglia. Utilizza strumenti
 - **Prova gratuita:** [Inizia con una prova gratuita](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea:** [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Ana Çalışma Kitabı Bağlantıları: Excel'de Gelişmiş Veri İşleme
 
 ## giriiş
@@ -230,11 +223,3 @@ Artık Aspose.Cells for .NET kullanarak Excel çalışma kitaplarını nasıl y�
 - **Ücretsiz Deneme**: [Test Özellikleri](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans**: [Burada Talep Edin](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

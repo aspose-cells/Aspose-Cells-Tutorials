@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rimuovi la protezione da un foglio di lavoro protetto in modo semplice utilizzando Aspose.Cells
 
 ## Introduzione
@@ -82,12 +76,3 @@ No, Aspose.Cells funziona indipendentemente da Microsoft Excel, quindi non è ne
 Sì, puoi. Aspose.Cells supporta più formati, inclusi `XLSX`Basta cambiare il formato di salvataggio di conseguenza in `Save` metodo.
 ### Aspose.Cells è disponibile per piattaforme diverse da .NET?
 Sì, Aspose.Cells è disponibile in versioni per Java e altre piattaforme, consentendo funzionalità simili in diversi ambienti di programmazione.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

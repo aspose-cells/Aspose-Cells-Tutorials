@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Automation with Aspose.Cells for Java: Managing Properties and Saving Files
 
 ## Introduction
@@ -211,12 +204,3 @@ A5: Visit [Aspose's Documentation](https://reference.aspose.com/cells/java/) for
 - **Support Forum**: [Join the Community](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey with Aspose.Cells for Java and unlock new possibilities in Excel automation!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: C#でExcelから日付を抽出する – 完全ステップバイステ�
 url: /ja/net/data-loading-and-parsing/extract-date-from-excel-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelから日付を抽出する – 完全プログラミングウォークスルー
 
 Excelから **日付を抽出** したいが、文化固有のフォーマットにどう対応すればよいか分からないことはありませんか？ あなただけではありません。日本のスプレッドシートから会計期間を取得したい場合でも、レポートパイプライン用に日付を正規化したいだけの場合でも、ポイントはブックを正しく読み込み、正しいセルを取得し、.NET に使用するカルチャを指示することです。
@@ -211,8 +207,3 @@ A: もちろん可能です。範囲 `Cells["A1:A100"]` をループし、同じ
 ---  
 
 ![Excelから日付を抽出する例](image.png "Excelから日付を抽出"){: alt="excelから日付を抽出"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

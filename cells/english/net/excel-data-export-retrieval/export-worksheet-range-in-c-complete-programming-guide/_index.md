@@ -22,10 +22,6 @@ title: Export worksheet range in C# – Complete Programming Guide
 url: /net/excel-data-export-retrieval/export-worksheet-range-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export worksheet range in C# – Complete Programming Guide
 
 Ever needed to **export worksheet range** but the default output just wasn’t what you wanted? You’re not the only one—many developers hit that wall when they try to pull a block of cells into a CSV or JSON file. The good news? With a few lines of C# you can not only **export excel range** but also **customize cell export** to match any downstream format.
@@ -178,8 +174,3 @@ We’ve covered **how to export worksheet range** with full control over each ce
 Next steps? Try swapping the bracket wrapper for a JSON‑friendly format, or experiment with conditional logic that skips hidden rows. You might also explore exporting directly to a `MemoryStream` for web‑API responses—no temporary files required.
 
 If you’ve followed along, you now have a solid, reusable pattern for exporting any worksheet range exactly the way you need. Happy coding, and feel free to drop a comment if you hit a snag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

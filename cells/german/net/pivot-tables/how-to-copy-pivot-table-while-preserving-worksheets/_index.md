@@ -73,10 +73,6 @@ title: Wie man eine Pivot‑Tabelle kopiert und dabei Arbeitsblätter beibehält
 url: /de/net/pivot-tables/how-to-copy-pivot-table-while-preserving-worksheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Pivot-Tabellen kopiert und Arbeitsblätter beibehält
 
 Wenn Sie **how to copy pivot table** von einer Arbeitsmappe in eine andere kopieren müssen, ohne den zugrunde liegenden Pivot-Cache zu verlieren, bietet dieser Leitfaden eine sofort einsatzbereite Lösung. Sie sehen außerdem, wie man **copy worksheet with pivot** und **save workbook as pptx** verwendet, während editierbare Textfelder erhalten bleiben. Alle Beispiele verwenden die neueste Aspose.Cells für .NET, sodass Sie den Code in jedes C#‑Projekt einfügen und sofortige Ergebnisse sehen können.
@@ -327,8 +323,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step‑By‑Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

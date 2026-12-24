@@ -51,10 +51,6 @@ title: Java ile Excel'de dinamik sayfa adları nasıl oluşturulur
 url: /tr/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Java ile dinamik sayfa adları nasıl oluşturulur
 
 Java'da bir Excel şablonunu doldururken **dinamik sayfa adlarına** ihtiyacınız varsa, bu rehber sizi sürecin tamamı boyunca yönlendirecek. Veriler koleksiyonundan *birden fazla sayfa oluşturmayı* göreceksiniz ve her sayfanın otomatik olarak benzersiz bir ad almasını sağlayacaksınız. Sonunda, verilerden sayfalar oluşturan ve sonucu istediğiniz adlandırma kuralı ile kaydeden çalıştırılabilir bir örnek elde edeceksiniz.
@@ -216,8 +212,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Java ile Aspose.Cells ile Dinamik Excel Sayfalarını Ustalaştırın: Kapsamlı Rehber](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Dinamik Excel Sayfaları Aspose Cells Java Rehberi](/cells/german/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Dinamik Excel Sayfaları Aspose Cells Java Rehberi](/cells/french/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Villkorlig datavalidering
-
 
 ## Introduktion till Aspose.Cells för Java
 
@@ -114,11 +107,3 @@ Absolut! Du kan anpassa felmeddelandet, titeln och utseendet på felmeddelandena
 ### Finns det några begränsningar för villkorlig datavalidering i Aspose.Cells för Java?
 
 Även om Aspose.Cells för Java erbjuder robusta funktioner för datavalidering är det viktigt att granska dokumentationen för att upptäcka specifika begränsningar eller överväganden vid implementering av komplexa valideringsregler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

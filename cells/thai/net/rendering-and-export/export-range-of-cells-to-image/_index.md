@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกช่วงเซลล์ไปยังรูปภาพด้วย Aspose.Cells
 
 ## การแนะนำ
@@ -114,11 +108,3 @@ Console.WriteLine("ExportRangeOfCellsInWorksheetToImage executed successfully.\r
 แน่นอน! คุณสามารถรวมโค้ดนี้เข้ากับแอปพลิเคชันหรือสคริปต์ขนาดใหญ่เพื่อทำให้งาน Excel ของคุณเป็นอัตโนมัติได้
 ### ฉันจะได้รับการสนับสนุนเพิ่มเติมได้ที่ไหน
 หากต้องการความช่วยเหลือเพิ่มเติม โปรดไปที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

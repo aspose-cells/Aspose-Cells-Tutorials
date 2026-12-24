@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 사용 가능한 색상 팔레트 사용
 
 ## 소개
@@ -148,11 +142,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Auto);
 
 ### 더 많은 예와 문서는 어디에서 찾을 수 있나요?
 .NET 설명서에 대한 Aspose.Cells를 방문하세요([https://reference.aspose.com/cells/net/](https://reference.aspose.com/cells/net/))에서 광범위한 정보와 코드 예제를 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

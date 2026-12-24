@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zakázat pás karet kontingenční tabulky pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -182,11 +175,3 @@ A: Zakázání prvků uživatelského rozhraní může mírně zlepšit výkon s
 - **Podpora**: [Fóra Aspose](https://forum.aspose.com/c/cells/9)
 
 Doufáme, že vám tento tutoriál pomohl. Zkuste implementovat tato řešení ve svých projektech a prozkoumejte je dále s Aspose.Cells pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 的 Excel 註解與註解教學
 
 我們的評論和註解教學向您展示如何使用 Aspose.Cells for Java 在 Excel 文件中實現協作功能。這些逐步指南涵蓋建立和格式化單元格註釋、管理主題討論、控制註釋可見性以及以程式設計方式使用審查工具。每個教學課程都包含實用的 Java 程式碼範例，示範如何使用說明性註解和回饋機制增強電子表格以支援團隊協作。
@@ -22,7 +15,6 @@
 - 完整的程式碼範例逐步實現
 - 最佳實踐和優化技術
 - 評論和註釋中常見問題的解決方案
-
 
 ## 可用教程
 
@@ -67,12 +59,3 @@ Aspose.Words Java 程式碼教程
 - [下載 Aspose.Cells for Java](https://releases.aspose.com/cells/java/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

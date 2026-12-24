@@ -62,10 +62,6 @@ title: ตั้งค่ารูปแบบวันที่ใน Excel ด
 url: /th/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่ารูปแบบวันที่ใน Excel ด้วย C# – คู่มือการจัดรูปแบบการนำเข้าเต็มรูปแบบ
 
 เคยต้อง **ตั้งค่ารูปแบบวันที่** ในแผ่น Excel ที่สร้างจากโค้ด C# แล้วอยากให้คอลัมน์มีพื้นหลังหรือสีข้อความแบบกำหนดเองหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลาย ๆ สถานการณ์การรายงานคุณจะดึง `DataTable` จากฐานข้อมูล ใส่ลงในเวิร์กชีต แล้วรีบจัดรูปแบบวันที่ให้ดูถูกต้องและทำให้คอลัมน์โดดเด่นด้วยสีที่ต้องการ  
@@ -271,8 +267,6 @@ foreach (DataRow row in dataTable.Rows)
 
 ด้านล่างเป็นโปรแกรมที่พร้อมคัดลอก‑วาง ใช้เป็นแอปคอนโซลและคุณจะได้ไฟล์ Excel ที่จัดรูปแบบสวยงาม
 
-
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทเรียนต่อไปนี้เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
@@ -280,8 +274,3 @@ foreach (DataRow row in dataTable.Rows)
 - [Set Font Color in Excel Cells using Aspose.Cells for .NET](/cells/english/net/formatting/setting-font-color/)
 - [Set Font Color in .NET Excel with Aspose.Cells](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
 - [Set Excel Column Widths in Pixels Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

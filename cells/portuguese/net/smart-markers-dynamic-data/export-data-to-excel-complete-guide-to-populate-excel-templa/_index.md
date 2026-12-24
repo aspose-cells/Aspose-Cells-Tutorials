@@ -45,10 +45,6 @@ title: Exportar Dados para Excel – Guia Completo para Preencher Modelo Excel c
 url: /pt/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar Dados para Excel – Guia Completo com Smart Markers
 
 Já se perguntou como **exportar dados para Excel** sem escrever centenas de linhas de código repetitivo? Você não está sozinho. Muitos desenvolvedores esbarram em um obstáculo quando precisam preencher um modelo de planilha existente com dados hierárquicos — pense em relatórios mestre‑detalhe, faturas ou resumos de pedidos. A boa notícia? Com os Smart Markers do Aspose.Cells você pode **preencher o modelo Excel** em uma única chamada, adicionar automaticamente **planilha de detalhe** e, finalmente, **salvar a workbook xlsx** sem complicações.
@@ -205,7 +201,6 @@ Próximos passos? Experimente substituir o tipo anônimo por uma entidade real d
 
 Tem alguma variação que gostaria de compartilhar? Deixe um comentário abaixo e feliz codificação!
 
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
@@ -213,8 +208,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Automate Excel Workbooks with Aspose.Cells .NET: Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Master Aspose.Cells .NET Smart Markers for Data Integration in Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

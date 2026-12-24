@@ -23,10 +23,6 @@ title: Aspose Cells Elimina Righe – Proteggi la Riga di Intestazione in Excel
 url: /it/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Delete Rows – Proteggi la riga di intestazione in Excel
 
 Hai mai provato a **aspose cells delete rows** da una tabella solo per scoprire che l'intestazione è scomparsa? È una trappola comune quando si manipolano i fogli Excel programmaticamente. In questa guida ti mostreremo una soluzione completa e funzionante che **protege la riga di intestazione**, ti mostra come **retrieve first table**, e elimina in modo sicuro **delete Excel table rows** senza rompere la struttura.
@@ -264,8 +260,3 @@ Se questo tutorial ti è stato utile, metti un like, condividilo con i colleghi,
 ---
 
 ![Aspose Cells Delete Rows Example – Header Row Protected](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

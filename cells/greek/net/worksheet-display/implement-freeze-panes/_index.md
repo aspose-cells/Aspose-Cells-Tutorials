@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή παγώματος παραθύρων σε φύλλο εργασίας
 
 ## Εισαγωγή
@@ -102,11 +96,3 @@ fstream.Close();
 Ναι, τα παγωμένα παράθυρα θα διατηρηθούν στις περισσότερες μορφές Excel (π.χ., XLS, XLSX) που υποστηρίζονται από το Aspose.Cells.
 ### Μπορώ να ξεπαγώσω τα τζάμια;
 Για να αφαιρέσετε τα παγωμένα τζάμια, απλώς καλέστε `UnfreezePanes()` στο φύλλο εργασίας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

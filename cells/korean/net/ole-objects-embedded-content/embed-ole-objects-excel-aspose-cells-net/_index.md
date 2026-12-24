@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 OLE 개체를 삽입하는 방법: 포괄적인 가이드
 
 ## 소개
@@ -198,11 +191,3 @@ Aspose.Cells를 사용할 때 성능을 최적화하려면:
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 튜토리얼은 Aspose.Cells for .NET을 사용하여 OLE 개체를 삽입하는 방법을 단계별로 안내하며, 기술적 깊이와 실용적인 통찰력을 모두 제공합니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

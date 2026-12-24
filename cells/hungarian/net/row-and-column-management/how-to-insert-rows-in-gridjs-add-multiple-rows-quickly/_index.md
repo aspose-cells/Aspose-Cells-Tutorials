@@ -24,10 +24,6 @@ title: Hogyan szúrjunk be sorokat a GridJs-ben – Több sor gyors hozzáadása
 url: /hu/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szúrjunk be sorokat a GridJs‑ben – Több sor gyors hozzáadása
 
 Gondolkodtál már azon, **hogyan szúrjunk be sorokat** egy GridJs adat‑rácsba anélkül, hogy egy örökké tartó ciklust írnál? Nem vagy egyedül. Sok vállalati alkalmazásban eljön egy pont, amikor helyet kell biztosítani egy tömeges importnak, egy sablonnak, vagy egyszerűen csak egy helyőrzőnek a jövőbeni adatok számára. A jó hír? A GridJs egyetlen metódust biztosít, amely elvégzi a nehéz munkát helyetted.
@@ -205,8 +201,3 @@ Futtasd ezt a programot, és a konzolon láthatod a sorok számát és az első 
 Következő lépések? Próbáld meg kombinálni ezt a technikát CSV‑fájlokból történő tömeges adatimportálással, vagy kísérletezz feltételes sor létrehozással a felhasználói bemenet alapján. Ha érdekel a sorok törlése, rendezése vagy feltételes formázás alkalmazása, ezek természetes kiterjesztései ugyanannak az API‑nak.
 
 Boldog kódolást, és legyenek a gridjeid mindig tökéletesen méretezettek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

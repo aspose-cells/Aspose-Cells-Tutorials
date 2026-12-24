@@ -5,13 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-opmerkingen en -annotaties in Aspose.Cells voor .NET
 
 Opmerkingen en annotaties zijn essentieel voor samenwerking aan Excel-documenten en bieden context, feedback en uitleg binnen spreadsheets. Aspose.Cells voor .NET biedt uitgebreide mogelijkheden om programmatisch opmerkingen toe te voegen, te bewerken en te beheren, waardoor ontwikkelaars functies voor documentbeoordeling en annotatie in hun applicaties kunnen implementeren. Deze tutorials begeleiden u bij het werken met opmerkingen en discussiethreads in Excel-bestanden.
@@ -19,7 +12,6 @@ Opmerkingen en annotaties zijn essentieel voor samenwerking aan Excel-documenten
 Je leert hoe je celopmerkingen kunt maken en opmaken met aangepaste tekst, auteursinformatie en zichtbaarheidsinstellingen, hoe je met moderne, gegroepeerde opmerkingen kunt werken voor discussies met meerdere personen, hoe je bestaande opmerkingen kunt bewerken om feedback bij te werken en hoe je opmerkingsgegevens kunt extraheren voor het bijhouden van de beoordeling. Deze annotatiemogelijkheden stellen applicaties in staat om workflows voor documentbeoordeling te implementeren, wijzigingen bij te houden, contextuele hulp te bieden en samenwerking binnen teams in Excel-bestanden te vergemakkelijken.
 
 Of u nu collaboratieve documentsystemen bouwt, revisieprocessen implementeert of contextuele begeleiding toevoegt aan spreadsheets, deze tutorials bieden praktische voorbeelden voor het effectief beheren van Excel-opmerkingen en -aantekeningen in uw .NET-toepassingen zonder dat u Microsoft Excel nodig hebt.
-
 
 ## Tutorials voor opmerkingen en annotaties
 ### [Opmerkingen toevoegen aan Excel-tabellen met Aspose.Cells .NET: een stapsgewijze handleiding](./aspose-cells-net-add-comments-excel-tables)
@@ -54,13 +46,3 @@ Leer hoe u efficiënt gegroepeerde opmerkingen uit Excel-bestanden kunt lezen me
 
 ### [Geneste opmerkingen uit Excel-bestanden verwijderen met Aspose.Cells voor .NET](./remove-threaded-comments-aspose-cells-net)
 Leer hoe u efficiënt opmerkingen met een thread uit Excel-werkmappen verwijdert met Aspose.Cells voor .NET. Deze handleiding bevat tips voor installatie, implementatie en prestaties.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

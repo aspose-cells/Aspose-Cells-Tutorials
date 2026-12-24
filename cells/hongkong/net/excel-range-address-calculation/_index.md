@@ -7,12 +7,6 @@
 "weight": 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 範圍和位址計算
 
 ## 介紹
@@ -27,17 +21,8 @@
 
 接下來我們來談談範圍操作的要點！您是否曾經發現自己迷失在數據的海洋中，難以追蹤事物的位置？教學 [取得整個 Excel 範圍的位址、儲存格計數和偏移量](./get-address-cell-count-and-offset-for-entire-excel-range/) 旨在幫助您重新掌握 Excel。我們分解瞭如何檢索範圍的位址、計算其包含的儲存格數量以及快速且準確地計算偏移量。可以將其想像為為您的數據配備 GPS——不再需要猜測所有東西的位置。在本指南結束時，您不僅會了解理論，還會透過展示實際應用的實際範例來親身體驗。
 
-
 ## Excel 範圍與位址計算教學
 ### [在 Excel 中建立儲存格的聯合區域](./create-union-range-of-cells-in-excel/)
 了解如何使用 Aspose.Cells for .NET 透過簡單的步驟在 Excel 中建立儲存格聯合範圍。透過程式設計提升您的 Excel 技能。
 ### [取得整個 Excel 範圍的位址、儲存格計數和偏移量](./get-address-cell-count-and-offset-for-entire-excel-range/)
 了解如何使用 Aspose.Cells for .NET 操作 Excel 範圍。透過我們的簡單教學了解位址、偏移等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

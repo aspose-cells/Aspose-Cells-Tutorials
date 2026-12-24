@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Trích xuất các đối tượng OLE từ tệp Excel bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -196,11 +189,3 @@ Trong hướng dẫn này, bạn đã học cách trích xuất hiệu quả cá
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có thể tự tin xử lý các đối tượng nhúng trong tệp Excel bằng Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Criar Pasta de Trabalho do Excel em C# – Aplicar Formato Numérico Pers
 url: /pt/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel em C# – Aplicar Formato Numérico Personalizado
 
 Criar uma pasta de trabalho Excel em C# é mais fácil do que você imagina. Neste guia, vamos mostrar como aplicar um formato numérico personalizado, formatar uma célula em notação científica, definir o estilo da célula programaticamente e, finalmente, salvar a pasta de trabalho em um arquivo xlsx.
@@ -232,8 +228,3 @@ Acabamos de **criar pasta de trabalho excel** do zero, **aplicar formato numéri
 - [Como criar e salvar uma pasta de trabalho Excel como ODS usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Criar e salvar pasta de trabalho Excel Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Criar e salvar pasta de trabalho Excel em PDF Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

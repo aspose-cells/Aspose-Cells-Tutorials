@@ -7,10 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversão e Renderização
 
 ## Introdução
@@ -78,10 +74,3 @@ Aprenda a converter documentos DOCX para HTML preservando todas as fontes, garan
 Aprenda a incorporar fontes de documentos DOCX em páginas HTML usando Aspose.Words, garantindo renderização correta em navegadores.
 ### [Como criar Excel a partir de Markdown em C# – guia passo a passo](./how-to-create-excel-from-markdown-in-c-step-by-step-guide/)
 Aprenda a gerar arquivos Excel a partir de conteúdo Markdown usando C# e Aspose.Cells, com instruções detalhadas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

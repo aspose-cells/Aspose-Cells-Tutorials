@@ -5,13 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells: руководства по началу работы для разработчиков Java
 
 Начните свой путь с этих основных учебных пособий Aspose.Cells, которые проведут вас через установку, лицензирование конфигурации и создание ваших первых документов Excel на Java. Наши руководства для начинающих покажут, как настроить среду разработки, инициализировать библиотеку Aspose.Cells и выполнить основные операции с электронными таблицами. Следуйте этим учебным пособиям, чтобы быстро освоить основы и подготовиться к более сложным задачам автоматизации Excel в ваших приложениях Java.
@@ -22,7 +15,6 @@
 - Пошаговая реализация с полными примерами кода
 - Лучшие практики и методы оптимизации
 - Решения распространенных проблем на начальном этапе
-
 
 ## Доступные обучающие материалы
 
@@ -81,12 +73,3 @@
 - [Загрузить Aspose.Cells для Java](https://releases.aspose.com/cells/java/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

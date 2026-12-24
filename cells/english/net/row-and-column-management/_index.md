@@ -7,10 +7,6 @@ weight: 22
 url: /net/row-and-column-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Row and Column Management
 
 ## Introduction
@@ -129,10 +125,3 @@ Learn how to use WrapCols in C# with Excel WrapRows and recalculate formulas in 
 Learn how to split a row into multiple columns using WRAPCOLS in Aspose.Cells for .NET with C#.
 ### [Shift cells up in excel with C# – complete guide](./shift-cells-up-in-excel-with-c-complete-guide/)
 Learn how to shift cells upward in an Excel worksheet using Aspose.Cells for .NET with C#. Step-by-step guide for developers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

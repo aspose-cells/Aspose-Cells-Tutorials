@@ -33,10 +33,6 @@ title: Excel‑Arbeitsmappe in C# erstellen – Benutzerdefiniertes Zahlenformat
 url: /de/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe in C# erstellen – Benutzerdefiniertes Zahlenformat anwenden
 
 Eine Excel-Arbeitsmappe in C# zu erstellen ist einfacher, als Sie vielleicht denken. In diesem Leitfaden führen wir Sie durch das Anwenden eines benutzerdefinierten Zahlenformats, das Formatieren einer Zelle in wissenschaftlicher Notation, das programmgesteuerte Festlegen des Zellenstils und schließlich das Speichern der Arbeitsmappe in einer xlsx‑Datei.
@@ -227,14 +223,8 @@ Wir haben gerade **eine Excel‑Arbeitsmappe erstellt** von Grund auf, **ein ben
 - **Mehrere Arbeitsblätter:** Verwenden Sie `workbook.Worksheets.Add("Summary")`, um Dashboards zu erstellen.  
 - **Erweiterte Formatierung:** Rahmen, bedingte Formatierung und Datenvalidierung
 
-
 ## Verwandte Tutorials
 
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

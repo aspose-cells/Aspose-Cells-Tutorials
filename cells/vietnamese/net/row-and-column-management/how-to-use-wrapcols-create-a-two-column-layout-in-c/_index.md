@@ -22,10 +22,6 @@ title: 'Cách sử dụng WRAPCOLS: Tạo bố cục hai cột trong C#'
 url: /vi/net/row-and-column-management/how-to-use-wrapcols-create-a-two-column-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng WRAPCOLS: Tạo Bố Cục Hai Cột trong C#
 
 Bạn đã bao giờ tự hỏi **cách sử dụng WRAPCOLS** khi cần một giao diện hai cột nhanh chóng trong một bảng tính kiểu Excel? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cố gắng chia một danh sách đã tạo thành các cột gọn gàng mà không phải viết vòng lặp cho mỗi ô. Tin tốt là gì? Với hàm `WRAPCOLS` bạn có thể đặt một công thức duy nhất vào `A1` và để Excel (hoặc một engine tương thích) thực hiện công việc nặng.
@@ -227,8 +223,3 @@ Tiếp theo, bạn có thể khám phá:
 - **Xuất ra CSV** sau khi bố cục được xây dựng, cho các quy trình xử lý tiếp theo.
 
 Hãy thử ngay, điều chỉnh số cột, và xem bạn có thể tạo mẫu nhanh chóng các bảng tính phức tạp như thế nào. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

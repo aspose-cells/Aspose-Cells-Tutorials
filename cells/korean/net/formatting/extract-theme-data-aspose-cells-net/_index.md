@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # C#에서 Aspose.Cells for .NET을 사용하여 Excel 테마 데이터 추출 및 관리 | 단계별 가이드
 
 오늘날 데이터 중심 환경에서는 Excel 파일의 일관성 있고 전문적인 디자인을 유지하는 것이 매우 중요합니다. 보고서를 생성하거나 동료와 스프레드시트를 공유할 때 스타일을 관리하면 가독성과 미적인 측면을 향상시킬 수 있습니다. 이 가이드에서는 C#에서 Aspose.Cells for .NET을 사용하여 Excel 통합 문서에서 테마 데이터를 추출하는 방법을 보여줍니다. 이 튜토리얼을 마치면 이러한 기술을 프로젝트에 완벽하게 통합할 수 있을 것입니다.
@@ -168,12 +161,3 @@ Aspose.Cells for .NET은 다양한 시스템과 원활하게 통합되어 수많
 - **무료 체험:** [Aspose.Cells를 무료로 사용해 보세요](https://releases.aspose.com/cells/net/)
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

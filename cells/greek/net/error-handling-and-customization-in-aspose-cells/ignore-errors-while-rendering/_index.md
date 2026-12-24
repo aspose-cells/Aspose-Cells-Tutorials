@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αγνόηση σφαλμάτων στην απόδοση Excel σε PDF με το Aspose.Cells
 
 ## Εισαγωγή
@@ -84,11 +78,3 @@ Console.WriteLine("IgnoreErrorsWhileRenderingExcelToPdf executed successfully.\r
 Εάν παρατηρηθούν απροσδόκητες συμπεριφορές, συμβουλευτείτε τον [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/cells/9) για καθοδήγηση ή βοήθεια.
 ### Υπάρχει διαθέσιμη μια δωρεάν δοκιμαστική έκδοση του Aspose.Cells;
 Ναι! Μπορείτε να δοκιμάσετε το Aspose.Cells δωρεάν κατεβάζοντάς το [εδώ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

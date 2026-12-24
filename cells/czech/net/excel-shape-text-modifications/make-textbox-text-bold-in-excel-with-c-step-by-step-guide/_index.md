@@ -22,10 +22,6 @@ title: Ztučte text v TextBoxu v Excelu pomocí C# – krok za krokem
 url: /cs/net/excel-shape-text-modifications/make-textbox-text-bold-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ztučněte text v TextBoxu v Excelu pomocí C# – krok za krokem průvodce
 
 Potřebujete **ztučnit text v TextBoxu** v souboru Excel pomocí C#? V tomto tutoriálu vám přesně ukážeme, jak *načíst Excel sešit*, **změnit velikost písma v TextBoxu** a formátovat text tvaru pomocí Aspose.Cells.  
@@ -207,8 +203,3 @@ Co dál? Zkuste projít všechny listy a ztučnit všechny textboxy, nebo zkombi
 Máte nějaký tip, který byste chtěli sdílet, nebo narazili na neočekávanou chybu? Zanechte komentář a pojďme konverzaci udržet. Šťastné programování!
 
 ![make textbox text bold in Excel using C#](/images/make-textbox-text-bold-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

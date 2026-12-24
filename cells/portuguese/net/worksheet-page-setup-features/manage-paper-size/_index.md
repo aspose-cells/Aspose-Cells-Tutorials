@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerenciar tamanho do papel da planilha
 
 ## Introdução
@@ -82,12 +76,3 @@ Apenas substitua `.Save(dataDir + "ManagePaperSize_out.xls")` com `.Save(dataDir
 Sim, o Aspose.Cells permite que você ajuste muitas configurações como orientação, escala, margens e cabeçalhos/rodapés por meio `worksheet.PageSetup`.
 ### Como faço para obter uma avaliação gratuita do Aspose.Cells?
 Você pode baixar uma versão de teste gratuita em [Página de download do Aspose.Cells](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

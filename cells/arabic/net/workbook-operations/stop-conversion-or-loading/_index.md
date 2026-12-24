@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إيقاف التحويل أو التحميل باستخدام مراقبة المقاطعة
 
 ## مقدمة
@@ -126,11 +120,3 @@ public static void Run()
 ### هل ستؤثر عملية المقاطعة على الأداء؟  
 إن التأثير ضئيل، وهو مفيد للغاية لإدارة العمليات الطويلة الأمد.
 لمزيد من المعلومات، راجع [توثيق Aspose.Cells لـ .NET](https://reference.aspose.com/cells/net/)إذا كنت بحاجة إلى مساعدة، تحقق من [منتدى الدعم](https://forum.aspose.com/c/cells/9) أو احصل على [نسخة تجريبية مجانية](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

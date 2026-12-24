@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαγραφή φύλλου εργασίας Excel με όνομα - Εκμάθηση C#
 
 ## Εισαγωγή
@@ -117,11 +111,3 @@ workbook.Save(dataDir + "output.out.xls");
 
 ### Πού μπορώ να βρω περισσότερους πόρους για το Aspose.Cells;
 Μπορείτε να δείτε την ολοκληρωμένη [απόδειξη με έγγραφα](https://reference.aspose.com/cells/net/) διαθέσιμο για να εξερευνήσετε περισσότερες δυνατότητες και λειτουργίες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

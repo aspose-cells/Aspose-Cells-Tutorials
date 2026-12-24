@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells .NET: applicare la formattazione condizionale alle righe alternate
 
 ## Introduzione
@@ -191,12 +184,3 @@ Sperimenta stili e condizioni diversi per personalizzare ulteriormente la presen
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Con questa guida, sarai sulla buona strada per padroneggiare la formattazione condizionale con Aspose.Cells. Buon lavoro!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

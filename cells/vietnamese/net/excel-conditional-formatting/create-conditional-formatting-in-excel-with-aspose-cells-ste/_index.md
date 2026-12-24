@@ -30,10 +30,6 @@ title: Tạo Định Dạng Có Điều Kiện trong Excel với Aspose.Cells �
 url: /vi/net/excel-conditional-formatting/create-conditional-formatting-in-excel-with-aspose-cells-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Định Dạng Có Điều Kiện trong Excel bằng Aspose.Cells – Hướng Dẫn Từng Bước
 
 Bạn đã bao giờ tự hỏi làm thế nào **tạo định dạng có điều kiện** trong một tệp Excel mà không cần mở giao diện người dùng chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần **tạo workbook excel** một cách nhanh chóng, và việc làm này bằng mã sẽ tiết kiệm hàng giờ công việc thủ công. Trong tutorial này, chúng tôi sẽ chỉ cho bạn cách **tạo định dạng có điều kiện**, định dạng ô, và thậm chí xếp hạng các giá trị cao nhất — tất cả đều nhờ thư viện mạnh mẽ Aspose.Cells cho .NET.
@@ -248,8 +244,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Automate Excel Conditional Formatting Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java&#58; A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

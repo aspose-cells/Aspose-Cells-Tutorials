@@ -30,10 +30,6 @@ title: Excel 테이블을 내보내는 방법 – 완전한 단계별 가이드
 url: /ko/net/excel-data-export-retrieval/how-to-export-excel-table-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 테이블 내보내기 – 완전 단계별 가이드
 
 Ever wondered **how to export Excel table** without pulling the whole workbook into memory? You’re not the only one. In many automation jobs the downstream system only accepts a simple `.txt` file, so you need to **save Excel table to .txt file** quickly and reliably.  
@@ -235,8 +231,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Cells를 사용한 .NET에서 Excel 파일 내보내기: 종합 가이드](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [Aspose.Cells for .NET를 사용한 표시된 Excel 행 내보내기: 단계별 가이드](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET를 사용하여 Excel 시트를 단일 텍스트 파일로 결합하기](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

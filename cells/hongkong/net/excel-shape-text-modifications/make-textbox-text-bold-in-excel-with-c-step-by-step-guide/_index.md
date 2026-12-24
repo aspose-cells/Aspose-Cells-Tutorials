@@ -21,10 +21,6 @@ title: 使用 C# 在 Excel 中將文字方塊文字設為粗體 – 步驟指南
 url: /zh-hant/net/excel-shape-text-modifications/make-textbox-text-bold-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用 C# 使 TextBox 文字加粗 – 步驟教學指南
 
 需要在 Excel 檔案中使用 C# **將 TextBox 文字加粗** 嗎？本教學將會示範如何*載入 Excel 工作簿*、**更改 TextBox 字型大小**，以及使用 Aspose.Cells 來格式化圖形文字。  
@@ -210,8 +206,3 @@ class MakeTextboxBoldDemo
 有任何想法想分享，或遇到意外錯誤嗎？留下評論，我們一起討論。祝編程愉快！
 
 ![在 Excel 中使用 C# 使 TextBox 文字加粗](/images/make-textbox-text-bold-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

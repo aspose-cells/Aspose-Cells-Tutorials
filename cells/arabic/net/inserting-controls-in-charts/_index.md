@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج عناصر التحكم في المخططات البيانية
 
 ## مقدمة
@@ -48,11 +42,3 @@ Aspose.Cells for .NET مكتبة فعّالة تُمكّن المطورين من
 تعرّف على كيفية إضافة مربع نص إلى المخططات البيانية في Excel باستخدام Aspose.Cells لـ .NET. حسّن عرض بياناتك بسهولة.
 ### [إدراج مربع الاختيار في ورقة الرسم البياني](./insert-checkbox-in-chart-sheet/)
 تعرف على كيفية إدراج مربع اختيار بسهولة في ورقة مخطط Excel باستخدام Aspose.Cells for .NET من خلال هذا البرنامج التعليمي خطوة بخطوة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

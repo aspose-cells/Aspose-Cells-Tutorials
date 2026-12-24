@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells Kullanarak Excel Çalışma Sayfası Sekme Rengi Ayarlama: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -164,12 +157,3 @@ Sonraki adımlar arasında Aspose.Cells tarafından sunulan diğer özellikleri 
 - [Ücretsiz Deneme ve Geçici Lisans](https://releases.aspose.com/cells/java/)
 
 Excel dosya düzenlemelerinizin Aspose.Cells for Java ile daha derin anlaşılmasını ve yeteneklerinin genişletilmesini sağlamak için bu kaynakları keşfedin. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

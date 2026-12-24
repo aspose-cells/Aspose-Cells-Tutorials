@@ -62,10 +62,6 @@ title: Cách nhúng phông chữ khi xuất Excel sang PDF bằng C#
 url: /vi/net/conversion-to-pdf/how-to-embed-fonts-when-exporting-excel-to-pdf-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhúng phông chữ khi xuất Excel sang PDF bằng C#
 
 Nếu bạn cần **cách nhúng phông chữ** khi xuất một workbook Excel sang PDF, hướng dẫn này sẽ trình bày quy trình đầy đủ. Bạn sẽ học cách **export Excel to PDF** với phông chữ được nhúng để tệp kết quả hiển thị đúng trên bất kỳ thiết bị nào.
@@ -190,8 +186,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách nhúng phông chữ khi chuyển đổi Excel sang PDF – Hướng dẫn đầy đủ](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
 - [Cách nhúng phông chữ khi chuyển đổi Excel sang PDF – Hướng dẫn từng bước](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
 - [Cách xuất PDF từ Excel – Hướng dẫn đầy đủ để lưu Workbook dưới dạng PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

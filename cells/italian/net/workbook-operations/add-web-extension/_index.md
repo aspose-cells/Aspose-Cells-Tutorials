@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi estensione Web alla cartella di lavoro utilizzando Aspose.Cells
 
 ## Introduzione
@@ -98,12 +92,3 @@ Assolutamente! Puoi aggiungere più estensioni web ripetendo la procedura per og
 Puoi cercare aiuto dalla comunità Aspose su [forum di supporto](https://forum.aspose.com/c/cells/9).
 ### Dove posso trovare ulteriore documentazione su Aspose.Cells?
 Puoi accedere alla documentazione completa di Aspose.Cells [Qui](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

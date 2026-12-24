@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zobrazit skryté řádky a sloupce v Aspose.Cells .NET
 
 ## Zavedení
@@ -108,11 +102,3 @@ Rozhodně! Zkušební verzi si můžete stáhnout zdarma z [Webové stránky Asp
 V cyklu můžete zobrazit více řádků a podle potřeby zadat různé výšky. Nezapomeňte však ve smyčce upravit indexy řádků.
 ### Co mám dělat, když se při práci s excelovými soubory setkám s chybou?  
 Pokud narazíte na problémy, podívejte se do chybové zprávy, kde najdete vodítka. S řešením problémů můžete také vyhledat pomoc na fóru podpory Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

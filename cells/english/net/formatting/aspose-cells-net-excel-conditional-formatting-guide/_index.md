@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET for Excel Conditional Formatting
 
 ## Introduction
@@ -185,12 +178,3 @@ Congratulations! You've learned how to use Aspose.Cells for .NET to add powerful
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Start using Aspose.Cells today to streamline your Excel data handling processes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

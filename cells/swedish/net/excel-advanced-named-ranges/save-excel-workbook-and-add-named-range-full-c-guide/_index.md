@@ -30,10 +30,6 @@ title: Spara Excel-arbetsbok och lägg till namngivet område – Fullständig C
 url: /sv/net/excel-advanced-named-ranges/save-excel-workbook-and-add-named-range-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara Excel-arbetsbok och lägg till namngivet område – Fullständig C#-guide
 
 Har du någonsin behövt **spara Excel-arbetsbok** efter att ha strött några anpassade namn runt bladet? Du är inte ensam. I många rapporteringsverktyg eller datadrivna appar slutar vi med att skapa ett namngivet område, sedan referera till det i formler, och slutligen spara ändringarna tillbaka till disk.
@@ -209,8 +205,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa och spara Excel-arbetsbok Aspose Cells .NET](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Hur man skapar och sparar en Excel-arbetsbok som ODS med Aspose.Cells för .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Skapa och spara Excel-arbetsbok som PDF Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

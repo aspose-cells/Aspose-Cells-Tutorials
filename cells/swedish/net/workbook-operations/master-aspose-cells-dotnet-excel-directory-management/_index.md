@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Aspose.Cells .NET för Excel-arbetsbok och kataloghantering
 
 ## Introduktion
@@ -194,12 +187,3 @@ A5: Skaffa din licens via en gratis provperiod eller köp, och initiera den seda
 För mer information, se [Aspose.Cells-resurser](https://reference.aspose.com/cells/net/). 
 
 Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

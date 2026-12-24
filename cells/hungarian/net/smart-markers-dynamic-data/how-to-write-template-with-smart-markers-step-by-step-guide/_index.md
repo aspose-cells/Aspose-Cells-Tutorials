@@ -24,10 +24,6 @@ title: Hogyan írjunk sablont okos jelölőkkel – Lépésről lépésre útmut
 url: /hu/net/smart-markers-dynamic-data/how-to-write-template-with-smart-markers-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan írjunk sablont okos marker-ekkel – Teljes útmutató  
 
 Valaha is elgondolkodtál **hogyan írjunk sablont**, amely automatikusan kibővül a data alapján? Nem vagy egyedül – sok fejlesztő akad el, amikor dinamikus Excel jelentésre van szüksége, de nem tudja, melyik API funkciót kell használni. A jó hír? Az Aspose.Cells Smart Markers segítségével egyetlen cella sablont készíthetsz, hierarchikus adatokat köthetsz, és a könyvtár automatikusan ismétli a sorokat helyetted. Ebben az útmutatóban bemutatjuk a **hogyan ismételjünk sorokat**, a **hogyan kössünk adatot**, és még a **hogyan generáljunk jelentést** fájlokat is, anélkül, hogy manuálisan ciklusokat írnál a munkalapokon.
@@ -290,8 +286,3 @@ Megmutattuk, **hogyan írjunk sablont** az Aspose.Cells Smart Markers segíts�
 Kísérletezz nyugodtan – cseréld az adatforrást, adj hozzá több beágyazott szintet, vagy kombináld képletekkel. A Smart Markers rugalmassága azt jelenti, hogy kevesebb időt töltesz ciklusok kódolásával, és több időt a valódi érték szállításával.
 
 *Boldog kódolást! Ha bármilyen problémába ütköztél, hagyj egy megjegyzést alul, vagy írj nekem a Stack Overflow‑ön a `aspose-cells` címkével. Folytassuk a beszélgetést.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

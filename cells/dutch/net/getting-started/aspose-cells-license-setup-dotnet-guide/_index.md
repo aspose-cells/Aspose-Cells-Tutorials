@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een Aspose.Cells-licentie instellen en verifiëren in .NET
 
 ## Invoering
@@ -180,11 +173,3 @@ A: Bezoek de [Aspose-forum](https://forum.aspose.com/c/cells/9) Voor hulp vanuit
 - **Tijdelijke licentie:** [Hier aanvragen](https://purchase.aspose.com/temporary-license/)
 
 Ontdek deze bronnen en begin vandaag nog met de implementatie van Aspose.Cells in uw projecten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

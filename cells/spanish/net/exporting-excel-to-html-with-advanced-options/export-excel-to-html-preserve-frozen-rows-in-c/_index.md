@@ -25,10 +25,6 @@ title: Exportar Excel a HTML – Conservar filas congeladas en C#
 url: /es/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar Excel a HTML – Conservar filas congeladas en C#
 
 ¿Alguna vez necesitaste **exportar Excel a HTML** y te preguntaste si las filas congeladas que pasaste horas configurando sobrevivirían a la conversión? No estás solo. En muchos paneles de informes, las filas superiores permanecen fijadas mientras los usuarios se desplazan, y perder ese diseño en la vista HTML es un verdadero problema.  
@@ -204,8 +200,3 @@ Recuerda, los pasos clave son:
 Desde aquí puedes explorar más—tal vez procesar por lotes una carpeta completa, inyectar tu propio CSS, o incrustar el HTML en un portal de informes más grande. El mismo patrón funciona para **guardar libro como html** en cualquier proyecto .NET, ya sea que apunten a una utilidad de escritorio o a un servicio en la nube.
 
 ¿Tienes preguntas sobre cómo manejar gráficos, imágenes o proteger datos sensibles durante la exportación? Deja un comentario o revisa nuestros tutoriales relacionados sobre **convertir xlsx a html** con estilo personalizado y **exportar excel con congelación** para libros de trabajo de varias hojas. ¡Feliz codificación y disfruta de la transición fluida de Excel a la web!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Come copiare il pivot in Aspose.Cells – copiare l'intervallo nella cart
 url: /it/java/excel-pivot-tables/how-to-copy-pivot-in-aspose-cells-copy-range-to-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come copiare pivot in Aspose.Cells – copiare intervallo in cartella di lavoro
 
 Se hai bisogno di **come copiare pivot** in un file Excel usando Aspose.Cells, questa guida ti mostra il processo esatto. Alla fine del tutorial sarai in grado di **copiare intervallo in cartella di lavoro** preservando la definizione della tabella pivot.
@@ -206,8 +202,3 @@ I seguenti tutorial trattano argomenti strettamente correlati che si basano sull
 - [Come creare tabelle pivot in Excel usando Aspose.Cells per Java: Guida completa](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Come aggiornare la sorgente della tabella pivot di Excel con Aspose.Cells per Java: Guida completa](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Come implementare i filtri (Slicers) nelle tabelle pivot usando Aspose.Cells per Java: Guida completa](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

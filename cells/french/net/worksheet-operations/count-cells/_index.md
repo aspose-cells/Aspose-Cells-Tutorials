@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Compter le nombre de cellules dans la feuille de calcul
 
 ## Introduction
@@ -83,12 +77,3 @@ Vous pouvez utiliser le `CountLarge` propriété pour les classeurs avec un nomb
 Vous pouvez en explorer davantage sur le [Page de documentation d'Aspose](https://reference.aspose.com/cells/net/).
 ### Comment obtenir de l'aide pour Aspose.Cells ?
 Vous pouvez trouver de l'aide sur le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

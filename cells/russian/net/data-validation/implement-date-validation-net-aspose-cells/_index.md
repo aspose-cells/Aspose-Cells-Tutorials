@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать проверку даты в .NET с помощью Aspose.Cells
 ## Проверка данных в приложениях .NET с использованием Aspose.Cells
 
@@ -172,11 +165,3 @@ A5: Да, интегрируйте его в логику вашего бэкэ�
 - **Бесплатная пробная версия:** Начните экспериментировать с бесплатной пробной версией [здесь](https://releases.aspose.com/cells/net/).
 - **Временная лицензия:** Подайте заявку на временную лицензию, чтобы изучить все функции [здесь](https://purchase.aspose.com/temporary-license/).
 - **Форум поддержки:** Если у вас есть дополнительные вопросы, присоединяйтесь к обсуждениям в сообществе. [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

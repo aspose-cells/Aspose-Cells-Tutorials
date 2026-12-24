@@ -34,10 +34,6 @@ title: 'Jak používat Aspose.Cells: Přidat vlastní vlastnost a uložit XLSB'
 url: /cs/java/spreadsheet-automation/how-to-use-aspose-cells-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat Aspose.Cells – Přidat vlastní vlastnost a uložit XLSB
 
 Už jste se někdy zamysleli **jak používat Aspose.Cells**, abyste do svých tabulek přidali trochu metadat a poté je odeslali jako kompaktní binární soubor? Nejste v tom sami. V mnoha podnikových scénářích potřebujeme označit sešit identifikátorem projektu a předat jej downstream systému, který rozumí jen formátu XLSB.  
@@ -210,8 +206,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit a uložit Excel sešit jako SVG pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java \| Průvodce operacemi sešitu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Jak uložit Excel sešit v Javě pomocí Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

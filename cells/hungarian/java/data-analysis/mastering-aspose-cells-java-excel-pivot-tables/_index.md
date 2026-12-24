@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells elsajátítása Java-ban: Excel-munkafüzetek fejlesztése dinamikus pivot-táblázatokkal
 
 ## Bevezetés
@@ -212,11 +205,3 @@ A5: Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/
 - **Támogatás**: [Közösségi fórum](https://forum.aspose.com/c/cells/9)
 
 Jó kódolást, és nyugodtan fedezd fel a további Aspose.Cells for Java lehetőségeket!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

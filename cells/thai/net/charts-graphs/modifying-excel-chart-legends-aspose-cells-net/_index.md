@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ปรับเปลี่ยนคำอธิบายแผนภูมิ Excel โดยใช้ Aspose.Cells สำหรับ .NET
 ## คู่มือที่ครอบคลุม
 ปลดล็อกพลังของการแก้ไขคำอธิบายแผนภูมิ Excel ได้อย่างง่ายดายด้วย Aspose.Cells สำหรับ .NET คำแนะนำที่ครอบคลุมนี้จะพาคุณไปทีละขั้นตอนในการโหลดเวิร์กบุ๊กที่มีอยู่ เข้าถึงแผนภูมิและเวิร์กชีตเฉพาะ เปลี่ยนแปลงคุณสมบัติของคำอธิบายแผนภูมิ และบันทึกการเปลี่ยนแปลงของคุณ เรียนรู้วิธีพัฒนาทักษะการแสดงภาพข้อมูลของคุณใน Java โดยใช้ไลบรารีที่มีประสิทธิภาพนี้
@@ -160,11 +153,3 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/outputChartLegendEntry.xlsx", SaveFormat.XL
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 เพลิดเพลินไปกับการเขียนโค้ด และเพลิดเพลินกับการปรับปรุงการจัดการไฟล์ Excel ของคุณด้วย Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

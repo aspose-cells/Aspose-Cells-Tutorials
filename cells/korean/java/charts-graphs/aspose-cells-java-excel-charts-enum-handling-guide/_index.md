@@ -11,12 +11,6 @@ url: /ko/java/charts-graphs/aspose-cells-java-excel-charts-enum-handling-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells 버전 표시 및 차트 열거형 처리 (Java)
 
 ## 소개
@@ -247,11 +241,3 @@ A: 예—`chart.getNSeries().get(i).getValues()`를 통해 시리즈 값을 추�
 **마지막 업데이트:** 2026-04-11  
 **테스트 환경:** Aspose.Cells 25.3 for Java  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

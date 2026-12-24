@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie tabel przestawnych w .NET z Aspose.Cells: kompleksowy przewodnik
 
 Zarządzanie złożonymi zestawami danych i dynamicznymi potrzebami raportowania w programie Excel może być trudne, szczególnie podczas pracy z tabelami przestawnymi. Jednak Aspose.Cells dla .NET oferuje solidne funkcje, które upraszczają te zadania. W tym kompleksowym przewodniku dowiesz się, jak załadować plik programu Excel, uzyskać dostęp do właściwości tabeli przestawnej i je skonfigurować, ustawić strony filtrów raportów według indeksu i nazwy oraz wydajnie zapisywać zmiany za pomocą Aspose.Cells.
@@ -151,11 +144,3 @@ O: Tak, Aspose.Cells obsługuje wiele formatów, takich jak CSV, ODS i inne.
 - [Bezpłatne pobieranie wersji próbnych](https://releases.aspose.com/cells/net/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

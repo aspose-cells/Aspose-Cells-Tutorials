@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้ AutoFilter 'เริ่มต้นด้วย' โดยใช้ Aspose.Cells ใน Java
 
 ## การแนะนำ
@@ -187,11 +180,3 @@ workbook.save(outDir + "outSourceSampleCountryNames.xlsx");
 - **สนับสนุน:** [ฟอรั่ม Aspose สำหรับการสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 ด้วยคู่มือนี้ คุณจะพร้อมแล้วสำหรับการเริ่มใช้ Aspose.Cells ในแอปพลิเคชัน Java ของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

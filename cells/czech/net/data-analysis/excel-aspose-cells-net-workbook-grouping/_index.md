@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Seskupování a shrnutí hlavního sešitu v Excelu s Aspose.Cells .NET
 
 Excel je nepostradatelným nástrojem pro analýzu dat, ale správa velkých datových sad může být náročná. S Aspose.Cells pro .NET můžete snadno inicializovat sešity, seskupovat řádky nebo sloupce, nastavovat souhrnné sloupce a efektivně ukládat soubory. Tato příručka vás provede těmito funkcemi a vylepší vaši správu souborů v Excelu.
@@ -193,11 +186,3 @@ Jste připraveni posunout své znalosti Excelu na další úroveň? Zkuste tyto 
 ---
 
 Dodržováním tohoto návodu jste na dobré cestě k zvládnutí manipulace s excelovými soubory pomocí Aspose.Cells pro .NET. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

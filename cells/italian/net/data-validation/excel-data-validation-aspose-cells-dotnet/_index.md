@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convalida dei dati in Excel con Aspose.Cells per .NET
 
 ## Introduzione
@@ -239,11 +232,3 @@ Vi invitiamo a provare queste tecniche nei vostri progetti!
 
 2. **Le convalide possono essere applicate dinamicamente in base alle modifiche dei dati?**
    Sì, utilizzare i gestori di eventi per la gestione dinamica delle modifiche dei dati.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

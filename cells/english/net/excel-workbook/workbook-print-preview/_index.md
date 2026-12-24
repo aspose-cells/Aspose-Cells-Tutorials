@@ -7,12 +7,6 @@ weight: 170
 url: /net/excel-workbook/workbook-print-preview/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Workbook Print Preview
 
 ## Introduction
@@ -149,11 +143,3 @@ You can explore extensive documentation at [Aspose.Cells Documentation](https://
 
 ### What if I face issues while using Aspose.Cells?
 If you encounter any issues or have questions, you can seek support through the Aspose forum: [Aspose Support](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

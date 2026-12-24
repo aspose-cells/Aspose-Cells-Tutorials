@@ -47,10 +47,6 @@ title: Πώς να ενσωματώσετε γραμματοσειρές σε HT
 url: /el/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Ενσωματώσετε Γραμματοσειρές σε HTML από το Excel – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενσωματώσετε γραμματοσειρές** όταν χρειάζεται να μοιραστείτε ένα φύλλο εργασίας ως ιστοσελίδα; Δεν είστε ο μόνος. Όταν εξάγετε ένα βιβλίο εργασίας Excel σε HTML, η προεπιλεγμένη συμπεριφορά συχνά αφαιρεί τις αρχικές γραμματοσειρές, αφήνοντάς σας με γενικές γραμματοσειρές συστήματος που δεν μοιάζουν καθόλου με την πηγή.  
@@ -216,8 +212,3 @@ public class ExcelToHtmlWithFonts {
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Export Excel to HTML using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
 - [How to Disable Frame Scripts and Document Properties in HTML Export Using Aspose.Cells for Java](/cells/english/java/workbook-operations/disable-frame-scripts-html-export-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Excel-Formeln mit Parallelberechnung beschleunigen – Vollständiger Lei
 url: /de/python/import-and-export/speed-up-excel-formulas-with-parallel-calculation-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Formeln mit Parallelberechnung beschleunigen – Vollständige Anleitung
 
 **Excel-Formeln beschleunigen** durch Aktivieren der Parallelberechnung in Aspose.Cells. In diesem Tutorial sehen Sie genau **wie man Parallelverarbeitung aktiviert**, **alle Formeln neu berechnet** und letztendlich **die Excel-Berechnungsgeschwindigkeit** für massive Arbeitsmappen **verbessert**.  
@@ -247,8 +243,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel-Formeln und Berechnungsoptionen](/cells/english/net/excel-formulas-and-calculation-options/)
 - [Excel-Formeln und Berechnungsoptionen](/cells/german/net/excel-formulas-and-calculation-options/)
 - [Direkte Berechnungsformeln in Excel mit Aspose.Cells für .NET: Ein umfassender Leitfaden](/cells/english/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

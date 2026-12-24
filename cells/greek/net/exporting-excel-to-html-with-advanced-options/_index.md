@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Excel σε HTML με επιλογές για προχωρημένους
 
 ## Εισαγωγή
@@ -36,7 +30,6 @@
 Έχετε ποτέ βρεθεί να θέλετε να εξαγάγετε μόνο ένα συγκεκριμένο τμήμα του φύλλου Excel σας; Παρακολουθήστε το σεμινάριο για την εξαγωγή μιας περιοχής εκτύπωσης σε HTML μέσω προγραμματισμού. Αυτή η έξυπνη λειτουργία σάς επιτρέπει να εστιάζετε μόνο στα πιο σχετικά δεδομένα, κάνοντας τις αναφορές σας πιο καθαρές και πιο στοχευμένες. Φανταστείτε να προετοιμάζετε μια σύνοψη έργου όπου εμφανίζονται μόνο τα βασικά στοιχεία - πόσο αποτελεσματικό θα ήταν αυτό; [Δείτε τον οδηγό για την εφαρμογή αυτής της λειτουργίας](./exporting-print-area/).
 
 ### [How to embed fonts when saving Excel to HTML with C#](./how-to-embed-fonts-when-saving-excel-to-html-with-c/)
-
 
 ### [Εξαγωγή Excel σε HTML – Διατήρηση Παγωμένων Γραμμών σε C#](./export-excel-to-html-preserve-frozen-rows-in-c/)
 Μάθετε πώς να διατηρείτε τις παγωμένες γραμμές κατά την εξαγωγή Excel σε HTML με C# χρησιμοποιώντας το Aspose.Cells για .NET.
@@ -145,11 +138,3 @@
 
 ### [Πώς να μετατρέψετε το Excel σε HTML με πλήρη μορφοποίηση σε C#](./how-to-convert-excel-to-html-with-full-formatting-in-c/)
 Μάθετε πώς να μετατρέψετε αρχεία Excel σε HTML διατηρώντας πλήρη μορφοποίηση με C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Szövegmező betűtípusának módosítása egy rácsban – Teljes lép�
 url: /hu/net/working-with-fonts-in-spreadsheets/change-textbox-font-in-a-grid-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegmező betűtípusának módosítása rácsban – Teljes lépésről‑lépésre útmutató
 
 Valaha is szükséged volt **szövegmező betűtípusának megváltoztatására** egy adatgridben, de nem tudtad, melyik tulajdonságot kell módosítani? Nem vagy egyedül – a legtöbb fejlesztő ezzel a problémával szembesül szerkeszthető táblázatok vagy irányítópultok építésekor. Ebben a tutorialban pontosan végigvezetünk, hogyan változtasd meg a szövegmező betűtípust, állítsd be a színét programozottan, és még a betűméretet is cellánként állíthatod.
@@ -292,8 +288,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Change Font Color in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Change Font Color Aspose Cells Java Tutorial](/cells/german/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Change Font Color Aspose Cells Java Tutorial](/cells/french/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

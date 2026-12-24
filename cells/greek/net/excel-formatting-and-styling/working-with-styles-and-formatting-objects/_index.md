@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εργασία με στυλ και μορφοποίηση αντικειμένων
 
 ## Εισαγωγή
@@ -233,11 +227,3 @@ workbook.Save(dataDir + "book1.out.xls");
 
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Cells;  
 Μπορείτε να λάβετε υποστήριξη μέσω του [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) εάν αντιμετωπίσετε οποιοδήποτε πρόβλημα ή έχετε ερωτήσεις.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

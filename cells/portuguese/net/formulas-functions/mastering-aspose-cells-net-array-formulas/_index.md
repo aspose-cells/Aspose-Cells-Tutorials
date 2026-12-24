@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Fórmulas de Matriz em .NET com Aspose.Cells: Um Guia Completo
 
 ## Introdução
@@ -149,11 +142,3 @@ Pronto para levar suas habilidades para o próximo nível? Experimente implement
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Embarque em sua jornada com o Aspose.Cells e libere todo o potencial da automação de planilhas no .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

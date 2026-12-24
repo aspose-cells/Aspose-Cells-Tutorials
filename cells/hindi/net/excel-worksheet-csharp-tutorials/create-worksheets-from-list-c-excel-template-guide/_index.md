@@ -43,10 +43,6 @@ title: सूची से वर्कशीट बनाएं – C# एक�
 url: /hi/net/excel-worksheet-csharp-tutorials/create-worksheets-from-list-c-excel-template-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सूची से वर्कशीट बनाएं – C# Excel टेम्पलेट गाइड
 
 क्या आपको **सूची से वर्कशीट बनानी** है लेकिन यह नहीं पता कि साधारण कलेक्शन को पूरी‑तरह से तैयार Excel फ़ाइल में कैसे बदला जाए? आप अकेले नहीं हैं। कई रिपोर्टिंग या HR परिदृश्यों में आप एक टेम्पलेट से शुरू करते हैं, विभागों की एक सूची देते हैं, और प्रत्येक प्रविष्टि के लिए एक नई वर्कशीट की उम्मीद करते हैं—बिना मैन्युअल रूप से शीट कॉपी किए।
@@ -273,14 +269,8 @@ A: हाँ। Aspose.Cells क्रॉस‑प्लेटफ़ॉर्म
 
 ## What Should You Learn Next?
 
-
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Excel List Objects Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [How to Merge Worksheets in Excel Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
 - [How to Unlock and Protect Excel Worksheets Using Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

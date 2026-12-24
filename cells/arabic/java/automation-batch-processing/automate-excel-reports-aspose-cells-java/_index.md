@@ -13,12 +13,6 @@ url: /ar/java/automation-batch-processing/automate-excel-reports-aspose-cells-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/pf/main-container >}}  
-
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # إنشاء لوحة مؤشرات KPI في Excel – أيقونات إشارة المرور باستخدام Aspose.Cells Java  
 
 Excel لا يزال الأداة المفضلة للوحات مؤشرات KPI، لكن إضافة أيقونات إشارة المرور يدويًا، وضبط عرض الأعمدة، والحفاظ على أداء الملف يمثل صداعًا. في هذا الدرس ستقوم **بإنشاء لوحة مؤشرات KPI في Excel** من الصفر باستخدام Aspose.Cells for Java، وستتعلم كيفية تكوين عرض الأعمدة ديناميكيًا، وتطبيق أيقونات التنسيق الشرطي، ومعالجة ملفات Excel الكبيرة بكفاءة. في النهاية، ستحصل على مصنف جاهز للإنتاج يمكن حفظه بسطر واحد من كود Java.  
@@ -225,11 +219,3 @@ Aspose.Cells يتيح لك تطبيق مجموعة كاملة من مجموعا�
 **آخر تحديث:** 2026-04-21  
 **تم الاختبار مع:** Aspose.Cells Java 25.3  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-
-{{< /blocks/products/pf/main-container >}}  
-
-{{< /blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/products-backtop-button >}}

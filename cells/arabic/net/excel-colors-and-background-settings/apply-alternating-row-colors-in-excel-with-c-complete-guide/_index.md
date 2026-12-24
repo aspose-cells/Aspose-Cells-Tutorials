@@ -56,10 +56,6 @@ title: تطبيق ألوان الصفوف المتناوبة في إكسل با�
 url: /ar/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق ألوان الصفوف المتناوبة في Excel باستخدام C# – دليل شامل
 
 هل احتجت يومًا إلى **تطبيق ألوان صفوف متناوبة** عندما تقوم بتصدير `DataTable` من C# إلى Excel؟ لست وحدك—المطورون يطرحون باستمرار سؤالًا حول كيفية جعل تلك الجداول تبدو مصقولة دون الحاجة إلى تعديل Excel يدويًا بعد ذلك. الخبر السار؟ يمكنك القيام بذلك برمجياً في بضع أسطر من الشيفرة فقط.
@@ -294,7 +290,6 @@ class Program
 
 Got a twist
 
-
 ## ما الذي ينبغي أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
@@ -302,8 +297,3 @@ Got a twist
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Apply Colors & Backgrounds in Excel using Aspose.Cells for .NET](/cells/english/net/formatting/colors-and-background/)
 - [Automate Excel Theme Colors Using Aspose.Cells .NET for Efficient Formatting](/cells/english/net/formatting/automate-excel-theme-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

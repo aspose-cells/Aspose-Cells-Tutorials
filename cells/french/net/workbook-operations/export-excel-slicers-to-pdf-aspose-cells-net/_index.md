@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment exporter des segments Excel au format PDF avec Aspose.Cells pour .NET
 ## Introduction
 Vous avez du mal à exporter efficacement des segments Excel au format PDF ? Ce guide vous aidera ! Grâce à la bibliothèque Aspose.Cells pour .NET, exporter des segments Excel au format PDF est simple. Dans ce tutoriel, nous allons découvrir comment utiliser Aspose.Cells pour .NET pour simplifier la conversion de vos documents.
@@ -100,11 +93,3 @@ Prêt à commencer la mise en œuvre ? Essayez la solution dès aujourd'hui et 
 - **Essai gratuit**: [Essayez Aspose.Cells gratuitement](https://releases.aspose.com/cells/net/)
 - **Permis temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

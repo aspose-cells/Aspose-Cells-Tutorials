@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การสร้างและจัดรูปแบบสมุดงานด้วย Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -165,12 +158,3 @@ Aspose.Cells สำหรับ Java มีความหลากหลาย�
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจของคุณและเพิ่มประโยชน์ใช้สอยของ Aspose.Cells ในโครงการของคุณให้สูงสุด ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

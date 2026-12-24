@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ملء Excel بالبيانات المتداخلة باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -234,11 +227,3 @@ public class ProcessWorkbook {
 باتباع هذا الدليل، ستتعلم كيفية إدارة مصنفات Excel وتعبئتها بكفاءة بالبيانات المتداخلة باستخدام Aspose.Cells لـ Java. هذا النهج لا يُبسط التعامل مع مجموعات البيانات المعقدة فحسب، بل يُعزز أيضًا مرونة عمليات إدارة البيانات لديك.
 
 لمزيد من الاستكشاف، فكر في الغوص في الميزات الأكثر تقدمًا في Aspose.Cells أو تجربة أنواع مختلفة من هياكل البيانات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

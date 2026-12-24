@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasının Bölmelerini Dondur
 
 ## giriiş
@@ -146,11 +140,3 @@ Destek almak için: [Aspose forumu](https://forum.aspose.com/c/cells/9)Soruları
 
 ### Aspose.Cells'i farklı platformlarda kullanabilir miyim?
 Aspose.Cells for .NET, .NET Framework, .NET Core ve .NET Standard ile çalışacak şekilde tasarlanmıştır; bu da onu farklı uygulamalar için çok yönlü hale getirir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

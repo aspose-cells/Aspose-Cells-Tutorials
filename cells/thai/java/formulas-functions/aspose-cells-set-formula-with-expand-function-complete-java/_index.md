@@ -35,10 +35,6 @@ title: Aspose.Cells ตั้งสูตรด้วยฟังก์ชัน
 url: /th/java/formulas-functions/aspose-cells-set-formula-with-expand-function-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells ตั้งสูตรด้วยฟังก์ชัน EXPAND – คู่มือ Java ฉบับสมบูรณ์
 
 หากคุณต้องการ **aspose cells set formula** อย่างโปรแกรมเมติก คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจน คุณจะได้เรียนรู้วิธีใช้ฟังก์ชัน EXPAND เพื่อสร้างช่วงข้อมูลแบบไดนามิกที่ขยายออกเป็นห้าตารางและห้าคอลัมน์จากเซลล์เริ่มต้น ทั้งหมดจากโค้ด Java
@@ -231,8 +227,3 @@ public class ExpandFunctionDemo {
 - [การเชี่ยวชาญ Aspose.Cells Java: วิธีหยุดการคำนวณสูตรใน Excel](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [แปลงตาราง Excel เป็นช่วงโดยใช้ Aspose.Cells Java: คู่มือขั้นตอนโดยละเอียด](/cells/english/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
 - [วิธีตั้งค่าเวอร์ชันเอกสาร Excel ด้วย Aspose.Cells for Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

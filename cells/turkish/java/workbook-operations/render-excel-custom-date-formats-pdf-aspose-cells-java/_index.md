@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java Kullanarak Özel Tarih Biçimleriyle Excel'i PDF'ye Verimli Şekilde Dönüştürün
 ## giriiş
 Özel tarih biçimlerini koruyan Excel dosyalarının PDF'lere manuel dönüştürülmesinde zorluk mu çekiyorsunuz? Bu süreci şu şekilde zahmetsizce kolaylaştırın: **Java için Aspose.Cells**Bu kılavuz, verilerinizin sunumunun bozulmadan kalmasını sağlayarak dönüşümün nasıl verimli bir şekilde otomatikleştirileceğini gösterir.
@@ -139,11 +132,3 @@ C5: Topluluk desteği için Aspose forumlarını ziyaret edin veya kaynaklarda s
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 Bu kılavuzu takip ederek artık Aspose.Cells for Java'yı kullanarak belge dönüştürme süreçlerinizi kolaylaştırabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

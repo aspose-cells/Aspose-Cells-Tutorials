@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel Otomasyonunda Ustalaşma: Aralıkları Oluşturma ve Birleştirme
 
 ## giriiş
@@ -181,11 +174,3 @@ Uygulamanızın verimli bir şekilde çalışmasını sağlamak için şu ipuçl
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzu takip ederek, Aspose.Cells for .NET ile Excel otomasyonunda ustalaşma yolunda iyi bir mesafe kat edeceksiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

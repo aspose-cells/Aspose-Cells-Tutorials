@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra delade formler i Excel med Aspose.Cells för .NET
 
 ## Introduktion
@@ -174,11 +167,3 @@ Redo att utveckla dina färdigheter? Implementera dessa tekniker i dina projekt 
 - **Gratis provperiod:** [Aspose.Cells Nedladdningar](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens:** [Skaffa tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Aspose-stöd](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

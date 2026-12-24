@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm điều khiển hình chữ nhật bằng Aspose.Cells cho .NET
 
 Trong thế giới phát triển nhanh như ngày nay, việc tự động hóa các tác vụ trong Excel có thể tiết kiệm thời gian và giảm đáng kể lỗi. Thêm các thành phần tương tác như điều khiển hình chữ nhật giúp tăng cường tương tác và chức năng của người dùng. Hướng dẫn này sẽ hướng dẫn bạn cách tích hợp điều khiển hình chữ nhật vào các ứng dụng .NET của bạn bằng Aspose.Cells.
@@ -149,11 +142,3 @@ A5: Đảm bảo bạn đã thiết lập tệp giấy phép hợp lệ trong d�
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn toàn diện này, bạn sẽ được trang bị đầy đủ để tích hợp chức năng điều khiển hình chữ nhật của Aspose.Cells vào các ứng dụng .NET của mình một cách hiệu quả. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

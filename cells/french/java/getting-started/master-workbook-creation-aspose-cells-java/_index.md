@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la création de classeurs et l'habillage de texte dans Aspose.Cells pour Java
 
 Vous souhaitez exploiter la puissance d'Aspose.Cells pour Java afin de créer des classeurs Excel dynamiques ? Ce tutoriel vous guidera dans la création d'un classeur, la configuration de feuilles de calcul, l'ajustement des dimensions des cellules, l'ajout de texte avec des sauts de ligne explicites, le style des cellules pour le retour à la ligne et l'enregistrement de votre travail, le tout avec Aspose.Cells. À la fin de ce guide, vous serez en mesure d'exploiter efficacement ces fonctionnalités dans vos applications Java.
@@ -218,11 +211,3 @@ Pour une exploration plus approfondie :
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide, vous serez bien préparé à implémenter de puissantes fonctionnalités Excel avec Aspose.Cells pour Java dans vos projets. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

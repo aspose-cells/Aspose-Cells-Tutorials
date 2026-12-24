@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como acessar e modificar o rótulo de um objeto OLE usando Aspose.Cells para .NET
 
 ## Introdução
@@ -142,12 +135,3 @@ Agora você aprendeu a acessar e modificar os rótulos de objetos OLE usando o A
 - **Fórum de Suporte**: [Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Comece a implementar essas técnicas hoje mesmo para liberar todo o potencial da automação do Excel com o Aspose.Cells para .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

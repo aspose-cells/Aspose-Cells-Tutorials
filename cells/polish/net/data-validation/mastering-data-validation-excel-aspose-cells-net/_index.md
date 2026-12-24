@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie walidacji danych w programie Excel przy użyciu Aspose.Cells .NET
 
 ## Wstęp
@@ -204,11 +197,3 @@ tym samouczku nauczyłeś się, jak tworzyć katalogi, konfigurować nowy skoros
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, jesteś teraz wyposażony w funkcje zaawansowanej walidacji danych w skoroszytach programu Excel, korzystając z Aspose.Cells dla .NET. Udanego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

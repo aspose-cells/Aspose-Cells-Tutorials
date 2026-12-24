@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استيراد البيانات المجمعة إلى Excel
-
 
 في هذا الدليل الشامل، سنشرح لك عملية استيراد بيانات مجمعة من Excel باستخدام واجهة برمجة التطبيقات القوية Aspose.Cells for Java. سواء كنت تتعامل مع مجموعة بيانات ضخمة أو ترغب فقط في تبسيط معالجة بياناتك، سيساعدك هذا الدليل التفصيلي، مع أمثلة من الكود المصدري، على تحقيق أهدافك بكفاءة.
 
@@ -101,11 +94,3 @@ for (int row = 0; row < maxRows; row++) {
 نعم، يرجى مراجعة معلومات الترخيص على موقع Aspose الإلكتروني للحصول على تفاصيل حول الترخيص والأسعار.
 
 لا تتردد في استكشاف المزيد وتعديل أمثلة الأكواد البرمجية لتلبية احتياجاتك الخاصة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

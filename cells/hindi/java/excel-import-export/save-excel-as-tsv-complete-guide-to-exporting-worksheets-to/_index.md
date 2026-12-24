@@ -44,10 +44,6 @@ title: एक्सेल को TSV के रूप में सहेजे�
 url: /hi/java/excel-import-export/save-excel-as-tsv-complete-guide-to-exporting-worksheets-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को TSV के रूप में सहेजें – वर्कशीट्स को टेक्स्ट में एक्सपोर्ट करने का पूर्ण गाइड
 
 क्या आपको कभी **save Excel as TSV** करने की ज़रूरत पड़ी है लेकिन आपको नहीं पता था कि कौन सा API कॉल उपयोग करना है? आप अकेले नहीं हैं। कई डेवलपर्स को स्प्रेडशीट को टैब‑डिलिमिटेड फ़ाइल में बदलने के दौरान दिक्कत आती है। अच्छी खबर यह है कि कुछ ही लाइनों के Java और Aspose.Cells कोड से आप वर्कशीट को टेक्स्ट में एक्सपोर्ट कर सकते हैं, शीट को प्लेन‑टेक्स्ट में एक्सपोर्ट कर सकते हैं, और यहाँ तक कि **export Excel data string** को भी बिना किसी परेशानी के प्राप्त कर सकते हैं।
@@ -268,8 +264,3 @@ public class ExcelToTsv {
 - [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [Effortless Data Export from Excel using Aspose.Cells for Java](/cells/english/java/import-export/aspose-cells-java-excel-data-export/)
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

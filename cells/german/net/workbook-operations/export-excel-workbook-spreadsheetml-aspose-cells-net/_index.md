@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exportieren von Excel-Arbeitsmappen nach SpreadsheetML mit Aspose.Cells für .NET
 
 ## Einführung
@@ -143,11 +136,3 @@ Häufige Probleme sind falsche Dateipfade und Berechtigungsfehler. Stellen Sie s
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Bei Problemen oder weiteren Fragen können Sie sich jederzeit an das Support-Forum wenden. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

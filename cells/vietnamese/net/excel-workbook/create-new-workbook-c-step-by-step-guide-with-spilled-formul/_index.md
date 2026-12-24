@@ -23,10 +23,6 @@ title: Tạo workbook mới C# – Hướng dẫn chi tiết từng bước vớ
 url: /vi/net/excel-workbook/create-new-workbook-c-step-by-step-guide-with-spilled-formul/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo workbook mới C# – Hướng dẫn lập trình toàn diện
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tạo workbook mới C#** mà không phải vật lộn với COM interop chưa? Bạn không phải là người duy nhất. Trong nhiều dự án, bạn cần tạo một tệp Excel ngay lập tức, chèn một công thức mảng động, và để mọi thứ tự động làm mới.  
@@ -189,8 +185,3 @@ Sẵn sàng cho bước tiếp theo? Hãy thử thay `5` tĩnh bằng tham chi�
 ---  
 
 *Nếu bạn thấy hướng dẫn này hữu ích, hãy cân nhắc star repository, chia sẻ với đồng nghiệp, hoặc để lại bình luận bên dưới. Phản hồi của bạn sẽ là nguồn động lực cho các hướng dẫn tương lai!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

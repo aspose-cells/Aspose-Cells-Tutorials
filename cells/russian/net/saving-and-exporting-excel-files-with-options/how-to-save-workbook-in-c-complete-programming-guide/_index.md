@@ -59,10 +59,6 @@ title: Как сохранить рабочую книгу в C# – Полно�
 url: /ru/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить книгу в C# – Полное руководство по программированию
 
 Когда‑нибудь задавались вопросом **how to save workbook** после программного изменения? Возможно, вы загрузили лист Excel, изменили несколько ячеек, и теперь вам нужен файл обратно на диск — *без* потери последних результатов формул. Хорошая новость? Это довольно просто, особенно с такой надёжной библиотекой, как Aspose.Cells.
@@ -206,8 +202,3 @@ Workbook saved successfully at: YOUR_DIRECTORY\calc-done.xlsx
 - [Как сохранять Excel‑файлы в нескольких форматах с помощью Aspose.Cells .NET (руководство 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [Как загрузить книгу Excel без определённых имён с использованием Aspose.Cells для .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Как сохранять отдельные страницы Excel‑файла в PDF с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

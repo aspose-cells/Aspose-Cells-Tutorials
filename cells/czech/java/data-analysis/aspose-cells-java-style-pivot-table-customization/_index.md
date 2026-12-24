@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládněte Aspose.Cells pro Javu: Styl a přizpůsobení kontingenčních tabulek
 ## Zavedení
 Při práci s daty v excelových tabulkách pomocí Javy může stylování a úprava pivotních tabulek proměnit vaše reporty z obyčejných na vizuálně poutavé. Tato příručka vás provede tím, jak využít Aspose.Cells pro Javu k vytváření vlastních stylů a jejich aplikaci na pivotní tabulky, což zlepší čitelnost a profesionální vzhled.
@@ -177,11 +170,3 @@ Dodržováním tohoto průvodce jste se naučili, jak vylepšit své excelovské
 ## Zdroje
 - [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Stáhněte si Aspose.Cells pro Javu](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

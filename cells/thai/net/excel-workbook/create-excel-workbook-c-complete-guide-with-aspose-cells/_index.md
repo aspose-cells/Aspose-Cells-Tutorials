@@ -43,10 +43,6 @@ title: สร้าง Excel Workbook ด้วย C# – คู่มือฉ�
 url: /th/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook ด้วย C# – คู่มือฉบับเต็มด้วย Aspose.Cells
 
 เคยต้อง **สร้าง Excel workbook C#** ตั้งแต่ต้นและสงสัยว่าจะใส่สูตรแบบไดนามิกโดยไม่ต้องเปิด Excel เองหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังสร้างเครื่องมือรายงาน, ตัวสร้างใบแจ้งหนี้, หรือแค่ทำงานอัตโนมัติด้านข้อมูล การเรียนรู้วิธี **เขียนสูตร Excel** ผ่านโปรแกรมจะช่วยประหยัดเวลามากมาย
@@ -252,8 +248,3 @@ namespace ExcelAutomationDemo
 - [แสดงสูตรใน Excel ด้วย Aspose.Cells .NET: คู่มือครบวงจรสำหรับการจัดการ Workbook อย่างมีประสิทธิภาพ](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
 - [วิธีสร้าง Named Ranges ระดับ Workbook ใน Excel ด้วย Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [การทำ Automation ของ Excel ด้วย Aspose.Cells .NET: สร้าง Workbook & ตั้งค่า External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

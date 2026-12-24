@@ -68,10 +68,6 @@ title: Ekspor Excel ke PowerPoint dengan Aspose.Cells – panduan pemrograman le
 url: /id/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-with-aspose-cells-complete-progra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel ke PowerPoint dengan Aspose.Cells – panduan pemrograman lengkap
 
 Jika Anda perlu **mengekspor Excel ke PowerPoint** secara programatis, panduan ini menunjukkan secara tepat cara melakukannya dengan Aspose.Cells untuk .NET. Anda juga akan belajar cara **menghitung rumus Excel dalam kode**, menyalin tabel pivot tanpa kehilangan definisinya, dan menggunakan fungsi Office‑365 EXPAND yang baru untuk array dinamis.
@@ -226,8 +222,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Otomatisasi Ekspor Data Excel Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
 - [Cara Mengekspor Diagram Excel ke PDF Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Mengekspor Sel Excel ke Gambar Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

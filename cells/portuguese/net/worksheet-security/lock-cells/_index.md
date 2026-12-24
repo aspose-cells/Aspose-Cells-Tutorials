@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bloquear células na planilha usando Aspose.Cells
 
 ## Introdução
@@ -31,7 +25,6 @@ Install-Package Aspose.Cells
 2. Ambiente de desenvolvimento: Este tutorial pressupõe que você esteja usando um ambiente de desenvolvimento .NET (como o Visual Studio). Certifique-se de que ele esteja configurado e pronto para executar código C#.
 
 3. Configuração da Licença (Opcional): Embora o Aspose.Cells possa ser usado com uma avaliação gratuita, você precisará de uma licença para obter a funcionalidade completa. Você pode obter uma [licença temporária aqui](https://purchase.aspose.com/temporary-license/) se você quiser testar o conjunto completo de recursos.
-
 
 ## Pacotes de importação
 
@@ -116,11 +109,9 @@ Este código:
 - Salva a pasta de trabalho, com as células bloqueadas, em um novo arquivo chamado `output.xlsx` no diretório especificado.
 - Se quiser substituir o arquivo original, você pode usar o nome do arquivo original.
 
-
 ## Conclusão
 
 pronto! Você bloqueou células específicas em uma planilha usando o Aspose.Cells para .NET. Seguindo esses passos, você pode proteger dados importantes em seus arquivos do Excel, garantindo que apenas as células selecionadas sejam editáveis. O Aspose.Cells facilita a adição dessa funcionalidade com código mínimo, tornando seus documentos mais seguros e profissionais.
-
 
 ## Perguntas frequentes
 
@@ -138,12 +129,3 @@ Você pode definir `IsLocked` para `false` no estilo da célula para desbloqueá
 
 ### É possível proteger a planilha com senha?
 Sim, o Aspose.Cells permite que você adicione uma senha ao proteger a planilha, adicionando uma camada extra de segurança.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

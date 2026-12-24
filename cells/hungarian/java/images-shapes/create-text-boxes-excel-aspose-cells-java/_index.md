@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Szövegdobozok létrehozása és konfigurálása Excelben az Aspose.Cells Java használatával
 
 ## Bevezetés
@@ -147,11 +140,3 @@ További olvasmányokért és kutatásért:
 - **Támogató közösség:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével most már felkészült leszel arra, hogy elkezdhesd az Aspose.Cells Java integrálását a projektjeidbe a továbbfejlesztett Excel automatizálási és formázási képességek érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

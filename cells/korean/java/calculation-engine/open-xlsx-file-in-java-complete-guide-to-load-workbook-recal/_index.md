@@ -43,10 +43,6 @@ title: Java에서 XLSX 파일 열기 – 워크북 로드 및 수식 재계산 �
 url: /ko/java/calculation-engine/open-xlsx-file-in-java-complete-guide-to-load-workbook-recal/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 XLSX 파일 열기 – 워크북 로드 및 수식 재계산 완전 가이드
 
 Excel 파일을 Java에서 **열어야** 하는데 어떤 라이브러리를 선택해야 할지, 수식을 자동으로 업데이트하려면 어떻게 해야 할지 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 *Java에서 Excel 파일을 읽을* 때 보고서 작성이나 데이터 마이그레이션 작업에서 이 문제에 부딪히곤 합니다.
@@ -239,8 +235,3 @@ A: 가능합니다—시트 객체에 대해 `evaluator.evaluateAll(sheet);`를 
 - [Master Excel File Manipulation Using Aspose.Cells for Java | Workbook Operations Guide](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Master Excel File Operations in Java Using Aspose.Cells](/cells/english/java/workbook-operations/excel-file-operations-aspose-cells-java/)
 - [Master Excel XLSB File Management in Java with Aspose.Cells: Load and Modify DB Connections](/cells/english/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

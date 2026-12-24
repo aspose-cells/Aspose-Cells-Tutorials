@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้ Aspose.Cells ในการตั้งชื่อชีตที่ปลอดภัยใน .NET
 
 ## การแนะนำ
@@ -146,11 +139,3 @@ A5: นำตรรกะเพิ่มเติมมาใช้เพื่�
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 นำโซลูชันนี้ไปใช้ในโครงการถัดไปของคุณและสำรวจศักยภาพทั้งหมดของ Aspose.Cells สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

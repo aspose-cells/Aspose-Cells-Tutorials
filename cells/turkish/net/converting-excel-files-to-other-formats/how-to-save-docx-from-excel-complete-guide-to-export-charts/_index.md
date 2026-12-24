@@ -23,10 +23,6 @@ title: Excel'den DOCX Nasıl Kaydedilir – Grafiklerin Word'e Aktarılması İ�
 url: /tr/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'den DOCX Nasıl Kaydedilir – Grafiklerin Word'e Aktarılması İçin Tam Kılavuz
 
 Hiç **DOCX'i** doğrudan bir Excel çalışma kitabından manuel kopyala‑yapıştır yapmadan kaydetmeyi düşündünüz mü? Belki bir raporlama motoru oluşturuyorsunuz ve grafiğin Word belgesinde otomatik olarak görünmesi gerekiyor. İyi haber? Doğru kütüphane ile bu iş çok kolay. Bu öğreticide bir `.xlsx` dosyasını `.docx`'e dönüştürmeyi, tüm çalışma kitabını **ve** grafikleri Word'e aktarmayı sadece birkaç C# satırıyla göstereceğiz.
@@ -249,8 +245,3 @@ docxOptions.MemorySetting = MemorySetting.MemoryPreference; // uses disk cache
 Artık **Excel'den DOCX nasıl kaydedilir**, **Excel'i DOCX'e nasıl dönüştürülür** ve **grafiği Word'e nasıl dışa aktarılır** konularını Aspose.Cells for .NET ile biliyorsunuz. Temel adımlar – yükle, yapılandır, kaydet – basit ama gerçek dünya senaryoları (müşteri raporları oluşturma, belge hatları otomasyonu vb.) için yeterince esnek.
 
 Başka sorularınız mı var? Belki **Excel çalışma kitabını Word'e özel başlıklarla dışa aktarmak** istiyorsunuz ya da dışa aktardıktan sonra birden fazla DOCX dosyasını birleştirmeyi merak ediyorsunuz. Aspose belgelerini inceleyebilir ya da aşağıya yorum bırakabilirsiniz. İyi kodlamalar, ve sıfır manuel çaba ile elektronik tabloları düzenlenebilir Word belgelerine dönüştürmenin tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

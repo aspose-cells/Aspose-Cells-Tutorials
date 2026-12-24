@@ -36,10 +36,6 @@ title: วิธีบันทึก Excel เป็น DOCX ด้วย Aspos
 url: /th/java/integration-interoperability/how-to-save-excel-as-docx-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก Excel เป็น DOCX ด้วย Aspose.Cells ใน C#
 
 หากคุณต้องการ **บันทึก Excel เป็น DOCX** คำแนะนำนี้จะพาคุณผ่านขั้นตอนที่จำเป็นใน C# ไม่ว่าคุณต้องการ **แปลง Excel เป็น Word** เพื่อการแก้ไขต่อไปหรือฝังแผนภูมิ Excel ไว้ในรายงาน Word โซลูชันด้านล่างจะจัดการทั้งสองสถานการณ์ด้วยโค้ดที่สั้นที่สุด
@@ -241,8 +237,6 @@ class Program
 
 ### ผลลัพธ์ที่คาดว่าจะเห็นในคอนโซล
 
-
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดที่ทำงานได้เต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
@@ -250,8 +244,3 @@ class Program
 - [วิธีแปลงไฟล์ Excel เป็น DOCX ด้วย Aspose.Cells สำหรับ .NET ใน C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
 - [สร้างและบันทึกเวิร์กบุ๊ก Excel เป็น PDF ใน ASP.NET ด้วย Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [วิธีสร้างและบันทึกเวิร์กบุ๊ก Excel เป็น ODS ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

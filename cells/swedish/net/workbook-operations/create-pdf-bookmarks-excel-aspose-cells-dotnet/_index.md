@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar PDF-bokmärken i Excel med hjälp av Aspose.Cells för .NET
 
 ## Introduktion
@@ -215,11 +208,3 @@ Du har lärt dig hur du implementerar enkla och kapslade PDF-bokmärken i Excel 
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Utforska dessa resurser för att fördjupa dig i Aspose.Cells funktioner för .NET och förbättra dina dokumenthanteringslösningar. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

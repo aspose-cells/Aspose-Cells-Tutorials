@@ -50,10 +50,6 @@ title: 'Zapisz skoroszyt jako PDF z Flask – Przewodnik Python: Excel do PDF'
 url: /pl/python/import-and-export/save-workbook-as-pdf-with-flask-python-excel-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz skoroszyt jako PDF przy użyciu Flask – Przewodnik Python Excel do PDF
 
 Potrzebujesz **save workbook as PDF** z usługi webowej? Nie jesteś jedynym, który zastanawia się, jak zamienić przesłany plik Excel w elegancki PDF w locie. W tym przewodniku przeprowadzimy Cię przez zapisywanie skoroszytu jako PDF przy użyciu Flask i Aspose.Cells, a także omówimy, jak **convert XLSX to PDF**, automatycznie dopasować kolumny Excel oraz ostatecznie dostarczyć wynik za pomocą `flask send_file pdf`.
@@ -228,8 +224,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak zapisać konkretne strony pliku Excel jako PDF przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Zapisz skoroszyt Excel jako PDF z własnymi czcionkami przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Konwertuj Excel do PDF z dopasowaniem kolumn w Javie przy użyciu Aspose.Cells](/cells/english/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

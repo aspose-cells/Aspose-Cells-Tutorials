@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как загрузить и сохранить Excel как Markdown с помощью Aspose.Cells для Java
 
 ## Введение
@@ -136,11 +129,3 @@ A: Да, он поддерживает широкий спектр формат�
 - **Документация:** Изучите подробные руководства на сайте [Документация по ячейкам Aspose](https://reference.aspose.com/cells/java/).
 - **Скачать:** Получите последнюю версию с сайта [Релизы Aspose](https://releases.aspose.com/cells/java/).
 - **Покупка и поддержка:** По вопросам приобретения и поддержки посетите сайт [Покупка Aspose](https://purchase.aspose.com/buy) и [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

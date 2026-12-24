@@ -26,10 +26,6 @@ title: Hoe een tabel in Excel te hernoemen met C# – Stapsgewijze handleiding
 url: /nl/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een tabel in Excel te hernoemen met C# – Stapsgewijze gids
 
 Heb je je ooit afgevraagd **how to rename table** in een Excel-werkmap programmatically? Misschien automatiseer je een maandelijks rapport en voldoet de standaard “Table1” niet. Het goede nieuws? Een tabel hernoemen is een fluitje van een cent wanneer je C# en de Aspose.Cells-bibliotheek gebruikt.  
@@ -243,8 +239,3 @@ We hebben **how to rename table** in Excel met C# van begin tot eind behandeld. 
 Probeer het op je eigen rapporten – misschien hernoem je een “RawData”‑tabel naar iets meer business‑vriendelijks, of genereer je namen on‑the‑fly op basis van de huidige maand. Het patroon schaalt, of je nu één blad of een volledige collectie werkmappen verwerkt.
 
 Als je deze gids nuttig vond, overweeg dan gerelateerde onderwerpen zoals **how to add a new table**, **how to delete a table**, of **how to format table styles programmatically**. Blijf experimenteren, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

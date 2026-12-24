@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szeletelő létrehozása Excel-táblázathoz az Aspose.Cells .NET-ben
 
 ## Bevezetés
@@ -106,11 +100,3 @@ Az Aspose.Cells ingyenes próbaverziót kínál, de a teljes körű használatho
   
 ### Hogyan kérhetek támogatást az Aspose.Cells-hez?
 Segítséget kérhetsz a dedikált támogatási fórumukon keresztül [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

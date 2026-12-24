@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm liên kết đến ô trang tính khác trong Excel
 
 ## Giới thiệu
@@ -109,11 +103,3 @@ Không, Aspose.Cells hoạt động độc lập với Microsoft Excel.
 Hoàn toàn có thể! Bạn có thể tạo nhiều siêu liên kết trỏ đến nhiều trang tính khác nhau bằng cách sử dụng cùng một phương pháp.
 ### Tôi có thể nhận hỗ trợ cho Aspose.Cells ở đâu?  
 Bạn có thể liên hệ với cộng đồng Aspose để được hỗ trợ [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

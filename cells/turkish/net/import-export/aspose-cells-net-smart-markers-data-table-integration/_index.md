@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells .NET: Akıllı İşaretleyiciler ve DataTable Entegrasyonu
 
 ## giriiş
@@ -211,11 +204,3 @@ A: Ziyaret [Aspose'un lisanslama sayfası](https://purchase.aspose.com/temporary
 - **İndirmek**: Aspose.Cells'in en son sürümünü şu adresten edinin: [bu bağlantı](https://releases.aspose.com/cells/net/).
 - **Satın almak**: Lisanslama seçeneklerini keşfedin [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme**: Yetenekleri keşfetmek için ücretsiz denemeyle başlayın [Burada](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

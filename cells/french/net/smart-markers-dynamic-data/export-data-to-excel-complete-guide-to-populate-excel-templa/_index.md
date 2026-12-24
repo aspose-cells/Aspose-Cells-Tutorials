@@ -45,10 +45,6 @@ title: Exporter des données vers Excel – Guide complet pour remplir un modèl
 url: /fr/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporter des données vers Excel – Guide complet avec Smart Markers
 
 Vous êtes-vous déjà demandé comment **exporter des données vers Excel** sans écrire des centaines de lignes de code boilerplate ? Vous n'êtes pas le seul. De nombreux développeurs se heurtent à un mur lorsqu'ils doivent remplir un modèle de feuille de calcul existant avec des données hiérarchiques — pensez aux rapports maître‑détail, factures ou résumés de commandes. La bonne nouvelle ? Avec les Smart Markers d’Aspose.Cells, vous pouvez **populate Excel template** en un seul appel, ajouter automatiquement une **detail sheet**, puis **save workbook xlsx** sans le moindre souci.
@@ -207,14 +203,8 @@ Vous avez une variante à partager ? Laissez un commentaire ci‑dessous, et b
 
 ## Que devriez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Automate Excel Workbooks with Aspose.Cells .NET: Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Master Aspose.Cells .NET Smart Markers for Data Integration in Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

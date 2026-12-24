@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opciones de formato y bordes de Excel
 
 ## Introducción
@@ -38,11 +32,3 @@ Aprenda a establecer bordes programáticamente en Excel con Aspose.Cells para .N
 Aprenda a configurar fuentes programáticamente en Excel con Aspose.Cells para .NET. Mejore sus hojas de cálculo con fuentes elegantes.
 ### [Establecer patrones programáticamente en Excel](./setting-pattern/)
 Aprenda a establecer patrones mediante programación en Excel usando Aspose.Cells para .NET con este tutorial paso a paso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

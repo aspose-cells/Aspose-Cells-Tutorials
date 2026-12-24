@@ -35,10 +35,6 @@ title: Tworzenie pliku Excel programowo w C# – poradnik
 url: /pl/net/excel-file-handling/create-excel-file-programmatically-in-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie pliku Excel programowo w C# – samouczek
 
 Jeśli potrzebujesz **tworzyć plik Excel programowo**, możesz to zrobić w kilku linijkach kodu C#. Ten przewodnik pokazuje, jak wygenerować skoroszyt Excel przy użyciu Aspose.Cells, sparsować japońską datę epoki przy użyciu **niestandardowego formatu DateTime.ParseExact**, zapisać tę datę w komórce arkusza oraz ostatecznie **zapisać plik Excel w stylu C#**. Po zakończeniu będziesz mieć gotowy do użycia plik *.xlsx*, który zawiera prawidłowo skonwertowaną datę gregoriańską.
@@ -204,8 +200,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak utworzyć i zapisać skoroszyt Excel jako ODS przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Jak zapisać wybrane strony pliku Excel jako PDF przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Jak utworzyć i zapisać skoroszyt Excel jako SVG przy użyciu Aspose.Cells dla Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

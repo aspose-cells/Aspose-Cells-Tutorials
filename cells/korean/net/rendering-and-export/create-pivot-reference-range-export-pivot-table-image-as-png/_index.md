@@ -22,10 +22,6 @@ title: 피벗 참조 범위 만들기 – 피벗 테이블 이미지를 PNG로 �
 url: /ko/net/rendering-and-export/create-pivot-reference-range-export-pivot-table-image-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 피벗 참조 범위 만들기 – 피벗 테이블 이미지를 PNG로 내보내기
 
 C#을 사용하여 Excel 워크북에서 **피벗 참조 범위 만들기**가 필요하신가요? 몇 줄의 코드만으로 **피벗 테이블 이미지 내보내기**와 **Excel 범위를 PNG로 저장하기**를 할 수 있습니다. 실제 피벗을 정적인 이미지로 변환하면 전체 워크북을 함께 가져가지 않고도 보고서, 이메일 또는 대시보드에 분석 결과를 삽입할 수 있어 매우 편리합니다.
@@ -228,8 +224,3 @@ Aspose.Cells와 C#을 활용해 **피벗 참조 범위 만들기**, **피벗 테
 이제 배치 내보내기, SVG·JPEG 등 다른 이미지 형식, 혹은 PNG를 PDF·Word에 삽입하는 작업까지 확장할 수 있습니다. 피벗을 정적인 그래픽으로 캡처하면 할 수 있는 것이 무궁무진합니다.
 
 질문이나 어려운 상황이 있으면 아래 댓글로 알려 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

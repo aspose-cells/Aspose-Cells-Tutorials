@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление размером бумаги рабочего листа
 
 ## Введение
@@ -82,12 +76,3 @@ The `Save` Метод сохраняет книгу по указанному в
 Да, Aspose.Cells позволяет вам настраивать множество параметров, таких как ориентация, масштабирование, поля и верхние/нижние колонтитулы через `worksheet.PageSetup`.
 ### Как получить бесплатную пробную версию Aspose.Cells?
 Вы можете загрузить бесплатную пробную версию с сайта [Страница загрузки Aspose.Cells](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

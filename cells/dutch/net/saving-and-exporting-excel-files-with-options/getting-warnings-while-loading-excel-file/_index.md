@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Waarschuwingen krijgen tijdens het laden van een Excel-bestand in .NET
 
 ## Invoering
@@ -92,11 +86,3 @@ U kunt Aspose.Cells rechtstreeks bij hen kopen [aankooppagina](https://purchase.
 U kunt verschillende waarschuwingen zoals dubbele gedefinieerde namen, formulewaarschuwingen en stijlwaarschuwingen afhandelen met behulp van de `WarningCallback`.
 ### Waar kan ik documentatie over Aspose.Cells vinden?
 U kunt de uitgebreide [documentatie hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

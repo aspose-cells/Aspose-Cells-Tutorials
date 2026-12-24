@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells'te Ustalaşma: Excel'i Yükleyin ve PDF Oluşturma Zamanını Ayarlayın
 
 ## giriiş
@@ -172,11 +165,3 @@ Grafik seçeneklerine veya gelişmiş veri işleme tekniklerine dalarak Aspose.C
 - **Satın almak:** Lisansı şu şekilde edinin: [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme & Geçici Lisans:** Aspose.Cells'i ücretsiz deneyin [Aspose Ücretsiz Deneme](https://releases.aspose.com/cells/net/) ve geçici bir lisans talep edin [Aspose Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/)
 - **Destek:** Topluluğa katılın [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

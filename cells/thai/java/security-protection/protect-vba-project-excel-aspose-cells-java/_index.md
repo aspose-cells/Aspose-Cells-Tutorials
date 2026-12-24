@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้ Aspose.Cells Java: ตรวจสอบการป้องกันโครงการ VBA
 
 ## การแนะนำ
@@ -175,11 +168,3 @@ public class FindoutifVBAProjectisProtected {
 - **สนับสนุน:** [การสนับสนุนฟอรั่ม](https://forum.aspose.com/c/cells/9)
 
 ร่วมออกเดินทางกับ Aspose.Cells และปลดล็อกศักยภาพเต็มรูปแบบของการประมวลผล Excel ใน Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

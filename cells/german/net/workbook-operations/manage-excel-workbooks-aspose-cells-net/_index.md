@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen Sie die Verwaltung von Excel-Arbeitsmappen mit Aspose.Cells für .NET
 ## Eine Schritt-für-Schritt-Anleitung
 ### Einführung
@@ -153,11 +146,3 @@ Sind Sie bereit, Ihre Excel-Verwaltungsfähigkeiten auf die nächste Stufe zu he
 - **Kauflizenz:** [Kaufen Sie eine Lizenz](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion und temporäre Lizenz:** [Erste Schritte mit Aspose.Cells](https://releases.aspose.com/cells/net/)
 Erkunden Sie diese Ressourcen, um Ihr Verständnis von Aspose.Cells für .NET zu vertiefen und Ihre Fähigkeiten zur Verwaltung von Excel-Arbeitsmappen zu verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

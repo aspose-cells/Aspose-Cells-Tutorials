@@ -22,10 +22,6 @@ title: 그리드 열에서 통화 형식 지정 방법 – 단계별 가이드
 url: /ko/net/number-and-display-formats-in-excel/how-to-format-currency-in-a-grid-column-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 그리드 열에서 통화 형식 지정 – 완전 프로그래밍 튜토리얼
 
 그리드 열에서 **통화를 어떻게 포맷**해야 할지 머리를 쥐어뜯으며 고민해 본 적 있나요? 당신만 그런 것이 아닙니다. `1234.5` 같은 단순한 숫자를 바라보며 `$1,234.50` 형태로 자동 변환되길 바란다면, 보통은 몇 줄의 설정만으로 해결됩니다.  
@@ -213,8 +209,3 @@ Formatted Currency Grid:
 
 - **동적 문화권** – 사용자의 로케일에 따라 포맷 문자열을 전환합니다.  
 - **조건부
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

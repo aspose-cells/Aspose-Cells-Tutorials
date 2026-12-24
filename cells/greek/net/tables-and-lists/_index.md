@@ -7,10 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πίνακες και Λίστες
 
 ## Εισαγωγή
@@ -68,10 +64,3 @@
 Μάθετε πώς να διαγράψετε πολλαπλές γραμμές σε πίνακα Word χρησιμοποιώντας το Aspose.Words για .NET σε πλήρη οδηγό.
 
 ### [Πώς να διαγράψετε πίνακα από το Excel χρησιμοποιώντας C# – οδηγός βήμα‑βήμα](./how-to-delete-table-from-excel-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

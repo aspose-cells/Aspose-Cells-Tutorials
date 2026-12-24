@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 在工作簿之间复制 Excel 工作表
 
 在当今数据驱动的世界中，高效地管理和操作 Excel 工作簿至关重要。无论您是负责自动化报表的开发人员，还是负责简化工作流程的分析师，在 Excel 文件之间复制工作表都可以节省时间并减少错误。本教程将指导您使用 Aspose.Cells for .NET 在 Excel 工作簿之间无缝复制工作表。
@@ -188,11 +181,3 @@ excelWorkbook1.Save(outputPath);
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 探索这些资源，加深您对 Aspose.Cells for .NET 的理解，并提升您的技能。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

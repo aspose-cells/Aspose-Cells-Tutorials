@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 모든 명명된 범위에 액세스
 
 ## 소개
@@ -81,11 +75,3 @@ Aspose.Cells는 무료 체험판을 제공하지만, 모든 기능을 사용하�
 방문할 수 있습니다 [Aspose 문서](https://reference.aspose.com/cells/net/) 더 자세한 정보를 원하시면.
 ### 문제가 발생하면 어떻게 해야 하나요?
 문제가 발생하면 다음에서 지원을 요청할 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

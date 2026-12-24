@@ -52,10 +52,6 @@ title: Cách nhúng phông chữ khi chuyển đổi Excel sang HTML với Aspos
 url: /vi/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-converting-excel-to-html-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhúng phông chữ khi chuyển đổi Excel sang HTML với Aspose.Cells
 
 Việc nhúng phông chữ trong HTML khi chuyển đổi một workbook Excel là rất quan trọng để giữ nguyên giao diện gốc trên các trình duyệt. Nếu bạn cần chuyển đổi Excel sang HTML đồng thời giữ nguyên các phông chữ tùy chỉnh, hướng dẫn này sẽ chỉ cho bạn quy trình đầy đủ. Bạn cũng sẽ thấy cách xuất Excel dưới dạng HTML và lý do tại sao việc nhúng phông chữ trong HTML lại quan trọng đối với việc hiển thị nhất quán.
@@ -231,17 +227,10 @@ Tiếp theo, hãy khám phá các chủ đề liên quan như **xuất Excel san
 
 Chúc bạn lập trình vui vẻ!
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ với hướng dẫn từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Export Excel to HTML – Step‑by‑Step Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [How to Embed Fonts in HTML – Complete C# Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [How to embed fonts when converting Excel to PDF – Step‑by‑Step Guide](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

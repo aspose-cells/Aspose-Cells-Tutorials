@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel में सूत्र कक्ष खोजें और प्रबंधित करें
 
 .NET के लिए Aspose.Cells का उपयोग करने के बारे में हमारी विस्तृत गाइड में आपका स्वागत है। जानें कि यह शक्तिशाली लाइब्रेरी आपको Excel फ़ाइलों को प्रोग्रामेटिक रूप से मैनिपुलेट करने में कैसे मदद कर सकती है, खासकर जब बड़े डेटासेट और जटिल फ़ॉर्मूले से निपटना हो।
@@ -119,11 +112,3 @@ Aspose.Cells .NET बहुमुखी अनुप्रयोग प्रद
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) 
 
 आज ही Aspose.Cells for .NET के साथ अपनी Excel फ़ाइल हेरफेर को सुव्यवस्थित करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

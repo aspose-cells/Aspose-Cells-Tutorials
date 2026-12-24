@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 對大型 Excel 檔案載入進行基準測試
 
 ## 介紹
@@ -192,12 +185,3 @@ Aspose.Cells 可以與資料庫或 Web 服務集成，增強自動化功能。
 - **支援論壇：** [訪問 Aspose 支持](https://forum.aspose.com/c/cells/9)
 
 現在您已經掌握了使用 Aspose.Cells for .NET 對大型 Excel 檔案進行基準測試的知識，請嘗試一下，看看它如何簡化您的資料處理任務！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: ตั้งค่าพื้นหลังคอลัมน์ใน 
 url: /th/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าพื้นหลังคอลัมน์ใน Excel ด้วย C# – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **ตั้งค่าพื้นหลังคอลัมน์** ในแผ่นงาน Excel จาก C# แต่ไม่รู้ว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องทำการจัดรูปแบบสเปรดชีตโดยโปรแกรม วิธีที่ดีคือ เพียงไม่กี่บรรทัดของโค้ดคุณก็สามารถ **จัดรูปแบบคอลัมน์เฉพาะ**, เปลี่ยน **สีพื้นหลังของคอลัมน์ใน Excel**, และแม้กระทั่ง **นำเข้า DataTable ไปยัง Excel** ได้ในขั้นตอนเดียวอย่างราบรื่น
@@ -274,8 +270,3 @@ columnStyles[2].Pattern = BackgroundType.Solid;
 - [How to Set Excel Column Width in Pixels Using Aspose.Cells .NET | Guide for Developers](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
 - [How to Set Column Width in Excel Using Aspose.Cells for .NET - A Complete Guide](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
 - [Set Excel Column Widths in Pixels Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

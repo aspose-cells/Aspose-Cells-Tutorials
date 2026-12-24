@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Export Excel XML Maps Using Aspose.Cells for .NET
 ## How to Efficiently Export Excel XML Maps with Aspose.Cells for .NET
 
@@ -129,12 +122,3 @@ A: There is no specific limit imposed by Aspose.Cells, but performance may vary 
 - **Support Forum:** [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 We hope this tutorial helps you harness the power of Aspose.Cells for .NET in your projects. Feel free to reach out if you have any questions or need further assistance!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

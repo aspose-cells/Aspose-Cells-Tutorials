@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste labels toevoegen met slimme markeringen in Aspose.Cells
 
 ## Invoering
@@ -91,11 +85,3 @@ U kunt Aspose.Cells voor .NET installeren met behulp van de NuGet-pakketbeheerde
 Ja, Aspose.Cells voor .NET biedt een [gratis proefperiode](https://releases.aspose.com/) waarmee u de functies en mogelijkheden van de bibliotheek kunt beoordelen voordat u tot aankoop overgaat.
 ### Waar kan ik meer informatie en ondersteuning vinden voor Aspose.Cells voor .NET?
 Je kunt de [documentatie](https://reference.aspose.com/cells/net/) En [forumondersteuning](https://forum.aspose.com/c/cells/9) voor Aspose.Cells voor .NET op de Aspose-website. Daarnaast kunt u ook [een licentie](https://purchase.aspose.com/buy) of [een tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/) als u de bibliotheek wilt gebruiken voor een commercieel project.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

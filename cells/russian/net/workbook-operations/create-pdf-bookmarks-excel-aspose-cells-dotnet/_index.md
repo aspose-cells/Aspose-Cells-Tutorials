@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создать закладки PDF в Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -215,11 +208,3 @@ wb.Save(@"YOUR_OUTPUT_DIRECTORY" + "outputCreateMultipleNestedBookmarks.pdf", op
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Изучите эти ресурсы, чтобы глубже погрузиться в возможности Aspose.Cells для .NET и улучшить свои решения по управлению документами. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

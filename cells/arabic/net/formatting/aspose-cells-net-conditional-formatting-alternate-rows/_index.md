@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells .NET: تطبيق التنسيق الشرطي على الصفوف البديلة
 
 ## مقدمة
@@ -191,12 +184,3 @@ book.Save(outputDir + "/output_out.xlsx");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 مع هذا الدليل، أنت على الطريق الصحيح لإتقان التنسيق الشرطي مع Aspose.Cells. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

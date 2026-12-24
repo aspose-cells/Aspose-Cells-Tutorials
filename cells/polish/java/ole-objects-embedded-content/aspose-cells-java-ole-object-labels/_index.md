@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Modyfikuj i weryfikuj etykiety obiektów OLE w programie Excel za pomocą Aspose.Cells Java
 
 ## Wstęp
@@ -239,11 +232,3 @@ Aby zapewnić optymalną wydajność podczas korzystania z Aspose.Cells dla Java
 ## Wniosek
 
 Dzięki temu przewodnikowi nauczyłeś się, jak modyfikować i weryfikować etykiety obiektów OLE za pomocą Aspose.Cells for Java. Te umiejętności pomogą Ci zarządzać plikami Excela wydajniej w różnych scenariuszach zawodowych. Aby uzyskać dalsze informacje, rozważ zanurzenie się w innych funkcjach Aspose.Cells, aby odblokować jeszcze większy potencjał w zadaniach zarządzania danymi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

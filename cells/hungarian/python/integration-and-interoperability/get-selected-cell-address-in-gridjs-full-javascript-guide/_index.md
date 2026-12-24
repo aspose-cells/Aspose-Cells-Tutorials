@@ -29,10 +29,6 @@ title: A kijelölt cella címének lekérése a GridJs-ben – Teljes JavaScript
 url: /hu/python/integration-and-interoperability/get-selected-cell-address-in-gridjs-full-javascript-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiválasztott cella címének lekérése – Teljes GridJs JavaScript útmutató
 
 Szükséged volt már **kiválasztott cella címének lekérésére** egy GridJs táblázatból, de nem tudtad, melyik API‑hívást használd? Nem vagy egyedül. Sok admin felületen a felhasználók egy cellára kattintanak, egy modálban szerkesztik az értéket, és elvárják, hogy a rács azonnal frissüljön. Ez az útmutató pontosan megmutatja, hogyan szerezheted meg a címet, olvashatod ki az új árat egy input mezőből, és **frissítheted a rács cella értékét** oldalújratöltés nélkül.
@@ -291,7 +287,6 @@ Az alábbi kódot egyszerűen másold be egy HTML fájlba. Nyisd meg a böngész
         document.getElementById('editModal').classList
 ```
 
-
 ## Mi legyen a következő tanulnivalód?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási módok felfedezésében a saját projektjeidben.
@@ -299,8 +294,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Get Address, Cell Count, and Offset for Entire Excel Range](/cells/english/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [Get Address Cell Count And Offset For Entire Excel Range](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [Get Address Cell Count And Offset For Entire Excel Range](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

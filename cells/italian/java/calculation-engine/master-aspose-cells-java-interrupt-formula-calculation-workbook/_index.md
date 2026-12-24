@@ -49,12 +49,6 @@ url: /it/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calc
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Padroneggiare Aspose.Cells Java: Come interrompere il calcolo delle formule nei workbook Excel
 
 ## Introduzione
@@ -215,12 +209,3 @@ In questo tutorial hai appreso come **interrupt excel calculation java** utilizz
 - [Ottimizzazione del workbook Excel con Aspose.Cells Java: Prestazioni e miglioramenti VBA](/cells/java/performance-optimization/excel-workbook-optimization-aspose-cells-java-guide/)
 - [Salva file Excel Java con Aspose.Cells – Padroneggiare l'automazione dei workbook](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Padroneggiare le operazioni dei workbook Excel con Aspose.Cells Java: Guida completa per sviluppatori](/cells/java/workbook-operations/aspose-cells-java-excel-workbook-creation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

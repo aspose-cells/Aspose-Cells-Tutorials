@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εφαρμόσετε έναν προσαρμοσμένο πάροχο ροής για εξαγωγή HTML με το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -197,12 +190,3 @@ public class HtmlExportWithCustomStreamProvider
 - **Δωρεάν δοκιμή:** [Ξεκινήστε με τη Δωρεάν Δοκιμή του Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια:** [Αίτηση για προσωρινή άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη:** [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

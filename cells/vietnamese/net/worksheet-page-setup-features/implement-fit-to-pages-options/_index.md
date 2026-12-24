@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Triển khai tùy chọn Fit to Pages trong Worksheet
 
 ## Giới thiệu
@@ -86,12 +80,3 @@ Các [tài liệu](https://reference.aspose.com/cells/net/) cung cấp hướng 
 Chắc chắn rồi! Bạn có thể tìm thấy các tùy chọn mua hàng [đây](https://purchase.aspose.com/buy).
 ### Tôi phải làm gì nếu gặp sự cố khi sử dụng Aspose.Cells?
 Nếu bạn cần hỗ trợ, bạn có thể đăng câu hỏi của mình lên Aspose [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

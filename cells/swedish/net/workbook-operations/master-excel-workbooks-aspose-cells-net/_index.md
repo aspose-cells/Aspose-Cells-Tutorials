@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel-arbetsböcker med Aspose.Cells .NET
 ## Hur man skapar och hanterar Excel-arbetsböcker med Aspose.Cells .NET
 ### Introduktion
@@ -147,12 +140,3 @@ Redo att ta nästa steg? Försök att implementera dessa lösningar i dina appli
    - Förutom XLSX stöder den olika format, inklusive CSV, PDF och mer, vilket ger flexibilitet i utdataalternativ.
 5. **Hur felsöker jag problem med formler som inte beräknas korrekt?**
    - Se till att alla referenser är korrekta, använd `book.CalculateFormula()` för att tvinga fram omberäkning och kontrollera om det finns fel i formelsyntaxen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

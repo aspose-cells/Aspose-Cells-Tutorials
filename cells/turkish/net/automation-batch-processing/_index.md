@@ -5,12 +5,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Otomasyonu ve Toplu İşleme
 
 ## giriiş
@@ -199,11 +193,3 @@ Aspose.Cells Net için bir kod eğitimi
 
 ### [Aspose.Cells .NET ile Dizinleri Ayarlayın ve Çalışma Kitapları Oluşturun](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 Aspose.Cells Net için bir kod eğitimi
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

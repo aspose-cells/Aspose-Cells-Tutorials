@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्मार्ट मार्कर में डायनामिक फ़ार्मुलों का उपयोग करें Aspose.Cells
 
 ## परिचय 
@@ -82,11 +76,3 @@ designer.Process();
 हाँ! आप यहाँ से निःशुल्क परीक्षण संस्करण डाउनलोड कर सकते हैं [Aspose.Cells डाउनलोड पृष्ठ](https://releases.aspose.com/).
 ### यदि मुझे Aspose.Cells का उपयोग करते समय समस्याओं का सामना करना पड़े तो मुझे क्या करना चाहिए?  
 आप इसके माध्यम से सहायता प्राप्त कर सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) किसी भी समस्या या प्रश्न के लिए सहायता हेतु संपर्क करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

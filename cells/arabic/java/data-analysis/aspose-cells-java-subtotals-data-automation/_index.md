@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة إجماليات Excel الفرعية في Java باستخدام Aspose.Cells
 ## مقدمة
 غالبًا ما تتطلب إدارة مجموعات البيانات الكبيرة تلخيص البيانات بكفاءة. يُعدّ تطبيق المجاميع الفرعية برمجيًا طريقة فعّالة لتحقيق ذلك، خاصةً عند العمل مع جداول البيانات باستخدام جافا. سيرشدك هذا البرنامج التعليمي إلى أتمتة عملية إضافة المجاميع الفرعية في ملفات إكسل باستخدام **Aspose.Cells لـ Java**من خلال الاستفادة من واجهة برمجة التطبيقات القوية الخاصة بـ Aspose.Cells، يمكنك تبسيط مهام تحليل البيانات الخاصة بك مباشرةً من تطبيقات Java الخاصة بك.
@@ -150,11 +143,3 @@ workbook.save(outputDir + "ASubtotal_out.xlsx");
 - **نسخة تجريبية مجانية**: [نسخة تجريبية مجانية من Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

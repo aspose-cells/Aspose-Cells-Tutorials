@@ -49,10 +49,6 @@ title: 如何使用 Java 在 Excel 中生成动态工作表名称
 url: /zh/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中生成 Excel 的动态工作表名称
 
 如果在使用 Java 填充 Excel 模板时需要 **动态工作表名称**，本指南将带您完整了解整个过程。您将看到如何从一组数据 *生成多个工作表*，以及每个工作表如何自动获得唯一名称。完成后，您将拥有一个可运行的示例，能够根据数据创建工作表并使用所需的命名约定保存结果。
@@ -207,7 +203,6 @@ public class DynamicSheetNamesExample {
 
 准备好扩展此方案了吗？尝试为每个生成的工作表添加图表，或使用 `Workbook.save("result.pdf", SaveFormat.PDF)` 将工作簿导出为 PDF。上述两种技术都基于您刚刚掌握的动态工作表基础。祝编码愉快！
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步使用 API 功能或探索替代实现方式。每个资源都提供完整的可运行代码示例和逐步解释。
@@ -215,8 +210,3 @@ public class DynamicSheetNamesExample {
 - [Master Dynamic Excel Sheets in Java with Aspose.Cells: A Comprehensive Guide](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/german/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/french/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel에 Spinner 컨트롤 추가
 
 ## 소개
@@ -157,12 +150,3 @@ A5: 모양 추가나 셀 연결과 관련된 예외를 포착하기 위해 코�
 - **지원 포럼**: [Aspose.Cells 커뮤니티](https://forum.aspose.com/c/cells/9)
 
 이 튜토리얼을 따라 하면 Aspose.Cells for .NET을 사용하여 동적이고 대화형 Excel 애플리케이션을 만드는 데 큰 도움이 될 것입니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

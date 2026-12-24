@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Kopyalama Yöntemini Programlı Olarak Kullanma
 
 ## giriiş
@@ -114,11 +108,3 @@ Aspose.Cells ücretsiz deneme sunuyor ancak sürekli kullanım için bir lisans 
 Aspose destek forumundan yardım alabilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells kütüphanesini nereden indirebilirim?
 Kütüphaneyi sürümler sayfasından indirebilirsiniz [Burada](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

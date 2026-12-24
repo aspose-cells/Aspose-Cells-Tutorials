@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 创建和设置数据透视表单元格的样式
 
 ## 介绍
@@ -186,11 +179,3 @@ workbook.save(outputDir + "/outputFormatPivotTableCells.xlsx");
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 按照本指南，您可以有效地使用 Aspose.Cells for .NET 来增强数据透视表的呈现效果和功能。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

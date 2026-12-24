@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ODS-bestanden maken en opslaan met Aspose.Cells in .NET (ODF 1.1 en 1.2)
 
 ## Invoering
@@ -198,12 +191,3 @@ Probeer de oplossing in een testproject uit om te zien of het binnen uw workflow
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Ontdek deze bronnen om je kennis te verdiepen en je mogelijkheden met Aspose.Cells voor .NET uit te breiden. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

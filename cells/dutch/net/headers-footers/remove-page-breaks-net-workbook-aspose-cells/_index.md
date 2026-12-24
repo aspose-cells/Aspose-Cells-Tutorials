@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Specifieke pagina-einden in een .NET-werkmap verwijderen met Aspose.Cells
 
 ## Invoering
@@ -174,11 +167,3 @@ A5: Bekijk hun uitgebreide [documentatie](https://reference.aspose.com/cells/net
 - **Gratis proefperiode:** [Aan de slag](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie:** [Hier aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** [Aspose.Cells-ondersteuning](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

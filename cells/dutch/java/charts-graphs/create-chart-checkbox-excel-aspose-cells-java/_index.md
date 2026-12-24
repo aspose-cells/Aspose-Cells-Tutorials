@@ -48,10 +48,6 @@ url: /nl/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een interactieve Excel-grafiek met selectievakjes
 
 ## Introductie
@@ -343,12 +339,3 @@ A: Praktisch kun je tientallen toevoegen; de prestaties blijven stabiel tot onge
 - [Hoe een checkbox toe te voegen in Excel met Aspose.Cells voor Java: Stapsgewijze handleiding](/cells/java/data-validation/add-checkbox-excel-aspose-cells-java/)
 - [Dynamische Excel‑grafieken maken met Aspose.Cells Java: Een uitgebreide gids voor ontwikkelaars](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Gegevenslabels toevoegen aan Excel‑grafiek met Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

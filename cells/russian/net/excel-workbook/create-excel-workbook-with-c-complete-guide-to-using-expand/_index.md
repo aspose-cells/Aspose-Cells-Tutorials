@@ -49,10 +49,6 @@ title: Создание рабочей книги Excel с C# – Полное 
 url: /ru/net/excel-workbook/create-excel-workbook-with-c-complete-guide-to-using-expand/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel Workbook с C# – Полное руководство по использованию EXPAND
 
 Когда‑нибудь задумывались, как **create excel workbook** с нуля с помощью C#? В этом руководстве мы покажем вам именно это, а также **how to use expand** для построения **dynamic array formula**. Мы также рассмотрим шаги **write excel file** и **add sample data**, чтобы вы могли сразу увидеть результат.  
@@ -199,8 +195,3 @@ class Program
 - [Excel Automation: Создание книги и добавление ListBox с помощью Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Как создать флажки в Excel с помощью Aspose.Cells for .NET | Руководство по проверке данных](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Как создать именованные диапазоны, ограниченные книгой, в Excel с использованием Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

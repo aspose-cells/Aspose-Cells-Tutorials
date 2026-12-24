@@ -61,10 +61,6 @@ title: Как встраивать шрифты при экспорте Excel в
 url: /ru/net/conversion-to-pdf/how-to-embed-fonts-when-exporting-excel-to-pdf-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как встраивать шрифты при экспорте Excel в PDF с помощью C#
 
 Если вам нужно **встраивать шрифты** при экспорте рабочей книги Excel в PDF, это руководство покажет полный процесс. Вы узнаете, как **экспортировать Excel в PDF** с встраиваемыми шрифтами, чтобы полученный файл корректно отображался на любом устройстве.
@@ -191,8 +187,3 @@ workbook.Save(@"C:\Data\output.pdf", pdfOptions);
 - [Как встраивать шрифты при конвертации Excel в PDF – Полное руководство](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
 - [Как встраивать шрифты при конвертации Excel в PDF – Пошаговое руководство](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
 - [Как экспортировать PDF из Excel – Полное руководство по сохранению рабочей книги в PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

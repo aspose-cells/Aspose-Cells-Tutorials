@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Breedte van de tabbladbalk van het spreadsheet
 
 ## Invoering
@@ -115,11 +109,3 @@ Gewoon resetten `workbook.Settings.SheetTabBarWidth` naar de standaardwaarde (di
 
 ### Ondersteunt Aspose.Cells andere aanpassingsopties voor de tabbladen?
 Ja, u kunt ook de tabbladkleur, zichtbaarheid en andere weergaveopties bepalen met Aspose.Cells voor .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

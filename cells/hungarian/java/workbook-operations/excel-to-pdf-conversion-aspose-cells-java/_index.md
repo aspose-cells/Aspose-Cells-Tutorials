@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Átfogó útmutató: Excelből PDF-be konvertálás Aspose.Cells használatával Java nyelven
 ## Bevezetés
 Az Excel-fájlok PDF-be konvertálása gyakori követelmény, különösen külső források, például képek vagy egyéni betűtípusok kezelésekor. Ez az útmutató bemutatja, hogyan használható. **Aspose.Cells Java-hoz** hogy ezeket az erőforrásokat hatékonyan kezelje az átalakítási folyamat során egy egyéni `IStreamProvider`Akár a dokumentumkezelési munkafolyamatot szeretné egyszerűsíteni, akár kiváló minőségű PDF-kimeneteket szeretne biztosítani, ez az oktatóanyag lépésről lépésre bemutatja a teendőket.
@@ -153,11 +146,3 @@ Készen áll a megvalósításra? További útmutatásért és támogatásért m
 - **Ingyenes próbaverzió:** [Aspose ingyenes próbaverziók](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély:** [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเรียนรู้ Aspose.Cells ใน Java: การนำ SmartMarkers มาใช้ร่วมกับคลาส Person สำหรับรายงาน Excel แบบไดนามิก
 
 ## การแนะนำ
@@ -200,12 +193,3 @@ Aspose.Cells สามารถรวมเข้ากับสถานกา�
 - [สนับสนุน](https://forum.aspose.com/c/cells/9)
 
 ก้าวไปสู่ขั้นตอนถัดไปและเริ่มนำ Aspose.Cells ไปใช้ในโครงการของคุณวันนี้!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

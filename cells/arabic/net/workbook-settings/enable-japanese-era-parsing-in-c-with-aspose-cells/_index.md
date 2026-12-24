@@ -30,10 +30,6 @@ title: تمكين تحليل العصور اليابانية في C# باستخ�
 url: /ar/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تمكين تحليل الفترات اليابانية في C# باستخدام Aspose.Cells
 
 هل احتجت يومًا إلى **تمكين تحليل الفترات اليابانية** عند إنشاء ملفات Excel لعميل ياباني؟ لست وحدك—العديد من المطورين يواجهون صعوبة عندما تظهر التقويم الياباني التقليدي (令和، 平成، إلخ) في البيانات. الخبر السار هو أن Aspose.Cells يجعل من السهل التعرف على تواريخ الفترات تلك وتحويلها إلى قيم غريغورية قياسية.
@@ -191,8 +187,3 @@ class EnableJapaneseEraParsingDemo
 - [Load Excel Workbooks with Culture-Specific Dates using Aspose.Cells for .NET](/cells/english/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
 - [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [Load Workbook Culture Specific Dates Aspose Cells Net](/cells/chinese/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

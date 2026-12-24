@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange teckensnitt för arbetsboksrendering
 
 ## Introduktion
@@ -99,11 +93,3 @@ Generellt sett, ja! Du kan använda vilket typsnitt som helst som är installera
 Om du inte anger teckensnittsmappen eller om mappen är felaktig, kanske den utgående PDF-filen inte återger de önskade teckensnitten korrekt.
 ### Hur kan jag få support för Aspose.Cells?  
 Du kan få tillgång till support eller ställa frågor på [Aspose supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

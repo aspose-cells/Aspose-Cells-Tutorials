@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้ LightCellsDataHandler ใน Java โดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -200,11 +193,3 @@ public boolean processCell(Cell cell) {
 - [ใบสมัครใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 หากทำตามคำแนะนำนี้ คุณก็จะสามารถเรียนรู้การประมวลผลไฟล์ Excel ใน Java ด้วย Aspose.Cells ได้อย่างคล่องแคล่ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

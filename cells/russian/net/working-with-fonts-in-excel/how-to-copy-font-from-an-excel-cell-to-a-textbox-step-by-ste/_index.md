@@ -25,10 +25,6 @@ title: Как скопировать шрифт из ячейки Excel в TextB
 url: /ru/net/working-with-fonts-in-excel/how-to-copy-font-from-an-excel-cell-to-a-textbox-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как скопировать шрифт из ячейки Excel в TextBox – Полный C# учебник
 
 Когда‑то вам нужно **скопировать шрифт** из ячейки таблицы и сделать так, чтобы текстовое поле в UI выглядело точно так же? Вы не одиноки. Во многих инструментах отчётности или пользовательских панелях вы будете извлекать данные из Excel и пытаться сохранить визуальную точность — семейство шрифта, размер и цвет — без изменений.  
@@ -278,8 +274,3 @@ notesTextBox.Style["color"] = hex; // for web‑based grids
 ---
 
 ![how to copy font example](placeholder-image.jpg "how to copy font from Excel cell to TextBox")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

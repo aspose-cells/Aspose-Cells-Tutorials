@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel 시트에 배경 그림을 설정하는 방법
 
 ## 소개
@@ -196,11 +189,3 @@ Aspose.Cells가 제공하는 다른 기능을 탐색하여 Excel 파일의 사�
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 종합 가이드는 Aspose.Cells for .NET을 사용하여 Excel 시트에 배경 그림을 설정하는 기능을 성공적으로 구현하는 데 도움이 될 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

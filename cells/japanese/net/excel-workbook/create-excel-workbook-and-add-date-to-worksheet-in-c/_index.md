@@ -31,10 +31,6 @@ title: C#でExcelブックを作成し、ワークシートに日付を追加す
 url: /ja/net/excel-workbook/create-excel-workbook-and-add-date-to-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel ワークブックを作成し、ワークシートに日付を追加する
 
 プログラムで **create excel workbook** が必要な場合、このガイドでは **write date to excel** と **save excel file** を *.xlsx* ワークブックとして行う方法を示します。日本の元号文字列を解析し、結果の `DateTime` をセル A1 に格納する完全な実行可能サンプルが確認できます。
@@ -224,8 +220,3 @@ class Program
 - [C# で Excel ワークブックを作成 – コメントを追加して XLSX として保存](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [C# で新しいワークブックを作成 – 数式を追加して Excel ファイルを保存](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Excel ワークブックを作成 – 列を折り返して XLSX として保存](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

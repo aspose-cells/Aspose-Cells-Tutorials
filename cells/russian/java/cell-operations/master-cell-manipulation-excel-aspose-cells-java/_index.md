@@ -11,12 +11,6 @@ url: /ru/java/cell-operations/master-cell-manipulation-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вырезать ячейки в Excel с помощью Aspose.Cells для Java
 
 Эффективная работа с большими электронными таблицами — важная задача для разработчиков, работающих с данными каждый день. В этом руководстве вы узнаете, **как вырезать ячейки** быстро и надёжно с помощью Aspose.Cells для Java, помогая **оптимизировать большие файлы Excel** без ручного копирования‑вставки.
@@ -155,11 +149,3 @@ workbook.save(dataDir + "CutAndPasteCells.xlsx");
 **Последнее обновление:** 2026-03-20  
 **Тестировано с:** Aspose.Cells 25.3 for Java  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 모든 페이지 나누기 지우기
 
 ## 소개
@@ -113,11 +107,3 @@ Aspose.Cells의 모든 기능을 잠금 해제하려면 임시 라이선스를 �
 
 ### Aspose.Cells는 어떤 형식을 지원하나요?
 Aspose.Cells는 XLS, XLSX, CSV 등 다양한 스프레드시트 형식을 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ .NET में ऐरे फ़ार्मुलों में महारत हासिल करना: एक व्यापक गाइड
 
 ## परिचय
@@ -149,11 +142,3 @@ Aspose.Cells के साथ काम करते समय, इष्टत�
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells के साथ अपनी यात्रा शुरू करें और .NET में स्प्रेडशीट स्वचालन की पूरी क्षमता को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

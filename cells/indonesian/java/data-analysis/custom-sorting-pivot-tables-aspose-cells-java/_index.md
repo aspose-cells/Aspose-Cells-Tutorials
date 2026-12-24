@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menerapkan Penyortiran Tabel Pivot Kustom di Aspose.Cells dengan Java
 
 ## Bevezetés
@@ -184,11 +177,3 @@ Untuk bacaan lebih lanjut dan dukungan, rujuk sumber daya berikut:
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah menjelajahi Aspose.Cells hari ini dan tingkatkan kemampuan manipulasi data Anda dengan Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

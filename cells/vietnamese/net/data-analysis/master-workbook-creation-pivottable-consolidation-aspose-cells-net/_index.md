@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc tạo sổ làm việc và hợp nhất bảng PivotTable với Aspose.Cells .NET để phân tích dữ liệu
 
 Mở khóa tiềm năng của Aspose.Cells .NET bằng cách tạo sổ làm việc từ các tệp Excel hiện có và áp dụng các hàm hợp nhất mạnh mẽ như Average và DistinctCount. Hướng dẫn toàn diện này sẽ hướng dẫn bạn từng bước, nâng cao kỹ năng thao tác dữ liệu của bạn trong môi trường .NET.
@@ -196,11 +189,3 @@ Sẵn sàng đưa tính năng tự động hóa Excel của bạn lên một t�
 - **Tải xuống:** [Aspose.Cells phát hành](https://releases.aspose.com/cells/net/)
 - **Mua Giấy phép:** [Mua Aspose.Cells](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí & Giấy phép tạm thời:** [Dùng thử miễn phí Aspose](https://releases.aspose.com/cells/net/), [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

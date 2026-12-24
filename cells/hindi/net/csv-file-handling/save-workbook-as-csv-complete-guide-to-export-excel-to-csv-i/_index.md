@@ -60,10 +60,6 @@ title: वर्कबुक को CSV के रूप में सहेज�
 url: /hi/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कबुक को CSV के रूप में सहेजें – C# में Excel को CSV में निर्यात करने की पूर्ण गाइड
 
 क्या आपने कभी **save workbook as CSV** करने की कोशिश की है और सटीकता खो दी? शायद आपने Excel फ़ाइल को टेक्स्ट एडिटर में ड्रैग‑ड्रॉप किया और संख्या बिगड़ गई। यह निराशा वास्तविक है, विशेषकर जब आपको वैज्ञानिक नोटेशन को अपरिवर्तित रखना हो downstream analytics के लिए। इस ट्यूटोरियल में हम **export Excel to CSV** करने के ठीक‑ठीक कदमों को C# का उपयोग करके दिखाएंगे, आउटपुट को इस तरह कॉन्फ़िगर करेंगे कि संख्याएँ पाँच‑महत्वपूर्ण‑अंकों की सटीकता बनाए रखें, और “how to save Excel as CSV” सवाल का अंतिम उत्तर देंगे।
@@ -268,7 +264,6 @@ using (var ms = new MemoryStream())
 
 ![वर्कबुक को CSV के रूप में सहेजें चित्रण](https://example.com/images/save-workbook-as-csv.png "वर्कबुक को CSV के रूप में सहेजें")
 
-
 ## What Should You Learn Next?
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
@@ -276,8 +271,3 @@ using (var ms = new MemoryStream())
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Aspose Cells Java Load Save Excel Csv](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Trim Save Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

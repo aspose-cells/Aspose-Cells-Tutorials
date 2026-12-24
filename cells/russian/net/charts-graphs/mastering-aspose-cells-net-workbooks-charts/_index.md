@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells .NET: создание и настройка рабочих книг и линейных диаграмм
 
 Хотите улучшить свои навыки автоматизации Excel с помощью C#? Разрабатываете ли вы бизнес-приложения, автоматизируете отчеты или изучаете возможности визуализации данных, освоение Aspose.Cells для .NET может значительно оптимизировать ваш рабочий процесс. Это руководство проведет вас через создание рабочей книги и добавление настраиваемых линейных диаграмм в ваши рабочие листы с помощью Aspose.Cells для .NET.
@@ -220,12 +213,3 @@ Aspose.Cells для .NET можно использовать в многочис
 
 5. **Где я могу найти дополнительные ресурсы для изучения Aspose.Cells?**
    - Посетите [официальная документация](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

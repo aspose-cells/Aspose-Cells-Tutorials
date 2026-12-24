@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tối ưu hóa thuộc tính Excel Slicer bằng Aspose.Cells .NET để lọc dữ liệu động
 
 ## Giới thiệu
@@ -205,12 +198,3 @@ Trong hướng dẫn này, bạn đã học cách tối ưu hóa các thuộc t�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy thoải mái khám phá các tài nguyên này và liên hệ với cộng đồng Aspose nếu bạn gặp bất kỳ thách thức nào. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

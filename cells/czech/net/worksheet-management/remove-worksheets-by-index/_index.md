@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odstranění pracovních listů podle indexu pomocí Aspose.Cells
 
 ## Zavedení
@@ -87,12 +81,3 @@ Ne, po odstranění listu se trvale smaže z dané instance sešitu. Pokud si ne
 Ano, Aspose.Cells dokáže pracovat s více formáty souborů, včetně XLSX, CSV a PDF.
 ### Jak získám dočasnou licenci pro Aspose.Cells?  
 Můžete získat [dočasná licence](https://purchase.aspose.com/temporary-license/) pro zkušební účely, které po omezenou dobu poskytuje plnou funkčnost.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

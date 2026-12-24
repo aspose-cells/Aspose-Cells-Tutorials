@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握 Excel 中的数据验证
 
 ## 介绍
@@ -204,11 +197,3 @@ workbook.Save(outputDir + "/output.out.xls");
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 按照本指南操作，您现在可以使用 Aspose.Cells for .NET 在 Excel 工作簿中实现高级数据验证功能。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

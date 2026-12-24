@@ -54,10 +54,6 @@ title: Как создать рабочую книгу Excel в C# с польз
 url: /ru/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-c-with-custom-number-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать Excel workbook C# с пользовательским форматированием чисел
 
 Если вам нужно **create excel workbook c#**, который отображает числа точно так, как вы хотите, это руководство покажет, как сделать это в нескольких простых шагах. Вы научитесь применять пользовательский числовой формат, задавать количество десятичных знаков в ячейке и, наконец, **save workbook as xlsx** для дальнейшего использования.
@@ -281,8 +277,3 @@ namespace ExcelDemo
 - [Create Excel Workbook C# – Применить валютный формат и импортировать DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
 - [Create Excel Workbook C# – Пошаговое руководство с условным форматированием](/cells/english/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
 - [Create Excel Workbook C# – Добавить комментарий и сохранить как XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

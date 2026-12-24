@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat Tabel Pivot di Excel dengan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -211,11 +204,3 @@ Langkah selanjutnya termasuk bereksperimen dengan kumpulan data yang berbeda dan
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license)
 - [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

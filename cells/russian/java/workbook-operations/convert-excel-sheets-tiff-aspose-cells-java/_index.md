@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Конвертируйте таблицы Excel в изображения TIFF с помощью Aspose.Cells в Java
 ## Операции с рабочей книгой
 ### Как загрузить и отобразить таблицы Excel в виде изображений TIFF с помощью Aspose.Cells для Java
@@ -161,11 +154,3 @@ sr.toImage(0, outDir + "WorksheetToImage_out.tiff");
 - **Бесплатная пробная версия**: [Начните с бесплатной пробной версии](https://releases.aspose.com/cells/java/)
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Сообщество поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: كيفية حفظ المصنف كملف CSV وتنسيق الخلايا
 url: /ar/net/csv-file-handling/how-to-save-workbook-as-csv-and-format-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ المصنف كملف CSV وتنسيق الخلايا
 
 إذا كنت بحاجة إلى **save workbook as CSV** مع الحفاظ على دقة الأرقام، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. سنظهر أيضًا كيفية **prepend apostrophe to cell** للقيم و**set CultureInfo ja-JP** لتواريخ العصور اليابانية، كل ذلك باستخدام Aspose.Cells .NET.
@@ -267,8 +263,3 @@ class Program
 
 - [كيفية حفظ المصنف كملف CSV مع تنسيق دقيق باستخدام Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
 - [كيفية تصدير مصنف Excel إلى CSV باستخدام Aspose.Cells في C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

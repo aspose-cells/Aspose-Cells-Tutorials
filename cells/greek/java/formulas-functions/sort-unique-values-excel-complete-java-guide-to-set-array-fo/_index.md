@@ -63,10 +63,6 @@ title: Ταξινόμηση μοναδικών τιμών στο Excel – Πλ�
 url: /el/java/formulas-functions/sort-unique-values-excel-complete-java-guide-to-set-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ταξινόμηση Μοναδικών Τιμών στο Excel – Πλήρης Οδηγός Java για Ορισμό Πίνακα Τύπων
 
 Έχετε αναρωτηθεί ποτέ πώς να **ταξινομήσετε μοναδικές τιμές Excel** χωρίς να σύρετε τύπους; Δεν είστε ο μόνος. Σε πολλές περιπτώσεις αναφοράς χρειάζεστε μια καθαρή, αλφαβητικά‑ταξινομημένη λίστα διακριτών καταχωρίσεων, και η χειροκίνητη εκτέλεση είναι επίπονη.  
@@ -324,8 +320,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Sort Excel Files by Cell Color Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-file-sorting-aspose-cells-java/)
 - [Mastering Aspose.Cells Java&#58; How to Interrupt Formula Calculation in Excel Workbooks](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Özel Sıralama Listesiyle Bir Sütundaki Verileri Sıralama
 
 ## giriiş
@@ -144,11 +138,3 @@ Kesinlikle! Kütüphanenin tüm özelliklerini kısıtlama olmadan test etmek is
 
 ### Aspose.Cells için örnekleri veya dokümanları indirebilir miyim?
 Evet! Aspose, size büyük ölçüde yardımcı olabilecek kapsamlı belgeler ve örnek projeler sunar. Şuraya göz atın: [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

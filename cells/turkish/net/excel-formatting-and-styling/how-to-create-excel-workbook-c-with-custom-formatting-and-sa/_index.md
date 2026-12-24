@@ -39,10 +39,6 @@ title: C# ile özel biçimlendirme kullanarak Excel çalışma kitabı oluşturm
 url: /tr/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile özel biçimlendirme ve XLSX olarak kaydetme ile Excel çalışma kitabı oluşturma
 
 Eğer **C# ile Excel çalışma kitabı oluşturma** ihtiyacınız varsa ve veri içe aktarmak, özel bir sayı biçimi uygulamak ve hücre yazı tipinin rengini değiştirmek istiyorsanız, bu öğretici tam olarak nasıl yapılacağını gösterir. Hazır‑çalıştır örneği sayesinde birkaç saniye içinde biçimlendirilmiş bir `StyleArrayImport.xlsx` dosyası elde edeceksiniz.
@@ -298,14 +294,8 @@ Bu konular, burada ele alınan temel kavramlar—veri içe aktarma, **özel say�
 
 ## Bir Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinleştiren içeriklerdir. Her kaynak, ek API özelliklerini kavramanıza ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar sunar.
 
 - [Create Excel Workbook in C# – Apply Custom Number Format](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
 - [Create Excel Workbook with Custom Format – C# Guide](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
 - [Create Excel Workbook C# – Step‑by‑Step Guide to Write Dates & Save as XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

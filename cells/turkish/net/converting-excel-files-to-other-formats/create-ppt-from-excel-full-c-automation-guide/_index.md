@@ -24,10 +24,6 @@ title: Excel'den PPT Oluşturma – Tam C# Otomasyon Rehberi
 url: /tr/net/converting-excel-files-to-other-formats/create-ppt-from-excel-full-c-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'den PPT Oluşturma – Tam C# Otomasyon Rehberi
 
 PowerPoint'i manuel olarak açmadan **Excel'den PPT oluşturmayı** hiç merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, haftalık raporlar, satış panoları veya otomatik e‑posta bültenleri gibi durumlarda, elektronik tabloları anında slayt destelerine dönüştürmek zorunda. İyi haber? Birkaç C# satırıyla **Excel'i PPT'ye dönüştürebilir** ve hatta **Excel'i PPT'ye otomatikleştirebilirsiniz** daha büyük bir iş akışının parçası olarak.
@@ -269,8 +265,3 @@ C: Aspose.Cells, görünen verileri ve grafikleri okur ancak VBA makrolarını y
 
 **S: PowerPoint 97‑2003 (`.ppt`) formatını hedefleyebilir miyim, `.pptx` yerine?**  
 C: Evet—sadece `SaveFormat` enum'ını değiştirin: `presentation.Save(output
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

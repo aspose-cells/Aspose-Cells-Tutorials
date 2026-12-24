@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ نسخ صف Excel باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -170,11 +163,3 @@ workbook.Save(outputDir + "/outputCopyingSingleRow.xlsx");
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 باستخدام هذه الموارد والخطوات الموضحة أعلاه، ستكون جاهزًا للاستفادة من Aspose.Cells for .NET لتحسين مهام أتمتة Excel الخاصة بك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

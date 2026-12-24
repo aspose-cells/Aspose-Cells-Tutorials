@@ -25,10 +25,6 @@ title: Δημιουργία βιβλίου εργασίας Excel C# – Προ�
 url: /el/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook C# – Προσθήκη Σχολίου & Αποθήκευση ως XLSX
 
 Έχετε ποτέ χρειαστεί να **create Excel workbook C#** και να προσθέσετε μια σημείωση μέσα σε ένα κελί, αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είσαι ο μόνος—οι προγραμματιστές ζητούν συνεχώς *how to add comment* χωρίς να ανοίγουν το Excel χειροκίνητα.  
@@ -196,8 +192,3 @@ comment.Note = "Directly added comment";
 Η προσθήκη σχολίου σε αρχείο Excel από C# δεν χρειάζεται να είναι επίπονη. Εκμεταλλευόμενοι τη μηχανή Smart Marker της Aspose.Cells, αποκτάς έναν σύντομο, δεδομενο‑προσανατολισμένο τρόπο για **add excel comment**, **generate excel comment**, και **save workbook as xlsx** με ελάχιστο boilerplate.  
 
 Δοκίμασέ το, τροποποίησε το JSON, και δες πόσο γρήγορα μπορείς να μετατρέψεις ακατέργαστα δεδομένα σε ένα επαγγελματικό, πλούσιο σε σχόλια spreadsheet. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

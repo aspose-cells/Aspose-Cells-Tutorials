@@ -25,10 +25,6 @@ title: C#'ta Hücre Özel Biçimini Ayarlama – Excel'de Tarih Yazma ve Okuma �
 url: /tr/net/excel-custom-number-date-formatting/set-cell-custom-format-in-c-complete-guide-to-writing-readin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hücre Özel Biçimini Ayarlama – C# Kullanarak Excel'de Tarih Yazma ve Okuma
 
 ## Neler Öğreneceksiniz
@@ -197,8 +193,3 @@ C#'ta **set cell custom format**'ı kullanarak Japon dönemi tarihlerini nasıl 
 - Aynı tarih işleme mantığıyla **large CSV files**'ı okuyup Excel'e dönüştürmeyi deneyin.  
 
 Farklı yerel ayarlarla, özel desenlerle ya da zaman dilimleriyle denemeler yapmaktan çekinmeyin. Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın—iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

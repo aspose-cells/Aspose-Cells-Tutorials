@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη μοναδικού αναγνωριστικού φύλλου εργασίας
 
 ## Εισαγωγή
@@ -85,11 +79,3 @@ Console.WriteLine("Unique Id: " + worksheet.UniqueId);
 Μπορείτε να εργαστείτε με διάφορες μορφές Excel, όπως XLSX, XLS, CSV και άλλες.
 ### Υπάρχει διαθέσιμη δωρεάν δοκιμαστική έκδοση για το Aspose.Cells;
 Ναι! Μπορείτε να το δοκιμάσετε δωρεάν πριν αγοράσετε μια άδεια χρήσης. Δείτε τη δωρεάν δοκιμαστική περίοδο [εδώ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 DataTable을 Excel 워크시트로 가져오는 방법
 
 ## 소개
@@ -184,12 +177,3 @@ workbook.Save(outputDir + "output.xls");
 - [무료 체험판 및 임시 라이센스](https://purchase.aspose.com/temporary-license/)
 
 질문이 있으시면 다음 주소로 문의해 주세요. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Automatisering av Excel-arbetsböcker
 
 ## Introduktion
@@ -214,11 +207,3 @@ Du har nu bemästrat hur man skapar och hanterar Excel-arbetsböcker med Aspose.
 
 3. **Finns det stöd för andra Excel-filformat förutom XLSX?**
    - Absolut! Aspose.Cells stöder olika format inklusive XLS och CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 .NET에서 명명된 범위 수식을 구현하는 방법
 
 ## 소개
@@ -174,12 +167,3 @@ Aspose.Cells를 사용하여 Excel 자동화를 최적화하는 데는 다음이
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 지금 당장 Aspose.Cells for .NET으로 명명된 범위 수식을 구현하여 Excel 자동화를 한 단계 업그레이드하세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

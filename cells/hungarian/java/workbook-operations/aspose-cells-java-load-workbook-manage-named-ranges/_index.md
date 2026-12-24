@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Munkafüzet-műveletek elsajátítása Aspose.Cells segítségével Java-ban
 
 ## Bevezetés
@@ -161,12 +154,3 @@ Készen állsz a következő lépésre? Látogass el ide: [Az Aspose dokumentác
 - [Ingyenes próbaverzió és ideiglenes licenc információk](https://releases.aspose.com/cells/java/)
 
 Ez az átfogó útmutató célja, hogy felvértezze Önt a szükséges eszközökkel és ismeretekkel ahhoz, hogy az Aspose.Cells segítségével fejlessze Java alkalmazásait. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

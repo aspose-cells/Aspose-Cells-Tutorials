@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo biểu đồ đường thẳng với dữ liệu đánh dấu
 
 ## Giới thiệu
@@ -204,11 +198,3 @@ Có, bạn có thể xuất biểu đồ trực tiếp dưới dạng hình ản
 
 ### Aspose.Cells có hỗ trợ biểu đồ 3D không?  
 Có, Aspose.Cells hỗ trợ nhiều loại biểu đồ, bao gồm cả biểu đồ 3D.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

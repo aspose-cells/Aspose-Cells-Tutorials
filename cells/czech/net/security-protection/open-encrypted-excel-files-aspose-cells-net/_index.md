@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak otevřít šifrované soubory Excelu pomocí Aspose.Cells pro .NET: Bezpečný průvodce
 
 Otevírání šifrovaných souborů Excel je klíčové pro vývojáře, kteří pracují s citlivými daty. S Aspose.Cells pro .NET můžete tento úkol bezpečně a efektivně spravovat. Tato příručka vás provede používáním Aspose.Cells k otevírání šifrovaných souborů Excel.
@@ -126,11 +119,3 @@ Prozkoumejte dále na [Dokumentace Aspose](https://reference.aspose.com/cells/ne
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí a otestujte si její funkce [zde](https://releases.aspose.com/cells/net/).
 - **Dočasná licence**Žádost o dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Zapojte se do diskuse a získejte pomoc od komunity na adrese [Fóra podpory Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

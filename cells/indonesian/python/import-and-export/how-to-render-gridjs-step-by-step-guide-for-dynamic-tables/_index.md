@@ -62,10 +62,6 @@ title: Cara Menampilkan Gridjs – Panduan Langkah demi Langkah untuk Tabel Dina
 url: /id/python/import-and-export/how-to-render-gridjs-step-by-step-guide-for-dynamic-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Merender Gridjs – Panduan Langkah‑per‑Langkah untuk Tabel Dinamis
 
 Pernah bertanya-tanya **bagaimana cara merender Gridjs** pada halaman HTML biasa tanpa harus mengimpor kerangka kerja yang berat? Anda tidak sendirian. Banyak pengembang membutuhkan tabel ringan yang dapat diurutkan dan dapat diisi data dari file JSON, dan Gridjs membuatnya sangat mudah. Dalam tutorial ini kami akan membahas setiap baris yang Anda perlukan, mulai dari memuat CDN library Gridjs hingga secara malas mengambil file konfigurasi JSON dan akhirnya memanggil metode render.
@@ -300,8 +296,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara Merender Lembar Excel sebagai Gambar Menggunakan Aspose.Cells .NET untuk Visualisasi Data Tanpa Hambatan](/cells/english/net/import-export/render-excel-sheets-images-aspose-cells-dotnet/)
 - [Cara Merender Lembar Excel sebagai Gambar Menggunakan Aspose.Cells untuk Java (Operasi Workbook)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
 - [Cara Efisien Menyaring Data Saat Memuat Workbook Excel Menggunakan Aspose.Cells di Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

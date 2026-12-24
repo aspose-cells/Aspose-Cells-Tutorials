@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel: Arbeitsblätter zwischen Arbeitsmappen kopieren
 
 ## Einführung
@@ -39,7 +33,6 @@ using Aspose.Cells;
 ```
 
 Diese einfache Codezeile importiert die Bibliothek Aspose.Cells, die Ihr Tor zu der gesamten Excel-Magie ist, an der wir gleich arbeiten werden.
-
 
 Nachdem Sie nun alles eingerichtet haben, gehen wir den Vorgang zum Kopieren von Arbeitsblättern zwischen Excel-Arbeitsmappen durch. Jeder Schritt ist verständlich erklärt. So können Sie auch als Anfänger mit Aspose.Cells problemlos folgen.
 
@@ -127,11 +120,3 @@ Ja! Aspose.Cells unterstützt das Kopieren von Arbeitsblättern mit Diagrammen, 
 ### Wie kopiere ich ein Arbeitsblatt an eine bestimmte Position in der neuen Arbeitsmappe?
 
 Sie können den Index angeben, in dem das kopierte Arbeitsblatt abgelegt werden soll, indem Sie `Worksheets.AddCopy` Methode, die mehr Kontrolle darüber ermöglicht, wohin das Blatt geht.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

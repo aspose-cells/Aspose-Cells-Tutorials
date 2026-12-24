@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.Cells Java: Establecer el ancho de columna en píxeles
 
 ## Introducción
@@ -177,12 +170,3 @@ Explore más funciones que ofrece Aspose.Cells, como manipulación de datos y op
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 ¡Adopte el poder de Aspose.Cells para Java y transforme su manejo de documentos de Excel hoy mismo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

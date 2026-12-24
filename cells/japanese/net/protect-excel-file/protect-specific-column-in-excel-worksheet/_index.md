@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelワークシートの特定の列を保護する
 
 ## 導入
@@ -163,11 +157,3 @@ Aspose.Cells は、XLSX、XLS、CSV などさまざまな形式をサポート�
 
 ### Aspose.Cells のサポートを受けるにはどうすればよいですか?
 援助とコミュニティサポートについては、 [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: C#에서 Excel 템플릿용 워크시트 스마트 마커 확장
 url: /ko/net/smart-markers-dynamic-data/expand-worksheet-smart-markers-in-c-for-excel-templates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel 템플릿용 워크시트 스마트 마커 확장
 
 C# 애플리케이션에서 **워크시트 스마트 마커를 확장**해야 한다면, 이 가이드에서 정확히 어떻게 하는지 보여드립니다. **Excel 시트 컬렉션을 루프**하고 **C#에서 Excel 템플릿을 채우는** 방법을 수동 루프나 셀 단위 코드를 작성하지 않고 배울 수 있습니다.
@@ -246,8 +242,3 @@ public class SheetInfo
 - [Aspose.Cells .NET으로 Excel 워크북 자동화: 효율적인 데이터 처리를 위한 스마트 마커 활용](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [C#에서 스마트 마커로 Excel 템플릿 만들기 – 완전 가이드](/cells/english/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
 - [스마트 마커 데이터 생성 및 Excel 템플릿 데이터 채우기](/cells/english/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

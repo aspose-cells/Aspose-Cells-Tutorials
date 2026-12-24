@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz tabelę przestawną w programie Excel za pomocą Aspose.Cells
 
 Tworzenie tabel przestawnych w programie Excel programowo nigdy nie było łatwiejsze! Dzięki Aspose.Cells dla .NET możesz wygenerować skoroszyt programu Excel, dodać ustrukturyzowane dane i utworzyć tabelę przestawną do dynamicznej analizy danych. Ten samouczek przeprowadzi Cię przez inicjowanie skoroszytu, wypełnianie danych, wstawianie tabeli przestawnej i konfigurowanie jej struktury — wszystko w języku C#. Niezależnie od tego, czy automatyzujesz raporty, czy analizujesz dane sprzedaży, ten przykład pomoże Ci usprawnić proces.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/pivot-tables/create-pivot-table" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji
 Aby użyć Aspose.Cells dla .NET w swoim projekcie, wykonaj następujące kroki:  
 
@@ -52,11 +41,3 @@ Aby użyć Aspose.Cells dla .NET w swoim projekcie, wykonaj następujące kroki:
 Aby zakupić licencję przejdź do [Strona zakupu Aspose](https://purchase.aspose.com/buy).  
 Aby uzyskać pełną dokumentację, odwiedź stronę [Dokumentacja Aspose.Cells dla .NET](https://docs.aspose.com/cells/net/).  
 Aby zapoznać się z pełnym odniesieniem do interfejsu API, sprawdź [Aspose.Cells dla .NET API Reference](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

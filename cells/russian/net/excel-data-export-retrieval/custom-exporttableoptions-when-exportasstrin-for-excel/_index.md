@@ -38,10 +38,6 @@ title: Пользовательские ExportTableOptions при ExportAsStrin 
 url: /ru/net/excel-data-export-retrieval/custom-exporttableoptions-when-exportasstrin-for-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пользовательские ExportTableOptions при ExportAsStrin – экспорт Excel как строка в C#
 
 Если вам нужны **Custom ExportTableOptions when ExportAsStrin**, чтобы получить значение каждой ячейки в виде простой строки, это руководство покажет, как это сделать. Независимо от того, создаёте ли вы конвейер импорта данных или вам нужен чистый CSV‑готовый дамп, вы увидите, почему настройка параметров таким образом избегает неожиданностей при преобразовании типов.
@@ -138,8 +134,6 @@ foreach (DataRow row in dataTable.Rows)
 
 Если ваша конечная цель — файл простого текста, вы можете легко сериализовать `DataTable` в CSV:
 
-
-
 ## Что вам стоит изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
@@ -147,8 +141,3 @@ foreach (DataRow row in dataTable.Rows)
 - [Экспорт HTML‑строк из Excel в DataTable с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
 - [Экспорт пользовательских свойств Excel в PDF с Aspose Cells Net](/cells/hongkong/net/workbook-operations/export-custom-properties-excel-pdf-aspose-cells-net/)
 - [Aspose Cells Java: пользовательские фильтры загрузки при экспорте Excel](/cells/hongkong/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

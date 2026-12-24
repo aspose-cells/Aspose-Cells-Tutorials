@@ -52,10 +52,6 @@ title: จัดรูปแบบคอลัมน์วันที่ใน 
 url: /th/net/excel-custom-number-date-formatting/format-date-column-excel-complete-c-guide-to-export-datatabl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ฟอร์แมตคอลัมน์วันที่ Excel – คู่มือ C# ฉบับสมบูรณ์สำหรับการส่งออก DataTable
 
 เคยต้องการ **format date column Excel** ขณะดึงข้อมูลจากฐานข้อมูล แต่เซลล์กลับแสดงค่า timestamp ดิบอยู่หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายแอปธุรกิจการส่งออกค่าเริ่มต้นจะใส่ค่า `DateTime` เช่น `2024‑03‑15 00:00:00` และไม่มีใครต้องการความยุ่งยากนั้น  
@@ -307,8 +303,3 @@ public class ExcelExporter
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Export Excel Data to DataTable Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
 - [Export HTML Strings from Excel to DataTable using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

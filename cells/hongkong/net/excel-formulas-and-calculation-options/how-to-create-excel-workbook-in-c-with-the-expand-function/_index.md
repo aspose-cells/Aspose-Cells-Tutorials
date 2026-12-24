@@ -34,10 +34,6 @@ title: 如何在 C# 中使用 EXPAND 函數建立 Excel 活頁簿
 url: /zh-hant/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-with-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 EXPAND 函數建立 Excel 活頁簿
 
 如果您需要以程式方式 **create Excel workbook**，本教學將提供完整、可直接執行的解決方案。您將學會如何 **populate column with numbers**、套用 **EXPAND** 函數將資料水平展開、**force formula calculation**，最後 **save workbook as XLSX**。
@@ -207,8 +203,3 @@ class Program
 - [How to Calculate Cotangent in Excel with C# – Create Workbook, Use EXPAND,](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

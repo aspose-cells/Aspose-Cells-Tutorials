@@ -24,10 +24,6 @@ title: 'Vinculação de Dados de Modelo no Excel: Preencher Modelos com C#'
 url: /pt/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vinculação de Dados de Modelo no Excel – Preencher Modelos com C#
 
 Já se perguntou como fazer **vinculação de dados de modelo** no Excel sem escrever loops intermináveis em VBA? Você não está sozinho. Muitos desenvolvedores encontram um obstáculo quando precisam preencher um relatório Excel a partir do código, especialmente quando o layout já está desenhado. A boa notícia? Com algumas linhas de C# você pode popular um modelo Excel, automatizar a geração de relatórios em Excel e gerar um relatório a partir de um modelo em segundos.
@@ -252,8 +248,3 @@ Experimente, quebre coisas e depois conserte — porque é assim que se domina *
 Tem dúvidas ou um cenário complicado? Deixe um comentário abaixo, e feliz codificação! 
 
 ![exemplo de vinculação de dados de modelo no Excel](https://example.com/images/template-data-binding.png "exemplo de vinculação de dados de modelo no Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

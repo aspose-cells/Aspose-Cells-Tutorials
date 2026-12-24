@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Déprotéger la feuille Excel
 
 ## Introduction
@@ -33,18 +27,9 @@ Parfois, une simple déprotection peut entraîner des gains de productivité sig
 
 Grâce à ces tutoriels, vous apprendrez non seulement à déverrouiller et déprotéger des feuilles Excel, mais aussi à découvrir les multiples fonctionnalités d'Aspose.Cells pour .NET. Que ce soit pour un usage personnel ou professionnel, ces compétences amélioreront votre expérience Excel. Prêt à approfondir vos connaissances ? Consultez chaque tutoriel lié ci-dessus et transformez votre façon de gérer vos fichiers Excel dès aujourd'hui !
 
-
 ## Tutoriels 
 | Titre | Description |
 | --- | --- |
 | [Déverrouiller une feuille de calcul Excel protégée par mot de passe](./unlock-password-protected-excel-worksheet/) | Apprenez à déverrouiller une feuille de calcul Excel protégée par mot de passe avec Aspose.Cells pour .NET. Tutoriel étape par étape en C#. |  
 | [Déverrouiller la feuille Excel protégée](./unlock-protected-excel-sheet/) | Apprenez à déverrouiller des feuilles Excel protégées à l'aide d'Aspose.Cells pour .NET dans ce didacticiel étape par étape, adapté aux débutants. |  
 | [Déprotéger une feuille Excel simple](./unprotect-simple-excel-sheet/) | Découvrez comment déprotéger facilement des feuilles Excel avec Aspose.Cells pour .NET grâce à ce guide étape par étape. Retrouvez rapidement l'accès à vos données. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

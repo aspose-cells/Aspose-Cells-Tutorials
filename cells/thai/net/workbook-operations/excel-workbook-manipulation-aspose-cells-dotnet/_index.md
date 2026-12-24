@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # คู่มือฉบับสมบูรณ์ในการจัดการสมุดงาน Excel โดยใช้ Aspose.Cells สำหรับ .NET
 ## การแนะนำ
 ในโลกปัจจุบันที่ขับเคลื่อนด้วยข้อมูล การจัดการและจัดการเวิร์กบุ๊ก Excel อย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับธุรกิจและนักพัฒนา การทำให้การทำงานอัตโนมัติ เช่น การประมวลผลชุดข้อมูลขนาดใหญ่หรือการสร้างรายงาน ช่วยประหยัดเวลาและลดข้อผิดพลาดได้
@@ -144,11 +137,3 @@ A5: ควรบันทึกสมุดงานไปยังไดเร�
 - **ทดลองใช้งานฟรี**- [Aspose.Cells ทดลองใช้งานฟรี](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

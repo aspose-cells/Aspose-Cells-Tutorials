@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando as operações da pasta de trabalho com Aspose.Cells em Java
 
 ## Introdução
@@ -161,12 +154,3 @@ Pronto para dar o próximo passo? Acesse [Documentação do Aspose](https://refe
 - [Informações sobre teste gratuito e licença temporária](https://releases.aspose.com/cells/java/)
 
 Este guia abrangente tem como objetivo fornecer as ferramentas e o conhecimento necessários para aprimorar seus aplicativos Java usando Aspose.Cells. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

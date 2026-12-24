@@ -5,12 +5,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 自动化和批处理
 
 ## 介绍
@@ -199,11 +193,3 @@ Aspose.Cells Net 代码教程
 
 ### [使用 Aspose.Cells .NET 设置目录并创建工作簿](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 Aspose.Cells Net 代码教程
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

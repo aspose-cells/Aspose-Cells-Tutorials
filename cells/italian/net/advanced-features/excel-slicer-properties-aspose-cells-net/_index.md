@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come ottimizzare le proprietà del filtro dati di Excel utilizzando Aspose.Cells .NET per il filtraggio dinamico dei dati
 
 ## Introduzione
@@ -205,12 +198,3 @@ In questo tutorial, hai imparato come ottimizzare le proprietà dello slicer di 
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Sentiti libero di esplorare queste risorse e di contattare la community di Aspose se riscontri difficoltà. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

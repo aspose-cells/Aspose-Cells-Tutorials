@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversione da foglio di lavoro a immagine in .NET
 
 ## Introduzione
@@ -114,11 +108,3 @@ Aspose.Cells supporta vari formati di immagine, tra cui JPEG, PNG, BMP e GIF.
 Puoi accedere al forum di supporto per Aspose.Cells [Qui](https://forum.aspose.com/c/cells/9).
 ### Come posso ottenere una licenza temporanea per Aspose.Cells?
 È possibile ottenere una licenza temporanea visitando il loro [pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

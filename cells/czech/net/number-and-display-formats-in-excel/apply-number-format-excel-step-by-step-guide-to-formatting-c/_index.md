@@ -26,10 +26,6 @@ title: Použití číselného formátu v Excelu – krok za krokem průvodce for
 url: /cs/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # apply number format excel – Jak stylovat sloupce v Excelu v C#
 
 Už jste se někdy zamýšleli, jak **apply number format excel** během procházení `DataTable`? Nejste v tom sami. Většina vývojářů narazí na problém, když potřebují mít záhlaví s modrým písmem *a* sloupec formátovaný jako měna ve stejné importní operaci. Dobrá zpráva? S několika řádky C# a správnými objekty stylů to můžete udělat bez následného zpracování listu.
@@ -272,8 +268,3 @@ Neváhejte rozšířit tento vzor: přidat podmíněné stylování, sloučit bu
 - Vyzkoušejte **setting column number format** pro data, procenta nebo vlastní vědeckou notaci.
 
 Zkusili jste nějaký vlastní obrat? Podělte se o něj v komentářích – pojďme společně rozšiřovat
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

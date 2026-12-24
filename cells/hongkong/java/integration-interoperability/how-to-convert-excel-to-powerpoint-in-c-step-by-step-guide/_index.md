@@ -44,10 +44,6 @@ title: How to convert Excel to PowerPoint in C# – step‑by‑step guide
 url: /zh-hant/java/integration-interoperability/how-to-convert-excel-to-powerpoint-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中將 Excel 轉換為 PowerPoint – 步驟指南
 
 如果您需要 **在 C# 中將 Excel 轉換為 PowerPoint**，本指南將逐步說明如何操作。我們將先 **在 C# 中載入 Excel 檔案**，然後使用 Aspose.Cells 函式庫 **將試算表匯出為 PowerPoint 簡報**。完成本教學後，您將擁有一個可直接使用的 `.pptx` 檔案，內容與您的活頁簿相同。
@@ -214,8 +210,3 @@ public static void ConvertExcelToPowerPoint(string excelPath, string pptxPath)
 - [如何使用 Aspose.Cells for .NET 將 Excel 轉換為 PowerPoint：完整指南](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [如何在 C# 中包裝儲存格並將 Excel 轉換為 PowerPoint](/cells/english/net/converting-excel-files-to-other-formats/how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/)
 - [如何使用 Aspose.Cells for .NET 將 Excel 檔案轉換為 MHTML：步驟指南](/cells/english/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

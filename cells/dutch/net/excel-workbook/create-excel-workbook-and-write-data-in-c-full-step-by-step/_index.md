@@ -51,10 +51,6 @@ title: Maak een Excel-werkmap en schrijf gegevens in C# – Volledige stapsgewij
 url: /nl/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Excel-werkmap en schrijf gegevens in C# – Volledige stapsgewijze handleiding
 
 Heb je je ooit afgevraagd hoe je **een excel-werkmap kunt maken en gegevens kunt schrijven** zonder Excel zelf te openen? Je bent niet de enige—ontwikkelaars moeten voortdurend JSON, logbestanden of berekende resultaten rechtstreeks in een spreadsheet dumpen. Het goede nieuws? Met een paar regels C# kun je een Excel‑bestand aanmaken, een JSON‑array in één cel plaatsen en het bestand opslaan waar je maar wilt.
@@ -263,8 +259,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een Excel‑werkmap maken en opslaan als ODS met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Excel‑werkmap opslaan als PDF met Aspose Cells in ASP.NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Excel‑werkmap opslaan met Aspose Cells voor .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

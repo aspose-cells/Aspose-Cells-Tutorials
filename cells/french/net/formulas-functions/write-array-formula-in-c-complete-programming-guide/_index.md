@@ -47,10 +47,6 @@ title: Écrire une formule de tableau en C# – Guide complet de programmation
 url: /fr/net/formulas-functions/write-array-formula-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Écrire une formule de tableau en C# – Guide complet de programmation
 
 Vous avez déjà eu besoin d'**écrire une formule de tableau** en C# mais vous ne saviez pas comment faire en sorte qu'Excel génère une liste correctement mise en forme ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu'ils essaient de *générer des résultats de tableau Excel* sans ouvrir l'interface. Dans ce tutoriel, nous parcourrons un exemple concis, de bout en bout, qui **écrit une formule de tableau**, **calcule la cellule Excel**, et **répartit la liste en colonnes** pour **créer un tableau à 2 colonnes** que vous pouvez enregistrer et inspecter.
@@ -226,8 +222,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Maîtriser les formules de tableau Excel avec Aspose.Cells Java : simplifier les calculs et le formatage](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
 - [Créer des objets de liste Excel avec Aspose.Cells .NET : guide étape par étape](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Importer un tableau multidimensionnel Excel Aspose Cells Java](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

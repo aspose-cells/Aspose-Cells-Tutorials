@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # チャート系列内のポイントのX値とY値の種類を見つける
 
 ## 導入
@@ -143,11 +137,3 @@ Aspose.Cells は、縦棒グラフ、横棒グラフ、折れ線グラフ、円�
 
 ### Aspose.Cells に利用できる一時ライセンスはありますか?
 はい、リクエストできます [一時ライセンス](https://purchase.aspose.com/temporary-license/) 製品を自由に評価することができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

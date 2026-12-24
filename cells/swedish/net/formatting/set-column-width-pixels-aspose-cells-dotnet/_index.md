@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man ställer in kolumnbredd i pixlar med Aspose.Cells .NET
 
 ## Introduktion
@@ -173,11 +166,3 @@ den här guiden lärde du dig hur du ställer in kolumnbredder i pixlar med hjä
 - **Stöd**Gå med i communityforumet för stöd och diskussioner.
 
 Genom att följa den här omfattande guiden kan du tryggt ange kolumnbredder i pixlar i dina Excel-filer med hjälp av Aspose.Cells .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

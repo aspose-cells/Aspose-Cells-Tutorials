@@ -24,10 +24,6 @@ title: Πώς να εξάγετε το Excel σε HTML – Διατηρήστε 
 url: /el/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε το Excel σε HTML – Διατήρηση Παγωμένων Παραθύρων σε C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε το Excel** σε μια φιλική προς το web μορφή χωρίς να χάνετε εκείνες τις χρήσιμες παγωμένες γραμμές ή στήλες; Δεν είστε ο μόνος. Όταν χρειάζεται να μοιραστείτε ένα φύλλο εργασίας σε έναν ιστότοπο, το τελευταίο που θέλετε είναι μια σπασμένη προβολή όπου η κεφαλίδα εξαφανίζεται καθώς κάνετε κύλιση.  
@@ -255,8 +251,3 @@ namespace ExcelToHtmlExporter
 **Επόμενα βήματα:** πειραματιστείτε με προσαρμοσμένο CSS, δοκιμάστε την εξαγωγή μόνο συγκεκριμένων φύλλων εργασίας, ή ενσωματώστε αυτή τη λογική σε ένα ASP.NET Core API ώστε οι χρήστες να μπορούν να ανεβάσουν ένα XLSX και άμεσα να λαμβάνουν μια επεξεργασμένη προεπισκόπηση HTML.  
 
 Έχετε ερωτήσεις σχετικά με την *freeze panes export* ή άλλες ιδιαιτερότητες του Excel‑to‑HTML; Αφήστε ένα σχόλιο παρακάτω, και καλές προγραμματιστικές!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

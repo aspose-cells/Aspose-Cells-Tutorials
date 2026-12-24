@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel에 행 삽입: C# 개발자를 위한 종합 가이드
 ## 소개
 C#으로 Excel 파일 관리를 자동화하고 싶으신가요? Aspose.Cells for .NET은 포괄적인 기능을 제공하여 이러한 작업을 간소화하는 강력한 라이브러리입니다. 이 가이드에서는 Aspose.Cells for .NET을 사용하여 Excel 워크시트에 행을 삽입하는 방법을 안내합니다.
@@ -119,11 +112,3 @@ fstream.Close();
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 지금 당장 Aspose.Cells for .NET을 사용하여 Excel 조작을 마스터하는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

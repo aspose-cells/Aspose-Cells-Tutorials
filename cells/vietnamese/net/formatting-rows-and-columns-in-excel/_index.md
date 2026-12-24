@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng hàng và cột trong Excel
 
 ## Giới thiệu
@@ -27,7 +21,6 @@ Hãy tưởng tượng bạn đang xử lý một bảng tính Excel chứa đ�
 
 Bây giờ các cột của bạn trông sắc nét, chúng ta đừng quên các hàng! Định dạng hàng có thể làm cho dữ liệu của bạn trở nên sống động, giúp làm nổi bật các xu hướng hoặc số liệu quan trọng. Với Aspose.Cells, việc áp dụng định dạng cho một hàng Excel theo chương trình là một việc dễ dàng—chỉ với một vài dòng mã, bạn có thể đạt được kết quả tuyệt vời. Hướng dẫn của chúng tôi về [áp dụng định dạng cho một hàng Excel theo chương trình](./applying-formatting-to-an-excel-row/) được thiết kế để hướng dẫn bạn thực hiện quy trình này một cách liền mạch. 
 
-
 ## Định dạng hàng và cột trong hướng dẫn Excel
 ### [Tùy chỉnh cài đặt định dạng của cột](./customizing-a-column/)
 Tìm hiểu cách tùy chỉnh định dạng cột trong Excel bằng Aspose.Cells cho .NET với hướng dẫn từng bước này. Hoàn hảo cho các nhà phát triển tự động hóa các tác vụ Excel.
@@ -39,11 +32,3 @@ Hướng dẫn tạo workbook Excel, gói các cột để hiển thị nội du
 Tìm hiểu cách định dạng các cột trong Excel bằng C# với Aspose.Cells cho .NET. Hướng dẫn chi tiết, từng bước, giúp bạn nhanh chóng áp dụng.
 ### [Cách sử dụng wrapcols trong C# để gói dữ liệu trong Excel](./how-to-use-wrapcols-in-c-to-wrap-data-in-excel/)
 Hướng dẫn sử dụng wrapcols trong C# để tự động gói nội dung ô trong Excel bằng Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

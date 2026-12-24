@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Meerdere kolommen in een Excel-werkblad kopiëren met Aspose.Cells Java
 ## Invoering
 Herschik gegevens in Excel efficiënt met Aspose.Cells voor Java. Deze uitgebreide handleiding laat zien hoe u automatisch meerdere kolommen in een werkblad kunt kopiëren, wat tijd bespaart en fouten vermindert.
@@ -126,11 +119,3 @@ Deze handleiding behandelt hoe u meerdere kolommen in een werkblad kunt kopiëre
 - [Gratis proefversies downloaden](https://releases.aspose.com/cells/java/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

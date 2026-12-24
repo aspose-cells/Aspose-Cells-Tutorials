@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าประเภทรูปร่างของป้ายข้อมูลของแผนภูมิ
 
 ## การแนะนำ
@@ -162,11 +156,3 @@ Aspose.Cells เป็นผลิตภัณฑ์เชิงพาณิช�
 
 ### ฉันจะได้รับความช่วยเหลือได้ที่ไหนหากประสบปัญหาเกี่ยวกับ Aspose.Cells?  
 หากคุณพบปัญหาใด ๆ [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9) เป็นแหล่งข้อมูลที่ดีในการขอความช่วยเหลือจากผู้เชี่ยวชาญ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

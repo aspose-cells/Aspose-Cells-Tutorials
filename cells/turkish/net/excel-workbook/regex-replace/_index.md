@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Regex Değiştir
 
 ## giriiş
@@ -141,11 +135,3 @@ Evet, birden fazla terimi aynı anda eşleştirmek için daha karmaşık regex k
 
 ### Aspose.Cells için daha fazla örnek ve dokümanı nerede bulabilirim?  
 Kapsamlı dokümanları bulabilirsiniz [Burada](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

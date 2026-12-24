@@ -73,10 +73,6 @@ url: /ar/java/automation-batch-processing/master-aspose-cells-java-excel-automat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية معالجة ملفات Excel دفعيًا باستخدام Aspose.Cells و Java
 
 في خطوط البيانات الحديثة، **batch process excel files** هو طلب شائع — سواء كنت تحتاج إلى إنشاء تقارير شهرية، أو ترحيل دفاتر عمل قديمة، أو تطبيق نفس ماكرو VBA عبر آلاف جداول البيانات. يتيح لك Aspose.Cells for Java أتمتة كل خطوة دون تثبيت Microsoft Office، مما يمنحك التحكم الكامل من تطبيق وحدة تحكم بسيط إلى خدمة سحابية مصغرة. في هذا الدرس ستتعرف على كيفية عرض إصدار المكتبة، إنشاء دفاتر عمل من الصفر، تحميل ملفات تحتوي على ماكرو VBA ونماذج مستخدم، نسخ أوراق العمل، نسخ عناصر مشروع VBA، نقل وحدات VBA، وأخيرًا حفظ الملفات المحدثة. كل ذلك يعمل على أي نظام تشغيل يدعم Java 8+.
@@ -301,12 +297,6 @@ public class SaveWorkbook {
 **تم الاختبار مع:** Aspose.Cells 25.3 for Java  
 **المؤلف:** Aspose  
 
-
-
-
-
-
-
 ```java
    // Load the Aspose.Cells for Java library
    import com.aspose.cells.*;
@@ -329,11 +319,3 @@ public class SaveWorkbook {
 - [معالجة ملفات Excel متعددة – تعديل الروابط التشعبية باستخدام Aspose.Cells Java](/cells/java/advanced-features/edit-excel-hyperlinks-aspose-cells-java/)
 - [إتقان أتمتة Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-tutorial/)
 - [إتقان تحسين دفتر عمل Excel باستخدام Aspose.Cells Java: الأداء وتحسينات VBA](/cells/java/performance-optimization/excel-workbook-optimization-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

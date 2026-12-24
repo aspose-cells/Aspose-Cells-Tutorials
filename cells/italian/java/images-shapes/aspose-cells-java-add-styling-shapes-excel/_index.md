@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere e definire lo stile delle forme in Excel utilizzando Aspose.Cells Java
 
 ## Introduzione
@@ -176,11 +169,3 @@ Sperimenta diversi tipi e stili di forme oppure integra la libreria in applicazi
 - **Scaricamento:** Accedi alle versioni di Aspose.Cells da [Qui](https://releases.aspose.com/cells/java/).
 - **Acquistare:** Per funzionalità complete, si consiglia di acquistare una licenza [Qui](https://purchase.aspose.com/buy).
 - **Supporto:** Cerca aiuto su [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

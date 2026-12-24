@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando las fórmulas de enlaces externos en Excel con Aspose.Cells para Java
 
 ## Introducción
@@ -185,11 +178,3 @@ A5: El límite depende de la versión de Excel y de los recursos del sistema. Pa
 - [Descargar Aspose.Cells para Java](https://releases.aspose.com/cells/java/)
 - [Comprar una licencia](https://purchase.aspose.com/buy)
 - [Información sobre prueba gratuita y licencia temporal](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

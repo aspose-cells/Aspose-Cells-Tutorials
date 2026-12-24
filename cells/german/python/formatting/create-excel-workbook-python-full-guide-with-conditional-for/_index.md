@@ -38,10 +38,6 @@ title: Excel-Arbeitsmappe mit Python erstellen – Vollständiger Leitfaden mit 
 url: /de/python/formatting/create-excel-workbook-python-full-guide-with-conditional-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel‑Arbeitsmappe mit Python erstellen – Vollständige Anleitung inkl. bedingter Formatierung
 
 Haben Sie sich schon einmal gefragt, wie man **Excel‑Arbeitsmappe Python**‑Skripte erstellt, die professionell aussehen, ohne Excel manuell zu öffnen? Sie sind nicht allein. In vielen datengetriebenen Projekten müssen wir Tabellen erzeugen, Zellen farblich kennzeichnen und sogar Daten markieren, die in einen bestimmten Zeitraum fallen – alles aus reinem Python‑Code.
@@ -208,14 +204,8 @@ Haben Sie Fragen zu einem speziellen Anwendungsfall? Hinterlassen Sie einen Komm
 
 ## Was Sie als Nächstes lernen sollten
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hongkong/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

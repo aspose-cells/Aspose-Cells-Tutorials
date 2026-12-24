@@ -38,10 +38,6 @@ title: Hogyan exportáljunk Excel-t TXT-be az Aspose.Cells segítségével, és 
 url: /hu/java/excel-import-export/how-to-export-excel-to-txt-with-aspose-cells-and-control-dec/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk Excel-t TXT-be az Aspose.Cells segítségével, és szabályozzuk a tizedesjegyek pontosságát
 
 Ha **Excel-t TXT-be szeretnél exportálni**, és biztosítani akarod, hogy a kimenet egy meghatározott számú tizedesjegyet tartalmazzon, ez az útmutató teljes megoldást nyújt. Megmutatjuk, hogyan korlátozhatod a tizedesjegyek számát, hogyan őrizheted meg a jelentős számjegyeket, és hogyan **mentheted a munkafüzetet TXT-ként** az Aspose.Cells Java könyvtár segítségével.
@@ -187,8 +183,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Save Excel as Text – Complete C# Guide to Export Excel to TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

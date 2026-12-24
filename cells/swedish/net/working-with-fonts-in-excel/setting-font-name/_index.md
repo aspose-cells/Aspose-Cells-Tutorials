@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställa in teckensnittsnamn i Excel
 
 ## Introduktion
@@ -124,11 +118,3 @@ Aspose.Cells är en kommersiell produkt, men du kan börja med en [gratis provpe
 Absolut! Du kan gå igenom `workbook.Worksheets` för att komma åt och ändra flera kalkylblad i samma arbetsbok.
 ### Var kan jag hitta hjälp om jag stöter på problem?  
 Du kan besöka [Aspose supportforum](https://forum.aspose.com/c/cells/9) för hjälp med eventuella frågor eller problem du stöter på.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

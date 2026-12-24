@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Учебное пособие по Aspose.Cells .NET: как создавать и изменять книги Excel
 
 ## Введение
@@ -175,11 +168,3 @@ Aspose.Cells для .NET можно использовать в различны
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/cells/net/)
 
 С этим руководством вы на пути к освоению работы с файлами Excel с помощью Aspose.Cells для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come visualizzare righe e colonne in Excel utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -124,11 +117,3 @@ A: Esplora il [Repository GitHub di Aspose.Cells](https://github.com/aspose-cell
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Intraprendi oggi stesso il tuo viaggio con Aspose.Cells per .NET e scopri tutto il potenziale dell'automazione di Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

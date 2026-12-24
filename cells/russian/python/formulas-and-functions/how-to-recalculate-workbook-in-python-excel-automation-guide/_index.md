@@ -52,10 +52,6 @@ title: Как пересчитать рабочую книгу в Python — �
 url: /ru/python/formulas-and-functions/how-to-recalculate-workbook-in-python-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как пересчитать Workbook в Python – Руководство по автоматизации Excel
 
 Ever wondered **how to recalculate workbook** after you’ve dropped a formula into a sheet? You’re not alone. In many real‑world projects, you push data from Python, sprinkle a fancy MAP/LAMBDA combo into Excel, and then stare at a stale sheet because the engine never ran the calculation engine.  
@@ -221,8 +217,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Как создать и сохранить Excel Workbook в формате ODS с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Как загрузить Excel Workbook без определённых имён с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Как загрузить Excel Workbook и установить размеры печати с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

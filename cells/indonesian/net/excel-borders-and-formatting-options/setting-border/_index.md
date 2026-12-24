@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Batas Secara Terprogram di Excel
 
 ## Bevezetés
@@ -157,11 +151,3 @@ Tentu saja! Anda dapat mengakses dokumentasi lengkapnya [itt](https://reference.
 
 ### Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah?  
 Anda dapat mengunjungi forum dukungan Aspose untuk pertanyaan atau masalah apa pun yang Anda temui: [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

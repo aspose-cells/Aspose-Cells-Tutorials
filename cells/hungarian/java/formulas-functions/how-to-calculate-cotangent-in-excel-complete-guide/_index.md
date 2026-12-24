@@ -67,10 +67,6 @@ title: Hogyan számítsuk ki a kotangenset Excelben – Teljes útmutató
 url: /hu/java/formulas-functions/how-to-calculate-cotangent-in-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan számítsuk ki a kotangenset Excelben – Teljes útmutató
 
 Gondolkodtál már **hogyan számítsuk ki a kotangenset Excelben** anélkül, hogy tudományos számológépet kellene elővenned? Nem vagy egyedül. Akár pénzügyi modellt építesz, akár egy fizikai munkalapot, vagy egyszerűen csak szeretsz trigonometriával játszani, a kotangens függvény elsajátítása Excelben rengeteg időt takaríthat meg.
@@ -227,8 +223,6 @@ A `MAP` függvény (újabb Excel verziókban elérhető) a `COT`-ot minden tarto
 
 Az alábbi **teljes forrásfájl**, amelyet beilleszthetsz a fejlesztői környezetedbe. Nincsenek rejtett függőségek, minden, amire szükséged van, itt van.
 
-
-
 ## Mit érdemes következőként megtanulni?
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -236,8 +230,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan használjuk az Excel IF függvényt](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [Hogyan állítsuk be az Excel dokumentum verzióját Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
 - [Hogyan állítsuk be a nyelvet Excel fájlokban Aspose.Cells .NET használatával többnyelvű támogatáshoz](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

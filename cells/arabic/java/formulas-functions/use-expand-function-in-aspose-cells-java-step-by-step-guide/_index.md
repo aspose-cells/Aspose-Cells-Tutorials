@@ -36,10 +36,6 @@ title: استخدام دالة التوسيع في Aspose.Cells Java – دلي�
 url: /ar/java/formulas-functions/use-expand-function-in-aspose-cells-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدم دالة EXPAND في Aspose.Cells Java – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **استخدام دالة expand** في مصنف Excel تم إنشاؤه باستخدام Java، فإن هذا الدرس يوضح لك كيفية القيام بذلك باستخدام Aspose.Cells. ستتعلم كيفية **إنشاء مصنف Excel java**، تطبيق دالة `EXPAND`، **استخراج أول قيمة في المصفوفة**، **قراءة قيمة الخلية java**، وأخيرًا **كتابة ملف Excel aspose** إلى القرص.
@@ -219,8 +215,3 @@ Workbook saved to output.xlsx
 - [Create Excel Workbook Aspose Cells Java](/cells/hindi/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Excel Workbook Button Aspose Cells Java](/cells/hindi/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

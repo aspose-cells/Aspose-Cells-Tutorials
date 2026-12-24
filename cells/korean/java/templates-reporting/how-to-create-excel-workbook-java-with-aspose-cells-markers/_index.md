@@ -69,10 +69,6 @@ title: Aspose.Cells 마커를 사용하여 Java에서 Excel 워크북 만드는 
 url: /ko/java/templates-reporting/how-to-create-excel-workbook-java-with-aspose-cells-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose.Cells 마커를 사용하여 Excel 워크북 만들기
 
 JSON 배열을 단일 셀에 기록하는 **Java용 Excel 워크북** 코드를 만들어야 한다면, 이 튜토리얼이 정확히 어떻게 하는지 보여줍니다. Aspose.Cells 스마트 마커를 사용하면 전체 배열을 하나의 값으로 취급할 수 있어 수동 루프와 셀별 쓰기를 피할 수 있습니다.
@@ -232,8 +228,3 @@ workbook.save("JsonSingleValue.xlsx");
 - [Aspose.Cells Java를 사용하여 Excel을 HTML로 생성 및 내보내는 방법 | 워크북 작업 가이드](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Aspose.Cells for Java를 사용하여 Excel 워크북을 이미지로 내보내기: 단계별 가이드](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Aspose.Cells for Java를 사용하여 Excel 워크북을 SVG로 생성 및 저장하는 방법](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

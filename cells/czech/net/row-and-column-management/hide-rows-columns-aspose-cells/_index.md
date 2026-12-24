@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skrýt řádky a sloupce v Aspose.Cells .NET
 
 ## Zavedení
@@ -102,11 +96,3 @@ Ne, skrytí řádků nebo sloupců je pouze učiní neviditelnými. Data zůstan
 Ano, smyčkou skrz `Worksheets` V kolekci v sešitu můžete akce skrytí a zobrazení použít u více listů.
 ### Potřebuji licenci k používání Aspose.Cells pro .NET?  
 Aspose nabízí možnost dočasné licence [zde](https://purchase.aspose.com/temporary-license/) pokud si to chcete vyzkoušet. Pro plnou licenci se podívejte na [podrobnosti o cenách](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

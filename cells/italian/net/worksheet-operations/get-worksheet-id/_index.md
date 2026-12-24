@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni l'ID univoco del foglio di lavoro
 
 ## Introduzione
@@ -85,11 +79,3 @@ Assolutamente sì! Aspose.Cells funziona in modo indipendente e non richiede l'i
 Puoi lavorare con vari formati Excel, tra cui XLSX, XLS, CSV e altri.
 ### È disponibile una prova gratuita per Aspose.Cells?
 Sì! Puoi provarlo gratuitamente prima di acquistare una licenza. Scopri la prova gratuita. [Qui](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

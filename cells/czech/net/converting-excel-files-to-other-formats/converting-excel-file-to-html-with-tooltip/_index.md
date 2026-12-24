@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod souboru Excel do HTML pomocí Tooltipu v .NET
 
 ## Zavedení
@@ -111,7 +105,6 @@ Ano, můžete ručně nastavit vlastní popisky pro jednotlivé buňky pomocí A
 ### Je možné převést soubor Excel s více listy do jednoho souboru HTML?
 Ano! Aspose.Cells umožňuje ovládat, jak se s více listy zachází během převodu. Můžete buď exportovat všechny listy jako samostatné stránky HTML, nebo je sloučit do jednoho souboru.
 
-
 ### Mohu si přizpůsobit vzhled popisků v HTML?
 I když Aspose.Cells přidává základní popisky, můžete je po převodu dále upravovat pomocí CSS a JavaScriptu v souboru HTML.
 
@@ -120,11 +113,3 @@ Aspose.Cells podporuje širokou škálu formátů Excelu včetně `.xlsx`, `.xls
 
 ### Mohu si Aspose.Cells vyzkoušet zdarma?
 Ano, Aspose nabízí [Bezplatná zkušební verze](https://releases.aspose.com/) pro všechny jejich produkty, abyste si mohli prozkoumat všechny jejich funkce, než se k koupi rozhodnete.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

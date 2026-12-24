@@ -25,10 +25,6 @@ title: Hoe Excel‑gegevens exporteren in C# – Stapsgewijze handleiding
 url: /nl/net/excel-data-export-retrieval/how-to-export-excel-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Excel-gegevens exporteren in C# – Complete programmeergids
 
 Heb je je ooit afgevraagd **hoe je excel**‑gegevens kunt exporteren zonder de oorspronkelijke opmaak te verliezen? Misschien heb je een snelle copy‑paste geprobeerd en eindigde je met datums die eruitzien als “44728” of ontbrekende kolomkoppen. Dat is frustrerend, toch? In deze tutorial zie je een nette, end‑to‑end manier om een Excel‑werkblad te lezen, getalopmaak te behouden, te exporteren met kolomnamen en zelfs alleen de rijen te selecteren die je nodig hebt.
@@ -275,8 +271,3 @@ We hebben net doorlopen **hoe je excel**‑gegevens kunt exporteren met Aspose.C
 Klaar voor de volgende uitdaging? Probeer direct naar een CSV te exporteren terwijl je de oorspronkelijke getalopmaak behoudt, of duw de `DataTable` naar een Entity Framework Core‑context voor bulk‑database‑inserts. Beide scenario's bouwen voort op dezelfde fundamenten die we hier hebben behandeld.
 
 Als je deze gids nuttig vond
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

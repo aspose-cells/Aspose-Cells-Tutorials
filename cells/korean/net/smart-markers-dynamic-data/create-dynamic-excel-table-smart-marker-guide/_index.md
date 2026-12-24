@@ -30,10 +30,6 @@ title: 동적 엑셀 테이블 만들기 – 스마트 마커 가이드
 url: /ko/net/smart-markers-dynamic-data/create-dynamic-excel-table-smart-marker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 동적 Excel 테이블 만들기 – Smart Marker 가이드
 
 데이터 세트의 각 레코드마다 자동으로 확장되는 **동적 Excel 테이블 만들기**가 필요했던 적이 있나요? 여러분만 그런 것이 아닙니다. 월간 판매 대시보드나 고객별 인보이스 팩을 만들 때, **JSON에서 Excel을 채우기** 기능을 사용하면 무한 반복 코드를 작성하지 않아도 몇 시간을 절약할 수 있습니다.
@@ -206,8 +202,3 @@ namespace DynamicExcelDemo
 - [Aspose.Cells for .NET을 사용하여 Excel에서 피벗 테이블 만들기](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Aspose.Cells for .NET을 사용하여 Excel에서 동적 라인 차트 만들기: 단계별 가이드](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET을 사용하여 Excel에서 체크박스 만들기 | 데이터 검증 튜토리얼](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

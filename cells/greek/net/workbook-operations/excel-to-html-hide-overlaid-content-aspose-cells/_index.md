@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να μετατρέψετε αρχεία Excel σε HTML χρησιμοποιώντας το Aspose.Cells για .NET: Απόκρυψη επικαλυπτόμενου περιεχομένου
 
 Στον σημερινό κόσμο που βασίζεται στα δεδομένα, η μετατροπή σύνθετων αρχείων Excel σε φιλικές προς το web μορφές όπως η HTML είναι απαραίτητη. Αυτό το σεμινάριο εστιάζει στη χρήση του Aspose.Cells για .NET για τη φόρτωση ενός αρχείου Excel και την αποθήκευσή του ως HTML, ενώ παράλληλα διαχειρίζεστε το επικαλυπτόμενο περιεχόμενο αποκρύπτοντας συγκεκριμένα στοιχεία. Θα μάθετε πώς να ρυθμίζετε... `HtmlSaveOptions` για να επιτύχετε αυτήν τη λειτουργικότητα, διασφαλίζοντας ότι τα αρχεία που έχετε μετατρέψει είναι οπτικά ελκυστικά και λειτουργικά.
@@ -140,11 +133,3 @@ wb.Save(outputDir + "outputHidingOverlaidContentWithCrossHideRightWhileSavingToH
 - **Δωρεάν δοκιμή:** [Δωρεάν δοκιμή Aspose Cells](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια:** [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη:** [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Excel átalakítása PDF‑be – Teljes Java útmutató az Aspose.Cells�
 url: /hu/java/excel-import-export/convert-excel-to-pdf-complete-java-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel PDF-re konvertálása – Teljes Java útmutató az Aspose.Cells segítségével
 
 Valaha is szükséged volt **Excel PDF-re konvertálásra**, de folyamatosan hiányzó betűtípus figyelmeztetésekkel vagy torz karakterekkel találkoztál? Nem vagy egyedül. Akár jelentéskészítő motor, számlagenerátor vagy adat‑export funkciót építesz, egy táblázat hű PDF-re konvertálása napi követelmény sok Java fejlesztő számára.
@@ -282,17 +278,10 @@ Mindezek a kiterjesztések az általunk felállított **Aspose Cells PDF convers
 
 *Boldog kódolást! Ha elakadsz, vagy van egy izgalmas felhasználási eset, oszd meg kommentben. Együtt megoldjuk.*
 
-
 ## Mit érdemes legközelebb megtanulni?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépés‑ről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket is felfedezhess a saját projektjeidben.
 
 - [Excel optimalizált PDF‑re konvertálása Aspose.Cells Java‑val: Lépés‑ről‑lépésre útmutató](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
 - [Excel megfelelõ PDF‑re konvertálása Aspose.Cells Java‑ban: Átfogó útmutató](/cells/english/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
 - [Excel PDF‑re konvertálása oszlopok igazításával Java‑ban Aspose.Cells‑szel](/cells/english/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

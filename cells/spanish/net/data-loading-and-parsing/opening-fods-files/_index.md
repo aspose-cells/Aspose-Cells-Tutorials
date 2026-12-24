@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apertura de archivos FODS
 
 ## Introducción
@@ -80,11 +74,3 @@ Sí, puedes obtener una prueba gratuita desde [Página de lanzamiento de Aspose]
 Puedes acceder a la documentación completa [aquí](https://reference.aspose.com/cells/net/).
 ### ¿Qué debo hacer si encuentro un error al abrir un archivo FODS?
 Verifique la ruta del archivo, asegúrese de que exista y verifique que no esté dañado. También puede solicitar ayuda en [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

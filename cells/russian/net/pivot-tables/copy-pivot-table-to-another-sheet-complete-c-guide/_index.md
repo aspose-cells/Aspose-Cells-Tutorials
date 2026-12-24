@@ -30,10 +30,6 @@ title: Копирование сводной таблицы на другой л
 url: /ru/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Копировать сводную таблицу на другой лист – Полное руководство на C#
 
 Когда‑то вам нужно **скопировать сводную таблицу на другой лист**, но вы боитесь потерять срезы, вычисляемые поля или форматирование? Вы не одиноки. Многие разработчики сталкиваются с этой проблемой при автоматизации отчётов Excel, и раздражение вполне оправдано. В этом руководстве мы пройдём чистое, сквозное решение, которое **сохраняет сводную таблицу** точно в том виде, в каком она выглядит.
@@ -194,17 +190,10 @@ class Program
 
 ![Screenshot showing copied pivot table in new sheet](copy-pivot-screenshot.png "copy pivot table to another sheet example")
 
-
 ## Что изучать дальше?
-
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Master Pivot Table Formatting in .NET Using Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
 - [Access Pivot Table External Data Sources in .NET using Aspose.Cells](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

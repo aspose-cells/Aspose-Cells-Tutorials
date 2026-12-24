@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Format Pemotong di Aspose.Cells .NET
 
 ## Bevezetés
@@ -114,11 +108,3 @@ Anda dapat membeli lisensi [itt](https://purchase.aspose.com/buy) atau mendapatk
 Tentu saja! Slicer memungkinkan pengguna untuk memfilter dan menjelajahi data secara interaktif dalam file Excel Anda.
 ### Dalam format apa saya dapat menyimpan buku kerja saya?  
 Aspose.Cells mendukung berbagai format seperti XLSX, XLS, dan CSV, antara lain.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

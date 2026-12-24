@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tránh trang trống trong PDF đầu ra trong Aspose.Cells
 
 ## Giới thiệu
@@ -90,11 +84,3 @@ Có, Aspose.Cells được thiết kế để xử lý hiệu quả các bảng 
 Bạn có thể tải nó xuống từ [trang web](https://releases.aspose.com/cells/net/).
 ### Làm thế nào để sử dụng Aspose.Cells trong dự án của tôi?
 Sau khi tải xuống, bạn có thể đưa Aspose.Cells vào dự án của mình thông qua NuGet Package Manager hoặc bằng cách thêm tham chiếu trực tiếp vào DLL.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

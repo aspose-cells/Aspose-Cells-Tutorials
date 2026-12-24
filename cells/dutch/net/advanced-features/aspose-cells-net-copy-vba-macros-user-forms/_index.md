@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # VBA-macro's en gebruikersformulieren kopiëren met Aspose.Cells .NET
 
 In de huidige datagedreven wereld kan het automatiseren van taken in Excel met behulp van VBA-macro's de productiviteit aanzienlijk verhogen. Deze tutorial begeleidt je bij het gebruik van Aspose.Cells .NET om moeiteloos VBA-macro's en gebruikersformulieren tussen Excel-bestanden te kopiëren.
@@ -201,11 +194,3 @@ Klaar om uw Excel-projecten naar een hoger niveau te tillen? Probeer deze oploss
 - [Gratis proefversie downloaden](https://releases.aspose.com/cells/net/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

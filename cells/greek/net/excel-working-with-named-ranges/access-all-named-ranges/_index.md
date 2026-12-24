@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πρόσβαση σε όλες τις ονομασμένες περιοχές στο Excel
 
 ## Εισαγωγή
@@ -81,11 +75,3 @@ Console.WriteLine("AccessAllNamedRanges executed successfully.");
 Μπορείτε να επισκεφθείτε το [Τεκμηρίωση Aspose](https://reference.aspose.com/cells/net/) για πιο λεπτομερείς πληροφορίες.
 ### Τι πρέπει να κάνω εάν αντιμετωπίσω προβλήματα;
 Αν αντιμετωπίσετε οποιοδήποτε πρόβλημα, μπορείτε να αναζητήσετε υποστήριξη στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية قراءة تأثيرات توهج الشكل في Excel باستخدام Aspose.Cells .NET: دليل شامل
 
 في عالمنا اليوم الذي يعتمد على البيانات، يُعدّ إنشاء عروض تقديمية جذابة بصريًا أمرًا بالغ الأهمية لعرض المعلومات بفعالية. قد يكون استخراج الخصائص المرئية، مثل تأثيرات توهج الأشكال، من ملفات Excel وتعديلها برمجيًا أمرًا صعبًا. يرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells لـ .NET لقراءة لون تأثيرات توهج الأشكال باستخدام لغة C#. في النهاية، ستُوظّف هذه المكتبة القوية ببراعة لتحسين مهام أتمتة Excel.
@@ -144,12 +137,3 @@ A1: في حين يركز هذا البرنامج التعليمي على تأث�
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك نحو إتقان أتمتة Excel باستخدام Aspose.Cells لـ .NET اليوم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

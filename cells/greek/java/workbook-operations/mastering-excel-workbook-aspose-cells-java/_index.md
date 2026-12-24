@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργία και διαμόρφωση βιβλίων εργασίας Excel σε Java με το Aspose.Cells
 
 ## Εισαγωγή
@@ -254,12 +247,3 @@ workbook.save(outDir + "/StyledCellBorders_out.xls");
 - Κύρια λέξη-κλειδί: "Aspose.Cells Java"
 - Δευτερεύουσα λέξη-κλειδί 1: "Δημιουργία βιβλίου εργασίας Excel"
 - Δευτερεύουσα λέξη-κλειδί 2: "στυλοποίηση κελιών Excel με Java"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

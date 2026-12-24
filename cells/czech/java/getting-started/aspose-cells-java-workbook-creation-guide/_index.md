@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Komplexní průvodce vytvářením a formátováním sešitů pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -188,11 +181,3 @@ Chcete-li prohloubit své znalosti o Aspose.Cells, prozkoumejte [oficiální dok
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/) 
 
 Vydejte se na cestu s Aspose.Cells pro Javu a odemkněte plný potenciál automatizace Excelu ve vašich aplikacích!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

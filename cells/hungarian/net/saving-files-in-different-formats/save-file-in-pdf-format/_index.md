@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fájl mentése PDF formátumban
 
 ## Bevezetés
@@ -90,11 +84,3 @@ A PDF mellett különféle formátumokban is menthet fájlokat, például XLSX, 
 Elérheted őket rajtuk keresztül [támogató fórum](https://forum.aspose.com/c/cells/9) segítségért.
 ### Hol találok további példákat az Aspose.Cells használatára?
 A [Aspose dokumentáció](https://reference.aspose.com/cells/net/) kiváló forrás különféle kódpéldákhoz és oktatóanyagokhoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

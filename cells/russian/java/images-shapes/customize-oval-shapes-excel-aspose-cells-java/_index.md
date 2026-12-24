@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Добавляйте и настраивайте овальные фигуры в Excel с помощью Aspose.Cells Java
 
 ## Введение
@@ -179,11 +172,3 @@ A: Просмотрите шаблоны использования памяти
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Следуя этому руководству, вы теперь готовы улучшить свои таблицы Excel с помощью пользовательских фигур с помощью Aspose.Cells для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wdrażanie zaawansowanych ustawień ochrony w arkuszu kalkulacyjnym przy użyciu Aspose.Cells
 
 ## Wstęp
@@ -105,12 +99,3 @@ Aspose.Cells obsługuje szeroką gamę formatów, w tym XLS, XLSX, CSV i wiele i
 Tak, Aspose.Cells pozwala na selektywne blokowanie i odblokowywanie komórek według potrzeb.
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.Cells?
 Możesz odwiedzić [Forum Aspose](https://forum.aspose.com/c/cells/9) w celu uzyskania wsparcia społeczności lub w celu uzyskania odpowiedzi na pytania.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

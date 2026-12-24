@@ -62,10 +62,6 @@ title: إنشاء مصنف إكسل جديد – دليل تصدير Unicode و 
 url: /ar/net/xps-and-pdf-operations/create-new-excel-workbook-unicode-xps-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف إكسل جديد – دليل تصدير Unicode و XPS
 
 هل تساءلت يومًا كيف **create new excel workbook** يمكنه التعامل مع الأحرف المزخرفة وما زال قابلًا للطباعة كملف XPS؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى تخزين رمز Unicode—مثل كانجي ياباني مع محدد تنوع—داخل خلية إكسل، ثم تصديره كوثيقة XPS عالية الدقة.  
@@ -240,14 +236,8 @@ Done! Check the XPS file to see the special character.
 
 ![لقطة شاشة لمخرجات XPS تُظهر الحرف Unicode الخاص – create new excel workbook](/images/xps-unicode-output.png)
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step‑by‑Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

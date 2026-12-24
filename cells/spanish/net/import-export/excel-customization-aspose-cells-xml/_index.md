@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo mejorar su experiencia en Excel: lectura de XML y personalización de cintas con Aspose.Cells .NET
 
 En el mundo actual, impulsado por los datos, maximizar la productividad suele implicar personalizar las herramientas para que se adapten a flujos de trabajo específicos. Aquí es donde entra en juego la automatización de la personalización de la cinta de opciones de Excel mediante archivos XML. Con Aspose.Cells para .NET, puede leer fácilmente configuraciones XML y aplicarlas a sus libros de Excel, transformando así su interacción con las hojas de cálculo.
@@ -178,11 +171,3 @@ Siguiendo esta guía, ha aprendido a leer archivos XML y a personalizar las cint
 - [Foros de soporte](https://forum.aspose.com/c/cells/9)
 
 Siguiendo este tutorial, ya estás preparado para mejorar tus aplicaciones de Excel con Aspose.Cells para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

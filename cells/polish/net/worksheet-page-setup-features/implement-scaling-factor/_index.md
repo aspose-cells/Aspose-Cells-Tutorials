@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wdrażanie współczynnika skalowania w arkuszu kalkulacyjnym
 
 ## Wstęp
@@ -29,7 +23,6 @@ Zanim zaczniemy, upewnij się, że spełniasz następujące wymagania:
 - Licencja: Aby uzyskać pełne możliwości, należy uzyskać [Wystawiam tymczasową licencję](https://purchase.aspose.com/temporary-license/) lub rozważ zakup [pełna licencja](https://purchase.aspose.com/buy).
 
 Upewnij się, że zainstalowałeś Aspose.Cells dla .NET. Gdy wszystko będzie gotowe, zaimportujmy niezbędne przestrzenie nazw.
-
 
 ## Importuj pakiety
 
@@ -52,9 +45,7 @@ Każdy projekt potrzebuje miejsca do przechowywania wygenerowanego pliku. Zaczni
 string dataDir = "Your Document Directory";
 ```
 
-
 Ten wiersz inicjuje ścieżkę do folderu, w którym zostanie zapisany plik wyjściowy. Zastąp `"Your Document Directory"` z rzeczywistą ścieżką, do której chcesz, aby trafił plik Excela. Proste, prawda? Przejdźmy do następnego kroku.
-
 
 ## Krok 2: Utwórz obiekt skoroszytu
 
@@ -65,9 +56,7 @@ Aby rozpocząć pracę z plikami Excel, utwórz wystąpienie `Workbook` klasa. T
 Workbook workbook = new Workbook();
 ```
 
-
 Tutaj inicjujemy nowy `Workbook` obiekt. Pomyśl o skoroszycie jako o całym pliku Excela, który może zawierać wiele arkuszy. W tej chwili jest pusty, ale gotowy do wprowadzenia modyfikacji.
-
 
 ## Krok 3: Uzyskaj dostęp do pierwszego arkusza kalkulacyjnego
 
@@ -78,9 +67,7 @@ Po skonfigurowaniu skoroszytu przejdźmy do pierwszego arkusza w nim. Tutaj zast
 Worksheet worksheet = workbook.Worksheets[0];
 ```
 
-
 `Worksheets[0]` jest tutaj używane, aby uzyskać pierwszy arkusz kalkulacyjny. Jeśli jesteś przyzwyczajony do pracy z programem Excel, pomyśl o tym jako o prostym wybraniu pierwszego arkusza w skoroszycie. Utrzymujemy prostotę, pracując z pierwszym arkuszem.
-
 
 ## Krok 4: Ustaw współczynnik skalowania dla arkusza kalkulacyjnego
 
@@ -91,9 +78,7 @@ Teraz główna część samouczka: ustawienie współczynnika skalowania. Tutaj 
 worksheet.PageSetup.Zoom = 100;
 ```
 
-
 W tym wierszu stosujemy współczynnik skalowania 100%, co oznacza, że arkusz kalkulacyjny będzie wyświetlany w rzeczywistym rozmiarze. Możesz zmienić tę wartość, aby dostosować ją do swoich potrzeb, np. ustawić ją na 50, aby uzyskać mniejszy widok lub na 150, aby go powiększyć. Jest to szczególnie przydatne do dopasowania danych na jednej stronie lub dostosowania ich do różnych urządzeń.
-
 
 ## Krok 5: Zapisz skoroszyt z zastosowanym współczynnikiem skalowania
 
@@ -104,9 +89,7 @@ Na koniec czas zapisać skoroszyt. Po zapisaniu arkusz zachowa ustawiony współ
 workbook.Save(dataDir + "ScalingFactor_out.xls");
 ```
 
-
 Tutaj zapisujemy skoroszyt pod nazwą pliku `ScalingFactor_out.xls`. Ten plik będzie zawierał arkusz roboczy z zastosowanym współczynnikiem skalowania. Upewnij się, że określona ścieżka (w `dataDir`) jest poprawny, więc nie będziesz miał problemów ze znalezieniem pliku.
-
 
 ## Wniosek
 
@@ -128,11 +111,3 @@ Ustawienie współczynnika skalowania na 0 jest nieprawidłowe i prawdopodobnie 
 
 ### Czy potrzebuję licencji, aby korzystać z funkcji współczynnika skalowania Aspose.Cells w środowisku .NET?  
 Możesz spróbować z [bezpłatny okres próbny](https://releases.aspose.com/), ale dla pełnej funkcjonalności, [tymczasowy](https://purchase.aspose.com/temporary-license/) lub zalecana jest płatna licencja.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

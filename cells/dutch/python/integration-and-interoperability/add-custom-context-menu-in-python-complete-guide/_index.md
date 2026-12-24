@@ -33,10 +33,6 @@ title: Aangepast contextmenu toevoegen in Python – Complete gids
 url: /nl/python/integration-and-interoperability/add-custom-context-menu-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg Aangepast Contextmenu toe in Python – Complete Gids
 
 Heb je je ooit afgevraagd hoe je **aangepast contextmenu toevoegen** items kunt toevoegen aan een spreadsheet‑rooster dat je vanuit Python serveert? Misschien heb je een snelle “Mark as Reviewed”‑knop nodig die verschijnt wanneer een gebruiker met de rechtermuisknop op een cel klikt, een waarde naar de Excel‑cel schrijft, en vervolgens de bijgewerkte werkmap opslaat—alles zonder de web‑UI te verlaten.  
@@ -263,8 +259,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Behoud Enkel Aanhalingsteken Prefix van Celwaarde of Bereik in Excel](/cells/english/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Behoud Enkel Aanhalingsteken Prefix van Celwaarde of Bereik in Excel](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Behoud Enkel Aanhalingsteken Prefix van Celwaarde of Bereik in Excel](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

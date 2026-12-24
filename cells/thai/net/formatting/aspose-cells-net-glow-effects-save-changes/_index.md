@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การสร้างเอฟเฟกต์เรืองแสงใน Excel ด้วย Aspose.Cells .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -175,12 +168,3 @@ Aspose.Cells สำหรับ .NET สามารถใช้งานได�
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ด้วยคู่มือนี้ คุณจะพร้อมปรับปรุงไฟล์ Excel ของคุณโดยใช้ Aspose.Cells สำหรับ .NET สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

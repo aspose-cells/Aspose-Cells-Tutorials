@@ -76,10 +76,6 @@ url: /it/java/charts-graphs/change-chart-tick-label-direction-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come modificare la direzione dei tick del grafico in Java usando Aspose.Cells
 
 ## Introduzione
@@ -285,10 +281,3 @@ workbook.save(outputDir + "outputChangeTickLabelDirection.xlsx");
 - [Personalizza le etichette dei dati dei grafici Excel usando Aspose.Cells per Java: Guida passo‑passo](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [Diventa esperto di Aspose.Cells Java per la personalizzazione dei grafici Excel: Guida completa](/cells/java/charts-graphs/aspose-cells-java-excel-charts-customization/)
 - [Creazione e stile dei grafici Excel con Aspose.Cells Java: Guida completa](/cells/java/charts-graphs/aspose-cells-java-excel-charts-creation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

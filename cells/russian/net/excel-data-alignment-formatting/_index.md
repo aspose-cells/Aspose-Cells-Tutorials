@@ -7,12 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выравнивание и форматирование данных Excel
 
 ## Введение
@@ -40,11 +34,3 @@
 
 ### [Как переносить текст в Excel: перенос текста в ячейке, авто‑подгонка и сохранение](./how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/)
 Узнайте, как переносить текст в ячейках Excel, использовать авто‑подгонку и сохранять изменения с помощью Aspose.Cells для .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

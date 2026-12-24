@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Автоматизируйте фильтрацию пустых ячеек Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -141,11 +134,3 @@ A: Укажите пароль при загрузке книги с помощ�
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Отправьтесь в путешествие с Aspose.Cells для .NET и расширьте свои возможности управления данными уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

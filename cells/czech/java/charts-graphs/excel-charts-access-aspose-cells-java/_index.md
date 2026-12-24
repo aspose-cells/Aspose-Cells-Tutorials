@@ -62,10 +62,6 @@ url: /cs/java/charts-graphs/excel-charts-access-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načíst Excel sešit Java a automatizovat přístup k grafům
 
 ## Úvod
@@ -231,12 +227,3 @@ A: Navštivte [oficiální dokumentaci](https://reference.aspose.com/cells/java/
 - [Vytvořit Excel sešit pomocí Aspose.Cells v Javě: Průvodce krok za krokem](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Vytvořit dynamické Excel grafy s Aspose.Cells Java: Komplexní průvodce pro vývojáře](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Přizpůsobit datové popisky Excel grafu pomocí Aspose.Cells pro Java: Průvodce krok za krokem](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

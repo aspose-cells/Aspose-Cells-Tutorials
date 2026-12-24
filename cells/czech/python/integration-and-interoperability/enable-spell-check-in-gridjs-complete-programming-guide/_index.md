@@ -60,10 +60,6 @@ title: Povolení kontroly pravopisu v GridJs – Kompletní programovací průvo
 url: /cs/python/integration-and-interoperability/enable-spell-check-in-gridjs-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Povolení kontroly pravopisu v GridJs – Kompletní programovací průvodce
 
 Už jste se někdy zamýšleli **jak povolit kontrolu pravopisu** pro list GridJs, aniž byste prohrabávali nekonečnou dokumentaci? Nejste v tom sami. V tomto tutoriálu projdeme přesně kroky, jak zapnout kontrolu pravopisu, povolit kontrolu syntaxe, nastavit jazyk pro kontrolu pravopisu a nakonec získat JSON konfigurace klienta, abyste si mohli nastavení prohlédnout nebo uložit.
@@ -273,7 +269,6 @@ Pokud narazíte na problémy nebo máte nápady, jak funkčnost rozšířit, zan
 
 ![Snímek obrazovky panelu nastavení GridJs s povolenou kontrolou pravopisu](https://example.com/images/enable-spell-check.png "Povolení kontroly pravopisu v nastavení GridJs")
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -281,8 +276,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak nastavit jazyk v Excel souborech pomocí Aspose.Cells .NET pro vícejazyčnou podporu](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [Jak zkontrolovat ochranu heslem listu v Excelu pomocí Aspose.Cells pro .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
 - [Jak zkontrolovat zamčení VBA projektů v Excel souborech pomocí Aspose.Cells pro .NET](/cells/english/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

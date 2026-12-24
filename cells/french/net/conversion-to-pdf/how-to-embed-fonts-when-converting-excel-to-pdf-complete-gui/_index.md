@@ -27,10 +27,6 @@ title: Comment incorporer des polices lors de la conversion d'Excel en PDF – G
 url: /fr/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment intégrer les polices lors de la conversion d'Excel en PDF – Guide complet
 
 Vous vous êtes déjà demandé **comment intégrer les polices** afin que votre conversion d'Excel‑vers‑PDF ait exactement le même aspect sur chaque machine ? Vous n'êtes pas le seul. Les polices manquantes sont les coupables silencieux qui transforment une feuille de calcul parfaitement formatée en un désordre illisible une fois affichée dans un visualiseur PDF.  
@@ -225,8 +221,3 @@ Essayez‑le : intégrez une police d’entreprise personnalisée, expériment
 - Examiner la **conformité PDF/A** si vous avez besoin de PDF de niveau archivage.  
 
 Vous avez d’autres questions ou un cas particulier difficile ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

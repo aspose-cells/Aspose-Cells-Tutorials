@@ -34,10 +34,6 @@ title: Hoe een werkmap opslaan als CSV met nauwkeurige opmaak met Aspose.Cells
 url: /nl/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een werkmap op te slaan als CSV met precieze opmaak met Aspose.Cells
 
 Als u **save workbook as CSV** moet uitvoeren terwijl u alleen een specifiek aantal significante cijfers behoudt, laat deze gids u precies zien hoe. U leert **CSV export options** configureren, het aantal **significant digits** instellen en een schoon numeriek CSV‑bestand genereren in slechts een paar regels C#.
@@ -219,8 +215,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Werkmap opslaan als tekst‑CSV‑formaat](/cells/english/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Hoe Excel te laden en op te slaan als CSV met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel‑bestanden trimmen en opslaan als CSV met Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasında Sayfa Sonu Önizlemesini Uygula
 
 ## giriiş
@@ -97,11 +91,3 @@ Evet yapabilirsiniz! Sadece çalışma sayfası dizinini değiştirin veya belir
 Evet, Aspose.Cells .NET Framework ve .NET Core ile uyumludur ve bu da onu çeşitli .NET uygulamaları için çok yönlü hale getirir.
 ### Sorun yaşarsam nasıl destek alabilirim?  
 Aspose sağlar [destek forumları](https://forum.aspose.com/c/cells/9) Herhangi bir sorun veya sorunuz olduğunda yardım alabileceğiniz yer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

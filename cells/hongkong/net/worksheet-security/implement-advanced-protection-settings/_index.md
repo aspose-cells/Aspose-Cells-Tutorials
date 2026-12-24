@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 在工作表中實現進階保護設置
 
 ## 介紹
@@ -105,12 +99,3 @@ Aspose.Cells 支援多種格式，包括 XLS、XLSX、CSV 等。
 是的，Aspose.Cells 允許您根據需要選擇性地鎖定和解鎖單元格。
 ### 在哪裡可以找到對 Aspose.Cells 的支援？
 您可以訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 以獲得社區支持和諮詢。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

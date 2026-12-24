@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Título: Cómo ordenar datos de Excel con listas personalizadas usando Aspose.Cells .NET
 
 ## Introducción
@@ -193,11 +186,3 @@ Explore más funciones de Aspose.Cells para mejorar su capacidad de procesamient
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Comience a implementar estas soluciones hoy y agilice sus tareas de gestión de datos de Excel con Aspose.Cells para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

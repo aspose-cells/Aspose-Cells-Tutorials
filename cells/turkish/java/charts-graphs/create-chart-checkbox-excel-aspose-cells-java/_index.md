@@ -48,10 +48,6 @@ url: /tr/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Kontrol Kutuları ile Etkileşimli Grafik Nasıl Oluşturulur
 
 ## Giriş
@@ -345,12 +341,3 @@ A: Pratikte, onlarca ekleyebilirsiniz; tipik sunucu donanımında bir çalışma
 - [Aspose.Cells for Java Kullanarak Excel'e Kontrol Kutusu Ekleme: Adım Adım Kılavuz](/cells/java/data-validation/add-checkbox-excel-aspose-cells-java/)
 - [Aspose.Cells Java ile Dinamik Excel Grafikler Oluşturma: Geliştiriciler İçin Kapsamlı Rehber](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Aspose.Cells Java ile Excel Grafiğine Veri Etiketleri Ekleme](/cells/java/advanced-excel-charts/chart-interactivity/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Opmerking toevoegen aan cel in C# – Excel genereren uit gegevens
 url: /nl/net/excel-comment-annotation/add-comment-to-cell-in-c-generate-excel-from-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opmerking toevoegen aan cel in C# – Excel genereren vanuit data
 
 Heb je ooit **opmerking toevoegen aan cel** nodig gehad terwijl je automatisch een Excel‑bestand in C# bouwt? Je bent niet de enige die data‑gedreven rapporten jongleert en die kleine notities precies daar wil laten verschijnen waar ze horen. Het goede nieuws is dat je met een paar regels code zowel **Excel genereren vanuit data** als **werkboek opslaan als xlsx** kunt doen zonder al te veel moeite.
@@ -181,8 +177,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Add Excel Worksheet To Existing Workbook Csharp Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

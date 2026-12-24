@@ -39,10 +39,6 @@ title: Cómo crear un libro de Excel en C# con formato personalizado y guardarlo
 url: /es/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un libro de Excel C# con formato personalizado y guardarlo como XLSX
 
 Si necesitas **crear un libro de Excel C#** que importe datos, aplique un formato numérico personalizado y cambie el color de fuente de la celda, este tutorial te muestra exactamente cómo. Obtendrás un ejemplo listo‑para‑ejecutar que produce un archivo `StyleArrayImport.xlsx` con estilo en segundos.
@@ -303,8 +299,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Crear libro de Excel en C# – Aplicar formato numérico personalizado](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
 - [Crear libro de Excel con formato personalizado – Guía C#](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
 - [Crear libro de Excel C# – Guía paso a paso para escribir fechas y guardar como XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

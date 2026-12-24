@@ -32,10 +32,6 @@ title: 如何在 C# 中删除 Excel 表格的行并更改其名称
 url: /zh/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中删除 Excel 表格的行并更改其名称
 
 如果您需要在使用 C# 时 **删除 Excel 表格的行**，本指南将展示所需的完整步骤。您将看到如何 **在 C# 中加载 Excel 工作簿**、从表格中删除特定行，然后 **更新 Excel 表格名称**，以保持文件的一致性。
@@ -248,8 +244,3 @@ using (Workbook wb = new Workbook(inputPath))
 - [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Create Excel Table in C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
 - [Get First Table from Excel Workbook in C# – Complete Guide](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

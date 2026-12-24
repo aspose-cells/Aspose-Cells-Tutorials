@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 DataGrid를 Excel 통합 문서로 가져오는 방법
 
 ## 소개
@@ -185,11 +178,3 @@ Aspose.Cells가 제공하는 기능을 더 자세히 알아보려면 광범위�
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET을 활용하면 애플리케이션의 Excel 파일 상호 작용 기능을 크게 향상시켜 데이터 내보내기 및 보고 요구 사항을 위한 강력한 솔루션을 제공할 수 있습니다. 지금 바로 이 가이드를 프로젝트에 구현해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

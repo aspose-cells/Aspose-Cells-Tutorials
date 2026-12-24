@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementera autofiltret "Slutar med" i Excel med Aspose.Cells för Java: En omfattande guide
 
 ## Introduktion
@@ -157,12 +150,3 @@ Redo att ta dina automatiseringsfärdigheter vidare? Fördjupa dig i dokumentati
 - [Gratis provversion](https://releases.aspose.com/cells/java/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Community Support Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

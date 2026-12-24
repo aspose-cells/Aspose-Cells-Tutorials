@@ -24,10 +24,6 @@ title: Cara Mengganti Variabel dalam JSON dengan SmartMarker – Panduan Lengkap
 url: /id/net/smart-markers-dynamic-data/how-to-substitute-variables-in-json-with-smartmarker-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengganti Variabel dalam JSON dengan SmartMarker – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara mengganti variabel** di dalam payload JSON tanpa menulis parser khusus? Anda tidak sendirian. Dalam banyak skenario integrasi—seperti faktur, mesin penetapan harga, atau file konfigurasi dinamis—Anda perlu menyuntikkan nilai runtime, menerapkan kondisi sederhana, dan bahkan mungkin melakukan perkalian cepat. Tutorial ini menunjukkan secara tepat **bagaimana cara mengganti variabel** menggunakan pustaka SmartMarker, sambil menjaga JSON tetap bersih dan mudah dibaca.
@@ -251,8 +247,3 @@ Cobalah—ubah variabel, tambahkan lebih banyak kondisi, atau bungkus semuanya d
 - Jelajahi pustaka templating lain (mis., Handlebars.NET) untuk perbandingan, terutama jika Anda membutuhkan sintaks yang lebih kaya.
 
 Ada pertanyaan atau kasus penggunaan tertentu yang Anda hadapi? Tinggalkan komentar di bawah, dan mari kita selesaikan bersama. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

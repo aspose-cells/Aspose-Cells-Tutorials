@@ -30,10 +30,6 @@ title: 'Aspose Cells Smart Markers: Excel टेम्पलेट लोड क
 url: /hi/java/templates-reporting/aspose-cells-smart-markers-load-excel-template-generate-exce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Smart Markers: Excel टेम्पलेट लोड करें और टेम्पलेट से Excel जनरेट करें
 
 क्या आप कभी सोचते थे कि **load excel template** को कैसे लोड करके बिना गंदे लूप लिखे तुरंत डेटा से भरें? आप अकेले नहीं हैं। **Aspose Cells Smart Markers** के साथ, आप एक स्थिर वर्कबुक ले सकते हैं, उसे डेटा स्रोत से बाइंड कर सकते हैं, और लाइब्रेरी को पंक्तियों को विस्तारित करने, फ़ॉर्मूले पुनः गणना करने और एक नई फ़ाइल उत्पन्न करने दें—सिर्फ कुछ ही लाइनों में।
@@ -196,8 +192,3 @@ class DataFactory {
 - [Aspose.Cells Java में महारत: Excel ऑटोमेशन के लिए स्मार्ट मार्कर्स और फ़ॉर्मूले लागू करना](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [Aspose.Cells for Java के साथ Excel स्मार्ट मार्कर्स को स्वचालित कैसे करें](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Aspose.Cells Java और स्मार्ट मार्कर्स का उपयोग करके डायनेमिक Excel रिपोर्ट बनाना](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

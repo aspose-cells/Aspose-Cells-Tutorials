@@ -29,10 +29,6 @@ title: إنشاء دفتر عمل إكسل بتنسيق ديناميكي في ج
 url: /ar/java/formatting/create-excel-workbook-with-dynamic-formatting-in-java-full-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel مع تنسيق ديناميكي في Java – دليل كامل
 
 هل تساءلت يومًا كيف **create excel workbook** برمجيًا مع تطبيق تنسيقات أرقام *شرطية*؟ ربما تكون تبني محرك تقارير يجب أن يبرز الأسعار التي تتجاوز حدًا معينًا، أو قد تحتاج ببساطة إلى إنشاء فواتير دون تعديل يدوي. الخبر السار؟ ببضع أسطر من Java و Aspose.Cells يمكنك فعل ذلك بالضبط—دون الحاجة إلى واجهة Excel.
@@ -221,8 +217,3 @@ public class Main {
 - [كيفية إنشاء وحفظ مصنف Excel كـ SVG باستخدام Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [إنشاء وحفظ مصنف Excel Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [إنشاء وحفظ مصنف Excel Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Xây dựng Image Docker và chạy Container Docker – Hướng dẫn c
 url: /vi/python/import-and-export/build-docker-image-and-run-docker-container-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xây Dựng Docker Image và Chạy Docker Container – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi làm thế nào để **build docker image** cho một ứng dụng web đơn giản và sau đó chạy nó mà không gặp rắc rối? Bạn không đơn độc—nhiều lập trình viên gặp cùng một khó khăn khi mới bắt đầu với containerization. Trong hướng dẫn này, chúng ta sẽ đi qua toàn bộ quy trình, từ việc viết Dockerfile đến việc expose cổng đúng và cuối cùng sử dụng `docker run` để ánh xạ cổng đó tới máy chủ của bạn. Khi kết thúc, bạn sẽ biết chính xác cách **run docker container** với ánh xạ cổng hợp lý, và sẽ hiểu vì sao việc expose cổng trong Docker lại quan trọng.
@@ -280,17 +276,10 @@ Tiếp theo bạn muốn làm gì? Hãy thử thay Flask bằng một binary Go,
 
 Happy container
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Master Image Rendering in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
 - [How to Add an Image to a Chart with Aspose.Cells for .NET: A Step‑by‑Step Guide](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [How to Add Image Hyperlinks in .NET Workbooks Using Aspose.Cells for Enhanced Interactivity](/cells/english/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

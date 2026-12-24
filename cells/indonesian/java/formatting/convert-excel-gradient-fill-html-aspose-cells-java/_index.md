@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengonversi Gradient Fill Excel ke HTML Menggunakan Aspose.Cells Java
 
 ## Bevezetés
@@ -143,11 +136,3 @@ A5: Ya, lakukan pengulangan melalui direktori file Excel dan terapkan logika kon
 - **Támogatás**: [Aspose Fórumok](https://forum.aspose.com/c/cells/9)
 
 Ambil langkah berikutnya dalam menguasai Aspose.Cells untuk Java dan manfaatkan potensi penuhnya untuk meningkatkan proyek presentasi data Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

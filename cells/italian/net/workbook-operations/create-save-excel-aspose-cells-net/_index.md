@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guida alla creazione e al salvataggio di file Excel con Aspose.Cells per .NET
 
 ## Introduzione
@@ -165,11 +158,3 @@ Per un aiuto più dettagliato, visita il [Forum di supporto di Aspose](https://f
 - **Acquistare:** Interessato a una licenza completa? Visita [Pagina di acquisto Aspose](https://purchase.aspose.com/buy)
 - **Prova gratuita:** Inizia con una prova gratuita su [Prove gratuite di Aspose](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea:** Richiedi una licenza temporanea per una valutazione estesa a [Licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

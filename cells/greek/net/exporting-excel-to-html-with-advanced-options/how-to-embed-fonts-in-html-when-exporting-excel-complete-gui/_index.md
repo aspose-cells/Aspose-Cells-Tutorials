@@ -27,10 +27,6 @@ title: Πώς να ενσωματώσετε γραμματοσειρές σε HT
 url: /el/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-exporting-excel-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενσωματώσετε γραμματοσειρές σε HTML κατά την εξαγωγή Excel – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενσωματώσετε γραμματοσειρές σε HTML** ενώ μετατρέπετε ένα βιβλίο εργασίας Excel σε μια ιστοσελίδα έτοιμη για web; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν το παραγόμενο HTML φαίνεται σωστό στον υπολογιστή τους, αλλά εμφανίζεται με γενικές εναλλακτικές γραμματοσειρές στον περιηγητή. Τα καλά νέα; Με μερικές γραμμές C# και τις σωστές επιλογές αποθήκευσης, μπορείτε να παραδώσετε ακριβώς την τυπογραφία που σχεδιάσατε στο Excel.
@@ -196,8 +192,3 @@ A: Απόλυτα. Οι τύποι αξιολογούνται πριν δημι�
 A: Ναι. Ορίστε `htmlOptions.ExportToSingleFile = false` και το Aspose.Cells θα δημιουργήσει έναν φάκελο με ξεχωριστά CSS και αρχεία γραμματοσειρών, κάτι που προτιμούν ορισμένες ομάδες για έλεγχο εκδόσεων.
 
 **Q: Τι γίνεται αν χρειαστεί να ενσωματώσω
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

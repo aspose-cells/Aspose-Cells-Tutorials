@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Snadné stylování buněk v Excelu pomocí Aspose.Cells .NET: Kompletní průvodce pro vývojáře v C#
 
 Zjistěte, jak zefektivnit proces stylování buněk v Excelu pomocí Aspose.Cells pro .NET a vylepšit tak vzhled i funkčnost vašich tabulek.
@@ -190,11 +183,3 @@ Nyní jste se naučili, jak vytvářet a upravovat styly oblasti buněk pomocí 
 - **Podpora**Zapojte se do komunity nebo vyhledejte pomoc na fóru Aspose. 
 
 Začněte transformovat své excelovské soubory ještě dnes s Aspose.Cells pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

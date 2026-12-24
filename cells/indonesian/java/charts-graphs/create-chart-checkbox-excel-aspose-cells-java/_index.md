@@ -48,10 +48,6 @@ url: /id/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat diagram Excel interaktif dengan kotak centang
 
 ## Pendahuluan
@@ -331,11 +327,3 @@ A: Secara praktis, Anda dapat menambahkan puluhan; kinerja tetap stabil hingga 2
 - [Cara Menambahkan Kotak Centang di Excel Menggunakan Aspose.Cells for Java: Panduan Langkah‑ demi‑Langkah](/cells/java/data-validation/add-checkbox-excel-aspose-cells-java/)
 - [Buat Diagram Excel Dinamis dengan Aspose.Cells Java: Panduan Komprehensif untuk Pengembang](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Tambahkan Label Data ke Diagram Excel dengan Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

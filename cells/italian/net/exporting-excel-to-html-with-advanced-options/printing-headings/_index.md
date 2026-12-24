@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stampa di intestazioni in modo programmatico in Excel
 
 ## Introduzione
@@ -79,11 +73,3 @@ Sebbene Aspose.Cells possa essere utilizzato con una prova gratuita, per un util
 Puoi accedere al forum di supporto [Qui](https://forum.aspose.com/c/cells/9) per tutte le vostre domande e necessità di risoluzione dei problemi.
 ### Aspose.Cells può essere utilizzato con altri linguaggi di programmazione?  
 Sì, Aspose.Cells è disponibile nelle versioni per Java, Python e altri linguaggi, consentendo uno sviluppo versatile su più piattaforme.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

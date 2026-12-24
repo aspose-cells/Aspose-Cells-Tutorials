@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 清除工作表中的所有分页符
 
 ## 介绍
@@ -75,12 +69,3 @@ workbook.Save(dataDir + "ClearAllPageBreaks_out.xls");
 当然！Aspose.Cells 允许您随时使用以下方法添加分页符： `AddHorizontalPageBreak` 和 `AddVerticalPageBreak`。
 ### Aspose.Cells 是否支持其他格式更改？  
 是的，Aspose.Cells 提供了一个强大的 API 来操作 Excel 文件，包括样式、格式和使用复杂公式。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

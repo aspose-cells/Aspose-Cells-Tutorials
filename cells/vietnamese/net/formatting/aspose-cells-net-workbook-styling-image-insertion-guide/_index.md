@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tự động hóa Excel với Aspose.Cells: Tạo kiểu sổ làm việc & Chèn hình ảnh
 
 ## Làm chủ Aspose.Cells .NET: Hướng dẫn toàn diện về cách tạo kiểu cho sổ làm việc và chèn hình ảnh
@@ -198,11 +191,3 @@ Bây giờ, bạn đã được trang bị đầy đủ để khởi tạo sổ 
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bây giờ, hãy tiếp tục và triển khai giải pháp của bạn bằng Aspose.Cells cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

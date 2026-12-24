@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opções de ajuste às páginas do Excel
 
 ## Introdução
@@ -115,11 +109,3 @@ O Aspose oferece um fórum onde você pode obter suporte e discutir problemas co
 
 ### Posso obter uma licença temporária para o Aspose.Cells?
 Sim, a Aspose oferece uma opção de licença temporária, que você pode solicitar [aqui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استخراج GUID من كائن OLE في Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -192,12 +185,3 @@ A4: يدعم Aspose.Cells مجموعة واسعة من تنسيقات الملف
 - **شراء**: [صفحة شراء Aspose](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**: [تنزيلات النسخة التجريبية المجانية من Aspose](https://releases.aspose.com/cells/java/)
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 將 Excel 資料匯出到 DataTable
 
 使用 Aspose.Cells for .NET 將 Excel 資料匯出為更靈活的 DataTable 格式，從而有效率地管理 Excel 資料。無論您處理的是財務報告、庫存清單還是儲存在 Excel 文件中的任何資料集，本指南都會向您展示如何無縫轉換 Excel 資料以供進一步分析和整合。
@@ -169,11 +162,3 @@ Aspose.Cells for .NET 是一個函式庫，使開發人員能夠在其應用程�
 - **免費試用**： [免費試用 Aspose Cells](https://releases.aspose.com/cells/net/)
 - **臨時執照**： [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**： [在 Aspose 論壇上提問](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

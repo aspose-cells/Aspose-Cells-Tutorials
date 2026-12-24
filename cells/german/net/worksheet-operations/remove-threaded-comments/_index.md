@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thread-Kommentare aus dem Arbeitsblatt entfernen
 
 ## Einführung
@@ -92,12 +86,3 @@ Aspose.Cells unterstützt Thread-Kommentare und normale Kommentare in Excel.
 Ja, Aspose.Cells ist mit allen Excel-Versionen kompatibel, einschließlich älterer Formate wie XLS und neueren XLSX.
 ### Unterstützt die Bibliothek Multithreading?
 Aspose.Cells ist größtenteils für die Verwendung mit einem einzelnen Thread konzipiert. Sie können jedoch bei Bedarf Threading in Ihre Anwendungslogik implementieren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Cách Thêm Siêu Dữ Liệu Excel – Hướng Dẫn Toàn Diện Workb
 url: /vi/net/document-properties/how-to-add-excel-metadata-complete-c-workbook-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Siêu Dữ Liệu Excel – Hướng Dẫn Toàn Bộ Workbook C#
 
 Bạn đã bao giờ tự hỏi **cách thêm siêu dữ liệu Excel** vào một tệp mà không cần mở bảng tính bằng tay chưa? Bạn không phải là người duy nhất băn khoăn về vấn đề này. Trong nhiều ứng dụng doanh nghiệp, bạn cần gắn thẻ một workbook với các thông tin như ID dự án, tên người sở hữu, hoặc số phiên bản, và thực hiện việc này bằng mã sẽ tiết kiệm hàng giờ công việc lặp đi lặp lại.
@@ -223,17 +219,10 @@ Chúc bạn lập trình vui vẻ, và hy vọng các bảng tính của bạn l
 
 ![Screenshot showing Excel file properties with custom metadata – how to add excel metadata](/images/excel-metadata-screenshot.png "cách thêm siêu dữ liệu excel")
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Add Excel Worksheet To Existing Workbook C# Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

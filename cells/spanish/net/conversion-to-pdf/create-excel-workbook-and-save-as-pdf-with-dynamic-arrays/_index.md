@@ -35,10 +35,6 @@ title: Crear libro de Excel y guardarlo como PDF con matrices dinámicas
 url: /es/net/conversion-to-pdf/create-excel-workbook-and-save-as-pdf-with-dynamic-arrays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear libro de Excel y guardarlo como PDF con matrices dinámicas
 
 Si necesitas **crear un libro de Excel** programáticamente y luego **guardar el libro como PDF**, esta guía te muestra una solución completa, de extremo a extremo, en C#. También verás cómo **desbordar una matriz dinámica** usando la **función EXPAND**, que es la forma moderna de generar matrices sin VBA.  
@@ -214,8 +210,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

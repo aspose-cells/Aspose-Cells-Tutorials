@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-bladen converteren naar TIFF-afbeeldingen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -187,11 +180,3 @@ Klaar om dieper te duiken? Probeer de oplossing vandaag nog in uw projecten te i
 
 ## Bronnen
 - **Documentatie**: Ontdek uitgebreide gidsen op [Aspose.Cells-documentatie](https://docs.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

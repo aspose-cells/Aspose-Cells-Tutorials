@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Masterwerkboek maken en aanpassen in Java met Aspose.Cells
 
 ## Invoering
@@ -166,12 +159,3 @@ Bezoek de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/) 
 - **Ondersteuningsforum:** [Aspose.Cells Gemeenschap](https://forum.aspose.com/c/cells/9)
 
 Met deze uitgebreide handleiding bent u goed toegerust om Excel-werkmappen te maken en aan te passen met Aspose.Cells voor Java. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

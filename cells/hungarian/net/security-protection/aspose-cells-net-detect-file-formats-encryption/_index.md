@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Munkafüzet- és munkalapkezelés elsajátítása az Aspose.Cells .NET segítségével: Fájlformátum és titkosítás észlelése
 
 ## Bevezetés
@@ -158,11 +151,3 @@ Próbáld ki ezeket a technikákat a mai projektjeidben, és nézd meg, milyen v
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

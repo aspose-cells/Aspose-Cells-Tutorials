@@ -25,10 +25,6 @@ title: Excel-werkboek maken met C# – Stapsgewijze handleiding voor het schrijv
 url: /nl/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-werkmap maken C# – Datums schrijven & opslaan als XLSX
 
 Heb je ooit **een Excel-werkmap C#** vanaf nul moeten maken en wist je niet hoe je een juiste datumwaarde in een cel krijgt? Je bent niet de enige. In veel zakelijke apps is het eerste wat je doet een spreadsheet genereren, en op het moment dat je een Japanse jaartelling wilt invoegen, gooit de API een curveball.  
@@ -236,8 +232,3 @@ We hebben een volledige **create Excel workbook C#**‑scenario doorlopen: een w
 Klaar voor de volgende stap? Probeer een volledige datatabel te exporteren, formules toe te voegen, of grafieken te genereren — allemaal met dezelfde Aspose.Cells‑API. Als je tegen eigenaardigheden aanloopt, is de community rond Aspose actief, en de officiële documentatie biedt diepere duiken in styling, draaitabellen en meer.
 
 Happy coding, en moge je spreadsheets altijd openen zonder een enkele “We found a problem” waarschuwing! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

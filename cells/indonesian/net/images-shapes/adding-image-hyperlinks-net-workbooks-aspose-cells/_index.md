@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Hyperlink Gambar di Buku Kerja .NET Menggunakan Aspose.Cells untuk Meningkatkan Interaktivitas
 
 ## Bevezetés
@@ -216,12 +209,3 @@ További kutatáshoz:
 - **Forum Dukungan:** [Aspose Közösségi Fórum](https://forum.aspose.com/c/cells/9)
 
 Panduan lengkap ini menyediakan berbagai alat yang dibutuhkan untuk menggunakan Aspose.Cells for .NET secara efektif di aplikasi Anda. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

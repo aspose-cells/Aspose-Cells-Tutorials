@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على سلسلة HTML5 من خلية في Excel برمجيًا
 
 ## مقدمة
@@ -92,11 +86,3 @@ Aspose.Cells مكتبة فعّالة للتعامل مع ملفات Excel. تت�
 تم تحسين Aspose.Cells لتحسين الأداء ويمكنه التعامل مع جداول البيانات الكبيرة بكفاءة، مما يجعله مناسبًا لتطبيقات مستوى المؤسسة.
 ### أين يمكنني العثور على المزيد من الأمثلة لاستخدام Aspose.Cells؟  
 يمكنك الرجوع إلى النص الكامل [توثيق Aspose.Cells](https://reference.aspose.com/cells/net/) لمزيد من الأمثلة والدروس التعليمية المتعمقة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

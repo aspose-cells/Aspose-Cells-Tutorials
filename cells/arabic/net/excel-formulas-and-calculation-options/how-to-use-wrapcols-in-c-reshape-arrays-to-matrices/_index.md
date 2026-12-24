@@ -47,10 +47,6 @@ title: كيفية استخدام WRAPCOLS في C# – إعادة تشكيل ال
 url: /ar/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-reshape-arrays-to-matrices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام WRAPCOLS في C# – تحويل المصفوفات إلى مصفوفات ثنائية الأبعاد
 
 هل تساءلت يومًا **كيف تستخدم WRAPCOLS** عندما تحتاج إلى تحويل قائمة مسطحة من الأرقام إلى جدول منظم؟ لست وحدك—الكثير من المطورين يواجهون صعوبة عندما يحاولون تحويل قائمة ذات بعد واحد إلى شبكة ذات بعدين دون كتابة الكثير من حلقات التكرار. الخبر السار؟ دالة WRAPCOLS (المعروفة أحيانًا بدالة تغليف الأعمدة) تقوم بالعمل الشاق في سطر واحد فقط، ويمكنك إدراجها مباشرةً في مصنف Excel من C#.
@@ -207,15 +203,8 @@ workbook.CalculateFormula();
 
 ## مثال كامل جاهز للتنفيذ (نسخ‑لصق)
 
-
-
 ## دروس ذات صلة
 
 - [How to Use Aspose.Cells for .NET to Show Cell Ranges as Data Labels in Charts](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
 - [How to Use Aspose.Cells for .NET to Group Rows and Columns in Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
 - [How to Use Excel IF Function](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

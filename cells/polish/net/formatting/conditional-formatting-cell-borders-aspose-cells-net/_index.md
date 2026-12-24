@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ustawianie warunkowych obramowań komórek w .NET przy użyciu Aspose.Cells
 
 dziedzinie zarządzania danymi, jasne przedstawianie informacji jest kluczowe. Formatowanie warunkowe pozwala na wizualne rozróżnianie konkretnych danych bez wysiłku przy użyciu Aspose.Cells dla .NET. Niezależnie od tego, czy przygotowujesz raporty, czy analizujesz arkusze kalkulacyjne, warunkowe ustawianie obramowań komórek zwiększa wydajność i atrakcyjność wizualną.
@@ -152,11 +145,3 @@ Nauczyłeś się, jak stosować formatowanie warunkowe z przerywanymi obramowani
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Stosując się do tego przewodnika, możesz skutecznie wykorzystać Aspose.Cells do wzbogacenia plików Excela o formatowanie warunkowe, co poprawi zarówno widoczność danych, jak i procesy podejmowania decyzji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

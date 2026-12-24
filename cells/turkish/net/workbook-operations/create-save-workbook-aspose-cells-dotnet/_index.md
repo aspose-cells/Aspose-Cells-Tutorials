@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Excel Çalışma Kitabı Oluşturma ve Kaydetme
 
 Veri yönetimi görevleriyle uğraşan geliştiriciler için Excel çalışma kitaplarını programlı olarak oluşturmak ve yönetmek hayati önem taşır. **.NET için Aspose.Cells** bu süreci kolaylaştırır ve çalışma kitaplarının oluşturulmasını ve işlenmesini kolaylıkla otomatikleştirmenize olanak tanır. Bu eğitim, Aspose.Cells'i kullanarak yeni bir çalışma kitabı oluşturma, etiket denetimleri ekleme, özellikleri yapılandırma ve belgenizi etkili bir şekilde kaydetme konusunda size rehberlik edecektir.
@@ -161,11 +154,3 @@ Becerilerinizi daha da geliştirmek için Aspose.Cells'in grafik oluşturma, ver
 - [Ücretsiz Deneme Alın](https://releases.aspose.com/cells/net/)
 - [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

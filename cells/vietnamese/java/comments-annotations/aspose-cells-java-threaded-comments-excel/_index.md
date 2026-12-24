@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Quản lý hiệu quả các chú thích có luồng trong Excel với Aspose.Cells Java API
 
 ## Giới thiệu
@@ -165,11 +158,3 @@ A1: Đây là thư viện cho phép các nhà phát triển tạo, sửa đổi 
 A2: Sử dụng các phụ thuộc Maven hoặc Gradle như đã trình bày trước đó và đảm bảo bạn có thiết lập JDK phù hợp.
 **Câu hỏi 3: Tôi có thể thêm nhiều tác giả để bình luận không?**
 A3: Có, bạn có thể thêm nhiều tác giả để xử lý nhiều người bình luận khác nhau trong bảng tính Excel của mình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

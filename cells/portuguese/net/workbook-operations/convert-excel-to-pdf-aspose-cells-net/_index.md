@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Converta pastas de trabalho do Excel em PDFs estilizados usando Aspose.Cells para .NET
 
 ## Introdução
@@ -180,12 +173,3 @@ Este tutorial guiou você na criação e estilização de pastas de trabalho do 
 
 ## Recursos
 - **Documentação**: Explore guias de uso detalhados em [Documentação Aspose](https://docs.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phát hiện các loại liên kết
 
 ## Giới thiệu
@@ -153,11 +147,3 @@ Bạn có thể làm việc với các loại tài liệu nội bộ, bên ngoà
 
 ### Tôi có thể nhận hỗ trợ cho Aspose.Cells ở đâu?  
 Để được hỗ trợ, hãy xem diễn đàn Aspose [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

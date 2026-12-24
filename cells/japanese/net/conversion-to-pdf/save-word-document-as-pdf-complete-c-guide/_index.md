@@ -55,10 +55,6 @@ title: Word文書をPDFとして保存する – 完全C#ガイド
 url: /ja/net/conversion-to-pdf/save-word-document-as-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word文書をPDFとして保存 – 完全な C# ガイド
 
 Microsoft Word を開かずに **Word 文書を PDF として保存** したいと思ったことはありませんか？ あなただけではありません。多くの自動化パイプラインでは、`.docx` ファイルを PDF に変換する信頼性の高いヘッドレスな方法が必要です。適切なライブラリさえあれば、C# での実装は驚くほどシンプルです。
@@ -318,8 +314,3 @@ Adobe Reader、Edge、または任意の最新ビューアで PDF を開くと�
 - [Aspose.Cells for .NET を使用して Excel ファイルの特定ページを PDF として保存する方法](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Aspose.Cells for .NET を使用してカスタムフォントで Excel ワークブックを PDF に保存する](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Aspose.Cells を使って ASP.NET で Excel ワークブックを PDF として作成・保存する](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

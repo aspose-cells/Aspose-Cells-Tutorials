@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Copy Sparklines in Excel Using Aspose.Cells .NET: A Comprehensive Guide for C# Developers
 ### Charts & Graphs
 
@@ -165,11 +158,3 @@ Explore other features of Aspose.Cells, such as chart manipulation or advanced f
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey with Aspose.Cells .NET today and elevate your Excel file manipulation capabilities to the next level!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

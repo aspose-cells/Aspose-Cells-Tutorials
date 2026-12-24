@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera till XPS i .NET
 
 ## Introduktion
@@ -91,11 +85,3 @@ Ja, du kan anpassa koden för att loopa igenom flera filer i katalogen och till�
 Du kan ange indexet för det ark du vill ha i `SheetRender` objektet som visas i våra steg.
 ### Var kan jag hitta mer information om Aspose.Cells?
 Du kan utforska [dokumentation](https://reference.aspose.com/cells/net/) för mer avancerade funktioner och alternativ som finns tillgängliga i biblioteket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

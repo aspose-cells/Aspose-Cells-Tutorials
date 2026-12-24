@@ -51,10 +51,6 @@ title: Geser Sel ke Atas di Excel dengan C# – Panduan Lengkap
 url: /id/net/row-and-column-management/shift-cells-up-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggeser Sel ke Atas di Excel dengan C# – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **menggeser sel ke atas** setelah menghapus baris dalam file Excel? Anda tidak sendirian. Baik Anda membersihkan data yang diimpor maupun memangkas laporan besar, kemampuan menghapus baris pertama tanpa merusak tabel adalah keterampilan penting bagi setiap pengembang C#.
@@ -237,17 +233,10 @@ Siap untuk langkah selanjutnya? Cobalah menggabungkan teknik ini dengan filter b
 
 Punya pertanyaan atau contoh penggunaan menarik yang ingin dibagikan? Tinggalkan komentar di bawah, dan selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Delete Multiple Rows in Excel with Aspose.Cells .NET: Panduan Komprehensif untuk Manipulasi Data](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: Panduan Komprehensif](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: สร้างรายงาน Excel ด้วย C# – คู่ม�
 url: /th/net/templates-reporting/generate-excel-report-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างรายงาน Excel – คำแนะนำ C# ฉบับสมบูรณ์
 
 เคยต้องการ **generate Excel report** จากรายการคำสั่งซื้อแต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายแอปพลิเคชันด้านธุรกิจ จุดเจ็บปวดที่ใหญ่ที่สุดคือการแปลงวัตถุดิบให้เป็นสเปรดชีตที่จัดรูปแบบอย่างสวยงามซึ่งผู้ใช้ที่ไม่เชิงเทคนิคสามารถเปิดได้ด้วยคลิกเดียว  
@@ -326,8 +322,3 @@ Yes. Use a **grouping** Smart Marker like `&=Orders[Customer].OrderId`. The proc
 - [วิธีสร้างกล่องทำเครื่องหมายใน Excel ด้วย Aspose.Cells สำหรับ .NET | การสอนการตรวจสอบข้อมูล](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose Cells Dotnet เติมข้อมูล Excel](/cells/hongkong/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
 - [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานกับ Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

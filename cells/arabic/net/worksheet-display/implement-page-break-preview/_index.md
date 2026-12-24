@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ معاينة فاصل الصفحة في ورقة العمل
 
 ## مقدمة
@@ -97,11 +91,3 @@ fstream.Close();
 نعم، Aspose.Cells متوافق مع .NET Framework و.NET Core، مما يجعله متعدد الاستخدامات لتطبيقات .NET المختلفة.
 ### كيف يمكنني الحصول على الدعم إذا واجهت مشاكل؟  
 يوفر Aspose [منتديات الدعم](https://forum.aspose.com/c/cells/9) حيث يمكنك الحصول على المساعدة بشأن أي مشكلات أو أسئلة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

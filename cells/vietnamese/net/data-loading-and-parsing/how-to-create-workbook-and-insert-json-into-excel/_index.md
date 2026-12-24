@@ -23,10 +23,6 @@ title: Cách tạo sổ làm việc và chèn JSON vào Excel
 url: /vi/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Workbook và Chèn JSON vào Excel
 
 Bạn đã bao giờ tự hỏi **how to create workbook** đã chứa sẵn dữ liệu bạn cần, mà không phải sao chép‑dán thủ công các hàng? Có thể bạn có một payload JSON đến từ một dịch vụ web và muốn xem nó ngay trong một sheet Excel. Trong hướng dẫn này, chúng tôi sẽ đi qua chính xác điều đó—**how to create workbook**, load JSON into Excel, và thậm chí tinh chỉnh các tùy chọn SmartMarker để các mảng hoạt động như bạn mong muốn.
@@ -209,8 +205,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử lấy JSON từ một endpo
 Có câu hỏi hoặc một trường hợp sử dụng thú vị muốn chia sẻ? Để lại bình luận bên dưới, và chúng ta cùng tiếp tục thảo luận. Chúc lập trình vui vẻ!  
 
 ![hình minh họa cách tạo workbook](workbook-json.png){alt="ví dụ cách tạo workbook"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

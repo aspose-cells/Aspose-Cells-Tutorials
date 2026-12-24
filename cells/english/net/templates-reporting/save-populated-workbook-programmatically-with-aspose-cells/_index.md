@@ -50,10 +50,6 @@ title: save populated workbook programmatically with Aspose.Cells
 url: /net/templates-reporting/save-populated-workbook-programmatically-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save populated workbook programmatically – Complete C# Guide
 
 Ever wondered how to **save populated workbook programmatically** without opening Excel manually? You’re not the only one—many developers need a reliable way to **generate Excel report from template** for invoices, dashboards, or audit logs.  
@@ -268,17 +264,10 @@ From here you can:
 
 Give it a try, tweak the template, and watch your Excel automation become a breeze. Got questions or want to share a cool variation? Drop a comment below—happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

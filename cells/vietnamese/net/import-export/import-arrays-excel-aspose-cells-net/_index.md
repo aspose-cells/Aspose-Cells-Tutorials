@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách nhập mảng vào Excel bằng Aspose.Cells cho .NET: Hướng dẫn từng bước
 
 Bạn có thấy mệt mỏi khi phải nhập dữ liệu thủ công vào bảng tính Excel của mình không? Tự động hóa tác vụ này có thể giúp bạn tiết kiệm thời gian và giảm lỗi. Hướng dẫn này sẽ chỉ cho bạn cách sử dụng Aspose.Cells cho .NET để nhập mảng trực tiếp vào tệp Excel.
@@ -180,12 +173,3 @@ Bạn đã học cách tự động nhập dữ liệu vào Excel bằng Aspose.
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Với hướng dẫn toàn diện này, giờ đây bạn đã có thể tận dụng Aspose.Cells cho .NET trong các dự án của mình. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

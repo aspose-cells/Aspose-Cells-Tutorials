@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-vorm- en labeltoegang
 
 ## Invoering
@@ -36,11 +30,3 @@ Het mechanisme is eenvoudig. Met de juiste codefragmenten leert u hoe u deze bep
 Leer hoe u OLE-objectlabels in Excel kunt openen en wijzigen met Aspose.Cells voor .NET. Eenvoudige handleiding met codevoorbeelden.
 ### [Bepalen of vorm een slimme kunst is in Excel](./determine-smart-art-shape-excel/)
 Leer eenvoudig hoe je met Aspose.Cells voor .NET kunt controleren of een vorm in Excel Smart Art is, met deze stapsgewijze handleiding. Perfect voor het automatiseren van Excel-taken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

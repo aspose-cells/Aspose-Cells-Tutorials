@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 將 Excel 註解匯出為 HTML
 
 ## 介紹
@@ -202,11 +195,3 @@ try {
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 本綜合指南旨在幫助您有效地實現評論匯出功能，確保您的應用程式提供增強的使用者體驗。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

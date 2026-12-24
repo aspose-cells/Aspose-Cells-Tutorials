@@ -35,10 +35,6 @@ title: Skapa Excel‑arbetsbok med Python‑datum villkorsstyrd formatering
 url: /sv/python/formatting/create-excel-workbook-python-date-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel‑arbetsbok Python datum villkorsstyrd formatering
 
 Om du behöver **create Excel workbook Python** och automatiskt markera celler som matchar ett specifikt datum, visar den här handledningen exakt hur. Du kommer att lära dig att tillämpa **conditional formatting based on date** så att gårdagens datum lyser upp i rosa, med Aspose.Cells‑biblioteket.
@@ -247,17 +243,10 @@ När du kör skriptet får du en Excel‑fil där “Igår”-cellen automatiskt
 
 Du vet nu hur du **create Excel workbook Python**‑objekt, definierar ett **date‑based conditional formatting**
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

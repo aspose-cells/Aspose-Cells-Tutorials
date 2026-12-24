@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET에서 열 자동 맞춤
 
 ## 소개
@@ -100,11 +94,3 @@ Aspose.Cells는 유료 라이브러리이지만 평가 목적으로 사용할 �
 자세한 문서와 예제는 다음에서 찾을 수 있습니다. [Aspose.Cells 문서 페이지](https://reference.aspose.com/cells/net/).
 ### Aspose.Cells에 대한 지원은 어떻게 받을 수 있나요?  
 질문이 있거나 도움이 필요하면 다음을 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 도움을 요청하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

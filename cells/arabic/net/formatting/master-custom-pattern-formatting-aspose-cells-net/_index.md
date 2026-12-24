@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تنسيق الأنماط المخصصة في Aspose.Cells لـ .NET: تحسين تقارير Excel
 
 ## مقدمة
@@ -172,12 +165,3 @@ using Aspose.Cells;
 - [النسخة التجريبية المجانية والتراخيص المؤقتة](https://releases.aspose.com/cells/net/)
 
 نأمل أن يُحسّن هذا الدليل قدرتك على استخدام Aspose.Cells لـ .NET بفعالية. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

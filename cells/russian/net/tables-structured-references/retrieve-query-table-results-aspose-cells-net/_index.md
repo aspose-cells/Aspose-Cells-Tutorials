@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как получить результаты таблицы запросов с помощью Aspose.Cells для .NET: пошаговое руководство
 
 ## Введение
@@ -161,11 +154,3 @@ Console.WriteLine(wb.Worksheets[0].QueryTables[0].ResultRange.Address);
 - **Заявление на временную лицензию**: Подайте заявку на временную лицензию по адресу [Страница временной лицензии Aspose](https://purchase.aspose.com/temporary-license/)
 
 Отправьтесь в путешествие с Aspose.Cells .NET и откройте новые возможности в обработке данных Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

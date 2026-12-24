@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل المخطط إلى PDF
 
 ## مقدمة
@@ -175,11 +169,3 @@ Console.WriteLine("ChartToPdf executed successfully.");
 
 ### هل هناك نسخة تجريبية مجانية متاحة؟
 نعم! يمكنك تنزيل نسخة تجريبية مجانية من [هنا](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

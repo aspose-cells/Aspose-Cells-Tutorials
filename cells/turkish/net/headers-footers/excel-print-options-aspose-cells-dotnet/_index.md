@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel Yazdırma Seçeneklerinde Ustalaşma: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -215,11 +208,3 @@ C: Evet, sadece istediğiniz çalışma sayfasına gidin ve bu eğitimde göster
 
 **S: Aspose.Cells ile büyük Excel dosyalarını nasıl işlerim?**
 A: Daha büyük dosyaları etkili bir şekilde yönetmek için işleme görevlerini parçalara ayırın veya sistem kaynaklarını artırın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

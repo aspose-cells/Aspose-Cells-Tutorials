@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ Excel कार्यपुस्तिकाएँ मास्टर करें
 ## Aspose.Cells .NET का उपयोग करके Excel वर्कबुक कैसे बनाएं और प्रबंधित करें
 ### परिचय
@@ -147,12 +140,3 @@ Aspose.Cells की शक्तिशाली सुविधाओं का 
    - XLSX के अलावा, यह CSV, PDF आदि सहित विभिन्न प्रारूपों का समर्थन करता है, जिससे आउटपुट विकल्पों में लचीलापन मिलता है।
 5. **मैं सूत्रों की सही गणना न होने की समस्या का निवारण कैसे करूँ?**
    - सुनिश्चित करें कि सभी संदर्भ सही हैं, उपयोग करें `book.CalculateFormula()` पुनर्गणना को बाध्य करने के लिए, और सूत्र वाक्यविन्यास में त्रुटियों की जांच करने के लिए।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

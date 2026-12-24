@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة عنصر التحكم بالخط إلى ورقة العمل في Excel
 
 ## مقدمة
@@ -135,11 +129,3 @@ Aspose.Cells هي مكتبة مدفوعة، ولكن يمكنك البدء بـ 
 بالتأكيد! يمكنك ضبط خصائص ألوان الخطوط باستخدام `LineColor` ملكية.
 ### أين يمكنني أن أطلب الدعم الفني؟
 يمكنك الحصول على الدعم من [منتدى Aspose](https://forum.aspose.com/c/cells/9) حيث يقوم أعضاء المجتمع وأعضاء فريق Aspose بمساعدة المستخدمين.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

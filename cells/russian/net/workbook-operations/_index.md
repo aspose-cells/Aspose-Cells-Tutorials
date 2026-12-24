@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Операции рабочей книги Aspose.Cells
 
 ## Введение
@@ -599,13 +593,3 @@ Aspose.Cells for .NET предоставляет мощный набор инс�
 
 ### [Создание новой рабочей книги в C# – Полное руководство по программированию](./create-new-workbook-in-c-complete-programming-guide/)
 Полное пошаговое руководство по созданию новой рабочей книги в C# с использованием Aspose.Cells.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Sheet Optimization with Merged Cells Using Aspose.Cells for Java
 
 ## Introduction
@@ -215,12 +208,3 @@ Explore further functionalities of Aspose.Cells by diving into its extensive doc
 - **Free Trial**: Try out Aspose.Cells with a free trial available at [this link](https://releases.aspose.com/cells/java/)
 - **Temporary License**: Apply for a temporary license to explore advanced features [here](https://purchase.aspose.com/temporary-license/)
 - **Support**: For any questions, visit the [Aspose Forum](https://forum.aspose.com/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

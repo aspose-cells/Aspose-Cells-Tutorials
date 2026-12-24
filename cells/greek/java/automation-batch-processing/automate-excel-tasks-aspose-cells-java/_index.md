@@ -66,12 +66,6 @@ url: /el/java/automation-batch-processing/automate-excel-tasks-aspose-cells-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αυτοματοποιήσετε το Excel με το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -238,16 +232,8 @@ wb.save(outDir + "/outputAdvancedFilter.xlsx", SaveFormat.XLSX);
 **Δοκιμή με:** Aspose.Cells for Java 25.3  
 **Συγγραφέας:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Μαθήματα Αυτοματοποίησης Excel και Επεξεργασίας Μαζικών Εργασιών για Aspose.Cells Java](/cells/java/automation-batch-processing/)
 - [Κατακτήστε την Αυτοματοποίηση Excel με το Aspose.Cells για Java: Δημιουργία και Προστασία Βιβλίων Εργασίας Εύκολα](/cells/java/automation-batch-processing/master-excel-automation-aspose-cells-java/)
 - [Αποτελεσματική Διαχείριση Μεγάλων Αρχείων Excel σε Java με το Aspose.Cells](/cells/java/performance-optimization/aspose-cells-java-large-excel-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -24,10 +24,6 @@ title: Как создать рабочую книгу с умными марк�
 url: /ru/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-output-high-low/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать рабочую книгу с помощью Smart Markers – Вывод High Low
 
 Когда‑нибудь задумывались **как создать рабочую книгу**, которая автоматически определяет, является ли значение «High» или «Low»? Возможно, вы создаёте финансовую панель и вам нужна эта логика, встроенная прямо в файл Excel. В этом руководстве мы пошагово разберём именно это — используя smart markers Aspose.Cells для **output high low** значений, **create Excel programmatically**, и в конце **save workbook xlsx** для распространения.
@@ -183,8 +179,3 @@ workbook.Save("report.csv", SaveFormat.Csv);
 - **Add styling** — используйте объекты `Style` для окрашивания ячеек “High” в красный, “Low” в зелёный.  
 
 Экспериментируйте, ломайте, задавайте вопросы. Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

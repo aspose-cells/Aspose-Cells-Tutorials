@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání skupinového pole do listu v Excelu
 
 ## Zavedení
@@ -151,11 +145,3 @@ Rozhodně! Aspose.Cells nabízí rozsáhlé možnosti pro úpravu tvarů, včetn
 Ano! Můžete si to vyzkoušet zdarma na webu [Bezplatná zkušební verze Aspose](https://releases.aspose.com/).
 ### Kde najdu další zdroje nebo podporu pro Aspose.Cells?
 Ten/Ta/To [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) je skvělým místem pro vyhledání pomoci a sdílení znalostí s komunitou.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

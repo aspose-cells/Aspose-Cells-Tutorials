@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells में कस्टम पैटर्न फ़ॉर्मेटिंग में महारत हासिल करें: Excel रिपोर्ट को बेहतर बनाएँ
 
 ## परिचय
@@ -172,12 +165,3 @@ Aspose.Cells का उपयोग करते समय प्रदर्श
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/cells/net/)
 
 हमें उम्मीद है कि यह गाइड .NET के लिए Aspose.Cells का प्रभावी ढंग से उपयोग करने की आपकी क्षमता को बढ़ाएगा। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

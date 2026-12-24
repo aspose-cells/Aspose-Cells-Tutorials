@@ -47,10 +47,6 @@ title: Jak vyhodnocovat vzorce v C# – Kompletní průvodce Aspose.Cells
 url: /cs/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vyhodnocovat vzorce v C# – Kompletní průvodce Aspose.Cells
 
 Už jste se někdy zamysleli **jak vyhodnocovat vzorce** v tabulce bez otevření Excelu? Možná potřebujete generovat report na serveru, nebo stavíte datovou pipeline, která za běhu vytváří soubory Excel. Jinak řečeno, potřebujete spolehlivý způsob, jak programově počítat buňky.  
@@ -310,8 +306,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak implementovat pojmenované rozsahy vzorců v .NET pomocí Aspose.Cells pro automatizaci Excelu](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [Jak vytvořit a konfigurovat Excel sešity s Aspose.Cells .NET: krok‑za‑krokem průvodce](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Jak vytvořit a stylovat pojmenované rozsahy v Excelu pomocí Aspose.Cells .NET | krok‑za‑krokem průvodce](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Personalización de gráficos de Excel en Java con Aspose.Cells
 Los gráficos de Excel son esenciales para una visualización de datos eficaz. Este tutorial le guiará en la personalización de gráficos de Excel con **Aspose.Cells para Java**, centrándose en deshabilitar el ajuste de texto para mejorar la claridad de las etiquetas de datos.
 
@@ -152,11 +145,3 @@ La prueba gratuita incluye marcas de agua en los archivos de salida y un límite
 - **Foros de soporte**: [Soporte de Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Emprende tu camino hacia la personalización de gráficos de Excel con Aspose.Cells para Java y mejora tu forma de presentar datos. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

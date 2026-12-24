@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lijstobject opmaken in Excel met Aspose.Cells
 
 ## Invoering
@@ -113,11 +107,3 @@ Aspose.Cells biedt een verscheidenheid aan `TableStyleType` opties om tabellen t
 Absoluut! U kunt aangepaste formules instellen met behulp van de `ListColumn.TotalsCalculation` eigenschap om specifieke berekeningen toe te passen, zoals som, gemiddelde of aangepaste formules.
 ### Is het mogelijk om Excel-bestanden te automatiseren zonder dat Excel is geïnstalleerd?
 Ja, Aspose.Cells is een zelfstandige API waarvoor geen Microsoft Excel geïnstalleerd hoeft te zijn op de server of machine waarop de code wordt uitgevoerd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

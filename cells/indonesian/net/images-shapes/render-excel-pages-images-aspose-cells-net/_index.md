@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Render Halaman Excel sebagai Gambar dengan Aspose.Cells untuk .NET
 Dalam dunia yang digerakkan oleh data saat ini, menyajikan informasi dengan cara yang menarik secara visual sangatlah penting. Mengubah lembar Excel menjadi gambar meningkatkan keterbacaan dan aksesibilitas, sehingga ideal untuk berbagi laporan atau presentasi. Panduan lengkap ini akan menunjukkan kepada Anda cara merender halaman tertentu dari file Excel sebagai gambar menggunakan pustaka Aspose.Cells yang canggih untuk .NET.
 
@@ -168,11 +161,3 @@ Siap untuk memulai? Terapkan langkah-langkah ini dan lihat bagaimana langkah-lan
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

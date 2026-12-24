@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benoemde bereiken beheren in Excel
 
 ## Invoering
@@ -32,11 +26,3 @@ Soms raken benoemde bereiken verouderd of vervuilen ze je werkmap. Gelukkig maak
 Leer hoe je benoemde bereiken in Excel kopieert met Aspose.Cells voor .NET met onze gedetailleerde stapsgewijze handleiding. Perfect voor beginners.
 ### [Benoemd bereik in Excel verwijderen](./remove-named-range/)
 Leer hoe u benoemde bereiken in Excel verwijdert met Aspose.Cells voor .NET, met gedetailleerde, stapsgewijze instructies.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

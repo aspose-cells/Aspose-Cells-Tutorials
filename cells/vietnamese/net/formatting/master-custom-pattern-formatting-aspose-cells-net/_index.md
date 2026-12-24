@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Định dạng mẫu tùy chỉnh chính trong Aspose.Cells cho .NET: Cải thiện báo cáo Excel
 
 ## Giới thiệu
@@ -172,12 +165,3 @@ Hãy thử nghiệm các định dạng khác, khám phá các tùy chọn tích
 - [Bản dùng thử miễn phí và giấy phép tạm thời](https://releases.aspose.com/cells/net/)
 
 Chúng tôi hy vọng hướng dẫn này sẽ giúp bạn nâng cao khả năng sử dụng Aspose.Cells cho .NET một cách hiệu quả. Chúc bạn viết code vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

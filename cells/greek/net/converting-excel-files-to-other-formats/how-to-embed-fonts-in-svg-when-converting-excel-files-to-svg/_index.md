@@ -50,10 +50,6 @@ title: Πώς να ενσωματώσετε γραμματοσειρές σε SV
 url: /el/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενσωματώσετε γραμματοσειρές σε SVG κατά τη μετατροπή αρχείων Excel σε SVG και PowerPoint  
 
 Αν χρειάζεστε **ενσωμάτωση γραμματοσειρών σε SVG** κατά τη μετατροπή ενός βιβλίου εργασίας Excel, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε. Θα μάθετε επίσης πώς να **εξάγετε διάγραμμα Excel σε PowerPoint**, και πώς να **μετατρέψετε XLSX σε SVG** και **μετατρέψετε XLSX σε PPTX** με επεξεργάσιμα διαγράμματα.  
@@ -285,8 +281,3 @@ class ExcelExportDemo
 - [Πώς να μετατρέψετε διαγράμματα Excel σε SVG χρησιμοποιώντας Aspose.Cells για .NET (Οδηγός βήμα προς βήμα)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Convert Excel Chart To Svg Aspose Cells Net](/cells/german/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Convert Excel Chart To Svg Aspose Cells Net](/cells/french/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

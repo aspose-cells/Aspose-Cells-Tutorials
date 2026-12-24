@@ -43,10 +43,6 @@ title: إنشاء مصنف إكسل C# – دليل شامل مع Aspose.Cells
 url: /ar/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل Excel C# – دليل كامل مع Aspose.Cells
 
 هل احتجت يوماً إلى **إنشاء دفتر عمل Excel C#** من الصفر وتساءلت كيف يمكنك إدخال صيغ حية دون فتح Excel بنفسك؟ لست وحدك. سواء كنت تبني محرك تقارير، أو مولد فواتير، أو مجرد أتمتة معالجة البيانات، فإن إتقان كيفية **كتابة صيغ Excel** برمجياً يوفر ساعات من العمل اليدوي.
@@ -252,8 +248,3 @@ namespace ExcelAutomationDemo
 - [عرض الصيغ في Excel باستخدام Aspose.Cells .NET: دليل شامل لإدارة دفاتر العمل بفعالية](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
 - [كيفية إنشاء نطاقات مسماة على مستوى دفتر العمل في Excel باستخدام Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [أتمتة Excel باستخدام Aspose.Cells .NET: إنشاء دفتر عمل وإضافة روابط خارجية](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

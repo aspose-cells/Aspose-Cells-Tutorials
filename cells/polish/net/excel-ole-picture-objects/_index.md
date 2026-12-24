@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obiekty OLE i obrazy w programie Excel
 
 ## Wstęp
@@ -46,11 +40,3 @@ Dowiedz się, jak pozycjonować obrazy w programie Excel za pomocą Aspose.Cells
 Dowiedz się, jak proporcjonalnie pozycjonować obrazy w programie Excel za pomocą Aspose.Cells dla .NET. Uczyń swoje arkusze kalkulacyjne bardziej atrakcyjnymi wizualnie.
 ### [Komórka obrazu odniesienia w programie Excel](./reference-picture-cell-excel/)
 Dowiedz się, jak odwołać się do komórki obrazu w programie Excel za pomocą Aspose.Cells dla .NET dzięki temu samouczkowi krok po kroku. Ulepsz swoje arkusze kalkulacyjne.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

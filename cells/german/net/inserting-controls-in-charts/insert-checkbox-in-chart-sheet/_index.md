@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontrollkästchen in Diagrammblatt einfügen
 
 ## Einführung
@@ -149,11 +143,3 @@ Sie können Aspose.Cells von ihrem [Kauflink](https://purchase.aspose.com/buy).
 
 ### Wie erhalte ich Unterstützung, wenn Probleme auftreten?  
 Aspose bietet ein Support-Forum, in dem Sie Fragen stellen und Lösungen finden können. Schauen Sie sich deren [Support-Seite](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

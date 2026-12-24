@@ -22,10 +22,6 @@ title: स्मार्ट मार्कर्स के साथ वर्
 url: /hi/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smart Markers के साथ Workbook कैसे बनाएं – Aspose.Cells गाइड
 
 क्या आपने कभी सोचा है **how to create workbook** जो JSON स्रोत से डेटा स्वचालित रूप से भरता है? आप अकेले नहीं हैं—डेवलपर्स लगातार पूछते हैं कि कैसे मार्कर्स जोड़ें जो एरेज़ से मान निकालते हैं, विशेष रूप से जब Aspose.Cells के साथ काम किया जाता है। अच्छी खबर? एक बार जब आप स्मार्ट‑मार्कर अवधारणा को समझ लेते हैं तो यह काफी सरल है। इस ट्यूटोरियल में हम एक workbook बनाने, मार्कर्स जोड़ने, JSON एरे का उपयोग करने, और Aspose.Cells में स्मार्ट मार्कर्स को कॉन्फ़िगर करने के चरणों से गुजरेंगे ताकि आप तुरंत Excel फ़ाइलें जेनरेट कर सकें।
@@ -202,8 +198,3 @@ class SmartMarkerDemo
 कोड को चलाएँ, JSON को बदलें, और अतिरिक्त मार्कर्स के साथ प्रयोग करें। जब आप इन बिल्डिंग ब्लॉक्स में निपुण हो जाएंगे, तो जटिल Excel रिपोर्ट बनाना आसान हो जाएगा। सवाल हैं या कोई शानदार उपयोग‑केस साझा करना चाहते हैं? नीचे टिप्पणी छोड़ें—हैप्पी कोडिंग!
 
 ![Aspose.Cells में स्मार्ट मार्कर्स के साथ workbook बनाने का आरेख](https://example.com/images/create-workbook-smart-markers.png "Aspose.Cells स्मार्ट मार्कर्स के साथ workbook कैसे बनाएं")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här uppdaterar du kapslade pivottabeller med Aspose.Cells för .NET
 
 ## Introduktion
@@ -150,12 +143,3 @@ Besök [officiell dokumentation](https://reference.aspose.com/cells/net/) eller 
 - **Gratis provperiod**: [Kom igång](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens**: [Begär här](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Delta i diskussioner](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

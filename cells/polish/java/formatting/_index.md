@@ -5,13 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Samouczki formatowania i stylizacji w programie Excel dla Aspose.Cells Java
 
 Dowiedz się, jak tworzyć profesjonalnie stylizowane dokumenty Excela dzięki naszym samouczkom dotyczącym formatowania Aspose.Cells Java. Te szczegółowe przewodniki pokazują, jak stosować i zarządzać stylami komórek, wdrażać reguły formatowania warunkowego, pracować z kolorami i motywami oraz kontrolować formaty liczb dla różnych typów danych. Każdy samouczek zawiera działające przykłady kodu Java, które pokazują, jak tworzyć atrakcyjne wizualnie arkusze kalkulacyjne ze spójnym formatowaniem, które zwiększają czytelność i prezentację danych.
@@ -22,7 +15,6 @@ Dowiedz się, jak tworzyć profesjonalnie stylizowane dokumenty Excela dzięki n
 - Implementacja krok po kroku z kompletnymi przykładami kodu
 - Najlepsze praktyki i techniki optymalizacji
 - Rozwiązania typowych problemów z formatowaniem
-
 
 ## Dostępne samouczki
 
@@ -269,11 +261,3 @@ Dowiedz się, jak programowo ustawiać własne formaty liczb w arkuszach Excel p
 ### [Jak utworzyć skorzyt Excela z formatem waluty i pogrubioną czcionką w Javie](./how-to-create-excel-workbook-with-currency-format-and-bold-f/)
 
 ### [Jak utworzyć skoroszyt Excela z datami japońskich er w Javie](./how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

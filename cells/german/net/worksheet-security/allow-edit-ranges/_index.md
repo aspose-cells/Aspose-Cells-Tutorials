@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erlauben Sie Benutzern, Bereiche im Arbeitsblatt mit Aspose.Cells zu bearbeiten
 
 ## Einführung
@@ -106,11 +100,3 @@ Absolut. Jeder `ProtectedRange` kann über ein eigenes, eindeutiges Passwort ver
 Wenn Sie keine bearbeitbaren Bereiche definieren, ist das gesamte Arbeitsblatt nach dem Schutz nicht mehr bearbeitbar.
 ### Ist der geschützte Bereich für andere Benutzer sichtbar?
 Nein, der Schutz ist intern. Benutzer werden nur dann zur Eingabe eines Passworts aufgefordert, wenn sie versuchen, den geschützten Bereich zu bearbeiten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

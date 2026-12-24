@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tải và in sổ làm việc Excel dưới dạng TIFF bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -180,12 +173,3 @@ Hãy thử triển khai các giải pháp này ngay hôm nay và xem chúng có 
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy thoải mái liên hệ trên diễn đàn nếu bạn có thêm câu hỏi hoặc cần trợ giúp về Aspose.Cells cho .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение интервала между символами в формах Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -180,11 +173,3 @@ wb.save(outDir + "/CCSpacing_out.xlsx", SaveFormat.XLSX);
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Сделайте следующий шаг в освоении Aspose.Cells для Java и откройте новые возможности в работе с файлами Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

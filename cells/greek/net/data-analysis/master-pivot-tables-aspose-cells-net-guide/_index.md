@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Κύριοι Συγκεντρωτικοί Πίνακες στο .NET χρησιμοποιώντας το Aspose.Cells: Ένας Πλήρης Οδηγός
 
 ## Εισαγωγή
@@ -193,12 +186,3 @@ wb.Save(outputDir + "/outputSpecifyAbsolutePositionOfPivotItem.xlsx");
 ## Πόροι
 - **Απόδειξη με έγγραφα:** [Αναφορά Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Λήψη:** [Aspose.Cells για .NET](https://www.nuget.org/packages/Aspose.Cells/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

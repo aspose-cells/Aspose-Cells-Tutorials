@@ -37,10 +37,6 @@ title: Δημιουργία αρχείου Excel προγραμματιστικ�
 url: /el/net/excel-file-handling/create-excel-file-programmatically-in-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία αρχείου Excel προγραμματιστικά σε C# – οδηγός
 
 Αν χρειάζεστε **να δημιουργήσετε αρχείο Excel προγραμματιστικά**, μπορείτε να το κάνετε με λίγες γραμμές κώδικα C#. Αυτός ο οδηγός σας δείχνει πώς να δημιουργήσετε ένα βιβλίο εργασίας Excel με Aspose.Cells, να αναλύσετε μια ημερομηνία ιαπωνικής εποχής χρησιμοποιώντας **προσαρμοσμένη μορφή DateTime.ParseExact**, να γράψετε αυτήν την ημερομηνία σε κελί φύλλου εργασίας και, τέλος, **να αποθηκεύσετε το αρχείο Excel σε στυλ C#**. Στο τέλος θα έχετε ένα έτοιμο *.xlsx* αρχείο που περιέχει μια σωστά μετατρεπόμενη Γρηγοριανή ημερομηνία.
@@ -199,17 +195,10 @@ class Program
 
 ---
 
-
 ## Τι θα πρέπει να μάθετε στη συνέχεια;
-
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

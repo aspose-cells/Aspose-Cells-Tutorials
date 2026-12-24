@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握 .NET 中的 Excel 文件管理
 
 ## 介绍
@@ -153,11 +146,3 @@ Aspose.Cells for .NET 可用于各种实际场景，例如：
 - **免费试用**：立即开始免费试用 [Aspose 版本](https://releases.aspose.com/cells/net/)
 - **临时执照**：通过以下方式申请临时许可证 [Aspose临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持和社区论坛**：参与讨论并获得支持 [Aspose 论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

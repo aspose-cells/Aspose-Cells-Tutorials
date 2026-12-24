@@ -24,10 +24,6 @@ title: Excel Çalışma Kitabı Oluşturma C# – Lambda, SEQUENCE ve EXPAND Reh
 url: /tr/net/formulas-functions/create-excel-workbook-c-lambda-sequence-expand-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Kitabı Oluşturma C# – Lambda, SEQUENCE & EXPAND Rehberi
 
 Otomatik bir rapor için **Excel çalışma kitabı C#** oluşturmanız gerektiğinde, hangi API çağrılarını kullanacağınızdan emin olmadınız mı? Tek başınıza değilsiniz—birçok geliştirici, programatik Excel oluşturma konusuna ilk adım attıklarında aynı engelle karşılaşıyor. Bu rehberde, yeni **SEQUENCE fonksiyonu Excel**'den güçlü **LAMBDA fonksiyonu Excel**'e ve hatta **expand array Excel** sonuçlarını nasıl genişleteceğinize kadar her şeyi kapsayan tam, çalıştırılabilir bir örnek göreceksiniz.  
@@ -206,8 +202,3 @@ Ve *NewFunctions.xlsx* dosyasını açtığınızda aynı sayıların ilk dört 
 
 - **Dosya yerine bir akışa (stream) kaydetmek?**  
   `work
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Låsa upp och låsa Excel-celler med Aspose.Cells för Java
 
 ## Introduktion
@@ -195,11 +188,3 @@ Utforska ytterligare funktioner i Aspose.Cells-biblioteket för att förbättra 
 - **Gratis provperiod**: [Kom igång med gratis provperiod](https://releases.aspose.com/cells/java/)
 - **Tillfällig licens**: [Ansök om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose Supportforum](https://forum.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

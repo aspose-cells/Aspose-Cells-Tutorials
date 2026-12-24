@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando las operaciones con archivos de Excel en .NET con Aspose.Cells
 
 ## Introducción
@@ -135,12 +128,3 @@ Con esta guía, ha descubierto el potencial para cargar y guardar archivos de Ex
 - **Prueba gratuita**: [Descargar versión de prueba](https://releases.aspose.com/cells/net/)
 - **Licencia temporal**: [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte**: [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

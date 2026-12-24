@@ -41,10 +41,6 @@ title: How to Delete Table Header in Excel with Java – Full Guide
 url: /java/spreadsheet-automation/how-to-delete-table-header-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Delete Table Header in Excel with Java – Full Guide
 
 **How to delete table header in Excel using Java** is a question that pops up a lot when you start automating spreadsheets. Maybe you’re generating a report and the default header is just noise, or perhaps you need to **delete multiple rows Excel** to purge stale data. Whatever the case, you’ll find a clear path forward right here, and we’ll even show you how to **remove first data row** without breaking the table structure.
@@ -233,17 +229,10 @@ Workbook saved as sample_modified.xlsx
 
 If the library refuses to delete the header, you’ll see the fallback message instead, but the program will still finish gracefully
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Efficient Row Management in Excel using Aspose.Cells for Java: Insert and Delete Rows](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [How to Remove Blank Rows from Excel Files using Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

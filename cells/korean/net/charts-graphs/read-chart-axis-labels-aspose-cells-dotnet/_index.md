@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 차트 축 레이블을 읽는 방법
 
 ## 소개
@@ -164,11 +157,3 @@ Aspose.Cells를 사용하여 효율적인 .NET 메모리 관리를 위한 모범
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 지금 Aspose.Cells로 여정을 시작하고 .NET에서 Excel 파일을 조작하는 잠재력을 열어보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

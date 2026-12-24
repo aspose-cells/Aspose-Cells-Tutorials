@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wstawiać obrazy do nagłówków i stopek za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -183,11 +176,3 @@ Kolejne kroki obejmują eksperymentowanie z różnymi konfiguracjami nagłówka/
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Ten kompleksowy przewodnik powinien wyposażyć Cię w wiedzę, aby pewnie używać Aspose.Cells dla .NET w swoich projektach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

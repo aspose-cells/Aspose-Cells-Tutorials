@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel 차트 데이터 소스 변경
 
 ## 소개
@@ -175,11 +168,3 @@ wb.Save(outputDir + "/outputWorkbook.xlsx", SaveFormat.Xlsx);
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 다음 리소스를 탐색하여 Aspose.Cells에 대한 이해도를 높이고 프로젝트에서 적용해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

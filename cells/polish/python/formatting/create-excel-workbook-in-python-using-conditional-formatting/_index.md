@@ -35,10 +35,6 @@ title: Utwórz skoroszyt Excel w Pythonie przy użyciu formatowania warunkowego
 url: /pl/python/formatting/create-excel-workbook-in-python-using-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie skoroszytu Excel w Pythonie z formatowaniem warunkowym
 
 Jeśli potrzebujesz **create Excel workbook python** skryptów, które automatycznie podświetlają daty, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Zobaczysz, jak **ustawić kolor tła komórki**, dodać regułę „Wczoraj” i zapisać plik — wszystko przy użyciu Aspose.Cells for Python.
@@ -252,8 +248,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Excel Automation with Aspose.Cells .NET&#58; Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

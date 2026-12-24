@@ -38,10 +38,6 @@ title: Создать SmartMarker книги Excel – Заполнить к
 url: /ru/java/templates-reporting/create-workbook-smartmarker-populate-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Workbook SmartMarker – Заполнение Excel Workbook
 
 Когда‑то вам нужно было **создать workbook smartmarker**‑логику, но вы не знали, с чего начать? Вы не одиноки — многие разработчики сталкиваются с этим препятствием, пытаясь генерировать Excel‑файлы «на лету». Хорошая новость? Всё довольно просто, как только вы поймёте две основные идеи: инициализировать рабочую книгу, поддерживающую SmartMarker, и затем передать ей данные, чтобы *заполнить excel workbook* ячейки автоматически.
@@ -174,8 +170,3 @@ SmartMarker работает с *шаблонами* — строками, со�
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Create an Excel Workbook with a Button using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

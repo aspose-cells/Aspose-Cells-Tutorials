@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.Cells Java: Agregar imágenes y fórmulas en libros de Excel
 
 ## Introducción
@@ -301,11 +294,3 @@ workbook.save(outDir + "IPCellReference_out.xlsx");
 
 - Asegúrese de que el código sea limpio y modular para facilitar el mantenimiento.
 - Actualice periódicamente Aspose.Cells para aprovechar las últimas funciones y mejoras de rendimiento.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

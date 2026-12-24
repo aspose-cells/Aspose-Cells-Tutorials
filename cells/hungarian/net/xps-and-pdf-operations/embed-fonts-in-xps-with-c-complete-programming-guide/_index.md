@@ -32,10 +32,6 @@ title: Betűtípusok beágyazása XPS-be C#-val – Teljes programozási útmuta
 url: /hu/net/xps-and-pdf-operations/embed-fonts-in-xps-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűkészletek beágyazása XPS-be C#‑al – Teljes programozási útmutató
 
 Szüksége volt már **betűkészletek beágyazására XPS‑be**, de nem tudta, mely API‑kapcsolókat kell beállítani? Nem egyedül van ezzel – sok fejlesztő ütközik ebbe a falba PDF‑ vagy más dokumentumok XPS formátumba exportálásakor. A jó hír? Néhány C#‑s sorral és a megfelelő beállításokkal beágyazhatja a betűkészleteket az XPS fájlba, és garantálhatja a konzisztens megjelenítést mindenhol.
@@ -220,8 +216,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Export Excel to XPS with Aspose.Cells .NET](/cells/english/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Render Excel to PNG, TIFF, PDF with Custom Fonts in .NET Using Aspose.Cells](/cells/english/net/workbook-operations/render-excel-custom-fonts-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

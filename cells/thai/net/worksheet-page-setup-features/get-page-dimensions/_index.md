@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับขนาดหน้าของเวิร์กชีต
 
 ## การแนะนำ
@@ -85,11 +79,3 @@ Console.WriteLine("PaperLetter: " + sheet.PageSetup.PaperWidth + "x" + sheet.Pag
 แม้ว่า Aspose.Cells จะไม่มีการแสดงตัวอย่างแบบกราฟิก แต่คุณสามารถตั้งค่าเค้าโครงและใช้การแสดงตัวอย่างก่อนพิมพ์ใน Excel ได้โดยผ่านโปรแกรม
 ### ฉันจะติดตั้ง Aspose.Cells สำหรับ .NET ได้อย่างไร?  
 คุณสามารถติดตั้ง Aspose.Cells โดยใช้ตัวจัดการแพ็กเกจ NuGet ใน Visual Studio หรือดาวน์โหลด DLL จาก [หน้าดาวน์โหลด Aspose.Cells](https://releases-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

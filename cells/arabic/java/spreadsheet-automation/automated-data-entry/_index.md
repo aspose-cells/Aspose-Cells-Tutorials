@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدخال البيانات الآلي
-
 
 في عالمنا اليوم الذي يعتمد على البيانات، يُعدّ إدخال البيانات بكفاءة أمرًا بالغ الأهمية للشركات. فالإدخال اليدوي للبيانات لا يستهلك الوقت فحسب، بل يزيد أيضًا من خطر الأخطاء. وللتغلب على هذه التحديات، سنستكشف كيفية أتمتة إدخال البيانات باستخدام Aspose.Cells for Java، وهي واجهة برمجة تطبيقات Java فعّالة للعمل مع ملفات Excel.
 
@@ -117,11 +110,3 @@ validation.setFormula2("100");
    يمكنك استكشاف الوثائق في [https://reference.aspose.com/cells/java/](https://reference.aspose.com/cells/java/).
 
 الآن لديك المعرفة والأدوات اللازمة لأتمتة إدخال البيانات بفعالية باستخدام Aspose.Cells لجافا. ابدأ بتحسين عمليات معالجة بياناتك ورفع كفاءة أعمالك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

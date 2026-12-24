@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ tự động hóa Excel: Tạo sổ làm việc và thêm ListBox bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -207,12 +200,3 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy thử áp dụng những khái ni�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình làm chủ khả năng tự động hóa Excel với Aspose.Cells cho .NET ngay hôm nay!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

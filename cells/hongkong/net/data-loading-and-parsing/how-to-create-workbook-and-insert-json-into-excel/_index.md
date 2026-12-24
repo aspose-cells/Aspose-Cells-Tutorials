@@ -22,10 +22,6 @@ title: 如何建立工作簿並將 JSON 插入 Excel
 url: /zh-hant/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何建立 Workbook 並將 JSON 插入 Excel
 
 有沒有想過 **如何建立 workbook**，讓它已經包含您需要的資料，而不必手動複製貼上列？或許您有來自 Web 服務的 JSON 負載，想要立即在 Excel 工作表中看到它。在本教學中，我們將一步步說明——**如何建立 workbook**、將 JSON 載入 Excel，甚至微調 SmartMarker 選項，使陣列呈現符合您的預期。
@@ -208,8 +204,3 @@ namespace JsonToExcelDemo
 有任何問題或想分享的酷炫使用案例嗎？在下方留言，我們一起討論。祝開發愉快！  
 
 ![如何建立 workbook 示意圖](workbook-json.png){alt="如何建立 workbook 範例"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

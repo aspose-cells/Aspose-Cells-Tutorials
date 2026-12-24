@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sécurité des fichiers Excel : charger et valider les mots de passe avec Aspose.Cells pour .NET
 ## Introduction
 Dans l'environnement actuel axé sur les données, la sécurisation des informations sensibles est cruciale. Qu'il s'agisse de gérer des rapports financiers ou des documents de projet confidentiels, la protection de vos fichiers Excel contre les accès non autorisés est primordiale. Ce tutoriel vous guide dans le chargement de classeurs Excel chiffrés et la validation des mots de passe avec Aspose.Cells pour .NET afin de renforcer la sécurité en toute transparence.
@@ -122,11 +115,3 @@ Prêt à mettre en œuvre ces techniques ? Essayez-les dès aujourd'hui et renf
 - **Essai gratuit**: [Essayez Aspose.Cells gratuitement](https://releases.aspose.com/cells/net/)
 - **Permis temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

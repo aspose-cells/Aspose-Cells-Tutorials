@@ -24,10 +24,6 @@ title: Táblázat létrehozása tartományból C#‑ban – Teljes Aspose.Cells 
 url: /hu/net/tables-and-lists/create-table-from-range-in-c-complete-aspose-cells-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat létrehozása tartományból C#‑ban – Teljes Aspose.Cells útmutató
 
 Valaha szükséged volt már **create table from range** C#‑ban, de nem tudtad, hogyan alakíts egy egyszerű adatblokkot egy teljes funkcionalitású Excel‑táblává? Nem vagy egyedül. Akár jelentéseket automatizálsz, pontszámlákat generálsz, vagy csak megtisztítod az adatokat a további elemzéshez, ennek a kis trükknek a elsajátítása rengeteg kézi munkát takaríthat meg.
@@ -224,8 +220,3 @@ Ezután érdemes lehet felfedezni:
 Nyugodtan kísérletezz különböző adatkészletekkel, táblastílusokkal vagy akár több munkalappal. Az API elég rugalmas ahhoz, hogy bármilyen feladatot kezeljen, legyen az egy apró pontszámláló vagy egy hatalmas pénzügyi főkönyv.
 
 Van kérdésed vagy elakadtál? Hagyj egy megjegyzést alább, vagy írj nekem a GitHubon. Boldog kódolást, és élvezd a nyers tartományok kifinomult Excel‑táblákká alakítását!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

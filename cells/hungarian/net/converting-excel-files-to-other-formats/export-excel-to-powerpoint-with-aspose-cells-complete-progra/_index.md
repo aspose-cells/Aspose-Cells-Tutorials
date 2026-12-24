@@ -70,10 +70,6 @@ title: Excel exportálása PowerPointba az Aspose.Cells segítségével – telj
 url: /hu/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-with-aspose-cells-complete-progra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel exportálása PowerPointba Aspose.Cells segítségével – teljes programozási útmutató
 
 Ha programozott módon **Excel-t szeretne exportálni PowerPointba**, ez az útmutató pontosan megmutatja, hogyan teheti ezt meg az Aspose.Cells for .NET segítségével. Emellett megtanulja, hogyan **számítsa ki az Excel képleteket kódból**, hogyan másolja a kimutatásokat a definíciók elvesztése nélkül, és hogyan használja az új Office‑365 EXPAND függvényt dinamikus tömbökhöz.
@@ -221,7 +217,6 @@ Nyugodtan kísérletezzen különböző tartományokkal, fedezze fel a többi Of
 
 ---
 
-
 ## Mit érdemes következőként megtanulni?
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
@@ -229,8 +224,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Excel adat exportálás automatizálása Aspose.Cells for .NET‑vel: Lépésről‑lépésre útmutató](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
 - [Excel diagramok exportálása PDF-be Aspose.Cells for .NET‑vel: Lépésről‑lépésre útmutató](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Excel cellák exportálása képként Aspose.Cells .NET‑vel: Lépésről‑lépésre útmutató](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

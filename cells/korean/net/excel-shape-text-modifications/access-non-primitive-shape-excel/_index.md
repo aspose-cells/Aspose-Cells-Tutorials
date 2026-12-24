@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 기본이 아닌 모양에 액세스
 
 ## 소개
@@ -128,11 +122,3 @@ Visual Studio의 NuGet 패키지 관리자를 통해 설치하거나 해당 사�
 Aspose.Cells는 컴퓨터에 Excel을 설치하지 않고도 Excel 스프레드시트를 프로그래밍 방식으로 조작할 수 있는 강력한 기능을 제공합니다.
 ### Aspose.Cells에 대한 지원은 어디에서 찾을 수 있나요?
 Aspose 커뮤니티 포럼에서 도움과 지원을 받을 수 있습니다. [여기](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Como usar SEQUENCE em C# – Criar pasta de trabalho do Excel
 url: /pt/net/formulas-functions/how-to-use-sequence-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como usar SEQUENCE em C# – Criar Pasta de Trabalho Excel
 
 Já se perguntou **como usar SEQUENCE** para gerar uma lista de números em uma planilha Excel a partir de C#? Você não está sozinho. Seja construindo um painel de relatórios, alimentando uma grade de dados, ou apenas precisando de uma maneira rápida de gerar IDs, dominar esse truque economiza tempo de lidar com loops.
@@ -256,8 +252,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Como criar e configurar pastas de trabalho Excel com Aspose.Cells .NET: Um guia passo a passo](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Como criar e salvar arquivos Excel com Aspose.Cells para .NET: Um guia completo](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Como criar e estilizar pastas de trabalho Excel usando Aspose.Cells para .NET (Guia 2023)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

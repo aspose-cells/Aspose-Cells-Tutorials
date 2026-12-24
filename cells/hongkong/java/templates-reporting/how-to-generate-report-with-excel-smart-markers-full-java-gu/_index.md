@@ -51,10 +51,6 @@ title: 如何使用 Excel 智慧標記生成報告 – 完整 Java 指南
 url: /zh-hant/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Excel Smart Markers 產生報告 – 完整 Java 指南
 
 有沒有想過 **如何產生報告** 從 Excel 範本，而不必寫上千行迴圈程式碼？你並不孤單。許多開發人員在需要從資料庫提取資料、填入主從工作簿，且仍保持版面精緻時，常會卡關。
@@ -291,8 +287,3 @@ Smart Markers 會遵循儲存格現有的格式。若範本中 B 欄已設定為
 - [如何使用 Aspose.Cells for Java 自動化 Excel Smart Markers](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [使用 Aspose.Cells 與 Smart Markers 填充 Excel 資料](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [如何使用 Aspose.Cells for Java 在 Excel 中建立樞紐分析表：完整指南](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Создать новую книгу – Как скопировать л
 url: /ru/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать новую книгу – копировать лист и сводную таблицу в C#
 
 Когда‑то вам нужно **создать новую книгу**, содержащую готовую сводную таблицу без её воссоздания с нуля? Вы не одиноки. Во многих сценариях отчётности у вас есть основной файл (`src.xlsx`) со сложной сводкой, и вы хотите отправить чистую копию (`dest.xlsx`) клиенту или в другую систему. Хорошая новость? Это можно сделать всего в две строки C# — и в этом руководстве мы покажем, как именно.
@@ -254,8 +250,3 @@ namespace CopyPivotDemo
 - Погрузиться в `WorkbookDesigner` от Aspose.Cells для генерации отчётов на основе шаблонов.
 
 Попробуйте, измените пути и убедитесь, как легко доставлять чистые, готовые к использованию книги со сводными таблицами. Есть вопросы о особых случаях или лицензировании? Оставляйте комментарий ниже, и счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

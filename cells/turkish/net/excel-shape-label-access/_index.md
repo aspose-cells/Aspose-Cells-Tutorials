@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Şekil ve Etiket Erişimi
 
 ## giriiş
@@ -36,11 +30,3 @@ Mekanizma basittir. Doğru kod parçacıklarıyla, bu belirlemeyi zahmetsizce na
 Aspose.Cells for .NET kullanarak Excel'de OLE Nesne etiketlerine nasıl erişeceğinizi ve bunları nasıl değiştireceğinizi öğrenin. Kod örnekleri içeren basit kılavuz.
 ### [Excel'de Şeklin Akıllı Sanat olup olmadığını belirleme](./determine-smart-art-shape-excel/)
 Bu adım adım kılavuzla .NET için Aspose.Cells'i kullanarak Excel'deki bir şeklin Akıllı Sanat olup olmadığını kolayca kontrol etmeyi öğrenin. Excel görevlerini otomatikleştirmek için mükemmeldir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

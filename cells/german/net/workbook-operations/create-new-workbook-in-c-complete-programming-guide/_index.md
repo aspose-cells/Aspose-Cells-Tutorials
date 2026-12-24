@@ -23,10 +23,6 @@ title: Neues Arbeitsbuch in C# erstellen – Vollständiger Programmierleitfaden
 url: /de/net/workbook-operations/create-new-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Neues Arbeitsbuch in C# – Vollständiger Programmierleitfaden
 
 Haben Sie jemals **ein neues Arbeitsbuch** in C# erstellen müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein. Egal, ob Sie eine Reporting‑Pipeline automatisieren oder einfach nur mit Excel‑Formeln im Code spielen, die Fähigkeit, ein Arbeitsbuch zu erzeugen, Formeln wie `EXPAND` oder `COT` einzufügen und dann **das Arbeitsbuch in eine Datei zu speichern**, ist eine Kernkompetenz für jeden .NET‑Entwickler.
@@ -176,8 +172,3 @@ Sie wissen jetzt, **wie man neue Arbeitsbuch‑Objekte** in C# erstellt, die Lei
 Experimentieren Sie gern: ändern Sie die Array‑Werte, passen Sie den Winkel an oder schreiben Sie das Ergebnis in ein anderes Blatt. Der Himmel ist die Grenze, wenn Sie C# mit der modernen Formelmotor von Excel kombinieren.
 
 Viel Spaß beim Coden und möge Ihre Tabellen immer korrekt berechnen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

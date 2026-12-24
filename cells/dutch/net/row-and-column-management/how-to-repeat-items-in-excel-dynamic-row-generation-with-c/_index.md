@@ -22,10 +22,6 @@ title: Hoe items in Excel te herhalen – Dynamische rijgeneratie met C#
 url: /nl/net/row-and-column-management/how-to-repeat-items-in-excel-dynamic-row-generation-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe items in Excel te herhalen – Dynamische rijgeneratie met C#
 
 Heb je je ooit afgevraagd **hoe je items in Excel kunt herhalen** zonder handmatig rijen te kopiëren? Misschien heb je een lijst met bestellingen, elk met meerdere regelitems, en heb je een nette werkblad nodig dat automatisch uitbreidt. In deze tutorial zie je precies dat: we genereren Excel‑rijen dynamisch en **vullen een Excel‑template C#** met behulp van de krachtige Smart Marker‑functie van Aspose.Cells.
@@ -231,8 +227,3 @@ Wat nu? Probeer totalen toe te voegen, conditionele opmaak, of dezelfde data naa
 Als je deze gids nuttig vond, geef hem een ster op GitHub, deel hem met teamgenoten, of laat een reactie achter hieronder. Veel plezier met coderen, en geniet van de kracht van geautomatiseerde Excel‑generatie! 
 
 ![Schermafbeelding van gegenereerde Excel‑rijen die laten zien hoe items in Excel te herhalen](/images/repeat-items-excel.png "hoe items in Excel te herhalen")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

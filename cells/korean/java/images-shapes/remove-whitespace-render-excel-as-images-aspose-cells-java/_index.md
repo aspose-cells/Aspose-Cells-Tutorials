@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 공백 제거 및 Excel 시트 이미지 렌더링
 
 ## 소개
@@ -191,11 +184,3 @@ A2: 각 시트는 기본적으로 개별 이미지로 렌더링됩니다. 필요
 
 **질문 3: Java용 Aspose.Cells에서 지원되는 이미지 형식은 무엇입니까?**
 A3: 지원되는 포맷으로는 EMF, PNG, JPEG, BMP, GIF가 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

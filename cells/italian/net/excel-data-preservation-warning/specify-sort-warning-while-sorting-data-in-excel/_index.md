@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specificare l'avviso di ordinamento durante l'ordinamento dei dati in Excel
 
 ## Introduzione
@@ -153,11 +147,3 @@ Assolutamente! Puoi provare la prova gratuita. [Qui](https://releases.aspose.com
 
 ### Come posso ottenere supporto per Aspose.Cells?  
 Puoi ottenere assistenza su [Forum di supporto di Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

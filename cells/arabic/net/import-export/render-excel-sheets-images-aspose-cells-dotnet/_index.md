@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية عرض جداول بيانات Excel كصور باستخدام Aspose.Cells .NET لتصور البيانات بسلاسة
 
 في عالمنا اليوم الذي يعتمد على البيانات، يُعدّ توصيل الأفكار من مجموعات البيانات المعقدة بفعالية أمرًا بالغ الأهمية. تُسهّل التمثيلات المرئية للبيانات، مثل المخططات والصور، عرض النتائج. إذا كنت تعمل على ملفات Excel في تطبيقات .NET وتحتاج إلى طريقة سلسة لتحويل أوراق العمل إلى صور، فهذا البرنامج التعليمي مُصمّم لك. سنستكشف هنا كيفية استخدام Aspose.Cells لـ .NET لعرض أوراق Excel كصور مع خيارات قابلة للتخصيص.
@@ -216,11 +209,3 @@ sr.ToImage(0, "YOUR_OUTPUT_DIRECTORY/outputRenderingSlicer.png");
 - **نسخة تجريبية مجانية:** [تجارب مجانية لـ Aspose](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة:** [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى Aspose لـ .Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la zone d'impression Excel
 
 ## Introduction
@@ -123,11 +117,3 @@ Une documentation complète est disponible sur le [Site de documentation Aspose.
 
 ### Comment puis-je obtenir de l'aide pour Aspose.Cells ?
 Pour toute question ou problème, vous pouvez nous contacter au [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

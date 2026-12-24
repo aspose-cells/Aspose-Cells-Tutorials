@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programový tisk nadpisů v Excelu
 
 ## Zavedení
@@ -79,11 +73,3 @@ I když můžete Aspose.Cells používat s bezplatnou zkušební verzí, pro dlo
 Můžete se připojit k fóru podpory [zde](https://forum.aspose.com/c/cells/9) pro všechny vaše dotazy a potřeby řešení problémů.
 ### Lze Aspose.Cells použít s jinými programovacími jazyky?  
 Ano, Aspose.Cells nabízí verze pro Javu, Python a další jazyky, což umožňuje všestranný vývoj napříč platformami.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

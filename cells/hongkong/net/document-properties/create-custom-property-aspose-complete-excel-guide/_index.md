@@ -45,10 +45,6 @@ title: 建立自訂屬性 Aspose – 完整 Excel 指南
 url: /zh-hant/net/document-properties/create-custom-property-aspose-complete-excel-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立自訂屬性 Aspose – 完整 Excel 指南
 
 有沒有想過如何在不使用 VBA 的情況下 **create custom property aspose** 為 Excel 工作簿建立自訂屬性？你並不孤單。在許多報表情境中，你需要在工作表上標記一個 *ReportId* 或其他直接存於檔案內的中繼資料。幸好 Aspose.Cells 讓這變得非常簡單，在本教學中，你將會看到如何 **add custom property excel**、**retrieve custom property value**，甚至在幾行 C# 程式碼中 **read excel file aspose**。
@@ -191,8 +187,3 @@ After reload – ReportId: 12345
 - [Excel 工作簿自訂屬性管理 (使用 Aspose.Cells .NET)](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [使用 Aspose.Cells 將 Excel 儲存為自訂分隔符的文字檔](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Excel 工作簿屬性管理 Aspose Cells .NET](/cells/hindi/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

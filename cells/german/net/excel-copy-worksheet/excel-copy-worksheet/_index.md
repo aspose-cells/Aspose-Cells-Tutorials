@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsblatt kopieren
 
 ## Einführung
@@ -134,11 +128,3 @@ Ja, um Wasserzeichen zu vermeiden und das volle Potenzial der Bibliothek auszusc
 
 ### Kann ich Aspose.Cells auf .NET Core ausführen?
 Ja, Aspose.Cells ist vollständig mit .NET Framework und .NET Core kompatibel und somit vielseitig für plattformübergreifende Anwendungen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

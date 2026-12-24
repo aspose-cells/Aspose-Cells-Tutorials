@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية دمج أوراق العمل في Excel باستخدام Aspose.Cells لـ .NET: دليل شامل
 
 ## مقدمة
@@ -169,12 +162,3 @@ Console.WriteLine("CombineMultipleWorksheetsSingleWorksheet executed successfull
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك مع Aspose.Cells لـ .NET اليوم واكتشف الإمكانات الكاملة لأتمتة Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

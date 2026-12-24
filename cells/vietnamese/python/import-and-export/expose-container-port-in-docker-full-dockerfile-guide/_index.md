@@ -59,10 +59,6 @@ title: Mở Cổng Container trong Docker – Hướng Dẫn Dockerfile Toàn Di
 url: /vi/python/import-and-export/expose-container-port-in-docker-full-dockerfile-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mở Cổng Container trong Docker – Hướng Dẫn Dockerfile Đầy Đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **expose container port** khi đang container hoá một Python API chưa? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển đều gặp phải vấn đề này: ứng dụng chạy tốt trên máy local, nhưng khi chạy trong Docker, bên ngoài không thể truy cập được. Trong tutorial này, chúng ta sẽ đi qua một Dockerfile hoàn chỉnh không chỉ **expose container port** mà còn **set working directory docker**, **dockerfile copy app**, và **copy source into container**—tất cả những gì bạn cần để **dockerize python api** mà không gặp khó khăn.
@@ -288,17 +284,10 @@ Chúng ta đã bắt đầu với một Flask app đơn giản, chọn một bas
 - **Triển khai logging** tới stdout để Docker có thể thu thập.
 - **Bảo mật API** bằng HTTPS
 
-
 ## What Should You Learn Next?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, giúp bạn mở rộng các kỹ thuật đã học trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ và giải thích chi tiết từng bước để bạn có thể nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step-by-Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Copy Data in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

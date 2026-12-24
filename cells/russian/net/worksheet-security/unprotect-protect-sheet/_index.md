@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Снять защиту Защитить лист с помощью Aspose.Cells
 
 ## Введение
@@ -96,12 +90,3 @@ Aspose.Cells не предоставляет встроенную функцию
 Если пароль неверный, выдается исключение, предотвращающее несанкционированный доступ. Убедитесь, что предоставленный пароль совпадает с тем, который используется для защиты листа.
 ### Совместим ли Aspose.Cells с различными форматами файлов Excel?  
 Да, Aspose.Cells поддерживает различные форматы Excel, включая XLSX, XLS и XLSM, что обеспечивает гибкость в работе с различными типами файлов.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Export grafu jako obrázek – Kompletní průvodce převodem Excelu do W
 url: /cs/java/excel-import-export/export-chart-as-image-complete-guide-to-convert-excel-to-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export grafu jako obrázek – Kompletní průvodce převodem Excelu do Wordu
 
 Už jste se někdy zamýšleli, jak exportovat graf jako obrázek z sešitu Excel a vložit jej přímo do dokumentu Word? Nejste jediní – vývojáři se neustále ptají: „Jak exportovat graf z XLSX a vložit jej do DOCX bez ztráty kvality?“
@@ -223,8 +219,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod Excel grafu na obrázek pomocí Aspose.Cells .NET](/cells/english/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
 - [Jak vytvořit Excel graf s trendovou čarou a exportovat jej jako obrázek pomocí Aspose.Cells pro Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Převod Excel koláčového grafu na obrázek pomocí Aspose.Cells .NET: krok za krokem](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 22
 url: /net/setting-chart-appearance/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Setting Chart Appearance
 
 ## Introduction
@@ -52,11 +46,3 @@ Learn how to customize chart lines in Excel using Aspose.Cells for .NET with our
 Learn how to set titles and axes in charts using Aspose.Cells for .NET with this step-by-step guide, complete with code examples and tips.
 ### [how to preserve charts – preserve chart formatting in PowerPoint C#](./how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/)
 Learn how to preserve chart formatting in PowerPoint using C# with Aspose.Slides for .NET in this step-by-step guide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

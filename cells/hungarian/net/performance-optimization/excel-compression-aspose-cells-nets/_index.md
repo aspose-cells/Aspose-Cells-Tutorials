@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimalizálja az Excel fájlméretet az Aspose.Cells .NET tömörítési szintjeivel
 
 ## Bevezetés
@@ -184,12 +177,3 @@ A5: Természetesen, használjon szkripteket, vagy integrálja könnyedén a megl
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Emeld új szintre az Excel fájlkezelésedet az Aspose.Cells .NET segítségével, és élvezd a zökkenőmentes, optimalizált teljesítményt. Boldog kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

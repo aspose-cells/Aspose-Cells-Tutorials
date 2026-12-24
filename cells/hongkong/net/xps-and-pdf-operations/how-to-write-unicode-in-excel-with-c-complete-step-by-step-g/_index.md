@@ -22,10 +22,6 @@ title: 如何使用 C# 在 Excel 中寫入 Unicode – 完整逐步指南
 url: /zh-hant/net/xps-and-pdf-operations/how-to-write-unicode-in-excel-with-c-complete-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中使用 C# 寫入 Unicode – 完整逐步指南
 
 有沒有想過 **如何寫入 Unicode** 到 Excel 工作表而不抓狂？你並不是唯一的。開發人員經常需要在試算表中插入表情符號、特殊符號或特定語言的字元，而一般的 `Cell.Value = "😀"` 做法常因編碼不匹配而失敗。
@@ -202,8 +198,3 @@ worksheet.Cells["A1"].SetStyle(style);
 對其他 Unicode 符號、字型處理或批次轉換有任何問題嗎？歡迎在下方留言，祝開發愉快！
 
 ![如何在 Excel 中使用 C# 寫入 Unicode](/images/unicode-excel-csharp.png "Excel 中的 Unicode emoji 在儲存格 A1 的螢幕截圖")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

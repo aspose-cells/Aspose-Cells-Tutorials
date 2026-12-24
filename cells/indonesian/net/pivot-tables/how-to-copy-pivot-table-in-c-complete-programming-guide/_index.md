@@ -68,10 +68,6 @@ title: Cara Menyalin Pivot Table di C# – Panduan Pemrograman Lengkap
 url: /id/net/pivot-tables/how-to-copy-pivot-table-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyalin Pivot Table di C# – Panduan Pemrograman Lengkap
 
 Pernah bertanya-tanya **how to copy pivot table** dari satu file Excel ke file lain tanpa kehilangan model data yang mendasarinya? Anda tidak sendirian. Dalam banyak alur pelaporan, Anda perlu menduplikasi pivot table, mengirimkannya ke klien, atau menyimpannya dalam arsip—pada dasarnya setiap skenario di mana analisis yang sama berada di workbook yang berbeda.  
@@ -258,8 +254,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Mengubah Sumber Data Pivot Table Menggunakan Aspose.Cells untuk .NET | Panduan Analisis Data](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Cara Mengelola Kompatibilitas Pivot Table Excel dengan Aspose.Cells untuk .NET | Panduan Analisis Data](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
 - [Membuat Pivot Table di Excel Menggunakan Aspose.Cells untuk .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

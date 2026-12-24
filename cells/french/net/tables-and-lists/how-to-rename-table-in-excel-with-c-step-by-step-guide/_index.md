@@ -26,10 +26,6 @@ title: Comment renommer un tableau dans Excel avec C# – Guide étape par étap
 url: /fr/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment renommer une table dans Excel avec C# – Guide étape par étape
 
 Vous vous êtes déjà demandé **comment renommer une table** dans un classeur Excel de façon programmatique ? Peut‑être que vous automatisez un rapport mensuel et que le “Table1” par défaut ne convient pas. Bonne nouvelle : renommer une table est un jeu d’enfant avec C# et la bibliothèque Aspose.Cells.  
@@ -253,8 +249,3 @@ Nous avons couvert **comment renommer une table** dans Excel avec C# du début �
 Essayez‑le sur vos propres rapports — renommez par exemple une table “RawData” en quelque chose de plus orienté business, ou générez des noms à la volée selon le mois en cours. Le modèle s’adapte, que vous manipuliez une seule feuille ou une collection entière de classeurs.
 
 Si ce guide vous a été utile, explorez les sujets associés comme **comment ajouter une nouvelle table**, **comment supprimer une table**, ou **comment formater les styles de table programmatique**. Continuez d’expérimenter, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

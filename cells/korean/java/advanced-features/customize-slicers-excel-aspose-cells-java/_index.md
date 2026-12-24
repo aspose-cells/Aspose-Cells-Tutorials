@@ -79,10 +79,6 @@ url: /ko/java/advanced-features/customize-slicers-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java를 사용한 Excel 슬라이서 맞춤 설정 마스터
 
 ## 소개
@@ -323,11 +319,3 @@ Aspose.Cells for Java를 사용해 Excel 슬라이서 맞춤 설정을 마스터
 - [Java로 Excel 파일 저장 및 Aspose.Cells for Java를 사용한 슬라이서 업데이트](/cells/java/advanced-features/update-slicers-java-excel-aspose-cells/)
 - [Java에서 Aspose Cells를 사용해 Excel 워크북 새로 고치는 방법](/cells/java/calculation-engine/how-to-refresh-excel-workbooks-in-java-using-aspose-cells/)
 - [Aspose.Cells for Java 사용법 – Excel에 버튼 추가](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

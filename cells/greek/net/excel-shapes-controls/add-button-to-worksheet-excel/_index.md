@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη κουμπιού σε φύλλο εργασίας στο Excel
 
 ## Εισαγωγή
@@ -123,11 +117,3 @@ workbook.Save(dataDir + "book1.out.xls");
 Απολύτως! Μπορείτε να προσθέσετε όσα κουμπιά χρειάζεστε καλώντας το `AddButton` μέθοδος πολλές φορές.
 ### Μπορώ να προσαρμόσω περαιτέρω την εμφάνιση του κουμπιού;
 Ναι, μπορείτε να τροποποιήσετε πολλές ιδιότητες, όπως το χρώμα φόντου, το στυλ περιγράμματος και άλλα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

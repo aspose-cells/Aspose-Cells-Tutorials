@@ -70,12 +70,6 @@ url: /tr/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Akıllı İşaretçilerini Aspose.Cells for Java ile Otomatikleştirme
 
 ## Giriş
@@ -230,17 +224,8 @@ C: Aspose.Cells büyük dosyaları verimli bir şekilde işlese de, yalnızca ge
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.Cells for Java'da Ustalık: Excel Dosyalarını Verimli Yükleme ve Kaydetme](/cells/java/workbook-operations/aspose-cells-java-load-save-excel-files/)
 - [Aspose.Cells Java'da Ustalık: Excel Otomasyonu için Akıllı İşaretçiler ve Formüller Uygulama](/cells/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [Aspose.Cells Java ve Akıllı İşaretçiler Kullanarak Dinamik Excel Raporları Oluşturma](/cells/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

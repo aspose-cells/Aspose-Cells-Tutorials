@@ -47,10 +47,6 @@ title: ขยาย smart markers ของแผ่นงานใน C# สำ
 url: /th/net/smart-markers-dynamic-data/expand-worksheet-smart-markers-in-c-for-excel-templates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ขยายตัวบ่งชี้อัจฉริยะของแผ่นงานใน C# สำหรับเทมเพลต Excel
 
 หากคุณต้องการ **ขยายตัวบ่งชี้อัจฉริยะของแผ่นงาน** ในแอปพลิเคชัน C# คู่มือนี้จะแสดงให้คุณเห็นขั้นตอนที่แน่นอน คุณจะได้เรียนรู้การ **วนลูปคอลเลกชันแผ่นงาน Excel** และ **เติมเทมเพลต Excel ด้วย C#** โดยไม่ต้องเขียนลูปด้วยตนเองหรือโค้ดแบบเซลล์ต่อเซลล์
@@ -248,8 +244,3 @@ public class SheetInfo
 - [Automate Excel Workbooks with Aspose.Cells .NET&#58; Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Create Excel Template with Smart Markers in C# – Complete Guide](/cells/english/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
 - [How to create smart marker data and fill Excel template data](/cells/english/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

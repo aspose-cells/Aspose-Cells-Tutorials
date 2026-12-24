@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить файл в формате HTML
 
 ## Введение
@@ -85,11 +79,3 @@ Aspose.Cells для .NET — это библиотека .NET, которая п
 Конечно! Вы можете найти помощь в [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9).
 ### Как получить временную лицензию?
 Вы можете запросить временную лицензию по этой ссылке: [Временная лицензия](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

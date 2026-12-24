@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как экспортировать Excel в HTML с линиями сетки с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -181,12 +174,3 @@ wb.Save("YOUR_OUTPUT_DIRECTORY/outputExportToHTMLWithGridLines.html", opts);
 - **Форум поддержки**: [Поддержка сообщества Aspose](https://forum.aspose.com/c/cells/9)
 
 Удачного вам программирования и наслаждайтесь мощью Aspose.Cells для .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

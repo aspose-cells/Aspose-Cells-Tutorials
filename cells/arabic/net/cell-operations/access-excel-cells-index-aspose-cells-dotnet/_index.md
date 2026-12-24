@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # الوصول إلى خلايا Excel عن طريق الفهرس باستخدام Aspose.Cells لـ .NET
 
 مرحبًا بكم في هذا الدليل الشامل للوصول إلى خلايا Excel من خلال فهرس الصفوف والأعمدة باستخدام Aspose.Cells لـ .NET. إذا كنت ترغب في معالجة البيانات أو استخراجها برمجيًا من ملفات Excel، فسيوفر لك هذا البرنامج التعليمي الأدوات والتقنيات اللازمة.
@@ -131,11 +124,3 @@ Console.WriteLine("Cell Name: " + cell.Name + " Value: " + cell.StringValue);
 - **منتدى الدعم:** لأي استفسارات، قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
 
 ابدأ رحلتك مع Aspose.Cells لـ .NET اليوم وأحدث ثورة في طريقة تعاملك مع ملفات Excel في تطبيقاتك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # JavaでAspose.Cellsを使用してExcelを準拠PDFに変換する
 
 ## 導入
@@ -197,11 +190,3 @@ Aspose.Cells for Java の設定と使用方法を学び、Excel ブックを標�
 
 5. **さまざまな PDF/A 標準に関する詳細情報はどこで入手できますか?**
    - 探索することができます [国際標準化機構（ISO）](https://www.iso.org/standards.html) さまざまな PDF/A 準拠レベルに関する詳細なドキュメントについては、Web サイトをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

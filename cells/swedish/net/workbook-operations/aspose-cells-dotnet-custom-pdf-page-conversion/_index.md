@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra anpassad PDF-sidkonvertering med Aspose.Cells för .NET
 
 Välkommen till den här omfattande guiden om hur du använder Aspose.Cells för .NET för att utföra anpassade PDF-sidkonverteringsåterkopplingar. Perfekt för de som behöver precision vid konvertering av Excel-dokument till PDF-filer – särskilt när man selektivt inkluderar eller exkluderar sidor – den här handledningen ger dig möjlighet att konvertera specifika sidor från en Excel-arbetsbok till en PDF-fil med hjälp av Aspose.Cells robusta funktioner.
@@ -157,12 +150,3 @@ Experimentera med andra funktioner som diagramexport eller formelberäkning unde
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Redo att tillämpa dina nya färdigheter? Börja med att implementera den här guiden i ditt nästa projekt och utforska Aspose.Cells för .NETs fulla potential. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

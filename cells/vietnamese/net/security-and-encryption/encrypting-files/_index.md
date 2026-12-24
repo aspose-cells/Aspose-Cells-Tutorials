@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mã hóa tập tin trong .NET
 
 ## Giới thiệu
@@ -90,11 +84,3 @@ Có, bạn có thể tải xuống bản dùng thử miễn phí từ họ [tran
 Có thể truy cập hỗ trợ thông qua diễn đàn Aspose tại [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
 ### Làm thế nào để tôi mua Aspose.Cells?
 Bạn có thể mua giấy phép từ [trang mua hàng](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

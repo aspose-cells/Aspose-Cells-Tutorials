@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มหัวลูกศรลงในรูปร่างใน Excel
 
 ## การแนะนำ
@@ -127,11 +121,3 @@ Aspose.Cells เป็นผลิตภัณฑ์ที่ต้องชำ�
 แน่นอน! Aspose.Cells รองรับรูปร่างต่างๆ รวมถึงรูปสี่เหลี่ยมผืนผ้า วงรี และอื่นๆ อีกมากมาย
 ### ฉันสามารถหาเอกสารเพิ่มเติมได้ที่ไหน
 คุณสามารถค้นหาเอกสารประกอบที่ครอบคลุมเกี่ยวกับการใช้ Aspose.Cells สำหรับ .NET ได้ [ที่นี่](https://reference-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

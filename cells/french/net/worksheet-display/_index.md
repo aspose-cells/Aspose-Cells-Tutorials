@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Affichage de la feuille de calcul
 
 ## Introduction
@@ -80,11 +74,3 @@ Découvrez comment supprimer des volets de feuilles de calcul à l’aide d’As
 Découvrez comment diviser les volets d'une feuille de calcul avec Aspose.Cells pour .NET grâce à ce guide étape par étape. Idéal pour améliorer l'analyse des données et personnaliser les vues.
 ### [Appliquer le facteur de zoom à la feuille de calcul](./apply-zoom-factor/)
 Apprenez à ajuster le facteur de zoom des feuilles de calcul Excel avec Aspose.Cells pour .NET. Guide étape par étape pour une meilleure lisibilité et une meilleure présentation des données.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 35
 url: /net/image-and-chart-operations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Image and Chart Operations
 
 ## Introduction
@@ -48,11 +42,3 @@ Learn how to save an Excel sheet as an image in C# using Aspose.Cells with a com
 Learn how to export Excel worksheets to PNG images in .NET using Aspose.Cells with a detailed step‑by‑step guide.
 ### [How to export excel range as image with C# and Aspose.Cells](./how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
 Learn how to export an Excel range as an image in C# using Aspose.Cells with a step-by-step guide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

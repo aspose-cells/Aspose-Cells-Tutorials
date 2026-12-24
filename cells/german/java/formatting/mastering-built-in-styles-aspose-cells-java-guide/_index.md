@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen Sie integrierte Stile in Aspose.Cells für Java: Ein umfassender Leitfaden
 
 ## Einführung
@@ -164,12 +157,3 @@ A5: Verwenden Sie Stapelverarbeitung und effiziente Stilanwendungstechniken, um 
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Möchten Sie Ihre Excel-Dateien mit integrierten Stilen optimieren? Implementieren Sie diese Techniken und entdecken Sie das volle Potenzial von Aspose.Cells für Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

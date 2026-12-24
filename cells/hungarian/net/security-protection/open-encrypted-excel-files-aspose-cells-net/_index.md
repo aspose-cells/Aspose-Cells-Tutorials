@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Titkosított Excel fájlok megnyitása az Aspose.Cells for .NET használatával: Biztonságos útmutató
 
 titkosított Excel-fájlok megnyitása kulcsfontosságú a bizalmas adatokat kezelő fejlesztők számára. Az Aspose.Cells for .NET segítségével biztonságosan és hatékonyan kezelheti ezt a feladatot. Ez az útmutató végigvezeti az Aspose.Cells használatán a titkosított Excel-fájlok megnyitásához.
@@ -126,11 +119,3 @@ Fedezze fel tovább itt: [Aspose dokumentáció](https://reference.aspose.com/ce
 - **Ingyenes próbaverzió**: Kezdje egy ingyenes próbaverzióval a funkcióinak teszteléséhez [itt](https://releases.aspose.com/cells/net/).
 - **Ideiglenes engedély**: Ideiglenes engedély igénylése [itt](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Csatlakozz a beszélgetéshez és kérj segítséget a közösségtől a következő címen: [Aspose támogatási fórumok](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeiten mit Inhaltstypeigenschaften
 
 ## Einführung
@@ -129,11 +123,3 @@ Absolut! Sie können Inhaltstypeigenschaften komplexe Objekte hinzufügen, solan
 
 ### Wo finde ich weitere Dokumentation?
 Ausführlichere Informationen finden Sie im [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

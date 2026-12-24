@@ -44,10 +44,6 @@ title: 如何在 Excel 中插入 Unicode 並另存為 PDF
 url: /zh-hant/net/conversion-to-pdf/how-to-insert-unicode-in-excel-and-save-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中插入 Unicode 並另存為 PDF
 
 有沒有想過 **how to insert unicode** 到 Excel 工作表卻不會出現亂碼？你並非唯一遇到此問題的人——開發者在需要儲存像表情符號或歷史字形等罕見字符時常會卡關。好消息是，只要幾行 C# 程式碼，你就能同時 **how to insert unicode** 並 **save excel as pdf**，完成一個簡潔的工作流程。
@@ -205,8 +201,3 @@ A: 再次使用 `PdfSaveOptions`，並在儲存前設定 `PdfSaveOptions.Passwor
 - [在 ASP.NET 中使用 Aspose.Cells 建立並另存 Excel 活頁簿為 PDF](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [使用 Aspose.Cells for .NET 以自訂字型將 Excel 活頁簿另存為 PDF](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 將 Excel 圖表匯出為 PDF：一步一步指南](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

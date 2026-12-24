@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells Java 将 Excel 文件保存为各种格式
 
 ## 介绍
@@ -174,11 +167,3 @@ workbook.save("output.html", SaveFormat.HTML);
 - **支持论坛**： [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 踏上 Aspose.Cells Java 之旅，改变您管理不同格式 Excel 文件的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

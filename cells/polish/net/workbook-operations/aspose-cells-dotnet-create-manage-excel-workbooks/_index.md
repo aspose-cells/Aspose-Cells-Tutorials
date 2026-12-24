@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie tworzenia i zarządzania skoroszytami za pomocą Aspose.Cells .NET
 
 Tworzenie i zarządzanie skoroszytami programu Excel programowo to powszechna potrzeba wielu deweloperów, którzy chcą zautomatyzować zadania przetwarzania danych lub budować dynamiczne systemy raportowania. Dzięki Aspose.Cells dla .NET możesz bez wysiłku tworzyć, modyfikować i zapisywać pliki programu Excel bezpośrednio w swoich aplikacjach. Ten samouczek przeprowadzi Cię przez proces tworzenia nowego skoroszytu, dodawania arkuszy i zapisywania pliku za pomocą Aspose.Cells.
@@ -174,11 +167,3 @@ O: Tak, obsługuje natywnie szeroką gamę formuł programu Excel.
 - **Forum wsparcia:** [Zadaj pytania](https://forum.aspose.com/c/cells/9)
 
 Dzięki wdrożeniu powyższych kroków będziesz dobrze wyposażony do tworzenia i zarządzania skoroszytami Excela w swoich aplikacjach .NET przy użyciu Aspose.Cells. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

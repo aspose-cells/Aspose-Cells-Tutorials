@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man avskyddar ett Excel-arbetsblad med hjälp av Aspose.Cells för Java
 
 Trött på att hantera skyddade Excel-filer som blockerar ändringar? Oavsett om du uppdaterar en delad fil eller behöver justera data kan det vara krångligt att hantera skyddsinställningar. **Aspose.Cells för Java** erbjuder en sömlös lösning för att avskydda Excel-kalkylblad och integreras effektivt i dina applikationer.
@@ -186,11 +179,3 @@ A: Även om Aspose.Cells är optimerat för effektivitet, överväg att optimera
 - **Stöd:** [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Börja implementera den här lösningen idag för att effektivisera din Excel-filhantering med Aspose.Cells för Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

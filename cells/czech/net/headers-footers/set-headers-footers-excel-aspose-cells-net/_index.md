@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Nastavení záhlaví a zápatí v Excelu pomocí Aspose.Cells .NET: Podrobný návod
 
 ## Zavedení
@@ -163,11 +156,3 @@ A: Rozhodně! Aspose.Cells podporuje .NET Standard, takže je kompatibilní s .N
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Prozkoumejte tyto zdroje a prohloubete si znalosti a zdokonalte své dovednosti v automatizaci Excelu s Aspose.Cells. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

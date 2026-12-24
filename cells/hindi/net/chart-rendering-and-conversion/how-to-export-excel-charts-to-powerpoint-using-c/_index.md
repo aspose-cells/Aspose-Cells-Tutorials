@@ -60,10 +60,6 @@ title: C# का उपयोग करके Excel चार्ट्स को
 url: /hi/net/chart-rendering-and-conversion/how-to-export-excel-charts-to-powerpoint-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# का उपयोग करके Excel चार्ट को PowerPoint में निर्यात कैसे करें
 
 यदि आपको **Excel चार्ट को PowerPoint में निर्यात** करना है, तो यह गाइड आपको एक पूर्ण, तैयार‑चलाने योग्य समाधान के माध्यम से ले जाता है। चाहे आप रिपोर्टिंग डैशबोर्ड बना रहे हों या स्लाइड डेक्स को स्वचालित कर रहे हों, आप देखेंगे कि C# कोड की कुछ पंक्तियों से आपके चार्ट आकार रूपांतरण के बाद भी पूरी तरह संपादन योग्य रहते हैं।
@@ -227,8 +223,3 @@ From here you might explore:
 - [C# के साथ Excel चार्ट को PowerPoint में निर्यात – पूर्ण Aspose.Cells गाइड](/cells/english/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
 - [C# के साथ Excel को PowerPoint में निर्यात कैसे करें – पूर्ण गाइड](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
 - [Excel से PowerPoint में आकार निर्यात कैसे करें – पूर्ण गाइड](/cells/english/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

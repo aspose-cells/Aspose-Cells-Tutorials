@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kỹ thuật che giấu dữ liệu
-
 
 ## Giới thiệu
 
@@ -131,11 +124,3 @@ Tác động về hiệu suất của việc che giấu dữ liệu phần lớn
 ### Tôi có thể tìm hiểu thêm về các biện pháp che giấu dữ liệu tốt nhất bằng cách nào?
 
 Để khám phá các biện pháp tốt nhất về che giấu dữ liệu và bảo mật dữ liệu, hãy cân nhắc tham khảo các hướng dẫn dành riêng cho ngành và tham khảo ý kiến của các chuyên gia về bảo mật dữ liệu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Đặt vùng in trong Excel và xuất sang PowerPoint – Hướng dẫn
 url: /vi/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Vùng In trong Excel và Xuất ra PowerPoint – Hướng Dẫn Lập Trình Đầy Đủ
 
 Bạn đã bao giờ cần **đặt vùng in** trong một bảng tính Excel rồi chuyển phần đó thành một slide PowerPoint chưa? Bạn không phải là người duy nhất. Trong nhiều quy trình báo cáo, cùng một dữ liệu được in đẹp mắt cũng cần xuất hiện trong bản trình bày, thường với hàng đầu tiên được lặp lại làm tiêu đề. Tin tốt? Chỉ với vài dòng C# bạn có thể **convert excel to powerpoint**, giữ mọi textbox có thể chỉnh sửa, và thậm chí **repeat title row** một cách tự động.
@@ -179,8 +175,3 @@ Chúng ta đã tìm hiểu cách **set print area** trong một worksheet Excel,
 Sẵn sàng cho bước tiếp theo? Hãy thử tự động hoá việc chuyển đổi hàng loạt cho hàng chục báo cáo, hoặc thêm layout slide tùy chỉnh bằng PowerPoint SDK sau khi xuất. Không giới hạn—hãy thử nghiệm, phá vỡ, và tận hưởng sức mạnh của việc tạo tài liệu lập trình.
 
 Nếu bạn thấy tutorial này hữu ích, hãy chia sẻ, để lại bình luận với những tùy chỉnh của bạn, hoặc khám phá các hướng dẫn khác của chúng tôi về **export excel to pptx** và các chủ đề tự động hoá liên quan. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

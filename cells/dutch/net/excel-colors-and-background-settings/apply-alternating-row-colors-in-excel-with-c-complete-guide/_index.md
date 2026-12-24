@@ -56,10 +56,6 @@ title: Afwisselende rijkleuren toepassen in Excel met C# – Complete gids
 url: /nl/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wisselende rijkleuren toepassen in Excel met C# – Complete gids
 
 Heb je ooit **wisselende rijkleuren toepassen** moeten wanneer je een C# `DataTable` naar Excel exporteert? Je bent niet de enige—ontwikkelaars vragen voortdurend hoe ze die spreadsheets er gepolijst uit kunnen laten zien zonder handmatig met Excel te knoeien achteraf. Het goede nieuws? Je kunt het programmatically doen in slechts een paar regels code.
@@ -301,8 +297,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Apply Colors & Backgrounds in Excel using Aspose.Cells for .NET](/cells/english/net/formatting/colors-and-background/)
 - [Automate Excel Theme Colors Using Aspose.Cells .NET for Efficient Formatting](/cells/english/net/formatting/automate-excel-theme-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

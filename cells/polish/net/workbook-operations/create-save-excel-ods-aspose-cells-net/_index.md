@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak utworzyć i zapisać skoroszyt programu Excel jako ODS przy użyciu Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -142,11 +135,3 @@ Gotowy, aby wdrożyć to rozwiązanie? Eksperymentuj z tworzeniem różnych typ�
 - [Bezpłatna wersja próbna do pobrania](https://releases.aspose.com/cells/net/)
 - [Złóż wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

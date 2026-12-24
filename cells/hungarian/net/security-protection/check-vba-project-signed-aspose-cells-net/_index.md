@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # VBA projekt aláírásának ellenőrzése Excel fájlokban az Aspose.Cells .NET használatával a fokozott biztonság érdekében
 
 ## Bevezetés
@@ -170,12 +163,3 @@ Az Aspose.Cells funkciókban gazdag, de a konkrét felhasználási esetekhez, k�
 - **Támogatási fórum:** [Aspose támogató közösség](https://forum.aspose.com/c/cells/9)
 
 Reméljük, hogy ez az oktatóanyag segít fejleszteni Excel fájlkezelési képességeidet az Aspose.Cells for .NET segítségével. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exibir ou ocultar cabeçalhos de linhas e colunas na planilha
 
 ## Introdução
@@ -140,11 +134,3 @@ Você pode explorar mais detalhes e métodos relacionados ao Aspose.Cells no [P�
 
 ### se eu encontrar problemas ou bugs?
 Se você enfrentar algum problema ao usar o Aspose.Cells, pode pedir ajuda em seu dedicado [Fórum de Suporte](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

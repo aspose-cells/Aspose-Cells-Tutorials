@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # وظائف التوحيد برمجيًا في .NET
 
 ## مقدمة
@@ -99,11 +93,3 @@ Aspose.Cells هي مكتبة .NET تسمح للمطورين بإنشاء ملف�
 بالتأكيد! يمكنك طلب المساعدة منهم [منتدى الدعم](https://forum.aspose.com/c/cells/9).
 ### أين يمكنني شراء ترخيص لـ Aspose.Cells؟
 يمكنك شراء ترخيص [هنا](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

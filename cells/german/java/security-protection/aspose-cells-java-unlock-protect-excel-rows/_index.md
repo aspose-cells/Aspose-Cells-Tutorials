@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So entsperren und schützen Sie Arbeitsblattzeilen in Excel mit Aspose.Cells für Java
 
 ## Einführung
@@ -180,11 +173,3 @@ A5: Die kostenlose Testversion bietet vollen Zugriff, fügt aber ein Wasserzeich
 - **Herunterladen**: Neueste Version von [Asposes Download-Seite](https://releases.aspose.com/cells/java/).
 - **Kaufen**: Kaufen Sie eine Lizenz direkt über [Asposes Einkaufsportal](https://purchase.aspose.com/buy) für unterbrechungsfreien Zugriff.
 - **Unterstützung**: Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/cells/9) für alle Fragen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

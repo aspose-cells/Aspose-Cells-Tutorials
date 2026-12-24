@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preencher dados automaticamente em planilhas no Aspose.Cells
 
 ## Introdução
@@ -125,11 +119,3 @@ Sim, o Aspose.Cells oferece recursos como carregamento lento e agrupamento que p
 Com certeza! O Aspose.Cells pode trabalhar com uma variedade de fontes de dados, incluindo bancos de dados. Você pode usar o `DataTableReader` ou o `DataReader` classe para conectar ao seu banco de dados e usar os dados para preenchimento automático.
 ### Existe uma maneira de automatizar todo o processo de preenchimento automático de dados em planilhas?
 Sim, você pode criar um componente ou método reutilizável que encapsule as etapas que abordamos neste tutorial. Dessa forma, você pode integrar facilmente a lógica de preenchimento automático ao seu aplicativo ou script, tornando-o um processo contínuo e automatizado.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

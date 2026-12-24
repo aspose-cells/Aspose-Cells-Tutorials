@@ -34,10 +34,6 @@ title: Copiar tabla dinámica entre hojas de cálculo en C# – guía paso a pas
 url: /es/net/pivot-tables/copy-pivot-table-between-worksheets-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar tabla dinámica entre hojas de cálculo en C# – guía paso a paso
 
 Si necesita **copy pivot table** de una hoja a otra en un archivo .xlsx, esta guía le muestra exactamente cómo hacerlo con C#. Aprenderá cómo **load Excel workbook C#**, definir rangos coincidentes y **copy range to worksheet** manteniendo la tabla dinámica intacta. La solución funciona con Aspose.Cells .NET, una biblioteca que preserva las definiciones de la tabla dinámica durante las operaciones de copia.
@@ -170,8 +166,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Crear nuevo libro – Cómo copiar una hoja con una tabla dinámica](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Crear nuevo libro de Excel – Copiar y duplicar tabla dinámica](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Cómo copiar rango con tablas dinámicas en C# – Guía completa](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

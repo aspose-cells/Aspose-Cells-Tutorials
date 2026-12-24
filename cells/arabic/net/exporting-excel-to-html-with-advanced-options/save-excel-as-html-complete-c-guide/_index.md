@@ -25,10 +25,6 @@ title: حفظ إكسل كـ HTML – دليل C# الكامل
 url: /ar/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ Excel كـ HTML – دليل C# كامل
 
 هل احتجت يوماً إلى **حفظ Excel كـ HTML** لكن لم تكن متأكدًا أي API تختار؟ لست وحدك. كثير من المطورين ينظرون إلى ملف `.xlsx`، يتساءلون كيف يعرضونه على الويب، ثم يكتشفون أن نافذة “حفظ كـ” المعتادة ليست خيارًا في خدمة بدون واجهة.  
@@ -245,8 +241,3 @@ namespace ExcelToHtmlDemo
 لا تتردد في تجربة الخيارات—ربما تعطل الصور المدمجة وتقدمها منفصلًا، أو تعدل CSS ليتناسب مع سمة موقعك. إذا واجهت صعوبات، فإن وثائق Aspose.Cells ومنتديات المجتمع موارد ممتازة.
 
 برمجة سعيدة، واستمتع بتحويل الجداول إلى صفحات ويب أنيقة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

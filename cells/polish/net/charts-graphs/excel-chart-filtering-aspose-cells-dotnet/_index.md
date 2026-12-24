@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak filtrować wykresy z skoroszytów programu Excel za pomocą Aspose.Cells .NET w celu ulepszonego przetwarzania danych
 
 ## Wstęp
@@ -165,11 +158,3 @@ Regularnie odwiedzaj [Dokumentacja Aspose](https://reference.aspose.com/cells/ne
 - **Dokumentacja:** Przeglądaj przewodniki na [Dokumentacja Aspose](https://reference.aspose.com/cells/net/).
 - **Pobierać:** Pobierz najnowszą wersję Aspose.Cells z [Wydania Aspose](https://releases.aspose.com/cells/net/).
 - **Zakup i wersja próbna:** Rozważ zakup lub bezpłatny okres próbny za pośrednictwem [Zakup Aspose](https://purchase.aspose.com/buy) I [Bezpłatna wersja próbna](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

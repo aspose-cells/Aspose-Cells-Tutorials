@@ -65,10 +65,6 @@ title: Xóa AutoFilter trong Excel bằng C# – hướng dẫn từng bước
 url: /vi/net/excel-autofilter-validation/remove-autofilter-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa AutoFilter trong Excel bằng C# – hướng dẫn chi tiết
 
 Nếu bạn cần **xóa AutoFilter trong Excel**, hướng dẫn này sẽ chỉ cho bạn cách xoá bộ lọc bằng C#. Bạn cũng sẽ học cách xóa bộ lọc bảng Excel, lưu Excel sau khi lọc, và tải workbook Excel bằng C# mà không mất dữ liệu. Giải pháp này hoạt động với thư viện Aspose.Cells for .NET, cung cấp API phong phú để thao tác với Excel.
@@ -263,8 +259,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Clear filter UI in Excel with C# – Remove AutoFilter Button](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [Remove AutoFilter from Excel – Complete C# Guide](/cells/english/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/)
 - [Add Table to Excel with C# – Clear Autofilter and Save File](/cells/english/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

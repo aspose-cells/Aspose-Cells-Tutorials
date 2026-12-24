@@ -25,10 +25,6 @@ title: Cara Menyematkan Font di HTML dari Excel – Panduan Lengkap
 url: /id/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyematkan Font di HTML dari Excel – Panduan Lengkap
 
 Pernah bertanya-tanya **cara menyematkan font** dalam file HTML yang dihasilkan dari workbook Excel? Anda bukan satu-satunya. Banyak pengembang mengalami masalah ketika HTML yang diekspor terlihat baik di mesin mereka tetapi kehilangan tipografi asli di perangkat lain. Kabar baik? Solusinya cukup sederhana dengan Aspose.Cells, dan Anda dapat menanamkan font langsung ke dalam output HTML.
@@ -194,8 +190,3 @@ Dalam panduan ini kami membahas **cara menyematkan font** di HTML ketika Anda **
 - **Generasi HTML dinamis di ASP.NET Core** – alirkan HTML langsung ke browser tanpa menyentuh sistem file.  
 
 Silakan bereksperimen dengan opsi-opsi tersebut, tinggalkan komentar jika Anda mengalami kendala, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

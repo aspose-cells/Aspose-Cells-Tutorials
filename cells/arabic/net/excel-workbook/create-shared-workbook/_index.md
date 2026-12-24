@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف مشترك
 
 ## مقدمة
@@ -125,11 +119,3 @@ Console.WriteLine("CreateSharedWorkbook executed successfully.\r\n");
 
 ### كيف أبدأ باستخدام Aspose.Cells؟
 ابدأ بتنزيل المكتبة من [تنزيلات Aspose.Cells](https://releases.aspose.com/cells/net/) الصفحة واتبع خطوات التثبيت المذكورة في هذا الدليل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークシートの移動
 
 ## 導入
@@ -136,11 +130,3 @@ Aspose.Cells for .NET は、Excel スプレッドシートをプログラムで�
 
 ### Aspose.Cells を使用して Excel レポートを生成できますか?
 はい！Aspose.Cells は、複雑な Excel レポートをシームレスに作成および生成するための強力な機能を提供します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

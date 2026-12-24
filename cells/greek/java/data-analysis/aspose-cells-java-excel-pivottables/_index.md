@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Κατανόηση της δημιουργίας βιβλίου εργασίας και της υλοποίησης Συγκεντρωτικού Πίνακα χρησιμοποιώντας το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -176,11 +169,3 @@ workbook.save(outDir + "/CreatePivotTable_out.xls");
 ## Πόροι
 - **Απόδειξη με έγγραφα:** [Τεκμηρίωση Java για το Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Λήψεις:** Αποκτήστε την τελευταία έκδοση του Aspose.Cells για Java από την επίσημη ιστοσελίδα τους.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelでプログラム的に数式を一度だけ計算する
 
 ## 導入
@@ -97,11 +91,3 @@ Aspose.Cells for .NET は、Microsoft Excel をインストールしなくても
 Aspose.Cells は、XLS、XLSX、CSV など、幅広いファイル形式をサポートしています。
 ### Aspose.Cells のサポートを受けるにはどうすればよいですか?
 サポートを受けるには [Asposeフォーラム](https://forum.aspose.com/c/cells/9) 質問をしたり、コミュニティから回答を見つけることができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

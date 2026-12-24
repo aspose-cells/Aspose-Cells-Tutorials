@@ -21,10 +21,6 @@ title: C#에서 엑셀 날짜 형식 설정 – 완전 단계별 가이드
 url: /ko/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 날짜 형식 설정 – 완전한 C# 가이드
 
 Ever struggled to **Excel 날짜 형식 설정** when you’re generating spreadsheets on the fly? You’re not alone. Many developers hit a wall when the cell shows a raw string instead of a proper date, especially with Japanese era dates or custom locale strings.  
@@ -176,8 +172,3 @@ static List<DateTime> ExtractAllDates(string filePath)
 - **시간대 인식 날짜:** 전역 애플리케이션을 위해 `DateTimeOffset`을 Excel 일련 번호와 결합합니다.
 
 자유롭게 실험하고, 조건부 서식을 추가하거나, 날짜를 데이터베이스에 저장해 보세요. 문제가 발생하면 댓글을 남겨 주세요—코딩 즐겁게!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

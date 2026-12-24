@@ -60,10 +60,6 @@ title: Πώς να εξάγετε το Excel σε PowerPoint με το Aspose.Ce
 url: /el/java/excel-import-export/how-to-export-excel-to-powerpoint-with-aspose-cells-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε το Excel σε PowerPoint με το Aspose.Cells – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **πώς να εξάγετε το Excel** σε μια παρουσίαση PowerPoint, αυτό το tutorial παρουσιάζει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Μέχρι το τέλος των πρώτων δύο προτάσεων θα γνωρίζετε ακριβώς ποιες κλήσεις API μετατρέπουν ένα αρχείο `.xlsx` σε ένα επεξεργάσιμο `.pptx`. Η προσέγγιση λειτουργεί για οποιοδήποτε βιβλίο εργασίας που περιέχει γραφήματα, εικόνες ή άλλα σχήματα, και απαιτεί μόνο λίγες γραμμές κώδικα Java.
@@ -292,8 +288,3 @@ public class ExcelToPowerPoint {
 - [Πώς να Μετατρέψετε το Excel σε PowerPoint Χρησιμοποιώντας το Aspose.Cells για .NET: Ένας Πλήρης Οδηγός](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Πώς να Εξάγετε το Excel σε PowerPoint – Οδηγός Βήμα‑Βήμα](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
 - [Πώς να Εξάγετε το Excel σε PowerPoint με C# – Πλήρης Οδηγός](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

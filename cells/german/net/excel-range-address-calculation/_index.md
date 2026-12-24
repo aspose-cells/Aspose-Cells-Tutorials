@@ -7,12 +7,6 @@
 "weight": 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Bereichs- und Adressberechnung
 
 ## Einführung
@@ -27,17 +21,8 @@ Wollten Sie schon immer mehrere nicht benachbarte Zellen zu einem einzigen Berei
 
 Als nächstes sprechen wir über die Grundlagen der Bereichsmanipulation! Haben Sie sich schon einmal in einem Meer von Daten verloren gefühlt und versucht, den Überblick zu behalten? Das Tutorial zu [Holen Sie sich Adresse, Zellenanzahl und Offset für den gesamten Excel-Bereich](./get-address-cell-count-and-offset-for-entire-excel-range/) soll Ihnen helfen, sich in Excel wieder zurechtzufinden. Wir erklären Ihnen, wie Sie die Adresse eines Bereichs ermitteln, die Anzahl der darin enthaltenen Zellen zählen und Offsets schnell und präzise berechnen. Stellen Sie es sich wie ein GPS für Ihre Daten vor – kein Rätselraten mehr, wo sich alles befindet. Am Ende dieses Leitfadens verstehen Sie nicht nur die Theorie, sondern können auch praktische Beispiele mit realen Anwendungen nutzen.
 
-
 ## Tutorials zur Bereichs- und Adressberechnung in Excel
 ### [Erstellen Sie einen Vereinigungsbereich von Zellen in Excel](./create-union-range-of-cells-in-excel/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET in einfachen Schritten einen Zellbereich in Excel erstellen. Verbessern Sie Ihre Excel-Kenntnisse programmgesteuert.
 ### [Holen Sie sich Adresse, Zellenanzahl und Offset für den gesamten Excel-Bereich](./get-address-cell-count-and-offset-for-entire-excel-range/)
 Erfahren Sie, wie Sie Excel-Bereiche mit Aspose.Cells für .NET bearbeiten. Erhalten Sie mit unserem einfachen Tutorial Einblicke in Adressen, Offsets und mehr.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

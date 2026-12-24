@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Detect International Macro Sheets Using Aspose.Cells for .NET
 
 ## Introduction
@@ -189,12 +182,3 @@ For further information and resources, check out:
 - [Support and Community Forum](https://forum.aspose.com/c/cells/9)
 
 By following this comprehensive guide, you're well-equipped to implement international macro sheet detection in your .NET applications using Aspose.Cells. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

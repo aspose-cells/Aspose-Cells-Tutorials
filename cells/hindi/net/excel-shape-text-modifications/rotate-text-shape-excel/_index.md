@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में आकृति के साथ टेक्स्ट घुमाएँ
 
 ## परिचय
@@ -116,11 +110,3 @@ Aspose.Cells विभिन्न प्रकार के एक्सेल 
 आप व्यापक जानकारी प्राप्त कर सकते हैं [प्रलेखन](https://reference.aspose.com/cells/net/) अधिक जानकारी के लिए.
 ### मैं Aspose.Cells के लिए समर्थन कैसे प्राप्त करूं?
 आप यहां जाकर सहायता मांग सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

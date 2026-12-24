@@ -12,12 +12,6 @@ url: /fr/java/cell-operations/master-cell-merging-unmerging-java-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un en‑tête fusionné Excel avec Aspose.Cells pour Java
 
 ## Introduction
@@ -237,11 +231,3 @@ R : Après la fusion, récupérez la cellule en haut à gauche et modifiez sa 
 **Dernière mise à jour :** 2026-03-28  
 **Testé avec :** Aspose.Cells 25.3 (Java)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

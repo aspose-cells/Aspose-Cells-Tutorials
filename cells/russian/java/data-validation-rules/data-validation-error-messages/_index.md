@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сообщения об ошибках проверки данных
-
 
 ## Введение в сообщения об ошибках проверки данных: подробное руководство
 
@@ -109,11 +102,3 @@ validation.setErrorMessage("Please enter a number between 1 and 100.");
 ### Как можно корректно обрабатывать ошибки проверки в моем приложении?
 
 Вы можете выявлять ошибки проверки и отображать для пользователей индивидуальные сообщения об ошибках, помогая им исправить введенные данные.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

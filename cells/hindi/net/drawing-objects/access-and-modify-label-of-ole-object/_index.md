@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके Excel में पुराने ऑब्जेक्ट लेबल संशोधित करें
 
 यह उदाहरण दर्शाता है कि .NET के लिए Aspose.Cells लाइब्रेरी का उपयोग करके Excel फ़ाइल के भीतर Ole ऑब्जेक्ट के लेबल तक कैसे पहुँचा जाए और उसे कैसे संशोधित किया जाए। दिए गए कोड स्निपेट का पालन करके, डेवलपर्स आसानी से Ole ऑब्जेक्ट में हेरफेर कर सकते हैं, उनके लेबल अपडेट कर सकते हैं और परिवर्तनों को कुशलतापूर्वक सहेज सकते हैं। यह क्षमता अनुप्रयोगों में एक्सेल फ़ाइलों को गतिशील रूप से बढ़ाने के लिए आवश्यक है।
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/access-and-modify-label-of-ole-object" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश
 1. .NET के लिए Aspose.Cells स्थापित करें: अपने प्रोजेक्ट में Aspose.Cells लाइब्रेरी स्थापित करने के लिए NuGet पैकेज मैनेजर का उपयोग करें।
    ```
@@ -40,11 +29,3 @@
 लाइसेंस खरीदने के लिए यहां जाएं [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy).  
 सम्पूर्ण दस्तावेज़ीकरण के लिए, यहां जाएं [.NET के लिए Aspose.Cells दस्तावेज़ीकरण](https://docs.aspose.com/cells/net/).  
 संपूर्ण API संदर्भ जानने के लिए, देखें [.NET API संदर्भ के लिए Aspose.Cells](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

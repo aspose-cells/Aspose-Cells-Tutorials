@@ -55,10 +55,6 @@ title: 如何在 Java 中將清單匯入 Excel 並設定欄位樣式
 url: /zh-hant/java/excel-import-export/how-to-import-list-to-excel-and-style-columns-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中將 List 匯入 Excel 並設定欄位樣式
 
 如果您需要從 Java 應用程式 **import list to Excel**，本指南提供完整、可直接執行的解決方案。您將會看到如何建立 Excel 工作簿、將 List of Maps 匯入為資料表、對特定欄位套用粗體樣式，並將結果儲存為 **xlsx** 檔案。
@@ -233,8 +229,3 @@ public class ImportListToExcelFull {
 - [如何使用 Aspose.Cells for Java 建立 Excel 資料驗證清單：逐步指南](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 建立與匯入 XML 資料至 Excel](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
 - [Aspose.Cells Java 的 Excel 資料匯入與匯出教學](/cells/english/java/import-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

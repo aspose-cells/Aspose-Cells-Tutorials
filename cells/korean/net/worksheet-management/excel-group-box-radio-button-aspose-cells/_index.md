@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel에서 그룹 상자 및 라디오 버튼 컨트롤 구현
 
 Excel에서 대화형 양식을 만들면 사용자가 체계적인 입력을 할 수 있어 데이터 입력 효율을 크게 높일 수 있습니다. Aspose.Cells for .NET을 사용하면 Excel 워크시트에 그룹 상자 컨트롤과 라디오 단추를 원활하게 추가할 수 있습니다. 이 종합 가이드에서는 C#을 사용하여 이 과정을 안내합니다.
@@ -146,11 +139,3 @@ excelbook.Save(outputDir + "/GroupedShapes.xls");
 - [무료 체험판 다운로드](https://releases.aspose.com/cells/net/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Commenti e annotazioni di Excel in Aspose.Cells per .NET
 
 Commenti e annotazioni sono fondamentali per il lavoro collaborativo sui documenti Excel, poiché forniscono contesto, feedback e spiegazioni all'interno dei fogli di calcolo. Aspose.Cells per .NET offre funzionalità complete per aggiungere, modificare e gestire i commenti a livello di codice, consentendo agli sviluppatori di implementare funzionalità di revisione e annotazione dei documenti nelle proprie applicazioni. Questi tutorial vi guideranno nell'utilizzo di commenti e discussioni strutturate in thread nei file Excel.
@@ -19,7 +12,6 @@ Commenti e annotazioni sono fondamentali per il lavoro collaborativo sui documen
 Imparerai a creare e formattare commenti nelle celle con testo personalizzato, informazioni sull'autore e impostazioni di visibilità, a utilizzare i moderni commenti in thread per discussioni con più persone, a modificare i commenti esistenti per aggiornare il feedback e a estrarre informazioni sui commenti per il monitoraggio delle revisioni. Queste funzionalità di annotazione consentono alle applicazioni di implementare flussi di lavoro di revisione dei documenti, tenere traccia delle modifiche, fornire assistenza contestuale e facilitare la collaborazione tra team all'interno dei file Excel.
 
 Che tu stia creando sistemi di documenti collaborativi, implementando processi di revisione o aggiungendo indicazioni contestuali ai fogli di calcolo, questi tutorial forniscono esempi pratici per gestire efficacemente commenti e annotazioni di Excel nelle tue applicazioni .NET senza richiedere Microsoft Excel.
-
 
 ## Tutorial su commenti e annotazioni
 ### [Aggiungere commenti alle tabelle di Excel utilizzando Aspose.Cells .NET: una guida passo passo](./aspose-cells-net-add-comments-excel-tables)
@@ -54,13 +46,3 @@ Scopri come leggere in modo efficiente i commenti concatenati nei file Excel uti
 
 ### [Rimuovere i commenti concatenati dai file Excel utilizzando Aspose.Cells per .NET](./remove-threaded-comments-aspose-cells-net)
 Scopri come rimuovere in modo efficiente i commenti concatenati dalle cartelle di lavoro di Excel utilizzando Aspose.Cells per .NET. Questa guida include suggerimenti su configurazione, implementazione e prestazioni.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

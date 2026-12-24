@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in sidhuvuden och sidfot i Excel
 
 ## Introduktion
@@ -167,11 +161,3 @@ Du kan kontrollera den detaljerade dokumentationen på [Aspose.Cells-dokumentati
 
 ### Hur får jag support för Aspose.Cells?
 För support, besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

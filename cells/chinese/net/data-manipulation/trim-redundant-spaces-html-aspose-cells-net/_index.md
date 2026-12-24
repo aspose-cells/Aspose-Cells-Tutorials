@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 去除 HTML 中的冗余空格
 
 ## 如何使用 Aspose.Cells for .NET 清理导入 Excel 的 HTML 数据
@@ -173,12 +166,3 @@ workbook.Save(outputDir + "output.xlsx", SaveFormat.Xlsx);
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 有了这些资源，您就能熟练掌握使用 Aspose.Cells for .NET 进行数据导入和操作。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Excel'de Varsayılan Yazı Tipi Ayarını HTML'ye Dönüştürme
 
 ## giriiş
@@ -182,11 +175,3 @@ Aspose.Cells for .NET kullanarak Excel dosyalarını HTML'ye dönüştürürken 
 - **Satın almak**: [Aspose.Cells'i satın alın](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: [Deneme İndirme](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans**: [Lisans Talebi](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

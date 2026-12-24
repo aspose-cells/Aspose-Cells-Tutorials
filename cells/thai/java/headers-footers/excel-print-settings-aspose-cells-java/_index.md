@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การตั้งค่าการพิมพ์ Excel อย่างเชี่ยวชาญด้วย Aspose.Cells Java
 
 ## การแนะนำ
@@ -183,11 +176,3 @@ workbook.save(outDir + "HandlingPrintErrors_andPageOrder_out.xls");
    - ตรวจสอบการกำหนดค่าการตั้งค่าการพิมพ์ของคุณ เช่น ขนาดหน้า การวางแนว และระยะขอบ เพื่อให้แน่ใจว่าตรงตามความคาดหวังของคุณ
 4. **Aspose.Cells เหมาะสำหรับการประมวลผล Excel ขนาดใหญ่หรือไม่**
    - แน่นอน! ได้รับการออกแบบมาเพื่อจัดการกับชุดข้อมูลขนาดใหญ่ได้อย่างมีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

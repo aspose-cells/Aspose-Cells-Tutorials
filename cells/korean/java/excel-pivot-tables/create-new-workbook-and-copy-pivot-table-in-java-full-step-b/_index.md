@@ -56,10 +56,6 @@ title: Java에서 새 워크북 만들기 및 피벗 테이블 복사 – 전체
 url: /ko/java/excel-pivot-tables/create-new-workbook-and-copy-pivot-table-in-java-full-step-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 새 워크북 만들기 및 피벗 테이블 복사 – 전체 단계별 가이드
 
 기존 파일에서 복잡한 피벗 테이블을 보존하면서 **create new workbook**가 궁금하셨나요? Excel 시트를 바라보며 “이 피벗을 다른 워크북에 넣어야 해”라고 생각하고 머리를 긁적였던 적이 있다면, 당신만 그런 것이 아닙니다. 좋은 소식은 Aspose.Cells for Java를 사용하면 몇 줄의 코드만으로 피벗 테이블을 복제할 수 있다는 것입니다.
@@ -271,8 +267,3 @@ public class CopyPivotTableDemo {
 - [Aspose.Cells for Java를 사용한 Excel 피벗 테이블 만들기: 종합 가이드](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용한 Excel 피벗 테이블 소스 업데이트: 종합 가이드](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Aspose.Cells Java를 활용한 Excel 피벗 테이블 조작: 종합 가이드](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

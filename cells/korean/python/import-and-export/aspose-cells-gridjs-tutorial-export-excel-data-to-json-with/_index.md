@@ -49,10 +49,6 @@ title: Aspose Cells GridJs 튜토리얼 – 지연 로딩을 사용한 Excel 데
 url: /ko/python/import-and-export/aspose-cells-gridjs-tutorial-export-excel-data-to-json-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells GridJs 튜토리얼 – 지연 로딩으로 Excel 데이터 JSON 내보내기
 
 거대한 스프레드시트에서 브라우저가 멈추지 않게 **Excel 데이터 JSON을 내보내는** 방법이 궁금하셨나요? 이 Aspose Cells GridJs 튜토리얼에서는 **워크시트를 JSON으로 내보내기**를 지연 로딩을 사용해 구현한 완전하고 바로 실행 가능한 솔루션을 단계별로 안내합니다. 필요할 때마다 필요한 행만 가져옵니다.
@@ -262,8 +258,3 @@ grid_options.ExportFormulas = True
 - [Import JSON Data into Excel Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Load CSV & Export to JSON Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Export Excel Data Using Aspose.Cells .NET&#58; A Complete Guide for Seamless Data Export](/cells/english/net/import-export/export-excel-data-aspose-cells-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

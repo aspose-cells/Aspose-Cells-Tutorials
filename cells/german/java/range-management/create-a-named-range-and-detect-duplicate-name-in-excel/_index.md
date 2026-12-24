@@ -35,10 +35,6 @@ title: Erstelle einen benannten Bereich und erkenne doppelte Namen in Excel
 url: /de/java/range-management/create-a-named-range-and-detect-duplicate-name-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen eines benannten Bereichs und Erkennen von doppelten Namen in Excel
 
 Wenn Sie einen **benannten Bereich** in einer Excel‑Arbeitsmappe erstellen müssen und Namenskollisionen vermeiden möchten, zeigt Ihnen diese Anleitung genau, wie Sie dies mit Aspose.Cells für Java tun. Sie lernen, **benannten Bereich hinzufügen**, **Excel‑Tabelle erstellen**, **Tabellennamen festlegen** und **Fehler bei doppelten Namen** in einem einzigen, eigenständigen Beispiel zu erkennen.
@@ -220,8 +216,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Erstellen eines stilisierten benannten Bereichs in Excel mit Aspose Cells Java](/cells/hindi/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Erstellen eines stilisierten benannten Bereichs in Excel mit Aspose Cells Java](/cells/german/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Erstellen eines stilisierten benannten Bereichs in Excel mit Aspose Cells Java](/cells/french/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

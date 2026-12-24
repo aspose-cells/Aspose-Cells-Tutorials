@@ -14,12 +14,6 @@ url: /th/java/cell-operations/populate-excel-aspose-cells-smart-markers/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เชื่อมต่อ Java กับฐานข้อมูล Access และเติมข้อมูล Excel ด้วย Aspose.Cells
 
 **บทนำ**
@@ -201,11 +195,3 @@ wb.save(outDir + "/outputAutoPopulateSmartMarkerDataToOtherWorksheets.xlsx");
 **Last Updated:** 2026-03-23  
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

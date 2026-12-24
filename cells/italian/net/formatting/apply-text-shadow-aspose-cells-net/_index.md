@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come applicare l'ombreggiatura del testo in Excel utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -142,11 +135,3 @@ A: Visita [Documentazione di Aspose](https://reference.aspose.com/cells/net/) pe
 - **Prova gratuita**: Inizia con una prova gratuita per valutare Aspose.Cells.
 - **Licenza temporanea**: Richiedine uno se hai bisogno di un accesso prolungato.
 - **Supporto**: Contattaci [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) per assistenza.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

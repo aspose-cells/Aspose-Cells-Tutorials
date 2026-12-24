@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells Java: Hiển thị phiên bản và tạo sổ làm việc chung
 
 Bạn có muốn khai thác toàn bộ sức mạnh của các tệp Excel trong các ứng dụng Java của mình không? Bạn đang gặp khó khăn trong việc theo dõi các phiên bản thư viện hoặc quản lý sổ làm việc được chia sẻ một cách hiệu quả? Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Aspose.Cells for Java để hiển thị phiên bản của nó và tạo một sổ làm việc được chia sẻ, đảm bảo bạn có thể tận dụng tối đa công cụ mạnh mẽ này.
@@ -175,11 +168,3 @@ A: Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để đ
 - **Giấy phép tạm thời:** [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã được trang bị để tích hợp và sử dụng Aspose.Cells for Java hiệu quả trong các dự án của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

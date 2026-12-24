@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 中的清單資料驗證
-
 
 ## Excel 中清單資料驗證的介紹
 
@@ -136,11 +129,3 @@ Aspose.Cells for Java 支援各種資料驗證標準，包括整數、小數、�
 ### 我可以自訂 Excel 中錯誤訊息的外觀嗎？
 
 是的，您可以自訂使用者輸入無效資料時顯示的錯誤訊息。 Aspose.Cells for Java 可讓您設定自訂錯誤訊息，為使用者提供清晰的說明。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

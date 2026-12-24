@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zabezpečení projektů Excel VBA s Aspose.Cells pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -165,11 +158,3 @@ Naučili jste se, jak přistupovat k projektům VBA v sešitech Excelu, jak je c
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

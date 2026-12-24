@@ -33,10 +33,6 @@ title: สร้างช่วงที่มีชื่อและตรว�
 url: /th/java/range-management/create-a-named-range-and-detect-duplicate-name-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Named Range และตรวจจับชื่อซ้ำใน Excel
 
 หากคุณต้องการ **สร้าง named range** ในเวิร์กบุ๊ก Excel และต้องการหลีกเลี่ยงการชนกันของชื่อ คำแนะนำนี้จะแสดงวิธีทำอย่างละเอียดด้วย Aspose.Cells for Java คุณจะได้เรียนรู้การ **เพิ่ม named range**, **สร้างตาราง Excel**, **ตั้งชื่อตาราง**, และ **ตรวจจับข้อผิดพลาดชื่อซ้ำ** ในตัวอย่างเดียวที่สมบูรณ์แบบ
@@ -218,8 +214,3 @@ Table renamed to: MyRange_1
 - [สร้าง Style Named Range Excel Aspose Cells Java](/cells/hindi/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [สร้าง Style Named Range Excel Aspose Cells Java](/cells/german/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [สร้าง Style Named Range Excel Aspose Cells Java](/cells/french/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

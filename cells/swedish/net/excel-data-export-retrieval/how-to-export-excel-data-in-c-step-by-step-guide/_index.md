@@ -24,10 +24,6 @@ title: Hur man exporterar Excel‑data i C# – Steg‑för‑steg‑guide
 url: /sv/net/excel-data-export-retrieval/how-to-export-excel-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man exporterar Excel-data i C# – Komplett programmeringsguide
 
 Har du någonsin funderat **hur man exporterar excel** data utan att förlora den ursprungliga formateringen? Kanske har du provat en snabb kopiera‑klistra och slutade med datum som ser ut som “44728” eller saknade kolumnrubriker. Det är frustrerande, eller hur? I den här handledningen får du se ett rent, end‑to‑end‑sätt att läsa ett Excel‑arbetsblad, bevara talformat, exportera med kolumnnamn och till och med välja bara de rader du behöver.
@@ -254,8 +250,3 @@ Vi har precis gått igenom **how to export excel** data med Aspose.Cells, och t�
 Redo för nästa utmaning? Försök att exportera direkt till en CSV samtidigt som du behåller den ursprungliga talformateringen, eller skjut `DataTable` in i en Entity Framework Core‑kontext för massinmatning i databasen. Båda scenarierna bygger på samma grunder som vi täckte här.
 
 Om du fann den här guiden hjälpsam
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

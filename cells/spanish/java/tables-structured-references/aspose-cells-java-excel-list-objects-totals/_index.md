@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine Aspose.Cells Java: automatice objetos de lista de Excel y administre totales de manera eficiente
 
 ## Introducción
@@ -177,12 +170,3 @@ Los próximos pasos podrían incluir explorar funcionalidades adicionales de Asp
 - **Prueba gratuita:** [Obtenga una prueba gratuita](https://releases.aspose.com/cells/java/)
 - **Licencia temporal:** [Solicitar Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte:** [Comunidad de soporte de Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

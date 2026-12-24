@@ -50,10 +50,6 @@ title: Chuyển đổi JSON sang Excel bằng C# – Hướng dẫn từng bư�
 url: /vi/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi JSON sang Excel bằng C# – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ cần **chuyển đổi JSON sang Excel** nhưng không chắc thư viện nào có thể thực hiện công việc mà không cần hàng triệu dòng mã lặp lại? Bạn không phải là người duy nhất. Trong nhiều ứng dụng tập trung vào dữ liệu, chúng ta nhận được payload dưới dạng JSON và bước tiếp theo hợp lý là chuyển dữ liệu cho người dùng kinh doanh trong một bảng tính quen thuộc. Tin tốt là gì? Với SmartMarker của Aspose.Cells, bạn có thể **tạo Excel từ JSON** chỉ trong vài dòng C#.
@@ -289,8 +285,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Nhập JSON vào Excel một cách hiệu quả bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [Nhập Dữ liệu JSON vào Excel bằng Aspose.Cells Java: Hướng dẫn toàn diện](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Nhập JSON vào Excel một cách dễ dàng bằng Aspose.Cells cho .NET](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

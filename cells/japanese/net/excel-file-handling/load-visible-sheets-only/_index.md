@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ファイルから表示されているシートのみを読み込む
 
 ## 導入
@@ -111,12 +105,3 @@ Aspose.Cells は、Microsoft Excel をインストールしなくても Excel �
 その [ドキュメント](https://reference.aspose.com/cells/net/) すべての機能に関する包括的な情報を提供します。
 ### Aspose.Cells を購入するにはどうすればよいですか?
 簡単に [Aspose.Cellsを購入する](https://purchase.aspose.com/buy) 購入ページから。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

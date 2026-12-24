@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettergrootte wijzigen in Excel
 
 ## Invoering
@@ -123,11 +117,3 @@ Absoluut! Je kunt hulp en ondersteuning vinden op de [Aspose-forum](https://foru
 U kunt in verschillende formaten opslaan, waaronder XLS, XLSX, CSV en andere.
 ### Waar kan ik Aspose.Cells kopen?
 U kunt de licentie kopen bij de [aankooppagina](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

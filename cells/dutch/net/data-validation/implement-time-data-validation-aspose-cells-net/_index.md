@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u tijdsgegevensvalidatie implementeert met Aspose.Cells voor .NET
 
 ## Invoering
@@ -181,11 +174,3 @@ A5: Absoluut. Herhaal de stappen van elk werkblad. `Validations` verzameling om 
 - **Steun**: [Gemeenschapsforum](https://forum.aspose.com/c/cells/9)
 
 Deze uitgebreide handleiding geeft je de kennis en tools om tijdsgegevensvalidatie in Excel te implementeren met Aspose.Cells voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkafüzet titkosítási módszerei
-
 
 ## Bevezetés a munkafüzet titkosítási módszereibe
 
@@ -104,11 +97,3 @@ Nem, a titkosított munkafüzet visszafejtése a megfelelő jelszó nélkül nem
 ### Az Aspose.Cells for Java támogatja más fájlformátumok titkosítását?
 
 Az Aspose.Cells for Java elsősorban Excel munkafüzetekre összpontosít, de más fájlformátumokhoz is kínálhat titkosítási támogatást. További részletekért tekintse meg a dokumentációt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

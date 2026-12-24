@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi bảng tính Excel thành hình ảnh bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -173,12 +166,3 @@ Các bước tiếp theo có thể bao gồm tích hợp các khả năng này v
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hiển thị dữ liệu Excel của bạn dưới dạng hình ảnh ngay hôm nay và mở ra những khả năng mới để chia sẻ và trình bày thông tin chi tiết của bạn!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

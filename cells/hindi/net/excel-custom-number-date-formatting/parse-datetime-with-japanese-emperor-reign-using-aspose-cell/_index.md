@@ -58,10 +58,6 @@ title: Aspose.Cells का उपयोग करके जापानी स�
 url: /hi/net/excel-custom-number-date-formatting/parse-datetime-with-japanese-emperor-reign-using-aspose-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके जापानी सम्राट के राजकाल के साथ DateTime पार्स करें
 
 यदि आपको .NET एप्लिकेशन में **जापानी सम्राट के राजकाल के साथ DateTime पार्स** करने की आवश्यकता है, तो यह गाइड Aspose.Cells के साथ इसे कैसे करना है, बिल्कुल दिखाता है। जापानी युग कैलेंडर को सक्षम करके, युग‑आधारित स्ट्रिंग लिखकर, और परिणामी `DateTime` मान को पढ़कर, आप मैन्युअल स्ट्रिंग हेरफेर के बिना विश्वसनीय, संस्कृति‑सचेत तिथियां प्राप्त करते हैं।
@@ -255,8 +251,3 @@ Parsed Gregorian date: 2021-05-10
 - [Excel में जापानी युग तिथियों को पार्स करें – C# डेवलपर्स के लिए पूर्ण गाइड](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
 - [C# में जापानी तिथियों को कैसे पार्स करें – पूर्ण गाइड](/cells/english/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
 - [.NET में Aspose.Cells का उपयोग करके तिथि वैधता कैसे लागू करें: एक व्यापक गाइड](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

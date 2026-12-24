@@ -27,10 +27,6 @@ title: 以编程方式创建 XLSB 工作簿 – 完整 Java 指南
 url: /zh/java/workbook-operations/create-xlsb-workbook-programmatically-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以编程方式创建 XLSB 工作簿 – 完整 Java 指南
 
 是否曾想过在不打开 Excel 的情况下 **create XLSB workbook programmatically**？你并非唯一有此需求的人。许多开发者在需要一个携带额外元数据的二进制 Excel 文件时会遇到瓶颈——比如项目 ID、所有者或任何自定义标记——且必须完全代码优先。
@@ -189,8 +185,3 @@ Happy coding!
 - [使用 Aspose.Cells for Java 创建工作簿并设置自定义纸张大小](/cells/english/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
 - [使用 Aspose.Cells Java 为 Excel 工作簿添加自定义内容类型属性](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [如何使用 Aspose.Cells Java 将 Excel 导出为 HTML | 工作簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

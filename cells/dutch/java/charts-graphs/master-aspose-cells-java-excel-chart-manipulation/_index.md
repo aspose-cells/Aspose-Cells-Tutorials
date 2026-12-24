@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java onder de knie krijgen: vereenvoudig het bewerken van Excel-grafieken voor ontwikkelaars en analisten
 
 ## Invoering
@@ -193,11 +186,3 @@ Voor verdere verkenning en gedetailleerde informatie:
 - **Ondersteuningsforum:** [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9)
 
 Als u deze tutorial volgt, bent u op de goede weg om Aspose.Cells voor Java onder de knie te krijgen. Hiermee wordt het bewerken van Excel-grafieken in uw projecten een fluitje van een cent.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

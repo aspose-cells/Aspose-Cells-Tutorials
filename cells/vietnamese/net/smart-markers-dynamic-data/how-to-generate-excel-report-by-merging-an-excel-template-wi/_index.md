@@ -79,10 +79,6 @@ title: Cách tạo báo cáo Excel bằng cách hợp nhất mẫu Excel với S
 url: /vi/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo báo cáo Excel bằng cách hợp nhất mẫu Excel với Smart Markers
 
 Nếu bạn cần **tạo báo cáo Excel** từ một workbook có thể tái sử dụng, Smart Markers cho phép bạn hợp nhất dữ liệu một cách nhanh chóng và đáng tin cậy. Bằng cách sử dụng phương pháp **hợp nhất mẫu Excel**, bạn tách riêng bố cục khỏi logic nghiệp vụ, và cùng một mẫu có thể phục vụ hàng chục báo cáo.
@@ -255,17 +251,10 @@ Sau khi chạy chương trình, mở `GeneratedReport.xlsx`. Bạn sẽ thấy:
 
 ![Generated Excel report after merging template with Smart Markers](generated-report.png "Generated Excel report after merging template
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Aspose Cells Smart Markers: Load Excel Template & Generate Excel from Template](/cells/english/java/templates-reporting/aspose-cells-smart-markers-load-excel-template-generate-exce/)
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Aspose Cells Smart Markers: Generate Excel from Model in C#](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

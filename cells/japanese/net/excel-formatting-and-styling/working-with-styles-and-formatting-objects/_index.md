@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スタイルと書式設定オブジェクトの操作
 
 ## 導入
@@ -233,11 +227,3 @@ Aspose.Cells は有料製品ですが、購入前に機能をテストしたい�
 
 ### Aspose.Cells のサポートはどこで見つかりますか?  
 サポートを受けるには [Asposeフォーラム](https://forum.aspose.com/c/cells/9) 問題が発生した場合や質問がある場合。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

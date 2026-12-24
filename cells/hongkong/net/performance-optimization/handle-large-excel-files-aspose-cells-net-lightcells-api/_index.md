@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 和 LightCells API 輕鬆處理大型 Excel 文件
 
 ## 介紹
@@ -218,11 +211,3 @@ A5：查看 [Aspose 文檔](https://reference.aspose.com/cells/net/) 並加入�
 - **免費試用**： [開始](https://releases.aspose.com/cells/net/)
 - **臨時執照**： [在此請求](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**： [Aspose 社區支持](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

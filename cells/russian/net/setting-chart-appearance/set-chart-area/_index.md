@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить область диаграммы
 
 ## Введение
@@ -183,11 +177,3 @@ Aspose.Cells — это библиотека .NET для программног�
 
 ### Как я могу приобрести лицензию?
 Вы можете приобрести лицензию непосредственно на сайте Aspose. [здесь](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

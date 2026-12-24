@@ -32,10 +32,6 @@ title: 如何使用 Aspose.Cells 刪除 Excel 表格中的列，同時保留表�
 url: /zh-hant/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells 刪除 Excel 表格中的列，同時保留標題列
 
 如果您需要 **aspose cells delete rows** 從表格中刪除列但保留標題列，本指南提供完整且可執行的解決方案。您將了解為何在表格受保護時直接呼叫 `ListObject.DeleteRows` 會失敗，以及如何在不影響資料完整性的情況下繞過此限制。
@@ -268,8 +264,3 @@ Modified workbook saved to: YOUR_DIRECTORY/TableProtection_Modified.xlsx
 - [Aspose Cells 刪除列 – 在 Excel 中保護標題列](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [如何使用 Aspose.Cells for .NET 在 Excel 中插入與刪除列：完整指南](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [如何使用 Aspose.Cells .NET 刪除 Excel 中的空白列以進行資料清理](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

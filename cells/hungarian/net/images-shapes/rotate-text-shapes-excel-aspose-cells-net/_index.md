@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan forgathatunk szöveget alakzatokkal Excelben az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -138,11 +131,3 @@ V: Látogatás [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/
 - **Támogatás**Bármilyen kérdés esetén látogassa meg a támogatási fórumot a következő címen: [Aspose Fórum](https://forum.aspose.com/c/cells/9).
 
 Kezdje el fejleszteni Excel dokumentumait még ma az Aspose.Cells for .NET segítségével, és fedezze fel az adatmegjelenítés új lehetőségeit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

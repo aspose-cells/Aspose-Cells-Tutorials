@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Travailler avec des plages nommées dans Excel
 
 ## Introduction
@@ -38,11 +32,3 @@ Exploitez toute la puissance d'Excel en accédant aux plages nommées grâce à 
 Découvrez comment accéder à des plages nommées spécifiques dans Excel à l'aide d'Aspose.Cells pour .NET avec ce didacticiel complet étape par étape et cet exemple de code.
 ### [Définir une plage nommée dans Excel avec C# – créer un classeur](./define-named-range-in-excel-with-c-create-workbook/)
 Apprenez à créer une plage nommée dans Excel en C# en générant un classeur avec Aspose.Cells pour .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

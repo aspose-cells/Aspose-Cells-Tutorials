@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Orientasi Halaman Excel
 
 ## Bevezetés
@@ -115,11 +109,3 @@ Anda dapat meminta lisensi sementara dari [itt](https://purchase.aspose.com/temp
 
 ### Képes az Aspose.Cells nagy Excel fájlokat kezelni?
 Ya, Aspose.Cells dioptimalkan untuk menangani file besar dan dapat melakukan berbagai operasi secara efisien.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

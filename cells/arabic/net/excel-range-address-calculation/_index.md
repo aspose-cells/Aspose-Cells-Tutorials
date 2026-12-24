@@ -7,12 +7,6 @@
 "weight": 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حساب النطاق والعنوان في Excel
 
 ## مقدمة
@@ -27,17 +21,8 @@
 
 بعد ذلك، لنتحدث عن أساسيات التحكم بالمدى! هل سبق لك أن وجدت نفسك تائهًا في بحر من البيانات، وتكافح لتتبع مواقع الأشياء؟ إليك البرنامج التعليمي حول [الحصول على العنوان وعدد الخلايا والإزاحة لنطاق Excel بأكمله](./get-address-cell-count-and-offset-for-entire-excel-range/) صُمم هذا الدليل لمساعدتك على استعادة كفاءتك في استخدام Excel. نشرح بالتفصيل كيفية استرداد عنوان نطاق، وحساب عدد الخلايا التي يشملها، وحساب الإزاحات بسرعة ودقة. تخيل الأمر كما لو كان لديك نظام تحديد المواقع العالمي (GPS) لبياناتك - لا داعي لتخمين مكان كل شيء. بنهاية هذا الدليل، لن تفهم النظرية فحسب، بل ستتعلم أيضًا أساسيات استخدام أمثلة عملية تُبرز تطبيقات واقعية.
 
-
 ## دروس تعليمية حول حساب النطاق والعناوين في Excel
 ### [إنشاء نطاق اتحاد من الخلايا في Excel](./create-union-range-of-cells-in-excel/)
 تعلّم كيفية إنشاء نطاق خلايا متحد في Excel باستخدام Aspose.Cells لـ .NET بخطوات سهلة. طوّر مهاراتك في Excel برمجيًا.
 ### [الحصول على العنوان وعدد الخلايا والإزاحة لنطاق Excel بأكمله](./get-address-cell-count-and-offset-for-entire-excel-range/)
 تعلّم كيفية التعامل مع نطاقات Excel باستخدام Aspose.Cells لـ .NET. تعرّف على العناوين والإزاحات والمزيد من خلال برنامجنا التعليمي السهل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

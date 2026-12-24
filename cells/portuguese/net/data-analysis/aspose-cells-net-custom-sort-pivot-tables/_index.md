@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Classificação personalizada em tabelas dinâmicas com Aspose.Cells para .NET
 
 ## Introdução
@@ -165,11 +158,3 @@ Para obter informações mais detalhadas e documentação sobre Aspose.Cells:
 - **Licença Temporária**: Obtenha uma licença temporária para desbloquear todos os recursos para avaliação de [Página de licença temporária do Aspose](https://purchase.aspose.com/temporary-license/)
 
 Mergulhe no Aspose.Cells .NET e revolucione suas habilidades de manipulação de dados do Excel hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

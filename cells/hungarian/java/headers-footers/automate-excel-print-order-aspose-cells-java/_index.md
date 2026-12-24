@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizálja az Excel nyomtatási sorrendjét az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -179,12 +172,3 @@ Megtanultad, hogyan automatizálhatod a nyomtatási sorrendek konfigurálását 
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Ezekkel az anyagokkal felkészült leszel arra, hogy elkezdd az Aspose.Cells implementálását a Java projektjeidben. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

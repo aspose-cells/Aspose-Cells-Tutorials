@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer fondo gráfico en archivo ODS
 
 ## Introducción
@@ -162,12 +156,3 @@ Aspose.Cells ofrece una prueba gratuita, pero necesitará una licencia para cont
 
 ### ¿Hay algún soporte disponible para Aspose.Cells?
 Sí, puedes encontrar ayuda en el [Foro de Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

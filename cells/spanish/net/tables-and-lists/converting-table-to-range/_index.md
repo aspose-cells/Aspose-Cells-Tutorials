@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir tabla en rango en Excel
 
 ## Introducción
@@ -75,12 +69,3 @@ Sí, puedes usar Aspose.Cells con una prueba gratuita disponible para [Descargar
 Puede encontrar documentación completa y ejemplos en [Página de documentación de Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### ¿Qué pasa si encuentro un problema al utilizar Aspose.Cells?
 Puede buscar ayuda visitando el foro de Aspose para obtener ayuda y conocimientos. [aquí](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

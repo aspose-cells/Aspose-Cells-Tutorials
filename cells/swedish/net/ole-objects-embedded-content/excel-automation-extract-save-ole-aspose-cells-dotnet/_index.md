@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisera extrahering och sparning av OLE-objekt i Excel med Aspose.Cells för .NET
 
 ## Introduktion
@@ -222,12 +215,3 @@ Redo att prova? Börja implementera dessa tekniker i dina projekt idag!
 - **Gratis provperiod:** [Kom igång](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens:** [Begär här](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Aspose-stöd](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

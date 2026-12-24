@@ -5,13 +5,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Funciones avanzadas de Excel en Aspose.Cells para .NET
 
 Cuando la manipulación básica de hojas de cálculo no es suficiente, Aspose.Cells para .NET ofrece compatibilidad completa con las funciones más sofisticadas de Excel. Estos tutoriales exploran funciones avanzadas que transforman libros estándar en potentes herramientas empresariales con mayor interactividad, conectividad de datos y capacidades de automatización. Aprenda a implementar soluciones profesionales de Excel que aprovechan al máximo el potencial de la plataforma de hojas de cálculo de Microsoft.
@@ -19,7 +12,6 @@ Cuando la manipulación básica de hojas de cálculo no es suficiente, Aspose.Ce
 Descubrirá técnicas para trabajar con segmentaciones de datos y crear paneles de datos interactivos, administrar hipervínculos para una mejor navegación, gestionar conexiones externas para mantener fuentes de datos en tiempo real, manipular macros de VBA para la automatización e implementar funciones personalizadas para ampliar las capacidades de cálculo. Estas funciones avanzadas le permiten crear soluciones de Excel más sofisticadas que satisfacen mejor las necesidades empresariales complejas y las expectativas de los usuarios.
 
 Ya sea que necesite mejorar el filtrado de datos con segmentaciones de datos, mantener relaciones de documentos con hipervínculos, automatizar tareas con código VBA o ampliar la funcionalidad de Excel con implementaciones personalizadas, estos tutoriales brindan la orientación necesaria para dominar estas funciones avanzadas mediante programación con Aspose.Cells para .NET.
-
 
 ## Tutoriales de funciones avanzadas
 
@@ -112,11 +104,3 @@ Aprenda a actualizar mediante programación los elementos de la segmentación de
 
 ### [Cómo eliminar el autofiltro de una tabla y manejar tareas avanzadas de libro de trabajo en C#](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
 Aprenda a eliminar el autofiltro de tablas y a gestionar tareas avanzadas de libros de Excel mediante C# y Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

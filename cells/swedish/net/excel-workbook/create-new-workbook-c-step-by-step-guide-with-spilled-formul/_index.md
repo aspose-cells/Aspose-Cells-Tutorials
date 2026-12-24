@@ -24,10 +24,6 @@ title: Skapa ny arbetsbok C# – Steg‑för‑steg‑guide med spridda formler
 url: /sv/net/excel-workbook/create-new-workbook-c-step-by-step-guide-with-spilled-formul/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa ny arbetsbok C# – Komplett programmeringsgenomgång
 
 Har du någonsin undrat hur man **create new workbook C#** utan att kämpa med COM interop? Du är inte ensam. I många projekt behöver du snabbt skapa en Excel‑fil, lägga in en dynamisk array‑formel och låta allt uppdateras automatiskt.  
@@ -184,8 +180,3 @@ Redo för nästa steg? Prova att byta ut den statiska `5` mot en cellreferens, e
 ---  
 
 *Om du tyckte att den här handledningen var hjälpsam, överväg att stjärnmärka repot, dela med kollegor eller lämna en kommentar nedan. Din feedback driver framtida guider!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

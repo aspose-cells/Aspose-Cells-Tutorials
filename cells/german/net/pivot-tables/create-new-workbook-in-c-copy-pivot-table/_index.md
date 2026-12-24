@@ -47,10 +47,6 @@ title: Neues Arbeitsbuch in C# erstellen – Pivot‑Tabelle kopieren
 url: /de/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Neue Arbeitsmappe in C# erstellen – Pivot‑Tabelle kopieren
 
 Haben Sie schon einmal **eine neue Arbeitsmappe** in C# erstellen müssen, nur um einen Datenausschnitt zu verschieben, der eine Pivot‑Tabelle enthält? Sie sind nicht allein. In vielen Reporting‑Pipelines greifen Sie sich ein paar Zeilen, vielleicht ein paar Spalten, und erwarten, dass die Pivot‑Tabelle exakt unverändert bleibt – keine kaputten Verweise, keine fehlenden Berechnungen.  
@@ -261,8 +257,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Create a New Pivot Table Programmatically in .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
 - [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

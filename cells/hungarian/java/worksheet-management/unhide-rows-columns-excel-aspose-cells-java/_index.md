@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sorok és oszlopok megjelenítése Excelben az Aspose.Cells Java használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -230,12 +223,3 @@ A következő lépések közé tartozik az Aspose.Cells további funkcióinak fe
 
 **5. kérdés: Hogyan tudom elhárítani az Aspose.Cells használata során felmerülő gyakori problémákat?**
 - Lásd a [dokumentáció](https://reference.aspose.com/cells/java) és közösségi fórumokon támogatást kaphatnak.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

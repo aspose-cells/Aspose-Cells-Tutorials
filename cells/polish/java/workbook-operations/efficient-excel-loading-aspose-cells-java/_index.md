@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak efektywnie ładować pliki Excela bez wykresów za pomocą Aspose.Cells dla Java
 
 ## Wstęp
@@ -155,12 +148,3 @@ Gotowy do rozpoczęcia? Spróbuj wdrożyć to rozwiązanie w swoim kolejnym proj
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Skorzystaj z możliwości pakietu Aspose.Cells for Java, aby usprawnić przetwarzanie plików Excel już dziś!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit spojnicový graf
 
 ## Zavedení
@@ -164,11 +158,3 @@ Rozhodně! Odpovědi a otázky najdete na [Fórum Aspose.Cells](https://forum.as
 
 ### Jak si mohu koupit licenci?  
 Licence lze snadno zakoupit prostřednictvím [stránka nákupu](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

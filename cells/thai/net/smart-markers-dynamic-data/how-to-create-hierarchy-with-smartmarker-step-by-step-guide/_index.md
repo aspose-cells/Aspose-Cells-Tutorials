@@ -20,10 +20,6 @@ title: วิธีสร้างลำดับชั้นด้วย SmartM
 url: /th/net/smart-markers-dynamic-data/how-to-create-hierarchy-with-smartmarker-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างลำดับชั้นด้วย SmartMarker – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีสร้างลำดับชั้น** ภายในเทมเพลต SmartMarker โดยไม่ต้องบิดหัวของคุณไหม? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ ในหลายสถานการณ์การรายงานคุณต้องการความสัมพันธ์แบบพาเรนท์‑ชิลด์—เช่น แผนกและพนักงานที่ทำงานในแผนกนั้น ข่าวดีคือ SmartMarker ทำให้เรื่องนี้ง่ายเหมือนเค้กเมื่อคุณรู้ขั้นตอนที่ถูกต้อง
@@ -227,8 +223,3 @@ class Program
 ![How to create hierarchy diagram](image.png){alt="แผนภาพการสร้างลำดับชั้นแสดงความสัมพันธ์ระหว่างแผนกและพนักงาน"}
 
 *เขียนโค้ดให้สนุก! หากเจออุปสรรคใด ๆ คอมเมนต์ด้านล่างได้เลย—ยินดีช่วยเหลือ*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

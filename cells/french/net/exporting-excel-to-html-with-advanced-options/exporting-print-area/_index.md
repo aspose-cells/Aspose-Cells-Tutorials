@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportation de la zone d'impression au format HTML dans Excel par programmation
 
 ## Introduction
@@ -104,11 +98,3 @@ Bien qu'Aspose.Cells propose un essai gratuit, une licence est requise pour une 
 Absolument ! Aspose.Cells offre de puissantes possibilités d'automatisation pour diverses opérations Excel.
 ### Où puis-je trouver plus d’aide ou de documentation ?
 Découvrez le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) ou visitez le [forum d'assistance](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

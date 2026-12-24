@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Программное преобразование файла Excel в PPTX в .NET
 
 ## Введение
@@ -107,11 +101,3 @@ Aspose.Cells сохранит большую часть диаграмм, таб
 
 ### Можно ли автоматизировать конвертацию нескольких файлов?
 Да, вы можете автоматизировать этот процесс, пройдя по списку файлов Excel и преобразовав их в PPTX, выполнив те же действия.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

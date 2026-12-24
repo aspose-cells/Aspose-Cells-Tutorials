@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 存取 Excel 中的所有命名區域
 
 ## 介紹
@@ -81,11 +75,3 @@ Aspose.Cells 提供免費試用，但要充分使用，需要許可證。您可�
 您可以訪問 [Aspose 文檔](https://reference.aspose.com/cells/net/) 了解更多詳細資訊。
 ### 如果遇到問題該怎麼辦？
 如果你遇到任何麻煩，可以向 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

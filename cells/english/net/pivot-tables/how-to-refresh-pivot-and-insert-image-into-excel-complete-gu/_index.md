@@ -22,10 +22,6 @@ title: How to refresh pivot and insert image into Excel – Complete Guide
 url: /net/pivot-tables/how-to-refresh-pivot-and-insert-image-into-excel-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to refresh pivot and insert image into Excel – Complete Guide
 
 Ever wondered **how to refresh pivot** when the source data changes, and then drop a fresh chart or table image right into the same sheet? You're not the only one. In many reporting pipelines the data lives in a database, the pivot table pulls it in, and the final Excel file needs to show the latest numbers as a picture—so that downstream users can't accidentally edit the source.  
@@ -234,8 +230,3 @@ Next, you might explore:
 Feel free to experiment—swap out the PNG for a JPEG, change the DPI, or add multiple pictures. The core idea stays the same: keep the data fresh, capture it as an image, and embed it where you need it.
 
 Happy coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

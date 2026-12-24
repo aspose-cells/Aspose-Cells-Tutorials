@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 掌握 Excel 資料排序
 
 ## 介紹
@@ -212,11 +205,3 @@ Aspose.Cells 可以與資料庫或 Web 應用程式等其他系統集成，實�
 - **支援論壇**： [Aspose.Cells 支持](https://forum.aspose.com/c/cells/9)
 
 透過遵循這個全面的指南，您可以自信地使用 Aspose.Cells 在 Java 應用程式中實現和優化 Excel 資料排序。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

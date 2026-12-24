@@ -52,10 +52,6 @@ title: 使用 C# 将 Excel 导出为 HTML – 完整编程指南
 url: /zh/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 将 Excel 导出为 HTML – 完整编程指南
 
 是否曾经想过 **将 Excel 导出为 HTML** 时，格式丢失让人抓狂？你并不孤单。无论是构建报表门户，还是需要快速在网页中嵌入电子表格数据，将 `.xlsx` 文件转换为干净的 HTML 都能大幅节省时间。
@@ -250,7 +246,6 @@ HTML 中的 CSS 类会以 `excel_` 为前缀，便于在现有页面样式中集
 
 ---
 
-
 ## 接下来该学习什么？
 
 以下教程与本指南紧密相关，基于相同技术进一步扩展。每篇资源都提供完整可运行的代码示例和逐步解释，帮助你掌握更多 API 功能并探索替代实现方式。
@@ -258,8 +253,3 @@ HTML 中的 CSS 类会以 `excel_` 为前缀，便于在现有页面样式中集
 - [使用 Aspose.Cells for .NET 将 Excel 导出为 HTML：完整指南](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [使用 Aspose.Cells for .NET 将 Excel 导出为带网格线的 HTML](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [使用 Aspose.Cells for .NET 将 Excel 工作簿和工作表属性导出为 HTML](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

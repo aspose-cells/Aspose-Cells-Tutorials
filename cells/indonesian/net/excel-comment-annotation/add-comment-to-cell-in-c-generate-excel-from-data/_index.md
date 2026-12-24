@@ -31,10 +31,6 @@ title: Menambahkan komentar ke sel di C# – Menghasilkan Excel dari data
 url: /id/net/excel-comment-annotation/add-comment-to-cell-in-c-generate-excel-from-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan komentar ke sel di C# – Menghasilkan Excel dari data
 
 Pernahkah Anda perlu **menambahkan komentar ke sel** saat secara otomatis membuat file Excel di C#? Anda bukan satu-satunya yang mengelola laporan berbasis data dan menginginkan catatan kecil itu muncul tepat di tempatnya. Kabar baiknya, dengan beberapa baris kode Anda dapat **menghasilkan Excel dari data** dan **menyimpan workbook sebagai xlsx** tanpa kesulitan.
@@ -181,8 +177,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Add Excel Worksheet To Existing Workbook Csharp Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

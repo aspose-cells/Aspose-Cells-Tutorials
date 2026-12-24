@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creare grafici lineari dinamici in Excel utilizzando Aspose.Cells per .NET: una guida passo passo
 
 ## Introduzione
@@ -203,11 +196,3 @@ Pronti a iniziare a implementarlo nei vostri progetti? Approfondite la documenta
 - [Prova gratuita](https://releases.aspose.com/cells/net/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

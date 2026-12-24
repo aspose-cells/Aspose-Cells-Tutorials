@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comprehensive Guide: Data Manipulation with Aspose.Cells .NET
 
 ## Introduction
@@ -231,11 +224,3 @@ To further explore Aspose.Cells capabilities, consider:
 
 4. **Can I customize the output format of my reports?**
    - Absolutely! Aspose.Cells offers extensive formatting options to tailor your reports as needed.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

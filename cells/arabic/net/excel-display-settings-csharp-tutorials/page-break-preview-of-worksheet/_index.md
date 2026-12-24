@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معاينة فاصل الصفحة في ورقة العمل
 
 ## مقدمة
@@ -47,7 +41,6 @@ using Aspose.Cells;
 ### إنشاء ملف C# جديد
 
 افتح برنامج Visual Studio أو بيئة التطوير المتكاملة (IDE) وأنشئ ملف C# جديدًا إذا لم تكن قد فعلت ذلك بالفعل. هنا سنكتب كود التنفيذ.
-
 
 الآن، دعنا نقوم بتقسيم الكود لتمكين معاينة كسر الصفحة في ملفات Excel خطوة بخطوة.
 
@@ -135,11 +128,3 @@ Aspose.Cells عبارة عن واجهة برمجة تطبيقات .NET تسمح 
 
 ### هل يمكنني تطبيق معاينات فواصل الصفحات على أوراق عمل متعددة؟
 نعم، يمكنك التنقل بين أوراق العمل الخاصة بالمصنف الخاص بك وتطبيق نفس الخاصية لكل ورقة عمل على حدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

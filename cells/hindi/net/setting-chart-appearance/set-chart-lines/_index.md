@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट लाइन सेट करें
 
 ## परिचय
@@ -203,11 +197,3 @@ Aspose.Cells for .NET, .NET अनुप्रयोगों में एक�
 
 ### मैं Aspose.Cells के लिए अस्थायी लाइसेंस कैसे प्राप्त करूं?  
 आप इसके लिए आवेदन कर सकते हैं [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) Aspose वेबसाइट के माध्यम से.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

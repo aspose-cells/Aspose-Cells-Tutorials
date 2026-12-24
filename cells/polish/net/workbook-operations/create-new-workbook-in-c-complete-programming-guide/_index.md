@@ -22,10 +22,6 @@ title: Utwórz nowy skoroszyt w C# – Kompletny przewodnik programistyczny
 url: /pl/net/workbook-operations/create-new-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz nowy skoroszyt w C# – Kompletny przewodnik programistyczny
 
 Czy kiedykolwiek potrzebowałeś **utworzyć nowy skoroszyt** w C#, ale nie wiedziałeś od czego zacząć? Nie jesteś jedyny. Niezależnie od tego, czy automatyzujesz pipeline raportowy, czy po prostu bawisz się formułami Excel w kodzie, możliwość stworzenia skoroszytu, wstawienia formuł takich jak `EXPAND` czy `COT`, a następnie **zapisania skoroszytu do pliku** jest podstawową umiejętnością każdego dewelopera .NET.
@@ -175,8 +171,3 @@ Teraz wiesz **jak tworzyć nowe obiekty skoroszytu** w C#, wykorzystać moc funk
 Śmiało eksperymentuj: zmieniaj wartości tablicy, modyfikuj kąt lub zapisuj wynik na innym arkuszu. Nie ma granic, gdy łączysz C# z nowoczesnym silnikiem formuł Excela.
 
 Miłego kodowania i niech Twoje arkusze zawsze obliczają się prawidłowo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

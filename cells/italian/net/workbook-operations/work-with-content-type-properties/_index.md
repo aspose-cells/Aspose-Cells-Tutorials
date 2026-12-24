@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lavorare con le proprietà del tipo di contenuto della cartella di lavoro
 
 ## Introduzione
@@ -85,11 +79,3 @@ Puoi acquistare Aspose.Cells visitando il [link per l'acquisto qui](https://purc
 Assolutamente! Puoi provare la prova gratuita da [questo collegamento](https://releases.aspose.com/).
 ### Dove posso trovare supporto per Aspose.Cells?
 Per qualsiasi domanda di supporto, puoi contattarci su [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

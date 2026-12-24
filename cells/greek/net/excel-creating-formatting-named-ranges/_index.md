@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία και μορφοποίηση ονομασμένων περιοχών στο Excel
 
 ## Εισαγωγή
@@ -44,11 +38,3 @@
 Μάθετε πώς να δημιουργείτε εύκολα μια επώνυμη περιοχή κελιών στο Excel χρησιμοποιώντας το Aspose.Cells για .NET με αυτόν τον οδηγό βήμα προς βήμα. Βελτιστοποιήστε τη διαχείριση δεδομένων σας.
 ### [Μορφοποίηση περιοχών στο Excel](./format-ranges/)
 Κατακτήστε την τέχνη της μορφοποίησης περιοχών στο Excel χρησιμοποιώντας το Aspose.Cells για .NET με τον ολοκληρωμένο οδηγό μας βήμα προς βήμα. Αναβαθμίστε την παρουσίαση δεδομένων σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

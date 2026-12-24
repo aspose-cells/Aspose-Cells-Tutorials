@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí formátování buněk v Excelu a správy sešitů s Aspose.Cells pro .NET
 
 ## Zavedení
@@ -199,12 +192,3 @@ A5: Můžete získat přístup k komplexním [fórum podpory](https://forum.aspo
 - **Podpora**V případě dotazů a potřeby podpory komunity navštivte [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto návodu budete dobře vybaveni k efektivnějšímu zpracování dat z Excelu pomocí Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

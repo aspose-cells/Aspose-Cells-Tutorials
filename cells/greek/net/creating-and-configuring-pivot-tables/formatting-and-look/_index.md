@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μορφοποίηση και εμφάνιση συγκεντρωτικών πινάκων μέσω προγραμματισμού σε .NET
 
 ## Εισαγωγή
@@ -109,11 +103,3 @@ workbook.Save(dataDir + "output.xls");
 Μπορείτε να δημιουργήσετε έναν συγκεντρωτικό πίνακα στο Excel χρησιμοποιώντας την καρτέλα "Εισαγωγή" στη γραμμή εργαλείων και επιλέγοντας "Συγκεντρωτικός Πίνακας" από τις επιλογές.
 ### Πού μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Μπορείτε να βρείτε βοήθεια στο φόρουμ Aspose [εδώ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

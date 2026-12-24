@@ -23,10 +23,6 @@ title: Skapa pivottabellens referensintervall – Exportera pivottabellsbild som
 url: /sv/net/rendering-and-export/create-pivot-reference-range-export-pivot-table-image-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa pivotreferensintervall – Exportera pivottabell som bild i PNG
 
 Behöver du **create pivot reference range** i en Excel-arbetsbok med C#? Du kan också **export pivot table image** och **save Excel range as png** med bara några rader kod. Enligt min erfarenhet är det praktiskt att omvandla en levande pivot till en statisk bild för att bädda in analyser i rapporter, e‑post eller instrumentpaneler utan att behöva hela arbetsboken.
@@ -227,8 +223,3 @@ Du har precis lärt dig hur man **create pivot reference range**, **export pivot
 Härifrån kan du utforska batch‑export, olika bildformat (SVG, JPEG), eller till och med bädda in PNG‑filen i PDF‑ eller Word‑dokument. Himlen är gränsen när du har fångat pivoten som en statisk grafik.
 
 Har du frågor eller ett knepigt scenario? Lägg en kommentar nedan, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pengelompokan Baris & Kolom Excel yang Efisien di Java Menggunakan Aspose.Cells
 
 ## Bevezetés
@@ -181,12 +174,3 @@ Dalam tutorial ini, kami telah membahas langkah-langkah pengelompokan dan penyem
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda dengan Aspose.Cells untuk Java dan ubah cara Anda mengelola data Excel di aplikasi Anda!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

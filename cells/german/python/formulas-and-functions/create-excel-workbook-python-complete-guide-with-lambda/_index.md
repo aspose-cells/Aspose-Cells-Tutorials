@@ -29,10 +29,6 @@ title: Excel-Arbeitsmappe mit Python erstellen – Komplettanleitung mit Lambda
 url: /de/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstelle Excel-Arbeitsmappe mit Python – Vollständige Anleitung mit Lambda
 
 Haben Sie sich jemals gefragt, wie man **Excel-Arbeitsmappe mit Python erstellen** Skripte schreibt, die langweiliges Zahlen‑Crunchen automatisieren? Sie sind nicht allein – viele Entwickler stoßen an ihre Grenzen, wenn sie ein Blatt erzeugen, eine Formel einfügen und die Ergebnisse zurück in ihren Code holen müssen.  
@@ -226,17 +222,10 @@ for r_idx, row in enumerate(matrix, start=1):
 # 3️⃣ Insert BYROW + Lambda formula
 ```
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Erstelle Excel-Arbeitsmappe mit Aspose.Cells Java – Vollständige Anleitung](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
 - [Erstelle Excel-Arbeitsmappe & automatisiere Berichte mit Aspose.Cells](/cells/english/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
 - [Wie man eine Excel-Arbeitsmappe als ODS mit Aspose.Cells für .NET erstellt und speichert](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

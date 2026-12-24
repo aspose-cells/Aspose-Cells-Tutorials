@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نسخ ورقة عمل Excel
 
 ## مقدمة
@@ -134,11 +128,3 @@ wb.Save(dataDir + "CopyWithinWorkbook_out.xls");
 
 ### هل يمكنني تشغيل Aspose.Cells على .NET Core؟
 نعم، Aspose.Cells متوافق تمامًا مع كل من .NET Framework و.NET Core، مما يجعله متعدد الاستخدامات للتطبيقات متعددة الأنظمة الأساسية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

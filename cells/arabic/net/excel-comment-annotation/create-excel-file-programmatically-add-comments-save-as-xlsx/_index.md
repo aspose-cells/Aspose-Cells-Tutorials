@@ -22,10 +22,6 @@ title: إنشاء ملف إكسل برمجياً – إضافة تعليقات �
 url: /ar/net/excel-comment-annotation/create-excel-file-programmatically-add-comments-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف Excel برمجيًا – دليل كامل
 
 هل احتجت يومًا إلى **إنشاء ملف Excel برمجيًا** لكن لم تكن متأكدًا من أين تبدأ؟ ربما نظرت إلى ورقة عمل فارغة وفكرت، *"كيف يمكنني إضافة تعليق إلى الخلية B2 دون فتح Excel؟"* أنت لست وحدك. في هذا الدرس سنستعرض الخطوات الدقيقة لإنشاء ملف `.xlsx`، وإضافة تعليق إلى خلية باستخدام Smart Markers، وأخيرًا حفظ النتيجة على القرص.
@@ -189,8 +185,3 @@ class Program
 لقد استعرضنا للتو دورة الحياة الكاملة لـ **creating an Excel file programmatically**، بدءًا من تحميل قالب، **إضافة تعليق إلى خلية**، استخدام **Smart Markers**، وأخيرًا **saving the workbook as XLSX**. الكود قصير، والمفاهيم واضحة، ويمكنك تكييفه مع أي سيناريو أتمتة—سواءً تقارير QA، ملخصات مالية، أو لوحات معلومات يومية.
 
 جرّبه، عدّل نص التعليق، جرّب مجموعة من العلامات، وسترى مدى السرعة التي يمكنك بها توليد ملفات Excel مصقولة دون الحاجة لفتح الواجهة. إذا واجهت مشكلة، اترك تعليقًا أدناه؛ برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

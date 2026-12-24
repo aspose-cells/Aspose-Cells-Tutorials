@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een WAV-bestand invoegen als OLE-object in Excel met Aspose.Cells .NET
 
 ## Invoering
@@ -166,12 +159,3 @@ Klaar om deze oplossing in uw projecten te implementeren? Probeer het vandaag no
 - **Gratis proefperiode**: [Begin met een gratis proefperiode](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

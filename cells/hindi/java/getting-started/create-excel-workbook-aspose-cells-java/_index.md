@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा में Aspose.Cells का उपयोग करके Excel वर्कबुक बनाएं
 ## चरण-दर-चरण मार्गदर्शिका
 
@@ -197,12 +190,3 @@ Aspose.Cells अन्य प्रणालियों के साथ आस
 - "Aspose.Cells for Java"
 - "एक्सेल वर्कबुक स्वचालन"
 - "जावा एक्सेल एकीकरण"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

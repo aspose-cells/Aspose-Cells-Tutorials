@@ -48,10 +48,6 @@ url: /fr/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un graphique Excel interactif avec des cases à cocher
 
 ## Introduction
@@ -345,12 +341,3 @@ R : En pratique, vous pouvez ajouter des dizaines ; les performances restent
 - [Comment ajouter une case à cocher dans Excel avec Aspose.Cells for Java : guide étape par étape](/cells/java/data-validation/add-checkbox-excel-aspose-cells-java/)
 - [Créer des graphiques Excel dynamiques avec Aspose.Cells Java : guide complet pour les développeurs](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Ajouter des étiquettes de données à un graphique Excel avec Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

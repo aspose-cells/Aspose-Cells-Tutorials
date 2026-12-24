@@ -23,10 +23,6 @@ title: Sao chép hàng Excel – Giữ Pivot Table khi sao chép hàng
 url: /vi/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # copy rows excel – Bảo tồn Pivot Table khi Nhân bản Hàng
 
 Bạn đã bao giờ cần **copy rows excel** trong khi giữ nguyên pivot table chưa? Trong hướng dẫn này, chúng tôi sẽ trình bày một giải pháp hoàn chỉnh, có thể chạy được, cho bạn thấy **cách sao chép hàng**, duy trì hành vi **preserve pivot table**, và thậm chí **duplicate rows with pivot** qua các sheet bằng Aspose.Cells cho .NET.
@@ -217,8 +213,3 @@ Nếu gặp khó khăn, hãy để lại bình luận bên dưới hoặc nhắn
 <img src="copy-rows-excel.png" alt="copy rows excel diagram" style="max-width:100%; height:auto;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

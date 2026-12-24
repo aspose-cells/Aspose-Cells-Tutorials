@@ -25,10 +25,6 @@ title: Cara menyalin font dari sel Excel ke TextBox – Panduan Langkah demi Lan
 url: /id/net/working-with-fonts-in-excel/how-to-copy-font-from-an-excel-cell-to-a-textbox-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara menyalin font dari sel Excel ke TextBox – Tutorial C# Lengkap
 
 Pernah perlu **copy font** dari sel spreadsheet dan membuat kotak teks UI terlihat persis sama? Anda tidak sendirian. Dalam banyak alat pelaporan atau dasbor khusus, Anda akan menemukan diri Anda menarik data dari Excel dan kemudian berusaha menjaga kesetiaan visual—font family, size, dan colour—tetap utuh.  
@@ -278,8 +274,3 @@ Ada pertanyaan lain? Tinggalkan komentar atau jelajahi topik terkait seperti “
 ---
 
 ![contoh cara menyalin font](placeholder-image.jpg "cara menyalin font dari sel Excel ke TextBox")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

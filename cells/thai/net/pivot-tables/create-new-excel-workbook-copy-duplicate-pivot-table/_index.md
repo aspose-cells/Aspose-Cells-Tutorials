@@ -23,10 +23,6 @@ title: สร้างเวิร์กบุ๊ก Excel ใหม่ – ค�
 url: /th/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเวิร์กบุ๊ก Excel ใหม่ – คัดลอกและทำสำเนาตาราง Pivot
 
 เคยต้อง **สร้างเวิร์กบุ๊ก Excel ใหม่** ที่นำตาราง Pivot ซับซ้อนจากไฟล์เดิมมาด้วยหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องทำอัตโนมัติของ pipeline รายงาน ข่าวดีคือด้วยไม่กี่บรรทัดของ C# และไลบรารี Aspose.Cells คุณสามารถ **วิธีคัดลอก Pivot** อย่างรวดเร็ว, **ทำสำเนาตาราง Pivot**, และ **บันทึกเวิร์กบุ๊กเป็นไฟล์ใหม่** โดยไม่ต้องเปิด Excel ด้วยตนเอง
@@ -198,8 +194,3 @@ class Program
 * ส่งออกเวิร์กบุ๊กเป็น PDF หรือ CSV สำหรับระบบ downstream
 
 ลองใช้ ปรับช่วงตามต้องการ แล้วให้การอัตโนมัติทำงานหนักให้คุณในกระบวนการรายงานของคุณเอง Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

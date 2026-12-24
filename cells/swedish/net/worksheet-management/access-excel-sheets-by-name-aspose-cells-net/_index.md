@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Åtkomst till Excel-ark efter namn med Aspose.Cells i .NET
 
 ## Introduktion
@@ -154,11 +147,3 @@ Utforska ytterligare funktioner i Aspose.Cells, som att skapa diagram eller utf�
 - [Gratis provversion nedladdning](https://releases.aspose.com/cells/net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Come generare fogli di lavoro in Java con SmartMarkerProcessor
 url: /it/java/templates-reporting/how-to-generate-worksheets-in-java-using-smartmarkerprocesso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come generare fogli di lavoro in Java usando SmartMarkerProcessor
 
 Se hai bisogno di **come generare fogli di lavoro** in un file Excel, questa guida ti mostra una soluzione completa, pronta all'uso. Alla fine delle prime due frasi capirai come generare fogli di lavoro e fogli Excel dinamici da una collezione di oggetti, e avrai un esempio di codice funzionante che automatizza la creazione di Excel con una singola chiamata di metodo.
@@ -248,8 +244,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Come generare nomi di foglio dinamici in Excel con Java](/cells/english/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
 - [Come creare Excel da modello e generare fogli ripetuti](/cells/english/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
 - [Come generare un report con Excel Smart Markers – Guida completa Java](/cells/english/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

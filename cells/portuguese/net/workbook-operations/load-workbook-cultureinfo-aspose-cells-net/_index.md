@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como carregar uma pasta de trabalho com formato numérico CultureInfo específico usando Aspose.Cells .NET
 
 ## Introdução
@@ -167,11 +160,3 @@ Como próximos passos, experimente diferentes culturas ou explore recursos adici
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Embarque em sua jornada com o Aspose.Cells para .NET hoje mesmo e enfrente os desafios de formatação regional com confiança!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

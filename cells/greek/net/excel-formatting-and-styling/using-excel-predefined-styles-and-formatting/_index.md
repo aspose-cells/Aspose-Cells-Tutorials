@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση προκαθορισμένων στυλ και μορφοποίησης του Excel
 
 ## Εισαγωγή
@@ -106,11 +100,3 @@ workbook.Save(dataDir + "book1.out.xlsx");
 Μπορείτε να διαμορφώσετε γραμματοσειρές, χρώματα, περιγράμματα και πολλά άλλα, επιτρέποντας εκτεταμένη προσαρμογή των υπολογιστικών φύλλων σας.
 ### Πού μπορώ να βρω πιο λεπτομερή τεκμηρίωση;
 Ελέγξτε την ολοκληρωμένη [απόδειξη με έγγραφα](https://reference.aspose.com/cells/net/) για περισσότερα παραδείγματα και χαρακτηριστικά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

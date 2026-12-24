@@ -22,10 +22,6 @@ title: Cách Lưu DOCX từ Excel – Hướng Dẫn Toàn Diện Xuất Biểu 
 url: /vi/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu DOCX từ Excel – Hướng Dẫn Toàn Diện Xuất Biểu Đồ sang Word
 
 Bạn đã bao giờ tự hỏi **cách lưu DOCX** trực tiếp từ một workbook Excel mà không cần sao chép‑dán thủ công chưa? Có thể bạn đang xây dựng một engine báo cáo và cần biểu đồ xuất hiện trong tài liệu Word một cách tự động. Tin tốt? Điều này rất đơn giản khi có thư viện phù hợp. Trong hướng dẫn này, chúng ta sẽ đi qua quá trình chuyển đổi tệp `.xlsx` sang `.docx`, xuất toàn bộ workbook **và** các biểu đồ của nó sang Word—tất cả chỉ trong vài dòng C#.
@@ -248,8 +244,3 @@ docxOptions.MemorySetting = MemorySetting.MemoryPreference; // uses disk cache
 Bây giờ bạn đã biết **cách lưu DOCX** từ một workbook Excel, cách **convert Excel to DOCX**, và cách **export chart to Word** bằng Aspose.Cells cho .NET. Các bước chính—tải, cấu hình, lưu—rất đơn giản, nhưng đủ linh hoạt cho các kịch bản thực tế như tạo báo cáo sẵn sàng cho khách hàng hoặc tự động hoá quy trình tài liệu.
 
 Có thêm câu hỏi? Có thể bạn cần **export Excel workbook word** với tiêu đề tùy chỉnh, hoặc bạn muốn biết cách hợp nhất nhiều tệp DOCX sau khi xuất. Hãy thoải mái khám phá tài liệu Aspose hoặc để lại bình luận bên dưới. Chúc lập trình vui vẻ, và tận hưởng việc chuyển đổi bảng tính thành tài liệu Word có thể chỉnh sửa mà không tốn công sức thủ công!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

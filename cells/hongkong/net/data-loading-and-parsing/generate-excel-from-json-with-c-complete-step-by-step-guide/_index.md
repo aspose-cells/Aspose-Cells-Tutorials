@@ -27,10 +27,6 @@ title: 使用 C# 從 JSON 產生 Excel – 完整逐步指南
 url: /zh-hant/net/data-loading-and-parsing/generate-excel-from-json-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 從 JSON 產生 Excel – 完整步驟指南
 
 有沒有想過 **在不手動開啟 Excel 的情況下產生 Excel 從 JSON**？你並不是唯一有此需求的人。許多開發者需要把 API 回應、設定檔或簡單的資料傾印轉換成即時可用的試算表——快速、可靠且不需要使用者互動。
@@ -250,8 +246,3 @@ processor.ApplyJson(flatJson);
 - [如何使用 Aspose.Cells for .NET 建立並儲存 ODS 格式的 Excel 活頁簿](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [在 ASP.NET 中使用 Aspose.Cells 建立並儲存 Excel 活頁簿為 PDF](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [使用 Aspose.Cells Java 匯入 JSON 資料至 Excel 的完整指南](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

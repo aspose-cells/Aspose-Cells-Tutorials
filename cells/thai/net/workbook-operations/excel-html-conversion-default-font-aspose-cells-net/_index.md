@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การตั้งค่าฟอนต์เริ่มต้นใน Excel เพื่อแปลง HTML ด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -182,11 +175,3 @@ cell.SetStyle(st);
 - **ซื้อ**- [ซื้อ Aspose.Cells](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**- [ดาวน์โหลดทดลองใช้งาน](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว**- [คำร้องขอใบอนุญาต](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

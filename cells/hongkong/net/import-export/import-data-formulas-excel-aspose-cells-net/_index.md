@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 將帶有公式的資料導入 Excel
 
 ## 介紹
@@ -206,12 +199,3 @@ class FeatureImportDataWithFormulas
 - **支援**：訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 
 本指南可協助您有效率地使用 Aspose.Cells .NET 實作具有公式的資料匯入。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: C# ile Akıllı İşaretçiler Kullanarak Excel Şablonu Oluşturma – T
 url: /tr/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Akıllı İşaretçiler Kullanarak Excel Şablonu Oluşturma – Tam Kılavuz
 
 Verilere anında yanıt verebilen bir **create excel template** oluşturmayı hiç merak ettiniz mi? Yalnız değilsiniz—birçok geliştirici, girdi değerlerine göre içeriğini değiştiren yeniden kullanılabilir bir elektronik tabloya ihtiyaç duyduğunda bir çıkmaza giriyor.
@@ -240,8 +236,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Excel Otomasyonu&#58; Aspose.Cells for .NET Kullanarak Bir Çalışma Kitabı Oluşturma ve ListBox Ekleme](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Aspose.Cells Kullanarak ASP.NET'te Excel Çalışma Kitabını PDF Olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Aspose.Cells ve Smart Markers Kullanarak Excel'i Veri ile Doldurma](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

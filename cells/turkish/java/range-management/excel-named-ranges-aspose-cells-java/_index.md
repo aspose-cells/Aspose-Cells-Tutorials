@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java ile Excel'de Adlandırılmış Aralıkları Ustalaştırma
 
 Veri yönetimi görevlerinizi kolaylaştırmak için Aspose.Cells for Java'yı kullanarak Excel'de adlandırılmış aralıkların gücünü ortaya çıkarın.
@@ -192,11 +185,3 @@ Artık Excel görevlerini otomatikleştirmek için güçlü bir araç olan Java 
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzu takip ederek, projelerinizde Aspose.Cells for Java ile adlandırılmış aralıkların gücünden yararlanmak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

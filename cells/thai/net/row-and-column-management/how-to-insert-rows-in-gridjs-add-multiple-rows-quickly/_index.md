@@ -22,10 +22,6 @@ title: วิธีแทรกแถวใน GridJs – เพิ่มหล�
 url: /th/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแทรกแถวใน GridJs – เพิ่มหลายแถวอย่างรวดเร็ว
 
 เคยสงสัย **how to insert rows** ลงใน data‑grid ของ GridJs โดยไม่ต้องเขียนลูปที่ยาวนานไหม? คุณไม่ได้เป็นคนเดียว ในแอประดับองค์กรหลาย ๆ แอปคุณจะเจอจุดที่ต้องการสร้างพื้นที่สำหรับการนำเข้าข้อมูลจำนวนมาก, แม่แบบ, หรือเพียงแค่ตัวแทนสำหรับข้อมูลในอนาคต ข่าวดีคือ GridJs มีเมธอดเดียวที่ทำงานหนักให้คุณ
@@ -201,8 +197,3 @@ namespace GridJsDemo
 ขั้นตอนต่อไป? ลองผสานเทคนิคนี้กับการนำเข้าข้อมูลจำนวนมากจากไฟล์ CSV หรือทดลองสร้างแถวตามเงื่อนไขจากการป้อนข้อมูลของผู้ใช้ หากคุณสนใจการลบแถว, การจัดเรียง, หรือการใช้รูปแบบตามเงื่อนไข สิ่งเหล่านั้นเป็นการต่อยอดจาก API เดียวกัน
 
 ขอให้เขียนโค้ดอย่างสนุกสนานและขอให้ Grid ของคุณมีขนาดพอดีเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

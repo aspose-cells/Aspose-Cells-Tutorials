@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc tạo và định dạng sổ làm việc Excel với Aspose.Cells cho Java
 Trong thế giới dữ liệu ngày nay, việc quản lý bảng tính hiệu quả là rất quan trọng. Nếu bạn muốn tự động hóa hoặc cải thiện các tác vụ Excel của mình bằng Java, "Aspose.Cells for Java" cung cấp một bộ công cụ mạnh mẽ. Hướng dẫn này sẽ hướng dẫn bạn cách tạo và định dạng sổ làm việc Excel bằng cách thêm và định cấu hình hộp văn bản với các kiểu WordArt được cài đặt sẵn.
 
@@ -168,11 +161,3 @@ Bây giờ bạn đã thành thạo việc tạo, lưu và định dạng sổ l
 - **Dùng thử miễn phí**: [Dùng thử Aspose.Cells miễn phí](https://releases.aspose.com/cells/java/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengatur Latar Belakang Grafis dalam File ODS Menggunakan Aspose.Cells Java
 
 ## Bevezetés
@@ -192,11 +185,3 @@ A5: Uji coba gratis mencakup tanda air evaluasi dan batasan penggunaan, yang dap
 - **Támogatási fórum:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah membuat file ODS yang menakjubkan secara visual dengan Aspose.Cells hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

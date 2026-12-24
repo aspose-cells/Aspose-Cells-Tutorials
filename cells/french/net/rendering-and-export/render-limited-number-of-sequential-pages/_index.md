@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendu de pages séquentielles dans Aspose.Cells
 
 ## Introduction
@@ -105,11 +99,3 @@ Pour les fichiers volumineux, pensez à diviser le rendu en sections plus petite
 Oui, `ImageOrPrintOptions` permet de définir le DPI pour une résolution personnalisée en utilisant `HorizontalResolution` et `VerticalResolution`.
 ### Que faire si je dois afficher seulement une partie d’une page ?  
 Vous pouvez utiliser le `PrintArea` propriété dans `PageSetup` pour définir des zones spécifiques sur une feuille de calcul à restituer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

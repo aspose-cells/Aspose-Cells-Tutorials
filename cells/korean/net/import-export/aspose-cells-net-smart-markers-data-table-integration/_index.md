@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET 마스터하기: 스마트 마커 및 DataTable 통합
 
 ## 소개
@@ -211,11 +204,3 @@ A: 방문 [Aspose의 라이선스 페이지](https://purchase.aspose.com/tempora
 - **다운로드**: Aspose.Cells의 최신 버전을 받으세요. [이 링크](https://releases.aspose.com/cells/net/).
 - **구입**: 라이선스 옵션을 살펴보세요 [Aspose 구매 페이지](https://purchase.aspose.com/buy).
 - **무료 체험**: 무료 체험판을 통해 기능을 탐색해 보세요 [여기](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

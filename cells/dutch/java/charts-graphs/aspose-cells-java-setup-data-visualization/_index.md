@@ -63,10 +63,6 @@ url: /nl/java/charts-graphs/aspose-cells-java-setup-data-visualization/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe gegevens exporteren naar Excel in Java met Aspose.Cells
 
 ## Introductie
@@ -272,11 +268,3 @@ A: Aspose.Cells imposes no hard limit; practical limits depend on available syst
 - [Een Excel-werkmap maken met Aspose.Cells in Java: een stapsgewijze handleiding](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Hoe grafieken maken en exporteren in Java met Aspose.Cells: een complete gids](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)
 - [Excel-automatisering met Aspose.Cells Java: werkmap-eigenschappen beheren en bestanden efficiënt opslaan](/cells/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как преобразовать таблицы Excel в SVG с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -183,11 +176,3 @@ using Aspose.Cells;
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Следуя этому руководству, вы будете хорошо подготовлены к интеграции преобразований SVG в ваши проекты .NET с использованием Aspose.Cells. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

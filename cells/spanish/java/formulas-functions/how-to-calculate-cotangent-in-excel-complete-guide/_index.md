@@ -66,10 +66,6 @@ title: Cómo calcular la cotangente en Excel – Guía completa
 url: /es/java/formulas-functions/how-to-calculate-cotangent-in-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo calcular la cotangente en Excel – Guía completa
 
 ¿Alguna vez te has preguntado **cómo calcular la cotangente en Excel** sin sacar una calculadora científica? No eres el único. Ya sea que estés construyendo un modelo financiero, una hoja de cálculo de física, o simplemente te encante jugar con la trigonometría, dominar la función cotangente en Excel puede ahorrarte mucho tiempo.
@@ -267,8 +263,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo usar la función IF de Excel](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [Cómo establecer la versión del documento Excel usando Aspose.Cells para Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
 - [Cómo establecer el idioma en archivos Excel usando Aspose.Cells .NET para soporte multilingüe](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

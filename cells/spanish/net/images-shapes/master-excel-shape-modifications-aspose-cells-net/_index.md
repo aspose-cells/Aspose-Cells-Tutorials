@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar las modificaciones de formas en Excel con Aspose.Cells para .NET
 
 ## Introducción
@@ -226,11 +219,3 @@ A5: Si bien no existe un límite estricto, el rendimiento puede variar con una g
 - **Apoyo**: [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Embárquese hoy mismo en su viaje para optimizar las modificaciones de formas de Excel con Aspose.Cells para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

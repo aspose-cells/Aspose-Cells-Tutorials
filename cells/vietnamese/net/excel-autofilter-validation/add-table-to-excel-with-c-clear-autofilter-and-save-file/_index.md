@@ -48,10 +48,6 @@ title: Thêm bảng vào Excel bằng C# – Xóa bộ lọc tự động và l�
 url: /vi/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Bảng vào Excel bằng C# – Xóa Autofilter và Lưu Tệp
 
 Bạn đã bao giờ tự hỏi **cách thêm bảng vào Excel** bằng C# mà không làm rối mình không? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển gặp khó khăn khi họ cố tạo một bảng có cấu trúc, áp dụng AutoFilter lên nó, rồi sau đó nhận ra cần xóa sạch bộ lọc đó trước khi lưu. Trong hướng dẫn này, chúng ta sẽ đi qua toàn bộ quá trình — thêm bảng vào Excel, áp dụng một **excel autofilter example c#**, xóa bộ lọc đó, và cuối cùng **save excel file c#** mà không để lại bất kỳ thứ gì.
@@ -261,8 +257,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách Thực Hiện AutoFilter trong Excel bằng Aspose.Cells cho .NET (Hướng Dẫn Phân Tích Dữ Liệu)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [Cách Thêm Slicers vào Bảng Excel bằng Aspose.Cells cho .NET: Hướng Dẫn Toàn Diện](/cells/english/net/advanced-features/add-slicers-excel-aspose-cells-net/)
 - [Cách Thêm Viền cho Ô Excel bằng Aspose.Cells cho .NET: Hướng Dẫn Từng Bước](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

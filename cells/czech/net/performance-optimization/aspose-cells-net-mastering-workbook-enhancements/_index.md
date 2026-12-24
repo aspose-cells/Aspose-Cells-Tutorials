@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí vylepšení sešitu a tvarů pomocí Aspose.Cells pro .NET
 
 Chcete programově vylepšit své sešity Excelu? Ať už automatizujete generování sestav nebo vytváříte interaktivní tabulky, klíčové je zvládnutí umění automatizace Excelu. Tato komplexní příručka vás provede používáním Aspose.Cells pro .NET k vytváření a konfiguraci sešitů, přidávání tvarů, jako jsou textová pole, a používání stylů, jako je WordArt.
@@ -193,11 +186,3 @@ Nyní jste prozkoumali, jak vytvářet, konfigurovat a vylepšovat sešity aplik
 - **Fórum podpory**: [Ptejte se](https://forum.aspose.com/c/cells/9)
 
 Nyní, když máte znalosti a nástroje pro vytváření sofistikovaných sešitů aplikace Excel, proč to nezkusit? Prozkoumejte možnosti Aspose.Cells pro .NET a zjistěte, jak vám může zefektivnit pracovní postupy!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

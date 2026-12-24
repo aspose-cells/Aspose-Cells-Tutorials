@@ -23,10 +23,6 @@ title: Buat Word dari Excel – Panduan C# Cepat
 url: /id/net/converting-excel-files-to-other-formats/create-word-from-excel-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Word dari Excel – Tutorial Pemrograman Lengkap
 
 Pernah membutuhkan untuk **create word from excel** tetapi tidak yakin API mana yang harus digunakan? Anda tidak sendirian—banyak pengembang mengalami hal yang sama ketika mereka mencoba mengubah spreadsheet menjadi laporan Word yang rapi.  
@@ -172,8 +168,3 @@ Apa selanjutnya? Pertimbangkan ide‑ide lanjutan berikut:
 - **Export to PDF** setelah langkah DOCX untuk versi hanya‑baca (`doc.Save(pdfPath, SaveFormat.Pdf)`).  
 
 Silakan bereksperimen, dan jangan ragu untuk meninggalkan komentar jika Anda menemukan skenario yang belum kami bahas. Selamat coding, dan nikmati mengubah spreadsheet tersebut menjadi laporan Word yang rapi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

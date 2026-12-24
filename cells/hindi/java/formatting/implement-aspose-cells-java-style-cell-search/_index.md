@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells लागू करें: Excel में शैली-आधारित सेल खोज में महारत हासिल करें
 
 ## परिचय
@@ -191,12 +184,3 @@ A4: सुनिश्चित करें कि सेल शैलिया
 A5: का उपयोग करें `save()` विधि पर एक `Workbook` ऑब्जेक्ट, आउटपुट पथ निर्दिष्ट करता है।
 
 अधिक संसाधनों के लिए, आप यहां जा सकते हैं [Aspose का आधिकारिक दस्तावेज़](https://reference.aspose.com/cells/java/), या यदि आपके पास विशिष्ट प्रश्न हैं, तो उनसे संपर्क करें [सहयता मंच](https://forum.aspose.com/c/cells/9). हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambiar las propiedades de la segmentación de datos en Aspose.Cells .NET
 
 ## Introducción
@@ -167,11 +161,3 @@ Puedes empezar con una prueba gratuita, pero para un uso prolongado, podrías co
 
 ### ¿Puedo usar Aspose.Cells también para crear gráficos?
 ¡Sí! Aspose.Cells cuenta con amplias funciones para crear y manipular gráficos, además de segmentaciones de datos y tablas de datos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

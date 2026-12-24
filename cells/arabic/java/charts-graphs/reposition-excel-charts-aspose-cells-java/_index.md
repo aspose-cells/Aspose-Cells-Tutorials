@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إعادة وضع مخططات Excel باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -174,11 +167,3 @@ workbook.save(outDir + "/CCPosition_out.xls");
 - **التوثيق**:استكشف الأدلة المتعمقة في [وثائق Aspose](https://reference.aspose.com/cells/java/).
 - **تحميل**:الوصول إلى أحدث الإصدارات من [إصدارات Aspose](https://releases.aspose.com/cells/java/).
 - **الشراء والتجربة المجانية**:ابدأ بفترة تجريبية أو قم بالشراء من خلال [موقع Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

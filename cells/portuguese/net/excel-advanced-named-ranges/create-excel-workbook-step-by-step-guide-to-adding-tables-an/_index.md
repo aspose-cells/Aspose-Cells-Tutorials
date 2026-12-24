@@ -27,10 +27,6 @@ title: Criar Pasta de Trabalho do Excel – Guia Passo a Passo para Adicionar Ta
 url: /pt/net/excel-advanced-named-ranges/create-excel-workbook-step-by-step-guide-to-adding-tables-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel – Guia Completo em C# para Tabelas e Nomenclatura
 
 Já precisou **criar pasta de trabalho excel** programaticamente e se perguntou por que o nome da sua tabela de repente colide com um intervalo nomeado? Você não está sozinho. Em muitos projetos de automação, no momento em que tenta dar à tabela um identificador amigável, o Excel lança um *erro de intervalo nomeado* que interrompe todo o processo.
@@ -190,8 +186,3 @@ Sinta-se à vontade para experimentar — altere o intervalo, adicione mais tabe
 ---
 
 *Feliz codificação, e que suas pastas de trabalho nunca mais entrem em conflito!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

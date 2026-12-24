@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo establecer el ancho de columna en Excel usando Aspose.Cells para .NET
 
 ## Introducción
@@ -160,12 +153,3 @@ Para mayor información y recursos adicionales:
 - [Apoyo comunitario](https://forum.aspose.com/c/cells/9)
 
 Siguiendo esta guía completa, ya está preparado para aprovechar al máximo el potencial de Aspose.Cells para .NET y gestionar documentos de Excel de forma eficaz. ¡Que disfrute programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

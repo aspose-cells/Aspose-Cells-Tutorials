@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengubah Lembar Excel menjadi Gambar dengan Aspose.Cells di Java: Panduan Lengkap
 
 ## Bevezetés
@@ -219,12 +212,3 @@ Siap untuk mencobanya sendiri? Mulailah menerapkan solusi ini dalam proyek Anda 
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah memanfaatkan Aspose.Cells untuk Java hari ini untuk menyederhanakan alur kerja konversi Excel ke gambar Anda!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

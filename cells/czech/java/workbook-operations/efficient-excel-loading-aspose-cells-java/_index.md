@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak efektivně načítat soubory Excelu bez grafů pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -155,12 +148,3 @@ Jste připraveni začít? Zkuste implementovat toto řešení ve svém dalším 
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Využijte sílu Aspose.Cells pro Javu a zefektivnite své úkoly zpracování souborů v Excelu ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

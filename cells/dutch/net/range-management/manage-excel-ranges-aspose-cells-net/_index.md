@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maak en beheer efficiënt Excel-bereiken met Aspose.Cells voor .NET
 
 ## Invoering
@@ -178,11 +171,3 @@ Klaar om de volgende stap te zetten? Probeer deze oplossingen vandaag nog in uw 
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Gebruik deze bronnen om dieper in Aspose.Cells voor .NET te duiken en je Excel-automatiseringsvaardigheden te verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

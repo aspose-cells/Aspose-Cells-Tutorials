@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pivot táblák elsajátítása Java-ban az Aspose.Cells segítségével
 
 ## Bevezetés
@@ -185,12 +178,3 @@ Az Aspose.Cells Java-beli elsajátításával automatizálhatja a pivot táblák
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével elsajátíthatod azokat a készségeket, amelyekre szükséged van ahhoz, hogy hatékonyan használd az Aspose.Cells for Java-t az adatfeldolgozási feladataidban. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

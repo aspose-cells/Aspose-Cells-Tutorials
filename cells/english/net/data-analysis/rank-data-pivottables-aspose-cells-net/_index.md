@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Rank Data in .NET PivotTables Using Aspose.Cells
 
 ## Introduction
@@ -199,11 +192,3 @@ Yes, Aspose.Cells can be integrated into web applications written in C# or other
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Implement these practices to fully leverage Aspose.Cells in your .NET applications and enhance your Excel data management capabilities.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

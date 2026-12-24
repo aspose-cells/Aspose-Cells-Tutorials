@@ -35,12 +35,6 @@ schemas:
       manually iterating rows.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Write Excel File Java Using Aspose.Cells
 
 If you need to **write Excel file Java** from a Java application without installing Microsoft Office, Aspose.Cells for Java provides a clean, fully‑managed API. In this guide we’ll walk through adding the Maven dependency, loading a workbook, applying an AutoFilter to **filter Excel data**, and finally **saving the Excel workbook** back to disk. You’ll also see tips for **handling large Excel** files and a quick note on the **Aspose.Cells license** requirements.
@@ -217,17 +211,8 @@ workbook.save(outDir + "/AFData_out.xls");
 // Explanation: The save method writes the modified workbook to a specified directory.
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Save Excel File Java with Aspose.Cells – Mastering Workbook Automation](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Load and Save Excel as PDF Using Aspose.Cells Java – A Comprehensive Guide](/cells/java/workbook-operations/aspose-cells-java-load-save-excel-pdf/)
 - [Mastering Excel Automation with Aspose.Cells for Java: A Comprehensive Guide](/cells/java/automation-batch-processing/automate-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

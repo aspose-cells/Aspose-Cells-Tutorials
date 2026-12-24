@@ -35,10 +35,6 @@ title: Python에서 날짜에 대한 조건부 서식 규칙 만들기
 url: /ko/python/formatting/how-to-create-conditional-formatting-rule-for-dates-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 날짜에 대한 조건부 서식 규칙 만들기
 
 날짜에 반응하는 **조건부 서식 규칙**을 만들어야 할 때, 이 가이드는 Aspose.Cells for Python을 사용해 정확히 어떻게 하는지 보여줍니다. 보고서 대시보드든 자동화된 스프레드시트든, 어제 날짜를 강조하고, 사용자 정의 배경색을 적용하며, **열 자동 맞춤**을 통해 결과를 깔끔하게 만드는 방법을 확인할 수 있습니다.
@@ -225,8 +221,3 @@ print(f"Workbook saved to {output_path}")
 - [Master Conditional Formatting in Excel Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [How to Extract Conditional Formatting Colors Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-conditional-formatting-colors-aspose-cells-net/)
 - [Master Conditional Formatting with Custom Fonts in Excel using Aspose.Cells for .NET and C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

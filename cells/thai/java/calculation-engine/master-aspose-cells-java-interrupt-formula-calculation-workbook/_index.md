@@ -45,12 +45,6 @@ url: /th/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calc
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เชี่ยวชาญ Aspose.Cells Java: วิธีหยุดการคำนวณสูตรในสมุดงาน Excel
 
 ## บทนำ
@@ -209,12 +203,3 @@ A: เยี่ยมชม [Aspose documentation](https://reference.aspose.com/
 - [เพิ่มประสิทธิภาพสมุดงาน Excel ด้วย Aspose.Cells Java: การปรับปรุงประสิทธิภาพและ VBA](/cells/java/performance-optimization/excel-workbook-optimization-aspose-cells-java-guide/)
 - [บันทึกไฟล์ Excel ด้วย Java และ Aspose.Cells – เชี่ยวชาญการอัตโนมัติสมุดงาน](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [เชี่ยวชาญการดำเนินการสมุดงาน Excel ด้วย Aspose.Cells Java: คู่มือครบวงจรสำหรับนักพัฒนา](/cells/java/workbook-operations/aspose-cells-java-excel-workbook-creation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

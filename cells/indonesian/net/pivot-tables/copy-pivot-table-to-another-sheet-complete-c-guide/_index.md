@@ -30,10 +30,6 @@ title: Salin Tabel Pivot ke Lembar Lain – Panduan Lengkap C#
 url: /id/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salin Tabel Pivot ke Lembar Lain – Panduan Lengkap C# 
 
 Pernah perlu **menyalin tabel pivot ke lembar lain** tetapi khawatir Anda akan kehilangan slicer, bidang terhitung, atau pemformatan? Anda tidak sendirian. Banyak pengembang mengalami masalah ini saat mengotomatiskan laporan Excel, dan frustrasinya nyata. Dalam panduan ini kami akan membahas solusi bersih, end‑to‑end yang **mempertahankan tabel pivot** persis seperti yang terlihat.
@@ -197,8 +193,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Mengubah Sumber Data Tabel Pivot Menggunakan Aspose.Cells untuk .NET | Panduan Analisis Data](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Menguasai Pemformatan Tabel Pivot di .NET Menggunakan Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
 - [Mengakses Sumber Data Eksternal Tabel Pivot di .NET menggunakan Aspose.Cells](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

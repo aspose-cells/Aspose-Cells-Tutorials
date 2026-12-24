@@ -24,10 +24,6 @@ title: Αποθήκευση του Excel ως κείμενο – Πλήρης ο
 url: /el/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Excel ως κείμενο – Πλήρης Οδηγός C#
 
 Έχετε χρειαστεί ποτέ να **αποθηκεύσετε το Excel ως κείμενο** αλλά δεν ήσασταν σίγουροι ποια κλήση API να χρησιμοποιήσετε; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν προσπαθούν να **εξάγουν το Excel σε txt** επειδή οι προεπιλεγμένες βιβλιοθήκες interop είναι αργές και ακατάλληλες.  
@@ -215,8 +211,3 @@ Console.WriteLine(lines.Length > 0 ? lines[0] : "File is empty!");
 Αισθανθείτε ελεύθεροι να πειραματιστείτε—αλλάζοντας τον οριοθέτη, ρυθμίζοντας την ακρίβεια των ψηφίων, ή ακόμη και ρέοντας την έξοδο απευθείας σε δικτυακή υποδοχή. Το API είναι ευέλικτο, και μόλις κυριαρχήσετε τα βασικά, η επέκταση είναι παιχνιδάκι.
 
 *Καλή προγραμματιστική! Αν αντιμετωπίσετε δυσκολίες, αφήστε ένα σχόλιο παρακάτω ή απευθυνθείτε στα φόρουμ της κοινότητας Aspose. Είμαστε όλοι μαζί σε αυτό.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

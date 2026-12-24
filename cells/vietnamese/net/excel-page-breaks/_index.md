@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ngắt trang Excel
 
 ## Giới thiệu
@@ -35,11 +29,3 @@ Còn nếu bạn chỉ muốn xóa một số ngắt trang nhất định thì s
 | [Excel Thêm Ngắt Trang](./excel-add-page-breaks/) | Tìm hiểu cách dễ dàng thêm ngắt trang trong Excel bằng Aspose.Cells cho .NET trong hướng dẫn từng bước này. Tối ưu hóa bảng tính của bạn. |  
 | [Excel Xóa Tất Cả Các Ngắt Trang](./excel-clear-all-page-breaks/) | Khám phá hướng dẫn đơn giản để xóa tất cả các ngắt trang trong Excel bằng Aspose.Cells cho .NET. Làm theo hướng dẫn từng bước của chúng tôi để có kết quả nhanh chóng. |  
 | [Excel Xóa Ngắt Trang Cụ Thể](./excel-remove-specific-page-break/) | Dễ dàng tìm hiểu cách xóa ngắt trang cụ thể khỏi tệp Excel bằng Aspose.Cells cho .NET trong hướng dẫn toàn diện, từng bước này. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

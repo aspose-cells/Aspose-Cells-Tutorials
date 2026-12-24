@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come escludere le macro VBA dalle cartelle di lavoro di Excel utilizzando Aspose.Cells per Java: una guida alla sicurezza
 
 ## Introduzione
@@ -198,11 +191,3 @@ Pronti a implementare questa soluzione? Iniziate subito con una prova gratuita!
 
 3. **Cosa succede se la mia cartella di lavoro contiene ancora VBA dopo il filtraggio?**
    - Assicurare il percorso corretto del file e verificarlo `LoadOptions` siano configurati correttamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

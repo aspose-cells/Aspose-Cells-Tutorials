@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man sammanfogar Excel-celler med Aspose.Cells .NET: En utvecklarguide
 
 Excel är ett oumbärligt verktyg för datahantering och analys. Att sammanfoga celler kan förbättra datapresentationen, göra den mer läsbar och organiserad. Den här guiden guidar dig genom hur du sammanfogar celler i ett Excel-kalkylblad med hjälp av Aspose.Cells för .NET, ett kraftfullt bibliotek som förenklar att arbeta med kalkylblad programmatiskt.
@@ -163,11 +156,3 @@ A: Aspose.Cells stöder olika format inklusive XLSX, CSV, HTML, PDF, etc. Se [do
 - **Supportforum**Delta i diskussioner och få hjälp med [Aspose-forum](https://forum.aspose.com/c/cells/9)
 
 Redo att prova det? Ladda ner Aspose.Cells idag och börja förbättra dina Excel-filer programmatiskt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

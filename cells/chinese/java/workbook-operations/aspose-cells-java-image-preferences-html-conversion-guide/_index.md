@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java：设置 HTML 转换的图像首选项
 
 ## 介绍
@@ -162,12 +155,3 @@ System.out.println("PDF Creation Time successfully.");
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/cells/9)
 
 立即踏上 Aspose.Cells for Java 之旅，改变您在数字时代处理 Excel 数据的方式！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

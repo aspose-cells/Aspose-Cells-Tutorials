@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 將 Excel 匯出為 HTML
 ## 工作簿操作
 
@@ -168,12 +161,3 @@ workbook.save(outDir + "/out.html", options);
 - **臨時執照**： [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 
 現在您已經掌握了所有信息，是時候將這些技能付諸實踐，看看 Aspose.Cells 如何改變您的資料處理能力！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

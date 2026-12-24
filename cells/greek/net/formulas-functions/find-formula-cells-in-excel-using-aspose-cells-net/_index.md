@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εύρεση και διαχείριση κελιών τύπων στο Excel χρησιμοποιώντας το Aspose.Cells για .NET
 
 Καλώς ορίσατε στον ολοκληρωμένο οδηγό μας σχετικά με τη χρήση του Aspose.Cells για .NET. Ανακαλύψτε πώς αυτή η ισχυρή βιβλιοθήκη μπορεί να σας βοηθήσει να χειρίζεστε αρχεία Excel μέσω προγραμματισμού, ειδικά όταν ασχολείστε με μεγάλα σύνολα δεδομένων και σύνθετους τύπους.
@@ -119,11 +112,3 @@ Cell cell = worksheet.Cells.Find("=SUM(A1:A20)", null, findOptions);
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/) 
 
 Ξεκινήστε να απλοποιείτε τους χειρισμούς αρχείων Excel με το Aspose.Cells για .NET σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

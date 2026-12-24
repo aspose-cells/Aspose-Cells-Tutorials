@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 문화권별 날짜가 포함된 Excel 통합 문서 로드
 
 ## 소개
@@ -184,11 +177,3 @@ Aspose.Cells를 통합하면 원활한 시스템 간 상호 운용성이 가능�
 
 5. **Aspose.Cells에 대한 추가 자료는 어디에서 찾을 수 있나요?**
    - 방문하세요 [공식 문서](https://reference.aspose.com/cells/net/) 포괄적인 가이드와 API 참조를 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

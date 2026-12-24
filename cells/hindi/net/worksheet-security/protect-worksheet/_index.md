@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके संपूर्ण वर्कशीट को सुरक्षित करें
 
 ## परिचय
@@ -90,11 +84,3 @@ fstream.Close();
 आप अपनी कार्यपुस्तिका में कार्यपत्रकों के बीच लूप बना सकते हैं और प्रत्येक पर अलग-अलग सुरक्षा लागू कर सकते हैं।
 ### मैं कैसे जांच करूं कि कोई वर्कशीट सुरक्षित है या नहीं?  
 आप यह जाँच सकते हैं कि कोई वर्कशीट सुरक्षित है या नहीं, इसके लिए आपको निम्न का उपयोग करना होगा: `IsProtected` की संपत्ति `Worksheet` कक्षा।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

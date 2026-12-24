@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définition des préférences d'image pour HTML dans .NET
 
 ## Introduction
@@ -159,11 +153,3 @@ Aspose.Cells prend en charge plusieurs formats d'image pour l'exportation, notam
 ### Comment obtenir de l'aide pour Aspose.Cells ?
 
 Pour obtenir de l'aide, vous pouvez visiter le [Forum Aspose](https://forum.aspose.com/c/cells/9) où les équipes communautaires et de soutien peuvent vous aider.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

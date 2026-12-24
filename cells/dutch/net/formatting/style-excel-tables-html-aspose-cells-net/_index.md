@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-tabellen in HTML stylen met Aspose.Cells .NET
 
 ## Invoering
@@ -133,11 +126,3 @@ In deze tutorial heb je geleerd hoe je Aspose.Cells voor .NET kunt gebruiken om 
 - Gratis proefperiode: [Probeer Aspose Cells](https://releases.aspose.com/cells/net/)
 - Tijdelijke licentie: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - Steun: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

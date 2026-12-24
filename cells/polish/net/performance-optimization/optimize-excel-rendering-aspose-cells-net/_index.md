@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optymalizacja renderowania w programie Excel za pomocą Aspose.Cells .NET: główne wyrównanie tekstu i precyzja
 
 ## Wstęp
@@ -206,11 +199,3 @@ Odwiedź [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) ab
 - **Bezpłatna wersja próbna**:Odkryj Aspose.Cells za darmo z [wersja próbna](https://releases.aspose.com/cells/net/).
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję od [Licencje tymczasowe Aspose](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:Współpracuj ze społecznością i uzyskaj pomoc pod adresem [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση αρχείου Excel σε μορφή xlsb 2007
 
 ## Εισαγωγή
@@ -75,11 +69,3 @@ workbook.Save(dataDir + "output.xlsb", SaveFormat.Xlsb);
 Μπορείτε να αγοράσετε μια άδεια χρήσης απευθείας από το [Σελίδα αγοράς Aspose](https://purchase.aspose.com/buy).
 ### Πώς μπορώ να ζητήσω υποστήριξη για προβλήματα με το Aspose.Cells;
 Εάν αντιμετωπίσετε οποιοδήποτε πρόβλημα ή έχετε ερωτήσεις, μη διστάσετε να επισκεφθείτε την [φόρουμ υποστήριξης](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

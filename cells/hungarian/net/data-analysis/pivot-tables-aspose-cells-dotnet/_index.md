@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pivottáblák létrehozása és formázása az Aspose.Cells for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -214,12 +207,3 @@ Sikeresen megtanultad, hogyan hozhatsz létre és formázhatsz kimutatástáblá
 - "Kiváló táblázatok létrehozása az Aspose.Cells segítségével"
 - "Excel adatok formázása az Aspose.Cells használatával"
 - "Adatok elemzése .NET alkalmazásokban az Aspose.Cells segítségével"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen Sie die Erstellung von Arbeitsmappen und die Konsolidierung von PivotTables mit Aspose.Cells .NET für die Datenanalyse
 
 Nutzen Sie das Potenzial von Aspose.Cells .NET, indem Sie Arbeitsmappen aus vorhandenen Excel-Dateien erstellen und leistungsstarke Konsolidierungsfunktionen wie Average und DistinctCount anwenden. Diese umfassende Anleitung führt Sie Schritt für Schritt durch die einzelnen Schritte und verbessert Ihre Fähigkeiten zur Datenmanipulation in einer .NET-Umgebung.
@@ -196,11 +189,3 @@ Sind Sie bereit, Ihre Excel-Automatisierung auf die nächste Stufe zu heben? Pro
 - **Herunterladen:** [Aspose.Cells-Versionen](https://releases.aspose.com/cells/net/)
 - **Kaufen Sie eine Lizenz:** [Aspose.Cells kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion und temporäre Lizenz:** [Kostenlose Aspose-Testversion](https://releases.aspose.com/cells/net/), [Temporäre Lizenz](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

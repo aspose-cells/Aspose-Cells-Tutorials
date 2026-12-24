@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 在 Excel 中取消隐藏行和列
 
 ## 介绍
@@ -124,11 +117,3 @@ workbook.Save(dir + "output.xls");
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/cells/9)
 
 立即踏上 Aspose.Cells for .NET 之旅，释放 Excel 自动化的全部潜力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Első lépések az Aspose.Cells for .NET használatához
 
 ## Bevezetés
@@ -65,12 +58,3 @@ Ismerkedjen meg az Excel-munkafüzetek inicializálásának és az alsó indexű
 
 ### [Könyvtárak beállítása és munkafüzetek létrehozása az Aspose.Cells .NET segítségével](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 Ismerje meg, hogyan strukturálhatja megfelelően a projektkönyvtárait és hogyan hozhat létre Excel-munkafüzeteket programozott módon az Aspose.Cells for .NET használatával. Ez az oktatóanyag a .NET alkalmazásokban a fájlok rendszerezésének és a munkafüzetek kezelésének ajánlott gyakorlati eljárásait mutatja be.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

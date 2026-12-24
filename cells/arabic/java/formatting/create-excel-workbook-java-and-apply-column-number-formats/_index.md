@@ -35,10 +35,6 @@ title: إنشاء مصنف إكسل باستخدام جافا وتطبيق تن�
 url: /ar/java/formatting/create-excel-workbook-java-and-apply-column-number-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل Excel java وتطبيق تنسيقات أرقام الأعمدة
 
 إذا كنت بحاجة إلى **إنشاء دفتر عمل Excel java** وتنسيق الأعمدة الرقمية، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. ستتعلم كيفية استيراد بيانات SQL إلى Excel، وتعيين تنسيق رقم لكل عمود، و**حفظ دفتر العمل كملف XLSX** باستخدام مكتبة Aspose.Cells.
@@ -268,8 +264,3 @@ public class CreateExcelWorkbookJava {
 - [كيفية إنشاء وحفظ دفتر عمل Excel كملف SVG باستخدام Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [إنشاء وحفظ دفتر عمل Excel Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [إنشاء وحفظ دفتر عمل Excel Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

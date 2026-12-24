@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cellaképletek testreszabása az Aspose.Cells .NET segítségével
 A mai adatvezérelt világban a táblázatkezelő képletek testreszabása és lokalizálása kulcsfontosságú a különböző régiókban működő vállalkozások számára. Ez az oktatóanyag bemutatja, hogyan használható az Aspose.Cells .NET a cellaképletek globalizációs beállításainak testreszabására, ami egy hatékony funkció a többnyelvű alkalmazásokkal dolgozó fejlesztők számára.
 
@@ -149,11 +142,3 @@ V4: Igen, hasonló technikák alkalmazhatók Java-ban és más nyelveken a megfe
 - **Támogatási fórum:** [Aspose közösségi támogatás](https://forum.aspose.com/c/cells/9)
 
 Mostanra már alaposan ismerned kell az Aspose.Cells .NET egyéni globalizációs beállításainak megvalósítását és kihasználását. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengaturan Warna dan Kustomisasi di Excel
 
 ## Bevezetés
@@ -28,11 +22,3 @@ Salah satu fitur Excel yang menarik adalah pemformatan bersyarat. Excel secara o
 ## Pengaturan Warna dan Kustomisasi dalam Tutorial Excel
 ### [Hitung Warna yang Dipilih oleh MS Excel Secara Terprogram](./compute-color-chosen-by-ms-excel/)
 Pelajari cara menghitung warna yang dipilih oleh MS Excel menggunakan Aspose.Cells untuk .NET. Ikuti panduan langkah demi langkah ini untuk mengakses warna format bersyarat Excel secara terprogram.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser l'automatisation d'Excel avec Aspose.Cells .NET : création et fusion de plages
 
 ## Introduction
@@ -181,11 +174,3 @@ En maîtrisant la création de classeurs et la fusion de gammes avec **Aspose.Ce
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide, vous maîtriserez parfaitement l'automatisation d'Excel avec Aspose.Cells pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

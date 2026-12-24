@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine as opções de impressão de comentários do Excel em Java com Aspose.Cells: um guia completo
 
 ## Introdução
@@ -199,11 +192,3 @@ R5: Ele suporta uma ampla variedade de formatos, incluindo XLS, XLSX, garantindo
 - **Apoiar:** [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Comece hoje mesmo a dominar a impressão de comentários do Excel com o Aspose.Cells Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

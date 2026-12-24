@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Meistern Sie die Arbeitsmappen- und Arbeitsblattanalyse in Java mit Aspose.Cells
 
 ## Einführung
@@ -207,11 +200,3 @@ Ja, Sie können es in Cloud-Dienste wie AWS S3 oder Azure Blob Storage integrier
 
 **F2: Wie gehe ich effizient mit großen Arbeitsmappen um?**
 Erwägen Sie die Verwendung von Streaming-APIs und die Aufteilung der Verarbeitung in kleinere Aufgaben, um die Speichernutzung effektiv zu verwalten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

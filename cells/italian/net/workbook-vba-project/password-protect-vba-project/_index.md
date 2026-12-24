@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteggere con password il progetto VBA della cartella di lavoro di Excel utilizzando Aspose.Cells
 
 ## Introduzione
@@ -76,12 +70,3 @@ Se dimentichi la password, non potrai accedere al progetto VBA senza un software
 Sì, puoi rimuovere la protezione dal progetto VBA utilizzando `Unprotect` metodo fornendo la password corretta.
 ### La protezione tramite password funziona per tutte le versioni di Excel?
 Sì, se il file Excel è in un formato adatto (.xlsm), la protezione tramite password dovrebbe funzionare anche nelle diverse versioni di Excel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

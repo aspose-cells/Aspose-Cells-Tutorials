@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pembuatan dan Konversi Grafik
 
 ## Bevezetés
@@ -52,11 +46,3 @@ Pelajari cara mengekspor bagan Excel menjadi file PNG dan mengonversinya ke HTML
 Pelajari cara mengekspor bagan Excel ke presentasi PowerPoint menggunakan C# dengan Aspose.Cells secara lengkap.
 ### [Cara mengekspor bagan Excel sebagai gambar PNG dengan C#](./how-to-export-excel-chart-as-a-png-image-with-c/)
 Pelajari cara mengekspor bagan Excel menjadi file PNG menggunakan C# dengan Aspose.Cells dalam panduan langkah demi langkah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

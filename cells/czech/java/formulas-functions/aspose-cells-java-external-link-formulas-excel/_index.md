@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí vzorců pro externí odkazy v Excelu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -185,11 +178,3 @@ A5: Limit závisí na verzi Excelu a systémových prostředcích. U velkých da
 - [Stáhněte si Aspose.Cells pro Javu](https://releases.aspose.com/cells/java/)
 - [Zakoupit licenci](https://purchase.aspose.com/buy)
 - [Informace o bezplatné zkušební verzi a dočasné licenci](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

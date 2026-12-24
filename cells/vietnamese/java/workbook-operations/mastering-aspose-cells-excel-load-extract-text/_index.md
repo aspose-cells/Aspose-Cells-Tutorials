@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells cho Java: Tải và trích xuất văn bản hiệu quả từ sổ làm việc Excel
 
 ## Giới thiệu
@@ -198,11 +191,3 @@ Các bước tiếp theo bao gồm khám phá các tính năng bổ sung của A
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình cùng Aspose.Cells for Java ngay hôm nay và khai thác toàn bộ tiềm năng của công cụ xử lý tệp Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

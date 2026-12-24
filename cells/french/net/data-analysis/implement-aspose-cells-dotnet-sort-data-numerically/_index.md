@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment implémenter Aspose.Cells .NET pour le tri des données numériques dans Excel
 
 Trier efficacement les données numériques est essentiel pour améliorer la compréhension et la productivité. Ce guide vous explique comment utiliser Aspose.Cells pour .NET afin de trier numériquement les données de fichiers Excel en C#. Que vous manipuliez des données financières ou d'autres ensembles de données, maîtriser cette compétence vous fera gagner du temps et améliorera votre précision.
@@ -170,12 +163,3 @@ Prêt à mettre en œuvre cette solution ? Essayez-la dès aujourd'hui !
 - [Essai gratuit](https://releases.aspose.com/cells/net/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar hojas de trabajo a un nuevo archivo de Excel usando Aspose.Cells
 
 ## Introducción
@@ -109,11 +103,3 @@ Sí, pero la versión de prueba tiene limitaciones. Para obtener la funcionalida
 Usar `worksheet.Name = "New Name";` para darle a cada hoja de trabajo un nombre personalizado.
 ### 5. ¿Dónde puedo obtener ayuda si tengo problemas?
 Si tiene algún problema, consulte el [Foro de soporte de Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

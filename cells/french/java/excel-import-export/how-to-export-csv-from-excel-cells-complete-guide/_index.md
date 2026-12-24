@@ -48,10 +48,6 @@ title: Comment exporter un CSV à partir des cellules Excel – Guide complet
 url: /fr/java/excel-import-export/how-to-export-csv-from-excel-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exporter un CSV à partir des cellules Excel – Guide complet
 
 Comment exporter un CSV à partir d’une feuille de calcul Excel est une question qui revient chaque fois qu’un pipeline de données a besoin d’un fichier plat. Dans ce tutoriel, nous allons parcourir **how to export CSV** en utilisant Aspose.Cells for Java, et nous montrerons également **how to set digits** afin que vos nombres conservent la précision requise. Que vous cherchiez à **export excel data csv**, **export excel cells csv**, ou **export selected cells csv**, les étapes ci‑dessous vous y mèneront sans accroc.
@@ -198,8 +194,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment charger et enregistrer Excel en CSV avec Aspose.Cells pour Java&#58; guide complet](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Comment créer et exporter Excel en HTML avec Aspose.Cells Java | Guide des opérations de classeur](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Comment exporter les données Excel en HTML5 avec Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

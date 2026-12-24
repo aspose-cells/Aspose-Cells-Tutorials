@@ -35,10 +35,6 @@ title: Jak omezit významné číslice v Excelu pomocí Javy
 url: /cs/java/formatting/how-to-limit-significant-digits-excel-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak omezit významné číslice v Excelu pomocí Javy
 
 Pokud potřebujete **omezit významné číslice v Excelu** pro velký datový soubor, tento průvodce vám ukáže kompletní řešení. Uvidíte, jak zaokrouhlit čísla na pevný počet významných číslic, udržet listy přehledné a vyhnout se chybám v následných výpočtech.
@@ -237,8 +233,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak otevřít soubor Excel pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [Jak přidat listy v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [Jak načíst a uložit Excel jako CSV pomocí Aspose.Cells pro Java: Komplexní průvodce](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τους Συγκεντρωτικούς Πίνακες σε Java με το Aspose.Cells
 
 ## Εισαγωγή
@@ -185,12 +178,3 @@ compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
 
 Ακολουθώντας αυτόν τον οδηγό, θα αποκτήσετε τις δεξιότητες που απαιτούνται για να χρησιμοποιήσετε αποτελεσματικά το Aspose.Cells για Java στις εργασίες επεξεργασίας δεδομένων σας. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

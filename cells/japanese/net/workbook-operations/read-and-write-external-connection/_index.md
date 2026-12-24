@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSB ファイルの外部接続の読み取りと書き込み
 
 ## 導入
@@ -131,11 +125,3 @@ XLSB ファイルは、スプレッドシート データをバイナリ形式�
 
 ### Aspose.Cells の一時ライセンスを取得できますか?  
 はい、Asposeは [一時ライセンス](https://purchase.aspose.com/temporary-license/) 購入前にソフトウェアを評価したいユーザー向け。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar um Slicer para Tabela do Excel no Aspose.Cells .NET
 
 ## Introdução
@@ -106,11 +100,3 @@ O Aspose.Cells oferece um teste gratuito, mas você precisará adquirir uma lice
   
 ### Como posso buscar suporte para o Aspose.Cells?
 Você pode obter ajuda por meio do fórum de suporte dedicado disponível [aqui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

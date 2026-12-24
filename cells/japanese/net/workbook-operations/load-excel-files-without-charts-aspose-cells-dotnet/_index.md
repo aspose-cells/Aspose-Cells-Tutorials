@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET でグラフのない Excel ファイルを効率的に読み込む
 
 ## 導入
@@ -179,11 +172,3 @@ Excel 処理の最適化を始める準備はできましたか? 今すぐソリ
 - **ドキュメント**詳細なガイドをご覧ください [Aspose.Cells .NET ドキュメント](https://reference。aspose.com/cells/net/).
 - **Aspose.Cells をダウンロード**最新バージョンを入手する [リリースページ](https://releases。aspose.com/cells/net/).
 - **ライセンスを購入**フルアクセスのライセンスを購入する [Aspose の購入ページ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

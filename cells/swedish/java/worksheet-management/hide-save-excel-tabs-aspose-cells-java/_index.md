@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Aspose.Cells Java: Dölj och spara Excel-flikar utan ansträngning
 
 ## Introduktion
@@ -165,12 +158,3 @@ Redo att ta nästa steg? Utforska fler funktioner i Aspose.Cells och integrera d
 - [Stöd](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här guiden kan du effektivt hantera och anpassa dina Excel-filer med Aspose.Cells för Java. Försök att implementera dessa lösningar i dina projekt idag!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

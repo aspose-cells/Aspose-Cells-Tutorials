@@ -47,10 +47,6 @@ title: Ubah Ukuran Font Kotak Teks di Excel dengan C# – Panduan Lengkap
 url: /id/net/excel-shape-text-modifications/change-textbox-font-size-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ubah Ukuran Font Kotak Teks di Excel dengan C# – Panduan Lengkap
 
 Perlu **mengubah ukuran font kotak teks** di lembar kerja Excel menggunakan C#? Anda berada di tempat yang tepat. Baik Anda membuat laporan, membangun dasbor, atau sekadar menyesuaikan templat, mengatur tampilan kotak teks dapat membuat spreadsheet Anda terlihat jauh lebih profesional.
@@ -249,8 +245,3 @@ Jika Anda lebih suka petunjuk visual cepat, bayangkan diagram berikut:
 - [Mengubah Ukuran Font di Excel](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
 - [Cara Menyesuaikan Ukuran Font di Sel Excel Menggunakan Aspose.Cells .NET | Panduan Lengkap](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
 - [Cara Mengatur Gaya Font di Excel Menggunakan Aspose.Cells untuk .NET (Panduan Langkah demi Langkah)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

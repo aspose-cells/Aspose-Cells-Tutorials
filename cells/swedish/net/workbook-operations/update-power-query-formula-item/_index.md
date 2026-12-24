@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uppdatera Power Query-formelobjekt i arbetsboken
 
 ## Introduktion
@@ -90,12 +84,3 @@ Den beskrivna processen fokuserar på att uppdatera Power Query-objekt, så om d
 Kontrollera dokumentationen för omfattande vägledning och exempel. Besök [dokumentation](https://reference.aspose.com/cells/net/).
 ### Hur rapporterar jag buggar eller problem med Aspose.Cells?
 Du kan kontakta deras supportforum för hjälp med eventuella problem du stöter på.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: สร้างสมุดงาน Excel พร้อมสูตร �
 url: /th/net/excel-formulas-and-calculation-options/create-excel-workbook-with-formulas-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook พร้อมสูตร – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า จะ **create excel workbook** ด้วยโปรแกรมและทำให้สูตรยังคงทำงานเมื่อคุณเปิดไฟล์? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะสร้างระบบรายงาน, ตัวสร้างใบแจ้งหนี้, หรือแค่ทำอัตโนมัติการดึงข้อมูลประจำวัน การตั้งสูตรในเซลล์, คำนวณสูตร pi, และจากนั้น **export excel with formulas** จะช่วยคุณประหยัดเวลาหลายชั่วโมงจากการปรับแก้ด้วยมือ
@@ -227,7 +223,6 @@ namespace ExcelFormulaDemo
 
 ![ภาพตัวอย่างการสร้าง Excel workbook](excel-workbook-example.png "ภาพตัวอย่างการสร้าง Excel workbook แสดงสูตรใน A1 และ B1")
 
-
 ## สิ่งที่คุณควรเรียนต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ
@@ -235,8 +230,3 @@ namespace ExcelFormulaDemo
 - [การทำอัตโนมัติ Excel ด้วย Aspose.Cells .NET&#58; การควบคุม Workbook & การคำนวณสูตร](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [การทำอัตโนมัติ Excel ด้วย Aspose.Cells .NET&#58; สร้าง Workbook & ตั้งลิงก์ภายนอก](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [วิธีสร้างและบันทึก Excel Workbook เป็น ODS ด้วย Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

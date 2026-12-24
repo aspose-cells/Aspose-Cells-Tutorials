@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conservación y advertencia de datos de Excel
 
 ## Introducción
@@ -40,11 +34,3 @@ Este tutorial le guía a través del proceso de especificar advertencias de orde
 Aprenda a conservar los prefijos de comillas simples en las celdas de Excel usando Aspose.Cells para .NET con este sencillo tutorial paso a paso.
 ### [Especificar advertencia de ordenamiento al ordenar datos en Excel](./specify-sort-warning-while-sorting-data-in-excel/)
 Ordene datos de Excel fácilmente con Aspose.Cells para .NET. Aprenda estrategias paso a paso para gestionar datos de Excel eficazmente en este completo tutorial.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

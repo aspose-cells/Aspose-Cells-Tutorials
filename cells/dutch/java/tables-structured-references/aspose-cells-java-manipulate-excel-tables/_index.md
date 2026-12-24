@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: Excel-tabelmanipulatie onder de knie krijgen
 
 ## Invoering
@@ -173,12 +166,3 @@ Voor meer informatie kunt u de documentatie van Aspose.Cells eens doornemen. Zo 
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door deze handleiding te volgen, bent u goed op weg om het volledige potentieel van Aspose.Cells voor Java in uw projecten te benutten. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

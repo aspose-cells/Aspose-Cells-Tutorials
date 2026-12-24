@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java meistern: Excel-Arbeitsmappen laden und in PDF konvertieren
 
 ## Einführung
@@ -172,11 +165,3 @@ A: Absolut! Sie können problemlos mehrere Excel-Dateien gleichzeitig durchlaufe
 
 **F: Wie gehe ich bei der Konvertierung in PDF mit unterschiedlichen Gebietsschemas oder Zahlenformaten um?**
 A: Aspose.Cells unterstützt verschiedene Gebietsschemaeinstellungen, die Sie während des Speichervorgangs konfigurieren können.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

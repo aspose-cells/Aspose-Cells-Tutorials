@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके कार्यपुस्तिका में वेब एक्सटेंशन जोड़ें
 
 ## परिचय
@@ -98,12 +92,3 @@ Aspose.Cells .NET के लिए एक शक्तिशाली लाइ�
 आप Aspose समुदाय से उनकी वेबसाइट पर मदद ले सकते हैं [सहयता मंच](https://forum.aspose.com/c/cells/9).
 ### मैं Aspose.Cells पर अधिक दस्तावेज़ कहां पा सकता हूं?
 आप Aspose.Cells के पूर्ण दस्तावेज़ तक पहुँच सकते हैं [यहाँ](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

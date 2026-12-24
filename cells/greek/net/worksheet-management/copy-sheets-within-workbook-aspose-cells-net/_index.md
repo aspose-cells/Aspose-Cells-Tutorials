@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να αντιγράψετε φύλλα μέσα σε βιβλίο εργασίας χρησιμοποιώντας το Aspose.Cells για .NET
 ## Εισαγωγή
 Θέλετε να αυτοματοποιήσετε και να βελτιστοποιήσετε τις λειτουργίες του Excel σε C#; Είτε διαχειρίζεστε μεγάλα σύνολα δεδομένων είτε αυτοματοποιείτε αναφορές, η δυνατότητα αντιγραφής φύλλων μέσα σε ένα βιβλίο εργασίας μπορεί να βελτιώσει σημαντικά την παραγωγικότητα. Αυτή η λειτουργικότητα είναι κρίσιμη όταν απαιτείται αναπαραγωγή και οργάνωση δεδομένων χωρίς χειροκίνητη επεξεργασία υπολογιστικών φύλλων. Σε αυτόν τον οδηγό, θα εξερευνήσουμε πώς το Aspose.Cells για .NET επιτρέπει την αποτελεσματική αντιγραφή φύλλων βάσει κώδικα.
@@ -127,11 +120,3 @@ wb.Save(dataDir + "CopyWithinWorkbook_out.xls");
 - **Αγορά & Δωρεάν Δοκιμή**Ξεκινήστε με μια δοκιμαστική έκδοση ή αγοράστε μια άδεια χρήσης στο [Αγορά Aspose](https://purchase.aspose.com/buy) και [Δωρεάν Δοκιμές](https://releases.aspose.com/cells/net/).
 - **Υποστήριξη**: Γίνετε μέλος της κοινότητας στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) για τυχόν ερωτήσεις.
 Ξεκινήστε το ταξίδι σας για να βελτιστοποιήσετε τις λειτουργίες του Excel με το Aspose.Cells σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

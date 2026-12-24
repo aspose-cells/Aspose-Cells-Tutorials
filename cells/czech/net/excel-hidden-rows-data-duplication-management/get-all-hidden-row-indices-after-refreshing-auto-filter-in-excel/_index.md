@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání skrytých indexů řádků po obnovení automatického filtru v Excelu
 
 ## Zavedení
@@ -138,11 +132,3 @@ Podporu od komunity Aspose můžete vyhledat prostřednictvím [Fórum Aspose](h
 
 ### Kde najdu dokumentaci k Aspose.Cells?
 Kompletní dokumentace je k dispozici [zde](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Πώς να μετατρέψετε JSON σε Excel και να γεμίσ
 url: /el/java/excel-import-export/how-to-convert-json-to-excel-and-populate-excel-from-json-us/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε JSON σε Excel και να γεμίσετε το Excel από JSON χρησιμοποιώντας το Aspose.Cells
 
 Αν χρειάζεστε **μετατροπή JSON σε Excel**, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Μέχρι το τέλος των πρώτων δύο προτάσεων θα καταλάβετε πώς να **γεμίσετε το Excel από JSON** με μια μόνο έκφραση smart‑marker και γιατί η κλήση `SmartMarkerOptions.setArrayAsSingle(true)` είναι απαραίτητη για την επιθυμητή διάταξη.
@@ -196,8 +192,3 @@ workbook.getWorksheets().get(0).autoFitColumns();
 - [Αποτελεσματική εισαγωγή JSON σε Excel χρησιμοποιώντας το Aspose.Cells για Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [Εισαγωγή δεδομένων JSON σε Excel χρησιμοποιώντας το Aspose.Cells Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Εισαγωγή Json σε Excel Aspose Cells Java](/cells/spanish/java/import-export/import-json-to-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

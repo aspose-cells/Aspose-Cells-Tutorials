@@ -25,10 +25,6 @@ title: Menyematkan Font HTML saat Mengekspor Excel – Panduan Lengkap C#
 url: /id/net/exporting-excel-to-html-with-advanced-options/embed-fonts-html-when-exporting-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # embed fonts html saat mengekspor Excel – Panduan Lengkap C#
 
 Pernah membutuhkan **embed fonts html** saat mengonversi workbook Excel menjadi halaman siap web? Anda tidak sendirian—banyak pengembang mengalami masalah ketika HTML yang dihasilkan terlihat baik di mesin mereka tetapi kehilangan tipografi yang tepat di browser lain. Kabar baik? Dengan beberapa baris C# dan Aspose.Cells Anda dapat **export excel html** yang membawa font asli langsung di dalam file.
@@ -192,8 +188,3 @@ Anda kini memiliki solusi lengkap end‑to‑end untuk **embed fonts html** saat
 Apa selanjutnya? Coba mengekspor beberapa worksheet ke satu halaman HTML, bereksperimen dengan opsi penanganan gambar yang berbeda (`HtmlSaveOptions.ImageFormat`), atau gabungkan ini dengan konversi PDF untuk menawarkan format web dan cetak. Tidak ada batasnya, dan kini Anda sudah menguasai teknik inti ini.
 
 Selamat coding, dan silakan tinggalkan komentar jika Anda mengalami kendala!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

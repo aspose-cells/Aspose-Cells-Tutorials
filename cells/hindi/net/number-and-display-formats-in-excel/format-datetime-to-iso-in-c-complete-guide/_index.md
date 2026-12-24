@@ -24,10 +24,6 @@ title: C# में datetime को ISO फ़ॉर्मेट में ब�
 url: /hi/net/number-and-display-formats-in-excel/format-datetime-to-iso-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # format datetime to iso in C# – Complete Guide
 
 क्या आपको कभी **format datetime to iso** करने की ज़रूरत पड़ी है लेकिन स्रोत एक Excel वर्कबुक के अंदर है? शायद सेल में जापानी युग जैसे “令和3年5月1日” है और आप सोच रहे हैं कि इसे साफ़ `2021‑05‑01` स्ट्रिंग में कैसे बदलें। आप अकेले नहीं हैं। इस ट्यूटोरियल में हम **extract date from excel** करेंगे, जापानी युग को पार्स करेंगे, और फिर **display iso date** को कंसोल पर दिखाएंगे—सिर्फ कुछ ही लाइनों के C# और Aspose.Cells के साथ।
@@ -220,8 +216,3 @@ string isoDateTime = parsedValue.DateTimeValue.ToString("yyyy-MM-ddTHH:mm:ss");
 विभिन्न तिथि फ़ॉर्मेट, टाइमज़ोन, या कस्टम कैलेंडर के साथ प्रयोग करने में संकोच न करें। Aspose.Cells की लचीलापन आपको अक्सर दीवार नहीं टकराएगी।
 
 Happy coding, and may all your dates be perfectly ISO‑compliant!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

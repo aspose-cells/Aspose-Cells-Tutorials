@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells .NET：建立和自訂工作簿和折線圖
 
 您是否希望使用 C# 來增強您的 Excel 自動化技能？無論您是開發業務應用程式、自動化報告或探索資料視覺化功能，掌握 Aspose.Cells for .NET 都可以顯著簡化您的工作流程。本教學將指導您使用 Aspose.Cells for .NET 建立工作簿並在工作表中新增可自訂的折線圖。
@@ -220,12 +213,3 @@ Aspose.Cells for .NET 可用於多種場景：
 
 5. **在哪裡可以找到學習 Aspose.Cells 的其他資源？**
    - 訪問 [官方文檔](https://reference。aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

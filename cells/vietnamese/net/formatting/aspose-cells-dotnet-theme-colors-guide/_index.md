@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ màu chủ đề Aspose.Cells .NET: Hướng dẫn toàn diện về kiểu dáng Excel
 
 ## Giới thiệu
@@ -158,12 +151,3 @@ Khám phá thêm các tính năng của Aspose.Cells bằng cách tìm hiểu t�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hãy thử áp dụng những kỹ thuật này vào dự án tiếp theo của bạn và xem sự khác biệt mà chúng tạo ra!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

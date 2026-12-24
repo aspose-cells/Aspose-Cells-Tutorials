@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la gestione delle tabelle pivot di Excel con Aspose.Cells Java
 
 ## Introduzione
@@ -210,11 +203,3 @@ Seguendo questa guida, ora disponi degli strumenti necessari per gestire efficac
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Inizia subito a esplorare le funzionalità di Aspose.Cells per Java e potenzia i tuoi processi di gestione dei dati!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

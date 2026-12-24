@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Edytuj komentarze wątkowe w arkuszu kalkulacyjnym
 
 ## Wstęp
@@ -103,12 +97,3 @@ Możesz zacząć od bezpłatnego okresu próbnego dostępnego [Tutaj](https://re
 Możesz uzyskać dostęp do pełnej dokumentacji [Tutaj](https://reference.aspose.com/cells/net/).
 ### Co zrobić, jeśli napotkam problemy podczas korzystania z Aspose.Cells?
 W razie pytań lub potrzeby pomocy, zapraszamy na forum wsparcia [Tutaj](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

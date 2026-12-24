@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lägg till etikettkontroll i diagram med Aspose.Cells för .NET
 
 ## Introduktion
@@ -164,12 +157,3 @@ A5: Absolut. Använd villkorlig logik i din C#-kod för att placera etiketter dy
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa mot att bemästra datavisualisering med Aspose.Cells och höj ditt sätt att presentera och analysera data!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

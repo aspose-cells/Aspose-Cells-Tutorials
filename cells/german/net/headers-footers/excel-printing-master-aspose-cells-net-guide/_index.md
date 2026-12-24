@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Drucken mit Aspose.Cells für .NET meistern: Ein umfassender Leitfaden
 
 ## Einführung
@@ -171,11 +164,3 @@ Sie können nun einzelne Seiten aus Excel-Arbeitsmappen und -Arbeitsblättern mi
 - **Kaufen**: Erwerben Sie eine Lizenz über [Asposes Einkaufsportal](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion**: Testen Sie die Funktionen mit einer kostenlosen Testversion, die auf ihrer [Download-Seite](https://releases.aspose.com/cells/net/).
 - **Temporäre Lizenz**: Beantragen Sie eine über das [Seite mit temporären Lizenzen](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

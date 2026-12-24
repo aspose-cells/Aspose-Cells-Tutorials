@@ -40,10 +40,6 @@ title: 使用 Grid.js 建立互動式資料格 – 完整逐步指南
 url: /zh-hant/python/import-and-export/create-interactive-data-grid-with-grid-js-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Grid.js 建立互動式資料格 – 完整步驟指南
 
 有沒有想過如何 **建立互動式資料格**，讓使用者在不寫後端的情況下就能排序、搜尋、分頁瀏覽資料列？你並不孤單。在許多儀表板中，最大的痛點是將靜態的 JSON 轉換成流暢、可搜尋的表格——感覺像試算表卻完全在瀏覽器中執行。
@@ -269,7 +265,6 @@ fetch('grid_data.json')
 </html
 ```
 
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南密切相關的主題，建立在本篇示範的技巧之上。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在自己的專案中探索替代實作方式。
@@ -277,8 +272,3 @@ fetch('grid_data.json')
 - [如何使用 Aspose.Cells for Java 建立 Excel 資料驗證清單：步驟指南](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [如何使用 Aspose.Cells for .NET 在 Excel 中建立核取方塊 | 資料驗證教學](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [使用 Aspose.Cells for Java 建立與匯入 XML 資料至 Excel](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een werkmap maken en een aangepast papierformaat instellen met Aspose.Cells voor Java
 
 ## Invoering
@@ -173,12 +166,3 @@ Om de functies van Aspose.Cells verder te verkennen, verdiep je je in de [docume
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Duik in Aspose.Cells voor Java en verbeter vandaag nog uw Excel-automatiseringsprojecten!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

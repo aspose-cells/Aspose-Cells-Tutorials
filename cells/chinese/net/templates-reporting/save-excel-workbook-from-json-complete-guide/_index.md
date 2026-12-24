@@ -20,10 +20,6 @@ title: 从 JSON 保存 Excel 工作簿 – 完整指南
 url: /zh/net/templates-reporting/save-excel-workbook-from-json-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 JSON 保存 Excel 工作簿 – 完整指南
 
 是否曾需要 **保存 Excel 工作簿**，而数据是动态的 JSON？你并不孤单。在许多报表场景中，数据存放在 Web 服务里，但业务用户仍希望得到一个精美的 Excel 文件——包含模板布局以及每条记录的独立明细工作表。
@@ -225,8 +221,3 @@ class Program
 ![Diagram of the SmartMarker workflow showing JSON → Processor → Numbered Sheets (save excel workbook)](image-placeholder.png){alt="save excel workbook example"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

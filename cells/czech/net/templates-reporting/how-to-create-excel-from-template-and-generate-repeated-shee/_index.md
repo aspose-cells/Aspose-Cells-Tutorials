@@ -34,10 +34,6 @@ title: Jak vytvořit Excel z šablony a generovat opakující se listy
 url: /cs/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit Excel ze šablony a generovat opakované listy
 
 Pokud potřebujete **vytvořit Excel ze šablony** a automaticky duplikovat list pro každý řádek v `DataSet`, tento tutoriál vám přesně ukáže, jak na to. Pomocí smart markerů Aspose.Cells můžete **exportovat dataset do listů**, opakovat list a získat sešit, který obsahuje **více listů**, aniž byste museli psát jakýkoli smyčkový kód.
@@ -226,8 +222,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: průvodce krok za krokem](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells Java: Vytvoření a uložení Excel sešitů – průvodce krok za krokem](/cells/english/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Vytvoření a přizpůsobení Excel sešitů pomocí Aspose.Cells Java: průvodce krok za krokem](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

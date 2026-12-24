@@ -56,10 +56,6 @@ title: Jak zduplikować tabelę przestawną w Javie przy użyciu Aspose.Cells
 url: /pl/java/excel-pivot-tables/how-to-duplicate-pivot-in-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak duplikować tabelę przestawną w Javie przy użyciu Aspose.Cells
 
 Jeśli potrzebujesz **jak duplikować tabelę przestawną** w aplikacji Java, ten przewodnik pokaże Ci dokładne kroki. Ładując skoroszyt Excel, definiując obszar komórek tabeli przestawnej i kopiując ten zakres do nowego skoroszytu, możesz przenieść tabelę przestawną bez utraty jej definicji ani danych.
@@ -240,8 +236,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak tworzyć tabele przestawne w Excelu przy użyciu Aspose.Cells dla Javy: Kompletny przewodnik](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Jak zaktualizować źródło tabeli przestawnej w Excelu przy użyciu Aspose.Cells dla Javy: Kompletny przewodnik](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Grupowanie pól tabeli przestawnej w skoroszytach Excel przy użyciu Aspose.Cells dla Javy – Kompletny przewodnik](/cells/english/java/data-analysis/aspose-cells-java-group-pivot-fields-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

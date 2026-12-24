@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มปุ่มลงในเวิร์กชีตใน Excel
 
 ## การแนะนำ
@@ -123,11 +117,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีอัน�
 แน่นอน! คุณสามารถเพิ่มปุ่มได้มากเท่าที่คุณต้องการโดยเรียก `AddButton` วิธีการนี้ซ้ำหลายครั้ง
 ### ฉันสามารถปรับแต่งลักษณะที่ปรากฏของปุ่มเพิ่มเติมได้หรือไม่
 ใช่ คุณสามารถปรับเปลี่ยนคุณสมบัติต่างๆ มากมายได้ รวมถึงสีพื้นหลัง สไตล์เส้นขอบ และอื่นๆ อีกมากมาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

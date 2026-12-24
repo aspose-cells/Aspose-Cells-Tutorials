@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Adatmanipuláció elsajátítása Aspose.Cells .NET segítségével: Munkafüzet és adattábla exportálása formázással
 
 ## Bevezetés
@@ -248,11 +241,3 @@ Készen állsz a mélyebb elmélyülésre? Próbáld ki ezeket a megoldásokat a
 
 - **Dokumentáció**: [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)
 - **Letöltés**: [Aspose.Cells kiadások](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells Java: Menemukan Sel Menggunakan Ekspresi Reguler
 
 ### Bevezetés
@@ -159,11 +152,3 @@ Siap untuk melangkah ke tahap berikutnya? Cobalah menerapkan teknik-teknik ini d
 - **Ingyenes próbaverzió:** Mulailah uji coba gratis Anda dengan mengunduh dari [Aspose ingyenes próbaverziók](https://releases.aspose.com/cells/java/).
 - **Ideiglenes engedély:** Ajukan permohonan lisensi sementara [itt](https://purchase.aspose.com/temporary-license/).
 - **Támogatás:** Bergabunglah dengan forum komunitas Aspose di [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

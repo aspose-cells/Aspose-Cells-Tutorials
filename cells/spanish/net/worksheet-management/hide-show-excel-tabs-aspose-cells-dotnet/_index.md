@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ocultar o mostrar pestañas en Excel con Aspose.Cells para .NET
 
 ## Introducción
@@ -176,11 +169,3 @@ A5: Verifique el [documentación oficial](https://reference.aspose.com/cells/net
 - **Prueba gratuita**: [Obtenga una prueba gratuita](https://releases.aspose.com/cells/net/)
 - **Licencia temporal**: [Solicitar Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte**: [Soporte de Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

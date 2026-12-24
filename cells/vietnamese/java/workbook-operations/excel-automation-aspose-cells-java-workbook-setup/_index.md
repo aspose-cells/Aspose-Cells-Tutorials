@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ cấu hình trang Workbook và Worksheet với Aspose.Cells Java
 
 ## Giới thiệu
@@ -176,12 +169,3 @@ A5: Khám phá toàn diện [tài liệu](https://reference.aspose.com/cells/jav
 - **Ủng hộ**: https://forum.aspose.com/c/cells/9
 
 Bây giờ, đến lượt bạn thử nghiệm và triển khai các tính năng mạnh mẽ này vào các dự án Java của mình bằng Aspose.Cells. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Επέκταση του Excel με το Aspose.Cells: Καταχώρηση και κλήση συναρτήσεων που ορίζονται από τον χρήστη (UDF) στο .NET
 
 ## Εισαγωγή
@@ -148,12 +141,3 @@ workbook.Save("outputPath\\test_udf.xlsx", Aspose.Cells.SaveFormat.Xlsx);
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ακολουθώντας αυτόν τον ολοκληρωμένο οδηγό, είστε πλήρως εξοπλισμένοι για να αξιοποιήσετε τη δύναμη των UDF σε βιβλία εργασίας του Excel χρησιμοποιώντας το Aspose.Cells για .NET. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

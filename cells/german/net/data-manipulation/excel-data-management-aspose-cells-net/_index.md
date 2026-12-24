@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Effizientes Excel-Datenmanagement mit Aspose.Cells .NET: Daten in ODS-Dateien laden, abrufen und validieren
 
 ## Einführung
@@ -149,11 +142,3 @@ Um die Funktionen von Aspose.Cells weiter zu erkunden, sollten Sie in ihre einta
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 
 Wenn Sie dieser Anleitung folgen, sollten Sie die Excel-Datenverwaltung mit Aspose.Cells für .NET gut beherrschen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

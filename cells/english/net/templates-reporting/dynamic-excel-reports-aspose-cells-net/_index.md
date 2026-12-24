@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Dynamic Excel Reports with Smart Markers and Charts Using Aspose.Cells for .NET
 
 ## Introduction
@@ -188,11 +181,3 @@ A3: Challenges include memory consumption and slow performance. Optimize by proc
 - **Support**: For questions, visit the [Aspose Forum](https://forum.aspose.com/c/cells/9).
 
 Now that you're equipped with this knowledge, implement these features in your projects to streamline data reporting!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-sjablonen en rapportgeneratie
 
 ## Invoering
@@ -91,11 +85,3 @@ Leer hoe u met C# en Aspose.Cells een Excel‑bestand maakt op basis van een sja
 
 ### [Hoe een Excel‑sjabloon te vullen en meerdere bladen te genereren met Aspose.Cells](./how-to-populate-excel-template-and-generate-multiple-sheets)
 Leer hoe u een Excel‑sjabloon vult en automatisch meerdere werkbladen maakt met Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

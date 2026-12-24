@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用智慧標記 Aspose.Cells 的匿名類型
 
 ## 介紹
@@ -120,12 +114,3 @@ Aspose.Cells 是一款付費產品，但您可以先免費試用以探索其功�
 它支援多種檔案格式，包括 XLS、XLSX、CSV 等。
 ### 在哪裡可以找到有關 Aspose.Cells 的更多資訊？
 欲了解更多詳情，請查看 [文件](https://reference.aspose.com/cells/net/) 或訪問 [支援論壇](https://forum。aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

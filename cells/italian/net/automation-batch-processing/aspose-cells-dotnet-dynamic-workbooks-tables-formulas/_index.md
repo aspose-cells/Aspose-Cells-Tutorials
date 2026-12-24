@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cartelle di lavoro Excel dinamiche con Aspose.Cells .NET
 
 ## Introduzione
@@ -182,11 +175,3 @@ Questo tutorial ha fornito una guida completa alla creazione di cartelle di lavo
    - Una potente libreria che consente agli sviluppatori di lavorare con fogli di calcolo Excel in un ambiente .NET, offrendo funzionalità come la creazione di cartelle di lavoro, la manipolazione dei dati e il calcolo delle formule.
 2. **Come faccio a installare Aspose.Cells per .NET?**
    - Utilizzare i comandi .NET CLI o Package Manager Console forniti sopra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

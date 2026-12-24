@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lindungi Kolom Tertentu di Lembar Kerja Excel
 
 ## Bevezetés
@@ -163,11 +157,3 @@ Aspose.Cells mendukung berbagai format termasuk XLSX, XLS, CSV, dan banyak lagi.
 
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Anda dapat menemukan bantuan dan dukungan komunitas di [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra större rutnät i diagrammet
 
 ## Introduktion
@@ -199,11 +193,3 @@ Aspose.Cells stöder flera filformat, inklusive XLSX, XLS, CSV och andra.
 
 ### Var kan jag hitta dokumentation för Aspose.Cells?  
 Du kan läsa den detaljerade dokumentationen på [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # โหลดไฟล์ข้อความที่มีตัวคั่นแบบกำหนดเองโดยใช้ Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -173,12 +166,3 @@ using Aspose.Cells;
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Cells สำหรับ .NET วันนี้ และปลดล็อกศักยภาพของการจัดการไฟล์ข้อความที่มีประสิทธิภาพในแอปพลิเคชันของคุณ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

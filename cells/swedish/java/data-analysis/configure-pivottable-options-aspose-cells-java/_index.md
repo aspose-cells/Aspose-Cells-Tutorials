@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konfigurera pivottabellalternativ med Aspose.Cells för Java: En omfattande guide
 
 ## Introduktion
@@ -167,11 +160,3 @@ Nästa steg kan inkludera att utforska andra funktioner som diagramintegration e
 - **Gratis provperiod**Testfunktioner med en [gratis provversion](https://releases.aspose.com/cells/java/)
 
 Den här guiden bör ge dig möjlighet att utnyttja Aspose.Cells fulla potential för Java för att effektivt konfigurera pivottabeller. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

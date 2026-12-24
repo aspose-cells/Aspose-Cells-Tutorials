@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implémenter des sauts de ligne et un habillage de texte dans Excel à l'aide d'Aspose.Cells pour .NET
 
 ## Introduction
@@ -163,11 +156,3 @@ Pour une exploration plus approfondie, expérimentez différents styles et forma
 - **Licence d'achat :** Explorez les options de licence sur leur [page d'achat](https://purchase.aspose.com/buy).
 - **Essai gratuit et licence temporaire :** Essayez les fonctionnalités sans engagement sur [Section de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/).
 - **Soutien:** Rejoignez le forum communautaire pour obtenir du soutien et des discussions liées à Aspose.Cells à leur [page du forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

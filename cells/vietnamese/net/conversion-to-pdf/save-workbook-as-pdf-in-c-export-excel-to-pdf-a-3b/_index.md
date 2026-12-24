@@ -23,10 +23,6 @@ title: Lưu sổ làm việc dưới dạng PDF trong C# – Xuất Excel sang P
 url: /vi/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Workbook dưới dạng PDF trong C# – Xuất Excel sang PDF/A‑3b
 
 Cần **lưu workbook dưới dạng PDF** từ một ứng dụng C#? Bạn đang ở đúng chỗ. Dù bạn đang xây dựng một engine báo cáo, một hệ thống lập hoá đơn, hay chỉ cần một cách nhanh chóng để chuyển tệp `.xlsx` thành một PDF chuyên nghiệp, hướng dẫn này sẽ dẫn bạn qua toàn bộ quy trình.
@@ -239,8 +235,3 @@ class PdfAExportDemo
 ## Kết luận
 
 Chúng ta vừa minh họa cách **lưu workbook dưới dạng PDF** bằng C#, bao phủ toàn bộ quy trình **chuyển đổi xlsx sang pdf** cơ bản đến kịch bản nâng cao **nhúng siêu dữ liệu XMP pdf** cho tuân thủ PDF/A‑3b.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

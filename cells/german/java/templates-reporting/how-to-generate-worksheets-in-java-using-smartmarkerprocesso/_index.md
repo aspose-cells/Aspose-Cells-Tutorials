@@ -57,10 +57,6 @@ title: Wie man Arbeitsblätter in Java mit SmartMarkerProcessor erzeugt
 url: /de/java/templates-reporting/how-to-generate-worksheets-in-java-using-smartmarkerprocesso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Arbeitsblätter in Java mit SmartMarkerProcessor erzeugt
 
 Wenn Sie **wie man Arbeitsblätter erzeugt** in einer Excel-Datei benötigen, zeigt Ihnen dieser Leitfaden eine komplette, sofort einsatzbereite Lösung. Am Ende der ersten beiden Sätze verstehen Sie, wie man Arbeitsblätter und dynamische Excel‑Sheets aus einer Sammlung von Objekten erzeugt, und Sie haben ein funktionierendes Code‑Beispiel, das die Excel‑Erstellung mit einem einzigen Methodenaufruf automatisiert.
@@ -247,8 +243,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man dynamische Blattnamen in Excel mit Java erzeugt](/cells/english/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
 - [Wie man Excel aus einer Vorlage erstellt und wiederholte Blätter erzeugt](/cells/english/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
 - [Wie man Berichte mit Excel Smart Markers generiert – Vollständiger Java‑Leitfaden](/cells/english/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

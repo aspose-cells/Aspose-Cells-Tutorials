@@ -23,10 +23,6 @@ title: Actualiser le tableau croisé dynamique Excel en C# – Exporter en image
 url: /fr/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Actualiser le tableau croisé dynamique Excel en C# – Exporter en image PNG
 
 Vous avez déjà eu besoin d'**actualiser un tableau croisé dynamique Excel** depuis une application C# et de le transformer en image ? Vous n'êtes pas le seul à vous creuser la tête à ce sujet. Dans ce tutoriel, nous allons vous montrer exactement comment **actualiser un tableau croisé dynamique Excel**, **charger un classeur Excel en C#**, et enfin **exporter le tableau croisé dynamique en image**—le tout dans un extrait de code propre et exécutable.
@@ -211,8 +207,3 @@ Ensuite, vous pourriez explorer **exporter le tableau croisé dynamique en image
 N’hésitez pas à expérimenter, à casser des choses, et à poser des questions dans les commentaires—bon codage !
 
 ![Capture d'écran du tableau croisé dynamique Excel](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

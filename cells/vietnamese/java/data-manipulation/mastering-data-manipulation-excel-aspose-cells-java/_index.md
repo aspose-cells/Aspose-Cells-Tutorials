@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc xử lý dữ liệu trong Excel với Aspose.Cells Java
 
 ## Giới thiệu
@@ -211,12 +204,3 @@ Bây giờ bạn đã nắm vững những điều cơ bản về việc thêm n
 - **Mua và cấp phép**: Khám phá các tùy chọn mua hàng và xin giấy phép tạm thời trên [Trang mua hàng của Aspose](https://purchase.aspose.com/buy).
 
 Hãy thử nghiệm những gì bạn đã học được ngày hôm nay và đừng ngần ngại liên hệ với [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) cho bất kỳ câu hỏi hoặc hỗ trợ nào. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

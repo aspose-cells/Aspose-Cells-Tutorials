@@ -7,10 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CSV檔案處理
 
 ## 介紹
@@ -26,7 +22,6 @@
 想像一下舉辦一場派對——您需要知道有多少客人到來、準備什麼小吃以及如何安排座位。使用 Aspose.Cells，您就是有效率地組織一切的主人，確保您的「數據派對」順利進行！ 
 
 如需更多見解，請隨時查看我們的詳細教學 [打開 CSV 文件](./csv-file-opening-csv-files/) 和 [使用首選解析器](./csv-file-opening-csv-files-with-preferred-parser/)。祝您編碼愉快，希望您的 CSV 處理更有效率！
-
 
 ## CSV 檔案處理教程
 ### [打開 CSV 文件](./csv-file-opening-csv-files/)
@@ -44,14 +39,8 @@
 ### [如何使用 Aspose.Cells 在 C# 中從 Excel 建立 CSV](./how-to-create-csv-from-excel-using-aspose-cells-in-c/)
 說明如何使用 Aspose.Cells for .NET 在 C# 中將 Excel 工作表匯出為 CSV 檔案。
 
-
-
-
 ### [在 C# 中使用 Aspose.Cells 匯出 Excel 為 CSV](./how-to-export-excel-to-csv-in-c-with-aspose-cells/)
 了解如何使用 Aspose.Cells for .NET 在 C# 中將 Excel 匯出為 CSV，簡單高效。
-
-
-
 
 ### [將表格匯出為 CSV – 完整 C# 指南，含自訂數字格式](./export-table-to-csv-complete-c-guide-with-custom-number-form/)
 了解如何使用 Aspose.Cells for .NET 以 C# 將資料表匯出為 CSV，並自訂數字格式，確保輸出符合需求。
@@ -78,10 +67,3 @@
 ### [在 C# 中將工作簿另存為 CSV – 完整程式設計指南](./save-workbook-as-csv-in-c-complete-programming-guide/)
 了解如何使用 Aspose.Cells for .NET 在 C# 中將工作簿儲存為 CSV 檔案，涵蓋完整步驟與最佳實踐。
 ### [如何將工作簿另存為 CSV 並格式化儲存格](./how-to-save-workbook-as-csv-and-format-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

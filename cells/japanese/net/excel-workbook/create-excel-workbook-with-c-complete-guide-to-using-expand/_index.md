@@ -44,10 +44,6 @@ title: C#でExcelワークブックを作成 – EXPANDの完全ガイド
 url: /ja/net/excel-workbook/create-excel-workbook-with-c-complete-guide-to-using-expand/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でExcelブックを作成 – EXPANDの完全ガイド
 
 C#を使って最初から **create excel workbook** する方法を考えたことはありますか？このチュートリアルではその方法を正確に示すとともに、**how to use expand** を使って **dynamic array formula** を作成する方法も紹介します。また、**write excel file** の手順と **add sample data** もカバーし、結果をすぐに確認できるようにします。  
@@ -191,8 +187,3 @@ Excel でファイルを開くと、数式が指示した通りにスピルさ�
 - [Excel Automation: Aspose.Cells for .NET を使用してブックを作成し ListBox を追加](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Aspose.Cells for .NET を使用して Excel にチェックボックスを作成する方法 | データ検証チュートリアル](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose.Cells .NET を使用して Excel でブック スコープの名前付き範囲を作成する方法](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

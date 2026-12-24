@@ -52,10 +52,6 @@ title: Cách Tạo Gridjs – Hướng Dẫn Toàn Diện Về Lưới JavaScrip
 url: /vi/python/integration-and-interoperability/how-to-create-gridjs-complete-javascript-grid-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo Gridjs – Hướng dẫn đầy đủ về JavaScript Grid
 
 Bạn đã bao giờ tự hỏi **how to create gridjs** và ngay lập tức thấy một bảng dữ liệu mượt mà trên trang của mình chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi lần đầu tiên cố gắng tích hợp Gridjs, đặc biệt là xung quanh đối tượng cấu hình và lời gọi render. Tin tốt? Thực tế nó rất dễ dàng một khi bạn biết các bước đúng.
@@ -269,8 +265,6 @@ Mỗi lưới hoạt động độc lập, vì vậy bạn có thể kết hợp
 
 Dưới đây là tệp HTML hoàn chỉnh mà bạn có thể lưu dưới tên `gridjs-demo.html` và mở trực tiếp trong trình duyệt.
 
-
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -278,8 +272,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Aspose.Cells for Java&#58; How to Create and Format Excel Workbooks Efficiently](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

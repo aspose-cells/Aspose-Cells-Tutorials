@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET でチャートを PDF に変換する
 
 ## 導入
@@ -104,11 +98,3 @@ Aspose.Cells は、開発者がプログラムによって Excel ファイルを
 はい、XLS/XLSX 以外にも、Aspose.Cells は CSV、PDF、HTML などさまざまな形式をサポートしています。
 ### Aspose.Cells のライセンスを購入できますか?
 もちろんです！ [ライセンスを購入する](https://purchase.aspose.com/buy) 完全版の特典については、Aspose Web サイトをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

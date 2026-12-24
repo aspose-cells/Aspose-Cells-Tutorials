@@ -22,10 +22,6 @@ title: Create New Workbook in C# – Add Formula and Save Excel File
 url: /net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create New Workbook in C# – Add Formula and Save Excel File
 
 Ever wondered how to **create new workbook** objects from code without ever opening Excel? You're not the only one. Many developers hit a wall when they need to generate a spreadsheet on the fly—maybe for a report, an export, or a quick data dump.  
@@ -228,8 +224,3 @@ You now know how to **create new workbook**, **add formula to cell**, and **save
 What's next? Try swapping the constant array for a range reference, experiment with different `EXPAND` dimensions, or chain multiple formulas across sheets. The same pattern works for charts, styling, and even pivot tables—so keep exploring.
 
 If you ran into any hiccups, drop a comment below. Happy coding, and enjoy the power of programmatic Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

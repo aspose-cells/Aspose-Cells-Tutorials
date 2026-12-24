@@ -69,10 +69,6 @@ title: Как округлять числа Excel в C# — полное рук�
 url: /ru/net/number-and-display-formats-in-excel/how-to-round-excel-numbers-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как округлять числа Excel в C# – полное руководство по программированию
 
 Если вам нужно **как округлять числа Excel** в автоматизированном процессе, это руководство покажет точные шаги. С помощью Aspose.Cells для .NET вы можете **загрузить книгу Excel C#**, задать количество **значимых цифр Excel**, которое следует сохранить, и затем **экспортировать Excel с точностью** в новый файл.  
@@ -262,8 +258,3 @@ namespace ExcelRoundingDemo
 - [How to Load HTML into Excel with Aspose.Cells for .NET: A Precision Guide](/cells/english/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

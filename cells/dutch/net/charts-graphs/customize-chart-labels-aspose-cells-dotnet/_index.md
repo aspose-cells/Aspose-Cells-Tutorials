@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pas Excel-grafieklabels aan met Aspose.Cells voor .NET: een complete handleiding
 
 ## Invoering
@@ -152,12 +145,3 @@ Volgende stappen? Ontdek meer van wat Aspose.Cells te bieden heeft door de uitge
 - [Gratis proefversie en tijdelijke licentie](https://releases.aspose.com/cells/net/)
 
 Duik in de wereld van geautomatiseerde Excel-oplossingen met Aspose.Cells en verbeter vandaag nog uw mogelijkheden voor gegevenspresentatie!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Strategie di blocco cellulare
-
 
 ## Introduzione
 
@@ -140,11 +133,3 @@ Sì, è possibile bloccare le celle in modo condizionale in base a criteri speci
 ### Come posso testare le mie strategie di blocco delle celle?
 
 Per garantire l'efficacia delle strategie di blocco delle celle, testatele attentamente con diversi scenari e ruoli utente. Verificate che le regole di blocco siano in linea con i vostri obiettivi di sicurezza dei dati.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

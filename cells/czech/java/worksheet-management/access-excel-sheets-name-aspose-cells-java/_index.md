@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektivní přístup k excelovým listům podle názvu pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -151,11 +144,3 @@ Pro podrobnější informace a dokumentaci:
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Neváhejte a prozkoumejte tyto zdroje, zatímco budete pokračovat ve své cestě s Aspose.Cells a Javou. Přejeme vám šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

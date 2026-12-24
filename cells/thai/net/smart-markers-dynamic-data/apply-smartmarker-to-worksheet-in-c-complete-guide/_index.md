@@ -43,10 +43,6 @@ title: การใช้ SmartMarker กับ Worksheet ใน C# – คู�
 url: /th/net/smart-markers-dynamic-data/apply-smartmarker-to-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้ SmartMarker กับ Worksheet ใน C# – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **จะใช้ SmartMarker กับ worksheet** อย่างไรโดยไม่ต้องยุ่งกับการอ้างอิงเซลล์ระดับต่ำ? คุณไม่ได้เป็นคนเดียว ในหลาย ๆ สถานการณ์การรายงาน คุณมีโมเดลข้อมูลแบบ master‑detail และต้องการให้สเปรดชีตขยายอัตโนมัติ — นั่นคือสิ่งที่ SmartMarker ทำได้อย่างยอดเยี่ยม
@@ -242,8 +238,3 @@ smartMarkerOptions.PostProcess = (processor, sheet) =>
 - [Excel Automation in .NET: Using Aspose.Cells for FileStream Creation and Worksheet Protection](/cells/english/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
 - [How to Split Worksheet Panes in Excel Using Aspose.Cells .NET for Enhanced Data Analysis](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Generate Excel Worksheet Thumbnails Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm mũi tên vào Excel bằng Aspose.Cells cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -192,11 +185,3 @@ Bước tiếp theo? Thử nghiệm với các cấu hình dòng khác nhau và 
 - **Mua giấy phép**: Nhận giấy phép đầy đủ để sử dụng cho mục đích thương mại [đây](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí**: Tải xuống phiên bản tạm thời để kiểm tra các tính năng tại [Dùng thử miễn phí Aspose](https://releases.aspose.com/cells/net/).
 - **Ủng hộ**: Nếu có thắc mắc, hãy tham gia diễn đàn cộng đồng Aspose tại [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

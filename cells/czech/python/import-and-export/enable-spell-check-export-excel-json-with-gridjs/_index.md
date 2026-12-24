@@ -31,10 +31,6 @@ title: Povolit kontrolu pravopisu a exportovat Excel JSON pomocí GridJs
 url: /cs/python/import-and-export/enable-spell-check-export-excel-json-with-gridjs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Povolení kontroly pravopisu a export Excel JSON pomocí GridJs
 
 Už jste někdy potřebovali **povolit kontrolu pravopisu** v webovém uživatelském rozhraní tabulky a přemýšleli, jak současně získat data jako JSON? Nejste v tom sami. Mnoho vývojářů narazí na stejný problém, když se snaží **exportovat Excel JSON** z sešitu a zároveň zachovat pokročilé funkce, jako je ověřování vzorců.
@@ -269,8 +265,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Exportovat Excel do JSON](/cells/english/java/excel-import-export/export-excel-to-json/)
 - [Importovat JSON data do Excelu pomocí Aspose.Cells Java: Kompletní průvodce](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Jak efektivně filtrovat data při načítání Excel workbooků pomocí Aspose.Cells v Javě](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET में एकाधिक पंक्तियाँ हटाएँ
 
 ## परिचय
@@ -98,11 +92,3 @@ fstream.Close();
 हां, आपको व्यावसायिक उपयोग के लिए वैध लाइसेंस की आवश्यकता है। आप इसे खरीद सकते हैं या आज़मा सकते हैं [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) यदि आप पुस्तकालय का मूल्यांकन कर रहे हैं।
 ### यदि मैं गलती से गलत पंक्तियाँ हटा दूँ तो मैं विलोपन को पूर्ववत कैसे कर सकता हूँ?  
 Aspose.Cells में कोई अंतर्निहित पूर्ववत फ़ंक्शन नहीं है। कोई भी संशोधन करने से पहले मूल फ़ाइल का बैकअप रखना सबसे अच्छा है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

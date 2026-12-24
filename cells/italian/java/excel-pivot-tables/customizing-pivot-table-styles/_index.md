@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalizzazione degli stili della tabella pivot
-
 
 Le tabelle pivot sono potenti strumenti per riassumere e analizzare i dati in un foglio di calcolo. Con l'API Aspose.Cells per Java, puoi non solo creare tabelle pivot, ma anche personalizzarne gli stili per rendere la presentazione dei dati visivamente accattivante. In questa guida passo passo, ti mostreremo come ottenere questo risultato con esempi di codice sorgente.
 
@@ -89,11 +82,3 @@ Personalizzare gli stili delle tabelle pivot in Aspose.Cells per Java API è sem
    Puoi fare riferimento alla documentazione API all'indirizzo [Riferimenti API di Aspose.Cells per Java](https://reference.aspose.com/cells/java/) per informazioni dettagliate.
 
 Ora hai le conoscenze necessarie per creare e personalizzare gli stili delle tabelle pivot in Aspose.Cells per Java. Esplora ulteriormente e rendi le tue presentazioni di dati davvero eccezionali!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

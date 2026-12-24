@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างช่วงรวมของเซลล์ใน Excel
 
 ## การแนะนำ
@@ -88,11 +82,3 @@ Console.WriteLine("CreateUnionRange executed successfully.");
 ใช่! Aspose.Cells พร้อมใช้งานสำหรับภาษาต่างๆ มากมาย รวมถึง Java, Python และอื่นๆ อีกมากมาย คุณสามารถค้นหาการสนับสนุนสำหรับภาษาที่คุณเลือกได้ในเอกสารประกอบของ Aspose
 ### มีวิธีรับใบอนุญาตชั่วคราวสำหรับ Aspose.Cells หรือไม่
 ใช่ คุณสามารถรับได้ [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) เพื่อวัตถุประสงค์ในการประเมินผล
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

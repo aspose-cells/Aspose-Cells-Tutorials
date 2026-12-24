@@ -20,10 +20,6 @@ title: Excelワークブックを作成 – WRAPCOLSで配列を行列に変換
 url: /ja/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークブックの作成 – WRAPCOLS で配列を行列に変換
 
 ゼロから **Excel ワークブックを作成** したいとき、データの形を変えようとして壁にぶつかったことはありませんか？同じ悩みを抱える開発者は多いです。単純な配列を使うだけでは、Excel が期待する 2 次元の範囲に変換できないことがよくあります。
@@ -188,8 +184,3 @@ class Program
 ---
 
 **結論:** 今や、Excel ファイルを手軽に生成し、`WRAPCOLS` でフラットデータを行列に変換し、計算結果を確定させてディスクに書き出す方法が手に入りました。コードを取得して配列を調整すれば、次のデータエクスポート作業は簡単です。コーディングを楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

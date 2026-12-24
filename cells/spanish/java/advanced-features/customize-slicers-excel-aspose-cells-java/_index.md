@@ -81,10 +81,6 @@ url: /es/java/advanced-features/customize-slicers-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominar la personalización de segmentadores de Excel con Aspose.Cells para Java
 
 ## Introducción
@@ -321,10 +317,3 @@ Al manejar libros de trabajo grandes o muchos segmentadores, ten en cuenta estas
 - [Guardar archivo Excel Java y actualizar segmentadores usando Aspose.Cells para Java](/cells/java/advanced-features/update-slicers-java-excel-aspose-cells/)  
 - [Cómo actualizar libros de trabajo Excel en Java usando Aspose Cells](/cells/java/calculation-engine/how-to-refresh-excel-workbooks-in-java-using-aspose-cells/)  
 - [Cómo usar Aspose.Cells para Java – Añadir un botón a Excel](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

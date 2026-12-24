@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi File Excel ke Format Lain
 
 ## Bevezetés
@@ -147,10 +141,3 @@ Pelajari cara menyimpan buku kerja sebagai CSV dan mengekspor Excel ke TXT denga
 
 ### [Cara menyimpan Excel sebagai txt menggunakan Aspose.Cells di C#](./how-to-save-excel-as-txt-using-aspose-cells-in-c/)
 Pelajari cara mengekspor file Excel ke format TXT menggunakan Aspose.Cells dengan C# dalam panduan langkah demi langkah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

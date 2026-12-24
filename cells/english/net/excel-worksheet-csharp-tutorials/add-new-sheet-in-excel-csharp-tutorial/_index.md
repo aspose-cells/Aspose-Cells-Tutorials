@@ -7,12 +7,6 @@ weight: 20
 url: /net/excel-worksheet-csharp-tutorials/add-new-sheet-in-excel-csharp-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add New Sheet In Excel C# Tutorial
 
 ## Introduction
@@ -134,11 +128,3 @@ Absolutely! You can apply styles, formats, and even formulas to your worksheets 
 
 ### Where can I find more information and support?  
 You can explore the [documentation](https://reference.aspose.com/cells/net/) for detailed guides and join the community support [forum](https://forum.aspose.com/c/cells/9). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

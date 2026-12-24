@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implement Aspose.Cells in Java: License Setup & Excel Operations Guide
 
 ## Introduction
@@ -224,11 +217,3 @@ You've now learned how to set up Aspose.Cells in Java, open and modify Excel fil
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 By following this guide, you'll be well-equipped to leverage Aspose.Cells in your Java applications for robust Excel automation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

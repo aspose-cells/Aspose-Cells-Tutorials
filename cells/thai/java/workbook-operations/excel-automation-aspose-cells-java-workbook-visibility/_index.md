@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells Java: การสร้างเวิร์กบุ๊กหลักและการมองเห็นคอลัมน์/แถว
 
 ## การแนะนำ
@@ -225,12 +218,3 @@ System.out.println("2nd row set as the first visible row!");
 - [ใบสมัครใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 ตอนนี้คุณมีทรัพยากรและความรู้ทั้งหมดแล้ว เริ่มเพิ่มประสิทธิภาพเวิร์กโฟลว์ Excel ของคุณด้วย Aspose.Cells สำหรับ Java ได้เลย!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

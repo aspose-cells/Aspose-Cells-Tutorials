@@ -11,12 +11,6 @@ keywords:
 - detect hidden excel links
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Find Hidden External Links in Excel Workbooks Using Aspose.Cells for Java
 
 ## Introduction
@@ -209,11 +203,3 @@ A: Load the workbook with the password using `Workbook(String fileName, LoadOpti
 **Last Updated:** 2026-05-03  
 **Tested With:** Aspose.Cells for Java 25.3  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

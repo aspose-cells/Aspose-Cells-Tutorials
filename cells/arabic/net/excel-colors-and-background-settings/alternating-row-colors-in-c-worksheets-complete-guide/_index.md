@@ -53,10 +53,6 @@ title: ألوان الصفوف المتناوبة في أوراق عمل C# – 
 url: /ar/net/excel-colors-and-background-settings/alternating-row-colors-in-c-worksheets-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ألوان الصفوف المتناوبة في أوراق عمل C# – دليل كامل
 
 هل تساءلت يومًا كيف تجعل تصدير Excel الخاص بك يبدو مصقولًا باستخدام **alternating row colors**؟ لست وحدك—المطورون يطلبون باستمرار كيفية *add background color* للصفوف دون كتابة ملايين الأسطر من الشيفرة.  
@@ -224,8 +220,3 @@ for (int row = 0; row < dataTable.Rows.Count + 1; row++) // +1 for header
 - [تحديد ارتفاع الصف في ورقة العمل باستخدام Aspose.Cells لـ .NET](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
 - [تحويل أسماء خلايا Excel إلى مؤشرات الصف والعمود باستخدام Aspose.Cells لـ .NET](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
 - [تعيين ألوان علامات تبويب ورقة العمل في Excel باستخدام Aspose.Cells .NET - دليل شامل](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

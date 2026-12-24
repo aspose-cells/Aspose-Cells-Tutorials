@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Setting Image Preferences for HTML Conversion
 
 ## Introduction
@@ -167,12 +160,3 @@ For further exploration, consider diving into other conversion options provided 
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey with Aspose.Cells for Java today, and transform how you handle Excel data in the digital age!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

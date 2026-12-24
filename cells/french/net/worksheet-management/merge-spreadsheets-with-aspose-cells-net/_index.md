@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment fusionner des feuilles de calcul dans Excel avec Aspose.Cells pour .NET : guide complet
 
 ## Introduction
@@ -169,12 +162,3 @@ Prêt à développer vos compétences en automatisation ? Essayez cette solutio
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Lancez-vous dès aujourd'hui dans votre voyage avec Aspose.Cells pour .NET et libérez tout le potentiel de l'automatisation d'Excel !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

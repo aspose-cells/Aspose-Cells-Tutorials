@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल सशर्त स्वरूपण
 
 ## परिचय
@@ -25,8 +19,6 @@ Aspose.Cells for .NET के साथ, सशर्त स्वरूपण �
 
 क्या आप और अधिक उदाहरण देखना चाहते हैं? [Excel में रनटाइम पर सशर्त स्वरूपण लागू करना](./applying-conditional-formatting-at-runtime/) इस सुविधा में निपुणता प्राप्त करने के लिए मार्गदर्शन प्राप्त करें।
 
-
-
 ## एक्सेल सशर्त स्वरूपण ट्यूटोरियल
 ### [एक्सेल में रनटाइम पर सशर्त स्वरूपण लागू करना](./applying-conditional-formatting-at-runtime/)
 इस व्यापक, चरण-दर-चरण मार्गदर्शिका में .NET के लिए Aspose.Cells के साथ Excel में रनटाइम पर सशर्त स्वरूपण लागू करना सीखें।
@@ -35,11 +27,3 @@ Aspose.Cells for .NET के साथ, सशर्त स्वरूपण �
 C# में Aspose.Cells का उपयोग करके Excel वर्कबुक बनाना और कंडीशनल फ़ॉर्मेटिंग लागू करना सीखें।
 ### [Aspose.Cells के साथ Excel में सशर्त स्वरूपण बनाना – चरण‑दर‑चरण गाइड](./create-conditional-formatting-in-excel-with-aspose-cells-ste/)
 Aspose.Cells का उपयोग करके Excel में सशर्त स्वरूपण बनाने की पूरी चरण‑दर‑चरण प्रक्रिया सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

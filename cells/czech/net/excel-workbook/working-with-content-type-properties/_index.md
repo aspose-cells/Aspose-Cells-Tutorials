@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Práce s vlastnostmi typu obsahu
 
 ## Zavedení
@@ -129,11 +123,3 @@ Rozhodně! Do vlastností typu obsahu můžete přidávat složité objekty, pok
 
 ### Kde najdu další dokumentaci?
 Podrobnější pokyny naleznete v [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

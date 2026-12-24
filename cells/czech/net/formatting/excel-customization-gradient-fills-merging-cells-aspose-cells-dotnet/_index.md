@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí přizpůsobení Excelu s Aspose.Cells pro .NET: Použití přechodových výplní a slučování buněk
 
 ## Zavedení
@@ -226,12 +219,3 @@ Ujistěte se, že výška řádků a šířka sloupců jsou upraveny tak, aby se
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

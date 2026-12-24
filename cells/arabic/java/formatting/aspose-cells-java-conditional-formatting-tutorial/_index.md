@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التنسيق الشرطي في Aspose.Cells Java: دليل شامل
 
 ## مقدمة
@@ -182,11 +175,3 @@ book.save(outDir + "ASToARAC_out.xlsx");
 
 **س4: كيف يمكنني ضمان التوافق مع الإصدارات الأقدم من Excel عند حفظ المصنفات؟**
 حدد تنسيق الحفظ المطلوب (مثل XLS أو XLSX) للحفاظ على التوافق مع إصدارات Excel المختلفة. يدعم Aspose.Cells تنسيقات متعددة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

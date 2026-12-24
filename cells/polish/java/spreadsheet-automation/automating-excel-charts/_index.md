@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatyzacja wykresów programu Excel
-
 
 Wykresy Excela to potężne narzędzia do wizualizacji danych, a automatyzacja ich tworzenia i dostosowywania może znacznie zwiększyć produktywność. W tym samouczku pokażemy, jak automatyzować zadania związane z wykresami Excela, używając Aspose.Cells for Java, wszechstronnego API Java do pracy z plikami Excela.
 
@@ -119,11 +112,3 @@ Automatyzacja wykresów Excela za pomocą Aspose.Cells for Java upraszcza proces
    Zapoznaj się z dokumentacją API na stronie [https://reference.aspose.com/cells/java/](https://reference.aspose.com/cells/java/) aby uzyskać szczegółowe informacje i przykłady.
 
 Z łatwością zautomatyzuj zadania związane z wykresami w programie Excel, korzystając z pakietu Aspose.Cells for Java i rozszerz możliwości wizualizacji danych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Utwórz skoroszyt Excela i dodaj datę do arkusza w C#
 url: /pl/net/excel-workbook/create-excel-workbook-and-add-date-to-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel i dodaj datę do arkusza w C#
 
 Jeśli potrzebujesz **utworzyć skoroszyt Excel** programowo, ten przewodnik pokazuje, jak **zapisać datę do Excel** i **zapisz plik Excel** jako skoroszyt *.xlsx*. Zobaczysz kompletny, działający przykład, który parsuje japoński ciąg epoki cesarskiej i zapisuje wynikowy `DateTime` w komórce A1.
@@ -226,8 +222,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz skoroszyt Excel C# – Dodaj komentarz i zapisz jako XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [Utwórz nowy skoroszyt w C# – Dodaj formułę i zapisz plik Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Utwórz skoroszyt Excel – Zawijaj kolumny i zapisz jako XLSX](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

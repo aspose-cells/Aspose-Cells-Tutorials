@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatisk anpassning av rader och kolumner
 
 ## Introduktion
@@ -50,11 +44,3 @@ Lär dig hur du automatiskt anpassar rader och kolumner i Excel med Aspose.Cells
 Lär dig hur du automatiskt anpassar rader för sammanslagna celler med Aspose.Cells för .NET effektivt och förbättrar dina automatiseringsfärdigheter i Excel.
 ### [Konvertera text till kolumner i Aspose.Cells .NET](./convert-text-to-columns/)
 Lär dig hur du enkelt konverterar text till kolumner med Aspose.Cells för .NET i den här detaljerade steg-för-steg-handledningen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

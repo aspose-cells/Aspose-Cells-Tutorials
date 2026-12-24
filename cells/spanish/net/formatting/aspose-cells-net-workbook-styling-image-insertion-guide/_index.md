@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizar Excel con Aspose.Cells: Estilo de libro e inserción de imágenes
 
 ## Dominando Aspose.Cells .NET: Una guía completa para el diseño de libros de trabajo y la inserción de imágenes
@@ -198,11 +191,3 @@ estas alturas, ya deberías estar bien preparado para inicializar libros, aplica
 - **Foro de soporte**: [Soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Ahora, siga adelante e implemente su solución usando Aspose.Cells para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

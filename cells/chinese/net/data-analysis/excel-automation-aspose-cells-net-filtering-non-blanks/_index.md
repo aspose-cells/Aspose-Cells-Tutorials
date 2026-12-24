@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 自动执行 Excel 过滤：实现自动过滤非空白
 
 **主数据分析自动化**：使用强大的 .NET Aspose.Cells 库有效地过滤 Excel 中的非空白条目。
@@ -133,11 +126,3 @@ workbook.Save(OutputDir + "/outSampleNonBlank.xlsx"); // 保存包含筛选数�
 - [Aspose.Cells 免费试用](https://releases.aspose.com/cells/net/)
 - [临时许可证信息](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

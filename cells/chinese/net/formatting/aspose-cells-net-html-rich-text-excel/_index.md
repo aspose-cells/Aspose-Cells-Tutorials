@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 将 HTML 富文本添加到 Excel
 
 ## 介绍
@@ -204,11 +197,3 @@ workbook.Save("output.xlsx");
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 通过本指南，您现在可以使用 Aspose.Cells for .NET 增强您的 Excel 文件。立即探索各种可能性，创建更具活力、更具视觉吸引力的文档！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java में Aspose.Cells के साथ Excel VBA प्रोजेक्ट सुरक्षित करें
 
 ## परिचय
@@ -211,12 +204,3 @@ wb.save(outDir + "/outputPasswordProtectVBAProject.xlsm");
 
 ## संसाधन
 - **प्रलेखन**: [Aspose.Cells जावा दस्तावेज़ीकरण](https://docs.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

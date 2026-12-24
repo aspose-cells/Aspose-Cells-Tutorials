@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการคุณสมบัติแบบกำหนดเองของสมุดงาน Excel ด้วย Aspose.Cells .NET
 
 ## การแนะนำ
@@ -174,11 +167,3 @@ A5: Aspose.Cells รองรับรูปแบบ Excel ทั้งแบ�
 - **ทดลองใช้งานฟรี**:ลองใช้ Aspose.Cells ด้วยการทดลองใช้ฟรีผ่าน [ลิงค์นี้](https://releases-aspose.com/cells/net/).
 - **ใบอนุญาตชั่วคราว**:รับใบอนุญาตชั่วคราวเพื่อการเข้าถึงเต็มรูปแบบจาก [หน้าใบอนุญาตชั่วคราวของ Aspose](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**: เข้าร่วมชุมชนและขอความช่วยเหลือเกี่ยวกับ [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

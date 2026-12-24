@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การส่งออก Excel ไปยัง HTML ด้วยตัวเลือกขั้นสูง
 
 ## การแนะนำ
@@ -146,11 +140,3 @@
 เรียนรู้วิธีใช้ wrapcols และฝังฟอนต์ขณะบันทึกไฟล์ Excel เป็น HTML ด้วย Aspose.Cells สำหรับ .NET
 
 ### [วิธีแปลง Excel เป็น HTML พร้อมการจัดรูปแบบเต็มใน C#](./how-to-convert-excel-to-html-with-full-formatting-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

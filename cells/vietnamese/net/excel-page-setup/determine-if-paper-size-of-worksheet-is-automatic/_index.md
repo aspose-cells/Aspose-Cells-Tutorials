@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác định xem kích thước giấy của bảng tính có tự động không
 
 ## Giới thiệu
@@ -119,11 +113,3 @@ Như đã trình bày trong hướng dẫn, bạn có thể kiểm tra `IsAutoma
 
 ### Tôi có thể tìm thêm thông tin về Aspose.Cells ở đâu?
 Bạn có thể tìm thấy tài liệu và hướng dẫn toàn diện [đây](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

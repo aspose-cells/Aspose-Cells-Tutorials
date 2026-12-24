@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دمج الخلايا وتنسيقها في Excel
 
 ## مقدمة
@@ -95,11 +89,3 @@ Aspose.Cells هي مكتبة .NET لإدارة ملفات Excel ومعالجته
 يمكنك العثور على الدعم على Aspose [منتدى الدعم](https://forum.aspose.com/c/cells/9).
 ### هل هناك ترخيص مؤقت لـ Aspose.Cells؟
 نعم يمكنك الحصول على ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

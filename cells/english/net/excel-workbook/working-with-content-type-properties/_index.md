@@ -7,12 +7,6 @@ weight: 180
 url: /net/excel-workbook/working-with-content-type-properties/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Working With Content Type Properties
 
 ## Introduction
@@ -129,11 +123,3 @@ Absolutely! You can add complex objects to content type properties as long as th
 
 ### Where can I find more documentation?
 For more detailed guidance, refer to the [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

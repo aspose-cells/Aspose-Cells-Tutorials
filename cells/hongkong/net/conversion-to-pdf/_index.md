@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 轉換為 PDF
 
 ## 介紹
@@ -72,11 +66,3 @@
 本完整指南說明如何在 PDF 中正確保存字體變體選擇器，確保文字顯示正確。
 ### [使用動態陣列建立 Excel 工作簿並儲存為 PDF](./create-excel-workbook-and-save-as-pdf-with-dynamic-arrays/)
 透過 Aspose.Cells for .NET，使用動態陣列功能建立工作簿，並將其直接匯出為 PDF。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

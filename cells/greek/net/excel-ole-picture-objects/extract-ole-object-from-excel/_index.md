@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή αντικειμένου OLE από το Excel
 
 ## Εισαγωγή
@@ -120,11 +114,3 @@ else
 Μπορείτε να εγκαταστήσετε το Aspose.Cells κατεβάζοντάς το από το δικό τους [σελίδα έκδοσης](https://releases.aspose.com/cells/net/).
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Cells;
 Μπορείτε να λάβετε υποστήριξη για το Aspose.Cells στο δικό τους [φόρουμ υποστήριξης](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

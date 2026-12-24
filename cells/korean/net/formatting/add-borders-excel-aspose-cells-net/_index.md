@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel 범위에 테두리를 추가하는 방법
 
 ## 소개
@@ -164,12 +157,3 @@ A5: 네, 구매하기 전에 체험판을 사용해 기능을 체험해 보실 �
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 다음 리소스를 탐색하여 Aspose.Cells for .NET의 모든 기능을 이해하고 최대한 활용해 보세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Load Only Visible Sheets in Excel Using Aspose.Cells for .NET
 ## Introduction
 Dealing with large Excel workbooks can be cumbersome when you don't need all the data. Loading only visible sheets enhances performance and efficiency significantly. This tutorial guides you through using **Aspose.Cells for .NET** to achieve this, a powerful library that allows seamless interaction with Excel files in .NET environments.
@@ -135,11 +128,3 @@ Visit [Aspose's temporary license page](https://purchase.aspose.com/temporary-li
 - [Free Trial](https://releases.aspose.com/cells/net/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

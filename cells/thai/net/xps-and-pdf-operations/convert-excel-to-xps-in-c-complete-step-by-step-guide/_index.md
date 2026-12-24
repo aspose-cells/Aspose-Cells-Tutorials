@@ -48,10 +48,6 @@ title: แปลง Excel เป็น XPS ด้วย C# – คู่มื�
 url: /th/net/xps-and-pdf-operations/convert-excel-to-xps-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง Excel เป็น XPS ด้วย C# – คู่มือขั้นตอนเต็ม
 
 เคยต้อง **แปลง Excel เป็น XPS ด้วย C#** แต่ไม่รู้ว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว ไม่ว่าคุณจะสร้างเครื่องมือรายงาน, เก็บสเปรดชีตเพื่อการปฏิบัติตามกฎ, หรือแค่ต้องการภาพสแนปช็อตที่พิมพ์ได้ การแปลงไฟล์ `.xlsx` ให้เป็นไฟล์ `.xps` เป็นเทคนิคที่มีประโยชน์มาก
@@ -215,8 +211,3 @@ Successfully converted 'C:\YourFolder\varSelector.xlsx' to XPS at 'C:\YourFolder
 - [How to Convert Excel Sheets to XPS Format Using Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
 - [Convert Excel to XPS Format Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
 - [Convert Excel to XPS Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

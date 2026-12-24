@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar un cuadro de lista a una hoja de cálculo en Excel
 
 ## Introducción
@@ -115,11 +109,3 @@ Puede acceder y eliminar el cuadro de lista desde el `Shapes` colección usando 
 Sí, simplemente cambia el `LinkedCell` propiedad a cualquier otra celda donde desee mostrar el valor seleccionado.
 ### ¿Cómo puedo agregar más elementos al cuadro de lista?  
 Simplemente actualice el rango de entrada insertando más valores en las celdas especificadas y el cuadro de lista se actualizará automáticamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

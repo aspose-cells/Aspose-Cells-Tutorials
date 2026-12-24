@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حماية الصفوف في ورقة العمل باستخدام Aspose.Cells
 
 ## مقدمة
@@ -112,11 +106,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 عندما يتم حماية صف، سيمنع Excel إجراء أي تعديلات على الخلايا المقفلة ما لم تقم بإلغاء حماية الورقة.
 ### هل يمكنني حماية نطاقات محددة على التوالي؟  
 نعم! يمكنك قفل نطاقات فردية في صف واحد عن طريق ضبط `IsLocked` خاصية لخلايا محددة ضمن النطاق.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

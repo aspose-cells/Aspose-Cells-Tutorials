@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Операции с XML-картами
 
 ## Введение
@@ -38,11 +32,3 @@
 Узнайте, как получить XML-путь из таблицы объектов списка в Excel с помощью Aspose.Cells для .NET. Пошаговое руководство для разработчиков .NET.
 ### [Запрос областей ячеек, сопоставленных с путем карты XML с помощью Aspose.Cells](./query-cell-areas-mapped-to-xml-map-path/)
 Узнайте, как запрашивать области ячеек, сопоставленные XML, в Excel с помощью Aspose.Cells для .NET. Это пошаговое руководство поможет вам легко извлечь структурированные данные XML.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

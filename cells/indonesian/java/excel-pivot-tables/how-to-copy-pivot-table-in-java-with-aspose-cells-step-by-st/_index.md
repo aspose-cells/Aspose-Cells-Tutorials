@@ -50,10 +50,6 @@ title: Cara menyalin tabel pivot di Java dengan Aspose.Cells – panduan langkah
 url: /id/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyalin pivot table di Java dengan Aspose.Cells – panduan langkah‑demi‑langkah
 
 Jika Anda perlu **menyalin pivot table** dalam aplikasi Java, panduan ini akan memandu Anda melalui langkah‑langkah yang tepat. Baik Anda sedang membangun mesin pelaporan atau mengotomatisasi migrasi data, Anda akan melihat cara menyalin rentang ke lembar baru sambil mempertahankan definisi dan data pivot table.
@@ -230,17 +226,10 @@ Cobalah variasi ini untuk menyesuaikan pola dengan pipeline pelaporan spesifik A
 
 *Selamat coding! Jika tutorial ini membantu Anda belajar **cara menyalin pivot table**, jangan ragu untuk membagikannya dengan rekan tim atau berkontribusi pada perbaikan.*
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang erat dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [How to copy range and preserve a pivot table in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
 - [Create New Workbook in Java – Full Guide to Copy Pivot Table](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
 - [Copy Pivot Table Between Workbooks – Step‑by‑Step Java Guide](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

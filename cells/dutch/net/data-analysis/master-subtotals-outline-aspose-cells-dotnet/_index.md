@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Subtotaaltoepassing en overzichtsbeheer beheersen met Aspose.Cells .NET
 
 ## Invoering
@@ -171,12 +164,3 @@ Experimenteer verder door te experimenteren met verschillende consolidatiefuncti
 - **Ondersteuningsforum**: [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met de implementatie van Aspose.Cells in uw .NET-projecten en ervaar de voordelen van geautomatiseerd Excel-gegevensbeheer. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel データと数式の検索を自動化する
 
 ## 導入
@@ -168,11 +161,3 @@ else
 - **無料トライアル:** Aspose.Cellsの無料トライアルをお試しください。 [Aspose リリース](https://releases。aspose.com/cells/net/).
 - **一時ライセンス:** 評価のための一時アクセスを取得するには [一時ライセンス](https://purchase。aspose.com/temporary-license/).
 - **サポート：** 共通の問題と解決策に関する議論に参加してください [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

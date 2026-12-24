@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Drehen und Ändern der Textrichtung in Excel
 
 ## Einführung
@@ -127,11 +121,3 @@ Aspose.Cells unterstützt verschiedene Formate wie XLSX, CSV und PDF.
 Ihrem Projekt muss nur die Aspose.Cells-Bibliothek hinzugefügt werden.
 ### Wo finde ich weitere Informationen zu Aspose.Cells?  
 Sie können die [Dokumentation](https://reference.aspose.com/cells/net/) für umfassende Anleitungen und API-Referenzen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

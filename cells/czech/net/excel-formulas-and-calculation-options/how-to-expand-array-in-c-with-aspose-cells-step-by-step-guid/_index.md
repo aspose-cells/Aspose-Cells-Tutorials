@@ -24,10 +24,6 @@ title: Jak rozšířit pole v C# pomocí Aspose.Cells – krok za krokem
 url: /cs/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak rozšířit pole v C# pomocí Aspose.Cells – krok za krokem průvodce
 
 Už jste se někdy zamysleli nad **how to expand array** uvnitř listu Excelu z C# bez zdlouhavých smyček? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují převést malé konstantní pole na větší sloupec nebo řádek pro následné výpočty. Dobrá zpráva? Aspose.Cells to usnadňuje a můžete to provést jediným Excel vzorcem.
@@ -218,8 +214,3 @@ Máte otázky ohledně použití Aspose.Cells v složitějších scénářích? 
 Šťastné kódování a užívejte si proměňování malých polí na mohutné sloupce! 
 
 ![Diagram ukazující C# program vytvářející workbook, aplikující vzorec EXPAND a tiskící výsledky – ilustruje, jak rozšířit pole pomocí Aspose.Cells](https://example.com/expand-array-diagram.png "Diagram, jak rozšířit pole pomocí Aspose.Cells v C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

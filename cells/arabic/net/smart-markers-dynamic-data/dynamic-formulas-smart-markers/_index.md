@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام الصيغ الديناميكية في العلامات الذكية Aspose.Cells
 
 ## مقدمة 
@@ -82,11 +76,3 @@ designer.Process();
 نعم! يمكنك تنزيل نسخة تجريبية مجانية من [صفحة تنزيل Aspose.Cells](https://releases.aspose.com/).
 ### ماذا يجب أن أفعل إذا واجهت مشاكل أثناء استخدام Aspose.Cells؟  
 يمكنك طلب الدعم من خلال [منتدى Aspose](https://forum.aspose.com/c/cells/9) للحصول على المساعدة بشأن أي مشكلات أو استفسارات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

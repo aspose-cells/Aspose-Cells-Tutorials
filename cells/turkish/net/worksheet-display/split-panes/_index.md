@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells'i kullanarak Çalışma Sayfasındaki Bölmeleri Bölme
 
 ## giriiş
@@ -81,12 +75,3 @@ Kesinlikle! Farklı etkin hücreler ayarlayarak çalışma sayfasında dikey, ya
 Evet, kullanın `RemoveSplit()` Çalışma sayfanızdan bölünmüş bölmeleri kaldırma yöntemi.
 ### Aspose.Cells'i kullanmak için lisansa ihtiyacım var mı?  
 Evet, Aspose.Cells'i ücretsiz denemeyle deneyebilirsiniz ancak sınırsız erişim için lisans gereklidir. Geçici bir lisans alabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

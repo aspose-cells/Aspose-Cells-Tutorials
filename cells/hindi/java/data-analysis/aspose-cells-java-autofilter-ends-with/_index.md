@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel में 'Ends With' ऑटोफ़िल्टर को लागू करें: एक व्यापक गाइड
 
 ## परिचय
@@ -157,12 +150,3 @@ workbook.save(outDir + "outSourceSampleCountryNames.xlsx");
 - [निःशुल्क परीक्षण संस्करण](https://releases.aspose.com/cells/java/)
 - [अस्थायी लाइसेंस आवेदन](https://purchase.aspose.com/temporary-license/)
 - [Aspose समुदाय समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

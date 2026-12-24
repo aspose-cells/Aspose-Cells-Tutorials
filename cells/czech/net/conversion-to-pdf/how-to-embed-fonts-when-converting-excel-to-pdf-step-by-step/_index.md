@@ -67,10 +67,6 @@ title: Jak vložit písma při převodu Excelu do PDF – krok za krokem
 url: /cs/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit písma při převodu Excelu do PDF – Kompletní tutoriál
 
 Už jste se někdy zamýšleli **jak vložit písma při převodu Excelu do PDF**, aby výstup vypadal přesně jako původní tabulka? Nejste sami – chybějící nebo nahrazená písma jsou častou bolestí hlavy, zejména když sdílíte PDF s kolegy, kteří nemají nainstalované stejné typy písma. V tomto průvodci projdeme stručné, plně funkční řešení, které nejen **převádí Excel do PDF**, ale také zajišťuje, že písma budou součástí souboru.
@@ -255,8 +251,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Uložit Excel sešit jako PDF s vlastními písmy pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Uložit Excel sešit PDF vlastní písma Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Uložit Excel sešit PDF vlastní písma Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

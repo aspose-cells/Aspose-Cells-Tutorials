@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vykreslení stránek Excelu jako obrázků pomocí Aspose.Cells pro .NET
 dnešním světě založeném na datech je prezentace informací vizuálně přitažlivým způsobem klíčová. Převod excelových listů do obrázků zvyšuje čitelnost a přístupnost, což je ideální pro sdílení zpráv nebo prezentací. Tato komplexní příručka vám ukáže, jak vykreslit konkrétní stránky excelového souboru jako obrázky pomocí výkonné knihovny Aspose.Cells pro .NET.
 
@@ -168,11 +161,3 @@ Jste připraveni začít? Implementujte tyto kroky a uvidíte, jak vám mohou ze
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

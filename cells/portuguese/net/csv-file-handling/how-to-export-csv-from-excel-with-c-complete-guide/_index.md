@@ -57,10 +57,6 @@ title: Como Exportar CSV do Excel com C# – Guia Completo
 url: /pt/net/csv-file-handling/how-to-export-csv-from-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Exportar CSV do Excel com C# – Guia Completo
 
 Já se perguntou **como exportar csv** diretamente de uma pasta de trabalho do Excel sem abrir o próprio Excel? Você não está sozinho. Em muitos cenários de pipelines de dados, você precisa **salvar a pasta de trabalho como csv** rapidamente, preservar a precisão numérica e manter o processo totalmente automatizado. Este tutorial mostra exatamente isso—como exportar CSV usando C#, configurar a exportação para **definir dígitos significativos**, e lidar com as particularidades da conversão de XLSX para CSV.
@@ -289,8 +285,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Exportar Excel para CSV com Linhas em Branco Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Como Abrir e Limpar Arquivos CSV Usando Aspose.Cells para .NET (Tutorial de Manipulação de Dados)](/cells/english/net/data-manipulation/open-cleanse-csv-files-aspose-cells-dotnet/)
 - [Carregar CSV e Exportar para JSON Usando Aspose.Cells para .NET: Um Guia Abrangente](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

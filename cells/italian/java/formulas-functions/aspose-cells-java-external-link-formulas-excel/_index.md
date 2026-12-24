@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare le formule dei collegamenti esterni in Excel utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -185,11 +178,3 @@ R5: Il limite dipende dalla versione di Excel e dalle risorse di sistema. Per se
 - [Scarica Aspose.Cells per Java](https://releases.aspose.com/cells/java/)
 - [Acquista una licenza](https://purchase.aspose.com/buy)
 - [Informazioni sulla prova gratuita e sulla licenza temporanea](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

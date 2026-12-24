@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odemknout excelový list
 
 ## Zavedení
@@ -33,18 +27,9 @@ Někdy může jednoduché odemčení ochrany vést k významnému zvýšení pro
 
 těchto tutoriálech se nejen naučíte, jak odemknout a zrušit ochranu excelových listů, ale také získáte přehled o všestranných možnostech Aspose.Cells pro .NET. Ať už je používáte osobní nebo profesionální způsob, jakým pracujete s Excelem, tyto dovednosti vám pomohou vylepšit práci s Excelem. Jste připraveni se do toho ponořit hlouběji? Podívejte se na každý z výše uvedených tutoriálů a změňte způsob, jakým pracujete se soubory Excelu, ještě dnes!
 
-
 ## Návody 
 | Název | Popis |
 | --- | --- |
 | [Odemknout list aplikace Excel chráněný heslem](./unlock-password-protected-excel-worksheet/) | Naučte se, jak odemknout heslem chráněnou tabulku Excelu pomocí Aspose.Cells pro .NET. Podrobný návod v C#. |  
 | [Odemknout chráněný excelový list](./unlock-protected-excel-sheet/) | Naučte se, jak odemknout chráněné excelové listy pomocí Aspose.Cells pro .NET v tomto podrobném tutoriálu pro začátečníky. |  
 | [Odemknout jednoduchý excelový list](./unprotect-simple-excel-sheet/) | Naučte se, jak snadno odemknout excelové listy pomocí Aspose.Cells pro .NET s tímto podrobným návodem. Získejte přístup ke svým datům během chvilky. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

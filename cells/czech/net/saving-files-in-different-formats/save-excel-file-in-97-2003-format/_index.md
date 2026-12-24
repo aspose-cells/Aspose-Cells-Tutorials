@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložit soubor Excel ve formátu 97-2003
 
 ## Zavedení
@@ -81,11 +75,3 @@ Ano, můžete si to vyzkoušet s bezplatnou zkušební verzí [zde](https://rele
 Soubory aplikace Excel můžete ukládat v různých formátech, jako jsou XLS, XLSX, CSV, PDF a další.
 ### Kde mohu získat podporu pro Aspose.Cells?
 Navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) o pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

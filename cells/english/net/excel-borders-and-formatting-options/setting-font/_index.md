@@ -7,12 +7,6 @@ weight: 11
 url: /net/excel-borders-and-formatting-options/setting-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Setting Font Programmatically in Excel
 
 ## Introduction
@@ -114,11 +108,3 @@ Aspose.Cells is a commercial product, but you can try it for free with a limited
 Yes! You can set the formatting for an entire row or column based on a specific cell’s value using conditional formatting.
 ### Where can I find more information on Aspose.Cells?  
 You can find extensive documentation and resources on the [Aspose.Cells Documentation page](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ाइल एक्सेस का ऑडिट करना
-
 
 ## फ़ाइल एक्सेस की ऑडिटिंग का परिचय
 
@@ -135,11 +128,3 @@ public class Main {
 ### फ़ाइलें खोलने और सहेजने के अलावा मैं अन्य कौन सी क्रियाएं लॉग कर सकता हूँ?
 
 आप विस्तार कर सकते हैं `ExcelFileManager` क्लास का उपयोग आपके अनुप्रयोग की आवश्यकताओं के आधार पर फ़ाइलों को संपादित करने, हटाने या साझा करने जैसी अन्य क्रियाओं को लॉग करने के लिए किया जाता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

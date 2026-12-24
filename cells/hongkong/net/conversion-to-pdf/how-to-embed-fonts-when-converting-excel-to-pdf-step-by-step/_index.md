@@ -65,10 +65,6 @@ title: 將 Excel 轉換為 PDF 時如何嵌入字型 – 逐步指南
 url: /zh-hant/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Excel 轉換為 PDF 時嵌入字型 – 完整教學
 
 有沒有想過 **在將 Excel 轉換為 PDF 時如何嵌入字型**，讓輸出看起來與原始試算表完全相同？你並不孤單——缺少或被替代的字型是常見的麻煩，尤其是在與沒有安裝相同字型的同事分享 PDF 時。本指南將帶你一步步走過一個簡潔、完整可運作的解決方案，不僅能 **convert Excel to PDF**，還能確保字型隨檔案一起傳遞。
@@ -253,8 +249,3 @@ A: 可以。使用 `pdfOptions.FontEmbeddingMode = FontEmbeddingMode.Custom`，�
 - [使用 Aspose.Cells for .NET 將 Excel 活頁簿儲存為 PDF 並使用自訂字型](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [使用 Aspose.Cells .NET 儲存 Excel 活頁簿為 PDF（自訂字型）](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [使用 Aspose.Cells .NET 儲存 Excel 活頁簿為 PDF（自訂字型）](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

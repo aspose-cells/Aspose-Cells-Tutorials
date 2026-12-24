@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การนำการคำนวณแบบกำหนดเองไปใช้ใน Aspose.Cells สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -170,11 +163,3 @@ public class ImplementDirectCalculationOfCustomFunction
 - **ดาวน์โหลด:** รับสำเนาของคุณจาก [ลิงค์นี้](https://releases-aspose.com/cells/net/).
 - **ซื้อ:** สำหรับใบอนุญาตเต็มรูปแบบ กรุณาเยี่ยมชม [หน้าจัดซื้อของ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว:** เข้าถึงตัวเลือกทดลองใช้งานและใบอนุญาตชั่วคราวได้ที่ [หน้าดาวน์โหลด](https://releases-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

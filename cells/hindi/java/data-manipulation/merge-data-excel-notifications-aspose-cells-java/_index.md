@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # सूचनाओं के साथ डेटा मर्ज करने के लिए Aspose.Cells Java को कैसे लागू करें
 
 ## परिचय
@@ -221,12 +214,3 @@ public class GetNotificationsWhileMergingData {
 ## निष्कर्ष
 
 इस गाइड का पालन करके, आपने सीखा है कि वास्तविक समय की सूचनाएँ प्राप्त करते हुए डेटा को Excel टेम्प्लेट में मर्ज करने के लिए Aspose.Cells for Java का प्रभावी ढंग से उपयोग कैसे करें। यह कार्यक्षमता उन परिदृश्यों में अमूल्य है, जिनमें प्रत्येक चरण पर निगरानी के साथ गतिशील सामग्री अपडेट की आवश्यकता होती है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

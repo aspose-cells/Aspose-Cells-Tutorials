@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Stílusok elsajátítása Excel fájlokban Aspose.Cells Java segítségével
 ## Bevezetés
 Szeretnéd javítani Excel-fájljaid vizuális megjelenését Java segítségével? Akár fejlesztő, akár rendszergazda vagy, a stílusok programozott létrehozása és testreszabása gyökeresen megváltoztathatja a játékszabályokat. Ez az oktatóanyag végigvezet egy stílusobjektum létrehozásán az Aspose.Cells for Java CellsFactory osztályának használatával – ez egy hatékony könyvtár, amely leegyszerűsíti az Excel-fájlokkal való munkát.
@@ -133,11 +126,3 @@ A következő lépések közé tartozik az Aspose.Cells egyéb funkcióinak felf
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

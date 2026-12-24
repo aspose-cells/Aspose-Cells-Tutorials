@@ -56,10 +56,6 @@ title: Aspose.Cells ile bir XLSX'i HTML'ye dönüştürürken fontları nasıl g
 url: /tr/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-html-when-you-convert-an-xlsx-to-html-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSX'i HTML'ye Aspose.Cells ile dönüştürürken embed fonts html nasıl eklenir
 
 Eğer **embed fonts html**'yi bir **excel to html conversion** sırasında yapmanız gerekiyorsa, bu kılavuz size tam adımları gösterir. **convert xlsx to html** nasıl yapılır ve her özel tipografinin tarayıcıda ekstra CSS hilesi olmadan görünür kalacağını göreceksiniz.
@@ -248,8 +244,3 @@ Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak yakından 
 - [Excel'den HTML'ye Fontları Gömme – Tam Kılavuz](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
 - [Excel'den HTML'ye Fontları Gömme – Tam Kılavuz](/cells/english/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
 - [Aspose.Cells Java Kullanarak Excel'i HTML'ye Dönüştürme: Adım Adım Kılavuz](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

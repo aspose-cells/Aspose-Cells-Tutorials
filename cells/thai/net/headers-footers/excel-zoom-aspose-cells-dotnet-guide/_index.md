@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # หลักการปรับแต่งการซูมของเวิร์กชีต Excel โดยใช้ Aspose.Cells สำหรับ .NET
 
 คุณกำลังมองหาวิธีปรับปรุงการนำเสนอไฟล์ Excel ของคุณโดยการปรับการซูมของเวิร์กชีตหรือไม่ คู่มือนี้จะแสดงวิธีการปรับเปลี่ยนปัจจัยการซูมของเวิร์กชีตได้อย่างง่ายดายโดยใช้ไลบรารี Aspose.Cells อันทรงพลังในสภาพแวดล้อม .NET ซึ่งจะทำให้ข้อมูลของคุณเข้าถึงได้ง่ายขึ้นและดึงดูดสายตามากขึ้น
@@ -159,11 +152,3 @@ A5: ระดับการซูมโดยทั่วไปจะอยู�
 - [เวอร์ชันทดลองใช้งานฟรี](https://releases.aspose.com/cells/net/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

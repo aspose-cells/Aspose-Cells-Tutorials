@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση αρχείων στο Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -144,11 +138,3 @@ workbook.Save(dataDir + "book1.out.xml");
 
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Cells;  
 Μπορείτε να λάβετε βοήθεια στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

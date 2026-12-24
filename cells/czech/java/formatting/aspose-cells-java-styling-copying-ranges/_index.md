@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Prezentace kmenových dat: Stylizace a kopírování rozsahů v Aspose.Cells v Javě
 
 ## Zavedení
@@ -178,11 +171,3 @@ Naučili jste se, jak vytvářet a upravovat rozsahy, kopírovat data a ukládat
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/java/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

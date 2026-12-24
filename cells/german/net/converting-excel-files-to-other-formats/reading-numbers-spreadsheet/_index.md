@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Numbers-Tabellenkalkulation programmgesteuert in .NET lesen
 
 ## Einführung
@@ -89,11 +83,3 @@ Aspose.Cells bietet eine kostenlose Testversion an, für die erweiterte Nutzung 
 Stellen Sie sicher, dass Sie die richtigen Ladeoptionen verwenden und der Dateipfad korrekt ist. Weitere Unterstützung finden Sie im [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
 ### Wie kann ich eine temporäre Lizenz für Aspose.Cells erhalten?  
 Sie können eine vorläufige Lizenz beantragen [Hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

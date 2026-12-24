@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modificare le proprietà dell'affettatrice in Aspose.Cells .NET
 
 ## Introduzione
@@ -167,11 +161,3 @@ Assolutamente! Puoi contattarci su [forum di supporto](https://forum.aspose.com/
 
 ### Posso usare Aspose.Cells anche per creare grafici?
 Sì! Aspose.Cells offre funzionalità complete per la creazione e la manipolazione di grafici, oltre a slicer e tabelle dati.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

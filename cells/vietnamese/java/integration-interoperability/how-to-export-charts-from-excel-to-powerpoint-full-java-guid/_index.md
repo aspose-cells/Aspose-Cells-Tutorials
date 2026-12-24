@@ -47,10 +47,6 @@ title: Cách xuất biểu đồ từ Excel sang PowerPoint – Hướng dẫn J
 url: /vi/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Xuất Biểu Đồ Từ Excel Sang PowerPoint – Hướng Dẫn Java Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách xuất biểu đồ** từ một workbook Excel trực tiếp vào một slide PowerPoint chưa? Bạn không phải là người duy nhất—các nhà phát triển thường cần chuyển các bảng tính dựa trên dữ liệu thành các bộ trình chiếu sẵn sàng mà không phải thực hiện việc sao chép‑dán thủ công rườm rà. Trong hướng dẫn này, chúng tôi sẽ trình bày một giải pháp lập trình sạch sẽ, cho phép bạn **chuyển đổi spreadsheet sang PowerPoint**, lưu kết quả dưới dạng PPTX và thậm chí tinh chỉnh việc xử lý biểu đồ ngay trong quá trình thực thi.
@@ -256,14 +252,8 @@ Có câu hỏi về các trường hợp đặc biệt,
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây liên quan chặt chẽ đến các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ cùng các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Create and Export Charts in Java Using Aspose.Cells&#58; A Complete Guide](/cells/english/java/charts-graphs/aspose-cells-java-create-export-charts/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Export Excel Charts to PDF Using Aspose.Cells for Java&#58; Custom Page Sizes Guide](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

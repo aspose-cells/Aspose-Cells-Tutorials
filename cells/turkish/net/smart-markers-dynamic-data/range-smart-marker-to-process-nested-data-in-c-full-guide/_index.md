@@ -71,10 +71,6 @@ title: C#'ta iç içe verileri işlemek için Range akıllı işaretleyici – T
 url: /tr/net/smart-markers-dynamic-data/range-smart-marker-to-process-nested-data-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta İç içe Verileri İşlemek için Range smart marker – Tam Kılavuz  
 
 Ever wondered how to **range smart marker to process nested data** without writing endless loops? You’re not alone. Many developers hit a wall when their Excel templates need to reflect hierarchical objects like orders with line items.  
@@ -283,8 +279,3 @@ Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak yakından 
 - [Aspose.Cells .NET ile Excel Workbook'larını Otomatikleştirin: Verimli Veri İşleme için Akıllı İşaretleyicileri Kullanın](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)  
 - [Aspose.Cells ile Akıllı İşaretleyiciler Kullanarak İç içe Nesneleri İşleyin](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)  
 - [Aspose.Cells .NET Akıllı İşaretleyicileri ve DataTable Entegrasyonunu Kullanarak Excel'de Verimli Veri Yönetimini Öğrenin](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

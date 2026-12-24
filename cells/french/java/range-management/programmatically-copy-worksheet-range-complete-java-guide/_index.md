@@ -55,10 +55,6 @@ title: Copier une plage de feuille de calcul par programmation – Guide complet
 url: /fr/java/range-management/programmatically-copy-worksheet-range-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copier une plage de feuilles de calcul de façon programmatique – Guide complet Java
 
 Vous vous êtes déjà demandé comment **copier une plage de feuilles de calcul de façon programmatique** sans ouvrir Excel manuellement ? Vous n'êtes pas le seul. Que vous ayez besoin de dupliquer un rapport, de cloner un tableau de bord piloté par un pivot, ou simplement de déplacer des données entre fichiers, le faire en code fait gagner du temps et élimine les erreurs humaines.
@@ -290,8 +286,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to Copy Multiple Columns in Excel Using Aspose.Cells Java&#58; A Complete Guide](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Copy Excel Columns Efficiently Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/range-management/copy-excel-columns-aspose-cells-java/)
 - [Copy Images Between Sheets in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

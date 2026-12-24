@@ -57,10 +57,6 @@ title: Criar Pasta de Trabalho Excel C# – Guia Completo para Inserir Matrizes 
 url: /pt/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel C# – Guia Completo para Inserir Arrays em Células
 
 Já precisou **criar pasta de trabalho excel c#** mas não sabia como colocar um array inteiro em uma única célula do Excel? Você não está sozinho. Em muitos cenários de relatórios você tem uma lista de valores — por exemplo códigos de produto ou tags — e quer que eles apareçam como `A, B, C` dentro de uma única célula ao invés de se espalharem por linhas. A boa notícia é que o mecanismo SmartMarker do Aspose.Cells torna isso muito fácil.
@@ -258,8 +254,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as
 - [Como Criar e Salvar uma Pasta de Trabalho Excel como ODS Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Criar e Salvar Pasta de Trabalho Excel como PDF em ASP.NET Usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Criar Salvar Pasta de Trabalho Excel Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ukrywanie arkuszy kalkulacyjnych programu Excel za pomocą Aspose.Cells Java: przewodnik krok po kroku
 
 Zarządzanie arkuszami kalkulacyjnymi jest niezbędne w dzisiejszym środowisku zorientowanym na dane, niezależnie od tego, czy jesteś kierownikiem biura, czy programistą. Są chwile, gdy pewne informacje w pliku Excel muszą być ukryte ze względów bezpieczeństwa lub prostoty. Ten przewodnik przeprowadzi Cię przez ukrywanie arkuszy kalkulacyjnych w plikach Excel przy użyciu Aspose.Cells Java, wyposażając Cię w potężne narzędzia i techniki.
@@ -145,11 +138,3 @@ Teraz wiesz, jak ukrywać arkusze kalkulacyjne w plikach Excela za pomocą Aspos
 - [Bezpłatna wersja próbna](https://releases.aspose.com/cells/java/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

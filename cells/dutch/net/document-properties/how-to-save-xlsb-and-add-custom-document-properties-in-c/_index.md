@@ -31,10 +31,6 @@ title: Hoe XLSB op te slaan en aangepaste documenteigenschappen toe te voegen in
 url: /nl/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe XLSB op te slaan en aangepaste documenteigenschappen toe te voegen in C#
 
 Heb je je ooit afgevraagd **hoe je XLSB kunt opslaan** zonder de metadata die je met veel moeite hebt toegevoegd te verliezen? Je bent niet de enige. In veel rapportage‑pijplijnen is het binaire XLSB‑formaat een must‑have omdat het razendsnel en compact is, maar ontwikkelaars struikelen vaak wanneer ze extra informatie moeten toevoegen — denk aan project‑ID's, beoordelingsvlaggen of versiedata.  
@@ -206,8 +202,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe aangepaste documenteigenschappen in Excel te benaderen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Hoe aangepaste Excel‑eigenschappen naar PDF te exporteren met Aspose.Cells voor Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Aangepaste content‑type‑eigenschappen toevoegen aan Excel‑werkboeken met Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

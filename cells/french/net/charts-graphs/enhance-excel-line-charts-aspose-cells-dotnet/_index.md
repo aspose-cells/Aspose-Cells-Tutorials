@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Amélioration des graphiques en courbes Excel avec Aspose.Cells pour .NET
 
 Excel est réputé pour ses puissantes capacités de visualisation de données, notamment grâce à ses outils graphiques utilisés quotidiennement par les professionnels. Pour ceux qui souhaitent gérer et personnaliser ces graphiques par programmation dans des applications .NET, Aspose.Cells pour .NET offre une flexibilité et un contrôle inégalés. Ce guide complet explique comment améliorer les graphiques en courbes dans les fichiers Excel avec Aspose.Cells pour .NET.
@@ -141,11 +134,3 @@ Vous devriez maintenant maîtriser l'ajout et la personnalisation de séries de 
 - **Télécharger Aspose.Cells**: Obtenez la dernière version à partir de [Page des communiqués](https://releases.aspose.com/cells/net/).
 - **Licence d'achat**: Pour accéder à toutes les fonctionnalités, achetez une licence via [Achat Aspose](https://purchase.aspose.com/buy).
 - **Essai gratuit et licence temporaire**: Testez les fonctionnalités avec un essai gratuit ou obtenez une licence temporaire auprès de [Essais Aspose](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

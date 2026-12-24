@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak pobrać wersję Aspose.Cells w Javie: przewodnik krok po kroku
 
 ## Wstęp
@@ -148,12 +141,3 @@ Teraz wiesz, jak sprawdzić wersję biblioteki Aspose.Cells w aplikacji Java. Ta
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Mamy nadzieję, że ten przewodnik był pomocny. Aby uzyskać więcej informacji i pomocy, nie wahaj się skontaktować z nami za pośrednictwem forów wsparcia lub przejrzeć dalszą dokumentację dostępną na stronie internetowej Aspose. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

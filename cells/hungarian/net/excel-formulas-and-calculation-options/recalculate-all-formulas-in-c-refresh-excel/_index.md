@@ -24,10 +24,6 @@ title: Minden képlet újraszámítása C#-ban – Excel frissítése
 url: /hu/net/excel-formulas-and-calculation-options/recalculate-all-formulas-in-c-refresh-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Összes képlet újraszámítása C#-ban – Excel frissítése
 
 Valaha is elgondolkodtál már azon, hogyan **újraszámíthatod az összes képletet** egy Excel munkafüzetben anélkül, hogy manuálisan megnyitnád? Nem vagy egyedül – a fejlesztőknek folyamatosan szükségük van arra, hogy a dinamikus tömböket és egyéb számításokat kódból naprakészen tartsák. Ebben az útmutatóban pontosan ezt mutatjuk be: egy Excel fájl betöltése, a teljes képletszámítás kényszerítése, majd a munkafüzet mentése vagy újra megnyitása.
@@ -242,8 +238,3 @@ Van egy olyan helyzet, amit itt nem fedtünk le? Hagyj egy megjegyzést vagy jel
 <img src="placeholder.png" alt="Excel munkafüzet összes képletének újraszámítása C#-ban" style="display:none;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET'te Ustalaşma: Excel'de Belge Özelliklerini Bağlama
 
 **giriiş**
@@ -197,11 +190,3 @@ Aspose.Cells'in yeteneklerini daha fazla keşfetmek için grafik düzenleme veya
 - **Destek Forumları**: Diğer kullanıcılar ve uzmanlarla etkileşim kurun [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET ile Excel tabanlı uygulamalarınızı daha fazla keşfedin, yaratıcı bir şekilde uygulayın ve geliştirmeye devam edin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

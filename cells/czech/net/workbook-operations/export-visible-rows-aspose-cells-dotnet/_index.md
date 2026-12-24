@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak exportovat viditelné řádky Excelu pomocí Aspose.Cells pro .NET: Podrobný návod
 
 ## Zavedení
@@ -151,11 +144,3 @@ Nyní máte důkladné znalosti o tom, jak používat Aspose.Cells pro .NET k ef
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí [zde](https://releases.aspose.com/cells/net/).
 - **Dočasná licence**Požádejte o jeden pro testování pokročilých funkcí bez omezení.
 - **Podpora**V případě jakýchkoli dotazů se obraťte na oficiální fórum podpory.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

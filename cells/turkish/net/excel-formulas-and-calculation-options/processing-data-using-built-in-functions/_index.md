@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'deki Yerleşik İşlevleri Kullanarak Verileri İşleme
 
 ## giriiş
@@ -115,11 +109,3 @@ Tam dokümantasyona buradan ulaşabilirsiniz [Burada](https://reference.aspose.c
 Hayır, Aspose.Cells Microsoft Excel'den bağımsız olarak çalışır.
 ### Aspose.Cells ile ilgili bir sorguyu nasıl destekleyebilirim?
 Sorularınızı şuraya yazabilirsiniz: [Aspose destek forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

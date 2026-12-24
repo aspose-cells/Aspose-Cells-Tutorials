@@ -32,10 +32,6 @@ title: Создание рабочей книги Excel в Python – поша�
 url: /ru/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel Workbook Python – Полный учебник Aspose.Cells
 
 Ever wondered how to **create Excel workbook python** code that feels as natural as writing a script for a text file? You're not the only one. Whether you need to generate monthly reports, spit out data‑driven dashboards, or simply experiment with spreadsheet formulas, mastering this task saves you hours of manual copy‑pasting.
@@ -198,8 +194,3 @@ Aspose.Cells поддерживает полную библиотеку функ
 - [Создание Excel Workbook с использованием Aspose.Cells в Java: пошаговое руководство](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Как создать и объединить Excel Workbook с помощью Aspose.Cells для Java | Полный гид](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
 - [Как отобразить листы Excel как изображения с помощью Aspose.Cells для Java (операции с рабочей книгой)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

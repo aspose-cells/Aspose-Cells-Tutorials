@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Úprava úrovně komprese v sešitu
 
 ## Zavedení
@@ -104,11 +98,3 @@ Aspose.Cells podporuje několik úrovní komprese od úrovně 1 (nejnižší kom
 Ano! Můžete získat bezplatnou zkušební verzi Aspose.Cells. [zde](https://releases.aspose.com/).
 ### Kde najdu podporu pro Aspose.Cells?  
 případě jakýchkoli dotazů nebo potřeby podpory můžete navštívit fórum podpory Aspose. [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

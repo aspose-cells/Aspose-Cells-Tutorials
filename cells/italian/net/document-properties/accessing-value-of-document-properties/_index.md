@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Accesso al valore delle proprietà del documento in .NET
 
 ## Introduzione
@@ -91,11 +85,3 @@ Sì, puoi accedere sia alle proprietà personalizzate che a quelle incorporate u
 Le proprietà del documento possono essere di vari tipi, tra cui stringa, numero, data e valore booleano.
 ### Esiste una prova gratuita per Aspose.Cells?
 Assolutamente! Puoi trovare l'opzione di prova gratuita qui [questo collegamento](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

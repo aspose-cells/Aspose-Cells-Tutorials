@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การแยกธีม Excel ใน Java โดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -200,11 +193,3 @@ Aspose.Cells สำหรับ Java เป็นไลบรารีอัน�
 - **ทดลองใช้งานฟรี**- [ทดลองใช้ Aspose.Cells ฟรี](https://releases.aspose.com/cells/java/)
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

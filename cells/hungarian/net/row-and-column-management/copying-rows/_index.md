@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sorok másolása az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -81,11 +75,3 @@ Abszolút! A `CopyRow` A metódus adatokat, formázást, képeket és akár rajz
 Igen, az Aspose.Cells támogatja a .NET Framework, a .NET Core és a .NET Standard rendszereket, így rugalmasságot biztosít a különböző .NET környezetekben.
 ### Szükségem van licencre az Aspose.Cells for .NET használatához?  
 Bár van egy ingyenes próbaverzió, [ideiglenes vagy teljes jogosítvány](https://purchase.aspose.com/buy) a teljes funkcionalitás eléréséhez és a korlátozások eltávolításához ajánlott.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

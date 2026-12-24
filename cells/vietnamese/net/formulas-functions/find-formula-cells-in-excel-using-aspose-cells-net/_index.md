@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tìm và quản lý ô công thức trong Excel bằng Aspose.Cells cho .NET
 
 Chào mừng bạn đến với hướng dẫn toàn diện của chúng tôi về cách sử dụng Aspose.Cells cho .NET. Khám phá cách thư viện mạnh mẽ này có thể giúp bạn thao tác các tệp Excel theo chương trình, đặc biệt là khi xử lý các tập dữ liệu lớn và công thức phức tạp.
@@ -119,11 +112,3 @@ Bạn đã học cách sử dụng Aspose.Cells cho .NET để tìm ô công th�
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) 
 
 Hãy bắt đầu đơn giản hóa thao tác trên tệp Excel của bạn với Aspose.Cells cho .NET ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

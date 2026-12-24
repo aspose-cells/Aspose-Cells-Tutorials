@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Esportare celle Excel in immagini con Aspose.Cells .NET
 
 ## Come esportare un intervallo di celle da un foglio di lavoro Excel a un'immagine utilizzando Aspose.Cells .NET
@@ -194,12 +187,3 @@ Esplora il [Documentazione di Aspose](https://reference.aspose.com/cells/net/) p
 - **Supporto**: [Forum di Aspose](https://forum.aspose.com/c/cells/9)
 
 Padroneggiando questa tecnica, sarai ora in grado di gestire attività specializzate di esportazione dati Excel con facilità e precisione. Buon lavoro!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

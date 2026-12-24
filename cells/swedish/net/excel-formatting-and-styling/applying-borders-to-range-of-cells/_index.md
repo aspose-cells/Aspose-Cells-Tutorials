@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tillämpa kantlinjer på cellområde i Excel
 
 ## Introduktion
@@ -96,11 +90,3 @@ Du kan hitta dokumentationen [här](https://reference.aspose.com/cells/net/).
 Aspose.Cells kan arbeta med olika Excel-format, inklusive XLS, XLSX, ODS och fler.
 ### Hur kan jag få support för Aspose.Cells-problem?
 Du kan få stöd genom att besöka [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

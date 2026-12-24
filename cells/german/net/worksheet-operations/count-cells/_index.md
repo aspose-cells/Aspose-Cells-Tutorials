@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anzahl der Zellen im Arbeitsblatt zählen
 
 ## Einführung
@@ -83,12 +77,3 @@ Sie können die `CountLarge` -Eigenschaft für Arbeitsmappen mit einer Zellenanz
 Weitere Informationen finden Sie auf der [Aspose-Dokumentationsseite](https://reference.aspose.com/cells/net/).
 ### Wie erhalte ich Support für Aspose.Cells?
 Hilfe finden Sie auf der [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

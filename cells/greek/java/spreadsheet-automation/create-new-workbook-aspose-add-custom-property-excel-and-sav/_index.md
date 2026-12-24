@@ -58,10 +58,6 @@ title: Δημιουργία νέου βιβλίου εργασίας Aspose – 
 url: /el/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία νέου βιβλίου εργασίας Aspose – προσθήκη προσαρμοσμένης ιδιότητας Excel και αποθήκευση ως XLSB
 
 Εάν χρειάζεστε **να δημιουργήσετε νέο βιβλίο εργασίας Aspose** σε μια εφαρμογή Java, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε. Θα μάθετε να **προσθέτετε προσαρμοσμένη ιδιότητα Excel**, να ανακτάτε την τιμή και να **αποθηκεύετε το βιβλίο εργασίας ως XLSB** χωρίς να χάσετε μεταδεδομένα.
@@ -232,8 +228,3 @@ public class CustomPropertiesXlsb {
 - [Create Save Excel Workbook Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Excel Workbook and Add Labels with Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

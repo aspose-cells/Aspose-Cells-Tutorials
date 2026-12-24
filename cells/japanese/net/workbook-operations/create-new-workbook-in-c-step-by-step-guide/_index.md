@@ -20,10 +20,6 @@ title: C#で新しいワークブックを作成する – ステップバイス
 url: /ja/net/workbook-operations/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で新しいワークブックを作成 – ステップバイステップガイド
 
 **C# で新しいワークブックを作成**したいけど、頭を抱えるのはやめたいですか？このチュートリアルでは、**ヘッダー行の追加**から**エラーメッセージのログ出力**まで、全工程を順を追って解説します。レポートパイプラインを自動化したいときでも、たった一回のタスクで簡単なスプレッドシートが必要なときでも、以下の手順で素早く実現できます。
@@ -184,8 +180,3 @@ Error deleting range: Cannot delete a range that consists solely of header rows.
 本稿では **C# で新しいワークブックを作成**し、**ヘッダー行を追加**、範囲削除を安全に試み、**エラーメッセージをログに出す**方法を解説しました。また、**ワークシートを動的に作成**する手順と、実務で遭遇しやすい落とし穴への対策も紹介しました。コードを実際に動かしてみて、ヘッダー名を変更したりシートを増やしたり、シナリオに合わせてカスタマイズしてください。次のステップとしては、セルの書式設定、数式の挿入、CSV へのエクスポートなどに挑戦すると良いでしょう。これらは本記事で扱った内容の自然な拡張ですので、ぜひ深掘りしてみてください。
 
 特定のライブラリに関する質問や .NET 6 への適用方法について知りたい方は、下のコメント欄にご相談ください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

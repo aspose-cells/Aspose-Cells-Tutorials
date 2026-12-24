@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel Çalışma Kitabı Özel Özellik Yönetiminde Ustalaşma
 
 ## giriiş
@@ -174,11 +167,3 @@ C5: Aspose.Cells hem eski (.xls) hem de modern (.xlsx) Excel formatlarını soru
 - **Ücretsiz Deneme**: Aspose.Cells'i ücretsiz deneme sürümüyle deneyin [bu bağlantı](https://releases.aspose.com/cells/net/).
 - **Geçici Lisans**Tam erişim için geçici bir lisans edinin [Aspose'un Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Topluluğa katılın ve yardım isteyin [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

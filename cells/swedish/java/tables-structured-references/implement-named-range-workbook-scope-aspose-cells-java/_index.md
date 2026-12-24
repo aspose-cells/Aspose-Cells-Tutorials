@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man implementerar ett namngivet område med arbetsboksomfång med hjälp av Aspose.Cells Java
 
 ## Introduktion
@@ -149,11 +142,3 @@ A4: Använd verktyg för beroendehantering som Maven eller Gradle som visas ovan
 A5: Se till att områdesnamnen är unika och giltiga i hela arbetsboken för att undvika konflikter.
 
 För mer information, utforska tillgängliga resurser på [Aspose-nedladdningar](https://releases.aspose.com/cells/java/) och överväg att skaffa en tillfällig licens för fullständig åtkomst.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cách Nhúng Phông Chữ – Hướng Dẫn Toàn Diện cho Xuất HTML
 url: /vi/java/ole-objects-embedded-content/how-to-embed-fonts-complete-guide-for-html-xps-and-ole-expor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nhúng Phông Chữ – Hướng Dẫn Toàn Diện cho HTML, XPS và Xuất OLE
 
 Bạn đã bao giờ tự hỏi **cách nhúng phông chữ** khi chuyển một workbook Excel thành trang web hoặc tài liệu có thể in không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi kết quả trông ổn trên máy của họ nhưng lại bị lỗi trên máy khác vì thiếu phông chữ cần thiết.  
@@ -215,8 +211,3 @@ Một workbook mới (`smartMarkerResult.xlsx`) trong đó các placeholder tron
 1. Mở `embeddedFonts.html` trong Chrome/Firefox. Bảng nên hiển thị bằng phông chữ đã nhúng (ví dụ, Arial) ngay cả khi phông chữ đó không được cài đặt trên máy.  
 2. Mở `withVariations.xps` trong Windows XPS Viewer. Emoji như 👍 nên hiển thị đúng.  
 3. Mở `oleEditable.pptx` trong PowerPoint. Nhấp đúp vào hình dạng OLE;
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

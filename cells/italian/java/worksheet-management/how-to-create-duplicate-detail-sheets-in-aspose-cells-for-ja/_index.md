@@ -47,10 +47,6 @@ title: Come creare fogli di dettaglio duplicati in Aspose.Cells per Java
 url: /it/java/worksheet-management/how-to-create-duplicate-detail-sheets-in-aspose-cells-for-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare fogli di dettaglio duplicati in Aspose.Cells per Java
 
 Se hai bisogno di **creare fogli di dettaglio duplicati** in una cartella di lavoro Excel, Aspose.Cells per Java lo rende semplice. Questo tutorial mostra esattamente come consentire nomi di foglio duplicati durante la generazione dei fogli di dettaglio con SmartMarkerProcessor, così puoi produrre una cartella di lavoro che contiene diversi fogli con lo stesso nome.
@@ -210,8 +206,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Crea e accedi ai fogli Excel, aggiungi segnalibri PDF usando Aspose.Cells per Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Crea e accedi ai fogli Excel, aggiungi segnalibri PDF Aspose Cells Java](/cells/german/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Crea e accedi ai fogli Excel, aggiungi segnalibri PDF Aspose Cells Java](/cells/french/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

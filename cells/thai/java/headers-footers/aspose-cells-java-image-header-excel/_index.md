@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มส่วนหัวของรูปภาพใน Excel โดยใช้ Aspose.Cells สำหรับ Java (ส่วนหัวและส่วนท้าย)
 
 ## การแนะนำ
@@ -163,11 +156,3 @@ workbook.save(outDir + "IGInFirstPageHeaderOnly_out.xlsx");
 - ทดลองใช้งานฟรี: [ดาวน์โหลดฟรี](https://releases.aspose.com/cells/java/)
 - ใบอนุญาตชั่วคราว: [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - ฟอรั่มการสนับสนุน: [ชุมชนเซลล์ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

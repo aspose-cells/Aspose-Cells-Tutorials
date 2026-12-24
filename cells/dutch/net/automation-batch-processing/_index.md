@@ -5,12 +5,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-automatisering en batchverwerking
 
 ## Invoering
@@ -199,11 +193,3 @@ Een codetutorial voor Aspose.Cells Net
 
 ### [Mappen instellen en werkmappen maken met Aspose.Cells .NET](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 Een codetutorial voor Aspose.Cells Net
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用して Excel ファイルの言語を指定する方法
 今日のグローバルなビジネス環境において、複数言語で文書を管理することは極めて重要です。国際的なステークホルダー向けのレポートを作成する場合でも、現地の規制へのコンプライアンスを確保する場合でも、Excelファイルの言語設定はシンプルでありながら不可欠なタスクです。このガイドでは、Aspose.Cells for .NETを使用してExcelファイルの言語を簡単に指定する方法を説明します。
 
@@ -141,11 +134,3 @@ A: よくある問題としては、変更の保存忘れやプロパティ名�
 - **無料トライアル**： [Aspose.Cellsを無料でお試しください](https://releases.aspose.com/cells/net/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム**： [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

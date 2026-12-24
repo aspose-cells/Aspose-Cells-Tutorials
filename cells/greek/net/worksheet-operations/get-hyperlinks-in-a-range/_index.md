@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη υπερσυνδέσμων σε μια περιοχή στο .NET
 
 ## Εισαγωγή
@@ -113,11 +107,3 @@ workbook.Save(outputDir + "HyperlinksSample_out.xlsx");
 Συνιστώνται βασικές γνώσεις προγραμματισμού σε C# ή .NET για την αποτελεσματική αξιοποίηση της βιβλιοθήκης.
 ### Πώς μπορώ να λάβω υποστήριξη εάν έχω προβλήματα με το Aspose.Cells;
 Μπορείτε να αποκτήσετε πρόσβαση στο φόρουμ υποστήριξης [εδώ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man implementerar en anpassad strömleverantör i Aspose.Cells för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -170,12 +163,3 @@ A5: Besök [officiell dokumentation](https://reference.aspose.com/cells/net/) f�
 - **Gratis provperiod:** [Aspose.Cells Gratis provperiod](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens:** [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

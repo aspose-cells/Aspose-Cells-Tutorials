@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-bestanden sorteren op celkleur met Aspose.Cells Java: een uitgebreide handleiding
 
 ## Invoering
@@ -180,11 +173,3 @@ Ontdek de extra functies van Aspose.Cells, zoals gegevensfiltering en diagramgen
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met Aspose.Cells en transformeer de manier waarop u Excel-bestanden in Java verwerkt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

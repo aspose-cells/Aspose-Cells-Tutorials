@@ -72,10 +72,6 @@ title: Jak exportovat Excel do PPTX s editovatelnými tvary
 url: /cs/java/excel-import-export/how-to-export-excel-to-pptx-with-editable-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat Excel do PPTX s editovatelnými tvary
 
 Pokud potřebujete **jak exportovat Excel** soubory do PowerPointu a zachovat editovatelné textová pole a tvary, tento průvodce vás provede celým procesem. Také se naučíte, jak **nastavit oblast tisku** pro zaměřený snímek a jak **převést Excel graf** objekty tak, aby zůstaly po exportu plně editovatelné.
@@ -236,8 +232,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak nastavit oblast tisku v Excelu a exportovat do PowerPointu](/cells/english/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
 - [Převést Excel do PowerPointu a nastavit oblast tisku](/cells/english/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
 - [Nastavit oblast tisku v Excelu a exportovat do PowerPointu – krok za krokem](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

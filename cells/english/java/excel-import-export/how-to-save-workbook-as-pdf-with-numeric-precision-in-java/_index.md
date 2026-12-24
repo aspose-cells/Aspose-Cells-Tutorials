@@ -33,10 +33,6 @@ title: How to save workbook as PDF with numeric precision in Java
 url: /java/excel-import-export/how-to-save-workbook-as-pdf-with-numeric-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save workbook as PDF with numeric precision in Java
 
 If you need to **save workbook as PDF** while preserving the exact numeric format, this guide shows you exactly how. You’ll learn to **export Excel to PDF**, control the number of significant digits, and ensure the resulting PDF matches your spreadsheet’s precision.
@@ -153,17 +149,10 @@ You now know how to **save workbook as PDF** while precisely controlling numeric
 
 Ready to explore more? Try adding headers/footers, embedding images, or protecting the PDF with a password—each feature is accessible through `PdfSaveOptions`. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Export PDF from Excel – Complete Guide to Save Workbook as PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
 - [How to Set PDF Options in C# – Export Excel to PDF with Full Control](/cells/english/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
 - [Save Workbook as PDF in C# – Export Excel to PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

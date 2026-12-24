@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση αρχείου κειμένου με προσαρμοσμένο διαχωριστικό
 
 ## Εισαγωγή
@@ -87,11 +81,3 @@ wb.Save(dataDir + "output.csv", options);
 Ελέγξτε τις διαδρομές των αρχείων σας και βεβαιωθείτε ότι τα αρχεία Excel δεν είναι ανοιχτά σε άλλο πρόγραμμα. Εάν τα προβλήματα επιμένουν, μπορείτε να ζητήσετε βοήθεια στο [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
 ### Μπορώ να αποθηκεύσω σε μορφή διαφορετική από CSV;
 Απολύτως! Το Aspose.Cells υποστηρίζει διάφορες μορφές, όπως XLSX, XLS, ακόμη και PDF. Απλώς πρέπει να αλλάξετε την επέκταση αρχείου ανάλογα κατά την αποθήκευση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

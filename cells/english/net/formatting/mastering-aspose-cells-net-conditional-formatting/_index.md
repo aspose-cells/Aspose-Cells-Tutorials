@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Conditional Formatting in Excel Using Aspose.Cells .NET
 ## Introduction
 Are you looking to visually highlight critical data points in your Excel spreadsheets using C#? This comprehensive guide will show you how to effortlessly apply dynamic conditional formatting with Aspose.Cells for .NET. By leveraging its powerful capabilities, you can implement customizable formats that enhance both data analysis and presentation.
@@ -161,11 +154,3 @@ Visit the [Aspose.Cells GitHub repository](https://github.com/aspose-cells) for 
 - **Temporary License**: [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 By following this guide, you’re well-equipped to harness the full potential of Aspose.Cells for .NET in your Excel projects. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

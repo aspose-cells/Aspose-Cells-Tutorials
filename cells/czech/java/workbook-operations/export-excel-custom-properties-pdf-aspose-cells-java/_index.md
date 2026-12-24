@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak exportovat vlastní vlastnosti aplikace Excel do PDF pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -160,11 +153,3 @@ Naučili jste se, jak exportovat vlastní vlastnosti ze souboru Excel do PDF pom
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/java/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

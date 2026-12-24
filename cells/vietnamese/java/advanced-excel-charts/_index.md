@@ -56,10 +56,6 @@ url: /vi/java/advanced-excel-charts/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm hoạt ảnh vào biểu đồ Excel bằng Java
 
 Trong môi trường dựa trên dữ liệu ngày nay, việc học **add animation to excel** biểu đồ với Java mang lại cho bạn khả năng biến các bảng tính tĩnh thành những hình ảnh hấp dẫn, kể chuyện. Sử dụng Aspose.Cells for Java, bạn có thể tạo, định dạng và **add animation to Excel** sổ làm việc một cách lập trình mà không cần mở tệp trong Microsoft Office. Hướng dẫn này sẽ đưa bạn qua các khái niệm, lợi ích và triển khai từng bước cần thiết để **create animated Excel charts** gây ấn tượng với các bên liên quan và tự động tạo báo cáo.
@@ -171,11 +167,3 @@ Trả lời: Mặc dù Aspose.Cells có thể thiết lập các thuộc tính h
 - [Tạo sổ làm việc & biểu đồ Excel với Aspose.Cells for Java: Hướng dẫn toàn diện](/cells/java/charts-graphs/aspose-cells-java-excel-workbook-charts/)
 - [Tạo biểu đồ Excel động với Aspose.Cells Java: Hướng dẫn toàn diện cho nhà phát triển](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Cách thêm nhãn vào biểu đồ Excel bằng Aspose.Cells for Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tự động hóa công thức Excel với công thức lan truyền trong Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -208,11 +201,3 @@ Chúng tôi đã khám phá cách tạo sổ làm việc Excel động bằng As
 ## Phần Câu hỏi thường gặp
 1. **Công thức lan truyền trong Excel là gì?**
    Công thức lan truyền tự động cập nhật khi có hàng dữ liệu mới được thêm vào, đảm bảo độ chính xác liên tục mà không cần can thiệp thủ công.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

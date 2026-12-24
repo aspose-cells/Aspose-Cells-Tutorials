@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Защитить рабочий лист Excel
 
 ## Введение
@@ -133,11 +127,3 @@ Aspose.Cells предлагает бесплатную пробную верси
 
 ### Где я могу найти больше примеров?
 Вы можете изучить подробную документацию и примеры [здесь](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

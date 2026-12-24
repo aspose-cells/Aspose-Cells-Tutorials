@@ -33,10 +33,6 @@ title: Créer un classeur Excel en C# – Appliquer un format de nombre personna
 url: /fr/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel en C# – Appliquer un format numérique personnalisé
 
 Créer un classeur Excel en C# est plus simple que vous ne le pensez. Dans ce guide, nous vous expliquerons comment appliquer un format numérique personnalisé, formater une cellule en notation scientifique, définir le style de la cellule par programme, puis enregistrer le classeur dans un fichier .xlsx.
@@ -227,14 +223,8 @@ Nous venons de **create excel workbook** à partir de zéro, **apply custom numb
 - **Feuilles multiples :** utilisez `workbook.Worksheets.Add("Summary")` pour créer des tableaux de bord.  
 - **Styling avancé :** bordures, mise en forme conditionnelle et validation des données
 
-
 ## Tutoriels associés
 
 - [Comment créer et enregistrer un classeur Excel au format ODS avec Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Créer et enregistrer un classeur Excel avec Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Créer et enregistrer un classeur Excel en PDF avec Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

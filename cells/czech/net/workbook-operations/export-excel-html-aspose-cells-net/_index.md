@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Export souborů Excelu do HTML pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -160,11 +153,3 @@ A: Ano, bez problémů podporuje různé formáty souborů Excelu.
 - **Bezplatná zkušební verze:** [Vyzkoušejte Aspose.Cells zdarma](https://releases.aspose.com/cells/net/)
 - **Dočasná licence:** [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

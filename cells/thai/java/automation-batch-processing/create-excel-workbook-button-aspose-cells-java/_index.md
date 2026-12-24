@@ -35,12 +35,6 @@ url: /th/java/automation-batch-processing/create-excel-workbook-button-aspose-ce
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ Aspose.Cells สำหรับ Java – เพิ่มปุ่มใน Excel
 
 ## บทนำ
@@ -216,17 +210,8 @@ String dataDir = "YOUR_DATA_DIRECTORY"; // Replace with actual directory path.
 workbook.save(dataDir + "/AddingButtonControl_out.xls", SaveFormat.AUTO);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีสร้างสมุดงาน Excel ด้วย Aspose.Cells สำหรับ Java - การเพิ่มรูปทรงป้าย](/cells/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
 - [สร้างสมุดงาน Excel ด้วย Aspose.Cells ใน Java: คู่มือขั้นตอน](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [วิธีเพิ่ม Checkbox ใน Excel ด้วย Aspose.Cells สำหรับ Java: คู่มือขั้นตอน](/cells/java/data-validation/add-checkbox-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

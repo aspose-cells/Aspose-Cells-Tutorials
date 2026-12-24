@@ -42,10 +42,6 @@ title: フォントバリエーションセレクタでPDFを保存する方法 
 url: /ja/net/conversion-to-pdf/how-to-save-pdf-with-font-variation-selectors-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フォントバリエーションセレクタ付き PDF の保存方法 – 完全ガイド
 
 PDF を **保存** する際に、細部のタイポグラフィまで正確に保持したいと思ったことはありませんか？このチュートリアルでは、Aspose.Words を使用して **PDF を保存** する手順を、*フォントバリエーションセレクタ* を有効にした状態で解説します。エクスポートされた PDF がピクセル単位で完璧に見えるようになります。
@@ -228,8 +224,3 @@ Aspose.Words を使ってフォントバリエーションセレクタ付きで 
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

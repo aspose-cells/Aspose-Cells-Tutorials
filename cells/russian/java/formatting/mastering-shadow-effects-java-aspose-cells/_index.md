@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как применить эффекты тени в Java с помощью Aspose.Cells
 
 Улучшите свои диаграммы и фигуры Excel, применив профессиональные эффекты тени с помощью Aspose.Cells для Java. Это всеобъемлющее руководство проведет вас через шаги, необходимые для преобразования ваших данных в убедительные визуальные истории.
@@ -163,12 +156,3 @@ workbook.save(dataDir + "WorkingWithShadowEffect_out.xlsx");
 - **Форум поддержки**: Взаимодействовать с сообществом на [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Это руководство поможет вам творчески и эффективно улучшить ваши документы Excel с помощью Aspose.Cells для Java. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

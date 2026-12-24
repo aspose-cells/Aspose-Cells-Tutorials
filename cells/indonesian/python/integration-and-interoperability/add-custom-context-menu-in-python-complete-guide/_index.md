@@ -33,10 +33,6 @@ title: Menambahkan Menu Konteks Kustom di Python – Panduan Lengkap
 url: /id/python/integration-and-interoperability/add-custom-context-menu-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Menu Konteks Kustom di Python – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **menambahkan menu konteks kustom** ke dalam grid spreadsheet yang Anda layani dari Python? Mungkin Anda membutuhkan tombol cepat “Mark as Reviewed” yang muncul ketika pengguna mengklik kanan sebuah sel, menulis nilai ke sel Excel, dan kemudian menyimpan workbook yang diperbarui—semua tanpa meninggalkan UI web.  
@@ -273,8 +269,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun di atas teknik 
 - [Pertahankan Awalan Kutip Tunggal Nilai Sel atau Rentang di Excel](/cells/english/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Pertahankan Awalan Kutip Tunggal Nilai Sel atau Rentang di Excel](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Pertahankan Awalan Kutip Tunggal Nilai Sel atau Rentang di Excel](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

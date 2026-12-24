@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells para Java: Verificando a versão e os limites do Excel
 
 ## Introdução
@@ -185,12 +178,3 @@ Visite o site oficial [Documentação Aspose](https://reference.aspose.com/cells
 ## Recursos
 - **Documentação**: [Referência do Aspose Cells para Java](https://reference.aspose.com/cells/java/)
 - **Download**: [Lançamentos da Aspose Cells](https://releases.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

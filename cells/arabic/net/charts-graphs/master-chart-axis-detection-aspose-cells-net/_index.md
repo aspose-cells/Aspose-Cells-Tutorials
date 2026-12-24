@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان اكتشاف محور الرسم البياني باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -152,11 +145,3 @@ Console.WriteLine("Has Secondary Value Axis: " + hasSecondaryValueAxis);
 - **يدعم:** [منتديات أسبوزي](https://forum.aspose.com/c/cells/9)
 
 استمتع بالبرمجة وإدارة المخططات باستخدام Aspose.Cells لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

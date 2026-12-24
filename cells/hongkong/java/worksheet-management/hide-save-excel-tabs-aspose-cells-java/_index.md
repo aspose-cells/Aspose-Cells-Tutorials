@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java：輕鬆隱藏並儲存 Excel 選項卡
 
 ## 介紹
@@ -165,12 +158,3 @@ workbook.save(outDir + "HideTabs_out.xls");
 - [支援](https://forum.aspose.com/c/cells/9)
 
 透過遵循本指南，您可以使用 Aspose.Cells for Java 有效地管理和自訂您的 Excel 檔案。今天就嘗試在您的專案中實施這些解決方案吧！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

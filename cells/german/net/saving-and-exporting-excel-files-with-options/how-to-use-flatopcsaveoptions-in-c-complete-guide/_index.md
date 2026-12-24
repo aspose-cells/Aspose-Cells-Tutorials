@@ -65,10 +65,6 @@ title: Wie man FlatOpcSaveOptions in C# verwendet – Komplettanleitung
 url: /de/net/saving-and-exporting-excel-files-with-options/how-to-use-flatopcsaveoptions-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man FlatOpcSaveOptions in C# verwendet – Komplettanleitung
 
 Haben Sie sich jemals gefragt, **wie man FlatOpcSaveOptions** verwendet, wenn Sie eine XML‑Darstellung einer Excel‑Arbeitsmappe benötigen? Sie sind nicht allein. Viele Entwickler stoßen an Grenzen, wenn sie versuchen, eine Tabellenkalkulation in das Flat‑OPC‑Format zu exportieren, weil die Dokumentation verstreut ist und die Beispiele halbgar wirken.
@@ -313,8 +309,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to Save .NET Workbooks as Strict Open XML Using Aspose.Cells](/cells/english/net/workbook-operations/save-net-workbook-strict-openxml-aspose-cells/)
 - [How to Save Excel Files in Multiple Formats Using Aspose.Cells .NET (2023 Guide)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [How to Import XML Data into Excel with Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

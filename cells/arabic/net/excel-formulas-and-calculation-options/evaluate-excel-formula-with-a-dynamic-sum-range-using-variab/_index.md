@@ -53,10 +53,6 @@ title: تقييم صيغة إكسل بنطاق جمع ديناميكي باست�
 url: /ar/net/excel-formulas-and-calculation-options/evaluate-excel-formula-with-a-dynamic-sum-range-using-variab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقييم صيغة Excel بنطاق جمع ديناميكي باستخدام المتغيرات
 
 إذا كنت بحاجة إلى **evaluate Excel formula** التي تتكيف مع البيانات المتغيرة، يوضح لك هذا الدليل كيفية القيام بذلك باستخدام **dynamic sum range**. باستخدام **variables in the formula** يمكنك **automate sum formula** دون ترميز عناوين الخلايا يدويًا، مما يجعل جداولك أكثر قابلية للصيانة وكودك أكثر قابلية لإعادة الاستخدام.
@@ -224,8 +220,3 @@ The dynamic sum of B2:B10 is 54
 - [إنشاء ملف Excel Java – دليل صيغة SUM في Excel](/cells/english/java/basic-excel-functions/excel-sum-formula-guide/)
 - [كيفية إنشاء مصنف Excel C# بصيغة مصفوفة ديناميكية](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 - [إنشاء مصنف Excel مع صيغة EXPAND – دليل كامل](/cells/english/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

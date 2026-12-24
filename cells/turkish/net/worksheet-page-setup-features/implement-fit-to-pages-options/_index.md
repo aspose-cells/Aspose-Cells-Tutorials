@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasında Sayfalara Sığdırma Seçeneklerini Uygula
 
 ## giriiş
@@ -86,12 +80,3 @@ The [belgeleme](https://reference.aspose.com/cells/net/) Kütüphanenin etkili b
 Kesinlikle! Satın alma seçeneklerini bulabilirsiniz [Burada](https://purchase.aspose.com/buy).
 ### Aspose.Cells kullanırken sorunlarla karşılaşırsam ne yapmalıyım?
 Yardıma ihtiyacınız varsa, sorularınızı Aspose'a gönderebilirsiniz. [destek forumu](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

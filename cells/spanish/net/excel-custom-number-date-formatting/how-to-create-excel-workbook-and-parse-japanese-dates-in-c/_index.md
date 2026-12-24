@@ -36,10 +36,6 @@ title: Cómo crear un libro de Excel y parsear fechas japonesas en C#
 url: /es/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un libro de Excel y analizar fechas japonesas en C#
 
 Si necesitas **create Excel workbook** desde cero, esta guía te muestra exactamente cómo. Aprenderás a **set cell value** con una cadena de fecha de era japonesa, **apply custom format** que entiende la era, y finalmente **read date cell** para obtener un .NET `DateTime`. El ejemplo completo funciona con la última versión de Aspose.Cells para .NET, por lo que puedes copiar‑pegar el código en cualquier proyecto C#.
@@ -196,8 +192,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Create Excel Workbook in C# – Apply Custom Number Format](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
 - [Create Excel Workbook with Custom Format – C# Guide](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
 - [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

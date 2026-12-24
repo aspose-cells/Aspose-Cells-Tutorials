@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как преобразовать перечисления в строки в Excel с помощью Aspose.Cells для Java
 ## Введение
 Программная обработка файлов Excel может быть сложной, особенно когда вам нужен точный контроль над представлением данных. Это руководство проведет вас через использование Aspose.Cells для Java для отображения версии библиотеки и преобразования значений HTML-перекрестного типа enum в строки. Эти функции повышают точность и гибкость в управлении файлами Excel.
@@ -151,11 +144,3 @@ Aspose.Cells для Java можно использовать в различны
 - [Бесплатная пробная загрузка](https://releases.aspose.com/cells/java/)
 - [Информация о временной лицензии](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

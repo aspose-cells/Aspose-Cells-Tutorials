@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manajemen Pemotong Excel
 
 ## Bevezetés
@@ -51,11 +45,3 @@ Pelajari cara mudah menghapus pemotong dari file Excel menggunakan Aspose.Cells 
 Kuasai rendering slicer dengan Aspose.Cells untuk .NET. Ikuti panduan terperinci kami dan buat presentasi Excel yang menarik secara visual dengan mudah.
 ### [Memperbarui Slicer di Aspose.Cells .NET](./update-slicers/)
 Pelajari cara memperbarui pemotong di Excel menggunakan Aspose.Cells untuk .NET dengan panduan langkah demi langkah ini dan tingkatkan keterampilan analisis data Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

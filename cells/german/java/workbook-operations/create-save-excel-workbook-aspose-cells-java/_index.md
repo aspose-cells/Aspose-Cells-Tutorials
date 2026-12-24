@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Anleitung zum Erstellen und Speichern von Excel-Arbeitsmappen mit Aspose.Cells in Java
 ## Einführung
 Die programmgesteuerte Verwaltung von Excel-Dateien kann eine komplexe Aufgabe sein, insbesondere bei komplexen Datenmanipulationen. Die Bibliothek Aspose.Cells vereinfacht diese Vorgänge für Java-Entwickler erheblich. Ob Sie Berichte automatisieren oder große Datensätze verarbeiten – die Beherrschung von Aspose.Cells steigert Ihre Produktivität.
@@ -134,11 +127,3 @@ Die nächsten Schritte könnten die Integration dieser Funktionen in größere P
 - [Kostenlose Testversion](https://releases.aspose.com/cells/java/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

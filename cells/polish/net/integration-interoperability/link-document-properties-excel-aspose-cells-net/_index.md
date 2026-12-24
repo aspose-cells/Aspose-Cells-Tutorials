@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells .NET: łączenie właściwości dokumentu w programie Excel
 
 **Wstęp**
@@ -197,11 +190,3 @@ Aby lepiej poznać możliwości Aspose.Cells, rozważ eksperymentowanie z innymi
 - **Fora wsparcia**:Współpracuj z innymi użytkownikami i ekspertami na [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Poznaj więcej, wdrażaj kreatywnie i udoskonalaj swoje aplikacje oparte na programie Excel dzięki Aspose.Cells dla platformy .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

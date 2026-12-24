@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Effizientes Suchen und Ersetzen in Excel mit Aspose.Cells für .NET: Ein Entwicklerhandbuch
 
 ## Einführung
@@ -193,12 +186,3 @@ A5: Nutzen Sie die Funktionen von Aspose.Cells, um Excel-Dateien programmgesteue
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Entdecken Sie diese Ressourcen, um Ihr Verständnis zu vertiefen und das Beste aus Aspose.Cells für .NET herauszuholen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

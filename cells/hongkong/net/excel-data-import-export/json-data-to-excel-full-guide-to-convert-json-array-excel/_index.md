@@ -65,10 +65,6 @@ title: JSON 資料轉 Excel – 完整指南：將 JSON 陣列轉換為 Excel
 url: /zh-hant/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # json data to excel – 完整逐步指南
 
 有沒有想過如何 **json data to excel** 而不需要複製貼上大量字串？你並不是唯一遇到這個問題的人。大多數開發人員在需要直接將 JSON 陣列匯入工作表並期待它保持整齊時，都會卡在同一個難題上。  
@@ -273,8 +269,3 @@ using (Workbook wb = new Workbook())
 - [使用 Aspose.Cells for Java 匯入 JSON 資料至 Excel：完整指南](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [使用 Aspose.Cells for .NET 匯入 XML 資料至 Excel 的步驟說明](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
 - [使用 Aspose.Cells for Java 建立 Excel 資料驗證清單的步驟說明](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

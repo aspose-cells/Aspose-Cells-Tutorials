@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuración de fuente mediante programación en Excel
 
 ## Introducción
@@ -114,11 +108,3 @@ Aspose.Cells es un producto comercial, pero puedes probarlo gratis con una versi
 ¡Sí! Puedes configurar el formato de una fila o columna completa según el valor de una celda específica mediante el formato condicional.
 ### ¿Dónde puedo encontrar más información sobre Aspose.Cells?  
 Puede encontrar amplia documentación y recursos en [Página de documentación de Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

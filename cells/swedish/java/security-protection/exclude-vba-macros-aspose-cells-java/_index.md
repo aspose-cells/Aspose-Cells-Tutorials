@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man exkluderar VBA-makron från Excel-arbetsböcker med hjälp av Aspose.Cells för Java: En säkerhetsguide
 
 ## Introduktion
@@ -198,11 +191,3 @@ Redo att implementera den här lösningen? Börja med en gratis provperiod idag!
 
 3. **Vad händer om min arbetsbok fortfarande innehåller VBA efter filtrering?**
    - Kontrollera att filsökvägen är korrekt och att `LoadOptions` är korrekt konfigurerade.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

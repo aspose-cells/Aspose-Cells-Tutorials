@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการรักษาความปลอดภัยคอลัมน์เฉพาะในเวิร์กชีต Excel โดยใช้ Aspose.Cells .NET
 
 ปลดล็อกพลังของการจัดการข้อมูลที่ปลอดภัยในไฟล์ Excel ของคุณโดยเรียนรู้วิธีการปกป้องคอลัมน์เวิร์กชีตเฉพาะโดยใช้ Aspose.Cells สำหรับ .NET ไลบรารีที่มีประสิทธิภาพนี้เหมาะอย่างยิ่งสำหรับการจัดการสเปรดชีต
@@ -156,11 +149,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 - **ทดลองใช้งานฟรี**- [ทดลองใช้ฟรี](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

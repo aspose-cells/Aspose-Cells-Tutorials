@@ -24,10 +24,6 @@ title: Tạo sổ làm việc mới – Xuất Excel sang TXT với độ chính
 url: /vi/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo workbook mới – Xuất Excel sang TXT với Độ chính xác đầy đủ
 
 Bạn đã bao giờ cần **create new workbook** trong C# chỉ để ghi một số dữ liệu vào tệp văn bản thuần? Có thể bạn đang lấy báo cáo từ hệ thống cũ và công cụ downstream chỉ chấp nhận nguồn dữ liệu `.txt`. Tin tốt là gì? Bạn không cần phải hy sinh độ chính xác số, và chắc chắn không cần tự tạo chuỗi CSV.
@@ -183,8 +179,3 @@ Mỗi mục đều dựa trên mẫu `Workbook` → `Worksheet` → `TxtSaveOpti
 Nếu bạn đã theo dõi, bây giờ bạn biết chính xác cách **create new workbook**, điền dữ liệu và **save worksheet as txt** trong khi giữ lại mọi chữ số thập phân mà bạn quan tâm. Đó là một đoạn mã ngắn, nhưng nó giải quyết một vấn đề thường gặp khi các pipeline cũ yêu cầu đầu vào dạng văn bản thuần.
 
 Hãy thử nghiệm, điều chỉnh các tùy chọn, và để dữ liệu chảy đúng như bạn mong muốn. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

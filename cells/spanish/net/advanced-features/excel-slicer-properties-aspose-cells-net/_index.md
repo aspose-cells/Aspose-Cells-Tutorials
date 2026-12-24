@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo optimizar las propiedades de la segmentación de datos de Excel con Aspose.Cells .NET para el filtrado dinámico de datos
 
 ## Introducción
@@ -205,12 +198,3 @@ En este tutorial, aprendió a optimizar las propiedades de la segmentación de d
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Explora estos recursos y contacta con la comunidad de Aspose si encuentras algún problema. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

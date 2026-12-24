@@ -7,12 +7,6 @@ weight: 14
 url: /net/workbook-settings/support-named-range-formulas-in-german/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Support Named Range Formulas in German Locale
 
 ## Introduction
@@ -81,11 +75,3 @@ Yes, Aspose.Cells for .NET provides methods to convert formulas between differen
 Yes, Aspose.Cells for .NET is a powerful library that allows you to create, read, and modify Excel files programmatically. You can perform a wide range of operations, such as creating worksheets, formatting cells, and applying formulas and functions.
 ### Where can I find more resources and support for Aspose.Cells for .NET?
 You can find the documentation for Aspose.Cells for .NET on the [Aspose documentation website](https://reference.aspose.com/cells/net/). Additionally, you can download the latest version of the library from the [Aspose.Cells for .NET download page](https://releases.aspose.com/cells/net/). If you need further assistance or have any questions, you can reach out to the Aspose support team through the [Aspose.Cells forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

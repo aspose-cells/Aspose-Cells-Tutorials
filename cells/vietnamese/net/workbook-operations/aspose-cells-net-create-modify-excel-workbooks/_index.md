@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hướng dẫn Aspose.Cells .NET: Cách tạo và sửa đổi sổ làm việc Excel
 
 ## Giới thiệu
@@ -175,11 +168,3 @@ Bằng cách nắm vững các tính năng và kỹ thuật được nêu trong 
 - [Tùy chọn dùng thử miễn phí và giấy phép tạm thời](https://releases.aspose.com/cells/net/)
 
 Với hướng dẫn này, bạn đang trên đường thành thạo cách thao tác với tệp Excel bằng Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

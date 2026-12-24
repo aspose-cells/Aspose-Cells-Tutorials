@@ -61,10 +61,6 @@ title: 在将 Excel 转换为 PDF 时如何对数字进行四舍五入 – 完�
 url: /zh/net/conversion-to-pdf/how-to-round-numbers-when-converting-excel-to-pdf-complete-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在将 Excel 转换为 PDF 时对数字进行四舍五入 – 完整 C# 指南
 
 是否曾经想过在将 Excel 工作簿转换为 PDF 时**如何对数字进行四舍五入**？你并不是唯一的——开发者常常需要保持财务数字整洁或科学数据易读，而默认的转换可能会让你面对一堆难以处理的小数。  
@@ -252,8 +248,3 @@ priceRange.ApplyStyle(priceRange.Style, new StyleFlag { NumberFormat = true });
 - [如何使用 Aspose.Cells for .NET 将 Excel 转换为 PDF/A（综合指南）](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [如何使用 Aspose.Cells for .NET 将 Excel 图表导出为 PDF：一步步指南](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 将 Excel 文件的特定页面保存为 PDF](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

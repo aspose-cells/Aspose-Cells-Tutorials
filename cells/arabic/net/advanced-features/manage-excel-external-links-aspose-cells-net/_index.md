@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان الروابط الخارجية في Excel باستخدام Aspose.Cells .NET: دليل شامل للمطورين
 
 ## مقدمة
@@ -142,11 +135,3 @@ Console.WriteLine("External Link Data Source After Remote Absolute Path Change: 
 - [نسخة تجريبية مجانية](https://releases.aspose.com/cells/net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

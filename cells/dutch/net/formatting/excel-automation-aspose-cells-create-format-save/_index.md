@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-automatisering onder de knie krijgen met Aspose.Cells .NET: werkmappen maken, opmaken en opslaan
 
 ## Invoering
@@ -199,12 +192,3 @@ Om de functies van Aspose.Cells verder te verkennen, kunt u overwegen om in de u
 - **Download**: Ga aan de slag met Aspose.Cells met behulp van de [releases pagina](https://releases.aspose.com/cells/net/)
 - **Aankoop**: Verken licentieopties op de [aankooppagina](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: Download een proefversie om functies te testen op [Aspose-releases](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

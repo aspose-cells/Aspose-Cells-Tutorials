@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 .NET 中的 Aspose.Cells 自动修改 Excel
 ## 介绍
 您是否希望通过使用 .NET 自动修改 Excel 来简化工作流程？无论您是从事数据集成项目的开发人员，还是经常更新电子表格的人员，掌握 Excel 文件的编程操作都可以显著提高工作效率。本指南将演示如何加载现有 Excel 文件、插入列以及保存更新的工作簿——所有这些都使用 Aspose.Cells for .NET 完成。
@@ -140,11 +133,3 @@ workbook.Save(outputFile);
 - [免费试用](https://releases.aspose.com/cells/net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

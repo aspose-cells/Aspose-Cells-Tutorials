@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحسين إدارة موارد .NET باستخدام Aspose.Cells: دليل شامل
 
 ## مقدمة
@@ -150,12 +143,3 @@ using (Workbook wb2 = new Workbook())
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 قم بتنفيذ تقنيات إدارة الموارد هذه في مشاريع .NET الخاصة بك اليوم وشاهد الفرق الذي يحدثه ذلك في كفاءة تطبيقك واستقراره!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

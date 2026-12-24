@@ -21,10 +21,6 @@ title: 使用 C# 将 Excel 转换为 XPS - 完全指南
 url: /zh/net/xps-and-pdf-operations/convert-excel-to-xps-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 将 Excel 转换为 XPS – 完整指南
 
 是否曾经需要**将 Excel 转换为 XPS**却不知从何入手？你并不是唯一遇到这种情况的开发者——很多人在想要获得可打印、设备无关的报告格式时都会卡在这一步。好消息是，只需几行 C# 代码和合适的库，就能轻松把 `.xlsx` 转换为 `.xps`。
@@ -222,8 +218,3 @@ namespace ExcelToXpsDemo
 *准备好自动化你的文档工作流了吗？在下方留言，分享你的使用场景，或在侧边栏的 GitHub gist 中 Fork 代码。祝编码愉快！*
 
 ![convert excel to xps diagram](placeholder-image.png "Diagram showing Excel → XPS conversion flow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

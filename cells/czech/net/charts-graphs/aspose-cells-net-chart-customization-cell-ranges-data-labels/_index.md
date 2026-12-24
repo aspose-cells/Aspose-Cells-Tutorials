@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí přizpůsobení grafů pomocí Aspose.Cells: Zobrazení oblastí buněk jako popisků dat
 
 ## Zavedení
@@ -164,11 +157,3 @@ Vyzkoušejte implementovat tyto techniky a uvidíte, jak mohou vylepšit vaše a
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Ponořte se do dokumentace a dostupných zdrojů, abyste si dále zdokonalili své dovednosti s Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

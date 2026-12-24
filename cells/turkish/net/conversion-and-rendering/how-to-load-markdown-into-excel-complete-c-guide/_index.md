@@ -25,10 +25,6 @@ title: Markdown'ı Excel'e Nasıl Yükleyebilirsiniz – Tam C# Rehberi
 url: /tr/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown'i Excel'e Yükleme – Tam C# Rehberi
 
 Markdown'i **how to load markdown** ve anında bir Excel sayfasına dönüştürmeyi hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, dokümantasyon‑stili markdown tablolarını raporlama veya veri‑analizi görevleri için bir elektronik tabloya dönüştürmek zorunda kaldığında bir engelle karşılaşıyor.  
@@ -247,8 +243,3 @@ Sonra şunları yapmak isteyebilirsiniz:
 - **Export to other formats** (CSV, PDF) aynı `Workbook.Save` aşırı yüklemelerini kullanarak dışa aktarmak.
 
 Denemekten çekinmeyin, eğer bir sorunla karşılaşırsanız aşağıya bir yorum bırakın. Kodlamanın tadını çıkarın ve düz metin tablolarını şık Excel panolarına dönüştürmenin keyfini yaşayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

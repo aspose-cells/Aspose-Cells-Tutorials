@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中保留单元格值或范围的单引号前缀
 
 ## 介绍
@@ -205,11 +199,3 @@ Console.WriteLine("Quote Prefix of Cell A1: " + st.QuotePrefix);
 
 ### 我可以不购买就试用 Aspose.Cells 吗？  
 当然！您可以免费试用 [这里](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

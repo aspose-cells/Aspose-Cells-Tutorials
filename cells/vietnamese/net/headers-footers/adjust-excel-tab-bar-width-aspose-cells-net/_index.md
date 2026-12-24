@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách điều chỉnh độ rộng thanh tab Excel bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -186,11 +179,3 @@ Chúng tôi khuyến khích bạn triển khai các giải pháp này vào dự 
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Chúng tôi hy vọng hướng dẫn này hữu ích trong việc điều chỉnh độ rộng thanh tab Excel bằng Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Identifiera och hitta formler i Excel med hjälp av Aspose.Cells för Java
 
 ## Introduktion
@@ -178,11 +171,3 @@ Vi uppmuntrar dig att prova att implementera dessa lösningar i dina projekt! F�
 - [Gratis provperiod](https://releases.aspose.com/cells/java/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose.Cells supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,12 +67,6 @@ schemas:
       or consult the official documentation at [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create Excel Workbook with Aspose.Cells for Java: Adding a Label Shape
 
 ## Introduction
@@ -278,12 +272,3 @@ By following this guide, you now have a solid foundation to **create excel workb
 - [Aspose.Cells Java: Create and Save Excel Workbooks - A Step-by-Step Guide](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Create an Excel Workbook with a Button using Aspose.Cells for Java: A Comprehensive Guide](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Create Excel Workbook with Aspose.Cells Java - Complete Guide](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สูตร Excel และตัวเลือกการคำนวณ
 
 ## การแนะนำ
@@ -106,11 +100,3 @@ Excel มาพร้อมกับฟังก์ชันในตัวม�
 ### [วิธีสร้างสมุดงาน Excel ใน C# และตั้งสูตร](./how-to-create-excel-workbook-in-c-and-set-formulas/)
 ### [ประเมินสูตร Excel ด้วยช่วงผลรวมแบบไดนามิกโดยใช้ตัวแปร](./evaluate-excel-formula-with-a-dynamic-sum-range-using-variab/)
 เรียนรู้วิธีประเมินสูตร Excel ที่มีช่วงผลรวมเปลี่ยนแปลงตามตัวแปรโดยใช้ Aspose.Cells สำหรับ .NET
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

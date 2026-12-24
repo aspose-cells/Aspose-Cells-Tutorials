@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilizzo del tipo di carattere sottolineato in Excel
 
 ## Introduzione
@@ -124,11 +118,3 @@ Sì! Aspose offre una prova gratuita e una licenza temporanea a scopo di valutaz
 Aspose.Cells supporta vari formati, tra cui XLS, XLSX, CSV e molti altri.
 ### Dove posso trovare aiuto o supporto per Aspose.Cells?
 È possibile accedere al supporto della community e ai forum sul sito web di Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

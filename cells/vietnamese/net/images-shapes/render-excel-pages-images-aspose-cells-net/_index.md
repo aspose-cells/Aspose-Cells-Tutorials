@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hiển thị các trang Excel dưới dạng hình ảnh với Aspose.Cells cho .NET
 Trong thế giới dữ liệu ngày nay, việc trình bày thông tin theo cách hấp dẫn về mặt trực quan là rất quan trọng. Việc chuyển đổi các bảng tính Excel thành hình ảnh giúp tăng khả năng đọc và khả năng truy cập, khiến nó trở nên lý tưởng để chia sẻ báo cáo hoặc bài thuyết trình. Hướng dẫn toàn diện này sẽ chỉ cho bạn cách hiển thị các trang cụ thể của tệp Excel dưới dạng hình ảnh bằng thư viện Aspose.Cells mạnh mẽ dành cho .NET.
 
@@ -168,11 +161,3 @@ Sẵn sàng bắt đầu chưa? Thực hiện các bước này và xem chúng c
 - [Dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận thông tin chi tiết về Odata
 
 ## Giới thiệu
@@ -135,11 +129,3 @@ Bạn có thể ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cell
 
 ### Tôi có thể mua Aspose.Cells ở đâu?
 Bạn có thể mua Aspose.Cells từ [trang mua hàng](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

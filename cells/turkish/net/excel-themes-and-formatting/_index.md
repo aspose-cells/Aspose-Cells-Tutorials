@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Temaları ve Biçimlendirme
 
 ## giriiş
@@ -38,11 +32,3 @@ Bu kapsamlı kılavuzla Aspose.Cells for .NET kullanarak Excel temalarını prog
 Bu kolay takip edilebilir eğitimle Aspose.Cells for .NET kullanarak Excel'de tema renklerini nasıl alacağınızı ve ayarlayacağınızı öğrenin. Tam adım adım kılavuz ve kod örnekleri dahildir.
 ### [Excel'de Tema Renklerini Programatik Olarak Kullanma](./utilizing-theme-colors/)
 Aspose.Cells for .NET kullanarak Excel'de tema renklerini programatik olarak nasıl uygulayacağınızı öğrenin. Kod örnekleri ve adım adım talimatlar içeren ayrıntılı kılavuzumuzu takip edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

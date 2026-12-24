@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel munkafüzet-kezelés elsajátítása az Aspose.Cells for .NET segítségével
 ## Lépésről lépésre útmutató
 ### Bevezetés
@@ -153,11 +146,3 @@ Készen állsz, hogy Excel-kezelési készségeidet a következő szintre emeld?
 - **Licenc vásárlása:** [Licenc vásárlása](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió és ideiglenes licenc:** [Ismerkedés az Aspose.Cells-szel](https://releases.aspose.com/cells/net/)
 Tekintse meg ezeket az erőforrásokat, hogy elmélyítse az Aspose.Cells for .NET megértését, és fejlessze Excel-munkafüzet-kezelési készségeit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

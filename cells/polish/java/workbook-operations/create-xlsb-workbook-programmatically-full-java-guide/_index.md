@@ -30,10 +30,6 @@ title: Utwórz skoroszyt XLSB programowo – pełny przewodnik Java
 url: /pl/java/workbook-operations/create-xlsb-workbook-programmatically-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie skoroszytu XLSB programowo – Pełny przewodnik Java
 
 Zastanawiałeś się kiedyś, jak **create XLSB workbook programmatically** bez otwierania Excela? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy potrzebują binarnego pliku Excel zawierającego dodatkowe metadane — np. identyfikatory projektów, właścicieli lub dowolną niestandardową flagę — przy zachowaniu podejścia w pełni kodowego.  
@@ -190,8 +186,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz skoroszyt i ustaw niestandardowy rozmiar papieru przy użyciu Aspose.Cells for Java](/cells/english/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
 - [Dodaj niestandardowe właściwości typu zawartości do skoroszytów Excel przy użyciu Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Jak utworzyć i wyeksportować Excel do HTML przy użyciu Aspose.Cells Java | Przewodnik po operacjach na skoroszycie](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

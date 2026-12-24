@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanılarak Excel'e Düğme Denetimleri Nasıl Eklenir
 
 Günümüzün veri odaklı dünyasında, Excel elektronik tablolarında görevleri otomatikleştirmek üretkenliği önemli ölçüde artırabilir. Bu eğitim, Aspose.Cells for .NET with C# kullanarak Excel sayfalarınıza dinamik düğme denetimlerini entegre etmenize rehberlik edecektir. Bu adımları izleyerek, iş akışlarını doğrudan Excel dosyalarınızda kolaylaştırabileceksiniz.
@@ -165,11 +158,3 @@ Denemeye hazır mısınız? Bu teknikleri projelerinize uygulayın ve otomatik E
 - [Ücretsiz Deneme](https://releases.aspose.com/cells/net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

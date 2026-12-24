@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí manipulace s excelovými soubory pomocí Aspose.Cells v Javě
 ## Zavedení
 Práce s excelovými soubory programově může být náročná, zejména pokud jde o úkoly, jako je načítání nebo ukládání dokumentů a správa tvarů v pracovních listech. Díky výkonné knihovně Aspose.Cells v Javě se tyto výzvy stávají zvládnutelnými a efektivními. Tento tutoriál vás provede používáním knihovny Aspose.Cells pro Javu k načítání a ukládání excelových souborů a také k manipulaci s pozicemi tvarů v ose Z v tabulkách.
@@ -161,11 +154,3 @@ Ujistěte se, že je výstupní cesta platná, a zkontrolujte dostatečná oprá
 - **Bezplatná zkušební verze:** [Zahájit bezplatnou zkušební verzi](https://releases.aspose.com/cells/java/)
 - **Dočasná licence:** [Získat dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** [Podpora buněk Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

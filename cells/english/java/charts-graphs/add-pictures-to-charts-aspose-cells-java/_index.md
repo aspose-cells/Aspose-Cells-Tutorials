@@ -10,12 +10,6 @@ keywords:
 - Aspose.Cells integration
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Add Picture to Java Charts Using Aspose.Cells
 
 ## Introduction
@@ -170,11 +164,3 @@ A5: Yes – download the image with Java’s `HttpURLConnection` or a library li
 **Last Updated:** 2026-03-31  
 **Tested With:** Aspose.Cells for Java 25.3  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sorok és oszlopok automatikus illesztése Excelben az Aspose.Cells for Java segítségével
 
 ## Hogyan implementáljunk automatikus illesztési funkciókat Excel fájlokhoz az Aspose.Cells for Java használatával?
@@ -180,12 +173,3 @@ További információkért lásd:
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/cells/java/)
 
 Támogatásért látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/cells/9)Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hitta och hantera formelceller i Excel med hjälp av Aspose.Cells för .NET
 
 Välkommen till vår omfattande guide om hur du använder Aspose.Cells för .NET. Upptäck hur detta kraftfulla bibliotek kan hjälpa dig att manipulera Excel-filer programmatiskt, särskilt när du hanterar stora datamängder och komplexa formler.
@@ -119,11 +112,3 @@ För vidare utforskning:
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/) 
 
 Börja effektivisera dina Excel-filhanteringar med Aspose.Cells för .NET idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

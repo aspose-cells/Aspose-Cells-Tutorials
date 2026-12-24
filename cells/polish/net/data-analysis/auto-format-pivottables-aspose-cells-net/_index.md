@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatyczne formatowanie tabel przestawnych w programie Excel za pomocą Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -130,11 +123,3 @@ Opanowując funkcje automatycznego formatowania tabel przestawnych z Aspose.Cell
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Eksperymentuj z tymi zasobami, aby pogłębić swoją wiedzę i umiejętności w zakresie programistycznej obsługi plików Excela przy użyciu Aspose.Cells dla .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

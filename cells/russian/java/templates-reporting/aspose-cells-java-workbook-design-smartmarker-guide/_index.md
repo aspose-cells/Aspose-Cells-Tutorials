@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение дизайна рабочей книги и обработки SmartMarker с помощью Aspose.Cells Java
 
 Добро пожаловать в полное руководство по использованию Aspose.Cells для Java для разработки рабочих книг и эффективной обработки интеллектуальных маркеров! Если вы хотите оптимизировать задачи автоматизации Excel, особенно при работе с отчетами, управляемыми данными, этот учебник проведет вас через все необходимое. К концу этого путешествия вы станете экспертом в создании динамических отчетов Excel с использованием технологии SmartMarker.
@@ -202,11 +195,3 @@ report.process();
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 
 Воспользуйтесь возможностями Aspose.Cells для Java и с легкостью преобразуйте свои задачи по обработке данных!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

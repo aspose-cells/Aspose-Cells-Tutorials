@@ -68,10 +68,6 @@ title: Hur man sparar PDF från en Excel‑arbetsbok med Aspose.Cells
 url: /sv/net/conversion-to-pdf/how-to-save-pdf-from-an-excel-workbook-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så sparar du PDF från en Excel-arbetsbok med Aspose.Cells
 
 Om du behöver **hur man sparar PDF** från en Excel-arbetsbok, visar den här guiden ett produktionsklart arbetsflöde med Aspose.Cells för .NET. Du kommer att lära dig hur du dynamiskt expanderar ett område, bevarar Unicode‑teckensnittets variationsväljare vid sparning, importerar ett Markdown‑dokument direkt till ett kalkylblad och använder Smart Marker‑logik med villkorsuttryck.
@@ -276,8 +272,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man sparar specifika sidor i en Excel‑fil som PDF med Aspose.Cells för .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Spara Excel‑arbetsbok som PDF med anpassade teckensnitt med Aspose.Cells för .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Hur man exporterar PDF från Excel – Komplett guide för att spara arbetsbok som PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

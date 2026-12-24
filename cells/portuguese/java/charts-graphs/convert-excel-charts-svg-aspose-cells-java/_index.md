@@ -57,12 +57,6 @@ url: /pt/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Converter SVG de Gráficos do Excel Usando Aspose.Cells Java
 
 ## Introdução
@@ -252,12 +246,3 @@ A: Compre uma licença via a [página de compra](https://purchase.aspose.com/buy
 
 - [Exportar Gráficos do Excel para PDF Usando Aspose.Cells para Java&#58; Guia de Tamanhos de Página Personalizados](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
 - [Converter Planilhas Excel para SVG usando Aspose.Cells Java&#58; Guia Abrangente](/cells/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

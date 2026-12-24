@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutorial: Menguasai Java Aspose.Cells untuk Mengidentifikasi Sel dalam Rentang Bernama
 
 ## Bevezetés
@@ -198,11 +191,3 @@ Untuk penjelajahan lebih jauh, pertimbangkan untuk mendalami fitur-fitur Aspose.
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda dengan Aspose.Cells dan tingkatkan aplikasi Java Anda ke tingkat yang lebih tinggi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

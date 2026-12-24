@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tùy chỉnh tên hợp nhất trong Aspose.Cells Java
 
 ## Giới thiệu
@@ -188,11 +181,3 @@ Hãy thử và xem tên hợp nhất tùy chỉnh có thể cải thiện quy tr
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Khám phá các tài nguyên này để biết thêm hướng dẫn và hỗ trợ về cách sử dụng Aspose.Cells Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

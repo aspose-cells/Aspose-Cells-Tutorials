@@ -58,10 +58,6 @@ title: Vytvořit nový sešit v Javě – kompletní průvodce
 url: /cs/java/workbook-operations/create-new-workbook-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření nového sešitu Java – Kompletní průvodce
 
 Už jste někdy potřebovali **create new workbook java** pro reportingový modul, ale nebyli jste si jisti, kde začít? V tomto tutoriálu vás provedeme přesně tím, jak **create new workbook java** a poté **save workbook as xlsb** pomocí výkonné knihovny Aspose.Cells. Na konci také pochopíte, jak spolehlivě **save Excel binary format**, i když přidáte vlastní vlastnosti listu.
@@ -269,7 +265,6 @@ Otevřete vygenerovaný soubor v Excelu a uvidíte:
 - List pojmenovaný **Report**  
 - Dva řádky s údaji o ovoci
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -277,8 +272,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit a uložit Excel sešit jako SVG pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Vytvořit a uložit Excel sešit Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Vytvořit a uložit Excel sešit Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

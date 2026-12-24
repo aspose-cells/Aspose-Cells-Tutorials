@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставить изображение в верхний и нижний колонтитулы рабочего листа
 
 ## Введение
@@ -106,11 +100,3 @@ Aspose.Cells предлагает бесплатную пробную верси
 Да, если у вас есть среда выполнения .NET, вы можете использовать Aspose.Cells в любой среде разработки, совместимой с .NET.
 ### Что делать, если у меня возникнут проблемы?
 Если у вас возникли какие-либо проблемы или вам нужна поддержка, проверьте [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9) за помощь от сообщества и разработчиков.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

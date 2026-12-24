@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzanie zakresami nazwanymi w programie Excel
 
 ## Wstęp
@@ -32,11 +26,3 @@ Są sytuacje, gdy nazwane zakresy stają się przestarzałe lub po prostu zaśmi
 Dowiedz się, jak kopiować nazwane zakresy w programie Excel za pomocą Aspose.Cells dla .NET dzięki naszemu szczegółowemu przewodnikowi krok po kroku. Idealne dla początkujących.
 ### [Usuwanie zakresu nazwanego w programie Excel](./remove-named-range/)
 Dowiedz się, jak usuwać nazwane zakresy w programie Excel za pomocą Aspose.Cells dla platformy .NET, korzystając ze szczegółowych instrukcji krok po kroku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

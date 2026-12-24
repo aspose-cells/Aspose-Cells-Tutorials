@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET: Select Custom XML Parts by ID
 
 ## Introduction
@@ -205,11 +198,3 @@ For further learning and support, consider these resources:
 - **Support Forum**: Join the conversation on the [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey to mastering Aspose.Cells for .NET and unlock new possibilities in Excel data management!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

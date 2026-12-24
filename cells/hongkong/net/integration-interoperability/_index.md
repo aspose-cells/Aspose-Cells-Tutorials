@@ -5,13 +5,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel 整合與 API 與 Aspose.Cells .NET 的互通性
 
 現代開發通常需要無縫連接不同的技術和系統。 Aspose.Cells for .NET 擅長將 Excel 功能與其他應用程式、服務和資料來源連接起來。這些教學課程示範如何將 Aspose.Cells 與其他 Aspose 產品、第三方系統和現有環境整合以擴展應用程式的功能。
@@ -19,7 +12,6 @@
 整合場景包括存取和管理 Web 擴充功能、從 Excel 文件檢索 SQL 連線、處理文件屬性以及使用 VBA 項目和引用。透過掌握這些互通性技術，您將創建更強大的應用程序，利用 Excel 的功能，同時連接到更廣泛的技術生態系統。 Aspose.Cells for .NET 讓這些整合變得簡單，消除了相容性障礙並減少了開發時間。
 
 按照這些實用教程，您可以將 Excel 自動化從基本的電子表格操作擴展到與您現有的技術基礎設施協調工作的強大整合系統。
-
 
 ## 整合和互通性教程
 
@@ -37,13 +29,3 @@ Aspose.Cells Net 代碼教程
 
 ### [如何使用 Aspose.Cells for .NET 在 Excel 中擷取 SQL 連接](./retrieve-sql-connections-excel-aspose-cells-net)
 了解如何使用 Aspose.Cells for .NET 從 Excel 文件中高效檢索 SQL 連接詳細信息，從而增強您的資料管理能力。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

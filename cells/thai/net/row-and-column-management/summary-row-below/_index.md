@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างแถวสรุปด้านล่างด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -80,12 +74,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารี .NET ท�
 รองรับรูปแบบต่างๆ รวมถึง XLSX, XLS, CSV และอื่นๆ
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Cells ได้จากที่ใด  
 คุณสามารถเยี่ยมชม [เอกสารประกอบ](https://reference.aspose.com/cells/net/) สำหรับคำแนะนำโดยละเอียดและเอกสารอ้างอิง API
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

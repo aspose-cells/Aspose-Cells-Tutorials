@@ -55,10 +55,6 @@ title: Hogyan generáljunk jelentést Excel Smart Markerekkel – Teljes Java ú
 url: /hu/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk jelentést Excel Smart Markerek segítségével – Teljes Java útmutató
 
 Gondoltad már, **hogyan generálj jelentést** egy Excel sablonból anélkül, hogy millió sor cikluskódot írnál? Nem vagy egyedül. Sok fejlesztő akad el, amikor adatot kell lekérni egy adatbázisból, egy master‑detail munkafüzetbe helyezni, és mégis megőrizni a kifinomult megjelenést.  
@@ -275,8 +271,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan automatizáljuk az Excel Smart Markereket az Aspose.Cells for Java segítségével](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Excel feltöltése adatokkal az Aspose.Cells és Smart Markerek használatával](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Hogyan hozzunk létre Pivot táblákat Excelben az Aspose.Cells for Java segítségével: Átfogó útmutató](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells Java : interroger et manipuler des données cartographiques XML dans Excel
 
 ## Introduction
@@ -149,11 +142,3 @@ En maîtrisant la bibliothèque Aspose.Cells pour interroger les données cartog
 - **Forum d'assistance**: [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 En suivant ce tutoriel, vous serez parfaitement équipé pour exploiter la puissance d'Aspose.Cells pour Java et interroger des données cartographiques XML dans des fichiers Excel. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

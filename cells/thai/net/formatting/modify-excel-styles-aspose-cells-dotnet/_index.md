@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการปรับเปลี่ยนสไตล์ Excel โดยใช้ Aspose.Cells ใน .NET
 
 ## การแนะนำ
@@ -177,12 +170,3 @@ cells["C8"].PutValue(43105); // ตัวอย่างค่าวันที
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 โปรดอย่าลังเลที่จะสำรวจแหล่งข้อมูลเหล่านี้เพื่อดูข้อมูลเชิงลึกและการสนับสนุนเพิ่มเติม ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

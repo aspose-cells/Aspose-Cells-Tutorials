@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 'Begins With' 자동 필터를 구현하는 방법
 
 ## 소개
@@ -187,11 +180,3 @@ Aspose.Cells를 사용하여 Java에서 대용량 데이터 세트로 작업할 
 - **지원하다:** [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 가이드를 통해 Java 애플리케이션에서 Aspose.Cells를 사용할 준비가 되었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

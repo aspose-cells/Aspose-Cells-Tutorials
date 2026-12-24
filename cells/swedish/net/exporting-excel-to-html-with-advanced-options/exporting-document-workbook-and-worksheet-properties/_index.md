@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera dokumentarbetsbok och arbetsbladsegenskaper i HTML
 
 ## Introduktion
@@ -144,11 +138,3 @@ Aspose.Cells stöder olika format, inklusive PDF, CSV, XML och andra.
 
 ### Finns det en testversion tillgänglig?  
 Ja, du kan hämta en gratis testversion av Aspose.Cells från [webbplats](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

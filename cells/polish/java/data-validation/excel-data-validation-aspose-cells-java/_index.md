@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak utworzyć listę walidacji danych w programie Excel przy użyciu Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -203,11 +196,3 @@ Ten przewodnik wyposażył Cię w umiejętności tworzenia listy walidacji danyc
 - **Zakup:** Uzyskaj licencję za pośrednictwem [Portal zakupów Aspose](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna:** Przetestuj funkcje, korzystając z bezpłatnej wersji próbnej na stronie Aspose.
 - **Licencja tymczasowa:** Złóż wniosek o tymczasową licencję na rozszerzoną ocenę w [Strona licencji](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

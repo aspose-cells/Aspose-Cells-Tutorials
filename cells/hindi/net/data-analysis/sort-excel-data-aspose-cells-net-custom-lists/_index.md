@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # शीर्षक: Aspose.Cells .NET का उपयोग करके कस्टम सूचियों के साथ Excel डेटा सॉर्ट करना सीखें
 
 ## परिचय
@@ -193,11 +186,3 @@ Aspose.Cells के साथ इष्टतम प्रदर्शन सु
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 आज ही इन समाधानों को लागू करना शुरू करें और .NET के लिए Aspose.Cells के साथ अपने Excel डेटा प्रबंधन कार्यों को सुव्यवस्थित करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengatur Komentar pada Objek Daftar Excel Menggunakan Aspose.Cells untuk Java
 
 Dalam bidang manajemen data, membuat anotasi pada lembar kerja secara efektif sangat penting untuk kejelasan dan kolaborasi. Jika Anda menghadapi tantangan dalam menambahkan komentar langsung ke objek tertentu dalam buku kerja Excel menggunakan Java, panduan ini akan membantu. Kami akan membahas cara mengatur komentar untuk objek tabel atau daftar dalam lembar kerja Excel dengan Aspose.Cells untuk Java—solusi lengkap Anda untuk manipulasi Excel tingkat lanjut.
@@ -171,11 +164,3 @@ Selamat! Anda telah mempelajari cara mengatur komentar pada objek daftar Excel m
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Jelajahi sumber daya ini saat Anda melanjutkan perjalanan Anda dengan Aspose.Cells untuk Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

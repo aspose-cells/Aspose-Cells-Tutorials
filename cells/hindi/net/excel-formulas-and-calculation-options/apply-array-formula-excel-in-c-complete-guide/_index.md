@@ -51,10 +51,6 @@ title: C# में एरे फ़ॉर्मूला Excel लागू क
 url: /hi/net/excel-formulas-and-calculation-options/apply-array-formula-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Apply Array Formula Excel – पूर्ण प्रोग्रामिंग ट्यूटोरियल
 
 क्या आपको कभी **apply array formula excel** करने की ज़रूरत पड़ी है लेकिन C# कोड से इसे कैसे करें, यह नहीं पता था? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब वे ऐसी स्प्रेडशीट बनाते हैं जिसमें `EXPAND` या `COT` जैसी डायनेमिक एरे फ़ॉर्मूले होते हैं।  
@@ -252,14 +248,8 @@ for (int i = 0; i < values.Length; i++)
 
 कोडिंग का आनंद लें! 🚀
 
-
 ## आगे आप क्या सीखें?
 
 - [Aspose Cells Dotnet के साथ Excel फ़ाइल बनाएं और सहेजें](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET का उपयोग करके Excel फ़ाइल के विशिष्ट पृष्ठों को PDF के रूप में सहेजना](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Aspose.Cells for .NET का उपयोग करके Excel वर्कबुक को ODS के रूप में बनाना और सहेजना](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

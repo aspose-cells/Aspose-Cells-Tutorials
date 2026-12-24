@@ -43,10 +43,6 @@ title: วิธีสร้างใบแจ้งหนี้ด้วย Asp
 url: /th/net/templates-reporting/how-to-generate-invoice-with-aspose-cells-complete-programmi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างใบแจ้งหนี้ด้วย Aspose.Cells – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **how to generate invoice** ไฟล์โดยไม่ต้องพิมพ์ตัวเลขลงใน Excel ด้วยตนเอง? คุณไม่ได้เป็นคนเดียว ในแอปธุรกิจขนาดเล็กหลาย ๆ แห่ง ปัญหาคือการนำเทมเพลตใบแจ้งหนี้สำเร็จรูป ใส่ข้อมูลลูกค้า แล้วสร้างไฟล์ XLSX ที่เรียบร้อยพร้อมส่งอีเมล  
@@ -288,8 +284,3 @@ namespace InvoiceGenerator
 - [How to Create and Save Excel Files with Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

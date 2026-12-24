@@ -54,10 +54,6 @@ title: Comment créer un classeur Excel en C# avec un format de nombre personnal
 url: /fr/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-c-with-custom-number-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un classeur Excel C# avec un format numérique personnalisé
 
 Si vous devez **créer un classeur Excel c#** qui affiche les nombres exactement comme vous le souhaitez, ce guide vous montre comment le faire en quelques étapes claires. Vous apprendrez à appliquer un format numérique personnalisé, à définir le nombre de décimales d’une cellule, et enfin **enregistrer le classeur au format xlsx** pour une utilisation ultérieure.
@@ -285,8 +281,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un classeur Excel C# – Appliquer le format monétaire et importer DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
 - [Créer un classeur Excel C# – Guide étape par étape avec mise en forme conditionnelle](/cells/english/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
 - [Créer un classeur Excel C# – Ajouter un commentaire & enregistrer au format XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

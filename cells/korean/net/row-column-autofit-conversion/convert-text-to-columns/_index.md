@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET에서 텍스트를 열로 변환
 
 ## 소개
@@ -100,12 +94,3 @@ Aspose.Cells는 개발자가 Microsoft Excel을 설치하지 않고도 효율적
 물론입니다! 간단한 예제와 풍부한 설명서 덕분에 초보자도 빠르게 익힐 수 있습니다.
 ### Aspose.Cells는 어떤 다른 기능을 제공하나요?
 Aspose.Cells는 텍스트 조작 외에도 차트 생성, 데이터 검증, 수식 계산 등 다양한 기능을 지원합니다!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

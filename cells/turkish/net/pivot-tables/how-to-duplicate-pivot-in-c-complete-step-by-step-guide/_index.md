@@ -23,10 +23,6 @@ title: C#'ta Pivot Nasıl Kopyalanır – Tam Adım Adım Rehber
 url: /tr/net/pivot-tables/how-to-duplicate-pivot-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot'i C#'ta Nasıl Çoğaltılır – Tam Adım‑Adım Kılavuz
 
 Excel'de pivot tablolarını manuel olarak sürüklemeden programlı olarak **how to duplicate pivot** tablolarını bir kez daha oluşturmayı hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok raporlama sürecinde aynı pivot düzeni yeni bir satır kümesi üzerinde gerekir ve bunu elle yapmak zaman kaybıdır.  
@@ -182,8 +178,3 @@ Sonraki adımlar? Scripti şu şekillerde uyarlamayı deneyin:
 - Kodu bir ASP.NET Core API'ye entegre edin, böylece kullanıcılar bir dosya yükleyebilir ve anında kopyalanmış pivot sürümünü alabilir.
 
 İyi kodlamalar, ve Excel otomasyonunuz her daim sorunsuz olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में प्रोग्रामेटिक रूप से सूत्रों की गणना करना
 
 ## परिचय
@@ -118,11 +112,3 @@ Aspose.Cells for .NET एक लाइब्रेरी है जो डेव
 हां, Aspose.Cells आपको मौजूदा Excel फ़ाइलों को लोड करने और आवश्यकतानुसार उन्हें संशोधित करने की अनुमति देता है।
 ### मैं .NET के लिए Aspose.Cells पर अधिक दस्तावेज़ कहां पा सकता हूं?
 आप विस्तृत दस्तावेज पा सकते हैं [यहाँ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

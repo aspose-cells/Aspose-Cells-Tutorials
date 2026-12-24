@@ -47,10 +47,6 @@ title: สร้างไฟล์ Excel ด้วย C# – คู่มือ�
 url: /th/net/data-loading-and-parsing/create-excel-workbook-c-full-guide-to-read-dates-from-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook C# – คู่มือเต็มสำหรับการอ่านวันที่จากเซลล์
 
 เคยต้อง **create Excel workbook C#** แต่ไม่แน่ใจว่าจะดึงวันที่ออกจากเซลล์อย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะนำเข้าข้อมูลเก่า, สร้างเครื่องมือรายงาน, หรือแค่ทำอัตโนมัติให้กับสเปรดชีต การจัดการวันที่อย่างถูกต้องอาจเป็นปัญหาที่ทำให้ศีรษะเจ็บ—โดยเฉพาะเมื่อแหล่งข้อมูลใช้ปฏิทินที่ไม่ใช่ Gregorian.
@@ -258,8 +254,3 @@ namespace ExcelDateDemo
 - [Master Excel Manipulation with Aspose.Cells for Java: Workbook Operations and Cell Styling Tutorial](/cells/english/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [Excel Operations Aspose Cells Java Workbook Cell Iteration](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
 - [Excel Operations Aspose Cells Java Workbook Loading Cell Counting](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Jak używać Excela do korespondencji seryjnej – Kompletny przewodnik C
 url: /pl/net/templates-reporting/how-to-use-excel-for-mail-merge-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać Excela do scalania korespondencji – Kompletny przewodnik C#
 
 Zastanawiałeś się kiedyś **jak używać Excela do scalania korespondencji** bez ręcznego otwierania Excela za każdym razem? Nie jesteś jedyny. W wielu korporacyjnych pulpitach nawigacyjnych musimy rozsypać dane w pre‑formatowany arkusz, a następnie wysłać wynik do klienta lub systemu raportowania. Dobra wiadomość? Kilkoma liniami C# możesz zamienić pusty skoroszyt w w pełni funkcjonalny szablon scalania korespondencji i pozwolić silnikowi wykonać ciężką pracę.
@@ -257,8 +253,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Jak uzyskać dostęp do komórki Excela po nazwie przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [Jak dodać obramowania do komórek Excela przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
 - [Jak dodać podziały stron w Excelu przy użyciu Aspose.Cells dla .NET – Kompletny przewodnik](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

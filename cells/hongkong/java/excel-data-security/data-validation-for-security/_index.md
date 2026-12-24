@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 安全資料驗證
-
 
 ## 介紹
 
@@ -154,11 +147,3 @@ workbook.protect(ProtectionType.ALL);
 ### 有哪些進階資料驗證技術？
 
 高級技術包括級聯下拉清單和使用公式進行驗證。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java を使用したワークブックとワークシートのページ構成の習得
 
 ## 導入
@@ -176,12 +169,3 @@ A5: 包括的な [ドキュメント](https://reference.aspose.com/cells/java/) 
 - **サポート**https://forum.aspose.com/c/cells/9
 
 さあ、Aspose.Cells を使って、これらの強力な機能を Java プロジェクトで試し、実装してみましょう。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

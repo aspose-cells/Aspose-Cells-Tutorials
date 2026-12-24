@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java में महारत हासिल करना: Excel के प्रिंट क्षेत्र को HTML में लोड करना और निर्यात करना
 
 ## परिचय
@@ -228,11 +221,3 @@ wb.save(outDir + "/outputInlineCharts.html", options);
 - **मुफ्त परीक्षण:** सुविधाओं का परीक्षण करने के लिए परीक्षण लाइसेंस तक पहुंचें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/cells/java/)
 - **अस्थायी लाइसेंस:** विस्तारित मूल्यांकन के लिए अस्थायी लाइसेंस का अनुरोध करें [लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/).
 - **सहायता:** समुदाय या Aspose समर्थन टीम से सहायता प्राप्त करें [मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel VBA projektek biztonságossá tétele Aspose.Cells segítségével Java nyelven
 
 ## Bevezetés
@@ -211,12 +204,3 @@ Ebben az oktatóanyagban bemutattuk, hogyan tölthet be egy Excel-munkafüzetet,
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Cells Java dokumentáció](https://docs.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

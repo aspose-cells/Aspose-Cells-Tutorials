@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Celstijlen toepassen in Excel met Aspose.Cells voor .NET
 
 ## Invoering
@@ -187,11 +180,3 @@ Volgende stappen kunnen bestaan uit het verkennen van opties voor voorwaardelijk
 - **Steun**: [Gemeenschapsforum](https://forum.aspose.com/c/cells/9)
 
 Door deze handleiding te volgen, bent u goed op weg om de toepassing van celstijlen in Excel met Aspose.Cells voor .NET onder de knie te krijgen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

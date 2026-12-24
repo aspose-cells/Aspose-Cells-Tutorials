@@ -84,12 +84,6 @@ url: /it/java/automation-batch-processing/excel-automation-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Padroneggiare l'automazione di Excel: creare una cartella di lavoro Excel e aggiungere grafici usando Aspose.Cells Java
 
 ## Introduzione
@@ -338,11 +332,3 @@ A: Acquista una licenza perpetua, un abbonamento o richiedi una licenza temporan
 - [Crea una cartella di lavoro e aggiungi grafici con Aspose.Cells per Java: Guida completa](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)  
 - [Aspose.Cells Java: Creare e salvare cartelle di lavoro Excel – Guida passo‑passo](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)  
 - [Automazione Excel e tutorial di elaborazione batch per Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

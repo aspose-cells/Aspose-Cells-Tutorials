@@ -53,10 +53,6 @@ title: C#에서 사용자 지정 워크시트 속성을 가진 xlsb 파일 만�
 url: /ko/net/saving-and-exporting-excel-files-with-options/how-to-create-xlsb-file-with-custom-worksheet-properties-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 사용자 정의 워크시트 속성으로 xlsb 파일 만들기
 
 프로그래밍 방식으로 **xlsb 파일을 생성**해야 한다면, 이 가이드는 완전한 솔루션을 제공합니다. Excel 워크시트에 **속성을 추가하는 방법**과 Aspose.Cells를 사용하여 **워크북을 xlsb로 저장**하는 방법을 정확히 확인할 수 있습니다. 이 단계는 .NET 6 이상에서 작동하며, 별도의 Excel 설치가 필요하지 않습니다.
@@ -182,8 +178,3 @@ workbook.Save("CustomPropsExplicit.xlsb", options);
 - [Excel 워크북 만들기 C# – 사용자 정의 속성 추가 및 XLSB 저장](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
 - [C#에서 XLSB 저장 및 사용자 정의 문서 속성 추가 방법](/cells/english/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/)
 - [C#에서 사용자 정의 속성으로 XLSB 저장 – 단계별 가이드](/cells/english/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

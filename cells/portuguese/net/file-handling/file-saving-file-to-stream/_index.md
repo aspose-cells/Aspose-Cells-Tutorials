@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvando arquivo no fluxo
 
 ## Introdução
@@ -93,11 +87,3 @@ Sim, você pode usá-lo com limitações, inscrevendo-se em um [teste gratuito](
 Você pode procurar ajuda no [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9).
 ### Como posso obter uma licença temporária para o Aspose.Cells?
 Você pode solicitar um [licença temporária](https://purchase.aspose.com/temporary-license/) se você precisar para fins de avaliação.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

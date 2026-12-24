@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इंटरप्ट मॉनिटर का उपयोग करके रूपांतरण या लोडिंग रोकें
 
 ## परिचय
@@ -126,11 +120,3 @@ public static void Run()
 ### क्या व्यवधान प्रक्रिया से प्रदर्शन पर प्रभाव पड़ेगा?  
 इसका प्रभाव न्यूनतम है, तथा यह दीर्घकालिक प्रक्रियाओं के प्रबंधन के लिए अत्यधिक लाभदायक है।
 अधिक जानकारी के लिए देखें [.NET के लिए Aspose.Cells दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/)यदि आपको सहायता की आवश्यकता हो तो कृपया देखें [सहयता मंच](https://forum.aspose.com/c/cells/9) या प्राप्त करें [मुफ्त परीक्षण](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

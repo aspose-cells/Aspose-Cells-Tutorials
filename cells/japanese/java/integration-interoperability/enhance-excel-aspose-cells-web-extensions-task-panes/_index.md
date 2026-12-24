@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java で Excel ブックを強化する方法: Web 拡張機能とタスク ペインの追加
 
 ## 導入
@@ -206,12 +199,3 @@ Asposeの [サポートフォーラム](https://forum.aspose.com/c/cells/9) 経�
 - **無料トライアルと一時ライセンス**利用可能なライセンスを使用して評価およびテストします [Aspose ダウンロード](https://releases.aspose.com/cells/java/) そして [一時ライセンス](https://purchase。aspose.com/temporary-license/).
 
 このガイドでは、強力な Web 拡張機能とタスク ウィンドウを Excel ブックに統合し、Aspose.Cells for Java を使用して機能とワークフローの効率を向上させる方法について説明します。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

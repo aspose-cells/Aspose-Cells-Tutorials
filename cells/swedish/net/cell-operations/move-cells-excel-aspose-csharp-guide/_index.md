@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man flyttar ett cellområde i Excel med hjälp av Aspose.Cells .NET
 
 ## Introduktion
@@ -196,11 +189,3 @@ Utforska andra funktioner i Aspose.Cells, såsom formelberäkningar, diagram och
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här guiden borde du nu vara rustad att effektivt använda Aspose.Cells för .NET i dina projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

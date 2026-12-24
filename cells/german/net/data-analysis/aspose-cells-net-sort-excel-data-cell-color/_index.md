@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So implementieren Sie die Sortierung nach Zellenfarbe mit Aspose.Cells für .NET
 
 ## Einführung
@@ -165,11 +158,3 @@ Bereit zum Ausprobieren? Implementieren Sie diese Lösung noch heute in Ihren Pr
 - **Temporäre Lizenz:** Sichern Sie sich eine temporäre Lizenz für erweiterte Tests und Entwicklungen.
 
 Mit diesen Ressourcen verfügen Sie über alles, was Sie für den Einstieg in Aspose.Cells für .NET benötigen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

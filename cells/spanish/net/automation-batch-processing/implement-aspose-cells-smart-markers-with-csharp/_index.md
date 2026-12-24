@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo implementar marcadores inteligentes de Aspose.Cells con C# para generar informes dinámicos de Excel
 
 ## Introducción
@@ -160,11 +153,3 @@ A5: Por supuesto. Puedes usar varias funciones de Aspose.Cells para aplicar esti
 - **Apoyo**: [Foro Aspose - Sección de Células](https://forum.aspose.com/c/cells/9)
 
 ¡Sumérjase en Aspose.Cells .NET y comience a transformar su forma de manejar documentos de Excel hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

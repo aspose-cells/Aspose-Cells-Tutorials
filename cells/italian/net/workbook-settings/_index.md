@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostazioni della cartella di lavoro
 
 ## Introduzione
@@ -54,11 +48,3 @@ Scopri come gestire le formule di intervalli denominati in tedesco utilizzando A
 Scopri come creare una cartella di lavoro in giapponese con Aspose.Cells per .NET usando C# passo dopo passo.
 ### [Abilita l'analisi dell'era giapponese in C# con Aspose.Cells](./enable-japanese-era-parsing-in-c-with-aspose-cells/)
 Scopri come abilitare l'analisi delle ere giapponesi nei fogli Excel usando Aspose.Cells per .NET in C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

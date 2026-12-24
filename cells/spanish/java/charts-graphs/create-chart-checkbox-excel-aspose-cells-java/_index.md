@@ -48,10 +48,6 @@ url: /es/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un gráfico interactivo de Excel con casillas de verificación
 
 ## Introducción
@@ -345,12 +341,3 @@ R: Prácticamente, puede agregar docenas; el rendimiento se mantiene estable has
 - [Cómo agregar una casilla de verificación en Excel usando Aspose.Cells para Java: Guía paso a paso](/cells/java/data-validation/add-checkbox-excel-aspose-cells-java/)
 - [Crear gráficos dinámicos de Excel con Aspose.Cells Java: Guía completa para desarrolladores](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Agregar etiquetas de datos a un gráfico de Excel con Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Aspose Cells Excluir Linhas – Proteger a Linha de Cabeçalho no Excel
 url: /pt/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Delete Rows – Proteger a Linha de Cabeçalho no Excel
 
 Já tentou **aspose cells delete rows** de uma tabela apenas para descobrir que o cabeçalho desapareceu? Isso é uma armadilha comum ao manipular planilhas Excel programaticamente. Neste guia, percorreremos uma solução completa e executável que **protege a linha de cabeçalho**, mostra como **retrieve first table**, e exclui com segurança **delete Excel table rows** sem quebrar a estrutura.
@@ -258,8 +254,3 @@ Pronto para avançar? Experimente combinar esta abordagem com as APIs de estilo 
 Se você achou este tutorial útil, dê um joinha, compartilhe com colegas ou deixe um comentário com suas próprias soluções de casos extremos. Feliz codificação!  
 
 ![Exemplo de Aspose Cells Delete Rows – Linha de Cabeçalho Protegida](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

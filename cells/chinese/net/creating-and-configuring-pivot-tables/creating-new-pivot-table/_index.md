@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中以编程方式创建新的数据透视表
 
 ## 介绍
@@ -137,11 +131,3 @@ Aspose.Cells 是一个功能强大的 .NET 库，用于以编程方式创建和�
 
 ### 如何获得 Aspose.Cells 的支持？
 您可以通过以下方式获得支持 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

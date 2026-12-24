@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Определить ячейки в именованном диапазоне в Excel
 
 ## Введение
@@ -135,11 +129,3 @@ Aspose.Cells для .NET — это мощная библиотека, кото�
 
 ### Где я могу найти более подробную информацию об Aspose.Cells?
 Проверьте [Документация Aspose.Cells](https://reference.aspose.com/cells/net/) для получения подробных руководств и справок по API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

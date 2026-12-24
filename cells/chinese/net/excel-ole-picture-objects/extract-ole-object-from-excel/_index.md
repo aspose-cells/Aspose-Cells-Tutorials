@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 Excel 中提取 OLE 对象
 
 ## 介绍
@@ -120,11 +114,3 @@ OLE 对象是一种允许在 Excel 工作表中嵌入和链接到其他应用程
 您可以从他们的 [发布页面](https://releases。aspose.com/cells/net/).
 ### 在哪里可以找到对 Aspose.Cells 的支持？
 您可以在其上获得 Aspose.Cells 的支持 [支持论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

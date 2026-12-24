@@ -45,10 +45,6 @@ title: Cara Menambahkan Metadata Excel – Panduan Lengkap Workbook C#
 url: /id/net/document-properties/how-to-add-excel-metadata-complete-c-workbook-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Metadata Excel – Panduan Lengkap Workbook C#
 
 Pernah bertanya-tanya **bagaimana cara menambahkan metadata Excel** ke sebuah file tanpa membuka spreadsheet secara manual? Anda bukan satu‑satunya yang kebingungan tentang hal ini. Dalam banyak aplikasi bisnis, Anda perlu menandai workbook dengan hal‑hal seperti ID proyek, nama pemilik, atau nomor versi, dan melakukannya secara programatik menghemat jam‑jam kerja berulang.
@@ -223,17 +219,10 @@ Selamat coding, semoga spreadsheet Anda selalu membawa metadata yang tepat!
 
 ![Tangkapan layar yang menunjukkan properti file Excel dengan metadata khusus – cara menambahkan metadata excel](/images/excel-metadata-screenshot.png "cara menambahkan metadata excel")
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Add Excel Worksheet To Existing Workbook C# Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

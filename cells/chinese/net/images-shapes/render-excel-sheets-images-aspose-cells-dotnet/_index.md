@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 将 Excel 工作表转换为图像
 
 ## 介绍
@@ -173,12 +166,3 @@ sr.ToImage(0, OutputDir + "/outputWorksheetToImageDesiredSize.png");
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 立即开始将您的 Excel 数据呈现为图像并开启分享和展示您的见解的新可能性！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

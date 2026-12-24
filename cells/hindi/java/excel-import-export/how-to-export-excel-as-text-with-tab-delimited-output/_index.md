@@ -55,10 +55,6 @@ title: Excel को टैब‑डिलिमिटेड टेक्स्�
 url: /hi/java/excel-import-export/how-to-export-excel-as-text-with-tab-delimited-output/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को टेक्स्ट के रूप में निर्यात कैसे करें टैब‑डिलिमिटेड आउटपुट के साथ
 
 यदि आपको **Excel को टेक्स्ट के रूप में निर्यात** करना है, तो यह ट्यूटोरियल आपको एक वर्कबुक से टैब‑डिलिमिटेड फ़ाइल बनाने की पूरी प्रक्रिया से परिचित कराता है। चाहे आप डेटा‑माइग्रेशन पाइपलाइन बना रहे हों या डाउनस्ट्रीम प्रोसेसिंग के लिए तेज़ CSV‑स्टाइल डम्प की आवश्यकता हो, नीचे दिए गए चरण आपको **स्प्रेडशीट टेक्स्ट को सहेजने** की अनुमति देते हैं, जिसमें डिलिमिटर और कोटिंग पर पूर्ण नियंत्रण होता है।
@@ -204,8 +200,3 @@ try (PrintWriter pw = new PrintWriter(new FileWriter("output/manual.txt"))) {
 - [Excel निर्यात कैसे करें – टैब‑डिलिमिटेड टेक्स्ट गाइड](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
 - [Aspose.Cells का उपयोग करके कस्टम सेपरेटर के साथ Excel को टेक्स्ट फ़ाइल के रूप में सहेजें](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Aspose.Cells के साथ Excel को टेक्स्ट के रूप में सहेजें – चरण‑दर‑चरण गाइड](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

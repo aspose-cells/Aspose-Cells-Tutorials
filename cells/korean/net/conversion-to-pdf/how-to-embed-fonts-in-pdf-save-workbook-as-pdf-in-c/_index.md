@@ -22,10 +22,6 @@ title: PDF에 글꼴 삽입 방법 – C#에서 워크북을 PDF로 저장하기
 url: /ko/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF에 폰트 포함하기 – C#에서 워크북을 PDF로 저장하기
 
 Excel 스프레드시트를 PDF로 내보낼 때 **폰트를 포함하는 방법**이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 워크북을 PDF로 저장한 후에 끔찍한 “폰트 누락” 경고를 만나고, 다른 컴퓨터에서 최종 파일이 잘못 표시되는 것을 발견합니다.  
@@ -219,8 +215,3 @@ namespace PdfExportDemo
 우리는 Aspose.Cells를 사용해 **워크북을 PDF로 저장**하면서 **폰트를 포함하는 방법**을 다루었고, 각 코드 라인을 자세히 살펴보며 **convert excel to pdf** 워크플로우에서 폰트 포함이 왜 중요한지 설명했습니다. 이제 **export spreadsheet to pdf** 방법, 포함 여부 확인, 맞춤 폰트나 대용량 워크북 같은 일반적인 상황을 처리하는 방법을 알게 되었습니다.  
 
 다음 단계로는 헤더/푸터 추가, PDF에 비밀번호 설정, 여러 워크북을 한 번에 배치 처리하는 방법 등을 탐색해 볼 수 있습니다. Each
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

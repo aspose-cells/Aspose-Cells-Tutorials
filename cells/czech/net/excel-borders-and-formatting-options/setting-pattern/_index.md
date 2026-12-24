@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení vzoru programově v Excelu
 
 ## Zavedení
@@ -102,11 +96,3 @@ Pomocí Aspose.Cells můžete vytvářet a manipulovat s různými formáty apli
 Rozhodně! Pokud narazíte na nějaké problémy, můžete vyhledat pomoc od komunity Aspose. [zde](https://forum.aspose.com/c/cells/9).
 ### Jak mohu použít různé vzory na různé oblasti buněk?
 Můžete definovat více `CellArea` objekty a podle potřeby na každou oblast aplikovat různá pravidla a styly podmíněného formátování.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

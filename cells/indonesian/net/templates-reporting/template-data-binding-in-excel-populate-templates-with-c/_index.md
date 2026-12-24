@@ -24,10 +24,6 @@ title: 'Pengikatan Data Template di Excel: Mengisi Template dengan C#'
 url: /id/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengikatan Data Template di Excel – Mengisi Template dengan C#
 
 Pernah bertanya-tanya bagaimana cara melakukan **template data binding** di Excel tanpa menulis loop VBA yang tak berujung? Anda tidak sendirian. Banyak pengembang menemui kendala ketika harus mengisi laporan Excel dari kode, terutama ketika tata letaknya sudah dirancang. Kabar baiknya? Dengan beberapa baris C# Anda dapat mengisi template Excel, mengotomatiskan pelaporan Excel, dan menghasilkan laporan dari template dalam hitungan detik.
@@ -252,8 +248,3 @@ Bereksperimen, pecahkan masalah, dan perbaiki kembali—karena itulah cara mengu
 Ada pertanyaan atau skenario rumit? Tinggalkan komentar di bawah, dan selamat coding! 
 
 ![template data binding example in Excel](https://example.com/images/template-data-binding.png "template data binding example in Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

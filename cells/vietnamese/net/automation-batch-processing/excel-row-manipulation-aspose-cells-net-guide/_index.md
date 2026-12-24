@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tự động sao chép hàng Excel bằng Aspose.Cells .NET: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -157,12 +150,3 @@ A5: Hiệu suất nhìn chung là tương tự nhau, nhưng nên thử nghiệm 
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bây giờ bạn đã có mọi thông tin trong tầm tay, tại sao không áp dụng những kỹ thuật này vào dự án tiếp theo của bạn? Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi các tập tin Excel sang các định dạng khác
 
 ## Giới thiệu
@@ -162,10 +156,3 @@ Hướng dẫn chi tiết cách lưu tệp Excel thành PowerPoint bằng C# và
 
 ### [Nhúng phông chữ trong SVG và xuất Excel sang PowerPoint bằng C#](./embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/)
 Hướng dẫn nhúng phông chữ vào SVG và xuất tệp Excel thành PowerPoint bằng C# sử dụng Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

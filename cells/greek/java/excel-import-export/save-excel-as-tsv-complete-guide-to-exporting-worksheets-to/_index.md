@@ -44,10 +44,6 @@ title: Αποθήκευση του Excel ως TSV – Πλήρης Οδηγός 
 url: /el/java/excel-import-export/save-excel-as-tsv-complete-guide-to-exporting-worksheets-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Excel ως TSV – Πλήρης Οδηγός Εξαγωγής Φύλλων Εργασίας σε Κείμενο
 
 Έχετε χρειαστεί ποτέ να **αποθηκεύσετε Excel ως TSV** αλλά δεν ήξερες ποιο κάλεσμα API να χρησιμοποιήσεις; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν εμπόδια όταν προσπαθούν να μετατρέψουν ένα υπολογιστικό φύλλο σε αρχείο με διαχωριστικό καρτέλας για επεξεργασία. Τα καλά νέα; Με λίγες γραμμές Java και Aspose.Cells μπορείτε να εξάγετε ένα φύλλο εργασίας σε κείμενο, να εξάγετε το φύλλο ως απλό κείμενο και ακόμη να εξάγετε τη συμβολοσειρά δεδομένων Excel χωρίς καμία δυσκολία.
@@ -268,8 +264,3 @@ public class ExcelToTsv {
 - [Πώς να Εξάγετε Δεδομένα Excel σε HTML5 Χρησιμοποιώντας Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [Απρόσκοπτη Εξαγωγή Δεδομένων από Excel με Aspose.Cells για Java](/cells/english/java/import-export/aspose-cells-java-excel-data-export/)
 - [Πώς να Εξάγετε Φύλλο Εργασίας Excel σε PNG Χρησιμοποιώντας Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen Sie ein SEO-reiches Tutorial: Anpassen von Arbeitsmappenfarben mit Aspose.Cells Java
 
 ## Einführung
@@ -226,11 +219,3 @@ Versuchen Sie, diese Anpassungen in Ihren Projekten zu implementieren und sehen 
 - [Support-Forum](https://forum.aspose.com/c/cells/9) 
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Cells und verändern Sie die Art und Weise, wie Sie mit Tabellenkalkulationsdaten umgehen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

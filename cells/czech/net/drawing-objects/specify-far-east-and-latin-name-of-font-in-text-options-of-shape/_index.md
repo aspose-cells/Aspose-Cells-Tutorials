@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte sešit aplikace Excel s písmy Dálného východu a latinky
 
 Tento příklad ukazuje, jak pomocí Aspose.Cells pro .NET vytvořit sešit aplikace Excel, přidat textové pole do listu a nastavit názvy písem Dálného východu i latinky pro text v tomto textovém poli. Kód ukazuje inicializaci pracovního prostoru, manipulaci s prvky listu a uložení sešitu se specifickým formátováním písma přizpůsobeným požadavkům různých jazyků.
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/specify-far-east-and-latin-name-of-font-in-text-options-of-shape" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci
 1. Instalace Aspose.Cells pro .NET: 
    - Použijte Správce balíčků NuGet ve svém projektu Visual Studia:
@@ -40,11 +29,3 @@ Tento příklad ukazuje, jak pomocí Aspose.Cells pro .NET vytvořit sešit apli
 Chcete-li zakoupit licenci, přejděte na [Nákupní stránka Aspose](https://purchase.aspose.com/buy).  
 Úplnou dokumentaci naleznete na [Dokumentace k Aspose.Cells pro .NET](https://docs.aspose.com/cells/net/).  
 Chcete-li si prohlédnout kompletní referenci API, podívejte se na [Referenční příručka k Aspose.Cells pro .NET API](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

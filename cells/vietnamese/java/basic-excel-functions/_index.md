@@ -48,12 +48,6 @@ url: /vi/java/basic-excel-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Các hàm Excel cơ bản
 
 ## Giới thiệu về các hàm Excel cơ bản
@@ -106,8 +100,6 @@ Unlock the secrets of Excel text functions with Aspose.Cells for Java. Learn to 
 ### [Hướng dẫn các hàm ngày trong Excel](./excel-date-functions-tutorial/)
 Learn Excel Date Functions using Aspose.Cells for Java. Explore step-by-step tutorials with source code.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Câu hỏi thường gặp
 
 **Q: Hàm excel cơ bản nào tôi nên dùng để tổng một cột số?**  
@@ -136,10 +128,3 @@ A: Không, Aspose.Cells triển khai động cơ công thức riêng, vì vậy 
 - [Thao tác workbook Excel hiệu quả trong Java bằng Aspose.Cells](/cells/java/workbook-operations/excel-workbook-manipulation-java-aspose-cells/)
 - [Các hướng dẫn thao tác dữ liệu Excel cho Aspose.Cells Java](/cells/java/data-manipulation/)
 - [Các hướng dẫn tự động hoá Excel và xử lý hàng loạt cho Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

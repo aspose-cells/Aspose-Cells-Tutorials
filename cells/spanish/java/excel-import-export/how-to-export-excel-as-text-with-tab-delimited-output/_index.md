@@ -55,10 +55,6 @@ title: Cómo exportar Excel como texto con salida delimitada por tabulaciones
 url: /es/java/excel-import-export/how-to-export-excel-as-text-with-tab-delimited-output/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo exportar Excel como texto con salida delimitada por tabulaciones
 
 Si necesitas **exportar Excel como texto**, este tutorial te guía a través del proceso completo de crear un archivo delimitado por tabulaciones a partir de un libro de trabajo. Ya sea que estés construyendo una canalización de migración de datos o necesites una descarga rápida al estilo CSV para el procesamiento posterior, los pasos a continuación te permiten **guardar texto de hoja de cálculo** con control total sobre los delimitadores y las comillas.
@@ -206,8 +202,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [cómo exportar excel – Guía de texto delimitado por tabulaciones](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
 - [Guardar Excel como archivo de texto con separador personalizado usando Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Cómo guardar Excel como texto con Aspose.Cells – guía paso a paso](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Digitális aláírások hozzáadása Excel fájlokhoz az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -189,11 +182,3 @@ Most már megtanulta, hogyan adhat hozzá digitális aláírásokat Excel-munkaf
 **Következő lépések:**
 - Kísérletezzen különböző típusú tanúsítványokkal
 - Fedezze fel az Aspose.Cells által kínált további funkciókat a haladóbb táblázatkezeléshez
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

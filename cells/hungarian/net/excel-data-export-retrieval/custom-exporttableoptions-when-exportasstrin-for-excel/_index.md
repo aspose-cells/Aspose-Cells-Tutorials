@@ -38,10 +38,6 @@ title: Egyéni ExportTableOptions az ExportAsStrin esetén Excelhez
 url: /hu/net/excel-data-export-retrieval/custom-exporttableoptions-when-exportasstrin-for-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni ExportTableOptions az ExportAsStrin használatakor – Excel exportálása stringként C#-ban
 
 Ha **Custom ExportTableOptions when ExportAsStrin**-re van szükséged, hogy minden cellaértéket egyszerű szövegként kapj, ez az útmutató pontosan megmutatja, hogyan kell ezt megtenni. Akár adatimport csővezetékét építed, akár tiszta CSV‑kész dumpra van szükséged, látni fogod, miért kerülhető el a típuskonverziós meglepetés az opciók ilyen beállításával.
@@ -138,8 +134,6 @@ Minden cella `String` típusát mutatja, ami megerősíti, hogy a **Custom Expor
 
 Ha a végső célod egy egyszerű szövegfájl, könnyedén sorosíthatod a `DataTable`‑t CSV‑be:
 
-
-
 ## Mit tanulj meg legközelebb?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -147,8 +141,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Export HTML Strings from Excel to DataTable using Aspose.Cells for .NET: A Step‑by‑Step Guide](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
 - [Export Custom Properties Excel Pdf Aspose Cells Net](/cells/hongkong/net/workbook-operations/export-custom-properties-excel-pdf-aspose-cells-net/)
 - [Aspose Cells Java Custom Load Filters Excel Export](/cells/hongkong/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

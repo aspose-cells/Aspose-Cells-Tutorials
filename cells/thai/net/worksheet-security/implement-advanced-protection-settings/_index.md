@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้งานการตั้งค่าการป้องกันขั้นสูงในเวิร์กชีตโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -105,12 +99,3 @@ Aspose.Cells รองรับรูปแบบต่างๆ มากมา
 ใช่ Aspose.Cells อนุญาตให้คุณเลือกล็อคและปลดล็อคเซลล์ตามต้องการ
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Cells ได้ที่ไหน
 คุณสามารถเยี่ยมชม [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) สำหรับการสนับสนุนและสอบถามจากชุมชน
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

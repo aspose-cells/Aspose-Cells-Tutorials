@@ -31,10 +31,6 @@ title: 'Cara Mengekspor Excel: Panduan Langkah-demi-Langkah untuk Konversi CSV'
 url: /id/java/excel-import-export/how-to-export-excel-step-by-step-guide-to-csv-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor Excel: Tutorial Konversi CSV Lengkap
 
 Pernah bertanya‑tanya **cara mengekspor data Excel** tanpa harus membuka spreadsheet secara manual? Anda tidak sendirian—banyak pengembang membutuhkan cara cepat dan programatik untuk mengubah workbook *.xlsx* menjadi file CSV teks biasa. Dalam panduan ini kami akan menjelaskan cara mengonversi workbook Excel ke CSV, mengekspor rentang tertentu, dan akhirnya menulis string CSV tersebut ke file. Pada akhir tutorial Anda akan memiliki potongan kode Java yang berdiri sendiri dan melakukan semua itu.
@@ -188,14 +184,8 @@ Cobalah, sesuaikan rentangnya, dan biarkan generasi CSV menjadi bagian mudah dar
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/french/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

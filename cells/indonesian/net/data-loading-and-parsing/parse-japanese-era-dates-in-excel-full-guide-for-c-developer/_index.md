@@ -23,10 +23,6 @@ title: Mengurai Tanggal Era Jepang di Excel – Panduan Lengkap untuk Pengembang
 url: /id/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengurai Tanggal Era Jepang – Tutorial C# Lengkap
 
 Pernah perlu **mengurai tanggal era Jepang** dari lembar Excel dan bertanya-tanya mengapa nilainya terus berubah menjadi angka aneh? Anda tidak sendirian. Banyak pengembang mengalami masalah ini ketika parser `DateTime` default tidak mengenali format “Reiwa 1/04/01” yang digunakan dalam kalender Jepang.  
@@ -239,8 +235,3 @@ Memiliki era yang berbeda atau spreadsheet dengan kalender campuran? Cukup ganti
 Cobalah, sesuaikan opsi, dan biarkan pustaka melakukan pekerjaan berat. Selamat coding!  
 
 ![Screenshot tanggal era Jepang yang diurai dalam jendela konsol – contoh parse japanese era dates](/images/parse-japanese-era-dates.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

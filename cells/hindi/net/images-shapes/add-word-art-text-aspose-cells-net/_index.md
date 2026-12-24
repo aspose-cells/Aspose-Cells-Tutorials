@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET बिल्ट-इन स्टाइल्स का उपयोग करके वर्ड आर्ट टेक्स्ट कैसे जोड़ें
 
 ## परिचय
@@ -145,11 +138,3 @@ wb.Save(outputDir + "outputAddWordArtTextWithBuiltinStyle.xlsx");
 - **सहयता मंच**: समुदाय के साथ जुड़ें [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 आज ही शानदार एक्सेल दस्तावेज़ बनाने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

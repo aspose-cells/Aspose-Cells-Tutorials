@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Strings naar getallen converteren in Excel met Aspose.Cells .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -147,11 +140,3 @@ A5: Aspose.Cells ondersteunt verschillende landinstellingen. Zorg voor de juiste
 - **Ondersteuningsforum**: [Aspose Ondersteuningscommunity](https://forum.aspose.com/c/cells/9)
 
 Door deze handleiding te volgen, bent u nu in staat om strings efficiënt om te zetten naar getallen met Aspose.Cells voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

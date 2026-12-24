@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Címek és tengelyek beállítása a diagramban
 
 ## Bevezetés
@@ -221,11 +215,3 @@ Igen, ingyenesen kipróbálhatod az Aspose.Cells-t a következőn keresztül: [p
 
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Közösségi támogatást kaphatsz a [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

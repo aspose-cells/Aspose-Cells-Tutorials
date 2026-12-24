@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la création et la gestion de classeurs avec Aspose.Cells .NET
 
 Créer et gérer des classeurs Excel par programmation est un besoin courant pour de nombreux développeurs souhaitant automatiser le traitement des données ou créer des systèmes de reporting dynamiques. Avec Aspose.Cells pour .NET, vous pouvez facilement créer, modifier et enregistrer des fichiers Excel directement dans vos applications. Ce tutoriel vous guidera dans la création d'un classeur, l'ajout de feuilles de calcul et l'enregistrement du fichier avec Aspose.Cells.
@@ -174,11 +167,3 @@ R : Oui, il prend en charge nativement une large gamme de formules Excel.
 - **Forum d'assistance :** [Poser des questions](https://forum.aspose.com/c/cells/9)
 
 En suivant les étapes ci-dessus, vous serez parfaitement équipé pour créer et gérer efficacement des classeurs Excel dans vos applications .NET avec Aspose.Cells. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

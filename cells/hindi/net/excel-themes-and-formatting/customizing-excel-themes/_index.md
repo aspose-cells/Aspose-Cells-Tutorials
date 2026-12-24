@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल थीम्स को प्रोग्रामेटिक रूप से अनुकूलित करना
 
 ## परिचय
@@ -96,11 +90,3 @@ workbook.Save(dataDir + "output.out.xlsx");
 आप इसे विभिन्न प्रारूपों में सहेज सकते हैं जैसे XLSX, XLS, CSV, आदि!
 ### मैं Aspose.Cells पर दस्तावेज़ कहां पा सकता हूं?  
 आप विस्तृत दस्तावेज पा सकते हैं [यहाँ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Java에서 Aspose.Cells를 사용하여 Excel 워크북을 만들고 셀�
 url: /ko/java/cell-operations/how-to-create-excel-workbook-and-write-date-to-cell-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 Java에서 **excel workbook**을 만들고 셀에 날짜 쓰는 방법
 
 프로그램matically **create excel workbook**이 필요하다면, 이 튜토리얼이 정확히 어떻게 하는지 보여줍니다. 일본 연호 날짜를 파싱하고 결과 `DateTime` 값을 워크시트 셀에 쓰는 완전한 Java 예제를 확인할 수 있습니다. 가이드를 끝까지 읽으면 Aspose.Cells를 사용하는 모든 Java 프로젝트에서 이 솔루션을 복제할 수 있게 됩니다.
@@ -211,8 +207,3 @@ public class JapaneseEraParse {
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to create Excel workbook with Japanese era dates in Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

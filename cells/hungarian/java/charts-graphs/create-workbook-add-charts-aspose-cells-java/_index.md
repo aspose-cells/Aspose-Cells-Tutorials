@@ -80,10 +80,6 @@ url: /hu/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Testreszabott Excel diagram gyorsan az Aspose.Cells for Java segítségével
 
 ## Bevezetés
@@ -285,11 +281,3 @@ Kezdje el ma az Aspose.Cells for Java használatát a **customize Excel chart** 
 - [Excel diagram adatcímkék testreszabása Aspose.Cells for Java‑val: Lépésről‑lépésre útmutató](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [Excel mesterfokon Aspose.Cells Java‑val: Munkafüzet létrehozása és diagram testreszabása](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Dinamikus Excel diagramok létrehozása Aspose.Cells Java‑val: Átfogó útmutató fejlesztőknek](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

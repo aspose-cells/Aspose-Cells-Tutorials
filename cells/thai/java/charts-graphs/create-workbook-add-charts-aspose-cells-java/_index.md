@@ -78,10 +78,6 @@ url: /th/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับแต่งแผนภูมิ Excel อย่างรวดเร็วด้วย Aspose.Cells สำหรับ Java
 
 ## บทนำ
@@ -278,12 +274,3 @@ A: ตรวจสอบให้แน่ใจว่า `pom.xml` หรือ
 - [ปรับแต่งป้ายข้อมูลแผนภูมิ Excel ด้วย Aspose.Cells for Java: คู่มือขั้นตอนต่อขั้นตอน](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [เชี่ยวชาญ Excel ด้วย Aspose.Cells Java: การสร้าง Workbook และการปรับแต่งแผนภูมิ](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [สร้างแผนภูมิ Excel แบบไดนามิกด้วย Aspose.Cells Java: คู่มือครบวงจรสำหรับนักพัฒนา](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

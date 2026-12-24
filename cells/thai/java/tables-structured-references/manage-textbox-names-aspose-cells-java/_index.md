@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # จัดการและตั้งชื่อ TextBox ใน Excel โดยใช้ Aspose.Cells สำหรับ Java
 
 การจัดการกล่องข้อความอย่างมีประสิทธิภาพภายในเวิร์กบุ๊ก Excel ของคุณจะช่วยปรับปรุงการนำเสนอข้อมูลและปรับปรุงการโต้ตอบของผู้ใช้ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells สำหรับ Java เพื่อจัดการและตั้งชื่อกล่องข้อความ ซึ่งเป็นเครื่องมือที่มีประสิทธิภาพสำหรับการจัดการไฟล์ Excel โดยอัตโนมัติ
@@ -193,11 +186,3 @@ public class InitializeAsposeCells {
 
 **5. ฉันจะแก้ไขข้อผิดพลาดรันไทม์ที่เกี่ยวข้องกับการขาดการอ้างอิงได้อย่างไร**
    - ตรวจสอบการกำหนดค่าการสร้างโปรเจ็กต์ของคุณอีกครั้ง (Maven/Gradle) เพื่อให้แน่ใจว่าการอ้างอิง Aspose.Cells ที่จำเป็นทั้งหมดถูกรวมไว้อย่างถูกต้อง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

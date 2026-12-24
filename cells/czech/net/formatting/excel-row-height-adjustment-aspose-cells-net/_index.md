@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Úprava výšky řádků v Excelu pomocí Aspose.Cells pro .NET
 
 Jasná prezentace informací v Excelu je nezbytná pro efektivní správu dat. Pro vývojáře pracující s .NET může programově upravovat výšku řádků v Excelu zlepšit jak čitelnost, tak konzistenci formátování. Tato příručka poskytuje podrobný návod, jak efektivně používat Aspose.Cells pro .NET k nastavení výšky řádků v Excelu.
@@ -162,12 +155,3 @@ A5: Ano, je plně kompatibilní s aplikacemi ASP.NET a lze jej použít pro mani
 - **Bezplatná zkušební verze**: [Začínáme s Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Dočasná licence**: [Žádost zde](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

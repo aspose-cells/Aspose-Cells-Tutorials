@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके Excel शीट को XPS प्रारूप में कैसे परिवर्तित करें
 
 ## परिचय
@@ -190,11 +183,3 @@ A5: विजिट करें [Aspose का अस्थायी लाइ�
 - **खरीदना:** सीधे लाइसेंस खरीदें [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy) यदि ज़रूरत हो तो।
 - **मुफ्त परीक्षण:** सॉफ़्टवेयर की क्षमताओं का मूल्यांकन करने के लिए निःशुल्क परीक्षण से शुरुआत करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/cells/java/).
 - **सहायता:** चर्चा में शामिल हों और मदद लें [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

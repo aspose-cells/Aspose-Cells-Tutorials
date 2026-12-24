@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 計算工作表中儲存格的數量
 
 ## 介紹
@@ -83,12 +77,3 @@ Aspose.Cells 是一個用於在 .NET 應用程式中建立和操作 Excel 檔案
 您可以在 [Aspose 文件頁面](https://reference。aspose.com/cells/net/).
 ### 如何獲得 Aspose.Cells 的支援？
 您可以在 [Aspose 支援論壇](https://forum。aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

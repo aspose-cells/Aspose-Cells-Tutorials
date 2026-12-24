@@ -36,10 +36,6 @@ title: Jak ograniczyć liczbę znaczących cyfr w Excelu przy użyciu Javy
 url: /pl/java/formatting/how-to-limit-significant-digits-excel-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ograniczyć znaczące cyfry w Excelu przy użyciu Javy
 
 Jeśli potrzebujesz **ograniczyć znaczące cyfry w Excelu** dla dużego zestawu danych, ten przewodnik pokaże Ci kompletne rozwiązanie. Zobaczysz, jak zaokrąglać liczby do stałej liczby znaczących cyfr, utrzymać arkusze w porządku i uniknąć błędów w dalszych obliczeniach.
@@ -238,8 +234,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak otworzyć plik Excel przy użyciu Aspose.Cells dla Javy: Kompletny przewodnik](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [Jak dodać arkusze w Excelu przy użyciu Aspose.Cells dla Javy: Kompletny przewodnik](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [Jak załadować i zapisać Excel jako CSV przy użyciu Aspose.Cells dla Javy: Kompleksowy przewodnik](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

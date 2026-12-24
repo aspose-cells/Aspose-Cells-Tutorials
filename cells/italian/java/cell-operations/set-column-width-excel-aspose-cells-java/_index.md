@@ -14,12 +14,6 @@ url: /it/java/cell-operations/set-column-width-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come regolare la larghezza delle colonne Excel usando Aspose.Cells per Java
 
 ## Introduzione
@@ -202,14 +196,6 @@ Buon lavoro!
 - **Prova gratuita**: [Aspose Free Trials](https://releases.aspose.com/cells/java/)
 - **Licenza temporanea**: [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

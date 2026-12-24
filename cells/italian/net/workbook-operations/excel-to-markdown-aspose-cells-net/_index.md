@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertire Excel in Markdown con Aspose.Cells .NET: una guida completa
 
 ## Introduzione
@@ -128,11 +121,3 @@ R: Assolutamente! Aspose.Cells supporta operazioni batch, rendendolo ideale per 
 - **Prova gratuita**: [Inizia con una prova gratuita](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea**: [Richiedi licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

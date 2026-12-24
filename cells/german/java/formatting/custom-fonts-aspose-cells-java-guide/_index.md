@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementieren benutzerdefinierter Schriftarten in Aspose.Cells für Java: Sicherstellen einer konsistenten Arbeitsmappendarstellung
 
 ## Einführung
@@ -200,11 +193,3 @@ Wir empfehlen Ihnen, diese Lösungen in Ihren Projekten zu implementieren. Bei F
 
 4. **Wie aktualisiere ich Aspose.Cells in Maven?**
    - Ändern Sie die Versionsnummer in Ihrem `pom.xml` Datei auf die neueste Version und aktualisieren Sie die Abhängigkeiten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

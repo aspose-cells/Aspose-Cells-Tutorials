@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # السماح للمستخدم بتحرير النطاقات في ورقة عمل Excel
 
 ## مقدمة
@@ -150,11 +144,3 @@ Aspose.Cells هي مكتبة .NET قوية للتعامل مع ملفات Excel�
 
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.Cells؟
 يمكنك التحقق من [التوثيق](https://reference.aspose.com/cells/net/) للحصول على إرشادات ومراجع مفصلة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

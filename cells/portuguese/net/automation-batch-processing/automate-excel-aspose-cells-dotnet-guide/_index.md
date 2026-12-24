@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar e personalizar pastas de trabalho do Excel usando Aspose.Cells .NET
 
 ## Introdução
@@ -199,11 +192,3 @@ R5: O Aspose.Cells para .NET é multiplataforma, então você pode executá-lo e
 - **Fórum de suporte:** [Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguindo este guia completo, você poderá implementar com eficácia os recursos de gerenciamento de pastas de trabalho do Excel em seus aplicativos .NET usando o Aspose.Cells. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

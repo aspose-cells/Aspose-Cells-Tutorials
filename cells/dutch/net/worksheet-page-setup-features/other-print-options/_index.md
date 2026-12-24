@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Andere afdrukopties in werkblad
 
 ## Invoering
@@ -112,11 +106,3 @@ Ja, het ondersteunt een breed scala aan formaten, waaronder XLSX, CSV en HTML.
 U kunt een tijdelijke licentie verkrijgen bij Aspose [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?  
 U kunt hulp krijgen van de Aspose-community op hun [Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

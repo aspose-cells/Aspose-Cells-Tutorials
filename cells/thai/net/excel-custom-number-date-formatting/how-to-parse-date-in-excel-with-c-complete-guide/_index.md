@@ -51,10 +51,6 @@ title: วิธีแปลงวันที่ใน Excel ด้วย C# �
 url: /th/net/excel-custom-number-date-formatting/how-to-parse-date-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแยกวิเคราะห์วันที่ใน Excel ด้วย C# – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **วิธีแยกวิเคราะห์วันที่** ที่เก็บอยู่ในแผ่นงาน Excel โดยไม่ต้องจัดการการแปลงสตริงด้วยตนเอง? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะดึงวันที่ตามปฏิทินญี่ปุ่น, การจัดรูปแบบเดือน‑วันแบบยุโรป, หรือสตริงที่ขึ้นกับภาษาท้องถิ่นใด ๆ การได้ `DateTime` ที่เชื่อถือได้ใน C# อาจรู้สึกเหมือนตามล่าหากเป้าหมายที่เคลื่อนที่  
@@ -258,8 +254,3 @@ class Program
 - [Excel Custom Number and Date Formatting](/cells/english/net/excel-custom-number-date-formatting/)
 - [Mastering Data Presentation in Excel: Number and Custom Date Formatting with Aspose.Cells for Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Excel Custom Number Date Formatting](/cells/german/net/excel-custom-number-date-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

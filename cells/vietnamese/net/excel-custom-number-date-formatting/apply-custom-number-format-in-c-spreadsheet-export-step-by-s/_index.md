@@ -22,10 +22,6 @@ title: Áp dụng Định dạng Số Tùy chỉnh trong Xuất Bảng tính C# 
 url: /vi/net/excel-custom-number-date-formatting/apply-custom-number-format-in-c-spreadsheet-export-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng Định dạng Số Tùy chỉnh trong Xuất Bảng tính C# – Hướng dẫn Đầy đủ
 
 Bạn đã bao giờ cần **áp dụng định dạng số tùy chỉnh** cho một ô và sau đó lấy chuỗi đã định dạng ra khỏi bảng tính chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi giá trị thô được trả về thay vì chuỗi đẹp mắt, phù hợp với ngôn ngữ địa phương mà họ mong đợi. Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách định dạng số trong các ô bảng tính và cách xuất giá trị ô dưới dạng chuỗi đã định dạng bằng một thư viện bảng tính C# phổ biến.
@@ -206,8 +202,3 @@ Bây giờ bạn đã biết cách **áp dụng định dạng số tùy chỉnh
 Sẵn sàng cho thử thách tiếp theo? Hãy thử kết hợp kỹ thuật này với **định dạng ô số** cho ngày tháng, ký hiệu tiền tệ, hoặc định dạng có điều kiện. Hoặc khám phá việc xuất nhiều ô dưới dạng CSV trong khi giữ nguyên định dạng tùy chỉnh của từng ô. Không giới hạn, và với những nền tảng này, bạn đã có một khởi đầu vững chắc.
 
 Chúc lập trình vui vẻ, và đừng quên thử nghiệm—đôi khi câu trả lời tốt nhất xuất hiện khi bạn tinh chỉnh chuỗi định dạng một chút!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

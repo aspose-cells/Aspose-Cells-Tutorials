@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gestisci le cartelle di lavoro di Excel con Aspose.Cells .NET
 ## Come creare e gestire cartelle di lavoro di Excel utilizzando Aspose.Cells .NET
 ### Introduzione
@@ -147,12 +140,3 @@ Pronti a fare il passo successivo? Provate a implementare queste soluzioni nelle
    - Oltre a XLSX, supporta vari formati tra cui CSV, PDF e altri, garantendo flessibilità nelle opzioni di output.
 5. **Come posso risolvere i problemi relativi alle formule che non calcolano correttamente?**
    - Assicurati che tutti i riferimenti siano corretti, usa `book.CalculateFormula()` per forzare il ricalcolo e verificare la presenza di errori nella sintassi della formula.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

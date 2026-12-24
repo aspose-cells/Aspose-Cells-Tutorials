@@ -29,10 +29,6 @@ title: สร้างอาเรย์แนวตั้งใน Excel ด้
 url: /th/java/spreadsheet-automation/create-vertical-array-excel-with-java-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างอาเรย์แนวตั้งใน Excel ด้วย Java – คู่มือเต็มขั้นตอน
 
 เคยสงสัยไหมว่าจะแบบ **create vertical array Excel** อย่างไรโดยตรงจากโค้ด Java? คุณไม่ได้เป็นคนเดียว—นักพัฒนาจำนวนมากเจออุปสรรคเมื่อต้องการรายการตัวเลขแบบไดนามิกโดยไม่ต้องพิมพ์ลงในเซลล์ด้วยตนเอง ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ Java และสูตรที่เหมาะสม คุณสามารถสร้างอาเรย์นั้นได้ในพริบตา.
@@ -233,8 +229,3 @@ public class VerticalArrayDemo {
 - [สร้าง Excel Workbook ด้วย Aspose.Cells ใน Java: คู่มือขั้นตอน](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [วิธีสร้างและส่งออก Excel ไปเป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานกับ Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [วิธีสร้างและบันทึก Excel Workbook เป็น SVG ด้วย Aspose.Cells สำหรับ Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

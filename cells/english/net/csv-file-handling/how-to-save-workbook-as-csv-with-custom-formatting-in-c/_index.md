@@ -34,10 +34,6 @@ title: How to save workbook as CSV with custom formatting in C#
 url: /net/csv-file-handling/how-to-save-workbook-as-csv-with-custom-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save workbook as CSV with custom formatting in C#
 
 If you need to **save workbook as CSV** while controlling decimal precision, quoting values, and handling Japanese‑era dates, this tutorial shows you how with Aspose.Cells for .NET. You’ll learn to **export Excel to CSV**, **set Excel number format**, and **quote CSV values** so the output matches typical data‑exchange requirements.
@@ -186,17 +182,10 @@ You now know how to **save workbook as CSV** with precise decimal handling, quot
 
 Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Save Workbook as CSV – Complete Guide to Export Excel to CSV with Controlled](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
 - [Save workbook as CSV in C# – Export Excel to CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

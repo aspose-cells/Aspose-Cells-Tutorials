@@ -35,10 +35,6 @@ title: Cómo usar wrapcols en Java – reformar matriz en Excel
 url: /es/java/advanced-features/how-to-use-wrapcols-in-java-reshape-array-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to use wrapcols in Java – reshape array in Excel
 
 Si necesitas **how to use wrapcols** para convertir una lista plana de valores en un rango de varias filas, esta guía te muestra los pasos exactos. Verás un **excel wrapcols example** que reorganiza una matriz 1‑D en un bloque de 3 filas × 2 columnas, y aprenderás cómo **save workbook to file** con Aspose.Cells.
@@ -242,8 +238,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to Open an Excel File Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
 - [How to Render Excel Sheets as Images Using Aspose.Cells for Java (Workbook Operations)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

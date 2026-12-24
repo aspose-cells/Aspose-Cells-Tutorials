@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 顯示電子表格的標籤
 
 ## 介紹
@@ -101,11 +95,3 @@ workbook.Save(dataDir + "output.xls");
 
 ### Aspose.Cells 有免費試用版嗎？
 是的，你可以下載 [點此免費試用](https://releases.aspose.com/) 在購買之前探索 Aspose.Cells 的全部功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

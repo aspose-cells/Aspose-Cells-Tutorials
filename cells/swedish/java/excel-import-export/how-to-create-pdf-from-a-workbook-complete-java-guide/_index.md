@@ -22,10 +22,6 @@ title: Hur man skapar PDF från en arbetsbok – Komplett Java‑guide
 url: /sv/java/excel-import-export/how-to-create-pdf-from-a-workbook-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar PDF från en arbetsbok – Komplett Java‑guide
 
 Har du någonsin undrat **how to create PDF** direkt från en Excel‑arbetsbok utan att jonglera med tredjeparts‑konverterare? Du är inte ensam. Många utvecklare stöter på problem när de behöver en snabb PDF‑export, en HTML‑förhandsgranskning eller avancerade array‑formler — allt i ett svep.  
@@ -293,8 +289,3 @@ GridJs är ett lättviktigt JavaScript‑rutnät som Aspose kan rendera till HTM
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

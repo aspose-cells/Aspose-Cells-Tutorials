@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Detecting and Managing Hyperlink Types in .NET Excel Workbooks with Aspose.Cells
 
 ## Introduction
@@ -169,12 +162,3 @@ A5: Use the `LinkType` property to differentiate and process each hyperlink acco
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey with Aspose.Cells today and transform how you handle Excel files in .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

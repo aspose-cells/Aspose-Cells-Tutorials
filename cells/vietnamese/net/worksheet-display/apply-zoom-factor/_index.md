@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng Hệ số thu phóng cho Bảng tính
 
 ## Giới thiệu
@@ -137,13 +131,3 @@ Mặc dù bạn có thể sử dụng bản dùng thử miễn phí, nhưng cầ
 
 ### Tôi có thể tìm thêm sự hỗ trợ ở đâu?  
 Bạn có thể tìm thấy sự hỗ trợ trên diễn đàn Aspose [đây](https://forum.aspose.com/c/cells/9).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

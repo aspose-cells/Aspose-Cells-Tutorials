@@ -56,10 +56,6 @@ title: วิธีจัดการคุณสมบัติเฉพาะ�
 url: /th/net/document-properties/how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทแนะนำการใช้คุณสมบัติกำหนดเองใน Excel – คู่มือฉบับสมบูรณ์สำหรับนักพัฒนา C#
 
 หากคุณต้องการเก็บข้อมูลเมตาดาต้า เช่น ชื่อผู้ตรวจสอบ, หมายเลขเวอร์ชัน, หรือรหัสโครงการ ภายในไฟล์ Excel workbook, **บทแนะนำการใช้คุณสมบัติกำหนดเองใน Excel** นี้จะแสดงให้คุณเห็นวิธีทำด้วย C# อย่างละเอียด. เมื่อจบคู่มือคุณจะสามารถเพิ่ม, ดึงคืน, และบันทึกคุณสมบัติกำหนดเองในไฟล์ *.xlsb* โดยใช้ไลบรารี Aspose.Cells.
@@ -256,8 +252,3 @@ namespace ExcelCustomPropertiesDemo
 - [สร้าง Excel Workbook – เพิ่ม Custom Properties และบันทึกเป็น XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [วิธีเข้าถึง Custom Document Properties ใน Excel ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [เชี่ยวชาญ Excel Custom Properties ด้วย Aspose.Cells .NET เพื่อการจัดการข้อมูลที่ดีขึ้น](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование надстроек Office в Excel в PDF с помощью Aspose.Cells
 
 ## Введение
@@ -80,11 +74,3 @@ Console.WriteLine("RenderOfficeAdd_InsWhileConvertingExcelToPdf executed success
 Проверьте, можете ли вы импортировать пространство имен Aspose.Cells без ошибок. Вы также можете обратиться к [документация](https://reference.aspose.com/cells/net/) для более подробной информации.
 ### Где я могу найти поддержку Aspose.Cells?
 Вы можете получить помощь от сообщества Aspose и форума поддержки, расположенного по адресу [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

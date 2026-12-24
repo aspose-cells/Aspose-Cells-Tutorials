@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การลบบานหน้าต่างของแผ่นงาน
 
 ## การแนะนำ
@@ -128,11 +122,3 @@ Aspose.Cells เป็นไลบรารีที่แข็งแกร่�
 
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้อย่างไร
 หากต้องการความช่วยเหลือ คุณสามารถเยี่ยมชมฟอรัม Aspose ได้ที่นี่ [ลิงค์](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

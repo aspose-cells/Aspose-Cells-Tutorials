@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Memuat Buku Kerja Excel dengan Tanggal Spesifik Budaya Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -184,11 +177,3 @@ Langkah selanjutnya termasuk mengeksplorasi lebih banyak fitur Aspose.Cells atau
 
 5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Cells?**
    - Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

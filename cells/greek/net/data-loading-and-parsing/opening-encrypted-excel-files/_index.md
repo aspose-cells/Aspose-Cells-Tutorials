@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Άνοιγμα κρυπτογραφημένων αρχείων Excel
 
 ## Εισαγωγή
@@ -87,11 +81,3 @@ Console.WriteLine("Encrypted excel file opened successfully!");
 Ναι, το Aspose.Cells είναι συμβατό με το .NET Core και το .NET Framework.
 ### Πού μπορώ να βρω υποστήριξη αν αντιμετωπίσω προβλήματα;
 Μπορείτε να ζητήσετε βοήθεια στο [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/cells/9), όπου τόσο οι χρήστες όσο και οι προγραμματιστές συζητούν ζητήματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells를 사용하여 Excel 차트 크기 조정 및 위치 변경
 ## Aspose.Cells for Java를 사용하여 Excel 차트를 로드하고, 크기를 조정하고, 위치를 변경하는 방법
 ### 소개
@@ -148,11 +141,3 @@ Aspose.Cells for Java를 사용하여 Excel 차트를 효과적으로 로드하�
 - **구입**: 라이센스를 구매하려면 다음을 방문하세요. [구매 페이지](https://purchase.aspose.com/buy).
 - **무료 체험판 및 임시 라이센스**: 무료 평가판을 다운로드하거나 각 링크에서 임시 라이선스를 얻어 Aspose.Cells를 사용해 보세요.
 Aspose.Cells for Java를 사용하여 Excel 파일에서 차트를 조작하는 방법을 익힐 수 있는 리소스를 살펴보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

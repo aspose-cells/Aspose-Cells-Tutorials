@@ -48,10 +48,6 @@ title: إنشاء دفتر عمل جديد في جافا – دليل كامل �
 url: /ar/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل جديد في Java – دليل كامل لنسخ Pivot Table
 
 هل تساءلت يومًا كيف **create new workbook** في Java مع الحفاظ على جدول Pivot Table معقد؟ لست الوحيد الذي يحك رأسه حيال ذلك. في العديد من تطبيقات التقارير تحتاج إلى نقل جدول محوري من ملف المصدر إلى دفتر عمل جديد، ربما لإرساله إلى عميل أو لإجراء حسابات إضافية. الخبر السار؟ ببضع أسطر يمكنك فعل ذلك تمامًا—دون الحاجة إلى النسخ واللصق اليدوي.
@@ -243,8 +239,3 @@ Pivot table copied successfully!
 - [كيفية إنشاء جداول Pivot في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [كيفية تحديث مصدر جدول Pivot في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات دفتر العمل](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

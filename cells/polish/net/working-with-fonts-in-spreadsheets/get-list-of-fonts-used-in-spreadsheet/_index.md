@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz listę czcionek używanych w arkuszu kalkulacyjnym
 
 ## Wstęp
@@ -75,12 +69,3 @@ Tak, możesz pobrać bezpłatną wersję próbną z [link do pobrania](https://r
 Jeśli potrzebujesz pomocy, [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) jest świetnym źródłem informacji.
 ### Czy Aspose.Cells jest kompatybilny z .NET Core?
 Tak, Aspose.Cells jest również kompatybilny z projektami .NET Core.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

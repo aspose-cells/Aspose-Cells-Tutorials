@@ -28,10 +28,6 @@ title: 'Python: обновление ячейки Excel — полное рук�
 url: /ru/python/import-and-export/python-update-excel-cell-full-guide-with-left-shift-bits/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python Update Excel Cell – Полный пошаговый учебник
 
 Когда‑нибудь вам нужно было **python update excel cell** значения из скрипта, но вы не знали, с чего начать? Вы не одиноки. Независимо от того, создаёте ли вы конвейер данных или просто автоматизируете небольшой отчёт, возможность записывать в Excel и выполнять формулу **left shift bits excel** может сэкономить вам кучу ручной работы.
@@ -210,8 +206,3 @@ if os.path.exists(tmp_file):
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [Excel Cell Reference Conversion Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
 - [Master Workbook Cell Manipulation with Aspose.Cells in Java: A Complete Guide to Excel Automation](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

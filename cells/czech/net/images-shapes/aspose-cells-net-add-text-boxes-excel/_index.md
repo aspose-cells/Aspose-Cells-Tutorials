@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidávat a zpřístupňovat textová pole v Excelu pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -193,11 +186,3 @@ Experimentujte s integrací těchto technik do svých projektů nebo prozkoumejt
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 S tímto komplexním průvodcem jste dobře vybaveni k tomu, abyste mohli začít přidávat a spravovat textová pole v sešitech aplikace Excel pomocí Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

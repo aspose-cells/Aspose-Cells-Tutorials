@@ -42,10 +42,6 @@ title: Java Excel ワークブックで SEQUENCE を使用する方法 – ス�
 url: /ja/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Excel WorkbookでSEQUENCEを使用する方法 – ステップバイステップガイド
 
 ループを書かずにセルの範囲を埋めるために **シーケンスの使い方** が気になったことはありませんか？ あなただけではありません。最新のExcelでは、`SEQUENCE` 関数が数値のスピル範囲を作成し、Javaを使ってその機能を直接ワークブックに組み込むことができます。  
@@ -217,8 +213,3 @@ Javaで生成したExcelファイルにおける **シーケンスの使い方**
 - [Aspose.Cells for JavaでExcelワークブックを保存する – 完全ガイド](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [Aspose.Cells for Javaを使用してExcelをCSVとしてロード・保存する方法&#58; 包括的ガイド](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Aspose.Cells Java&#58; XMLマップを追加してXLSXとして保存する方法（2023ガイド）](/cells/english/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie ulepszeń skoroszytów i kształtów za pomocą Aspose.Cells dla .NET
 
 Czy chcesz programowo udoskonalić swoje skoroszyty programu Excel? Niezależnie od tego, czy automatyzujesz generowanie raportów, czy tworzysz interaktywne arkusze kalkulacyjne, opanowanie sztuki automatyzacji programu Excel jest kluczowe. Ten kompleksowy przewodnik przeprowadzi Cię przez proces korzystania z Aspose.Cells dla .NET w celu tworzenia i konfigurowania skoroszytów, dodawania kształtów, takich jak pola tekstowe, i stosowania stylów, takich jak WordArt.
@@ -193,11 +186,3 @@ Poznałeś już sposób tworzenia, konfigurowania i ulepszania skoroszytów prog
 - **Forum wsparcia**: [Zadaj pytania](https://forum.aspose.com/c/cells/9)
 
 Teraz, gdy masz wiedzę i narzędzia do tworzenia zaawansowanych skoroszytów programu Excel, dlaczego by nie spróbować? Poznaj możliwości Aspose.Cells dla .NET i zobacz, jak może usprawnić Twoje przepływy pracy!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Đọc và Ghi Excel C# – Hướng Dẫn Toàn Diện về Đọc và G
 url: /vi/net/cell-operations/read-write-excel-c-complete-guide-to-reading-and-writing-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read Write Excel C# – Hướng Dẫn Toàn Diện về Đọc và Ghi Các Ô Excel
 
 Bạn đã bao giờ **read write Excel C#** và gặp phải một ngoại lệ khó hiểu hoặc ngày tháng không khớp chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần lấy một ngày theo niên đại Nhật Bản từ một worksheet và sau đó lưu một `DateTime` hợp lệ trở lại cùng ô.
@@ -237,8 +233,3 @@ Bạn vừa thành thạo **read write Excel C#** bằng cách học cách **rea
 Tiếp theo là gì? Hãy thử mở rộng script để xử lý toàn bộ cột các ngày niên đại, hoặc khám phá các tùy chọn định dạng phong phú của Aspose.Cells để tạo kiểu cho các ô đầu ra. Bạn cũng có thể thử nghiệm với các thư viện khác như EPPlus hoặc ClosedXML—hầu hết logic vẫn giống nhau, chỉ các lời gọi API khác nhau.
 
 Có câu hỏi hoặc tình huống Excel khó khăn? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

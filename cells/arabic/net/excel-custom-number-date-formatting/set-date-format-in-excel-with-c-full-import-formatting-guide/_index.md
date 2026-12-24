@@ -62,10 +62,6 @@ title: تعيين تنسيق التاريخ في Excel باستخدام C# – �
 url: /ar/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين تنسيق التاريخ في Excel باستخدام C# – دليل تنسيق الاستيراد الكامل
 
 هل احتجت يومًا إلى **set date format** في ورقة Excel تم إنشاؤها من كود C#، ولكنك أيضًا أردت أن يكون للعمود خلفية مخصصة أو لون نص؟ لست وحدك. في العديد من سيناريوهات التقارير تقوم بسحب `DataTable` من قاعدة بيانات، وتضعه في ورقة عمل، ثم تحاول جاهدًا جعل التواريخ تظهر بشكل صحيح والعمود يبرز بالألوان المناسبة.  
@@ -259,8 +255,6 @@ foreach (DataRow row in dataTable.Rows)
 
 فيما يلي البرنامج الكامل الجاهز للنسخ واللصق. شغّله كتطبيق كونسول، وستحصل على ملف Excel مُنسق بشكل جميل.
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -268,8 +262,3 @@ foreach (DataRow row in dataTable.Rows)
 - [تعيين لون الخط في خلايا Excel باستخدام Aspose.Cells لـ .NET](/cells/english/net/formatting/setting-font-color/)
 - [تعيين لون الخط في Excel .NET باستخدام Aspose.Cells](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
 - [تعيين عرض أعمدة Excel بالبكسل باستخدام Aspose.Cells لـ .NET | دليل خطوة بخطوة](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

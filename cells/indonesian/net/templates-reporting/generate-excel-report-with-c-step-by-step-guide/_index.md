@@ -54,10 +54,6 @@ title: Buat Laporan Excel dengan C# – Panduan Langkah demi Langkah
 url: /id/net/templates-reporting/generate-excel-report-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Laporan Excel – Tutorial Lengkap C#
 
 Pernah membutuhkan untuk **generate Excel report** dari daftar pesanan tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Dalam banyak aplikasi lini‑bisnis, titik sakit terbesar adalah mengubah objek mentah menjadi spreadsheet yang diformat dengan rapi sehingga pengguna non‑teknis dapat membukanya dengan satu klik.  
@@ -328,8 +324,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Membuat Kotak Centang di Excel menggunakan Aspose.Cells untuk .NET | Tutorial Validasi Data](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose Cells Dotnet Populate Excel Data](/cells/hongkong/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
 - [Cara Membuat dan Mengekspor Excel ke HTML Menggunakan Aspose.Cells Java | Panduan Operasi Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

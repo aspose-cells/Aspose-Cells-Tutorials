@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells के साथ Excel में टेक्स्टबॉक्स मैनिपुलेशन में महारत हासिल करें
 
 ## परिचय
@@ -190,12 +183,3 @@ Aspose.Cells के साथ काम करते समय, प्रदर�
 
 ## संसाधन
 - **प्रलेखन**: विस्तृत मार्गदर्शिकाएँ देखें और 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

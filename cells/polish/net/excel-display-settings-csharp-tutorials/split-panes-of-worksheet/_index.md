@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podziel panele arkusza kalkulacyjnego
 
 ## Wstęp
@@ -114,11 +108,3 @@ Tak, `Split()` Metoda działa zarówno w przypadku formatów XLS, jak i XLSX.
 
 ### Czy mogę używać Aspose.Cells bez licencji?  
 Tak, ale ma swoje ograniczenia. Aby w pełni skorzystać z doświadczenia, najlepiej jest użyć [tymczasowy](https://purchase.aspose.com/tempLubary-license/) or [płatna licencja](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

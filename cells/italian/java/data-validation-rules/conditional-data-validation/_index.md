@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convalida dei dati condizionali
-
 
 ## Introduzione ad Aspose.Cells per Java
 
@@ -114,11 +107,3 @@ Assolutamente! Puoi personalizzare il messaggio di errore, il titolo e l'aspetto
 ### Esistono limitazioni alla convalida condizionale dei dati in Aspose.Cells per Java?
 
 Sebbene Aspose.Cells per Java offra solide funzionalità di convalida dei dati, è essenziale rivedere la documentazione per individuare eventuali limitazioni o considerazioni specifiche quando si implementano regole di convalida complesse.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

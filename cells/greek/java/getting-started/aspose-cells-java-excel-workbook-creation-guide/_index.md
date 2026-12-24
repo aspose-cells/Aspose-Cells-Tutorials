@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργία και διαχείριση βιβλίων εργασίας Excel με το Aspose.Cells για Java: Ένας ολοκληρωμένος οδηγός
 
 ## Εισαγωγή
@@ -156,12 +149,3 @@ workbook.save(dataDir + "OUT_NamedRanges_out.xls");
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Εξερευνήστε αυτούς τους πόρους για να εμβαθύνετε την κατανόηση και την εφαρμογή του Aspose.Cells σε Java. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

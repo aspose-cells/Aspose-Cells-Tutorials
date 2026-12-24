@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何實作 Aspose.Cells Java 合併資料和通知
 
 ## 介紹
@@ -221,12 +214,3 @@ public class GetNotificationsWhileMergingData {
 ## 結論
 
 透過遵循本指南，您已經學會如何有效地使用 Aspose.Cells for Java 將資料合併到 Excel 範本中，同時接收即時通知。在需要動態內容更新並監督每個步驟的情況下，此功能非常有價值。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tối ưu hóa khoảng trống HTML và tự động điều chỉnh cột trong Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -203,11 +196,3 @@ Sẵn sàng đưa các dự án Java của bạn lên một tầm cao mới? Hã
 ## Tài nguyên
 - [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Tải xuống Aspose.Cells cho Java](https://downloads.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

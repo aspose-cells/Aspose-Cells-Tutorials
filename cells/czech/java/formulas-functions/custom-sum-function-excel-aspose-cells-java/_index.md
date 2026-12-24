@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vlastní funkce SUM v Excelu pomocí Aspose.Cells v Javě: Vylepšete své výpočty
 
 ## Zavedení
@@ -139,11 +132,3 @@ Chcete-li dále prozkoumat funkce Aspose.Cells, zvažte experimentování s dal�
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Začněte experimentovat s Aspose.Cells pro Javu ještě dnes a odemkněte nové možnosti ve svých úlohách zpracování dat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

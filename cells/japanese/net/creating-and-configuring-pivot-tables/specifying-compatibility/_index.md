@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET でプログラム的に Excel ファイルの互換性を指定する
 
 ## 導入
@@ -248,11 +242,3 @@ Excel の互換性は、特に以前のバージョンではサポートされ�
 
 ### 行の高さや幅以外にもセルの書式をカスタマイズできますか?  
 もちろんです！Aspose.Cellsでは、セルの書式設定を幅広く行うことができます。フォントスタイル、色、罫線、数値の書式など、さまざまな設定を変更できます。 `Style` クラス。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

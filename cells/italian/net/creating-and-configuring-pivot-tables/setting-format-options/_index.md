@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostazione delle opzioni di formato della tabella pivot in .NET
 
 ## Introduzione
@@ -112,11 +106,3 @@ Sì, Aspose.Cells consente di creare, modificare e manipolare le tabelle pivot.
 Aspose.Cells è una libreria a pagamento, ma è disponibile una prova gratuita.
 ### Dove posso trovare ulteriore documentazione su Aspose.Cells?
 Dai un'occhiata al [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/) per guide ed esempi approfonditi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

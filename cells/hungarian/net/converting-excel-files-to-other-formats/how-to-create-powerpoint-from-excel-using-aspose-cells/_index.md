@@ -55,10 +55,6 @@ title: Hogyan hozhatunk létre PowerPoint prezentációt Excelből az Aspose.Cel
 url: /hu/net/converting-excel-files-to-other-formats/how-to-create-powerpoint-from-excel-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint létrehozása Excelből az Aspose.Cells használatával
 
 Ha PowerPointot kell létrehoznia Excelből, ez az útmutató egy tömör, vég‑től‑végig megoldást mutat be. Megmutatjuk, hogyan másolhat pivot táblát, exportálhat egy kiválasztott tartományt, és mentheti az eredményt PPTX fájlként néhány C# sorral.
@@ -206,8 +202,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan másoljuk a pivot táblát C#‑ban – Excel konvertálása PPTX‑be, tartomány másolása és szövegdoboz létrehozása](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Új munkafüzet létrehozása – Hogyan másoljunk munkalapot pivot táblával](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Hogyan hozzunk létre és mentsünk Excel fájlokat az Aspose.Cells for .NET‑tel: Teljes útmutató](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

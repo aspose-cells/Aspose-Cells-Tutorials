@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Проверьте, имеет ли значение ячейки определенный пользовательский числовой формат
 
 ## Введение
@@ -147,11 +141,3 @@ Aspose.Cells в первую очередь поддерживает языки 
 
 ### Как я могу сообщить о проблеме или получить поддержку?
 Вы можете задать вопросы или сообщить о проблемах на [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

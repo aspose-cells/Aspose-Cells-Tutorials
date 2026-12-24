@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Обработка предупреждений Excel в .NET с помощью обратных вызовов Aspose.Cells
 
 ## Введение
@@ -179,12 +172,3 @@ book.Save(OutputDir + "/outputDuplicateDefinedName.xlsx");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Используя Aspose.Cells для .NET, вы можете значительно улучшить возможности обработки файлов Excel с помощью эффективного управления предупреждениями. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

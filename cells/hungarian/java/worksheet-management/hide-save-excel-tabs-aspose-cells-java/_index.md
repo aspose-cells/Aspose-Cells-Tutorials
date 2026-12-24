@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java elsajátítása: Excel lapok elrejtése és mentése könnyedén
 
 ## Bevezetés
@@ -165,12 +158,3 @@ Készen állsz a következő lépésre? Fedezd fel az Aspose.Cells további funk
 - [Támogatás](https://forum.aspose.com/c/cells/9)
 
 Ezt az útmutatót követve hatékonyan kezelheted és testreszabhatod Excel-fájljaidat az Aspose.Cells for Java segítségével. Próbáld ki ezeket a megoldásokat a projektjeidben még ma!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

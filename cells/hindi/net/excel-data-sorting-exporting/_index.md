@@ -7,12 +7,6 @@
 "weight": 38
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल डेटा सॉर्टिंग और निर्यात
 
 ## परिचय
@@ -36,11 +30,3 @@
 इस व्यापक ट्यूटोरियल में .NET के लिए Aspose.Cells के साथ कस्टम सॉर्ट सूची का उपयोग करके Excel में डेटा को सॉर्ट करना सीखें।
 ### [Excel में सेल के HTML स्ट्रिंग मान को DataTable में निर्यात करें](./export-html-string-value-of-cells-to-datatable-in-excel/)
 एक सरल चरण-दर-चरण ट्यूटोरियल में .NET के लिए Aspose.Cells का उपयोग करके Excel कक्षों से HTML स्ट्रिंग मानों को DataTable में निर्यात करना सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

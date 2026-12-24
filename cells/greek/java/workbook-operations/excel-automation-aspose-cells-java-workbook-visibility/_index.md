@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αυτοματοποίηση Excel με Aspose.Cells Java: Δημιουργία κύριου βιβλίου εργασίας και ορατότητα στηλών/γραμμών
 
 ## Εισαγωγή
@@ -225,12 +218,3 @@ System.out.println("2nd row set as the first visible row!");
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 
 Τώρα που έχετε όλους τους πόρους και τις γνώσεις, προχωρήστε και ξεκινήστε τη βελτιστοποίηση των ροών εργασίας του Excel με το Aspose.Cells για Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

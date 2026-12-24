@@ -50,10 +50,6 @@ url: /id/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggabungkan file Excel dengan Aspose.Cells untuk Java
 
 Aspose.Cells for Java memungkinkan Anda **menggabungkan excel** workbook dengan cepat dan andal, tanpa memerlukan Microsoft Excel terpasang. Dalam panduan ini Anda akan belajar cara menyiapkan pustaka, membuat workbook baru, menambahkan data, menerapkan pemformatan, dan menggunakan API built‑in `Workbook.merge` untuk menggabungkan beberapa file menjadi satu spreadsheet siap terbit.
@@ -213,10 +209,3 @@ J: Buat objek `Validation`, atur `Type`, `Operator`, dan pesan error, lalu terap
 - [Buat & Akses Lembar Excel, Tambahkan Bookmark PDF Menggunakan Aspose.Cells untuk Java](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Kuasa Manipulasi Sel Workbook dengan Aspose.Cells di Java: Panduan Lengkap untuk Otomasi Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Kuasa Aspose.Cells Java: Menginstansiasi Workbook & Memanfaatkan Smart Markers untuk Manipulasi Data](/cells/java/data-manipulation/master-aspose-cells-java-workbook-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Alleen zichtbare bladen laden in Excel met Aspose.Cells voor .NET
 ## Invoering
 Het werken met grote Excel-werkmappen kan lastig zijn als je niet alle gegevens nodig hebt. Het laden van alleen zichtbare werkbladen verbetert de prestaties en efficiëntie aanzienlijk. Deze tutorial begeleidt je bij het gebruik ervan. **Aspose.Cells voor .NET** Om dit te realiseren, is een krachtige bibliotheek nodig die naadloze interactie met Excel-bestanden in .NET-omgevingen mogelijk maakt.
@@ -130,11 +123,3 @@ Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporar
 - [Gratis proefperiode](https://releases.aspose.com/cells/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ปกป้องเวิร์กชีต Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -196,11 +189,3 @@ fstream.Close();
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เราหวังว่าคู่มือนี้จะช่วยให้คุณใช้มาตรการรักษาความปลอดภัยที่แข็งแกร่งสำหรับไฟล์ Excel ของคุณโดยใช้ Aspose.Cells ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

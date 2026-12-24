@@ -36,10 +36,6 @@ title: Sử dụng hàm expand trong Aspose.Cells Java – hướng dẫn từng
 url: /vi/java/formulas-functions/use-expand-function-in-aspose-cells-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng hàm expand trong Aspose.Cells Java – hướng dẫn từng bước
 
 Nếu bạn cần **use expand function** trong một workbook Excel được tạo bằng Java, hướng dẫn này sẽ chỉ cho bạn cách thực hiện với Aspose.Cells. Bạn sẽ học cách **create excel workbook java**, áp dụng hàm `EXPAND`, **retrieve first array value**, **read cell value java**, và cuối cùng **write excel file aspose** vào đĩa.
@@ -217,8 +213,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo Excel Workbook Aspose Cells Java](/cells/hindi/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Tạo và Lưu Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Tạo Nút Excel Workbook Aspose Cells Java](/cells/hindi/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

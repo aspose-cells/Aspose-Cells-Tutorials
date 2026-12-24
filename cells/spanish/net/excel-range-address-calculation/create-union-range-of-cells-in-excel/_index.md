@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear una unión de rangos de celdas en Excel
 
 ## Introducción
@@ -88,11 +82,3 @@ Para obtener ayuda, puede visitar el [Foro de Aspose](https://forum.aspose.com/c
 ¡Sí! Aspose.Cells está disponible para varios lenguajes, incluyendo Java, Python y más. Puedes encontrar soporte para tu lenguaje preferido en la documentación de Aspose.
 ### ¿Hay alguna forma de obtener una licencia temporal para Aspose.Cells?
 Sí, puedes obtener una [licencia temporal](https://purchase.aspose.com/temporary-license/) para fines de evaluación.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

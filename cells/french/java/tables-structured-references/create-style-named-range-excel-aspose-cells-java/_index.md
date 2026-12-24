@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créer et styliser des plages nommées dans Excel avec Aspose.Cells pour Java : guide complet
 
 ## Introduction
@@ -192,11 +185,3 @@ A5 : Utilisez des pratiques de gestion de la mémoire efficaces et envisagez de
 - **Forum d'assistance et de communauté :** [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 En utilisant Aspose.Cells pour Java, vous pouvez optimiser l'efficacité et la clarté de vos tâches d'automatisation Excel. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

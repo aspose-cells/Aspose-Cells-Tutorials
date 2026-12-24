@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 管理 Excel 工作簿和切片器
 ## 介绍
 您是否厌倦了手动管理布满切片器的复杂 Excel 工作簿？无论您是数据分析师、商务人士还是软件开发人员，自动化这些任务都能为您节省大量时间。本指南将向您展示如何使用强大的 Aspose.Cells for Java 库以编程方式管理您的 Excel 文件。
@@ -185,11 +178,3 @@ Aspose.Cells for Java 可用于各种场景，包括：
    - 切片器提供了一种交互式的方式来过滤数据并在数据透视表中将其可视化。
 3. **我可以在没有许可证的情况下使用 Aspose.Cells 吗？**
    - 是的，但有限制。您可以考虑申请临时或永久许可证，以获得完整功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

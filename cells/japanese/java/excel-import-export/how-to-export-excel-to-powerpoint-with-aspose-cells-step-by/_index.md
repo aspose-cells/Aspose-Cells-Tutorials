@@ -58,10 +58,6 @@ title: Aspose.Cells を使用して Excel を PowerPoint にエクスポート�
 url: /ja/java/excel-import-export/how-to-export-excel-to-powerpoint-with-aspose-cells-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel を PowerPoint にエクスポートする方法 – Aspose.Cells を使用したステップバイステップガイド
 
 PowerPoint プレゼンテーションに **Excel をエクスポートする方法** が必要な場合、このチュートリアルでは完全で実行可能なソリューションを示します。最初の 2 文が終わる頃には、`.xlsx` ファイルを編集可能な `.pptx` に変換する API 呼び出しが正確に分かります。このアプローチは、チャート、画像、またはその他の図形を含む任意のブックに対して機能し、Java コード数行だけで実現できます。
@@ -289,8 +285,3 @@ public class ExcelToPowerPoint {
 - [Aspose.Cells を使用した .NET 用 Excel から PowerPoint への変換方法 – 完全ガイド](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Excel を PowerPoint にエクスポートする方法 – ステップバイステップガイド](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
 - [C# を使用した Excel の PowerPoint へのエクスポート – 完全ガイド](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

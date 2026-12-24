@@ -33,10 +33,6 @@ title: Vytvořte Excel sešit v C# – Použijte vlastní číselný formát
 url: /cs/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel Workbook v C# – Použití vlastního číselného formátu
 
 Vytvořit Excel workbook v C# je jednodušší, než si možná myslíte. V tomto průvodci vás provedeme aplikací vlastního číselného formátu, formátováním buňky ve vědecké notaci, nastavením stylu buňky programově a nakonec uložením sešitu do souboru xlsx.
@@ -232,8 +228,3 @@ Právě jsme **create excel workbook** od začátku, **apply custom number forma
 - [Jak vytvořit a uložit Excel Workbook jako ODS pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Vytvořit a uložit Excel Workbook Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Vytvořit a uložit Excel Workbook PDF Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

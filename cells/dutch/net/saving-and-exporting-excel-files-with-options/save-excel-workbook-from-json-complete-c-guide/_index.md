@@ -32,10 +32,6 @@ title: Excel-werkmap opslaan vanuit JSON – Complete C#-gids
 url: /nl/net/saving-and-exporting-excel-files-with-options/save-excel-workbook-from-json-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opslaan Excel-werkmap vanuit JSON – Complete C# Gids
 
 Heb je je ooit afgevraagd hoe je een **Excel-werkmap** kunt **opslaan** nadat je JSON-gegevens erin hebt samengevoegd? Je bent niet de enige. In veel rapportage- of data‑exportscenario's heb je een JSON‑payload, moet je **JSON naar Excel converteren**, en is de laatste stap het opslaan van dat blad op schijf.  
@@ -188,7 +184,6 @@ workbook.Save("report.pdf", SaveFormat.Pdf);
 
 > **Waarom is het formaat belangrijk?** Sommige downstream‑tools (zoals Power BI) verwachten CSV, terwijl anderen (zoals juridische teams) PDF kunnen eisen. Dezelfde **save Excel workbook**‑aanroep kan ze allemaal tevreden stellen met één regel wijziging.
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -196,8 +191,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Import JSON-gegevens in Excel met Aspose.Cells Java: Een uitgebreide gids](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Import JSON-gegevens Excel Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Import JSON-gegevens Excel Aspose Cells Java](/cells/french/java/import-export/import-json-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

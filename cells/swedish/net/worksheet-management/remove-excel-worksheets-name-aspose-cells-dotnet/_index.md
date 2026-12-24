@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här tar du bort Excel-kalkylblad efter namn med hjälp av Aspose.Cells i .NET
 
 ## Introduktion
@@ -160,11 +153,3 @@ A5: Vanliga problem inkluderar felaktiga sökvägar och arknamn som inte matchar
 - **Stöd:** [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att använda Aspose.Cells för .NET kan du effektivt hantera Excel-filer och effektivisera dina dataoperationer. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de TextBox Denetimlerini Yönetme
 
 ## giriiş
@@ -100,11 +94,3 @@ Evet, Aspose.Cells, yeni metin kutuları eklemenize olanak tanır. `AddTextBox` 
 Evet, bir lisans satın almanız gerekecek, ancak Aspose ayrıca bir [ücretsiz deneme](https://releases.aspose.com/).
 ### Aspose.Cells'i C# dışında başka programlama dilleriyle de kullanabilir miyim?
 Evet, Aspose.Cells VB.NET gibi .NET destekli herhangi bir dille kullanılabilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

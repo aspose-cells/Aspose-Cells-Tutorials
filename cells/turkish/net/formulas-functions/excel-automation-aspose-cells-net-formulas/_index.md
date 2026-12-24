@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Otomasyonunda Ustalaşma: Aspose.Cells .NET ile Formüller Oluşturma ve Yönetme
 
 ## giriiş
@@ -203,11 +196,3 @@ Yeni bilginizi uygulamaya koymaya hazır mısınız? Bugün bir çözüm uygulam
 - **Destek:** Yardıma mı ihtiyacınız var? Şuraya göz atın: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9). 
 
 Aspose.Cells ile Excel otomasyon yolculuğunuza bugün başlayın ve verileri verimli bir şekilde işleme biçiminizi dönüştürün.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

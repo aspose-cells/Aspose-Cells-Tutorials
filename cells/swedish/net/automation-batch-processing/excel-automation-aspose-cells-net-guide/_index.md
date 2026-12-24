@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel-automation med Aspose.Cells .NET
 
 ## Introduktion
@@ -225,11 +218,3 @@ Redo att förbättra dina kunskaper om Excel-automatisering? Börja implementera
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Utforska dessa resurser för att fördjupa din förståelse och förbättra dina Excel-automatiseringsprojekt med Aspose.Cells för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

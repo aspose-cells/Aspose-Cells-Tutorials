@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-working-with-hyperlinks/add-link-to-external-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Link to External File in Excel
 
 ## Introduction
@@ -94,11 +88,3 @@ You can apply for a temporary license [here](https://purchase.aspose.com/tempora
 You can refer to the documentation for comprehensive guides and examples [here](https://reference.aspose.com/cells/net/).
 ### Is technical support available for Aspose.Cells users?
 Yes, you can seek help on the Aspose support forum [here](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

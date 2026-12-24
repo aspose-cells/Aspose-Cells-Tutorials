@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membaca Lembar Kerja Angka Secara Terprogram di .NET
 
 ## Bevezetés
@@ -89,11 +83,3 @@ Aspose.Cells menawarkan uji coba gratis, tetapi Anda memerlukan lisensi untuk pe
 Pastikan Anda menggunakan opsi pemuatan yang benar dan jalur berkas akurat. Untuk dukungan lebih lanjut, kunjungi [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?  
 Ideiglenes jogosítványt lehet igényelni [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

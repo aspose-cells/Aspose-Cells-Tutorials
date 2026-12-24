@@ -7,18 +7,11 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Travailler avec des données graphiques
 
 ## Introduction
 
 Explorez une collection complète de tutoriels dédiés à l'utilisation des données graphiques dans Aspose.Cells pour .NET. Cet article vous propose un guide facile à suivre pour créer, personnaliser et extraire des données graphiques dans Excel. Que vous soyez débutant ou développeur expérimenté, nos tutoriels décomposent les processus complexes en étapes faciles à gérer. En vous plongeant dans ces tutoriels, vous exploiterez le potentiel d'Aspose.Cells et simplifierez vos tâches graphiques. Rejoignez-nous pour découvrir comment créer un graphique en courbes avec marqueurs de données, identifier les types de valeurs X et Y dans les séries de graphiques et extraire les sous-titres des graphiques à partir de fichiers ODS. Chaque section propose des explications détaillées, des conseils et des astuces pour une application fluide de ces techniques dans vos projets.
-
 
 ## Créer une ligne avec un graphique de marqueurs de données
 Créer des graphiques dans Excel peut parfois ressembler à une énigme sans savoir à quoi ressemble l'image. Mais avec Aspose.Cells pour .NET, vous pouvez facilement créer un graphique en courbes avec marqueurs de données qui non seulement affiche vos données, mais le fait de manière visuellement attrayante. Imaginez pouvoir illustrer clairement les tendances au fil du temps ! Ce tutoriel vous guide pas à pas tout au long du processus, de l'initialisation de votre graphique à la personnalisation de son apparence. C'est comme avoir un guide personnel à travers un labyrinthe, ce qui rend le parcours beaucoup plus agréable. [En savoir plus](./create-line-with-data-marker-chart/).
@@ -36,11 +29,3 @@ Apprenez à créer un graphique en courbes avec marqueurs de données dans Excel
 Apprenez à trouver les types de valeurs X et Y dans les séries de graphiques à l’aide d’Aspose.Cells pour .NET avec ce guide détaillé et facile à suivre.
 ### [Obtenir le sous-titre du graphique pour le fichier ODS](./get-chart-subtitle-for-ods-file/)
 Découvrez comment extraire les sous-titres de graphiques à partir de fichiers ODS avec Aspose.Cells pour .NET grâce à ce guide détaillé étape par étape. Idéal pour les développeurs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

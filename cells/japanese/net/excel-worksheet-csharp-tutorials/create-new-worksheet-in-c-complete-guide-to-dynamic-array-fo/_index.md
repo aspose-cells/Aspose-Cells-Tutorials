@@ -42,10 +42,6 @@ title: C#で新しいワークシートを作成する – 動的配列数式の
 url: /ja/net/excel-worksheet-csharp-tutorials/create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で新しいワークシートを作成 – 動的配列数式の完全ガイド
 
 Excel を手動で開かずに **新しいワークシートを作成** したいと思ったことはありませんか？ あなただけではありません。多くの開発者がレポートを生成したり、データをその場でソートしたり、結果を .xlsx ファイルとしてコードだけで配布したりする必要があります。  
@@ -266,8 +262,3 @@ Happy coding, and may your spreadsheets always stay sorted!
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Style Excel Tables Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

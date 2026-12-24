@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη συνδέσμου σε εξωτερικό αρχείο στο Excel
 
 ## Εισαγωγή
@@ -94,11 +88,3 @@ Console.WriteLine("AddingLinkToExternalFile executed successfully.");
 Μπορείτε να ανατρέξετε στην τεκμηρίωση για αναλυτικούς οδηγούς και παραδείγματα [εδώ](https://reference.aspose.com/cells/net/).
 ### Είναι διαθέσιμη τεχνική υποστήριξη για τους χρήστες του Aspose.Cells;
 Ναι, μπορείτε να ζητήσετε βοήθεια στο φόρουμ υποστήριξης του Aspose [εδώ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

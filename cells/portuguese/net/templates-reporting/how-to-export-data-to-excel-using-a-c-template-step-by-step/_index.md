@@ -57,10 +57,6 @@ title: Como exportar dados para o Excel usando um modelo C# – guia passo a pas
 url: /pt/net/templates-reporting/how-to-export-data-to-excel-using-a-c-template-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como exportar dados para Excel usando um modelo C# – guia passo a passo
 
 Se você precisa **exportar dados para Excel** de uma aplicação .NET, este guia mostra uma solução completa que funciona de ponta a ponta. Ao carregar um modelo Excel que já contém tags Smart Marker, você pode **automatizar a geração de Excel** e produzir um **relatório de funcionários em Excel** polido sem escrever código célula por célula.
@@ -282,8 +278,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Exportar Dados para Excel: Preencher um Modelo a partir de um Array em C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [Exportar Dados para Excel – Guia Completo para Preencher Modelo Excel com Smart](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/)
 - [Como Carregar Modelo e Criar Relatório Excel com SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

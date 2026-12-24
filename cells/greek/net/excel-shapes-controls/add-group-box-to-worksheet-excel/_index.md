@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη πλαισίου ομάδας σε φύλλο εργασίας στο Excel
 
 ## Εισαγωγή
@@ -151,11 +145,3 @@ excelbook.Save(dataDir + "book1.out.xls");
 Ναι! Μπορείτε να το δοκιμάσετε δωρεάν μεταβαίνοντας στο [Δωρεάν δοκιμή Aspose](https://releases.aspose.com/).
 ### Πού μπορώ να βρω περισσότερους πόρους ή υποστήριξη για το Aspose.Cells;
 Ο [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9) είναι ένα εξαιρετικό μέρος για να αναζητήσετε βοήθεια και να μοιραστείτε γνώσεις με την κοινότητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

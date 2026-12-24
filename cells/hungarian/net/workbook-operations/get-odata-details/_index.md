@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OData részletek lekérése munkafüzetből az Aspose.Cells használatával
 
 ## Bevezetés
@@ -86,11 +80,3 @@ Igen! Ingyenesen kipróbálhatod az Aspose.Cells-t. Csak menj ide: [ingyenes pr�
 Ha segítségre van szükséged, a legjobb hely, amit felkereshetsz, a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9), ahol kérdéseket tehet fel és kapcsolatba léphet más felhasználókkal.
 ### Használhatom az Aspose.Cells-t kereskedelmi célokra?  
 Igen, megteheted! Csak ne feledd, hogy licencet kell vásárolnod. Az árképzési lehetőségeket itt ellenőrizheted: [vásárlási oldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

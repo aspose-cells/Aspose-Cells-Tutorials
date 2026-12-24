@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเข้าถึงและตรวจสอบคุณสมบัติของเซลล์ใน Excel โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -168,11 +161,3 @@ A: ใช่ คุณสามารถสร้างและใช้ให�
 - [ฟอรั่มการสนับสนุนชุมชน](https://forum.aspose.com/c/cells/9)
 
 หากคุณต้องการความช่วยเหลือเพิ่มเติม โปรดอย่าลังเลที่จะเข้าไปที่เอกสารประกอบหรือฟอรัมชุมชน ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

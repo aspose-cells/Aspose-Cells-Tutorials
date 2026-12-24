@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # SXC-bestanden openen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -141,11 +134,3 @@ A5: Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/net/) voo
 - **Koop een licentie**: Verzeker u van volledige toegang door een licentie aan te schaffen via deze [link](https://purchase.aspose.com/buy).
 - **Gratis proefversie en tijdelijke licentie**: Probeer Aspose.Cells zonder beperkingen uit met behulp van deze bronnen.
 - **Steun**: Voor eventuele problemen of vragen kunt u terecht op de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

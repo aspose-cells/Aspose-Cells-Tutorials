@@ -47,10 +47,6 @@ title: Escreva fórmula de matriz em C# – Guia completo de programação
 url: /pt/net/formulas-functions/write-array-formula-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Escreva fórmula de matriz em C# – Guia de Programação Completo
 
 Já precisou **escrever fórmula de matriz** em C# mas não sabia como fazer o Excel gerar uma lista bem formatada? Você não está sozinho. Muitos desenvolvedores encontram dificuldades ao tentar *gerar matriz Excel* sem abrir a interface. Neste tutorial vamos percorrer um exemplo conciso, de ponta a ponta, que **escreve uma fórmula de matriz**, **calcula célula Excel**, e **organiza lista em colunas** para **criar uma matriz de 2 colunas** que você pode salvar e inspecionar.
@@ -224,8 +220,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Domine Fórmulas de Matriz Excel com Aspose.Cells Java: Otimize Cálculos e Formatação](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
 - [Criar Objetos de Lista Excel usando Aspose.Cells .NET: Um Guia Passo a Passo](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Importar Matriz Multidimensional Excel Aspose Cells Java](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

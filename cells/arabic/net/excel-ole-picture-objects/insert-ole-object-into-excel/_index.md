@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج كائن OLE في Excel
 
 ## مقدمة
@@ -132,11 +126,3 @@ workbook.Save(dataDir + "output.out.xls");
 صُمم Aspose.Cells لـ .NET بشكل أساسي لمنصة .NET. مع ذلك، قد تختلف وظائفه باختلاف أنظمة Windows وMac والبيئات السحابية.
 ### كيف يمكنني الحصول على المساعدة إذا واجهت مشاكل؟
 يمكنك الوصول إلى الدعم من خلال [منتدى Aspose](https://forum.aspose.com/c/cells/9) حيث يتشارك المطورون الأفكار والحلول.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

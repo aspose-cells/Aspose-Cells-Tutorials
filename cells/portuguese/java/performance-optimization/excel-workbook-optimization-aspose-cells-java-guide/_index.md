@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine a otimização de pastas de trabalho do Excel com Aspose.Cells Java
 
 ## Introdução
@@ -190,12 +183,3 @@ Experimente diferentes recursos do Aspose.Cells, como manipulação de gráficos
 - **Compre ou experimente gratuitamente:** Saiba mais sobre opções de compra e testes gratuitos em [Aspose Compra](https://purchase.aspose.com/buy) e [Testes gratuitos](https://releases.aspose.com/cells/java/)
 
 Este guia fornece uma base sólida para otimizar suas pastas de trabalho do Excel com Aspose.Cells em Java. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

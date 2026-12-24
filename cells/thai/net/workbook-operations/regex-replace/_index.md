@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแทนที่ Regex ในเวิร์กบุ๊กโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -136,11 +130,3 @@ Aspose.Cells ถูกสร้างขึ้นสำหรับ .NET แต�
 
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Cells ได้ที่ไหน
 คุณสามารถรับการสนับสนุนได้โดยการเยี่ยมชม [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) เพื่อขอความช่วยเหลือและคำถาม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 创建和设置 Excel 文件样式
 
 ## 介绍
@@ -201,11 +194,3 @@ if (!isExists)
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 本指南为使用 .NET 中的 Aspose.Cells 创建和设置 Excel 文件样式奠定了坚实的基础。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

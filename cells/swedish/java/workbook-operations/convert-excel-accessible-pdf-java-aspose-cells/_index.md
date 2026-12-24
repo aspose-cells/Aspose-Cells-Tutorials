@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man konverterar Excel-filer till tillgängliga PDF-filer i Java med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -173,12 +166,3 @@ Försök att implementera den här lösningen i ditt nästa projekt och förbät
 - [Gratis provversion nedladdning](https://releases.aspose.com/cells/java/)
 - [Information om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

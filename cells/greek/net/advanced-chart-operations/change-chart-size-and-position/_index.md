@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή μεγέθους και θέσης γραφήματος
 
 ## Εισαγωγή
@@ -139,11 +133,3 @@ Console.WriteLine("ChangeChartSizeAndPosition executed successfully.");
 
 ### Υπάρχει διαθέσιμη προσωρινή άδεια;  
 Ναι, μπορείτε να αποκτήσετε μια προσωρινή άδεια για την αξιολόγηση του Aspose.Cells για ένα σύντομο χρονικό διάστημα, η οποία είναι διαθέσιμη. [εδώ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

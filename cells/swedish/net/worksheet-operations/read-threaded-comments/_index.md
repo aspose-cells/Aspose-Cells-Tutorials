@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Läs trådade kommentarer i arbetsbladet
 
 ## Introduktion
@@ -92,12 +86,3 @@ Ja! Du kan prova Aspose.Cells gratis. Hitta testversionen [här](https://release
 Absolut! Du kan ställa frågor och få hjälp i [Aspose Supportforum](https://forum.aspose.com/c/cells/9).
 ### Var kan jag köpa Aspose.Cells?
 Om du väljer att köpa Aspose.Cells kan du göra det. [här](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

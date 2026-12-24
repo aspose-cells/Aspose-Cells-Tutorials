@@ -57,10 +57,6 @@ title: Hogyan exportáljunk munkalapot CSV-be pontossággal Java-ban
 url: /hu/java/excel-import-export/how-to-export-worksheet-to-csv-with-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalap exportálása CSV-be precízióval Java-ban
 
 Ha **export worksheet to CSV**-t szeretne végrehajtani, miközben a jelentős számjegyek számát szabályozza, ez az útmutató pontosan megmutatja, hogyan teheti ezt meg az Aspose.Cells for Java segítségével. Megtanulja, hogyan töltsön be egy Excel fájlt, állítsa be a kívánt precíziót, és **save workbook as CSV**-t néhány egyszerű lépésben.
@@ -226,8 +222,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan töltsön be és mentse az Excelt CSV-be az Aspose.Cells for Java használatával: Átfogó útmutató](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Hogyan exportáljon CSV-t Java-val – Jelentős számjegyek beállítása és tartomány exportálása CSV-be](/cells/english/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
 - [Excel fájlok vágása és mentése CSV-be az Aspose.Cells Java használatával](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

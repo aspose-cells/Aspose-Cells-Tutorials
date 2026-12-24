@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή εικόνων με δείκτες εικόνας στο Aspose.Cells
 
 ## Εισαγωγή
@@ -120,12 +114,3 @@ designer.Workbook.Save(dataDir + "output.xls");
 Ναι, για παραγωγική χρήση, θα χρειαστείτε άδεια. Μπορείτε να λάβετε μια προσωρινή άδεια. [εδώ](https://purchase.aspose.com/temporary-license/).
 ### Πώς μπορώ να λάβω τεχνική υποστήριξη για το Aspose.Cells;
 Για τεχνικά ερωτήματα, μπορείτε να επισκεφθείτε την [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

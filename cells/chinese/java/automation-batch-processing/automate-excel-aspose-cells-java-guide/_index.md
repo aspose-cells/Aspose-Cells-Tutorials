@@ -49,10 +49,6 @@ url: /zh/java/automation-batch-processing/automate-excel-aspose-cells-java-guide
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 综合指南：使用 Aspose.Cells 用 Java 自动化 Excel
 
 ## 介绍
@@ -239,10 +235,3 @@ A: 必须，生产环境需要许可证以移除评估限制并获得完整技�
 - [Excel Automation with Aspose.Cells Java: Create and Modify Workbooks Effortlessly](/cells/java/workbook-operations/excel-automation-aspose-cells-java-create-modify-workbooks/)
 - [Excel Automation with Aspose.Cells for Java: Workbook & Cell Styling Guide](/cells/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/)
 - [Handle Large Excel Files with Aspose.Cells for Java](/cells/java/automation-batch-processing/master-excel-automation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

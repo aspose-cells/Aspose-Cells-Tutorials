@@ -49,10 +49,6 @@ title: Excel munkafüzet létrehozása képletekkel – Teljes lépésről‑lé
 url: /hu/net/excel-formulas-and-calculation-options/create-excel-workbook-with-formulas-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása képletekkel – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **hozz létre excel munkafüzetet** programozottan, és hogy a képletek élőek maradjanak a fájl megnyitásakor? Nem vagy egyedül. Legyen szó jelentéskészítő motorról, számlagenerátorról vagy egyszerű napi adatkiürítés automatizálásáról, a cellaképlet beállítása, a pi képlet kiszámítása, majd a **excel exportálása képletekkel** óriási időmegtakarítást jelent.
@@ -232,17 +228,10 @@ Kísérletezz, törj el dolgokat, majd hozd vissza a saját módosításaiddal. 
 
 ![Excel munkafüzet létrehozásának példaképernyője](excel-workbook-example.png "Excel munkafüzet létrehozásának példaképernyője, amely a A1 és B1 képleteket mutatja")
 
-
 ## Mit érdemes legközelebb megtanulni?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Excel automatizálás Aspose.Cells .NET‑vel: Munkafüzet és képlet számítások mesterfokon](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Excel automatizálás Aspose.Cells .NET‑vel: Munkafüzet létrehozása és külső hivatkozások beállítása](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Hogyan hozzunk létre és mentsünk Excel munkafüzetet ODS‑ként Aspose.Cells for .NET‑vel](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

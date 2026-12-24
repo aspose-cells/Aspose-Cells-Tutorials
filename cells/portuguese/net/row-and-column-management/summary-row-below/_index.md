@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie uma linha de resumo abaixo com Aspose.Cells para .NET
 
 ## Introdução
@@ -80,12 +74,3 @@ Com certeza! Você pode agrupar quantas linhas precisar. Basta ajustar os parâm
 Ele suporta vários formatos, incluindo XLSX, XLS, CSV e mais.
 ### Onde posso encontrar mais informações sobre o Aspose.Cells?  
 Você pode visitar o [documentação](https://reference.aspose.com/cells/net/) para guias detalhados e referências de API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

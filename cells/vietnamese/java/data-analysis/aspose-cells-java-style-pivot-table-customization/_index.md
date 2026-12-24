@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells cho Java: Tùy chỉnh kiểu dáng và bảng Pivot
 ## Giới thiệu
 Khi làm việc với dữ liệu trong bảng tính Excel bằng Java, việc định dạng và tùy chỉnh các bảng trục có thể biến báo cáo của bạn từ đơn điệu thành hấp dẫn về mặt hình ảnh. Hướng dẫn này sẽ hướng dẫn bạn cách tận dụng Aspose.Cells for Java để tạo các kiểu tùy chỉnh và áp dụng chúng vào các bảng trục, nâng cao khả năng đọc và giao diện chuyên nghiệp.
@@ -177,11 +170,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách cải thiện
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Tải xuống Aspose.Cells cho Java](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

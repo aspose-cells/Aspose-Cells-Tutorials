@@ -23,10 +23,6 @@ title: تطبيق ألوان الصفوف المتناوبة في C# – دلي�
 url: /ar/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق ألوان الصفوف المتناوبة في C# – دليل كامل
 
 هل احتجت يومًا إلى **تطبيق ألوان الصفوف المتناوبة** على ورقة عمل مدفوعة بالبيانات ولكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك — معظم المطورين يواجهون هذه المشكلة عندما يحاولون لأول مرة جعل الجداول تبدو أكثر ودية. الخبر السار؟ في بضع أسطر فقط من C# يمكنك **تعيين لون خلفية الصف**، وإضافة **خلفية أصفر فاتح**، وستحصل على شبكة مصقولة تحسن القراءة على الفور.
@@ -241,8 +237,3 @@ class Program
 
 **س: ماذا لو احتجت إلى **تلوين الصفوف بالتناوب** في جدول PDF بدلاً من ورقة Excel؟**  
 ج: معظم مولدات جداول PDF (مثل iTextSharp، PdfSharp) تسمح لك بتعيين `BackgroundColor` لكل صف. نفس حساب الـ modulo يُطبق—
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

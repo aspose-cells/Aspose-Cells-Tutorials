@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonfigurasi Tautan ke Properti Dokumen Konten di .NET
 
 ## Bevezetés
@@ -152,11 +146,3 @@ Ya, tetapi versi gratisnya memiliki batasan. Anda bisa mendapatkan [ideiglenes e
 
 ### Dapatkah saya menggunakan fitur ini dengan format dokumen lain seperti CSV?
 Tidak, fitur ini khusus untuk file Excel, karena file CSV tidak mendukung properti dokumen kustom.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

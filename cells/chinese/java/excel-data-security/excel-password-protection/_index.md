@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 密码保护
-
 
 ## Excel密码保护简介
 
@@ -131,11 +124,3 @@ public class ExcelPasswordProtection {
 ### Excel 文件中的密码保护有什么限制吗？
 
 Excel 文件中的密码保护是一种强大的安全措施，但必须选择强密码并对其保密以最大限度地提高安全性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

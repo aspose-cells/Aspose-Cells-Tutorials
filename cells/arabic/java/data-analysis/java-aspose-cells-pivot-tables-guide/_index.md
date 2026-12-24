@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان جداول البيانات المحورية في جافا باستخدام Aspose.Cells
 
 ## مقدمة
@@ -218,11 +211,3 @@ pivotField.setNumber(10);  // يطبق تنسيقًا محددًا مسبقًا�
 
 **س: ما هي بعض الأخطاء الشائعة عند تكوين جداول البيانات المحورية في Java باستخدام Aspose.Cells؟
 أ:** تأكد من ضبط المؤشرات والمواضع بشكل صحيح لتجنب أخطاء الحساب. اختبر تكويناتك دائمًا باستخدام بيانات نموذجية قبل تطبيقها على مصنفات الإنتاج.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

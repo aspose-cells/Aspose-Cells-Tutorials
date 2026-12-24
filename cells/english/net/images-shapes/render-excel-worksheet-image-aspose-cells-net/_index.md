@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convert Excel Worksheet to Image Using Aspose.Cells for .NET
 
 Excel is a powerful tool, but sometimes you need your worksheets in image form for presentations or reports. In this comprehensive guide, we'll show you how to convert an Excel worksheet into an image using Aspose.Cells for .NET. By the end of this tutorial, you’ll know how to use Aspose.Cells to enhance your data visualization capabilities.
@@ -172,11 +165,3 @@ In this tutorial, you've learned how to use Aspose.Cells for .NET to convert an 
 - **Free Trial**: [Try out the free version](https://releases.aspose.com/cells/net/)
 
 We hope this tutorial helps you effectively utilize Aspose.Cells for .NET to enhance your Excel data handling capabilities. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

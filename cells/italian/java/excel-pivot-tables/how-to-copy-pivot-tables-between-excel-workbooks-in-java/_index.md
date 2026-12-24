@@ -64,10 +64,6 @@ title: Come copiare le tabelle pivot tra cartelle di lavoro Excel in Java
 url: /it/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come copiare tabelle pivot tra cartelle di lavoro Excel in Java
 
 Se hai bisogno di **how to copy pivot** tabelle da un file Excel a un altro, questa guida ti fornisce una soluzione pronta all'uso. Alla fine delle prime due frasi saprai esattamente quali chiamate API preservano la definizione della pivot durante la copia dell'intervallo di dati.
@@ -260,8 +256,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come creare tabelle pivot in Excel usando Aspose.Cells per Java: Guida completa](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Come copiare più colonne in Excel usando Aspose.Cells Java: Guida completa](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Copiare immagini tra fogli in Excel usando Aspose.Cells per Java: Guida completa](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

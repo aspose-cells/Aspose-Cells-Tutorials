@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automating Excel Print Areas with Aspose.Cells for Java: A Comprehensive Guide
 
 ## Introduction
@@ -191,11 +184,3 @@ For further reading and support, explore these resources:
 - **Support Forum**: [Aspose Support Community](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey to automate Excel processing with Aspose.Cells and transform how you handle data!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # डेटा विश्लेषण के लिए Aspose.Cells .NET के साथ कार्यपुस्तिका निर्माण और पिवटटेबल समेकन में महारत हासिल करना
 
 मौजूदा Excel फ़ाइलों से वर्कबुक बनाकर और Average और DistinctCount जैसे शक्तिशाली समेकन फ़ंक्शन लागू करके Aspose.Cells .NET की क्षमता को अनलॉक करें। यह व्यापक गाइड आपको प्रत्येक चरण के माध्यम से ले जाएगा, .NET वातावरण में आपके डेटा हेरफेर कौशल को बढ़ाएगा।
@@ -196,11 +189,3 @@ workbook.Save(outputFilePath);
 - **डाउनलोड करना:** [Aspose.Cells विज्ञप्ति](https://releases.aspose.com/cells/net/)
 - **लाइसेंस खरीदें:** [Aspose.Cells खरीदें](https://purchase.aspose.com/buy)
 - **निःशुल्क परीक्षण एवं अस्थायी लाइसेंस:** [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/cells/net/), [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

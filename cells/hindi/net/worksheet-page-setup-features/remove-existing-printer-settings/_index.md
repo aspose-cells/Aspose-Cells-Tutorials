@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट से मौजूदा प्रिंटर सेटिंग हटाएं
 
 ## परिचय
@@ -114,11 +108,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जो डेवल�
 नहीं, प्रिंटर सेटिंग हटाने से आपके कार्यपत्रकों में मौजूद वास्तविक डेटा पर कोई प्रभाव नहीं पड़ता है।
 ### मैं Aspose.Cells के संबंध में सहायता कहां पा सकता हूं?
 आप सामुदायिक सहायता और संसाधन यहां पा सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

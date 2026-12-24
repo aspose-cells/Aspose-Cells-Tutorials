@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar imagen en el encabezado y pie de página de la hoja de cálculo
 
 ## Introducción
@@ -106,11 +100,3 @@ Puede profundizar en las características y funciones de Aspose.Cells visitando 
 Sí, siempre que tenga el entorno de ejecución .NET, puede utilizar Aspose.Cells en cualquier entorno de desarrollo compatible con .NET.
 ### ¿Qué debo hacer si encuentro problemas?
 Si tiene algún problema o necesita ayuda, consulte la [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para obtener ayuda de la comunidad y los desarrolladores.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

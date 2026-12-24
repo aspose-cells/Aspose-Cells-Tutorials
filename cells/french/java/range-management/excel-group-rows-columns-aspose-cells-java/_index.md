@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Regroupement et mise en forme des lignes et colonnes Excel avec Aspose.Cells pour Java
 
 ## Introduction
@@ -195,11 +188,3 @@ Vous maîtrisez désormais le regroupement de lignes et de colonnes, ainsi que l
 
 ## Ressources
 - **Documentation**: [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

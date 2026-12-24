@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie automatyzacji programu Excel z Aspose.Cells Java: ładowanie i wyszukiwanie danych
 
 ## Wstęp
@@ -162,12 +155,3 @@ Teraz powinieneś czuć się komfortowo ładując pliki Excel do skoroszytów i 
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij już dziś efektywną automatyzację programu Excel dzięki Aspose.Cells for Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

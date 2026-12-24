@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างแผนภูมิเส้นด้วยตัวระบุข้อมูลใน Aspose.Cells
 
 บทช่วยสอนนี้สาธิตวิธีการสร้างแผนภูมิเส้นพร้อมตัวระบุข้อมูลในเวิร์กบุ๊ก Excel โดยใช้ Aspose.Cells สำหรับ .NET คุณจะได้เรียนรู้วิธีการสร้างข้อมูลแบบสุ่ม การแทรกข้อมูลลงในเวิร์กชีต และการกำหนดค่าแผนภูมิที่ดึงดูดสายตาด้วยรูปแบบที่ปรับแต่งได้ คู่มือนี้ครอบคลุมทุกอย่างตั้งแต่การตั้งค่าเวิร์กบุ๊กไปจนถึงการบันทึกไฟล์สุดท้าย ไม่ว่าคุณจะกำลังสร้างรายงาน Excel อัตโนมัติหรือปรับปรุงการแสดงข้อมูล ตัวอย่างทีละขั้นตอนนี้จะช่วยให้คุณใช้แผนภูมิเส้นได้อย่างง่ายดายโดยใช้ C#  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/create-line-with-data-marker-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง:  
 
 หากต้องการใช้ Aspose.Cells สำหรับ .NET ในโปรเจ็กต์ของคุณ ให้ทำตามขั้นตอนเหล่านี้:  
@@ -54,11 +43,3 @@
 หากต้องการซื้อใบอนุญาต ให้ไปที่ [หน้าสั่งซื้อ Aspose](https://purchase-aspose.com/buy).  
 สำหรับเอกสารประกอบทั้งหมด กรุณาเยี่ยมชม [เอกสาร Aspose.Cells สำหรับ .NET](https://docs-aspose.com/cells/net/).  
 หากต้องการสำรวจข้อมูลอ้างอิง API แบบเต็ม โปรดดู [เอกสารอ้างอิง API Aspose.Cells สำหรับ .NET](https://reference-aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

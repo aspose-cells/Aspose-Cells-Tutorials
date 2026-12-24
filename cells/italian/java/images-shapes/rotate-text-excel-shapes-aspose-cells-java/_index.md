@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells Java: rotazione del testo con forme in Excel
 
 ## Introduzione
@@ -199,11 +192,3 @@ In questo tutorial, abbiamo esplorato come manipolare il testo all'interno di fo
 - Licenza temporanea: [Licenza Aspose](https://purchase.aspose.com/temporary-license/)
 
 Sperimenta queste tecniche e porta le tue manipolazioni dei documenti Excel a un livello superiore utilizzando Aspose.Cells per Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να υλοποιήσετε και να μορφοποιήσετε σχόλια Excel χρησιμοποιώντας το Aspose.Cells για .NET: Οδηγός βήμα προς βήμα
 
 Η διαχείριση αρχείων Excel μέσω προγραμματισμού μπορεί να είναι δύσκολη, ειδικά όταν πρόκειται για την προσθήκη σχολίων που είναι λειτουργικά και οπτικά ελκυστικά. Με το Aspose.Cells για .NET, μπορείτε εύκολα να δημιουργήσετε βιβλία εργασίας, να προσθέσετε φύλλα εργασίας και να διαχειριστείτε σχόλια με ακρίβεια. Αυτό το σεμινάριο θα σας καθοδηγήσει στη διαδικασία υλοποίησης και μορφοποίησης σχολίων Excel χρησιμοποιώντας το Aspose.Cells για .NET.
@@ -165,11 +158,3 @@ Workbook workbook = new Workbook();
 - **Λήψη**: [Τελευταίες κυκλοφορίες](https://releases.aspose.com/cells/net/)
 - **Αγορά και δοκιμή**Εξερευνήστε επιλογές στο [Σελίδα αγοράς](https://purchase.aspose.com/buy) και [Δωρεάν Δοκιμαστική Λήψη](https://releases.aspose.com/cells/net/).
 - **Διαχείριση Αδειών Χρήσης**: Λάβετε προσωρινή άδεια από το [Σελίδα Προσωρινής Άδειας Χρήσης](https://purchase.aspose.com/temporary-license/)..
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

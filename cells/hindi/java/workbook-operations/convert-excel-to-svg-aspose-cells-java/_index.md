@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java के साथ Excel शीट को SVG में बदलें
 
 ## परिचय
@@ -185,12 +178,3 @@ Java के लिए Aspose.Cells का उपयोग करते समय
    - एसवीजी के अलावा, यह पीएनजी, जेपीईजी और पीडीएफ जैसे विभिन्न अन्य छवि प्रारूपों का समर्थन करता है।
 5. **मैं जावा उपयोग में बड़ी एक्सेल फ़ाइलों को कैसे संभालूँ?**
    - बड़ी फ़ाइलों को कुशलतापूर्वक संभालने के लिए मेमोरी प्रबंधन को अनुकूलित करें और बैच प्रोसेसिंग पर विचार करें।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

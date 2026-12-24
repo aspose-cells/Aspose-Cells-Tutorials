@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシートのペインを固定する
 
 ## 導入
@@ -146,11 +140,3 @@ Aspose.Cellsは無料トライアルを提供していますが、長期使用�
 
 ### Aspose.Cells を異なるプラットフォームで使用できますか?
 Aspose.Cells for .NET は、.NET Framework、.NET Core、.NET Standard と連携するように設計されており、さまざまなアプリケーションに幅広く使用できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

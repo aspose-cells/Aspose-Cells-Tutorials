@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET에서 피벗 테이블용 슬라이서 만들기
 
 ## 소개
@@ -107,11 +101,3 @@ Aspose.Cells는 유료 라이브러리이지만, 체험 기간 동안은 무료�
 확인할 수 있습니다 [Aspose.Cells 문서](https://reference.aspose.com/cells/net/) 자세한 내용은.
 ### Aspose.Cells에 대한 지원을 받을 수 있는 방법이 있나요?
 물론입니다! 지원을 요청하실 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la convalida delle celle di Excel con Aspose.Cells Java
 
 ## Introduzione
@@ -211,11 +204,3 @@ Quando si lavora con file Excel di grandi dimensioni o con regole di convalida c
 - Ottimizza il caricamento e la manipolazione delle cartelle di lavoro limitando il numero di celle elaborate contemporaneamente.
 - Utilizzare strutture dati efficienti per gestire le regole di convalida.
 - Profila la tua applicazione per identificare i colli di bottiglia e ottimizzarla di conseguenza.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Wie man eine Excel‑Vorlage ausfüllt und mehrere Arbeitsblätter mit As
 url: /de/net/templates-reporting/how-to-populate-excel-template-and-generate-multiple-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Excel‑Vorlage füllt und mehrere Arbeitsblätter mit Aspose.Cells erzeugt
 
 Wenn Sie eine Excel‑Vorlage mit dynamischen Daten **befüllen** müssen, zeigt Ihnen dieser Leitfaden eine vollständige, sofort ausführbare Lösung. Mit der Smart‑Marker‑Engine von Aspose.Cells können Sie **mehrere Arbeitsblätter erzeugen**, das **Aspose‑Arbeitsbuch** speichern und einen vollständigen **Master‑Detail‑Bericht** ohne manuelles Kopieren oder VBA‑Makros erstellen.
@@ -286,8 +282,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Master‑Detail‑Bericht in C# erstellen – Excel‑Vorlage mit SmartMarker befüllen](/cells/english/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
 - [Wie man Excel aus einer Vorlage mit C# und Aspose.Cells erzeugt](/cells/english/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
 - [Aspose Cells Smart Markers – Excel‑Vorlage befüllen](/cells/english/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

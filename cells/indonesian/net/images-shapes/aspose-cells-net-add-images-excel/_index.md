@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menambahkan dan Memposisikan Gambar di Excel Menggunakan Aspose.Cells .NET: Panduan Lengkap
 
 **Bevezetés**
@@ -148,11 +141,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara memanfaatkan Aspose.Ce
    - Verifikasi apakah jalur direktori keluaran sudah benar dan memiliki izin menulis.
 5. **Bisakah saya mengubah ukuran gambar secara terprogram?**
    - Ya, gunakan properti seperti `picture.WidthScale` és `picture.HeightScale`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

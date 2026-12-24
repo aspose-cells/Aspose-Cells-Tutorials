@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmatiskt spåra dokumentkonverteringsförlopp för TIFF i .NET
 
 ## Introduktion
@@ -114,11 +108,3 @@ Ja! Återuppringningsmekanismen kan även anpassas för andra format som PDF ell
 Du kan besöka [Aspose supportforum](https://forum.aspose.com/c/cells/9) för hjälp från samhället och Aspose-teamet.
 ### Hur kommer jag igång med Aspose.Cells?  
 Du kan ladda ner biblioteket och titta på [dokumentation](https://reference.aspose.com/cells/net/) för handledningar och exempel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

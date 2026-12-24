@@ -23,10 +23,6 @@ title: วิธีคำนวณโคแทนเจนต์ใน Excel ด
 url: /th/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคำนวณ Cotangent ใน Excel ด้วย C# – บทเรียนครบถ้วน
 
 เคยสงสัย **วิธีคำนวณ cotangent** โดยตรงในแผ่นงาน Excel จากแอปพลิเคชัน C# หรือไม่? อาจคุณกำลังสร้างโมเดลการเงิน, เครื่องคิดเลขวิทยาศาสตร์, หรือแค่ทำอัตโนมัติรายงาน, และคุณต้องการค่า cotangent ของมุมโดยไม่ต้องดึงข้อมูลไปยังเครื่องมืออื่น ข่าวดีคือ? ด้วยไม่กี่บรรทัดของโค้ดคุณสามารถ **สร้าง Excel workbook**, ใส่สูตร `COT` ลงในเซลล์, และให้ Excel คำนวณให้คุณ.
@@ -215,8 +211,3 @@ double cotValue = worksheet.Cells["B1"].DoubleValue; // should be 1.0
 เราได้ครอบคลุมทุกอย่างที่คุณต้องรู้เกี่ยวกับ **วิธีคำนวณ cotangent** ใน Excel ด้วย C#. ตั้งแต่ **สร้าง excel workbook** ไปจนถึง **วิธีใช้ expand**, ตั้ง **สูตรในเซลล์** ไปจนถึง **วิธีบันทึก excel**, ตัวอย่างที่ทำงานได้ครบถ้วนอยู่ในมือของคุณแล้ว. เปิดไฟล์, ปรับสูตร, และให้ Excel ทำงานหนักแทน.
 
 หากคุณเจอปัญหาใด, แสดงความคิดเห็นด้านล่างหรือดูเอกสาร Aspose.Cells สำหรับรายละเอียด API เพิ่มเติม. โค้ดดิ้งอย่างสนุกสนาน, และขอให้สเปรดชีตของคุณคืนค่าที่ถูกต้องเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Vytvořit nový sešit Excel – kopírovat a duplikovat kontingenční t
 url: /cs/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit nový sešit Excel – Kopírování a duplikace kontingenční tabulky
 
 Už jste někdy potřebovali **create new Excel workbook**, který přenese složitou kontingenční tabulku z existujícího souboru? Nejste jediní — mnoho vývojářů narazí na tento problém při automatizaci reportovacích pipeline. Dobrou zprávou je, že s několika řádky C# a knihovnou Aspose.Cells můžete **how to copy pivot** rychle, **duplicate pivot table**, a **save workbook as new** bez ručního otevírání Excelu.
@@ -200,8 +196,3 @@ Další kroky, které můžete prozkoumat:
 * Export sešitu do PDF nebo CSV pro následné systémy.
 
 Vyzkoušejte to, upravte rozsah a nechte automatizaci odstranit těžkou práci z vašich reportovacích workflow. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

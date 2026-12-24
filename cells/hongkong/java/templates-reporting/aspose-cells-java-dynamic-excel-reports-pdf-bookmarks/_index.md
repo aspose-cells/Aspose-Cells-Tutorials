@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 建立動態 Excel 報告和設定 PDF 書籤
 
 ## 介紹
@@ -197,11 +190,3 @@ workbook.save(outDir + "WorkbookWithBookmarks.pdf", options);
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/java/)
 - [下載 Aspose.Cells](https://releases.aspose.com/cells/java/)
 - [購買許可證](https://purchase.aspose.com/pricing/aspose-cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

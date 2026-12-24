@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ustawić marginesy strony w programie Excel za pomocą Aspose.Cells w Javie
 
 ## Wstęp
@@ -173,11 +166,3 @@ Ten przewodnik wyposażył Cię w wiedzę, aby programowo skonfigurować margine
    - Oferuje wszechstronną funkcjonalność przy zachowaniu wysokiej wydajności i obsłudze różnych formatów Excela, dzięki czemu jest wszechstronny i może spełnić różne potrzeby.
 5. **Jak rozwiązać błędy związane z brakującymi zależnościami w moim projekcie?**
    - Upewnij się, że konfiguracja kompilacji (Maven lub Gradle) zawiera prawidłowy wpis zależności dla Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

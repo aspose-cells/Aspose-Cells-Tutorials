@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Druckbereich mit Aspose.Cells für .NET nach HTML exportieren: Ein umfassender Leitfaden
 
 ## Einführung
@@ -195,11 +188,3 @@ Machen Sie den nächsten Schritt: Versuchen Sie, diese Lösungen in Ihrer eigene
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Mit dieser Anleitung sind Sie bestens gerüstet, um Druckbereiche aus Excel-Dateien mit Aspose.Cells für .NET nach HTML zu exportieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل الملفات وتحليلها
 
 ## مقدمة
@@ -75,11 +69,3 @@
 دليل شامل لإنشاء مصنف Excel باستخدام C# وقراءة التواريخ من الخلايا عبر Aspose.Cells لـ .NET.
 ### [تحليل تاريخ العصر الياباني في C# – دليل كامل](./parse-japanese-era-date-in-c-complete-guide/)
 تعلم كيفية تحويل تواريخ العصر الياباني إلى صيغ C# باستخدام Aspose.Cells خطوة بخطوة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

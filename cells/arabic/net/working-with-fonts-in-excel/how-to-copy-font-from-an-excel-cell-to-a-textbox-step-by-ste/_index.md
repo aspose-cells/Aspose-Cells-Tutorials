@@ -24,10 +24,6 @@ title: كيفية نسخ الخط من خلية إكسل إلى مربع الن�
 url: /ar/net/working-with-fonts-in-excel/how-to-copy-font-from-an-excel-cell-to-a-textbox-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية نسخ الخط من خلية Excel إلى TextBox – دليل C# الكامل
 
 هل احتجت يومًا إلى **نسخ الخط** من خلية جدول بيانات وجعل مربع النص في الواجهة يبدو تمامًا نفسه؟ لست الوحيد. في العديد من أدوات التقارير أو لوحات التحكم المخصصة، ستجد نفسك تستخرج البيانات من Excel ثم تحاول الحفاظ على الدقة البصرية — عائلة الخط، الحجم، واللون — دون تغيير.  
@@ -275,8 +271,3 @@ notesTextBox.Style["color"] = hex; // for web‑based grids
 هل لديك أسئلة أخرى؟ اترك تعليقًا أو استكشف المواضيع ذات الصلة مثل “ربط Excel‑إلى‑الواجهة الديناميكي” و“تحويل اللون مع مراعاة السمة”. برمجة سعيدة!
 
 ![مثال على نسخ الخط](placeholder-image.jpg "كيفية نسخ الخط من خلية Excel إلى TextBox")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Xuất Excel sang TXT trong C# – hướng dẫn lập trình đầy đ�
 url: /vi/net/converting-excel-files-to-other-formats/export-excel-to-txt-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất excel sang txt trong C# – hướng dẫn lập trình đầy đủ
 
 Nếu bạn cần **xuất excel sang txt** bạn có thể đạt được kết quả chỉ với vài dòng mã C#. Hướng dẫn này cho thấy cách chuyển đổi một workbook `.xlsx` thành tệp plain‑text trong khi giữ nguyên định dạng dữ liệu bạn định nghĩa.
@@ -244,8 +240,3 @@ Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ
 - [Cách Xuất Tệp Excel trong .NET Sử Dụng Aspose.Cells: Hướng Dẫn Toàn Diện](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [Cách Xuất Các Hàng Excel Có Thể Nhìn Thấy Sử Dụng Aspose.Cells cho .NET: Hướng Dẫn Từng Bước](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [Cách Xuất Biểu Đồ Excel Sang PDF Sử Dụng Aspose.Cells cho .NET: Hướng Dẫn Từng Bước](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

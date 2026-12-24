@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel में नामित रेंज कैसे बनाएं और स्टाइल करें
 
 ## परिचय
@@ -177,12 +170,3 @@ workbook.Save("outputCreateNamedRangeofCells.xlsx");
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 हमें उम्मीद है कि यह गाइड आपको Aspose.Cells .NET का उपयोग करके अपने Excel डेटा को कुशलतापूर्वक प्रबंधित करने और स्टाइल करने में मदद करेगी। यदि आपके कोई प्रश्न हैं, तो बेझिझक सहायता फ़ोरम पर पहुँचें या Aspose द्वारा प्रदान किए गए अन्य दस्तावेज़ों का पता लगाएँ। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

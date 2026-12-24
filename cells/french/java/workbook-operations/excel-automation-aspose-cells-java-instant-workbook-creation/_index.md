@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser l'automatisation d'Excel avec Aspose.Cells Java : création instantanée de classeurs
 
 ## Introduction
@@ -194,12 +187,3 @@ Explorez des fonctionnalités avancées telles que la manipulation de graphiques
 - **Soutien:** Des questions ? Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Lancez-vous dès aujourd'hui dans votre parcours d'automatisation Excel et accédez à un monde d'efficacité avec Aspose.Cells pour Java !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

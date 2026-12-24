@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kommentare formatieren – Schriftart, Farbe, Ausrichtung
 
 ## Einführung
@@ -137,11 +131,3 @@ Ja, Aspose.Cells unterstützt verschiedene Formate wie XLSX, XLSM, CSV, ODS und 
 Ja, Sie können einen Zellbereich durchlaufen und programmgesteuert Kommentare hinzufügen, indem Sie einen ähnlichen Ansatz verwenden, der in diesem Lernprogramm beschrieben wird.
 ### Wo erhalte ich Support für Aspose.Cells?
 Für Support können Sie das Aspose-Forum besuchen [Hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

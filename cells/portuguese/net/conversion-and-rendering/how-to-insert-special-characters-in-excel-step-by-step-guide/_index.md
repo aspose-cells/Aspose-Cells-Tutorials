@@ -41,10 +41,6 @@ title: Como Inserir Caracteres Especiais no Excel – Guia Passo a Passo
 url: /pt/net/conversion-and-rendering/how-to-insert-special-characters-in-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Inserir Caracteres Especiais no Excel – Tutorial Completo em C#
 
 Já se perguntou **como inserir caracteres especiais no Excel** sem copiar‑e‑colar de uma página da web? Você não está sozinho. Em muitos cenários de relatórios você precisa de uma nota musical, um símbolo de marca registrada ou até um seletor de variação dentro de uma célula, e então pode querer compartilhar essa planilha como um gráfico vetorial.  
@@ -255,7 +251,6 @@ Tem mais perguntas sobre **usar caracteres Unicode em células do Excel** ou pre
 
 ![how to insert special characters in excel example](https://example.com/images/unicode-excel.png "how to insert special characters in excel example")
 
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
@@ -263,8 +258,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells in Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

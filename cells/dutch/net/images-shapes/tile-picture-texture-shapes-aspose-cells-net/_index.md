@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een afbeelding als textuur in vormen tegelen met Aspose.Cells .NET
 
 ## Invoering
@@ -150,11 +143,3 @@ In deze tutorial hebben we uitgelegd hoe je Aspose.Cells voor .NET kunt gebruike
 - **Licentie kopen:** [Koop Aspose.Cells](https://purchase.aspose.com/buy)
 - **Gratis proefversie en tijdelijke licentie:** [Probeer het gratis of ontvang een tijdelijke licentie](https://releases.aspose.com/cells/net/)
 - **Ondersteuningsforum:** [Aspose.Cells Community Ondersteuning](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

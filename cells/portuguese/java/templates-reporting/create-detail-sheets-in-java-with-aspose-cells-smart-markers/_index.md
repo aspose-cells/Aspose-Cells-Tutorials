@@ -62,10 +62,6 @@ title: Criar planilhas de detalhes em Java com marcadores inteligentes do Aspose
 url: /pt/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar planilhas detalhadas em Java com marcadores inteligentes do Aspose.Cells
 
 Se você precisar **criar planilhas detalhadas** em uma aplicação Java, este tutorial mostra como fazer isso com marcadores inteligentes do Aspose.Cells. Você verá um exemplo completo e executável que **java create worksheets**, deriva o **sheet name from field**, e **process data source** em apenas algumas linhas de código.
@@ -236,8 +232,6 @@ Para milhares de linhas, considere aumentar o heap da JVM (`-Xmx2g`) e chamar `w
 
 ## Código-fonte completo (pronto para copiar)
 
-
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -245,8 +239,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Criar Gráficos Dinâmicos com Marcadores Inteligentes no Aspose.Cells para Java | Guia Passo a Passo](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Criar e Acessar Planilhas Excel, Adicionar Marcadores PDF Usando Aspose.Cells para Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Como Criar e Mesclar Pastas de Trabalho Excel Usando Aspose.Cells para Java | Guia Completo](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

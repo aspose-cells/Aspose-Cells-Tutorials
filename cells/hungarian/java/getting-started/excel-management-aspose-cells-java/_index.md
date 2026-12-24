@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Munkafüzet-kezelés elsajátítása az Aspose.Cells for Java segítségével: Excel-fájlok példányosítása és mentése könnyedén
 
 ## Bevezetés
@@ -201,11 +194,3 @@ Próbáld ki a megoldás megvalósítását még ma, és fedezd fel jobban, mit 
 - **Ingyenes próbaverzió:** [Aspose ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély:** [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 掌握带有智能标记和图表的动态 Excel 报告
 
 ## 介绍
@@ -183,11 +176,3 @@ A3：挑战包括内存消耗和性能下降。可以通过分块处理数据和
 - **支持**：如有疑问，请访问 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
 
 现在您已经掌握了这些知识，请在您的项目中实现这些功能以简化数据报告！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

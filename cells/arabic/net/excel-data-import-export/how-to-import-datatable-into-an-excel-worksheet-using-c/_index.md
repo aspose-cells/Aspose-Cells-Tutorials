@@ -36,10 +36,6 @@ title: كيفية استيراد DataTable إلى ورقة عمل Excel باست
 url: /ar/net/excel-data-import-export/how-to-import-datatable-into-an-excel-worksheet-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استيراد DataTable إلى ورقة عمل Excel باستخدام C#
 
 إذا كنت تحتاج إلى **كيفية استيراد datatable** إلى ورقة عمل Excel، يوضح هذا الدليل الخطوات الدقيقة في C#. سواء كنت تبني محرك تقارير أو تصدر بيانات شبكة، سترى كيف تحافظ على رؤوس الأعمدة وأنماط الخلايا باستخدام Aspose.Cells. الحل يعمل مع .NET 6+ ويتطلب فقط بضع أسطر من الشيفرة.
@@ -241,8 +237,3 @@ namespace DataTableImportDemo
 - [كيفية استيراد المصفوفات إلى Excel باستخدام Aspose.Cells for .NET: دليل خطوة بخطوة](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
 - [كيفية استيراد بيانات XML إلى Excel باستخدام Aspose.Cells for .NET: دليل خطوة بخطوة](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
 - [كيفية استيراد DataTables بتنسيق HTML إلى Excel باستخدام Aspose.Cells for .NET](/cells/english/net/import-export/aspose-cells-net-data-table-import-html-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

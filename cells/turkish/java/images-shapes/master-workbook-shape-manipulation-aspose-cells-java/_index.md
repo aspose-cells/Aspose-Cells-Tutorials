@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells ile Java'da Çalışma Kitabı ve Şekil Düzenlemede Ustalaşma
 
 ## giriiş
@@ -203,11 +196,3 @@ Java tabanlı Excel otomasyon becerilerinizi bir üst seviyeye taşımaya hazır
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)
 - [Aspose.Cells'i indirin](https://releases.aspose.com/cells/java/)
 - [Lisans Satın Alın](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

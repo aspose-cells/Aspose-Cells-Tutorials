@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Tautan Eksternal Excel dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -168,12 +161,3 @@ Siap untuk menyelami lebih dalam? Mulailah menerapkan teknik-teknik ini dalam pr
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Panduan lengkap ini akan membantu Anda menguasai seni mengelola buku kerja Excel dengan Aspose.Cells untuk .NET. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

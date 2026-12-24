@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java में समेकन नाम को कैसे अनुकूलित करें
 
 ## परिचय
@@ -188,11 +181,3 @@ Aspose.Cells for Java में समेकन फ़ंक्शन नाम�
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells Java का उपयोग करने के बारे में अतिरिक्त मार्गदर्शन और सहायता के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการดึงข้อมูลเวอร์ชันไฟล์ Excel โดยใช้ Aspose.Cells สำหรับ Java: คู่มือสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -225,11 +218,3 @@ public class ExcelVersionDemo {
    - ใช่คุณสามารถใช้ `Workbook` ด้วย `LoadOptions` วัตถุที่จะระบุรหัสผ่าน
 3. **ข้อผิดพลาดทั่วไปบางประการเมื่อทำงานกับ Excel เวอร์ชันต่างๆ มีอะไรบ้าง**
    - โปรดทราบความแตกต่างในข้อกำหนดรูปแบบไฟล์ระหว่างเวอร์ชันต่างๆ เช่น การจัดการโปรเจ็กต์ VBA หรือแมโคร
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

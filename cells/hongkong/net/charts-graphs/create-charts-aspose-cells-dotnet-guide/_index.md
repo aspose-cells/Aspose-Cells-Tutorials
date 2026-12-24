@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells .NET 圖表建立：C# Excel 圖表建立綜合指南
 
 ## 介紹
@@ -198,12 +191,3 @@ workbook.Save(outputDir + "outputHowToCreateChart.xlsx");
 
 ## 資源
 - **文件:** 探索更多 [Aspose的官方文檔](https://docs。aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

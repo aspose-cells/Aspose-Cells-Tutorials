@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells Java : instanciation et accès aux classeurs Excel
 
 ## Introduction
@@ -217,11 +210,3 @@ Prêt à aller plus loin ? Essayez d'implémenter ces solutions dans vos projet
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

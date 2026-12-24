@@ -30,10 +30,6 @@ title: 使用 Python 在 Excel 中创建乘法表 – 完整指南
 url: /zh/python/import-and-export/create-multiplication-table-in-excel-with-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用 Python 创建乘法表 – 完整指南
 
 有没有想过如何在 Excel 中 **create multiplication table** 而不需要手动输入每个单元格？你并不孤单。在许多报告场景中，你需要一个快速的 5×5（或更大）的产品网格，手工操作既浪费时间。  
@@ -202,8 +198,3 @@ Row5     5    10    15    20    25
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Aspose.Cells .NET Tutorial: How to Create and Modify Excel Workbooks Easily](/cells/english/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
 - [How to Create and Style Named Ranges in Excel Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Excel에서 명명된 범위를 만들고 중복 이름을 감지하기
 url: /ko/java/range-management/create-a-named-range-and-detect-duplicate-name-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 명명된 범위를 만들고 중복 이름을 감지하기
 
 Excel 통합 문서에서 **명명된 범위**를 생성하고 이름 충돌을 방지하고 싶다면, 이 가이드는 Aspose.Cells for Java를 사용하여 정확히 어떻게 수행하는지 보여줍니다. **명명된 범위 추가**, **Excel 테이블 생성**, **테이블 이름 설정**, 그리고 **중복 이름** 오류 감지를 하나의 자체 포함 예제로 배울 수 있습니다.
@@ -218,8 +214,3 @@ Happy coding!
 - [Excel Aspose Cells Java에서 스타일 명명된 범위 만들기](/cells/hindi/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Excel Aspose Cells Java에서 스타일 명명된 범위 만들기](/cells/german/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Excel Aspose Cells Java에서 스타일 명명된 범위 만들기](/cells/french/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

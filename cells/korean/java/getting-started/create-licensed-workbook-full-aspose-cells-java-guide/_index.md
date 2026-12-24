@@ -21,10 +21,6 @@ title: 라이선스가 적용된 워크북 만들기 – 전체 Aspose.Cells Jav
 url: /ko/java/getting-started/create-licensed-workbook-full-aspose-cells-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 라이선스가 적용된 워크북 만들기 – 전체 Aspose.Cells Java 가이드
 
 라이선스 오류에 걸리지 않고 **create licensed workbook**을(를) 만드는 방법이 궁금했나요? 당신만 그런 것이 아닙니다—많은 개발자들이 Aspose.Cells를 처음 접할 때 이 장벽에 부딪힙니다. 좋은 소식은? 해결 방법은 간단하며, 이 가이드는 단계별로 안내합니다.
@@ -213,8 +209,3 @@ public class LicenseChecker {
 - 대용량 데이터 작업 – 템플릿 작성을 위해 `WorkbookDesigner`를 사용합니다.
 
 자유롭게 실험해 보시고, 문제가 발생하면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

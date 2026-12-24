@@ -20,10 +20,6 @@ title: ExcelファイルをC#で読み込む – 行を削除し、特定の行�
 url: /ja/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ファイルの読み込み C# – 行の削除と特定行の除去方法
 
 **load Excel file C#** が必要で、不要な行を削除したいことはありませんか？データダンプをクリーンアップしたり、クライアントにワークブックを渡す前に特定の行を消す必要があるテンプレートを扱っているかもしれません。どちらの場合でも問題は同じです。ディスク上にある `.xlsx` を .NET で開き、**delete rows** を行い、隠れたテーブルや ListObject を壊さないようにしたいのです。
@@ -211,8 +207,3 @@ We’ve walked through a practical scenario of **load excel file c#**, demonstra
 Give it a try on a real dataset—maybe clean up a sales report or strip out test rows from a template. Once you’re comfortable, experiment with conditional deletions and table‑aware operations. The API is robust enough for both simple scripts and enterprise‑grade batch processors.
 
 Happy coding, and feel free to drop a comment if you hit any snags!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

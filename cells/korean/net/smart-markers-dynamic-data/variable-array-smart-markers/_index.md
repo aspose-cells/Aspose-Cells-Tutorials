@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스마트 마커 Aspose.Cells를 사용하여 변수 배열 구현
 
 ## 소개
@@ -94,12 +88,3 @@ Aspose.Cells는 개발자가 .NET 애플리케이션에서 Excel 파일을 만�
 지원은 다음에서 찾을 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9), 커뮤니티와 직원이 귀하의 질문에 답변해 드릴 수 있습니다.
 ### Aspose.Cells에 대한 무료 체험판이 있나요?  
 네, Aspose.Cells의 평가판을 다운로드하여 무료로 사용해 보세요! [여기에서 다운로드하세요](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

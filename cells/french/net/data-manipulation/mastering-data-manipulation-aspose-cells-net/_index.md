@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la manipulation des données avec Aspose.Cells .NET : Exportation de classeurs et de tables de données avec mise en forme
 
 ## Introduction
@@ -248,11 +241,3 @@ Prêt à approfondir ? Essayez d'implémenter ces solutions dans vos projets et
 
 - **Documentation**: [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Télécharger**: [Aspose.Cells publie](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

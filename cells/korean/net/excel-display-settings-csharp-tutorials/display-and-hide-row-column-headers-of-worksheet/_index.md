@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트의 행 열 머리글 표시 및 숨기기
 
 ## 소개
@@ -133,11 +127,3 @@ Aspose.Cells는 Excel 스프레드시트를 관리하기 위한 강력한 .NET �
 
 ### Aspose.Cells에 대한 임시 라이선스를 어떻게 받을 수 있나요?  
 평가 목적으로 임시 라이센스를 신청할 수 있습니다. [이 링크](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

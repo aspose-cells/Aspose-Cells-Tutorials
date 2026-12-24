@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Başlık: Aspose.Cells Java ile Sayfa Kaldırmada Ustalaşma: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -195,11 +188,3 @@ Artık Aspose.Cells for Java kullanarak bir çalışma sayfasını adıyla nası
 - **Destek Forumu:** [Aspose Desteği](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzu takip ederek, Java'da Aspose.Cells'i kullanarak Excel sayfalarını verimli bir şekilde yönetmek için iyi bir donanıma sahip olacaksınız. Bugün uygulamaya başlayın ve projelerinizi nasıl geliştirebileceğini görün!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

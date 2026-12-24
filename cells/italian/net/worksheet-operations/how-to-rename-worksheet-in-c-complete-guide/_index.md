@@ -32,10 +32,6 @@ title: Come rinominare un foglio di lavoro in C# – Guida completa
 url: /it/net/worksheet-operations/how-to-rename-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come rinominare un foglio di lavoro in C# – Guida completa
 
 Ti sei mai chiesto **come rinominare un foglio di lavoro** programmaticamente senza aprire Excel? Non sei il solo. Molti sviluppatori hanno bisogno di generare report al volo, e la prima domanda è come rinominare il foglio di lavoro in qualcosa di significativo come “Report”. In questa guida percorreremo un esempio completo, eseguibile, che mostra come rinominare un foglio di lavoro, oltre a qualche trucco extra come creare una cartella di lavoro Excel, impostare il nome del foglio e persino creare un foglio di report riutilizzabile in seguito.
@@ -229,8 +225,3 @@ Se hai incontrato problemi—ad esempio un errore “nome foglio non valido” o
 - [Come dividere i riquadri di un foglio di lavoro in Excel usando Aspose.Cells .NET per un'analisi dati avanzata](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Impostare i colori delle linguette dei fogli di lavoro in Excel usando Aspose.Cells .NET - Guida completa](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
 - [Come verificare la protezione con password di un foglio di lavoro in Excel usando Aspose.Cells per .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

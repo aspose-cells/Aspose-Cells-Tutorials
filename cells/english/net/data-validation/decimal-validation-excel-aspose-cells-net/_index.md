@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Implement Decimal Validation in Excel Cells Using Aspose.Cells .NET
 
 ## Introduction
@@ -179,11 +172,3 @@ Next steps could include exploring more advanced features of Aspose.Cells or int
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Start implementing these techniques today to streamline your Excel data management processes with Aspose.Cells for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: 'Aspose Cells Smart Markers: Gerar Excel a partir do modelo em C#'
 url: /pt/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Smart Markers: Gerar Excel a partir de Modelo em C#
 
 Já se perguntou como **aspose cells smart markers** podem transformar um simples objeto C# em uma pasta de trabalho Excel totalmente preenchida? Você não está sozinho. Quando você precisa *c# generate excel file* rapidamente—por exemplo, para um relatório mensal ou uma lista de funcionários—os smart markers são o ingrediente secreto que o salva de loops intermináveis e atribuições célula por célula.
@@ -294,8 +290,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Automatizar Pastas de Trabalho Excel com Aspose.Cells .NET: Utilizar Smart Markers para Processamento Eficiente de Dados](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Dominar Aspose.Cells .NET Smart Markers & Integração DataTable para Gerenciamento Eficiente de Dados no Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
 - [Dominar Aspose.Cells .NET Smart Markers para Integração de Dados no Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

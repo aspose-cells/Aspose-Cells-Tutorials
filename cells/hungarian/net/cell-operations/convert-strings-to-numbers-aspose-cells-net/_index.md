@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Karakterláncok számokká konvertálása Excelben az Aspose.Cells .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -147,11 +140,3 @@ A5: Az Aspose.Cells számos területi beállítást támogat; a helyes értelmez
 - **Támogatási fórum**: [Aspose támogató közösség](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével most már hatékonyan kezelheti a karakterlánc-szám konverziókat az Aspose.Cells for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

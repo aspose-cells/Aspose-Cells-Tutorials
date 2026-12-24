@@ -75,10 +75,6 @@ url: /de/java/advanced-features/add-slicers-excel-aspose-cells-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen Slicer zu Excel mit Aspose.Cells für Java hinzufügt
 
 ## Einleitung
@@ -277,14 +273,6 @@ Aspose.Cells kann **über 100 Eingabe‑ und Ausgabeformate** verarbeiten und me
 **Getestet mit:** Aspose.Cells 25.3 für Java  
 **Autor:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.cells.*;
 
@@ -362,11 +350,3 @@ public class SaveExcelWorkbookWithSlicer {
 - [Excel-Arbeitsmappen und Slicer mit Aspose.Cells für Java verwalten: Ein umfassender Leitfaden](/cells/java/workbook-operations/manage-excel-workbooks-aspose-cells-java/)
 - [Pivot-Tabellen in Excel mit Aspose.Cells für Java meistern: Ein umfassender Leitfaden zur Datenanalyse](/cells/java/data-analysis/excel-pivot-tables-aspose-cells-java-tutorial/)
 - [Wie man Daten beim Laden von Excel-Arbeitsmappen mit Aspose.Cells in Java effizient filtert](/cells/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beheers de afdrukopties voor Excel-opmerkingen in Java met Aspose.Cells: een complete gids
 
 ## Invoering
@@ -199,11 +192,3 @@ A5: Ondersteunt een groot aantal formaten, waaronder XLS en XLSX, wat veelzijdig
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Krijg vandaag nog de kunst van het afdrukken van Excel-opmerkingen onder de knie met Aspose.Cells Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 사용자 정의 글꼴로 스프레드시트 렌더링: 완전한 가이드
 
 ## 소개
@@ -157,11 +150,3 @@ ws.Cells.SetRowHeight(3, 60);   // 네 번째 행 높이를 설정합니다.
 - **무료 체험**: [Aspose 무료 다운로드](https://releases.aspose.com/cells/net/)
 - **임시 면허**: [임시 면허증을 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

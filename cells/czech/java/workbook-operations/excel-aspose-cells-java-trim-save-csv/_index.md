@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Oříznutí a uložení souborů Excelu jako CSV pomocí Aspose.Cells v Javě
 
 dnešním datově orientovaném prostředí je efektivní správa a transformace souborů aplikace Excel do formátu CSV nezbytná pro bezproblémové zpracování a integraci dat. Tento tutoriál vás provede používáním knihovny Aspose.Cells v Javě k načtení sešitu aplikace Excel, oříznutí nepotřebných prázdných řádků a sloupců a jeho uložení jako souboru CSV, a to vše bez kompromisů v oblasti výkonu nebo přesnosti.
@@ -154,11 +147,3 @@ Pro další zkoumání zvažte ponoření se do pokročilejších funkcí, kter�
 - [Stáhnout zkušební verzi zdarma](https://releases.aspose.com/cells/java/)
 - [Získání dočasné licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Kitabına Kimlikli Özel XML Parçaları Ekle
 
 ## giriiş
@@ -113,12 +107,3 @@ Kesinlikle! İhtiyacınız olduğu kadar çok özel XML parçası ekleyebilirsin
 Kimlikleri bilmiyorsanız, döngüye girebilirsiniz `CustomXmlParts` Mevcut parçaları ve bunların kimliklerini görebilmenizi, bunları tanımlamanızı ve bunlara erişmenizi kolaylaştırır.
 ### Aspose.Cells için daha fazla kaynak veya desteği nerede bulabilirim?  
 Şunu kontrol edebilirsiniz: [belgeleme](https://reference.aspose.com/cells/net/) Ayrıntılı rehberlik için veya şu adresi ziyaret edin: [destek forumu](https://forum.aspose.com/c/cells/9) Topluluk yardımı için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

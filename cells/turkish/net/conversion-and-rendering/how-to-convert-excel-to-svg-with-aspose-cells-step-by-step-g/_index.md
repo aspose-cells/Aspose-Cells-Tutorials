@@ -54,10 +54,6 @@ title: Aspose.Cells ile Excel'i SVG'ye Dönüştürme – Adım Adım Rehber
 url: /tr/net/conversion-and-rendering/how-to-convert-excel-to-svg-with-aspose-cells-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i SVG'ye Aspose.Cells ile Dönüştürme – adım adım kılavuz
 
 Eğer **convert Excel to SVG** ihtiyacınız varsa, bu kılavuz Aspose.Cells kullanarak bir Excel çalışma sayfasını SVG görüntüsü olarak nasıl dışa aktaracağınızı tam olarak gösterir. Excel dosyasını SVG olarak kaydeden eksiksiz, çalıştırılabilir bir örnek görecek ve her ayarın neden önemli olduğunu öğreneceksiniz.
@@ -301,8 +297,3 @@ Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan ve yakından
 - [Aspose.Cells Java ile Excel Sayfalarını SVG'ye Dönüştürme: Kapsamlı Bir Rehber](/cells/english/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
 - [Aspose.Cells for .NET ile Excel'i SVG'ye Dönüştürme: Adım Adım Rehber](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [Aspose.Cells Java ile Excel Grafiklerini SVG'ye Dönüştürme](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

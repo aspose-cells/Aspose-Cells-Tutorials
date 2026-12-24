@@ -36,10 +36,6 @@ title: Jak zkopírovat kontingenční tabulku v Javě pomocí Aspose.Cells
 url: /cs/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zkopírovat kontingenční tabulku v Javě pomocí Aspose.Cells
 
 Pokud potřebujete **kopírovat kontingenční tabulku** z jednoho sešitu do druhého, tento návod vám přesně ukáže, jak to provést v Javě. Ať už budujete reportingový engine nebo migrujete data, uvidíte spolehlivý způsob, jak zachovat cache, pole a formátování kontingenční tabulky.
@@ -188,8 +184,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak kopírovat rozsah a zachovat kontingenční tabulku v Javě](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
 - [Jak kopírovat kontingenční tabulku mezi listy v Javě](/cells/english/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
 - [Jak kopírovat kontingenční tabulku do nového sešitu v Javě](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

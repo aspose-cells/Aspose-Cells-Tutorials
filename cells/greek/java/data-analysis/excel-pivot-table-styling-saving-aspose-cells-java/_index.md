@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αυτοματοποιήστε τη μορφοποίηση και την αποθήκευση Συγκεντρωτικού Πίνακα Excel με το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -207,11 +200,3 @@ workbook.save(outDir + "/FPTCells_out.xlsx");
 ## Πόροι
 - [Τεκμηρίωση Java για το Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Λήψη Aspose.Cells για Java](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

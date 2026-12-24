@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo implementar Aspose.Cells .NET para la vista previa de impresión en libros y hojas de cálculo de Excel
 
 ## Introducción
@@ -166,11 +159,3 @@ Hemos explicado cómo implementar vistas previas de impresión tanto en libros c
 - [Prueba gratuita](https://releases.aspose.com/cells/net/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

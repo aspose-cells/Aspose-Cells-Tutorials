@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod Excelu do TIFF pomocí Aspose.Cells pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -145,11 +138,3 @@ Jste připraveni to uvést do praxe? Další informace a podporu naleznete v ní
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Implementace tohoto řešení může výrazně rozšířit možnosti vašich .NET aplikací a zajistit vám robustní nástroj pro snadný převod sešitů aplikace Excel do obrázků TIFF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

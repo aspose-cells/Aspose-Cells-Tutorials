@@ -36,10 +36,6 @@ title: Πώς να περιορίσετε τα σημαντικά ψηφία σ�
 url: /el/java/formatting/how-to-limit-significant-digits-excel-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να περιορίσετε τα σημαντικά ψηφία στο Excel χρησιμοποιώντας Java
 
 Αν χρειάζεστε **να περιορίσετε τα σημαντικά ψηφία στο Excel** για ένα μεγάλο σύνολο δεδομένων, αυτός ο οδηγός σας παρουσιάζει μια πλήρη λύση. Θα δείτε πώς να στρογγυλοποιήσετε αριθμούς σε έναν σταθερό αριθμό σημαντικών ψηφίων, να διατηρήσετε τα φύλλα εργασίας σας τακτοποιημένα και να αποφύγετε σφάλματα υπολογισμών σε επόμενα στάδια.
@@ -238,8 +234,3 @@ System.out.println("Rounded value: " + testCell.getDoubleValue());
 - [How to Open an Excel File Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [How to Add Worksheets in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

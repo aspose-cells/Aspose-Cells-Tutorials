@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projekt VBA skoroszytu
 
 ## Wstęp
@@ -44,11 +38,3 @@ Dowiedz się, jak skutecznie kopiować VBA Macro User Form Designer w Aspose.Cel
 Dowiedz się, jak sprawdzić status ochrony projektu VBA w programie Excel przy użyciu Aspose.Cells dla .NET, od utworzenia do weryfikacji. Łatwy przewodnik z przykładami kodu.
 ### [Zabezpiecz hasłem projekt VBA skoroszytu programu Excel za pomocą Aspose.Cells](./password-protect-vba-project/)
 Łatwo zabezpiecz hasłem swój projekt VBA w programie Excel, korzystając z Aspose.Cells dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby zwiększyć bezpieczeństwo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

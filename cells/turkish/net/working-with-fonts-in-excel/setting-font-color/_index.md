@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Yazı Tipi Rengini Ayarlama
 
 ## giriiş
@@ -122,11 +116,3 @@ Kesinlikle! Aspose.Cells, .NET Core da dahil olmak üzere çeşitli çerçeveler
 Belgeler çok sayıda örnek ve kılavuz sunar. Şuraya göz atabilirsiniz [Burada](https://reference.aspose.com/cells/net/).
 ### Desteğe ihtiyacım olursa ne olur?  
 Sorunlarla karşılaşırsanız, şu adresi ziyaret edebilirsiniz: [Aspose destek forumu](https://forum.aspose.com/c/cells/9) yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

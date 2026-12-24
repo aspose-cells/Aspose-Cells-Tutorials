@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel में पेज ब्रेक जोड़ें: एक व्यापक गाइड
 
 डेटा प्रबंधन और रिपोर्टिंग के क्षेत्र में, जानकारी को स्पष्ट रूप से प्रस्तुत करना महत्वपूर्ण है। अक्सर, अगर ठीक से फ़ॉर्मेट न किया जाए तो लंबी स्प्रेडशीट बोझिल हो सकती हैं। यह ट्यूटोरियल इस चुनौती का समाधान करके दिखाता है कि एक्सेल फ़ाइलों में क्षैतिज और ऊर्ध्वाधर दोनों पेज ब्रेक को कुशलतापूर्वक जोड़ने के लिए जावा के लिए Aspose.Cells का उपयोग कैसे करें।
@@ -181,12 +174,3 @@ Aspose.Cells for Java की पेज ब्रेक सुविधाओं 
 - [सहायता](https://forum.aspose.com/c/cells/9)
 
 इस व्यापक गाइड का पालन करके, आप अपने एक्सेल-संबंधित प्रोजेक्ट्स में जावा के लिए Aspose.Cells की शक्ति का लाभ उठाने के लिए अच्छी तरह से तैयार हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

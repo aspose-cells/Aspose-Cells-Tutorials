@@ -23,10 +23,6 @@ title: Créer un classeur sous licence – Guide complet Aspose.Cells Java
 url: /fr/java/getting-started/create-licensed-workbook-full-aspose-cells-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur sous licence – Guide complet Aspose.Cells Java
 
 Vous vous êtes déjà demandé comment **créer un classeur sous licence** sans rencontrer d’erreurs de licence ? Vous n'êtes pas le seul—de nombreux développeurs se heurtent à ce problème lorsqu'ils utilisent Aspose.Cells pour la première fois. Bonne nouvelle ? La solution est simple, et ce guide vous l'expliquera étape par étape.
@@ -215,8 +211,3 @@ Ensuite, vous pourriez vouloir explorer :
 - Gestion de grands ensembles de données – utilisez `WorkbookDesigner` pour le templating.
 
 N’hésitez pas à expérimenter, et si vous rencontrez des problèmes, laissez un commentaire ci‑dessous. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

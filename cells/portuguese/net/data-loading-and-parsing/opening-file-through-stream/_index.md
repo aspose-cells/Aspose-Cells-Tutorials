@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abrindo arquivo através do fluxo
 
 ## Introdução
@@ -78,11 +72,3 @@ Você pode encontrar suporte e ajuda da comunidade no [Fórum Aspose](https://fo
 Com certeza! Você pode conferir o [teste gratuito](https://releases.aspose.com/) para ver se atende às suas necessidades.
 ### Como posso comprar o Aspose.Cells?
 Você pode comprar Aspose.Cells diretamente do [link de compra](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

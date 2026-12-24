@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přizpůsobení stylů kontingenčních tabulek
-
 
 Kontingenční tabulky jsou výkonné nástroje pro shrnování a analýzu dat v tabulkovém procesoru. S rozhraním Aspose.Cells for Java API můžete nejen vytvářet kontingenční tabulky, ale také upravovat jejich styly, aby byla prezentace dat vizuálně přitažlivá. V tomto podrobném návodu vám ukážeme, jak toho dosáhnout, s příklady zdrojového kódu.
 
@@ -89,11 +82,3 @@ workbook.save("output.xlsx");
    Dokumentaci k API si můžete prohlédnout na adrese [Reference Aspose.Cells pro Java API](https://reference.aspose.com/cells/java/) pro podrobné informace.
 
 Nyní máte znalosti pro vytváření a úpravu stylů kontingenčních tabulek v Aspose.Cells pro Javu. Prozkoumejte dále a udělejte ze svých datových prezentací skutečně výjimečné výsledky!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

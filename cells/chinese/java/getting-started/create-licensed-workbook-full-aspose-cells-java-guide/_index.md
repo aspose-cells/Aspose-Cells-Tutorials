@@ -21,10 +21,6 @@ title: 创建已授权工作簿 – 完整的 Aspose.Cells Java 指南
 url: /zh/java/getting-started/create-licensed-workbook-full-aspose-cells-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建已授权工作簿 – 完整 Aspose.Cells Java 指南
 
 有没有想过如何 **创建已授权工作簿** 而不碰到授权错误？你并不是唯一的——很多开发者在第一次使用 Aspose.Cells 时都会遇到这个障碍。好消息是？解决办法很直接，本指南将一步步带你完成整个过程。
@@ -213,8 +209,3 @@ public class LicenseChecker {
 - 处理大数据集——使用 `WorkbookDesigner` 进行模板化。
 
 尽情实验吧，如有任何问题，欢迎在下方留言。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

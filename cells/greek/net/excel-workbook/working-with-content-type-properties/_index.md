@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εργασία με ιδιότητες τύπου περιεχομένου
 
 ## Εισαγωγή
@@ -129,11 +123,3 @@ Console.WriteLine("WorkingWithContentTypeProperties executed successfully.");
 
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση;
 Για πιο λεπτομερείς οδηγίες, ανατρέξτε στο [Τεκμηρίωση Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

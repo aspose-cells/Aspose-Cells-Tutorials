@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm nổi bật các phạm vi giao nhau trong Excel bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -166,11 +159,3 @@ Bây giờ bạn đã thành thạo cách phát hiện và làm nổi bật các
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Bây giờ, đến lượt bạn triển khai giải pháp này và nâng cao khả năng quản lý bảng tính Excel của mình với Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

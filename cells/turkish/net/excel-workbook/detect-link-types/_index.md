@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bağlantı Türlerini Algıla
 
 ## giriiş
@@ -153,11 +147,3 @@ Excel dosyalarınızda dahili, harici, e-posta ve hatta diğer belgelere bağlan
 
 ### Aspose.Cells için desteği nereden alabilirim?  
 Destek için Aspose forumuna göz atın [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

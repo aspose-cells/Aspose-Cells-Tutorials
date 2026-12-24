@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Yazı Tipi Boyutunu Değiştirme
 
 ## giriiş
@@ -123,11 +117,3 @@ Kesinlikle! Yardım ve desteği şu adreste bulabilirsiniz: [Aspose forumu](http
 XLS, XLSX, CSV ve diğerleri dahil olmak üzere çeşitli formatlarda kaydedebilirsiniz.
 ### Aspose.Cells'i nereden satın alabilirim?
 Lisansı şuradan satın alabilirsiniz: [satın alma sayfası](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

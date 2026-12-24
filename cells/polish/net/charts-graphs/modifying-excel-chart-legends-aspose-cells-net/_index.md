@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Modyfikowanie legend wykresów programu Excel za pomocą Aspose.Cells dla platformy .NET
 ## Kompleksowy przewodnik
 Odblokuj możliwość łatwego modyfikowania legend wykresów Excela dzięki Aspose.Cells dla .NET. Ten kompleksowy przewodnik przeprowadzi Cię przez ładowanie istniejącego skoroszytu, dostęp do określonych wykresów i arkuszy, zmianę właściwości legendy i zapisywanie zmian. Dowiedz się, jak udoskonalić swoje umiejętności wizualizacji danych w Javie, korzystając z tej solidnej biblioteki.
@@ -160,11 +153,3 @@ Więcej informacji i zasobów znajdziesz na stronie:
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 
 Miłego kodowania i ciesz się udoskonalaniem swoich plików Excel dzięki Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

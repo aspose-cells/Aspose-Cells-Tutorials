@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать AutoFilter «Begins With» с помощью Aspose.Cells Java
 
 ## Введение
@@ -187,11 +180,3 @@ workbook.save(outDir + "outSourceSampleCountryNames.xlsx");
 - **Поддерживать:** [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 С этим руководством вы хорошо подготовлены к использованию Aspose.Cells в своих приложениях Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

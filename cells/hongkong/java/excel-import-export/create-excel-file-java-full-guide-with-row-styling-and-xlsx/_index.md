@@ -47,10 +47,6 @@ title: Java 建立 Excel 檔案 – 完整指南：列樣式與 XLSX 匯出
 url: /zh-hant/java/excel-import-export/create-excel-file-java-full-guide-with-row-styling-and-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中建立 Excel 檔案 – 完整指南與列樣式設定及 XLSX 匯出
 
 有沒有想過要 **create excel file java**，而且一開始就看起來很精緻？你並不孤單——開發者常常需要一個快速的方法，將表格資料轉換成格式良好的試算表，而不必手動開啟 Excel。在本教學中，我們將完整示範一個解決方案：從 `DataTable` 取得資料、套用 **alternating row shading excel**，最後 **save workbook as xlsx**。完成後，你將擁有一段可重複使用的程式碼，隨時可以放入任何 Java 專案中。
@@ -249,8 +245,3 @@ fc.setStyle(conditionStyle);
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Set Excel Row Heights Using Aspose.Cells for Java - A Complete Guide](/cells/english/java/formatting/mastering-excel-row-heights-aspose-cells-java/)
 - [How to Create Excel File Java and Style It with Aspose.Cells](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

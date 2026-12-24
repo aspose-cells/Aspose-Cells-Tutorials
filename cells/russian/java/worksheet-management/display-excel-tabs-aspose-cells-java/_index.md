@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Управление видимостью вкладок Excel с помощью Aspose.Cells в Java
 
 ## Введение
@@ -145,12 +138,3 @@ System.out.println("Tabs are now displayed, please check the output file.");
 - [Поддерживать](https://forum.aspose.com/c/cells/9)
 
 Начните свой путь к освоению работы с вкладками Excel с помощью Aspose.Cells для Java и получите полный контроль над тем, как вы управляете и представляете свои данные!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

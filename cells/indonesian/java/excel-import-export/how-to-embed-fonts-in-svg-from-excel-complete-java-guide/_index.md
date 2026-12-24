@@ -62,10 +62,6 @@ title: Cara Menyematkan Font dalam SVG dari Excel – Panduan Java Lengkap
 url: /id/java/excel-import-export/how-to-embed-fonts-in-svg-from-excel-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyematkan Font dalam SVG dari Excel – Panduan Lengkap Java
 
 Cara menyematkan font dalam SVG dari workbook Excel adalah pertanyaan yang sering muncul di kalangan pengembang yang membutuhkan grafik tajam dan dapat diskalakan untuk web. Baik Anda mengubah dasbor penjualan menjadi ilustrasi vektor atau sekadar ingin grafik berbasis Excel terlihat persis sama di browser, memastikan font yang tepat sangat penting. Pada tutorial ini kami akan membahas **ekspor Excel ke SVG** sambil memastikan setiap glyph tetap disematkan, sehingga file akhir benar‑benar mandiri.
@@ -231,14 +227,8 @@ public class ExcelToSvg {
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Convert Excel to SVG Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [Convert Excel Sheets to SVG using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

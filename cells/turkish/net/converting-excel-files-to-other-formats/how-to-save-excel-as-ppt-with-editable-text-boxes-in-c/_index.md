@@ -56,10 +56,6 @@ title: C#'ta düzenlenebilir metin kutularıyla Excel'i PPT olarak kaydetme
 url: /tr/net/converting-excel-files-to-other-formats/how-to-save-excel-as-ppt-with-editable-text-boxes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i PPT olarak kaydetme ve düzenlenebilir metin kutularını C# ile koruma
 
 Eğer **Excel'i PPT olarak kaydetmeniz** ve her metin kutusu ile şekli düzenlenebilir tutmanız gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Aspose.Cells for .NET kullanarak birkaç satır kodla **Excel'i PowerPoint'e dönüştürebilir** ve özgün düzeni koruyarak ortaya çıkan sunumun PowerPoint'te nesneleri kaybetmeden düzenlenebilmesini sağlayabilirsiniz.
@@ -212,8 +208,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Aspose.Cells for .NET Kullanarak Excel'i PowerPoint'e Dönüştürme: Tam Kılavuz](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Aspose.Cells .NET ile Excel'de Metin Kutuları Ekleme ve Erişme | Adım Adım Kılavuz](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [Aspose.Cells .NET Kullanarak Excel Sayfalarını Görüntülere Dönüştürme (Adım Adım Kılavuz)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

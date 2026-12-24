@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシート印刷用の用紙の幅と高さを取得する
 
 ## 導入
@@ -91,12 +85,3 @@ Aspose.Cellsには試用版があり、機能をお試しいただけます。�
 Aspose.Cells は、A2、A3、A4、レターなど、さまざまな用紙サイズをサポートしています。
 ### Aspose.Cells に関するその他のリソースやサポートはどこで入手できますか?
 確認するには [Asposeフォーラム](https://forum.aspose.com/c/cells/9) コミュニティの支援と [ドキュメント](https://reference.aspose.com/cells/net/) チュートリアルと参考資料。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

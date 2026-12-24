@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc bảng tính số theo chương trình trong .NET
 
 ## Giới thiệu
@@ -89,11 +83,3 @@ Aspose.Cells cung cấp bản dùng thử miễn phí, nhưng bạn sẽ cần g
 Hãy đảm bảo bạn đang sử dụng đúng tùy chọn tải và đường dẫn tệp là chính xác. Để được hỗ trợ thêm, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
 ### Làm thế nào tôi có thể nhận được giấy phép tạm thời cho Aspose.Cells?  
 Bạn có thể nộp đơn xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

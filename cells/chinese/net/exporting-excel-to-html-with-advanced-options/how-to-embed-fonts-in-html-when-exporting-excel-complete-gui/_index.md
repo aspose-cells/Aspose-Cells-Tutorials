@@ -23,10 +23,6 @@ title: 在导出 Excel 时如何在 HTML 中嵌入字体 – 完整指南
 url: /zh/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-exporting-excel-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在导出 Excel 时如何将字体嵌入 HTML – 完整指南
 
 有没有想过在将 Excel 工作簿转换为网页时 **如何在 HTML 中嵌入字体**？你并不是唯一有此疑问的人。许多开发者会遇到这样的问题：生成的 HTML 在本机上显示正常，但在浏览器中却使用通用的回退字体。好消息是？只需几行 C# 代码和正确的保存选项，就可以将 Excel 中设计的精确排版一起发布。
@@ -192,8 +188,3 @@ Console.WriteLine($"Workbook exported with embedded fonts to: {outputPath}");
 **答：** 可以。将 `htmlOptions.ExportToSingleFile = false`，Aspose.Cells 会生成包含独立 CSS 和字体文件的文件夹，某些团队更喜欢这种方式进行版本控制。
 
 **问：如果我需要嵌入
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Jak vložit písma do HTML při ukládání sešitu
 url: /cs/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit písma do HTML při ukládání sešitu
 
 Pokud potřebujete **how to embed fonts in HTML** při exportu tabulky, tento tutoriál vám ukáže kompletní, připravené řešení. Ať už vytváříte portál pro reportování nebo klientskou analytickou aplikaci, vložení písem zajišťuje, že vykreslené HTML vypadá přesně jako originální sešit, bez ohledu na nainstalovaná písma u prohlížeče.
@@ -290,8 +286,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Embed Fonts in HTML – Complete C# Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [How to Export Excel to HTML – Step‑by‑Step Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [How to Embed Fonts in PDF – Save Workbook as PDF in C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

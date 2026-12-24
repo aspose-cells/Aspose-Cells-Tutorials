@@ -20,10 +20,6 @@ title: 如何在 C# 中创建数据透视表 – 使用 Aspose.Cells 的完整�
 url: /zh/net/creating-and-configuring-pivot-tables/how-to-create-pivot-in-c-full-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中创建数据透视表 – 完整 Aspose.Cells 教程
 
 是否曾想过在 C# 中 **如何创建数据透视表** 而不必与 COM 互操作纠缠？你并非唯一有此需求的人。在许多数据驱动的应用中，我们需要一种快速方式将原始销售数据转化为整洁的汇总，而 Aspose.Cells 让这变得轻而易举。  
@@ -245,8 +241,3 @@ class PivotRefreshTutorial
 ## 总结
 
 我们已经介绍了使用 Aspose.Cells 以编程方式 **创建数据透视表**、**添加数据**、**启用刷新**，以及最终 **将工作簿保存为 xlsx** 的方法。代码
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cellen vergrendelen in Excel met Aspose.Cells voor Java
 Benut de mogelijkheden van veilig gegevensbeheer door te leren cellen in een Excel-werkmap te vergrendelen met Aspose.Cells voor Java. Deze uitgebreide handleiding behandelt alles, van het instellen van uw omgeving tot het implementeren van celbeveiliging.
 
@@ -161,12 +154,3 @@ A5: Gebruik streamingfuncties en verwerk gegevens in delen om het geheugengebrui
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Zet de volgende stap in uw gegevensbeheer met Aspose.Cells voor Java en begin vandaag nog met de implementatie van deze krachtige functies!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

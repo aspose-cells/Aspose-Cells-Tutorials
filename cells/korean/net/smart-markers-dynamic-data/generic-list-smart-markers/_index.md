@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스마트 마커 Aspose.Cells에서 일반 목록 사용
 
 ## 소개
@@ -170,12 +164,3 @@ Aspose.Cells는 Microsoft Excel을 설치하지 않고도 Excel 파일을 만들
 스마트 마커는 Aspose.Cells에서 처리될 때 실제 데이터로 대체되는 Excel 템플릿의 플레이스홀더입니다.
 ### Aspose.Cells는 대규모 데이터 세트에 적합합니까?
 물론입니다! Aspose.Cells는 성능에 최적화되어 있어 대용량 데이터 세트를 효율적으로 처리할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

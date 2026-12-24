@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 範囲全体のアドレス、セル数、オフセットを取得する
 
 ## 導入
@@ -130,11 +124,3 @@ Aspose.Cells for .NETは、.NETアプリケーションでExcelファイルを�
 確認するには [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/net/) 詳細なガイドと API リファレンスについては、こちらをご覧ください。
 ### Aspose.Cells のサポートを受けるにはどうすればよいですか?  
 サポートやお問い合わせについては、 [Asposeフォーラム](https://forum.aspose.com/c/cells/9) コミュニティとサポート チームからのサポートを受けることができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

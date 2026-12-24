@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här uppdaterar du Power Query-formler i Excel med Aspose.Cells .NET
 
 ### Introduktion
@@ -189,11 +182,3 @@ Försök att implementera dessa tekniker i dina projekt för att effektivisera d
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här handledningen är du nu rustad att utnyttja kraften i Aspose.Cells för .NET för att uppdatera Power Query-formler. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

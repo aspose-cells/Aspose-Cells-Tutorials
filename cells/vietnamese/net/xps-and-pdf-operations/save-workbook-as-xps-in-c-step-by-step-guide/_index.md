@@ -45,10 +45,6 @@ title: Lưu Workbook dưới dạng XPS trong C# – Hướng dẫn chi tiết t
 url: /vi/net/xps-and-pdf-operations/save-workbook-as-xps-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Workbook dưới dạng XPS trong C# – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ **lưu workbook dưới dạng XPS** mà gặp khó khăn vì tài liệu không rõ ràng? Bạn không phải là người duy nhất. Dù bạn cần một phiên bản XPS có thể in được cho báo cáo tài chính hay chỉ đang thử nghiệm các định dạng dựa trên vector, việc chuyển một workbook Excel thành tài liệu XPS thực sự rất đơn giản—khi bạn biết các lời gọi API đúng.
@@ -256,8 +252,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ đến các kỹ thuật �
 - [Export Excel to XPS with Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-xps/)
 - [Export Excel Xps Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [Export Excel Xps Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-xps-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: 从模板创建 Excel – 添加数据、图片，保存为 XLSX
 url: /zh/net/templates-reporting/create-excel-from-template-add-data-image-save-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从模板创建 Excel – 完整 C# 指南
 
 需要在 C# 中**从模板创建 Excel**吗？你并不孤单——许多开发者在自动化报表、发票或仪表盘时都会遇到同样的难题。在本教程中，我们将手把手、端到端地演示如何加载模板、**向 Excel 添加数据**、将**图片插入 Excel**，以及最终**将工作簿保存为 XLSX**，以便将文件发送给用户或下游系统。
@@ -96,15 +92,8 @@ Worksheet sheet = workbook.Worksheets[0];
 
 有了内存中的工作簿，接下来合乎逻辑的步骤是**向 Excel 添加数据**。假设你有一组销售数据，需要放入从单元格 `A2` 开始的表格中。下面是一种简洁的实现方式：
 
-
-
 ## 相关教程
 
 - [如何使用 Aspose.Cells for .NET 将图片插入 Excel：分步指南](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [使用 Aspose.Cells .NET 创建带图表的 Excel 工作簿 | 分步指南](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [在 ASP.NET 中使用 Aspose.Cells 创建并保存 Excel 工作簿为 PDF](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

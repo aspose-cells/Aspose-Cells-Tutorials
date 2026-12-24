@@ -47,10 +47,6 @@ title: Aspose Cells GridJs 教學 – 使用延遲載入將 Excel 資料匯出�
 url: /zh-hant/python/import-and-export/aspose-cells-gridjs-tutorial-export-excel-data-to-json-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells GridJs 教學 – 使用延遲載入匯出 Excel 資料 JSON
 
 有沒有想過要如何在不讓瀏覽器當機的情況下，從龐大的試算表 **export Excel data JSON**？在本篇 Aspose Cells GridJs 教學中，我們將一步步示範完整、可直接執行的解決方案，讓你透過 **export worksheet to JSON** 的延遲載入方式，只在需要時取得所需的列。
@@ -260,8 +256,3 @@ grid_options.ExportFormulas = True
 - [Import JSON Data into Excel Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Load CSV & Export to JSON Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Export Excel Data Using Aspose.Cells .NET&#58; A Complete Guide for Seamless Data Export](/cells/english/net/import-export/export-excel-data-aspose-cells-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

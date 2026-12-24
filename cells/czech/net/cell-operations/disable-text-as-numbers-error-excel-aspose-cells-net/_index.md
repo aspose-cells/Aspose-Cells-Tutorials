@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zakázat kontrolu chyb „Text jako čísla“ v Excelu pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -175,12 +168,3 @@ A5: Navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) za po
 - **Bezplatná zkušební verze**Vyzkoušejte to s [Bezplatná zkušební licence](https://releases.aspose.com/cells/net/)
 
 Začněte implementovat Aspose.Cells pro .NET ještě dnes a zefektivnite své automatizované úlohy v Excelu!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

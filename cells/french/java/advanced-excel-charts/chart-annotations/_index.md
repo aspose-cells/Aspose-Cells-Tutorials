@@ -47,10 +47,6 @@ url: /fr/java/advanced-excel-charts/chart-annotations/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Annotations de graphiques
 
 ## Introduction aux annotations de graphiques avec Aspose.Cells for Java
@@ -197,11 +193,3 @@ Vous pouvez trouver plus de tutoriels et de documentation sur Aspose.Cells for J
 - [Créer un classeur et ajouter des graphiques avec Aspose.Cells for Java : guide complet](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Ajouter une zone de texte à un graphique Excel avec Aspose.Cells Java](/cells/java/charts-graphs/add-textbox-excel-chart-aspose-cells-java/)
 - [Personnaliser les étiquettes de données d’un graphique Excel avec Aspose.Cells for Java : guide étape par étape](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

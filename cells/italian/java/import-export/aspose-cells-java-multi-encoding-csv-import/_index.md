@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Caricamento di file CSV multi-codifica con Aspose.Cells Java
 ## Importazione ed esportazione
 ### Padroneggiare l'importazione dei dati: gestione fluida di file CSV multi-codificati con Aspose.Cells per Java
@@ -150,11 +143,3 @@ Prova a implementare questa soluzione oggi stesso e semplifica i tuoi processi d
 - **Supporto**: [Supporto del forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Intraprendi oggi stesso il tuo viaggio con Aspose.Cells e padroneggia l'arte di gestire dati complessi in modo efficiente!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

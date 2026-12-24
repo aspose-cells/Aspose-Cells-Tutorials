@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية التحقق من صحة كلمات مرور Excel باستخدام Aspose.Cells في Java
 
 **إطلاق العنان لقوة أمان Excel: إتقان Aspose.Cells Java**
@@ -183,11 +176,3 @@ A3: يمكنك اختيار ترخيص مؤقت لاستكشاف الميزات�
 - **يدعم**: https://forum.aspose.com/c/cells/9
 
 استكشف هذه الموارد لتعميق فهمك وتحسين تطبيقك لـ Aspose.Cells في مشاريع جافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

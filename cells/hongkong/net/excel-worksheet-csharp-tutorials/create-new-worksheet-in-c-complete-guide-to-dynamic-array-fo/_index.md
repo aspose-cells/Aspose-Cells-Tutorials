@@ -42,10 +42,6 @@ title: 在 C# 中建立新工作表 – 動態陣列公式完整指南
 url: /zh-hant/net/excel-worksheet-csharp-tutorials/create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立新工作表 – 動態陣列公式完整指南
 
 有沒有想過如何在 C# 中 **create new worksheet** 而不需要手動開啟 Excel？你並不是唯一有此需求的人。許多開發者需要即時產生報告、排序資料，並將結果以 .xlsx 檔案形式發送——全部由程式碼完成。  
@@ -244,8 +240,3 @@ A: 儲存工作簿後，再次載入並呼叫 `worksheet.Cells.ExportDataTableAs
 - [如何使用 Aspose.Cells for .NET 建立並儲存 Excel 工作簿為 ODS](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [在 ASP.NET 中使用 Aspose.Cells 建立並儲存 Excel 工作簿為 PDF](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [如何使用 Aspose.Cells for .NET 建立與樣式化 Excel 表格 | 步驟指南](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

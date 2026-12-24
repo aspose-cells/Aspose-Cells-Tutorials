@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 指定工作簿渲染的字体
 
 ## 介绍
@@ -99,11 +93,3 @@ Aspose.Cells for .NET 是一个功能强大的库，使开发人员能够处理 
 如果您没有指定字体文件夹或者文件夹不正确，则输出 PDF 可能无法正确呈现所需的字体。
 ### 我如何获得 Aspose.Cells 的支持？  
 您可以访问支持或询问问题 [Aspose 支持论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

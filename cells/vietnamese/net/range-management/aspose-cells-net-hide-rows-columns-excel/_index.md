@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách ẩn hàng và cột trong Excel bằng Aspose.Cells .NET
 
 Chào mừng bạn đến với hướng dẫn toàn diện này về cách sử dụng Aspose.Cells cho .NET để quản lý khả năng hiển thị của các hàng và cột trong bảng tính Excel. Nếu bạn cần kiểm soát chính xác cách hiển thị bảng tính của mình, hướng dẫn này hoàn hảo cho bạn. Chúng tôi sẽ trình bày cách thao tác hiệu quả các tệp Excel bằng Aspose.Cells.
@@ -172,11 +165,3 @@ Sẵn sàng thực hiện bước tiếp theo? Hãy triển khai các giải ph�
 - [Dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

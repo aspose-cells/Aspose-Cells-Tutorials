@@ -34,10 +34,6 @@ title: C#에서 wrapcols를 사용해 Excel 데이터 래핑하는 방법
 url: /ko/net/formatting-rows-and-columns-in-excel/how-to-use-wrapcols-in-c-to-wrap-data-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 wrapcols를 사용하여 Excel에서 데이터를 래핑하는 방법
 
 If you need to **how to use wrapcols** to reorganize a vertical list into multiple columns, this guide shows you the exact steps. You’ll also learn how to **calculate Excel formulas** so the result is stored in the file you save.
@@ -199,8 +195,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [C#에서 WRAPCOLS를 사용하여 Excel 배열 및 워크북 저장하기](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
 - [C#에서 WRAPCOLS로 Excel 워크북을 만들고 데이터를 분할하는 방법](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

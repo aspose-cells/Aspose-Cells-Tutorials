@@ -46,10 +46,6 @@ title: كيفية تصدير CSV من خلايا إكسل – دليل كامل
 url: /ar/java/excel-import-export/how-to-export-csv-from-excel-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير CSV من خلايا Excel – دليل شامل
 
 كيفية تصدير CSV من ورقة عمل Excel هي سؤال يظهر في كل مرة تحتاج فيها خط أنابيب البيانات إلى ملف مسطح. في هذا الدرس سنستعرض **how to export CSV** باستخدام Aspose.Cells for Java، وسنوضح أيضًا **how to set digits** حتى تحتفظ أرقامك بالدقة المطلوبة. سواء كنت تبحث عن **export excel data csv**، أو **export excel cells csv**، أو **export selected cells csv**، فإن الخطوات أدناه ستوصلك إلى الهدف دون أي مشاكل.
@@ -196,8 +192,3 @@ Bob,88.34,2023-01-16
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

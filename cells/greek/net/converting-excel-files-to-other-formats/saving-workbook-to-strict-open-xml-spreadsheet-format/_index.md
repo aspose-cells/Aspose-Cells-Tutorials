@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση βιβλίου εργασίας σε μορφή υπολογιστικού φύλλου Strict Open XML σε .NET
 
 ## Εισαγωγή
@@ -94,11 +88,3 @@ Console.WriteLine("SaveWorkbookToStrictOpenXMLSpreadsheetFormat executed success
 Εάν έχετε ερωτήσεις ή χρειάζεστε βοήθεια, μπορείτε να επισκεφθείτε το φόρουμ υποστήριξης [εδώ](https://forum.aspose.com/c/cells/9).
 ### Μπορώ να αποθηκεύσω το βιβλίο εργασίας σε διαφορετικές μορφές;
 Απολύτως! Το Aspose.Cells σάς επιτρέπει να αποθηκεύετε το βιβλίο εργασίας σας σε διάφορες μορφές όπως PDF, CSV και άλλες, ανάλογα με τις ανάγκες σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

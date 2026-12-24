@@ -47,10 +47,6 @@ title: Criar nova pasta de trabalho em C# – Copiar tabela dinâmica
 url: /pt/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Nova Pasta de Trabalho em C# – Copiar Tabela Dinâmica
 
 Já precisou **criar nova pasta de trabalho** em C# apenas para mover um trecho de dados que inclui uma **tabela dinâmica**? Você não está sozinho. Em muitos pipelines de relatórios você captura algumas linhas, talvez algumas colunas, e espera que a tabela dinâmica permaneça exatamente como estava — sem referências quebradas, sem cálculos ausentes.  
@@ -254,7 +250,6 @@ A: Use as sobrecargas de `CopyRows`/`CopyColumns` que aceitam um objeto `CopyOpt
 
 Acabamos de percorrer um cenário de **criar nova pasta de trabalho** que **copia tabela dinâmica**, **preserva tabela dinâmica** e **exporta intervalo selecionado** — tudo em puro C#
 
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
@@ -262,8 +257,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as
 - [Criar uma Nova Tabela Dinâmica Programaticamente em .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
 - [Como Alterar os Dados‑Fonte da Tabela Dinâmica Usando Aspose.Cells para .NET | Guia de Análise de Dados](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Como Gerenciar a Compatibilidade de Tabelas Dinâmicas do Excel com Aspose.Cells para .NET | Guia de Análise de Dados](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram méretének és pozíciójának módosítása
 
 ## Bevezetés
@@ -139,11 +133,3 @@ Támogatást találhatsz az erre a célra létrehozott [Támogatási fórum](htt
 
 ### Van ideiglenes jogosítvány?  
 Igen, szerezhetsz egy ideiglenes licencet az Aspose.Cells rövid távú kiértékelésére, amely elérhető [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

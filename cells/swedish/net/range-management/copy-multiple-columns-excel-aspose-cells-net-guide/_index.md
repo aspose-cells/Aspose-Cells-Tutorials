@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kopiera flera kolumner i Excel med Aspose.Cells .NET
 
 ## Introduktion
@@ -166,12 +159,3 @@ Genom att följa den här guiden har du lärt dig hur du effektivt kopierar kolu
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Utforska dessa resurser för att fördjupa din förståelse och förbättra dina applikationer med Aspose.Cells för .NET. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

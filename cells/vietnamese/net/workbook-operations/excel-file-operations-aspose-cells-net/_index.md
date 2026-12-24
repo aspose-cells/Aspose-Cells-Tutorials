@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ các thao tác trên tệp Excel với Aspose.Cells .NET: Mở, Truy cập, Sắp xếp và Lưu
 
 ## Giới thiệu
@@ -243,11 +236,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách mở, truy c�
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Bằng cách tích hợp Aspose.Cells vào các dự án .NET của bạn, bạn sẽ có được một bộ công cụ mạnh mẽ để quản lý tệp Excel, có thể cải thiện đáng kể năng suất và khả năng xử lý dữ liệu. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

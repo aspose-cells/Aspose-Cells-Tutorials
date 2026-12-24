@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-bladwijzers toevoegen met benoemde bestemmingen in Aspose.Cells
 
 ## Invoering
@@ -117,11 +111,3 @@ U kunt rechtstreeks bij hen een licentie kopen [aankooppagina](https://purchase.
 Het werkt met verschillende formaten, waaronder XLSX, XLS, CSV, PDF en nog veel meer.
 ### Waar kan ik hulp krijgen als ik problemen ondervind?
 Je kunt ondersteuning vinden in de [Aspose-forums](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

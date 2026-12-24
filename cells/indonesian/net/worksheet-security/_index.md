@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalap biztonság
 
 ## Bevezetés
@@ -78,11 +72,3 @@ Ebben a lépésről lépésre útmutatóban megtudhatja, hogyan adhat meg szerz�
 Pelajari cara menambahkan kata sandi untuk melindungi seluruh lembar kerja Excel menggunakan Aspose.Cells for .NET dalam panduan langkah demi langkah.
 
 ### [Cara mengunci baris header Excel dengan Aspose.Cells di C#](./how-to-lock-excel-header-row-with-aspose-cells-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

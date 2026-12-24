@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل Excel إلى MHTML في .NET
 
 ## مقدمة
@@ -119,11 +113,3 @@ MHTML (MIME HTML) هو تنسيق أرشفة صفحات الويب. يجمع ك�
 
 ### كيف أحصل على ترخيص مؤقت لـ Aspose.Cells؟
 يمكنك الحصول على ترخيص مؤقت عن طريق زيارة [هذا الرابط](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

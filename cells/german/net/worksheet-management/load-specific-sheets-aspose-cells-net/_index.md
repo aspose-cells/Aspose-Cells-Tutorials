@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So laden Sie bestimmte Blätter mit Aspose.Cells für .NET
 
 ## Einführung
@@ -175,12 +168,3 @@ Weitere Informationen und Ressourcen finden Sie unter:
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich noch heute auf die Reise zur Beherrschung von Aspose.Cells für .NET und schöpfen Sie das volle Potenzial der Excel-Datenmanipulation in Ihren Anwendungen aus!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

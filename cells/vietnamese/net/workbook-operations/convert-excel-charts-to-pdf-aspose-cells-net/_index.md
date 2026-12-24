@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi biểu đồ Excel sang PDF bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -190,12 +183,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách chuyển đ�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Bằng cách tận dụng Aspose.Cells cho .NET, bạn có thể tích hợp dữ liệu Excel vào ứng dụng của mình một cách liền mạch và chia sẻ dữ liệu đó ở các định dạng có thể truy cập phổ biến như PDF. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

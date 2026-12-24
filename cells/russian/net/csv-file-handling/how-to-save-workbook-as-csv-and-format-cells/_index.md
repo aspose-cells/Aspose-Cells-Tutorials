@@ -62,10 +62,6 @@ title: Как сохранить рабочую книгу в формате CSV
 url: /ru/net/csv-file-handling/how-to-save-workbook-as-csv-and-format-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить книгу в CSV и отформатировать ячейки
 
 Если вам нужно **save workbook as CSV**, сохраняя числовую точность, это руководство покажет, как это сделать. Мы также продемонстрируем, как **prepend apostrophe to cell** значения и **set CultureInfo ja-JP** для дат в японской эре, используя Aspose.Cells .NET.
@@ -268,8 +264,3 @@ class Program
 
 - [How to save workbook as CSV with precise formatting using Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
 - [How to export Excel workbook to CSV with Aspose.Cells in C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

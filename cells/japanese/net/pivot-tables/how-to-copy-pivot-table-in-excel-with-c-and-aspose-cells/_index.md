@@ -35,10 +35,6 @@ title: C# と Aspose.Cells を使用して Excel のピボットテーブルを�
 url: /ja/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と Aspose.Cells を使用して Excel でピボットテーブルをコピーする方法
 
 ワークブック間で **ピボットテーブルをコピー** する必要がある場合、このチュートリアルでは完全な実行可能なソリューションを示します。ソースファイルの読み込み、ピボットが含まれる範囲の定義、行（ピボット定義を含む）のコピー、結果の保存方法を正確に確認できます。レポートパイプラインの自動化やマイグレーションツールの構築など、以下の手順で数行の C# コードだけでピボットテーブルを複製できます。
@@ -251,8 +247,3 @@ class Program
 - [C# でピボットテーブルをコピー – 完全ステップバイステップガイド](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
 - [新しい Excel ブックの作成 – ピボットテーブルのコピーと複製](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Excel 行のコピー – 行を複製しながらピボットテーブルを保持](/cells/english/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

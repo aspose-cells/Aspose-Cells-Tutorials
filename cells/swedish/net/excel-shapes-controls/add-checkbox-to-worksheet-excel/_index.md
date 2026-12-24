@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till kryssruta i kalkylblad i Excel
 
 ## Introduktion
@@ -109,11 +103,3 @@ Ja, Aspose erbjuder en gratis testversion av Aspose.Cells. Du kan ladda ner den 
 Den fullständiga dokumentationen finns tillgänglig [här](https://reference.aspose.com/cells/net/).
 ### Hur kan jag få support för Aspose.Cells?
 Om du har några frågor eller behöver hjälp kan du besöka Asposes supportforum [här](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

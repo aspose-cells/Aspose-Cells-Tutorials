@@ -12,12 +12,6 @@ url: /de/java/automation-batch-processing/automate-excel-reports-aspose-cells-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/pf/main-container >}}  
-
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # KPI‑Dashboard in Excel erstellen – Ampel‑Symbole mit Aspose.Cells Java  
 
 Excel bleibt das bevorzugte Werkzeug für KPI‑Dashboards, aber das manuelle Hinzufügen von Ampel‑Symbolen, das Anpassen von Spaltenbreiten und das Aufrechterhalten der Dateiperformance ist mühsam. In diesem Tutorial werden Sie **KPI‑Dashboard in Excel** von Grund auf mit Aspose.Cells für Java erstellen, lernen, wie man Spaltenbreiten dynamisch konfiguriert, bedingte Formatierungs‑Icons anwendet und große Excel‑Dateien effizient verarbeitet. Am Ende haben Sie eine produktionsreife Arbeitsmappe, die mit einer einzigen Java‑Zeile gespeichert werden kann.  
@@ -224,11 +218,3 @@ A5: Iterieren Sie durch die Zellen jeder Spalte, berechnen die maximale Zeichenl
 **Zuletzt aktualisiert:** 2026-04-21  
 **Getestet mit:** Aspose.Cells Java 25.3  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-
-{{< /blocks/products/pf/main-container >}}  
-
-{{< /blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/products-backtop-button >}}

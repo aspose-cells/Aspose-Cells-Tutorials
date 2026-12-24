@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách kết hợp các sổ làm việc Excel bằng Aspose.Cells cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -166,11 +159,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách xác định,
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách khám phá các tài nguyên này, bạn có thể hiểu sâu hơn và thành thạo hơn với Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

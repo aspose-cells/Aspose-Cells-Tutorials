@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ जावा में Excel टिप्पणी मुद्रण विकल्पों में महारत हासिल करें: एक संपूर्ण गाइड
 
 ## परिचय
@@ -199,11 +192,3 @@ A5: यह XLS, XLSX सहित कई प्रारूपों का स�
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 आज Aspose.Cells Java के साथ Excel टिप्पणी मुद्रण में महारत हासिल करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

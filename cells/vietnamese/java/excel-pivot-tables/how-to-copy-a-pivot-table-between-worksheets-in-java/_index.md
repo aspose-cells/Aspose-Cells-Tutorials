@@ -56,10 +56,6 @@ title: Cách sao chép bảng pivot giữa các bảng tính trong Java
 url: /vi/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sao chép Pivot Table giữa các worksheet trong Java
 
 Nếu bạn cần **cách sao chép pivot table** từ một sheet sang sheet khác trong cùng một workbook, hướng dẫn này cung cấp giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ thấy cách sao chép phạm vi nguồn chứa pivot table, giữ nguyên chức năng của nó, và xác minh kết quả — tất cả đều sử dụng Aspose.Cells cho Java.
@@ -241,8 +237,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách sao chép phạm vi trong Java – Sao chép Pivot Table với Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
 - [Cách sao chép Pivot Table trong Java – Hướng dẫn đầy đủ Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [Sao chép Pivot Table Excel – Hướng dẫn từng bước bằng Java](/cells/english/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Cellastílusok alkalmazása az Aspose.Cells segítségével – DataTable
 url: /hu/net/excel-formatting-and-styling/apply-cell-styles-with-aspose-cells-import-datatable-with-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellastílusok alkalmazása az Aspose.Cells‑szel – DataTable importálása formázással
 
 Gondolkodtál már azon, hogyan **alkalmazz cellastílusokat**, amikor egy `DataTable`‑t húzol be egy Excel munkalapra? Nem vagy egyedül. Sok jelentéskészítési helyzetben szükséges, hogy az adatok már azonnal jól nézzenek ki – későbbi kézi formázás nélkül. A jó hír, hogy az Aspose.Cells egyszerűvé teszi a **formázott importálást**, így a sorok pirosak vagy kékek, félkövérek vagy bármi más lehetnek, amit csak szeretnél.
@@ -276,8 +272,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan importáljunk DataTable‑t Excelbe az Aspose.Cells for .NET használatával (Lépésről‑lépésre útmutató)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Hogyan állítsunk be betűstílusokat Excelben az Aspose.Cells for .NET használatával (Lépésről‑lépésre útmutató)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [Hogyan alkalmazzunk szövegárnyékot Excelben az Aspose.Cells .NET használatával: Lépésről‑lépésre útmutató](/cells/english/net/formatting/apply-text-shadow-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

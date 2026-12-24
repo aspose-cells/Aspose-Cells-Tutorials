@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Globalisieren Sie .NET Excel-Arbeitsmappen auf Russisch mit Aspose.Cells
 
 ## Einführung
@@ -205,11 +198,3 @@ Bereit zur Implementierung? Testen Sie diese Lösung in Ihrem nächsten Projekt 
 
 5. **Wo erhalte ich Unterstützung, wenn ich Probleme mit Aspose.Cells habe?**
    Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für gemeinschaftliche und professionelle Unterstützung bei gemeinsamen Herausforderungen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

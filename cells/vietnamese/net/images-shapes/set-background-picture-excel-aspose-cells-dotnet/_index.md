@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thiết lập hình nền trong bảng tính Excel bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -196,11 +189,3 @@ Bạn đã sẵn sàng áp dụng chưa? Hãy thử áp dụng vào dự án ti�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hướng dẫn toàn diện này sẽ giúp bạn triển khai thành công tính năng thiết lập hình nền trong bảng tính Excel bằng Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengoptimalkan Pemuatan Tabel Pivot di Java dengan Aspose.Cells
 
 ## Bevezetés
@@ -159,12 +152,3 @@ Pertimbangkan untuk menjelajahi lebih banyak fitur Aspose.Cells seperti manipula
 - **Támogatási fórum**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman dan meningkatkan keterampilan Anda dalam menggunakan Aspose.Cells untuk Java. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

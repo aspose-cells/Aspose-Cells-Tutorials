@@ -33,10 +33,6 @@ title: Salva cartella di lavoro Excel e aggiungi intervallo nominato – Guida c
 url: /it/net/excel-advanced-named-ranges/save-excel-workbook-and-add-named-range-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva Cartella di Lavoro Excel e Aggiungi Intervallo Nominato – Guida Completa in C#
 
 Ti è mai capitato di dover **salvare una cartella di lavoro Excel** dopo aver aggiunto qualche nome personalizzato al foglio? Non sei solo. In molti strumenti di reporting o app basate sui dati creiamo un intervallo nominato, lo utilizziamo nelle formule e infine persi­stiamo le modifiche su disco.  
@@ -205,7 +201,6 @@ Provalo, modifica il riferimento o utilizza il nome in una tabella pivot—le po
 
 *Pronto a automatizzare i tuoi report Excel? Lascia un commento, condividi le tue modifiche o fork il repository su GitHub. Buon coding!*
 
-
 ## Cosa Dovresti Imparare Dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci alternativi nei tuoi progetti.
@@ -213,8 +208,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Crea e Salva Cartella di Lavoro Excel Aspose Cells .NET](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Come Creare e Salvare una Cartella di Lavoro Excel come ODS Usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Crea e Salva Cartella di Lavoro Excel PDF Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

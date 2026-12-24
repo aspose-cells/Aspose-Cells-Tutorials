@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementar encabezado y pie de página en la hoja de cálculo
 
 ## Introducción
@@ -57,7 +51,6 @@ Workbook excel = new Workbook();
 
 Aquí hemos creado un `Workbook` objeto, que representa nuestro archivo de Excel. El `PageSetup` de la hoja de cálculo es donde podemos modificar las opciones de encabezado y pie de página.
 
-
 ## Paso 2: Acceda a las propiedades de la hoja de trabajo y de configuración de página
 
 En Aspose.Cells, cada hoja de cálculo tiene una `PageSetup` Propiedad que controla las funciones de diseño, incluyendo encabezados y pies de página. Veamos... `PageSetup` objeto para nuestra hoja de trabajo.
@@ -69,7 +62,6 @@ PageSetup pageSetup = excel.Worksheets[0].PageSetup;
 
 Con esto, `pageSetup` Ahora contiene todas las configuraciones necesarias para personalizar encabezados y pies de página.
 
-
 ## Paso 3: Configurar la sección izquierda del encabezado
 
 Los encabezados en Excel se dividen en tres secciones: izquierda, central y derecha. Comencemos configurando la sección izquierda para que muestre el nombre de la hoja de cálculo.
@@ -80,7 +72,6 @@ pageSetup.SetHeader(0, "&A");
 ```
 
 Usando `&A` Permite mostrar dinámicamente el nombre de la hoja de cálculo. Esto es especialmente útil si tiene varias hojas en un libro y desea que cada encabezado refleje el título de la hoja.
-
 
 ## Paso 4: Agregue fecha y hora al centro del encabezado
 
@@ -96,7 +87,6 @@ En este código:
 - `&T` inserta la hora actual.
 - `"Times New Roman,Bold"` aplica Times New Roman en negrita a estos elementos.
 
-
 ## Paso 5: Mostrar el nombre del archivo en la sección derecha del encabezado
 
 Para completar el encabezado, mostremos el nombre del archivo en el lado derecho, junto con un ajuste de fuente.
@@ -109,7 +99,6 @@ pageSetup.SetHeader(2, "&\"Times New Roman,Bold\"&12&F");
 - `&F` Representa el nombre del archivo, dejando claro a qué archivo pertenecen las páginas impresas.
 - `&12` cambia el tamaño de fuente a 12 para esta sección.
 
-
 ## Paso 6: Agregue texto con fuente personalizada a la sección del pie de página izquierdo
 
 ¡Pasemos a los pies de página! Empezaremos configurando la sección izquierda del pie de página con texto personalizado y un estilo de fuente específico.
@@ -120,7 +109,6 @@ pageSetup.SetFooter(0, "Hello World! &\"Courier New\"&14 123");
 ```
 
 El `&\"Courier New\"&14` La configuración en el código anterior aplica la fuente "Courier New" con tamaño 14 al texto especificado (`123`). El resto del texto permanece con la fuente de pie de página predeterminada.
-
 
 ## Paso 7: Insertar el número de página en el centro del pie de página
 
@@ -133,7 +121,6 @@ pageSetup.SetFooter(1, "&P");
 
 Aquí, `&P` Añade el número de página actual a la sección central del pie de página. Es un detalle pequeño, pero crucial para que los documentos tengan un aspecto profesional.
 
-
 ## Paso 8: Mostrar el recuento total de páginas en la sección del pie de página derecho
 
 Por último, completemos el pie de página mostrando el recuento total de páginas en la sección derecha.
@@ -145,7 +132,6 @@ pageSetup.SetFooter(2, "&N");
 
 - `&N` Proporciona el recuento total de páginas, lo que permite que los lectores sepan la extensión del documento.
 
-
 ## Paso 9: Guardar el libro de trabajo
 
 Una vez configurados los encabezados y pies de página, es hora de guardar el libro. Este es el último paso para generar un archivo de Excel con encabezados y pies de página totalmente personalizados.
@@ -156,7 +142,6 @@ excel.Save(dataDir + "SetHeadersAndFooters_out.xls");
 ```
 
 Esta línea guarda el archivo en el directorio designado con los encabezados y pies de página personalizados en su lugar.
-
 
 ## Conclusión
 
@@ -178,11 +163,3 @@ Sí, puedes utilizar varios códigos dinámicos (como `&D` para fecha o `&P` (pa
 
 ### ¿Cómo puedo ajustar la altura del encabezado o pie de página?  
 Aspose.Cells proporciona opciones dentro de la `PageSetup` Clase para ajustar los márgenes del encabezado y pie de página, lo que le brinda control sobre el espaciado.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

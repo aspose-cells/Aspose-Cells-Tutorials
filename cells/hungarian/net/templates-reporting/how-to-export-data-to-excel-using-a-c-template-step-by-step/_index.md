@@ -57,10 +57,6 @@ title: Adatok exportálása Excelbe C# sablon használatával – lépésről l�
 url: /hu/net/templates-reporting/how-to-export-data-to-excel-using-a-c-template-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk adatokat Excelbe C# sablonnal – lépésről‑lépésre útmutató
 
 Ha **exportálni kell adatokat Excelbe** egy .NET alkalmazásból, ez az útmutató egy teljes megoldást mutat be, amely végponttól végpontig működik. Egy olyan Excel sablon betöltésével, amely már Smart Marker címkéket tartalmaz, **automatizálhatja az Excel generálását**, és egy kifinomult **employee report Excel** fájlt hozhat létre anélkül, hogy cellánkénti kódot írna.
@@ -282,8 +278,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Adatok exportálása Excelbe: Sablon feltöltése tömbből C#‑ban](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [Adatok exportálása Excelbe – Teljes útmutató az Excel sablon feltöltéséhez Smart Markerekkel](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/)
 - [Hogyan töltsünk be sablont és hozzunk létre Excel jelentést SmartMarkerrel](/cells/english/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

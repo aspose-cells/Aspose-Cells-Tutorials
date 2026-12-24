@@ -24,10 +24,6 @@ title: Comment exporter Excel vers PowerPoint – Guide étape par étape
 url: /fr/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exporter Excel vers PowerPoint – Tutoriel complet
 
 Vous vous êtes déjà demandé **comment exporter Excel** vers PowerPoint sans transformer vos magnifiques graphiques en images statiques ? Vous n'êtes pas le seul. Dans de nombreux pipelines de reporting, le besoin de **convertir Excel en PowerPoint** apparaît quotidiennement, et les astuces habituelles de copier‑coller cassent soit la mise en page, soit verrouillent les données du graphique.
@@ -180,8 +176,3 @@ Nous avons couvert tout ce que vous devez savoir sur **comment exporter Excel** 
 N’hésitez pas à ajuster les chemins, modifier les options d’exportation ou intégrer la logique dans un service de reporting plus vaste. La seule limite est votre créativité avec vos visualisations de données.
 
 *Bon codage ! Si vous rencontrez des problèmes en essayant de **enregistrer Excel en PowerPoint**, laissez un commentaire ci‑dessous ou consultez la documentation d’Aspose.Cells pour les dernières mises à jour.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

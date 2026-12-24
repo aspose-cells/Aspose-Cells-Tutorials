@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatiseer Excel-themakleuren met Aspose.Cells .NET
 ## Aspose.Cells onder de knie krijgen voor Excel-themakleurautomatisering
 ### Invoering
@@ -132,11 +125,3 @@ Implementeer try-catch-blokken om uitzonderingen te beheren die kunnen ontstaan 
 - **Gratis proefperiode**: [Aan de slag](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie**: [Solliciteer hier](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Doe mee aan de discussie](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

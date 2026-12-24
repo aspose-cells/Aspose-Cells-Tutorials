@@ -23,10 +23,6 @@ title: Masterblatt in C# erstellen – Vollständiger Aspose.Cells‑Leitfaden
 url: /de/net/excel-workbook/create-master-sheet-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masterblatt in C# erstellen – Vollständiger Aspose.Cells Leitfaden
 
 Haben Sie jemals ein **Masterblatt** in einer Excel-Datei erstellen müssen, waren sich aber nicht sicher, wie Sie mit einer Menge Detailblätter umgehen sollen, die denselben Basisnamen teilen? Sie sind nicht allein. In vielen Reporting‑Szenarien landen Sie mit Dutzenden Detail‑Tabs, und das Standardverhalten der meisten Bibliotheken ist, eine Ausnahme zu werfen, wenn zwei Blätter denselben Namen erhalten würden.
@@ -239,8 +235,3 @@ Absolut. Die `Save`‑Methode schreibt das Open‑XML‑Paket, das Excel erwarte
 | Tip | Why it matters |
 |-----|----------------|
 | **Dispose `Workbook
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

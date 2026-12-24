@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เข้าถึงแหล่งข้อมูลภายนอกของตารางสรุปข้อมูลใน .NET โดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -142,12 +135,3 @@ A5: ตรวจสอบเส้นทางไฟล์และสิทธ�
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มต้นการเดินทางของคุณเพื่อเชี่ยวชาญการจัดการข้อมูลด้วย Aspose.Cells สำหรับ .NET วันนี้!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

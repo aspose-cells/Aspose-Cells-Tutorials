@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉ định HTML CrossType trong chương trình HTML đầu ra trong .NET
 
 ## Giới thiệu
@@ -95,11 +89,3 @@ Bạn có thể cài đặt Aspose.Cells thông qua NuGet Package Manager trong 
 Bạn có thể tìm thấy tài liệu toàn diện về Aspose.Cells [đây](https://reference.aspose.com/cells/net/).
 ### Tôi phải làm gì nếu gặp lỗi khi lưu tệp HTML?  
 Đảm bảo rằng đường dẫn thư mục là chính xác và bạn có quyền ghi cho thư mục đầu ra. Nếu sự cố vẫn tiếp diễn, hãy kiểm tra diễn đàn hỗ trợ Aspose để được trợ giúp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

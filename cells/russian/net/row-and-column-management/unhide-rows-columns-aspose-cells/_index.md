@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отображение строк и столбцов в Aspose.Cells .NET
 
 ## Введение
@@ -108,11 +102,3 @@ Aspose.Cells поддерживает множество форматов, вк�
 Вы можете отобразить несколько строк в цикле, указав разные высоты по мере необходимости. Просто не забудьте настроить индексы строк в вашем цикле.
 ### Что делать, если при работе с файлами Excel возникла ошибка?  
 Если у вас возникли проблемы, проверьте сообщение об ошибке на предмет подсказок. Вы также можете обратиться за помощью на форум поддержки Aspose для устранения неполадок.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

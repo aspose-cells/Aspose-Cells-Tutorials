@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการโหลดไฟล์ CSV โดยใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -176,11 +169,3 @@ Workbook workbook = new Workbook(dataDir + "Book_CSV.csv", loadOptions);
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/cells/java/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

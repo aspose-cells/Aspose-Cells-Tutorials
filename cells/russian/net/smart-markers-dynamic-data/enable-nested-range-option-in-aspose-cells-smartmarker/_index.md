@@ -33,10 +33,6 @@ title: Включить опцию вложенного диапазона в As
 url: /ru/net/smart-markers-dynamic-data/enable-nested-range-option-in-aspose-cells-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Включение опции вложенного диапазона в Aspose.Cells SmartMarker
 
 Когда‑нибудь задумывались, как **включить опцию вложенного диапазона** в Aspose.Cells SmartMarkerProcessor? Включение этой функции позволяет работать с иерархическими данными, такими как заказы и позиции, без проблем.  
@@ -247,8 +243,3 @@ class Program
 - [Handle Nested Objects with Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Populate Excel with Nested Data Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Populate Excel Nested Data Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

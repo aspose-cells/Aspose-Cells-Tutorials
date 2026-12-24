@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come copiare più colonne in un foglio di lavoro Excel utilizzando Aspose.Cells Java
 ## Introduzione
 Riorganizza in modo efficiente i dati in Excel con Aspose.Cells per Java. Questa guida completa mostra come automatizzare la copia di più colonne all'interno di un foglio di lavoro, risparmiando tempo e riducendo gli errori.
@@ -126,11 +119,3 @@ Questa guida illustra come copiare più colonne all'interno di un foglio di lavo
 - [Download di prova gratuiti](https://releases.aspose.com/cells/java/)
 - [Domanda di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come abilitare l'anteprima delle interruzioni di pagina in Excel utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -192,11 +185,3 @@ Seguendo questo tutorial, hai imparato come abilitare l'anteprima delle interruz
 - **Prova gratuita e licenza temporanea:** Prova le funzionalità con una prova gratuita o una licenza temporanea su [questo collegamento](https://releases.aspose.com/cells/java/)
 
 Con questa guida completa, sarai pronto a utilizzare Aspose.Cells per Java per abilitare efficacemente le anteprime delle interruzioni di pagina. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

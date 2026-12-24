@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak Çalışma Kitabına Web Uzantısı Ekleme
 
 ## giriiş
@@ -98,12 +92,3 @@ Kesinlikle! Her ek uzantı için adımları tekrarlayarak birden fazla web uzant
 Aspose topluluğundan yardım isteyebilirsiniz [destek forumu](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells hakkında daha fazla dokümanı nerede bulabilirim?
 Aspose.Cells'in tam dokümantasyonuna erişebilirsiniz [Burada](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με την επέκταση κλάσης Java με το Aspose.Cells
 ## Εισαγωγή
 Όταν ασχολούμαστε με σύνθετα δεδομένα, η αποτελεσματική οργάνωση δομών είναι ζωτικής σημασίας. Αυτό το σεμινάριο παρουσιάζει την επέκταση κλάσεων χρησιμοποιώντας Αντικειμενοστρεφή Προγραμματισμό (OOP) σε Java, εστιάζοντας στο `Person` κλάση μέσα σε εφαρμογές που χρησιμοποιούν **Aspose.Cells για Java**Συνδυάζοντας τις αρχές OOP με το Aspose.Cells, μπορείτε να διαχειρίζεστε και να χειρίζεστε δεδομένα αποτελεσματικά.
@@ -143,11 +136,3 @@ A5: Μπορείτε να ξεκινήσετε με μια δωρεάν δοκι
 - **Δωρεάν δοκιμή**: [Ξεκινήστε με τη Δωρεάν Δοκιμή](https://releases.aspose.com/cells/java/)
 - **Προσωρινή Άδεια**: [Αίτηση για Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

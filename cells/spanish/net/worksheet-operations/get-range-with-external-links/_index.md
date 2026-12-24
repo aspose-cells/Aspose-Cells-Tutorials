@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener rango con enlaces externos en la hoja de cálculo
 
 ## Introducción
@@ -103,12 +97,3 @@ Admite una amplia gama de formatos de archivos, incluidos XLS, XLSX, CSV y otros
 Sí, puedes utilizar el `GetReferredAreas` método para acceder a referencias externas vinculadas a un rango con nombre.
 ### ¿Existe una prueba gratuita de Aspose.Cells?
 Sí, puedes empezar con un [prueba gratuita aquí](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

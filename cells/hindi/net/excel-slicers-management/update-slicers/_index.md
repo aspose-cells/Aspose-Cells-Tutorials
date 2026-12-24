@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET में स्लाइसर अपडेट करें
 
 ## परिचय
@@ -111,11 +105,3 @@ Console.WriteLine("UpdatingSlicer executed successfully.");
 हां, आप इसके माध्यम से समर्थन पा सकते हैं और समुदाय से जुड़ सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
 ### मैं अपनी कार्यपुस्तिका को किस प्रारूप में सहेज सकता हूँ?
 Aspose.Cells XLS, XLSX, CSV, और अधिक सहित विभिन्न प्रारूपों का समर्थन करता है!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

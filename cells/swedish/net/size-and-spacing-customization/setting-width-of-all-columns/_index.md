@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange bredd på alla kolumner med Aspose.Cells för .NET
 
 ## Introduktion
@@ -89,11 +83,3 @@ Ja! Aspose.Cells stöder flera Excel-filformat, inklusive .xlsx, .xlsm, .csv och
 Absolut! Du kan kolla in den kostnadsfria testversionen från [den här länken](https://releases.aspose.com/).
 ### Hur får jag support för Aspose.Cells?
 Du kan kontakta oss för stöd på [Aspose-forumet](https://forum.aspose.com/c/cells/9), där en hjälpsam gemenskap och ett hjälpsamt team är redo att hjälpa till.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

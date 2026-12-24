@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός περιθωρίων για σχόλιο ή σχήμα στο Excel
 
 ## Εισαγωγή
@@ -114,11 +108,3 @@ Console.WriteLine("SetMarginsOfCommentOrShapeInsideTheWorksheet executed success
 Απολύτως! Το Aspose.Cells ενσωματώνεται εύκολα σε έργα .NET και το API του είναι απλό.
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Cells;
 Μπορείτε να λάβετε υποστήριξη μέσω του Aspose [δικαστήριο](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

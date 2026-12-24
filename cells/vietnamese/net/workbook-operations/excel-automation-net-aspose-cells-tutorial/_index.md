@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tự động hóa Excel trong .NET: Mở, Viết và Lưu Sổ làm việc với Aspose.Cells
 
 ## Giới thiệu
@@ -166,11 +159,3 @@ Bạn đã sẵn sàng chuyển đổi quy trình làm việc Excel của mình 
 - [Tải xuống dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

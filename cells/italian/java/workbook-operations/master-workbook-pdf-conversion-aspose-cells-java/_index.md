@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guida completa alla conversione di cartelle di lavoro in PDF utilizzando Aspose.Cells Java
 
 ## Introduzione
@@ -194,11 +187,3 @@ Pronti a migliorare le vostre competenze? Immergetevi nel [Documentazione di Asp
 - **Scaricamento:** Accedi alle ultime versioni da [Pagina dei download di Aspose](https://releases.aspose.com/cells/java)
 - **Acquista licenza:** Opzioni di acquisto diretto disponibili presso [Acquisto Aspose](https://purchase.aspose.com/buy)
 - **Prova gratuita e licenza temporanea:** Esplora le funzionalità con una prova gratuita o richiedi una licenza temporanea.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

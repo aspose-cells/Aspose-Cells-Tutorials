@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Otomatiskan Penyisipan & Penyimpanan Excel dengan Aspose.Cells .NET: Panduan Langkah demi Langkah
 ## Bevezetés
 Mengelola file Excel secara manual bisa jadi membosankan dan rawan kesalahan. Otomatiskan tugas seperti menyisipkan baris atau memperbarui data menggunakan Aspose.Cells for .NET, pustaka canggih yang menyederhanakan proses ini. Panduan ini akan membantu Anda mengotomatiskan manipulasi buku kerja dengan membuka file, menyisipkan baris, dan menyimpan perubahan secara efisien.
@@ -131,11 +124,3 @@ Kinerja dapat bervariasi berdasarkan ukuran kumpulan data; pengujian di lingkung
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Bergabunglah dengan Forum Aspose](https://forum.aspose.com/c/cells/9)
 Siap mengendalikan otomatisasi Excel Anda? Mulailah menerapkan teknik ini hari ini dan sederhanakan proses pengelolaan data Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

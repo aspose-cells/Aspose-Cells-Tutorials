@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 Excel 범위에 테두리 추가
   
 Aspose.Cells for .NET은 개발자가 Excel 파일을 프로그래밍 방식으로 생성, 조작 및 서식 지정할 수 있도록 지원하는 강력한 라이브러리입니다. 이 예제에서는 C#을 사용하여 Excel 통합 문서의 특정 셀 범위에 테두리를 추가하는 방법을 보여줍니다. 통합 문서를 생성하고, 워크시트에 액세스하고, 범위를 정의하고, 다양한 방향으로 두꺼운 테두리를 적용하는 방법을 배웁니다. 이 자습서는 Excel 서식 지정에 대한 실용적인 접근 방식을 제공하여 스프레드시트의 시각적 구조를 쉽게 개선할 수 있도록 도와줍니다.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/adding-borders-to-range" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침:  
 Aspose.Cells for .NET을 사용하려면 다음 설치 단계를 따르세요.  
 
@@ -49,11 +38,3 @@ Aspose.Cells for .NET을 사용하려면 다음 설치 단계를 따르세요.
 라이센스를 구매하려면 다음으로 이동하세요. [Aspose 구매 페이지](https://purchase.aspose.com/buy).  
 전체 문서는 다음을 방문하세요. [.NET용 Aspose.Cells 문서](https://docs.aspose.com/cells/net/).  
 전체 API 참조를 살펴보려면 다음을 확인하세요. [.NET API 참조용 Aspose.Cells](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

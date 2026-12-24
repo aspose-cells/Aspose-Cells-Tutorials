@@ -7,12 +7,6 @@ weight: 13
 url: /net/manipulating-chart-types/create-pyramid-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Pyramid Chart
 
 ## Introduction
@@ -178,11 +172,3 @@ Ensure you have .NET development tools like Visual Studio set up on your machine
 
 ### How can I get support for Aspose.Cells?
 For support, you can visit the [Aspose.Cells Support forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

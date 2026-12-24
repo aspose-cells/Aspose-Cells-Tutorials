@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # حفظ ملفات Excel بتنسيق XLSB باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -144,12 +137,3 @@ workbook.Save(dataDir + "output.xlsb", SaveFormat.Xlsb);
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 باستخدام هذه الموارد، يمكنك التعرف بشكل أعمق على إمكانيات Aspose.Cells وتبسيط مهام معالجة Excel لديك.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

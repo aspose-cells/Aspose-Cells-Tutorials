@@ -14,12 +14,6 @@ url: /el/java/advanced-features/update-slicers-java-excel-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε αρχείο Excel Java & να ενημερώσετε τα Slicers χρησιμοποιώντας το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -249,11 +243,3 @@ A: Enable `WorkbookSettings.setMemorySetting(MemorySetting.MEMORY_PREFERENCE)` t
 **Τελευταία ενημέρωση:** 2026-02-27  
 **Δοκιμάστηκε με:** Aspose.Cells for Java 25.3  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการไดเรกทอรีและ Excel ด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -180,11 +173,3 @@ workbook.Save(Path.Combine(outputDir, "output.xls"));
 - **ดาวน์โหลด:** [รับ Aspose.Cells สำหรับ .NET](https://releases.aspose.com/cells/net/)
 - **การซื้อและการทดลองใช้:** สำรวจตัวเลือกการซื้อหรือดาวน์โหลดรุ่นทดลองใช้งานฟรีได้ที่ [หน้าสั่งซื้อ Aspose](https://purchase.aspose.com/buy)
 - **ใบอนุญาตชั่วคราว:** การขอใบอนุญาตชั่วคราว [เว็บไซต์ของ Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo configurar el orden de páginas en Excel usando Aspose.Cells .NET
 
 Configurar el orden de páginas de un documento de Excel es esencial para lograr los diseños deseados, especialmente al preparar informes o presentaciones. Aspose.Cells para .NET ofrece potentes herramientas que simplifican este proceso en sus aplicaciones. Esta guía le guiará en la configuración del orden de páginas con Aspose.Cells para .NET para garantizar un control preciso del diseño de impresión de su libro.
@@ -164,11 +157,3 @@ Aprendió a configurar el orden de páginas con Aspose.Cells para .NET. Esta fun
 - **Prueba gratuita y licencia temporal**: [Solicitar aquí](https://releases.aspose.com/cells/net/)
 
 Para obtener ayuda, no dude en comunicarse con nosotros a través de [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

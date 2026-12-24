@@ -38,10 +38,6 @@ title: Tạo SmartMarker cho Sổ làm việc – Đổ dữ liệu vào Sổ l�
 url: /vi/java/templates-reporting/create-workbook-smartmarker-populate-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Workbook SmartMarker – Điền Dữ liệu vào Excel Workbook
 
 Bạn đã bao giờ cần **create workbook smartmarker** logic nhưng không chắc bắt đầu từ đâu? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi cố gắng tạo file Excel một cách nhanh chóng. Tin tốt? Thực ra rất đơn giản một khi bạn nắm được hai ý tưởng cốt lõi: khởi tạo một workbook hỗ trợ SmartMarker và sau đó cung cấp dữ liệu để bạn có thể *populate Excel workbook* các ô một cách tự động.
@@ -174,8 +170,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Create an Excel Workbook with a Button using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

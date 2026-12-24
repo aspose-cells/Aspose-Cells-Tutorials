@@ -22,10 +22,6 @@ title: Maak slimme markerverzameling – Complete C#-gids
 url: /nl/net/smart-markers-dynamic-data/create-smart-marker-collection-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak slimme markerverzameling – Complete C# Gids
 
 Heb je ooit **een slimme markerverzameling** moeten maken in een spreadsheet, maar wist je niet waar je moest beginnen? Je bent niet de enige; veel ontwikkelaars lopen tegen dezelfde muur aan wanneer ze voor het eerst met de SmartMarkers‑functie van Aspose.Cells spelen. Het goede nieuws? Het is best eenvoudig zodra je het patroon ziet, en ik zal je er stap‑voor‑stap doorheen leiden.
@@ -234,8 +230,3 @@ Laat gerust een commentaar achter als je ergens vastloopt, of deel hoe jij smart
 ---
 
 ![Diagram showing how to create smart marker collection in Aspose.Cells](https://example.com/images/smart-marker-collection-diagram.png "Create smart marker collection diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

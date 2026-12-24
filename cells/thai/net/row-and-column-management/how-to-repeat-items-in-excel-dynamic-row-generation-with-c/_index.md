@@ -20,10 +20,6 @@ title: วิธีทำซ้ำรายการใน Excel – การ�
 url: /th/net/row-and-column-management/how-to-repeat-items-in-excel-dynamic-row-generation-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำซ้ำรายการใน Excel – การสร้างแถวแบบไดนามิกด้วย C#
 
 เคยสงสัย **วิธีทำซ้ำรายการใน Excel** โดยไม่ต้องคัดลอกแถวด้วยตนเองหรือไม่? บางทีคุณอาจมีรายการสั่งซื้อที่แต่ละรายการมีหลายบรรทัด และต้องการแผ่นงานที่ขยายอัตโนมัติ ในบทแนะนำนี้คุณจะได้เห็นขั้นตอนนั้นอย่างชัดเจน: เราจะสร้างแถว Excel แบบไดนามิกและ **populate an Excel template C#** ด้วยคุณสมบัติ Smart Marker ที่ทรงพลังของ Aspose.Cells
@@ -229,8 +225,3 @@ new { Name = "Banana", Price = 0.59M }
 หากคุณพบว่าคู่มือนี้เป็นประโยชน์ อย่าลืมกดดาวบน GitHub, แชร์ให้เพื่อนร่วมทีม, หรือแสดงความคิดเห็นด้านล่าง ขอให้เขียนโค้ดอย่างสนุกและเพลิดเพลินกับพลังของการสร้าง Excel อัตโนมัติ!
 
 ![ภาพหน้าจอของแถว Excel ที่สร้างขึ้นแสดงวิธีทำซ้ำรายการใน Excel](/images/repeat-items-excel.png "วิธีทำซ้ำรายการใน Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

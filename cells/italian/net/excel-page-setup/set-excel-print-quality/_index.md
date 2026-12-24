@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta la qualità di stampa di Excel
 
 ## Introduzione
@@ -117,11 +111,3 @@ Sì, una qualità di stampa più elevata solitamente si traduce in file di dimen
 
 ### Dove posso trovare altre risorse su Aspose.Cells?  
 Puoi esplorare la documentazione [Qui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแปลงแผ่นงาน Excel เป็นรูปภาพ TIFF โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -187,11 +180,3 @@ sr.ToImage(pageIndex, outputFile);
 
 ## ทรัพยากร
 - **เอกสารประกอบ**:สำรวจคำแนะนำที่ครอบคลุมได้ที่ [เอกสารประกอบ Aspose.Cells](https://docs-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

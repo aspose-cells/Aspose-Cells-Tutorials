@@ -15,12 +15,6 @@ url: /hu/java/charts-graphs/aspose-cells-java-create-export-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre diagramot és exportáljuk képként Java-ban az Aspose.Cells segítségével – Teljes útmutató
 
 ## Bevezetés
@@ -206,11 +200,3 @@ V: Természetesen. A `Chart` osztály olyan metódusokat biztosít, mint a `setT
 - [Ingyenes próba letöltése](https://releases.aspose.com/cells/java/)
 - [Ideiglenes licenc beszerzése](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

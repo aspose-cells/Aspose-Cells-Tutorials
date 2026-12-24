@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Benoemde bereiken kopiëren in C# met Aspose.Cells: een stapsgewijze handleiding
 
 ## Invoering
@@ -167,12 +160,3 @@ A5: Implementeer try-catch-blokken in uw code om uitzonderingen op een elegante 
 - **Ondersteuningsforum**: [Aspose.Cells Community Ondersteuning](https://forum.aspose.com/c/cells/9)
 
 Ga aan de slag met Aspose.Cells en transformeer de manier waarop u Excel-gegevens beheert in .NET-toepassingen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

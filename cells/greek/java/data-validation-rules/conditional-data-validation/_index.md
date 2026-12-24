@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επικύρωση Δεδομένων υπό όρους
-
 
 ## Εισαγωγή στο Aspose.Cells για Java
 
@@ -114,11 +107,3 @@ workbook.save("ConditionalValidationExample.xlsx");
 ### Υπάρχουν περιορισμοί στην επικύρωση δεδομένων υπό όρους στο Aspose.Cells για Java;
 
 Ενώ το Aspose.Cells για Java παρέχει ισχυρές δυνατότητες επικύρωσης δεδομένων, είναι σημαντικό να ελέγξετε την τεκμηρίωση για τυχόν συγκεκριμένους περιορισμούς ή ζητήματα κατά την εφαρμογή σύνθετων κανόνων επικύρωσης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

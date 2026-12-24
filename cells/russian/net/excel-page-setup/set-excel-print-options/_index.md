@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить параметры печати Excel
 
 ## Введение
@@ -164,11 +158,3 @@ Aspose.Cells — это мощная библиотека .NET, позволяю
 
 ### Подходит ли Aspose.Cells для больших файлов Excel?  
 Конечно! Aspose.Cells разработан для эффективной обработки больших файлов Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wdrażanie niestandardowego rozmiaru papieru arkusza kalkulacyjnego do renderowania
 
 ## Wstęp
@@ -145,11 +139,3 @@ Możesz skontaktować się z nami za pośrednictwem forum wsparcia Aspose [Tutaj
 
 ### Czy mogę dostosować inne aspekty arkusza kalkulacyjnego za pomocą Aspose.Cells?
 Oczywiście! Aspose.Cells oferuje solidny zestaw funkcji do dostosowywania arkuszy kalkulacyjnych, w tym style, formuły i wiele więcej.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

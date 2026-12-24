@@ -5,17 +5,9 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Képek és alakzatok az Excelben
 vizuális elemek az Excel dokumentumokat egyszerű adattárakból lenyűgöző, informatív prezentációkká alakítják. Az Aspose.Cells for .NET hatékony és rugalmas API-kat biztosít a fejlesztőknek képek, diagramok, SmartArt-ábrák és más grafikus komponensek programozott létrehozásához, módosításához és kezeléséhez. Akár jelentéseket generál, akár interaktív irányítópultokat hoz létre, akár az adatvizualizációt fejleszti, ezek az oktatóanyagok végigvezetik Önt a fejlett kép- és alakzatmanipulációs technikákon. Az egyéni illusztrációk hozzáadásától a kifinomult stílus- és renderelési effektusok alkalmazásáig megtanulhatja, hogyan használhatja az Aspose.Cells használatát professzionális, vizuálisan lebilincselő táblázatok létrehozásához minimális kódolási erőfeszítéssel.
     
-
 ## Képek és alakzatok oktatóanyagai
 
 ### [Ív alakzatok hozzáadása Excelben az Aspose.Cells for .NET használatával: lépésről lépésre útmutató](./add-arc-shapes-excel-aspose-cells)
@@ -176,13 +168,3 @@ Ismerd meg, hogyan teheted teljessé Excel-dokumentumaidat képek alakzatokba te
 
 ### [Hogyan automatizálható a SmartArt szöveg frissítése Excelben az Aspose.Cells .NET használatával](./update-smartart-text-aspose-cells-net)
 Ismerje meg, hogyan automatizálhatja a SmartArt szövegek frissítését az Excel-munkafüzetekben az Aspose.Cells for .NET segítségével, időt takarítva meg és csökkentve a hibákat.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

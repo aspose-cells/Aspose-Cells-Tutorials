@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 전체 워크시트 보호
 
 ## 소개
@@ -90,11 +84,3 @@ Excel 워크시트를 보호하는 것은 민감한 데이터를 보호하는 �
 통합 문서의 워크시트를 반복하여 각 워크시트에 개별적으로 보호 기능을 적용할 수 있습니다.
 ### 워크시트가 보호되어 있는지 어떻게 테스트합니까?  
 워크시트가 보호되었는지 확인하려면 다음을 사용하세요. `IsProtected` 의 재산 `Worksheet` 수업.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

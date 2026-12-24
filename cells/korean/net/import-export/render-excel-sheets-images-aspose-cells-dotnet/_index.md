@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel 시트를 이미지로 렌더링하여 원활한 데이터 시각화를 구현하는 방법
 
 오늘날 데이터 중심 사회에서는 복잡한 데이터 세트에서 얻은 인사이트를 효과적으로 전달하는 것이 매우 중요합니다. 차트나 이미지와 같은 시각적 표현을 통해 결과를 더욱 쉽게 전달할 수 있습니다. .NET 애플리케이션에서 Excel 파일을 작업하고 워크시트를 이미지로 원활하게 변환해야 하는 경우, 이 튜토리얼이 도움이 될 것입니다. 여기에서는 Aspose.Cells for .NET을 활용하여 Excel 시트를 사용자 지정 가능한 옵션을 갖춘 이미지로 렌더링하는 방법을 살펴보겠습니다.
@@ -216,11 +209,3 @@ A: 네, 설정하여 `OnlyArea` 이미지 렌더링 구성에서 옵션을 사�
 - **무료 체험:** [Aspose 무료 체험판](https://releases.aspose.com/cells/net/)
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** [.Cells를 위한 Aspose 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

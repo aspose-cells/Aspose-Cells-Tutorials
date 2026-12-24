@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Personnaliser les étiquettes de données Excel avec Aspose.Cells .NET
 
 Exploitez tout le potentiel de vos graphiques Excel en maîtrisant la personnalisation des étiquettes de données avec Aspose.Cells pour .NET. Ce tutoriel vous guide dans le chargement de classeurs, l'accès aux feuilles de calcul et aux graphiques, et l'enrichissement des étiquettes de données avec du texte enrichi pour une présentation optimale des données.
@@ -167,11 +160,3 @@ A5 : La documentation officielle à [Documentation Aspose.Cells .NET](https://re
 - **Essai gratuit**: [Essai gratuit d'Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Permis temporaire**: [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

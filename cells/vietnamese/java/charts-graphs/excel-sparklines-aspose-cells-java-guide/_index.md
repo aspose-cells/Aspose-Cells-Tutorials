@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Excel Sparklines trong Java với Aspose.Cells
 Mở khóa toàn bộ tiềm năng của dữ liệu Excel của bạn bằng cách dễ dàng tạo và quản lý sparkline bằng Aspose.Cells for Java. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách đọc, sửa đổi và lưu sổ làm việc trong khi thêm hình ảnh động để nâng cao thông tin chi tiết về dữ liệu.
 
@@ -164,11 +157,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách khai thác s�
 - Dùng thử miễn phí: [Hãy thử Aspose Cells](https://releases.aspose.com/cells/java/)
 - Giấy phép tạm thời: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - Ủng hộ: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

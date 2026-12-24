@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Oldalmargók beállítása Excelben az Aspose.Cells for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -173,12 +166,3 @@ Miért ne próbálná ki? Kezdje el ezeket a megoldásokat a saját alkalmazása
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje el használni az Aspose.Cells for .NET-et még ma, és fejlessze Excel dokumentumkezelési képességeit.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Warnungen beim Laden einer Excel-Datei in .NET
 
 ## Einführung
@@ -92,11 +86,3 @@ Sie können Aspose.Cells direkt von deren [Kaufseite](https://purchase.aspose.co
 Sie können verschiedene Warnungen wie doppelt definierte Namen, Formelwarnungen und Stilwarnungen mithilfe der `WarningCallback`.
 ### Wo finde ich Dokumentation zu Aspose.Cells?
 Sie können sich die umfassende [Dokumentation hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

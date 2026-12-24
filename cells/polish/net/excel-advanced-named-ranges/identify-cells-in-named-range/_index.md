@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identyfikuj komórki w nazwanym zakresie w programie Excel
 
 ## Wstęp
@@ -135,11 +129,3 @@ Choć nie jest to obowiązkowe, podstawowa znajomość języka C# lub .NET pomo�
 
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.Cells?
 Sprawdź [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

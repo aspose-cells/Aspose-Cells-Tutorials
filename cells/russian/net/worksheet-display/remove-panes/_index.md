@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить панели из рабочего листа с помощью Aspose.Cells
 
 ## Введение
@@ -79,11 +73,3 @@ Aspose.Cells поддерживает широкий спектр формато
 Вы можете посетить [Форум поддержки Aspose.Cells](https://forum.aspose.com/c/cells/9) задавать вопросы и получать помощь от экспертов.
 ### Работает ли Aspose.Cells с .NET Core?  
 Да, Aspose.Cells совместим с .NET Core, а также с .NET Framework, что делает его универсальным для различных настроек проектов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

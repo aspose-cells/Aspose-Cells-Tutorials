@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Campos calculados em tabelas dinâmicas
 
 ## Introdução
@@ -85,11 +79,3 @@ Parabéns! Você aprendeu a criar campos calculados em Tabelas Dinâmicas usando
 
 ### Onde posso encontrar mais recursos sobre Aspose.Cells para Java?
    Você pode explorar a documentação da API em [Documentação do Aspose.Cells para Java](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

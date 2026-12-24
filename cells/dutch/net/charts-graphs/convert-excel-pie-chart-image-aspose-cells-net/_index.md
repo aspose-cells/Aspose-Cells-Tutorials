@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-cirkeldiagram naar afbeelding converteren met Aspose.Cells .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -134,12 +127,3 @@ Je hebt nu geleerd hoe je cirkeldiagrammen van Excel-bestanden naar afbeeldingen
 - **Ondersteuningsforum**: [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9)
 
 Ga vandaag nog aan de slag met Aspose.Cells en verbeter de manier waarop u gegevens visualiseert in .NET-toepassingen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

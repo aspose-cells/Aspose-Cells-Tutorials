@@ -49,10 +49,6 @@ title: C#에서 Excel 워크북 만들기 및 데이터 쓰기 – 전체 단계
 url: /ko/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel 워크북 만들고 데이터 쓰기 – 전체 단계별 가이드
 
 Excel을 직접 열지 않고 **create excel workbook and write data** 하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다—개발자들은 JSON, 로그, 혹은 계산 결과를 바로 스프레드시트에 덤프해야 할 때가 많습니다. 좋은 소식은 몇 줄의 C# 코드만으로 Excel 파일을 생성하고, JSON 배열을 한 셀에 넣고, 원하는 위치에 저장할 수 있다는 것입니다.
@@ -261,8 +257,3 @@ using (MemoryStream ms = new MemoryStream())
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

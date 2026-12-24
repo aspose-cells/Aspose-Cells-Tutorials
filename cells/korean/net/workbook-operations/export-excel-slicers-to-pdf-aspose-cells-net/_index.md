@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 슬라이서를 PDF로 내보내는 방법
 ## 소개
 Excel 슬라이서를 PDF 형식으로 효율적으로 내보내는 데 어려움을 겪고 계신가요? 이 가이드가 도움이 될 것입니다! .NET의 Aspose.Cells 라이브러리를 사용하면 Excel 슬라이서를 PDF로 쉽게 내보낼 수 있습니다. 이 튜토리얼에서는 .NET용 Aspose.Cells를 사용하여 문서 변환 프로세스를 간소화하는 방법을 살펴보겠습니다.
@@ -100,11 +93,3 @@ Aspose.Cells를 사용할 때 성능을 최적화하려면 다음 사항을 고�
 - **무료 체험**: [Aspose.Cells를 무료로 사용해 보세요](https://releases.aspose.com/cells/net/)
 - **임시 면허**: [임시 면허증을 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

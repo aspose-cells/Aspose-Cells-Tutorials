@@ -12,12 +12,6 @@ url: /tr/java/charts-graphs/aspose-cells-java-create-bubble-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafik Oluşturma: Aspose.Cells Java ile Excel Balon Grafiği
 
 Aspose.Cells for Java kullanarak dinamik balon grafiklerle Excel raporlarınızı geliştirin. Bu öğreticide, verileri balon grafik olarak görselleştiren **grafik oluşturma** nesnelerini öğreneceksiniz, bu da sunumlarınızı daha içgörülü ve etkileşimli hâle getirir. Geliştirme ortamını kurmaktan grafik verilerini yapılandırmaya ve sonunda çalışma kitabını kaydetmeye kadar her adımı adım adım göstereceğiz.
@@ -203,11 +197,3 @@ A: Deneme lisansı talep etmek için [Aspose'un geçici lisans sayfasını](http
 **Son Güncelleme:** 2026-04-02  
 **Test Edilen Versiyon:** Aspose.Cells 25.3 for Java  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Excel lezen en schrijven C# – Complete gids voor het lezen en schrijven
 url: /nl/net/cell-operations/read-write-excel-c-complete-guide-to-reading-and-writing-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read Write Excel C# – Complete Gids voor het Lezen en Schrijven van Excel‑cellen
 
 Heb je ooit geprobeerd **read write Excel C#** en kreeg je een cryptische uitzondering of een verkeerde datum? Je bent niet de enige. Veel ontwikkelaars lopen tegen problemen aan wanneer ze een Japanse jaartal‑datum uit een werkblad moeten halen en vervolgens een correcte `DateTime` terug in dezelfde cel moeten opslaan.  
@@ -240,8 +236,3 @@ Je hebt zojuist **read write Excel C#** onder de knie gekregen door te leren hoe
 Wat nu? Probeer het script uit te breiden zodat het een volledige kolom era‑datums verwerkt, of verken de rijke opmaakopties van Aspose.Cells om de uitvoercellen te stylen. Je kunt ook experimenteren met andere bibliotheken zoals EPPlus of ClosedXML—de meeste logica blijft gelijk, alleen de API‑aanroepen verschillen.
 
 Heb je vragen of een lastig Excel‑scenario? Laat een reactie achter, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

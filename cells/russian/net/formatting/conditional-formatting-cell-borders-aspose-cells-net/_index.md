@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Установка условных границ ячеек в .NET с помощью Aspose.Cells
 
 В сфере управления данными четкое представление информации имеет решающее значение. Условное форматирование позволяет визуально различать определенные данные без усилий с помощью Aspose.Cells для .NET. Независимо от того, готовите ли вы отчеты или анализируете электронные таблицы, условная установка границ ячеек повышает эффективность и визуальную привлекательность.
@@ -152,11 +145,3 @@ workbook.Save("output.xlsx");
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Следуя этому руководству, вы сможете эффективно использовать Aspose.Cells для улучшения файлов Excel с помощью условного форматирования, что улучшит как видимость данных, так и процессы принятия решений.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

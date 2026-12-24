@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'da Ana Kağıt Boyutu Ayarı: Başlıkları ve Altbilgileri Kolayca Yapılandırın
 
 ## Aspose.Cells Java Kullanarak Kağıt Boyutu Nasıl Ayarlanır: Geliştiricinin Kılavuzu
@@ -222,11 +215,3 @@ Daha sonra Aspose.Cells'in diğer özelliklerini keşfedin veya gelişmiş yapı
 **Daha Fazla Okuma:**
 - [Aspose.Cells Belgeleri](https://docs.aspose.com/cells/java/)
 - [Java Programlama Temelleri](https://docs.oracle.com/javase/tutorial/index.html)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دروس تحليل بيانات Excel باستخدام Aspose.Cells Java
 
 توضح لك دروسنا التعليمية لتحليل البيانات كيفية تطبيق ميزات Excel التحليلية الفعّالة باستخدام Aspose.Cells في Java. تغطي هذه الأدلة الشاملة إنشاء جداول محورية، وتطبيق الفلاتر المتقدمة، وتنفيذ عمليات الفرز والتجميع، واستخدام أدوات التحليل المدمجة في Excel برمجيًا. يتضمن كل درس أمثلة عملية على أكواد Java للمهام التحليلية الشائعة، مما يساعدك على بناء تطبيقات قادرة على تحويل بيانات جداول البيانات الخام إلى رؤى قيّمة من خلال تقنيات تحليلية متوافقة مع Excel.
@@ -22,7 +15,6 @@
 - التنفيذ خطوة بخطوة مع أمثلة التعليمات البرمجية الكاملة
 - أفضل الممارسات وتقنيات التحسين
 - حلول للتحديات الشائعة في تحليل البيانات
-
 
 ## البرامج التعليمية المتاحة
 
@@ -173,8 +165,6 @@
 ### [كيفية تحديث مصدر جدول Pivot في Excel باستخدام Aspose.Cells لـ Java: دليل شامل](./update-excel-pivot-table-source-aspose-cells-java/)
 تعرّف على كيفية تحديث بيانات مصدر جدول البيانات المحوري في Excel باستخدام Aspose.Cells لـ Java مع الحفاظ على الإعدادات. يغطي هذا الدليل الإعداد، وأمثلة التعليمات البرمجية، وأفضل الممارسات.
 
-
-
 ## موارد إضافية
 
 - [توثيق Aspose.Cells لـ Java](https://docs.aspose.com/cells/java/)
@@ -182,12 +172,3 @@
 - [تنزيل Aspose.Cells لـ Java](https://releases.aspose.com/cells/java/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

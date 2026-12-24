@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rimuovere l'intervallo denominato in Excel
 
 ## Introduzione
@@ -222,11 +216,3 @@ Supporta principalmente linguaggi .NET come C# e VB.NET, tra gli altri.
 
 ### Dove posso cercare supporto se riscontro dei problemi?
 Puoi visitare il [Forum di supporto di Aspose](https://forum.aspose.com/c/cells/9) per qualsiasi domanda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

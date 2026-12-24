@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Deteksi Jenis Tautan
 
 ## Bevezetés
@@ -153,11 +147,3 @@ Anda dapat bekerja dengan dokumen internal, eksternal, email, dan bahkan jenis t
 
 ### Hol kaphatok támogatást az Aspose.Cells-hez?  
 Támogatásért látogassa meg az Aspose fórumot [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Δημιουργία βιβλίου εργασίας Excel C# – Οδη�
 url: /el/net/formulas-functions/create-excel-workbook-c-lambda-sequence-expand-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Excel Workbook C# – Οδηγός Lambda, SEQUENCE & EXPAND
 
 Κάποτε χρειάστηκε να **δημιουργήσετε Excel workbook C#** για μια αυτοματοποιημένη αναφορά, αλλά δεν ήξερες ποια κλήση API να χρησιμοποιήσεις; Δεν είσαι μόνος—πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν βουτούν για πρώτη φορά στη δημιουργία Excel προγραμματιστικά. Σε αυτόν τον οδηγό θα δεις ένα πλήρες, εκτελέσιμο παράδειγμα που καλύπτει τα πάντα, από τη νέα **συνάρτηση SEQUENCE του Excel** μέχρι τη δυνατή **συνάρτηση LAMBDA του Excel**, και ακόμη και πώς να **επεκτείνεις τα αποτελέσματα array στο Excel**.  
@@ -206,8 +202,3 @@ Workbook saved to: C:\Users\YourName\Desktop\NewFunctions.xlsx
 
 - **Αποθήκευση σε ροή (stream) αντί για αρχείο;**  
   `work
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

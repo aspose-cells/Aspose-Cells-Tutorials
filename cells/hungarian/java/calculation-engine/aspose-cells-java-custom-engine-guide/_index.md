@@ -77,12 +77,6 @@ url: /hu/java/calculation-engine/aspose-cells-java-custom-engine-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az Aspose.Cells for Java elsajátítása: egy egyedi számítási motor megvalósítása
 
 ## Bevezetés
@@ -295,16 +289,8 @@ V: Helyezzen be naplózási utasításokat (pl. a `java.util.logging` használat
 **Tesztelt verzió:** Aspose.Cells for Java 25.3  
 **Szerző:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Egyedi SUM függvény Excelben az Aspose.Cells Java&#58; Javítsa a számításokat](/cells/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
 - [Hogyan hozzon létre & Formázzon Excel cellákat az Aspose.Cells for Java&#58; Lépésről‑lépésre útmutató](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Egyedi betűtípusok megvalósítása az Aspose.Cells for Java&#58; Átfogó útmutató a konzisztens munkafüzet rendereléshez](/cells/java/formatting/custom-fonts-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

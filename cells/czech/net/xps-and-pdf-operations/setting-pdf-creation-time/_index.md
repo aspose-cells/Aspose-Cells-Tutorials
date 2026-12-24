@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení času vytvoření PDF v .NET
 
 ## Zavedení
@@ -82,11 +76,3 @@ Různé vlastnosti PDF můžete nastavit pomocí `PdfSaveOptions` třída, jako 
 Ano, můžete procházet seznam souborů a na každý z nich použít stejný proces převodu.
 ### Kde mohu získat podporu pro Aspose.Cells?
 Podporu od komunity Aspose můžete získat na jejich [fórum podpory](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

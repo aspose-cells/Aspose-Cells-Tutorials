@@ -48,10 +48,6 @@ title: 使用 C# 建立 Excel 工作簿並另存為 XLSB
 url: /zh-hant/net/saving-and-exporting-excel-files-with-options/create-excel-workbook-c-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Excel 工作簿 C# 並儲存為 XLSB
 
 如果您需要 **create Excel workbook C#** 來執行報表例行工作，您可能也希望檔案保留額外的中繼資料，例如報表擁有者。本教學將示範如何 **set worksheet custom property**，然後 **save workbook as XLSB**，以單一且可重複的工作流程完成。
@@ -217,8 +213,3 @@ namespace ExcelAutomation
 - [建立 Excel 工作簿 C# – 新增自訂屬性並儲存為 XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
 - [建立 Excel 工作簿 – 新增自訂屬性並儲存為 XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [如何使用 C# 建立具自訂格式的 Excel 工作簿並儲存為 XLSX](/cells/english/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

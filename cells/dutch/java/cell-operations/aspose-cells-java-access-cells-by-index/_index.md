@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Toegang tot Excel-cellen via index met Aspose.Cells voor Java
 
 Op het gebied van gegevensmanipulatie is het programmatisch benaderen van specifieke cellen in een Excel-bestand essentieel voor taken zoals het automatiseren van rapporten of het integreren van gegevens uit verschillende bronnen. Deze tutorial begeleidt je bij het gebruik van Aspose.Cells voor Java om cellen efficiënt te benaderen op basis van hun rij- en kolomindex. Na afloop ben je bedreven in het gebruik van Aspose.Cells in je Java-applicaties.
@@ -176,12 +169,3 @@ Je hebt nu geleerd hoe je cellen kunt benaderen via hun rij- en kolomindex met A
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door deze tutorial te volgen, bent u goed op weg om Aspose.Cells voor Java onder de knie te krijgen. Veel plezier met programmeren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

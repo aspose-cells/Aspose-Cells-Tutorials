@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel पिवट टेबल लेआउट को कुशलतापूर्वक बदलें
 
 आज की डेटा-संचालित दुनिया में, जटिल डेटासेट को प्रभावी ढंग से प्रबंधित करना और प्रस्तुत करना महत्वपूर्ण है। चाहे आप व्यवसाय विश्लेषक हों या सॉफ़्टवेयर डेवलपर, Excel फ़ाइलों के प्रोग्रामेटिक हेरफेर में महारत हासिल करना गेम-चेंजर हो सकता है। यह ट्यूटोरियल आपको C# में .NET के लिए Aspose.Cells का उपयोग करके PivotTable लेआउट बदलने के बारे में मार्गदर्शन करेगा। इस शक्तिशाली लाइब्रेरी का लाभ उठाकर, आप अपने डेटा विश्लेषण वर्कफ़्लो को सुव्यवस्थित करेंगे।
@@ -177,11 +170,3 @@ A5: पर जाएँ [Aspose वेबसाइट](https://purchase.aspose.c
 - **सहयता मंच**: [Aspose सामुदायिक समर्थन](https://forum.aspose.com/c/cells/9)
 
 इस गाइड के साथ, आप Aspose.Cells .NET का उपयोग करके अपनी PivotTable प्रस्तुतियों को बेहतर बनाने के लिए तैयार हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

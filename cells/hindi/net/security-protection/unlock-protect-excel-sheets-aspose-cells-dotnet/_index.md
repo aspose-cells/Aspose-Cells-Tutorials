@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # C# में Aspose.Cells के साथ Excel शीट को अनलॉक और सुरक्षित करें: एक संपूर्ण गाइड
 
 ## परिचय
@@ -200,11 +193,3 @@ Aspose.Cells का उपयोग करते समय प्रदर्श
 - [लाइसेंस खरीदें](https://purchase.aspose.com/buy)
 - [निःशुल्क परीक्षण प्रस्ताव](https://releases.aspose.com/cells/net/)
 - [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

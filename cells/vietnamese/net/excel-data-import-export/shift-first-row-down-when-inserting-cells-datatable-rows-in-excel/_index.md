@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển hàng đầu tiên xuống dưới khi chèn hàng DataTable trong Excel
 
 ## Giới thiệu
@@ -182,11 +176,3 @@ Bạn có thể tạo nhiều định dạng tệp Excel khác nhau, bao gồm X
 
 ### Tôi có thể nhận hỗ trợ cho Aspose.Cells ở đâu?
 Bạn có thể đặt câu hỏi hoặc tìm trợ giúp trong [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

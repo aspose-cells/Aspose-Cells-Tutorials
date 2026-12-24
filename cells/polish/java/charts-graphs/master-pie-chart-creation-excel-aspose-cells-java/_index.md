@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie wykresów kołowych w programie Excel przy użyciu Aspose.Cells dla języka Java
 ## Wstęp
 Tworzenie angażujących i informacyjnych wykresów kołowych w programie Excel może przekształcić surowe dane w potężne spostrzeżenia, umożliwiając szybkie podejmowanie świadomych decyzji biznesowych. Masz problemy z wbudowanymi funkcjami programu Microsoft Excel lub szukasz skalowalnego rozwiązania, które bezproblemowo integruje się z aplikacjami Java? Aspose.Cells for Java jest tutaj, aby pomóc.
@@ -178,11 +171,3 @@ Jeśli chcesz dowiedzieć się więcej, rozważ zapoznanie się z innymi typami 
    - Oczywiście! Możesz tworzyć wykresy słupkowe, wykresy liniowe i inne, dostosowując `ChartType`.
 3. **Jak obsługiwać duże zbiory danych w programie Excel za pomocą języka Java?**
    - Stosuj wydajne techniki ładowania danych i rozważ przesyłanie strumieniowe bardzo dużych plików.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: 如何將儲存格範圍匯出為表格 – 完整 C# 教學
 url: /zh-hant/net/excel-data-export-retrieval/how-to-export-cell-range-as-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將儲存格範圍匯出為表格 – 完整 C# 指南
 
 有沒有想過 **如何將儲存格範圍匯出為表格**，卻不想因格式問題抓狂？你並不是唯一有此困擾的人。無論是將資料輸入報告管線，或只是需要快速的 CSV 風格匯出，精通匯出流程都能為你節省大量手動複製貼上的時間。
@@ -207,8 +203,3 @@ class ExportCellRangeDemo
 - [如何使用 Aspose.Cells for .NET&#58; 匯出可見的 Excel 列：逐步指南](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [如何在 .NET 中使用 Aspose.Cells 匯出 Excel 檔案：完整指南](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [如何使用 Aspose.Cells for .NET 依名稱存取 Excel 儲存格：逐步指南](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

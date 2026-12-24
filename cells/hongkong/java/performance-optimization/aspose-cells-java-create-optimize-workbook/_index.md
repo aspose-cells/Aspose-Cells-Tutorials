@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 高效優化 Excel 文件
 
 在當今數據驅動的世界中，以程式設計方式高效管理 Excel 檔案對於企業和開發人員來說都至關重要。透過 Aspose.Cells for Java 的強大功能，您可以在應用程式中無縫建立、操作和優化工作簿。本教學將指導您使用 Aspose.Cells 建立工作簿實例並有效釋放非託管資源以確保最佳效能。
@@ -177,12 +170,3 @@ wb1.dispose();
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 立即開始在您的專案中實施這些技術，並體驗使用 Aspose.Cells for Java 優化工作簿管理的好處！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

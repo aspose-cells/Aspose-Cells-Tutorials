@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine as cores do tema Aspose.Cells .NET: um guia completo para estilização do Excel
 
 ## Introdução
@@ -158,12 +151,3 @@ Explore mais recursos do Aspose.Cells analisando sua extensa documentação e ex
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Experimente implementar essas técnicas em seu próximo projeto e veja a diferença que elas podem fazer!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

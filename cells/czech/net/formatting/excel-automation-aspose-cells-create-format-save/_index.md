@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí automatizace Excelu s Aspose.Cells .NET: Vytváření, formátování a ukládání sešitů
 
 ## Zavedení
@@ -199,12 +192,3 @@ Chcete-li se dále seznámit s funkcemi Aspose.Cells, zvažte ponoření se do j
 - **Stáhnout**Začněte s Aspose.Cells pomocí [stránka s vydáními](https://releases.aspose.com/cells/net/)
 - **Nákup**Prozkoumejte možnosti licencování na [stránka nákupu](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**Stáhněte si zkušební verzi pro otestování funkcí na adrese [Aspose Releases](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

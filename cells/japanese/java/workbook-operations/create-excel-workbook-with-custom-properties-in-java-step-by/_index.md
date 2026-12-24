@@ -34,10 +34,6 @@ title: Javaでカスタムプロパティを持つExcelブックを作成する 
 url: /ja/java/workbook-operations/create-excel-workbook-with-custom-properties-in-java-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでカスタムプロパティ付きExcelブックを作成する – ステップバイステップガイド
 
 プログラムで **create Excel workbook** が必要な場合、このチュートリアルで正確な手順を示します。著者などのカスタムプロパティを追加し、ファイルをXLSBブックとして保存し、プロパティが保持されていることを確認する方法が分かります。  
@@ -240,8 +236,3 @@ Microsoft Excel で `CustomProp.xlsb` を開くと、**Author** カスタムプ�
 - [Create Excel Workbook and Add Labels with Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Add Worksheets in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

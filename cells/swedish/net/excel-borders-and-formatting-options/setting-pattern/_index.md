@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmeringsmässigt ställa in mönster i Excel
 
 ## Introduktion
@@ -102,11 +96,3 @@ Du kan skapa och manipulera olika Excel-format, inklusive XLS, XLSX, CSV och fle
 Absolut! Om du stöter på några problem kan du söka hjälp från Aspose-communityn. [här](https://forum.aspose.com/c/cells/9).
 ### Hur kan jag tillämpa olika mönster på olika cellområden?
 Du kan definiera flera `CellArea` objekt och tillämpa olika villkorsstyrda formateringsregler och stilar på varje område efter behov.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

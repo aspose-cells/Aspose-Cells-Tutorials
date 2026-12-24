@@ -57,10 +57,6 @@ title: Javaで通貨形式と太字フォントを持つExcelブックを作成�
 url: /ja/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで通貨形式と太字フォントを持つExcelブックを作成する方法
 
 プログラムで **create excel workbook** が必要な場合、このガイドで手順を正確に示します。ブックの作成、通貨形式の適用、太字フォントの追加、そして Aspose.Cells の **how to import style** 機能を使用して、インポートされたすべてのセルが一貫した外観になるように進めていきます。
@@ -250,8 +246,3 @@ Microsoft Excel で `DataTableWithStyleArray.xlsx` を開くと、次のよう�
 - [Aspose.Cells を使用した Java での Excel ワークブック作成：ステップバイステップガイド](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells for Java を使用した Excel セルの作成と書式設定：ステップバイステップガイド](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Aspose.Cells for Java を使用した Excel セルのスタイル設定とハイパーリンクの追加](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

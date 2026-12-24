@@ -51,10 +51,6 @@ title: Simpan XLSX sebagai PDF di C# – Panduan Lengkap dengan PDF/A‑1b
 url: /id/net/conversion-to-pdf/save-xlsx-as-pdf-in-c-complete-guide-with-pdf-a-1b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan XLSX sebagai PDF di C# – Panduan Lengkap dengan PDF/A‑1b
 
 Pernah perlu **save XLSX as PDF** tetapi tidak yakin API mana yang harus dipilih? Anda tidak sendirian. Baik Anda membangun mesin pelaporan atau fitur ekspor untuk aplikasi SaaS, kemampuan untuk **convert Excel to PDF** secara andal adalah keterampilan yang wajib dimiliki oleh setiap pengembang C#.
@@ -266,8 +262,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Buat dan Simpan Workbook Excel sebagai PDF di ASP.NET Menggunakan Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Buat Simpan Workbook Excel Pdf Aspnet Aspose Cells](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Buat Simpan Workbook Excel Pdf Aspnet Aspose Cells](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

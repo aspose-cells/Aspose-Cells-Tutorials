@@ -53,10 +53,6 @@ title: Odczyt daty z Excel w Java przy użyciu Aspose.Cells – pełny przewodni
 url: /pl/java/cell-operations/parse-japanese-era-date-from-excel-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odczyt daty z Excela w Javie przy użyciu Aspose.Cells – pełny przewodnik
 
 Jeśli potrzebujesz **odczytać datę z Excela** arkusze zawierające japońskie ciągi epok, trafiłeś we właściwe miejsce. W wielu starszych arkuszach księgowych lub rządowych data jest zapisana jako „令和3年5月10日”, a konwersja na standardowy gregoriański `LocalDateTime` może być podatna na błędy. Ten samouczek pokazuje, krok po kroku, jak włączyć parsowanie uwzględniające epoki, odczytać wartość komórki i **wyodrębnić datę i czas z Excela** przy użyciu Aspose.Cells dla Javy.
@@ -278,11 +274,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Pełny przewodnik: parsowanie japońskiej daty epoki z Excela w Javie](/cells/java/cell-operations/parse-japanese-era-date-from-excel-in-java-full-guide/)
 - [Odczyt pliku Excel w Javie z Aspose.Cells – kompletny przewodnik](/cells/java/automation-batch-processing/aspose-cells-java-excel-manipulation/)
 - [Zapis skoroszytu Excel przy użyciu Aspose.Cells dla Javy – kompletny przewodnik](/cells/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Automatizar la generación de facturas – Nomenclatura dinámica de hoja
 url: /es/net/smart-markers-dynamic-data/automate-invoice-generation-dynamic-worksheet-naming-repeati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatizar la generación de facturas – Nomenclatura dinámica de hojas y repetición en C#
 
 ¿Alguna vez te has preguntado cómo **automatizar la generación de facturas** sin copiar manualmente hojas para cada pedido? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando necesitan una hoja separada por factura pero también quieren que el nombre de la hoja refleje el número de pedido. En este tutorial resolveremos ese problema usando `SmartMarkerProcessor` de SmartMarker y te mostraremos **cómo nombrar hojas** de forma dinámica mientras también cubrimos **cómo repetir una hoja** para cada registro. Al final tendrás un ejemplo listo‑para‑ejecutar en C# que produce un libro donde cada factura vive en su propia pestaña con un nombre adecuado.
@@ -295,8 +291,3 @@ Acabamos de **automatizar la generación de facturas** aprovechando la función 
 Desde la obtención de datos, la configuración de una plantilla, la configuración de `SmartMarkerOptions`, hasta el manejo de casos límite, ahora dispones de una solución completa y ejecutable. Como siguiente paso, prueba añadir tablas de líneas de detalle, aplicar formato condicional o exportar los mismos datos a PDF para crear una cadena de facturación totalmente automatizada.
 
 ¿Listo para subir de nivel? Explora temas relacionados como “exportación masiva a Excel con Aspose.Cells”, “conversión a PDF de hojas” o “envío de facturas generadas por correo electrónico directamente desde C#”. El cielo es el límite—¡feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

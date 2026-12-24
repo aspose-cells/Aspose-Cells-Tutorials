@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reemplazar etiqueta con texto en cuadro de texto en Excel
 
 ## Introducción
@@ -128,11 +122,3 @@ Aspose.Cells trabaja principalmente con texto. Sin embargo, puedes manipular im�
 Puede guardarlo en varios formatos, incluidos XLSX, PDF, CSV, etc.
 ### ¿Dónde puedo encontrar soporte para Aspose.Cells?
 Puede encontrar ayuda y hacer preguntas en el [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

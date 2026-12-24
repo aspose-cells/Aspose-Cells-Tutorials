@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells Java: Ustaw szerokość kolumny w pikselach
 
 ## Wstęp
@@ -177,12 +170,3 @@ Gotowy na wdrożenie tych technik? Zanurz się w swoich projektach z pewnością
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Skorzystaj z potencjału Aspose.Cells for Java i już dziś zmień sposób obsługi dokumentów w programie Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

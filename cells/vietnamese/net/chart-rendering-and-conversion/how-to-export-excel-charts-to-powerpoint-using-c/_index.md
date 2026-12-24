@@ -59,10 +59,6 @@ title: Cách xuất biểu đồ Excel sang PowerPoint bằng C#
 url: /vi/net/chart-rendering-and-conversion/how-to-export-excel-charts-to-powerpoint-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất biểu đồ Excel sang PowerPoint bằng C#
 
 Nếu bạn cần **export Excel charts to PowerPoint**, hướng dẫn này sẽ đưa bạn qua một giải pháp hoàn chỉnh, sẵn sàng chạy. Dù bạn đang xây dựng bảng điều khiển báo cáo hay tự động tạo các bộ slide, bạn sẽ thấy cách chỉ vài dòng mã C# giữ cho các hình dạng biểu đồ của bạn vẫn có thể chỉnh sửa hoàn toàn sau khi chuyển đổi.
@@ -226,8 +222,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Xuất biểu đồ Excel sang PowerPoint với C# – hướng dẫn đầy đủ Aspose.Cells](/cells/english/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
 - [Cách xuất Excel sang PowerPoint với C# – Hướng dẫn đầy đủ](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
 - [Cách xuất các hình dạng từ Excel sang PowerPoint – Hướng dẫn đầy đủ](/cells/english/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

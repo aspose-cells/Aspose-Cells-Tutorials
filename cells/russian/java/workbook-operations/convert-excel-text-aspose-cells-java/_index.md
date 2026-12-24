@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Преобразование таблиц Excel в текст с помощью Aspose.Cells для Java
 
 ## Введение
@@ -240,12 +233,3 @@ A5: Проверьте наличие распространенных проб�
 - **Бесплатная пробная версия**: [Оценить особенности](https://releases.aspose.com/cells/java/)
 - **Временная лицензия**: [Подать заявку на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

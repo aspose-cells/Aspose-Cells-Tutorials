@@ -32,10 +32,6 @@ title: Aspose.Cells を使用した Java での列の分割方法 – ステッ�
 url: /ja/java/data-manipulation/how-to-split-columns-in-java-with-aspose-cells-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java と Aspose.Cells で列を分割する方法 – ステップバイステップガイド
 
 Excel ワークシートでプログラム的に **列を分割する方法** が必要な場合、本ガイドでは Aspose.Cells for Java を使用した完全な手順を示します。また、**文字列を列に分割する** 方法、**Excel の数式を自動的に評価** する方法、そして **セルに数式を書き込む** 方法を、簡潔で実運用可能なコードで学べます。
@@ -220,8 +216,3 @@ public class SplitColumnsExample {
 - [aspose cells java – 名前を列に分割](/cells/english/java/cell-operations/aspose-cells-java-split-names-columns/)
 - [Aspose.Cells を使用した Java での Excel 列の自動調整](/cells/english/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
 - [Aspose.Cells Java を使用した Excel の空白列の削除方法&#58; 包括的ガイド](/cells/english/java/worksheet-management/delete-blank-columns-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Benutzerdefiniertes Kontextmenü in Python hinzufügen – Komplettanleit
 url: /de/python/integration-and-interoperability/add-custom-context-menu-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benutzerdefiniertes Kontextmenü in Python – Komplettanleitung
 
 Haben Sie sich jemals gefragt, wie man **benutzerdefinierte Kontextmenü**‑Einträge zu einem Spreadsheet‑Raster hinzufügt, das Sie aus Python bereitstellen? Vielleicht benötigen Sie einen schnellen „Mark as Reviewed“-Button, der erscheint, wenn ein Benutzer mit der rechten Maustaste auf eine Zelle klickt, einen Wert in die Excel‑Zelle schreibt und dann die aktualisierte Arbeitsmappe speichert – alles, ohne die Web‑UI zu verlassen.  
@@ -269,8 +265,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Einzelnes Anführungszeichen‑Präfix des Zellwerts oder Bereichs in Excel erhalten](/cells/english/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Einzelnes Anführungszeichen‑Präfix des Zellwerts oder Bereichs in Excel erhalten](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Einzelnes Anführungszeichen‑Präfix des Zellwerts oder Bereichs in Excel erhalten](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

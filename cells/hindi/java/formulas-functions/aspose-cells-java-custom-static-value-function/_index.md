@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java में कस्टम स्टेटिक वैल्यू फ़ंक्शन कैसे बनाएं
 
 ## परिचय
@@ -179,12 +172,3 @@ public class Main {
 ## अक्सर पूछे जाने वाले प्रश्न अनुभाग
 1. **Java के लिए Aspose.Cells क्या है?**
    - एक लाइब्रेरी जो डेवलपर्स को प्रोग्रामेटिक रूप से एक्सेल फ़ाइलों को बनाने, संशोधित करने और परिवर्तित करने की अनुमति देती है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

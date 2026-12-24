@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้างและกำหนดรูปแบบช่วงที่ตั้งชื่อใน Excel โดยใช้ Aspose.Cells สำหรับ Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -192,11 +185,3 @@ A5: ใช้แนวทางการจัดการหน่วยคว�
 - **การสนับสนุนและฟอรั่มชุมชน:** [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 การใช้ประโยชน์จาก Aspose.Cells สำหรับ Java ช่วยให้คุณยกระดับงานอัตโนมัติของ Excel ไปสู่อีกระดับของประสิทธิภาพและความชัดเจน ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

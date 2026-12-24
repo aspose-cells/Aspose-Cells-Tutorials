@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como mesclar células do Excel com Aspose.Cells .NET: um guia para desenvolvedores
 
 O Excel é uma ferramenta indispensável para gerenciamento e análise de dados. Mesclar células pode aprimorar a apresentação dos dados, tornando-os mais legíveis e organizados. Este guia explica como mesclar células em uma planilha do Excel usando o Aspose.Cells para .NET, uma biblioteca poderosa que simplifica o trabalho com planilhas programaticamente.
@@ -163,11 +156,3 @@ R: Aspose.Cells suporta vários formatos, incluindo XLSX, CSV, HTML, PDF, etc. C
 - **Fórum de Suporte**: Participe de discussões e obtenha ajuda sobre [Fóruns Aspose](https://forum.aspose.com/c/cells/9)
 
 Pronto para experimentar? Baixe o Aspose.Cells hoje mesmo e comece a aprimorar seus arquivos do Excel programaticamente!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

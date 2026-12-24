@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytváření průhledných PNG obrázků z Excelu pomocí Aspose.Cells .NET
 
 V dnešním světě založeném na datech je vizuální prezentace informací klíčová pro efektivní komunikaci. Často potřebujete transformovat excelovské tabulky do obrázků, které se bez problémů integrují do webových stránek nebo prezentací. Tento tutoriál vás provede převodem excelovské tabulky do průhledného obrázku PNG pomocí Aspose.Cells pro .NET.
@@ -144,11 +137,3 @@ Vyzkoušejte převod různých typů listů a prozkoumejte další funkce přizp
 - **Bezplatná zkušební verze**: [Bezplatné zkušební verze Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

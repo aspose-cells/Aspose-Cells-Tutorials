@@ -32,10 +32,6 @@ title: JavaでMarkdownをスプレッドシートに変換する – ステッ�
 url: /ja/java/excel-import-export/convert-markdown-to-spreadsheet-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでmarkdownをスプレッドシートに変換 – ステップバイステップガイド
 
 プログラムで **convert markdown to spreadsheet** したい場合、本ガイドが具体的な手順を示します。Markdown ファイルを直接 Excel ワークブックにインポートし、結果を `.xlsx` ファイルとして保存する完全な Java のサンプルをご覧いただけます。
@@ -257,17 +253,10 @@ class MarkdownExcelConverterTest {
 
 ---
 
-
 ## What Should You Learn Next?
-
 
 以下のチュートリアルは、本ガイドで示した手法に密接に関連するトピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれ、API の追加機能習得や代替実装アプローチの探索に役立ちます。
 
 - [How to Load Markdown into Excel – Import Markdown File with Aspose.Cells](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
 - [How to Load and Save Excel as Markdown Using Aspose.Cells for Java](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

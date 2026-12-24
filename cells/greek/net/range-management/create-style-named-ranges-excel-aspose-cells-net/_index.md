@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να δημιουργήσετε και να διαμορφώσετε ονομασμένες περιοχές στο Excel χρησιμοποιώντας το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -177,12 +170,3 @@ workbook.Save("outputCreateNamedRangeofCells.xlsx");
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Ελπίζουμε ότι αυτός ο οδηγός θα σας βοηθήσει να διαχειριστείτε και να διαμορφώσετε αποτελεσματικά τα δεδομένα του Excel σας χρησιμοποιώντας το Aspose.Cells .NET. Εάν έχετε οποιεσδήποτε ερωτήσεις, μη διστάσετε να επικοινωνήσετε στο φόρουμ υποστήριξης ή να εξερευνήσετε περαιτέρω τεκμηρίωση που παρέχεται από το Aspose. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

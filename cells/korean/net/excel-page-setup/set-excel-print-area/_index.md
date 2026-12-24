@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 인쇄 영역 설정
 
 ## 소개
@@ -123,11 +117,3 @@ Aspose.Cells for .NET을 다음에서 다운로드할 수 있습니다. [출시 
 
 ### Aspose.Cells에 대한 지원은 어떻게 받을 수 있나요?
 문의사항이나 문제가 있으시면 다음 주소로 연락해 주세요. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

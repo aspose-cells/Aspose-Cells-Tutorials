@@ -36,10 +36,6 @@ title: Usar Função Lambda em Java para Criar um Exemplo de Pasta de Trabalho E
 url: /pt/java/workbook-operations/use-lambda-function-java-to-create-excel-workbook-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Use Lambda Function Java para Criar Exemplo de Pasta de Trabalho Excel
 
 Quer **usar lambda function java** para criar uma pasta de trabalho Excel? Neste tutorial vamos percorrer um exemplo completo usando Aspose.Cells que não só cria o arquivo, mas também mostra como **usar expand function excel**, **usar reduce function excel** e **calcular array functions excel** em um único script fácil de seguir.
@@ -181,8 +177,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como Usar Aspose Cells – Tutoriais do Motor Excel para Java](/cells/english/java/calculation-engine/)
 - [Função SUM Personalizada no Excel usando Aspose.Cells Java&#58; Aprimore Seus Cálculos](/cells/english/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
 - [Como Usar Aspose.Cells para Automação de Segmentação Excel em Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Simpan Buku Kerja sebagai XLSX – Panduan Lengkap Membuat Excel dengan D
 url: /id/net/saving-and-exporting-excel-files-with-options/save-workbook-as-xlsx-complete-guide-to-generate-excel-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Workbook sebagai XLSX – Panduan Lengkap untuk Menghasilkan Excel dengan Data
 
 Pernah membutuhkan untuk **save workbook as XLSX** tetapi tidak yakin panggilan API mana yang sebenarnya menulis file ke disk? Anda tidak sendirian. Baik Anda sedang membangun dasbor pelaporan atau tombol ekspor satu‑klik, menguasai cara **generate Excel with data** adalah keterampilan penting bagi setiap pengembang .NET.
@@ -195,8 +191,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Menghasilkan Laporan Excel Dinamis Menggunakan Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Otomatisasi Workbook Excel dengan Aspose.Cells .NET: Manfaatkan Smart Markers untuk Pemrosesan Data Efisien](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Buat dan Simpan Workbook Excel sebagai PDF di ASP.NET Menggunakan Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

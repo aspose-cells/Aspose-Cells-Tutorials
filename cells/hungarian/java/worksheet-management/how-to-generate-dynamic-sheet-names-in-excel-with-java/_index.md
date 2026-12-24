@@ -52,10 +52,6 @@ title: Hogyan generáljunk dinamikus munkalapneveket Excelben Java-val
 url: /hu/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk dinamikus munkalap neveket Excelben Java-val
 
 Ha **dinamikus munkalap nevekre** van szüksége egy Excel sablon Java‑ban történő feltöltésekor, ez az útmutató végigvezeti a teljes folyamaton. Megmutatjuk, hogyan *generálhat több munkalapot* egy adatgyűjteményből, és hogyan kap minden munkalap automatikusan egy egyedi nevet. A végére egy futtatható példát kap, amely adatból hoz létre munkalapokat, és a kívánt elnevezési konvencióval menti az eredményt.
@@ -217,8 +213,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Master Dynamic Excel Sheets in Java with Aspose.Cells: A Comprehensive Guide](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/german/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/french/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

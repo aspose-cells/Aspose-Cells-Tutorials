@@ -19,10 +19,6 @@ title: Geneste JSON parseren in C# – JSON‑payload maken in C#
 url: /nl/net/smart-markers-dynamic-data/parse-nested-json-c-create-json-payload-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geneste JSON C# – JSON‑payload maken C#  
 
 Heb je ooit **geneste JSON C#** moeten parseren maar wist je niet waar te beginnen? Je bent niet de enige—veel ontwikkelaars lopen tegen een muur aan wanneer hun gegevens arrays binnen objecten bevatten. Het goede nieuws is dat je met een paar regels code zowel **JSON‑payload maken C#** kunt doen als SmartMarkers de geneste structuur voor je laat doorlopen.  
@@ -180,8 +176,3 @@ We hebben een volledige **parse nested json c#**‑voorbeeld doorlopen, van **cr
 Voel je vrij om te experimenteren—verwissel de `Orders`‑array bijvoorbeeld met klanten, facturen, of elke hiërarchische data die je moet **parse nested json c#**. Het patroon blijft hetzelfde.
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

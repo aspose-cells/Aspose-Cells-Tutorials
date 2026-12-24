@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้ Aspose.Cells .NET: การพิมพ์ชื่อเรื่องในเวิร์กชีต Excel โดยอัตโนมัติ
 
 ## การแนะนำ
@@ -168,12 +161,3 @@ workbook.Save(outputDir + "/SetPrintTitle_out.xls");
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 ตอนนี้คุณได้รับความรู้แล้ว ทำไมไม่ลองใช้ฟีเจอร์นี้และดูว่าฟีเจอร์นี้จะช่วยเปลี่ยนแปลงการจัดการเอกสาร Excel ของคุณได้อย่างไร ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exibir e ocultar linhas de grade da planilha
 
 ## Introdução
@@ -142,11 +136,3 @@ Você precisaria usar uma biblioteca de interoperabilidade do Excel, mas o Aspos
 
 ### Quais formatos de arquivo o Aspose.Cells suporta?  
 Aspose.Cells suporta uma ampla variedade de formatos, incluindo `.xls`, `.xlsx`, `.csv`, `.pdf`, e muito mais.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

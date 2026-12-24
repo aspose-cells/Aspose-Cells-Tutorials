@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'da Ustalaşma: Excel Sayfalarını Şekillendirme ve Radyo Düğmeleri Ekleme
 
 ## giriiş
@@ -200,11 +193,3 @@ Bu eğitimde, Aspose.Cells for Java kullanarak bir çalışma sayfası oluşturm
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı kılavuzlar ve API referansları şu adreste bulunabilir: [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

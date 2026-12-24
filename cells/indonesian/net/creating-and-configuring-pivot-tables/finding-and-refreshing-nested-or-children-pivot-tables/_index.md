@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menemukan dan Menyegarkan Tabel Pivot Bersarang atau Anak di .NET
 
 ## Bevezetés
@@ -94,11 +88,3 @@ Tentu saja! Selain tabel pivot, Anda dapat memanipulasi diagram, rumus, dan pemf
 Pengetahuan dasar tentang C# atau .NET bermanfaat untuk memanfaatkan Aspose.Cells secara efektif.
 ### Bagaimana cara mendapatkan bantuan jika saya mengalami masalah?
 Ellenőrizheti a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) untuk bantuan dari masyarakat atau dukungan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

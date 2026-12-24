@@ -56,10 +56,6 @@ title: Percepat Rumus Excel dengan Perhitungan Paralel – Panduan Lengkap
 url: /id/python/import-and-export/speed-up-excel-formulas-with-parallel-calculation-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mempercepat Rumus Excel dengan Perhitungan Paralel – Panduan Lengkap
 
 **Mempercepat rumus Excel** dengan mengaktifkan perhitungan paralel di Aspose.Cells. Dalam tutorial ini Anda akan melihat secara tepat **cara mengaktifkan paralel** processing, **menghitung ulang semua rumus**, dan pada akhirnya **meningkatkan kecepatan perhitungan Excel** untuk workbook yang sangat besar.  
@@ -247,8 +243,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Rumus Excel dan Opsi Perhitungan](/cells/english/net/excel-formulas-and-calculation-options/)
 - [Rumus Excel dan Opsi Perhitungan](/cells/german/net/excel-formulas-and-calculation-options/)
 - [Rumus Perhitungan Langsung di Excel menggunakan Aspose.Cells untuk .NET: Panduan Komprehensif](/cells/english/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

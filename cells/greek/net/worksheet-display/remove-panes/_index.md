@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση παραθύρων από το φύλλο εργασίας χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -79,11 +73,3 @@ workbook.Save(dataDir + "output.xls");
 Μπορείτε να επισκεφθείτε το [Φόρουμ υποστήριξης Aspose.Cells](https://forum.aspose.com/c/cells/9) να κάνετε ερωτήσεις και να λάβετε βοήθεια από ειδικούς.
 ### Λειτουργεί το Aspose.Cells με .NET Core;  
 Ναι, το Aspose.Cells είναι συμβατό με το .NET Core καθώς και με το .NET Framework, γεγονός που το καθιστά ευέλικτο για διαφορετικές ρυθμίσεις έργων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

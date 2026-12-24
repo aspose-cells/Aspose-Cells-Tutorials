@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Importação e Exportação do Excel
-
 
 ## Introdução à importação e exportação do Excel com Aspose.Cells para Java:
 
@@ -135,11 +128,3 @@ Aprenda a incorporar fontes ao converter arquivos Excel para HTML e salvar a pas
 Aprenda a incorporar fontes em arquivos SVG gerados a partir de planilhas Excel usando Aspose.Cells para Java. Guia passo a passo com exemplos.
 ### [Como incorporar fontes em SVG a partir do Excel – Guia Completo Java](./how-to-embed-fonts-in-svg-from-excel-complete-java-guide/)
 Aprenda a incorporar fontes em arquivos SVG gerados a partir de planilhas Excel usando Aspose.Cells para Java. Guia passo a passo com exemplos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

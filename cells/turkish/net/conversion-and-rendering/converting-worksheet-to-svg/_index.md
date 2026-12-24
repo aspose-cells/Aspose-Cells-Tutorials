@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Çalışma Sayfasını SVG'ye Dönüştürme
 
 ## giriiş
@@ -133,11 +127,3 @@ Evet, Aspose.Cells üretim kullanımı için bir lisans gerektirir. Geçici bir 
 
 ### SVG çıktısını özelleştirebilir miyim?
 Evet, ayarlayabilirsiniz `ImageOrPrintOptions` SVG çıktısının çözünürlük ve ölçekleme gibi çeşitli yönlerini özelleştirmek için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

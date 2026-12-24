@@ -47,10 +47,6 @@ title: C#でExcelにカスタム数値書式を適用する方法
 url: /ja/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#で **custom number format excel** を適用する方法
 
 特定の有効数字の数を表示する **custom number format excel** が必要な場合、このガイドでは C# でそれを実現する方法を正確に示します。 有効数字の設定方法、Excel ワークブックの作成方法、XLSX ファイルとしての保存方法を、数行のコードで行う方法が分かります。
@@ -204,8 +200,3 @@ ws.Cells["E1"].SetStyle(negStyle);
 - [C# でのカスタム数値形式 Excel – 完全ガイド](/cells/english/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
 - [C# で Excel ワークブック作成 – 有効数字の制限](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
 - [Aspose.Cells を使用した number format excel の適用方法](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

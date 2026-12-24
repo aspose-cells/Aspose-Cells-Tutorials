@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanılarak Bir Grafiğe Resim Nasıl Eklenir
 
 ## giriiş
@@ -149,12 +142,3 @@ Denemeye hazır mısınız? Dalın [Aspose belgeleri](https://reference.aspose.c
 - **Lisans Satın Al:** [Aspose Satın Alma](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme & Geçici Lisans:** [Ücretsiz Deneme İndirmeleri](https://releases.aspose.com/cells/net/) Ve [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu:** [Aspose Desteği](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

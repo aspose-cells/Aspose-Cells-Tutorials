@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak VBA Makroları ve Kullanıcı Formları Nasıl Kopyalanır
 
 Günümüzün veri odaklı dünyasında, VBA makrolarını kullanarak Excel'deki görevleri otomatikleştirmek üretkenliği önemli ölçüde artırabilir. Bu eğitim, VBA Makrolarını ve Kullanıcı Formlarını Excel dosyaları arasında zahmetsizce kopyalamak için Aspose.Cells .NET'i kullanma konusunda size rehberlik eder.
@@ -201,11 +194,3 @@ Excel projelerinizi bir üst seviyeye taşımaya hazır mısınız? Bu çözüm�
 - [Ücretsiz Deneme İndir](https://releases.aspose.com/cells/net/)
 - [Geçici Lisans Başvurusu](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

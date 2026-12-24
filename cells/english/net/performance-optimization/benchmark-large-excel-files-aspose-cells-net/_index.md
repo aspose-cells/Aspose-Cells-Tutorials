@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Benchmarking Large Excel File Loading Using Aspose.Cells .NET
 
 ## Introduction
@@ -197,12 +190,3 @@ Explore additional features of Aspose.Cells to further enhance data processing c
 - **Support Forum:** [Visit Aspose Support](https://forum.aspose.com/c/cells/9)
 
 Now that you're equipped with the knowledge to benchmark large Excel files using Aspose.Cells for .NET, give it a try and see how it can streamline your data processing tasks!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

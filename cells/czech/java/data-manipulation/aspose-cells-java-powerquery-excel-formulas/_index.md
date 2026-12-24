@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přístup k vzorcům PowerQuery v Excelu a jejich zpracování pomocí Aspose.Cells v Javě
 
 V oblasti správy a analytiky dat je extrakce poznatků z excelových sešitů klíčová. S rostoucí složitostí datových zdrojů se profesionálové často potýkají s vloženými vzorci PowerQuery v excelových souborech. Tento tutoriál vás provede přístupem k těmto vzorcům a jejich zpracováním pomocí Aspose.Cells pro Javu, výkonné knihovny určené ke zjednodušení takových úkolů.
@@ -170,11 +163,3 @@ Navštivte [Fórum Aspose](https://forum.aspose.com/c/cells/9) pro podporu komun
 - **Dokumentace**Více informací o funkcích Aspose.Cells naleznete na [reference.aspose.com](https://reference.aspose.com/cells/java/).
 - **Stáhnout**Získejte nejnovější verzi Aspose.Cells z [releases.aspose.com](https://releases.aspose.com/cells/java/).
 - **Nákup**Kupte si licenci nebo si vyžádejte zkušební verzi na [purchase.aspose.com](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

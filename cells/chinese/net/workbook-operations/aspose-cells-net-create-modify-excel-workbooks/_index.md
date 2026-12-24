@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET教程：如何创建和修改Excel工作簿
 
 ## 介绍
@@ -175,11 +168,3 @@ Aspose.Cells for .NET 可以在各种实际场景中使用：
 - [免费试用和临时许可证选项](https://releases.aspose.com/cells/net/)
 
 通过本指南，您将能够顺利掌握使用 Aspose.Cells for .NET 操作 Excel 文件的方法。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 在 Excel 中自定义 SUM 函数：增强您的计算能力
 
 ## 介绍
@@ -139,11 +132,3 @@ license.setLicense("path/to/your/license/file");
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 立即开始尝试使用 Aspose.Cells for Java 并释放数据处理任务的新潜力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

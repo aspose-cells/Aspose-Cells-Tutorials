@@ -53,10 +53,6 @@ title: Come abilitare i font durante la conversione di Excel in XPS – Guida co
 url: /it/net/xps-and-pdf-operations/how-to-enable-fonts-when-converting-excel-to-xps-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come abilitare i caratteri durante la conversione di Excel in XPS – Guida completa
 
 Ti sei mai chiesto **come abilitare i caratteri** in modo che la tua conversione da Excel a XPS abbia esattamente l'aspetto del workbook originale? Non sei l'unico. Molti sviluppatori incontrano un problema quando il file XPS risultante elimina le variazioni di carattere personalizzate, lasciando il documento dall'aspetto spento.  
@@ -198,8 +194,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Come impostare gli stili dei caratteri in Excel usando Aspose.Cells per .NET (Guida passo passo)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [Come estrarre i caratteri dai file Excel usando Aspose.Cells per .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Come convertire i fogli Excel in immagini usando Aspose.Cells .NET (Guida passo passo)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

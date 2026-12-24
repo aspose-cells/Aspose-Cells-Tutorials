@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเปิดไฟล์ Excel ที่เข้ารหัสโดยใช้ Aspose.Cells สำหรับ .NET: คู่มือการรักษาความปลอดภัย
 
 การเปิดไฟล์ Excel ที่เข้ารหัสเป็นสิ่งสำคัญสำหรับนักพัฒนาที่ต้องจัดการกับข้อมูลที่ละเอียดอ่อน ด้วย Aspose.Cells สำหรับ .NET คุณสามารถจัดการงานนี้ได้อย่างปลอดภัยและมีประสิทธิภาพ คู่มือนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells เพื่อเปิดไฟล์ Excel ที่เข้ารหัส
@@ -126,11 +119,3 @@ Aspose.Cells ได้รับการปรับปรุงประสิ�
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีเพื่อทดสอบคุณสมบัติต่างๆ [ที่นี่](https://releases-aspose.com/cells/net/).
 - **ใบอนุญาตชั่วคราว**:การขอใบอนุญาตชั่วคราว [ที่นี่](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**:เข้าร่วมการสนทนาและรับความช่วยเหลือจากชุมชนได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

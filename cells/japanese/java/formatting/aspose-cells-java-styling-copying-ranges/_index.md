@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # マスターデータプレゼンテーション: Aspose.Cells Java での範囲のスタイル設定とコピー
 
 ## 導入
@@ -178,11 +171,3 @@ Aspose.Cells Javaを使用して、範囲の作成とスタイル設定、デー
 - [無料トライアル](https://releases.aspose.com/cells/java/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

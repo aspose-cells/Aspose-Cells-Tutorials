@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Esportare l'area di stampa in HTML con Aspose.Cells per .NET: una guida completa
 
 ## Introduzione
@@ -195,11 +188,3 @@ Fai il passo successivo: prova a implementare queste soluzioni nel tuo ambiente 
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Con questa guida, sarai pronto per iniziare a esportare le aree di stampa da file Excel in HTML utilizzando Aspose.Cells per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

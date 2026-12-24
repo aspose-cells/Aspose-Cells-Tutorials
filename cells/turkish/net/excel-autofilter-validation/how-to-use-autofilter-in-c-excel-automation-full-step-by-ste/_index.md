@@ -69,10 +69,6 @@ title: C# Excel Otomasyonunda AutoFilter Nasıl Kullanılır – Tam Adım Adım
 url: /tr/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# Excel Otomasyonunda AutoFilter Nasıl Kullanılır – Tam Kılavuz
 
 C# kodundan Excel dosyaları oluştururken **AutoFilter nasıl kullanılır** diye hiç merak ettiniz mi? Yalnız değilsiniz—birçok geliştirici, belirli bir kritere uymayan satırları gizlemeleri gerektiğinde bu soruna takılıyor.
@@ -298,8 +294,3 @@ Deneyin, hatalar yapın ve ardından düzeltin—
 - [Aspose.Cells for .NET kullanarak Excel'de AutoFilter Nasıl Uygulanır (Veri Analizi Kılavuzu)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [Aspose.Cells .NET ile Excel Veri Analizinde Autofilter Not Contains Nasıl Kullanılır](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
 - [Aspose.Cells for .NET kullanarak Excel Autofilter 'EndsWith' Nasıl Uygulanır](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

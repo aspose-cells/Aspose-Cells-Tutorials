@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แสดงตัวเลือกหน้าตัวกรองรายงานใน .NET
 
 ## การแนะนำ
@@ -110,11 +104,3 @@ Aspose.Cells เป็นไลบรารีอเนกประสงค์�
 คุณสามารถรับการสนับสนุนได้ผ่านทาง [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
 ### ฉันสามารถซื้อ Aspose.Cells ได้จากที่ไหน?
 คุณสามารถซื้อใบอนุญาตโดยตรงจาก [เว็บไซต์](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

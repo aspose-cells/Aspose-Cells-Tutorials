@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo cargar solo hojas visibles en Excel con Aspose.Cells para .NET
 ## Introducción
 Gestionar libros de Excel grandes puede ser complicado cuando no se necesitan todos los datos. Cargar solo las hojas visibles mejora significativamente el rendimiento y la eficiencia. Este tutorial le guía en el uso. **Aspose.Cells para .NET** Para lograr esto, una potente biblioteca que permite una interacción fluida con archivos de Excel en entornos .NET.
@@ -130,11 +123,3 @@ Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temp
 - [Prueba gratuita](https://releases.aspose.com/cells/net/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

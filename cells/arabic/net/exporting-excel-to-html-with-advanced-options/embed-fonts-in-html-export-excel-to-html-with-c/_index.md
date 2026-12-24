@@ -58,10 +58,6 @@ title: تضمين الخطوط في HTML – تصدير Excel إلى HTML باس
 url: /ar/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج الخطوط في HTML – تصدير Excel إلى HTML باستخدام C#
 
 هل تساءلت يومًا كيف **تضمين الخطوط في HTML** أثناء تصدير مصنف Excel؟ لست وحدك. عندما تشارك جدول بيانات كصفحة ويب، يمكن أن تؤدي الخطوط المفقودة إلى تحويل تقرير مصقول إلى فوضى مشوشة—خاصة إذا لم يكن لدى المشاهد الخط الأصلي مثبتًا.
@@ -227,8 +223,3 @@ class Program
 - [تحويل Excel إلى HTML في Java باستخدام Aspose.Cells: دليل خطوة بخطوة](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [تصدير Excel إلى HTML باستخدام Aspose.Cells Java: دليل خطوة بخطوة](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
 - [تحويل Excel إلى HTML مع تلميحات الأدوات باستخدام Aspose.Cells Java: دليل شامل](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

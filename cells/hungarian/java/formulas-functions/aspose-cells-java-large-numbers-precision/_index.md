@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Nagy számok pontosságának megőrzése az Aspose.Cells használatával Java-ban
 
 ## Bevezetés
@@ -151,11 +144,3 @@ Az Aspose.Cells további funkcióinak felfedezéséhez érdemes lehet kísérlet
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Indulj el az Aspose.Cells utazására még ma, és biztosítsd a numerikus pontosságot minden projektedben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

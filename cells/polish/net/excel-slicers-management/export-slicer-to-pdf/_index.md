@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportuj Slicer do PDF przy użyciu Aspose.Cells .NET
 
 ## Wstęp
@@ -73,11 +67,3 @@ Aspose.Cells obsługuje różne formaty, w tym XLSX, XLS, CSV, PDF i inne.
 Aspose.Cells jest kompatybilny z .NET Standard, co oznacza, że działa na różnych implementacjach .NET.
 ### Gdzie mogę uzyskać pomoc techniczną dotyczącą Aspose.Cells?
 Wsparcie możesz uzyskać na dostępnych forach Aspose [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

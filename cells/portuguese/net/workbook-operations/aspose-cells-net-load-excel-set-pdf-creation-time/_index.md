@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells: Carregar o Excel e Definir o Tempo de Criação do PDF
 
 ## Introdução
@@ -172,11 +165,3 @@ Explore outras funcionalidades do Aspose.Cells explorando opções de gráficos 
 - **Comprar:** Adquira uma licença através de [Página de compra da Aspose](https://purchase.aspose.com/buy)
 - **Teste gratuito e licença temporária:** Experimente Aspose.Cells gratuitamente em [Teste gratuito do Aspose](https://releases.aspose.com/cells/net/) e solicitar uma licença temporária de [Página de licença temporária do Aspose](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** Junte-se à comunidade em [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

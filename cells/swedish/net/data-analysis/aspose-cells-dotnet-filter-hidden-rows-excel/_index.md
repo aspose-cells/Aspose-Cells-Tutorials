@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET: Filtrering och hämtning av dolda radindex
 
 I dagens datadrivna värld är det avgörande för både företag och utvecklare att arbeta effektivt med Excel-filer. Oavsett om du automatiserar rapporter eller analyserar datamängder kan möjligheten att manipulera Excel-kalkylblad programmatiskt spara otaliga timmar. Den här handledningen guidar dig genom att använda Aspose.Cells .NET för att tillämpa filter och hämta dolda radindex på ett effektivt sätt.
@@ -172,11 +165,3 @@ Redo att ta det vidare? Utforska fler funktioner i Aspose.Cells genom att dyka n
 - **Köp och prova**För licensiering, besök [Aspose-köp](https://purchase.aspose.com/buy) och försök med en [Gratis provlicens](https://releases.aspose.com/cells/net/)
 
 Ge dig ut på din resa för att bemästra Excel-datamanipulation med Aspose.Cells för .NET idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

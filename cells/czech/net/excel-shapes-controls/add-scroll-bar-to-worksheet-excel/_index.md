@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání posuvníku do listu v Excelu
 
 ## Zavedení
@@ -147,11 +141,3 @@ Můžete použít podobné metody, jaké jsou znázorněny pro posuvník. Dalš�
 Aspose.Cells primárně podporuje jazyky .NET, včetně C# a VB.NET.
 ### Kde mohu najít pomoc, pokud narazím na problémy?
 Pomoc můžete vyhledat na [Fórum Aspose](https://forum.aspose.com/c/cells/9) pro jakékoli dotazy nebo obavy, které máte.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

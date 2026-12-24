@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells Java per query Web in Excel
 
 ## Introduzione
@@ -177,11 +170,3 @@ Pronti ad approfondire? Implementate questa soluzione nel vostro prossimo proget
 - **Prova gratuita:** [Provalo](https://releases.aspose.com/cells/java/)
 - **Licenza temporanea:** [Richiedi qui](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto:** [Unisciti alla comunità](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

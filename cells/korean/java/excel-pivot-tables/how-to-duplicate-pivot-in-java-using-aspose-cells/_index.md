@@ -54,10 +54,6 @@ title: Java에서 Aspose.Cells를 사용하여 피벗을 복제하는 방법
 url: /ko/java/excel-pivot-tables/how-to-duplicate-pivot-in-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.Cells를 사용하여 피벗 복제하는 방법
 
 Java 애플리케이션에서 **how to duplicate pivot**이 필요하다면, 이 가이드는 정확한 단계들을 보여줍니다. Excel 워크북을 로드하고, 피벗의 셀 영역을 정의한 다음 해당 범위를 새 워크북으로 복사하면 피벗 테이블을 정의나 데이터를 잃지 않고 이동할 수 있습니다.
@@ -238,8 +234,3 @@ public class DuplicatePivotExample {
 - [Aspose.Cells for Java를 사용하여 Excel에서 피벗 테이블 만들기: 종합 가이드](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용하여 Excel 피벗 테이블 소스 업데이트: 종합 가이드](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용하여 Excel 워크북에서 피벗 필드 그룹화 - 종합 가이드](/cells/english/java/data-analysis/aspose-cells-java-group-pivot-fields-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

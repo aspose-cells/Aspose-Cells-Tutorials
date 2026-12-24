@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Περικοπή και αποθήκευση αρχείων Excel ως CSV χρησιμοποιώντας το Aspose.Cells σε Java
 
 Στο σημερινό περιβάλλον που βασίζεται σε δεδομένα, η αποτελεσματική διαχείριση και μετατροπή αρχείων Excel σε μορφή CSV είναι απαραίτητη για την απρόσκοπτη επεξεργασία και ενσωμάτωση δεδομένων. Αυτό το σεμινάριο θα σας καθοδηγήσει στη χρήση της βιβλιοθήκης Aspose.Cells σε Java για να φορτώσετε ένα βιβλίο εργασίας Excel, να περικόψετε περιττές κενές γραμμές και στήλες και να το αποθηκεύσετε ως αρχείο CSV, όλα χωρίς συμβιβασμούς στην απόδοση ή την ακρίβεια.
@@ -154,11 +147,3 @@ wb.save(outDir + "outputTrimBlankColumns.csv", opts);
 - [Δωρεάν Δοκιμαστική Λήψη](https://releases.aspose.com/cells/java/)
 - [Απόκτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

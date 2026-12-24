@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Objekty OLE a obrázky v Excelu
 
 ## Zavedení
@@ -46,11 +40,3 @@ Naučte se, jak absolutně umístit obrázky v Excelu pomocí Aspose.Cells pro .
 Naučte se, jak proporcionálně umisťovat obrázky v Excelu pomocí Aspose.Cells pro .NET. Udělejte si tabulky vizuálně atraktivnějšími.
 ### [Referenční obrázek buňky v Excelu](./reference-picture-cell-excel/)
 Naučte se, jak odkazovat na buňku s obrázkem v Excelu pomocí Aspose.Cells pro .NET v tomto podrobném tutoriálu. Vylepšete své tabulky.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

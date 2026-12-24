@@ -38,10 +38,6 @@ title: Crear libro de Excel con propiedades personalizadas en Java – guía pas
 url: /es/java/workbook-operations/create-excel-workbook-with-custom-properties-in-java-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear libro de Excel con propiedades personalizadas en Java – guía paso a paso
 
 Si necesitas **crear libro de Excel** programáticamente, este tutorial te muestra exactamente cómo. Verás cómo agregar una propiedad personalizada como un autor, guardar el archivo como un libro XLSB y verificar que la propiedad persista.  
@@ -240,8 +236,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Crear libro de Excel y agregar etiquetas con Aspose.Cells para Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java | Guía de operaciones de libro](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Cómo agregar hojas de cálculo en Excel usando Aspose.Cells para Java&#58; Una guía completa](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

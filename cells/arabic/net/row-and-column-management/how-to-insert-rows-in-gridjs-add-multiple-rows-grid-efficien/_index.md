@@ -22,10 +22,6 @@ title: كيفية إدراج صفوف في GridJs – إضافة عدة صفوف
 url: /ar/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-grid-efficien/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إدراج الصفوف في GridJs – إضافة صفوف متعددة إلى الشبكة بكفاءة
 
 هل تساءلت يوماً **عن طريقة إدراج الصفوف** في جدول GridJs ضخم دون تجميد واجهة المستخدم؟ ربما واجهت صعوبة عند محاولة **إضافة الصفوف** واحدةً تلو الأخرى وتدهورت الأداء. الخبر السار هو أن GridJs يوفر واجهة برمجة تطبيقات دفعية تسمح لك **بإضافة صفوف متعددة إلى الشبكة** في استدعاء واحد، مما يبقي الأمور سريعة حتى عند التعامل مع ملايين السجلات.
@@ -252,8 +248,3 @@ namespace GridJsDemo
 بعد ذلك، قد ترغب في استكشاف **كيفية حذف الصفوف**، أو تنفيذ **تراجع/إعادة** لتعديلات الدفعات، أو دمج GridJs مع خدمة خلفية تبث البيانات عند الطلب. جميع هذه المواضيع تبني مباشرةً على المفاهيم التي تعلمتها الآن.
 
 لا تتردد في التجربة—غيّر حجم الدفعة، جرّب الإدراج في بداية الشبكة، أو اجمع دفعات متعددة في معاملة واحدة. كلما لعبت أكثر، كلما أصبحت أكثر ارتياحًا مع التعامل مع الشبكات الكبيرة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

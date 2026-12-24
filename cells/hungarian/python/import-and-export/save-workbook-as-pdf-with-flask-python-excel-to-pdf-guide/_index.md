@@ -50,10 +50,6 @@ title: Munkafüzet mentése PDF-ként Flask használatával – Python Excel PDF
 url: /hu/python/import-and-export/save-workbook-as-pdf-with-flask-python-excel-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkafüzet mentése PDF‑ként Flask‑kel – Python Excel‑ből PDF‑re útmutató
 
 Szükséged van **munkafüzet mentésére PDF‑ként** egy webszolgáltatásból? Nem vagy egyedül azon gondolkodva, hogyan lehet egy feltöltött Excel‑fájlt azonnal egy elegáns PDF‑vé alakítani. Ebben az útmutatóban lépésről‑lépésre bemutatjuk, hogyan menthetünk egy munkafüzetet PDF‑ként Flask és Aspose.Cells segítségével, miközben lefedjük az **XLSX konvertálását PDF‑re**, az Excel‑oszlopok automatikus méretezését, és végül a `flask send_file pdf` használatával történő visszaküldést.
@@ -230,8 +226,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Convert Excel to PDF with Fit Columns in Java using Aspose.Cells](/cells/english/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

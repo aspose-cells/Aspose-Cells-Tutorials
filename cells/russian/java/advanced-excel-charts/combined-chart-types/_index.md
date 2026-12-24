@@ -88,10 +88,6 @@ url: /ru/java/advanced-excel-charts/combined-chart-types/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт диаграммы в PNG и добавление серии данных для комбинированной диаграммы
 
 В этом руководстве вы **добавите серию данных** в книгу Excel, **объедините элементы линейной и столбчатой диаграмм** и узнаете, как **экспортировать диаграмму в PNG** с помощью Aspose.Cells for Java. Мы пройдем каждый шаг — от настройки книги, добавления диаграммы на лист, настройки легенды, до **сохранения книги как XLSX** и создания PNG‑изображения диаграммы. К концу вы получите готовую комбинированную диаграмму, которую можно встроить в отчеты или панели мониторинга.
@@ -239,11 +235,3 @@ A: Подробная документация и дополнительные �
 - [Как добавить подписи к диаграммам Excel с помощью Aspose.Cells for Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
 - [Как создать диаграмму Excel с линией тренда и экспортировать в изображение с помощью Aspose.Cells for Java](/cells/java/advanced-excel-charts/trendline-analysis/)
 - [Экспорт диаграмм Excel в PDF с помощью Aspose.Cells for Java: Руководство по пользовательским размерам страниц](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

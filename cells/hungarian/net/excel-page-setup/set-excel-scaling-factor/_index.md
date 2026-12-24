@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel skálázási tényező beállítása
 
 ## Bevezetés
@@ -134,11 +128,3 @@ A dokumentáció megtalálható [itt](https://reference.aspose.com/cells/net/).
 
 ### Hogyan kaphatok technikai támogatást az Aspose.Cells-hez?  
 Segítséget kérhet a következő címen: [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

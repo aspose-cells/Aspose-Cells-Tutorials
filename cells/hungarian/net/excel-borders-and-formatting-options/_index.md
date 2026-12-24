@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel szegélyek és formázási beállítások
 
 ## Bevezetés
@@ -38,11 +32,3 @@ Tanuld meg, hogyan állíthatsz be szegélyeket programozottan Excelben az Aspos
 Tanuld meg, hogyan állíthatsz be betűtípust programozottan Excelben az Aspose.Cells for .NET használatával. Dobd fel táblázataidat stílusos betűtípusokkal.
 ### [Minta beállítása programozottan az Excelben](./setting-pattern/)
 Tanuld meg, hogyan állíthatsz be mintákat programozottan az Excelben az Aspose.Cells for .NET használatával ebből a lépésről lépésre szóló oktatóanyagból.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man tillämpar stilar på Excel-celler med hjälp av Aspose.Cells för Java
 
 ## Introduktion
@@ -204,12 +197,3 @@ För att fortsätta förbättra dina färdigheter, utforska ytterligare funktion
 - **Supportforum:** [Aspose.Cells-stöd](https://forum.aspose.com/c/cells/9)
 
 Vi hoppas att den här handledningen har varit informativ och hjälpsam. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

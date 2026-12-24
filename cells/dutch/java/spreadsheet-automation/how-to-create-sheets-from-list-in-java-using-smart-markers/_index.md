@@ -57,10 +57,6 @@ title: Hoe maak je werkbladen van een lijst in Java met Smart Markers
 url: /nl/java/spreadsheet-automation/how-to-create-sheets-from-list-in-java-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je sheets vanuit een lijst in Java met Smart Markers
 
 Als je **sheets vanuit een lijst** moet maken in een Java‑applicatie, laat deze gids je een complete, kant‑klaar oplossing zien. Door gebruik te maken van Aspose.Cells Smart Markers kun je **sheet‑templates herhalen** voor elk object in een collectie, **sheet‑creatie automatiseren**, en **Excel‑workbook vullen** zonder handmatige loops.
@@ -289,8 +285,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak detail‑sheets in Java met Aspose.Cells smart markers](/cells/english/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
 - [Maak meerdere sheets in Excel met Java – Complete template‑gebaseerde gids](/cells/english/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
 - [Maak Excel‑workbook met Smart Markers – Java‑gids](/cells/english/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

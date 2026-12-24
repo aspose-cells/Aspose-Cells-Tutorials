@@ -50,10 +50,6 @@ title: Δημιουργία Προσαρμοσμένης Ιδιότητας Aspo
 url: /el/net/document-properties/create-custom-property-aspose-complete-excel-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Προσαρμοσμένης Ιδιότητας Aspose – Πλήρης Οδηγός Excel
 
 Έχετε αναρωτηθεί ποτέ πώς να **create custom property aspose** για ένα βιβλίο εργασίας Excel χωρίς να βυθιστείτε στο VBA; Δεν είστε μόνοι. Σε πολλές περιπτώσεις αναφορών χρειάζεται να επισημάνετε ένα φύλλο με ένα *ReportId* ή κάποια μεταδεδομένα που ζουν μέσα στο αρχείο. Ευτυχώς, το Aspose.Cells το κάνει παιχνιδάκι, και σε αυτό το tutorial θα δείτε ακριβώς πώς να προσθέσετε custom property excel, να ανακτήσετε την τιμή της custom property, και ακόμη να διαβάσετε excel file aspose με λίγες γραμμές C#.
@@ -198,8 +194,3 @@ After reload – ReportId: 12345
 - [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Excel Workbook Property Management Aspose Cells Net](/cells/hindi/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

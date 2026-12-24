@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تصدير Excel إلى HTML باستخدام Aspose.Cells Java
 ## عمليات المصنف
 
@@ -168,12 +161,3 @@ workbook.save(outDir + "/out.html", options);
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 
 الآن بعد أن أصبحت لديك كل المعلومات، حان الوقت لتطبيق هذه المهارات عمليًا ومعرفة كيف يمكن لـ Aspose.Cells تحويل قدراتك على التعامل مع البيانات!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

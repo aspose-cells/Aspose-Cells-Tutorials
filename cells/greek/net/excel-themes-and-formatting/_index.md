@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Θέματα και μορφοποίηση του Excel
 
 ## Εισαγωγή
@@ -38,11 +32,3 @@
 Μάθετε πώς να αποκτάτε και να ορίζετε χρώματα θέματος στο Excel χρησιμοποιώντας το Aspose.Cells για .NET με αυτό το εύχρηστο σεμινάριο. Περιλαμβάνονται πλήρης οδηγός βήμα προς βήμα και παραδείγματα κώδικα.
 ### [Χρήση χρωμάτων θέματος στο Excel μέσω προγραμματισμού](./utilizing-theme-colors/)
 Μάθετε πώς να εφαρμόζετε χρώματα θέματος στο Excel μέσω προγραμματισμού χρησιμοποιώντας το Aspose.Cells για .NET. Ακολουθήστε τον λεπτομερή οδηγό μας με παραδείγματα κώδικα και οδηγίες βήμα προς βήμα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

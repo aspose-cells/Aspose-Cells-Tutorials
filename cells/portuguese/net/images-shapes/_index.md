@@ -5,17 +5,9 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Imagens e formas no Excel
 Elementos visuais transformam documentos do Excel de meros repositórios de dados em apresentações atraentes e informativas. O Aspose.Cells para .NET oferece aos desenvolvedores APIs poderosas e flexíveis para criar, modificar e gerenciar programaticamente imagens, gráficos, SmartArt e outros componentes gráficos. Seja gerando relatórios, criando painéis interativos ou aprimorando a visualização de dados, estes tutoriais o guiarão por técnicas avançadas de manipulação de imagens e formas. Da adição de ilustrações personalizadas à aplicação de efeitos sofisticados de estilo e renderização, você aprenderá a utilizar o Aspose.Cells para criar planilhas profissionais e visualmente envolventes com o mínimo de esforço de codificação.
     
-
 ## Tutoriais de Imagens e Formas
 
 ### [Como adicionar formas de arco no Excel usando Aspose.Cells para .NET: um guia passo a passo](./add-arc-shapes-excel-aspose-cells)
@@ -176,13 +168,3 @@ Aprenda a aprimorar seus documentos do Excel aplicando texturas a imagens dentro
 
 ### [Como automatizar a atualização de texto SmartArt no Excel usando Aspose.Cells .NET](./update-smartart-text-aspose-cells-net)
 Aprenda a automatizar a atualização de texto SmartArt em pastas de trabalho do Excel com o Aspose.Cells para .NET, economizando tempo e reduzindo erros.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

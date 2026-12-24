@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copier des feuilles de calcul entre deux classeurs à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -92,11 +86,3 @@ Oui, vous pouvez copier une feuille de calcul dans un classeur existant en spéc
 Bien sûr ! Après avoir copié, utilisez `destinationWorkbook.Worksheets[0].Name = "NewSheetName";` pour renommer la feuille de calcul.
 ### Ai-je besoin d'une licence pour utiliser Aspose.Cells ?  
 Vous pouvez essayer Aspose.Cells avec un [permis temporaire gratuit](https://purchase.aspose.com/temporary-license/) ou achetez une licence complète pour un accès illimité.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

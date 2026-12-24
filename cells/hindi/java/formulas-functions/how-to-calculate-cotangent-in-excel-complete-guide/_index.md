@@ -67,10 +67,6 @@ title: Excel में कोटैन्जेंट कैसे गणना 
 url: /hi/java/formulas-functions/how-to-calculate-cotangent-in-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में कोटैन्जेंट कैसे निकालें – पूर्ण गाइड
 
 क्या आपने कभी **Excel में कोटैन्जेंट कैसे निकालें** के बारे में सोचा है बिना वैज्ञानिक कैलकुलेटर निकाले? आप अकेले नहीं हैं। चाहे आप वित्त मॉडल बना रहे हों, भौतिकी की वर्कशीट, या सिर्फ त्रिकोणमिति के साथ खेलना पसंद करते हों, Excel में कोटैन्जेंट फ़ंक्शन में महारत हासिल करने से आपका बहुत समय बच सकता है।
@@ -227,8 +223,6 @@ cells.get("C1").setFormula("=COT(RADIANS(30))"); // cot(30°) ≈ 1.732
 
 नीचे **पूरा स्रोत फ़ाइल** है जिसे आप अपने IDE में कॉपी‑पेस्ट कर सकते हैं। कोई छिपी हुई निर्भरताएँ नहीं, आपको जो चाहिए वह सब यहाँ है।
 
-
-
 ## आगे क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API सुविधाओं में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन तरीकों का पता लगाने में मदद करेंगे।
@@ -236,8 +230,3 @@ cells.get("C1").setFormula("=COT(RADIANS(30))"); // cot(30°) ≈ 1.732
 - [Excel IF फ़ंक्शन का उपयोग कैसे करें](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [Aspose.Cells for Java का उपयोग करके Excel दस्तावेज़ संस्करण कैसे सेट करें](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
 - [बहुभाषी समर्थन के लिए Aspose.Cells .NET का उपयोग करके Excel फ़ाइलों में भाषा कैसे सेट करें](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

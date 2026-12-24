@@ -7,12 +7,6 @@ weight: 19
 url: /net/workbook-operations/filter-defined-names/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Filter Defined Names while Loading Workbook
 
 ## Introduction
@@ -89,12 +83,3 @@ Absolutely! Aspose.Cells is excellent for creating, modifying, converting, and w
 Yes! You can try Aspose.Cells for free with their trial version available [here](https://releases.aspose.com/).
 ### Where can I find support for Aspose.Cells?  
 You can find support and engage with the community on the Aspose forum [here](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

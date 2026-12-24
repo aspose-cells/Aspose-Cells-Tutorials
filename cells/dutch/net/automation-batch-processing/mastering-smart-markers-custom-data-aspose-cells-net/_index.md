@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatiseer Excel-rapporten met behulp van slimme markeringen en Aspose.Cells voor .NET
 
 ## Invoering
@@ -199,11 +192,3 @@ Je hebt het gebruik van slimme markeringen met een aangepaste gegevensbron onder
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door deze handleiding te volgen, bent u nu in staat om het volledige potentieel van Aspose.Cells voor .NET in uw projecten te benutten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

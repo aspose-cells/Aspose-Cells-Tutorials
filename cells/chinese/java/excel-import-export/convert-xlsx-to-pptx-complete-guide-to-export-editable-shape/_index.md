@@ -58,10 +58,6 @@ title: 将 XLSX 转换为 PPTX – 完整的可编辑形状导出指南
 url: /zh/java/excel-import-export/convert-xlsx-to-pptx-complete-guide-to-export-editable-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 XLSX 转换为 PPTX – 完整的可编辑形状导出指南
 
 是否曾想过 **将 XLSX 转换为 PPTX** 时不把精美的图表和图形变成平面图片？你并不是唯一有此困扰的人。许多开发者在需要一个仍然可以让接收者调整形状、重新设置文本框大小或修改连接线的 PowerPoint 演示文稿时，常常碰壁。好消息是，Aspose 让这变得轻而易举，在本教程中我们将完整展示 **如何导出形状** 以及 **如何在转换过程中保持形状可编辑**。
@@ -253,8 +249,3 @@ Aspose.Slides 提供了一个名为 `setSaveEditableShape` 的标志。将其设
 - [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Convert SmartArt to Group Shapes in Java using Aspose.Cells&#58; A Comprehensive Guide](/cells/english/java/images-shapes/convert-smartart-group-shapes-java/)
 - [How to Add and Style Shapes in Excel Using Aspose.Cells Java](/cells/english/java/images-shapes/aspose-cells-java-add-styling-shapes-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

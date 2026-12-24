@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握使用 Aspose.Cells .NET 建立和設定工作簿
 
 ## 介紹
@@ -234,11 +227,3 @@ Aspose.Cells for .NET 提供了許多使用案例：
 - **下載**：從造訪最新版本 [Aspose 版本](https://releases。aspose.com/cells/net/).
 - **購買和試用許可證**：探索購買選項和試用許可證 [Aspose 購買](https://purchase.aspose.com/buy) 和 [臨時執照](https://purchase.aspose.com/temporary-license/) 頁。
 - **支援論壇**：加入討論或提問 [Aspose 支持社區](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

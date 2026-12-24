@@ -65,12 +65,6 @@ url: /pt/java/advanced-excel-charts/data-labeling/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF a partir de Pasta de Trabalho Excel e Adicionar Rótulos com Aspose.Cells para Java
 
 Neste tutorial você aprenderá **como criar PDF a partir de arquivos Excel** programaticamente usando Aspose.Cells para Java. Vamos percorrer a criação de uma nova pasta de trabalho Excel, a adição de uma linha de cabeçalho, rotulagem de colunas, inserção de imagens e, finalmente, a exportação da planilha para um documento PDF. A rotulagem adequada transforma números brutos em informações significativas, facilitando a leitura, análise e compartilhamento de suas planilhas com as partes interessadas.
@@ -250,12 +244,3 @@ Agora você tem um guia completo, de ponta a ponta, para **criar PDF a partir de
 - [Criar e Acessar Planilhas Excel, Adicionar Marcadores PDF usando Aspose.Cells para Java](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Como Criar e Salvar uma Pasta de Trabalho Excel como SVG usando Aspose.Cells para Java](/cells/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Salvar Arquivo Excel Java com Aspose.Cells – Dominando a Automação de Pastas de Trabalho](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

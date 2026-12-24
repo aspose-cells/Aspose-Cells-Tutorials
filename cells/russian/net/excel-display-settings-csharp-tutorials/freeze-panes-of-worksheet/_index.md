@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Закрепить области рабочего листа
 
 ## Введение
@@ -146,11 +140,3 @@ Aspose.Cells предлагает бесплатную пробную верси
 
 ### Могу ли я использовать Aspose.Cells на разных платформах?
 Aspose.Cells для .NET предназначен для работы с .NET Framework, .NET Core и .NET Standard, что делает его универсальным для различных приложений.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

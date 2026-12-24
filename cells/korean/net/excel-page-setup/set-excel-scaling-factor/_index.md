@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 배율 인수 설정
 
 ## 소개
@@ -134,11 +128,3 @@ Aspose.Cells for .NET은 .NET 애플리케이션에서 Excel 파일을 만들고
 
 ### Aspose.Cells에 대한 기술 지원을 받으려면 어떻게 해야 하나요?  
 도움을 받으려면 다음을 통해 연락할 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

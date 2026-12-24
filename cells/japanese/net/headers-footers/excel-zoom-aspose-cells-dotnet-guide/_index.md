@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel ワークシートのズーム調整をマスターする
 
 ワークシートのズームを調整して、Excel ファイルのプレゼンテーションを強化したいとお考えですか？このガイドでは、.NET 環境で強力な Aspose.Cells ライブラリを使用してワークシートのズーム係数を簡単に変更し、データのアクセス性を高め、視覚的に魅力的なものにする方法を説明します。
@@ -159,11 +152,3 @@ A5: ズームレベルは通常10%から400%の範囲です。正しく適用す
 - [無料試用版](https://releases.aspose.com/cells/net/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Application de la mise en forme conditionnelle à l'exécution dans Excel
 
 ## Introduction
@@ -159,12 +153,3 @@ Vous pouvez obtenir de l'aide en visitant le [Forum d'assistance Aspose](https:/
 
 ### Ai-je besoin d'une licence pour utiliser Aspose.Cells ?
 Oui, une licence est requise pour une utilisation commerciale, mais vous pouvez demander une licence temporaire [ici](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

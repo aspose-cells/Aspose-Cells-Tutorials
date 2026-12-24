@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversione in PDF
 
 ## Introduzione
@@ -78,11 +72,3 @@ Impara a salvare PDF mantenendo i selettori di variazione dei font per una resa 
 Impara a generare una cartella di lavoro Excel e convertirla in PDF sfruttando gli array dinamici con Aspose.Cells per .NET.
 ### [Come salvare la cartella di lavoro come PDF con Aspose.Cells in C#](./how-to-save-workbook-as-pdf-with-aspose-cells-in-c/)
 Scopri come salvare una cartella di lavoro Excel come PDF usando Aspose.Cells in C# con questa guida passo passo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

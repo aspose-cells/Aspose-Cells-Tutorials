@@ -32,10 +32,6 @@ title: Hur man lägger till en anpassad egenskap i Excel (Java) – Hämta värd
 url: /sv/java/workbook-operations/how-to-add-custom-property-in-excel-java-retrieve-value-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till en anpassad egenskap i Excel (Java) – Hämta värde & spara som XLSB
 
 Att lägga till en anpassad egenskap i Excel med Java är ett vanligt behov när du vill märka kalkylblad med metadata. I den här handledningen hämtar vi också värdet på den anpassade egenskapen och **sparar arbetsboken som XLSB**, så du får en komplett, end‑to‑end‑lösning som du kan släppa in i vilket projekt som helst.
@@ -222,8 +218,3 @@ De följande handledningarna täcker närliggande ämnen som bygger vidare på t
 - [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

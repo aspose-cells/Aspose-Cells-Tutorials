@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # นำขนาดกระดาษที่กำหนดเองไปใช้ในเวิร์กชีตสำหรับการเรนเดอร์
 
 ## การแนะนำ
@@ -95,11 +89,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีอัน�
 Aspose.Cells เสนอการทดลองใช้ฟรี อย่างไรก็ตาม จำเป็นต้องซื้อใบอนุญาตเพื่อใช้งานต่อหลังจากช่วงทดลองใช้ คุณสามารถสำรวจข้อมูลเพิ่มเติม [ที่นี่](https://purchase-aspose.com/buy).
 ### ฉันจะได้รับการสนับสนุนได้ที่ไหนหากประสบปัญหา?
 คุณสามารถรับการสนับสนุนและมีส่วนร่วมกับชุมชนได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

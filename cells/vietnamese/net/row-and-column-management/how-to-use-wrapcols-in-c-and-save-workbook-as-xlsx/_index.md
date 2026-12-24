@@ -58,10 +58,6 @@ title: Cách sử dụng WRAPCOLS trong C# và lưu workbook dưới dạng XLSX
 url: /vi/net/row-and-column-management/how-to-use-wrapcols-in-c-and-save-workbook-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng WRAPCOLS trong C# và lưu workbook dưới dạng XLSX
 
 Nếu bạn cần **cách sử dụng WRAPCOLS** để tái tổ chức dữ liệu trong một tệp Excel, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, có thể chạy được. Bạn sẽ thấy một **ví dụ excel wrapcols**, học cách **chia phạm vi thành các hàng** bằng WRAPROWS, và kết thúc bằng **lưu workbook dưới dạng XLSX**—tất cả đều được thực hiện **bằng chương trình**.
@@ -229,8 +225,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [how to use wrapcols in C# – Full Guide with Excel WRAPROWS & Recalculate Formulas](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [How to Use WRAPCOLS in C# – Reshape an Array to a Matrix in Excel](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
 - [How to Use WRAPCOLS – Complete Guide for C# Excel Automation](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

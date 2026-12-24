@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Configuración de directorio maestro y manipulación de Excel en .NET con Aspose.Cells
 
 ## Introducción
@@ -173,12 +166,3 @@ Siguiendo esta guía, ha aprendido a configurar directorios y manipular libros d
 - **Prueba gratuita**: [Comience su prueba gratuita](https://releases.aspose.com/cells/net/)
 - **Licencia temporal**: [Solicitar aquí](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte**: [Soporte de Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

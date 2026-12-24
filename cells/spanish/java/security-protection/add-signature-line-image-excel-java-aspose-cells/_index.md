@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo agregar una línea de firma a una imagen en Excel usando Java y Aspose.Cells
 
 ## Introducción
@@ -175,12 +168,3 @@ Le animamos a probar estas soluciones y a ver cómo pueden optimizar sus flujos 
 - **Documentación:** Explora guías detalladas en [Referencia de Aspose](https://reference.aspose.com/cells/java/).
 - **Descargar biblioteca:** Acceda a las últimas versiones desde [Página de lanzamientos](https://releases.aspose.com/cells/java/).
 - **Licencia de compra:** Visita [Comprar células Aspose](https://purchase.aspose.com/buy) para obtener su licencia permanente.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

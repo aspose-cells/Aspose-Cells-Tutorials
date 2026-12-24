@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Operasi File Excel di Java Menggunakan Aspose.Cells
 
 ## Bevezetés
@@ -188,11 +181,3 @@ Cobalah menerapkan solusi ini dalam proyek Anda dan lihat bagaimana mereka mempe
 - **Dokumentáció:** Részletes API-referenciákat itt talál: [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/).
 - **Letöltés:** Dapatkan versi terbaru Aspose.Cells untuk Java dari [Kiadások oldala](https://releases.aspose.com/cells/java/).
 - **Pembelian dan Lisensi:** Untuk pertanyaan pembelian atau lisensi, kunjungi [vásárlási oldal](https://purchase.aspose.com/buy) és [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

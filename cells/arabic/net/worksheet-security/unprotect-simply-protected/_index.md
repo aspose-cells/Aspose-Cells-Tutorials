@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إلغاء حماية ورقة العمل المحمية ببساطة باستخدام Aspose.Cells
 
 ## مقدمة
@@ -82,12 +76,3 @@ Aspose.Cells for .NET هي مكتبة فعّالة للعمل مع ملفات Ex
 نعم، يمكنك ذلك. يدعم Aspose.Cells تنسيقات متعددة، بما في ذلك `XLSX`. فقط قم بتغيير تنسيق الحفظ وفقًا لذلك في `Save` طريقة.
 ### هل Aspose.Cells متاح لمنصات أخرى غير .NET؟
 نعم، يحتوي Aspose.Cells على إصدارات خاصة بـ Java ومنصات أخرى، مما يسمح بوظائف مماثلة عبر بيئات برمجة مختلفة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

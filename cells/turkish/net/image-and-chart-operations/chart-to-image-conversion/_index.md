@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Grafikten Görüntüye Dönüştürme
 
 ## giriiş
@@ -127,11 +121,3 @@ Evet, Aspose.Cells grafikleri görsellere aktarırken görüntü çözünürlü�
 Evet, bir çalışma kitabındaki birden fazla grafik arasında dolaşabilir ve hepsini sadece birkaç satır kodla görsellere dönüştürebilirsiniz.
 ### Dönüştürebileceğim grafik sayısında bir sınırlama var mı?
 Aspose.Cells tarafından dayatılan doğal bir sınır yoktur, ancak büyük miktarda verinin işlenmesi sisteminizin belleğine ve performans yeteneklerine bağlı olabilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

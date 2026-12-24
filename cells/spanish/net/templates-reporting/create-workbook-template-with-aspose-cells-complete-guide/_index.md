@@ -31,10 +31,6 @@ title: Crear plantilla de libro de trabajo con Aspose.Cells – Guía completa
 url: /es/net/templates-reporting/create-workbook-template-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear una plantilla de libro de trabajo con Aspose.Cells – Guía completa
 
 ¿Alguna vez te has preguntado cómo **crear una plantilla de libro de trabajo** que pueda expandirse mágicamente para cada departamento, región o línea de producto? No eres el único. En muchos escenarios de informes necesitas un único archivo Excel que repita una hoja de cálculo por cada fila de datos—piensa en hojas de ventas mensuales o listas de personal de RR.HH.  
@@ -243,8 +239,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo cargar un libro de Excel sin nombres definidos usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Cómo cargar un libro de Excel y establecer tamaños de impresora usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Crear un libro de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

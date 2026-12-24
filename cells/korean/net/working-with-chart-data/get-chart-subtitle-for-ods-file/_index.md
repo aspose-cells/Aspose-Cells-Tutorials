@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ODS 파일에 대한 차트 자막 가져오기
 
 ## 소개
@@ -143,11 +137,3 @@ Aspose 구매 플랫폼에서 평가 목적으로 임시 라이선스를 요청�
 
 ### Aspose.Cells에 대한 지원은 어디에서 찾을 수 있나요?
 Aspose 포럼을 통해 지원을 받을 수 있으며, 여기에서 질문을 하고 기존 솔루션을 찾을 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

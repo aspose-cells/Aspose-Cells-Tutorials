@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unione di celle e formattazione in Excel
 
 ## Introduzione
@@ -95,11 +89,3 @@ Sì! Puoi ottenere una prova gratuita da [Qui](https://releases.aspose.com/).
 Puoi trovare supporto su Aspose [forum di supporto](https://forum.aspose.com/c/cells/9).
 ### Esiste una licenza temporanea per Aspose.Cells?
 Sì, puoi ottenere una licenza temporanea [Qui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

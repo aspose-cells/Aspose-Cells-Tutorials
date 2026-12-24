@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Export Excel to HTML Preserving Border Styles Using Aspose.Cells for Java
 
 ## Introduction
@@ -213,11 +206,3 @@ Ready to dive deeper? Try implementing these solutions in your projects today!
 - **Documentation**: Explore detailed guides at [Aspose's Reference Site](https://reference.aspose.com/cells/java/).
 - **Download**: Get the latest version from [Aspose Releases](https://releases.aspose.com/cells/java/).
 - **Purchase**: Buy a license at [Aspose Purchase Page](https://purchase.aspose.com/temporary-license/) for long-term use.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

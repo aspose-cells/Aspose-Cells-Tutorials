@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange Excel-utskriftstitel
 
 ## Introduktion
@@ -141,11 +135,3 @@ Den stöder en mängd olika format, inklusive XLS, XLSX, CSV och mer.
 
 ### Var kan jag hitta mer information?
 Du kan utforska dokumentationen [här](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

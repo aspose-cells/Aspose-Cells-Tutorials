@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípusok megadása munkafüzet megjelenítéséhez
 
 ## Bevezetés
@@ -99,11 +93,3 @@ Igen, kereskedelmi célú felhasználáshoz licencre lesz szükséged. Azonban e
 Ha nem adja meg a betűtípus mappáját, vagy ha a mappa helytelen, előfordulhat, hogy a kimeneti PDF nem jeleníti meg megfelelően a kívánt betűtípusokat.
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?  
 Ügyfélszolgálatot kérhet, vagy kérdéseket tehet fel a következő címen: [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

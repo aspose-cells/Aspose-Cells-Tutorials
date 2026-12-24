@@ -56,10 +56,6 @@ title: Konvertera Excel‑fil till HTML – Komplett guide med inbäddning av te
 url: /sv/java/excel-import-export/convert-excel-file-to-html-complete-guide-with-font-embeddin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera Excel-fil till HTML – Komplett guide med teckensnittsinbäddning
 
 Har du någonsin behövt **convert Excel file to HTML** men oroat dig för att teckensnitten ser felaktiga ut i webbläsaren? Du är inte ensam. I många rapporteringsscenarier är layouten perfekt i Excel, men HTML‑utdata slutar med generiska teckensnitt, vilket förstör designen.  
@@ -263,7 +259,6 @@ Har du en knepig Excel‑fil du har problem med? Lämna en kommentar nedan så f
 
 ![Exempel på konvertering av Excel-fil till HTML](https://example.com/images/convert-excel-to-html.png "konvertera excel-fil till html")
 
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -271,8 +266,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Konvertera Excel till HTML med Aspose.Cells Java: En steg‑för‑steg‑guide](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Konvertera Excel till HTML med verktygstips med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Exportera kommentarer vid sparande av Excel‑fil till HTML](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

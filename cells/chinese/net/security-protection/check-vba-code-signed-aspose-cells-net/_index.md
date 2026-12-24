@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 检查 VBA 代码是否已签名
 
 ## 介绍
@@ -158,11 +151,3 @@ Console.WriteLine("CheckVbaCodeIsSigned executed successfully.");
 - **临时执照**：通过以下方式获取临时许可证 [临时许可证页面](https://purchase.aspose.com/temporary-license/)
 
 使用 Aspose.Cells for .NET 开始有效地保护和管理 Excel 文件中的 VBA 项目！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

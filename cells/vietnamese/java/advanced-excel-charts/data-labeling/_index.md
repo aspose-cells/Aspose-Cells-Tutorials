@@ -64,12 +64,6 @@ url: /vi/java/advanced-excel-charts/data-labeling/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF từ Sổ làm việc Excel và Thêm Nhãn với Aspose.Cells cho Java
 
 Trong tutorial này, bạn sẽ học **cách tạo PDF từ Excel** một cách lập trình bằng Aspose.Cells cho Java. Chúng tôi sẽ hướng dẫn cách tạo một sổ làm việc Excel mới, thêm một hàng tiêu đề, gắn nhãn cho các cột, chèn hình ảnh, và cuối cùng xuất sheet ra tài liệu PDF. Việc gắn nhãn đúng cách biến các số thô thành thông tin có ý nghĩa, giúp bảng tính của bạn dễ đọc, phân tích và chia sẻ với các bên liên quan hơn.
@@ -249,12 +243,3 @@ Bây giờ bạn đã có một hướng dẫn toàn diện, từ đầu đến 
 - [Tạo & Truy cập các Sheet Excel, Thêm Dấu trang PDF bằng Aspose.Cells cho Java](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Cách tạo và lưu một Sổ làm việc Excel dưới dạng SVG bằng Aspose.Cells cho Java](/cells/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Lưu tệp Excel Java với Aspose.Cells – Làm chủ Tự động hoá Workbook](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -24,10 +24,6 @@ title: Hur man kopierar område med pivottabeller i C# – Komplett guide
 url: /sv/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man kopierar område med pivottabeller i C# – Komplett guide
 
 Har du någonsin undrat **hur man kopierar område** som innehåller en pivottabell utan att bryta länken till dess källdata? Du är inte ensam. I många verkliga projekt har jag stött på exakt detta problem—Excel‑filer kommer med avancerade pivottabeller, och kravet är att flytta dem eller duplicera datan någon annanstans.  
@@ -181,8 +177,3 @@ Prova det med dina egna filer, justera måladressen och experimentera med olika 
 ![Diagram som visar källområdet A1:G20 som kopieras till A25 i samma arbetsblad – hur man kopierar område med pivottabeller](/images/how-to-copy-range-diagram.png "hur man kopierar område med pivottabeller")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

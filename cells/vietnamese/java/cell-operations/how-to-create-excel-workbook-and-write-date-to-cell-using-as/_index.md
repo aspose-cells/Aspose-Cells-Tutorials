@@ -34,10 +34,6 @@ title: Cách tạo workbook Excel và ghi ngày vào ô bằng Aspose.Cells tron
 url: /vi/java/cell-operations/how-to-create-excel-workbook-and-write-date-to-cell-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo workbook Excel và ghi ngày vào ô bằng Aspose.Cells trong Java
 
 Nếu bạn cần **tạo workbook Excel** một cách lập trình, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ thấy một ví dụ Java hoàn chỉnh, trong đó phân tích một ngày theo niên hiệu Nhật Bản và ghi giá trị `DateTime` thu được vào một ô trong worksheet. Khi kết thúc hướng dẫn, bạn sẽ có thể sao chép giải pháp này vào bất kỳ dự án Java nào sử dụng Aspose.Cells.
@@ -205,17 +201,10 @@ Những mở rộng này sẽ giúp bạn nắm vững **cách sử dụng aspos
 
 *Bạn đã học cách tạo một tệp Excel một cách lập trình, phân tích ngày theo văn hoá cụ thể, và lưu nó vào một ô worksheet — tất cả chỉ với một lớp Java ngắn gọn.*
 
-
 ## What Should You Learn Next?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to create Excel workbook with Japanese era dates in Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

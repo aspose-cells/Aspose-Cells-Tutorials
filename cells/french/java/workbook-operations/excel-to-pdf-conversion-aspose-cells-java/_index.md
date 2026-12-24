@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guide complet : Conversion d'Excel en PDF avec Aspose.Cells en Java
 ## Introduction
 La conversion de fichiers Excel en PDF est une exigence courante, notamment pour la gestion de ressources externes telles que des images ou des polices personnalisées. Ce guide explique comment l'utiliser. **Aspose.Cells pour Java** pour gérer efficacement ces ressources pendant le processus de conversion en mettant en œuvre une `IStreamProvider`Que vous souhaitiez rationaliser votre flux de travail de gestion de documents ou garantir des sorties PDF de haute qualité, ce didacticiel fournit des instructions étape par étape.
@@ -153,11 +146,3 @@ Prêt à commencer la mise en œuvre ? Consultez nos ressources ci-dessous pour
 - **Essai gratuit :** [Essais gratuits d'Aspose](https://releases.aspose.com/cells/java/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tekstvakken toevoegen en openen in Excel met Aspose.Cells .NET
 
 ## Invoering
@@ -193,11 +186,3 @@ Experimenteer door deze technieken in uw projecten te integreren of verken meer 
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Met deze uitgebreide handleiding bent u goed toegerust om tekstvakken toe te voegen en te beheren in uw Excel-werkmappen met Aspose.Cells voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

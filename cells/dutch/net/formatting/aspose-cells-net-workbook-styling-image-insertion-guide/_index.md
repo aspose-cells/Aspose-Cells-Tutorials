@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatiseer Excel met Aspose.Cells: werkmapopmaak en afbeeldingen invoegen
 
 ## Aspose.Cells .NET onder de knie krijgen: een uitgebreide handleiding voor werkboekstyling en het invoegen van afbeeldingen
@@ -198,11 +191,3 @@ zou nu goed toegerust moeten zijn om werkmappen te initialiseren, cellen te styl
 - **Ondersteuningsforum**: [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9)
 
 Ga nu aan de slag en implementeer uw oplossing met Aspose.Cells voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

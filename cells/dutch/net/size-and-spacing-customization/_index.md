@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aanpassing van grootte en afstand
 
 ## Invoering
@@ -62,11 +56,3 @@ Ontdek de kracht van Aspose.Cells voor .NET en leer hoe u de breedte van alle ko
 Leer hoe u de breedte van een kolom in een Excel-bestand instelt met behulp van de Aspose.Cells voor .NET-bibliotheek. Volg onze stapsgewijze handleiding om deze functionaliteit eenvoudig in uw applicaties te integreren.
 ### [Breedte van alle kolommen instellen met Aspose.Cells voor .NET](./setting-width-of-all-columns/)
 Leer hoe u de breedte van alle kolommen in een Excel-werkblad instelt met Aspose.Cells voor .NET met onze stapsgewijze zelfstudie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

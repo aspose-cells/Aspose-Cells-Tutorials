@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie dynamicznych skoroszytów programu Excel za pomocą Aspose.Cells .NET: zakresy nazwane i złożone formuły
 
 ## Wstęp
@@ -170,11 +163,3 @@ Kolejne kroki obejmują eksplorację dalszych funkcji Aspose.Cells, takich jak t
 - **Forum wsparcia:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Przeglądaj te zasoby, aby pogłębić zrozumienie i implementację Aspose.Cells dla .NET w swoich projektach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ตั้งค่าขนาดกระดาษ A4 ใน Excel โดยใช้ Aspose.Cells Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -189,11 +182,3 @@ workbook.save(outDir + "/ManagePaperSize_out.xls");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 ร่วมออกเดินทางกับ Aspose.Cells Java วันนี้และปลดล็อกศักยภาพทั้งหมดของการจัดการไฟล์ Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

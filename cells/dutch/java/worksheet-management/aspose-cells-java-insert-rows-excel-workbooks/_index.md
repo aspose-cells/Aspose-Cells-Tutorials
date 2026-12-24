@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java onder de knie krijgen: rijen invoegen in Excel-werkmappen
 
 ## Invoering
@@ -199,11 +192,3 @@ Gefeliciteerd! Je hebt geleerd hoe je effectief rijen in Excel-werkmappen kunt i
 - **Steun:** Neem deel aan discussies en zoek hulp in de [Aspose Forum](https://forum.aspose.com/c/cells/9).
 
 Begin vandaag nog met Aspose.Cells voor Java en verander de manier waarop u met Excel-gegevens omgaat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

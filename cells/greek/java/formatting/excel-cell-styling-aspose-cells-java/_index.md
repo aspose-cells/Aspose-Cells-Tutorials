@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το στυλ και την ευθυγράμμιση κελιών στο Excel με το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -197,11 +190,3 @@ wb.save(outDir + "/outputChangeCellsAlignmentAndKeepExistingFormatting.xlsx", Sa
 - **Δωρεάν δοκιμή**: [Δοκιμάστε το Aspose Δωρεάν](https://releases.aspose.com/cells/java/)
 - **Προσωρινή Άδεια**: [Απόκτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ υποστήριξης**: [Κοινότητα Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

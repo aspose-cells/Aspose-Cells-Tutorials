@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi tệp Excel sang PDF (A-1a) theo chương trình trong .NET
 
 ## Giới thiệu
@@ -85,11 +79,3 @@ Aspose.Cells là một thư viện trả phí, nhưng bạn có thể dùng th�
 Ngoài PDF/A-1a, Aspose.Cells còn hỗ trợ PDF/A-1b, đây cũng là một tiêu chuẩn lưu trữ tài liệu khác, mặc dù ít nghiêm ngặt hơn A-1a.
 ### Tôi có cần cài đặt Microsoft Excel để sử dụng Aspose.Cells không?
 Không, bạn không cần cài đặt Excel. Aspose.Cells là một thư viện .NET độc lập không dựa vào Excel để thao tác hoặc chuyển đổi các tệp Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

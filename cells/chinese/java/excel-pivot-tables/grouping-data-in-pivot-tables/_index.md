@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在数据透视表中分组数据
-
 
 数据透视表是分析和汇总电子表格中数据的强大工具。它允许您对数据进行分组和分类，从而获得有价值的见解。在本文中，我们将探讨如何使用 Aspose.Cells for Java 在数据透视表中有效地分组数据，并提供源代码示例。
 
@@ -110,11 +103,3 @@ Excel 中的数据透视表用于汇总和分析大型数据集。它们允许�
 ### 3. 我可以使用 Aspose.Cells for Java 自动创建数据透视表吗？
 
 是的，您可以使用 Aspose.Cells for Java 自动在 Excel 中创建数据透视表，如提供的源代码示例所示。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

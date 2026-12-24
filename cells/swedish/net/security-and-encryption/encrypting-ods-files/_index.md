@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kryptera ODS-filer i .NET
 
 ## Introduktion
@@ -114,11 +108,3 @@ Absolut! Du kan konfigurera ett skript som automatiskt krypterar filer baserat p
 Ja, kommersiell användning kräver en licens, men du kan utforska de tillgängliga alternativen för gratis provperioder.
 ### Var kan jag hitta mer om Aspose.Cells funktioner?
 Du kan kolla in den omfattande [dokumentation](https://reference.aspose.com/cells/net/) för mer information om funktioner och funktioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

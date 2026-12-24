@@ -12,12 +12,6 @@ url: /de/java/charts-graphs/aspose-cells-java-copy-chart-worksheets/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Diagramme zwischen Tabellenblättern mit Aspose.Cells für Java kopiert
 
 ## Einführung
@@ -216,11 +210,3 @@ A: Aspose.Cells für Java unterstützt JDK 8 und höher.
 **Zuletzt aktualisiert:** 2026-04-05  
 **Getestet mit:** Aspose.Cells 25.3 für Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

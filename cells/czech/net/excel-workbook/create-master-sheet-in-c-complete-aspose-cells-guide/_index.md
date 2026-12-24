@@ -23,10 +23,6 @@ title: Vytvořte hlavní list v C# – Kompletní průvodce Aspose.Cells
 url: /cs/net/excel-workbook/create-master-sheet-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření hlavního listu v C# – Kompletní průvodce Aspose.Cells
 
 Už jste někdy potřebovali **vytvořit hlavní list** v souboru Excel, ale nebyli jste si jisti, jak zacházet s řadou detailních listů, které mají stejný základní název? Nejste v tom sami. V mnoha scénářích reportování končíte s desítkami detailních záložek a výchozí chování většiny knihoven je vyvolat výjimku, když by dva listy měly stejný název.  
@@ -239,8 +235,3 @@ Rozhodně. Metoda `Save` zapisuje Open XML balíček, který Excel očekává. S
 | Tip | Proč je důležitý |
 |-----|-------------------|
 | **Dispose `Workbook** | 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

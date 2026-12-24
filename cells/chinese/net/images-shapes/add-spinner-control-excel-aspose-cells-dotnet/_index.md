@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 向 Excel 添加 Spinner 控件
 
 ## 介绍
@@ -157,12 +150,3 @@ A5：确保代码中正确的错误处理以捕获与形状添加或单元格链
 - **支持论坛**： [Aspose.Cells社区](https://forum.aspose.com/c/cells/9)
 
 通过学习本教程，您将能够使用 Aspose.Cells for .NET 创建动态交互式 Excel 应用程序。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

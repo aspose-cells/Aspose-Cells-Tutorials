@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # SXC fájlok megnyitása az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -141,11 +134,3 @@ A5: Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/
 - **Licenc vásárlása**: Teljes hozzáférést biztosíthat licenc vásárlásával ezen a linken keresztül. [link](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc**Próbáld ki az Aspose.Cells-t korlátozások nélkül ezekkel az erőforrásokkal.
 - **Támogatás**Bármilyen probléma vagy kérdés esetén látogassa meg a következőt: [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

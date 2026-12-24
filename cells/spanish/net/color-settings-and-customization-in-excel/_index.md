@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuración y personalización de color en Excel
 
 ## Introducción
@@ -28,11 +22,3 @@ Una característica fascinante de Excel es el formato condicional. Excel selecci
 ## Tutoriales de configuración y personalización de color en Excel
 ### [Calcular el color elegido por MS Excel mediante programación](./compute-color-chosen-by-ms-excel/)
 Aprenda a calcular el color seleccionado por MS Excel con Aspose.Cells para .NET. Siga esta guía paso a paso para acceder al color de formato condicional de Excel mediante programación.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

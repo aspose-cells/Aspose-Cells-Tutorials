@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Set Graphic Backgrounds in ODS Files Using Aspose.Cells Java
 
 ## Introduction
@@ -197,11 +190,3 @@ A5: The free trial includes evaluation watermarks and usage limits, which can be
 - **Support Forum:** [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Start creating visually stunning ODS files with Aspose.Cells today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

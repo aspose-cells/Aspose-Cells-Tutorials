@@ -33,10 +33,6 @@ title: Excel을 PNG로 내보내는 방법 – 전체 단계별 가이드
 url: /ko/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 PNG로 내보내는 방법 – 전체 단계별 가이드
 
 Excel을 PNG로 내보내는 방법이 필요하다면, 이 가이드는 Aspose.Cells for .NET을 사용하여 전체 과정을 안내합니다. **Excel 범위를 이미지로 저장**하거나, 보고서에 워크시트 그림을 삽입하거나, 대시보드를 위해 **피벗 테이블 이미지를 내보내기**를 원하든, 아래 단계는 바로 실행할 수 있는 솔루션을 제공합니다.
@@ -226,8 +222,3 @@ Pivot table image saved to: YOUR_DIRECTORY\PivotImage.png
 - [Aspose.Cells Java를 사용하여 Excel 워크시트를 PNG로 내보내는 방법](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용해 Excel 워크북을 이미지로 내보내는 단계별 가이드](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Aspose.Cells for Java를 사용해 Excel 셀을 이미지로 내보내는 방법](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

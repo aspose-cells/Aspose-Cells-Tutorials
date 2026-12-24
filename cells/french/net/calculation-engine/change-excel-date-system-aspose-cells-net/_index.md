@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Changer le système de date Excel en 1904 avec Aspose.Cells .NET
 
 ## Introduction
@@ -152,12 +145,3 @@ A5. Absolument ! Il offre des fonctionnalités permettant de créer, d'éditer,
 - **Essai gratuit**: [Commencez avec des essais gratuits](https://releases.aspose.com/cells/net/)
 - **Permis temporaire**: [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Communauté de soutien Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

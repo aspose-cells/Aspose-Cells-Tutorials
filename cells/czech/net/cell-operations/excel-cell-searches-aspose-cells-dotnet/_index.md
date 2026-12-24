@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí vyhledávání buněk v Excelu v .NET s Aspose.Cells
 
 ## Zavedení
@@ -221,11 +214,3 @@ Jste připraveni začít? Prozkoumejte naše zdroje a začněte implementovat ta
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto návodu budete dobře vybaveni k implementaci robustních vyhledávacích funkcí v Excelu ve vašich .NET aplikacích s využitím Aspose.Cells. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

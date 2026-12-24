@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-werkmappen beveiligen met Aspose.Cells voor .NET: een uitgebreide handleiding
 Beveilig gedeelde Excel-werkmappen moeiteloos met Aspose.Cells voor .NET. In deze handleiding leert u hoe u werkmappen kunt beveiligen en de beveiliging ervan kunt opheffen, eigenschappen kunt beheren en de prestaties kunt optimaliseren.
 
@@ -148,11 +141,3 @@ Om uw expertise verder te vergroten:
 - **Downloaden:** Krijg toegang tot de nieuwste versies van Aspose.Cells voor .NET [hier](https://releases.aspose.com/cells/net/).
 - **Licentie kopen:** Koop een volledige licentie om alle functies zonder beperkingen te ontgrendelen.
 - **Gratis proefperiode:** Start met de gratis proefperiode om de mogelijkheden van Aspose.Cells te evalueren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

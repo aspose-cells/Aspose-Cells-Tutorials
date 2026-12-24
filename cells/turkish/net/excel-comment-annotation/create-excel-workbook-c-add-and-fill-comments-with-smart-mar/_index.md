@@ -24,10 +24,6 @@ title: Excel Çalışma Kitabı Oluşturma C# – Akıllı İşaretçilerle Yoru
 url: /tr/net/excel-comment-annotation/create-excel-workbook-c-add-and-fill-comments-with-smart-mar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Kitabı Oluştur C# – Akıllı İşaretçilerle Yorum Ekle ve Doldur
 
 Hiç **create Excel workbook C#** yapmanız gerekti ve otomatik olarak kendini güncelleyen bir yorum eklemenin nasıl olduğunu merak ettiniz mi? Tek başınıza değilsiniz. Birçok raporlama senaryosunda, adı ve tarihi her seferinde sabit kodlamadan *“Created by Alice on 2024‑07‑15”* şeklinde bir hücre yorumu istiyorsunuz.  
@@ -240,8 +236,3 @@ Kod parçacıklarıyla denemeler yapın, veri kaynağını değiştirin ve herha
 **create excel workbook c#**, **add comment to excel**, ve **fill excel comment** işlemlerini Smart Markers kullanarak tüm süreci adım adım gösterdik. Çözüm kompakt, yeniden kullanılabilir ve üretime hazır.  
 
 Deneyin, yer tutucuları değiştirin ve kütüphanenin zor işleri halletmesine izin verin. Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın—iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

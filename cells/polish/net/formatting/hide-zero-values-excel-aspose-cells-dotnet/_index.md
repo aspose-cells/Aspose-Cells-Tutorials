@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ukryć wartości zerowe w programie Excel za pomocą Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -155,12 +148,3 @@ Oczywiście! Aspose.Cells współpracuje z innymi bibliotekami .NET, aby zwięks
 - **Forum wsparcia**:Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) w przypadku zapytań.
 
 Zacznij optymalizować swoje arkusze Excel już dziś i ciesz się większą przejrzystością danych dzięki Aspose.Cells!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

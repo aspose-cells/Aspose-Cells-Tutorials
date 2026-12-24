@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come impostare l'altezza delle righe di Excel utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -160,11 +153,3 @@ Sperimenta altre funzionalità di Aspose.Cells per automatizzare e ottimizzare u
 - **Prova gratuita**: [Prova la versione gratuita](https://releases.aspose.com/cells/java/)
 - **Licenza temporanea**: [Ottieni la licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

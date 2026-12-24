@@ -31,10 +31,6 @@ title: Criar pasta de trabalho mestre‑detalhe com Aspose.Cells (Java)
 url: /pt/java/templates-reporting/create-master-detail-workbook-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar workbook mestre‑detalhe com Aspose.Cells (Java)
 
 Se você precisa **criar um workbook mestre‑detalhe** em Java, está no lugar certo. Seja construindo um painel de vendas, um gerador de faturas ou qualquer ferramenta de relatório que exija uma visualização mestre‑detalhe, este guia o conduzirá por todo o processo — sem enrolação, apenas código sólido e executável.
@@ -205,8 +201,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Criar um Workbook Excel usando Aspose.Cells em Java: Um Guia Passo a Passo](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Manipulação Mestre de Arquivo Excel Usando Aspose.Cells para Java | Guia de Operações de Workbook](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Como Criar e Exportar Excel para HTML Usando Aspose.Cells Java | Guia de Operações de Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

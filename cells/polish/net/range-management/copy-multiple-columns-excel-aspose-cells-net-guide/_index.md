@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kopiowanie wielu kolumn w programie Excel przy użyciu Aspose.Cells .NET
 
 ## Wstęp
@@ -166,12 +159,3 @@ Rozważ zapoznanie się z dodatkowymi funkcjonalnościami oferowanymi przez Aspo
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Przeglądaj te zasoby, aby pogłębić swoje zrozumienie i ulepszyć swoje aplikacje za pomocą Aspose.Cells dla .NET. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

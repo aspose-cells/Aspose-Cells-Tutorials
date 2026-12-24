@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل Excel إلى MHTML باستخدام Aspose.Cells لـ Java: دليل شامل
 
 في عصرنا الرقمي، يُعد تحويل جداول البيانات المعقدة إلى صيغ متوافقة مع الويب أمرًا بالغ الأهمية لمشاركة البيانات وتكاملها بسلاسة. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells لـ Java لتحويل ملف Excel إلى صيغة MHTML بكفاءة.
@@ -116,11 +109,3 @@ compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 
 انغمس في عالم تحويلات Excel بكل سهولة باستخدام Aspose.Cells، وقم بتغيير طريقة مشاركة البيانات وإدارتها!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

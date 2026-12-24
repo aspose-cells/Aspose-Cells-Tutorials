@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak rozgrupować wiersze i kolumny w programie Excel za pomocą Aspose.Cells Java
 
 ## Wstęp
@@ -166,12 +159,3 @@ Aby lepiej poznać możliwości pakietu Aspose.Cells lub zintegrować bardziej z
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://releases.aspose.com/cells/java/)
 
 Skontaktuj się z nami, aby uzyskać więcej informacji. [Forum Aspose](https://forum.aspose.com/c/cells/9) jeśli masz dalsze pytania lub potrzebujesz pomocy. Zacznij wdrażać te rozwiązania już dziś i usprawnij zarządzanie danymi w programie Excel dzięki Aspose.Cells Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: การผสานข้อมูล Excel ใน C# – คู่ม�
 url: /th/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การรวมข้อมูล excel ใน C# – คู่มือ Smart Marker ฉบับสมบูรณ์
 
 เคยต้องการทำ **excel data merging** ใน C# โดยไม่ต้องเขียนลูปที่น่าเบื่อหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามว่า *“จะรวมคอลเลกชันซ้อนกันเป็นเวิร์กบุ๊กเดียวและยังคงแผ่นรายละเอียดที่เป็นระเบียบได้อย่างไร?”* ข่าวดีคือเอนจิน **Smart Marker** ของ Aspose.Cells จะจัดการทั้งหมดให้คุณ และคู่มือนี้จะพาคุณผ่านขั้นตอนอย่างละเอียด
@@ -268,7 +264,6 @@ namespace ExcelDataMergingDemo
 
 ---
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ
@@ -276,8 +271,3 @@ namespace ExcelDataMergingDemo
 - [เติมข้อมูล Excel ด้วยข้อมูลซ้อนโดยใช้ Aspose.Cells for Java: คู่มือฉบับสมบูรณ์](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Aspose.Cells Java: เชี่ยวชาญการเชื่อมต่อ Excel Workbook สำหรับการบูรณาการและวิเคราะห์ข้อมูล](/cells/english/java/import-export/aspose-cells-java-excel-connections/)
 - [วิธีการสร้าง Named Range ด้วยขอบเขต Workbook ใน Aspose.Cells Java เพื่อการจัดการข้อมูล Excel ที่ดียิ่งขึ้น](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

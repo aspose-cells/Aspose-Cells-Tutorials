@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel から PDF にカスタム プロパティをエクスポートする
 
 ## 導入
@@ -100,11 +94,3 @@ Console.WriteLine("ExportCustomPropertiesToPDF executed successfully.");
 Asposeフォーラムでコミュニティサポートを見つけたり質問したりできます [ここ](https://forum。aspose.com/c/cells/9).
 ### 保存した PDF 出力をカスタマイズできますか?
 まさに！ `PdfSaveOptions` クラスは、PDF 出力の詳細なカスタマイズを可能にするさまざまなプロパティを提供します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come disattivare la barra multifunzione della tabella pivot in Excel con Aspose.Cells per Java
 
 Nell'attuale ambiente basato sui dati, la gestione e l'analisi di set di dati di grandi dimensioni è essenziale. Spesso, ciò comporta l'utilizzo di file Excel che includono tabelle pivot, un potente strumento per riassumere informazioni complesse. Tuttavia, a volte potrebbe essere necessario semplificare l'interfaccia di Excel disattivando la barra multifunzione delle tabelle pivot utilizzando Aspose.Cells per Java. Questo tutorial vi guiderà attraverso il processo per raggiungere proprio questo obiettivo.
@@ -163,12 +156,3 @@ A5: Visita [Documentazione ufficiale di Aspose](https://reference.aspose.com/cel
 - **Prova gratuita:** [Prova gratuita di Aspose Cells](https://releases.aspose.com/cells/java/)
 - **Licenza temporanea:** [Ottieni la licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto:** [Fai domande sul forum Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

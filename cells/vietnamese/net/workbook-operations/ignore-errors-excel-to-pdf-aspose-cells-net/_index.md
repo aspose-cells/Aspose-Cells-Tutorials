@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách bỏ qua lỗi khi kết xuất Excel sang PDF bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -175,11 +168,3 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng khác của As
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn có thể thoải mái triển khai Aspose.Cells cho .NET trong các dự án của mình để xử lý chuyển đổi Excel sang PDF một cách dễ dàng. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

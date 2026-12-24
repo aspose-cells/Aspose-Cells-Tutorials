@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cargar CSV y exportar a JSON con Aspose.Cells para .NET: una guía completa
 
 ## Introducción
@@ -173,12 +166,3 @@ R: Por supuesto. Aspose.Cells admite múltiples formatos, como XLSX, ODS y más,
 - **Foro de soporte:** [Soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Emprende tu viaje con Aspose.Cells para .NET y descubre nuevas posibilidades en la gestión y transformación de datos. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

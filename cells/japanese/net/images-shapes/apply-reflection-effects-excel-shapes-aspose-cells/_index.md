@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel のビジュアルを強化: Aspose.Cells for .NET を使用して図形に反射効果を適用する
 
 ## 導入
@@ -189,12 +182,3 @@ A5: 追加の例を調べたり、コミュニティからサポートを受け�
 - **無料トライアル:** [Asposeを無料でお試しください](https://releases.aspose.com/cells/net/)
 - **一時ライセンス:** [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム:** [Aspose コミュニティ サポート](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

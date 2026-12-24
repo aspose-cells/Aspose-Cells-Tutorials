@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatyzacja sum częściowych w programie Excel przy użyciu Aspose.Cells w środowisku .NET
 
 ## Wstęp
@@ -172,11 +165,3 @@ Wypróbuj to rozwiązanie już dziś i zobacz, ile czasu możesz zaoszczędzić 
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/cells/9) 
 
 Korzystając z tych zasobów, możesz pogłębić swoją wiedzę i rozszerzyć funkcjonalność Aspose.Cells, aby sprostać jeszcze bardziej złożonym potrzebom w zakresie przetwarzania danych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Manage Workbook XML Parts with Aspose.Cells for Java: A Comprehensive Guide
 
 ## Introduction
@@ -207,11 +200,3 @@ Explore further by integrating these techniques into larger applications or expe
 - **Purchase & Licensing**: Explore options to purchase or obtain a temporary license at [Aspose Purchase](https://purchase.aspose.com/buy) and [Temporary License](https://purchase.aspose.com/temporary-license/).
 
 Embark on your journey with Aspose.Cells for Java today, and transform how you handle Excel workbooks in your applications!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

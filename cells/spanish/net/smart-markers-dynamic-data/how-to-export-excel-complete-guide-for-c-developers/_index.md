@@ -24,10 +24,6 @@ title: 'Cómo exportar Excel: guía completa para desarrolladores C#'
 url: /es/net/smart-markers-dynamic-data/how-to-export-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo exportar Excel – Guía completa para desarrolladores C#
 
 ¿Alguna vez te has preguntado **cómo exportar Excel** desde una aplicación C# sin luchar contra COM interop o trucos desordenados de CSV? No estás solo. Muchos desarrolladores se encuentran con un obstáculo cuando necesitan generar hojas de cálculo pulidas al vuelo, especialmente cuando la salida debe coincidir con una plantilla pre‑diseñada.  
@@ -262,8 +258,3 @@ Pruébalo, ajusta las estructuras de datos y estarás generando hojas de cálcul
 --- 
 
 ![ejemplo de cómo exportar excel](excel-export.png){alt="ejemplo de cómo exportar excel"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

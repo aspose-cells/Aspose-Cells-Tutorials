@@ -74,10 +74,6 @@ url: /es/java/automation-batch-processing/master-aspose-cells-java-excel-automat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo procesar por lotes archivos Excel con Aspose.Cells y Java
 
 En los flujos de datos modernos, **procesar por lotes archivos excel** es un requisito común—ya sea que necesites generar informes mensuales, migrar libros de trabajo heredados o aplicar la misma macro VBA a miles de hojas de cálculo. Aspose.Cells para Java te permite automatizar cada paso sin instalar Microsoft Office, dándote control total desde una sencilla aplicación de consola hasta un microservicio nativo en la nube. En este tutorial verás cómo mostrar la versión de la biblioteca, crear libros de trabajo desde cero, cargar archivos que contienen macros VBA y formularios de usuario, copiar hojas de cálculo, copiar elementos del proyecto VBA, transferir módulos VBA y, finalmente, guardar los archivos actualizados. Todo esto se ejecuta en cualquier SO que soporte Java 8+.
@@ -302,12 +298,6 @@ R: Una única licencia cubre todos los entornos donde se usa la biblioteca, siem
 **Probado con:** Aspose.Cells 25.3 para Java  
 **Autor:** Aspose  
 
-
-
-
-
-
-
 ```java
    // Load the Aspose.Cells for Java library
    import com.aspose.cells.*;
@@ -330,11 +320,3 @@ R: Una única licencia cubre todos los entornos donde se usa la biblioteca, siem
 - [Procesar varios archivos Excel – Editar hipervínculos con Aspose.Cells Java](/cells/java/advanced-features/edit-excel-hyperlinks-aspose-cells-java/)
 - [Domina la automatización de Excel con Aspose.Cells para Java: Guía completa](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-tutorial/)
 - [Optimización de libros de trabajo Excel con Aspose.Cells Java: Rendimiento y mejoras de VBA](/cells/java/performance-optimization/excel-workbook-optimization-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: 使用 C# 将数据透视表导出为图片 – 完整指南
 url: /zh/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 导出数据透视表为图像 – 完整指南
 
 有没有想过如何直接从 Excel 工作簿中 **export pivot table as image** 而不必截屏？你并不是唯一有此需求的人。在许多报告场景——比如自动化仪表板或电子邮件附件——拥有一张清晰的数据透视表图片要比原始的 `.xlsx` 文件方便得多。  
@@ -257,8 +253,3 @@ class ExportPivotImage
 - [使用 Aspose.Cells for .NET 在 Excel 中创建数据透视表](/cells/english/net/pivot-tables/create-pivot-table/)
 - [如何使用 Aspose.Cells for .NET 更改数据透视表源数据 | 数据分析指南](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [使用 Aspose.Cells 在 .NET 中精通数据透视表格式化](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

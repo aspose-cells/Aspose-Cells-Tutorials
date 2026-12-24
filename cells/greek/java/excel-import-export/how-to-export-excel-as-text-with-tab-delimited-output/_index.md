@@ -55,10 +55,6 @@ title: Πώς να εξάγετε το Excel ως κείμενο με διαχω
 url: /el/java/excel-import-export/how-to-export-excel-as-text-with-tab-delimited-output/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε το Excel ως κείμενο με έξοδο διαχωρισμένη με tabs
 
 Αν χρειάζεστε **να εξάγετε το Excel ως κείμενο**, αυτό το σεμινάριο σας καθοδηγεί μέσα από τη διαδικασία δημιουργίας ενός αρχείου διαχωρισμένου με tabs από ένα βιβλίο εργασίας. Είτε χτίζετε μια γραμμή μεταφοράς δεδομένων είτε χρειάζεστε μια γρήγορη εξαγωγή τύπου CSV για επεξεργασία σε επόμενο στάδιο, τα παρακάτω βήματα σας επιτρέπουν να **αποθηκεύσετε το κείμενο του φύλλου** με πλήρη έλεγχο των διαχωριστών και των εισαγωγικών.
@@ -204,8 +200,3 @@ try (PrintWriter pw = new PrintWriter(new FileWriter("output/manual.txt"))) {
 - [πώς να εξάγετε το excel – Οδηγός κειμένου διαχωρισμένου με Tab](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
 - [Αποθήκευση Excel ως αρχείο κειμένου με προσαρμοσμένο διαχωριστικό χρησιμοποιώντας Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Πώς να αποθηκεύσετε το Excel ως κείμενο με Aspose.Cells – οδηγός βήμα‑βήμα](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

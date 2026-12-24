@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adatérvényesítési hibaüzenetek
-
 
 ## Bevezetés az adatérvényesítési hibaüzenetekbe: Átfogó útmutató
 
@@ -109,11 +102,3 @@ Igen, automatizálhatja a hibaüzenetek generálásának folyamatát adott érv�
 ### Hogyan kezelhetem szabályosan az érvényesítési hibákat az alkalmazásomban?
 
 Érvényesítési hibákat észlelhet, és személyre szabott hibaüzeneteket jeleníthet meg a felhasználóknak, amelyek segítenek nekik a bevitel javításában.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

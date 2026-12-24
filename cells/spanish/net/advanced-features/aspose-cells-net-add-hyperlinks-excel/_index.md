@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar Aspose.Cells .NET para agregar hipervínculos en libros de Excel
 
 ## Introducción
@@ -158,11 +151,3 @@ Para mayor exploración:
 - **Prueba gratuita:** [Obtenga una prueba gratuita](https://releases.aspose.com/cells/net/)
 - **Licencia temporal:** [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo:** [Foro Aspose - Células](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

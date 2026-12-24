@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Draaivelden groeperen in Excel met Aspose.Cells .NET
 
 ## Invoering
@@ -183,11 +176,3 @@ Klaar voor de volgende stap? Ontdek meer functies van Aspose.Cells of integreer 
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met Aspose.Cells en ontgrendel het volledige potentieel van uw Excel-gegevens!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

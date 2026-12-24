@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Render an Empty Worksheet as a PNG Image Using Aspose.Cells for .NET
 
 ## Introduction
@@ -165,12 +158,3 @@ Ready to try implementing the solution? Dive deeper by exploring more features o
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Take advantage of these resources to deepen your understanding and application of Aspose.Cells for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

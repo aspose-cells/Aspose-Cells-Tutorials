@@ -60,10 +60,6 @@ title: Δημιουργία Φύλλου Εργασίας ανά Αντικεί�
 url: /el/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Φύλλου Εργασίας ανά Στοιχείο – Πώς να Επαναλάβετε Φύλλο Εργασίας σε C#
 
 Έχετε αναρωτηθεί ποτέ πώς να **create worksheet per item** όταν εξάγετε μια λίστα μηνών σε Excel; Δεν είστε μόνοι. Οι περισσότεροι προγραμματιστές συναντούν εμπόδια προσπαθώντας να αντιγράψουν ένα φύλλο προτύπου για κάθε στοιχείο σε μια συλλογή, και οι συνήθεις βρόχοι copy‑paste γίνονται γρήγορα εφιάλτης συντήρησης.
@@ -246,8 +242,3 @@ foreach (var sheetInfo in data.Sheets)
 - [How to Split Worksheet Panes in Excel Using Aspose.Cells .NET for Enhanced Data Analysis](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [How to Create and Style Excel Workbooks Using Aspose.Cells for .NET (2023 Guide)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
 - [Generate Excel Worksheet Thumbnails Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

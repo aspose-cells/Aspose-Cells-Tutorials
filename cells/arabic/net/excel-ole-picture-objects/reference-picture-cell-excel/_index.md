@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خلية الصورة المرجعية في Excel
 
 ## مقدمة
@@ -112,11 +106,3 @@ Aspose.Cells هي مكتبة .NET لإدارة ملفات Excel، مما يسم�
 يدعم Aspose.Cells تنسيقات مختلفة، بما في ذلك XLSX، وXLS، وCSV، وPDF، والمزيد.
 ### كيف يمكنني طلب الدعم إذا واجهت مشاكل؟
 يمكنك الحصول على الدعم من خلال [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)حيث يمكن للمجتمع وموظفي Aspose مساعدتك في استفساراتك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

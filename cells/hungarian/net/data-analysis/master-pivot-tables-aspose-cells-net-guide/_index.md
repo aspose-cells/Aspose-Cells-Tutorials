@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pivot táblák mesterképzése .NET-ben az Aspose.Cells használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -193,12 +186,3 @@ A: Hatékony memóriakezelési gyakorlatokat alkalmazzon, például a már nem s
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET referencia](https://reference.aspose.com/cells/net/)
 - **Letöltés:** [Aspose.Cells .NET-hez](https://www.nuget.org/packages/Aspose.Cells/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

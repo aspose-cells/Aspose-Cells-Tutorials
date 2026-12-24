@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 활용한 Excel 자동화 마스터링: 통합 문서 로드 및 쿼리 테이블 결과 검색
 
 ## 소개
@@ -186,12 +179,3 @@ system.out.println("Result Range Address: " + resultRangeAddress);
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells Java로 자동화의 힘을 활용하고 애플리케이션에서 Excel 파일을 사용하는 방식을 혁신해 보세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

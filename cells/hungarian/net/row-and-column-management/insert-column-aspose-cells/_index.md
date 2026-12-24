@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oszlop beszúrása az Aspose.Cells .NET-be
 
 ## Bevezetés
@@ -99,11 +93,3 @@ Igen, formázhatja az oszlopokat úgy, hogy stílusokat alkalmaz az adott oszlop
 jobb oldali oszlopokban lévő adatok egy oszloppal arrébb kerülnek, megőrizve az összes meglévő adatot.
 ### Az Aspose.Cells kompatibilis a .NET Core-ral?  
 Igen, az Aspose.Cells támogatja a .NET Core-t, így sokoldalúan használható különböző .NET alkalmazásokhoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

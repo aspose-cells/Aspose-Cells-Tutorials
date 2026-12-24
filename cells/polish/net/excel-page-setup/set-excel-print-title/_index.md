@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw tytuł wydruku w programie Excel
 
 ## Wstęp
@@ -141,11 +135,3 @@ Obsługuje wiele formatów, w tym XLS, XLSX, CSV i inne.
 
 ### Gdzie mogę znaleźć więcej informacji?
 Możesz zapoznać się z dokumentacją [Tutaj](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

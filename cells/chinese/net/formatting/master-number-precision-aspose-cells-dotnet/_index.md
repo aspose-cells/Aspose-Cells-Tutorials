@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握数字精度：使用 Aspose.Cells .NET 设置有效数字
 
 您是否厌倦了处理 Excel 文件时不一致的数字精度？无论是舍入误差还是过多的数字导致电子表格混乱，在许多应用程序中，保持准确的数值数据至关重要。本教程将指导您使用 Aspose.Cells for .NET 设置 Excel 文件中的有效数字位数，确保数据呈现的精确和清晰。
@@ -169,11 +162,3 @@ Aspose.Cells 提供免费试用，可通过临时许可证激活。如需长期�
 - **支持**：https://forum.aspose.com/c/cells/9
 
 通过执行这些步骤，您将对使用 Aspose.Cells for .NET 处理 Excel 文件中的有效数字有更深入的理解。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

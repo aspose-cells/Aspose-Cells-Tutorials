@@ -44,10 +44,6 @@ title: C#でExcelをXPSに変換し、Excelファイルを読み込む
 url: /ja/net/xps-and-pdf-operations/convert-excel-to-xps-in-c-and-load-excel-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel を XPS に変換し、Excel ファイルを読み込む
 
 .NET 環境で **Excel を XPS に変換** する必要がある場合、このガイドで具体的な手順を示します。C# で Excel ワークブックを読み込み、XPS ドキュメントとして保存する完全な実行可能サンプルを確認できるので、任意の自動化パイプラインに変換処理を組み込むことができます。
@@ -248,8 +244,3 @@ class Program
 - [C# で Excel を XPS に変換する完全ガイド](/cells/english/net/xps-and-pdf-operations/convert-excel-to-xps-with-c-complete-guide/)
 - [Aspose.Cells Java を使用して Excel シートを XPS 形式に変換する方法](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
 - [Aspose.Cells for Java を使用した Excel の XPS 変換：ステップバイステップガイド](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

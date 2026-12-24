@@ -68,10 +68,6 @@ title: Mesclagem de dados do Excel em C# – Guia Completo de Smart Marker
 url: /pt/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mesclagem de dados do Excel em C# – Guia Completo de Smart Marker
 
 Já precisou realizar **excel data merging** em C# sem escrever loops tediosos? Você não é o único—os desenvolvedores perguntam constantemente, *“Como mesclar coleções aninhadas em uma única pasta de trabalho e ainda manter uma planilha de detalhes organizada?”* A boa notícia é que o mecanismo **Smart Marker** do Aspose.Cells cuida de tudo para você, e este guia mostrará passo a passo.
@@ -270,7 +266,6 @@ Tem perguntas ou um formato de dados complicado com o qual está lutando? Deixe 
 
 ---
 
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -278,8 +273,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que expandem a
 - [Preencher Excel com Dados Aninhados Usando Aspose.Cells para Java: Um Guia Abrangente](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Aspose.Cells Java: Dominando Conexões de Pasta de Trabalho Excel para Integração e Análise de Dados](/cells/english/java/import-export/aspose-cells-java-excel-connections/)
 - [Como Implementar um Intervalo Nomeado com Escopo de Pasta de Trabalho no Aspose.Cells Java para Gerenciamento Aprimorado de Dados Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

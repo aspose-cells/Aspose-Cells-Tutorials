@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 调整 Excel 中的形状边距
 
 ## 介绍
@@ -209,12 +202,3 @@ public class SaveExcelFile {
 - **文档**：查看详细指南 [Aspose.Cells Java文档](https://reference.aspose.com/cells/java/)
 - **下载**：从获取最新版本 [Aspose 版本](https://releases.aspose.com/cells/java/)
 - **购买**：要购买许可证，请访问 Aspose 的官方网站。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

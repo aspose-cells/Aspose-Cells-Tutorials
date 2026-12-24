@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel डेटा और फ़ॉर्मूला खोज को स्वचालित करें
 
 ## परिचय
@@ -168,11 +161,3 @@ else
 - **मुफ्त परीक्षण:** Aspose.Cells का निःशुल्क परीक्षण यहाँ उपलब्ध है [एस्पोज रिलीज](https://releases.aspose.com/cells/net/).
 - **अस्थायी लाइसेंस:** मूल्यांकन के लिए अस्थायी पहुंच प्राप्त करें [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 - **सहायता:** आम मुद्दों और समाधानों पर चर्चा में शामिल हों [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

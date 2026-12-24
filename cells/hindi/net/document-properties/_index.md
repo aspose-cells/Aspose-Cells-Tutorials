@@ -7,10 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ गुण
 
 ## परिचय
@@ -40,18 +36,8 @@ C# में Aspose.Cells का उपयोग करके XLSB फ़ाइ�
 ### [Excel वर्कबुक में कस्टम प्रॉपर्टीज़ कैसे जोड़ें](./how-to-add-custom-properties-to-an-excel-workbook/)
 Aspose.Cells का उपयोग करके Excel वर्कबुक में कस्टम प्रॉपर्टीज़ जोड़ने के चरण‑दर‑चरण गाइड।
 
-
-
-
-
-
-
-
 ### [.NET में XLSB को सहेजना – C# में कस्टम प्रॉपर्टी जोड़ना](./how-to-save-xlsb-add-custom-property-in-c/)
 C# में कस्टम प्रॉपर्टी जोड़कर XLSB फ़ाइल को सहेजने की चरण-दर-चरण गाइड।
-
-
-
 
 ### [कैसे कस्टम प्रॉपर्टी के साथ XLSB सहेजें – चरण-दर-चरण C# गाइड](./how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
 C# में कस्टम प्रॉपर्टी के साथ XLSB फ़ाइल को सहेजने की पूरी प्रक्रिया सीखें।
@@ -67,10 +53,3 @@ Aspose.Cells का उपयोग करके Excel फ़ाइल में
 C# में XLSB फ़ाइल को सहेजें और कस्टम दस्तावेज़ गुण जोड़ें। Aspose.Cells का उपयोग करके चरण-दर-चरण मार्गदर्शिका।
 ### [C# में Excel कस्टम प्रॉपर्टीज़ को प्रबंधित करने का तरीका – चरण‑दर‑चरण ट्यूटोरियल](./how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/)
 C# में Aspose.Cells का उपयोग करके Excel कस्टम प्रॉपर्टीज़ को जोड़ने, पढ़ने और अपडेट करने की पूरी प्रक्रिया सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

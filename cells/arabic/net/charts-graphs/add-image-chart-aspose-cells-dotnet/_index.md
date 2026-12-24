@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة صورة إلى مخطط باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -149,12 +142,3 @@ Console.WriteLine("AddingPictureInChart executed successfully.");
 - **رخصة الشراء:** [شراء Aspose](https://purchase.aspose.com/buy)
 - **النسخة التجريبية المجانية والترخيص المؤقت:** [تنزيلات تجريبية مجانية](https://releases.aspose.com/cells/net/) و [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم:** [دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

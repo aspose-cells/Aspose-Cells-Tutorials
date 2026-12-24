@@ -77,12 +77,6 @@ url: /it/java/basic-excel-functions/how-to-use-excel-if-function/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Calcolare i voti in Excel con la funzione IF in Aspose.Cells per Java
 
 ## Introduzione
@@ -205,12 +199,3 @@ R: Sì. La libreria offre calcolo di formule ad alte prestazioni, supporta oltre
 - [Padronanza delle funzioni Excel Add-In con Aspose.Cells per Java](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
 - [Calcolare le formule Excel Java: ottimizzare con Aspose.Cells](/cells/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Padronanza della presentazione dei dati in Excel: formattazione numerica e di data personalizzata con Aspose.Cells per Java](/cells/java/formatting/aspose-cells-java-data-formatting-excel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

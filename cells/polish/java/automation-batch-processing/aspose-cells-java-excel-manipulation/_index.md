@@ -65,12 +65,6 @@ url: /pl/java/automation-batch-processing/aspose-cells-java-excel-manipulation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odczyt pliku Excel w Javie z Aspose.Cells – Kompletny przewodnik
 
 ## Wstęp
@@ -248,17 +242,8 @@ A: Wykorzystaj aktualizacje wsadowe, unikaj niepotrzebnych zmian stylów i zwię
 **Testowano z:** Aspose.Cells for Java 25.3 (lub nowszy)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Javie: przewodnik krok po kroku](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Automatyzacja Excela z Aspose.Cells Java: kompleksowy przewodnik po manipulacji skoroszytami](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-master-workbook-manipulation/)
 - [Jak utworzyć i wyeksportować Excel do HTML przy użyciu Aspose.Cells Java | Przewodnik po operacjach skoroszytu](/cells/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

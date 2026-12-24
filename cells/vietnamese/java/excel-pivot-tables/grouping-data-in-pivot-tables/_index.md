@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhóm dữ liệu trong bảng Pivot
-
 
 Pivot table là công cụ mạnh mẽ để phân tích và tóm tắt dữ liệu trong bảng tính. Chúng cho phép bạn nhóm và phân loại dữ liệu để có được những hiểu biết có giá trị. Trong bài viết này, chúng ta sẽ khám phá cách nhóm dữ liệu hiệu quả trong pivot table bằng Aspose.Cells for Java, cùng với các ví dụ về mã nguồn.
 
@@ -110,11 +103,3 @@ Bạn có thể tùy chỉnh nhóm dữ liệu trong bảng trục bằng cách 
 ### 3. Tôi có thể tự động tạo bảng trục bằng Aspose.Cells cho Java không?
 
 Có, bạn có thể tự động tạo bảng tổng hợp trong Excel bằng Aspose.Cells cho Java, như được minh họa trong các ví dụ về mã nguồn được cung cấp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

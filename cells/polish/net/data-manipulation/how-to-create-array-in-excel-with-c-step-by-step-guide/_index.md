@@ -24,10 +24,6 @@ title: Jak utworzyć tablicę w Excelu przy użyciu C# – Przewodnik krok po kr
 url: /pl/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć tablicę w Excelu przy użyciu C# – Przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś **jak utworzyć tablicę** w Excelu przy użyciu C# bez spędzania godzin na przeszukiwaniu dokumentacji? Nie jesteś sam. Wielu programistów napotyka problem, gdy potrzebują dynamicznego zakresu spill, szybkiej wartości trygonometrycznej lub po prostu czystego pliku XLSX zapisanego na dysku. W tym samouczku rozwiążemy ten problem od razu — tworząc mały skoroszyt, który zapisuje rosnącą formułę tablicową, wstawia obliczenie cotangensa i zapisuje wszystko jako plik XLSX.  
@@ -210,8 +206,3 @@ Oto masz — **jak utworzyć tablicę** w Excelu przy użyciu C# od podstaw, gen
 4. Zachowaj wynik przy użyciu `SaveFormat.Xlsx`, aby uzyskać uniwersalnie czytelny plik.
 
 Gotowy na kolejny krok? Spróbuj zamienić `COT(PI()/4)`
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

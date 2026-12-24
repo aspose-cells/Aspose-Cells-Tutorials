@@ -35,10 +35,6 @@ title: สร้างเวิร์กบุ๊ก Excel และบันท
 url: /th/net/conversion-to-pdf/create-excel-workbook-and-save-as-pdf-with-dynamic-arrays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel workbook และบันทึกเป็น PDF ด้วย dynamic arrays
 
 หากคุณต้องการ **create Excel workbook** อย่างโปรแกรมและจากนั้น **save workbook as PDF**, คู่มือนี้จะแสดงวิธีแก้ไขแบบครบวงจรจากต้นจนจบใน C#. คุณยังจะได้เห็นวิธี **spill dynamic array** ผลลัพธ์โดยใช้ **EXPAND function**, ซึ่งเป็นวิธีสมัยใหม่ในการสร้างอาร์เรย์โดยไม่ต้องใช้ VBA.  
@@ -214,8 +210,3 @@ Smart Markers ให้คุณฝังตัวแปรโดยตรงใ
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 掌握 Excel 中的错误检查
 
 管理 Excel 电子表格中的错误是开发人员和分析师面临的常见挑战。无论是处理数据不一致还是准备报告，确保准确性和一致性都能节省时间并减少错误。本指南将指导您使用强大的 Aspose.Cells Java 库在 Excel 文件中实现错误检查选项。
@@ -183,12 +176,3 @@ A5：是的，Aspose.Cells 支持多种格式，包括 XLSX、CSV 等。
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 探索这些资源，加深您对 Aspose.Cells for Java 的理解和掌握。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

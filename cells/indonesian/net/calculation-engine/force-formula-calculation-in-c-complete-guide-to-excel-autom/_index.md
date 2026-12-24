@@ -24,10 +24,6 @@ title: Perhitungan Rumus Gaya di C# – Panduan Lengkap untuk Otomatisasi Excel
 url: /id/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perhitungan Formula Paksa di C# – Panduan Lengkap Otomatisasi Excel
 
 Pernahkah Anda perlu **force formula calculation** dalam file Excel yang dihasilkan dari C# tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Banyak pengembang menemui kendala ketika mereka ingin *calculate Excel formulas* secara langsung, terutama dengan fungsi Office‑365 terbaru seperti `REDUCE` atau saat mengubah dokumen Markdown menjadi spreadsheet.  
@@ -228,8 +224,3 @@ Kami telah membahas solusi C# lengkap yang **forces formula calculation**, mende
 Cobalah, sesuaikan formula, ganti sumber Markdown, dan Anda akan memiliki mesin otomatisasi serbaguna yang siap produksi. Selamat coding!
 
 ![force formula calculation diagram](force-formula-calculation.png "Diagram illustrating force formula calculation process")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

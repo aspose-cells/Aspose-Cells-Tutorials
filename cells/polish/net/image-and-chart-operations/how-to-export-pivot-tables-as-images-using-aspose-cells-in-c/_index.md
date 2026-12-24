@@ -62,10 +62,6 @@ title: Jak wyeksportować tabele przestawne jako obrazy przy użyciu Aspose.Cell
 url: /pl/net/image-and-chart-operations/how-to-export-pivot-tables-as-images-using-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyeksportować tabele przestawne jako obrazy przy użyciu Aspose.Cells w C#
 
 Jeśli potrzebujesz **how to export pivot** danych do przenośnego obrazu, Aspose.Cells upraszcza ten proces. Ten tutorial pokazuje dokładnie, jak wyeksportować tabele przestawne jako pliki PNG, abyś mógł osadzać je w raportach, e‑mailach lub dokumentacji bez konieczności posiadania Excela na docelowym komputerze.
@@ -214,8 +210,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [how to export pivot to png in C# – Step‑by‑Step Guide](/cells/english/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
 - [Export Pivot Table as Image with C# – Complete Guide](/cells/english/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
 - [Refresh Excel Pivot Table in C# – Export as PNG Image](/cells/english/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

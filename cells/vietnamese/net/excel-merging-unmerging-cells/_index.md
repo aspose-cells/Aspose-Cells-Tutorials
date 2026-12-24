@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gộp và hủy ghép ô trong Excel
 
 ## Giới thiệu
@@ -28,11 +22,3 @@ Trong hướng dẫn của chúng tôi về [hủy hợp nhất các ô đã h�
 ## Hướng dẫn gộp và bỏ gộp ô trong Excel
 ### [Bỏ hợp nhất các ô đã hợp nhất trong Excel](./unmerge-merged-cells/)
 Dễ dàng hủy hợp nhất các ô đã hợp nhất trong Excel bằng Aspose.Cells cho .NET. Làm theo hướng dẫn từng bước của chúng tôi để tạo bảng tính tốt hơn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

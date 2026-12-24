@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie manipulacji skoroszytem w Javie z Aspose.Cells
 
 ## Wstęp
@@ -190,11 +183,3 @@ Gotowy na głębsze zanurzenie? Spróbuj wdrożyć te funkcje w swoim kolejnym p
 - [Forum wsparcia społeczności](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę z Aspose.Cells i odkryj pełen potencjał automatyzacji programu Excel w Javie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

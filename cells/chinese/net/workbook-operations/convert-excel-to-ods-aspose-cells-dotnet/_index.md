@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 将 Excel 表格转换为 ODS 格式
 
 ## 介绍
@@ -161,12 +154,3 @@ Aspose.Cells for .NET 是一个综合性的电子表格管理库，支持包括 
 - **临时执照：** [在此请求](https://purchase.aspose.com/temporary-license/)
 
 按照本指南操作，您现在可以使用 Aspose.Cells 在 .NET 应用程序中高效地处理 Excel 到 ODS 的转换。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

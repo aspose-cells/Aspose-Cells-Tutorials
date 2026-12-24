@@ -22,10 +22,6 @@ title: ExcelをPDFに変換する際のフォント埋め込み方法 – 完全
 url: /ja/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel を PDF に変換する際のフォント埋め込み方法 – 完全ガイド
 
 Excel‑to‑PDF 変換時に **フォントを埋め込む方法** を知りたくなったことはありませんか？ あなただけではありません。フォントが欠けていると、完璧にスタイルされたスプレッドシートが PDF ビューアで表示されたときに文字化けした混乱に変わってしまいます。  
@@ -218,8 +214,3 @@ pdfOptions.FontConfigs = fontConfigs;
 - アーカイブ品質の PDF が必要な場合は **PDF/A 準拠** を検討する。  
 
 さらに質問や難しいケースがありますか？以下にコメントを残してください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

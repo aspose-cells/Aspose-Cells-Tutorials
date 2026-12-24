@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การเว้นวรรคระหว่างอักขระในรูปทรง Excel โดยใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -180,11 +173,3 @@ wb.save(outDir + "/CCSpacing_out.xlsx", SaveFormat.XLSX);
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ก้าวสู่ขั้นตอนถัดไปในการเชี่ยวชาญ Aspose.Cells สำหรับ Java และปลดล็อคศักยภาพใหม่ในการจัดการไฟล์ Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

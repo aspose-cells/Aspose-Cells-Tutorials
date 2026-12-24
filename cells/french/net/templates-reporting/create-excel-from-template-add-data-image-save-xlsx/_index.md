@@ -33,10 +33,6 @@ title: Créer un Excel à partir d’un modèle – Ajouter des données, une im
 url: /fr/net/templates-reporting/create-excel-from-template-add-data-image-save-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un Excel à partir d'un modèle – Guide complet C#
 
 Besoin de **créer un Excel à partir d'un modèle** en C# ? Vous n'êtes pas seul—de nombreux développeurs rencontrent exactement ce problème lorsqu'ils automatisent des rapports, factures ou tableaux de bord. Dans ce tutoriel, nous parcourrons une solution pratique, de bout en bout, qui vous montre comment charger un modèle, **ajouter des données à Excel**, insérer une **image dans Excel**, et enfin **enregistrer le classeur au format XLSX** afin de pouvoir livrer le fichier aux utilisateurs ou aux systèmes en aval.
@@ -102,15 +98,8 @@ Un modèle permet aux concepteurs de travailler dans l'interface d'Excel, d'appl
 
 Avec le classeur en mémoire, l'étape logique suivante est d'**ajouter des données à Excel**. Imaginez que vous avez une liste de chiffres de ventes que vous voulez placer dans un tableau commençant à la cellule `A2`. Voici une façon concise de le faire :
 
-
-
 ## Tutoriels associés
 
 - [How to Insert Images into Excel using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

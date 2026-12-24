@@ -24,10 +24,6 @@ title: Cách Tính Toán Workbook trong C# – Hướng Dẫn Sắp Xếp & Côn
 url: /vi/net/calculation-engine/how-to-calculate-workbook-in-c-sort-formula-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tính Toán Workbook trong C# – Hướng Dẫn Sắp Xếp & Công Thức
 
 Bạn đã bao giờ tự hỏi **cách tính toán workbook** trên fly mà không cần mở Excel chưa? Bạn không phải là người duy nhất. Trong nhiều kịch bản tự động hoá, bạn cần tạo một file Excel, chèn một vài số, sắp xếp chúng, và lấy kết quả trở lại ứng dụng .NET của mình — tất cả đều được thực hiện bằng mã.  
@@ -214,8 +210,3 @@ Tiếp theo bạn có thể thử kết hợp với các hàm khác như `FILTER
 Hãy thoải mái thử nghiệm — thay đổi các số, mở rộng phạm vi, hoặc nối nhiều công thức lại với nhau. Tự động hoá là việc lặp lại nhanh, và giờ bạn đã có nền tảng vững chắc để xây dựng tiếp.
 
 Chúc lập trình vui vẻ, và mong workbook của bạn luôn tính toán đúng như mong đợi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

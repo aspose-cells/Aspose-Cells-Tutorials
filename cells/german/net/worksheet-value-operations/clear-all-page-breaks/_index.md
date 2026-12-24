@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Löschen Sie alle Seitenumbrüche aus dem Arbeitsblatt mit Aspose.Cells
 
 ## Einführung
@@ -75,12 +69,3 @@ Für die volle Funktionalität ohne Einschränkungen benötigen Sie eine Lizenz.
 Absolut! Aspose.Cells ermöglicht es Ihnen, Seitenumbrüche bei Bedarf wieder einzufügen, mit Methoden wie `AddHorizontalPageBreak` Und `AddVerticalPageBreak`.
 ### Unterstützt Aspose.Cells andere Formatierungsänderungen?  
 Ja, Aspose.Cells bietet eine robuste API zum Bearbeiten von Excel-Dateien, einschließlich Stilisierung, Formatierung und Arbeiten mit komplexen Formeln.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

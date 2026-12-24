@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells का उपयोग करके जावा में Excel 95/5.0 फ़ाइलें खोलें
 
 ## परिचय
@@ -172,11 +165,3 @@ Aspose.Cells Java का उपयोग करके Excel 95/5.0 XLS फ़ा
 - **मुफ्त परीक्षण**: Aspose.Cells का निःशुल्क परीक्षण उपलब्ध है [यहाँ](https://releases.aspose.com/cells/java/).
 - **अस्थायी लाइसेंस**: विस्तारित परीक्षण के लिए अस्थायी लाइसेंस प्राप्त करें [यहाँ](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: प्रश्न पूछने और अंतर्दृष्टि साझा करने के लिए सामुदायिक मंच में शामिल हों [यहाँ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

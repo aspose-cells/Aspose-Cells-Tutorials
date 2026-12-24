@@ -25,10 +25,6 @@ title: एक्सेल को टेक्स्ट के रूप मे�
 url: /hi/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को टेक्स्ट के रूप में सहेजें – पूर्ण C# गाइड
 
 क्या आपको कभी **Excel को टेक्स्ट के रूप में सहेजना** पड़ा है लेकिन यह नहीं पता था कि कौन सा API कॉल उपयोग करें? आप अकेले नहीं हैं। कई डेवलपर्स को **Excel को txt में एक्सपोर्ट** करने पर समस्या आती है क्योंकि डिफ़ॉल्ट इंटरऑप लाइब्रेरीज़ जटिल और धीमी होती हैं।  
@@ -218,8 +214,3 @@ Console.WriteLine(lines.Length > 0 ? lines[0] : "File is empty!");
 ---
 
 *हैप्पी कोडिंग! यदि आपको कोई समस्या आती है, तो नीचे कमेंट करें या Aspose कम्युनिटी फ़ोरम में पिंग करें। हम सब साथ हैं।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

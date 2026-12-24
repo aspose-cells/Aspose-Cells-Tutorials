@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un lien vers un fichier externe dans Excel
 
 ## Introduction
@@ -94,11 +88,3 @@ Vous pouvez demander un permis temporaire [ici](https://purchase.aspose.com/temp
 Vous pouvez vous référer à la documentation pour des guides complets et des exemples [ici](https://reference.aspose.com/cells/net/).
 ### Le support technique est-il disponible pour les utilisateurs d'Aspose.Cells ?
 Oui, vous pouvez demander de l'aide sur le forum d'assistance Aspose [ici](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

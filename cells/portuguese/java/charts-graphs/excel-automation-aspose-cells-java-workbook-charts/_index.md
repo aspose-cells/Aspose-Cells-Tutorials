@@ -60,10 +60,6 @@ url: /pt/java/charts-graphs/excel-automation-aspose-cells-java-workbook-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominando a automação do Excel: criando pastas de trabalho e gráficos com Aspose.Cells Java
 
 ## Introdução
@@ -323,11 +319,3 @@ A: Visite o [fórum da Aspose](https://forum.aspose.com/c/cells/9) para soluçõ
 - [Aspose.Cells Java: Criar e Salvar Pastas de Trabalho Excel - Um Guia Passo a Passo](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Como Alterar Rótulos de Dados de Gráficos e Modificar Gráficos Excel Usando Aspose.Cells para Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Automação de Excel com Aspose.Cells Java: Carregar e Encontrar Dados em Pastas de Trabalho](/cells/java/workbook-operations/excel-automation-aspose-cells-java-load-find-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

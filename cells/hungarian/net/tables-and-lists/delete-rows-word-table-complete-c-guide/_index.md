@@ -58,10 +58,6 @@ title: Word táblázat sorainak törlése – Teljes C# útmutató
 url: /hu/net/tables-and-lists/delete-rows-word-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word táblázat sorainak törlése – Teljes C# útmutató
 
 Valaha szükséged volt **delete rows word table** funkcióra, de nem tudtad, hol kezdj? Nem vagy egyedül; sok fejlesztő szembesül ezzel a problémával, amikor generált jelentéseket takarít fel vagy adat‑vezérelt táblázatokat szűkít. A jó hír? Néhány C# és Aspose.Words sorral könnyedén eltávolíthatod a nem kívánt sorokat, legyen az egyetlen sor vagy egy csomag. Ebben az útmutatóban végigvezetünk a *how to delete rows* folyamaton, és még a bonyolultabb **delete multiple rows word** esetet is lefedjük egy lépésben.
@@ -233,8 +229,3 @@ Boldog kódolást, és maradjanak rendezettek a Word táblázataid!
 - [Hogyan töröljünk sorokat Excelben Aspose.Cells for Java használatával | Útmutató](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Hogyan töröljünk üres sorokat Excelben Aspose.Cells .NET használatával adat‑tisztításhoz](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [Hogyan szúrjunk be és töröljünk sorokat Excelben Aspose.Cells for .NET&#58; Átfogó útmutató](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leggi l'immagine di sfondo ODS
 
 ## Introduzione
@@ -98,11 +92,3 @@ Sì, puoi scorrere più fogli di lavoro e i rispettivi sfondi per estrarre più 
 Assolutamente! Aspose.Cells supporta numerosi formati come XLS, XLSX, CSV e altri.
 ### Dove posso trovare aiuto se rimango bloccato?
 Puoi visitare il [Forum di supporto di Aspose](https://forum.aspose.com/c/cells/9) per ricevere aiuto dalla comunità e dagli sviluppatori.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

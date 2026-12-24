@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel munkafüzet létrehozása az Aspose.Cells használatával Java-ban
 ## Lépésről lépésre útmutató
 
@@ -197,12 +190,3 @@ Az útmutató követésével egy robusztus megoldást kapsz Excel-munkafüzetek 
 - "Aspose.Cells Java-hoz"
 - "Excel munkafüzet automatizálás"
 - "Java Excel integráció"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

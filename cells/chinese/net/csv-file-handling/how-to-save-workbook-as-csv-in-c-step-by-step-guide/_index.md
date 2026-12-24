@@ -31,10 +31,6 @@ title: 如何在 C# 中将工作簿保存为 CSV – 步骤指南
 url: /zh/net/csv-file-handling/how-to-save-workbook-as-csv-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中将工作簿保存为 CSV – 步骤指南
 
 如果您需要快速 **将工作簿保存为 CSV**，本教程将向您展示具体操作。您将看到一个完整、可运行的示例，将 Excel 文件转换为 CSV 文件，同时限制数字精度。
@@ -232,8 +228,3 @@ public IActionResult ConvertToCsv()
 - [将工作簿保存为 CSV – 完整的 C# 中 Export Excel to CSV 指南](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
 - [如何使用 Aspose.Cells 在 C# 中将 Excel 工作簿导出为 CSV](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
 - [如何使用 Aspose.Cells 以精确格式将工作簿保存为 CSV](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

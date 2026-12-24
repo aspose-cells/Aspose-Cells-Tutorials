@@ -42,10 +42,6 @@ title: 在 C# 中创建新工作表 – 动态数组公式完整指南
 url: /zh/net/excel-worksheet-csharp-tutorials/create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建新工作表 – 动态数组公式完整指南
 
 是否曾想过如何在 C# 中 **创建新工作表** 而无需手动打开 Excel？你并不是唯一有此需求的人。许多开发者需要生成报告、即时排序数据，并将结果以 .xlsx 文件形式交付——全部通过代码实现。
@@ -266,8 +262,3 @@ namespace WorksheetDemo
 - [如何使用 Aspose.Cells for .NET 创建并保存 Excel 工作簿为 ODS](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [在 ASP.NET 中使用 Aspose.Cells 创建并保存 Excel 工作簿为 PDF](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [如何使用 Aspose.Cells for .NET 创建并样式化 Excel 表格 | 步骤指南](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

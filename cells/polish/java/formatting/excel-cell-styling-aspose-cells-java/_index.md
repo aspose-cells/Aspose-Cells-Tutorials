@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie stylizacji i wyrównywania komórek w programie Excel za pomocą Aspose.Cells Java
 
 ## Wstęp
@@ -197,11 +190,3 @@ Gotowy na udoskonalenie swoich przepływów pracy w programie Excel? Spróbuj wd
 - **Bezpłatna wersja próbna**: [Wypróbuj Aspose za darmo](https://releases.aspose.com/cells/java/)
 - **Licencja tymczasowa**: [Uzyskaj licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Fora wsparcia**: [Społeczność wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

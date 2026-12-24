@@ -53,10 +53,6 @@ title: Java ile Excel'de Yorum Ekleme – Tam Kılavuz
 url: /tr/java/comments-annotations/how-to-add-comment-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Java ile Yorum Ekleme – Tam Kılavuz
 
 Programlı olarak bir Excel sayfasına **yorum eklemenin** nasıl yapılacağını hiç merak ettiniz mi? Belki her satıra bir not eklemeniz gerekiyor ya da inceleyen yorumlarını içermesi gereken bir raporu otomatikleştiriyorsunuzdur. Hangi durumda olursanız olun, doğru yerdesiniz. Bu öğreticide **işaretçileri nasıl kullanacağınızı**, bir Excel yorumu oluşturmayı ve sonunda **yorumlu Excel kaydetmeyi** adım adım göstereceğiz—hepsi temiz, çalıştırılabilir Java kodu ile.
@@ -237,8 +233,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Java için Aspose.Cells ile Excel Yorumuna Resim Ekleme: Tam Kılavuz](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Java ve Aspose.Cells Kullanarak Excel'de Resme İmza Satırı Ekleme](/cells/english/java/security-protection/add-signature-line-image-excel-java-aspose-cells/)
 - [Java için Aspose.Cells ile Excel'e HTML Zengin Metin Ekleme: Tam Kılavuz](/cells/english/java/formatting/add-html-rich-text-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

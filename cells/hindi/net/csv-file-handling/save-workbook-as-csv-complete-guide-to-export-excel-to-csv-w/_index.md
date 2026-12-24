@@ -39,10 +39,6 @@ title: वर्कबुक को CSV के रूप में सहेज�
 url: /hi/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कबुक को CSV के रूप में सहेजें – नियंत्रित अंकों के साथ Excel को CSV में निर्यात करने की पूर्ण गाइड
 
 क्या आपने कभी सोचा है **how to limit CSV** आउटपुट जब आप एक Excel वर्कबुक निर्यात करते हैं? शायद आपने **write number to cell** करने की कोशिश की और परिणामी CSV में अनावश्यक दशमलव अंकों की दीवार दिख रही थी। अच्छी खबर यह है कि Aspose.Cells के साथ आप **save workbook as CSV** करते समय सटीक रूप से महत्वपूर्ण अंकों की संख्या को नियंत्रित कर सकते हैं। इस ट्यूटोरियल में हम हर कदम को विस्तार से देखेंगे, एक वर्कबुक बनाने से लेकर `CsvSaveOptions` को कॉन्फ़िगर करने तक, ताकि फ़ाइल में ठीक वही डेटा हो जो आप चाहते हैं।
@@ -206,8 +202,3 @@ Aspose.Cells, CSV फ़ॉर्मेटिंग, या डेटा एक�
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

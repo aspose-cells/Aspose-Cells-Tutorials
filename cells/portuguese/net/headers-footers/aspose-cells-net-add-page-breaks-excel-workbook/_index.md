@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como adicionar quebras de página no Excel usando Aspose.Cells para .NET
 
 No mundo moderno, orientado a dados, gerenciar planilhas grandes com eficiência é crucial. Relatórios e documentos costumam se tornar complexos, tornando as quebras de página essenciais para melhorar a legibilidade e a organização. Este guia mostrará como usar o Aspose.Cells para .NET para inserir quebras de página horizontais e verticais em suas pastas de trabalho do Excel, otimizando seu fluxo de trabalho e aprimorando a apresentação de dados.
@@ -177,11 +170,3 @@ Explore mais experimentando outros recursos oferecidos pelo Aspose.Cells, como m
 - [Teste grátis](https://releases.aspose.com/cells/net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

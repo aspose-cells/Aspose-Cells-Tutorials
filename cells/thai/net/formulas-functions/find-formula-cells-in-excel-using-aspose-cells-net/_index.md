@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ค้นหาและจัดการเซลล์สูตรใน Excel โดยใช้ Aspose.Cells สำหรับ .NET
 
 ยินดีต้อนรับสู่คู่มือที่ครอบคลุมของเราเกี่ยวกับการใช้ Aspose.Cells สำหรับ .NET ค้นพบว่าไลบรารีอันทรงพลังนี้สามารถช่วยคุณจัดการไฟล์ Excel ในเชิงโปรแกรมได้อย่างไร โดยเฉพาะอย่างยิ่งเมื่อต้องจัดการกับชุดข้อมูลขนาดใหญ่และสูตรที่ซับซ้อน
@@ -119,11 +112,3 @@ Aspose.Cells .NET นำเสนอแอปพลิเคชันที่�
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) 
 
 เริ่มปรับปรุงการจัดการไฟล์ Excel ของคุณโดยใช้ Aspose.Cells สำหรับ .NET วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo mật và mã hóa
 
 ## Giới thiệu
@@ -38,11 +32,3 @@ Tìm hiểu cách phát hiện hiệu quả định dạng tệp của các tệ
 Bảo mật các tệp Excel của bạn bằng mật khẩu bảo vệ bằng Aspose.Cells cho .NET. Hướng dẫn này hướng dẫn bạn từng bước mã hóa.
 ### [Mã hóa các tập tin ODS trong .NET](./encrypting-ods-files/)
 Tìm hiểu cách mã hóa và giải mã các tệp ODS bằng Aspose.Cells cho .NET. Hướng dẫn từng bước để bảo mật dữ liệu của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

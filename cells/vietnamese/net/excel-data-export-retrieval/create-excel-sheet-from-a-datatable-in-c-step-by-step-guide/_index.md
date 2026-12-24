@@ -37,10 +37,6 @@ title: Tạo bảng tính Excel từ DataTable trong C# – hướng dẫn từn
 url: /vi/net/excel-data-export-retrieval/create-excel-sheet-from-a-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo sheet Excel từ DataTable trong C# – hướng dẫn từng bước
 
 Nếu bạn cần **tạo sheet excel** từ một `DataTable` trong C#, hướng dẫn này sẽ cho bạn thấy cách thực hiện chính xác. Bạn sẽ thấy cách **xuất datatable ra excel**, thêm các hàng, xử lý các tên sheet trùng lặp, và cuối cùng **lưu workbook dưới dạng xlsx**.
@@ -244,8 +240,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo và lưu Workbook Excel dưới dạng ODS bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Cách tạo và lưu Workbook Excel dưới dạng SVG bằng Aspose.Cells cho Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Cách tạo và xuất Excel sang HTML bằng Aspose.Cells Java | Hướng dẫn thao tác Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

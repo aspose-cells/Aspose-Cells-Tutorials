@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kullanıcıların Aspose.Cells kullanarak Çalışma Sayfasındaki Aralıkları Düzenlemesine İzin Ver
 
 ## giriiş
@@ -106,11 +100,3 @@ Kesinlikle. Her biri `ProtectedRange` kendine özgü bir şifreye sahip olabilir
 Düzenlenebilir aralıklar tanımlamazsanız, korunduktan sonra tüm çalışma sayfası düzenlenemez hale gelir.
 ### Korunan aralık diğer kullanıcılar tarafından görülebiliyor mu?
 Hayır, koruma dahilidir. Kullanıcılar yalnızca korunan alanı düzenlemeye çalıştıklarında bir parola girmeleri istenecektir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

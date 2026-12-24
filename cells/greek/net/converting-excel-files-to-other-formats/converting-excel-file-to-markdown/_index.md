@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή αρχείου Excel σε Markdown μέσω προγραμματισμού σε .NET
 
 ## Εισαγωγή
@@ -96,11 +90,3 @@ Console.WriteLine("ConvertExcelFileToMarkdown executed successfully.");
 Απολύτως. Μπορείτε να κάνετε επανάληψη σε πολλά αρχεία Excel σε έναν κατάλογο και να τα μετατρέψετε σε Markdown ή σε οποιαδήποτε άλλη μορφή.
 ### Υποστηρίζει η βιβλιοθήκη παλαιότερες μορφές Excel;  
 Ναι, υποστηρίζει παλαιότερες μορφές όπως `.xls` καθώς και νεότερα όπως `.xlsx`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

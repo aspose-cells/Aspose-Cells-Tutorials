@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके Excel वर्कबुक और PDF को अनुकूलित करें: एक संपूर्ण गाइड
 
 ## परिचय
@@ -184,11 +177,3 @@ class FeatureConfigurePdfSaveOptions {
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 Java के लिए Aspose.Cells के साथ अपनी यात्रा शुरू करें और Excel फ़ाइल प्रबंधन की पूरी क्षमता को अनलॉक करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

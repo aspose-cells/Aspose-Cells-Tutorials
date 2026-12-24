@@ -35,10 +35,6 @@ title: Chuyển đổi Excel sang PowerPoint và thiết lập vùng in
 url: /vi/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Excel sang PowerPoint và đặt vùng in
 
 Nếu bạn cần **convert Excel to PowerPoint**, hướng dẫn này cho bạn thấy chính xác cách thực hiện trong C#. Bằng cách xác định vùng in trước, bạn kiểm soát những ô nào sẽ xuất hiện trên mỗi slide, và tệp PPTX cuối cùng sẽ phù hợp với mong đợi bố cục của bạn. Giải pháp cũng trả lời “how to export Excel” và “how to set print area” bằng cùng một mã nguồn.
@@ -243,8 +239,3 @@ Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ
 - [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area in Excel and Export to PowerPoint – Step‑by‑Step Guide](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Set Print Area Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

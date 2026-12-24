@@ -58,10 +58,6 @@ title: Nhúng phông chữ trong HTML – Xuất Excel sang HTML bằng C#
 url: /vi/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhúng phông chữ trong HTML – Xuất Excel sang HTML bằng C#
 
 Bạn đã bao giờ tự hỏi làm thế nào để **nhúng phông chữ trong HTML** khi xuất một workbook Excel chưa? Bạn không phải là người duy nhất. Khi bạn chia sẻ một bảng tính dưới dạng trang web, các phông chữ bị thiếu có thể biến một báo cáo được thiết kế tinh tế thành một mớ hỗn độn—đặc biệt nếu người xem không có phông chữ gốc được cài đặt.
@@ -243,8 +239,3 @@ Chúc lập trình vui vẻ, và hy vọng các bảng tính của bạn luôn h
 - [Chuyển đổi Excel sang HTML trong Java bằng Aspose.Cells: Hướng dẫn từng bước](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Xuất Excel sang HTML bằng Aspose.Cells Java: Hướng dẫn từng bước](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
 - [Chuyển đổi Excel sang HTML với Tooltip bằng Aspose.Cells Java: Hướng dẫn toàn diện](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

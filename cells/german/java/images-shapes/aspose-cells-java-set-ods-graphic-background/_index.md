@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Festlegen grafischer Hintergründe in ODS-Dateien mit Aspose.Cells Java
 
 ## Einführung
@@ -192,11 +185,3 @@ A5: Die kostenlose Testversion enthält Evaluierungswasserzeichen und Nutzungsbe
 - **Support-Forum:** [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Beginnen Sie noch heute mit der Erstellung visuell beeindruckender ODS-Dateien mit Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

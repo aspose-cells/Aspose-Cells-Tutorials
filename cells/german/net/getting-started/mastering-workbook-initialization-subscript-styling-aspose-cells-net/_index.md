@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen der Arbeitsmappeninitialisierung und Indexformatierung mit Aspose.Cells .NET
 
 Im Bereich der Datenmanipulation kann das programmgesteuerte Erstellen und Gestalten von Excel-Dateien Arbeitsabläufe optimieren und die Produktivität steigern. Für Entwickler im .NET-Ökosystem bietet Aspose.Cells eine leistungsstarke Lösung zur Automatisierung dieser Aufgaben. Dieses Tutorial führt Sie durch die Initialisierung einer Arbeitsmappe und die Anwendung der Indexgestaltung mit Aspose.Cells für .NET.
@@ -173,11 +166,3 @@ Sie haben gelernt, wie Sie mit Aspose.Cells für .NET eine Arbeitsmappe initiali
 - **Support-Forum**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Beginnen Sie noch heute mit der Implementierung dieser Techniken in Ihren .NET-Anwendungen und verbessern Sie Ihre Möglichkeiten zur Excel-Dateiverarbeitung!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استبعاد الأنماط غير المستخدمة أثناء تصدير Excel إلى HTML
 
 ## مقدمة
@@ -109,11 +103,3 @@ Aspose.Cells هي مكتبة .NET تسمح للمطورين بإنشاء ملف�
 يمكنك الحصول على المساعدة من مجتمع Aspose.Cells ومنتدى الدعم [هنا](https://forum.aspose.com/c/cells/9).
 ### هل من الممكن تضمين الأنماط غير المستخدمة إذا كنت بحاجة إليها؟  
 بالتأكيد! ببساطة قم بالتعيين `opts.ExcludeUnusedStyles` ل `false` لتشمل جميع الأنماط، سواء كانت مستخدمة أو غير مستخدمة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

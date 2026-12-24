@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membaca dan Memanipulasi Grafik Excel 2016
 
 ## Bevezetés
@@ -150,11 +144,3 @@ Ya, Aspose menawarkan uji coba gratis yang dapat Anda akses [itt](https://releas
 
 ### Hol kaphatok támogatást az Aspose.Cells-hez?
 Anda dapat menemukan dukungan dan diskusi komunitas di forum Aspose [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

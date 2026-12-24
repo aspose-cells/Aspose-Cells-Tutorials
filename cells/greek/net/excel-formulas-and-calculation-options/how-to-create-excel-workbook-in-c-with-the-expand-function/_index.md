@@ -39,10 +39,6 @@ title: Πώς να δημιουργήσετε ένα βιβλίο εργασία
 url: /el/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-with-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε βιβλίο εργασίας Excel σε C# με τη λειτουργία EXPAND
 
 Αν χρειάζεστε να **δημιουργήσετε βιβλίο εργασίας Excel** προγραμματιστικά, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, έτοιμη προς εκτέλεση λύση. Θα δείτε πώς να **συμπληρώσετε στήλη με αριθμούς**, να εφαρμόσετε τη λειτουργία **EXPAND** για να διαστέλλετε δεδομένα οριζόντια, να **αναγκάσετε τον υπολογισμό τύπων**, και τέλος να **αποθηκεύσετε το βιβλίο εργασίας ως XLSX**.  
@@ -212,8 +208,3 @@ class Program
 - [Πώς να Υπολογίσετε την Συνεφαπτομένη σε Excel με C# – Δημιουργία Βιβλίου Εργασίας, Χρήση EXPAND,](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [Πώς να Χρησιμοποιήσετε το WRAPCOLS σε C# – Δημιουργία Βιβλίου Εργασίας Excel με Συναρτήσεις Περιτύλιξης](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Πώς να Δημιουργήσετε και Αποθηκεύσετε ένα Βιβλίο Εργασίας Excel ως ODS Χρησιμοποιώντας το Aspose.Cells για .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

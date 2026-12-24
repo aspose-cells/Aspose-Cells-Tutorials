@@ -49,10 +49,6 @@ title: نسخ جدول محوري في إكسل – دليل خطوة بخطوة
 url: /ar/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نسخ جدول محوري Excel – دليل Java
 
 هل تساءلت يومًا كيف **copy pivot table excel** الملفات دون فقدان اتصالات البيانات الأساسية؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحاولون نقل جدول محوري من مصنف إلى آخر، لينتهي بهم الأمر بنطاق ثابت أو مرجع مكسور.  
@@ -265,8 +261,3 @@ public class CopyPivotTableExcel {
 - [كيفية تحديث مصدر جدول محوري Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [أتمتة تنسيق وحفظ جدول محوري Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
 - [معالجة جدول محوري Excel باستخدام Aspose.Cells Java: دليل شامل](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

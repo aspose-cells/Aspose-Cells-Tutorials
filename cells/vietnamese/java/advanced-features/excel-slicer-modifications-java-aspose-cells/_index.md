@@ -36,12 +36,6 @@ url: /vi/java/advanced-features/excel-slicer-modifications-java-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Slicer vào Pivot trong Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -212,17 +206,8 @@ Sẵn sàng áp dụng những kỹ thuật này vào dự án của bạn? Hãy
 **Kiểm tra với:** Aspose.Cells 25.3 for Java  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Làm chủ Aspose.Cells cho Java: Tải và Truy cập Bảng Pivot trong Excel một cách hiệu quả](/cells/java/data-analysis/aspose-cells-java-load-pivot-tables/)
 - [Lưu tệp Excel Java & Cập nhật Slicer với Aspose.Cells](/cells/java/advanced-features/update-slicers-java-excel-aspose-cells/)
 - [Làm mới Slicer Excel và Tùy chỉnh với Aspose.Cells cho Java](/cells/java/advanced-features/customize-slicers-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

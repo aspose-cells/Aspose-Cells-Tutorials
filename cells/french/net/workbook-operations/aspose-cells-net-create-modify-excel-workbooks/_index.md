@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutoriel Aspose.Cells .NET : Comment créer et modifier des classeurs Excel
 
 ## Introduction
@@ -175,11 +168,3 @@ En maîtrisant les fonctionnalités et techniques décrites dans ce guide, vous 
 - [Options d'essai gratuit et de licence temporaire](https://releases.aspose.com/cells/net/)
 
 Grâce à ce guide, vous maîtriserez parfaitement la manipulation de fichiers Excel avec Aspose.Cells pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

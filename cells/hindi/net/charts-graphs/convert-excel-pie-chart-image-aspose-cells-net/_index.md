@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel पाई चार्ट को छवि में बदलें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -134,12 +127,3 @@ Aspose.Cells का उपयोग करते समय प्रदर्श
 - **सहयता मंच**: [Aspose समर्थन](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells के साथ अपनी यात्रा शुरू करें और आज ही .NET अनुप्रयोगों में डेटा विज़ुअलाइज़ेशन को संभालने के तरीके को उन्नत करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

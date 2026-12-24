@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้ Aspose.Cells .NET: เชื่อมโยงคุณสมบัติเอกสารใน Excel
 
 **การแนะนำ**
@@ -197,11 +190,3 @@ workbook.Save(outputDir + "out_sample-document-properties.xlsx");
 - **ฟอรั่มสนับสนุน**:มีส่วนร่วมกับผู้ใช้และผู้เชี่ยวชาญคนอื่นๆ ได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 สำรวจเพิ่มเติม นำไปใช้อย่างสร้างสรรค์ และปรับปรุงแอปพลิเคชันที่ใช้ Excel ของคุณต่อไปด้วย Aspose.Cells สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός τιμών Μορφή κώδικα σειράς γραφήματος
 
 ## Εισαγωγή
@@ -157,11 +151,3 @@ Console.WriteLine("SetValuesFormatCodeOfChartSeries executed successfully.");
 
 ### Ποιες μορφές υποστηρίζονται κατά την αποθήκευση αρχείων Excel;
 Το Aspose.Cells υποστηρίζει ένα ευρύ φάσμα μορφών, όπως XLSX, XLS, CSV, PDF και πολλά άλλα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells .NET: Έξυπνοι δείκτες και ενσωμάτωση με πίνακες δεδομένων
 
 ## Εισαγωγή
@@ -211,11 +204,3 @@ class SmartMarkerCallBack : ISmartMarkerCallBack
 - **Λήψη**Αποκτήστε την τελευταία έκδοση του Aspose.Cells από [αυτός ο σύνδεσμος](https://releases.aspose.com/cells/net/).
 - **Αγορά**Εξερευνήστε τις επιλογές αδειοδότησης στο [Σελίδα αγορών της Aspose](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή**Ξεκινήστε με μια δωρεάν δοκιμή για να εξερευνήσετε τις δυνατότητες [εδώ](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

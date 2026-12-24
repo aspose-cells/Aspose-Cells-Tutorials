@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come separare righe e colonne in Excel utilizzando Aspose.Cells Java
 
 ## Introduzione
@@ -166,12 +159,3 @@ Per esplorare ulteriormente le funzionalità di Aspose.Cells o integrare funzion
 - [Prova gratuita e licenza temporanea](https://releases.aspose.com/cells/java/)
 
 Sentiti libero di contattarci su [Forum Aspose](https://forum.aspose.com/c/cells/9) Se hai ulteriori domande o hai bisogno di assistenza, inizia a implementare queste soluzioni oggi stesso e semplifica la gestione dei dati Excel con Aspose.Cells Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

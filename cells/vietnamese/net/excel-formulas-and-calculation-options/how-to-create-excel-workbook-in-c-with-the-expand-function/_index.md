@@ -37,10 +37,6 @@ title: Cách tạo sổ làm việc Excel trong C# với hàm EXPAND
 url: /vi/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-with-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo workbook Excel trong C# với hàm EXPAND
 
 Nếu bạn cần **tạo workbook Excel** một cách lập trình, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ thấy cách **điền cột bằng các số**, áp dụng hàm **EXPAND** để lan truyền dữ liệu theo chiều ngang, **buộc tính toán công thức**, và cuối cùng **lưu workbook dưới dạng XLSX**.  
@@ -210,8 +206,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tính Cotangent trong Excel với C# – Tạo Workbook, Sử dụng EXPAND,](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [Cách sử dụng WRAPCOLS trong C# – Tạo Workbook Excel với các hàm Wrap](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Cách tạo và lưu Workbook Excel dưới dạng ODS bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

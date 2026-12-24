@@ -55,10 +55,6 @@ title: วิธีปิดตัวกรองอัตโนมัติใ�
 url: /th/java/spreadsheet-automation/how-to-turn-off-auto-filter-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีปิด Auto Filter ใน Excel ด้วย Java – คู่มือเต็ม
 
 เคยสงสัย **วิธีปิด auto filter** ในเวิร์กบุ๊กของ Excel โดยไม่ต้องเปิดไฟล์ด้วยตนเองหรือไม่? คุณไม่ได้เป็นคนเดียว ที่หลาย ๆ pipeline ของการอัตโนมัติเราต้อง *remove auto filter excel* แถว, ทำความสะอาดลูกศร dropdown, หรือเพียงแค่ส่งสำเนาที่สะอาดของรายงาน ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ Java คุณสามารถปิดการกรองบนตารางใดก็ได้ และผลลัพธ์คือสเปรดชีตที่เรียบร้อยพร้อมสำหรับการแจกจ่าย
@@ -220,8 +216,3 @@ table.setShowAutoFilter(true);
 - [วิธีกรองเซลล์ว่างใน Excel ด้วย Aspose.Cells for Java&#58; คู่มือเต็ม](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
 - [วิธีกรองข้อมูลอย่างมีประสิทธิภาพขณะโหลดเวิร์กบุ๊ก Excel ด้วย Aspose.Cells ใน Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [รับดัชนีแถวที่ซ่อนหลังจากรีเฟรช Auto Filter ใน Excel](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

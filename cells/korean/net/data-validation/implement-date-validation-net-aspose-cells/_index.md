@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 .NET에서 날짜 유효성 검사를 구현하는 방법
 ## Aspose.Cells를 사용한 .NET 애플리케이션의 데이터 유효성 검사
 
@@ -172,11 +165,3 @@ A5: 네, 동적 사용자 입력 검증을 위해 백엔드 로직에 통합하�
 - **무료 체험:** 무료 체험판으로 실험을 시작하세요 [여기](https://releases.aspose.com/cells/net/).
 - **임시 면허:** 모든 기능을 탐색하려면 임시 라이센스를 신청하세요 [여기](https://purchase.aspose.com/temporary-license/).
 - **지원 포럼:** 추가 질문이 있으시면 커뮤니티 토론에 참여하세요. [여기](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

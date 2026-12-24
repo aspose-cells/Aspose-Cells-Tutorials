@@ -43,10 +43,6 @@ title: Vytvořit listy ze seznamu – průvodce šablonou Excel v C#
 url: /cs/net/excel-worksheet-csharp-tutorials/create-worksheets-from-list-c-excel-template-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření listů ze seznamu – průvodce šablonou Excel v C#
 
 Už jste někdy potřebovali **vytvořit listy ze seznamu**, ale nebyli jste si jisti, jak převést jednoduchou kolekci na plnohodnotný soubor Excel? Nejste v tom sami. V mnoha scénářích reportování nebo HR začínáte s jednou šablonou, předáte jí seznam oddělení a očekáváte nový list pro každý záznam – vše bez ručního kopírování listů.
@@ -278,8 +274,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create Excel List Objects Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [How to Merge Worksheets in Excel Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
 - [How to Unlock and Protect Excel Worksheets Using Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

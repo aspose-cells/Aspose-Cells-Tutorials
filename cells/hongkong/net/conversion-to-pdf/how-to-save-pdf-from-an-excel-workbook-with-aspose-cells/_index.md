@@ -66,10 +66,6 @@ title: 如何使用 Aspose.Cells 從 Excel 工作簿儲存為 PDF
 url: /zh-hant/net/conversion-to-pdf/how-to-save-pdf-from-an-excel-workbook-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells 從 Excel 活頁簿儲存 PDF
 
 如果您需要 **如何儲存 PDF** 從 Excel 活頁簿，本指南將展示使用 Aspose.Cells for .NET 的可投入生產工作流程。您將學習如何動態展開範圍、在儲存時保留 Unicode 字體變體選擇器、將 Markdown 文件直接匯入工作表，以及使用條件表達式套用 Smart Marker 邏輯。
@@ -274,8 +270,3 @@ class Program
 - [如何使用 Aspose.Cells for .NET 將 Excel 檔案的特定頁面儲存為 PDF](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [使用 Aspose.Cells for .NET 以自訂字型將 Excel 活頁簿儲存為 PDF](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [如何從 Excel 匯出 PDF – 完整指南：將活頁簿儲存為 PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

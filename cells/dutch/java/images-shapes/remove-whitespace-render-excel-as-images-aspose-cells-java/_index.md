@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Verwijder witruimte en render Excel-bladen als afbeeldingen met Aspose.Cells voor Java
 
 ## Invoering
@@ -191,11 +184,3 @@ A2: Elk werkblad wordt standaard als een afzonderlijke afbeelding weergegeven. C
 
 **V3: Welke afbeeldingsformaten worden ondersteund in Aspose.Cells voor Java?**
 A3: Ondersteunde formaten zijn onder meer EMF, PNG, JPEG, BMP en GIF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

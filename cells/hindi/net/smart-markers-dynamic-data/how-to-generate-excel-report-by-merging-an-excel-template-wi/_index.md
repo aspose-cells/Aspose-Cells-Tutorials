@@ -79,10 +79,6 @@ title: स्मार्ट मार्कर्स के साथ एक्
 url: /hi/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smart Markers के साथ Excel टेम्पलेट को मर्ज करके Excel रिपोर्ट कैसे जेनरेट करें
 
 यदि आपको पुन: उपयोग योग्य वर्कबुक से **Excel रिपोर्ट जेनरेट** करनी है, तो Smart Markers आपको डेटा को तेज़ और विश्वसनीय रूप से मर्ज करने देते हैं। **merge Excel template** दृष्टिकोण का उपयोग करके आप लेआउट को बिजनेस लॉजिक से अलग रख सकते हैं, और वही टेम्पलेट दर्जनों रिपोर्टों के लिए उपयोग किया जा सकता है।
@@ -258,8 +254,3 @@ Smart Markers सिर्फ साधारण प्लेसहोल्ड�
 - [Aspose Cells Smart Markers: Excel टेम्पलेट लोड करें और टेम्पलेट से Excel जेनरेट करें](/cells/english/java/templates-reporting/aspose-cells-smart-markers-load-excel-template-generate-exce/)
 - [Aspose.Cells .NET Smart Markers का उपयोग करके डायनामिक Excel रिपोर्ट जेनरेट करें](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Aspose Cells Smart Markers: C# में मॉडल से Excel जेनरेट करें](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

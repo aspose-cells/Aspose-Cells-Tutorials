@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用してクエリテーブルの結果を取得する方法: ステップバイステップガイド
 
 ## 導入
@@ -161,11 +154,3 @@ Aspose.Cells for .NET を使用してクエリテーブルの結果を取得す�
 - **臨時免許申請**一時ライセンスを申請する [Aspose 一時ライセンスページ](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Cells .NET での旅に乗り出し、Excel データ操作の新たな可能性を解き放ちましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

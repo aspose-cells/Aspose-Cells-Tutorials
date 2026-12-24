@@ -53,10 +53,6 @@ title: WRAPCOLS'i C#'ta bir satırı sütunlara bölmek için nasıl kullanılı
 url: /tr/net/row-and-column-management/how-to-use-wrapcols-to-split-a-row-into-columns-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta WRAPCOLS Kullanarak Bir Satırı Sütunlara Bölme
 
 Eğer bir C# projesinde **how to use WRAPCOLS**'a ihtiyacınız varsa, bu rehber size eksiksiz, çalıştırılabilir bir çözüm gösterir. Bir satırı sütunlara nasıl böleceğinizi, bir Excel çalışma kitabını otomatikleştirmeyi, Excel formül hesaplamasını tetiklemeyi ve sonunda Excel dosyasını C# stilinde kaydetmeyi göreceksiniz.
@@ -239,17 +235,10 @@ Artık **how to use WRAPCOLS**'ı C# içinde **split row into columns** yapmak, 
 
 Farklı kaynak aralıkları ve sütun sayılarıyla denemeler yapmaktan çekinmeyin—formülü ayarlayın, hesaplamayı yeniden çalıştırın ve çalışma kitabının anında güncellendiğini izleyin. Kodlamanın tadını çıkarın!
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [C#’ta wrapcols kullanımı – Excel WRAPROWS & Formülleri Yeniden Hesaplama ile Tam Kılavuz](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [WRAPCOLS Kullanımı – C# Excel Otomasyonu için Tam Kılavuz](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
 - [C#’ta WRAPCOLS – Excel’de Bir Diziyi Matrise Dönüştürme](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

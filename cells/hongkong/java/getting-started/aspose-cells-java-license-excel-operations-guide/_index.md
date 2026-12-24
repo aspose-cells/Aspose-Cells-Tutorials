@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Java 實作 Aspose.Cells：許可證設定和 Excel 操作指南
 
 ## 介紹
@@ -217,11 +210,3 @@ workbook.save(outDir + "OpeningExistingFile_out.ods", SaveFormat.ODS);
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過遵循本指南，您將能夠在 Java 應用程式中利用 Aspose.Cells 實現強大的 Excel 自動化。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

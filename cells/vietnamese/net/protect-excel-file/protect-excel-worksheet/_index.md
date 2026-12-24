@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo vệ bảng tính Excel
 
 ## Giới thiệu
@@ -133,11 +127,3 @@ Bạn có thể bảo vệ nhiều thành phần khác nhau, bao gồm tất c�
 
 ### Tôi có thể tìm thêm ví dụ ở đâu?
 Bạn có thể khám phá tài liệu chi tiết và ví dụ [đây](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

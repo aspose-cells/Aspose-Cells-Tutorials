@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells Java: внедрение интеллектуальных маркеров и формул для автоматизации Excel
 
 ## Введение
@@ -205,11 +198,3 @@ Aspose.Cells для Java можно интегрировать в различн
 - **Скачать:** Получите последнюю версию с сайта [Релизы Aspose](https://releases.aspose.com/cells/java/).
 - **Покупка:** Доступ к различным вариантам лицензирования через [Покупка Aspose](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия и временная лицензия:** Начните с бесплатной пробной версии или получите временную лицензию по адресу [Бесплатная пробная версия Aspose](https://releases.aspose.com/cells/java/) и [Временная лицензия](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

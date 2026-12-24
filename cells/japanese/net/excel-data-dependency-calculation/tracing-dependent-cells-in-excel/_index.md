@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelで従属セルをトレースする
 
 ## 導入
@@ -148,11 +142,3 @@ Aspose.Cellsは、.NETアプリケーションでExcelファイルを処理す�
 
 ### Aspose.Cells を購入できますか?
 はい！Aspose.Cellsは、 [購入ページ](https://purchase.aspose.com/buy) 柔軟なライセンス オプションを提供します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

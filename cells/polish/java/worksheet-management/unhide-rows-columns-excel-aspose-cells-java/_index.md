@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak odkryć wiersze i kolumny w programie Excel za pomocą Aspose.Cells Java: przewodnik krok po kroku
 
 ## Wstęp
@@ -230,12 +223,3 @@ Kolejne kroki obejmują eksplorację większej liczby funkcji pakietu Aspose.Cel
 
 **P5: Jak rozwiązywać typowe problemy występujące podczas pracy z Aspose.Cells?**
 - Odnieś się do nich [dokumentacja](https://reference.aspose.com/cells/java) i fora społecznościowe oferujące wsparcie.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

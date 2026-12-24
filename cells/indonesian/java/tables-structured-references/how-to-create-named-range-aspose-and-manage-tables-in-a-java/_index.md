@@ -35,10 +35,6 @@ title: Cara membuat rentang bernama di Aspose dan mengelola tabel dalam workbook
 url: /id/java/tables-structured-references/how-to-create-named-range-aspose-and-manage-tables-in-a-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat named range aspose dan mengelola tabel dalam workbook Java
 
 Jika Anda perlu **create named range aspose** saat bekerja dengan file Excel di Java, tutorial ini menunjukkan solusi siap‑jalankan. Anda akan melihat cara menambahkan tabel, memberi tabel nama tampilan, mendefinisikan named range terpisah, menangani konflik penamaan, dan akhirnya **save workbook xlsx**. Pada akhir, Anda akan memiliki **aspose workbook example** yang fungsional yang dapat Anda salin ke proyek Anda.
@@ -192,8 +188,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Mengimplementasikan Named Range dengan Lingkup Workbook di Aspose.Cells Java untuk Manajemen Data Excel yang Lebih Baik](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Buat Style Named Range Excel Aspose Cells Java](/cells/english/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Cara Membuat dan Menyimpan Workbook Excel sebagai SVG menggunakan Aspose.Cells untuk Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

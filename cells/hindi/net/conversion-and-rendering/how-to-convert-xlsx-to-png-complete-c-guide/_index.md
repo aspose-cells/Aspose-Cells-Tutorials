@@ -41,10 +41,6 @@ title: XLSX को PNG में कैसे बदलें – पूर्�
 url: /hi/net/conversion-and-rendering/how-to-convert-xlsx-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSX को PNG में कैसे बदलें – पूर्ण C# गाइड
 
 क्या आपने कभी **how to convert xlsx to png** को बिना Excel मैन्युअली खोले करने के बारे में सोचा है? आप अकेले नहीं हैं। कई प्रोजेक्ट्स—रिपोर्ट जेनरेटर, डैशबोर्ड, या ऑटोमेटेड ईमेल—में आपको स्प्रेडशीट रेंज का स्नैपशॉट चाहिए होता है, और इसे प्रोग्रामेटिकली करने से घंटे बचते हैं।
@@ -260,8 +256,3 @@ imgOptions.Margin = new MarginInfo(5, 5, 5, 5);
 - [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [How to Convert Excel to PDF/A Using Aspose.Cells for .NET (Comprehensive Guide)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

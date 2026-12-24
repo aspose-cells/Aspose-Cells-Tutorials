@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel에서 스레드된 댓글 읽기
 
 ## 소개
@@ -141,12 +134,3 @@ Aspose.Cells의 성능을 최적화하려면:
 - **지원하다:** 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 지역사회 지원을 위해.
 
 이 포괄적인 가이드를 통해 Aspose.Cells for .NET을 사용하여 Excel 처리 능력을 향상시킬 수 있습니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

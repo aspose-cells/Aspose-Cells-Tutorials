@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzaj rozmiarem papieru arkusza kalkulacyjnego
 
 ## Wstęp
@@ -82,12 +76,3 @@ Po prostu zamień `.Save(dataDir + "ManagePaperSize_out.xls")` z `.Save(dataDir 
 Tak, Aspose.Cells pozwala na dostosowanie wielu ustawień, takich jak orientacja, skalowanie, marginesy oraz nagłówki/stopki. `worksheet.PageSetup`.
 ### Jak mogę otrzymać bezpłatną wersję próbną Aspose.Cells?
 Bezpłatną wersję próbną można pobrać ze strony [Strona pobierania Aspose.Cells](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

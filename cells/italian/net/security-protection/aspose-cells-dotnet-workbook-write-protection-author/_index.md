@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Proteggere le cartelle di lavoro di Excel in .NET con Aspose.Cells: implementare la protezione da scrittura e l'attribuzione dell'autore
 
 ## Introduzione
@@ -164,11 +157,3 @@ R5: Sì, si integra perfettamente con vari componenti .NET per una configurazion
 - **Forum di supporto**: [Supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Intraprendi il tuo viaggio per proteggere e gestire efficacemente le cartelle di lavoro di Excel con Aspose.Cells .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

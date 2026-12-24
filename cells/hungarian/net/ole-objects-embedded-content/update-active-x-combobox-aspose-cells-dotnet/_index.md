@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ActiveX ComboBox vezérlő frissítése az Aspose.Cells for .NET használatával
 Nehezen tudja programozottan frissíteni az ActiveX-vezérlőket az Excel-fájlokban? Ez a lépésről lépésre szóló útmutató bemutatja, hogyan frissíthet egy ComboBox vezérlőt az Aspose.Cells for .NET használatával, biztosítva, hogy alkalmazása hatékonyan kezelje a dinamikus adatokat.
 
@@ -172,11 +165,3 @@ A4: Hasonló elvek érvényesek. A vezérlőelemhez az alakján keresztül férh
 - **Ingyenes próbaverzió**: [Aspose ingyenes kiadás](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedélykérelem**: [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose támogató közösség](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

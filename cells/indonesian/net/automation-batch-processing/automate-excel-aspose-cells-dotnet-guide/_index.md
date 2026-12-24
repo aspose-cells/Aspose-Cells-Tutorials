@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat dan Menyesuaikan Buku Kerja Excel Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -199,11 +192,3 @@ A5: Aspose.Cells untuk .NET bersifat lintas-platform, sehingga Anda dapat menjal
 - **Támogatási fórum:** [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan lengkap ini, Anda dapat menerapkan fitur manajemen buku kerja Excel secara efektif di aplikasi .NET Anda menggunakan Aspose.Cells. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

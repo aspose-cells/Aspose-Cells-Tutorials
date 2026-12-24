@@ -24,10 +24,6 @@ title: Eliminar filas de una tabla de Excel con C# – Guía paso a paso
 url: /es/net/row-and-column-management/delete-rows-excel-table-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar filas de una tabla de Excel con C# – Tutorial de programación completo
 
 ¿Alguna vez necesitaste **eliminar filas excel table** de un libro pero no estabas seguro de qué llamada API usar? No eres el único—la mayoría de los desarrolladores se topan con el mismo obstáculo cuando intentan reducir una tabla programáticamente por primera vez.  
@@ -238,8 +234,3 @@ La solución completa está en el fragmento de código anterior—cópialo, pég
 * Automatizar actualizaciones masivas en decenas de libros usando un simple bucle `foreach (var file in Directory.GetFiles(...))`.
 
 ¿Tienes más preguntas sobre la automatización de Excel en C#? Deja un comentario y sigamos la conversación. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

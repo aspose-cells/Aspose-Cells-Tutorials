@@ -58,10 +58,6 @@ title: HTML에 글꼴 포함 – C#로 Excel을 HTML로 내보내기
 url: /ko/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에 폰트 포함 – C#로 Excel을 HTML로 내보내기
 
 Excel 워크북을 내보낼 때 **HTML에 폰트를 포함**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 스프레드시트를 웹 페이지로 공유하면 원본 글꼴이 설치되지 않은 경우 깔끔한 보고서가 엉망이 될 수 있습니다.  
@@ -243,8 +239,3 @@ Aspose.Cells는 런타임에 접근 가능한 폰트만 포함할 수 있습니�
 - [Aspose.Cells를 사용한 Java에서 Excel을 HTML로 변환: 단계별 가이드](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Aspose.Cells Java를 사용한 Excel을 HTML로 내보내기: 단계별 가이드](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
 - [Aspose.Cells Java를 사용한 툴팁이 포함된 Excel → HTML 변환: 종합 가이드](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

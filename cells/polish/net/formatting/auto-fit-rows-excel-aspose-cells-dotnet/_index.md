@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie funkcji automatycznego dopasowywania wierszy w programie Excel przy użyciu Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -168,12 +161,3 @@ A5: Tak, jest na tyle wszechstronny, że można go zintegrować z różnymi apli
 - **Wsparcie:** [Wsparcie forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Dzięki temu kompleksowemu przewodnikowi jesteś teraz wyposażony w narzędzia do efektywnego zarządzania wysokościami wierszy w programie Excel z Aspose.Cells dla .NET, dzięki czemu Twoje dane zawsze będą wyglądać najlepiej. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

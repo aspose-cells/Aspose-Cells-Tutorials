@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zeile mit Formatierung in Aspose.Cells .NET einfügen
 
 ## Einführung
@@ -105,12 +99,3 @@ Ja, es ist wichtig, den Dateistream zu schließen, um alle vom Stream gehaltenen
 Aspose.Cells unterstützt verschiedene Formate, darunter unter anderem XLSX, CSV und PDF.
 ### Wie kann ich mehr über die Funktionen von Aspose.Cells erfahren?
 Weitere Features und Funktionen können Sie erkunden, indem Sie die [Dokumentation](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

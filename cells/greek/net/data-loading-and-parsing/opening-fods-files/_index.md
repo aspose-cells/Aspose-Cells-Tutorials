@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Άνοιγμα αρχείων FODS
 
 ## Εισαγωγή
@@ -80,11 +74,3 @@ Console.WriteLine("FODS file opened successfully!");
 Μπορείτε να έχετε πρόσβαση στην πλήρη τεκμηρίωση [εδώ](https://reference.aspose.com/cells/net/).
 ### Τι πρέπει να κάνω εάν αντιμετωπίσω σφάλμα κατά το άνοιγμα ενός αρχείου FODS;
 Ελέγξτε τη διαδρομή του αρχείου, βεβαιωθείτε ότι υπάρχει και ότι δεν είναι κατεστραμμένο. Μπορείτε επίσης να ζητήσετε βοήθεια στο [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een kolom verwijderen in Aspose.Cells .NET
 
 ## Invoering
@@ -91,11 +85,3 @@ Er is geen ingebouwde functie om ongedaan te maken, maar u kunt wel een back-up 
 Als u een kolom verwijdert, worden de resterende kolommen naar links verschoven. Dit kan gevolgen hebben voor verwijzingen of formules.
 ### Is het mogelijk om rijen in plaats van kolommen te verwijderen?  
 Absoluut! Gebruik `DeleteRow()` om rijen op een vergelijkbare manier te verwijderen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

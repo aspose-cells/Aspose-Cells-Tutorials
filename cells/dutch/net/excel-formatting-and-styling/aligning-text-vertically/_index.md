@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst verticaal uitlijnen in Excel-cellen
 
 ## Invoering
@@ -120,11 +114,3 @@ De documentatie is te vinden op [deze link](https://reference.aspose.com/cells/n
 Absoluut! Aspose.Cells kunnen worden gebruikt in verschillende .NET-toepassingen, waaronder webtoepassingen, desktoptoepassingen en services.
 ### Hoe krijg ik ondersteuning voor Aspose.Cells?  
 Als u vragen heeft of hulp nodig heeft, kunt u contact opnemen met het Aspose-ondersteuningsforum [hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

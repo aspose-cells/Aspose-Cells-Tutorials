@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengekspor Buku Kerja Excel sebagai Gambar Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -134,11 +127,3 @@ Siap untuk mencobanya? Kunjungi [Aspose dokumentáció](https://reference.aspose
 - [Licenc vásárlása](https://purchase.aspose.com/buy)
 - [Ingyenes próbaverzió és ideiglenes licenc](https://purchase.aspose.com/temporary-license/)
 - [Dukungan Komunitas](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

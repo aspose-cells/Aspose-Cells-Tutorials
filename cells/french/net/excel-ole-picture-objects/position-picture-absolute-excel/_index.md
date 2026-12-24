@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Position de l'image (absolue) dans Excel
 
 ## Introduction
@@ -95,11 +89,3 @@ Aspose.Cells est un produit commercial, mais vous pouvez commencer avec un essai
 Vous pouvez demander une licence temporaire via le [page de licence temporaire](https://purchase.aspose.com/temporary-license/) fourni par Aspose.
 ### Où puis-je trouver plus d'exemples et de documentation ?
 Le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) contient des ressources complètes, notamment des exemples de code et des fonctionnalités plus détaillées.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

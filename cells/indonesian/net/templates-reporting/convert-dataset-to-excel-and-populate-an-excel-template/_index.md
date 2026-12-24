@@ -35,10 +35,6 @@ title: Konversi dataset ke Excel dan isi templat Excel
 url: /id/net/templates-reporting/convert-dataset-to-excel-and-populate-an-excel-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi dataset ke Excel dan mengisi templat Excel
 
 Jika Anda perlu **mengonversi dataset ke Excel** dan secara otomatis mengisi workbook yang ada, panduan ini menunjukkan cara melakukannya dengan Aspose.Cells untuk .NET. Anda akan belajar cara **memuat templat Excel**, mengganti smart marker dengan data, dan **menghasilkan Excel dari templat** dalam hanya beberapa baris kode.
@@ -212,8 +208,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Tambahkan Komentar Excel – Cara Mengisi Templat Excel dengan Smart Marker](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Cara Memuat Templat dan Membuat Laporan Excel dengan SmartMarker](/cells/hindi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
 - [Tutorial Templat Excel dan Pelaporan untuk Aspose.Cells Java](/cells/english/java/templates-reporting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

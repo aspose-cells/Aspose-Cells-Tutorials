@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Subtotal Kustom di Excel dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -166,12 +159,3 @@ Tutorial ini membahas cara menerapkan subtotal kustom dengan Aspose.Cells untuk 
 - [Közösségi Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini, Anda kini siap memanfaatkan kekuatan Aspose.Cells untuk .NET dalam membuat subtotal yang disesuaikan dan seterusnya. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment charger et accéder aux fichiers SXC avec Aspose.Cells en Java : guide complet
 ## Introduction
 La gestion des formats de tableurs traditionnels comme SXC, natif d'OpenOffice Calc, peut s'avérer complexe. Avec Aspose.Cells pour Java, vous pouvez charger et manipuler efficacement ces fichiers grâce à la puissance de Java. Ce tutoriel explique étape par étape comment charger et accéder aux données des fichiers SXC avec Aspose.Cells.
@@ -138,11 +131,3 @@ Aspose.Cells peut lire les fichiers compatibles avec les macros, mais l'exécuti
 - **Licence temporaire :** [Demandez ici](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
 En suivant ce guide complet, vous êtes désormais prêt à travailler efficacement avec les fichiers SXC grâce à Aspose.Cells pour Java. Que vous soyez un développeur cherchant à améliorer ses applications ou une organisation souhaitant rationaliser ses tâches de traitement de données, Aspose.Cells offre les outils nécessaires pour atteindre ces objectifs en toute fluidité.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

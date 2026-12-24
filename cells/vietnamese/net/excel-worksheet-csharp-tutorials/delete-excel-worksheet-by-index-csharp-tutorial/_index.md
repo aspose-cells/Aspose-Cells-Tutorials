@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa bảng tính Excel theo chỉ mục Hướng dẫn C#
 
 ## Giới thiệu
@@ -135,11 +129,3 @@ Nếu bạn chưa lưu sổ làm việc sau khi xóa, bạn có thể chỉ cầ
 
 ### Tôi có thể tìm tài liệu chi tiết hơn về Aspose.Cells ở đâu?
 Bạn có thể kiểm tra tài liệu [đây](https://reference.aspose.com/cells/net/) để có hướng dẫn toàn diện và các tính năng bổ sung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

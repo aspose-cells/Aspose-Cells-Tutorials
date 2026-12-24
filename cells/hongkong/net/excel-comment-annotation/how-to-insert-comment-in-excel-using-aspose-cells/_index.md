@@ -49,10 +49,6 @@ title: 如何使用 Aspose.Cells 在 Excel 中插入批註
 url: /zh-hant/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中使用 Aspose.Cells 插入註解
 
 有沒有想過 **如何插入註解** 到 Excel 工作表而不必手動開啟檔案？你並不孤單。許多開發人員需要從範本檔案產生 Excel、加入註解，並將結果交付給最終使用者——全部透過程式碼完成。在本教學中，我們將示範一個實務範例，不僅說明 **如何插入註解**，同時展示如何 **從範本產生 Excel**、**建立 Excel 工作簿範本**，以及使用 Aspose.Cells 智慧標記 **填充 Excel 範本資料**。
@@ -266,8 +262,3 @@ excelComment.IsVisible = false; // hide by default
 - [使用 Aspose.Cells 與智慧標記填充 Excel 資料](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [使用 Aspose.Cells for Java 自動化 Excel 智慧標記](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [在 C# 中實作 Aspose.Cells 智慧標記以動態產生 Excel 報表](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

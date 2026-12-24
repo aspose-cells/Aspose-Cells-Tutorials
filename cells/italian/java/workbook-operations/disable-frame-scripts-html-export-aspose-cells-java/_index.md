@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come disabilitare gli script dei frame e le proprietà del documento durante l'esportazione HTML con Aspose.Cells per Java
 
 ## Introduzione
@@ -156,11 +149,3 @@ Esplora altre funzionalità di Aspose.Cells controllando [documentazione ufficia
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Intraprendi oggi stesso il tuo viaggio con Aspose.Cells e migliora le tue applicazioni Java gestendo in modo fluido i dati Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj rozszerzenie internetowe do skoroszytu za pomocą Aspose.Cells
 
 ## Wstęp
@@ -98,12 +92,3 @@ Oczywiście! Możesz dodać wiele rozszerzeń internetowych, powtarzając kroki 
 Możesz szukać pomocy u społeczności Aspose na ich stronie [forum wsparcia](https://forum.aspose.com/c/cells/9).
 ### Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Cells?
 Możesz uzyskać dostęp do pełnej dokumentacji Aspose.Cells [Tutaj](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

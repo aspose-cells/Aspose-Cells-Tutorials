@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení typu tvaru datových popisků grafu
 
 ## Zavedení
@@ -162,11 +156,3 @@ Aspose.Cells je komerční produkt, ale nabízí bezplatnou zkušební verzi, kt
 
 ### Kde mohu získat pomoc, pokud mám problémy s Aspose.Cells?  
 Pokud narazíte na nějaké problémy, jejich [fórum podpory](https://forum.aspose.com/c/cells/9) je skvělým zdrojem pro získání pomoci od odborníků.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

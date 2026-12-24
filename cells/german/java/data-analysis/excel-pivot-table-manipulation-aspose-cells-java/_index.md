@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen der Arbeitsmappen- und Pivot-Tabellenmanipulation mit Aspose.Cells Java
 
 ## Einführung
@@ -208,12 +201,3 @@ Bereit, tiefer einzutauchen? Besuchen Sie die [Aspose-Dokumentation](https://ref
    - Absolut! Es lässt sich problemlos in verschiedene Java-Umgebungen und Frameworks integrieren.
 
 Entdecken Sie mehr unter [Offizielle Ressourcen von Aspose](https://releases.aspose.com/cells/java/) und wenn Sie Hilfe benötigen, zögern Sie nicht, die Community auf ihrer [Support-Forum](https://forum.aspose.com/c/cells/9). Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Crea una cartella di lavoro Excel e aggiungi la data al foglio di lavoro 
 url: /it/net/excel-workbook/create-excel-workbook-and-add-date-to-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea cartella di lavoro Excel e aggiungi data al foglio di lavoro in C#
 
 Se hai bisogno di **create excel workbook** programmaticamente, questa guida ti mostra come **write date to excel** e **save excel file** come una cartella di lavoro *.xlsx*. Vedrai un esempio completo e eseguibile che analizza una stringa di era imperiale giapponese e memorizza il risultato `DateTime` nella cella A1.
@@ -241,8 +237,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Crea cartella di lavoro Excel C# – Aggiungi commento e salva come XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [Crea nuova cartella di lavoro in C# – Aggiungi formula e salva file Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Crea cartella di lavoro Excel – Avvolgi colonne e salva come XLSX](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

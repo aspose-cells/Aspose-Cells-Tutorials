@@ -60,10 +60,6 @@ title: 如何渲染 Gridjs – 动态表格的逐步指南
 url: /zh/python/import-and-export/how-to-render-gridjs-step-by-step-guide-for-dynamic-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何渲染 Gridjs – 动态表格的逐步指南
 
 是否曾经想过 **how to render Gridjs** 在普通的 HTML 页面上，而不引入笨重的框架？你并不孤单。许多开发者需要一个轻量级、可排序的表格，能够从 JSON 文件中获取数据，而 Gridjs 让这变得轻而易举。在本教程中，我们将逐行演示你需要的所有代码，从加载 Gridjs 库的 CDN 到懒加载配置 JSON，最后调用 render 方法。
@@ -298,8 +294,3 @@ Gridjs 会自动添加 ARIA 属性，但你可以通过确保占位 `<div>` 可�
 - [如何使用 Aspose.Cells .NET 将 Excel 工作表渲染为图像，实现无缝数据可视化](/cells/english/net/import-export/render-excel-sheets-images-aspose-cells-dotnet/)
 - [如何使用 Aspose.Cells for Java（工作簿操作）将 Excel 工作表渲染为图像](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
 - [如何在使用 Aspose.Cells for Java 加载 Excel 工作簿时高效过滤数据](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

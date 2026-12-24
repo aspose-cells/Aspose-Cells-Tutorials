@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 識別 Excel 中的對話方塊工作表：綜合指南
 
 ## 介紹
@@ -162,11 +155,3 @@ Console.WriteLine("FindIfWorksheetIsDialogSheet executed successfully.");
 - **免費試用和臨時許可證**：從免費試用開始或在提供的相應連結處申請臨時許可證。
 
 透過這份全面的指南，您可以有效地在專案中整合和利用 Aspose.Cells .NET。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

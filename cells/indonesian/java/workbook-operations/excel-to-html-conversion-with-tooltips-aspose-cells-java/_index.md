@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konversi Excel ke HTML dengan Tooltips Menggunakan Aspose.Cells Java
 
 ## Bevezetés
@@ -159,12 +152,3 @@ A5: Optimalkan pengaturan memori Java dan proses file secara berurutan untuk men
 - **Ingyenes próbaverzió**Kezdje egy ingyenes próbaverzióval a következő címen: [Aspose ingyenes próbaverziók](https://releases.aspose.com/cells/java/).
 - **Ideiglenes engedély**: Dapatkan lisensi sementara dari [Aspose ideiglenes engedélyek](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

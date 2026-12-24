@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中以程式設計方式計算一次公式
 
 ## 介紹
@@ -97,11 +91,3 @@ Aspose.Cells for .NET 是一個函式庫，可讓開發人員以程式設計方�
 Aspose.Cells 支援多種檔案格式，包括 XLS、XLSX、CSV 等。
 ### 我如何獲得 Aspose.Cells 的支援？
 您可以透過 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 您可以在這裡提出問題並從社區中找到答案。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

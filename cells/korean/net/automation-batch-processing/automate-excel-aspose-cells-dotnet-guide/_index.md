@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel 통합 문서를 만들고 사용자 지정하는 방법
 
 ## 소개
@@ -199,11 +192,3 @@ A5: Aspose.Cells for .NET은 크로스 플랫폼이므로 .NET Core 이상 버�
 - **지원 포럼:** [Aspose 지원](https://forum.aspose.com/c/cells/9)
 
 이 포괄적인 가이드를 따라 하면 Aspose.Cells를 사용하여 .NET 애플리케이션에서 Excel 통합 문서 관리 기능을 효과적으로 구현할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

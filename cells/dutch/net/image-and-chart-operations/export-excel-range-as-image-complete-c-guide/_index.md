@@ -55,10 +55,6 @@ title: Excel‑bereik exporteren als afbeelding – Complete C#‑gids
 url: /nl/net/image-and-chart-operations/export-excel-range-as-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel-bereik exporteren als afbeelding – Complete C# Guide
 
 Heb je ooit **export Excel range as image** nodig gehad, maar wist je niet welke API‑aanroep je moet gebruiken? Je bent niet de enige. Of je nu een rapportagedashboard bouwt of een momentopname van een draaitabel voor een PowerPoint‑dia nodig hebt, een celblok omzetten naar een PNG is een handige truc.
@@ -306,8 +302,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Export Excel-cellen naar afbeelding met Aspose.Cells .NET: Een stapsgewijze gids](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
 - [Export Excel-werkmap als afbeelding met Aspose.Cells voor Java: Een stapsgewijze gids](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Export Excel-werkmap als afbeelding met Aspose Cells voor Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

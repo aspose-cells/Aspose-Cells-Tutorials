@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel'de Şekillerle Metin Nasıl Döndürülür
 
 ## giriiş
@@ -138,11 +131,3 @@ A: Ziyaret [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/) kap
 - **Destek**: Herhangi bir sorunuz varsa, destek forumunu ziyaret edin: [Aspose Forum](https://forum.aspose.com/c/cells/9).
 
 Aspose.Cells for .NET'i kullanarak Excel belgelerinizi bugün geliştirmeye başlayın ve veri sunumunda yeni olanaklar keşfedin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: C#で交互に行の色を適用する – ステップバイステップ
 url: /ja/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で交互に行の色を適用する – 完全チュートリアル
 
 データ駆動のワークシートに **apply alternating row colors** を適用したいと思ったことはありませんか？どこから始めればいいか分からないこともあるでしょう。あなただけではありません — 多くの開発者がテーブルを少し見やすくしようとしたときにこの壁にぶつかります。良いニュースは、数行の C# で **set row background color** ができ、**add light yellow background** を加えるだけで、すぐに可読性が向上する洗練されたグリッドが完成します。
@@ -240,8 +236,3 @@ A: はい。ライブラリが条件付きルールをサポートしている�
 
 **Q: What if I need to **color rows alternately** in a PDF table instead of an Excel sheet?**  
 A: 多くの PDF テーブルジェネレータ（例：iTextSharp、PdfSharp）では、行ごとに `BackgroundColor` を設定できます。同じモジュロ計算を適用すれば、PDF テーブルでも交互に行の色を付けることが可能です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

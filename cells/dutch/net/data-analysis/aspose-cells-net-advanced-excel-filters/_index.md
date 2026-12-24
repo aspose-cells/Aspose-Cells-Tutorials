@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe Aspose.Cells .NET te implementeren voor het toepassen van geavanceerde Excel-filters
 
 ## Invoering
@@ -173,11 +166,3 @@ Aspose.Cells is geoptimaliseerd voor prestaties, maar houd altijd rekening met b
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Ontdek deze bronnen om je begrip en toepassing van Aspose.Cells in .NET-projecten te verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

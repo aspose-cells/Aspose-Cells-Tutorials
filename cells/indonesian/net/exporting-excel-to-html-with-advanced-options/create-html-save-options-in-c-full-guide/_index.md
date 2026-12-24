@@ -56,10 +56,6 @@ title: Buat Opsi Penyimpanan HTML di C# – Panduan Lengkap
 url: /id/net/exporting-excel-to-html-with-advanced-options/create-html-save-options-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Opsi Penyimpanan HTML di C# – Tutorial Lengkap
 
 Pernah bertanya-tanya bagaimana cara **create HTML save options** yang menjaga setiap font terlihat persis seperti di Excel? Anda tidak sendirian. Banyak pengembang mengalami masalah ketika HTML yang diekspor menghilangkan font khusus, membuat halaman terlihat membosankan. Kabar baik? Dengan beberapa baris C# Anda dapat **embed all fonts in HTML** dan **save workbook as HTML** tanpa masalah.
@@ -232,8 +228,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Menambahkan Prefiks pada Gaya Elemen Tabel dengan Html Save Options](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
 - [Setel Font Default dalam Konversi Excel-ke-HTML dengan Aspose.Cells untuk .NET \| Panduan Operasi Workbook](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [Ekspor Properti Workbook dan Worksheet Excel ke HTML Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

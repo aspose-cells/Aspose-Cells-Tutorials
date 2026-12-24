@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Переместить рабочий лист
 
 ## Введение
@@ -136,11 +130,3 @@ Aspose.Cells для .NET — это библиотека, используема
 
 ### Могу ли я создавать отчеты Excel с помощью Aspose.Cells?
 Да! Aspose.Cells предоставляет мощные функциональные возможности для удобного создания и генерации сложных отчетов Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ title: 如何使用 Java 將 Excel 匯出為 TXT 並限制有效位數
 url: /zh-hant/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 匯出 Excel 為 TXT 並限制有效位數
 
 如果您需要在**匯出 Excel 為 TXT**的同時控制有效位數，本指南提供即用的解決方案。您將了解如何設定位數、將 Excel 轉換為文字，並透過一次設定即可保持輸出整潔。
@@ -279,8 +275,3 @@ public class SignificantDigitsDemo {
 - [如何使用 Aspose.Cells for Java 將文字轉換為 Excel 數字](/cells/english/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
 - [如何使用 Aspose.Cells Java 建立並匯出 Excel 為 HTML | 工作簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [如何使用 Aspose.Cells for Java 匯出自訂 Excel 屬性為 PDF](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

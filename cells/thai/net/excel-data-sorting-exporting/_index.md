@@ -7,12 +7,6 @@
 "weight": 38
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเรียงลำดับและการส่งออกข้อมูล Excel
 
 ## การแนะนำ
@@ -36,11 +30,3 @@
 เรียนรู้วิธีการเรียงลำดับข้อมูลใน Excel โดยใช้รายการเรียงลำดับแบบกำหนดเองด้วย Aspose.Cells สำหรับ .NET ในบทช่วยสอนที่ครอบคลุมนี้
 ### [การส่งออกค่าสตริง HTML ของเซลล์ไปยัง DataTable ใน Excel](./export-html-string-value-of-cells-to-datatable-in-excel/)
 เรียนรู้วิธีการส่งออกค่าสตริง HTML จากเซลล์ Excel ไปยัง DataTable โดยใช้ Aspose.Cells สำหรับ .NET ในบทช่วยสอนทีละขั้นตอนง่ายๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

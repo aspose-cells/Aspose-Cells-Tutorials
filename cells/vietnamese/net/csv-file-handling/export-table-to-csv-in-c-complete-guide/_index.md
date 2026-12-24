@@ -22,10 +22,6 @@ title: Xuất bảng sang CSV trong C# – Hướng dẫn đầy đủ
 url: /vi/net/csv-file-handling/export-table-to-csv-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Bảng ra CSV – Hướng Dẫn Lập Trình Toàn Diện
 
 Bạn đã bao giờ cần **export table to CSV** từ một worksheet Excel nhưng không chắc phải bật cờ nào chưa? Bạn không phải là người duy nhất. Trong nhiều ứng dụng thực tế, bạn sẽ phải lấy dữ liệu từ một bảng có cấu trúc và chuyển nó sang hệ thống khác chỉ hiểu các tệp CSV dạng văn bản thuần.
@@ -207,8 +203,3 @@ csvWorkbook.Save(@"C:\Exports\converted.xlsx");
 | **File path not writable** | Bị ném `UnauthorizedAccessException`. | Kiểm tra thư mục đích tồn tại và tiến trình có quyền ghi. |
 
 > **Nhớ:** Thao tác **export table to csv** là I/O‑bound, không phải CPU‑bound.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 12
 url: /net/excel-ole-picture-objects/add-picture-to-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Picture to Excel Worksheet
 
 ## Introduction
@@ -94,11 +88,3 @@ Yes! You can try Aspose.Cells for free before making a purchase. Just check [her
 Ensure that the image path is correct and that the image file is located in the specified directory.
 ### Can I place images over multiple cells?
 Yes! You can position images to cover multiple cells by specifying the desired row and column indices.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

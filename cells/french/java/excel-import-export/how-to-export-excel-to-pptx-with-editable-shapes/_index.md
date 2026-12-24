@@ -73,10 +73,6 @@ title: Comment exporter Excel vers PPTX avec des formes éditables
 url: /fr/java/excel-import-export/how-to-export-excel-to-pptx-with-editable-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exporter Excel vers PPTX avec des formes modifiables
 
 Si vous devez **how to export Excel** des fichiers vers PowerPoint tout en conservant les zones de texte et les formes modifiables, ce guide vous accompagne à travers le processus complet. Vous apprendrez également comment **set print area** pour une diapositive ciblée et comment **convert Excel chart** les objets afin qu’ils restent entièrement modifiables après l’exportation.
@@ -237,8 +233,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment définir la zone d’impression excel et exporter vers PowerPoint](/cells/english/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
 - [Convertir Excel en PowerPoint et définir la zone d’impression](/cells/english/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
 - [Définir la zone d’impression dans Excel et exporter vers PowerPoint – Guide étape par étape](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java beherrschen: Instanziieren und Konfigurieren von Excel-Arbeitsmappen für die Seiteneinrichtung
 
 ## Einführung
@@ -203,11 +196,3 @@ Um Ihre Fähigkeiten weiter zu verbessern, sollten Sie zusätzliche Funktionen d
 - **Herunterladen:** Holen Sie sich die neueste Version von [Asposes Download-Seite](https://releases.aspose.com/cells/java/).
 - **Kaufen:** Erwerben Sie Lizenzen direkt über [Asposes Einkaufsportal](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion:** Testen Sie die Funktionen mit einer kostenlosen Testversion.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ορίσετε την ευθυγράμμιση κειμένου στο Excel χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -165,11 +158,3 @@ workbook.Save(dataDir + "formatted_book1.xls", SaveFormat.Excel97To2003);
 - **Φόρουμ υποστήριξης:** [Φόρουμ Aspose Cells](https://forum.aspose.com/c/cells/9)
 
 Τώρα που είστε εξοπλισμένοι με τις γνώσεις σχετικά με την ευθυγράμμιση κειμένου στο Excel χρησιμοποιώντας το Aspose.Cells για .NET, εφαρμόστε αυτές τις δεξιότητες στα έργα σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

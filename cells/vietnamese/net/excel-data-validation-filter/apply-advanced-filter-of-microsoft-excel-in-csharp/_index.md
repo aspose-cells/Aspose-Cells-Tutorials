@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng Bộ lọc nâng cao của Microsoft Excel trong C#
 
 ## Giới thiệu
@@ -45,7 +39,6 @@ using Aspose.Cells;
 ```
 
 Khi đã hoàn tất, bạn đã sẵn sàng để bắt đầu viết mã.
-
 
 ## Bước 1: Tải sổ làm việc nguồn của bạn
 
@@ -112,11 +105,3 @@ Chắc chắn rồi! Bạn có thể nhận được sự hỗ trợ của cộn
 
 ### Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?
 Bạn có thể yêu cầu giấy phép tạm thời từ trang mua hàng của họ [đây](https://purchase.aspose.com/temporary-license/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

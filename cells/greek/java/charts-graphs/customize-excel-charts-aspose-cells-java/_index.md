@@ -77,10 +77,6 @@ url: /el/java/charts-graphs/customize-excel-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσαρμόσετε τα διαγράμματα Excel με χρώματα θέματος χρησιμοποιώντας το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -277,10 +273,3 @@ workbook.save(outDir + "MicrosoftTheme_out.xlsx");
 - [Πώς να εφαρμόσετε θέματα σε σειρές διαγράμματος στο Excel χρησιμοποιώντας το Aspose.Cells Java](/cells/java/formatting/apply-themes-chart-series-aspose-cells-java/)
 - [Πώς να αλλάξετε τα χρώματα θέματος του Excel χρησιμοποιώντας το Aspose.Cells για Java: Ένας ολοκληρωμένος οδηγός](/cells/java/formatting/change-excel-theme-colors-aspose-cells-java/)
 - [Κατακτήστε το Excel με το Aspose.Cells Java: Δημιουργία βιβλίου εργασίας και προσαρμογή διαγράμματος](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

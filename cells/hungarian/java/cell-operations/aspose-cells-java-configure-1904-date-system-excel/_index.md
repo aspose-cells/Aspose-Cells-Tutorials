@@ -66,10 +66,6 @@ url: /hu/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel dátumrendszer módosítása 1904-re az Aspose.Cells Java-val
 
 Ebben az útmutatóban megtanulja, hogyan **változtassa meg az Excel dátumrendszert** a 1904-es formátumra az Aspose.Cells for Java használatával. A 1904-es rendszer akkor lényeges, amikor meg kell őrizni a régi Mac‑alapú dátumokat, vagy össze kell hangolni a pénzügyi modellekkel, amelyek ezt az epochot várják. Lépésről lépésre bemutatjuk a könyvtár telepítését, egy munkafüzet betöltését, a dátumrendszer átkapcsolását és az eredmény mentését – mindezt anélkül, hogy a szerveren a Microsoft Excelt telepíteni kellene.
@@ -224,10 +220,3 @@ Most már tudja, hogyan **változtassa meg az Excel dátumrendszert** 1904-re az
 - [Hatékony Excel PDF konvertálás egyedi dátumformátumokkal az Aspose.Cells for Java segítségével](/cells/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
 - [Aspose.Cells for Java: Hogyan hozzon létre és formázzon Excel munkafüzeteket hatékonyan](/cells/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [Excel manipuláció mestersége az Aspose.Cells for Java segítségével: Munkafüzet műveletek és cellastílusok oktatóanyaga](/cells/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Permitir a los usuarios editar rangos en la hoja de cálculo mediante Aspose.Cells
 
 ## Introducción
@@ -106,11 +100,3 @@ Por supuesto. Cada uno `ProtectedRange` Puede tener su propia contraseña única
 Si no define rangos editables, toda la hoja de cálculo no podrá editarse una vez protegida.
 ### ¿El rango protegido es visible para otros usuarios?
 No, la protección es interna. Solo se solicitará una contraseña a los usuarios si intentan editar el área protegida.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

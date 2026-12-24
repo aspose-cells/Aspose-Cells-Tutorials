@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java onder de knie krijgen: versies controleren en XML-kaarten laden
 
 ## Invoering
@@ -215,11 +208,3 @@ A2: Zorg ervoor dat het bestandspad correct is en dat het XML-schema overeenkomt
 
 **V3: Kan ik Aspose.Cells zonder licentie gebruiken voor productieomgevingen?**
 A3: Een tijdelijke of gekochte licentie is essentieel voor het verwijderen van evaluatiebeperkingen in productieomgevingen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

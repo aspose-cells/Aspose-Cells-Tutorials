@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementacja Aspose.Cells Java: Opanowanie formatowania warunkowego za pomocą formuł
 
 ## Wstęp
@@ -232,11 +225,3 @@ O: Tak, korzystanie z interfejsu API przesyłania strumieniowego pozwala skutecz
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tymi krokami i zasobami, będziesz dobrze wyposażony, aby skutecznie wdrożyć Aspose.Cells for Java w swoich projektach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

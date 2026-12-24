@@ -5,13 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel OLE-objecten en ingesloten inhoud in Aspose.Cells .NET
 
 Werken met OLE-objecten (Object Linking and Embedding) en ingesloten content is essentieel voor het maken van rijke, interactieve Excel-documenten. Aspose.Cells voor .NET biedt krachtige mogelijkheden om deze elementen programmatisch en met precisie en flexibiliteit te beheren. Deze tutorials begeleiden u bij het insluiten van verschillende bestandstypen, het extraheren van OLE-objecten, het beheren van aangepaste XML-onderdelen en het werken met ActiveX-besturingselementen in uw Excel-werkmappen.
@@ -19,7 +12,6 @@ Werken met OLE-objecten (Object Linking and Embedding) en ingesloten content is 
 Met OLE-technologie kunt u diverse contenttypen, zoals audiobestanden, documenten of applicaties, rechtstreeks in uw spreadsheets opnemen met behoud van hun oorspronkelijke functionaliteit. Door deze technieken onder de knie te krijgen, creëert u dynamischere en interactievere Excel-documenten, verbetert u de gegevenspresentatie en stroomlijnt u documentworkflows. Of u nu WAV-bestanden wilt insluiten, ingesloten objecten wilt extraheren of aangepaste XML-onderdelen wilt bewerken, Aspose.Cells voor .NET biedt uitgebreide oplossingen om deze processen te automatiseren zonder dat u Microsoft Excel hoeft te installeren.
 
 Volg deze stapsgewijze zelfstudies en leer hoe u naadloos kunt werken met OLE-objecten, ingesloten inhoud, gekoppelde bestanden en bijlagen in uw .NET-toepassingen.
-
 
 ## OLE-objecten en ingesloten inhoud-zelfstudies
 
@@ -55,13 +47,3 @@ Leer hoe u eenvoudig ActiveX-besturingselementen uit Excel verwijdert met Aspose
 
 ### [ActiveX ComboBox in Excel bijwerken met Aspose.Cells voor .NET - een stapsgewijze handleiding](./update-active-x-combobox-aspose-cells-dotnet)
 Leer hoe u een ActiveX ComboBox-besturingselement in Excel kunt bijwerken met Aspose.Cells voor .NET met deze uitgebreide handleiding. Ideaal voor ontwikkelaars die dynamische dataoplossingen nodig hebben.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Crear libro de Excel en C# – Guía completa para leer fechas de celdas
 url: /es/net/data-loading-and-parsing/create-excel-workbook-c-full-guide-to-read-dates-from-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear Excel Workbook C# – Guía completa para leer fechas de celdas
 
 ¿Alguna vez necesitaste **crear Excel workbook C#** pero no estabas seguro de cómo extraer una fecha de una celda? No eres el único. Ya sea que estés importando datos heredados, construyendo una herramienta de informes o simplemente automatizando una hoja de cálculo, manejar fechas correctamente puede ser un verdadero dolor de cabeza—especialmente cuando la fuente usa un calendario no gregoriano.
@@ -276,8 +272,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Domina la manipulación de Excel con Aspose.Cells para Java: Operaciones de Workbook y estilo de celdas](/cells/english/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [Operaciones de Excel Aspose Cells Java: Iteración de celdas del Workbook](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
 - [Operaciones de Excel Aspose Cells Java: Carga de Workbook y conteo de celdas](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Aspose.Cells를 사용한 C# 배열 확장 방법 – 단계별 가이드
 url: /ko/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 Aspose.Cells를 사용해 배열 확장하기 – 단계별 가이드
 
 엑셀 시트에서 **배열을 확장하는 방법**을 C#으로 복잡한 루프 없이 구현하고 싶으신가요? 혼자만 그런 것이 아닙니다. 많은 개발자들이 작은 상수 배열을 더 큰 열이나 행으로 변환해야 할 때 난관에 부딪히곤 합니다. 좋은 소식은? Aspose.Cells를 사용하면 한 줄의 엑셀 수식만으로도 손쉽게 해결할 수 있습니다.
@@ -216,8 +212,3 @@ Aspose.Cells를 활용한 복잡한 시나리오에 대해 궁금한 점이 있�
 즐거운 코딩 되시고, 작은 배열을 강력한 열로 변환하는 재미를 만끽하세요! 
 
 ![C# 프로그램이 워크북을 생성하고 EXPAND 수식을 적용해 결과를 출력하는 다이어그램 – Aspose.Cells로 배열을 확장하는 방법을 보여줍니다](https://example.com/expand-array-diagram.png "Aspose.Cells를 사용한 C#에서 배열을 확장하는 방법 다이어그램")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

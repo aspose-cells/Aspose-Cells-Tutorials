@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # الوصول إلى صيغ Excel PowerQuery ومعالجتها باستخدام Aspose.Cells Java
 
 في مجال إدارة البيانات والتحليلات، يُعدّ استخراج البيانات من مصنفات Excel أمرًا بالغ الأهمية. مع تزايد تعقيد مصادر البيانات، غالبًا ما يواجه المحترفون صعوبة في استخدام صيغ PowerQuery المُضمّنة في ملفات Excel. سيرشدك هذا البرنامج التعليمي إلى كيفية الوصول إلى هذه الصيغ ومعالجتها باستخدام Aspose.Cells for Java، وهي مكتبة فعّالة مُصمّمة لتبسيط هذه المهام.
@@ -170,11 +163,3 @@ public class InitializeAspose {
 - **التوثيق**:تعرف على المزيد حول ميزات Aspose.Cells في [reference.aspose.com](https://reference.aspose.com/cells/java/).
 - **تحميل**:احصل على أحدث إصدار من Aspose.Cells من [releases.aspose.com](https://releases.aspose.com/cells/java/).
 - **شراء**:شراء ترخيص أو طلب نسخة تجريبية على [buy.aspose.com](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

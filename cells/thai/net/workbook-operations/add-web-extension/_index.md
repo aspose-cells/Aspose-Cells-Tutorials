@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มส่วนขยายเว็บลงในเวิร์กบุ๊กโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -98,12 +92,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังส�
 คุณสามารถขอความช่วยเหลือจากชุมชน Aspose ได้ที่ [ฟอรั่มสนับสนุน](https://forum-aspose.com/c/cells/9).
 ### ฉันสามารถหาเอกสารเพิ่มเติมเกี่ยวกับ Aspose.Cells ได้จากที่ใด
 คุณสามารถเข้าถึงเอกสารเต็มของ Aspose.Cells ได้ [ที่นี่](https://reference-aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

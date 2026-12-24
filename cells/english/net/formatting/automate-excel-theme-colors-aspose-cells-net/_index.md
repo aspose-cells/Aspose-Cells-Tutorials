@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automate Excel Theme Colors with Aspose.Cells .NET
 ## Mastering Aspose.Cells for Excel Theme Color Automation
 ### Introduction
@@ -137,11 +130,3 @@ Implement try-catch blocks to manage exceptions that may arise during file opera
 - **Free Trial**: [Get Started](https://releases.aspose.com/cells/net/)
 - **Temporary License**: [Apply Here](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: [Join the Discussion](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

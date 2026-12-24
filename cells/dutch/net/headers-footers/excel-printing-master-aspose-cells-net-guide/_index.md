@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-afdrukken onder de knie krijgen met Aspose.Cells voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -171,11 +164,3 @@ U beschikt nu over de vaardigheden om specifieke pagina's uit Excel-werkmappen e
 - **Aankoop**:Een licentie verkrijgen via [Het aankoopportaal van Aspose](https://purchase.aspose.com/buy).
 - **Gratis proefperiode**: Test functies met een gratis proefversie die beschikbaar is op hun [downloadpagina](https://releases.aspose.com/cells/net/).
 - **Tijdelijke licentie**: Vraag er een aan via de [pagina met tijdelijke licenties](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

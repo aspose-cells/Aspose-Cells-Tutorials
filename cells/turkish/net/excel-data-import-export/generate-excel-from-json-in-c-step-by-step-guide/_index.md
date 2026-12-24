@@ -25,10 +25,6 @@ title: C#'da JSON'dan Excel Oluşturma – Adım Adım Kılavuz
 url: /tr/net/excel-data-import-export/generate-excel-from-json-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta JSON'dan Excel Oluşturma – Adım Adım Kılavuz
 
 Hiç **JSON'dan Excel oluşturma** ihtiyacı duydunuz mu ama bu işi halledebilecek kütüphaneyi bulamadınız mı? Tek başınıza değilsiniz. Birçok kurumsal uygulamada JSON payload'ları alıyoruz ve bu verileri güzel biçimlendirilmiş elektronik tablolara (satış raporları, envanter dökümleri veya denetim günlükleri gibi) aktarmamız gerekiyor. İyi haber? Aspose.Cells’ün SmartMarker motoru sayesinde bir JSON dizesini sadece birkaç satır kodla tam teşekküllü bir Excel dosyasına dönüştürebilirsiniz.
@@ -265,8 +261,3 @@ return File(ms, "application/vnd.openxmlformats-officedocument.spreadsheetml.she
 Artık C# içinde **JSON'dan Excel oluşturma** için eksiksiz, uçtan uca bir tarifiniz var. `SmartMarkerOptions` yapılandırmasıyla **yinelenen sayfa adlarına izin verme**, **detail sheet** adlandırmasını kontrol etme ve sonunda **save workbook C#** (çalışma kitabını C# tarzında kaydetme) konularını gösterdik. Yaklaşım tamamen bağımsızdır—harici hizmetlere gerek yok, sadece tek bir NuGet paketi.
 
 Sonraki adım? JSON kaynağını gerçek bir API ile değiştirmeyi deneyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie einen benannten Zellbereich in Excel
 
 ## Einführung
@@ -153,11 +147,3 @@ Aspose.Cells unterstützt hauptsächlich .NET-Sprachen wie C#, VB.NET und mehr.
 
 ### Wo finde ich zusätzliche Dokumentation für Aspose.Cells?
 Ausführliche Dokumentationen und Beispiele finden Sie auf der [Aspose.Cells-Dokumentationsseite](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

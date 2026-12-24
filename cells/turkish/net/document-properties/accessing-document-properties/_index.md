@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Belge Özelliklerine Erişim
 
 ## giriiş
@@ -78,11 +72,3 @@ Kesinlikle! Kütüphaneyi kullanarak Excel dosyalarını okuyabilir, yazabilir v
 Evet, forumlar ve belgeler dahil olmak üzere kapsamlı destek kaynaklarına erişebilirsiniz. [Burada](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells için geçici lisansı nasıl alabilirim?
 Ürünü değerlendirmek için geçici lisans başvurusunda bulunmak için şu adresi ziyaret edebilirsiniz: [bu bağlantı](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

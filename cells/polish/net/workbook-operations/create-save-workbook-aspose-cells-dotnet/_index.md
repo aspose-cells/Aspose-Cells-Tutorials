@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie i zapisywanie skoroszytu programu Excel za pomocą Aspose.Cells dla platformy .NET
 
 Możliwość programistycznego tworzenia i zarządzania skoroszytami programu Excel ma kluczowe znaczenie dla programistów zajmujących się zadaniami związanymi z zarządzaniem danymi. **Aspose.Cells dla .NET** usprawnia ten proces, umożliwiając łatwą automatyzację tworzenia i manipulowania skoroszytami. Ten samouczek przeprowadzi Cię przez proces używania Aspose.Cells do tworzenia nowego skoroszytu, dodawania kontrolek etykiet, konfigurowania właściwości i wydajnego zapisywania dokumentu.
@@ -161,11 +154,3 @@ Aby jeszcze bardziej rozwinąć swoje umiejętności, zapoznaj się z dodatkowym
 - [Uzyskaj bezpłatną wersję próbną](https://releases.aspose.com/cells/net/)
 - [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

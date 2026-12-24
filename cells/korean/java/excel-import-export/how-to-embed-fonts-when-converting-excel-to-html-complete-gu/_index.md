@@ -46,10 +46,6 @@ title: Excel을 HTML로 변환할 때 폰트를 삽입하는 방법 – 완전 �
 url: /ko/java/excel-import-export/how-to-embed-fonts-when-converting-excel-to-html-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel를 HTML로 변환할 때 폰트 포함 방법 – 완전 가이드
 
 Excel에서 파생된 HTML이 원본 스프레드시트와 정확히 동일하게 보이도록 **폰트를 포함하는 방법**이 궁금하셨나요? 당신만 그런 것이 아닙니다. Excel 파일을 HTML로 변환하면 기본 동작으로 커스텀 폰트가 사라져 페이지가 밋밋하고 어색해집니다. 좋은 소식은? 몇 줄의 Java 코드만으로 폰트를 보존하여 HTML 출력이 픽셀 단위까지 정확하게 보이게 할 수 있다는 것입니다.
@@ -199,17 +195,10 @@ Aspose.Cells for Java를 이용해 **Excel을 HTML로 변환하면서 폰트를 
 
 행복한 코딩 되시고, 웹으로 생성된 스프레드시트가 언제나 원본만큼 깔끔하게 보이길 바랍니다!
 
-
 ## 다음에 배워야 할 내용
-
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 한 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java: How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

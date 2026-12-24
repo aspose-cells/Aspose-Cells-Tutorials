@@ -7,12 +7,6 @@ weight: 20
 url: /net/worksheet-display/remove-panes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove Panes from Worksheet using Aspose.Cells
 
 ## Introduction
@@ -79,11 +73,3 @@ Yes, by looping through multiple worksheets and applying the `RemoveSplit()` met
 You can visit the [Aspose.Cells support forum](https://forum.aspose.com/c/cells/9) to ask questions and get help from experts.
 ### Does Aspose.Cells work with .NET Core?  
 Yes, Aspose.Cells is compatible with .NET Core as well as .NET Framework, making it versatile for different project setups.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

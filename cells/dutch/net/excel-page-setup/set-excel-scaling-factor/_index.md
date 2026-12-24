@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-schaalfactor instellen
 
 ## Invoering
@@ -134,11 +128,3 @@ De documentatie is te vinden [hier](https://reference.aspose.com/cells/net/).
 
 ### Hoe kan ik technische ondersteuning krijgen voor Aspose.Cells?  
 U kunt contact opnemen voor hulp via de [Aspose-forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

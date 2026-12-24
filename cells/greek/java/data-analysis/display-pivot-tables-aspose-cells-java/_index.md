@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εμφάνιση Συγκεντρωτικών Πινάκων με Aspose.Cells Java: Συμπαγείς, Outline και Tabular Forms
 
 ## Εισαγωγή
@@ -185,12 +178,3 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/TabularForm.xlsx");
 - **Προσωρινή Άδεια:** [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/) 
 
 Δοκιμάστε να εφαρμόσετε αυτές τις λύσεις στα έργα σας και εξερευνήστε τις ισχυρές δυνατότητες του Aspose.Cells Java. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

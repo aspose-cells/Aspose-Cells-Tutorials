@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트에 컨트롤 삽입
 
 ## 소개
@@ -48,11 +42,3 @@ Aspose.Cells for .NET을 사용하여 Excel 차트에 그림을 쉽게 추가하
 Aspose.Cells for .NET을 사용하여 Excel 차트에 텍스트 상자를 추가하는 방법을 알아보세요. 손쉽게 데이터 시각화를 향상시켜 보세요.
 ### [차트 시트에 체크박스 삽입](./insert-checkbox-in-chart-sheet/)
 이 단계별 튜토리얼을 통해 Aspose.Cells for .NET을 사용하여 Excel 차트 시트에 확인란을 쉽게 삽입하는 방법을 알아보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

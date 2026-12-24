@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java tanári órák implementációjának elsajátítása Aspose.Cells integrációval
 
 ## Bevezetés
@@ -148,12 +141,3 @@ Az útmutató követésével megtanultad, hogyan kell megvalósítani egy `Teach
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Ezen koncepciók elsajátításával és az Aspose.Cells használatával felkészült leszel a Java alkalmazásokban felmerülő összetett adatkezelési feladatok kezelésére. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

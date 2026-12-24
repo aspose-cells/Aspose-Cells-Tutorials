@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как отобразить формулы рабочего листа с помощью Aspose.Cells для Java
 
 ## Введение
@@ -141,11 +134,3 @@ A: Aspose.Cells обладает высокой совместимостью и 
 - **Бесплатная пробная версия**: [Попробуйте бесплатно](https://releases.aspose.com/cells/java/)
 - **Запросить временную лицензию**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Поддержка сообщества Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tự động lọc Excel với Aspose.Cells .NET: Triển khai Autofilter Non-Blanks
 
 **Tự động hóa phân tích dữ liệu chính**: Lọc hiệu quả các mục không trống trong Excel bằng thư viện Aspose.Cells mạnh mẽ dành cho .NET.
@@ -133,11 +126,3 @@ Bạn đã nắm vững những điều cơ bản khi sử dụng Aspose.Cells c
 - [Dùng thử miễn phí Aspose.Cells](https://releases.aspose.com/cells/net/)
 - [Thông tin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

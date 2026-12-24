@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Excel Styling με το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -216,11 +209,3 @@ workbook.save("StyledExcelFile_out.xls");
 ## Πόροι
 
 - **Απόδειξη με έγγραφα:** Εξερευνήστε το πλήρες [Τεκμηρίωση Aspose.Cells](https://docs.aspose.com/cells/java/) για πιο προηγμένες λειτουργίες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

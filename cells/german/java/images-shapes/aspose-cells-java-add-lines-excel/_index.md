@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hinzufügen von Zeilen in Excel mit Aspose.Cells Java
 
 ## Einführung
@@ -190,11 +183,3 @@ Bereit, dieses Wissen in die Praxis umzusetzen? Experimentieren Sie zunächst mi
 - **Unterstützung:** [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9)
 
 Dieser umfassende Leitfaden vermittelt Ihnen das notwendige Wissen und die notwendigen Werkzeuge für die effektive Nutzung von Aspose.Cells Java zur Verbesserung Ihrer Excel-Dokumente. Beginnen Sie noch heute mit der Implementierung dieser Techniken!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

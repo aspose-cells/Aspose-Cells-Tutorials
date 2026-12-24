@@ -20,10 +20,6 @@ title: 创建新工作簿并精确导出 Excel 为 TXT
 url: /zh/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建新工作簿 – 将 Excel 导出为 TXT 并精确控制数字格式
 
 是否曾想过如何在 C# 中 **创建新工作簿** 对象并立即将其转存为纯文本文件？你并不是唯一有此需求的人。在许多数据管道场景中，我们需要 **导出 Excel 为 TXT**，同时保持数字可读，这意味着要限制小数点后出现的位数。
@@ -214,8 +210,3 @@ class Program
 ---
 
 ![创建新工作簿示例](/images/create-new-workbook.png "展示 C# IDE 中创建新工作簿代码的截图")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

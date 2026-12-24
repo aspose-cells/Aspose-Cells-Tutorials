@@ -55,10 +55,6 @@ title: Cách xử lý mẫu Excel và tự động đặt tên cho các sheet tr
 url: /vi/net/templates-reporting/how-to-process-excel-template-and-automatically-name-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xử lý mẫu Excel và tự động đặt tên các sheet trong C#
 
 Nếu bạn cần **xử lý mẫu Excel** trong một ứng dụng .NET, hướng dẫn này sẽ cho bạn cách đáng tin cậy để tạo workbook và **tự động đặt tên các sheet**. Sử dụng `SmartMarkerProcessor` của GroupDocs.Parser, bạn có thể gắn dữ liệu vào mẫu, tạo các sheet chi tiết một cách động, và giữ cho workbook gọn gàng mà không cần đổi tên thủ công.
@@ -300,8 +296,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Create Excel from Template – Step‑by‑Step Guide for .NET Developers](/cells/english/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Link Sheets in Excel with SmartMarker – Step‑by‑Step Guide](/cells/english/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

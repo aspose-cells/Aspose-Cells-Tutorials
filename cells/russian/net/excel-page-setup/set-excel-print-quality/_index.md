@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить качество печати Excel
 
 ## Введение
@@ -117,11 +111,3 @@ Aspose.Cells предлагает бесплатную пробную верси
 
 ### Где я могу найти больше ресурсов по Aspose.Cells?  
 Вы можете изучить документацию [здесь](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

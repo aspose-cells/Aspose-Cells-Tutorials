@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Avskydda Excel-ark
 
 ## Introduktion
@@ -33,18 +27,9 @@ Ibland kan ett enkelt avskyddande av skydd leda till betydande produktivitetsvin
 
 Med dessa handledningar lär du dig inte bara hur du låser upp och avaktiverar skyddet av Excel-ark, utan får också insikter i de mångsidiga funktionerna hos Aspose.Cells för .NET. Oavsett om det är för personligt bruk eller i en professionell miljö, kommer dessa färdigheter att förbättra din Excel-upplevelse. Redo att fördjupa dig? Kolla in varje handledning länkad ovan och förändra hur du hanterar Excel-filer idag!
 
-
 ## Handledningar 
 | Titel | Beskrivning |
 | --- | --- |
 | [Lås upp lösenordsskyddat Excel-arbetsblad](./unlock-password-protected-excel-worksheet/) | Lär dig hur du låser upp ett lösenordsskyddat Excel-kalkylblad med Aspose.Cells för .NET. Steg-för-steg-handledning i C#. |  
 | [Lås upp skyddat Excel-ark](./unlock-protected-excel-sheet/) | Lär dig hur du låser upp skyddade Excel-ark med Aspose.Cells för .NET i den här nybörjarvänliga steg-för-steg-handledningen. |  
 | [Avskydda enkelt Excel-ark](./unprotect-simple-excel-sheet/) | Lär dig hur du enkelt avskyddar Excel-ark med Aspose.Cells för .NET med den här steg-för-steg-guiden. Få tillbaka åtkomst till dina data på nolltid. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

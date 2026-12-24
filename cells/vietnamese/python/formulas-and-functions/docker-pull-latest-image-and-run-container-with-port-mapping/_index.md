@@ -31,10 +31,6 @@ title: Docker Pull hình ảnh mới nhất và chạy container với ánh xạ
 url: /vi/python/formulas-and-functions/docker-pull-latest-image-and-run-container-with-port-mapping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kéo Ảnh Docker Mới Nhất và Chạy Container với Ánh Xạ Cổng
 
 Bạn đã bao giờ tự hỏi cách **docker pull latest image** và ngay lập tức có một dịch vụ lắng nghe trên máy của mình chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp phải vấn đề này khi họ lần đầu khởi chạy một container. Tin tốt? Nó rất dễ dàng một khi bạn biết các lệnh chính xác.
@@ -185,14 +181,8 @@ Bạn cứ thoải mái để lại bình luận nếu gặp khó khăn, hoặc 
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial dưới đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách Thêm Hình Ảnh Vào Biểu Đồ với Aspose.Cells cho .NET: Hướng Dẫn Từng Bước](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [Chuyển Đổi Excel sang Hình Ảnh trong Java: Hướng Dẫn Từng Bước Sử Dụng Aspose.Cells](/cells/english/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
 - [Xuất Sổ Làm Việc Excel dưới Dạng Hình Ảnh bằng Aspose.Cells cho Java: Hướng Dẫn Từng Bước](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

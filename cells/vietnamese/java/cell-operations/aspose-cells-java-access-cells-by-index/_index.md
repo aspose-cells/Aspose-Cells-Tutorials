@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Truy cập các ô Excel theo chỉ mục bằng cách sử dụng Aspose.Cells cho Java
 
 Trong lĩnh vực thao tác dữ liệu, việc truy cập các ô cụ thể trong tệp Excel theo chương trình là điều cần thiết cho các tác vụ như tự động hóa báo cáo hoặc tích hợp dữ liệu từ nhiều nguồn khác nhau. Hướng dẫn này sẽ hướng dẫn bạn sử dụng Aspose.Cells cho Java để truy cập các ô theo chỉ số hàng và cột của chúng một cách hiệu quả. Cuối cùng, bạn sẽ thành thạo trong việc tận dụng Aspose.Cells trong các ứng dụng Java của mình.
@@ -176,12 +169,3 @@ Bây giờ bạn đã học cách truy cập các ô theo chỉ số hàng và c
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, bạn đang trên đường thành thạo Aspose.Cells cho Java. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

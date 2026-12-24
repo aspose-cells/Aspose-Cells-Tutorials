@@ -50,10 +50,6 @@ title: Créer un classeur Excel en C# – Guide complet de programmation
 url: /fr/net/excel-workbook/create-excel-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel en C# – Guide complet de programmation
 
 Vous vous êtes déjà demandé comment **créer un classeur Excel** en C# sans vous battre avec l’interop COM ou des astuces CSV désordonnées ? Vous n’êtes pas seul. De nombreux développeurs recherchent une méthode native .NET propre pour générer un fichier .xlsx, y placer un nombre dans une cellule, puis exporter cette valeur sous forme de chaîne correctement formatée.  
@@ -278,8 +274,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Master Workbook Operations in Aspose.Cells .NET&#58; Load Excel Files and Trace Cell Precedents Effectively](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
 - [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Master Aspose.Cells for .NET&#58; Advanced Excel Workbook and Cell Management](/cells/english/net/advanced-features/excel-aspose-cells-net-create-manage/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

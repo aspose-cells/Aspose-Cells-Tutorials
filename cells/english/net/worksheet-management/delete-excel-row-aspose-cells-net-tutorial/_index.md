@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Delete an Excel Row Using Aspose.Cells .NET: A Comprehensive Guide
 
 ## Introduction
@@ -199,11 +192,3 @@ To further explore Aspose.Cells capabilities, consider delving into its extensiv
 - **Download**: Get the latest version from [Releases Page](https://releases.aspose.com/cells/net/).
 - **Purchase and Licensing**: Visit [Aspose Purchase Page](https://purchase.aspose.com/buy) for more information.
 - **Free Trial & Temporary License**: Start with a free trial or get a temporary license at [Temporary License Page](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Membuat Bagan Dinamis di .NET Menggunakan Aspose.Cells
 
 ## Bevezetés
@@ -183,11 +176,3 @@ Pastikan Anda memiliki izin menulis untuk direktori keluaran Anda. Periksa jalur
 - [Aspose.Cells letöltése .NET-hez](https://releases.aspose.com/cells/net/)
 - [Licenc vásárlása](https://purchase.aspose.com/buy)
 - [Mulailah dengan Uji Coba Gratis](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

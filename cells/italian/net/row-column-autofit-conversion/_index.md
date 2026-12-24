@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adattamento automatico di righe e colonne
 
 ## Introduzione
@@ -50,11 +44,3 @@ Scopri come adattare automaticamente righe e colonne in Excel con Aspose.Cells p
 Scopri come adattare automaticamente le righe alle celle unite utilizzando in modo efficace Aspose.Cells per .NET e migliora le tue competenze di automazione di Excel.
 ### [Convertire il testo in colonne in Aspose.Cells .NET](./convert-text-to-columns/)
 Scopri come convertire il testo in colonne senza sforzo utilizzando Aspose.Cells per .NET in questo tutorial dettagliato passo dopo passo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

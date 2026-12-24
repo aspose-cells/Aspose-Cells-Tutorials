@@ -7,10 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # रूपांतरण और प्रतिपादन
 
 ## परिचय
@@ -55,13 +51,6 @@ Aspose.Words के साथ .NET में Word फ़ाइलों को S
 ### [HTML में फ़ॉन्ट एम्बेड करना – .NET डेवलपर्स के लिए पूर्ण गाइड](./embed-fonts-in-html-complete-guide-for-net-developers/)
 Aspose.Cells के साथ .NET में HTML फ़ाइलों में फ़ॉन्ट एम्बेड करने की पूरी प्रक्रिया सीखें।
 
-
-
-
-
-
-
-
 ### [Excel शीट को PNG में – C# में पिवट टेबल को PNG के रूप में निर्यात करें](./excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
 Aspose.Cells का उपयोग करके C# में पिवट टेबल को PNG इमेज के रूप में निर्यात करना सीखें।
 
@@ -94,10 +83,3 @@ Aspose.Cells का उपयोग करके C# में JSON डेटा 
 
 ### [मार्कडाउन को Excel में बदलना और एक्सपैंड फ़ंक्शन का उपयोग करना](./how-to-convert-markdown-to-excel-and-use-the-expand-function/)
 मार्कडाउन को Excel में परिवर्तित करने और एक्सपैंड फ़ंक्शन का उपयोग करने की पूरी प्रक्रिया सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

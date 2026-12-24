@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Pivot Table Şeridi Nasıl Devre Dışı Bırakılır
 
 ## giriiş
@@ -182,11 +175,3 @@ A: Kullanıcı arayüzü öğelerini devre dışı bırakmak, özellikle çok sa
 - **Destek**: [Aspose Forumları](https://forum.aspose.com/c/cells/9)
 
 Bu eğitimin faydalı olduğunu umuyoruz. Bu çözümleri projelerinizde uygulamaya çalışın ve Aspose.Cells for .NET ile daha fazlasını keşfedin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

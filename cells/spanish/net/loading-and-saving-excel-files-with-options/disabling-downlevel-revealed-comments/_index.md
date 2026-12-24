@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Deshabilitar comentarios revelados de nivel inferior al guardar en HTML
 
 ## Introducción
@@ -87,11 +81,3 @@ Puede solicitar fácilmente una licencia temporal visitando el sitio web [Sitio 
 No, deshabilitar los comentarios revelados de nivel inferior no afecta la apariencia visual de la salida HTML. Solo evita la exposición de información adicional destinada a navegadores antiguos.
 ### ¿Puedo guardar el libro de trabajo en otros formatos además de HTML?
 Sí, Aspose.Cells admite diversos formatos de salida, como PDF, CSV y TXT. Puede explorar más opciones en [documentación](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

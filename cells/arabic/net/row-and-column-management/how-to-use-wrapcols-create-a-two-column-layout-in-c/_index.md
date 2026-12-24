@@ -22,10 +22,6 @@ title: 'كيفية استخدام WRAPCOLS: إنشاء تخطيط بعمودين
 url: /ar/net/row-and-column-management/how-to-use-wrapcols-create-a-two-column-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام WRAPCOLS: إنشاء تخطيط بعمودين في C#
 
 هل تساءلت يومًا **كيف تستخدم WRAPCOLS** عندما تحتاج إلى عرض سريع بعمودين داخل ورقة عمل تشبه Excel؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحاولون تقسيم قائمة مُولَّدة إلى أعمدة مرتبة دون كتابة حلقة لكل خلية. الخبر السار؟ باستخدام دالة `WRAPCOLS` يمكنك وضع صيغة واحدة في `A1` وتترك Excel (أو محرك متوافق) يقوم بالعمل الشاق.
@@ -229,8 +225,3 @@ namespace WrapColsDemo
 - **التصدير إلى CSV** بعد بناء التخطيط، للمعالجة اللاحقة.
 
 جرّبه، عدّل عدد الأعمدة، وشاهد مدى السرعة التي يمكنك بها إنشاء نماذج جداول بيانات معقدة. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

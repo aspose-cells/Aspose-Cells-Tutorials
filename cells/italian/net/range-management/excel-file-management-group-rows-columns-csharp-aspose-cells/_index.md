@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggia la manipolazione dei file Excel con Aspose.Cells .NET: raggruppamento di righe e colonne
 
 ## Introduzione
@@ -194,11 +187,3 @@ Padroneggiando il raggruppamento di righe e colonne in Aspose.Cells, puoi miglio
 - **Supporto**: Unisciti al forum della community Aspose per ricevere assistenza.
 
 Pronti a portare le vostre competenze di gestione dei file Excel a un livello superiore? Iniziate a implementare queste potenti funzionalità con Aspose.Cells oggi stesso!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

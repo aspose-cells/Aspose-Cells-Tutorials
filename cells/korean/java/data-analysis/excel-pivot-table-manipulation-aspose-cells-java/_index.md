@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 활용한 워크북 및 피벗 테이블 조작 마스터하기
 
 ## 소개
@@ -208,12 +201,3 @@ Java용 Aspose.Cells를 사용하여 각 기능의 구현을 분석해 보겠습
    - 물론입니다! 다양한 Java 환경과 프레임워크에 잘 통합됩니다.
 
 더 자세히 알아보세요 [Aspose 공식 리소스](https://releases.aspose.com/cells/java/) 도움이 필요하면 커뮤니티에 주저하지 말고 문의하세요. [지원 포럼](https://forum.aspose.com/c/cells/9)즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

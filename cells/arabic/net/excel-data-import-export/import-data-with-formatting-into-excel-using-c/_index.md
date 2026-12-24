@@ -21,10 +21,6 @@ title: استيراد البيانات مع التنسيق إلى إكسل با�
 url: /ar/net/excel-data-import-export/import-data-with-formatting-into-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استيراد البيانات مع التنسيق إلى Excel باستخدام C#
 
 هل احتجت يومًا إلى **استيراد البيانات مع التنسيق** إلى مصنف Excel لكنك تحصل دائمًا على ورقة عادية ومملة؟ لست وحدك. يواجه معظم المطورين هذا الجدار عندما يكتشفون أن الاستيراد الافتراضي يزيل جميع الألوان والأنماط التي قاموا بإعدادها بعناية في بيانات المصدر.
@@ -289,8 +285,3 @@ class Program
 ## الخلاصة
 
 أصبح لديك الآن حلًا قويًا، النهاية
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

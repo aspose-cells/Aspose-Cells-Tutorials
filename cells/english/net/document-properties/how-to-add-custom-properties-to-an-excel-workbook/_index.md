@@ -46,10 +46,6 @@ title: How to add custom properties to an Excel workbook
 url: /net/document-properties/how-to-add-custom-properties-to-an-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to add custom properties to an Excel workbook
 
 If you need to **add custom properties** to an Excel workbook, this guide shows you exactly how to do it with Aspose.Cells for .NET. You’ll also learn how to add a project ID, set a reviewer name, and later **read custom properties** back from the file.
@@ -269,17 +265,10 @@ Experiment with different data types, combine custom properties with cell commen
 
 **Ready to automate your Excel reporting?** Add the code above to your project, adjust the property names to match your business needs, and you’ll have a self‑describing spreadsheet ready for downstream processing.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Excel Workbook – Add Custom Properties and Save as XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Master Excel Custom Properties Using Aspose.Cells .NET for Enhanced Data Management](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

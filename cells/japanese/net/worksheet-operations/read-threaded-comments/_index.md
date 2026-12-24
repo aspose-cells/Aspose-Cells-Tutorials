@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシート内のスレッドコメントを読む
 
 ## 導入
@@ -92,12 +86,3 @@ Aspose.Cellsは以下からダウンロードできます。 [リリースペー
 もちろんです！ご質問やサポートは [Aspose サポートフォーラム](https://forum。aspose.com/c/cells/9).
 ### Aspose.Cells はどこで購入できますか?
 Aspose.Cellsを購入する場合は、 [ここ](https://purchase。aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Как написать шаблон с умными маркерами �
 url: /ru/net/smart-markers-dynamic-data/how-to-write-template-with-smart-markers-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как написать шаблон с помощью Smart Markers – Полный учебник  
 
 Когда‑нибудь задавались вопросом **how to write template**, который автоматически расширяется в зависимости от ваших данных? Вы не одиноки — многие разработчики сталкиваются с проблемой, когда им нужен динамический отчет Excel, но они не знают, какую функцию API использовать. Хорошая новость? С помощью Aspose.Cells Smart Markers вы можете создать шаблон в одной ячейке, привязать иерархические данные и позволить библиотеке автоматически повторять строки. В этом руководстве мы также рассмотрим **how to repeat rows**, **how to bind data** и даже **how to generate report** файлы без ручного перебора листов.
@@ -288,8 +284,3 @@ ${/Detail}";
 Не стесняйтесь экспериментировать — меняйте источник данных, добавляйте более вложенные уровни или комбинируйте с формулами. Гибкость Smart Markers позволяет тратить меньше времени на написание циклов и больше — на доставку ценности.
 
 *Счастливого кодинга! Если вы столкнулись с проблемами, оставьте комментарий ниже или напишите мне на Stack Overflow с тегом `aspose-cells`. Давайте поддерживать разговор.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

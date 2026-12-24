@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Optimasi Tabel Pivot dengan Aspose.Cells .NET
 
 ## Bevezetés
@@ -158,11 +151,3 @@ Siap untuk meningkatkan kemampuan analisis data Anda? Terapkan solusinya di proy
 - **Vásárlás**:Dapatkan lisensi Anda melalui [Aspose Vásárlási Portál](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió és ideiglenes licenc**: Mulailah dengan uji coba gratis atau minta lisensi sementara di tautan masing-masing.
 - **Támogatás**:Untuk pertanyaan apa pun, kunjungi [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

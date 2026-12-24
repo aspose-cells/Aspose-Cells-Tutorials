@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmgesteuerte Verwendung von Designfarben in Excel
 
 ## Einführung
@@ -125,11 +119,3 @@ Nein, Aspose.Cells arbeitet unabhängig von Excel, sodass Sie mit Tabellenkalkul
 Ja, Sie können auch benutzerdefinierte RGB- oder HEX-Farben festlegen, aber die Verwendung von Designfarben gewährleistet die Kompatibilität mit den vordefinierten Designs von Excel.
 ### Wie erhalte ich eine kostenlose Testversion von Aspose.Cells?
 Sie erhalten eine kostenlose Testversion von der [Kostenlose Testseite von Aspose.Cells](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

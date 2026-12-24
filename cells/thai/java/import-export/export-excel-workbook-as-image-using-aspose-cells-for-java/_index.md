@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การส่งออกเวิร์กบุ๊ก Excel เป็นรูปภาพโดยใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -134,11 +127,3 @@ render.toImage("YOUR_OUTPUT_DIRECTORY/CWorkbooktoImage_out.tiff"); // บัน�
 - [ซื้อใบอนุญาต](https://purchase.aspose.com/buy)
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [การสนับสนุนชุมชน](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

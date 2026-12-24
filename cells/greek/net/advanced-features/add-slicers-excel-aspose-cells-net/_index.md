@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε αναλυτές σε πίνακες του Excel χρησιμοποιώντας το Aspose.Cells για .NET
 ## Εισαγωγή
 Βελτιώστε τις αναφορές σας στο Excel προσθέτοντας δυναμικά φίλτρα δεδομένων χρησιμοποιώντας αναλυτές. Αυτός ο ολοκληρωμένος οδηγός θα σας δείξει πώς να προσθέτετε αναλυτές σε πίνακες του Excel μέσω προγραμματισμού με **Aspose.Cells για .NET**, μετατρέποντας στατικά φύλλα σε διαδραστικούς πίνακες ελέγχου.
@@ -140,11 +133,3 @@ license.SetLicense("Aspose.Total.NET.lic");
 - [Δωρεάν δοκιμή](https://releases.aspose.com/cells/net/)
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ υποστήριξης Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

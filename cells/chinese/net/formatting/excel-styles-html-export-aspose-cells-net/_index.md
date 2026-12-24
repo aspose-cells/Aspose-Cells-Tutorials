@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 优化 Excel 工作簿：管理样式和 HTML 导出
 
 ## 介绍
@@ -206,11 +199,3 @@ Workbook workbook = new Workbook();
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 立即开始使用 Aspose.Cells for .NET 优化您的 Excel 文件并提升您的数据管理能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här tar du bort specifika sidbrytningar i en .NET-arbetsbok med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -174,11 +167,3 @@ A5: Kolla in deras omfattande [dokumentation](https://reference.aspose.com/cells
 - **Gratis provperiod:** [Kom igång](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens:** [Begär här](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Aspose.Cells-stöd](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

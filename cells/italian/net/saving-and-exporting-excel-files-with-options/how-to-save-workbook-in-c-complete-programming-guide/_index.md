@@ -60,10 +60,6 @@ title: Come salvare una cartella di lavoro in C# – Guida completa alla program
 url: /it/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come salvare una cartella di lavoro in C# – Guida completa di programmazione
 
 Ti sei mai chiesto **come salvare una cartella di lavoro** dopo aver apportato modifiche in modo programmatico? Forse hai caricato un foglio Excel, modificato qualche cella e ora devi riportare il file su disco—*senza* perdere i risultati più recenti delle formule. La buona notizia? È piuttosto semplice, soprattutto con una libreria solida come Aspose.Cells.
@@ -209,8 +205,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [How to Save Excel Files in Multiple Formats Using Aspose.Cells .NET (2023 Guide)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

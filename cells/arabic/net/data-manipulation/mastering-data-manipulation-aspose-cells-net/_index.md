@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان معالجة البيانات باستخدام Aspose.Cells .NET: تصدير المصنفات وجداول البيانات مع التنسيق
 
 ## مقدمة
@@ -248,11 +241,3 @@ DataTable dtWithoutStyle = worksheet.Cells.ExportDataTable(0, 0, 1, 1, opts);
 
 - **التوثيق**: [توثيق Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **تحميل**: [إصدارات Aspose.Cells](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

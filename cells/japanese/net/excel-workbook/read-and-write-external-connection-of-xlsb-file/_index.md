@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSB ファイルの外部接続の読み取りと書き込み
 
 ## 導入
@@ -143,11 +137,3 @@ Asposeのウェブサイトから簡単にダウンロードできます [ここ
 
 ### 問題が発生した場合、どこでサポートを受けることができますか?  
 Asposeフォーラムからサポートを受けることができます [ここ](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C#'ta Çalışma Kitabı Nasıl Oluşturulur – Değer Yazma ve Sayıyı
 url: /tr/net/excel-workbook/how-to-create-workbook-in-c-write-value-format-number/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Çalışma Kitabı Nasıl Oluşturulur – Değer Yazma ve Sayı Biçimlendirme
 
 C#'ta çalışma kitabı oluşturmak, dinamik olarak Excel dosyaları üretmeniz gerektiğinde yaygın bir görevdir. Bu rehberde hücreye değer yazmayı ve hücre numarasını biçimlendirmeyi adım adım gösterecek, son sayfanın profesyonel görünmesini sağlayacağız.
@@ -225,8 +221,3 @@ Artık **C#'ta çalışma kitabı nesneleri oluşturma**, **hücreye değer yazm
 Sonraki adımda, tarih, yüzde veya koşullu biçimlendirme gibi **hücre sayı formatı** seçeneklerini keşfedebilirsiniz—her biri burada ele aldığımız aynı prensiplere dayanır. Daha derin stil seçenekleri için Aspose.Cells belgelerine göz atın ya da birden fazla çalışma sayfasını tek bir çalışma kitabında birleştirerek daha zengin raporlar oluşturun.
 
 Kodlamanın keyfini çıkarın, unutmayın: iyi biçimlendirilmiş bir elektronik tablo sadece
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

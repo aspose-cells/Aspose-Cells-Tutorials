@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Belge Özellikleri Ekleme
 
 ## giriiş
@@ -79,11 +73,3 @@ Aspose.Cells ücretsiz deneme sunar. Tüm özellikler için satın alma gereklid
 Kapsamlı dokümanları bulabilirsiniz [Burada](https://reference.aspose.com/cells/net/).
 ### Aspose.Cells kullanırken yardıma ihtiyacım olursa ne yapmalıyım?
 Ziyaret edebilirsiniz [Aspose destek forumu](https://forum.aspose.com/c/cells/9) Topluluklarından ve destek ekibinden yardım talep edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

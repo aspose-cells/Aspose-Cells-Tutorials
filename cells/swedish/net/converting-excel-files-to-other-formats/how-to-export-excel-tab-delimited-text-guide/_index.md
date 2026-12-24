@@ -24,10 +24,6 @@ title: Hur man exporterar Excel – Guide för tabbavgränsad text
 url: /sv/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man exporterar excel – Komplett C#‑handledning
 
 Har du någonsin funderat **hur man exporterar excel**‑data till en ren‑textfil utan att förlora formatering? Kanske behöver du snabbt en TSV (tab‑separerade värden) för en datapipeline, eller så matar du ett äldre system som bara läser `.txt`. Oavsett är du inte ensam – utvecklare stöter ständigt på detta hinder när de ska föra ut data från kalkylblad.
@@ -223,8 +219,3 @@ Ge det ett försök, justera avgränsaren, och låt datan flöda dit du behöver
 <img src="export-excel.png" alt="exempel på hur man exporterar excel" style="max-width:100%; height:auto;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

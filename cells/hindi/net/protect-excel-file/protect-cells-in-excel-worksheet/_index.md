@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल वर्कशीट में कोशिकाओं को सुरक्षित करें
 
 ## परिचय
@@ -165,11 +159,3 @@ Aspose.Cells निःशुल्क परीक्षण प्रदान �
 
 ### मैं एक्सेल फ़ाइलों को किस फ़ाइल स्वरूप में सहेज सकता हूँ?
 Aspose.Cells XLSX, XLS, CSV, आदि सहित कई प्रारूपों का समर्थन करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

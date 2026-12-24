@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells .NET: Tải sổ làm việc không có dữ liệu biểu đồ
 
 Trong thế giới dữ liệu ngày nay, việc quản lý hiệu quả sổ làm việc Excel là rất quan trọng đối với các doanh nghiệp muốn hợp lý hóa quy trình xử lý dữ liệu của mình. Tuy nhiên, việc tải các tệp Excel lớn đôi khi có thể tốn nhiều tài nguyên và không cần thiết, đặc biệt là khi bạn không cần mọi thành phần của sổ làm việc, như biểu đồ. Hướng dẫn này sẽ hướng dẫn bạn cách tận dụng Aspose.Cells cho .NET để tải sổ làm việc Excel trong khi loại trừ dữ liệu biểu đồ—một tính năng giúp tăng cường đáng kể hiệu suất và hiệu quả.
@@ -165,11 +158,3 @@ Sẵn sàng thử chưa? Triển khai giải pháp này và xem nó tối ưu h�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Thực hiện các bước này để nâng cao khả năng xử lý dữ liệu của ứng dụng bằng Aspose.Cells cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트에서 OpenXml의 Sheet_SheetId 속성 활용
 
 ## 소개
@@ -97,12 +91,3 @@ Aspose.Cells는 Microsoft Excel을 설치하지 않고도 Excel 파일을 조작
 당신은에 대한 지원을 받을 수 있습니다 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells를 사용하여 Excel 파일을 처음부터 만들 수 있나요?
 물론입니다! Aspose.Cells를 사용하면 Excel 파일을 프로그래밍 방식으로 만들고, 수정하고, 변환할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

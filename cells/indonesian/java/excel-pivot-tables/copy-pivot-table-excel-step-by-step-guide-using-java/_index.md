@@ -51,10 +51,6 @@ title: Menyalin Tabel Pivot Excel – Panduan Langkah-demi-Langkah Menggunakan J
 url: /id/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salin Tabel Pivot Excel – Tutorial Java
 
 Pernah bertanya-tanya bagaimana cara **copy pivot table excel** file tanpa kehilangan koneksi data yang mendasarinya? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mencoba memindahkan tabel pivot dari satu workbook ke workbook lain, hanya untuk berakhir dengan rentang statis atau referensi yang rusak.  
@@ -267,8 +263,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Memperbarui Sumber Tabel Pivot Excel dengan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Otomatisasi Penataan dan Penyimpanan Tabel Pivot Excel dengan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
 - [Manipulasi Tabel Pivot Excel dengan Aspose.Cells Java: Panduan Komprehensif](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

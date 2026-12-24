@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Effektiv laddning och åtkomst av pivottabeller i Excel
 
 ## Introduktion
@@ -199,11 +192,3 @@ A1: För stora filer, överväg att optimera minnesanvändningen genom att endas
 
 **F2: Kan jag använda Aspose.Cells för Java med molntjänster?**
 A2: Ja, Aspose.Cells kan integreras i applikationer som finns på olika molnplattformar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

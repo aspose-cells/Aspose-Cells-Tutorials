@@ -36,10 +36,6 @@ title: πώς να διαγράψετε γραμμές στο Excel με C# – 
 url: /el/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να διαγράψετε γραμμές στο Excel με C# – protect table header
 
 Αν χρειάζεστε να μάθετε **πώς να διαγράψετε γραμμές** σε ένα φύλλο εργασίας του Excel χρησιμοποιώντας C#, αυτός ο οδηγός σας δείχνει μια ασφαλή προσέγγιση που προστατεύει την κεφαλίδα του πίνακα. Θα δείτε επίσης πώς να **read excel file c#** χωρίς να συμπεριλάβετε την κεφαλίδα στο σύνολο δεδομένων σας, παρακάμπτοντας αποτελεσματικά τις **skip header rows** κατά την επεξεργασία του φύλλου.
@@ -181,8 +177,6 @@ class ExcelRowDeletion
 
 ## Πλήρες, εκτελέσιμο παράδειγμα
 
-
-
 ## Τι Θα Μάθετε Στη Σειρά
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -190,8 +184,3 @@ class ExcelRowDeletion
 - [Πώς να Εισάγετε και να Διαγράψετε Γραμμές στο Excel με Aspose.Cells για .NET: Ένας Πλήρης Οδηγός](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Πώς να Προστατέψετε Γραμμές στο Excel Χρησιμοποιώντας Aspose.Cells για .NET: Ένας Πλήρης Οδηγός](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
 - [Πώς να Διαγράψετε Κενές Γραμμές στο Excel Χρησιμοποιώντας Aspose.Cells .NET για Καθαρισμό Δεδομένων](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Pivot Table trong Java với Aspose.Cells
 
 ## Giới thiệu
@@ -247,11 +240,3 @@ Bây giờ bạn đã nắm vững những điều cơ bản về thiết lập 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn toàn diện này, bạn sẽ có thể tận dụng tốt các tính năng mạnh mẽ của Aspose.Cells for Java trong các dự án dựa trên dữ liệu của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

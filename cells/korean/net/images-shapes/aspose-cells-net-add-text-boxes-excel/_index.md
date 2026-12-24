@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel에 텍스트 상자를 추가하고 액세스하는 방법
 
 ## 소개
@@ -193,11 +186,3 @@ Aspose.Cells를 사용하여 Excel 통합 문서를 만들고 텍스트 상자�
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 포괄적인 가이드를 통해 Aspose.Cells for .NET을 사용하여 Excel 통합 문서에 텍스트 상자를 추가하고 관리할 수 있는 완벽한 준비를 갖추게 되었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

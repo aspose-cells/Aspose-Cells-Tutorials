@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Pivot Tables in Java with Aspose.Cells
 **Create and Modify Pivot Tables Using Aspose.Cells for Java**
 
@@ -177,11 +170,3 @@ Explore other features of Aspose.Cells like chart creation, formula calculations
 - **Download:** [Aspose Cells Releases](https://releases.aspose.com/cells/java/)
 - **Purchase & Trial:** [Aspose Purchase & Free Trial](https://purchase.aspose.com/buy)
 - **Temporary License:** [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

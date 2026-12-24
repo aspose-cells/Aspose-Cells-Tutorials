@@ -65,12 +65,6 @@ url: /es/java/advanced-excel-charts/data-labeling/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PDF a partir de un libro de Excel y agregar etiquetas con Aspose.Cells para Java
 
 En este tutorial aprenderá **cómo crear PDF a partir de archivos Excel** de forma programática usando Aspose.Cells para Java. Recorreremos la creación de un nuevo libro de Excel, la adición de una fila de encabezado, el etiquetado de columnas, la inserción de imágenes y, finalmente, la exportación de la hoja a un documento PDF. Un etiquetado adecuado convierte números crudos en información significativa, facilitando la lectura, el análisis y el intercambio de sus hojas de cálculo con las partes interesadas.
@@ -250,11 +244,3 @@ Ahora tiene una guía completa, de extremo a extremo, para **crear PDF a partir 
 - [Crear y acceder a hojas de Excel, agregar marcadores PDF usando Aspose.Cells para Java](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Cómo crear y guardar un libro de Excel como SVG usando Aspose.Cells para Java](/cells/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Guardar archivo Excel Java con Aspose.Cells – Dominando la automatización de libros de trabajo](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

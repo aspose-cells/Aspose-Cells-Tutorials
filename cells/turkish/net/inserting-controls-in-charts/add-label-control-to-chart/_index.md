@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiğe Etiket Denetimi Ekle
 
 ## giriiş
@@ -167,11 +161,3 @@ Yerleşim türünü sabit olarak ayarlarsanız, grafik verileriyle birlikte hare
 
 ### Aspose.Cells hakkında daha detaylı dokümanları nerede bulabilirim?
 Şuna bir göz atın: [belgeleme](https://reference.aspose.com/cells/net/) kapsamlı kılavuzlar ve API referansları için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

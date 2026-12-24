@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как эффективно загружать файлы Excel с помощью Aspose.Cells в .NET
 
 Файлы Excel могут быть огромными, содержащими широкий спектр типов данных и параметров форматирования, что замедляет время загрузки. **Aspose.Cells для .NET**, вы можете преодолеть это, выборочно загружая только необходимые части вашего файла, такие как определенные листы или данные ячеек. Это руководство проведет вас через использование параметров LoadFilter для оптимизации обработки файлов Excel в приложениях .NET.
@@ -153,11 +146,3 @@ Aspose.Cells — это библиотека, которая позволяет 
 - **Лицензия на покупку**: Изучите варианты покупки на [Страница покупки Aspose](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия**: Попробуйте функции Aspose.Cells, используя бесплатную пробную версию по адресу [Релизы Aspose](https://releases.aspose.com/cells/net/).
 - **Поддерживать**: По любым вопросам посетите [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

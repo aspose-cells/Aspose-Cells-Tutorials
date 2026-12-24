@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells による .NET データ統合のマスター: スマート マーカーと XML 読み込みテクニック
 
 ## 導入
@@ -209,11 +202,3 @@ XML構造がデータセットで期待されるものと一致することを�
 - [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/net/)
 - [Aspose.Cells for .NET をダウンロード](https://releases.aspose.com/cells/net/)
 - [ライセンスオプションの購入](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

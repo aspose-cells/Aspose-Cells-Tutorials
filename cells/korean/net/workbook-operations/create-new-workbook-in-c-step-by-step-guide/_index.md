@@ -21,10 +21,6 @@ title: C#에서 새 워크북 만들기 – 단계별 가이드
 url: /ko/net/workbook-operations/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 새 워크북 만들기 – 단계별 가이드
 
 머리카락을 뽑지 않고 **C#에서 새 워크북 만들기**를 원하시나요? 이 튜토리얼에서는 **헤더 행 추가**부터 **오류 메시지 기록**까지 전체 과정을 단계별로 안내합니다. 보고 파이프라인을 자동화하든 일회성 작업을 위한 빠른 스프레드시트가 필요하든, 아래 단계들을 따라 하면 빠르게 목표를 달성할 수 있습니다.
@@ -189,8 +185,3 @@ Error deleting range: Cannot delete a range that consists solely of header rows.
 코드를 실행해 보고, 헤더 이름을 조정하거나 시트를 추가해 보세요—시나리오에 맞게 자유롭게 활용하십시오. 다음으로 셀 서식 지정, 수식 삽입, CSV로 내보내기 등을 탐색할 수 있습니다. 이러한 주제는 여기서 다룬 내용의 자연스러운 확장이므로, 자유롭게 깊이 파고들어 보세요.
 
 특정 라이브러리에 대한 질문이 있거나 .NET 6에 맞게 적용하는 데 도움이 필요하시면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

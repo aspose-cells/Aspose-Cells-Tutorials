@@ -71,10 +71,6 @@ title: Πώς να εξάγετε το Excel σε TXT με περιορισμέ�
 url: /el/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Excel σε TXT με περιορισμένο αριθμό σημαντικών ψηφίων χρησιμοποιώντας Java
 
 Αν χρειάζεστε **εξαγωγή Excel σε TXT** ενώ ελέγχετε τον αριθμό των σημαντικών ψηφίων, αυτός ο οδηγός παρέχει μια έτοιμη προς εκτέλεση λύση. Θα δείτε πώς να ορίσετε τα ψηφία, να μετατρέψετε το Excel σε κείμενο και να διατηρήσετε το αποτέλεσμα καθαρό με μια μόνο αλλαγή ρύθμισης.
@@ -282,8 +278,3 @@ public class SignificantDigitsDemo {
 - [Πώς να μετατρέψετε κείμενο σε αριθμούς στο Excel χρησιμοποιώντας το Aspose.Cells for Java](/cells/english/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
 - [Πώς να δημιουργήσετε και να εξάγετε Excel σε HTML χρησιμοποιώντας το Aspose.Cells Java | Οδηγός λειτουργιών βιβλίου εργασίας](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Πώς να εξάγετε προσαρμοσμένες ιδιότητες Excel σε PDF χρησιμοποιώντας το Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

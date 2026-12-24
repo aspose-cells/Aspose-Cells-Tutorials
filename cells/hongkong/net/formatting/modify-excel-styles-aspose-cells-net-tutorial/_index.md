@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 以程式設計方式修改 Excel 樣式 - C# 教學課程
 
 ## 介紹
@@ -172,11 +165,3 @@ Aspose.Cells 支援多個 .NET Framework 版本以及 .NET Core 和 .NET 5/6+。
 - **免費試用：** [試用免費版本](https://releases.aspose.com/cells/net/)
 - **臨時執照：** [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

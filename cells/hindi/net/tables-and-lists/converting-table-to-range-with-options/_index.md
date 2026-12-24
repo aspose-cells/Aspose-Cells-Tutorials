@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # विकल्पों के साथ तालिका को श्रेणी में बदलें
 
 ## परिचय
@@ -86,11 +80,3 @@ Aspose.Cells एक शक्तिशाली लाइब्रेरी ह�
 बिल्कुल! समृद्ध दस्तावेज़ीकरण और कई उदाहरणों के साथ, शुरुआती लोग जल्दी से लाइब्रेरी का उपयोग करने के आदी हो सकते हैं।
 ### मैं Aspose.Cells के लिए समर्थन कहां पा सकता हूं?
 आप ज्ञान का खजाना पा सकते हैं, प्रश्न पूछ सकते हैं, और समुदाय के साथ बातचीत कर सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

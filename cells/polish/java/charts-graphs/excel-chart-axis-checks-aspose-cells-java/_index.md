@@ -80,10 +80,6 @@ url: /pl/java/charts-graphs/excel-chart-axis-checks-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programowo sprawdź osie Excela przy użyciu Aspose.Cells dla Javy
 
 ### Wprowadzenie
@@ -269,12 +265,3 @@ A: Użyj `WorkbookSettings`, aby włączyć ładowanie zoptymalizowane pod kąte
 - [Jak zmienić etykiety danych wykresu i modyfikować wykresy Excel przy użyciu Aspose.Cells for Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Tworzenie skoroszytu Excel w Javie z Aspose.Cells – tworzenie skoroszytu i dostosowywanie wykresów](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Analiza wykresów Excel przy użyciu Aspose.Cells Java](/cells/java/charts-graphs/excel-chart-analysis-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

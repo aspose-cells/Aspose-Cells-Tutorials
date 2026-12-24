@@ -52,10 +52,6 @@ title: Guardar libro de trabajo poblado programáticamente con Aspose.Cells
 url: /es/net/templates-reporting/save-populated-workbook-programmatically-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # guardar libro de trabajo poblado programáticamente – Guía completa de C#
 
 ¿Alguna vez te has preguntado cómo **guardar libro de trabajo poblado programáticamente** sin abrir Excel manualmente? No eres el único—muchos desarrolladores necesitan una forma fiable de **generar informes de Excel a partir de una plantilla** para facturas, paneles de control o registros de auditoría.  
@@ -271,8 +267,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo crear y guardar un libro de Excel como ODS usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Crear y guardar libro de Excel como PDF en ASP.NET usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Guardar libro de Excel como PDF con fuentes personalizadas usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

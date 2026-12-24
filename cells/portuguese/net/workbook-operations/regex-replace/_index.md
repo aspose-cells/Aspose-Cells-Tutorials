@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Substituição de Regex na pasta de trabalho usando Aspose.Cells
 
 ## Introdução
@@ -136,11 +130,3 @@ O Aspose.Cells foi criado para .NET; no entanto, você pode executar aplicativos
 
 ### Onde posso encontrar suporte para o Aspose.Cells?
 Você pode obter suporte visitando o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para assistência e perguntas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

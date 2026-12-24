@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαγραφή φύλλου εργασίας Excel με ευρετήριο - Εκμάθηση C#
 
 ## Εισαγωγή
@@ -135,11 +129,3 @@ fstream.Close();
 
 ### Πού μπορώ να βρω πιο λεπτομερή τεκμηρίωση για το Aspose.Cells;
 Μπορείτε να ελέγξετε την τεκμηρίωση [εδώ](https://reference.aspose.com/cells/net/) για ολοκληρωμένους οδηγούς και πρόσθετες λειτουργίες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

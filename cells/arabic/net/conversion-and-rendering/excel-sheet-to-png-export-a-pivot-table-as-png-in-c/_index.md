@@ -22,10 +22,6 @@ title: تحويل ورقة إكسل إلى PNG – تصدير جدول محور�
 url: /ar/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel sheet to png – تصدير جدول محوري كصورة PNG في C#
 
 هل احتجت يوماً إلى تحويل **excel sheet to png** لكن لم تكن متأكدًا من كيفية التقاط الجدول المحوري فقط؟ لست وحدك. في العديد من خطوط التقارير يكون تصور الجدول المحوري هو النجم، وتصديره كصورة PNG يتيح لك تضمينه في رسائل البريد الإلكتروني، لوحات التحكم، أو الوثائق دون الحاجة لسحب كامل المصنف.
@@ -218,8 +214,3 @@ namespace PivotToPngDemo
 هل لديك تعديل ترغب في مشاركته؟ اترك تعليقًا، أو تابع الدرس التالي حيث سنستكشف **export worksheet to image** لالتقاط صور كاملة للورقة، بما في ذلك المخططات والتنسيق الشرطي. برمجة سعيدة!  
 
 <img src="pivot.png" alt="مثال على تحويل excel sheet to png لتصدير جدول محوري">
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

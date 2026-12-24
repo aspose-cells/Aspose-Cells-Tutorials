@@ -23,10 +23,6 @@ title: Create Excel Workbook C# – Lambda, SEQUENCE & EXPAND Guide
 url: /net/formulas-functions/create-excel-workbook-c-lambda-sequence-expand-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook C# – Lambda, SEQUENCE & EXPAND Guide
 
 Ever needed to **create Excel workbook C#** for an automated report, but weren’t sure which API calls to use? You’re not alone—many developers hit the same wall when they first dive into programmatic Excel generation. In this guide you’ll see a complete, runnable example that covers everything from the new **SEQUENCE function Excel** to the powerful **LAMBDA function Excel**, and even how to **expand array Excel** results.  
@@ -205,8 +201,3 @@ And when you open *NewFunctions.xlsx* you’ll see the same numbers laid out in 
 
 - **Saving to a stream instead of a file?**  
   `work
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

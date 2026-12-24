@@ -52,10 +52,6 @@ title: Hur du parsar datum i Excel med C# – Komplett guide
 url: /sv/net/excel-custom-number-date-formatting/how-to-parse-date-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man parsar datum i Excel med C# – Komplett guide
 
 Har du någonsin undrat **hur man parsar datum** som lagras i ett Excel‑blad utan att manuellt trixa med strängkonverteringar? Du är inte ensam. Oavsett om du hämtar japanska räkenskapsdatum, europeiska månad‑dag‑kombinationer eller någon annan lokalanpassad sträng, kan det kännas som att jaga ett rörligt mål att få ett pålitligt `DateTime` i C#.
@@ -247,8 +243,3 @@ Har du ett knasigt datumformat du inte kan knäcka? Lämna en kommentar så fels
 - [Excel Custom Number and Date Formatting](/cells/english/net/excel-custom-number-date-formatting/)
 - [Mastering Data Presentation in Excel: Number and Custom Date Formatting with Aspose.Cells for Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Excel Custom Number Date Formatting](/cells/german/net/excel-custom-number-date-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

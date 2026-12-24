@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie programmgesteuert eine neue Pivot-Tabelle in .NET
 
 ## Einführung
@@ -137,11 +131,3 @@ Sie können die [Dokumentation](https://reference.aspose.com/cells/net/) für um
 
 ### Wie erhalte ich Support für Aspose.Cells?
 Unterstützung erhalten Sie durch die [Aspose-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

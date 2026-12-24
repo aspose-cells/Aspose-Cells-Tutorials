@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare il gestore eventi DrawObject personalizzato in Aspose.Cells .NET
 
 Migliora il rendering dei tuoi documenti Excel implementando un gestore eventi DrawObject personalizzato in Aspose.Cells per .NET. Questo tutorial ti guiderà nella creazione di un gestore personalizzato per elaborare e personalizzare le operazioni di disegno, concentrandoti su celle e immagini.
@@ -170,11 +163,3 @@ A: Modificare il `Draw` metodo per scrivere informazioni su un file o un altro m
 - [Ottieni una prova gratuita](https://releases.aspose.com/cells/net/)
 - [Domanda di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

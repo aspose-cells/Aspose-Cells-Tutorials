@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Implement Sorting by Cell Color Using Aspose.Cells for .NET
 
 ## Introduction
@@ -170,11 +163,3 @@ Ready to try it out? Implement this solution in your projects today!
 - **Temporary License:** Secure a temporary license for extended testing and development.
 
 By utilizing these resources, you'll have everything you need to get started with Aspose.Cells for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

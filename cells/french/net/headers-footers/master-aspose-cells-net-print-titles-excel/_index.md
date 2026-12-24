@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells .NET : automatiser les titres d'impression dans les feuilles de calcul Excel
 
 ## Introduction
@@ -168,12 +161,3 @@ Vous maîtrisez désormais la définition des titres d'impression dans les feuil
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Maintenant que vous maîtrisez ces connaissances, pourquoi ne pas implémenter cette fonctionnalité et découvrir comment elle peut transformer la gestion de vos documents Excel ? Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Come scrivere un modello con marcatori intelligenti – Guida passo passo
 url: /it/net/smart-markers-dynamic-data/how-to-write-template-with-smart-markers-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come scrivere un modello con Smart Markers – Tutorial completo  
 
 Ti sei mai chiesto **come scrivere un modello** che si espande automaticamente in base ai tuoi dati? Non sei solo—molti sviluppatori si trovano in difficoltà quando hanno bisogno di un report Excel dinamico ma non sanno quale funzionalità dell'API utilizzare. La buona notizia? Con Aspose.Cells Smart Markers puoi creare un modello in una singola cella, collegare dati gerarchici e far sì che la libreria ripeta le righe per te. In questa guida tratteremo anche **come ripetere le righe**, **come collegare i dati**, e persino **come generare report** senza dover iterare manualmente i fogli di lavoro.
@@ -288,8 +284,3 @@ Abbiamo risposto a **come scrivere un modello** usando Aspose.Cells Smart Mark
 Sentiti libero di sperimentare—cambia la fonte dei dati, aggiungi più livelli nidificati o combina con formule. La flessibilità di Smart Markers significa che trascorri meno tempo a scrivere cicli e più tempo a fornire valore.
 
 *Buon coding! Se hai incontrato problemi, lascia un commento qui sotto o contattami su Stack Overflow con il tag `aspose-cells`. Continuiamo la conversazione.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

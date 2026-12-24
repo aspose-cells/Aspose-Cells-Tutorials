@@ -35,10 +35,6 @@ title: Cách xóa các hàng trong bảng Excel và đổi tên nó trong C#
 url: /vi/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xóa các hàng khỏi bảng Excel và đổi tên bảng trong C#
 
 Nếu bạn cần **xóa các hàng khỏi một bảng Excel** khi làm việc với C#, hướng dẫn này sẽ chỉ ra các bước chính xác cần thực hiện. Bạn sẽ thấy cách **tải một workbook Excel trong C#**, loại bỏ các hàng cụ thể khỏi bảng, và sau đó **cập nhật tên bảng Excel** để tệp vẫn nhất quán.
@@ -246,14 +242,8 @@ Tiếp theo, khám phá các chủ đề liên quan như **cập nhật giá tr�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Create Excel Table in C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
 - [Get First Table from Excel Workbook in C# – Complete Guide](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

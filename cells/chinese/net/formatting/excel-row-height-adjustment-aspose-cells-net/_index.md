@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 调整 Excel 行高
 
 在 Excel 中清晰地呈现信息对于有效的数据管理至关重要。对于使用 .NET 的开发人员来说，通过编程方式调整 Excel 行高可以提高可读性和格式一致性。本指南提供了使用 Aspose.Cells for .NET 高效设置 Excel 行高的分步教程。
@@ -162,12 +155,3 @@ A5：是的，它与 ASP.NET 应用程序完全兼容，并且可以用于服务
 - **免费试用**： [开始使用 Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **临时执照**： [在此请求](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

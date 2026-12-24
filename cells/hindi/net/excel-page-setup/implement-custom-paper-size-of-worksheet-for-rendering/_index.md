@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # रेंडरिंग के लिए वर्कशीट का कस्टम पेपर आकार लागू करें
 
 ## परिचय
@@ -145,11 +139,3 @@ Aspose.Cells का उपयोग करके अपने Excel वर्क
 
 ### क्या मैं Aspose.Cells के साथ वर्कशीट के अन्य पहलुओं को अनुकूलित कर सकता हूं?
 बिल्कुल! Aspose.Cells वर्कशीट को अनुकूलित करने के लिए सुविधाओं का एक मजबूत सेट प्रदान करता है, जिसमें शैलियाँ, सूत्र और बहुत कुछ शामिल है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

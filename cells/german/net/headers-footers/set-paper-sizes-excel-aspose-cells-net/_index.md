@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So legen Sie Papiergrößen in Excel mit Aspose.Cells .NET fest und passen sie an
 
 In der heutigen digitalen Welt ist die Anpassung von Drucklayouts für professionelle Dokumente wie Berichte, Rechnungen oder datenintensive Präsentationen unerlässlich. Dieses Tutorial zeigt Ihnen, wie Sie Papierformate in Excel mit Aspose.Cells für .NET – einer leistungsstarken Bibliothek zur Tabellenkalkulationsverwaltung – festlegen und anpassen.
@@ -202,11 +195,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie mithilfe der Aspose.Cells für .NE
 - **Kostenlose Testversion**: [Versuchen Sie Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz**: [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose Community-Unterstützung](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

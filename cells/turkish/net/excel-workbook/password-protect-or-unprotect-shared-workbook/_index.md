@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paylaşılan Çalışma Kitabını Parolayla Koru veya Korumasını Kaldır
 
 ## giriiş
@@ -126,11 +120,3 @@ Aspose.Cells öncelikle .NET'i destekler, ancak Java ve diğer diller için de k
 
 ### Aspose.Cells için desteği nasıl alabilirim?
 Destek forumları aracılığıyla yardım alabilirsiniz: [Aspose Desteği](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

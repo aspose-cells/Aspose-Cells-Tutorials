@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเปิดไฟล์ Excel ที่เข้ารหัส
 
 ## การแนะนำ
@@ -87,11 +81,3 @@ Aspose.Cells รองรับรูปแบบต่างๆ รวมถึ
 ใช่ Aspose.Cells เข้ากันได้กับ .NET Core และ .NET Framework
 ### ฉันจะได้รับการสนับสนุนได้ที่ไหนหากประสบปัญหา?
 คุณสามารถขอความช่วยเหลือได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)ที่ซึ่งทั้งผู้ใช้และนักพัฒนาสามารถหารือเกี่ยวกับปัญหาต่างๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

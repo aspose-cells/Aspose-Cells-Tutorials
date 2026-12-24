@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกภาพด้วย Image Markers ใน Aspose.Cells
 
 ## การแนะนำ
@@ -120,12 +114,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังส�
 ใช่ สำหรับการใช้งานด้านการผลิต คุณจะต้องมีใบอนุญาต คุณสามารถขอใบอนุญาตชั่วคราวได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
 ### ฉันจะได้รับการสนับสนุนด้านเทคนิคสำหรับ Aspose.Cells ได้อย่างไร
 สำหรับการสอบถามข้อมูลทางเทคนิค คุณสามารถเยี่ยมชมได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

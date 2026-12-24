@@ -23,10 +23,6 @@ title: Excel exportálása DataTable-be C#-ban – Lépésről lépésre útmuta
 url: /hu/net/excel-data-import-export/export-excel-to-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel exportálása DataTable-be C#‑ban – Lépésről‑lépésre útmutató
 
 Valaha is szükséged volt **export Excel to DataTable**-re, de nem tudtad, melyik beállítást kell módosítani? Nem vagy egyedül – sok fejlesztő ugyanabba a helyzetbe ütközik, amikor először próbálja a táblázat adatokat egy `DataTable`‑be betölteni.  
@@ -252,8 +248,3 @@ You now have a **complete, self‑contained solution for exporting Excel to Data
 Feel free to experiment—maybe try exporting a larger sheet, or combine this with **how to export excel to datatable** from a network share. The pattern stays the same, and the code is ready for production.
 
 ![Diagram of Excel → DataTable conversion flow – export excel to datatable](https://example.com/placeholder.png "export excel to datatable diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

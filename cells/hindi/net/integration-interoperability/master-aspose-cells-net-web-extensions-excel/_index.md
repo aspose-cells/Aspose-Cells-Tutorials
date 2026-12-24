@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel वेब एक्सटेंशन के लिए Aspose.Cells .NET में महारत हासिल करना
 
 ## परिचय
@@ -179,11 +172,3 @@ Aspose.Cells की क्षमताओं को और अधिक जा�
 - **मुफ्त परीक्षण**: यहां निःशुल्क परीक्षण के साथ शुरुआत करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/cells/net/).
 - **अस्थायी लाइसेंस**: अस्थायी लाइसेंस का अनुरोध करें [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: चर्चा में शामिल हों और समर्थन प्राप्त करें [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

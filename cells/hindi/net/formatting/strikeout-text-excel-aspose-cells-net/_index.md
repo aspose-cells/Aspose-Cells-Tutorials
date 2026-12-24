@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # C# के साथ Aspose.Cells .NET का उपयोग करके Excel में स्ट्राइकआउट टेक्स्ट कैसे लागू करें
 
 ## परिचय
@@ -168,11 +161,3 @@ Aspose.Cells में बड़े डेटासेट के साथ क�
 - **मुफ्त परीक्षण**: Aspose.Cells को निःशुल्क परीक्षण के साथ आज़माएँ [यहाँ](https://releases.aspose.com/cells/net/).
 - **अस्थायी लाइसेंस**: के माध्यम से अस्थायी लाइसेंस के लिए आवेदन करें [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/).
 - **सहायता**किसी भी प्रश्न के लिए, यहां जाएं [सहयता मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

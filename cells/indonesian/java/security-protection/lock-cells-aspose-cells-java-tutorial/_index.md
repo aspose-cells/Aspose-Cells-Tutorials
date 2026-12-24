@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengunci Sel di Excel Menggunakan Aspose.Cells untuk Java
 Manfaatkan potensi manajemen data yang aman dengan mempelajari cara mengunci sel dalam buku kerja Excel menggunakan Aspose.Cells untuk Java. Panduan komprehensif ini mencakup semuanya, mulai dari menyiapkan lingkungan hingga menerapkan perlindungan sel.
 
@@ -161,12 +154,3 @@ A5: Manfaatkan fitur streaming dan proses data dalam potongan-potongan untuk men
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Ambil langkah berikutnya dalam perjalanan pengelolaan data Anda dengan Aspose.Cells untuk Java dan mulailah menerapkan fitur-fitur hebat ini hari ini!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

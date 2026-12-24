@@ -7,12 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การดำเนินงาน XPS และ PDF
 
 ## การแนะนำ
@@ -60,11 +54,3 @@
 เรียนรู้วิธีแปลงไฟล์ Excel เป็น XPS ด้วย C# อย่างละเอียดตามขั้นตอนครบถ้วน พร้อมตัวอย่างโค้ดที่ใช้งานได้จริง
 ### [วิธีเปิดใช้งานฟอนต์เมื่อแปลง Excel เป็น XPS – คู่มือฉบับสมบูรณ์](./how-to-enable-fonts-when-converting-excel-to-xps-complete-gu/)
 เรียนรู้วิธีเปิดใช้งานฟอนต์เพื่อให้การแปลงไฟล์ Excel เป็น XPS มีความสมบูรณ์และแสดงผลถูกต้อง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

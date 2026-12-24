@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie manipulacji skoroszytami i arkuszami kalkulacyjnymi za pomocą Aspose.Cells dla .NET
 
 Efektywnie obsługuj skoroszyty programu Excel w aplikacjach .NET, korzystając z potężnej biblioteki Aspose.Cells. Ten kompleksowy przewodnik przeprowadzi Cię przez proces tworzenia nowych skoroszytów, uzyskiwania dostępu do arkuszy, zarządzania zakresami komórek, wstawiania wartości, stosowania zawijania tekstu, automatycznego dopasowywania wierszy i zapisywania skoroszytów.
@@ -192,11 +185,3 @@ Aspose.Cells obsługuje różne formaty arkuszy kalkulacyjnych, takie jak CSV, O
 - **Bezpłatna wersja próbna:** [Uzyskaj bezpłatną wersję próbną](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa:** [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Forum społeczności Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как оптимизировать повторное использование стилей в файлах Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -168,11 +161,3 @@ workbook.Save(dataDir + "StyledWorkbook.xlsx");
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Реализация повторного использования стилей с помощью Aspose.Cells для .NET может значительно упростить управление файлами Excel, упростив поддержание согласованности и производительности. Удачного стиля!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление строками и столбцами
 
 ## Введение
@@ -93,14 +89,8 @@
 ### [Как вставить строки в GridJs – эффективно добавить несколько строк в сетку](./how-to-insert-rows-in-gridjs-add-multiple-rows-grid-efficien/)
 Пошаговое руководство по вставке нескольких строк в GridJs для эффективного управления данными.
 
-
-
-
 ### [Создать книгу Excel C# и транспонировать столбец в строку](./create-excel-workbook-c-and-transpose-column-to-row/)
 Узнайте, как создать рабочую книгу Excel в C# и преобразовать данные из столбца в строку с помощью Aspose.Cells.
-
-
-
 
 ### [Загрузка Excel-файла C# – Как удалить строки и удалить конкретные строки](./load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
 Пошаговое руководство по загрузке Excel-файла в C# и удалению отдельных или выбранных строк.
@@ -124,10 +114,3 @@
 Подробное руководство по удалению строк из таблицы Excel с помощью Aspose.Cells для .NET на C#.
 ### [Как использовать WRAPCOLS для разделения строки на столбцы в C#](./how-to-use-wrapcols-to-split-a-row-into-columns-in-c/)
 Узнайте, как с помощью свойства WRAPCOLS разбить одну строку на несколько столбцов в Excel, используя C# и Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

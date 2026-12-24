@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξαγωγή αντικειμένων OLE από το Excel με Aspose.Cells σε Java
 
 ### Εισαγωγή
@@ -214,12 +207,3 @@ A5: Επισκεφθείτε το [Τεκμηρίωση Aspose.Cells](https://re
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ακολουθώντας αυτόν τον οδηγό, είστε πλήρως εξοπλισμένοι για να αξιοποιήσετε τη δύναμη του Aspose.Cells Java για την εξαγωγή αντικειμένων OLE και τη βελτίωση των ροών εργασίας επεξεργασίας δεδομένων. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

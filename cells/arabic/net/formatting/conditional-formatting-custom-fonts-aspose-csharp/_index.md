@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التنسيق الشرطي باستخدام أنماط الخطوط المخصصة باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -182,12 +175,3 @@ license.SetLicense("Path to your license file");
 - **نسخة تجريبية مجانية:** [جرب Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة:** [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

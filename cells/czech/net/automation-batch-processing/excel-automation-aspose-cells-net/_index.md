@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizace Excelu s Aspose.Cells .NET: Vytvoření sešitu a nastavení externích odkazů
 
 ## Zavedení
@@ -232,12 +225,3 @@ Ujistěte se, že všechny cesty a názvy listů jsou správné, a dvakrát zkon
 Prozkoumejte tyto zdroje a prohloubete si znalosti o možnostech Aspose.Cells. Pro další pomoc se připojte k [Fórum Aspose](https://forum.aspose.com/c/cells/9) a spojte se s ostatními uživateli a odborníky.
 
 S tímto komplexním průvodcem jste dobře vybaveni k využití Aspose.Cells pro .NET ve vašich projektech automatizace Excelu!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassa kolumner och rader automatiskt när du laddar HTML i arbetsboken
 
 ## Introduktion
@@ -88,11 +82,3 @@ Du kan tillämpa stilar med hjälp av Aspose.Cells omfattande stilalternativ eft
 Ja, Aspose.Cells för .NET stöder .NET Framework 4.0 och senare.
 ### Kan jag ladda andra typer av innehåll än HTML till Excel med hjälp av Aspose.Cells?
 Ja, Aspose.Cells stöder laddning av olika format som CSV, JSON och XML till Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

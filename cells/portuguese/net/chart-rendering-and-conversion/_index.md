@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderização e conversão de gráficos
 
 ## Introdução
@@ -54,11 +48,3 @@ Aprenda a exportar gráficos do Excel como imagens PNG usando C# com Aspose.Cell
 Aprenda a exportar gráficos do Excel para PowerPoint usando C# com o Aspose.Cells em um guia passo a passo.
 ### [Como exportar gráficos do Excel para PowerPoint usando C#](./how-to-export-excel-charts-to-powerpoint-using-c/)
 Aprenda a exportar gráficos do Excel para PowerPoint usando C# com Aspose.Cells em um guia passo a passo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Créer un nouveau classeur en C# – Ajouter une formule et enregistrer l
 url: /fr/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un nouveau classeur en C# – Ajouter une formule et enregistrer le fichier Excel
 
 Vous vous êtes déjà demandé comment **créer de nouveaux classeurs** depuis le code sans jamais ouvrir Excel ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu'ils doivent générer une feuille de calcul à la volée—peut‑être pour un rapport, une exportation ou un simple dump de données.  
@@ -232,8 +228,3 @@ Vous savez maintenant comment **créer un nouveau classeur**, **ajouter une form
 Et ensuite ? Essayez de remplacer le tableau constant par une référence de plage, expérimentez avec différentes dimensions d’`EXPAND`, ou enchaînez plusieurs formules entre feuilles. Le même schéma fonctionne pour les graphiques, le style et même les tableaux croisés dynamiques—continuez donc à explorer.
 
 Si vous avez rencontré des difficultés, laissez un commentaire ci‑dessous. Bon codage, et profitez de la puissance d’Excel programmatique !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak Basit Sayfanın Korumasını Kaldırın
 
 ## giriiş
@@ -75,12 +69,3 @@ Aspose.Cells ücretsiz deneme sunuyor, ancak deneme süresinden sonra kullanmaya
 Evet, Aspose.Cells XLS, XLSX ve daha fazlası dahil olmak üzere çok çeşitli Excel formatlarını destekler. 
 ### Aspose.Cells için desteği nereden alabilirim?
 Destek için buraya tıklayabilirsiniz. [Aspose forumu](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

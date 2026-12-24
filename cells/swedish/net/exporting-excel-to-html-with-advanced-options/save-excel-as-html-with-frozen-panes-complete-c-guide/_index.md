@@ -22,10 +22,6 @@ title: Spara Excel som HTML med frysta rutor – Komplett C#-guide
 url: /sv/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara Excel som HTML – Komplett C#-guide
 
 Har du någonsin behövt **spara Excel som HTML** men oroat dig för att de frysta raderna eller kolumnerna skulle försvinna? Du är inte ensam. I den här guiden går vi igenom **hur man exporterar Excel HTML** samtidigt som vi bevarar de praktiska frysta panelerna, med det populära Aspose.Cells‑biblioteket för .NET.
@@ -244,8 +240,3 @@ class FullExportDemo
 ```
 
 Kör programmet (`dotnet run`) så får du
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

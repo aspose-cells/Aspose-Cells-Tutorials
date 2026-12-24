@@ -21,10 +21,6 @@ title: كيفية تحميل ماركداون إلى جدول بيانات – �
 url: /ar/net/data-loading-and-parsing/how-to-load-markdown-into-a-spreadsheet-decode-base64-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل Markdown إلى جدول بيانات – فك تشفير صور Base64
 
 **كيفية تحميل markdown إلى جدول بيانات** هي عقبة شائعة عندما تحتاج إلى تحويل الوثائق إلى بيانات يمكن تحليلها، تصفيتها، أو مشاركتها مع أصحاب المصلحة غير التقنيين. إذا كان markdown الخاص بك يحتوي على صور مدمجة مخزنة كسلاسل Base64، فستحتاج إلى فك تشفير صور base64 أثناء الاستيراد حتى يظهر المصنف الصور الفعلية بدلاً من النص المشوش.
@@ -181,8 +177,3 @@ foreach (Picture pic in workbook.Worksheets[0].Pictures)
 هل أنت مستعد للخطوة التالية؟ جرّب إضافة تنسيق مخصص إلى أوراق العمل المُولدة، جرب مستويات عناوين مختلفة، أو استكشف تصدير المصنف إلى CSV لتدفقات البيانات اللاحقة. المفاهيم التي إتقنتها الآن—تحميل markdown، معالجة صور Base64، وعد أوراق العمل—هي لبنات بناء للعديد من سيناريوهات الأتمتة.
 
 برمجة سعيدة، ولا تتردد في ترك تعليق إذا واجهت أي صعوبة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

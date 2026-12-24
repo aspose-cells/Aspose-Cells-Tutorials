@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Автоматизация промежуточных итогов Excel с помощью Aspose.Cells в .NET
 
 ## Введение
@@ -172,11 +165,3 @@ workbook.Save(outputDir + "output.out.xls");
 - **Форум поддержки**: [Поддержка Aspose](https://forum.aspose.com/c/cells/9) 
 
 Изучая эти ресурсы, вы сможете углубить свои знания и расширить функциональные возможности Aspose.Cells для удовлетворения еще более сложных потребностей в обработке данных.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके शीट को अनप्रोटेक्ट करें
 
 ## परिचय
@@ -96,12 +90,3 @@ Aspose.Cells में बिल्ट-इन पासवर्ड रिकव
 यदि पासवर्ड गलत है, तो एक अपवाद फेंका जाता है, जो अनधिकृत पहुँच को रोकता है। सुनिश्चित करें कि प्रदान किया गया पासवर्ड शीट की सुरक्षा के लिए उपयोग किए गए पासवर्ड से मेल खाता है।
 ### क्या Aspose.Cells विभिन्न Excel फ़ाइल स्वरूपों के साथ संगत है?  
 हां, Aspose.Cells XLSX, XLS और XLSM सहित विभिन्न एक्सेल प्रारूपों का समर्थन करता है, जिससे आपको विभिन्न फ़ाइल प्रकारों के साथ काम करने में लचीलापन मिलता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

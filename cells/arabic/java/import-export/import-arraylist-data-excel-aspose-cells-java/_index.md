@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استيراد البيانات من ArrayList إلى Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -175,11 +168,3 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/IFromArrayList_out.xls");
 - **رخصة مؤقتة:** التقدم بطلب للحصول على تقييم موسع من خلال [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 
 سيساعدك هذا الدليل على استخدام Aspose.Cells لجافا بفعالية في مشاريعك، مما يُحسّن معالجة البيانات والإنتاجية. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

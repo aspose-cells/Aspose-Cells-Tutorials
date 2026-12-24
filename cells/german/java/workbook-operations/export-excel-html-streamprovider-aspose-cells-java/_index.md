@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exportieren von Excel-Dateien nach HTML mit IStreamProvider und Aspose.Cells für Java: Ein umfassender Leitfaden
 
 ## Einführung
@@ -201,11 +194,3 @@ Um die Funktionen von Aspose.Cells weiter zu erkunden, sollten Sie in erweiterte
 - [Kostenlose Testversion](https://releases.aspose.com/cells/java/)
 - [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

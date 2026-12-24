@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 인덱스로 Excel 셀에 액세스
 
 Aspose.Cells for .NET을 사용하여 행 및 열 인덱스를 통해 Excel 셀에 액세스하는 방법에 대한 포괄적인 가이드에 오신 것을 환영합니다. Excel 파일에서 데이터를 프로그래밍 방식으로 조작하거나 추출하려는 경우, 이 튜토리얼은 필요한 도구와 기술을 제공합니다.
@@ -131,11 +124,3 @@ A: 네, 사용할 수 있습니다. `worksheet.Cells["A1"]` 셀의 주소(이름
 - **지원 포럼:** 문의사항은 다음 사이트를 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
 
 지금 Aspose.Cells for .NET을 사용하여 여정을 시작하고 애플리케이션에서 Excel 파일을 처리하는 방식을 혁신해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

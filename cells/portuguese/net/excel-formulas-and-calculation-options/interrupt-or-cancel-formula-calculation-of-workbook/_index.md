@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Interromper ou cancelar o cálculo da fórmula da pasta de trabalho
 
 ## Introdução
@@ -89,12 +83,3 @@ De jeito nenhum! O Aspose.Cells fornece excelente documentação e exemplos para
 Sim! Você pode aplicar diversas lógicas e cálculos com base nas necessidades do seu aplicativo, incluindo condições para interromper cálculos, conforme mostrado neste tutorial.
 ### Onde posso encontrar suporte para o Aspose.Cells?
 Você pode obter suporte através do fórum Aspose [aqui](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

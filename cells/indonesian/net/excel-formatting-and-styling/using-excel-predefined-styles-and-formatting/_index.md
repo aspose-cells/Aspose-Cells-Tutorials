@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggunakan Gaya dan Pemformatan Excel yang Telah Ditentukan Sebelumnya
 
 ## Bevezetés
@@ -106,11 +100,3 @@ Versi uji coba mungkin membatasi fitur tertentu, tetapi merupakan cara yang bagu
 Anda dapat mengatur jenis huruf, warna, batas, dan banyak lagi, yang memungkinkan kustomisasi ekstensif pada lembar kerja Anda.
 ### Di mana saya dapat menemukan dokumentasi yang lebih rinci?
 Periksa komprehensif [dokumentáció](https://reference.aspose.com/cells/net/) untuk contoh dan fitur lebih lanjut.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Título: Dominando el ancho de columnas en Excel con Aspose.Cells .NET
 
 ## Introducción
@@ -184,11 +177,3 @@ Siguiendo esta guía, ha aprendido a configurar el ancho de todas las columnas e
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 ¡Explore estos recursos para profundizar su comprensión y aprovechar al máximo Aspose.Cells para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

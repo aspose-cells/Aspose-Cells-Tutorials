@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells arbetsboksoperationer
 
 ## Introduktion
@@ -599,13 +593,3 @@ En kodhandledning för Aspose.Cells Net
 
 ### [Skapa ny arbetsbok i C# – Steg‑för‑steg‑guide](./create-new-workbook-in-c-step-by-step-guide/)
 Lär dig hur du programatiskt skapar en ny Excel-arbetsbok i C# med Aspose.Cells i en detaljerad steg‑för‑steg‑guide.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

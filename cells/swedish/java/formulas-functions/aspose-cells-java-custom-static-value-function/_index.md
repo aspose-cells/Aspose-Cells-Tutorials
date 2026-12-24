@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar en anpassad statisk värdefunktion i Aspose.Cells Java
 
 ## Introduktion
@@ -179,12 +172,3 @@ den här handledningen har vi utforskat hur man kan utöka `AbstractCalculationE
 ## FAQ-sektion
 1. **Vad är Aspose.Cells för Java?**
    - Ett bibliotek som låter utvecklare skapa, modifiera och konvertera Excel-filer programmatiskt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

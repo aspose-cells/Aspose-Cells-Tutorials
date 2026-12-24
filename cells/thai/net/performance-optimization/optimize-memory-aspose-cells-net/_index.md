@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เพิ่มประสิทธิภาพการใช้หน่วยความจำในสมุดงาน Excel .NET ด้วย Aspose.Cells
 
 ## การแนะนำ
@@ -160,11 +153,3 @@ Workbook wb = new Workbook();
 - **ทดลองใช้งานฟรี:** ดาวน์โหลดทดลองใช้งานฟรีได้จาก [การเปิดตัว Aspose](https://releases-aspose.com/cells/net/).
 - **ใบอนุญาตชั่วคราว:** การยื่นขอใบอนุญาตชั่วคราวผ่าน [การซื้อ Aspose](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน:** เข้าร่วมชุมชนและขอความช่วยเหลือได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

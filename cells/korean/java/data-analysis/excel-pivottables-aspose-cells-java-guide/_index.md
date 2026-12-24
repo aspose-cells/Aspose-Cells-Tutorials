@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java에서 Aspose.Cells를 활용한 Excel 피벗 테이블 마스터하기: 데이터 분석을 위한 종합 가이드
 
 ## 소개
@@ -188,11 +181,3 @@ A5: 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 커뮤�
 - **구입**: 모든 기능을 잠금 해제하기 위한 전체 라이센스를 얻으세요. [Aspose 구매 페이지](https://purchase.aspose.com/buy).
 - **무료 체험**: Aspose.Cells를 테스트해보세요 [무료 체험](https://releases.aspose.com/cells/java/).
 - **임시 면허**: 종합 테스트를 위한 임시 접근 보안 [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

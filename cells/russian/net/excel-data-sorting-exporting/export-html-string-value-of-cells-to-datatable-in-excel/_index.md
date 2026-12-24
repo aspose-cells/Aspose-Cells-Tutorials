@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт строковых значений ячеек HTML в DataTable в Excel
 
 ## Введение
@@ -142,11 +136,3 @@ Console.WriteLine(dt.Rows[2][1].ToString());
 
 ### Где я могу найти более подробную документацию по Aspose.Cells?  
 Вы можете найти подробную документацию [здесь](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

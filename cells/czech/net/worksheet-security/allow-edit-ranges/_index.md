@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Povolit uživatelům upravovat rozsahy v pracovním listu pomocí Aspose.Cells
 
 ## Zavedení
@@ -106,11 +100,3 @@ Rozhodně. Každý `ProtectedRange` může mít své vlastní jedinečné heslo,
 Pokud nedefinujete upravitelné rozsahy, celý list po nastavení ochrany nebude upravitelný.
 ### Je chráněný rozsah viditelný pro ostatní uživatele?
 Ne, ochrana je interní. Uživatelé budou vyzváni k zadání hesla pouze v případě, že se pokusí upravit chráněnou oblast.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

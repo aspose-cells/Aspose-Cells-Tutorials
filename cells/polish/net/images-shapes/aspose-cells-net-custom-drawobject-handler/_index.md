@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie obsługi niestandardowego obiektu DrawObject w Aspose.Cells .NET
 
 Ulepsz renderowanie dokumentu Excel, implementując niestandardowy program obsługi zdarzeń DrawObject w Aspose.Cells dla .NET. Ten samouczek przeprowadzi Cię przez proces tworzenia niestandardowego programu obsługi zdarzeń w celu przetwarzania i dostosowywania operacji rysowania, skupiając się na komórkach i obrazach.
@@ -170,11 +163,3 @@ A: Modyfikuj `Draw` metoda zapisu informacji do pliku lub innego mechanizmu reje
 - [Uzyskaj bezpłatną wersję próbną](https://releases.aspose.com/cells/net/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

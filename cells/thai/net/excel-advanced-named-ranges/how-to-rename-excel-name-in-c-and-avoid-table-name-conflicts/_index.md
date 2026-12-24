@@ -51,10 +51,6 @@ title: วิธีเปลี่ยนชื่อ Excel ใน C# และ�
 url: /th/net/excel-advanced-named-ranges/how-to-rename-excel-name-in-c-and-avoid-table-name-conflicts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปลี่ยนชื่อ Excel name ใน C# และหลีกเลี่ยงความขัดแย้งของชื่อตาราง
 
 หากคุณต้องการ **how to rename excel name** โดยไม่ทำให้เกิดข้อผิดพลาด คู่มือนี้จะแสดงขั้นตอนที่แน่นอน คุณจะได้เห็นว่าทำไมชื่อตารางจึงอาจขัดแย้งกับชื่อระดับ workbook และวิธีเปลี่ยนชื่ออย่างปลอดภัยเมื่อคุณ **create excel workbook c#** โปรแกรม
@@ -300,8 +296,3 @@ namespace ExcelRenameDemo
 - [กำหนดชื่อให้กับตาราง Excel และหลีกเลี่ยงความขัดแย้งของชื่อ](/cells/english/net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/)
 - [วิธีเปลี่ยนชื่อ Table ใน Excel ด้วย C# – คู่มือขั้นตอนโดยละเอียด](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [สร้าง Excel Workbook ใน C# – เพิ่ม Named Range & ตั้งชื่อตาราง](/cells/english/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

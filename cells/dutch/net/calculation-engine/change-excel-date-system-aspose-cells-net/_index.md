@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Wijzig het Excel-datumsysteem naar 1904 met Aspose.Cells .NET
 
 ## Invoering
@@ -152,12 +145,3 @@ A5. Absoluut! Het biedt functies voor het programmatisch maken, bewerken, conver
 - **Gratis proefperiode**: [Aan de slag met gratis proefversies](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Aspose Ondersteuningscommunity](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

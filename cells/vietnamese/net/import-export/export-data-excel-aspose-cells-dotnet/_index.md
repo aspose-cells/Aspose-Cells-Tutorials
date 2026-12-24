@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xuất dữ liệu từ Excel bằng Aspose.Cells cho .NET: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -160,12 +153,3 @@ Hướng dẫn này đã trình bày cách xuất dữ liệu từ Excel bằng 
 - **Dùng thử miễn phí**: [Bắt đầu với Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: [Yêu cầu ở đây](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Cộng đồng Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

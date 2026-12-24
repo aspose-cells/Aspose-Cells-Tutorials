@@ -7,12 +7,6 @@ weight: 10
 url: /net/workbook-operations/access-web-extension-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Access Excel Web Extension Information using Aspose.Cells
 
 ## Introduction
@@ -102,11 +96,3 @@ Absolutely! Aspose.Cells can handle various data types such as formulas, charts,
 You can explore the [documentation](https://reference.aspose.com/cells/net/) for detailed guides and resources.
 ### Is there a free trial available for Aspose.Cells?
 Yes! You can get a free trial [here](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعديل محاذاة نص الشكل في Excel باستخدام Aspose.Cells
 
 يوضح هذا البرنامج التعليمي كيفية تعديل محاذاة النص داخل شكل في ورقة عمل Excel باستخدام Aspose.Cells لـ .NET. بالاستفادة من ميزات Aspose.Cells القوية، يمكنك منع دوران النص مع الشكل وتخصيص خصائص محاذاة النص. يرشدك هذا المثال خلال تحميل ملف Excel، والوصول إلى ورقة العمل، وتعديل النص داخل الشكل، وحفظ المصنف المُحدّث. سواء كنت تُؤتمت التقارير، أو تُنشئ قوالب، أو تُخصص عناصر Excel المرئية، فإن هذا الدليل المُفصّل يُسهّل عليك الأمر.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/rotate-text-with-shape-inside-worksheet" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت:  
 
 لاستخدام Aspose.Cells لـ .NET في مشروعك، اتبع الخطوات التالية:  
@@ -46,11 +35,3 @@
 لشراء الترخيص، انتقل إلى [صفحة شراء Aspose](https://purchase.aspose.com/buy).  
 للحصول على الوثائق الكاملة، قم بزيارة [توثيق Aspose.Cells لـ .NET](https://docs.aspose.com/cells/net/).  
 لاستكشاف مرجع واجهة برمجة التطبيقات الكامل، راجع [مرجع واجهة برمجة التطبيقات Aspose.Cells لـ .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

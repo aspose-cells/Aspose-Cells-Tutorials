@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create Excel Workbooks with RadioButtons Using Aspose.Cells .NET
 
 ## Introduction
@@ -204,11 +197,3 @@ A: Yes, consider using drop-down lists or checkboxes depending on your needs. As
 For more information and resources, visit the following links:
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net)
 - [Aspose.Cells .NET API Reference](https://apireference.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

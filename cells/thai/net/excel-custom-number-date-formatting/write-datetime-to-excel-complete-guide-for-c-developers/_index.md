@@ -21,10 +21,6 @@ title: เขียนวันที่และเวลาไปยัง Exc
 url: /th/net/excel-custom-number-date-formatting/write-datetime-to-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เขียน datetime ไปยัง Excel – คู่มือฉบับสมบูรณ์สำหรับนักพัฒนา C#
 
 เคยต้องการ **write datetime to Excel** แต่ไม่แน่ใจว่า API ใดที่จริงๆ แล้วเก็บวันที่ Excel อย่างถูกต้อง? คุณไม่ได้เป็นคนเดียว ในเครื่องมือองค์กรหลายๆ อย่างเราต้องใส่ `DateTime` ของ C# ลงในสเปรดชีตและผลลัพธ์ควรทำงานเหมือนวันที่ Excel จริง—สามารถเรียงลำดับ, กรอง, และพร้อมสำหรับ pivot tables.  
@@ -178,8 +174,3 @@ targetCell.Style.Custom = "yyyy\"年\"mm\"月\"dd\"日\"";
 ลองทดลองได้ตามสบาย—สลับยุคญี่ปุ่นเป็นปฏิทิน Gregorian, เปลี่ยนเซลล์เป้าหมาย, หรือส่งออกเป็นรูปแบบไฟล์อื่น (CSV, ODS). แนวคิดหลักยังคงเหมือนเดิม: พาร์ส, แปลง, และ **write datetime to Excel** อย่างมั่นใจ.
 
 ขอให้เขียนโค้ดอย่างสนุกสนาน, และขอให้สเปรดชีตของคุณเรียงลำดับได้อย่างถูกต้องเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

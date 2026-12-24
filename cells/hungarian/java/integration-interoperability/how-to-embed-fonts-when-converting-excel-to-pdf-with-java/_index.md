@@ -32,10 +32,6 @@ title: Hogyan ágyazzuk be a betűkészleteket Excel PDF-re konvertálásakor Ja
 url: /hu/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzuk be a betűtípusokat Excel PDF‑re konvertálásakor Java‑val
 
 Gondolkodtál már azon, **hogyan ágyazzuk be a betűtípusokat**, hogy a PDF pontosan úgy nézzen ki, mint az eredeti Excel‑lap bármely számítógépen? Nem vagy egyedül – sok fejlesztő szembesül azzal a problémával, hogy a generált PDF az alapértelmezett betűtípusokra vált, és ezzel tönkreteszi a megjelenést. A jó hír, hogy néhány sor Aspose.Cells Java kóddal **Excel‑t PDF‑re konvertálhatsz**, miközben minden betűtípust megőrzöl.
@@ -230,8 +226,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek tov
 - [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java&#58; A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Convert Excel to Optimized PDF using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

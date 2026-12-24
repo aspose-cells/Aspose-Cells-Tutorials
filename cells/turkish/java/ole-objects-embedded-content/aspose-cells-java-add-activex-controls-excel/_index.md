@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak Excel'e ActiveX Denetimleri Nasıl Eklenir: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -199,11 +192,3 @@ A: Performans için optimize edilmiş olsa da, çok sayıda karmaşık şekil ve
 - **Satın almak**: Lisans satın al [Aspose'un satın alma sitesi](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme ve Geçici Lisans**Sağlanan bağlantılar aracılığıyla ücretsiz veya geçici erişimle başlayın.
 - **Destek**Tartışmalara katılın veya sorular sorun [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Criar Pasta de Trabalho Excel C# – Gerar XLSX a partir de JSON
 url: /pt/net/excel-workbook/create-excel-workbook-c-generate-xlsx-from-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel C# – Gerar XLSX a partir de JSON
 
 Já precisou **criar pasta de trabalho excel c#** a partir de um payload JSON e se perguntou por que o processo parece engessado? Você não está sozinho. Neste tutorial, vamos percorrer uma solução limpa, de ponta a ponta, que **gera excel a partir de json** e permite **salvar pasta de trabalho como xlsx** com apenas algumas linhas de código.
@@ -208,8 +204,3 @@ Agora você sabe como **create excel workbook c#**, alimentá‑lo com JSON e **
 Em seguida, experimente adicionar uma linha de cabeçalho, aplicar estilos de célula ou carregar um modelo pré‑designado para deixar a saída mais polida. Você também pode explorar a exportação de múltiplas planilhas alimentando um objeto JSON que contenha arrays para cada planilha — perfeito para tarefas de **convert json to spreadsheet** que envolvem relacionamentos mestre‑detalhe.
 
 Sinta‑se à vontade para ajustar o código, experimentar conjuntos de dados maiores e compartilhar seus resultados. Boa codificação e aproveite transformar JSON em belas pastas de trabalho Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

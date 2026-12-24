@@ -22,10 +22,6 @@ title: สร้างภาพจาก Excel – ส่งออก Pivot เ�
 url: /th/net/conversion-and-rendering/create-image-from-excel-export-pivot-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพจาก Excel – ส่งออก Pivot เป็น PNG ใน C#
 
 เคยต้องการ **create image from Excel** แต่ไม่แน่ใจว่าจะใช้ API ไหนหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อพยายามแปลง pivot table ที่กำลังทำงานเป็น PNG ที่สามารถแชร์ได้  
@@ -247,8 +243,3 @@ imageOptions.PrintArea = "A1:D20";
 ขั้นตอนต่อไป? ลองเชื่อม exporter นี้กับบริการอีเมลเพื่อส่ง PNG อัตโนมัติ, หรือทดลอง `ImageOrPrintOptions` เพื่อสร้าง PDF แทน PNG. รูปแบบเดียวกันทำงานได้กับงาน **convert excel to image** ในหลายฟอร์แมต  
 
 มีคำถามเพิ่มเติม? แสดงความคิดเห็นได้เลย, แล้วขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

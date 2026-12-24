@@ -23,10 +23,6 @@ title: C# में डिस्काउंट टेम्पलेट बन�
 url: /hi/net/smart-markers-dynamic-data/create-discount-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डिस्काउंट टेम्प्लेट बनाएं – पूर्ण C# वॉकथ्रू
 
 क्या आपको कभी **डिस्काउंट टेम्प्लेट बनाना** पड़ा है किसी सेल्स रिपोर्ट के लिए, लेकिन यह नहीं पता था कि नंबरों को स्वचालित रूप से स्प्रेडशीट में कैसे फीड किया जाए? आप अकेले नहीं हैं। इस ट्यूटोरियल में हम आपको दिखाएंगे कि **डिस्काउंट टेम्प्लेट कैसे बनाएं**, फिर **स्प्रेडशीट में डिस्काउंट लागू करें**, **डेटा को टेम्प्लेट में इंजेक्ट करें**, और यहाँ तक कि आपके स्मार्ट मार्कर्स के लिए **वेरिएबल प्रीफ़िक्स कैसे परिभाषित करें**—सभी साफ़ C# कोड के साथ।
@@ -232,8 +228,3 @@ class Program
 इन एक्सटेंशन से कोर आइडिया बना रहेगा, जबकि आपके डिस्काउंट टेम्प्लेट की उपयोगिता बढ़ेगी।
 
 कोई सवाल या कूल यूज़‑केस है? नीचे कमेंट करें, और हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

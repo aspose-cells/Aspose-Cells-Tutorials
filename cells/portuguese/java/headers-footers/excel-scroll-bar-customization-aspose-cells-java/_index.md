@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Personalizando barras de rolagem no Excel com Aspose.Cells para Java
 
 ## Introdução
@@ -168,12 +161,3 @@ Ao utilizar o Aspose.Cells para Java, você pode personalizar facilmente as conf
 - [Acesso de teste gratuito](https://releases.aspose.com/cells/java/)
 - [Solicitação de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Apoio à Comunidade](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

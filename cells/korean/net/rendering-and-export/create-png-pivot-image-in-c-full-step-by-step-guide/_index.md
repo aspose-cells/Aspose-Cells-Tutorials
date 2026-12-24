@@ -53,10 +53,6 @@ title: C#에서 PNG 피벗 이미지 만들기 – 전체 단계별 가이드
 url: /ko/net/rendering-and-export/create-png-pivot-image-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PNG 피벗 이미지 만들기 – 전체 단계별 가이드
 
 C#를 사용하여 Excel 워크북에서 직접 **PNG 피벗 이미지**를 만들고 싶으신가요? 이 튜토리얼에서는 **피벗 테이블 이미지 내보내기**, **피벗 테이블을 PNG로 렌더링**, 그리고 **피벗 이미지 저장**을 단 3줄의 코드로 수행하는 방법을 보여드립니다.  
@@ -252,8 +248,3 @@ output/
 - [Aspose.Cells for .NET를 사용하여 Excel에서 피벗 테이블 만들기](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Aspose.Cells .NET에서 피벗 테이블용 슬라이서 만들기](/cells/english/net/excel-slicers-management/create-slicer-pivot-table/)
 - [.NET에서 프로그래밍 방식으로 새 피벗 테이블 만들기](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

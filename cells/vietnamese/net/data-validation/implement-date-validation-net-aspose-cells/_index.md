@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai xác thực ngày trong .NET với Aspose.Cells
 ## Xác thực dữ liệu trong ứng dụng .NET bằng Aspose.Cells
 
@@ -172,11 +165,3 @@ A5: Có, hãy tích hợp nó vào logic phụ trợ của bạn để xác th�
 - **Dùng thử miễn phí:** Bắt đầu thử nghiệm với bản dùng thử miễn phí [đây](https://releases.aspose.com/cells/net/).
 - **Giấy phép tạm thời:** Xin giấy phép tạm thời để khám phá đầy đủ các tính năng [đây](https://purchase.aspose.com/temporary-license/).
 - **Diễn đàn hỗ trợ:** Để biết thêm câu hỏi, hãy tham gia thảo luận cộng đồng [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Maak een masterblad in C# – Complete Aspose.Cells-gids
 url: /nl/net/excel-workbook/create-master-sheet-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een masterblad in C# – Complete Aspose.Cells-gids
 
 Heb je ooit een **masterblad maken** in een Excel‑bestand nodig gehad, maar wist je niet hoe je een heleboel detailbladen moet afhandelen die dezelfde basisnaam delen? Je bent niet de enige. In veel rapportagescenario's eindig je met tientallen detail‑tabbladen, en het standaardgedrag van de meeste bibliotheken is een uitzondering (exception) te gooien wanneer twee bladen dezelfde naam zouden krijgen.
@@ -239,8 +235,3 @@ Absoluut. De `Save`‑methode schrijft het Open XML‑pakket dat Excel verwacht.
 | Tip | Waarom het belangrijk is |
 |-----|--------------------------|
 | **Dispose `Workbook
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

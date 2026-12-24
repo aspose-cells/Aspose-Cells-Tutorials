@@ -23,10 +23,6 @@ title: C# के साथ Excel टेबल की पंक्तियों
 url: /hi/net/row-and-column-management/delete-rows-excel-table-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ Excel तालिका की पंक्तियों को हटाना – पूर्ण प्रोग्रामिंग ट्यूटोरियल
 
 क्या आपको कभी वर्कबुक से **delete rows excel table** करने की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन सा API कॉल उपयोग करना है? आप अकेले नहीं हैं—ज्यादातर डेवलपर्स को पहली बार प्रोग्रामेटिक रूप से तालिका को छोटा करने की कोशिश में यही समस्या आती है।  
@@ -237,8 +233,3 @@ class Program
 * सरल `foreach (var file in Directory.GetFiles(...))` लूप का उपयोग करके दर्जनों वर्कबुक्स में बड़े पैमाने पर अपडेट को स्वचालित करें।  
 
 C# में Excel ऑटोमेशन के बारे में और प्रश्न हैं? टिप्पणी छोड़ें, और चलिए बातचीत जारी रखें। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

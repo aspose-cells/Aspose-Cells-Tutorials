@@ -11,12 +11,6 @@ url: /zh-hant/java/advanced-features/update-slicers-java-excel-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells for Java 保存 Excel 檔案（Java）並更新切片器
 
 ## 簡介
@@ -247,11 +241,3 @@ Aspose.Cells for Java 功能多元，可應用於以下實務情境：
 **最後更新：** 2026-02-27  
 **測試環境：** Aspose.Cells for Java 25.3  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

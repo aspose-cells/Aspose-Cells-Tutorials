@@ -56,10 +56,6 @@ title: Cara mengelola properti khusus Excel di C# – tutorial langkah demi lang
 url: /id/net/document-properties/how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Properti Kustom Excel – panduan lengkap untuk pengembang C#
 
 Jika Anda perlu menyimpan metadata seperti nama peninjau, nomor versi, atau pengidentifikasi proyek di dalam workbook Excel, **tutorial properti kustom excel** ini menunjukkan secara tepat cara melakukannya dengan C#. Pada akhir panduan Anda akan dapat menambahkan, mengambil, dan menyimpan properti kustom dalam file *.xlsb* menggunakan pustaka Aspose.Cells.
@@ -258,8 +254,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Create Excel Workbook – Add Custom Properties and Save as XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Master Excel Custom Properties Using Aspose.Cells .NET for Enhanced Data Management](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

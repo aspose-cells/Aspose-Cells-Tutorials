@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何在 Aspose.Cells Java 中自定义合并名称
 
 ## 介绍
@@ -188,11 +181,3 @@ GlobalizationSettings.setInstance(new CustomSettings());
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 探索这些资源，获取有关使用 Aspose.Cells Java 的更多指导和支持。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: เปลี่ยนขนาดฟอนต์ของกล่อง�
 url: /th/net/excel-shape-text-modifications/change-textbox-font-size-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปลี่ยนขนาดฟอนต์ของ Textbox ใน Excel ด้วย C# – คู่มือครบถ้วน
 
 ต้องการ **เปลี่ยนขนาดฟอนต์ของ textbox** ในแผ่นงาน Excel ด้วย C# หรือไม่? คุณมาถูกที่แล้ว ไม่ว่าคุณจะสร้างรายงาน, สร้างแดชบอร์ด, หรือแค่ปรับแต่งเทมเพลต การปรับลักษณะของ textbox สามารถทำให้สเปรดชีตของคุณดูเป็นมืออาชีพมากขึ้น
@@ -246,15 +242,8 @@ namedBox.TextFrame2.TextRange.Font.Size = newSize;
 
 รวมทุกอย่างเข้าด้วยกัน นี่คือไฟล์เดียวที่คุณสามารถคัดลอก‑วางลงในโปรเจกต์คอนโซลและรันได้ทันที (เพียงอัปเดตเส้นทางไฟล์และชื่อแผ่นงาน).
 
-
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 - [การเปลี่ยนขนาดฟอนต์ใน Excel](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
 - [วิธีปรับขนาดฟอนต์ในเซลล์ Excel ด้วย Aspose.Cells .NET | คู่มือครบถ้วน](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
 - [วิธีตั้งค่าแบบอักษรใน Excel ด้วย Aspose.Cells for .NET (คู่มือขั้นตอนต่อขั้นตอน)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

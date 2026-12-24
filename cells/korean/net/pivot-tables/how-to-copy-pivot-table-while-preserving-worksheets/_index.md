@@ -70,10 +70,6 @@ title: 워크시트를 보존하면서 피벗 테이블 복사하는 방법
 url: /ko/net/pivot-tables/how-to-copy-pivot-table-while-preserving-worksheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 피벗 테이블을 복사하면서 워크시트를 보존하는 방법
 
 하나의 워크북에서 다른 워크북으로 **how to copy pivot table** 하면서 기본 피벗 캐시를 잃지 않으려면, 이 가이드는 바로 실행 가능한 솔루션을 제공합니다. 또한 **copy worksheet with pivot** 및 **save workbook as pptx** 를 수행하면서 편집 가능한 텍스트 상자를 그대로 유지하는 방법도 확인할 수 있습니다. 모든 예제는 최신 Aspose.Cells for .NET을 사용하므로 코드를 C# 프로젝트에 바로 넣어 즉시 결과를 확인할 수 있습니다.
@@ -318,8 +314,3 @@ class Program
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step‑By‑Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

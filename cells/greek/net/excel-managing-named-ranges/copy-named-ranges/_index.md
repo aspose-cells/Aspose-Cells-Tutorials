@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντιγραφή ονομασμένων περιοχών στο Excel
 
 ## Εισαγωγή
@@ -121,11 +115,3 @@ Console.WriteLine("CopyNamedRanges executed successfully.");
 Μπορείτε να επισκεφθείτε το [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9) για βοήθεια ή για να κάνετε ερωτήσεις.
 ### Πού μπορώ να βρω την τεκμηρίωση;
 Ο [Τεκμηρίωση Aspose.Cells](https://reference.aspose.com/cells/net/) παρέχει ολοκληρωμένες πληροφορίες για όλες τις διαθέσιμες κατηγορίες και μεθόδους.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

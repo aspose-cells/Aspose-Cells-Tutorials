@@ -23,10 +23,6 @@ title: C#를 사용하여 Excel에서 코탄젠트를 계산하는 방법 – �
 url: /ko/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 C#으로 코탄젠트 계산 방법 – 완전 튜토리얼
 
 Excel 시트에서 C# 애플리케이션을 통해 **코탄젠트를 계산하는 방법**을 직접 궁금해 본 적 있나요? 재무 모델, 과학 계산기, 혹은 보고서를 자동화하고 각도의 코탄젠트가 별도 도구 없이 필요할 수도 있습니다. 좋은 소식은? 몇 줄의 코드만으로 **Excel 워크북을 생성**하고, 셀에 `COT` 수식을 넣어 Excel이 계산하도록 할 수 있습니다.
@@ -220,8 +216,3 @@ double cotValue = worksheet.Cells["B1"].DoubleValue; // should be 1.0
 우리는 C#을 사용해 Excel에서 **how to calculate cotangent**을 수행하는 데 필요한 모든 것을 다루었습니다. **create excel workbook**부터 **how to use expand**, **set cell formula**부터 **how to save excel**까지, 완전하고 실행 가능한 예제가 이제 여러분 손에 있습니다. 파일을 열고 수식을 조정하면 Excel이 무거운 연산을 수행합니다.
 
 문제가 발생하면 아래에 댓글을 남기거나 Aspose.Cells 문서를 확인해 더 깊은 API 정보를 찾아보세요. 즐거운 코딩 되시고, 스프레드시트가 항상 올바른 값을 반환하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

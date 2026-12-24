@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmgesteuertes Angeben von HTML CrossType in der HTML-Ausgabe in .NET
 
 ## Einführung
@@ -95,11 +89,3 @@ Sie können Aspose.Cells über den NuGet-Paket-Manager in Visual Studio installi
 Eine umfassende Dokumentation finden Sie auf Aspose.Cells [Hier](https://reference.aspose.com/cells/net/).
 ### Was soll ich tun, wenn beim Speichern der HTML-Datei ein Fehler auftritt?  
 Stellen Sie sicher, dass die Verzeichnispfade korrekt sind und Sie über Schreibberechtigungen für das Ausgabeverzeichnis verfügen. Sollte das Problem weiterhin bestehen, wenden Sie sich bitte an das Aspose-Supportforum.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

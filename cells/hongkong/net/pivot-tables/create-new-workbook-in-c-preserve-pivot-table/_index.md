@@ -20,10 +20,6 @@ title: 在 C# 中建立新工作簿 – 保留樞紐分析表
 url: /zh-hant/net/pivot-tables/create-new-workbook-in-c-preserve-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立新工作簿 – 保留樞紐分析表
 
 Ever needed to **create new workbook** in C# that contains an exact copy of a pivot table from another file? You're not the only one. In many reporting pipelines the pivot table is the heart of the analysis, and losing its definition when you move data is a nightmare.
@@ -186,8 +182,3 @@ We’ve just shown how to **create new workbook** in C# and **copy pivot table**
 Next steps? Try changing the copied range to include charts that reference the same pivot, or experiment with `PasteOptions` to retain formatting exactly. The same pattern works for other Aspose.Cells objects like tables and named ranges, so feel free to extend it.
 
 Got a twist you’re wrestling with—maybe a pivot that pulls from an external DB, or a workbook that lives in the cloud? Drop a comment below, and we’ll tackle it together. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

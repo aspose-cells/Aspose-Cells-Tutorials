@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyimpan Buku Kerja ke Format Spreadsheet XML Terbuka yang Ketat di .NET
 
 ## Bevezetés
@@ -94,11 +88,3 @@ Anda dapat memeriksa dokumentasi untuk panduan terperinci dan referensi API [itt
 Jika Anda memiliki pertanyaan atau memerlukan bantuan, Anda dapat mengunjungi forum dukungan [itt](https://forum.aspose.com/c/cells/9).
 ### Bisakah saya menyimpan buku kerja dalam format yang berbeda?
 Tentu saja! Aspose.Cells memungkinkan Anda menyimpan buku kerja dalam berbagai format seperti PDF, CSV, dan lainnya, tergantung pada kebutuhan Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

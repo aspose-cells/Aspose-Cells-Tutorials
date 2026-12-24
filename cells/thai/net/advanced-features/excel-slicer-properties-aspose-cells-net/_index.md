@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีเพิ่มประสิทธิภาพคุณสมบัติของ Excel Slicer โดยใช้ Aspose.Cells .NET เพื่อการกรองข้อมูลแบบไดนามิก
 
 ## การแนะนำ
@@ -205,12 +198,3 @@ workbook.Save("outputChangeSlicerProperties.xlsx", SaveFormat.Xlsx);
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 อย่าลังเลที่จะสำรวจทรัพยากรเหล่านี้และติดต่อชุมชน Aspose หากคุณพบปัญหาใดๆ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

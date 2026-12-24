@@ -52,10 +52,6 @@ title: Atur format mata uang saat mengimpor data ke Excel menggunakan C#
 url: /id/net/excel-custom-number-date-formatting/set-currency-format-while-importing-data-into-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur format mata uang saat mengimpor data ke Excel menggunakan C#
 
 Jika Anda perlu **mengatur format mata uang** dalam lembar kerja Excel, panduan ini menunjukkan cara **mengatur format angka** dan menata kolom saat melakukan **impor lembar kerja Excel**. Anda akan melihat contoh lengkap yang dapat dijalankan yang menetapkan format angka yang tepat untuk setiap kolom dari `DataTable` dan mengimpor data dengan gaya yang diinginkan.
@@ -214,8 +210,6 @@ columnStyles[1].HorizontalAlignment = TextAlignmentType.Center;
 
 ## Contoh lengkap yang dapat dijalankan
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
@@ -223,8 +217,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Buat file excel c# – gaya sel dan atur format mata uang](/cells/english/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
 - [Cara Memformat Kolom Excel di C# – Panduan Lengkap](/cells/english/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
 - [Buat Workbook Excel C# – Terapkan Format Mata Uang dan Impor DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -76,12 +76,6 @@ url: /id/java/calculation-engine/aspose-cells-java-custom-engine-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Aspose.Cells untuk Java: mengimplementasikan mesin perhitungan kustom
 
 ## Pendahuluan
@@ -294,17 +288,8 @@ A: Sisipkan pernyataan logging (mis., menggunakan `java.util.logging`) di dalam 
 **Diuji Dengan:** Aspose.Cells for Java 25.3  
 **Penulis:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Fungsi SUM Kustom di Excel menggunakan Aspose.Cells Java: Tingkatkan Perhitungan Anda](/cells/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
 - [Cara Membuat & Memformat Sel Excel Menggunakan Aspose.Cells untuk Java: Panduan Langkah‑per‑Langkah](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Mengimplementasikan Font Kustom di Aspose.Cells untuk Java: Panduan Komprehensif untuk Rendering Workbook yang Konsisten](/cells/java/formatting/custom-fonts-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

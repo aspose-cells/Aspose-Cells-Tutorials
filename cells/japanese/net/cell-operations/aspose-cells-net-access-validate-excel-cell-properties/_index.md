@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel のセルのプロパティにアクセスし検証する方法
 
 ## 導入
@@ -168,11 +161,3 @@ A: はい、新規作成して申請できます `Validation` 必要に応じて
 - [コミュニティサポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 さらにサポートが必要な場合は、お気軽にドキュメントやコミュニティフォーラムをご覧ください。楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange Fjärran Östern- och Latinamerikanskt teckensnitt i Excel
 
 ## Introduktion
@@ -107,11 +101,3 @@ Ja, Aspose erbjuder en gratis provperiod. Du kan [ladda ner den här](https://re
 Du kan be om stöd och hitta värdefulla resurser på [Aspose-forum](https://forum.aspose.com/c/cells/9).
 ### Var kan jag köpa Aspose.Cells?
 Du kan köpa Aspose.Cells direkt från [Aspose webbplats](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells でオブジェクトの境界を描画する
-
 
 ## 導入
 
@@ -162,11 +155,3 @@ Aspose.Cells は、XLSX、XLS、CSV、PDF など、さまざまな形式をサ�
 
 ### Aspose.Cells のサポートを受けるにはどうすればよいですか?
 サポートについては、 [Asposeフォーラム](https://forum.aspose.com/c/cells/9) 質問したり、コミュニティから支援を受けることができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

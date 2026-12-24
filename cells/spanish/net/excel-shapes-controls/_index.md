@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formas y controles de Excel
 
 ## Introducción
@@ -50,7 +44,6 @@ Imagina tu típica hoja de cálculo de Excel. Es funcional, pero quizás un poco
 Con Aspose.Cells, puedes hacer mucho más que la entrada básica de datos. ¿Quieres agregar una...? [Cuadro de grupo](./add-group-box-to-worksheet-excel/) para mantener los controles relacionados juntos o uno [Casilla de verificación](./add-checkbox-to-worksheet-excel/) ¿Marcar tareas como completadas? Solo necesitas unas pocas líneas de código. Y si necesitas crear formularios interactivos, [Botón de radio](./add-radio-button-to-worksheet-excel/) Este tutorial le mostrará cómo agregar opciones de opción única sin problemas.
 
 ## Simplificando la interacción de datos complejos
-
 
 El [Barra de desplazamiento](./add-scroll-bar-to-worksheet-excel/) Esta función es perfecta para grandes conjuntos de datos, donde los usuarios necesitan navegar rápidamente sin perder su posición. Además, incluye tutoriales detallados sobre cada control, desde formas básicas como [Flechas](./add-arrow-head-to-shape-excel/) a objetos complejos como [Controles de rectángulo](./add-rectangle-control-to-worksheet-excel/)Aprenderá cómo mejorar cada aspecto de sus archivos de Excel.
 
@@ -97,11 +90,3 @@ Aprenda a agregar un control de rectángulo a una hoja de cálculo de Excel usan
 Aprenda a agregar y personalizar controles de línea en hojas de cálculo de Excel usando Aspose.Cells para .NET en este completo tutorial.
 ### [Agregar control de arco con puntos de conexión](./add-arc-control-with-connection-points/)
 Descubra cómo agregar controles de arco con puntos de conexión usando Aspose.Cells para .NET en esta guía detallada.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

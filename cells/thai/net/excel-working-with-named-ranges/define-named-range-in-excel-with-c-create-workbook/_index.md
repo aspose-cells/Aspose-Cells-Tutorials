@@ -36,10 +36,6 @@ title: กำหนดช่วงที่ตั้งชื่อใน Excel 
 url: /th/net/excel-working-with-named-ranges/define-named-range-in-excel-with-c-create-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดช่วงชื่อใน Excel ด้วย C# – สร้างสมุดงาน
 
 หากคุณต้องการ **define named range in Excel** จากโค้ด C# นี้จะสอนคุณอย่างละเอียดว่าต้องทำอย่างไร คุณจะได้เห็นวิธี **add a table to a worksheet**, สร้างสมุดงาน **programmatically**, และสุดท้าย **save workbook to file** โดยไม่ต้องออกจาก IDE.
@@ -224,8 +220,3 @@ class Program
 - [สร้าง Named Range ของเซลล์ใน Excel](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
 - [วิธี Implement Named Range Formulas ใน .NET ด้วย Aspose.Cells สำหรับการทำ Automation ของ Excel](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [วิธีสร้าง Workbook Scoped Named Ranges ใน Excel ด้วย Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

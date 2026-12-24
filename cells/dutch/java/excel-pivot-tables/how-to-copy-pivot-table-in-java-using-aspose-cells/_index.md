@@ -31,10 +31,6 @@ title: Hoe een draaitabel te kopiëren in Java met Aspose.Cells
 url: /nl/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een pivot table te kopiëren in Java met Aspose.Cells
 
 Heb je je ooit afgevraagd **hoe je pivot**‑tabellen in een Excel‑bestand kunt kopiëren zonder de werkmap handmatig te openen? Je bent niet de enige. In veel rapportage‑pijplijnen moet je **Excel pivot**‑tabellen on‑the‑fly dupliceren — misschien om een momentopname te maken, om ze naar een nieuw blad te verplaatsen, of om een sjabloon voor downstream‑gebruikers te genereren.
@@ -216,8 +212,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Create Pivot Tables in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Excel Pivot Table Manipulation with Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

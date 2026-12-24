@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как экспортировать видимые строки Excel с помощью Aspose.Cells для .NET: пошаговое руководство
 
 ## Введение
@@ -151,11 +144,3 @@ Aspose.Cells для .NET можно использовать в различны
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии [здесь](https://releases.aspose.com/cells/net/).
 - **Временная лицензия**Подайте заявку на тестирование расширенных возможностей без ограничений.
 - **Поддерживать**: По любым вопросам обращайтесь на официальный форум поддержки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

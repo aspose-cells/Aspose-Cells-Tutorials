@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Простая обработка больших файлов Excel с помощью Aspose.Cells .NET и API LightCells
 
 ## Введение
@@ -218,11 +211,3 @@ A5: Проверьте [Документация Aspose](https://reference.aspos
 - **Бесплатная пробная версия**: [Начать](https://releases.aspose.com/cells/net/)
 - **Временная лицензия**: [Запросить здесь](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Поддержка сообщества Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

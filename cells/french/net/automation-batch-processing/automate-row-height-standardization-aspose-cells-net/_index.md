@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment définir la hauteur de toutes les lignes d'une feuille de calcul avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -157,12 +150,3 @@ A5 : Il est conçu pour gérer efficacement de grands ensembles de données gr�
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Explorez ces ressources pour approfondir Aspose.Cells et améliorer vos capacités de gestion de fichiers Excel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

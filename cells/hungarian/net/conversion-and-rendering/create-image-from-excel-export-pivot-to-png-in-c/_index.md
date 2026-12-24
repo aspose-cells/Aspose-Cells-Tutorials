@@ -24,10 +24,6 @@ title: Kép létrehozása Excelből – Pivot exportálása PNG-be C#‑ban
 url: /hu/net/conversion-and-rendering/create-image-from-excel-export-pivot-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép létrehozása Excelből – Pivot exportálása PNG‑ként C#‑ban
 
 Valaha is szükséged volt **kép létrehozása Excelből**, de nem tudtad, melyik API‑t használd? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába, amikor egy élő pivot táblát szeretne megosztható PNG‑vé alakítani.  
@@ -249,8 +245,3 @@ Most már van egy szilárd, vég‑től‑végig recept a **kép létrehozása E
 Mi a következő lépés? Próbáld meg összekapcsolni ezt az exportert egy e‑mail szolgáltatással, hogy automatikusan elküldje a PNG‑t, vagy kísérletezz az `ImageOrPrintOptions`‑szal PDF‑ek generálásához PNG helyett. Ugyanez a minta működik **Excel konvertálása képpé** feladatoknál sokféle formátumban.
 
 Van még kérdésed? Írj egy megjegyzést, és jó kódolást kívánunk!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

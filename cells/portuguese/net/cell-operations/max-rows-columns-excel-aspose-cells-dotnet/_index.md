@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Descubra o máximo de linhas e colunas no Excel usando Aspose.Cells .NET
 
 ## Introdução
@@ -172,11 +165,3 @@ Embora o Aspose.Cells seja altamente eficiente, conjuntos de dados extremamente 
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Cells para .NET](https://reference.aspose.com/cells/net/)
 - **Download:** [Obtenha o último lançamento](https://releases.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

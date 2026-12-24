@@ -28,10 +28,6 @@ title: Criar Pasta de Trabalho Excel em Python – Guia Completo com Lambda
 url: /pt/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel Python – Guia Completo com Lambda
 
 Já se perguntou como **criar scripts Python para pastas de trabalho Excel** que automatizam a tediosa manipulação de números? Você não está sozinho—muitos desenvolvedores se deparam com dificuldades quando precisam gerar uma planilha, inserir uma fórmula e trazer os resultados de volta ao código.  
@@ -225,17 +221,10 @@ for r_idx, row in enumerate(matrix, start=1):
 # 3️⃣ Insert BYROW + Lambda formula
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Criar Pasta de Trabalho Excel com Aspose.Cells Java - Guia Completo](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
 - [Criar Pasta de Trabalho Excel & Automatizar Relatórios com Aspose.Cells](/cells/english/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
 - [Como Criar e Salvar uma Pasta de Trabalho Excel como ODS Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

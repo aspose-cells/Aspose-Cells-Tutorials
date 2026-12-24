@@ -31,10 +31,6 @@ title: 在 Python 中添加自定义上下文菜单 – 完整指南
 url: /zh/python/integration-and-interoperability/add-custom-context-menu-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中添加自定义上下文菜单 – 完整指南
 
 是否曾想过如何在 Python 提供的电子表格网格中 **添加自定义上下文菜单** 项目？也许你需要一个快速的“Mark as Reviewed”按钮，当用户右键单击单元格时弹出，向 Excel 单元格写入值，然后保存更新后的工作簿——全部在网页 UI 中完成。  
@@ -261,8 +257,3 @@ if __name__ == "__main__":
 - [Preserve Single Quote Prefix of Cell Value or Range in Excel](/cells/english/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Preserve Single Quote Prefix Of Cell Value Or Range In Excel](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Preserve Single Quote Prefix Of Cell Value Or Range In Excel](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

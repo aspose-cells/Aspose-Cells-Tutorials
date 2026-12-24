@@ -22,10 +22,6 @@ title: Jak powtarzać elementy w Excelu – dynamiczne generowanie wierszy w C#
 url: /pl/net/row-and-column-management/how-to-repeat-items-in-excel-dynamic-row-generation-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak powtarzać elementy w Excelu – dynamiczne generowanie wierszy w C#
 
 Zastanawiałeś się kiedyś **jak powtarzać elementy w Excelu** bez ręcznego kopiowania wierszy? Być może masz listę zamówień, każde z kilkoma pozycjami, i potrzebujesz schludnego arkusza, który automatycznie się rozszerza. W tym samouczku zobaczysz dokładnie to: będziemy dynamicznie generować wiersze w Excelu i **populate an Excel template C#** używając potężnej funkcji Smart Marker biblioteki Aspose.Cells.
@@ -231,8 +227,3 @@ Co dalej? Spróbuj dodać sumy, formatowanie warunkowe lub wyeksportować te sam
 Jeśli ten przewodnik okazał się pomocny, daj gwiazdkę na GitHubie, podziel się nim z zespołem lub zostaw komentarz poniżej. Szczęśliwego kodowania i ciesz się mocą automatycznego generowania Excela!
 
 ![Zrzut ekranu wygenerowanych wierszy w Excelu pokazujący, jak powtarzać elementy w Excelu](/images/repeat-items-excel.png "jak powtarzać elementy w Excelu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

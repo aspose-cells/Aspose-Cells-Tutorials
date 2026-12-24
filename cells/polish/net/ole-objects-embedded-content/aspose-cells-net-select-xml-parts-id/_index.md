@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells .NET: Wybieranie niestandardowych części XML według identyfikatora
 
 ## Wstęp
@@ -200,11 +193,3 @@ Jeśli chcesz dowiedzieć się więcej i uzyskać wsparcie, zapoznaj się z poni
 - **Forum wsparcia**:Dołącz do dyskusji na [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę ze znajomością narzędzia Aspose.Cells for .NET i odkryj nowe możliwości zarządzania danymi w programie Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Wie man Excel nach HTML exportiert und dabei eingefrorene Bereiche beibeh
 url: /de/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-while-preserving-frozen-panes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel nach HTML exportieren und eingefrorene Bereiche beibehalten
 
 Wenn Sie Excel nach HTML exportieren und die eingefrorenen Bereiche sichtbar halten müssen, zeigt Ihnen diese Anleitung genau, wie Sie das machen. Sie lernen, Excel nach HTML zu konvertieren, die Arbeitsmappe als HTML zu speichern und eingefrorene Bereiche ohne zusätzliche Nachbearbeitung beizubehalten.
@@ -187,8 +183,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel als HTML mit eingefrorenen Bereichen speichern – Vollständige C#‑Anleitung](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
 - [Wie man Excel nach HTML exportiert – Eingefrorene Bereiche beibehalten in C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Excel nach HTML exportieren – Eingefrorene Zeilen beibehalten in C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

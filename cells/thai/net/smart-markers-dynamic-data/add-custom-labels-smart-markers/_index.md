@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มป้ายกำกับแบบกำหนดเองด้วยเครื่องหมายอัจฉริยะใน Aspose.Cells
 
 ## การแนะนำ
@@ -91,11 +85,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีที่�
 ใช่ Aspose.Cells สำหรับ .NET นำเสนอ [ทดลองใช้งานฟรี](https://releases.aspose.com/) ที่ช่วยให้คุณประเมินคุณลักษณะและฟังก์ชันของห้องสมุดก่อนตัดสินใจซื้อ
 ### ฉันสามารถหาข้อมูลเพิ่มเติมและการสนับสนุนสำหรับ Aspose.Cells สำหรับ .NET ได้จากที่ใด
 คุณสามารถค้นหา [เอกสารประกอบ](https://reference.aspose.com/cells/net/) และ [การสนับสนุนฟอรั่ม](https://forum.aspose.com/c/cells/9) สำหรับ Aspose.Cells สำหรับ .NET บนเว็บไซต์ Aspose นอกจากนี้ คุณยังสามารถซื้อ [ใบอนุญาต](https://purchase.aspose.com/buy) หรือ [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) หากคุณจำเป็นต้องใช้ห้องสมุดในโครงการเชิงพาณิชย์
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

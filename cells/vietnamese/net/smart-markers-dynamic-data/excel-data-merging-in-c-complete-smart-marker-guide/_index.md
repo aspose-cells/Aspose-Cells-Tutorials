@@ -68,10 +68,6 @@ title: Kết hợp dữ liệu Excel trong C# – Hướng dẫn đầy đủ v�
 url: /vi/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hợp nhất dữ liệu excel trong C# – Hướng dẫn Smart Marker đầy đủ
 
 Bạn đã bao giờ cần thực hiện **excel data merging** trong C# mà không phải viết các vòng lặp rườm rà chưa? Bạn không phải là người duy nhất—các nhà phát triển thường hỏi, *“Làm sao để hợp nhất các collection lồng nhau vào một workbook duy nhất và vẫn giữ được sheet chi tiết gọn gàng?”* Tin tốt là engine **Smart Marker** của Aspose.Cells sẽ lo hết mọi thứ cho bạn, và hướng dẫn này sẽ chỉ cho bạn các bước chi tiết.
@@ -270,17 +266,10 @@ Có câu hỏi hoặc gặp dữ liệu phức tạp khó xử lý? Hãy để l
 
 ---
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Populate Excel with Nested Data Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Aspose.Cells Java: Mastering Excel Workbook Connections for Data Integration and Analysis](/cells/english/java/import-export/aspose-cells-java-excel-connections/)
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

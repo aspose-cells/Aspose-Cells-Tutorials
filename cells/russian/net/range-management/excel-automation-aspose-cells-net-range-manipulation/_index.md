@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение манипуляций с диапазонами Excel с помощью Aspose.Cells .NET
 ## Введение
 Используйте мощь Microsoft Excel программно в своих приложениях .NET с помощью Aspose.Cells для .NET — надежной библиотеки, разработанной для оптимизации сложных операций Excel. Независимо от того, автоматизируете ли вы задачи обработки данных или создаете динамический инструмент отчетности, понимание того, как манипулировать диапазонами Excel, имеет решающее значение.
@@ -149,11 +142,3 @@ Console.WriteLine("Entire Row: " + rng.EntireRow.Address);
 - **Покупка и бесплатная пробная версия**: [Купить и попробовать Aspose.Cells](https://purchase.aspose.com/buy)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Сообщество поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

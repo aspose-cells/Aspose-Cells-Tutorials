@@ -64,10 +64,6 @@ title: Akıllı İşaretçilerle Excel Çalışma Kitabı Oluşturma – Java Re
 url: /tr/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akıllı İşaretçilerle Excel Çalışma Kitabı Oluşturma – Java Kılavuzu
 
 Sıfırdan **Excel çalışma kitabı** oluşturmanız gerektiğinde, dinamik verileri hücre‑hücre kod yazarak eklemenin zor olduğundan emin değildiniz mi? Yalnız değilsiniz. Birçok kurumsal projede aynı desen tekrarlanır: bir şablon ortak bir sürücüde bulunur, bir nesne listesi bir hizmetten gelir ve nihai Excel dosyası saniyeler içinde indirmeye hazır olmalıdır.  
@@ -254,8 +250,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells ile Java'da Excel Çalışma Kitabı Oluşturma: Adım‑Adım Kılavuz](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells for Java kullanarak Excel Çalışma Kitabını SVG Olarak Oluşturma ve Kaydetme](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Aspose.Cells Java ile Excel'i HTML'ye Dönüştürme ve Dışa Aktarma | Çalışma Kitabı İşlemleri Kılavuzu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

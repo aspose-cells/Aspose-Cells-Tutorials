@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Dodaj podziały stron
 
 ## Wstęp
@@ -127,11 +121,3 @@ Możesz zapisywać pliki w formatach .xls, .xlsx, .csv i wielu innych, w zależn
 ### Czy istnieje społeczność wsparcia Aspose?
 
 Zdecydowanie! Możesz uzyskać dostęp do forum społeczności Aspose w celu uzyskania wsparcia i dyskusji [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

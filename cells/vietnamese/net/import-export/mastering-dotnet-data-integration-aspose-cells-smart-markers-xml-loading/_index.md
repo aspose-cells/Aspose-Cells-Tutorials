@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ tích hợp dữ liệu .NET với Aspose.Cells: Đánh dấu thông minh và kỹ thuật tải XML
 
 ## Giới thiệu
@@ -209,11 +202,3 @@ Hãy cân nhắc xử lý dữ liệu theo từng đợt, tối ưu hóa việc 
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)
 - [Tải xuống Aspose.Cells cho .NET](https://releases.aspose.com/cells/net/)
 - [Tùy chọn mua giấy phép](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

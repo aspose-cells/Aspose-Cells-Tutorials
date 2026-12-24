@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Manipulation mit Aspose.Cells .NET meistern: Farben für Arbeitsblattregisterkarten festlegen
 
 ## Einführung
@@ -165,12 +158,3 @@ Sie haben gelernt, wie Sie Excel-Arbeitsmappen mit Aspose.Cells für .NET öffne
 - **Support-Forum:** [Diskutieren Sie mit](https://forum.aspose.com/c/cells/9)
 
 Viel Spaß beim Programmieren und lassen Sie Ihre Excel-Dateien durch Klarheit und Organisation glänzen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -86,10 +86,6 @@ url: /el/java/charts-graphs/excel-chart-analysis-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε αναφορά γραφήματος Excel με Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -280,14 +276,6 @@ A: Δείτε την επίσημη [Aspose.Cells documentation](https://referen
 **Δοκιμάστηκε με:** Aspose.Cells 24.11 for Java  
 **Συγγραφέας:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 Worksheet worksheet = workbook.getWorksheets().get(0);
 ```
@@ -318,11 +306,3 @@ for (int i = 0; i < series.getPoints().getCount(); i++) {
 - [Δημιουργία γραφήματος Excel Java με Aspose.Cells: Πλήρης Οδηγός](/cells/java/charts-graphs/aspose-cells-java-excel-charts-customization/)
 - [Δημιουργία δυναμικών γραφημάτων Excel με Aspose.Cells Java&#58; Ένας ολοκληρωμένος οδηγός για προγραμματιστές](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Κατάκτηση Πινάκων Pivot σε Java&#58; Δημιουργία δυναμικών οπτικοποιήσεων Excel με Aspose.Cells](/cells/java/charts-graphs/aspose-cells-java-pivot-charts-excel-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengoptimalkan Operasi Excel di .NET dengan Aspose.Cells: Menguasai Rumus Bersama
 
 ## Bevezetés
@@ -169,12 +162,3 @@ Dengan menguasai rumus bersama di Aspose.Cells untuk .NET, Anda memberdayakan ap
 - Támogatási fórum: [Aspose közösségi támogatás](https://forum.aspose.com/c/cells/9)
 
 Mulailah menerapkan teknik ini dalam proyek Anda berikutnya untuk melihat bagaimana Aspose.Cells dapat meningkatkan kemampuan pemrosesan data Anda!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

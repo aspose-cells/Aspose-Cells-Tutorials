@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 工作簿 VBA 项目
 
 ## 介绍
@@ -44,11 +38,3 @@
 学习如何使用 Aspose.Cells for .NET 检查 Excel 中的 VBA 项目保护状态，从创建到验证。简易指南，包含代码示例。
 ### [使用 Aspose.Cells 对 Excel 工作簿的 VBA 项目进行密码保护](./password-protect-vba-project/)
 使用 Aspose.Cells for .NET 轻松密码保护 Excel 中的 VBA 项目。请按照本分步指南操作，以增强安全性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

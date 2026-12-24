@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πρόσβαση σε φύλλα εργασίας με όνομα χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -82,12 +76,3 @@ Console.WriteLine(cell.Value);
 Απολύτως! Το Aspose.Cells υποστηρίζει .NET Core, .NET Framework και .NET Standard.
 ### Μπορώ να επεξεργαστώ τη μορφοποίηση κελιών με το Aspose.Cells;
 Ναι, το Aspose.Cells παρέχει εκτεταμένες επιλογές για τη μορφοποίηση κελιών, όπως στυλ γραμματοσειράς, χρώμα, περιγράμματα και άλλα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Buat buku kerja Excel dan simpan sebagai PDF dengan array dinamis
 url: /id/net/conversion-to-pdf/create-excel-workbook-and-save-as-pdf-with-dynamic-arrays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Buku Kerja Excel dan Simpan sebagai PDF dengan Array Dinamis
 
 Jika Anda perlu **create Excel workbook** secara programatis dan kemudian **save workbook as PDF**, panduan ini menunjukkan solusi lengkap end‑to‑end dalam C#. Anda juga akan melihat cara **spill dynamic array** hasil dengan menggunakan **EXPAND function**, yang merupakan cara modern untuk menghasilkan array tanpa VBA.  
@@ -214,8 +210,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Buat dan Simpan Buku Kerja Excel sebagai PDF di ASP.NET Menggunakan Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Cara Membuat dan Menyimpan Buku Kerja Excel sebagai ODS Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Cara Membuat dan Menyimpan Buku Kerja Excel sebagai SVG menggunakan Aspose.Cells untuk Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

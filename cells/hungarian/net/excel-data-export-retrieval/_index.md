@@ -7,10 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel adatexportálás és -lekérés
 
 ## Bevezetés
@@ -37,13 +33,6 @@ Ismerd meg, hogyan exportálhatsz adatokat Excelből C#-ban az Aspose.Cells for 
 ### [Munkalap tartomány exportálása C#-ban – Teljes programozási útmutató](./export-worksheet-range-in-c-complete-programming-guide/)
 Tanuld meg, hogyan exportálj munkalap tartományt C#-ban az Aspose.Cells for .NET segítségével ebben a részletes útmutatóban.
 
-
-
-
-
-
-
-
 ### [Munkafüzet létrehozása C# – DataTable exportálása Excelbe formázással](./create-workbook-c-export-datatable-to-excel-with-formatting/)
 Tanuld meg, hogyan hozhatsz létre munkafüzetet C#-ban, és exportálj DataTable-t Excelbe formázással az Aspose.Cells for .NET segítségével.
 
@@ -58,10 +47,3 @@ Ismerd meg, hogyan exportálhatsz Excel táblákat az Aspose.Cells for .NET seg�
 
 ### [Egyéni ExportTableOptions az ExportAsString használatakor Excelhez](./custom-exporttableoptions-when-exportasstrin-for-excel/)
 Ismerd meg, hogyan állíthatod be az egyéni ExportTableOptions-t az ExportAsString metódus használatakor Excel fájlok exportálásához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

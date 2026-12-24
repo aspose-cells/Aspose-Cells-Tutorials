@@ -22,10 +22,6 @@ title: 워크북을 만들고 JSON을 Excel에 삽입하는 방법
 url: /ko/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크북 생성 및 JSON을 Excel에 삽입하는 방법
 
 데이터를 이미 포함한 **워크북 생성 방법**을 궁금해 본 적 있나요? 행을 수동으로 복사‑붙여넣기 하지 않고 말이죠. 웹 서비스에서 오는 JSON 페이로드를 바로 Excel 시트에 보고 싶을 수도 있습니다. 이 튜토리얼에서는 바로 그 과정을 단계별로 살펴보겠습니다—**워크북 생성**, JSON을 Excel에 로드, 그리고 배열이 기대한 대로 동작하도록 SmartMarker 옵션을 조정하는 방법까지.
@@ -208,8 +204,3 @@ namespace JsonToExcelDemo
 궁금한 점이나 공유하고 싶은 멋진 사용 사례가 있나요? 아래에 댓글을 남겨 주세요. 함께 이야기를 이어가요. 즐거운 코딩 되세요!  
 
 ![how to create workbook illustration](workbook-json.png){alt="워크북 생성 예시"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

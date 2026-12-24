@@ -72,10 +72,6 @@ url: /ru/java/cell-operations/aspose-cells-java-cell-index-to-name-conversion/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование индексов ячеек в имена с помощью Aspose.Cells для Java
 
 ## Введение
@@ -260,12 +256,3 @@ A: Aspose предоставляет специализированный [фо�
 - [Доступ к ячейкам Excel по индексу в Aspose.Cells для Java: Полное руководство](/cells/java/cell-operations/aspose-cells-java-access-cells-by-index/)
 - [Преобразование индексов строк и столбцов ячеек Excel с Aspose.Cells Java](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Преобразование CSV в Excel с Aspose.Cells для Java — Руководство по работе с книгами и ячейками](/cells/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analýza záznamů z mezipaměti Pivot při načítání souboru Excelu v .NET
 
 ## Zavedení
@@ -131,11 +125,3 @@ Ano! Aspose nabízí [bezplatná zkušební verze](https://releases.aspose.com/)
 Podrobnou dokumentaci naleznete [zde](https://reference.aspose.com/cells/net/).
 ### Jak získám podporu pro Aspose.Cells?
 Pro podporu můžete navštívit fórum Aspose. [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

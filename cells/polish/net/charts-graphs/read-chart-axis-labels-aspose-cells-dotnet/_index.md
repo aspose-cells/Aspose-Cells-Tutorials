@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak czytać etykiety osi wykresu za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -164,11 +157,3 @@ Jeśli chcesz dowiedzieć się więcej, rozważ zapoznanie się z bardziej zaawa
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę z Aspose.Cells już dziś i odkryj potencjał manipulowania plikami Excela w środowisku .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

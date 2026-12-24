@@ -7,10 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formattazione personalizzata di numeri e date in Excel
 
 ## Introduzione
@@ -57,9 +53,6 @@ Scopri come analizzare le date dell'era giapponese in C# usando Aspose.Cells, co
 ### [Come creare una cartella di lavoro Excel e analizzare le date giapponesi in C#](./how-to-create-excel-workbook-and-parse-japanese-dates-in-c/)
 Impara a creare una cartella di lavoro Excel in C# e a interpretare le date giapponesi con Aspose.Cells, con esempi pratici passo passo.
 
-
-
-
 ### [Analizza DateTime con il regno dell'imperatore giapponese usando Aspose.Cells](./parse-datetime-with-japanese-emperor-reign-using-aspose-cell/)
 Scopri come analizzare valori DateTime basati sul calendario dell'imperatore giapponese con Aspose.Cells per .NET.
 ### [Come creare una cartella di lavoro Excel in C# con formattazione numerica personalizzata](./how-to-create-excel-workbook-c-with-custom-number-formatting/)
@@ -67,18 +60,8 @@ Impara a creare una cartella di lavoro Excel in C# applicando formati numerici p
 ### [Come convertire la data dell'era giapponese in data gregoriana in C#](./how-to-convert-japanese-era-date-to-gregorian-in-c/)
 Scopri come trasformare le date dell'era giapponese in formato gregoriano usando Aspose.Cells per .NET in C#.
 
-
-
-
 ### [Imposta Formato Personalizzato della Cella in C# – Guida Completa alla Scrittura e Lettura di Date in Excel](./set-cell-custom-format-in-c-complete-guide-to-writing-readin/)
 Scopri come impostare formati personalizzati per le date in Excel usando C# e Aspose.Cells, con esempi di scrittura e lettura.
-
-
-
-
-
-
-
 
 ### [Converti stringa in DateTime in C# – Scrivi e leggi date in Excel](./convert-string-to-datetime-in-c-write-read-dates-in-excel/)
 Impara a convertire stringhe in DateTime in C# e a scrivere/leggere date nei fogli Excel con Aspose.Cells per .NET.
@@ -105,10 +88,3 @@ Impara a formattare le colonne data in Excel e a esportare un DataTable usando C
 Scopri come convertire date del calendario giapponese in C# usando Aspose.Cells, con esempi pratici e guida passo passo.
 ### [Imposta il formato numerico della cella e converti le date giapponesi in C#](./set-cell-number-format-and-convert-japanese-dates-in-c/)
 Scopri come impostare il formato numerico delle celle e convertire le date giapponesi in Excel usando Aspose.Cells per .NET con C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

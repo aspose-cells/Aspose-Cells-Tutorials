@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 創建金字塔圖
 
 ## 介紹
@@ -178,11 +172,3 @@ Aspose.Cells 是一個功能強大的 API，用於在 .NET 應用程式中操作
 
 ### 我如何獲得 Aspose.Cells 的支援？
 如需支持，您可以訪問 [Aspose.Cells 支援論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

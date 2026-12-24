@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Carga eficiente de formas con Aspose.Cells para .NET
 
 ## Introducción
@@ -135,11 +128,3 @@ R: Utilice el foro de Aspose o comuníquese con su servicio de atención al clie
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 Al dominar estas técnicas, podrá mejorar significativamente sus capacidades de manejo de archivos de Excel en aplicaciones .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

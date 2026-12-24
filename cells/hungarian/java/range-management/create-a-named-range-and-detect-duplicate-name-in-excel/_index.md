@@ -35,10 +35,6 @@ title: Névvel ellátott tartomány létrehozása és duplikált név észlelés
 url: /hu/java/range-management/create-a-named-range-and-detect-duplicate-name-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon létre egy névvel ellátott tartományt, és észlelje a duplikált nevet az Excelben
 
 Ha **named range**-t kell létrehoznia egy Excel munkafüzetben, és el szeretné kerülni a névütközéseket, ez az útmutató pontosan megmutatja, hogyan teheti ezt meg az Aspose.Cells for Java segítségével. Megtanulja a **add named range**, **create Excel table**, **set table name**, és **detect duplicate name** hibák kezelését egyetlen, önálló példában.
@@ -220,8 +216,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Create Style Named Range Excel Aspose Cells Java](/cells/hindi/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Create Style Named Range Excel Aspose Cells Java](/cells/german/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Create Style Named Range Excel Aspose Cells Java](/cells/french/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

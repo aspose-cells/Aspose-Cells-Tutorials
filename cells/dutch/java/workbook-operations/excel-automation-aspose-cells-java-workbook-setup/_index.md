@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Werkmap- en werkbladpaginaconfiguratie onder de knie krijgen met Aspose.Cells Java
 
 ## Invoering
@@ -176,12 +169,3 @@ A5: Ontdek de uitgebreide [documentatie](https://reference.aspose.com/cells/java
 - **Steun**: https://forum.aspose.com/c/cells/9
 
 Nu is het jouw beurt om te experimenteren en deze krachtige functies te implementeren in je Java-projecten met Aspose.Cells. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

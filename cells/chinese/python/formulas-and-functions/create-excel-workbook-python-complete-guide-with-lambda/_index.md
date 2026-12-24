@@ -26,10 +26,6 @@ title: 使用 Python 创建 Excel 工作簿 – 完整指南（含 Lambda）
 url: /zh/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 创建 Excel 工作簿 – 完整指南与 Lambda
 
 有没有想过如何 **create Excel workbook Python** 脚本来自动化枯燥的数字运算？你并不孤单——许多开发者在需要生成工作表、插入公式并将结果拉回代码时都会卡住。  
@@ -223,17 +219,10 @@ for r_idx, row in enumerate(matrix, start=1):
 # 3️⃣ Insert BYROW + Lambda formula
 ```
 
-
 ## What Should You Learn Next?
-
 
 以下教程涵盖与本指南紧密相关的主题，基于本教程展示的技术进行扩展。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
 - [使用 Aspose.Cells Java 创建 Excel 工作簿 - 完整指南](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
 - [使用 Aspose.Cells 创建 Excel 工作簿并自动化报告](/cells/english/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
 - [如何使用 Aspose.Cells for .NET 将 Excel 工作簿创建并保存为 ODS](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

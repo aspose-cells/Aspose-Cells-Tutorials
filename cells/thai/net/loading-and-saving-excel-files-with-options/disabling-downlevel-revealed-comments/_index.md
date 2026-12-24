@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปิดการใช้งานการเปิดเผยความคิดเห็นแบบ Downlevel ขณะบันทึกเป็น HTML
 
 ## การแนะนำ
@@ -87,11 +81,3 @@ Console.WriteLine("DisableDownlevelRevealedCommentsWhileSavingToHTML executed su
 ไม่ การปิดใช้งานความคิดเห็นที่เปิดเผยในระดับล่างจะไม่ส่งผลต่อลักษณะที่ปรากฏของผลลัพธ์ HTML แต่เพียงป้องกันไม่ให้มีการเปิดเผยข้อมูลเพิ่มเติมที่ออกแบบมาสำหรับเบราว์เซอร์รุ่นเก่าเท่านั้น
 ### ฉันสามารถบันทึกสมุดงานในรูปแบบอื่นนอกจาก HTML ได้หรือไม่
 ใช่ Aspose.Cells รองรับรูปแบบเอาต์พุตหลากหลาย เช่น PDF, CSV และ TXT คุณสามารถดูตัวเลือกเพิ่มเติมได้ใน [เอกสารประกอบ](https://reference-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

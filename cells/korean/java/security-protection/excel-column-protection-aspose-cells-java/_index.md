@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 활용한 Excel 열 보호 마스터하기
 
 Aspose.Cells for Java의 열 보호 기능을 마스터하여 Excel 통합 문서의 잠재력을 최대한 활용하세요. 이 종합 가이드는 열 잠금 및 잠금 해제 방법뿐 아니라 전체 워크시트를 보호하는 방법도 안내합니다.
@@ -223,11 +216,3 @@ Aspose.Cells for Java를 마스터함으로써 열을 효과적으로 잠금 및
 - [최신 버전 다운로드](https://releases.aspose.com/cells/java/)
 - [라이센스 구매](https://purchase.aspose.com/buy)
 - [무료 체험팩](#)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

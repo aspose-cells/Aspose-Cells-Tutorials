@@ -25,10 +25,6 @@ title: Master‑Datenobjekt erstellen – Schritt‑für‑Schritt‑Anleitung z
 url: /de/net/smart-markers-dynamic-data/create-master-data-object-step-by-step-guide-to-generate-det/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masterdatenobjekt erstellen – Komplettes Tutorial
 
 Haben Sie jemals ein **master data object** für ein Excel‑Arbeitsblatt erstellen müssen, waren sich aber nicht sicher, wie Sie es an ein SmartMarker‑Detailblatt anbinden? Sie sind nicht allein. In vielen Reporting‑Szenarien steuert das Master‑Objekt ein dynamisches Detailblatt, und die richtige Verkabelung kann sich anfühlen, als würde man ein Puzzle ohne Bild zusammensetzen.  
@@ -212,8 +208,3 @@ Von hier aus können Sie folgendes erkunden:
 - Exportieren der erzeugten Arbeitsmappe nach PDF mit `workbook.SaveAsPdf(...)`
 
 Fühlen Sie sich frei zu experimentieren, Dinge zu zerbrechen und dann wieder zusammenzufügen. Das ist der schnellste Weg, die Arbeitsblatt‑Automatisierung zu meistern. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

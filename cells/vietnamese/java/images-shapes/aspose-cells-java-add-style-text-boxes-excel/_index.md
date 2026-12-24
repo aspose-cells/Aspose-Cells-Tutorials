@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hướng dẫn sử dụng Java Aspose.Cells: Thêm và định dạng hộp văn bản trong Excel
 
 Trong lĩnh vực quản lý dữ liệu, việc trình bày thông tin hiệu quả là rất quan trọng. Cho dù bạn đang tạo báo cáo chi tiết hay bảng thông tin tương tác, một tệp Excel có cấu trúc tốt có thể tạo nên sự khác biệt. Hướng dẫn này sẽ hướng dẫn bạn cách thêm và định dạng hộp văn bản bằng Aspose.Cells for Java—một thư viện mạnh mẽ kết nối liền mạch các ứng dụng của bạn với các tệp Microsoft Excel.
@@ -189,11 +182,3 @@ Hãy thử áp dụng những kỹ thuật này vào dự án của bạn ngay h
 ## Tài nguyên
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Tải xuống Aspose.Cells cho Java](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

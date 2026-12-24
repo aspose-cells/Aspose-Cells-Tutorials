@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tùy chỉnh kích thước phông chữ trong ô Excel bằng Aspose.Cells .NET | Hướng dẫn đầy đủ
 ## Giới thiệu
 Bạn có muốn tăng cường khả năng đọc và tính hấp dẫn trực quan của các tệp Excel bằng cách tùy chỉnh kích thước phông chữ theo chương trình không? Cho dù bạn là nhà phát triển hay chuyên gia văn phòng, việc tìm hiểu cách đặt kích thước phông chữ cụ thể trong các ô Excel bằng Aspose.Cells cho .NET có thể hợp lý hóa quy trình làm việc của bạn. Hướng dẫn này giải quyết thách thức chung trong việc quản lý tính thẩm mỹ của tài liệu trực tiếp thông qua mã. 
@@ -131,11 +124,3 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy thử triển khai các giải ph�
 - [Thông tin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị để cải thiện các tệp Excel của mình bằng Aspose.Cells cho .NET một cách hiệu quả. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

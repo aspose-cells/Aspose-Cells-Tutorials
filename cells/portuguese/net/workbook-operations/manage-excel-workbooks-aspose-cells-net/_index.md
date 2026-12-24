@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o gerenciamento de pastas de trabalho do Excel com Aspose.Cells para .NET
 ## Um guia passo a passo
 ### Introdução
@@ -153,11 +146,3 @@ Pronto para levar suas habilidades de gerenciamento do Excel para o próximo ní
 - **Licença de compra:** [Compre uma licença](https://purchase.aspose.com/buy)
 - **Teste gratuito e licença temporária:** [Comece a usar o Aspose.Cells](https://releases.aspose.com/cells/net/)
 Explore estes recursos para aprofundar seu conhecimento do Aspose.Cells para .NET e aprimorar suas habilidades de gerenciamento de pastas de trabalho do Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

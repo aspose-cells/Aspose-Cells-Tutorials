@@ -81,10 +81,6 @@ url: /el/java/advanced-features/customize-slicers-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόκτηση προσαρμογής slicer του Excel με το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -327,11 +323,3 @@ workbook.save("outputChangeSlicerProperties.xlsx", SaveFormat.XLSX);
 - [Αποθήκευση αρχείου Excel Java & Ενημέρωση slicers χρησιμοποιώντας Aspose.Cells for Java](/cells/java/advanced-features/update-slicers-java-excel-aspose-cells/)
 - [Πώς να ανανεώσετε βιβλία εργασίας Excel σε Java χρησιμοποιώντας Aspose Cells](/cells/java/calculation-engine/how-to-refresh-excel-workbooks-in-java-using-aspose-cells/)
 - [Πώς να χρησιμοποιήσετε Aspose.Cells for Java – Προσθήκη κουμπιού στο Excel](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

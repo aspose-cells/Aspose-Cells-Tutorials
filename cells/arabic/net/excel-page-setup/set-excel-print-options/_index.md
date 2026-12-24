@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين خيارات الطباعة في Excel
 
 ## مقدمة
@@ -164,11 +158,3 @@ Aspose.Cells هي مكتبة .NET قوية تسمح بالتعامل مع ملف
 
 ### هل Aspose.Cells مناسب لملفات Excel الكبيرة؟  
 بالتأكيد! Aspose.Cells مصمم للتعامل مع ملفات Excel الكبيرة بكفاءة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

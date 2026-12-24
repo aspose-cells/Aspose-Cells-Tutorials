@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Interrumpir o cancelar el cálculo de fórmulas del libro de trabajo
 
 ## Introducción
@@ -89,12 +83,3 @@ Puede crear una amplia gama de aplicaciones, incluidos análisis de datos, herra
 ¡Sí! Puede aplicar diversas lógicas y cálculos según las necesidades de su aplicación, incluyendo condiciones para interrumpir los cálculos, como se muestra en este tutorial.
 ### ¿Dónde puedo encontrar soporte para Aspose.Cells?
 Puede obtener soporte a través del foro de Aspose [aquí](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

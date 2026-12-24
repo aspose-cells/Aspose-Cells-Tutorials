@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET'te Dilimleyicileri Oluşturma
 
 ## giriiş
@@ -104,11 +98,3 @@ Evet! Ücretsiz denemeyle başlayabilirsiniz [Burada](https://releases.aspose.co
 Evet, yazdırma alanını birden fazla dilimleyiciyi içeren bir aralığa ayarlayabilir ve bunları birlikte işleyebilirsiniz.
 ### Aspose.Cells için desteği nereden bulabilirim?  
 Topluluk desteğini şu adresten alabilirsiniz: [Aspose forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toegang tot de waarde van documenteigenschappen in .NET
 
 ## Invoering
@@ -91,11 +85,3 @@ Ja, u kunt zowel aangepaste als ingesloten eigenschappen openen via de verzameli
 Documenteigenschappen kunnen van verschillende typen zijn, waaronder tekenreeks, getal, datum en Booleaanse waarde.
 ### Is er een gratis proefversie voor Aspose.Cells?
 Absoluut! Je vindt de gratis proefoptie op [deze link](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

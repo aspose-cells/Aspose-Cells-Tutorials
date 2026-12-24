@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πλάτος γραμμής καρτελών ελέγχου υπολογιστικού φύλλου
 
 ## Εισαγωγή
@@ -115,11 +109,3 @@ workbook.Save(dataDir + "output.xls");
 
 ### Υποστηρίζει το Aspose.Cells άλλες επιλογές προσαρμογής για τις καρτέλες;
 Ναι, μπορείτε επίσης να ελέγξετε το χρώμα της καρτέλας, την ορατότητα και άλλες επιλογές εμφάνισης χρησιμοποιώντας το Aspose.Cells για .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

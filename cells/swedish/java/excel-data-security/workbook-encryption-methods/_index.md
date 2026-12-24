@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Krypteringsmetoder för arbetsböcker
-
 
 ## Introduktion till arbetsbokskrypteringsmetoder
 
@@ -104,11 +97,3 @@ Nej, det är inte möjligt att dekryptera en krypterad arbetsbok utan rätt lös
 ### Stöder Aspose.Cells för Java kryptering för andra filformat?
 
 Aspose.Cells för Java fokuserar främst på Excel-arbetsböcker, men det kan även erbjuda krypteringsstöd för andra filformat. Se dokumentationen för mer information.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

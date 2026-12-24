@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add a WordArt Watermark to Excel Using Aspose.Cells for Java
 
 ## Introduction
@@ -240,11 +233,3 @@ Explore further features of Aspose.Cells by integrating it with other systems or
 - **Free Trial**: Obtain a trial license via [Aspose Free Trials](https://releases.aspose.com/cells/java/).
 - **Temporary License**: Request temporary access through [Aspose Temporary License](https://purchase.aspose.com/temporary-license/).
 - **Support Forum**: Engage with the community on the [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

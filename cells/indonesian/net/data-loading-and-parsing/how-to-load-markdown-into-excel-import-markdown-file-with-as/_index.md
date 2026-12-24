@@ -24,10 +24,6 @@ title: Cara Memuat Markdown ke Excel – Impor File Markdown dengan Aspose.Cells
 url: /id/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memuat Markdown ke Excel – Tutorial Lengkap C#
 
 Pernah bertanya‑tanya **cara memuat markdown** ke dalam workbook Excel tanpa harus menggunakan konverter pihak ketiga? Anda tidak sendirian. Banyak pengembang menemui kebuntuan ketika harus mengambil file `.md` langsung ke spreadsheet untuk pelaporan atau analisis data. Kabar baiknya? Dengan Aspose.Cells Anda dapat **mengimpor file markdown** dalam satu panggilan, lalu **mengonversi markdown** menjadi lembar Excel dan menjaga semuanya tetap rapi.
@@ -296,8 +292,3 @@ A: Saat ini Aspose.Cells hanya menyediakan impor, bukan ekspor. Anda dapat mengi
 ## Kesimpulan
 
 Kami telah membahas **cara memuat markdown** ke dalam workbook Excel menggunakan Aspose.Cells, memperlihatkan **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

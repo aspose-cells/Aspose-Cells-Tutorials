@@ -57,10 +57,6 @@ title: Cómo crear un libro de Excel y dividir datos con WRAPCOLS en C#
 url: /es/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un libro de Excel y dividir datos con WRAPCOLS en C#
 
 Si necesitas **create Excel workbook** programáticamente, esta guía te muestra exactamente cómo hacerlo y cómo **split array data** a través de columnas usando la función `WRAPCOLS`. Obtendrás un ejemplo completo y ejecutable que produce un archivo `.xlsx` con los datos distribuidos en tres columnas.
@@ -255,8 +251,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo usar WRAPCOLS en C# – Crear libro de Excel con funciones de ajuste](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Crear libro de Excel – Convertir matriz a matriz con WRAPCOLS](/cells/english/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
 - [Crear libro de Excel C# – Guía paso a paso](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

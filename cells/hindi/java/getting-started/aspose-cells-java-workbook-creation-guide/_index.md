@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java के लिए Aspose.Cells के साथ कार्यपुस्तिकाएँ बनाने और प्रारूपित करने के लिए व्यापक मार्गदर्शिका
 
 ## परिचय
@@ -188,11 +181,3 @@ Aspose.Cells की अपनी समझ को गहरा करने क�
 - [अस्थायी लाइसेंस अनुरोध](https://purchase.aspose.com/temporary-license/) 
 
 Aspose.Cells for Java के साथ अपनी यात्रा शुरू करें और अपने अनुप्रयोगों में Excel स्वचालन की पूरी क्षमता को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

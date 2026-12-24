@@ -34,10 +34,6 @@ title: Hoe een Excel-werkboek te maken in C# en formules in te stellen
 url: /nl/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-and-set-formulas/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een Excel-werkmap in C# en stel formules in
 
 Als je **create Excel workbook C#** code nodig hebt die een formule in een cel schrijft, laat deze gids je precies zien hoe. Je ziet hoe je een formule in een werkblad instelt, de ingebouwde PI-functie gebruikt en de cotangens van een hoek berekent — allemaal met Aspose.Cells.
@@ -175,8 +171,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Calculate Cotangent in Excel with C# – Create Workbook, Use EXPAND](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

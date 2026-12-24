@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Print Excel Comments in PDF Using Aspose.Cells for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -150,12 +143,3 @@ By following this guide, you've learned how to print comments from an Excel work
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 By integrating Aspose.Cells into your .NET projects, you can unlock powerful capabilities for Excel processing and PDF generation. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

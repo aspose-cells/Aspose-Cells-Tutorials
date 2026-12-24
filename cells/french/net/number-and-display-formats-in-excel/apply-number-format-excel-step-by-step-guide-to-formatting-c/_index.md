@@ -27,10 +27,6 @@ title: Appliquer le format de nombre Excel – Guide étape par étape pour form
 url: /fr/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # appliquer le format de nombre excel – Comment styliser les colonnes Excel en C#
 
 Vous êtes-vous déjà demandé comment **appliquer le format de nombre excel** tout en parcourant un `DataTable` ? Vous n'êtes pas le seul. La plupart des développeurs se heurtent à un mur lorsqu'ils ont besoin d'un en‑tête à police bleue *et* d'une colonne formatée en devise dans la même opération d'importation. La bonne nouvelle ? Avec quelques lignes de C# et les bons objets de style, vous pouvez le faire sans post‑traitement de la feuille.
@@ -273,8 +269,3 @@ N’hésitez pas à étendre le modèle : ajouter du style conditionnel, fusio
 - Essayez de **définir le format de nombre d’une colonne** pour les dates, les pourcentages ou la notation scientifique personnalisée.
 
 Vous avez une variante à partager ? Publiez‑la dans les commentaires—continuons à enrichir la communauté.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

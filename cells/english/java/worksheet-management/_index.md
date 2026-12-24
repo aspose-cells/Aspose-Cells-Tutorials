@@ -5,13 +5,6 @@ weight: 3
 url: "/java/worksheet-management/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Worksheet Management Tutorials for Aspose.Cells Java
 
 Master worksheet manipulation with our detailed Aspose.Cells Java tutorials. These step-by-step guides demonstrate how to create new worksheets, rename existing sheets, copy content between worksheets, manage visibility, and organize your Excel workbooks programmatically. Each tutorial includes working Java code examples, implementation notes, and best practices to help you build applications that efficiently manage multi-sheet workbooks with clean, maintainable code.
@@ -22,7 +15,6 @@ Master worksheet manipulation with our detailed Aspose.Cells Java tutorials. The
 - Step-by-step implementation with complete code examples
 - Best practices and optimization techniques
 - Solutions to common challenges in worksheet management
-
 
 ## Available Tutorials
 
@@ -124,12 +116,3 @@ Learn how to programmatically generate dynamic worksheet names in Excel using As
 - [Download Aspose.Cells for Java](https://releases.aspose.com/cells/java/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

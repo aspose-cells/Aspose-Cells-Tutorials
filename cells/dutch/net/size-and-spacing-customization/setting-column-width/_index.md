@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kolombreedte in pixels instellen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -90,12 +84,3 @@ Nee, als u de kolombreedte wijzigt, heeft dit alleen invloed op het specifieke w
 Aspose.Cells is primair ontworpen voor .NET-talen, maar er zijn ook versies voor Java, Android en andere platforms.
 ### Kan ik de wijzigingen die ik heb aangebracht, ongedaan maken?
 Als u wijzigingen in een nieuw bestand opslaat, blijft het origineel ongewijzigd. Maak altijd een back-up wanneer u wijzigingen aanbrengt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

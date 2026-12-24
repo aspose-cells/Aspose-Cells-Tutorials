@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحكم في عرض شريط علامات التبويب في جدول البيانات
 
 ## مقدمة
@@ -115,11 +109,3 @@ workbook.Save(dataDir + "output.xls");
 
 ### هل يدعم Aspose.Cells خيارات التخصيص الأخرى للعلامات التبويبية؟
 نعم، يمكنك أيضًا التحكم في لون علامة التبويب والرؤية وخيارات العرض الأخرى باستخدام Aspose.Cells لـ .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

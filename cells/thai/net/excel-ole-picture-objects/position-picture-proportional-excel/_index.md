@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตำแหน่งรูปภาพ (ตามสัดส่วน) ใน Excel
 
 ## การแนะนำ
@@ -111,11 +105,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังส�
 Aspose.Cells รองรับรูปแบบต่างๆ รวมถึง JPEG, PNG, BMP, GIF และ TIFF
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้อย่างไร?
 หากมีข้อสงสัยใด ๆ โปรดเยี่ยมชม [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9) ซึ่งคุณสามารถสอบถามข้อสงสัยของคุณได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

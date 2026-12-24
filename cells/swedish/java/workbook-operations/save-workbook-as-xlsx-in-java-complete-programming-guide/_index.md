@@ -45,10 +45,6 @@ title: Spara arbetsbok som XLSX i Java – Komplett programmeringsguide
 url: /sv/java/workbook-operations/save-workbook-as-xlsx-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara arbetsbok som XLSX i Java – Komplett programmeringsguide
 
 Har du någonsin behövt **spara arbetsbok som XLSX** från en Java‑applikation men inte vetat var du ska börja? Du är inte ensam—många utvecklare stöter på samma hinder när de första gången försöker automatisera Excel‑rapporter.  
@@ -250,17 +246,10 @@ Det är hela pipeline‑processen, start‑till‑slut, utan någon extern Excel
 
 Har du fler idéer? Lämna en kommentar, eller forka kodsnutten på GitHub och dela dina förbättringar. Lycka till med kodandet, och må din Excel‑automatisering bli smidig och felfri!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närliggande ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

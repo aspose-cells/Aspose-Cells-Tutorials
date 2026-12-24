@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Защитить определенный столбец на листе Excel
 
 ## Введение
@@ -163,11 +157,3 @@ Aspose.Cells поддерживает множество форматов, вк�
 
 ### Как получить поддержку по Aspose.Cells?
 Помощь и поддержку сообщества можно найти на сайте [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

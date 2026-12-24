@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء مصنف وحفظه بتنسيق Excel 97-2003 باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -242,11 +235,3 @@ workbook.Dispose();
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل، ستكون جاهزًا تمامًا لإنشاء ملفات Excel ومعالجتها باستخدام Aspose.Cells في تطبيقات .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

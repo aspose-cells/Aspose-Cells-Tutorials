@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Merge Excel Cells with Aspose.Cells .NET: A Developer’s Guide
 
 Excel is an indispensable tool for data management and analysis. Merging cells can enhance data presentation, making it more readable and organized. This guide walks you through merging cells in an Excel worksheet using Aspose.Cells for .NET, a powerful library that simplifies working with spreadsheets programmatically.
@@ -168,11 +161,3 @@ A: Aspose.Cells supports various formats including XLSX, CSV, HTML, PDF, etc. Re
 - **Support Forum**: Join discussions and get help on the [Aspose Forums](https://forum.aspose.com/c/cells/9)
 
 Ready to try it out? Download Aspose.Cells today and start enhancing your Excel files programmatically!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

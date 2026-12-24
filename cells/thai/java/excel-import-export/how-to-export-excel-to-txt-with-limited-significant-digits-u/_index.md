@@ -68,10 +68,6 @@ title: วิธีส่งออก Excel เป็น TXT ด้วยจำ�
 url: /th/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออก Excel เป็น TXT ด้วยจำนวนหลักสำคัญที่จำกัดโดยใช้ Java
 
 หากคุณต้องการ **export Excel to TXT** พร้อมควบคุมจำนวนหลักสำคัญ คู่มือฉบับนี้ให้วิธีแก้ที่พร้อมใช้งาน คุณจะได้เรียนรู้วิธีตั้งค่าหลัก, แปลง Excel เป็นข้อความ, และทำให้ผลลัพธ์เรียบร้อยด้วยการเปลี่ยนแปลงการกำหนดค่าเพียงอย่างเดียว
@@ -279,8 +275,3 @@ Happy coding!
 - [วิธีแปลงข้อความเป็นตัวเลขใน Excel ด้วย Aspose.Cells for Java](/cells/english/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
 - [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานกับ Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [วิธีส่งออกคุณสมบัติเฉพาะของ Excel ไปเป็น PDF ด้วย Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Δημιουργία νέου βιβλίου εργασίας σε Java �
 url: /el/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Νέου Φύλλου Εργασίας σε Java – Πλήρης Οδηγός για Αντιγραφή Πίνακα Pivot
 
 Έχετε αναρωτηθεί ποτέ πώς να **create new workbook** σε Java διατηρώντας έναν πολύπλοκο πίνακα pivot; Δεν είστε ο μόνος που σκεπάζει το κεφάλι του για αυτό. Σε πολλές εφαρμογές αναφοράς χρειάζεται να μεταφέρετε έναν pivot από ένα αρχείο προέλευσης σε ένα νέο φύλλο εργασίας, ίσως για να το στείλετε σε πελάτη ή να εκτελέσετε περαιτέρω υπολογισμούς. Τα καλά νέα; Με λίγες γραμμές κώδικα μπορείτε να το κάνετε ακριβώς αυτό—χωρίς χειροκίνητη αντιγραφή‑επικόλληση.
@@ -246,8 +242,3 @@ Pivot table copied successfully!
 - [How to Create Pivot Tables in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

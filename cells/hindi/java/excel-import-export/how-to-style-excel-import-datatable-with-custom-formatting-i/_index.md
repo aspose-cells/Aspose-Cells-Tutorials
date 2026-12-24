@@ -34,10 +34,6 @@ title: Excel को स्टाइल कैसे करें – Java मे
 url: /hi/java/excel-import-export/how-to-style-excel-import-datatable-with-custom-formatting-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को स्टाइल कैसे करें – कस्टम फ़ॉर्मेटिंग के साथ DataTable इम्पोर्ट करें Java में
 
 क्या आपने कभी **Excel शीट्स को प्रोग्रामेटिकली स्टाइल** करने के बारे में सोचा है बिना फ़ाइल को मैन्युअली खोले? आप अकेले नहीं हैं। कई डेवलपर्स को ऐसे रिपोर्ट जनरेट करने होते हैं जहाँ पहली कॉलम बोल्ड हो, दूसरी कॉलम में डेट्स दिखें, और बाकी एक साफ़ लेआउट का पालन करें। इस गाइड में हम एक पूर्ण, रन करने योग्य उदाहरण के माध्यम से **DataTable को Excel में इम्पोर्ट** करेंगे, बोल्ड हेडर लगाएंगे, डेट कॉलम को फ़ॉर्मेट करेंगे, और अंत में **DataTable को XLSX में एक्सपोर्ट** करेंगे।
@@ -218,7 +214,6 @@ System.out.println("Header bold? " + isBold);
 
 *Image alt text: “Styled Excel worksheet created using Java and Aspose.Cells, showing bold header and formatted date column.”*
 
-
 ## What Should You Learn Next?
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और स्टेप‑बाय‑स्टेप एक्सप्लैनेशन शामिल है, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
@@ -226,8 +221,3 @@ System.out.println("Header bold? " + isBold);
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [How to Style Excel Cells and Add Hyperlinks Using Aspose.Cells for Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
 - [Aspose.Cells for Java: How to Create and Format Excel Workbooks Efficiently](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

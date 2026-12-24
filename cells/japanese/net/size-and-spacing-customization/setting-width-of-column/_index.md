@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用して Excel の列の幅を設定する
 
 ## 導入
@@ -77,12 +71,3 @@ fstream.Close();
 行の幅を設定するには、 `SetRowHeight` 方法の代わりに `SetColumnWidth` 方法。
 ### Aspose.Cells を使用して Excel ファイル内の列を非表示にする方法はありますか?
 はい、列の幅を0に設定することで列を非表示にすることができます。 `SetColumnWidth` 方法。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells Java: Excel Liste Nesnelerini Otomatikleştirin ve Toplamları Verimli Şekilde Yönetin
 
 ## giriiş
@@ -177,12 +170,3 @@ Sonraki adımlar, grafik oluşturma, gelişmiş biçimlendirme veya farklı dosy
 - **Ücretsiz Deneme:** [Ücretsiz Deneme Alın](https://releases.aspose.com/cells/java/)
 - **Geçici Lisans:** [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu:** [Aspose Destek Topluluğu](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

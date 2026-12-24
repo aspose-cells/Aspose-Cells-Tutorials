@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kaskadierende Dropdowns in Excel
-
 
 ## Einführung in kaskadierende Dropdowns in Excel
 
@@ -128,11 +121,3 @@ Grundlegende Java-Kenntnisse sind hilfreich. Aspose.Cells für Java bietet umfan
 ### Wo finde ich weitere Ressourcen und Dokumentation für Aspose.Cells für Java?
 
 Sie können auf umfassende Dokumentation und Ressourcen für Aspose.Cells für Java zugreifen unter [Hier](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertering av arbetsblad till bild i .NET
 
 ## Introduktion
@@ -114,11 +108,3 @@ Aspose.Cells stöder olika bildformat, inklusive JPEG, PNG, BMP och GIF.
 Du kan komma åt supportforumet för Aspose.Cells [här](https://forum.aspose.com/c/cells/9).
 ### Hur får jag en tillfällig licens för Aspose.Cells?
 En tillfällig licens kan erhållas genom att besöka deras [sida för tillfällig licens](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

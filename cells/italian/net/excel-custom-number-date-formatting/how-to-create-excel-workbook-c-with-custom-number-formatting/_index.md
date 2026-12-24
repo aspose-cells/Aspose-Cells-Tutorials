@@ -54,10 +54,6 @@ title: Come creare una cartella di lavoro Excel in C# con formattazione numerica
 url: /it/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-c-with-custom-number-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare una cartella di lavoro Excel C# con formattazione numerica personalizzata
 
 Se hai bisogno di **create excel workbook c#** che visualizzi i numeri esattamente come desideri, questa guida ti mostra come farlo in pochi passaggi chiari. Imparerai ad applicare un formato numerico personalizzato, impostare i decimali delle celle e infine **save workbook as xlsx** per l'uso successivo.
@@ -285,8 +281,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Create Excel Workbook C# – Apply Currency Format and Import DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
 - [Create Excel Workbook C# – Step‑by‑Step Guide with Conditional Formatting](/cells/english/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
 - [Create Excel Workbook C# – Add Comment & Save as XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

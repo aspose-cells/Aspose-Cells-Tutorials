@@ -64,10 +64,6 @@ title: Excel konvertálása HTML-re – Teljes útmutató az Aspose.Cells haszn�
 url: /hu/net/exporting-excel-to-html-with-advanced-options/convert-excel-to-html-complete-guide-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel konvertálása HTML-re – Teljes útmutató az Aspose.Cells használatával
 
 Gondoltad már, hogyan **konvertálhatod az Excelt HTML-re** anélkül, hogy elveszítenéd az eredeti munkalap kinézetét és érzetét? Nem vagy egyedül. Sok fejlesztőnek megbízható módra van szüksége, hogy a táblázatokat web‑kész oldalakká alakítsa, különösen, ha a fagyasztott panelekhez hasonló funkciókat is meg akarja tartani.
@@ -276,8 +272,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Convert HTML to Excel Using Aspose.Cells .NET&#58; A Comprehensive Guide](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

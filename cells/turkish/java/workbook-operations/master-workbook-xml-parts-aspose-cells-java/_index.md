@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells ile Çalışma Kitabı XML Bölümlerini Yönetme: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -202,11 +195,3 @@ Bu teknikleri daha büyük uygulamalara entegre ederek veya farklı XML şema t�
 - **Satın Alma ve Lisanslama**: Geçici bir lisans satın alma veya edinme seçeneklerini keşfedin [Aspose Satın Alma](https://purchase.aspose.com/buy) Ve [Geçici Lisans](https://purchase.aspose.com/temporary-license/).
 
 Aspose.Cells for Java ile yolculuğunuza bugün başlayın ve uygulamalarınızda Excel çalışma kitaplarını kullanma biçiminizi değiştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

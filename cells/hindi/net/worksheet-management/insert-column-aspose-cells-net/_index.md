@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel में कॉलम कैसे डालें: एक व्यापक गाइड
 
 तेज़ गति वाली व्यावसायिक दुनिया में, कार्यों को स्वचालित करने से समय की बचत हो सकती है और त्रुटियाँ कम हो सकती हैं। एक्सेल फ़ाइलों को प्रोग्रामेटिक रूप से मैनिपुलेट करना एक महत्वपूर्ण कौशल है, खासकर रिपोर्ट जनरेशन या वित्तीय डेटा अपडेट के लिए। यह व्यापक गाइड आपको दिखाएगा कि एक्सेल फ़ाइल में कॉलम को प्रभावी ढंग से सम्मिलित करने के लिए Aspose.Cells for .NET का उपयोग कैसे करें।
@@ -159,12 +152,3 @@ namespace Aspose.Cells.Examples.CSharp.RowsColumns.InsertingAndDeleting
 - **सहायता**: शामिल होना [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) सामुदायिक समर्थन के लिए. 
 
 आज Aspose.Cells के साथ अपनी यात्रा शुरू करें और शक्तिशाली एक्सेल स्वचालन क्षमताओं को अनलॉक करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

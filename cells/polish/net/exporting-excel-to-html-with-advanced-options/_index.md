@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportowanie Excela do HTML z opcjami zaawansowanymi
 
 ## Wstęp
@@ -141,11 +135,3 @@ Dowiedz się, jak osadzić czfonty w HTML przy zapisywaniu plików Excel przy u�
 
 ### [Jak przekonwertować Excel do HTML z pełnym formatowaniem w C#](./how-to-convert-excel-to-html-with-full-formatting-in-c/)
 Dowiedz się, jak przekonwertować plik Excel do HTML zachowując pełne formatowanie przy użyciu Aspose.Cells w C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

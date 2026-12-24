@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη διεύθυνσης, αριθμού κελιών και μετατόπισης για ολόκληρο το εύρος του Excel
 
 ## Εισαγωγή
@@ -130,11 +124,3 @@ Console.WriteLine("GetAddressCellCountOffsetEntireColumnAndEntireRowOfTheRange e
 Μπορείτε να ελέγξετε το [Τεκμηρίωση Aspose.Cells](https://reference.aspose.com/cells/net/) για λεπτομερείς οδηγούς και αναφορές API.
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Cells;  
 Για υποστήριξη και ερωτήσεις, επισκεφθείτε τη διεύθυνση [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) όπου μπορείτε να βρείτε βοήθεια από την κοινότητα και την ομάδα υποστήριξης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

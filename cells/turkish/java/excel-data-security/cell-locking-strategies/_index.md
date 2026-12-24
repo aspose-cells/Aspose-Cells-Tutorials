@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hücre Kilitleme Stratejileri
-
 
 ## giriiş
 
@@ -140,11 +133,3 @@ Evet, Aspose.Cells for Java kullanarak hücreleri belirli ölçütlere göre ko�
 ### Hücre kilitleme stratejilerimi nasıl test edebilirim?
 
 Hücre kilitleme stratejilerinizin etkinliğini sağlamak için bunları çeşitli senaryolar ve kullanıcı rolleriyle kapsamlı bir şekilde test edin. Kilitleme kurallarınızın veri güvenliği hedeflerinizle uyumlu olduğunu doğrulayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

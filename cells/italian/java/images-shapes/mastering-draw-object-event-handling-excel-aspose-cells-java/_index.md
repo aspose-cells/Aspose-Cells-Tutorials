@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la gestione degli eventi degli oggetti Draw in Excel con Aspose.Cells Java
 
 ## Introduzione
@@ -190,12 +183,3 @@ R: Una licenza temporanea consente l'accesso completo alle funzionalità di Aspo
 - **Forum di supporto:** [Fai domande](https://forum.aspose.com/c/cells/9)
 
 Inizia a implementare queste funzionalità oggi stesso e osserva la trasformazione nelle tue capacità di gestione di Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

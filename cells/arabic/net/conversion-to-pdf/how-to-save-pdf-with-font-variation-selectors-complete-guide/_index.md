@@ -42,10 +42,6 @@ title: كيفية حفظ ملف PDF باستخدام محددات تنوع ال�
 url: /ar/net/conversion-to-pdf/how-to-save-pdf-with-font-variation-selectors-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ PDF مع محددات تنوع الخط – دليل كامل
 
 هل تساءلت يومًا **كيفية حفظ PDF** مع الحفاظ على كل تفاصيل الطباعة الدقيقة؟ في هذا الدرس سنرشدك إلى الخطوات الدقيقة **لحفظ PDF** باستخدام Aspose.Words، مع تفعيل *محددات تنوع الخط* بحيث يبدو المستند المُصدَّر إلى PDF مثالياً على مستوى البكسل.  
@@ -228,8 +224,3 @@ foreach (var file in files)
 - [كيفية حفظ صفحات محددة من ملف Excel كـ PDF باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [حفظ مصنف Excel كـ PDF مع خطوط مخصصة باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [إنشاء وحفظ مصنف Excel كـ PDF في ASP.NET باستخدام Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

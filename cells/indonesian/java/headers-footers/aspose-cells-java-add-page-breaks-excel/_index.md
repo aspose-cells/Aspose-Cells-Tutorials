@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menambahkan Hentian Halaman di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap
 
 Dalam bidang manajemen dan pelaporan data, menyajikan informasi dengan jelas adalah kuncinya. Sering kali, lembar kerja yang panjang dapat menjadi sulit digunakan jika tidak diformat dengan benar. Tutorial ini mengatasi tantangan ini dengan menunjukkan cara menggunakan Aspose.Cells untuk Java untuk menambahkan pemisah halaman horizontal dan vertikal dalam file Excel secara efisien.
@@ -181,12 +174,3 @@ Dengan menguasai fitur pemisah halaman Aspose.Cells for Java, Anda dapat meningk
 - [Támogatás](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan lengkap ini, Anda sudah berada di jalur yang tepat untuk memanfaatkan kekuatan Aspose.Cells untuk Java dalam proyek-proyek terkait Excel Anda. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

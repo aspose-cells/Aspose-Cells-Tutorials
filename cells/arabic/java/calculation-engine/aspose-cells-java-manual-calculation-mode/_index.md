@@ -61,12 +61,6 @@ url: /ar/java/calculation-engine/aspose-cells-java-manual-calculation-mode/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان Aspose.Cells Java: تعيين وضع حساب الصيغ إلى يدوي
 
 ## مقدمة
@@ -215,17 +209,8 @@ A: استكشف الوثائق الرسمية على [Aspose Documentation](http
 **تم الاختبار مع:** Aspose.Cells 25.3 for Java  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [Aspose.Cells Java: دليل محرك الحساب المخصص](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
 - [إتقان Aspose.Cells Java: كيفية إيقاف حساب الصيغ في مصنفات Excel](/cells/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [كيفية تنفيذ حساب الخلايا المتكرر في Aspose.Cells Java لتعزيز أتمتة Excel](/cells/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

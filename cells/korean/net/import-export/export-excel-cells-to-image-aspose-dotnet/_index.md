@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel 셀을 이미지로 내보내기
 
 ## Aspose.Cells .NET을 사용하여 Excel 워크시트의 셀 범위를 이미지로 내보내는 방법
@@ -194,12 +187,3 @@ Aspose.Cells는 JPEG, PNG, BMP, TIFF 등 다양한 형식을 지원합니다.
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 이 기술을 익히면 이제 전문적인 Excel 데이터 내보내기 작업을 쉽고 정확하게 처리할 수 있습니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

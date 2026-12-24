@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 데이터 및 수식 검색 자동화
 
 ## 소개
@@ -168,11 +161,3 @@ else
 - **무료 체험:** Aspose.Cells를 무료 체험판으로 사용해 보세요. [Aspose 릴리스](https://releases.aspose.com/cells/net/).
 - **임시 면허:** 평가를 위한 임시 액세스를 얻으십시오. [임시 면허](https://purchase.aspose.com/temporary-license/).
 - **지원하다:** 공통적인 이슈와 해결책에 대한 토론에 참여하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

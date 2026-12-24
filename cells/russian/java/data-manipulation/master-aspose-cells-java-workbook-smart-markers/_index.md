@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells Java: создание экземпляров, настройка рабочих книг и использование интеллектуальных маркеров
 Раскройте весь потенциал обработки данных Excel с помощью Aspose.Cells для Java. Это всеобъемлющее руководство проведет вас через настройку объекта Workbook для обработки префиксов кавычек и использования интеллектуальных маркеров для динамической вставки данных. Идеально подходит для разработчиков, желающих оптимизировать свои задачи по обработке данных в Java.
 
@@ -162,11 +155,3 @@ workbook.save(outDir + "/AllowLeadingApostropheSample_out.xlsx");
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Изучите эти ресурсы, чтобы углубить свои знания и улучшить свои задачи обработки Excel с помощью Aspose.Cells для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

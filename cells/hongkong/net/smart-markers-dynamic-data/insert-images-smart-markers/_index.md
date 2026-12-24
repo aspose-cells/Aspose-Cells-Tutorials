@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells 中插入帶有圖像標記的圖像
 
 ## 介紹
@@ -120,12 +114,3 @@ Aspose.Cells 是一個強大的 .NET 程式庫，可讓使用者以程式設計�
 是的，對於生產用途，您需要許可證。您可以獲得臨時駕照 [這裡](https://purchase。aspose.com/temporary-license/).
 ### 如何獲得 Aspose.Cells 的技術支援？
 如有技術疑問，您可以訪問 [Aspose 支援論壇](https://forum。aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

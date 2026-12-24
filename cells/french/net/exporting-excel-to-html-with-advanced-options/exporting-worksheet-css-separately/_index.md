@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporter le CSS de la feuille de calcul séparément dans la sortie HTML
 
 ## Introduction
@@ -101,11 +95,3 @@ Oui, Aspose.Cells fournit diverses options pour personnaliser la sortie HTML en 
 Absolument ! Aspose.Cells vous permet de manipuler des graphiques, des images et de nombreux autres éléments dans une feuille de calcul.
 ### Où puis-je trouver des ressources supplémentaires ?
 Découvrez le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) pour des guides détaillés et des références API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

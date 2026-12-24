@@ -77,10 +77,6 @@ title: Πώς να αντιγράψετε έναν συγκεντρωτικό π
 url: /el/net/pivot-tables/how-to-copy-a-pivot-table-to-a-new-workbook-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αντιγράψετε έναν πίνακα Pivot σε νέο βιβλίο εργασίας σε C#
 
 Αν χρειάζεστε **how to copy pivot table** από ένα αρχείο Excel σε ένα νέο βιβλίο εργασίας, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα μάθετε πώς να **load excel workbook c#**, ορίζετε την περιοχή προέλευσης και **copy range to new workbook** διατηρώντας τον πίνακα pivot αμετάβλητο.
@@ -286,8 +282,3 @@ A: Όχι. Ένας πίνακας pivot χρειάζεται την cache το�
 - [Δημιουργία Νέου Βιβλίου Εργασίας σε C# – Αντιγραφή Πίνακα Pivot](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
 - [Πώς να αντιγράψετε πίνακα pivot στο Excel με C# και Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [Αντιγραφή πίνακα pivot σε νέο βιβλίο εργασίας, εξαγωγή σχήματος σε PowerPoint](/cells/english/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

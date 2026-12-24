@@ -38,10 +38,6 @@ title: Cara membuat aturan format bersyarat untuk tanggal di Python
 url: /id/python/formatting/how-to-create-conditional-formatting-rule-for-dates-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat aturan pemformatan bersyarat untuk tanggal di Python
 
 Jika Anda perlu **membuat aturan pemformatan bersyarat** yang merespons tanggal, panduan ini menunjukkan secara tepat cara melakukannya dengan Aspose.Cells untuk Python. Baik Anda sedang membangun dasbor pelaporan maupun spreadsheet otomatis, Anda akan melihat cara menyorot tanggal kemarin, menerapkan warna latar belakang khusus, dan **menyesuaikan lebar kolom secara otomatis** sehingga hasilnya tampak rapi.
@@ -228,8 +224,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Master Conditional Formatting in Excel Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [How to Extract Conditional Formatting Colors Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-conditional-formatting-colors-aspose-cells-net/)
 - [Master Conditional Formatting with Custom Fonts in Excel using Aspose.Cells for .NET and C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

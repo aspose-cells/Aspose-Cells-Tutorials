@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين عرض العمود القابل للتطوير برمجيًا في Excel
 
 ## مقدمة
@@ -103,11 +97,3 @@ Aspose.Cells عبارة عن مكتبة شاملة لإدارة ملفات Excel
 بالإضافة إلى HTML، يمكنك تحويل ملفات Excel إلى تنسيقات مثل XLSX، وCSV، وPDF، والمزيد!
 ### كيف يمكنني الحصول على الدعم لـ Aspose.Cells؟
 يمكنك الحصول على الدعم من خلال زيارة موقع Aspose [المنتدى](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

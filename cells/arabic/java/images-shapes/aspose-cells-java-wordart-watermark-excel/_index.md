@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة علامة مائية WordArt إلى Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -235,11 +228,3 @@ workbook.save(outDir + "/AWArtWToWorksheet_out.xls");
 - **نسخة تجريبية مجانية**:احصل على ترخيص تجريبي عبر [تجارب مجانية لـ Aspose](https://releases.aspose.com/cells/java/).
 - **رخصة مؤقتة**:طلب الوصول المؤقت من خلال [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/).
 - **منتدى الدعم**:التفاعل مع المجتمع على [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

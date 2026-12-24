@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo exportar segmentaciones de Excel a PDF con Aspose.Cells para .NET
 ## Introducción
 ¿Tiene dificultades para exportar segmentaciones de Excel a formato PDF de forma eficiente? ¡Esta guía le ayudará! Con la biblioteca Aspose.Cells en .NET, exportar segmentaciones de Excel a PDF es muy sencillo. En este tutorial, exploraremos cómo usar Aspose.Cells para .NET para agilizar el proceso de conversión de documentos.
@@ -100,11 +93,3 @@ En este tutorial, hemos cubierto los pasos esenciales para exportar segmentacion
 - **Prueba gratuita**: [Pruebe Aspose.Cells gratis](https://releases.aspose.com/cells/net/)
 - **Licencia temporal**: [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

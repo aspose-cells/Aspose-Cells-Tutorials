@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mehrere Zeilen und Spalten in Aspose.Cells .NET ausblenden
 
 ## Einführung
@@ -109,11 +103,3 @@ Nein, das Ausblenden von Zeilen oder Spalten wirkt sich nicht auf die Dateigrö�
 Aspose.Cells unterstützt verschiedene Dateiformate, darunter XLS, XLSX, CSV und mehr. Überprüfen Sie die [Dokumentation](https://reference.aspose.com/cells/net/) für die vollständige Liste.
 ### Wie kann ich Aspose.Cells kostenlos testen?  
 Sie können eine [kostenlose Testversion](https://releases.aspose.com/) oder bewerben Sie sich für eine [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/) für Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

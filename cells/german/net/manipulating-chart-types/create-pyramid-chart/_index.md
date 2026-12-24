@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pyramidendiagramm erstellen
 
 ## Einführung
@@ -178,11 +172,3 @@ Stellen Sie sicher, dass Sie .NET-Entwicklungstools wie Visual Studio auf Ihrem 
 
 ### Wie erhalte ich Support für Aspose.Cells?
 Für Unterstützung besuchen Sie bitte die [Aspose.Cells Support-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -19,10 +19,6 @@ title: 在 C# 电子表格导出中应用自定义数字格式 – 步骤指南
 url: /zh/net/excel-custom-number-date-formatting/apply-custom-number-format-in-c-spreadsheet-export-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 电子表格导出中应用自定义数字格式 – 完整教程
 
 是否曾经需要**应用自定义数字格式**到单元格，然后从电子表格中提取该格式化后的字符串？你并不孤单。许多开发者在发现得到的是原始数值而不是美观、符合地区设置的字符串时会卡住。本文将向你展示如何在电子表格单元格中**format number in spreadsheet**以及如何使用流行的 C# 电子表格库将单元格值导出为格式化字符串。
@@ -203,8 +199,3 @@ worksheet.Calculate();   // forces evaluation
 准备好接受下一个挑战了吗？尝试将此技巧与**how to format numeric cell**结合，用于日期、货币符号或条件格式。或者探索在导出为 CSV 时保留每个单元格的自定义格式。可能性无限，而这些基础为你奠定了坚实的基石。
 
 祝编码愉快，别忘了多多实验——有时只要稍微调整一下格式字符串，就能得到最佳答案！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

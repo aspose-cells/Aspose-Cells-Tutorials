@@ -7,12 +7,6 @@ weight: 27
 url: /net/workbook-operations/update-power-query-formula-item/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Update Power Query Formula Item in Workbook
 
 ## Introduction
@@ -90,12 +84,3 @@ The process described focuses on updating Power Query items, so if your file lac
 Check the documentation for comprehensive guidance and examples. Visit the [documentation](https://reference.aspose.com/cells/net/).
 ### How do I report bugs or issues with Aspose.Cells?
 You can reach out on their supported forum for assistance regarding any issues you encounter.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

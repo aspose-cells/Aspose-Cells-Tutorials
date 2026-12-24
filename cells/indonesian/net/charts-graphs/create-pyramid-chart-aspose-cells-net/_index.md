@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Membuat Bagan Piramida di Excel menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah
 
 ## Bevezetés
@@ -181,11 +174,3 @@ Ya, Aspose.Cells mendukung ekspor data ke berbagai format seperti PDF, HTML, dan
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda dengan Aspose.Cells untuk .NET hari ini dan ubah cara Anda menangani visualisasi data di Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

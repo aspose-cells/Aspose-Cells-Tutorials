@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar control de giro a la hoja de cálculo en Excel
 
 ## Introducción
@@ -128,11 +122,3 @@ Aspose.Cells ofrece una prueba gratuita, pero se requiere una licencia de pago p
 Para obtener ayuda, visite el sitio [Foro de Aspose](https://forum.aspose.com/c/cells/9) Donde podrás hacer preguntas y encontrar respuestas.
 ### ¿Es posible agregar varios Spinners a la misma hoja de trabajo?
 ¡Por supuesto! Puedes agregar tantos Spinners como necesites siguiendo los mismos pasos para cada control.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

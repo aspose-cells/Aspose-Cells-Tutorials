@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 위한 Excel 머리글 및 바닥글 튜토리얼
 
 Aspose.Cells의 Java 기반 머리글 및 바닥글 관련 상세 튜토리얼을 통해 마스터 페이지 레이아웃 및 인쇄 설정을 익혀보세요. 이 실용적인 가이드는 페이지 방향, 여백, 크기 조정 옵션, 사용자 지정 머리글 및 바닥글을 구성하여 전문적인 인쇄용 Excel 문서를 만드는 방법을 보여줍니다. 각 튜토리얼에는 여러 워크시트에서 일관된 페이지 매김 및 레이아웃을 구현하는 방법을 보여주는 Java 코드 예제가 포함되어 있어 스프레드시트가 화면과 인쇄 모두에서 완벽하게 보이도록 할 수 있습니다.
@@ -22,7 +15,6 @@ Aspose.Cells의 Java 기반 머리글 및 바닥글 관련 상세 튜토리얼�
 - 완전한 코드 예제를 통한 단계별 구현
 - 모범 사례 및 최적화 기술
 - 헤더 및 푸터의 일반적인 문제에 대한 솔루션
-
 
 ## 사용 가능한 튜토리얼
 
@@ -92,8 +84,6 @@ Aspose.Cells Java를 사용하여 Excel 파일을 A4 용지 크기에 맞게 구
 ### [Aspose.Cells Java에서 마스터 용지 크기 설정: 머리글과 바닥글을 쉽게 구성](./set-paper-size-aspose-cells-java-guide/)
 Aspose.Cells for Java를 사용하여 A4, A3, A2, Letter 등의 용지 크기를 설정하고 가져오는 방법을 알아보세요. 이 가이드에서는 설정부터 고급 구성까지 모든 것을 다룹니다.
 
-
-
 ## 추가 자료
 
 - [Java용 Aspose.Cells 문서](https://docs.aspose.com/cells/java/)
@@ -101,12 +91,3 @@ Aspose.Cells for Java를 사용하여 A4, A3, A2, Letter 등의 용지 크기를
 - [Java용 Aspose.Cells 다운로드](https://releases.aspose.com/cells/java/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

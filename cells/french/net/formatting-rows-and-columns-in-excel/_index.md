@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatage des lignes et des colonnes dans Excel
 
 ## Introduction
@@ -27,7 +21,6 @@ Imaginez que vous travaillez sur une feuille Excel contenant des données de ven
 
 Maintenant que vos colonnes sont nettes, n'oublions pas les lignes ! Le formatage des lignes peut donner vie à vos données et mettre en évidence des tendances ou des indicateurs importants. Avec Aspose.Cells, appliquer un formatage à une ligne Excel par programmation est un jeu d'enfant : quelques lignes de code suffisent pour obtenir des résultats époustouflants. Notre tutoriel sur [appliquer une mise en forme à une ligne Excel par programmation](./applying-formatting-to-an-excel-row/) est conçu pour vous guider tout au long de ce processus de manière transparente. 
 
-
 ## Tutoriels sur la mise en forme des lignes et des colonnes dans Excel
 ### [Personnalisation des paramètres de format d'une colonne](./customizing-a-column/)
 Apprenez à personnaliser le format d'une colonne dans Excel avec Aspose.Cells pour .NET grâce à ce guide étape par étape. Idéal pour les développeurs souhaitant automatiser des tâches Excel.
@@ -39,11 +32,3 @@ Apprenez à créer un classeur Excel, à appliquer le retour à la ligne des col
 Apprenez à formater les colonnes Excel en C# avec Aspose.Cells pour .NET grâce à ce guide complet, étape par étape.
 ### [Comment utiliser wrapcols en C# pour envelopper les données dans Excel](./how-to-use-wrapcols-in-c-to-wrap-data-in-excel/)
 Apprenez à utiliser wrapcols en C# pour envelopper les données dans Excel avec Aspose.Cells pour .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

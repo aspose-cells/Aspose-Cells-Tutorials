@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells के साथ Excel से PDF रेंडरिंग में त्रुटियों को अनदेखा करें
 
 ## परिचय
@@ -84,11 +78,3 @@ Aspose.Cells .NET के लिए एक लाइब्रेरी है ज
 यदि अप्रत्याशित व्यवहार होता है, तो परामर्श करें [Aspose समर्थन फ़ोरम](https://forum.aspose.com/c/cells/9) मार्गदर्शन या सहायता के लिए.
 ### क्या Aspose.Cells का निःशुल्क परीक्षण संस्करण उपलब्ध है?
 हाँ! आप Aspose.Cells को डाउनलोड करके निःशुल्क आज़मा सकते हैं [यहाँ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

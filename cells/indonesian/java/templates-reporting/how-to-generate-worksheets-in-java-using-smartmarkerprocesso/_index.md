@@ -56,10 +56,6 @@ title: Cara menghasilkan lembar kerja di Java menggunakan SmartMarkerProcessor
 url: /id/java/templates-reporting/how-to-generate-worksheets-in-java-using-smartmarkerprocesso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan lembar kerja di Java menggunakan SmartMarkerProcessor
 
 Jika Anda perlu **cara menghasilkan lembar kerja** dalam file Excel, panduan ini menunjukkan solusi lengkap yang siap dijalankan. Pada akhir dua kalimat pertama Anda akan memahami cara menghasilkan lembar kerja dan lembar Excel dinamis dari kumpulan objek, dan Anda akan memiliki contoh kode yang berfungsi yang mengotomatiskan pembuatan Excel dengan satu panggilan metode.
@@ -248,8 +244,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara menghasilkan nama lembar dinamis di Excel dengan Java](/cells/english/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
 - [Cara membuat Excel dari templat dan menghasilkan lembar berulang](/cells/english/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
 - [Cara Menghasilkan Laporan dengan Excel Smart Markers – Panduan Java Lengkap](/cells/english/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

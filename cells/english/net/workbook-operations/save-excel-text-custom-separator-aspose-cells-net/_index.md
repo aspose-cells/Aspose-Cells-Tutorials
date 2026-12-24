@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Save an Excel File as a Text File with a Custom Separator Using Aspose.Cells .NET
 
 ## Introduction
@@ -188,11 +181,3 @@ Ready to implement this solution in your projects? Start today!
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 By leveraging Aspose.Cells for .NET, you can efficiently manage Excel data and seamlessly integrate it into your applications. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

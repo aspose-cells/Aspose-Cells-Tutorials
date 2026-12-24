@@ -27,10 +27,6 @@ title: 如何在 Java 中使用 WRAPCOLS – 矩陣轉換完整指南
 url: /zh-hant/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-for-matrix-conver/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 WRAPCOLS – 矩陣轉換完整指南
 
 有沒有想過 **如何在需要將平面值清單轉成整齊表格時使用 WRAPCOLS**？也許你曾手動寫公式，結果卡在令人頭疼的 “#VALUE!” 錯誤。本文將一步步示範如何把公式寫入儲存格、強制公式計算，最後讀取字串結果——全部使用 Aspose.Cells for Java。
@@ -192,8 +188,3 @@ System.out.println(sheet.getCells().get("C1").getStringValue());
 - [How to Convert Excel Cell Names to Indices Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [How to Select Cell Ranges in Excel Using Aspose.Cells for Java (2023 Guide)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

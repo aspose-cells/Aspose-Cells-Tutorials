@@ -23,10 +23,6 @@ title: Jak vytvořit sešit – světle modré pozadí, import dat
 url: /cs/net/excel-data-import-export/how-to-create-workbook-light-blue-background-data-import/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit sešit – světle modré pozadí, import dat
 
 Už jste se někdy ptali, **jak vytvořit sešit** v C#, který vypadá o něco hezčím hned po vytvoření? Možná jste načetli `DataTable` z databáze a máte dost nudných, výchozích bílých buněk. V tomto tutoriálu vás provedeme vytvořením nového sešitu, přidáním světle modrého pozadí ke sloupci a importem dat s hlavičkami – vše při použití výchozího stylu, který Excel poskytuje.
@@ -190,8 +186,3 @@ sheet.Cells.ImportDataTable(dataTable, false, 1, 0); // start at row 2 (index 1)
 ```
 
 ## Úplný funkční příklad (Vše
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

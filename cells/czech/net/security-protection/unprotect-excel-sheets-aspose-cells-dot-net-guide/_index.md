@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak odemknout listy aplikace Excel pomocí Aspose.Cells pro .NET: Podrobný návod
 
 ## Zavedení
@@ -172,11 +165,3 @@ Dodržováním tohoto návodu jste se naučili, jak efektivně odemknout listy a
 - **Zakoupení licence:** [Koupit nyní](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze a dočasná licence:** [Začít](https://releases.aspose.com/cells/net/) a [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** V případě dotazů navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

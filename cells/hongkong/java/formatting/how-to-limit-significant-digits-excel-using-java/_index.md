@@ -33,10 +33,6 @@ title: 點樣用 Java 限制 Excel 的有效位數
 url: /zh-hant/java/formatting/how-to-limit-significant-digits-excel-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 限制 Excel 的有效位數
 
 如果您需要在大型資料集上 **limit significant digits excel**，本指南將提供完整解決方案。您將看到如何將數字四捨五入至固定的有效位數、保持工作表整潔，並避免後續計算錯誤。
@@ -235,8 +231,3 @@ System.out.println("Rounded value: " + testCell.getDoubleValue());
 - [如何使用 Aspose.Cells for Java 開啟 Excel 檔案：完整指南](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [如何使用 Aspose.Cells for Java 在 Excel 中新增工作表：完整指南](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 將 Excel 載入並儲存為 CSV：完整指南](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak sortować pliki Excela według koloru komórki za pomocą Aspose.Cells Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -180,11 +173,3 @@ Poznaj dodatkowe funkcje pakietu Aspose.Cells, takie jak filtrowanie danych i ge
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę z Aspose.Cells już dziś i zmień sposób obsługi plików Excel w Javie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

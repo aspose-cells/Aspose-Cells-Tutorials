@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak podzielić panele arkusza kalkulacyjnego w programie Excel za pomocą Aspose.Cells .NET
 
 **Ulepsz analizę danych, dzieląc panele arkusza kalkulacyjnego za pomocą Aspose.Cells dla .NET**
@@ -181,11 +174,3 @@ Zoptymalizuj wydajność, ograniczając liczbę podziałów i wykorzystując wyd
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę z Aspose.Cells dla .NET i zrewolucjonizuj sposób obsługi danych w programie Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

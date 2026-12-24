@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identifikace buněk v pojmenované oblasti v Excelu
 
 ## Zavedení
@@ -135,11 +129,3 @@ I když to není povinné, základní znalost C# nebo .NET vám pomůže efektiv
 
 ### Kde najdu více informací o Aspose.Cells?
 Zkontrolujte [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net/) pro komplexní průvodce a reference API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

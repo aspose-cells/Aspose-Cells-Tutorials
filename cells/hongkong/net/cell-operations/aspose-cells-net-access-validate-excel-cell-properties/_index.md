@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 存取和驗證 Excel 中的儲存格屬性
 
 ## 介紹
@@ -168,11 +161,3 @@ Console.WriteLine("Ignore blank: " + ignoreBlank);
 - [社群支援論壇](https://forum.aspose.com/c/cells/9)
 
 如果您需要進一步的協助，請隨時查閱文件或社群論壇。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

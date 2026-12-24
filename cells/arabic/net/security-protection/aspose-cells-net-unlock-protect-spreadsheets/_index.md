@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية فتح وحماية أوراق عمل Excel باستخدام Aspose.Cells لـ .NET
 أطلق العنان لإمكانات جداول بيانات Excel لديك بإتقان كيفية فتح الأعمدة وقفل الصفوف وحماية أوراق العمل باستخدام Aspose.Cells لـ .NET. سيرشدك هذا الدليل الشامل إلى كيفية تطبيق هذه الميزات بفعالية، مما يضمن لك المرونة والأمان في مهام إدارة بياناتك.
 
@@ -191,11 +184,3 @@ wb.Save(outputDir + "output.out.xls", SaveFormat.Excel97To2003);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك نحو إتقان أتمتة Excel باستخدام Aspose.Cells لـ .NET اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

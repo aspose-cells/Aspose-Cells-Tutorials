@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปกป้องเซลล์เฉพาะในเวิร์กชีต Excel
 
 ## การแนะนำ
@@ -158,11 +152,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีอัน�
 
 ### ฉันสามารถหาเอกสารโดยละเอียดเพิ่มเติมเกี่ยวกับ Aspose.Cells ได้จากที่ใด  
 คุณสามารถศึกษาเพิ่มเติมเกี่ยวกับ Aspose.Cells สำหรับ .NET ได้ในเอกสารประกอบ [ที่นี่](https://reference-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

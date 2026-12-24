@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como aplicar estilos a células do Excel usando Aspose.Cells para Java
 
 ## Introdução
@@ -204,12 +197,3 @@ Para continuar aprimorando suas habilidades, explore funcionalidades adicionais 
 - **Fórum de suporte:** [Suporte Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Esperamos que este tutorial tenha sido informativo e útil. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ url: /cs/java/charts-graphs/excel-automation-aspose-cells-java-workbook-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ovládání automatizace Excelu: vytváření sešitů a grafů pomocí Aspose.Cells Java
 
 ## Úvod
@@ -325,11 +321,3 @@ A: Navštivte [Aspose forum](https://forum.aspose.com/c/cells/9) pro řešení o
 - [Aspose.Cells Java: Vytvoření a uložení Excel sešitů – krok za krokem](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Jak změnit popisky dat v grafech a upravit Excel grafy pomocí Aspose.Cells pro Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Automatizace Excelu s Aspose.Cells Java: Načtení a vyhledání dat v sešitech](/cells/java/workbook-operations/excel-automation-aspose-cells-java-load-find-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

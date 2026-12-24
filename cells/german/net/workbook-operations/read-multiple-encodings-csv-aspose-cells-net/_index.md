@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So lesen Sie CSV-Dateien mit mehreren Kodierungen mit Aspose.Cells .NET
 
 ## Einführung
@@ -207,11 +200,3 @@ Um noch weiter zu gehen, sollten Sie andere Funktionen von Aspose.Cells erkunden
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Wir hoffen, dass dieses Tutorial Ihnen hilft, CSV-Dateien mit mehreren Kodierungen effektiver zu verarbeiten. Bei weiteren Fragen können Sie sich gerne an das Aspose-Forum wenden oder unsere umfassende Dokumentation für zusätzliche Informationen und Unterstützung durchlesen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: حفظ Excel كملف Docx باستخدام C# – دليل خطوة‑
 url: /ar/net/converting-excel-files-to-other-formats/save-excel-as-docx-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ Excel كـ Docx باستخدام C# – دليل خطوة بخطوة كامل
 
 هل احتجت يومًا إلى **حفظ Excel كـ Docx** لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون نفس المشكلة عندما يرغبون في *تحويل Excel إلى Word* مع الحفاظ على الرسوم البيانية دون فقدان الجودة. في هذا الدرس سنستعرض الشيفرة الدقيقة التي تحتاجها، نشرح لماذا كل سطر مهم، ونظهر لك كيفية تضمين رسوم Excel دون فقدان الجودة.
@@ -242,8 +238,3 @@ wordDoc.Save(@"C:\Docs\EmbeddedWorkbook.docx");
 هل لديك أسئلة أو دفتر عمل صعب يرفض التحويل؟ اترك تعليقًا، وسنحل المشكلة معًا. برمجة سعيدة!  
 
 ![مخطط يوضح تدفق دفتر Excel إلى ملف Word DOCX – توضيح عملية حفظ Excel كـ docx](https://example.com/images/save-excel-as-docx.png "سير عمل حفظ Excel كـ Docx")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

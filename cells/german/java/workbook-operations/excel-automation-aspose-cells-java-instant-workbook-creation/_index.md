@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Automatisierung meistern mit Aspose.Cells Java: Arbeitsmappen sofort erstellen
 
 ## Einführung
@@ -194,12 +187,3 @@ Entdecken Sie erweiterte Funktionen wie Diagrammbearbeitung, Formelberechnung un
 - **Unterstützung:** Haben Sie Fragen? Besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich noch heute auf Ihre Reise zur Excel-Automatisierung und erschließen Sie sich mit Aspose.Cells für Java eine Welt der Effizienz!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

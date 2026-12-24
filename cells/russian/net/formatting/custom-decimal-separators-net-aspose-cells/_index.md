@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение пользовательских десятичных и групповых разделителей в .NET Excel с помощью Aspose.Cells
 
 ## Введение
@@ -148,11 +141,3 @@ workbook.Save("YOUR_OUTPUT_DIRECTORY/CustomSeparator_out.pdf");
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/cells/net/)
 
 Это подробное руководство поможет вам эффективно настраивать десятичные и групповые разделители в файлах Excel с помощью Aspose.Cells для .NET, расширяя ваши возможности управления данными.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

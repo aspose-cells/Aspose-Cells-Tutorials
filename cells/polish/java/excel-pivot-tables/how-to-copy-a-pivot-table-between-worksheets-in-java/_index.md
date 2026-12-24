@@ -55,10 +55,6 @@ title: Jak skopiować tabelę przestawną między arkuszami w Javie
 url: /pl/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak skopiować tabelę przestawną między arkuszami w Javie
 
 Jeśli potrzebujesz **jak skopiować tabelę przestawną** z jednego arkusza do drugiego w tym samym skoroszycie, ten przewodnik zapewnia kompletną, gotową do uruchomienia rozwiązanie. Zobaczysz, jak skopiować zakres źródłowy zawierający tabelę przestawną, zachować jej funkcjonalność i zweryfikować wynik — wszystko przy użyciu Aspose.Cells for Java.
@@ -232,8 +228,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak skopiować zakres w Javie – Kopiowanie tabeli przestawnej przy użyciu Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
 - [Jak skopiować tabelę przestawną w Javie – Kompletny przewodnik Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [Kopiowanie tabeli przestawnej w Excel – Przewodnik krok po kroku przy użyciu Javy](/cells/english/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

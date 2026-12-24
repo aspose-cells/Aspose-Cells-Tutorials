@@ -29,10 +29,6 @@ title: GridJs'de Seçili Hücre Adresini Al – Tam JavaScript Rehberi
 url: /tr/python/integration-and-interoperability/get-selected-cell-address-in-gridjs-full-javascript-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seçili Hücre Adresini Al – Tam GridJs JavaScript Öğreticisi
 
 Hiç GridJs tablosundan **seçili hücre adresini** almanız gerekti ama hangi API çağrısını kullanacağınızdan emin olmadınız mı? Tek başınıza değilsiniz. Birçok yönetim panelinde, kullanıcılar bir hücreye tıklar, bir modalda değeri düzenler ve ızgaranın değişikliği anında yansıtmasını bekler. Bu öğretici, o adresi nasıl alacağınızı, yeni fiyatı bir giriş alanından nasıl okuyacağınızı ve **ızgara hücre değerini** sayfa yenilemesi olmadan nasıl **güncelleyeceğinizi** tam olarak gösterir.
@@ -291,17 +287,10 @@ Aşağıda tek bir HTML dosyasına kopyalayıp yapıştırabileceğiniz tam kod 
         document.getElementById('editModal').classList
 ```
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [Tam Excel Aralığı için Adres, Hücre Sayısı ve Ofseti Al](/cells/english/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [Tam Excel Aralığı için Adres, Hücre Sayısı ve Ofseti Al (Almanca)](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [Tam Excel Aralığı için Adres, Hücre Sayısı ve Ofseti Al (Fransızca)](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

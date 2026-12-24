@@ -20,10 +20,6 @@ title: 如何使用 C# 在 Excel 中创建数组 – 步骤指南
 url: /zh/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 在 Excel 中创建数组 – 分步指南
 
 是否曾经想过 **how to create array** 在 Excel 中使用 C#，却不想花费数小时翻阅文档？你并不孤单。许多开发者在需要动态溢出范围、快速三角函数值，或仅仅是将干净的 XLSX 文件保存到磁盘时都会遇到瓶颈。在本教程中，我们将立即解决这个问题——通过构建一个小型工作簿，写入展开的数组公式，插入余切计算，并将所有内容保存为 XLSX 文件。  
@@ -206,8 +202,3 @@ Aspose.Cells 会遵循工作簿的区域设置。如果需要特定文化，可�
 4. 使用 `SaveFormat.Xlsx` 持久化结果，生成通用可读的文件。
 
 准备好下一步了吗？尝试替换 `COT(PI()/4)`
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

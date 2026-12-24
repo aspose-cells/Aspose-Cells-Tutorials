@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zakázat skripty rámců a vlastnosti dokumentu během exportu HTML pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -156,11 +149,3 @@ Prozkoumejte další funkce Aspose.Cells podívejte se na [oficiální dokumenta
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu s Aspose.Cells ještě dnes a vylepšete své Java aplikace bezproblémovou prací s daty z Excelu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

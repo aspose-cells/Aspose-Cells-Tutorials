@@ -45,12 +45,6 @@ url: /ja/java/basic-excel-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 基本的な Excel 関数
 
 ## 基本的な Excel 関数の概要
@@ -117,8 +111,6 @@ Aspose.Cells for Java で Excel テキスト関数の秘密を解き明かし、
 ### [Excel 日付関数チュートリアル](./excel-date-functions-tutorial/)
 Aspose.Cells for Java を使用して Excel の日付関数を学びます。ソースコード付きのステップバイステップチュートリアルをご覧ください。
 
-{{< blocks/products/products-backtop-button >}}
-
 ## よくある質問
 
 **Q: 列の数値を合計するにはどの basic excel function を使用すればよいですか？**  
@@ -147,9 +139,3 @@ A: いいえ、Aspose.Cells は独自の数式エンジンを実装している�
 - [Aspose.Cells を使用した Java における効率的な Excel ワークブック操作](/cells/java/workbook-operations/excel-workbook-manipulation-java-aspose-cells/)
 - [Aspose.Cells Java 用 Excel データ操作チュートリアル](/cells/java/data-manipulation/)
 - [Aspose.Cells Java 用 Excel 自動化とバッチ処理チュートリアル](/cells/java/automation-batch-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

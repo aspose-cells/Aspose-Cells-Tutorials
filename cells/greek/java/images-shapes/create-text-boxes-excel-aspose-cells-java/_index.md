@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να δημιουργήσετε και να ρυθμίσετε πλαίσια κειμένου στο Excel χρησιμοποιώντας το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -147,11 +140,3 @@ A: Ενώ το Aspose.Cells επιτρέπει ευελιξία στη δημι�
 - **Κοινότητα υποστήριξης:** [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ακολουθώντας αυτόν τον οδηγό, θα πρέπει πλέον να είστε πλήρως εξοπλισμένοι για να ξεκινήσετε την ενσωμάτωση του Aspose.Cells Java στα έργα σας για βελτιωμένες δυνατότητες αυτοματοποίησης και μορφοποίησης του Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

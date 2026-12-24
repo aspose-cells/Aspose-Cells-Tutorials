@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Meistern Sie die Manipulation mehrerer Zeilen in Excel mit Aspose.Cells Java
 
 ## Einführung
@@ -195,11 +188,3 @@ A5: Speichern und öffnen Sie Ihre Arbeitsmappe in Excel, um die Änderungen vis
 - **Unterstützung**: Bei Problemen wenden Sie sich bitte an die [Aspose-Forum](https://forum.aspose.com/c/cells/9).
 
 Entdecken Sie diese Ressourcen, um Ihr Verständnis und Ihre Fähigkeiten mit Aspose.Cells für Java zu vertiefen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

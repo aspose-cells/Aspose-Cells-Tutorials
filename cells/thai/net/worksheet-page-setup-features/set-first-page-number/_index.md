@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าหมายเลขหน้าแรกของเวิร์กชีต
 
 ## การแนะนำ
@@ -79,12 +73,3 @@ workbook.Save(dataDir + "SetFirstPageNumber_out.xls");
 ใช่ Aspose.Cells ช่วยให้คุณควบคุมคุณสมบัติเวิร์กชีตต่างๆ เช่น ส่วนหัว ส่วนท้าย และระยะขอบ
 ### ฉันสามารถหาเอกสารเพิ่มเติมเกี่ยวกับ Aspose.Cells ได้จากที่ใด  
 สำหรับคำแนะนำโดยละเอียดและการอ้างอิง API โปรดไปที่ [เอกสารประกอบ Aspose.Cells](https://reference-aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

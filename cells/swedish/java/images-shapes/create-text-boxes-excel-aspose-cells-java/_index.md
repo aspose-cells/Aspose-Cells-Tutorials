@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar och konfigurerar textrutor i Excel med hjälp av Aspose.Cells Java
 
 ## Introduktion
@@ -147,11 +140,3 @@ För vidare läsning och utforskning:
 - **Stödgrupp:** [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här guiden bör du nu vara väl rustad för att börja integrera Aspose.Cells Java i dina projekt för förbättrade automatiserings- och formateringsfunktioner i Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

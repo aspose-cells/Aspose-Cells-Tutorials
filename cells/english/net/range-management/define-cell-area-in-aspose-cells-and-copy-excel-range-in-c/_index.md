@@ -47,10 +47,6 @@ title: Define cell area in Aspose.Cells and copy Excel range in C#
 url: /net/range-management/define-cell-area-in-aspose-cells-and-copy-excel-range-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Define cell area in Aspose.Cells and copy Excel range in C#
 
 If you need to **define cell area** for a range and then copy that range on the same worksheet, this guide shows you exactly how to do it with Aspose.Cells for .NET. Whether you’re moving a pivot‑driven report or duplicating a data block, you’ll learn the complete process in just a few steps.
@@ -206,17 +202,10 @@ Next, explore related topics such as **how to copy pivot** across multiple works
 
 Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

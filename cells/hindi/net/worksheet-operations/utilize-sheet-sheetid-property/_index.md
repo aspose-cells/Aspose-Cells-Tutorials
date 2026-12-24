@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट में OpenXml की Sheet_SheetId प्रॉपर्टी का उपयोग करें
 
 ## परिचय
@@ -97,12 +91,3 @@ Aspose.Cells एक .NET घटक है जो Microsoft Excel को स्�
 आप यहां से सहायता प्राप्त कर सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
 ### क्या मैं Aspose.Cells का उपयोग करके स्क्रैच से Excel फ़ाइलें बना सकता हूँ?
 बिल्कुल! Aspose.Cells आपको प्रोग्रामेटिक रूप से Excel फ़ाइलें बनाने, संशोधित करने और परिवर्तित करने की अनुमति देता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inne opcje drukowania w arkuszu kalkulacyjnym
 
 ## Wstęp
@@ -112,11 +106,3 @@ Tak, obsługuje szeroką gamę formatów, w tym XLSX, CSV i HTML.
 Możesz uzyskać tymczasową licencję od Aspose [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/).
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.Cells?  
 Możesz uzyskać pomoc od społeczności Aspose na ich stronie [Forum wsparcia](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

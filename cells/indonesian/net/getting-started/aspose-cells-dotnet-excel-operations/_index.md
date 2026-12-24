@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kuasai Aspose.Cells untuk .NET: Operasi Excel Menjadi Mudah
 
 ## Memulai dengan Aspose.Cells untuk .NET
@@ -200,12 +193,3 @@ Anda kini telah mempelajari cara memanfaatkan Aspose.Cells untuk .NET guna menem
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 
 Cobalah menerapkan solusi ini hari ini dan lihat bagaimana solusi ini dapat menyederhanakan tugas Anda yang terkait dengan Excel di .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

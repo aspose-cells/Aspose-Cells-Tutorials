@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके एन्क्रिप्टेड फ़ाइलों के फ़ाइल स्वरूप का पता कैसे लगाएं
 
 ## परिचय
@@ -201,11 +194,3 @@ public class Main {
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 
 इस गाइड का पालन करके, अब आप जावा में Aspose.Cells का उपयोग करके एन्क्रिप्टेड फ़ाइलों के लिए फ़ाइल प्रारूप पहचान को लागू करने के लिए सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Jak eksportować wykresy z Worda – Kompletny przewodnik C#
 url: /pl/net/chart-rendering-and-conversion/how-to-export-charts-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak eksportować wykresy z Worda – Kompletny przewodnik C# 
 
 Kiedykolwiek potrzebowałeś **how to export charts** z dokumentu Word, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam; wielu programistów napotyka ten problem przy automatyzacji raportów. W tym samouczku przeprowadzimy Cię przez praktyczne, kompleksowe rozwiązanie, które nie tylko pokaże Ci **how to export charts**, ale także wyjaśni **how to include charts** w wyeksportowanym pliku. Po zakończeniu będziesz mógł eksportować wykresy z Worda za pomocą kilku linii C#.
@@ -157,8 +153,3 @@ Właśnie omówiliśmy **how to export charts** z dokumentu Word przy użyciu As
 Co dalej? Spróbuj wyodrębnić tylko wybrane wykresy, konwertować je na PNG do użytku w sieci, lub zautomatyzować proces wsadowy, który przegląda folder z plikami Word i eksportuje ich wykresy jednorazowo. Każde z tych rozszerzeń opiera się na podstawowej technice, którą właśnie opanowałeś.
 
 Śmiało zostaw komentarz, jeśli napotkasz problemy, lub podziel się, jak dostosowałeś ten wzorzec w swoich projektach. Szczęśliwego kodowania i niech Twoje wykresy zawsze renderują się perfekcyjnie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

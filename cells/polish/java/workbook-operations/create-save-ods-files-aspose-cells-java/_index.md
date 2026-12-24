@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie i zapisywanie plików ODS przy użyciu Aspose.Cells dla języka Java
 
 ## Jak tworzyć i zapisywać pliki ODS za pomocą Aspose.Cells dla języka Java: przewodnik dla programistów
@@ -210,11 +203,3 @@ A5: Tak, Aspose.Cells można bezproblemowo zintegrować z różnymi frameworkami
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę z Aspose.Cells for Java już dziś i ułatw sobie zarządzanie arkuszami kalkulacyjnymi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

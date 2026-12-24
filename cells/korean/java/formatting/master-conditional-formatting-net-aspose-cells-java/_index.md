@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells를 사용하여 .NET 통합 문서의 조건부 서식 마스터하기
 
 ## 소개
@@ -206,11 +199,3 @@ Workbook workbook = new Workbook();
      ```java
      fcs.addCondition(FormatConditionType.CELL_VALUE, OperatorType.GREATER, "100", null);
      ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: Wie man Excel nach PowerPoint exportiert – Vollständiger C#‑Leitfade
 url: /de/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Excel nach PowerPoint exportiert – Vollständiger C#‑Leitfaden
 
 Haben Sie sich schon einmal gefragt, **wie man Excel**‑Daten direkt in ein PowerPoint‑Deck exportiert, ohne die Formatierung zu verlieren? Sie sind nicht allein. In vielen Reporting‑Pipelines ist der Engpass das Verschieben von Diagrammen und Tabellen aus einer Excel‑Arbeitsmappe in ein elegantes Folienset. Die gute Nachricht? Mit nur wenigen Zeilen C# können Sie **Excel nach PowerPoint konvertieren**, eine vollständig editierbare PPTX erzeugen und sogar die Diagrammtreue bewahren.
@@ -278,8 +274,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Excel nach PowerPoint mit Aspose.Cells für .NET konvertiert: Ein vollständiger Leitfaden](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Wie man Excel‑Diagramme mit Aspose.Cells für .NET nach PDF exportiert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Wie man Excel nach HTML mit Gitternetzlinien exportiert mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-werkblad toevoegen aan bestaande werkmap C#-zelfstudie
 
 ## Invoering
@@ -152,11 +146,3 @@ U kunt op hun website ondersteuning vinden en vragen stellen. [ondersteuningsfor
 
 ### Hoe krijg ik een tijdelijke licentie voor Aspose.Cells?
 U kunt een tijdelijke licentie aanvragen via de website van Aspose [hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

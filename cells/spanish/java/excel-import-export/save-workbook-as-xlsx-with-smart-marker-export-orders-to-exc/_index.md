@@ -51,10 +51,6 @@ title: Guardar libro de trabajo como XLSX con Smart Marker – Exportar pedidos 
 url: /es/java/excel-import-export/save-workbook-as-xlsx-with-smart-marker-export-orders-to-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar Libro de Trabajo como XLSX con Smart Marker – Exportar Pedidos a Excel
 
 ¿Alguna vez necesitaste **save workbook as xlsx** pero no estabas seguro de cómo convertir una colección de pedidos en hojas de Excel ordenadas? No estás solo. En muchos escenarios de informes los datos viven en objetos, y deseas una hoja de cálculo pulida sin crear manualmente filas y columnas.  
@@ -324,8 +320,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Crear un Libro de Excel usando Aspose.Cells en Java: Guía Paso a Paso](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Guardar Libro de Excel con Aspose.Cells para Java – Guía Completa](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [Cómo Cargar y Guardar Excel como CSV usando Aspose.Cells para Java: Guía Completa](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

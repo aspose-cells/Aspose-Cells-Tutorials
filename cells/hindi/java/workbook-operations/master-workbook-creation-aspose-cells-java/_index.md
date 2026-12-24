@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java के साथ कार्यपुस्तिका निर्माण और स्टाइलिंग में महारत हासिल करना
 
 ## परिचय
@@ -165,12 +158,3 @@ Aspose.Cells for Java बहुमुखी है और इसका उपय
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 अपनी समझ को गहरा करने और अपनी परियोजनाओं में Aspose.Cells की उपयोगिता को अधिकतम करने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

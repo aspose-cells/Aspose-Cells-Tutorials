@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Fråga och manipulera XML-mappningsdata i Excel
 
 ## Introduktion
@@ -149,11 +142,3 @@ Genom att bemästra Aspose.Cells-biblioteket för att fråga XML-kartdata i Exce
 - **Supportforum**: [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här handledningen kommer du att vara väl rustad för att utnyttja kraften i Aspose.Cells för Java för att fråga XML-mappdata i Excel-filer. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

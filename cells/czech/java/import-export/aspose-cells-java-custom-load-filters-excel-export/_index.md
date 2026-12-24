@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells v Javě: Implementace vlastních filtrů načítání a export excelových listů jako obrázků
 
 ## Zavedení
@@ -187,12 +180,3 @@ Další kroky zahrnují experimentování s dalšími funkcemi Aspose.Cells nebo
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto návodu jste nyní připraveni využít sílu Aspose.Cells pro Javu ve svých projektech. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

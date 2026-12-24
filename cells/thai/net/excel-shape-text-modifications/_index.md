@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การปรับเปลี่ยนรูปร่างและข้อความใน Excel
 
 ## การแนะนำ
@@ -72,11 +66,3 @@
 เรียนรู้วิธีทำให้ข้อความในกล่องข้อความของ Excel เป็นตัวหนาโดยใช้ Aspose.Cells สำหรับ .NET กับ C# ผ่านขั้นตอนง่ายๆ
 ### [เปลี่ยนขนาดฟอนต์ของกล่องข้อความใน Excel ด้วย C# – คู่มือฉบับสมบูรณ์](./change-textbox-font-size-in-excel-with-c-complete-guide/)
 เรียนรู้วิธีเปลี่ยนขนาดฟอนต์ของกล่องข้อความใน Excel ด้วย Aspose.Cells สำหรับ .NET ด้วยคำแนะนำทีละขั้นตอนและตัวอย่างโค้ด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

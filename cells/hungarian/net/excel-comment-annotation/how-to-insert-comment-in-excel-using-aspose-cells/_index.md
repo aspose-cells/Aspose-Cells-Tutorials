@@ -52,10 +52,6 @@ title: Hogyan szúrjunk be megjegyzést Excelben az Aspose.Cells segítségével
 url: /hu/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szúrjunk be megjegyzést Excelben az Aspose.Cells segítségével
 
 Valaha is elgondolkodtál **hogyan szúrjunk be megjegyzést** egy Excel munkalapba anélkül, hogy manuálisan megnyitnád a fájlt? Nem vagy egyedül. Sok fejlesztőnek kell Excel‑t generálnia sablonfájlokból, annotációkat hozzáadnia, és az eredményt a végfelhasználóknak szállítania – mindezt kódból. Ebben az útmutatóban egy gyakorlati példán keresztül mutatjuk be, hogyan szúrjunk be megjegyzést, valamint hogyan generáljunk Excel‑t sablonból, hogyan hozzunk létre Excel munkafüzet sablont, és hogyan töltsük fel a sablon adatokat az Aspose.Cells okos markerjeivel.
@@ -262,7 +258,6 @@ Nyugodtan kísérletezz, módosítsd a sablon elrendezését, vagy integráld ez
 
 *Image: ![how to insert comment in Excel using Aspose.Cells
 
-
 ## Mit érdemes még tanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódnak a jelen cikkben bemutatott technikákhoz, és további API‑funkciók elsajátítását, valamint alternatív megvalósítási módok felfedezését segítik projektekben.
@@ -270,8 +265,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódnak a jelen cikkben bemutatott tech
 - [Excel adatok feltöltése Aspose.Cells és Smart Markers használatával](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Hogyan automatizáljuk az Excel Smart Markereket Aspose.Cells for Java‑val](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Hogyan valósítsuk meg az Aspose.Cells Smart Markereket C#‑ban dinamikus Excel jelentésekhez](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: 如何匯出圖表 – 完整 PowerPoint C# 指南
 url: /zh-hant/net/chart-rendering-and-conversion/how-to-export-charts-complete-powerpoint-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何匯出圖表 – 完整 PowerPoint C# 指南
 
 Ever wondered **how to export charts** from a PowerPoint deck without losing the ability to edit them later? You're not the only one. In many reporting pipelines the chart data lives inside the PPTX, and once you hand the file off, the recipient often needs to tweak a value or change a label. The good news is that with a few lines of C# you can preserve editability, and you can even export embedded OLE objects at the same time.
@@ -228,8 +224,3 @@ The following tutorials cover closely related topics that build on the technique
 - [如何使用 Aspose.Cells for .NET 將 Excel 圖表匯出為 PDF：逐步指南](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 將 Excel 圖表轉換為 SVG（逐步指南）](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [如何使用 Aspose.Cells .NET 為 Excel 圖表套用主題：逐步指南](/cells/english/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: 如何使用 Aspose.Cells for Java 保存带有自定义属性的 xlsb �
 url: /zh/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells for Java 保存带有自定义属性的 xlsb 文件
 
 如果您想了解 **如何保存 xlsb** 并保留额外的元数据，本教程提供了完整、可直接运行的解决方案。您将学习创建工作簿、添加自定义属性，并将该属性写入，以便在 XLSB 转换后仍然存在。
@@ -261,7 +257,6 @@ Workbook saved successfully to output/WorkbookWithCustomProp.xlsb
 
 * **如何向图表或命名范围添加属性**
 
-
 ## 接下来该学习什么？
 
 以下教程与本指南紧密相关，帮助您在项目中进一步使用 API 功能并探索替代实现方式，每篇都提供完整可运行的代码示例和逐步说明。
@@ -269,8 +264,3 @@ Workbook saved successfully to output/WorkbookWithCustomProp.xlsb
 - [How to Save Excel Files in Various Formats Using Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [How to Save XLSB with a Custom Property – Step‑by‑Step C# Guide](/cells/english/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Ativar Verificação Ortográfica no GridJs – Guia Completo de Programa
 url: /pt/python/integration-and-interoperability/enable-spell-check-in-gridjs-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Habilitar Verificação Ortográfica no GridJs – Guia Completo de Programação
 
 Já se perguntou **como habilitar a verificação ortográfica** para uma planilha GridJs sem precisar vasculhar documentação infinita? Você não está sozinho. Neste tutorial vamos percorrer os passos exatos para ativar a verificação ortográfica, habilitar a verificação de sintaxe, definir o idioma da verificação ortográfica e, por fim, obter o JSON de configuração do cliente para que você possa inspecionar ou persistir as configurações.
@@ -285,7 +281,6 @@ Se você encontrou algum obstáculo ou tem ideias para expandir a funcionalidade
 
 ![Screenshot of GridJs settings panel with spell check enabled](https://example.com/images/enable-spell-check.png "Habilitar verificação ortográfica nas configurações do GridJs")
 
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
@@ -293,8 +288,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como Definir Idioma em Arquivos Excel Usando Aspose.Cells .NET para Suporte Multilíngue](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [Como Verificar Proteção por Senha de Planilha no Excel usando Aspose.Cells para .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
 - [Como Verificar Bloqueios de Projeto VBA em Arquivos Excel Usando Aspose.Cells para .NET](/cells/english/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

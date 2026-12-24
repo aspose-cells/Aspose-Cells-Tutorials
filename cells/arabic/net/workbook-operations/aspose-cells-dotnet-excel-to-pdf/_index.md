@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells لـ .NET: تحويل ملفات Excel إلى PDF
 
 ## مقدمة
@@ -169,11 +162,3 @@ string outputFilePath = OutputDirPlaceholder + "outputFile.pdf";
 - **تحميل**:احصل على أحدث إصدار من Aspose.Cells من [صفحة إصداراتهم](https://releases.aspose.com/cells/net/).
 - **شراء**:احصل على ترخيص لفتح الميزات الكاملة عبر [صفحة شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية**:ابدأ الاختبار باستخدام [تنزيل النسخة التجريبية المجانية](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: สร้างสมุดงาน Excel – คู่มือขั�
 url: /th/net/excel-advanced-named-ranges/create-excel-workbook-step-by-step-guide-to-adding-tables-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook – คู่มือ C# ฉบับสมบูรณ์สำหรับตารางและการตั้งชื่อ
 
 เคยต้อง **create excel workbook** ด้วยโปรแกรมและสงสัยว่าทำไมชื่อของตารางของคุณจึงชนกับ named range หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการอัตโนมัติเมื่อคุณพยายามตั้งชื่อที่เป็นมิตรให้กับตาราง Excel จะโยน *named range error* ที่ทำให้กระบวนการหยุดชะงัก
@@ -186,8 +182,3 @@ System.ArgumentException: A name with the identifier "SalesData" already exists.
 ---
 
 *ขอให้เขียนโค้ดอย่างสนุกสนานและขอให้ workbook ของคุณไม่มีการชนกันอีกเลย!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

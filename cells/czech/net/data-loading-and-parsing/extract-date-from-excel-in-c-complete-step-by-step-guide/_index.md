@@ -24,10 +24,6 @@ title: Extrahování data z Excelu v C# – Kompletní průvodce krok za krokem
 url: /cs/net/data-loading-and-parsing/extract-date-from-excel-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat datum z Excel – Kompletní programový průvodce
 
 Už jste někdy potřebovali **extract date from Excel**, ale nebyli jste si jisti, jak zacházet s formáty specifickými pro kulturu? Nejste v tom sami. Ať už získáváte fiskální období z japonské tabulky nebo jen normalizujete data pro reportingový kanál, trik spočívá v tom, že správně načtete sešit, přečtete správnou buňku a řeknete .NET, kterou kulturu použít.
@@ -214,8 +210,3 @@ Další kroky? Zkuste spojit tento úryvek s **how to read excel date** pro celo
 ---  
 
 ![Příklad extrahování data z Excelu](image.png "Extrahovat datum z Excelu"){: alt="extrahovat datum z excelu"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

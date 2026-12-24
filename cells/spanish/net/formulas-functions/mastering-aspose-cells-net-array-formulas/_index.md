@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando las fórmulas matriciales en .NET con Aspose.Cells: una guía completa
 
 ## Introducción
@@ -149,11 +142,3 @@ Ya domina el cálculo de fórmulas matriciales con Aspose.Cells para .NET. Esta 
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Embárcate en tu viaje con Aspose.Cells y desbloquea todo el potencial de la automatización de hojas de cálculo en .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

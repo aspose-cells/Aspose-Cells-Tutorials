@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Anpassen von Zellformeln mit Aspose.Cells .NET
 In der heutigen datengetriebenen Welt ist die Anpassung und Lokalisierung von Tabellenkalkulationsformeln für Unternehmen in verschiedenen Regionen von entscheidender Bedeutung. Dieses Tutorial zeigt, wie Sie mit Aspose.Cells .NET die Globalisierungseinstellungen von Zellformeln anpassen – eine leistungsstarke Funktion für Entwickler mehrsprachiger Anwendungen.
 
@@ -149,11 +142,3 @@ A5: Weitere Informationen und Codebeispiele finden Sie in der offiziellen Dokume
 - **Support-Forum:** [Aspose Community-Unterstützung](https://forum.aspose.com/c/cells/9)
 
 Sie sollten nun ein solides Verständnis für die Implementierung und Nutzung benutzerdefinierter Globalisierungseinstellungen in Aspose.Cells .NET haben. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

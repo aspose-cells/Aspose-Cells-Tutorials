@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formule e opzioni di calcolo di Excel
 
 ## Introduzione
@@ -120,11 +114,3 @@ Scopri come forzare il calcolo delle formule e sfruttare le funzioni lambda in E
 
 ### [Valutare una formula Excel con un intervallo di somma dinamico usando variabili](./evaluate-excel-formula-with-a-dynamic-sum-range-using-variab/)
 Scopri come valutare una formula Excel con un intervallo di somma dinamico basato su variabili usando Aspose.Cells per .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

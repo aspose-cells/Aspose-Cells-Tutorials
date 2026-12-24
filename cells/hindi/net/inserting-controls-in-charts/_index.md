@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट में नियंत्रण सम्मिलित करना
 
 ## परिचय
@@ -48,11 +42,3 @@ Aspose.Cells for .NET एक शक्तिशाली लाइब्रे�
 .NET के लिए Aspose.Cells का उपयोग करके Excel में चार्ट में TextBox जोड़ने का तरीका जानें। अपने डेटा विज़ुअलाइज़ेशन को आसानी से बढ़ाएँ।
 ### [चार्ट शीट में चेकबॉक्स डालें](./insert-checkbox-in-chart-sheet/)
 इस चरण-दर-चरण ट्यूटोरियल के साथ .NET के लिए Aspose.Cells का उपयोग करके Excel चार्ट शीट में आसानी से चेकबॉक्स सम्मिलित करना सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

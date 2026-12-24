@@ -56,10 +56,6 @@ title: Cómo incrustar fuentes en HTML al convertir un XLSX a HTML con Aspose.Ce
 url: /es/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-html-when-you-convert-an-xlsx-to-html-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo incrustar fuentes html al convertir un XLSX a HTML con Aspose.Cells
 
 Si necesitas **embed fonts html** durante una **excel to html conversion**, esta guía te muestra los pasos exactos. Verás cómo **convert xlsx to html** y mantener cada tipografía personalizada visible en el navegador sin trucos CSS adicionales.
@@ -248,8 +244,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo incrustar fuentes en HTML desde Excel – Guía completa](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
 - [Cómo incrustar fuentes en HTML desde Excel – Guía completa](/cells/english/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
 - [Convertir Excel a HTML usando Aspose.Cells Java: Guía paso a paso](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

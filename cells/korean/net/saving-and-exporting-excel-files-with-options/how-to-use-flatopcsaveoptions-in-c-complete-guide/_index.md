@@ -63,10 +63,6 @@ title: C#에서 FlatOpcSaveOptions를 사용하는 방법 – 완전 가이드
 url: /ko/net/saving-and-exporting-excel-files-with-options/how-to-use-flatopcsaveoptions-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 FlatOpcSaveOptions 사용 방법 – 완전 가이드
 
 Excel 워크북의 XML 표현이 필요할 때 **FlatOpcSaveOptions를 어떻게 사용하는지** 궁금했던 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 문서가 흩어져 있고 예제가 미완성된 느낌이라 Flat OPC 형식으로 스프레드시트를 내보내는 데 어려움을 겪고 있습니다.
@@ -292,8 +288,3 @@ A: 전혀 문제 없습니다. 텍스트 형식이므로 diff, 병합, Git 저�
 - [How to Save .NET Workbooks as Strict Open XML Using Aspose.Cells](/cells/english/net/workbook-operations/save-net-workbook-strict-openxml-aspose-cells/)
 - [How to Save Excel Files in Multiple Formats Using Aspose.Cells .NET (2023 Guide)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [How to Import XML Data into Excel with Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

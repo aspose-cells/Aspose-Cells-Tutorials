@@ -42,10 +42,6 @@ title: Popola il modello Excel – Compila i dati Excel tramite SmartMarker
 url: /it/net/smart-markers-dynamic-data/populate-excel-template-fill-excel-data-via-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Popola il modello Excel – Inserisci dati in Excel tramite SmartMarker
 
 Hai mai avuto bisogno di **popolare un modello Excel** ma non sapevi come automatizzare il processo? In questo tutorial ti mostreremo come **riempire Excel con dati** usando Aspose.Cells SmartMarker—uno strumento che trasforma una cartella di lavoro statica in un generatore di report dinamico.
@@ -218,15 +214,8 @@ processor.Process(ws, data, new SmartMarkerOptions {
 
 Di seguito trovi il programma completo, autonomo, che puoi copiare‑incollare in un'app console. Include tutti i directive `using`, la preparazione dei dati, l'elaborazione e il salvataggio.
 
-
-
 ## Cosa dovresti imparare dopo?
 
 - [Popola Excel con dati usando Aspose.Cells e Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Come popolare le celle Excel con Aspose.Cells per .NET: Guida passo passo](/cells/english/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
 - [Automatizza l'esportazione dei dati Excel usando Aspose.Cells per .NET: Guida passo passo](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

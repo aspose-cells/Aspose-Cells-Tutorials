@@ -23,10 +23,6 @@ title: สร้างเวิร์กบุ๊ก Excel – ห่อคอ�
 url: /th/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook – พับคอลัมน์และบันทึกเป็น XLSX
 
 เคยต้อง **สร้าง Excel workbook** ด้วยโปรแกรมและสงสัยว่าจะทำให้ข้อมูลจัดเรียงอย่างสวยงามในรูปแบบหลายคอลัมน์ได้อย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในบทเรียนนี้เราจะพาคุณผ่านขั้นตอนการสร้าง workbook, ใช้สูตร `WRAPCOLS` เพื่อ **พับคอลัมน์ใน Excel**, บังคับให้เครื่องคำนวณผลลัพธ์, และสุดท้าย **บันทึก workbook เป็น XLSX** เพื่อให้คุณเปิดได้ในโปรแกรมสเปรดชีตใดก็ได้
@@ -206,8 +202,3 @@ class Program
 - ผสานตรรกะนี้เข้าไปใน endpoint ของ ASP.NET Core เพื่อให้ผู้ใช้ดาวน์โหลดรายงานที่ปรับแต่งได้ด้วยคลิกเดียว
 
 ปรับจำนวนคอลัมน์, ช่วงต้นทาง, หรือเส้นทางการบันทึกให้ตรงกับความต้องการของโปรเจกต์ของคุณ หากเจอปัญหาใด ๆ แสดงความคิดเห็นด้านล่าง—ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

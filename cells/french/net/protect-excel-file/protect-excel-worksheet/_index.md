@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protéger la feuille de calcul Excel
 
 ## Introduction
@@ -133,11 +127,3 @@ Vous pouvez protéger divers éléments, y compris toutes les modifications, le 
 
 ### Où puis-je trouver plus d’exemples ?
 Vous pouvez explorer une documentation détaillée et des exemples [ici](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

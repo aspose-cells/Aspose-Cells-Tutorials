@@ -31,10 +31,6 @@ title: Use Aspose.Cells WRAPCOLS in C# to wrap data in Excel
 url: /net/formatting-rows-and-columns-in-excel/how-to-use-wrapcols-in-c-to-wrap-data-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to use wrapcols in C# to wrap data in Excel
 
 If you need to **how to use wrapcols** to reorganize a vertical list into multiple columns, this guide shows you the exact steps. You’ll also learn how to **calculate Excel formulas** so the result is stored in the file you save.
@@ -192,16 +188,9 @@ Feel free to experiment with different source ranges, column counts, and output 
 
 *Image: ![Screenshot of wrapped data in Excel](/images/wrapcols-example.png){.align-center alt="Screenshot showing wrapped data in an Excel worksheet after applying WRAPCOLS"}*
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to use WRAPCOLS in C# for Excel arrays and workbook saving](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
 - [How to create Excel workbook and split data with WRAPCOLS in C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

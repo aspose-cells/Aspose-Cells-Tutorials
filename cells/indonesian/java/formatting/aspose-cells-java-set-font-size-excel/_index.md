@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengatur Ukuran Font di Excel Menggunakan Aspose.Cells Java: Panduan Lengkap
 
 ## Bevezetés
@@ -189,12 +182,3 @@ Siap untuk meningkatkan keterampilan Anda ke tingkat berikutnya? Cobalah menerap
 - **Letöltés:** Akses versi terbaru Aspose.Cells untuk Java dari [kiadási oldal](https://releases.aspose.com/cells/java/).
 - **Vásárlás:** Beli lisensi langsung dari [vásárlási oldal](https://purchase.aspose.com/buy) jika Anda memerlukan akses penuh.
 - **Ingyenes próbaverzió:** Mulailah dengan uji coba gratis dengan mengunduh
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

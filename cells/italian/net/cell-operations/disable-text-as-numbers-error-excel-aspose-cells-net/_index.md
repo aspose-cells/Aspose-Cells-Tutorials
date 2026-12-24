@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Disabilitare il controllo degli errori "Testo come numeri" in Excel utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -175,12 +168,3 @@ A5: Visita il [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) per
 - **Prova gratuita**: Provalo con un [Licenza di prova gratuita](https://releases.aspose.com/cells/net/)
 
 Inizia subito a implementare Aspose.Cells per .NET per semplificare le tue attività di automazione di Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

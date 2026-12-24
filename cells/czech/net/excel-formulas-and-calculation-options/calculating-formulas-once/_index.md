@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Výpočet vzorců jednou programově v Excelu
 
 ## Zavedení
@@ -97,11 +91,3 @@ Ano, můžete vypočítat konkrétní vzorce zacílením na konkrétní buňky n
 Aspose.Cells podporuje širokou škálu formátů souborů, včetně XLS, XLSX, CSV a mnoha dalších.
 ### Jak mohu získat podporu pro Aspose.Cells?
 Podporu můžete získat prostřednictvím [Fórum Aspose](https://forum.aspose.com/c/cells/9) kde můžete klást otázky a najít odpovědi od komunity.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

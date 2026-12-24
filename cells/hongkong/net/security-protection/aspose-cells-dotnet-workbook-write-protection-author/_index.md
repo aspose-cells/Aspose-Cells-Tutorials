@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 在 .NET 中保護 Excel 工作簿：實作寫入保護和作者歸屬
 
 ## 介紹
@@ -164,11 +157,3 @@ A5：是的，它與各種 .NET 組件無縫集成，以實現強大的應用程
 - **支援論壇**： [Aspose 支援](https://forum.aspose.com/c/cells/9)
 
 開始使用 Aspose.Cells .NET 有效保護和管理 Excel 工作簿的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

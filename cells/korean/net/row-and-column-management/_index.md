@@ -7,10 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 행 및 열 관리
 
 ## 소개
@@ -84,13 +80,7 @@ Aspose.Cells for .NET을 사용하여 Excel에 여러 행을 삽입하는 방법
 C# 코드를 사용해 Excel에서 항목을 반복하고 동적으로 행을 생성하는 방법을 단계별로 안내합니다.
 ### [GridJs에서 행 삽입 방법 – 여러 행을 효율적으로 추가하기](./how-to-insert-rows-in-gridjs-add-multiple-rows-grid-efficien/)
 
-
-
-
 ### [C#로 Excel 워크북 만들기 및 열을 행으로 전치](./create-excel-workbook-c-and-transpose-column-to-row/)
-
-
-
 
 ### [Excel 파일 로드 C# – 행 삭제 및 특정 행 제거 방법](./load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
 Aspose.Cells for .NET을 사용하여 Excel 파일을 로드하고 행을 삭제하거나 특정 행을 제거하는 단계별 가이드를 확인하세요.
@@ -112,10 +102,3 @@ C#에서 wrapcols와 wraprows를 활용하고 수식을 재계산하는 방법�
 C#와 Aspose.Cells를 사용해 WRAPCOLS를 적용하고 워크북을 XLSX 형식으로 저장하는 단계별 가이드를 확인하세요.
 ### [C#에서 WRAPCOLS를 사용하여 행을 열로 분할하는 방법](./how-to-use-wrapcols-to-split-a-row-into-columns-in-c/)
 C#와 Aspose.Cells를 사용해 WRAPCOLS로 행을 여러 열로 나누는 단계별 가이드를 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

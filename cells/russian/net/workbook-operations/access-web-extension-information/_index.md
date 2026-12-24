@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Доступ к информации веб-расширения Excel с помощью Aspose.Cells
 
 ## Введение
@@ -102,11 +96,3 @@ Aspose.Cells — это библиотека для .NET, которая упр�
 Вы можете исследовать [документация](https://reference.aspose.com/cells/net/) для получения подробных руководств и ресурсов.
 ### Существует ли бесплатная пробная версия Aspose.Cells?
 Да! Вы можете получить бесплатную пробную версию [здесь](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

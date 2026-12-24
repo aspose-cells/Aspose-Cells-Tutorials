@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidávání vlastností dokumentu v .NET
 
 ## Zavedení
@@ -79,11 +73,3 @@ Aspose.Cells nabízí bezplatnou zkušební verzi. Pro přístup k plným funkc�
 Najdete zde komplexní dokumentaci [zde](https://reference.aspose.com/cells/net/).
 ### Co když potřebuji pomoc s používáním Aspose.Cells?
 Můžete navštívit [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) za pomoc od jejich komunity a podpůrného týmu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

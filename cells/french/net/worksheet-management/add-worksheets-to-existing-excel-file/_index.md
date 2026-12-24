@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des feuilles de calcul à un fichier Excel existant à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -35,7 +29,6 @@ Install-Package Aspose.Cells
 
 Si vous travaillez sur une version sous licence, appliquez-la pour exploiter tout le potentiel de la bibliothèque. Pour les licences temporaires, consultez [ce lien](https://purchase.aspose.com/temporary-license/).
 
-
 ## Importer des packages
 
 Avant de plonger dans le code, assurez-vous d'avoir importé le package Aspose.Cells et System.IO nécessaires à la gestion des fichiers.
@@ -46,7 +39,6 @@ using Aspose.Cells;
 ```
 
 Décomposons le processus en étapes claires pour vous aider à comprendre comment tout cela s’articule.
-
 
 ## Étape 1 : Définir le chemin du fichier
 
@@ -59,7 +51,6 @@ string dataDir = "Your Document Directory";
 
 Ce répertoire doit pointer vers l'endroit où votre `book1.xls` Le fichier est enregistré. En cas de doute sur le chemin d'accès, utilisez le chemin absolu (par exemple, `C:\\Users\\YourName\\Documents\\`).
 
-
 ## Étape 2 : Ouvrir le fichier Excel en tant que FileStream
 
 Pour travailler avec un fichier Excel existant, ouvrez-le en tant que `FileStream`Cela permet à Aspose.Cells de lire et de manipuler les données du fichier.
@@ -70,7 +61,6 @@ FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
 ```
 
 Ici, `FileMode.Open` indique au programme d'ouvrir le fichier s'il existe. Assurez-vous `book1.xls` est correctement nommé et placé dans votre répertoire pour éviter les erreurs.
-
 
 ## Étape 3 : instancier l'objet classeur
 
@@ -84,7 +74,6 @@ Workbook workbook = new Workbook(fstream);
 
 Maintenant, `workbook` conserve votre fichier Excel, prêt à être modifié.
 
-
 ## Étape 4 : Ajouter une nouvelle feuille de calcul au classeur
 
 Une fois l'instance de classeur créée, l'étape suivante consiste à ajouter une nouvelle feuille de calcul. Aspose.Cells offre une solution simple. `Add()` méthode pour gérer cela.
@@ -95,7 +84,6 @@ int i = workbook.Worksheets.Add();
 ```
 
 Le `Add()` La méthode renvoie l'index de la feuille de calcul nouvellement ajoutée, que vous pouvez utiliser pour y accéder et la modifier.
-
 
 ## Étape 5 : Accéder à la feuille de calcul nouvellement ajoutée par index
 
@@ -108,7 +96,6 @@ Worksheet worksheet = workbook.Worksheets[i];
 
 Ici, `worksheet` représente votre nouvelle feuille vierge dans le classeur.
 
-
 ## Étape 6 : renommer la nouvelle feuille de calcul
 
 Nommer la feuille de calcul peut faciliter son organisation, notamment lors de la gestion de plusieurs feuilles. Définissez le nom à l'aide de l'icône `Name` propriété.
@@ -119,7 +106,6 @@ worksheet.Name = "My Worksheet";
 ```
 
 N'hésitez pas à le renommer en quelque chose de significatif pour le contexte de votre projet.
-
 
 ## Étape 7 : Enregistrer le fichier Excel modifié
 
@@ -132,7 +118,6 @@ workbook.Save(dataDir + "output.out.xls");
 
 L'enregistrer sous `output.out.xls` Conserve le fichier d'origine intact. Pour écraser le fichier existant, utilisez simplement le même nom que le fichier d'entrée.
 
-
 ## Étape 8 : Fermer le FileStream
 
 Enfin, fermez le FileStream pour libérer les ressources.
@@ -143,7 +128,6 @@ fstream.Close();
 ```
 
 La fermeture du flux est essentielle pour éviter les fuites de mémoire, en particulier si vous travaillez avec des fichiers volumineux ou plusieurs flux dans un même programme.
-
 
 ## Conclusion
 
@@ -165,11 +149,3 @@ Oui, vous pouvez définir un mot de passe en utilisant `workbook.Settings.Passwo
 
 ### Aspose.Cells prend-il en charge d'autres formats de fichiers comme CSV ou PDF ?
 Oui, Aspose.Cells prend en charge une large gamme de formats de fichiers, notamment CSV, PDF, HTML, etc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

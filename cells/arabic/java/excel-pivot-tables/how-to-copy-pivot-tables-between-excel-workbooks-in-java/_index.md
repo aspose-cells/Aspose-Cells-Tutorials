@@ -61,10 +61,6 @@ title: كيفية نسخ جداول المحور بين ملفات Excel في Ja
 url: /ar/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية نسخ جداول Pivot بين دفاتر Excel في Java
 
 إذا كنت بحاجة إلى **how to copy pivot** جداول من ملف Excel إلى آخر، فإن هذا الدليل يقدم لك حلاً جاهزًا للتنفيذ. بحلول نهاية الجملتين الأوليين ستعرف بالضبط أي استدعاءات API تحافظ على تعريف الـ Pivot أثناء نسخ نطاق البيانات.
@@ -257,8 +253,3 @@ for (int i = 0; i < srcWb.getWorksheets().getCount(); i++) {
 - [كيفية إنشاء جداول Pivot في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [كيفية نسخ أعمدة متعددة في Excel باستخدام Aspose.Cells Java: دليل كامل](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [نسخ الصور بين الأوراق في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

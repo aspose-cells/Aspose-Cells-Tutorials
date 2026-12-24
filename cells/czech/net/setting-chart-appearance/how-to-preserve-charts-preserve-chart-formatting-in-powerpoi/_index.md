@@ -51,10 +51,6 @@ title: jak zachovat grafy – zachovat formátování grafu v PowerPointu C#
 url: /cs/net/setting-chart-appearance/how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak zachovat grafy – zachování formátování grafu v PowerPoint C#
 
 Už jste se někdy zamysleli **jak zachovat grafy**, když potřebujete programově exportovat nebo upravovat soubor PowerPoint? Možná jste zkusili rychlé uložení a graf se změnil na statický obrázek, čímž se ztratila editovatelnost, na kterou jste počítali.  
@@ -203,8 +199,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [How to Create Charts in Excel Using Aspose.Cells for .NET&#58; A Developer's Guide](/cells/english/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

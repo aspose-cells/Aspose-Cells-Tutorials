@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách sử dụng Định dạng số tùy chỉnh trong .NET với Aspose.Cells: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -162,11 +155,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách triển khai 
 - [Tải xuống dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

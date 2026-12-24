@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Configurar el color de las pestañas de una hoja de cálculo de Excel con Aspose.Cells para Java: una guía completa
 
 ## Introducción
@@ -164,12 +157,3 @@ Los próximos pasos incluyen experimentar con otras funciones de Aspose.Cells o 
 - [Prueba gratuita y licencia temporal](https://releases.aspose.com/cells/java/)
 
 Explora estos recursos para profundizar tu comprensión y ampliar tus capacidades de manipulación de archivos de Excel con Aspose.Cells para Java. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

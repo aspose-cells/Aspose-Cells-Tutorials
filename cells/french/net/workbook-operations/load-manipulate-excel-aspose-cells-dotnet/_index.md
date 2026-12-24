@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la gestion des fichiers Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -236,11 +229,3 @@ Explorez d'autres fonctionnalités d'Aspose.Cells en consultant le [documentatio
 
 1. **Comment gérer des fichiers Excel volumineux ?**
    - Utilisez le traitement par lots et les méthodes asynchrones pour gérer efficacement de grands ensembles de données.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

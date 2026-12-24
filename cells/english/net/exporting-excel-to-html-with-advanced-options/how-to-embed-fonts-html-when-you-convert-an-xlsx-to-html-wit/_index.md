@@ -55,10 +55,6 @@ title: How to embed fonts html when you convert an XLSX to HTML with Aspose.Cell
 url: /net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-html-when-you-convert-an-xlsx-to-html-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to embed fonts html when you convert an XLSX to HTML with Aspose.Cells
 
 If you need to **embed fonts html** during an **excel to html conversion**, this guide shows you the exact steps. You’ll see how to **convert xlsx to html** and keep every custom typeface visible in the browser without extra CSS tricks.
@@ -242,17 +238,10 @@ You now know how to **embed fonts html** while you **convert xlsx to html** usin
 
 Feel free to experiment with different fonts, large workbooks, or multi‑sheet exports. Embedding fonts once and reusing the same HTML across platforms saves time and ensures a consistent visual experience for every viewer. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Embed Fonts in HTML from Excel – Complete Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
 - [How to Embed Fonts in HTML from Excel – Full Guide](/cells/english/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
 - [Convert Excel to HTML Using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

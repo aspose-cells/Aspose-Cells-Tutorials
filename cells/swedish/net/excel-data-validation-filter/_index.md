@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-datavalidering och filter
 
 ## Introduktion
@@ -32,11 +26,3 @@ Nu ska vi dyka in i datavalidering. Om du någonsin har stött på huvudvärken 
 Lär dig hur du använder avancerade filter i Excel med C# och Aspose.Cells. Steg-för-steg-guide ingår för enkel implementering.
 ### [Lägg till valideringsområde till celler i Excel](./add-validation-area-to-cells-in-excel/)
 Lär dig lägga till valideringsområden i Excel med hjälp av Aspose.Cells för .NET med vår steg-för-steg-guide. Förbättra din dataintegritet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة استخراج كائنات OLE وحفظها في Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -222,12 +215,3 @@ for (int i = 0; i < oles.Count; i++)
 - **نسخة تجريبية مجانية:** [البدء](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة:** [اطلب هنا](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم:** [دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

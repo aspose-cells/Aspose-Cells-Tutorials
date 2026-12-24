@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convalida dei dati degli elenchi in Excel
-
 
 ## Introduzione alla convalida dei dati degli elenchi in Excel
 
@@ -136,11 +129,3 @@ Sì, Aspose.Cells per Java è versatile e può gestire scenari di convalida dei 
 ### Posso personalizzare l'aspetto dei messaggi di errore in Excel?
 
 Sì, è possibile personalizzare i messaggi di errore visualizzati quando gli utenti inseriscono dati non validi. Aspose.Cells per Java consente di impostare messaggi di errore personalizzati per fornire istruzioni chiare agli utenti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

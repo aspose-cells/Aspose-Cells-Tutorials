@@ -43,10 +43,6 @@ title: إنشاء ملف Excel برمجيًا في Java – دليل خطوة ب
 url: /ar/java/spreadsheet-automation/create-excel-programmatically-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء Excel برمجيًا في Java – دليل كامل
 
 هل احتجت يومًا إلى **إنشاء Excel برمجيًا** لكن لم تكن متأكدًا من أين تبدأ؟ حسب تجربتي، أكبر عائق هو معرفة كيفية *كتابة قيمة رقمية* بالدقة المطلوبة مع القدرة على **حفظ workbook Excel** دون أي مشاكل.  
@@ -224,8 +220,3 @@ Excel file created: significant-digits.xlsx
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create Excel File Java and Style It with Aspose.Cells](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

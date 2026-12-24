@@ -24,10 +24,6 @@ title: Cara Menyematkan Font dalam PDF – Simpan Workbook sebagai PDF di C#
 url: /id/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyematkan Font dalam PDF – Simpan Workbook sebagai PDF di C#
 
 Pernah bertanya-tanya **cara menyematkan font** ketika Anda mengekspor spreadsheet Excel ke PDF? Anda tidak sendirian. Banyak pengembang mengalami peringatan “missing font” yang menakutkan setelah menyimpan workbook sebagai PDF, hanya untuk menemukan file akhir terlihat salah di mesin lain.  
@@ -217,8 +213,3 @@ Simpan sebagai `Program.cs`, bangun proyek, dan jalankan. PDF muncul tepat di lo
 Kami telah membahas **how to embed fonts** ketika Anda **save workbook as pdf** menggunakan Aspose.Cells, menelusuri setiap baris kode, dan menjelaskan mengapa penyematan penting untuk alur kerja **convert excel to pdf** yang handal. Sekarang Anda tahu cara **export spreadsheet to pdf**, memverifikasi penyematan, dan menangani kasus tepi umum seperti font khusus atau workbook besar.  
 
 Selanjutnya, Anda mungkin ingin mengeksplorasi penambahan header/footer, melindungi PDF dengan kata sandi, atau memproses beberapa workbook sekaligus dalam satu run. Setiap
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

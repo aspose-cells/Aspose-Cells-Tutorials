@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Scopri il numero massimo di righe e colonne in Excel utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -172,11 +165,3 @@ Sebbene Aspose.Cells sia altamente efficiente, set di dati molto grandi potrebbe
 ## Risorse
 - **Documentazione:** [Documentazione di Aspose.Cells per .NET](https://reference.aspose.com/cells/net/)
 - **Scaricamento:** [Ottieni l'ultima versione](https://releases.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

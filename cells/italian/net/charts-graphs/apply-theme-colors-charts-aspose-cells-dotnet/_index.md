@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come applicare i colori del tema nelle serie di grafici utilizzando Aspose.Cells per .NET
 ## Introduzione
 Creare grafici visivamente accattivanti è fondamentale per una presentazione efficace dei dati e l'applicazione di colori a tema può migliorare significativamente la resa visiva di Excel. Se hai mai avuto difficoltà ad abbinare l'estetica dei grafici a una combinazione di colori aziendale o personale, questo tutorial ti aiuterà a semplificare il processo utilizzando Aspose.Cells per .NET.
@@ -131,11 +124,3 @@ R5: Per gli aggiornamenti dinamici, valutare la possibilità di aggiornare la ca
 - **Prova gratuita**: [Inizia con una prova gratuita](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea**: [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum della comunità Aspose per il supporto](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

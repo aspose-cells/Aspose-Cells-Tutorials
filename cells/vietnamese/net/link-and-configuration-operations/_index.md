@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoạt động liên kết và cấu hình
 
 ## Giới thiệu
@@ -31,11 +25,3 @@ Tìm hiểu cách liên kết thuộc tính tài liệu với nội dung trong E
 
 ### [Tạo GridJsOptions Instance – Cấu hình tùy chọn lưới JavaScript](./create-gridjsoptions-instance-configure-grid-options-javascr/)
 Hướng dẫn tạo đối tượng GridJsOptions và cấu hình các tùy chọn lưới trong JavaScript bằng Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

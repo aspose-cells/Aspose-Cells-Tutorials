@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να δημιουργήσετε ένα βιβλίο εργασίας και να ορίσετε προσαρμοσμένο μέγεθος χαρτιού χρησιμοποιώντας το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -173,12 +166,3 @@ import com.aspose.cells.Workbook;
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Βουτήξτε στο Aspose.Cells για Java και αναβαθμίστε τα έργα αυτοματοποίησης του Excel σας σήμερα!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

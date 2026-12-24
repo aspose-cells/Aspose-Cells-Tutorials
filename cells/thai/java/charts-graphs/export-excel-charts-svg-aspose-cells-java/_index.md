@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการส่งออกแผนภูมิ Excel เป็น SVG โดยใช้ Aspose.Cells Java
 
 ## การแนะนำ
@@ -153,11 +146,3 @@ chart.toImage(outDir + "ECharttoSVG_out.svg", opts);
 - **ซื้อใบอนุญาต:** [การซื้อ Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว:** [การพิจารณาคดี Aspose](https://releases.aspose.com/cells/java/)
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

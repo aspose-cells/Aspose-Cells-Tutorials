@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้ Aspose.Cells .NET เพื่อใช้ตัวกรอง Excel ขั้นสูง
 
 ## การแนะนำ
@@ -173,11 +166,3 @@ Aspose.Cells ได้รับการปรับปรุงเพื่อ�
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและการใช้งาน Aspose.Cells ในโครงการ .NET สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

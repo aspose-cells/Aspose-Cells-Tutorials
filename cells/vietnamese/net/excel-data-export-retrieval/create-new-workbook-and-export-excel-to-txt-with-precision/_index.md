@@ -22,10 +22,6 @@ title: Tạo sổ làm việc mới và xuất Excel sang TXT một cách chính
 url: /vi/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Sổ Làm Việc Mới – Xuất Excel sang TXT với Định Dạng Số Chính Xác
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create new workbook** đối tượng trong C# và ngay lập tức ghi chúng ra một tệp văn bản thuần? Bạn không phải là người duy nhất. Trong nhiều kịch bản dữ liệu, chúng ta cần **export Excel to TXT** trong khi giữ cho các số dễ đọc, nghĩa là giới hạn số chữ số xuất hiện sau dấu thập phân.  
@@ -216,8 +212,3 @@ Bạn cứ thoải mái thử nghiệm—thay đổi giá trị `SignificantDigi
 ---
 
 ![Ví dụ tạo workbook mới](/images/create-new-workbook.png "Ảnh chụp màn hình IDE C# với mã tạo workbook mới")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

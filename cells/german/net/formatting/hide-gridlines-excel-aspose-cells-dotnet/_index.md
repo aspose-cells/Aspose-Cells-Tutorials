@@ -6,14 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
 # Gitternetzlinien in Excel mit Aspose.Cells .NET ausblenden
 
 ## Einführung
@@ -151,12 +143,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Cells für .NET Gittern
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Beginnen Sie noch heute mit dem Experimentieren mit Aspose.Cells und bringen Sie Ihre Excel-Dateibearbeitung auf die nächste Stufe!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

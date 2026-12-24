@@ -36,10 +36,6 @@ title: C# kullanarak bir Excel dosyasında tüm satırı nasıl sileriz?
 url: /tr/net/row-and-column-management/how-to-delete-entire-row-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# kullanarak bir Excel dosyasında tüm satırı silme
 
 Bir Excel çalışma kitabında **tüm satırı sil**meniz gerektiğinde, bu kılavuz C# ile bunu nasıl yapacağınızı tam olarak gösterir. İçe aktarılan verileri temizliyor olun ya da bir raporlama aracı oluşturuyor olun, aşağıdaki adımlar bir satırı indeksine göre kaldırmanıza ve diğer verileri kaybetmeden sonucu kaydetmenize olanak tanır.
@@ -217,8 +213,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells .NET ile Excel Satırını Silme: Kapsamlı Kılavuz](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [Aspose Cells Satır Silme – Excel'de Başlık Satırını Korumak](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [Java için Aspose.Cells ile Excel'de Verimli Satır Yönetimi: Satır Ekleme ve Silme](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

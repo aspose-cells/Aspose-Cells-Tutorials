@@ -55,10 +55,6 @@ title: Wie man Schriftarten aus einer Excel‑Arbeitsmappe in HTML einbettet –
 url: /de/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-workbook-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Schriftarten in HTML aus einer Excel‑Arbeitsmappe einbettet – Java
 
 Haben Sie sich jemals gefragt, **wie man Schriftarten** in HTML einbettet, wenn Sie eine Excel‑Arbeitsmappe mit Java konvertieren? Sie sind nicht allein – viele Entwickler stoßen auf ein Problem, wenn das erzeugte HTML auf generische Schriftarten zurückgreift und das sorgfältig in Excel gestaltete Design zerstört.  
@@ -195,8 +191,6 @@ Jetzt dient der Schritt **load excel workbook java** auch dazu, sicherzustellen,
 
 Unten finden Sie eine komplette, eigenständige Java‑Klasse, die Sie kompilieren und ausführen können. Sie demonstriert **how to embed fonts**, **enable font embedding**, **embed fonts html**, **convert workbook html** und **load excel workbook java** – alles an einem Ort.
 
-
-
 ## Was Sie als Nächstes lernen sollten
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -204,8 +198,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Schriftarten aus Excel‑Dateien mit Aspose.Cells Java&#58; Ein vollständiger Leitfaden](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Excel nach HTML konvertieren mit Aspose.Cells Java&#58; Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Wie man Excel‑Daten mit Aspose.Cells Java nach HTML5 exportiert](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

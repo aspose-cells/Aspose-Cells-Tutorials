@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí vlastních oddělovačů desetinných míst a skupin v .NET Excelu s Aspose.Cells
 
 ## Zavedení
@@ -148,11 +141,3 @@ Přizpůsobení oddělovačů desetinných míst a skupin pomocí Aspose.Cells p
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/cells/net/)
 
 Tato komplexní příručka by vám měla umožnit efektivně přizpůsobit oddělovače desetinných míst a skupin v souborech Excelu pomocí Aspose.Cells pro .NET a vylepšit tak vaše možnosti správy dat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

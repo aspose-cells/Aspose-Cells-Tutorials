@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ulepszanie wykresów liniowych programu Excel przy użyciu Aspose.Cells dla platformy .NET
 
 Excel jest znany ze swoich solidnych możliwości wizualizacji danych, szczególnie za pomocą narzędzi do tworzenia wykresów, z których profesjonaliści korzystają codziennie. Dla tych, którzy chcą programowo zarządzać i dostosowywać te wykresy w aplikacjach .NET, Aspose.Cells dla .NET oferuje niezrównaną elastyczność i kontrolę. Ten kompleksowy przewodnik bada, jak ulepszyć wykresy liniowe w plikach Excela za pomocą Aspose.Cells dla .NET.
@@ -141,11 +134,3 @@ Teraz powinieneś mieć solidne zrozumienie, jak dodawać i dostosowywać serie 
 - **Pobierz Aspose.Cells**:Pobierz najnowszą wersję z [Strona wydań](https://releases.aspose.com/cells/net/).
 - **Kup licencję**Aby uzyskać dostęp do pełnej funkcjonalności, należy zakupić licencję za pośrednictwem [Zakup Aspose](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna i licencja tymczasowa**:Przetestuj funkcje za pomocą bezpłatnej wersji próbnej lub uzyskaj tymczasową licencję od [Próby Aspose](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

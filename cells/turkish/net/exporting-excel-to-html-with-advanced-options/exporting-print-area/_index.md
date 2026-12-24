@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Yazdırma Alanını Programlama Yoluyla Html'ye Aktarma
 
 ## giriiş
@@ -104,11 +98,3 @@ Aspose.Cells ücretsiz deneme sürümü sunsa da deneme süresinin ötesinde sü
 Kesinlikle! Aspose.Cells çeşitli Excel işlemleri için sağlam otomasyon olanakları sağlar.
 ### Daha fazla yardım veya dokümanı nerede bulabilirim?
 Şuna bir göz atın: [Aspose.Cells belgeleri](https://reference.aspose.com/cells/net/) veya ziyaret edin [destek forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

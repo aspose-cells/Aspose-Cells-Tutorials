@@ -47,10 +47,6 @@ title: Cách tắt AutoFilter trong Excel bằng Java – Hướng dẫn toàn d
 url: /vi/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tắt AutoFilter trong Excel bằng Java – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách tắt AutoFilter trong Excel** khi tự động hoá bảng tính bằng Java chưa? Có thể bạn đã nhập một workbook, nhưng lại thấy nút lọc hiện ra trên mọi bảng, và bạn muốn giữ cho sheet trông sạch sẽ hơn cho người dùng cuối. Trong tutorial này, chúng ta sẽ đi qua từng bước—loại bỏ nút lọc khỏi một bảng Excel đồng thời chỉ cho bạn cách **load Excel workbook using Java** tốt nhất. Không có phần thừa, chỉ có giải pháp thực tế, có thể chạy ngay.
@@ -253,17 +249,10 @@ Có thêm câu hỏi về tự động hoá Excel, hoặc muốn biết cách ba
 
 ![cách tắt autofilter trong excel](/images/turn-off-autofilter.png "Minh hoạ một sheet Excel không có nút lọc")
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

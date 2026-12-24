@@ -38,10 +38,6 @@ title: Πώς να αντιγράψετε έναν πίνακα Pivot στο Exc
 url: /el/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αντιγράψετε έναν πίνακα Pivot στο Excel με C# και Aspose.Cells
 
 Εάν χρειάζεται να **αντιγράψετε έναν πίνακα pivot** από ένα βιβλίο εργασίας σε άλλο, αυτό το tutorial σας δείχνει μια πλήρη, εκτελέσιμη λύση. Θα δείτε ακριβώς πώς να φορτώσετε ένα αρχείο πηγής, να ορίσετε την περιοχή που περιέχει το pivot, να αντιγράψετε τις γραμμές (συμπεριλαμβανομένου του ορισμού του pivot) και να αποθηκεύσετε το αποτέλεσμα. Είτε αυτοματοποιείτε μια διαδικασία αναφοράς είτε δημιουργείτε ένα εργαλείο μετεγκατάστασης, τα παρακάτω βήματα σας επιτρέπουν να διπλασιάσετε έναν πίνακα pivot με μόνο λίγες γραμμές C#.
@@ -249,7 +245,6 @@ class Program
 
 ---
 
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -257,8 +252,3 @@ class Program
 - [Αντιγραφή Πίνακα Pivot σε C# – Πλήρης Οδηγός Βήμα‑βήμα](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
 - [Δημιουργία Νέου Βιβλίου Excel – Αντιγραφή & Διπλασιασμός Πίνακα Pivot](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Αντιγραφή γραμμών Excel – Διατήρηση Πίνακα Pivot κατά τη Διπλασίαση Γραμμών](/cells/english/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

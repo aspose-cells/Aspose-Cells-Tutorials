@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az összes oszlop szélességének beállítása a munkalapon az Aspose.Cells segítségével
 
 ## Bevezetés
@@ -90,12 +84,3 @@ Igen, az Aspose kínál egy [ingyenes próba](https://releases.aspose.com/) az A
 Az Aspose.Cells for .NET programot közvetlenül a következő címről vásárolhatja meg: [Aspose weboldal](https://purchase.aspose.com/buy).
 ### Hol találok további információt és támogatást az Aspose.Cells for .NET-hez?
 Megtalálhatja a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) az Aspose weboldalán, és ha további segítségre van szüksége, forduljon a [Aspose.Cells támogató csapat](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

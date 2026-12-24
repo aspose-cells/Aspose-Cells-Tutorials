@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Τύποι ανάλυσης δεδομένων στο Excel
-
 
 ## Εισαγωγή στο Aspose.Cells για Java
 
@@ -117,11 +110,3 @@ pivotTable.calculateData();
 ### Πού μπορώ να βρω περισσότερα εκπαιδευτικά βίντεο και πόρους για το Aspose.Cells για Java;
 
 Μπορείτε να εξερευνήσετε επιπλέον εκπαιδευτικά βίντεο και τεκμηρίωση σχετικά με το Aspose.Cells για Java στη διεύθυνση [Αναφορά API Java Aspose.Cells](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

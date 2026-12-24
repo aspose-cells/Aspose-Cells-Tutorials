@@ -36,10 +36,6 @@ title: Cách nhập DataTable vào bảng tính Excel bằng C#
 url: /vi/net/excel-data-import-export/how-to-import-datatable-into-an-excel-worksheet-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhập DataTable vào một worksheet Excel bằng C#
 
 Nếu bạn cần **cách nhập datatable** vào một worksheet Excel, hướng dẫn này sẽ chỉ ra các bước chính xác trong C#. Dù bạn đang xây dựng một engine báo cáo hay xuất dữ liệu lưới, bạn sẽ thấy cách giữ nguyên tiêu đề cột và kiểu ô với Aspose.Cells. Giải pháp hoạt động với .NET 6+ và chỉ yêu cầu vài dòng code.
@@ -236,14 +232,8 @@ Sẵn sàng tự động hoá quy trình báo cáo? Hãy thay thế `DataTable` 
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn hoạt động đầy đủ cùng giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Import Arrays into Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
 - [How to Import XML Data into Excel with Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
 - [How to Import HTML-Formatted DataTables into Excel Using Aspose.Cells for .NET](/cells/english/net/import-export/aspose-cells-net-data-table-import-html-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

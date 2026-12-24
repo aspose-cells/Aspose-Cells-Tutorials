@@ -47,12 +47,6 @@ url: /pt/java/basic-excel-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Funções Básicas do Excel
 
 ## Introdução às Funções Básicas do Excel
@@ -107,8 +101,6 @@ Desbloqueie os segredos das funções de texto do Excel com Aspose.Cells for Jav
 ### [Tutorial de Funções de Data do Excel](./excel-date-functions-tutorial/)
 Aprenda as Funções de Data do Excel usando Aspose.Cells for Java. Explore tutoriais passo a passo com código fonte.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Perguntas Frequentes
 
 **Q: Qual função básica do Excel devo usar para somar uma coluna de números?**  
@@ -137,10 +129,3 @@ A: Não, o Aspose.Cells implementa seu próprio mecanismo de fórmulas, portanto
 - [Manipulação Eficiente de Pastas de Trabalho Excel em Java Usando Aspose.Cells](/cells/java/workbook-operations/excel-workbook-manipulation-java-aspose-cells/)
 - [Tutoriais de Manipulação de Dados Excel para Aspose.Cells Java](/cells/java/data-manipulation/)
 - [Tutoriais de Automação e Processamento em Lote do Excel para Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

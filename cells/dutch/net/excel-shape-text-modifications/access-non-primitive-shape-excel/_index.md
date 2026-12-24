@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toegang tot niet-primitieve vormen in Excel
 
 ## Invoering
@@ -128,11 +122,3 @@ Ja, u kunt een gratis proefversie van hun website verkrijgen om de functies erva
 Aspose.Cells biedt krachtige functies waarmee u Excel-spreadsheets programmatisch kunt bewerken zonder dat u Excel op uw computer hoeft te installeren.
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?
 U kunt hulp en ondersteuning krijgen via het Aspose-communityforum [hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

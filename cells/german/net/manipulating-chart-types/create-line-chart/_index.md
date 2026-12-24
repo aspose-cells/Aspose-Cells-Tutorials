@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Liniendiagramm erstellen
 
 ## Einführung
@@ -164,11 +158,3 @@ Auf jeden Fall! Antworten und Fragen finden Sie auf der [Aspose.Cells-Forum](htt
 
 ### Wie kaufe ich eine Lizenz?  
 Lizenzen können einfach erworben werden über die [Kaufseite](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

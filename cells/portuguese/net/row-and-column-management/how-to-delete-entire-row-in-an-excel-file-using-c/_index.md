@@ -36,10 +36,6 @@ title: Como excluir linha inteira em um arquivo Excel usando C#
 url: /pt/net/row-and-column-management/how-to-delete-entire-row-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excluir linha inteira em um arquivo Excel usando C#
 
 Se você precisa **excluir linha inteira** em uma pasta de trabalho Excel, este guia mostra exatamente como fazer isso com C#. Seja limpando dados importados ou construindo uma ferramenta de relatórios, os passos abaixo permitem remover uma linha pelo seu índice e salvar o resultado sem perder outros dados.
@@ -219,8 +215,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Como Excluir uma Linha Excel Usando Aspose.Cells .NET: Um Guia Abrangente](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [Aspose Cells Delete Rows – Proteger a Linha de Cabeçalho no Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [Gerenciamento Eficiente de Linhas no Excel usando Aspose.Cells para Java: Inserir e Excluir Linhas](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

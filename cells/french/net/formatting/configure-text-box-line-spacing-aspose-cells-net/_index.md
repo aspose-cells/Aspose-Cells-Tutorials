@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Configurer l'espacement des lignes de la zone de texte avec Aspose.Cells .NET : guide étape par étape
 
 ## Introduction
@@ -157,11 +150,3 @@ Les prochaines étapes pourraient inclure l’intégration de ces techniques dan
 
 5. **Comment formater du texte dans une forme ?**
    - Accéder au `TextBody` propriété de la forme pour modifier les propriétés du texte comme l'espacement des lignes, comme démontré dans ce didacticiel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

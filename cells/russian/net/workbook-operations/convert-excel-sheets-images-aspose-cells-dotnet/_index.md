@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как преобразовать таблицы Excel в изображения с помощью Aspose.Cells .NET
 
 ## Введение
@@ -209,11 +202,3 @@ lic.SetLicense("path_to_license_file");
 
 ### 3. Можно ли настроить разрешение изображения при рендеринге?
 Да, вы можете установить `Resolution` недвижимость в `ImageOrPrintOptions` для настройки выходного разрешения.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

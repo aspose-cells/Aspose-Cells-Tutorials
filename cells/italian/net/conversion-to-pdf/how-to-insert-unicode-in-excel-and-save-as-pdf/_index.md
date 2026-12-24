@@ -46,10 +46,6 @@ title: Come inserire Unicode in Excel e salvare come PDF
 url: /it/net/conversion-to-pdf/how-to-insert-unicode-in-excel-and-save-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come inserire Unicode in Excel e salvare come PDF
 
 Ti sei mai chiesto **come inserire unicode** in un foglio di lavoro Excel senza finire con testo illeggibile? Non sei l'unico—gli sviluppatori spesso si trovano in difficoltà quando devono memorizzare caratteri rari come emoji o glifi storici. La buona notizia? Con poche righe di C# puoi sia **come inserire unicode** sia **salvare excel come pdf** in un unico flusso di lavoro pulito.
@@ -217,8 +213,3 @@ Provalo, modifica la dimensione del font, aggiungi un'immagine, e guarda il tuo 
 - [Crea e salva una cartella di lavoro Excel come PDF in ASP.NET usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Salva una cartella di lavoro Excel come PDF con font personalizzati usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Come esportare i grafici Excel in PDF usando Aspose.Cells per .NET: una guida passo‑passo](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

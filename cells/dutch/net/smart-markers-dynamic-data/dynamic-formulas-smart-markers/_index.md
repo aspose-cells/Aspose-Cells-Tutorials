@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dynamische formules gebruiken in slimme markers Aspose.Cells
 
 ## Invoering 
@@ -82,11 +76,3 @@ U kunt de uitgebreide documentatie bekijken [hier](https://reference.aspose.com/
 Ja! U kunt een gratis proefversie downloaden van de [Aspose.Cells downloadpagina](https://releases.aspose.com/).
 ### Wat moet ik doen als ik problemen ondervind bij het gebruik van Aspose.Cells?  
 U kunt ondersteuning zoeken via de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor hulp bij problemen of vragen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

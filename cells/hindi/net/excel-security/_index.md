@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल सुरक्षा
 
 ## परिचय
@@ -35,18 +29,9 @@
 
 अंत में, मेरे साथी एक्सेल उत्साही, .NET के लिए Aspose.Cells की दुनिया संभावनाओं से भरी हुई है जिसे अनलॉक किया जाना बाकी है। हमारे सावधानीपूर्वक तैयार किए गए ट्यूटोरियल इन उपकरणों में महारत हासिल करने की कुंजी हैं। सीखने में खुशी हो, और अधिक विस्तृत निर्देशों के लिए लिंक देखना न भूलें!
 
-
 ## ट्यूटोरियल 
 | शीर्षक | विवरण |
 | --- | --- |
 | [एक्सेल वर्कशीट के लिए उन्नत सुरक्षा सेटिंग्स](./advanced-protection-settings-for-excel-worksheet/) .NET के लिए Aspose.Cells का उपयोग करके उन्नत सुरक्षा सेटिंग्स के साथ अपने Excel डेटा को सुरक्षित करें! इस व्यापक ट्यूटोरियल में चरण दर चरण नियंत्रण लागू करना सीखें। |  
 | [एक्सेल वर्कशीट में सेल लॉक करें](./lock-cell-in-excel-worksheet/) | .NET के लिए Aspose.Cells का उपयोग करके Excel वर्कशीट में सेल लॉक करना सीखें। सुरक्षित डेटा प्रबंधन के लिए आसान चरण-दर-चरण ट्यूटोरियल। |  
 | [Excel कार्यपुस्तिका को लेखन सुरक्षा प्रदान करते समय लेखक निर्दिष्ट करें](./specify-author-while-write-protecting-excel-workbook/) | इस चरण-दर-चरण मार्गदर्शिका में .NET के लिए Aspose.Cells का उपयोग करते हुए किसी लेखक को निर्दिष्ट करते हुए अपनी Excel कार्यपुस्तिका को सुरक्षित रखने का तरीका जानें। |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

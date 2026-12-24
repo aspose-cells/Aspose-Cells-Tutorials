@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # VBA-macro's uit Excel-werkmappen uitsluiten met Aspose.Cells voor Java: een beveiligingsgids
 
 ## Invoering
@@ -198,11 +191,3 @@ Klaar om deze oplossing te implementeren? Start vandaag nog met een gratis proef
 
 3. **Wat als mijn werkmap na het filteren nog steeds VBA bevat?**
    - Zorg ervoor dat het bestandspad correct is en controleer of `LoadOptions` correct zijn geconfigureerd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

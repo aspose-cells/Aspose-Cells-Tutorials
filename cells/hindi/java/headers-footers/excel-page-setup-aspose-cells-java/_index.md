@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells के साथ एक्सेल पेज सेटअप में महारत हासिल करना
 
 ## परिचय
@@ -233,12 +226,3 @@ Aspose.Cells का उपयोग करते समय सुचारू �
 - अस्थायी लाइसेंस: [यहां अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Cells for Java के साथ अपनी समझ को गहरा करने और अपनी क्षमताओं का विस्तार करने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

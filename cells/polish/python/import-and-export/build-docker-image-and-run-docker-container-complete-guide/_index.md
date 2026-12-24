@@ -50,10 +50,6 @@ title: Budowanie obrazu Docker i uruchamianie kontenera Docker – Kompletny prz
 url: /pl/python/import-and-export/build-docker-image-and-run-docker-container-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Budowanie obrazu Docker i uruchamianie kontenera Docker – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, jak **zbudować obraz docker** dla prostej aplikacji webowej i uruchomić go bez problemów? Nie jesteś sam — wielu deweloperów napotyka ten sam problem, gdy po raz pierwszy zaczyna pracę z konteneryzacją. W tym samouczku przejdziemy przez cały proces, od napisania Dockerfile po wystawienie właściwego portu i w końcu użycie `docker run` do mapowania tego portu na hosta. Po zakończeniu będziesz dokładnie wiedział, jak **uruchomić kontener docker** z prawidłowym mapowaniem portów i zrozumiesz, dlaczego wystawianie portu w Dockerze ma znaczenie.
@@ -281,17 +277,10 @@ Co dalej? Spróbuj zamienić aplikację Flask na binarkę Go, dodaj zmienne śro
 
 Miłego konteneryzowania
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz krok‑po‑kroku wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Master Image Rendering in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
 - [How to Add an Image to a Chart with Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [How to Add Image Hyperlinks in .NET Workbooks Using Aspose.Cells for Enhanced Interactivity](/cells/english/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定圖表資料標籤的形狀類型
 
 ## 介紹
@@ -162,11 +156,3 @@ Aspose.Cells 是一款商業產品，但它們提供免費試用版，您可以�
 
 ### 如果我遇到 Aspose.Cells 問題，我可以在哪裡獲得協助？  
 如果您遇到任何問題，他們的 [支援論壇](https://forum.aspose.com/c/cells/9) 是獲得專家協助的絕佳資源。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

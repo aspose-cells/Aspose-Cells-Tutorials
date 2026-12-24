@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET में टेक्स्ट को कॉलम में बदलें
 
 ## परिचय
@@ -100,12 +94,3 @@ Aspose.Cells एक मजबूत .NET लाइब्रेरी है ज�
 बिल्कुल! सरल उदाहरणों और विस्तृत दस्तावेज़ीकरण के साथ, शुरुआती लोग भी इसे जल्दी से सीख सकते हैं।
 ### Aspose.Cells क्या अन्य सुविधाएँ प्रदान करता है?
 पाठ हेरफेर से परे, Aspose.Cells चार्ट निर्माण, डेटा सत्यापन, सूत्र गणना और बहुत कुछ का समर्थन करता है!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

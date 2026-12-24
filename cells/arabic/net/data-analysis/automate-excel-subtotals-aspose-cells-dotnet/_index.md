@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة إجماليات Excel الفرعية باستخدام Aspose.Cells في .NET
 
 ## مقدمة
@@ -172,11 +165,3 @@ workbook.Save(outputDir + "output.out.xls");
 - **منتدى الدعم**: [دعم Aspose](https://forum.aspose.com/c/cells/9) 
 
 من خلال استكشاف هذه الموارد، يمكنك تعميق فهمك وتوسيع وظائف Aspose.Cells لتلبية احتياجات معالجة البيانات الأكثر تعقيدًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

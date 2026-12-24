@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แปลงแผ่นงาน Excel เป็น JPEG ใน Java โดยใช้ Aspose.Cells: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -171,12 +164,3 @@ A4: ใช่ ปรับระดับการบีบอัด JPEG โด
 A5: คุณสามารถหาได้ที่ [หน้าดาวน์โหลด Aspose](https://releases.aspose.com/cells/java/). ตรวจสอบให้แน่ใจว่าคุณมีใบอนุญาตหรือรุ่นทดลองใช้ที่ถูกต้อง
 
 ด้วยคู่มือนี้ คุณจะพร้อมสำหรับการแปลงข้อมูล Excel ของคุณเป็นรูปภาพโดยใช้ Aspose.Cells สำหรับ Java ได้อย่างราบรื่น เริ่มต้นสำรวจและผสานรวมเทคนิคเหล่านี้เข้ากับโปรเจ็กต์ของคุณ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

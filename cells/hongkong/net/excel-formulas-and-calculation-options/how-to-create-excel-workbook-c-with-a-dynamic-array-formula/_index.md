@@ -47,10 +47,6 @@ title: 如何使用 C# 建立帶有動態陣列公式的 Excel 工作簿
 url: /zh-hant/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用動態陣列公式在 C# 中建立 Excel 工作簿
 
 如果您需要以程式方式 **create Excel workbook C#**，本指南將向您展示如何使用 Aspose.Cells 完成。您還會獲得一個 **dynamic array formula example**，示範如何為像 `SORT` 這類現代 Excel 函數 **write Excel formula C#** 的最佳做法。
@@ -274,8 +270,3 @@ workbook.Calculate(); // call once when ready
 - [在 C# 中建立新工作簿 – 加入公式並儲存 Excel 檔案](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [使用 Aspose.Cells .NET 進行 Excel 自動化：精通工作簿與公式計算](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [在 C# 中建立 Excel 工作簿 – Aspose.Cells 完整指南](/cells/english/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

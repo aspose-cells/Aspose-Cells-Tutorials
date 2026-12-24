@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea grafico a torta
 
 ## Introduzione
@@ -205,11 +199,3 @@ Sì, puoi applicare colori diversi a ogni fetta impostando `IsColorVaried` propr
 
 ### Posso automatizzare la generazione di più grafici in un'unica cartella di lavoro?
 Sì, puoi creare e personalizzare tutti i grafici che desideri all'interno di un singolo file Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

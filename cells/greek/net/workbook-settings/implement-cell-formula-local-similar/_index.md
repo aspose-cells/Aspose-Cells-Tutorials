@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υλοποίηση τοπικού τύπου κελιού παρόμοια με τον τοπικό τύπο εύρους
 
 ## Εισαγωγή
@@ -89,12 +83,3 @@ Console.WriteLine("Formula Local: " + cell.FormulaLocal);
 Όχι, το `GlobalizationSettings` Η κλάση έχει σχεδιαστεί για να παρακάμπτει τη συμπεριφορά των ενσωματωμένων συναρτήσεων του Excel, όχι για να δημιουργεί προσαρμοσμένες συναρτήσεις. Εάν χρειάζεται να δημιουργήσετε προσαρμοσμένες συναρτήσεις, μπορείτε να χρησιμοποιήσετε την `UserDefinedFunction` κλάση στο Aspose.Cells.
 ### Είναι αυτή η λειτουργία διαθέσιμη σε όλες τις εκδόσεις του Aspose.Cells για .NET;
 Ναι, το `GlobalizationSettings` Η κλάση και η δυνατότητα προσαρμογής των ονομάτων συναρτήσεων είναι διαθέσιμες σε όλες τις εκδόσεις του Aspose.Cells για .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

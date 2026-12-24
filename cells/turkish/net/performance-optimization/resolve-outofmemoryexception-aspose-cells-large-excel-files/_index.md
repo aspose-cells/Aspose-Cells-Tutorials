@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Kullanılarak Büyük Excel Dosyaları Yüklenirken OutOfMemoryException Nasıl Çözülür
 
 ## giriiş
@@ -165,12 +158,3 @@ Bu stratejileri uygulamanızı ve büyük Excel dosyalarını yönetmedeki fark�
 - **Geçici Lisans**: Daha fazla değerlendirme süresi için başvurun [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/)
 
 Bu kılavuzla artık .NET'te büyük Excel dosyalarıyla güvenle başa çıkabileceksiniz!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

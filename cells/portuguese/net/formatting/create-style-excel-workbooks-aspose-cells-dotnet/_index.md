@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar e estilizar pastas de trabalho do Excel usando Aspose.Cells para .NET (Guia 2023)
 
 ## Introdução
@@ -215,11 +208,3 @@ A5: O [Repositório GitHub Aspose.Cells](https://github.com/aspose-cells) fornec
 - **Download**: Obtenha a versão mais recente em [Lançamentos Aspose](https://releases.aspose.com/cells/net/)
 - **Comprar**Compre uma licença ou obtenha uma avaliação em [Aspose Compra](https://purchase.aspose.com/buy)
 - **Teste grátis**: Comece com um teste gratuito em [Downloads do Aspose](https://downloads.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

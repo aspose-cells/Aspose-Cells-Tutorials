@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การตรวจสอบดรอปดาวน์ของ Excel อย่างเชี่ยวชาญด้วย Aspose.Cells .NET
 
 ในโลกของการตัดสินใจที่ขับเคลื่อนด้วยข้อมูล การรับประกันความสมบูรณ์ของข้อมูลถือเป็นสิ่งสำคัญ ความท้าทายทั่วไปอย่างหนึ่งที่นักพัฒนามักเผชิญคือการจัดการและตรวจสอบข้อมูลอินพุตของผู้ใช้ในสเปรดชีต Excel บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells สำหรับ .NET เพื่อตรวจสอบการตรวจสอบในดรอปดาวน์ Excel อย่างมีประสิทธิภาพ ซึ่งจะช่วยเพิ่มความน่าเชื่อถือของแอปพลิเคชันของคุณ
@@ -182,11 +175,3 @@ foreach (var name in cellNames)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 การใช้ประโยชน์จาก Aspose.Cells สำหรับ .NET ช่วยให้คุณสามารถมั่นใจได้ถึงการตรวจสอบข้อมูลดรอปดาวน์ของ Excel ที่มีความแข็งแกร่ง พร้อมทั้งรักษาคุณภาพข้อมูลและประสิทธิภาพการทำงานของแอปพลิเคชันให้อยู่ในระดับสูง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

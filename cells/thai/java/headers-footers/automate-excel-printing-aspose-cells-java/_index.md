@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การพิมพ์ Excel อัตโนมัติใน Java โดยใช้ Aspose.Cells
 
 ปลดล็อกพลังของ Aspose.Cells สำหรับ Java เพื่อทำให้การพิมพ์ Excel ของคุณเป็นแบบอัตโนมัติได้อย่างง่ายดาย คู่มือที่ครอบคลุมนี้จะแนะนำคุณเกี่ยวกับการสร้างเวิร์กบุ๊กจากไฟล์ Excel การเข้าถึงเวิร์กชีต และการพิมพ์ทั้งเวิร์กบุ๊กและชีตแต่ละแผ่นโดยใช้ Aspose.Cells ซึ่งเป็นไลบรารีชั้นนำที่ออกแบบมาเพื่อจัดการไฟล์ Excel ได้อย่างง่ายดาย
@@ -211,11 +204,3 @@ A: Aspose.Cells รองรับการเปิดและจัดกา�
 - **ซื้อ**- [ซื้อ Aspose.Cells](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**- [ทดลองใช้ Aspose.Cells ฟรี](https://releases.aspose.com/cells/java/)
 - **ใบอนุญาตชั่วคราว**:[ขอใบอนุญาตชั่วคราว]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

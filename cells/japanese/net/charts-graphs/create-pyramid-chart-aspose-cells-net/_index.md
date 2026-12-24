@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel でピラミッド チャートを作成する: ステップバイステップ ガイド
 
 ## 導入
@@ -181,11 +174,3 @@ try-catch ブロックを使用してエラーを適切に管理し、アプリ�
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 今すぐ Aspose.Cells for .NET を使い始め、Excel でのデータ視覚化の処理方法を変革しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

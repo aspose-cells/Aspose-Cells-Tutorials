@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gérer efficacement les fichiers Excel volumineux avec Aspose.Cells en Java
 
 ## Introduction
@@ -152,11 +145,3 @@ Prêt à appliquer ces compétences à votre prochain projet ? Essayez-les et c
 - Soutien: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Avec ce guide complet, vous êtes désormais équipé pour gérer de gros fichiers Excel comme un pro en utilisant Aspose.Cells pour Java !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

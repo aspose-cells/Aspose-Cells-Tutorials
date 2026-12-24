@@ -55,10 +55,6 @@ title: Cara menyalin tabel pivot antar lembar kerja di Java
 url: /id/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyalin tabel pivot antar lembar kerja di Java
 
 Jika Anda perlu **menyalin tabel pivot** dari satu lembar ke lembar lain dalam buku kerja yang sama, panduan ini menyediakan solusi lengkap yang siap dijalankan. Anda akan melihat cara menyalin rentang sumber yang berisi tabel pivot, mempertahankan fungsionalitasnya, dan memverifikasi hasilnya—semua menggunakan Aspose.Cells untuk Java.
@@ -230,8 +226,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara menyalin rentang di Java – Salin Tabel Pivot dengan Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
 - [Cara Menyalin Tabel Pivot di Java – Panduan Lengkap Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [Salin Tabel Pivot Excel – Panduan Langkah‑per‑Langkah Menggunakan Java](/cells/english/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

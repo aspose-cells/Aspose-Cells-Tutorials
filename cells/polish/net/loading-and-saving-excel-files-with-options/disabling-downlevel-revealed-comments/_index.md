@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyłączanie komentarzy ujawnionych na niższym poziomie podczas zapisywania w formacie HTML
 
 ## Wstęp
@@ -87,11 +81,3 @@ Możesz łatwo ubiegać się o tymczasową licencję, odwiedzając stronę [Stro
 Nie, wyłączenie ujawnionych komentarzy niższego poziomu nie wpływa na wygląd wizualny wyjścia HTML. Zapobiega jedynie ujawnieniu dodatkowych informacji przeznaczonych dla starszych przeglądarek.
 ### Czy mogę zapisać skoroszyt w innych formatach niż HTML?
 Tak, Aspose.Cells obsługuje wiele formatów wyjściowych, takich jak PDF, CSV i TXT. Możesz odkryć więcej opcji w [dokumentacja](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

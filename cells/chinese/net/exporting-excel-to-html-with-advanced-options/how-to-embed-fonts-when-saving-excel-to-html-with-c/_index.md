@@ -67,10 +67,6 @@ title: 在使用 C# 将 Excel 保存为 HTML 时如何嵌入字体
 url: /zh/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在将 Excel 保存为 HTML 时嵌入字体（使用 C#）
 
 在将 Excel 工作簿保存为 HTML 时嵌入字体是一个常见需求，用于在不同浏览器中保持电子表格的精确外观。如果您需要在导出 Excel 为 HTML 时保留原始字体，本指南将为您展示一个完整、可直接运行的解决方案。
@@ -272,8 +268,3 @@ class Program
 - [如何在将 Excel 导出为 HTML 时嵌入字体（使用 C#）](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/)
 - [如何在将 Excel 导出为 HTML 时嵌入字体 – 完整 C# 指南](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/)
 - [如何使用 wrapcols 并在保存 Excel 为 HTML 时嵌入字体](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

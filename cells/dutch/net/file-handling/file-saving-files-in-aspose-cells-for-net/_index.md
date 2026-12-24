@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestanden opslaan in Aspose.Cells voor .NET
 
 ## Invoering
@@ -144,11 +138,3 @@ Het ondersteunt verschillende formaten, zoals XLS, XLSX, XLSB, ODS, PDF en meer.
 
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?  
 U kunt hulp krijgen op de [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

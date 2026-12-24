@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells ile Java'da Pivot Tablolarda Ustalaşma
 **Java için Aspose.Cells Kullanarak Pivot Tabloları Oluşturun ve Değiştirin**
 
@@ -172,11 +165,3 @@ Aspose.Cells'in grafik oluşturma, formül hesaplamaları veya Excel otomasyonun
 - **İndirmek:** [Aspose Hücreleri Serbest Bırakır](https://releases.aspose.com/cells/java/)
 - **Satın Alma ve Deneme:** [Aspose Satın Alma ve Ücretsiz Deneme](https://purchase.aspose.com/buy)
 - **Geçici Lisans:** [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: C# ile Excel grafiğini PowerPoint'e aktar – kapsamlı Aspose.Cells reh
 url: /tr/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel chart to PowerPoint with C# – complete Aspose.Cells guide
 
 Eğer **export Excel chart to PowerPoint** ihtiyacınız varsa, bu öğretici Aspose.Cells ve Aspose.Slides kullanarak C# ile nasıl yapılacağını gösterir. Tamamen düzenlenebilir bir PPTX elde edeceksiniz; grafik verilerini ve şekillerini korur, böylece dönüşüm daha fazla tasarım çalışması için hazır olur.
@@ -276,8 +272,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.Cells for .NET Kullanarak Excel'i PowerPoint'e Dönüştürme: Tam Bir Rehber](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET Kullanarak Excel Grafiklerini PDF'e Dışa Aktarma: Adım Adım Rehber](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Aspose.Cells .NET Kullanarak Excel Hücrelerini Görsele Dışa Aktarma: Adım Adım Rehber](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: كيفية تضمين الخطوط عند تحويل Excel إلى HTML ب
 url: /ar/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-converting-excel-to-html-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الخطوط عند تحويل Excel إلى HTML باستخدام Aspose.Cells
 
 تضمين الخطوط في ملف HTML عند تحويل مصنف Excel أمر أساسي للحفاظ على المظهر الأصلي عبر المتصفحات. إذا كنت بحاجة إلى تحويل Excel إلى HTML مع الحفاظ على الخطوط المخصصة، يوضح هذا الدليل العملية بالكامل. ستتعرف أيضًا على كيفية تصدير Excel كـ HTML ولماذا يعتبر تضمين الخطوط في HTML مهمًا للحصول على عرض متسق.
@@ -237,8 +233,3 @@ class ExcelToHtmlWithEmbeddedFonts
 - [How to Export Excel to HTML – Step‑by‑Step Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [How to Embed Fonts in HTML – Complete C# Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [How to embed fonts when converting Excel to PDF – Step‑by‑Step Guide](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

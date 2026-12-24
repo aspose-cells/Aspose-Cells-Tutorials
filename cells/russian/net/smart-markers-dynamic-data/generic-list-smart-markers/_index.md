@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использовать общий список в интеллектуальных маркерах Aspose.Cells
 
 ## Введение
@@ -170,12 +164,3 @@ Aspose.Cells — это библиотека .NET для создания и у�
 Смарт-маркеры — это заполнители в шаблонах Excel, которые заменяются фактическими данными при обработке Aspose.Cells.
 ### Подходит ли Aspose.Cells для больших наборов данных?
 Конечно! Aspose.Cells оптимизирован для производительности, что позволяет ему эффективно обрабатывать большие наборы данных.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

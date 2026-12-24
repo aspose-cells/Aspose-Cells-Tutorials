@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So implementieren Sie das Kopieren von Formen zwischen Arbeitsblättern mit Aspose.Cells für .NET
 
 ## Einführung
@@ -226,11 +219,3 @@ Weitere Informationen finden Sie in der Dokumentation zu ihrem [offizielle Websi
 4. **Kann Aspose.Cells komplexe Formen wie Bilder und Diagramme verarbeiten?**
    
    Ja, es unterstützt das Kopieren einer Vielzahl von Formen, einschließlich Bildern, Diagrammen und Textfeldern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

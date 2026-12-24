@@ -25,10 +25,6 @@ title: Hoe een draaitabel exporteren als afbeelding in C# – Stapsgewijze handl
 url: /nl/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een draaitabel exporteren als afbeelding in C# – Complete gids
 
 Heb je je ooit afgevraagd **hoe je een draaitabel als afbeelding in C# kunt exporteren** zonder gebruik te maken van externe screenshot‑tools? Je bent niet de enige – ontwikkelaars hebben vaak een nette afbeelding van een draaitabel nodig om in PDF’s, webpagina’s of e‑mailrapporten te plaatsen. Het goede nieuws? Met een paar regels code kun je de draaitabel rechtstreeks uit een Excel‑bestand halen en opslaan als PNG.
@@ -279,8 +275,3 @@ Al deze uitbreidingen bouwen voort op dezelfde kernconcepten die hier behandeld 
 We hebben alles behandeld wat je moet weten over **hoe je een draaitabel als afbeelding in C# kunt exporteren**: de werkmap laden, het draaitabel‑bereik extraheren en opslaan als afbeeldingsbestand. Het complete, uitvoerbare voorbeeld hierboven toont de exacte stappen, legt het “waarom” achter elke aanroep uit en wijst op veelvoorkomende valkuilen.
 
 Probeer het met je eigen Excel‑bestanden, pas de resolutie aan, of loop over meerdere draaitabellen – er is volop ruimte om verder te bouwen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

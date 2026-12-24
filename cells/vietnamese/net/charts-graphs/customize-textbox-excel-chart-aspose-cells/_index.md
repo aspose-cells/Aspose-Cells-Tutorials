@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tùy chỉnh hộp văn bản trong biểu đồ Excel bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -156,12 +149,3 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng nâng cao hơn
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách thực hiện các bước này, bạn sẽ có thể sử dụng Aspose.Cells cho .NET một cách hiệu quả để nâng cao các bài thuyết trình biểu đồ Excel của mình bằng các điều khiển hộp văn bản tùy chỉnh. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

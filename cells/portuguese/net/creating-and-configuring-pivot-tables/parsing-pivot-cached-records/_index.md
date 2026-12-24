@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analisando registros em cache do Pivot durante o carregamento de arquivo do Excel no .NET
 
 ## Introdução
@@ -131,11 +125,3 @@ Sim! A Aspose oferece uma [teste gratuito](https://releases.aspose.com/) para qu
 Você pode encontrar documentação detalhada [aqui](https://reference.aspose.com/cells/net/).
 ### Como obtenho suporte para o Aspose.Cells?
 Para obter suporte, você pode visitar o fórum Aspose para assistência [aqui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

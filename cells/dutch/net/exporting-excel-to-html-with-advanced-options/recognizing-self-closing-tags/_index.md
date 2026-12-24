@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zelfsluitende tags programmatisch herkennen in Excel
 
 ## Invoering
@@ -83,11 +77,3 @@ Voor ondersteuning, bezoek de [Aspose-forum](https://forum.aspose.com/c/cells/9)
 Ja, Aspose.Cells is compatibel met meerdere .NET-versies, waaronder .NET Core.
 ### Hoe kan ik een licentie voor Aspose.Cells aanschaffen?  
 Je kan [Koop hier een licentie](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

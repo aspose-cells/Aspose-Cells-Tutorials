@@ -37,10 +37,6 @@ title: Excel के लिए ExportAsStrin के समय कस्टम Exp
 url: /hi/net/excel-data-export-retrieval/custom-exporttableoptions-when-exportasstrin-for-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Custom ExportTableOptions when ExportAsStrin – Excel को स्ट्रिंग के रूप में एक्सपोर्ट करना C# में
 
 यदि आपको **Custom ExportTableOptions when ExportAsStrin** की आवश्यकता है ताकि प्रत्येक सेल का मान एक साधारण स्ट्रिंग के रूप में प्राप्त हो, तो यह गाइड आपको ठीक‑ठीक बताता है कि इसे कैसे किया जाए। चाहे आप डेटा‑इम्पोर्ट पाइपलाइन बना रहे हों या एक साफ़ CSV‑तैयार डंप चाहिए, आप देखेंगे कि इस तरह विकल्पों को कॉन्फ़िगर करने से टाइप‑कन्वर्ज़न की आश्चर्यजनक स्थितियों से बचा जा सकता है।
@@ -139,8 +135,6 @@ foreach (DataRow row in dataTable.Rows)
 
 यदि आपका अंतिम लक्ष्य एक साधारण‑टेक्स्ट फ़ाइल बनाना है, तो आप आसानी से `DataTable` को CSV में सीरियलाइज़ कर सकते हैं:
 
-
-
 ## What Should You Learn Next?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच का पता लगा सकें।
@@ -148,8 +142,3 @@ foreach (DataRow row in dataTable.Rows)
 - [Export HTML Strings from Excel to DataTable using Aspose.Cells for .NET: A Step‑by‑Step Guide](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
 - [Export Custom Properties Excel Pdf Aspose Cells Net](/cells/hongkong/net/workbook-operations/export-custom-properties-excel-pdf-aspose-cells-net/)
 - [Aspose Cells Java Custom Load Filters Excel Export](/cells/hongkong/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

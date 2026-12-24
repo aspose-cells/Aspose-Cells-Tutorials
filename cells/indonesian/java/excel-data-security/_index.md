@@ -7,18 +7,10 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Keamanan Data Excel
-
 
 ## Bevezetés
 Di era di mana data adalah raja, memastikan keamanan lembar kerja Excel Anda adalah yang terpenting. Baik Anda berurusan dengan data keuangan yang sensitif, laporan bisnis rahasia, atau informasi penting lainnya, sangat penting untuk melindungi file Excel Anda dari akses dan gangguan yang tidak sah. Aspose.Cells untuk Java menyediakan alat yang hebat untuk meningkatkan keamanan data Excel Anda, dan dalam tutorial ini, kami akan memandu Anda melalui langkah-langkah penting untuk melindungi data berharga Anda.
-
 
 ## Perlindungan Kata Sandi
 Perlindungan kata sandi adalah garis pertahanan pertama Anda. Dengan Aspose.Cells untuk Java, Anda dapat menetapkan kata sandi untuk membuka dan kata sandi untuk mengubah berkas Excel Anda. Lapisan perlindungan ganda ini memastikan bahwa hanya orang yang berwenang yang dapat mengakses dan membuat perubahan pada lembar kerja Anda. Kami akan memberikan contoh kode untuk menerapkan langkah keamanan ini dengan lancar.
@@ -42,11 +34,3 @@ Pelajari Teknik Penyamaran Data yang efektif menggunakan Aspose.Cells untuk Java
 Pelajari cara mengaudit akses file menggunakan Aspose.Cells untuk API Java. Panduan langkah demi langkah dengan kode sumber dan Tanya Jawab Umum.
 ### [Validasi Data untuk Keamanan](./data-validation-for-security/)
 Tingkatkan Keamanan Data dengan Aspose.Cells untuk Java. Jelajahi Teknik Validasi Data yang Komprehensif. Pelajari Cara Menerapkan Validasi & Perlindungan yang Kuat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Aspose.Cells を使用して C# でピボットテーブルを別のシ�
 url: /ja/net/pivot-tables/how-to-move-pivot-table-to-another-sheet-in-c-using-aspose-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と Aspose.Cells を使用してピボットテーブルを別シートに移動する方法
 
 .xlsx ファイルで **ピボットテーブルを別シートに移動** する必要がある場合、本ガイドでは正確な手順を示します。また、Aspose.Cells を使用して **C# で Excel ワークブックをロード** し、関連するピボットテーブルをコピーし、データ接続を失うことなく結果を保存する方法も学べます。
@@ -273,8 +269,3 @@ sourceSheet.CopyRows(0, 40, pivotRange, true, destSheet, destStartRow);
 * [別シートへのピボットテーブルコピー – 完全 C# ガイド](/cells/english/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
 * [C# と Aspose.Cells を使用した Excel でのピボットテーブルコピー方法](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 * [Aspose.Cells for .NET を使用した Excel でのピボットテーブル作成](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

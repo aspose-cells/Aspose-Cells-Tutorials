@@ -23,10 +23,6 @@ title: Thêm mật khẩu vào Excel – Hướng dẫn bảo vệ toàn diện 
 url: /vi/net/worksheet-security/add-password-to-excel-complete-sheet-protection-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm mật khẩu vào Excel – Hướng dẫn Bảo vệ Bảng tính Đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **thêm mật khẩu vào Excel** mà không phải rối bời? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi cần khóa dữ liệu nhạy cảm trong bảng tính. Tin tốt là gì? Chỉ với vài dòng C# và Aspose.Cells, bạn có thể bật bảo vệ bảng, chọn các tùy chọn bảo vệ excel sheet chính xác mà mình cần, và thậm chí cho phép một số ô không khóa để trải nghiệm người dùng mượt mà hơn.
@@ -213,8 +209,3 @@ Hãy thử nghiệm—có thể bạn sẽ khóa toàn bộ bộ báo cáo hoặ
 ---
 
 *Chúc lập trình vui! Nếu hướng dẫn này đã giúp bạn thêm mật khẩu vào Excel, hãy cho chúng tôi biết trong phần bình luận hoặc chia sẻ các tùy chỉnh của bạn. Càng cùng nhau học hỏi, bảng tính của chúng ta càng an toàn hơn.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

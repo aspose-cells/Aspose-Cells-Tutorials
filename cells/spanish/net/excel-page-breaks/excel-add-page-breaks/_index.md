@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Agregar saltos de página
 
 ## Introducción
@@ -127,11 +121,3 @@ Puede guardar archivos en formatos como .xls, .xlsx, .csv y varios otros según 
 ### ¿Existe una comunidad de soporte de Aspose?
 
 ¡Por supuesto! Puedes acceder al foro de la comunidad de Aspose para obtener ayuda y participar en debates. [aquí](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシートのペインを削除する
 
 ## 導入
@@ -128,11 +122,3 @@ C# の基本的なプログラミング知識は役立ちますが、必須で�
 
 ### Aspose.Cells のサポートを受けるにはどうすればよいですか?
 サポートについては、こちらのAsposeフォーラムをご覧ください。 [リンク](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

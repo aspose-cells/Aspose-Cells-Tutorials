@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adatok csoportosítása kimutatástáblákban
-
 
 pivot táblázatok hatékony eszközök az adatok táblázatokban történő elemzéséhez és összegzéséhez. Lehetővé teszik az adatok csoportosítását és kategorizálását, hogy értékes információkat nyerjen. Ebben a cikkben azt vizsgáljuk meg, hogyan csoportosíthatja hatékonyan az adatokat a pivot táblázatokban az Aspose.Cells for Java használatával, forráskódpéldákkal együtt.
 
@@ -110,11 +103,3 @@ A kimutatástáblázatban lévő adatok csoportosítását testreszabhatja a `Pi
 ### 3. Automatizálhatom a pivot táblák létrehozását az Aspose.Cells for Java használatával?
 
 Igen, automatizálhatja a pivot táblák létrehozását Excelben az Aspose.Cells for Java használatával, ahogy azt a megadott forráskód példák is mutatják.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

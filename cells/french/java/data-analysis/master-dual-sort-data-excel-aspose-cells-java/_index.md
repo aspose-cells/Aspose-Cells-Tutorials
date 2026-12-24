@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tri double efficace des données dans Excel avec Aspose.Cells pour Java : guide étape par étape
 
 ## Introduction
@@ -192,12 +185,3 @@ Pour une exploration plus approfondie des fonctionnalités d'Aspose.Cells, pense
 - [Téléchargements d'essai gratuits](https://releases.aspose.com/cells/java/)
 - [Informations sur les licences temporaires](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

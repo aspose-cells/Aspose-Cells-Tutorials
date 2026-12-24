@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 儲存格內包裝長文本
 
 ## 介紹
@@ -109,11 +103,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Excel97To2003);
 Aspose.Cells 支援各種格式，包括 XLSX、CSV 和 PDF 等。
 ### 在哪裡可以找到有關 Aspose.Cells 的詳細文件？  
 查看 [文件](https://reference.aspose.com/cells/net/) 了解更多。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Как импортировать DataTable в лист Excel с помо
 url: /ru/net/excel-data-import-export/how-to-import-datatable-into-an-excel-worksheet-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как импортировать DataTable в лист Excel с помощью C#
 
 Если вам нужно **как импортировать datatable** в лист Excel, это руководство покажет точные шаги на C#. Независимо от того, создаёте ли вы движок отчётности или экспортируете данные из сетки, вы увидите, как сохранить заголовки столбцов и стили ячеек с помощью Aspose.Cells. Решение работает с .NET 6+ и требует всего несколько строк кода.
@@ -241,8 +237,3 @@ namespace DataTableImportDemo
 - [How to Import Arrays into Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
 - [How to Import XML Data into Excel with Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
 - [How to Import HTML-Formatted DataTables into Excel Using Aspose.Cells for .NET](/cells/english/net/import-export/aspose-cells-net-data-table-import-html-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

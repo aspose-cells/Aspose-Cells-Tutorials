@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie mit Aspose.Cells .NET einem Excel-Arbeitsblatt ein WordArt-Wasserzeichen hinzu
 
 ## Einführung
@@ -187,11 +180,3 @@ A: Es gibt keine expliziten Beschränkungen, aber bei übermäßig vielen Formen
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Machen Sie den nächsten Schritt in Ihrer Excel-Automatisierung mit Aspose.Cells für .NET und entdecken Sie die umfassenden Funktionen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

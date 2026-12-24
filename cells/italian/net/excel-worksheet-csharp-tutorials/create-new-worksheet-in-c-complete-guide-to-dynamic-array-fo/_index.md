@@ -47,10 +47,6 @@ title: Crea un nuovo foglio di lavoro in C# – Guida completa alle formule di a
 url: /it/net/excel-worksheet-csharp-tutorials/create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un nuovo foglio di lavoro in C# – Guida completa alle formule di array dinamici
 
 Ti sei mai chiesto come **creare un nuovo foglio di lavoro** in C# senza aprire Excel manualmente? Non sei l'unico. Molti sviluppatori devono generare report, ordinare dati al volo e consegnare il risultato come file .xlsx—tutto dal codice.  
@@ -271,8 +267,3 @@ Buon coding, e che i tuoi fogli di calcolo rimangano sempre ordinati!
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Style Excel Tables Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

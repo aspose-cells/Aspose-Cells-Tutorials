@@ -33,10 +33,6 @@ title: C# के साथ Excel में कोटैन्जेंट कै
 url: /hi/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में C# के साथ कोटैन्जेंट कैसे निकालें – पूर्ण गाइड
 
 क्या आपने कभी **Excel शीट में C# कोड से कोटैन्जेंट निकालने** के बारे में सोचा है? आप अकेले नहीं हैं—रिपोर्टिंग टूल या वैज्ञानिक कैलकुलेटर बनाते समय डेवलपर्स को यह समस्या अक्सर आती है। इस ट्यूटोरियल में हम एक व्यावहारिक उदाहरण के माध्यम से दिखाएंगे कि कैसे **Excel वर्कबुक बनाएं**, **सेल फ़ॉर्मूला सेट करें**, **ऐरे फ़ॉर्मूला लिखें**, और अंत में **सेल वैल्यू प्राप्त करें**—सब कुछ Aspose.Cells के साथ।
@@ -179,17 +175,10 @@ Cotangent of π/4: 1
 
 ---
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [How to Adjust Excel Cell Size in Pixels Using Aspose.Cells for .NET](/cells/english/net/cell-operations/adjust-cell-size-pixels-aspose-cells-dotnet/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

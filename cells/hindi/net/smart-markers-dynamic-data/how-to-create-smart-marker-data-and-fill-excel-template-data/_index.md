@@ -71,10 +71,6 @@ title: स्मार्ट मार्कर डेटा कैसे बन
 url: /hi/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्मार्ट मार्कर डेटा कैसे बनाएं और Excel टेम्प्लेट डेटा भरें
 
 यदि आपको Excel वर्कबुक के लिए **स्मार्ट मार्कर डेटा** बनाना है, तो Aspose.Cells स्मार्ट मार्कर्स इसे आसान बनाते हैं। यह ट्यूटोरियल दिखाता है कि कैसे कुछ ही C# कोड लाइनों में स्मार्ट मार्कर्स का उपयोग करके **Excel टेम्प्लेट डेटा** भरा जाए।
@@ -271,8 +267,3 @@ Happy coding, and enjoy the time saved by automating your Excel workflows!
 - [Aspose.Cells .NET के साथ Excel वर्कबुक को ऑटोमेट करें: कुशल डेटा प्रोसेसिंग के लिए स्मार्ट मार्कर्स का उपयोग करें](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Aspose.Cells .NET स्मार्ट मार्कर्स और DataTable इंटीग्रेशन में महारत हासिल करें ताकि Excel में कुशल डेटा मैनेजमेंट हो सके](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
 - [C# में Excel डेटा मर्जिंग – पूर्ण स्मार्ट मार्कर गाइड](/cells/english/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

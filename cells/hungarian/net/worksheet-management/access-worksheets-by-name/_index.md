@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalapok elérése név szerint az Aspose.Cells használatával
 
 ## Bevezetés
@@ -82,12 +76,3 @@ Használjon egy `foreach` ciklus az iterációhoz `workbook.Worksheets` és elle
 Abszolút! Az Aspose.Cells támogatja a .NET Core-t, a .NET Framework-öt és a .NET Standardot.
 ### Szerkeszthetem a cellaformázást az Aspose.Cells segítségével?
 Igen, az Aspose.Cells széleskörű cellák formázási lehetőségeket kínál, beleértve a betűtípust, színt, szegélyeket és egyebeket.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

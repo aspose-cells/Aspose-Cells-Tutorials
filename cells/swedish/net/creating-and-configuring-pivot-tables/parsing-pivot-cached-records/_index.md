@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parsa Pivot-cachelagrade poster vid laddning av Excel-fil i .NET
 
 ## Introduktion
@@ -131,11 +125,3 @@ Ja! Aspose erbjuder en [gratis provperiod](https://releases.aspose.com/) så att
 Du kan hitta detaljerad dokumentation [här](https://reference.aspose.com/cells/net/).
 ### Hur får jag support för Aspose.Cells?
 För support kan du besöka Aspose-forumet. [här](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

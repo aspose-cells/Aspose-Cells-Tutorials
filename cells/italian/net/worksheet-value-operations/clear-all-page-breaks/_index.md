@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cancella tutte le interruzioni di pagina dal foglio di lavoro utilizzando Aspose.Cells
 
 ## Introduzione
@@ -75,12 +69,3 @@ Per la piena funzionalità senza limitazioni, avrai bisogno di una licenza. Puoi
 Assolutamente! Aspose.Cells ti consente di aggiungere nuovamente interruzioni di pagina ogni volta che è necessario utilizzando metodi come `AddHorizontalPageBreak` E `AddVerticalPageBreak`.
 ### Aspose.Cells supporta altre modifiche di formattazione?  
 Sì, Aspose.Cells fornisce una solida API per la manipolazione di file Excel, inclusi stile, formattazione e utilizzo di formule complesse.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

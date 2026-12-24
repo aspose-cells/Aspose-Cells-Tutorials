@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение работы с рабочими книгами и манипуляциями фигурами в Java с помощью Aspose.Cells
 
 ## Введение
@@ -203,11 +196,3 @@ Aspose.Cells можно использовать в различных сцен�
 - [Документация Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Скачать Aspose.Cells](https://releases.aspose.com/cells/java/)
 - [Купить лицензию](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

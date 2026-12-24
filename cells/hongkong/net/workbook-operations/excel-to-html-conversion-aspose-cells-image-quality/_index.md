@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 標題：使用 Aspose.Cells .NET 掌握 Excel 到 HTML 的轉換及自訂圖像設置
 
 ## 介紹
@@ -160,11 +153,3 @@ book.Save($"{OutputDir}/output.html", saveOptions);
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過這份全面的指南，您現在可以使用 Aspose.Cells for .NET 實現高品質的 Excel 到 HTML 轉換。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

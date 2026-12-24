@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementar validação de dados de números inteiros no Excel com Aspose.Cells para Java
 
 ## Introdução
@@ -187,11 +180,3 @@ Os próximos passos podem incluir explorar outros tipos de validação de dados 
 - **Teste gratuito:** https://releases.aspose.com/cells/java/
 - **Licença temporária:** https://purchase.aspose.com/temporary-license/
 - **Apoiar:** https://forum.aspose.com/c/cells/9
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

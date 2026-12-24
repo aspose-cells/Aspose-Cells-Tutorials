@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-automatisering onder de knie krijgen: draaitabellen verwijderen met Aspose.Cells .NET
 
 In de huidige snelle zakelijke omgeving is efficiënt gegevensbeheer cruciaal. Excel blijft een veelgebruikte tool voor veel professionals, vooral voor het samenvatten en analyseren van grote datasets met behulp van draaitabellen. Het beheer van deze draaitabellen – of het nu gaat om het bijwerken of verwijderen van verouderde tabellen – kan echter lastig zijn. Deze handleiding laat zien hoe u het proces van het openen en verwijderen van draaitabellen in een Excel-bestand kunt automatiseren met Aspose.Cells voor .NET, op basis van zowel objectreferentie als positie-index.
@@ -164,11 +157,3 @@ A: Absoluut! Aspose.Cells biedt uitgebreide functionaliteit voor het programmati
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door deze stappen te volgen, kunt u draaitabellen in Excel efficiënt beheren met Aspose.Cells voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

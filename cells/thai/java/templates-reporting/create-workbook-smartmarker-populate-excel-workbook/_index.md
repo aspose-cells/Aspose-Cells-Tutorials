@@ -38,10 +38,6 @@ title: สร้าง SmartMarker สำหรับ Workbook – เติม�
 url: /th/java/templates-reporting/create-workbook-smartmarker-populate-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Workbook SmartMarker – เติมข้อมูลลงใน Excel Workbook
 
 เคยต้องการ **สร้าง workbook smartmarker** แต่ไม่รู้จะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องสร้างไฟล์ Excel แบบไดนามิก ข่าวดีคือ? มันค่อนข้างตรงไปตรงมาถ้าคุณเข้าใจสองแนวคิดหลัก: การเริ่มต้น workbook ที่เปิดใช้งาน SmartMarker แล้วจึงป้อนข้อมูลให้มันเพื่อที่คุณจะสามารถ *populate Excel workbook* เซลล์โดยอัตโนมัติ
@@ -174,8 +170,3 @@ SmartMarker ทำงานกับ *เทมเพลต*—สตริง�
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Create an Excel Workbook with a Button using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

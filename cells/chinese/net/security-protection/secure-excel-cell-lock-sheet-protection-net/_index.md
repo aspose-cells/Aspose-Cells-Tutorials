@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 锁定单元格并保护 Excel 中的工作表
 
 ## 介绍
@@ -147,11 +140,3 @@ workbook.Save(outputDir + "/output.xlsx");
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 立即实现这些功能并使用 Aspose.Cells for .NET 增强 Excel 工作簿的安全性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

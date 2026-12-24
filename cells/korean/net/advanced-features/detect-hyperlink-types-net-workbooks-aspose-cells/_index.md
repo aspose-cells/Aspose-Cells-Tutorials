@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 .NET Excel 통합 문서에서 하이퍼링크 유형 감지 및 관리
 
 ## 소개
@@ -164,12 +157,3 @@ A5: 사용하세요 `LinkType` 각 하이퍼링크를 구별하고 그에 따라
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 지금 Aspose.Cells로 여정을 시작하고 .NET에서 Excel 파일을 처리하는 방식을 혁신해보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

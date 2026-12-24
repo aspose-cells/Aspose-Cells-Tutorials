@@ -59,10 +59,6 @@ title: Jak przenieść tabelę przestawną do innego arkusza w C# przy użyciu A
 url: /pl/net/pivot-tables/how-to-move-pivot-table-to-another-sheet-in-c-using-aspose-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przenieść tabelę przestawną do innego arkusza w C# przy użyciu Aspose.Cells
 
 Jeśli potrzebujesz **przenieść tabelę przestawną do innego arkusza** w pliku .xlsx, ten przewodnik pokaże Ci dokładne kroki. Dowiesz się także, jak **załadować skoroszyt Excel w C#** przy użyciu Aspose.Cells, skopiować powiązaną tabelę przestawną i zapisać wynik bez utraty połączeń danych.
@@ -282,8 +278,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Kopiuj tabelę przestawną do innego arkusza – Kompletny przewodnik C#](/cells/english/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
 - [Jak skopiować tabelę przestawną w Excelu przy użyciu C# i Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [Utwórz tabelę przestawną w Excelu przy użyciu Aspose.Cells dla .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

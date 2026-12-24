@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αποτελεσματική μετατροπή Excel σε PDF με προσαρμοσμένες μορφές ημερομηνίας χρησιμοποιώντας το Aspose.Cells για Java
 ## Εισαγωγή
 Δυσκολεύεστε με τις χειροκίνητες μετατροπές αρχείων Excel σε PDF που διατηρούν τις προσαρμοσμένες μορφές ημερομηνίας; Βελτιστοποιήστε αυτήν τη διαδικασία χωρίς κόπο με **Aspose.Cells για Java**Αυτός ο οδηγός δείχνει πώς να αυτοματοποιήσετε αποτελεσματικά τη μετατροπή, διασφαλίζοντας ότι η παρουσίαση των δεδομένων σας παραμένει άθικτη.
@@ -139,11 +132,3 @@ A5: Επισκεφθείτε τα φόρουμ της Aspose για βοήθει
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 Ακολουθώντας αυτόν τον οδηγό, είστε πλέον έτοιμοι να βελτιστοποιήσετε τις διαδικασίες μετατροπής εγγράφων χρησιμοποιώντας το Aspose.Cells για Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

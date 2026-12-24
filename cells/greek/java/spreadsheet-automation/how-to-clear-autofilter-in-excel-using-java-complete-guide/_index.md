@@ -55,10 +55,6 @@ title: Πώς να Καθαρίσετε το AutoFilter στο Excel Χρησι�
 url: /el/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Καθαρίσετε το AutoFilter στο Excel χρησιμοποιώντας Java – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να καθαρίσετε το autofilter** σε ένα φύλλο εργασίας όταν το επεξεργάζεστε προγραμματιστικά; Ίσως έχετε δημιουργήσει μια διαδικασία εισαγωγής δεδομένων, αλλά το παραμένον φίλτρο κρύβει γραμμές και διαταράσσει τους υπολογισμούς σας. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα μια σύντομη, έτοιμη για παραγωγή λύση που **καθαρίζει το auto‑filter** σε ένα αρχείο Excel χρησιμοποιώντας Java.
@@ -287,8 +283,3 @@ if (autoFilter != null) {
 - [Πώς να Εφαρμόσετε Autofilter στο Aspose.Cells για Java: Πλήρης Οδηγός](/cells/english/java/data-analysis/autofilter-aspose-cells-java-guide/)
 - [Πώς να Φιλτράρετε Αποτελεσματικά Δεδομένα Κατά τη Φόρτωση Βιβλίων Excel Χρησιμοποιώντας Aspose.Cells σε Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [Πώς να Φιλτράρετε Κενά Κελιά στο Excel Χρησιμοποιώντας Aspose.Cells για Java: Πλήρης Οδηγός](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

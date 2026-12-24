@@ -51,10 +51,6 @@ title: 使用 C# 設定 Excel 欄位背景 – 完整指南
 url: /zh-hant/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用 C# 設定欄位背景 – 完整指南
 
 是否曾需要在 C# 中為 Excel 工作表設定 **set column background**，卻不知從何開始？你並不孤單——許多開發者在首次以程式方式美化試算表時都會遇到這個問題。好消息是，只要幾行程式碼，你就能 **style specific column**、變更 **background color excel column**，甚至在一次操作中 **import datatable excel**。
@@ -271,8 +267,3 @@ columnStyles[2].Pattern = BackgroundType.Solid;
 - [如何使用 Aspose.Cells .NET 以像素設定 Excel 欄寬 | 開發者指南](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
 - [如何使用 Aspose.Cells for .NET 設定 Excel 欄寬 – 完整指南](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
 - [使用 Aspose.Cells for .NET 以像素設定 Excel 欄寬 | 步驟教學](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

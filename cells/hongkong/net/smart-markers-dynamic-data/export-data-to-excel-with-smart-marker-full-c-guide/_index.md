@@ -54,10 +54,6 @@ title: 使用 Smart Marker 匯出資料至 Excel – 完整 C# 指南
 url: /zh-hant/net/smart-markers-dynamic-data/export-data-to-excel-with-smart-marker-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Smart Marker 匯出資料至 Excel – 完整 C# 教學
 
 有沒有想過如何 **export data to Excel** 而不必與 COM interop 或無盡的迴圈搏鬥？你並不孤單。在許多商業應用程式中，最大痛點是將物件集合轉換成精美的試算表——例如發票、庫存清單或銷售儀表板。  
@@ -207,8 +203,3 @@ return File(ms.ToArray(), "application/vnd.openxmlformats-officedocument.spreads
 - [如何使用 Aspose.Cells Java 匯出 Excel 資料至 HTML5](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [使用 Aspose.Cells Java 從 Excel 匯出 XML 資料：逐步指南](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
 - [如何使用 Aspose.Cells Java 從 Excel 儲存格取得資料：完整指南](/cells/english/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

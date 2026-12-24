@@ -48,10 +48,6 @@ title: Smart Markers を使用してワークシートを生成する方法 – 
 url: /ja/java/templates-reporting/how-to-generate-worksheets-with-smart-markers-full-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smart Markers を使用したワークシートの生成方法 – 完全 Java ガイド
 
 単一の Excel テンプレートからワークシートを自動的に **生成する方法** を考えたことはありませんか？ あなただけではありません。リストの各項目ごとに別々のシートが必要になる場面（従業員レポート、月次ステートメント、製品カタログなど）で、多くの開発者が壁にぶつかります。良いニュースは、Smart Markers を使えば数行のコードで実現できることです。
@@ -221,8 +217,3 @@ for (Worksheet ws : workbook.getWorksheets()) {
 - [How to Automate Excel Smart Markers with Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [How to Add Worksheets in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

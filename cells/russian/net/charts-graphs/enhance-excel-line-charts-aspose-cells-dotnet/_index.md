@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Улучшение линейных диаграмм Excel с помощью Aspose.Cells для .NET
 
 Excel славится своими надежными возможностями визуализации данных, особенно с помощью инструментов построения диаграмм, которые профессионалы используют ежедневно. Для тех, кто хочет программно управлять и настраивать эти диаграммы в приложениях .NET, Aspose.Cells для .NET предлагает непревзойденную гибкость и контроль. В этом всеобъемлющем руководстве рассматривается, как улучшить линейные диаграммы в файлах Excel с помощью Aspose.Cells для .NET.
@@ -141,11 +134,3 @@ workbook.Save("outputModifyLineChart.xlsx");
 - **Скачать Aspose.Cells**: Получите последнюю версию с сайта [Страница релизов](https://releases.aspose.com/cells/net/).
 - **Лицензия на покупку**: Для доступа к полному функционалу приобретите лицензию через [Покупка Aspose](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия и временная лицензия**: протестируйте функции с помощью бесплатной пробной версии или получите временную лицензию от [Испытания Aspose](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

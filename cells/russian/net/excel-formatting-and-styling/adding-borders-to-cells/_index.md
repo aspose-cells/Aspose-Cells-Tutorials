@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление границ к ячейкам в Excel
 
 ## Введение
@@ -118,11 +112,3 @@ Aspose.Cells — это мощная библиотека для .NET, кото�
 Да, вы можете запросить временную лицензию. [здесь](https://purchase.aspose.com/temporary-license/).
 ### Могу ли я настроить не только границы с помощью Aspose.Cells?
 Конечно! Вы можете менять цвета ячеек, шрифты, формулы и многое другое. Возможности безграничны.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

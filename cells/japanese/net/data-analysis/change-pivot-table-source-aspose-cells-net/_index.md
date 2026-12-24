@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用してピボットテーブルのソースデータを変更する方法
 
 今日のデータドリブンな世界では、Excelファイルをプログラムで管理・更新することで、手動での更新にかかる膨大な時間を節約できます。このチュートリアルでは、Excelタスクを自動化する強力なツールである.NET向けAspose.Cellsライブラリを使用して、ピボットテーブルのソースデータを変更する方法について説明します。
@@ -191,12 +184,3 @@ A: 新しいデータを適用する前に検証し、構造上の変更が既�
 - **無料トライアル**： [無料トライアルを始める](https://releases.aspose.com/cells/net/)
 - **一時ライセンス**： [一時ライセンスを申請する](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

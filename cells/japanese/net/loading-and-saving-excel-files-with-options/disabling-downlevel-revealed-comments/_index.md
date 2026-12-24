@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML に保存する際に下位レベルの公開コメントを無効にする
 
 ## 導入
@@ -87,11 +81,3 @@ Console.WriteLine("DisableDownlevelRevealedCommentsWhileSavingToHTML executed su
 いいえ、ダウンレベルの公開コメントを無効にしても、HTML出力の見た目には影響しません。古いブラウザ向けの追加情報の露出を防ぐだけです。
 ### ワークブックを HTML 以外の形式で保存できますか?
 はい、Aspose.CellsはPDF、CSV、TXTなど、様々な出力形式をサポートしています。その他のオプションについては、 [ドキュメント](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

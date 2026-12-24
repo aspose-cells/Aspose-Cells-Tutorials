@@ -33,10 +33,6 @@ title: XLSX konvertálása CSV-re C#‑ban – Teljes lépésről‑lépésre ú
 url: /hu/net/converting-excel-files-to-other-formats/convert-xlsx-to-csv-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSX konvertálása CSV-re C#‑ban – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, hogyan **convert XLSX to CSV in C#** anélkül, hogy órákat töltenél a COM interop kísérletezéssel? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy Excel munkafüzetből kell egyszerű szöveges CSV‑t exportálni a további feldolgozáshoz, és a szokásos Office‑automatizálás megoldás nehézkesnek tűnik.
@@ -211,8 +207,3 @@ Van kérdésed a speciális esetekkel vagy könyvtáralternatívákkal kapcsolat
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/german/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

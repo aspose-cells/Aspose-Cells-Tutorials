@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java meistern: Excel-Arbeitsmappenverbindungen verwalten
 
 ## Einführung
@@ -205,11 +198,3 @@ Beachten Sie beim Arbeiten mit großen Arbeitsmappen oder zahlreichen Verbindung
 - Optimieren Sie die Speichernutzung, indem Sie nicht verwendete Objekte umgehend schließen.
 - Verarbeiten Sie Daten in Blöcken, wenn Sie mit großen Datensätzen arbeiten.
 - Aktualisieren Sie Aspose.Cells für Java regelmäßig, um von Leistungsverbesserungen und Fehlerbehebungen zu profitieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

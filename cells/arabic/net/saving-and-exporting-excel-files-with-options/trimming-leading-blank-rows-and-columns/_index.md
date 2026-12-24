@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قص الصفوف والأعمدة الفارغة أثناء التصدير
 
 ## مقدمة
@@ -89,11 +83,3 @@ Aspose.Cells هي مكتبة .NET قوية لإدارة ملفات Excel برم�
 يمكنك استكشاف العديد من البرامج التعليمية والوثائق على [موقع توثيق Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### ماذا يجب أن أفعل إذا واجهت مشاكل مع Aspose.Cells؟
 يمكنك طلب الدعم والمشورة من [منتدى أسبوزي](https://forum.aspose.com/c/cells/9) للحصول على المساعدة من المجتمع.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

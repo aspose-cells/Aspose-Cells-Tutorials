@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение управления рабочими книгами в Aspose.Cells для Java
 ## Введение
 Хотите эффективно управлять версиями и форматами книг Excel в своих приложениях Java? Это руководство позволит вам извлекать информацию о версии, настраивать строгое соответствие Open XML и легко добавлять данные с помощью мощной библиотеки Aspose.Cells. Независимо от того, являетесь ли вы опытным разработчиком или новичком в работе с Excel на основе Java, это руководство даст вам необходимые навыки для эффективного управления документами.
@@ -172,12 +165,3 @@ A5: Посетите официальную документацию по адр
 ## Ресурсы
 - **Документация**: Изучите подробные руководства и справочники API на сайте [Документация Aspose](https://reference.aspose.com/cells/java/).
 - **Скачать**: Получите доступ к последней версии Aspose.Cells для Java с сайта [Страница загрузок](https://releases.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

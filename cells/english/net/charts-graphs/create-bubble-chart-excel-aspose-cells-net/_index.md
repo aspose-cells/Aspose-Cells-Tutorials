@@ -12,13 +12,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Create a Bubble Chart in Excel Using Aspose.Cells .NET
 
 ## Introduction
@@ -188,12 +181,3 @@ We’ve covered the essentials to create a bubble chart using Aspose.Cells for .
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 By following this guide, you should now be well-equipped to create and manipulate bubble charts in Excel using Aspose.Cells for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握使用 Aspose.Cells for .NET 创建 Excel 图表
 
 ## 介绍
@@ -219,11 +212,3 @@ Aspose 提供免费试用版，您可以在购买许可证之前测试其功能�
 3. **学术研究**：在学术论文或演示文稿中使用定制图表有效地呈现研究结果。
 
 4. **财务预测**：开发带有动态图表的财务模型来预测未来趋势和结果，以便更好地进行战略规划。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

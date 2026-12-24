@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de C#: Eliminar hoja de cálculo de Excel por nombre
 
 ## Introducción
@@ -117,11 +111,3 @@ Una vez que se elimina una hoja de cálculo y se guardan los cambios, no es posi
 
 ### ¿Dónde puedo encontrar más recursos sobre Aspose.Cells?
 Puede consultar la información completa [documentación](https://reference.aspose.com/cells/net/) Disponible para explorar más características y funcionalidades.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

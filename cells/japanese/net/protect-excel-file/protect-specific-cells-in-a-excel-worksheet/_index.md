@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelワークシート内の特定のセルを保護する
 
 ## 導入
@@ -158,11 +152,3 @@ ExcelファイルはXLSX、XLS、CSVなど、様々な形式で保存できま�
 
 ### Aspose.Cells のより詳細なドキュメントはどこで入手できますか?  
 Aspose.Cells for .NETの詳細については、ドキュメントをご覧ください。 [ここ](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة نسخ الصفوف في Excel باستخدام Aspose.Cells .NET: دليل كامل
 
 ## مقدمة
@@ -157,12 +150,3 @@ A3: استخدم طرقًا فعالة في استخدام الذاكرة مثل
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 الآن وقد أصبحت جميع المعلومات في متناول يديك، لمَ لا تُطبّق هذه التقنيات في مشروعك القادم؟ برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

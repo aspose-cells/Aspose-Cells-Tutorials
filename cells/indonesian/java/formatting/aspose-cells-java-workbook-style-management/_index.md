@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menerapkan Aspose.Cells untuk Java: Manajemen Buku Kerja & Gaya
 
 ## Bevezetés
@@ -270,11 +263,3 @@ A5: Objek HtmlSaveOptions mengonfigurasi bagaimana file Excel disimpan sebagai H
 - **Támogatás:** [Aspose.Cells Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti tutorial ini, Anda akan siap memanfaatkan Aspose.Cells for Java dalam proyek Anda, sehingga meningkatkan produktivitas dan efisiensi. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

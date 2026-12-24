@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập tên phông chữ trong Excel
 
 ## Giới thiệu
@@ -124,11 +118,3 @@ Aspose.Cells là một sản phẩm thương mại, nhưng bạn có thể bắt
 Chắc chắn rồi! Bạn có thể lặp lại `workbook.Worksheets` để truy cập và sửa đổi nhiều trang tính trong cùng một bảng tính.
 ### Tôi có thể tìm sự trợ giúp ở đâu nếu gặp vấn đề?  
 Bạn có thể ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ giải đáp mọi thắc mắc hoặc vấn đề bạn gặp phải.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

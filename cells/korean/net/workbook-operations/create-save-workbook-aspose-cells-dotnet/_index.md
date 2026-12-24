@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 통합 문서 만들기 및 저장
 
 데이터 관리 작업을 하는 개발자에게는 Excel 통합 문서를 프로그래밍 방식으로 만들고 관리하는 것이 매우 중요합니다. **.NET용 Aspose.Cells** 이 프로세스를 간소화하여 통합 문서 생성 및 조작을 손쉽게 자동화할 수 있습니다. 이 튜토리얼에서는 Aspose.Cells를 사용하여 새 통합 문서를 만들고, 레이블 컨트롤을 추가하고, 속성을 구성하고, 문서를 효율적으로 저장하는 방법을 안내합니다.
@@ -161,11 +154,3 @@ Aspose.Cells를 사용할 때 최적의 성능을 얻으려면:
 - [무료 체험판을 받아보세요](https://releases.aspose.com/cells/net/)
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

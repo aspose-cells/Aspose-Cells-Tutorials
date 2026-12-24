@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menemukan Jenis Nilai X dan Y dalam Titik Bagan Menggunakan Aspose.Cells  
 
 Dalam tutorial ini, Anda akan mempelajari cara menentukan jenis nilai X dan Y untuk titik bagan dalam file Excel menggunakan Aspose.Cells for .NET. Ini berguna saat menganalisis data bagan secara dinamis dalam aplikasi .NET. Kita akan mulai dengan memuat file Excel yang berisi bagan, mengakses lembar kerja dan bagan, menghitung data bagan, dan mengekstrak jenis nilai dari titik data tertentu. Terakhir, kita akan mencetak nilai-nilai ini ke konsol untuk verifikasi.  
@@ -19,11 +13,6 @@ Aspose.Cells untuk .NET memudahkan pengerjaan bagan Excel secara terprogram, yan
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/find-type-of-x-and-y-values-of-points-in-chart-series" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások  
 
 Untuk menggunakan Aspose.Cells for .NET di proyek Anda, ikuti langkah-langkah berikut:  
@@ -58,11 +47,3 @@ Untuk uji coba gratis, kunjungi [Aspose ingyenes próbaverzió](https://releases
 Untuk membeli lisensi, kunjungi [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).  
 Untuk dokumentasi lengkap, kunjungi [Aspose.Cells .NET dokumentációhoz](https://docs.aspose.com/cells/net/).  
 Untuk menjelajahi referensi API lengkap, lihat [Aspose.Cells .NET API-referencia](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

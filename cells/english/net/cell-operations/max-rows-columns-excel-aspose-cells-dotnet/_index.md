@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Discover Maximum Rows & Columns in Excel Using Aspose.Cells .NET
 
 ## Introduction
@@ -177,11 +170,3 @@ While Aspose.Cells is highly efficient, extremely large datasets may still deman
 ## Resources
 - **Documentation:** [Aspose.Cells for .NET Documentation](https://reference.aspose.com/cells/net/)
 - **Download:** [Get the Latest Release](https://releases.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

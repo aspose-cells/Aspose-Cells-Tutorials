@@ -22,10 +22,6 @@ title: Uložení Excelu jako CSV v C# – Kompletní průvodce exportem Xlsx do 
 url: /cs/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení Excelu jako CSV – Kompletní průvodce v C#
 
 Už jste někdy potřebovali **save Excel as CSV**, ale nebyli jste si jisti, která API volání to udělá? Nejste jediní. Ať už budujete datový pipeline, napájíte starý systém, nebo jen potřebujete rychlý textový výpis, převod souboru `.xlsx` na `.csv` je běžnou překážkou pro mnoho vývojářů.
@@ -223,8 +219,3 @@ Provedli jsme vás od prázdného C# projektu k plně funkční rutině, která 
 Vyzkoušejte to, upravte `SignificantDigits` nebo oddělovač a rychle uvidíte, jak flexibilní je Aspose.Cells API pro každodenní úkoly exportu dat. Potřebujete **export xlsx to csv** v jiném jazyce nebo platformě? Stejné koncepty platí—stačí vyměnit .NET knihovnu za její Java nebo Python ekvivalent.
 
 Šťastné kódování a ať jsou vaše CSV vždy čisté, správně naformátované a připravené pro další fázi vašeho datového pipeline!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

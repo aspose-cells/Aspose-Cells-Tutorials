@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gegevens importeren naar Excel met aangepaste DB-nummerpatroonopmaak
 
 ## Invoering
@@ -170,11 +164,3 @@ Aspose.Cells ondersteunt verschillende formaten, waaronder XLSX, XLS, CSV, PDF e
 
 ### Waar kan ik meer ondersteuning vinden?  
 Als u hulp nodig heeft, bezoek dan hun [ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp van de gemeenschap en experts.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

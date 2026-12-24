@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimalizace sešitů a PDF souborů v Excelu pomocí Aspose.Cells v Javě: Kompletní průvodce
 
 ## Zavedení
@@ -184,11 +177,3 @@ Integrací těchto funkcí jste vylepšili schopnosti vašich Java aplikací spr
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu s Aspose.Cells pro Javu a odemkněte plný potenciál správy souborů v Excelu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

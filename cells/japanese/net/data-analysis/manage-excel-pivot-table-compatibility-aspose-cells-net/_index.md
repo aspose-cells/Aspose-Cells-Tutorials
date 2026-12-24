@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET で Excel ピボットテーブルの互換性を管理する方法
 ## 導入
 Excelファイルを扱う際には、様々なExcelバージョンやプラットフォーム間でピボットテーブルを扱う際に、互換性の問題に直面することがよくあります。Excel 2003などの古いバージョンと新しいバージョンでは、データ処理方法が異なるため、複雑な問題が発生することがあります。このガイドでは、Aspose.Cells for .NETを使用してこれらの問題に対処する方法を説明します。
@@ -163,12 +156,3 @@ A: はい、フォント サイズや色などのスタイルを調整したり�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 今すぐ Aspose.Cells for .NET を使用して Excel ファイル管理を習得しましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

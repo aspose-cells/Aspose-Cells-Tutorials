@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar link para outra célula da planilha no Excel
 
 ## Introdução
@@ -109,11 +103,3 @@ Não, o Aspose.Cells opera independentemente do Microsoft Excel.
 Com certeza! Você pode criar vários hiperlinks apontando para planilhas diferentes usando a mesma abordagem.
 ### Onde posso obter suporte para o Aspose.Cells?  
 Você pode entrar em contato com a comunidade Aspose para obter suporte [aqui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

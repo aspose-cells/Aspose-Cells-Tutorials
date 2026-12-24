@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter des sauts de page dans Excel avec Aspose.Cells pour .NET
 
 Dans un monde moderne axé sur les données, gérer efficacement les feuilles de calcul volumineuses est crucial. Les rapports et documents deviennent souvent complexes, rendant les sauts de page essentiels pour améliorer la lisibilité et l'organisation. Ce guide vous explique comment utiliser Aspose.Cells pour .NET pour insérer des sauts de page horizontaux et verticaux dans vos classeurs Excel, simplifiant ainsi votre flux de travail et améliorant la présentation des données.
@@ -177,11 +170,3 @@ Explorez davantage en expérimentant d'autres fonctionnalités offertes par Aspo
 - [Essai gratuit](https://releases.aspose.com/cells/net/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

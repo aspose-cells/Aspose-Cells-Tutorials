@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # निर्धारित करें कि Excel में आकृति स्मार्ट आर्ट है या नहीं
 
 ## परिचय
@@ -96,11 +90,3 @@ The `IsSmartArt` की संपत्ति `Shape` क्लास एक ब
 आप मदद के लिए संपर्क कर सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
 ### मैं Aspose.Cells के लिए और अधिक दस्तावेज़ कहां पा सकता हूं?
 व्यापक दस्तावेज उपलब्ध है [यहाँ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

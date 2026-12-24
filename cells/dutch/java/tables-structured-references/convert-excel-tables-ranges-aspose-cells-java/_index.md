@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-tabellen converteren naar bereiken met Aspose.Cells Java: een uitgebreide handleiding
 
 ## Invoering
@@ -174,12 +167,3 @@ Ontdek meer met behulp van deze bronnen:
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Maak vandaag nog gebruik van Aspose.Cells voor uw Java-projecten en stroomlijn de manier waarop u Excel-bestanden beheert!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

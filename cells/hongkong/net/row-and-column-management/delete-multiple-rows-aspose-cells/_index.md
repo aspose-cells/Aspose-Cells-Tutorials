@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells .NET 中刪除多行
 
 ## 介紹
@@ -98,11 +92,3 @@ fstream.Close();
 是的，您需要有效的許可證才能進行商業使用。您可以購買一個或嘗試 [臨時執照](https://purchase.aspose.com/temporary-license/) 如果您正在評估該程式庫。
 ### 如果我意外刪除了錯誤的行，該如何撤銷刪除？  
 Aspose.Cells 中沒有內建的取消功能。在進行任何修改之前最好保留原始檔案的備份。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

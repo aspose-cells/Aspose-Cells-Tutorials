@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sorok és oszlopok megjelenítése Excelben az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -124,11 +117,3 @@ A: Fedezze fel a [Aspose.Cells GitHub adattár](https://github.com/aspose-cells)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Indulj el az Aspose.Cells for .NET segítségével még ma, és aknázd ki az Excel automatizálásában rejlő összes lehetőséget!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

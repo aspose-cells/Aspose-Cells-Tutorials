@@ -30,10 +30,6 @@ title: 'gambar tabel pivot excel: Ekspor ke PNG dengan Java'
 url: /id/java/excel-pivot-tables/excel-pivot-table-image-export-to-png-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel pivot table image – Ekspor Pivot Table sebagai PNG di Java
 
 Pernah perlu mengubah **excel pivot table image** menjadi PNG siap‑bagikan tetapi tidak tahu harus mulai dari mana? Anda tidak sendirian. Dalam banyak alur pelaporan pivot table adalah bintang utama, namun tim lain hanya menginginkan gambar statis. Kabar baik? Dengan beberapa baris Java dan Aspose.Cells Anda dapat **set image format png** dan mendapatkan apa yang Anda butuhkan.
@@ -241,8 +237,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Export Excel Workbook as Image Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till en kryssruta i Excel med Aspose.Cells för Java: En omfattande guide
 
 ## Introduktion
@@ -223,11 +216,3 @@ Vi uppmuntrar dig att implementera dessa lösningar i dina projekt. Lycka till m
 
 **F4: Hur hanterar jag kryssrutor i delade arbetsböcker?**
 - Säkerställ korrekta behörigheter och överväg att låsa specifika celler för att förhindra oavsiktliga ändringar när du använder kryssrutor i delade miljöer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

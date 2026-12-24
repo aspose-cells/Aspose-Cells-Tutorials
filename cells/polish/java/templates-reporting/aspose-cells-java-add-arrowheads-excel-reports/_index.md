@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie raportów programu Excel: dodawanie grotów strzałek w Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -218,11 +211,3 @@ A: Dostęp do nich uzyskasz za pomocą `getWorksheets().get(index)` z żądanym 
 
 **P: Czy przetwarzanie dużych skoroszytów wiąże się z jakimiś problemami dotyczącymi wydajności?**
 A: Tak, optymalizuj kod, minimalizując tworzenie obiektów w pętlach i monitoruj wykorzystanie pamięci, aby zapobiec wyciekom. Używaj wydajnych struktur danych dostarczanych przez Aspose.Cells, aby uzyskać lepszą wydajność.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εξάγετε αρχεία Excel ως CSV με διαχωριστές κενών γραμμών χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -133,12 +126,3 @@ wb.Save(System.IO.Path.Combine(outputDir, "output.csv"), options);
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Μη διστάσετε να εμβαθύνετε στους παρεχόμενους πόρους και να εξερευνήσετε τις εκτεταμένες δυνατότητες του Aspose.Cells για .NET. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

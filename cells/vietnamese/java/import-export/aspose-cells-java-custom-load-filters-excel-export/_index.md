@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells Java: Triển khai Bộ lọc tải tùy chỉnh và Xuất bảng tính Excel dưới dạng hình ảnh
 
 ## Giới thiệu
@@ -187,12 +180,3 @@ Các bước tiếp theo bao gồm thử nghiệm các tính năng khác của A
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã sẵn sàng khai thác sức mạnh của Aspose.Cells for Java trong các dự án của mình. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

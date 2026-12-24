@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία κοινόχρηστου βιβλίου εργασίας χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -89,11 +83,3 @@ Console.WriteLine("CreateSharedWorkbook executed successfully.\r\n");
 Απολύτως! Το Aspose.Cells έχει σχεδιαστεί για να χειρίζεται μεγάλα σύνολα δεδομένων αποτελεσματικά.
 ### Πού μπορώ να λάβω υποστήριξη για το Aspose.Cells;  
 Μπορείτε να αποκτήσετε πρόσβαση στο φόρουμ υποστήριξης [εδώ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

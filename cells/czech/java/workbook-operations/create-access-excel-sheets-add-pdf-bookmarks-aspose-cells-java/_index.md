@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvářet a přistupovat k excelovým tabulkám a přidávat záložky do PDF pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -198,11 +191,3 @@ Tento tutoriál ukázal, jak používat Aspose.Cells pro Javu k načítání sou
 - Dočasná licence: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/) 
 
 Začněte svou cestu s Aspose.Cells ještě dnes a transformujte způsob, jakým pracujete s daty z Excelu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

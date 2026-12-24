@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paylaşılan Çalışma Kitabını Parolayla Koru veya Korumasını Kaldır
 
 ## giriiş
@@ -87,11 +81,3 @@ Bu eğitim .NET'e odaklanmış olsa da Aspose.Cells, Java, Python ve diğer plat
 Daha fazla örnek ve ayrıntılı dokümanı şu adreste bulabilirsiniz: [Aspose.Cells dokümantasyon sayfası](https://reference.aspose.com/cells/net/).
 ### Destek sorunlarıyla karşılaşırsam ne yapmalıyım?
 Herhangi bir zorlukla karşılaşırsanız, lütfen şu adresi ziyaret edin: [Aspose forumu](https://forum.aspose.com/c/cells/9) Toplum desteği için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

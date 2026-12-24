@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adres, celaantal en offset voor het volledige Excel-bereik ophalen
 
 ## Invoering
@@ -130,11 +124,3 @@ Ja, er zijn alternatieve bibliotheken, zoals EPPlus en ClosedXML, maar Aspose.Ce
 Je kunt de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) voor gedetailleerde handleidingen en API-referenties.
 ### Hoe kan ik ondersteuning krijgen voor Aspose.Cells?  
 Voor ondersteuning en vragen kunt u terecht op de [Aspose-forum](https://forum.aspose.com/c/cells/9) waar u hulp kunt vinden van de community en het ondersteuningsteam.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

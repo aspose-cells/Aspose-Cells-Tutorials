@@ -74,12 +74,6 @@ url: /ko/java/calculation-engine/aspose-cells-java-custom-engine-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java 마스터하기: 사용자 정의 계산 엔진 구현
 
 ## 소개
@@ -292,17 +286,8 @@ A: `calculate` 내부에 로깅 문장(예: `java.util.logging` 사용)을 삽�
 **테스트 환경:** Aspose.Cells for Java 25.3  
 **작성자:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Cells Java를 사용한 Excel에서 사용자 정의 SUM 함수&#58; 계산 강화](/cells/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용하여 Excel 셀 만들기 및 서식 지정&#58; 단계별 가이드](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Aspose.Cells for Java에서 사용자 정의 글꼴 구현&#58; 일관된 워크북 렌더링을 위한 종합 가이드](/cells/java/formatting/custom-fonts-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

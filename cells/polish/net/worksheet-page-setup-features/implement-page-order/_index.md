@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wprowadź kolejność stron w arkuszu kalkulacyjnym
 
 ## Wstęp
@@ -75,12 +69,3 @@ Niektóre funkcje mogą być ograniczone bez licencji. Możesz spróbować [Aspo
 Chociaż Aspose.Cells pozwala na konfigurację drukowania, aby wyświetlić podgląd zapisanego pliku, należy go otworzyć w programie Excel, ponieważ Aspose nie obsługuje bezpośredniego podglądu.
 ### Czy to ustawienie kolejności stron jest kompatybilne z innymi formatami, np. PDF?
 Tak, po ustawieniu kolejność stron będzie miała zastosowanie do eksportów do plików PDF i innych obsługiwanych formatów, zapewniając spójny przepływ stron.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

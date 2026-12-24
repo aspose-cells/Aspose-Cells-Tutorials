@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握使用 Aspose.Cells for .NET 进行 Excel TextBox 操作：综合指南
 
 ## 介绍
@@ -151,11 +144,3 @@ string anotherTextContent = textbox1.Text;
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 拥抱 Aspose.Cells for .NET 的强大功能，彻底改变您的 Excel 文件操作任务！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

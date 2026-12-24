@@ -24,10 +24,6 @@ title: Comment étendre un tableau en C# avec Aspose.Cells – Guide étape par 
 url: /fr/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment étendre un tableau en C# avec Aspose.Cells – Guide étape par étape
 
 Vous vous êtes déjà demandé **comment étendre un tableau** dans une feuille Excel depuis C# sans vous embrouiller avec des boucles compliquées ? Vous n'êtes pas le seul. De nombreux développeurs se heurtent à un mur lorsqu'ils doivent transformer un petit tableau constant en une colonne ou une ligne plus grande pour des calculs en aval. Bonne nouvelle ? Aspose.Cells rend cela très simple, et vous pouvez le faire avec une seule formule Excel.
@@ -218,8 +214,3 @@ Des questions sur l’utilisation d’Aspose.Cells pour des scénarios plus comp
 Bon codage, et profitez de transformer de petits tableaux en puissantes colonnes ! 
 
 ![Diagramme montrant un programme C# créant un workbook, appliquant la formule EXPAND et affichant les résultats – illustre comment étendre un tableau avec Aspose.Cells](https://example.com/expand-array-diagram.png "Diagramme de la façon d’étendre un tableau en utilisant Aspose.Cells en C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

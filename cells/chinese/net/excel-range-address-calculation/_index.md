@@ -7,12 +7,6 @@
 "weight": 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 范围和地址计算
 
 ## 介绍
@@ -27,17 +21,8 @@
 
 接下来，我们来聊聊范围操作的基础知识！你是否曾经迷失在浩瀚的数据海洋中，不知所措？本教程将介绍 [获取整个 Excel 范围的地址、单元格计数和偏移量](./get-address-cell-count-and-offset-for-entire-excel-range/) 旨在帮助您重拾 Excel 的精髓。我们将详细讲解如何检索区域地址、计算其包含的单元格数量，以及如何快速准确地计算偏移量。您可以将其想象成数据的 GPS——无需再猜测所有数据的位置。读完本指南后，您不仅能理解理论，还能通过实际示例来了解实际应用。
 
-
 ## Excel 范围和地址计算教程
 ### [在 Excel 中创建单元格的联合区域](./create-union-range-of-cells-in-excel/)
 学习如何使用 Aspose.Cells for .NET 在 Excel 中轻松创建单元格区域。通过编程提升您的 Excel 技能。
 ### [获取整个 Excel 范围的地址、单元格计数和偏移量](./get-address-cell-count-and-offset-for-entire-excel-range/)
 学习如何使用 Aspose.Cells for .NET 操作 Excel 区域。通过我们的简易教程，深入了解地址、偏移量等信息。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

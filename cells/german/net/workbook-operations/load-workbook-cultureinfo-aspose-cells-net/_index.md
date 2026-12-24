@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So laden Sie eine Arbeitsmappe mit einem bestimmten CultureInfo-Zahlenformat mit Aspose.Cells .NET
 
 ## Einführung
@@ -167,11 +160,3 @@ Experimentieren Sie im nächsten Schritt mit verschiedenen Kulturen oder erkunde
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Cells für .NET und meistern Sie regionale Formatierungsherausforderungen mit Zuversicht!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

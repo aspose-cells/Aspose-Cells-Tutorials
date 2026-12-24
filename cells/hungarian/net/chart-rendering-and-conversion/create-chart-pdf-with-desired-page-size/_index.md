@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram PDF létrehozása a kívánt oldalmérettel
 
 ## Bevezetés
@@ -147,11 +141,3 @@ Segítséget kérhetsz az Aspose közösségtől a következő címen: [támogat
 
 ### Hogyan vásárolhatom meg az Aspose.Cells-t?  
 Az Aspose.Cells-t a következő helyről vásárolhatod meg: [vásárlási oldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

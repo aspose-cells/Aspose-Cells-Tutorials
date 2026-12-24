@@ -30,10 +30,6 @@ title: เปิดใช้งานการแยกวิเคราะห�
 url: /th/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปิดใช้งานการแยกวิเคราะห์ยุคญี่ปุ่นใน C# ด้วย Aspose.Cells
 
 เคยต้องการ **enable japanese era parsing** เมื่อต้องสร้างไฟล์ Excel ให้กับลูกค้าชาวญี่ปุ่นหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคเมื่อปฏิทินญี่ปุ่นแบบดั้งเดิม (令和, 平成, ฯลฯ) ปรากฏในข้อมูล ข่าวดีคือ Aspose.Cells ทำให้การรับรู้วันที่ตามยุคเหล่านี้และแปลงเป็นค่ากริกอเรียนมาตรฐานเป็นเรื่องง่าย
@@ -191,8 +187,3 @@ class EnableJapaneseEraParsingDemo
 - [โหลดเวิร์กบุ๊ก Excel ด้วยวันที่ตามวัฒนธรรมโดยใช้ Aspose.Cells สำหรับ .NET](/cells/english/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
 - [วิธีตั้งค่าภาษาในไฟล์ Excel ด้วย Aspose.Cells .NET สำหรับการสนับสนุนหลายภาษา](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [โหลดเวิร์กบุ๊กวันที่ตามวัฒนธรรม Aspose Cells Net](/cells/chinese/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

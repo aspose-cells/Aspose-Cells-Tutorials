@@ -68,10 +68,6 @@ url: /de/java/advanced-features/master-excel-data-connections-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatisieren der Excel-Datenaktualisierung mit Aspose.Cells für Java
 
 ## Einleitung
@@ -282,10 +278,3 @@ A: Die Evaluierungs‑Version fügt den erzeugten Dateien Wasserzeichen hinzu un
 - [Aspose.Cells Java&#58; Beherrschung von Excel-Arbeitsmappenverbindungen für Datenintegration und -analyse](/cells/java/import-export/aspose-cells-java-excel-connections/)
 - [Automatisieren von Excel-Pivot-Tabellen mit Aspose.Cells Java für Datenanalyse](/cells/java/data-analysis/automate-excel-pivot-tables-aspose-cells-java/)
 - [Wie man die Excel-Pivot-Tabellenquelle mit Aspose.Cells für Java aktualisiert&#58; Ein umfassender Leitfaden](/cells/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

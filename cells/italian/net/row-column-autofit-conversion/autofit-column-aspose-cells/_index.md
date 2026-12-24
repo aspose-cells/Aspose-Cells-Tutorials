@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adattamento automatico delle colonne in Aspose.Cells .NET
 
 ## Introduzione
@@ -100,11 +94,3 @@ Aspose.Cells è una libreria a pagamento, ma offre una versione di prova gratuit
 Puoi trovare documentazione dettagliata ed esempi su [Pagina di documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### Come posso ottenere supporto per Aspose.Cells?  
 Se hai domande o hai bisogno di assistenza, puoi visitare il [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) per chiedere aiuto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Cómo incrustar fuentes al convertir Excel a HTML con Aspose.Cells
 url: /es/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-converting-excel-to-html-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo incrustar fuentes al convertir Excel a HTML con Aspose.Cells
 
 Incrustar fuentes en HTML al convertir un libro de Excel es esencial para preservar el aspecto original en los navegadores. Si necesitas convertir Excel a HTML manteniendo las fuentes personalizadas, esta guía muestra el proceso completo. También verás cómo exportar Excel como HTML y por qué la incrustación de fuentes en HTML es importante para un renderizado consistente.
@@ -237,8 +233,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to Export Excel to HTML – Step‑by‑Step Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [How to Embed Fonts in HTML – Complete C# Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [How to embed fonts when converting Excel to PDF – Step‑by‑Step Guide](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

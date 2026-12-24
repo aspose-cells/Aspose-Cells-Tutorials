@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트 창 제거
 
 ## 소개
@@ -128,11 +122,3 @@ C#에 대한 기본 프로그래밍 지식이 유익하지만 엄격히 요구�
 
 ### Aspose.Cells에 대한 지원은 어떻게 받을 수 있나요?
 지원을 받으려면 여기에서 Aspose 포럼을 방문하세요. [링크](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

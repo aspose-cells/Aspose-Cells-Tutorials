@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel 원형 차트를 이미지로 변환: 단계별 가이드
 
 ## 소개
@@ -134,12 +127,3 @@ Aspose.Cells를 사용할 때 성능을 최적화하려면:
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells와 함께 여정을 시작하고 오늘부터 .NET 애플리케이션에서 데이터 시각화를 처리하는 방식을 한 단계 업그레이드하세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách di chuyển một phạm vi ô trong Excel bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -196,11 +189,3 @@ Khám phá các tính năng khác của Aspose.Cells như tính toán công th�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có thể sử dụng Aspose.Cells cho .NET một cách hiệu quả trong các dự án của mình. Chúc bạn viết code vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

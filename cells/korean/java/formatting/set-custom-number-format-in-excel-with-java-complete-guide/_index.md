@@ -49,10 +49,6 @@ title: Java를 사용하여 Excel에서 사용자 정의 숫자 형식 설정 �
 url: /ko/java/formatting/set-custom-number-format-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 Excel에서 사용자 정의 숫자 형식 설정 – 전체 가이드
 
 Java로 작업하면서 Excel 시트에 **사용자 정의 숫자 형식**을 설정해야 했던 적이 있나요? 당신만 그런 것이 아닙니다. 보고서 엔진을 구축하든, 일본 연호 날짜를 정확히 표시하든, 이 트릭을 마스터하면 사후 처리에 드는 시간을 크게 절감할 수 있습니다. 이번 튜토리얼에서는 **Excel 워크북 Java 생성**, 로케일‑특정 형식 적용, 수식 재계산, 그리고 **셀에서 DateTime 가져오기**와 **datetime 값 출력**까지의 실제 예제를 단계별로 살펴보겠습니다.
@@ -240,8 +236,6 @@ Converted DateTime: Tue Apr 01 00:00:00 UTC 2020
 
 주석 없이 한 파일만 원한다면 최소 버전은 다음과 같습니다:
 
-
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하는 내용으로, 완전한 코드 예제와 단계별 설명을 제공합니다.
@@ -249,8 +243,3 @@ Converted DateTime: Tue Apr 01 00:00:00 UTC 2020
 - [Java에서 Aspose.Cells를 사용하여 Excel 워크북 만들기: 단계별 가이드](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Excel 데이터 프레젠테이션 마스터하기: Aspose.Cells for Java를 활용한 숫자 및 사용자 정의 날짜 형식](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Aspose.Cells for Java로 Excel 셀 생성 및 포맷팅하기: 단계별 가이드](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

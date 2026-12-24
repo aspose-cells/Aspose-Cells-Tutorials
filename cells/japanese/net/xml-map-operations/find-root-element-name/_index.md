@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用して XML マップのルート要素名を見つける
 
 ## 導入
@@ -79,11 +73,3 @@ Aspose.Cells はスキーマに対して XML を検証しませんが、Excel �
 いいえ、ルート要素名は XML スキーマによって決定され、Aspose.Cells を通じて直接変更することはできません。
 ### テスト用の Aspose.Cells の無料バージョンはありますか?
 はい、Asposeは [無料トライアル](https://releases.aspose.com/) ライセンスを購入する前に Aspose.Cells を試すことができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

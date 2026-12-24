@@ -26,10 +26,6 @@ title: Comment intégrer des polices dans un PDF – Enregistrer le classeur au 
 url: /fr/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment incorporer des polices dans un PDF – Enregistrer un classeur en PDF avec C#
 
 Vous êtes‑vous déjà demandé **comment incorporer des polices** lorsque vous exportez une feuille de calcul Excel en PDF ? Vous n'êtes pas seul. De nombreux développeurs rencontrent l'avertissement redouté « police manquante » après avoir enregistré un classeur en PDF, pour découvrir que le fichier final apparaît incorrect sur une autre machine.  
@@ -221,8 +217,3 @@ Enregistrez-le sous le nom `Program.cs`, compilez le projet et exécutez‑le. L
 Nous avons couvert **how to embed fonts** lorsque vous **save workbook as pdf** avec Aspose.Cells, parcouru chaque ligne de code, et expliqué pourquoi l’incorporation est importante pour un flux de travail **convert excel to pdf** fiable. Vous savez maintenant comment **export spreadsheet to pdf**, vérifier l’incorporation, et gérer les cas limites typiques comme les polices personnalisées ou les grands classeurs.  
 
 Ensuite, vous pourriez explorer l’ajout d’en‑têtes/pieds de page, la protection du PDF par un mot de passe, ou le traitement par lots de plusieurs classeurs en une seule exécution. Chaque
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

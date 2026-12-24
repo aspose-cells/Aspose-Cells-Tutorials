@@ -25,10 +25,6 @@ title: Hoe een aangepaste eigenschap toevoegen in Excel met C# – Stapsgewijze 
 url: /nl/net/document-properties/how-to-add-custom-property-in-excel-with-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Custom Property toe te voegen in Excel met C# – Stapsgewijze Gids
 
 Heb je je ooit afgevraagd **hoe je een custom property** aan een Excel‑bestand kunt toevoegen met C#? In deze tutorial lopen we door het laden van een Excel‑werkmap, het benaderen van custom properties en het afdrukken van het resultaat naar de console. Het is een veelvoorkomend scenario wanneer je een blad wilt labelen met metadata zoals “Department” of “Budget” zonder de zichtbare data te wijzigen.
@@ -248,8 +244,3 @@ We hebben zojuist behandeld **hoe je een custom property** toevoegt aan een Exce
 Vervolgens kun je **access custom properties c#** op workbook‑niveau verkennen, of experimenteren met complexere datatypes zoals datums en booleans. Als je geïnteresseerd bent in het automatiseren van rapportgeneratie, bekijk dan onze gids over **write console output c#** voor het loggen van grote datasets, of duik in de **load excel workbook c#**‑serie voor geavanceerde sheet‑manipulatie.
 
 Voel je vrij om de property‑namen aan te passen, je eigen metadata toe te voegen, en dit patroon te integreren in grotere data‑verwerkings‑pipelines. Happy coding, en moge je spreadsheets rijkelijk geannoteerd blijven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

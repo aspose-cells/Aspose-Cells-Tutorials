@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi Excel sang CSV bằng Aspose.Cells .NET
 ## Giới thiệu
 Bạn đang gặp khó khăn trong việc quản lý các tập dữ liệu lớn trong Excel? Việc chuyển đổi chúng sang CSV có thể đơn giản hóa quá trình xử lý và tích hợp dữ liệu. **Aspose.Cells cho .NET** giúp thực hiện tác vụ này hiệu quả hơn bằng cách cho phép bạn tải bảng tính Excel, chuyển đổi chúng sang định dạng CSV và cắt các hàng hoặc cột trống không cần thiết.
@@ -131,11 +124,3 @@ Thử nghiệm với các tùy chọn tiết kiệm khác nhau được cung c�
 - [Dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

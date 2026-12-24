@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ocultar linhas e colunas em Aspose.Cells .NET
 
 ## Introdução
@@ -102,11 +96,3 @@ Não, ocultar linhas ou colunas apenas as torna invisíveis. Os dados permanecem
 Sim, percorrendo o loop `Worksheets` coleção na pasta de trabalho, você pode aplicar ações de ocultar e exibir em várias planilhas.
 ### Preciso de uma licença para usar o Aspose.Cells para .NET?  
 Aspose oferece uma opção de licença temporária [aqui](https://purchase.aspose.com/temporary-license/) se você quiser experimentar. Para uma licença completa, verifique o [detalhes de preços](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

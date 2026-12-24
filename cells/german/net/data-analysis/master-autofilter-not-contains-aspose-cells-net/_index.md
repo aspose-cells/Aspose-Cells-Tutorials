@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So verwenden Sie den Autofilter „Nicht enthalten“ mit Aspose.Cells .NET
 
 ## Einführung
@@ -175,11 +168,3 @@ A: Ja, Aspose.Cells unterstützt bedingte Formatierung, die nach dem Filtern ang
 - **Unterstützung**: Nehmen Sie an Diskussionen teil und suchen Sie Hilfe auf der [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
 
 Mit dieser Anleitung sind Sie nun in der Lage, Ihre Excel-Datenverarbeitungsaufgaben mit Aspose.Cells zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

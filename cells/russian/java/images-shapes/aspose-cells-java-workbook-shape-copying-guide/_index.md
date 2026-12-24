@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастер манипуляций с рабочими книгами и копирования фигур с помощью Aspose.Cells для Java
 
 ## Введение
@@ -183,11 +176,3 @@ Aspose.Cells для Java можно использовать в различны
 При работе с большими рабочими тетрадями или сложными формами:
 - Оптимизируйте использование памяти, используя потоковые API Aspose.Cells для эффективной обработки больших файлов.
 - Минимизируйте количество операций с фигурами, группируя их вместе, где это возможно, сокращая время обработки и потребление ресурсов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

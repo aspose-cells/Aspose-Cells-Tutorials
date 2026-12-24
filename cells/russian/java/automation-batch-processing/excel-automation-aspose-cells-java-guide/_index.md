@@ -54,12 +54,6 @@ url: /ru/java/automation-batch-processing/excel-automation-aspose-cells-java-gui
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Автоматизация Excel с помощью Java и Aspose.Cells: Полное руководство
 
 Автоматизация Excel с помощью Java может значительно ускорить рабочие процессы, основанные на данных, устранить ручные ошибки и позволить интегрировать обработку электронных таблиц непосредственно в ваши серверные службы. В этом полном руководстве вы **создадите Excel‑книгу**, **измените диаграмму Excel**, **сохраните книгу** и узнаете лучшие практики эффективной работы с **большими Excel‑файлами** — всё с использованием Aspose.Cells для Java.
@@ -259,17 +253,8 @@ class SaveWorkbook {
 **Q: Какую версию Aspose.Cells следует использовать?**  
 **A:** Используйте последнюю стабильную версию, чтобы получить преимущества в производительности, новые типы диаграмм и расширенную поддержку форматов.  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как создать и объединить Excel‑книги с помощью Aspose.Cells для Java | Полное руководство](/cells/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
 - [Автоматизация Excel с Aspose.Cells Java&#58; создание и изменение книг без усилий](/cells/java/workbook-operations/excel-automation-aspose-cells-java-create-modify-workbooks/)
 - [Оптимизация Excel‑книг в Java с использованием Aspose.Cells&#58; руководство по производительности](/cells/java/performance-optimization/optimize-excel-workbooks-java-aspose-cells-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

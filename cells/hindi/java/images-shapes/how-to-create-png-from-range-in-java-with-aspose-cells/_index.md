@@ -61,10 +61,6 @@ title: Aspose.Cells के साथ जावा में रेंज से 
 url: /hi/java/images-shapes/how-to-create-png-from-range-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Aspose.Cells के साथ रेंज से PNG कैसे बनाएं
 
 यदि आपको Excel वर्कबुक में **रेंज से PNG बनाना** है, तो यह ट्यूटोरियल आपको ठीक-ठीक बताता है कि कैसे करना है। गाइड के अंत तक आप **डेटा को PNG के रूप में एक्सपोर्ट** कर सकेंगे, Excel रेंज इमेज को सहेज सकेंगे, और रिपोर्ट या वेब पेजों में फ़ाइल को पुनः उपयोग कर सकेंगे।
@@ -275,8 +271,3 @@ public class PivotRangeToPng {
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Convert Excel to PNG Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
 - [Create Union Range in Excel using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/range-management/create-union-range-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

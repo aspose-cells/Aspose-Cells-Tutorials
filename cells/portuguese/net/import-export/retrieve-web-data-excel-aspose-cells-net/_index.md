@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Recuperar dados da Web no Excel usando Aspose.Cells para .NET: um guia passo a passo
 
 ## Introdução
@@ -154,12 +147,3 @@ R5: Com certeza! Você pode adquirir uma licença comercial da Aspose para uso i
 - **Teste grátis**: [Comece seu teste gratuito](https://releases.aspose.com/cells/net/)
 - **Licença Temporária**: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: [Participe da discussão](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

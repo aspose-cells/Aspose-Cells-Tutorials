@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 鎖定 Excel 中的儲存格
 透過學習使用 Aspose.Cells for Java 鎖定 Excel 工作簿中的儲存格，釋放安全資料管理的潛力。本綜合指南涵蓋了從設定環境到實施單元保護的所有內容。
 
@@ -161,12 +154,3 @@ A5：利用流特性並分塊處理資料以有效管理記憶體使用量。
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 使用 Aspose.Cells for Java 邁出資料管理之旅的下一步，立即開始實現這些強大的功能！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

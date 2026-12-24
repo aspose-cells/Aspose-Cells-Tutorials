@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení barvy písma v Excelu
 
 ## Zavedení
@@ -122,11 +116,3 @@ Rozhodně! Aspose.Cells je kompatibilní s různými frameworky, včetně .NET C
 Dokumentace nabízí množství příkladů a návodů. Můžete si ji prohlédnout. [zde](https://reference.aspose.com/cells/net/).
 ### Co když budu potřebovat podporu?  
 Pokud narazíte na problémy, můžete navštívit [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) o pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

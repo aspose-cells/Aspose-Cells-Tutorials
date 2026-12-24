@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 实现动态 Excel 公式和组合框
 
 ## 介绍
@@ -173,12 +166,3 @@ chart.NSeries.CategoryData = "=$D$15:$I$15";
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 本指南助您轻松创建动态交互式 Excel 报表。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /zh/java/charts-graphs/aspose-cells-java-copy-chart-worksheets/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells for Java 在工作表之间复制图表
 
 ## 介绍
@@ -218,11 +212,3 @@ A: Aspose.Cells for Java 支持 JDK 8 及更高版本。
 **Last Updated:** 2026-04-05  
 **测试使用:** Aspose.Cells 25.3 for Java  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

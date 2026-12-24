@@ -68,10 +68,6 @@ url: /hu/java/advanced-features/master-excel-data-connections-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel adatfrissítés automatizálása az Aspose.Cells for Java segítségével
 
 ## Bevezetés
@@ -282,11 +278,3 @@ A: A kiértékelő verzió vízjeleket ad a generált fájlokhoz, és korlátozh
 - [Aspose.Cells Java: Excel munkafüzet kapcsolatok mesteri kezelése adat integrációhoz és elemzéshez](/cells/java/import-export/aspose-cells-java-excel-connections/)
 - [Excel pivot táblák automatizálása Aspose.Cells Java-val adat elemzéshez](/cells/java/data-analysis/automate-excel-pivot-tables-aspose-cells-java/)
 - [Hogyan frissítsük az Excel pivot tábla forrását az Aspose.Cells for Java segítségével: Átfogó útmutató](/cells/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

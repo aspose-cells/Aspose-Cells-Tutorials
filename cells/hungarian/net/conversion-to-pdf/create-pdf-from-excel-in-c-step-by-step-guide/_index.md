@@ -25,10 +25,6 @@ title: PDF létrehozása Excelből C#‑ban – Lépésről‑lépésre útmutat
 url: /hu/net/conversion-to-pdf/create-pdf-from-excel-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása Excelből C#‑ban – Teljes programozási útmutató
 
 Valaha szükséged volt **PDF létrehozására Excelből**, de nem tudtad, melyik könyvtárat vagy beállítást válaszd? Nem vagy egyedül. Sok irodai automatizálási projektben a főnök egy egykattintásos exportot kér, és a fejlesztő a dokumentációk között kutat egy megbízható megoldásért.  
@@ -216,8 +212,3 @@ Ha tovább szeretnél lépni, fontold meg:
 * **PDF‑ek egyesítése** – A konverzió után több PDF‑et egyesíts az **Aspose.Pdf**‑vel egyetlen jelentéshez.  
 
 Nyugodtan kísérletezz a már említett haladó `PdfSaveOptions`‑szel, vagy hagyj egy megjegyzést, ha elakadsz. Boldog kódolást, és élvezd a táblázatok kifinomult PDF‑ekké alakításának egyszerűségét!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

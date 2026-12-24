@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Συγκεντρωτικού Πίνακα σε μορφή ODS μέσω προγραμματισμού σε .NET
 
 ## Εισαγωγή
@@ -133,11 +127,3 @@ Console.WriteLine("PivotTableSaveInODS executed successfully.");
 Μπορείτε να βρείτε βοήθεια στο [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
 ### Υπάρχει διαθέσιμη προσωρινή άδεια;
 Ναι, μπορείτε να υποβάλετε αίτηση για προσωρινή άδεια μέσω του ιστότοπου Aspose [εδώ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

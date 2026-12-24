@@ -54,10 +54,6 @@ title: สร้าง Worksheet แยกตามรายการ – วิ
 url: /th/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Worksheet ต่อรายการ – วิธีทำซ้ำ Worksheet ใน C#
 
 เคยสงสัยไหมว่าอย่างไรจึงจะ **create worksheet per item** เมื่อคุณกำลังส่งออกรายการเดือนไปยัง Excel? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาส่วนใหญ่มักเจออุปสรรคเมื่อพยายามทำสำเนาแผ่นเทมเพลตสำหรับแต่ละรายการในคอลเลกชัน, และลูปคัดลอก‑วางทั่วไปมักกลายเป็นปัญหาการบำรุงรักษาที่ยุ่งยาก.
@@ -238,8 +234,3 @@ foreach (var sheetInfo in data.Sheets)
 - [วิธีแยก Pane ของ Worksheet ใน Excel ด้วย Aspose.Cells .NET เพื่อการวิเคราะห์ข้อมูลที่ดีขึ้น](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [วิธีสร้างและจัดรูปแบบ Excel Workbooks ด้วย Aspose.Cells สำหรับ .NET (คู่มือ 2023)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
 - [สร้าง Thumbnail ของ Worksheet ใน Excel ด้วย Aspose.Cells สำหรับ .NET | คู่มือขั้นตอนต่อขั้นตอน](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

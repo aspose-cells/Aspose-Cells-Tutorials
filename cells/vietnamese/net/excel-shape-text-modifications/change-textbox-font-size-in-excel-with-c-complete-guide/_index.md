@@ -50,10 +50,6 @@ title: Thay đổi kích thước phông chữ của hộp văn bản trong Exce
 url: /vi/net/excel-shape-text-modifications/change-textbox-font-size-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay Đổi Kích Thước Phông Chữ của Hộp Văn Bản trong Excel bằng C# – Hướng Dẫn Đầy Đủ
 
 Cần **thay đổi kích thước phông chữ của hộp văn bản** trong một worksheet Excel bằng C#? Bạn đang ở đúng nơi. Dù bạn đang tạo báo cáo, xây dựng bảng điều khiển, hay chỉ điều chỉnh một mẫu, việc thay đổi giao diện của hộp văn bản có thể làm cho bảng tính của bạn trông chuyên nghiệp hơn rất nhiều.
@@ -252,8 +248,3 @@ If you prefer a quick visual cue, imagine the following diagram:
 - [Thay đổi kích thước phông chữ trong Excel](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
 - [Cách tùy chỉnh kích thước phông chữ trong ô Excel bằng Aspose.Cells .NET | Hướng dẫn đầy đủ](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
 - [Cách đặt kiểu phông chữ trong Excel bằng Aspose.Cells cho .NET (Hướng dẫn từng bước)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

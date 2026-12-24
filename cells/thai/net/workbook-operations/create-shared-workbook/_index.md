@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเวิร์กบุ๊กที่แชร์โดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -89,11 +83,3 @@ Aspose.Cells เสนอให้ทดลองใช้งานฟรี อ
 แน่นอน! Aspose.Cells ได้รับการออกแบบมาเพื่อจัดการกับชุดข้อมูลขนาดใหญ่ได้อย่างมีประสิทธิภาพ
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้จากที่ไหน  
 คุณสามารถเข้าถึงฟอรั่มการสนับสนุนได้ [ที่นี่](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

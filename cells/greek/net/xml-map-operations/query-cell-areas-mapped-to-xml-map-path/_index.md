@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Περιοχές κελιών ερωτήματος που αντιστοιχίζονται σε διαδρομή αντιστοίχισης Xml χρησιμοποιώντας Aspose.Cells
 
 ## Εισαγωγή
@@ -104,11 +98,3 @@ for (int i = 0; i < ret.Count; i++)
 Απολύτως! Μπορείτε να εξαγάγετε δεδομένα που έχουν υποβληθεί σε αναζήτηση και να τα γράψετε σε ένα άλλο αρχείο Excel ή σε οποιαδήποτε άλλη μορφή που υποστηρίζεται από το Aspose.Cells.
 ### Είναι δυνατή η υποβολή ερωτημάτων για χάρτες XML σε μορφές εκτός του Excel (.xlsx);  
 Η αντιστοίχιση XML υποστηρίζεται σε αρχεία .xlsx. Για άλλες μορφές, η λειτουργικότητα ενδέχεται να είναι περιορισμένη ή να μην υποστηρίζεται.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

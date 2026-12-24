@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erkennen des Dateiformats verschlüsselter Dateien in .NET
 
 ## Einführung
@@ -84,11 +78,3 @@ Ohne das Passwort können Sie leider nicht auf das Dateiformat zugreifen.
 Ja, Sie können eine kostenlose Testversion herunterladen [Hier](https://releases.aspose.com/).
 ### Wo finde ich ausführlichere Dokumentation?
 Sie können die umfassende Dokumentation zu Aspose.Cells erkunden [Hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเรียนรู้การใช้งานคลาสครูสอน Java โดยการบูรณาการ Aspose.Cells
 
 ## การแนะนำ
@@ -148,12 +141,3 @@ public void exportStudentData() {
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 การเข้าใจแนวคิดเหล่านี้และใช้ Aspose.Cells จะช่วยให้คุณพร้อมรับมือกับงานจัดการข้อมูลที่ซับซ้อนในแอปพลิเคชัน Java สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

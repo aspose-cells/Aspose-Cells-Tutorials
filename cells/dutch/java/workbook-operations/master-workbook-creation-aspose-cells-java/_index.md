@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Werkboekcreatie en -styling onder de knie krijgen met Aspose.Cells voor Java
 
 ## Invoering
@@ -165,12 +158,3 @@ Je beheerst nu het maken en stylen van Excel-werkmappen met Aspose.Cells voor Ja
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Verken deze bronnen om je begrip te verdiepen en de bruikbaarheid van Aspose.Cells in je projecten te maximaliseren. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

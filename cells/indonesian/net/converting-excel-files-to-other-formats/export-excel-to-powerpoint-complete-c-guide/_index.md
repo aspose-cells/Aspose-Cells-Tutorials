@@ -24,10 +24,6 @@ title: Ekspor Excel ke PowerPoint – Panduan Lengkap C#
 url: /id/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Excel ke PowerPoint – Panduan Lengkap C#
 
 Perlu **mengekspor Excel ke PowerPoint**? Anda berada di tempat yang tepat. Baik Anda sedang membuat deck penjualan mingguan atau mengotomatisasi pipeline pelaporan, mengubah lembar kerja Excel menjadi rangkaian slide PowerPoint dapat menghemat berjam‑jam kerja copy‑and‑paste.  
@@ -241,8 +237,3 @@ Dari sini Anda dapat menjelajahi:
 Jalankan kode, sesuaikan area cetak, dan saksikan data Excel Anda muncul secara ajaib di PowerPoint—tanpa copy‑paste manual. Jika Anda menemui kendala, periksa dokumentasi Aspose.Cells atau tinggalkan komentar di bawah. Selamat coding!  
 
 ![Diagram yang menunjukkan alur kerja ekspor excel ke powerpoint](/images/export-excel-to-powerpoint.png "export excel to powerpoint workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementera radbrytningar och textbrytning i Excel med hjälp av Aspose.Cells för .NET
 
 ## Introduktion
@@ -163,11 +156,3 @@ För vidare utforskning, experimentera med olika stilar och format som finns i A
 - **Köplicens:** Utforska licensalternativ på deras [köpsida](https://purchase.aspose.com/buy).
 - **Gratis provperiod och tillfällig licens:** Testa funktioner utan förpliktelser på [Asposes tillfälliga licenssektion](https://purchase.aspose.com/temporary-license/).
 - **Stöd:** Gå med i communityforumet för support och diskussioner relaterade till Aspose.Cells på deras webbplats. [forumsida](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

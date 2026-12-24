@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells'de Özel Yazı Tipi Ayarları Nasıl Uygulanır? Excel Biçimlendirmesi için Java
 
 Aspose.Cells for Java kullanarak Excel belgelerinize özel yazı tiplerini sorunsuz bir şekilde nasıl entegre edeceğinizi keşfedin. Bu kılavuz, yazı tipi kaynaklarını verimli bir şekilde kurmanıza ve yapılandırmanıza yardımcı olacak ve uygulamalarınızın ihtiyaç duyduğu hassas tipografiyi kullanmasını sağlayacaktır.
@@ -195,12 +188,3 @@ Uygulamaya hazır mısınız? Ortamınızı ayarlayarak başlayın ve bugün yaz
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kapsamlı kılavuzla artık Aspose.Cells for Java'da özel yazı tipi ayarlarını etkili bir şekilde uygulamak için donanımlısınız. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

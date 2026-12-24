@@ -32,10 +32,6 @@ title: Jak exportovat tabulku Excel – Kompletní průvodce krok za krokem
 url: /cs/net/excel-data-export-retrieval/how-to-export-excel-table-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat Excel tabulku – Kompletní krok‑za‑krokem průvodce
 
 Už jste se někdy zamýšleli **jak exportovat Excel tabulku** bez načítání celého sešitu do paměti? Nejste v tom sami. V mnoha automatizačních úlohách přijímá downstream systém jen jednoduchý soubor `.txt`, takže potřebujete **uložit Excel tabulku do .txt souboru** rychle a spolehlivě.  
@@ -237,8 +233,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak exportovat Excel soubory v .NET pomocí Aspose.Cells: Kompletní průvodce](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [Jak exportovat viditelné řádky Excelu pomocí Aspose.Cells pro .NET: Krok‑za‑krokem průvodce](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [Jak sloučit listy Excelu do jediného textového souboru pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: स्मार्ट मार्कर के साथ वर्कब
 url: /hi/java/excel-import-export/save-workbook-as-xlsx-with-smart-marker-export-orders-to-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्मार्ट मार्कर के साथ वर्कबुक को XLSX के रूप में सहेजें – ऑर्डर को Excel में निर्यात करें
 
 क्या आपको कभी **save workbook as xlsx** करने की ज़रूरत पड़ी है लेकिन आप नहीं जानते थे कि ऑर्डर के संग्रह को साफ़ Excel शीट्स में कैसे बदला जाए? आप अकेले नहीं हैं। कई रिपोर्टिंग परिदृश्यों में डेटा ऑब्जेक्ट्स में रहता है, और आप बिना हाथ से पंक्तियों और स्तंभों को बनाते हुए एक परिष्कृत स्प्रेडशीट चाहते हैं।  
@@ -304,8 +300,3 @@ Run the class, locate `
 - [Aspose.Cells का उपयोग करके Java में Excel वर्कबुक बनाना: चरण‑दर‑चरण गाइड](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells for Java के साथ Excel वर्कबुक सहेजें – पूर्ण गाइड](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [Aspose.Cells for Java का उपयोग करके Excel को CSV के रूप में लोड और सहेजना: व्यापक गाइड](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

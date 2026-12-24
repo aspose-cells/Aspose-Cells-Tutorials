@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Regolazione dell'altezza delle righe di Excel con Aspose.Cells per .NET
 
 Presentare le informazioni in modo chiaro in Excel è essenziale per una gestione efficace dei dati. Per gli sviluppatori che lavorano con .NET, la regolazione programmatica dell'altezza delle righe di Excel può migliorare sia la leggibilità che la coerenza della formattazione. Questa guida fornisce un tutorial passo passo sull'utilizzo di Aspose.Cells per .NET per impostare in modo efficiente l'altezza delle righe di Excel.
@@ -162,12 +155,3 @@ R5: Sì, è completamente compatibile con le applicazioni ASP.NET e può essere 
 - **Prova gratuita**: [Inizia con Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea**: [Richiedi qui](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

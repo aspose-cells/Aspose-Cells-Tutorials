@@ -25,10 +25,6 @@ title: Δημιουργία Νέου Βιβλίου Εργασίας – Μετ�
 url: /el/net/excel-workbook/create-new-workbook-convert-markdown-to-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Νέου Workbook – Μετατροπή Markdown σε Excel με C#
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε νέο workbook** από μια πηγή απλού κειμένου και να αναρωτηθήκατε πώς να μεταφέρετε αυτά τα δεδομένα στο Excel χωρίς αντιγραφή‑επικόλληση; Δεν είστε οι μόνοι. Σε πολλά έργα—γεννήτριες αναφορών, σενάρια μετεγκατάστασης δεδομένων ή απλά εργαλεία λήψης σημειώσεων—έχουμε ένα αρχείο Markdown και θέλουμε ένα καθαρό αρχείο `.xlsx` ως τελικό προϊόν.  
@@ -200,8 +196,3 @@ A: Ναι, πολλές βιβλιοθήκες προσφέρουν μια αν�
 Έχετε κάποιο κόλπο που θέλετε να μοιραστείτε ή αντιμετωπίσατε κάποιο πρόβλημα; Αφήστε ένα σχόλιο παρακάτω και ας συνεχίσουμε τη συζήτηση. Καλή προγραμματιστική!  
 
 ![Create new workbook example screenshot](https://example.com/assets/create-new-workbook.png "Παράδειγμα δημιουργίας νέου βιβλίου εργασίας")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

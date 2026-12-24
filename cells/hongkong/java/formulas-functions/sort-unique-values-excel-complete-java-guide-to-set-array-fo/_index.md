@@ -58,10 +58,6 @@ title: Excel 排序唯一值 – 完整 Java 指南：設定陣列公式
 url: /zh-hant/java/formulas-functions/sort-unique-values-excel-complete-java-guide-to-set-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 排序唯一值 – 完整 Java 指南：設定陣列公式
 
 有沒有想過如何在 Excel 中 **排序唯一值** 而不必拖曳公式？你並不是唯一有此需求的人。在許多報表情境下，你需要一個乾淨、按字母順序排列的唯一條目清單，手動操作相當麻煩。  
@@ -301,8 +297,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Sort Excel Files by Cell Color Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-file-sorting-aspose-cells-java/)
 - [Mastering Aspose.Cells Java&#58; How to Interrupt Formula Calculation in Excel Workbooks](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

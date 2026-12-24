@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les rapports Excel : ajouter des flèches dans Aspose.Cells pour Java
 
 ## Introduction
@@ -218,11 +211,3 @@ A : Accédez-y en utilisant `getWorksheets().get(index)` avec l'index souhaité.
 
 **Q : Y a-t-il des considérations de performances lors du traitement de classeurs volumineux ?**
 R : Oui, optimisez votre code en minimisant la création d'objets dans les boucles et surveillez l'utilisation de la mémoire pour éviter les fuites. Utilisez les structures de données efficaces fournies par Aspose.Cells pour de meilleures performances.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

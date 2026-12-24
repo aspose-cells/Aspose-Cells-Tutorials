@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guarde libros de Excel en varios formatos con Aspose.Cells .NET: una guía completa
 ## Introducción
 ¿Tiene dificultades para convertir libros de Excel a formatos como PDF, HTML o versiones anteriores de Excel? En los sistemas interconectados actuales, la conversión fluida de archivos es vital para flujos de trabajo eficientes. Esta guía completa le mostrará cómo usar Aspose.Cells para .NET, una potente biblioteca diseñada para gestionar estas tareas sin esfuerzo.
@@ -180,11 +173,3 @@ Este tutorial le ha mostrado cómo aprovechar Aspose.Cells para .NET para guarda
 - **Descargar:** [Lanzamientos de Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Compra:** [Comprar Aspose.Cells](https://purchase.aspose.com/buy)
 - **Prueba gratuita:** [Obtenga una prueba gratuita de Aspose.Cells](#)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

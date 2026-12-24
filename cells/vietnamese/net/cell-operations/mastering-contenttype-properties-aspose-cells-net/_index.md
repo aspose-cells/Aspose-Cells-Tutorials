@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ các thuộc tính ContentType trong Excel với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -168,11 +161,3 @@ Sẵn sàng cải thiện các giải pháp Excel của bạn? Triển khai gi�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Việc triển khai Aspose.Cells cho .NET để quản lý Thuộc tính ContentType không chỉ cải thiện sổ làm việc Excel của bạn mà còn bổ sung thêm một lớp linh hoạt và sức mạnh cho các ứng dụng của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

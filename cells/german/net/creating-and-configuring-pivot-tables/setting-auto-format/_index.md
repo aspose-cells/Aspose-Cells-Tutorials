@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatisches Formatieren einer Pivot-Tabelle programmgesteuert in .NET festlegen
 
 ## Einführung
@@ -99,11 +93,3 @@ Absolut! Sie können mit einer kostenlosen Testversion beginnen [Hier](https://r
 Stellen Sie sicher, dass die Pivot-Tabelle korrekt referenziert wird und der Autoformattyp vorhanden ist. Andernfalls wird möglicherweise auf die Standardeinstellungen zurückgegriffen.
 ### Kann ich diesen Prozess mit geplanten Aufgaben automatisieren?
 Ja! Durch die Integration dieses Codes in eine geplante Aufgabe können Sie die Berichterstellung und -formatierung regelmäßig automatisieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

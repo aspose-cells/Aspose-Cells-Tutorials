@@ -50,10 +50,6 @@ title: Vytvoření Excel souboru v Javě – Kompletní průvodce se stylování
 url: /cs/java/excel-import-export/create-excel-file-java-full-guide-with-row-styling-and-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel souboru v Javě – Kompletní průvodce s formátováním řádků a exportem do XLSX
 
 Už jste se někdy zamysleli, jak **create excel file java** vytvořit, aby vypadal uhlazeně hned po vybalení? Nejste sami — vývojáři často potřebují rychlý způsob, jak převést tabulková data do pěkně formátovaného listu, aniž by museli ručně otevírat Excel. V tomto tutoriálu projdeme kompletní řešení: načtení dat z `DataTable`, aplikaci **alternating row shading excel** a nakonec **save workbook as xlsx**. Na konci budete mít znovupoužitelný úryvek, který můžete vložit do jakéhokoli Java projektu.
@@ -250,8 +246,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: Průvodce krok za krokem](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Jak nastavit výšku řádků v Excelu pomocí Aspose.Cells pro Java — kompletní průvodce](/cells/english/java/formatting/mastering-excel-row-heights-aspose-cells-java/)
 - [Jak vytvořit Excel soubor v Javě a stylovat jej pomocí Aspose.Cells](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

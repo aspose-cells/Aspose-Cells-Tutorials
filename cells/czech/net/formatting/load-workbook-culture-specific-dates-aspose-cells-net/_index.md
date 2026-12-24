@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Načtení sešitů aplikace Excel s daty specifickými pro danou kulturu pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -184,11 +177,3 @@ Dalšími kroky je prozkoumání dalších funkcí Aspose.Cells nebo jeho integr
 
 5. **Kde najdu další zdroje o Aspose.Cells?**
    - Navštivte [oficiální dokumentace](https://reference.aspose.com/cells/net/) pro komplexní průvodce a reference API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: كيفية تضمين الخطوط في SVG عند تحويل ملفات 
 url: /ar/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الخطوط في SVG عند تحويل ملفات Excel إلى SVG وPowerPoint  
 
 إذا كنت بحاجة إلى **تضمين الخطوط في SVG** أثناء تحويل مصنف Excel، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. ستتعلم أيضًا كيفية **تصدير مخطط Excel إلى PowerPoint**، وكيفية **تحويل XLSX إلى SVG** و **تحويل XLSX إلى PPTX** مع مخططات قابلة للتحرير.  
@@ -282,8 +278,3 @@ class ExcelExportDemo
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Convert Excel Chart To Svg Aspose Cells Net](/cells/german/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Convert Excel Chart To Svg Aspose Cells Net](/cells/french/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة تصفية Excel باستخدام Aspose.Cells .NET: تنفيذ التصفية التلقائية للعناصر غير الفارغة
 
 **أتمتة تحليل البيانات الرئيسية**:قم بتصفية الإدخالات غير الفارغة في Excel بكفاءة باستخدام مكتبة Aspose.Cells القوية لـ .NET.
@@ -133,11 +126,3 @@ workbook.Save(OutputDir + "/outSampleNonBlank.xlsx"); // حفظ المصنف ب�
 - [نسخة تجريبية مجانية من Aspose.Cells](https://releases.aspose.com/cells/net/)
 - [معلومات الترخيص المؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

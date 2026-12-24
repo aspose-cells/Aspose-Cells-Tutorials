@@ -24,10 +24,6 @@ title: Δημιουργία βιβλίου εργασίας C# – Εξαγωγ�
 url: /el/net/excel-data-export-retrieval/create-workbook-c-export-datatable-to-excel-with-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Workbook C# – Εξαγωγή DataTable σε Excel με Μορφοποίηση
 
 Έχετε ποτέ χρειαστεί να **create workbook C#** και να αποβάλετε ένα `DataTable` σε Excel με προσαρμοσμένο στυλ; Δεν είστε μόνοι. Σε πολλές επιχειρηματικές εφαρμογές η απαίτηση είναι να παραχθεί ένα καλά μορφοποιημένο φύλλο εργασίας που ένας μη‑τεχνικός χρήστης μπορεί να ανοίξει και να καταλάβει αμέσως.  
@@ -285,8 +281,3 @@ class ExcelExporter
         // Optional polish
         worksheet.AutoFitColumns();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

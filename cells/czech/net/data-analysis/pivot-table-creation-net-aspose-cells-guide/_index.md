@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvořit kontingenční tabulky v .NET pomocí Aspose.Cells: Komplexní průvodce
 
 ## Zavedení
@@ -173,12 +166,3 @@ Pro další zkoumání a podporu:
 - [Fórum podpory komunity](https://forum.aspose.com/c/cells/9) 
 
 Využijte tyto zdroje k prohloubení svých znalostí a vylepšení svých aplikací pomocí Aspose.Cells. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

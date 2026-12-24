@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET for Excel Workbook and Directory Management
 
 ## Introduction
@@ -199,12 +192,3 @@ A5: Obtain your license via a free trial or purchase, then initialize it at the 
 For more information, refer to the [Aspose.Cells Resources](https://reference.aspose.com/cells/net/). 
 
 Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Hoe een werkmap opslaan als CSV en Excel exporteren naar TXT met aangepas
 url: /nl/net/converting-excel-files-to-other-formats/how-to-save-workbook-as-csv-and-export-excel-to-txt-with-cus/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een werkmap op te slaan als CSV en Excel te exporteren naar TXT met aangepaste opmaak in C#
 
 Als je **werkmap opslaan als CSV** moet doen terwijl je ook een werkblad exporteert als platte‑tekst en een aangepast getalformaat toepast, laat deze gids je een complete, kant‑klaar oplossing zien. Je ziet hoe je numerieke precisie behoudt, elke celwaarde naar hoofdletters converteert en Japanse‑éra datums verwerkt — allemaal met Aspose.Cells voor .NET.
@@ -253,7 +249,6 @@ Voel je vrij de code aan te passen aan je eigen datastromen, en laat de flexibil
 
 ---
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -261,8 +256,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Save Workbook To Text Csv Format](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Save Workbook To Text Csv Format](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Save Workbook To Text Csv Format](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteja células específicas na planilha usando Aspose.Cells
 
 ## Introdução
@@ -106,11 +100,3 @@ Sim, o Aspose.Cells permite que você bloqueie linhas ou colunas inteiras modifi
 Para desproteger uma planilha, use o `Unprotect()` método, fornecendo opcionalmente a senha, caso uma tenha sido definida durante a proteção.
 ### Posso usar o Aspose.Cells para outras manipulações do Excel, como adicionar fórmulas ou gráficos?
 Com certeza! Aspose.Cells é uma biblioteca robusta que permite realizar uma ampla gama de operações no Excel, incluindo adicionar fórmulas, criar gráficos e muito mais.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

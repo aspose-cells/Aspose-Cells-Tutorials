@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να περιστρέψετε κείμενο σε κελιά του Excel χρησιμοποιώντας το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -145,11 +138,3 @@ workbook.save(dataDir + "Orientation_out.xls");
 - **Δωρεάν δοκιμή:** [Δωρεάν δοκιμή Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **Προσωρινή Άδεια:** [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη:** [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ochrana řádků v pracovním listu pomocí Aspose.Cells
 
 ## Zavedení
@@ -112,11 +106,3 @@ Ano! Místo odemykání sloupců můžete odemknout jednotlivé buňky úpravou 
 Pokud je řádek chráněný, Excel zabrání jakýmkoli úpravám uzamčených buněk, dokud list nezrušíte.
 ### Mohu chránit konkrétní rozsahy za sebou?  
 Ano! Jednotlivé rozsahy v řadě můžete uzamknout nastavením `IsLocked` vlastnost pro konkrétní buňky v rozsahu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

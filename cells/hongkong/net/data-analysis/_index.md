@@ -5,12 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel中的資料分析
 
 資料分析是明智決策的基石，Excel 提供了強大的工具將原始資料轉化為有意義的見解。 Aspose.Cells for .NET 為開發人員提供了一套全面的 API，以自動化和增強資料分析工作流程。這些教學將教您如何利用資料透視表、複雜過濾、自訂排序、場景管理和複雜資料分組技術等進階功能。無論您從事財務報告、商業智慧還是科學研究，您都將學習如何以前所未有的效率和精度以程式設計方式提取、操作和視覺化資料。    
@@ -145,13 +139,3 @@ Aspose.Cells Net 代碼教程
 
 ### [使用 Aspose.Cells for .NET 樣式化資料透視表](./styling-pivot-tables-aspose-cells-dotnet)
 Aspose.Cells Net 代碼教程
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optymalizacja skoroszytów programu Excel w Javie przy użyciu Aspose.Cells: przewodnik po wydajności
 
 ## Wstęp
@@ -199,12 +192,3 @@ Gotowy do rozpoczęcia? Wdróż to rozwiązanie w swoim kolejnym projekcie i poz
 3. **Czy mogę używać Aspose.Cells za darmo?**
    - Tak, możesz pobrać tymczasową licencję w celach ewaluacyjnych lub zakupić pełną licencję do użytku komercyjnego.
 4. **Jakie są główne korzyści
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

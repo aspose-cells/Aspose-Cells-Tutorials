@@ -27,10 +27,6 @@ title: Excel hücresinden bir TextBox'a yazı tipini nasıl kopyalarsınız – 
 url: /tr/net/working-with-fonts-in-excel/how-to-copy-font-from-an-excel-cell-to-a-textbox-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel hücresinden bir TextBox'a yazı tipini kopyalama – Tam C# Öğreticisi
 
 Bir elektronik tablo hücresinden **yazı tipini** kopyalayıp bir UI metin kutusunun aynı şekilde görünmesini istediğiniz oldu mu? Tek başınıza değilsiniz. Birçok raporlama aracı ya da özel gösterge panellerinde Excel’den veri çekip görsel tutarlılığı—yazı tipi ailesi, boyutu ve rengi—korumaya çalışırsınız.  
@@ -280,8 +276,3 @@ Daha fazla sorunuz mu var? Yorum bırakın ya da “dinamik Excel‑to‑UI bağ
 ---
 
 ![yazı tipini kopyalama örneği](placeholder-image.jpg "Excel hücresinden TextBox'a yazı tipini kopyalama")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

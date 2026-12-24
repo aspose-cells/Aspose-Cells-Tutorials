@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # İşleme için Çalışma Sayfasında Özel Kağıt Boyutunu Uygulayın
 
 ## giriiş
@@ -95,11 +89,3 @@ Evet, her çalışma sayfasının yukarıda belirtilen yöntemle kendi özel ka�
 Aspose.Cells ücretsiz deneme sunar; ancak deneme süresinin ötesinde sürekli kullanım için bir lisans satın alınması gerekir. Daha fazlasını keşfedebilirsiniz [Burada](https://purchase.aspose.com/buy).
 ### Sorun yaşarsam nereden destek alabilirim?
 Topluluktan destek alabilir ve onlarla etkileşime girebilirsiniz [Aspose forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

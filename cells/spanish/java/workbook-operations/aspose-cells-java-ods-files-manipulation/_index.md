@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominio de Aspose.Cells Java para archivos ODS: una guía completa para las operaciones en libros de trabajo
 
 ## Introducción
@@ -234,11 +227,3 @@ Al trabajar con Aspose.Cells en Java, tenga en cuenta los siguientes consejos pa
 ## Conclusión
 
 Ya domina la carga y manipulación de archivos ODS con Aspose.Cells para Java. Desde el acceso a hojas de cálculo hasta la extracción de información de fondo, está preparado para optimizar sus aplicaciones con sofisticadas funciones de procesamiento de hojas de cálculo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้ Aspose.Cells: โหลด Excel และตั้งเวลาสร้าง PDF
 
 ## การแนะนำ
@@ -172,11 +165,3 @@ Aspose.Cells สามารถรวมเข้ากับแอปพลิ�
 - **ซื้อ:** รับใบอนุญาตผ่าน [หน้าสั่งซื้อ Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว:** ทดลองใช้ Aspose.Cells ฟรีที่ [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/cells/net/) และขอใบอนุญาตชั่วคราวจาก [หน้าใบอนุญาตชั่วคราวของ Aspose](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน:** เข้าร่วมชุมชนบน [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

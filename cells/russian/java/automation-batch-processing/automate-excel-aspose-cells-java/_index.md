@@ -67,12 +67,6 @@ url: /ru/java/automation-batch-processing/automate-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать рабочую книгу Excel Java с использованием Aspose.Cells – Полное руководство
 
 ## Введение
@@ -321,12 +315,3 @@ workbook.save(dataDir + "/FormatRanges2_out.xls");
 - [Сохранить файл Excel Java с Aspose.Cells — Мастерство автоматизации рабочей книги](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Автоматизация Excel с Aspose.Cells для Java: Руководство по стилизации рабочей книги и ячеек](/cells/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/)
 - [Мастерство манипуляций ячейками рабочей книги с Aspose.Cells в Java: Полное руководство по автоматизации Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

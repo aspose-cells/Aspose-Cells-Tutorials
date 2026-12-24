@@ -41,10 +41,6 @@ title: XLSX'yi PNG'ye Dönüştürme – Tam C# Rehberi
 url: /tr/net/conversion-and-rendering/how-to-convert-xlsx-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSX'i PNG'e Dönüştürme – Tam C# Rehberi
 
 Excel'i manuel olarak açmadan **xlsx'i png'e nasıl dönüştüreceğinizi** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok projede—rapor oluşturucular, panolar veya otomatik e‑postalar—bir elektronik tablo aralığının anlık görüntüsüne ihtiyaç duyarsınız ve bunu programlı olarak yapmak saatler tasarruf sağlar.
@@ -260,8 +256,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak ya
 - [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [How to Convert Excel to PDF/A Using Aspose.Cells for .NET (Comprehensive Guide)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

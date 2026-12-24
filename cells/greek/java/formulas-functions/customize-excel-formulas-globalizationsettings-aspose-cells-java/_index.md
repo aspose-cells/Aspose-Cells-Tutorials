@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Προσαρμόστε τους τύπους του Excel με τις ρυθμίσεις παγκόσμιας διασύνδεσης χρησιμοποιώντας το Aspose.Cells για Java
 ## Εισαγωγή
 Στον σημερινό παγκοσμιοποιημένο κόσμο, το λογισμικό πρέπει να προσαρμόζεται απρόσκοπτα σε διαφορετικές γλώσσες και περιοχές. Όταν εργάζεστε με υπολογιστικά φύλλα σε Java χρησιμοποιώντας το Aspose.Cells, ενδέχεται να αντιμετωπίσετε την ανάγκη να αντιστοιχίσετε τα ονόματα των τύπων με τις απαιτήσεις τοπικής προσαρμογής. Αυτό το σεμινάριο σας καθοδηγεί στην προσαρμογή των τύπων του Excel εφαρμόζοντας `GlobalizationSettings` στο Aspose.Cells για Java.
@@ -147,11 +140,3 @@ public class WorkbookFormulaLocalization {
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 Επωφεληθείτε από αυτούς τους πόρους για να βελτιώσετε περαιτέρω την κατανόηση και τις δεξιότητές σας στην υλοποίηση με το Aspose.Cells για Java. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

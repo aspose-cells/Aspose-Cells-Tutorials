@@ -55,10 +55,6 @@ title: 如何使用 Flask 與 GridJs 服務 Excel 檔案
 url: /zh-hant/python/integration-and-interoperability/how-to-serve-excel-files-with-flask-and-gridjs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Flask 與 GridJs 服務 Excel 檔案
 
 如果你需要在 Python 網頁應用程式中 **how to serve excel**，本教學提供完整解決方案。你將學習如何使用 `cells` 套件 **load excel workbook**，透過 Flask 端點公開，並讓使用者使用 GridJs **display excel web**。
@@ -273,8 +269,3 @@ python app.py
 
 - [How to Load and Modify Excel Files Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: 在保存工作簿时如何在HTML中嵌入字体
 url: /zh/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在保存工作簿时如何在 HTML 中嵌入字体
 
 如果您在导出电子表格时需要**在 HTML 中嵌入字体**，本教程提供了一个完整、可直接运行的解决方案。无论您是构建报告门户还是客户端分析视图，嵌入字体都能确保渲染后的 HTML 与原始工作簿完全一致，且不受查看者已安装字体的影响。
@@ -288,8 +284,3 @@ class Program
 - [如何在 HTML 中嵌入字体 – 完整 C# 指南](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [如何将 Excel 导出为 HTML – 步骤指南](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [如何在 PDF 中嵌入字体 – 将工作簿保存为 PDF（C#）](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

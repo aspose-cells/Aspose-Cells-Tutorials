@@ -8,12 +8,6 @@ url: /vi/java/automation-batch-processing/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Excel Workbook Java – Xử lý với Aspose.Cells
 
 Trong bộ sưu tập này, bạn sẽ học cách xây dựng các ứng dụng **create Excel workbook Java** với Aspose.Cells cho Java, cho phép bạn **generate Excel report Java** và tự động hoá xử lý hàng loạt ở quy mô lớn. Những hướng dẫn thực tế này sẽ dẫn bạn qua các kịch bản thực tế—xử lý hàng loạt hàng chục bảng tính, kết nối tự động hoá quy trình làm việc, và lên lịch các thao tác Excel định kỳ—để bạn có thể xây dựng các giải pháp vững chắc, ít bảo trì.
@@ -98,11 +92,3 @@ Tự động tạo báo cáo giúp tiết kiệm hàng giờ công việc thủ 
 **Cập nhật lần cuối:** 2026-03-01  
 **Kiểm thử với:** Aspose.Cells for Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

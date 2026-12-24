@@ -29,10 +29,6 @@ title: जावा के साथ एक्सेल में वर्ट�
 url: /hi/java/spreadsheet-automation/create-vertical-array-excel-with-java-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ Excel में वर्टिकल एरे बनाएं – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है कि **Excel में वर्टिकल एरे** सीधे Java कोड से कैसे बनाएं? आप अकेले नहीं हैं—कई डेवलपर्स को तब समस्या आती है जब उन्हें संख्याओं की डायनामिक लिस्ट चाहिए होती है बिना सेल में मैन्युअली टाइप किए। अच्छी खबर? कुछ ही लाइनों के Java कोड और सही फ़ॉर्मूला के साथ आप वह एरे तुरंत जेनरेट कर सकते हैं।
@@ -235,8 +231,3 @@ Happy coding, and may your spreadsheets always be perfectly populated!
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

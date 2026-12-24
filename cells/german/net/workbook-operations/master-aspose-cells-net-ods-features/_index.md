@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET beherrschen: Excel ODS-Funktionen
 
 ## Einführung
@@ -192,12 +185,3 @@ Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/)
 - **Kostenlose Testversion:** [Kostenlose Testversion starten](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz:** [Beantragen Sie eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose Community Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

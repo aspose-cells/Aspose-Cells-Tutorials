@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αφαίρεση κενών & Απόδοση φύλλων Excel ως εικόνων με το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -191,11 +184,3 @@ A2: Κάθε φύλλο αποδίδεται ως μεμονωμένη εικό�
 
 **Ε3: Ποιες είναι οι υποστηριζόμενες μορφές εικόνας στο Aspose.Cells για Java;**
 A3: Οι υποστηριζόμενες μορφές περιλαμβάνουν EMF, PNG, JPEG, BMP και GIF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

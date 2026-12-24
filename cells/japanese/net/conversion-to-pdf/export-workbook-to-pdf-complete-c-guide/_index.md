@@ -22,10 +22,6 @@ title: ワークブックをPDFにエクスポート – 完全C#ガイド
 url: /ja/net/conversion-to-pdf/export-workbook-to-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Workbook to PDF – Complete C# Guide
 
 Excel がインストールされていないステークホルダーとレポートを共有する必要がある場合、ワークブックを PDF にエクスポートすることは一般的な要件です。このチュートリアルでは、**チャートを PowerPoint にエクスポート**する方法、**ピボットテーブルのワークシートをコピー**する方法、そしてフォントを埋め込んで PDF が画面上のデザインと全く同じになるようにする方法も紹介します。  
@@ -222,8 +218,3 @@ reportWorkbook.Save(@"C:\Temp\CustomFontReport.pdf", pdfOpts);
 
 - **Dynamic Data Sources** – JSON や DataTable を Smart Markers に流し込み、リアルタイムレポートを作成する方法を学びましょう。  
 - **Advanced PDF Styling** – Explore `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

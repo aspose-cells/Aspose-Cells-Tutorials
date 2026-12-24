@@ -25,10 +25,6 @@ title: Utwórz nowy skoroszyt Excel – kopiuj i duplikuj tabelę przestawną
 url: /pl/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz nowy skoroszyt Excel – kopiowanie i duplikowanie tabeli przestawnej
 
 Czy kiedykolwiek potrzebowałeś **create new Excel workbook**, które przenosi złożoną tabelę przestawną z istniejącego pliku? Nie jesteś jedyny — wielu programistów napotyka ten problem przy automatyzacji pipeline'ów raportowych. Dobrą wiadomością jest to, że przy kilku linijkach C# i bibliotece Aspose.Cells możesz **how to copy pivot** szybko, **duplicate pivot table**, i **save workbook as new** bez ręcznego otwierania Excela.
@@ -200,8 +196,3 @@ Następnie możesz zgłębić:
 * Eksportowanie skoroszytu do PDF lub CSV dla systemów downstream.
 
 Wypróbuj, dostosuj zakres i pozwól automatyzacji przejąć ciężką pracę w Twoim procesie raportowania. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Πώς να προσθέσετε προσαρμοσμένη ιδιότη�
 url: /el/net/document-properties/how-to-add-custom-property-in-excel-with-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Προσαρμοσμένη Ιδιότητα σε Excel με C# – Οδηγός Βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ **πώς να προσθέσετε προσαρμοσμένη ιδιότητα** σε ένα αρχείο Excel χρησιμοποιώντας C#; Σε αυτό το tutorial θα περάσουμε από τη φόρτωση ενός Excel workbook, την πρόσβαση σε προσαρμοσμένες ιδιότητες και την εκτύπωση του αποτελέσματος στην κονσόλα. Είναι ένα αρκετά κοινό σενάριο όταν χρειάζεται να επισημάνετε ένα φύλλο με μεταδεδομένα όπως “Department” ή “Budget” χωρίς να αλλάξετε τα ορατά δεδομένα.
@@ -248,8 +244,3 @@ worksheet.CustomProperties.Remove("Department");
 Στη συνέχεια, μπορείτε να εξερευνήσετε **access custom properties c#** σε επίπεδο workbook, ή να πειραματιστείτε με πιο σύνθετους τύπους δεδομένων όπως ημερομηνίες και boolean. Αν σας ενδιαφέρει η αυτοματοποίηση δημιουργίας αναφορών, ρίξτε μια ματιά στον οδηγό μας για **write console output c#** για καταγραφή μεγάλων συνόλων δεδομένων, ή βυθιστείτε στη σειρά **load excel workbook c#** για προχωρημένη διαχείριση φύλλων.
 
 Αλλάξτε ελεύθερα τα ονόματα των ιδιοτήτων, προσθέστε τα δικά σας μεταδεδομένα, και ενσωματώστε αυτό το μοτίβο σε μεγαλύτερους pipelines επεξεργασίας δεδομένων. Καλή προγραμματιστική δουλειά, και εύχομαι τα spreadsheets σας να παραμείνουν πλούσια σε σχολιασμό!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

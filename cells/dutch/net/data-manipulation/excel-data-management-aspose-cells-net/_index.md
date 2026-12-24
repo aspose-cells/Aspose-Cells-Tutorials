@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficiënt Excel-gegevensbeheer met Aspose.Cells .NET: gegevens laden, openen en valideren in ODS-bestanden
 
 ## Invoering
@@ -149,11 +142,3 @@ Om de kenmerken van Aspose.Cells verder te verkennen, kunt u overwegen om in hun
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 
 Door deze handleiding te volgen, bent u al goed op weg om Excel-gegevensbeheer met Aspose.Cells voor .NET onder de knie te krijgen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

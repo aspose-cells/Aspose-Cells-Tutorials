@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sloučení buněk v pojmenované oblasti v Excelu
 
 ## Zavedení
@@ -185,11 +179,3 @@ Ne, sloučený rozsah se chová jako jedna buňka, takže na jednotlivé buňky 
 
 ### Jak se dostanu ke sloučené buňce po sloučení?  
 Po sloučení máte stále přístup ke sloučené buňce pomocí souřadnic jejího levého horního rohu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

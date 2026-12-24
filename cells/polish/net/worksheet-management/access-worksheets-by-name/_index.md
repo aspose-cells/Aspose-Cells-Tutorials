@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostęp do arkuszy kalkulacyjnych według nazwy za pomocą Aspose.Cells
 
 ## Wstęp
@@ -82,12 +76,3 @@ Użyj `foreach` pętla do iteracji `workbook.Worksheets` i sprawdź nazwę każd
 Oczywiście! Aspose.Cells obsługuje .NET Core, .NET Framework i .NET Standard.
 ### Czy mogę edytować formatowanie komórek za pomocą Aspose.Cells?
 Tak, Aspose.Cells oferuje rozbudowane opcje formatowania komórek, obejmujące styl czcionki, kolor, obramowania i wiele innych.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET で Excel ドロップダウン検証をマスターする
 
 データドリブンな意思決定の世界では、データの整合性を確保することが不可欠です。開発者が直面する一般的な課題の一つは、Excelスプレッドシート内でのユーザー入力の管理と検証です。このチュートリアルでは、Aspose.Cells for .NETを使用してExcelのドロップダウンリストの検証を効率的にチェックし、アプリケーションの信頼性を高める方法を説明します。
@@ -182,11 +175,3 @@ foreach (var name in cellNames)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET を活用することで、Excel ドロップダウンの堅牢な検証を実現し、高いデータ品質とアプリケーション パフォーマンスを維持できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

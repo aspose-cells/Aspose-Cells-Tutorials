@@ -35,10 +35,6 @@ title: كيفية إنشاء مصنف Excel في C# باستخدام دالة EX
 url: /ar/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-with-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مصنف Excel في C# باستخدام دالة EXPAND
 
 إذا كنت بحاجة إلى **إنشاء مصنف Excel** برمجياً، يوضح لك هذا الدليل حلًا كاملًا وجاهزًا للتنفيذ. ستتعرف على كيفية **ملء عمود بالأرقام**، وتطبيق دالة **EXPAND** لتوزيع البيانات أفقياً، **إجبار حساب الصيغ**، وأخيرًا **حفظ المصنف بصيغة XLSX**.  
@@ -208,8 +204,3 @@ class Program
 - [How to Calculate Cotangent in Excel with C# – Create Workbook, Use EXPAND,](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

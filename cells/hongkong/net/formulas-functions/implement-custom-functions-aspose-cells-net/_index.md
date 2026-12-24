@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何在 Aspose.Cells for .NET 中實作自訂函數：綜合指南
 
 ## 介紹
@@ -192,11 +185,3 @@ public class UsingAbstractCalculationEngineFeature
 
 **Q：如果我的自訂函數需要存取外部資料來源怎麼辦？**
 答：確保您的邏輯考慮到存取這些來源時的潛在延遲和錯誤處理。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

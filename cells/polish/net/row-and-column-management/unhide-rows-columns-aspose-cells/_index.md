@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pokaż wiersze i kolumny w Aspose.Cells .NET
 
 ## Wstęp
@@ -108,11 +102,3 @@ Oczywiście! Możesz pobrać bezpłatną wersję próbną z [Strona internetowa 
 Możesz odkryć wiele wierszy w pętli, określając różne wysokości w razie potrzeby. Pamiętaj tylko, aby dostosować indeksy wierszy w pętli.
 ### Co mam zrobić, jeśli podczas pracy z plikami Excela pojawi się błąd?  
 Jeśli napotkasz problemy, sprawdź komunikat o błędzie pod kątem wskazówek. Możesz również szukać pomocy na forum pomocy technicznej Aspose w celu rozwiązania problemu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

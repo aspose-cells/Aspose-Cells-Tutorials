@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells.NET 및 SheetRender를 사용하여 Excel 시트 인쇄
 
 ## 소개
@@ -202,11 +195,3 @@ A5: 동안 `SheetRender` Excel 시트용으로 설계되었지만 인쇄용으�
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET을 사용하는 데 이 가이드가 도움이 되기를 바랍니다. 즐거운 코딩과 인쇄를 경험하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

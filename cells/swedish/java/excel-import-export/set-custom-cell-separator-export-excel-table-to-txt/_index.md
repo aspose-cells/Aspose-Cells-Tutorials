@@ -35,10 +35,6 @@ title: Ställ in anpassad cellavgränsare – Exportera Excel‑tabell till TXT
 url: /sv/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange anpassad cellseparator – Exportera Excel‑tabell till TXT
 
 Att ange en anpassad cellseparator är den hemliga ingrediensen du behöver när du vill ha en prydlig textdump från ett Excel‑ark. Har du någonsin undrat hur man **export excel table to txt** utan att sluta med ett rörigt gäng kommatecken och radbrytningar? I den här handledningen går vi igenom hela processen med Aspose.Cells för Java, från att ladda en arbetsbok till **save worksheet as txt file** med en avgränsare du väljer.
@@ -173,8 +169,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Save Excel Text Custom Separator Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Save Excel Text Custom Separator Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Aspose.Cells के साथ जावा में कॉलम कै�
 url: /hi/java/data-manipulation/how-to-split-columns-in-java-with-aspose-cells-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ Aspose.Cells में कॉलम कैसे विभाजित करें – चरण‑दर‑चरण गाइड
 
 यदि आपको प्रोग्रामेटिक रूप से Excel वर्कशीट में **how to split columns** करने की आवश्यकता है, तो यह गाइड Aspose.Cells for Java के साथ पूरी प्रक्रिया दिखाता है। आप यह भी सीखेंगे कि **split string into columns**, **automate Excel formula** मूल्यांकन कैसे किया जाता है, और **write formula to a cell** को संक्षिप्त, प्रोडक्शन‑रेडी कोड का उपयोग करके कैसे लिखा जाता है।
@@ -222,8 +218,3 @@ public class SplitColumnsExample {
 - [aspose cells java – नामों को कॉलम में विभाजित करें](/cells/english/java/cell-operations/aspose-cells-java-split-names-columns/)
 - [Aspose.Cells का उपयोग करके Java में Excel कॉलम को ऑटो‑फ़िट करें](/cells/english/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
 - [Aspose.Cells Java का उपयोग करके Excel में खाली कॉलम कैसे हटाएँ&#58; एक व्यापक गाइड](/cells/english/java/worksheet-management/delete-blank-columns-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

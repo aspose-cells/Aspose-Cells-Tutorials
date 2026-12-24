@@ -50,10 +50,6 @@ title: Java를 사용하여 Excel에서 동적 시트 이름을 생성하는 방
 url: /ko/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 Java로 동적 시트 이름 생성하는 방법
 
 Java에서 Excel 템플릿을 **동적 시트 이름**으로 채워야 할 경우, 이 가이드는 전체 과정을 단계별로 안내합니다. 데이터 컬렉션에서 *여러 시트를 생성*하는 방법과 각 시트가 자동으로 고유한 이름을 부여받는 방식을 확인할 수 있습니다. 마지막까지 진행하면 데이터를 기반으로 시트를 만들고 원하는 명명 규칙으로 저장하는 실행 가능한 예제를 얻을 수 있습니다.
@@ -215,8 +211,3 @@ public class DynamicSheetNamesExample {
 - [Aspose.Cells와 함께 Java에서 동적 Excel 시트 마스터하기: 종합 가이드](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [동적 Excel 시트 Aspose Cells Java 가이드](/cells/german/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [동적 Excel 시트 Aspose Cells Java 가이드](/cells/french/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

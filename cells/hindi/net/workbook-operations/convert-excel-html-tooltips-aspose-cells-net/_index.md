@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके टूलटिप्स के साथ Excel फ़ाइलों को इंटरैक्टिव HTML में बदलें
 
 ## परिचय
@@ -149,11 +142,3 @@ workbook.Save(outputDir + "AddTooltipToHtmlSample_out.html", options);
 - **मुफ्त परीक्षण**: सीमित क्षमताओं वाली सुविधाओं का परीक्षण करें [एस्पोज ट्रायल्स](https://releases.aspose.com/cells/net/).
 - **अस्थायी लाइसेंस आवेदन**: पूर्ण सुविधाओं तक अस्थायी पहुंच के लिए आवेदन करें।
 - **सहयता मंच**: चर्चा में शामिल हों और समुदाय से सहायता प्राप्त करें [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

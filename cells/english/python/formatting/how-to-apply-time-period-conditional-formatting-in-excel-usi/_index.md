@@ -77,10 +77,6 @@ title: How to apply time period conditional formatting in Excel using Python
 url: /python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to apply time period conditional formatting in Excel using Python
 
 If you need **time period conditional formatting** in an Excel file, this tutorial shows you exactly how to do it with Python. You’ll see a complete, runnable example that creates a workbook, highlights yesterday’s dates, and **save workbook as XLSX** in just a few lines of code.
@@ -246,17 +242,10 @@ This guide showed you how to implement **time period conditional formatting** in
 
 Happy coding, and enjoy the visual clarity that conditional formatting brings to your Excel automation!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Master Conditional Formatting in Excel Using Aspose.Cells .NET : A Comprehensive Guide](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [Master Aspose.Cells .NET : Apply Conditional Formatting to Alternate Rows in Excel](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
 - [Master Conditional Formatting with Custom Fonts in Excel using Aspose.Cells for .NET and C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

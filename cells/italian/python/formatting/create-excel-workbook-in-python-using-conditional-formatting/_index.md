@@ -36,10 +36,6 @@ title: Crea una cartella di lavoro Excel in Python usando la formattazione condi
 url: /it/python/formatting/create-excel-workbook-in-python-using-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea una cartella di lavoro Excel in Python usando la formattazione condizionale
 
 Se hai bisogno di **creare Excel workbook python** script che evidenziano automaticamente le date, questa guida ti mostra esattamente come fare. Vedrai come **impostare il colore di sfondo delle celle**, aggiungere una regola “Yesterday” e salvare il file—tutto con Aspose.Cells per Python.
@@ -253,8 +249,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Excel Automation with Aspose.Cells .NET&#58; Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

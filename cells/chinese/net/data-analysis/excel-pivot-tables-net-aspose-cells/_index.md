@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 在 .NET 中高效解析 Excel 数据透视表
 
 ## 介绍
@@ -163,12 +156,3 @@ A5：分析代码以找出瓶颈。使用性能分析工具并根据需要优化
 - **免费试用：** [从免费试用开始](https://releases.aspose.com/cells/net/)
 - **临时执照：** [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Výpočet faktoru škálování nastavení stránky pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -163,11 +156,3 @@ Vyzkoušejte si toto řešení sami a uvidíte, jak vám zlepší procesy příp
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí na [Aspose Releases](https://releases.aspose.com/cells/net/).
 - **Dočasná licence**Získejte dočasnou licenci pro prodloužené testování od [Dočasná licence Aspose](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Připojte se ke komunitě a získejte podporu na [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

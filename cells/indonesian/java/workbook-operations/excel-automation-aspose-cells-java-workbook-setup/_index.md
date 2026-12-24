@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Konfigurasi Halaman Workbook dan Worksheet dengan Aspose.Cells Java
 
 ## Bevezetés
@@ -176,12 +169,3 @@ A5: Jelajahi yang komprehensif [dokumentáció](https://reference.aspose.com/cel
 - **Támogatás**: https://forum.aspose.com/c/sel/9
 
 Sekarang, giliran Anda untuk bereksperimen dan menerapkan fitur-fitur hebat ini dalam proyek Java Anda menggunakan Aspose.Cells. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

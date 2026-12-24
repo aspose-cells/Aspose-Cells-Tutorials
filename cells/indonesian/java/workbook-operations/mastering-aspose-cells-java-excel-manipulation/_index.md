@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells untuk Java: Panduan Lengkap untuk Manipulasi Buku Kerja Excel
 
 ## Bevezetés
@@ -194,12 +187,3 @@ Untuk mengeksplorasi lebih jauh kemampuan Aspose.Cells, pelajari dokumentasinya 
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda dengan Aspose.Cells untuk Java hari ini dan buka potensi penuh manipulasi file Excel di aplikasi Anda!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: วิธีสร้างไฟล์ Excel ด้วย C# พร้�
 url: /th/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง Excel workbook C# ด้วยสูตรอาร์เรย์แบบไดนามิก
 
 หากคุณต้องการ **create Excel workbook C#** อย่างโปรแกรมมิ่ง คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่าทำอย่างไรโดยใช้ Aspose.Cells คุณยังจะได้รับ **dynamic array formula example** ที่แสดงวิธีที่ดีที่สุดในการ **write Excel formula C#** สำหรับฟังก์ชัน Excel สมัยใหม่เช่น `SORT`.
@@ -277,8 +273,3 @@ workbook.Calculate(); // call once when ready
 - [สร้าง Workbook ใหม่ใน C# – เพิ่มสูตรและบันทึกไฟล์ Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [การทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells .NET: เชี่ยวชาญการคำนวณ Workbook & Formula](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [สร้าง Excel Workbook C# – คู่มือฉบับสมบูรณ์กับ Aspose.Cells](/cells/english/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

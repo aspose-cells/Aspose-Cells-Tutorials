@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # المجموع الفرعي والحساب في Excel
 
 ## مقدمة
@@ -34,11 +28,3 @@
 تعرف على كيفية إنشاء إجماليات فرعية في Excel باستخدام Aspose.Cells لـ .NET من خلال هذا البرنامج التعليمي السهل خطوة بخطوة.
 ### [تتبع السوابق في Excel](./tracing-precedents-in-excel/)
 تعلّم كيفية تتبع السوابق في Excel باستخدام Aspose.Cells لـ .NET! اكتشف دروسًا برمجية خطوة بخطوة تُحسّن مهاراتك في جداول البيانات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

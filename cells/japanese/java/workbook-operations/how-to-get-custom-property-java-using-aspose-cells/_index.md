@@ -58,10 +58,6 @@ title: Aspose.Cells を使用して Java のカスタム プロパティを取�
 url: /ja/java/workbook-operations/how-to-get-custom-property-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用して Java のカスタム プロパティを取得する方法
 
 XLSB ワークブックの **custom property java** を取得する必要がある場合、このチュートリアルでは完全なソリューションを示します。Aspose.Cells for Java を使用してワークシートから **custom property value** を取得する手順を順に解説します。
@@ -231,8 +227,3 @@ for (int i = 0; i < workbook.getWorksheets().getCount(); i++) {
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [How to Create a Custom Static Value Function in Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

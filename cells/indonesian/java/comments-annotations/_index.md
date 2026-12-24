@@ -5,13 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutorial Komentar dan Anotasi Excel untuk Aspose.Cells Java
 
 Tutorial komentar dan anotasi kami menunjukkan kepada Anda cara mengimplementasikan fitur kolaboratif dalam dokumen Excel menggunakan Aspose.Cells untuk Java. Panduan langkah demi langkah ini mencakup pembuatan dan pemformatan komentar sel, pengelolaan diskusi berulir, pengendalian visibilitas komentar, dan penggunaan alat tinjauan secara terprogram. Setiap tutorial mencakup contoh kode Java praktis yang menunjukkan cara menyempurnakan lembar kerja Anda dengan catatan penjelasan dan mekanisme umpan balik untuk mendukung kolaborasi tim.
@@ -22,7 +15,6 @@ Tutorial komentar dan anotasi kami menunjukkan kepada Anda cara mengimplementasi
 - Implementasi langkah demi langkah dengan contoh kode lengkap
 - Praktik terbaik dan teknik pengoptimalan
 - Solusi untuk tantangan umum dalam komentar & anotasi
-
 
 ## Tutorial yang Tersedia
 
@@ -68,12 +60,3 @@ Pelajari cara menambahkan komentar ke file Excel menggunakan Aspose.Cells untuk 
 - [Unduh Aspose.Cells untuk Java](https://releases.aspose.com/cells/java/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

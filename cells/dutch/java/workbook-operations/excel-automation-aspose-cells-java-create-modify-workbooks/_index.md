@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-automatisering onder de knie krijgen met Aspose.Cells Java: werkmappen efficiënt maken en wijzigen
 
 ## Invoering
@@ -195,11 +188,3 @@ U beschikt nu over een solide basis voor het automatiseren van Excel-taken met A
 - [Community Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door deze uitgebreide handleiding te volgen, bent u goed op weg om Excel-automatisering met Aspose.Cells voor Java onder de knie te krijgen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

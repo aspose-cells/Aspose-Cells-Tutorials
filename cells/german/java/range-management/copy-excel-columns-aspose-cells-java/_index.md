@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So kopieren Sie Excel-Spalten effizient mit Aspose.Cells für Java
 
 ## Einführung
@@ -176,12 +169,3 @@ Dieses Tutorial hat Sie durch die Automatisierung des Spaltenkopierens in Excel 
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Mit dieser Anleitung sind Sie bestens gerüstet, um das Kopieren von Spalten in Excel mit Aspose.Cells für Java zu implementieren. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment implémenter une fabrique MemoryStream personnalisée dans .NET avec Aspose.Cells
 
 ## Introduction
@@ -199,11 +192,3 @@ Nous vous encourageons à essayer d'implémenter ces solutions dans vos projets.
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide, vous serez sur la bonne voie pour maîtriser la personnalisation. `MemoryStream` implémentations dans les applications .NET avec Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ancho de la barra de pestañas de control de la hoja de cálculo
 
 ## Introducción
@@ -115,11 +109,3 @@ Simplemente reinicia `workbook.Settings.SheetTabBarWidth` a su valor predetermin
 
 ### ¿Aspose.Cells admite otras opciones de personalización para las pestañas?
 Sí, también puedes controlar el color de la pestaña, la visibilidad y otras opciones de visualización usando Aspose.Cells para .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

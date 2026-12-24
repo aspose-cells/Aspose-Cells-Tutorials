@@ -51,12 +51,6 @@ url: /vi/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tính toán ô đệ quy bằng Aspose.Cells Gradle trong Java
 
 ## Giới thiệu
@@ -210,17 +204,8 @@ for (int i = 0; i < 1000000; i++) {
 }
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Tối ưu tải Excel Java với Aspose.Cells&#58; Triển khai bộ lọc Worksheet tùy chỉnh để nâng cao hiệu năng](/cells/java/performance-optimization/java-excel-optimization-aspose-cells-filters/)
 - [Thành thạo Aspose.Cells Java&#58; Triển khai Smart Markers & Formulas cho tự động hoá Excel](/cells/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [Tự động hoá Excel với Aspose.Cells Java&#58; Quản lý thuộc tính Workbook và lưu tệp hiệu quả](/cells/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

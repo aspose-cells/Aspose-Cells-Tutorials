@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengakses Sel Excel Berdasarkan Nama Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah
 
 ## Bevezetés
@@ -167,12 +160,3 @@ Jelajahi fitur Aspose.Cells yang lebih canggih atau integrasikan pustaka ke dala
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini, Anda akan diperlengkapi dengan baik untuk mengimplementasikan Aspose.Cells for .NET dalam proyek Anda, meningkatkan cara Anda berinteraksi dengan file Excel secara terprogram.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

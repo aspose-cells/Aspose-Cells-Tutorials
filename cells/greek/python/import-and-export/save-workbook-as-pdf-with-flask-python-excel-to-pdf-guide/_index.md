@@ -50,10 +50,6 @@ title: Αποθήκευση βιβλίου εργασίας ως PDF με Flask 
 url: /el/python/import-and-export/save-workbook-as-pdf-with-flask-python-excel-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση βιβλίου εργασίας ως PDF με Flask – Οδηγός Python Excel σε PDF
 
 Χρειάζεστε **save workbook as PDF** από μια υπηρεσία web; Δεν είστε ο μόνος που αναρωτιέται πώς να μετατρέψετε ένα ανεβασμένο αρχείο Excel σε ένα κομψό PDF άμεσα. Σε αυτόν τον οδηγό θα περάσουμε από την αποθήκευση ενός βιβλίου εργασίας ως PDF χρησιμοποιώντας Flask και Aspose.Cells, καλύπτοντας επίσης πώς να **convert XLSX to PDF**, να προσαρμόσετε αυτόματα τις στήλες του Excel, και τελικά να παραδώσετε το αποτέλεσμα με `flask send_file pdf`.
@@ -228,8 +224,3 @@ print("PDF saved as downloaded.pdf")
 - [Πώς να αποθηκεύσετε συγκεκριμένες σελίδες ενός αρχείου Excel ως PDF χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Αποθήκευση βιβλίου εργασίας Excel ως PDF με προσαρμοσμένες γραμματοσειρές χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Μετατροπή Excel σε PDF με προσαρμογή στηλών σε Java χρησιμοποιώντας Aspose.Cells](/cells/english/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

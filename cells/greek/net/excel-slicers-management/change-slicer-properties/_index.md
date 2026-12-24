@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή ιδιοτήτων αναλυτή στο Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -167,11 +161,3 @@ workbook.Save(outputDir + "outputChangeSlicerProperties.xlsx", SaveFormat.Xlsx);
 
 ### Μπορώ να χρησιμοποιήσω το Aspose.Cells και για να δημιουργήσω γραφήματα;
 Ναι! Το Aspose.Cells διαθέτει εκτεταμένες δυνατότητες για τη δημιουργία και τον χειρισμό γραφημάτων, εκτός από αναλυτές και πίνακες δεδομένων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

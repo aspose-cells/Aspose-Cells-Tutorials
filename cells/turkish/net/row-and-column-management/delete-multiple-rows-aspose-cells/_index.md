@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET'te Birden Fazla Satırı Sil
 
 ## giriiş
@@ -98,11 +92,3 @@ Evet, ancak bunları tek tek veya birden fazla çağrıda silmeniz gerekecek `De
 Evet, ticari kullanım için geçerli bir lisansa ihtiyacınız var. Bir tane satın alabilir veya deneyebilirsiniz [geçici lisans](https://purchase.aspose.com/temporary-license/) eğer kütüphaneyi değerlendiriyorsanız.
 ### Yanlış satırları yanlışlıkla silersem silme işlemini nasıl geri alabilirim?  
 Aspose.Cells'de yerleşik bir geri alma işlevi yoktur. Herhangi bir değişiklik yapmadan önce orijinal dosyanın bir yedeğini tutmak en iyisidir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نسخ مساحة تخزين مصمم نماذج مستخدم VBAMacro إلى مصنف باستخدام Aspose.Cells
 
 ## مقدمة
@@ -136,11 +130,3 @@ Console.WriteLine("CopyVBAMacroUserFormDesignerStorageToWorkbook executed succes
 يمكنك استكشاف [توثيق Aspose.Cells](https://reference.aspose.com/cells/net/) لمزيد من الأمثلة والشروحات المتعمقة.
 ### كيف يمكنني حل المشكلات أثناء استخدام Aspose.Cells؟
 ينبغي عليك زيارة [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9) للحصول على المساعدة من المجتمع وموظفي دعم Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中以编程方式设置页面字段格式
 
 ## 介绍
@@ -116,11 +110,3 @@ Aspose.Cells 是一个 .NET 库，允许开发人员以编程方式创建、操�
 您可以在以下位置访问详细的支持和论坛 [Aspose 支持](https://forum。aspose.com/c/cells/9).
 ### 我怎样才能获得临时驾照？
 您可以从 [这里](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till länk till URL i Excel
 
 ## Introduktion
@@ -107,11 +101,3 @@ Aspose.Cells erbjuder en robust uppsättning funktioner för att skapa, manipule
 Absolut! Du kan ställa in cellformateringsegenskaper för att ändra teckensnitt, färg eller stilar med hjälp av Aspose.Cells-biblioteket.
 ### Finns det stöd för Aspose.Cells i gemenskapen?  
 Ja! Kolla in deras [supportforum](https://forum.aspose.com/c/cells/9) för hjälp och samhällsråd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

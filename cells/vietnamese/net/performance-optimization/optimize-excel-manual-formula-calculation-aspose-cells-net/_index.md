@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tối ưu hóa Excel bằng tính toán công thức thủ công sử dụng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -155,11 +148,3 @@ Bằng cách thiết lập chế độ tính toán công thức của sổ làm 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hướng dẫn này nhằm mục đích cung cấp nền tảng vững chắc để tối ưu hóa bảng tính Excel bằng Aspose.Cells, giúp bạn nâng cao hiệu suất và chức năng của ứng dụng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

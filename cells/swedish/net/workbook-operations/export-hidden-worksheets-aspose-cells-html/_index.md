@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exportera dolda kalkylblad till HTML med Aspose.Cells för .NET
 
 ## Introduktion
@@ -164,11 +157,3 @@ A5: Se till att din licenskonfiguration är korrekt och att du har använt en gi
 - **Gratis provperiod:** [Prova Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens:** [Ansök här](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Aspose Community Support](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

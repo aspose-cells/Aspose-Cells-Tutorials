@@ -23,10 +23,6 @@ title: Gegevens herhalen in Excel – Sjabloon vullen met SmartMarker
 url: /nl/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # gegevens herhalen in Excel – Sjabloon vullen met SmartMarker
 
 Heb je ooit **gegevens moeten herhalen in Excel** maar wist je niet hoe je handmatig kopiëren‑plakken kon vermijden? Je bent niet de enige. In veel rapportagescenario's heb je een lijst items die automatisch in rijen moet worden uitgebreid, en dit handmatig doen leidt snel tot fouten.
@@ -209,8 +205,3 @@ class Program
 ## Conclusie
 
 Je weet nu hoe je **gegevens efficiënt kunt herhalen in excel** door gebruik te maken van de SmartMarkerProcessor. Door een eenvoudige data‑object te definiëren, een sjabloon‑werkmap te laden en `Process` aan te roepen, kun je **excel‑sjabloon vullen**, **rijen herhalen in excel**, en over het algemeen **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

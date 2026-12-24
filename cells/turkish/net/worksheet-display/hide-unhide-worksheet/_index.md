@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak Çalışma Sayfasını Gizle, Göster
 
 ## giriiş
@@ -93,11 +87,3 @@ Kesinlikle! Kriterlerinize göre bir çalışma sayfasının gizlenip gizlenmeye
 Basitçe kontrol edebilirsiniz `IsVisible` bir çalışma sayfasının özelliği. Eğer dönerse `false`, çalışma sayfası gizlendi.
 ### Aspose.Cells sorunlarıyla ilgili desteği nereden alabilirim?
 Herhangi bir sorun veya sorunuz varsa, şu adresi ziyaret edebilirsiniz: [Aspose.Cells Destek Forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

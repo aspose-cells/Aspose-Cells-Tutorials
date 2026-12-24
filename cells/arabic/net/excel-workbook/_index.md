@@ -7,10 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مصنف Excel
 
 ## مقدمة
@@ -63,7 +59,6 @@
 
 فلماذا لا تغتنم هذه الفرصة لتطوير مهاراتك في إكسل؟ كل درس تعليمي لا يقدم لك التعليمات فحسب، بل يُشركك أيضًا في عملية التعلم. مع هذه الأدوات المتاحة، ستكون مجهزًا جيدًا لمواجهة أي تحديات تواجهك. 
 
-
 ## دروس تعليمية 
 | العنوان | الوصف |
 | --- | --- |
@@ -94,21 +89,7 @@
 | [إنشاء مصنف Excel وإضافة تاريخ إلى ورقة العمل في C#](./create-excel-workbook-and-add-date-to-worksheet-in-c/) |تعلم كيفية إنشاء مصنف Excel وإضافة تاريخ إلى ورقة العمل باستخدام C# و Aspose.Cells خطوة بخطوة. |
 |  |  
 
-
-
-
-
-
-
-
 | [إنشاء مصنف Excel بجدول منسق – دليل خطوة بخطوة](./create-excel-workbook-with-styled-table-step-by-step-guide/) | تعلم كيفية إنشاء مصنف Excel يحتوي على جدول منسق باستخدام Aspose.Cells لـ .NET خطوة بخطوة. |  
-
-
-
-
-
-
-
 
 | [إنشاء مصنف جديد في C# – إضافة صيغة وحفظ ملف Excel](./create-new-workbook-in-c-add-formula-and-save-excel-file/) |تعرف على كيفية إنشاء مصنف جديد في C# وإضافة صيغة وحفظ ملف Excel باستخدام Aspose.Cells لـ .NET. |  
 | [إنشاء مصنف Excel C# – توليد XLSX من JSON](./create-excel-workbook-c-generate-xlsx-from-json/) |تعلم كيفية إنشاء مصنف Excel باستخدام C# وتحويل بيانات JSON إلى ملف XLSX باستخدام Aspose.Cells. |  
@@ -123,10 +104,3 @@
 | [كيفية إنشاء مصنف في C# – كتابة قيمة وتنسيق رقم](./how-to-create-workbook-in-c-write-value-format-number/) | تعلم كيفية إنشاء مصنف Excel في C# وإدخال قيم وتنسيق الأرقام باستخدام Aspose.Cells لـ .NET خطوة بخطوة. |
 | [إنشاء مصنف Excel باستخدام Aspose.Cells – دليل كامل](./create-excel-workbook-with-aspose-cells-full-guide/) | دليل شامل لإنشاء مصنف Excel من الصفر باستخدام Aspose.Cells لـ .NET مع أمثلة خطوة بخطوة. |  
 | [إنشاء مصنف Excel وكتابة البيانات في C# – دليل كامل خطوة بخطوة](./create-excel-workbook-and-write-data-in-c-full-step-by-step/) | تعرّف على كيفية إنشاء مصنف Excel وكتابة البيانات باستخدام C# خطوة بخطوة مع Aspose.Cells لـ .NET. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

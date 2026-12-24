@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak Excel Çalışma Sayfalarını Gizleme: Adım Adım Kılavuz
 
 Günümüzün veri odaklı ortamında, ister ofis yöneticisi ister yazılım geliştiricisi olun, elektronik tabloları yönetmek olmazsa olmazdır. Bir Excel dosyasındaki belirli bilgilerin güvenlik veya basitlik nedenleriyle gizlenmesi gereken zamanlar vardır. Bu kılavuz, Aspose.Cells Java kullanarak Excel dosyalarındaki çalışma sayfalarını gizleme konusunda size yol gösterecek ve sizi güçlü araçlar ve tekniklerle donatacaktır.
@@ -145,11 +138,3 @@ Artık Aspose.Cells Java kullanarak Excel dosyalarındaki çalışma sayfaların
 - [Ücretsiz Deneme](https://releases.aspose.com/cells/java/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

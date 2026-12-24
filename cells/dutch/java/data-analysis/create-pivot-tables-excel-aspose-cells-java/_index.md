@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Draaitabellen maken in Excel met Aspose.Cells voor Java
 
 ## Invoering
@@ -211,11 +204,3 @@ De volgende stappen zijn het experimenteren met verschillende datasets en het ve
 - [Gratis proefversie downloaden](https://releases.aspose.com/cells/java/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license)
 - [Aspose Aankooppagina](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

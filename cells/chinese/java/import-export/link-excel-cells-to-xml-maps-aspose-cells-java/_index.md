@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells Java 将 Excel 单元格链接到 XML 映射
 
 ## 介绍
@@ -156,11 +149,3 @@ A5：是的，购买许可证后即可使用。免费试用版允许进行评估
 - **免费试用：** [下载免费版本](https://releases.aspose.com/cells/java/)
 - **临时执照：** [获取临时驾照](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

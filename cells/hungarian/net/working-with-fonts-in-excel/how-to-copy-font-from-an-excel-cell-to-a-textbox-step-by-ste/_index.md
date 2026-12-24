@@ -26,10 +26,6 @@ title: hogyan másoljuk a betűtípust egy Excel cellából egy szövegdobozba �
 url: /hu/net/working-with-fonts-in-excel/how-to-copy-font-from-an-excel-cell-to-a-textbox-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan másoljuk a betűtípust egy Excel cellából egy TextBoxba – Teljes C# útmutató
 
 Valaha is szükséged volt **copy font**-ra egy táblázat cellájából, és arra, hogy egy UI szövegdoboz pontosan ugyanúgy nézzen ki? Nem vagy egyedül. Sok jelentéskészítő eszközben vagy egyedi műszerfalakon előfordul, hogy adatot húzol ki Excelből, majd megpróbálod megőrizni a vizuális hűséget – a betűcsaládot, méretet és színt – változatlanul.  
@@ -279,8 +275,3 @@ Van még kérdésed? Hagyj kommentet, vagy nézd meg a kapcsolódó témákat, p
 ---
 
 ![betűtípus másolás példája](placeholder-image.jpg "betűtípust másolni Excel cellából TextBoxba")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

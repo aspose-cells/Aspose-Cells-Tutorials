@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells ile Excel Akıllı İşaretleyicileri Uygulama
 
 Aspose.Cells for .NET kullanarak yeni bir Excel çalışma kitabını zahmetsizce nasıl başlatacağınızı ve akıllı işaretçileri nasıl işleyeceğinizi keşfedin. Bu eğitim, işlenmiş Excel dosyalarını kurma, veri sağlama ve kaydetme konusunda size rehberlik edecektir.
@@ -182,11 +175,3 @@ Excel görevlerinizi otomatikleştirmeye hazır mısınız? Aspose.Cells'i bugü
 - [Ücretsiz Deneme İndir](https://releases.aspose.com/cells/net/)
 - [Geçici Lisans Bilgileri](https://purchase.aspose.com/temporary-license/)
 - [Topluluk Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: บทเรียน gridjs สำหรับผู้เริ่ม�
 url: /th/python/integration-and-interoperability/gridjs-tutorial-for-beginners-build-interactive-worksheets-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # gridjs tutorial for beginners – สร้าง Worksheet แบบโต้ตอบใน Python
 
 เคยสงสัยไหมว่าจะเปลี่ยน Worksheet แบบ Excel ธรรมดาให้กลายเป็นกริดสวยพร้อมใช้งานบนเว็บโดยไม่ต้องเขียน JavaScript เลย? **gridjs tutorial for beginners** มีคำตอบให้คุณ ในคู่มือนี้เราจะสร้างอินสแตนซ์ `GridJs` เชื่อมต่อ Worksheet เปิดใช้งานฟีเจอร์อธิบายสูตร (formula‑explanation) ปรับความหน่วงของ tooltip ให้เหมาะสม และสุดท้ายดึง JSON การตั้งค่าฝั่งไคลเอนต์เพื่อดีบักหรือฝังลงในหน้าเว็บ
@@ -244,8 +240,3 @@ if __name__ == "__main__":
 - [Display Formula Aspose Cells Java Tutorial](/cells/hindi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/)
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

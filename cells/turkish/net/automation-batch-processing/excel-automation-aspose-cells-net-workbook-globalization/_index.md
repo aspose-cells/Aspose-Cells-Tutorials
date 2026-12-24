@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel Otomasyonu: Ana Çalışma Kitabı İşlemleri ve Küreselleşme
 
 ## giriiş
@@ -186,12 +179,3 @@ Sonraki adımlar arasında bu otomasyon görevlerinin daha büyük iş akışlar
 - Destek: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Bu kaynakları keşfetmekten çekinmeyin ve gerekirse destek için bize ulaşın. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

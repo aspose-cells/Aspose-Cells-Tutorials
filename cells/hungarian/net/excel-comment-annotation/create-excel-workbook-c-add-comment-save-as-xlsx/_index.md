@@ -25,10 +25,6 @@ title: Excel munkafüzet létrehozása C#‑ban – Megjegyzés hozzáadása és
 url: /hu/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása C#‑ban – Megjegyzés hozzáadása és mentés XLSX‑ként
 
 Valaha szükséged volt **Excel munkafüzet létrehozása C#‑ban** és egy megjegyzést elhelyezni egy cellában, de nem tudtad, hol kezdj hozzá? Nem vagy egyedül – a fejlesztők állandóan azt kérdezik, *hogyan adhatunk megjegyzést* anélkül, hogy manuálisan megnyitnák az Excelt.  
@@ -176,8 +172,3 @@ Ha érdekel, hogyan **add excel comment** programozottan más környezetekben �
 Megjegyzés hozzáadása egy Excel fájlhoz C#‑ból nem kell, hogy nehézkes legyen. Az Aspose.Cells Smart Marker motorjának kihasználásával egy tömör, adat‑vezérelt módot kapsz a **add excel comment**, **generate excel comment**, és **save workbook as xlsx** végrehajtására minimális sablonkóddal.  
 
 Próbáld ki, módosítsd a JSON‑t, és nézd meg, milyen gyorsan alakíthatod nyers adatot egy kifinomult, megjegyzésekkel gazdag táblázattá. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

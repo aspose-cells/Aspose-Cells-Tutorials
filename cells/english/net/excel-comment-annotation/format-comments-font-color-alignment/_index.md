@@ -7,12 +7,6 @@ weight: 12
 url: /net/excel-comment-annotation/format-comments-font-color-alignment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Format Comments -  Font, Color, Alignment
 
 ## Introduction
@@ -137,11 +131,3 @@ Yes, Aspose.Cells supports various formats like XLSX, XLSM, CSV, ODS, and more!
 Yes, you can loop through a range of cells and add comments programmatically using a similar approach outlined in this tutorial.
 ### Where can I get support for Aspose.Cells?
 For support, you can visit the Aspose forum [here](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

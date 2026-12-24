@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Envoyer la forme avant ou arrière dans Excel
 
 ## Introduction
@@ -117,11 +111,3 @@ Vous pouvez manipuler diverses formes telles que des rectangles, des cercles, de
 Vous pouvez visiter leur forum communautaire pour toute assistance ou question [ici](https://forum.aspose.com/c/cells/9).
 ### Existe-t-il une licence temporaire disponible pour Aspose.Cells ?  
 Oui, vous pouvez demander une licence temporaire [ici](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

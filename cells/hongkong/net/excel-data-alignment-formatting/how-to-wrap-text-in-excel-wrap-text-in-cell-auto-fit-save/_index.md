@@ -21,10 +21,6 @@ title: Excel 文字自動換列：儲存格內換列、自動調整與儲存
 url: /zh-hant/net/excel-data-alignment-formatting/how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中換行文字：在儲存格內換行、Auto‑Fit 與儲存
 
 有沒有想過 **如何在 Excel 工作表中換行文字**，卻不需要手動調整欄寬？你並不是唯一有此需求的人。在許多報表情境下，長描述必須保留在同一個儲存格內，同時又希望欄位自動展開到足以整齊顯示每一行。好消息是：使用 Aspose.Cells，你可以以程式方式在儲存格內換行文字、在考慮換行行數的前提下自動調整欄寬，最後 **儲存 Excel 檔案**，整個流程順暢無縫。
@@ -191,8 +187,3 @@ A: 此操作的時間複雜度為 O(n)，n 為儲存格數量。若處理極大�
 ---
 
 *開心寫程式！若在實作過程中遇到任何問題，歡迎在下方留言或於 Twitter @YourHandle 私訊，我們一起讓試算表更整潔、程式碼更優雅。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

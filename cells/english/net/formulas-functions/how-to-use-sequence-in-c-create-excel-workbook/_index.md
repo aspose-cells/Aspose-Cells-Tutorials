@@ -60,10 +60,6 @@ title: How to Use SEQUENCE in C# – Create Excel Workbook
 url: /net/formulas-functions/how-to-use-sequence-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use SEQUENCE in C# – Create Excel Workbook
 
 Ever wondered **how to use SEQUENCE** to spit out a list of numbers in an Excel sheet from C#? You're not the only one. Whether you're building a reporting dashboard, feeding a data‑grid, or just need a quick way to generate IDs, mastering this trick saves you from fiddling with loops.
@@ -247,17 +243,10 @@ Feel free to experiment—swap the `rows`, `start`, or `step` arguments, spill h
 
 Got a twist you’d like to share? Drop a comment below, or ping me on GitHub. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [How to Create and Save Excel Files with Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [How to Create and Style Excel Workbooks Using Aspose.Cells for .NET (2023 Guide)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

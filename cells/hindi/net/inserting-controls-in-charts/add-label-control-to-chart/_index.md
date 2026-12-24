@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट में लेबल नियंत्रण जोड़ें
 
 ## परिचय
@@ -167,11 +161,3 @@ Aspose.Cells एक सशुल्क उत्पाद है; हाला�
 
 ### मैं अधिक विस्तृत Aspose.Cells दस्तावेज़ कहां पा सकता हूं?
 इसकी जाँच पड़ताल करो [प्रलेखन](https://reference.aspose.com/cells/net/) व्यापक गाइड और एपीआई संदर्भ के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

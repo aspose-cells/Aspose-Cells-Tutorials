@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells Java: Tạo và quản lý các phạm vi được đặt tên trong các tệp Excel
 
 ## Giới thiệu
@@ -214,12 +207,3 @@ Bây giờ bạn đã thành thạo việc tạo, sao chép và xóa các phạm
 
 5. **Tôi có thể tìm thêm tài nguyên hoặc sự trợ giúp của cộng đồng ở đâu?**
    - Ghé thăm [Tài liệu Aspose.Cells](https://docs.aspose.com/cells/java/) và tham gia cùng họ [diễn đàn cộng đồng](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

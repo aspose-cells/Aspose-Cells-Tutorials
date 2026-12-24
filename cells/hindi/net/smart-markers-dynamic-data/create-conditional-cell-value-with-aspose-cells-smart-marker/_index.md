@@ -54,10 +54,6 @@ title: Aspose.Cells स्मार्ट मार्कर के साथ �
 url: /hi/net/smart-markers-dynamic-data/create-conditional-cell-value-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Smart Marker के साथ शर्तीय सेल मान बनाएं
 
 क्या आपने कभी सोचा है कि VBA की लाखों लाइनों को लिखे बिना Excel फ़ाइल में **शर्तीय सेल मान** कैसे बनाया जाए? आप अकेले नहीं हैं। कई डेवलपर्स को व्यावसायिक नियमों के आधार पर टेम्पलेट भरने की आवश्यकता होती है—जैसे “Premium” बनाम “Standard” मूल्य निर्धारण—और साथ ही Excel वर्कबुक को साफ़ और रखरखाव योग्य रखना होता है।
@@ -254,8 +250,3 @@ namespace ConditionalCellDemo
 - [Aspose.Cells .NET Smart Markers का उपयोग करके डायनेमिक Excel रिपोर्ट जनरेट करें](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Aspose.Cells और Smart Markers का उपयोग करके डेटा के साथ Excel भरें](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Aspose.Cells for .NET का उपयोग करके नाम से Excel सेल कैसे एक्सेस करें: चरण-दर-चरण गाइड](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

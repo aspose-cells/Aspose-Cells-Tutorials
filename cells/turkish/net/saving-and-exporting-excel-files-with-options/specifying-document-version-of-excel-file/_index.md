@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Dosyasının Belge Sürümünün .NET'te Programatik Olarak Belirlenmesi
 
 ## giriiş
@@ -81,11 +75,3 @@ Aspose.Cells'i şu şekilde keşfedebilirsiniz: [ücretsiz deneme](https://relea
 Evet, Aspose.Cells hem masaüstü hem de web uygulamalarında kullanılabilir. Oldukça çok yönlüdür ve .NET web çerçeveleriyle iyi entegre olur.
 ### Aspose.Cells için desteği nereden alabilirim?  
 Topluluğa ve desteğe şu şekilde erişebilirsiniz: [Aspose.Cells destek forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

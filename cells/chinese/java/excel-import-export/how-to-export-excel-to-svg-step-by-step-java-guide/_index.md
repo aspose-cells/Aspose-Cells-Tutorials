@@ -29,10 +29,6 @@ title: 如何将 Excel 导出为 SVG – Java 步骤指南
 url: /zh/java/excel-import-export/how-to-export-excel-to-svg-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何将 Excel 导出为 SVG – 完整的 Java 教程
 
 是否曾经想过 **如何将 Excel 导出为 SVG** 而不失去那些精美的字体变体？你并不是唯一有此困惑的人。许多开发者在生成的 SVG 因未嵌入字体而显得平淡时会卡住。
@@ -239,8 +235,3 @@ java -cp ".:aspose-cells-23.12.jar" ExcelToSvgExporter
 - [如何使用 Aspose.Cells Java 将 Excel 图表导出为 SVG（可伸缩矢量图形）](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [使用 Aspose.Cells Java 导出 Excel 图表为 SVG（德语）](/cells/german/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [使用 Aspose.Cells Java 导出 Excel 图表为 SVG（法语）](/cells/french/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

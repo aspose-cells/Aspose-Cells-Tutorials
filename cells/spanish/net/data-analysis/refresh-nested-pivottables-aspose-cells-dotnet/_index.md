@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo actualizar tablas dinámicas anidadas con Aspose.Cells para .NET
 
 ## Introducción
@@ -150,12 +143,3 @@ Visita el [documentación oficial](https://reference.aspose.com/cells/net/) o ex
 - **Prueba gratuita**: [Empezar](https://releases.aspose.com/cells/net/)
 - **Licencia temporal**: [Solicitar aquí](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte**: [Únase a las discusiones](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

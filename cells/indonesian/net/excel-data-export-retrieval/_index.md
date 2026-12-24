@@ -7,10 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor dan Pengambilan Data Excel
 
 ## Bevezetés
@@ -39,13 +35,6 @@ Pelajari cara mengekspor data ke file Excel menggunakan Aspose.Cells untuk .NET 
 ### [Ekspor rentang lembar kerja di C# – Panduan Pemrograman Lengkap](./export-worksheet-range-in-c-complete-programming-guide/)
 Pelajari cara mengekspor rentang lembar kerja di C# menggunakan Aspose.Cells untuk .NET dalam panduan lengkap ini, cocok untuk semua tingkat pengembang.
 
-
-
-
-
-
-
-
 ### [Buat Workbook C# – Ekspor DataTable ke Excel dengan Pemformatan](./create-workbook-c-export-datatable-to-excel-with-formatting/)
 Pelajari cara membuat workbook di C#, mengekspor DataTable ke Excel, dan menerapkan pemformatan menggunakan Aspose.Cells untuk .NET.
 
@@ -57,10 +46,3 @@ Pelajari cara mengekspor rentang sel menjadi tabel di Excel menggunakan Aspose.C
 Pelajari cara membuat lembar Excel dari DataTable menggunakan C# dengan Aspose.Cells dalam panduan langkah demi langkah.
 ### [Ekspor Kustom ExportTableOptions saat ExportAsStrin untuk Excel](./custom-exporttableoptions-when-exportasstrin-for-excel/)
 Pelajari cara menggunakan ExportTableOptions khusus saat mengekspor ke string Excel dengan Aspose.Cells untuk .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

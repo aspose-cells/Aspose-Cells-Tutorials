@@ -31,10 +31,6 @@ title: C#에서 Excel 워크북의 첫 번째 테이블 가져오기 – 완전 
 url: /ko/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel 워크북의 첫 번째 테이블 가져오기 – 완전 가이드
 
 C#에서 Excel 워크북의 **첫 번째 테이블을 가져와야** 했지만 성가신 AutoFilter 행을 제거하는 방법을 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 보고서 작성이나 데이터 마이그레이션 작업을 위해 스프레드시트를 가져올 때 같은 문제에 부딪힙니다.  
@@ -297,8 +293,3 @@ package.SaveAs(new FileInfo(outputPath));
 - [How to Implement AutoFilter in Excel using Aspose.Cells for .NET (Data Analysis Guide)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [How to Implement Excel Autofilter 'EndsWith' Using Aspose.Cells for .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
 - [How to Use Autofilter Not Contains in Aspose.Cells .NET for Excel Data Analysis](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

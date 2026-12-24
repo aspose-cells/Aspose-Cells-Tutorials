@@ -12,12 +12,6 @@ url: /fr/java/cell-operations/excel-automation-aspose-cells-java-html-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un classeur avec Aspose.Cells pour Java : intégrer du HTML dans les cellules
 
 ## Introduction
@@ -213,14 +207,6 @@ A: Absolument. La bibliothèque est purement Java et fonctionne dans n’importe
 - [Free Trial Download](https://releases.aspose.com/cells/java/)
 - [Acquire Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Community Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

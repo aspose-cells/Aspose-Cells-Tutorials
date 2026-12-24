@@ -32,10 +32,6 @@ title: Skapa dynamisk matris i Excel med Python – Steg‑för‑steg‑guide
 url: /sv/python/import-and-export/create-dynamic-array-in-excel-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa dynamisk matris i Excel med Python – Komplett guide
 
 Har du någonsin undrat hur du **create dynamic array**-formler i Excel utan att lämna ditt Python‑skript? Du är inte ensam. Oavsett om du automatiserar en månatlig rapport eller bygger en lättviktig data‑engine, så är det en spelväxlare att kunna slänga in en `SEQUENCE`‑formel i en arbetsbok, omberäkna och hämta spill‑området tillbaka till Python.
@@ -214,8 +210,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Processing Data Using Array Function in Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
 - [Create Dynamic Line Charts in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
 - [Create Dynamic Excel Charts with Aspose.Cells Java&#58; A Comprehensive Guide for Developers](/cells/english/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

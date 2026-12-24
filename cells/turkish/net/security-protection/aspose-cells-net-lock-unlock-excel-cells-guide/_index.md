@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET'in Gücünü Açığa Çıkarın: Excel Çalışma Kitaplarında Hücreleri Kilitleme ve Kilidini Açma Kılavuzu
 
 ## giriiş
@@ -229,11 +222,3 @@ Bu çözümleri uygulamaya hazır mısınız? Deneyin ve Aspose.Cells for .NET'i
 - [Ücretsiz Deneme Sürümü](https://releases.aspose.com/cells/net/)
 - [Geçici Lisans Başvurusu](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

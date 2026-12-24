@@ -25,10 +25,6 @@ title: Zahlen mit Trennzeichen in C# formatieren – Vollständiger Aspose.Cells
 url: /de/net/excel-custom-number-date-formatting/format-number-with-separator-in-c-complete-aspose-cells-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zahl mit Trennzeichen in C# formatieren – Vollständiger Aspose.Cells Leitfaden
 
 Haben Sie schon einmal **Zahl mit Trennzeichen** in einer Tabelle formatieren müssen, wussten aber nicht, welchen API‑Aufruf Sie verwenden sollten? Sie sind nicht allein – Entwickler kämpfen ständig mit Tausendertrennzeichen, Dezimalstellen und benutzerdefinierten Mustern beim Export von Daten.  
@@ -245,8 +241,3 @@ Als Nächstes könnten Sie:
 * Die formatierten Zeichenketten in PDF‑Berichte mit Aspose.Words integrieren.
 
 Probieren Sie das aus, und Sie werden schnell zur Ansprechperson für Tabellen‑Formatierung in Ihrem Team. Viel Spaß beim Coden!   ![Screenshot showing formatted number with separator in Aspose.Cells](image-placeholder.png){alt="Formatiertes Zahl mit Trennzeichen angezeigt in Aspose.Cells Ausgabe"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tábla olvasása és írása lekérdezési adatforrással
 
 ## Bevezetés
@@ -97,11 +91,3 @@ Ideiglenes jogosítvány kapható [itt](https://purchase.aspose.com/temporary-li
 A teljes dokumentációt megtalálhatja [itt](https://reference.aspose.com/cells/net/).
 ### Hogyan kérhetek támogatást az Aspose.Cells-hez?  
 Bármilyen kérdés vagy probléma esetén látogassa meg az Aspose támogatási fórumot [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

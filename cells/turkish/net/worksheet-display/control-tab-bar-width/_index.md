@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells'i kullanarak Çalışma Sayfasındaki Sekme Çubuğu Genişliğini Kontrol Etme
 
 ## giriiş
@@ -86,12 +80,3 @@ Aspose.Cells öncelikli olarak .NET dillerini hedef alır ancak Java, Python ve 
 Ayar `ShowTabs` false olarak ayarlamak çalışma kitabındaki tüm sayfa sekmelerini gizleyecektir; bu, bunlara ihtiyacınız yoksa görsel düzeni geliştirebilir.
 ### Aspose.Cells için teknik destek nasıl alabilirim?
 Destek almak için şu adresi ziyaret edebilirsiniz: [Aspose forumu](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

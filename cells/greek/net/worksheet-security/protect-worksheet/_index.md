@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προστασία ολόκληρου του φύλλου εργασίας χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -90,11 +84,3 @@ fstream.Close();
 Μπορείτε να κάνετε επανάληψη στα φύλλα εργασίας στο βιβλίο εργασίας σας και να εφαρμόσετε προστασία σε κάθε ένα ξεχωριστά.
 ### Πώς μπορώ να ελέγξω αν ένα φύλλο εργασίας είναι προστατευμένο;  
 Μπορείτε να ελέγξετε εάν ένα φύλλο εργασίας είναι προστατευμένο χρησιμοποιώντας το `IsProtected` ιδιοκτησία του `Worksheet` τάξη.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

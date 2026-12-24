@@ -37,10 +37,6 @@ title: C#'ta DataTable'dan Excel sayfası oluşturma – adım adım rehber
 url: /tr/net/excel-data-export-retrieval/create-excel-sheet-from-a-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta DataTable'dan Excel Sayfası Oluşturma – adım adım rehber
 
 Eğer C#'ta bir `DataTable`'dan **create excel sheet** oluşturmanız gerekiyorsa, bu rehber tam olarak nasıl yapılacağını gösterir. **export datatable to excel**, satır ekleme, yinelenen sayfa adlarını yönetme ve sonunda **save workbook as xlsx** işlemlerini göreceksiniz.
@@ -246,8 +242,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells for .NET kullanarak Excel Çalışma Kitabını ODS olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose.Cells for Java kullanarak Excel Çalışma Kitabını SVG olarak Oluşturma ve Kaydetme](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Aspose.Cells Java kullanarak Excel'i HTML'e Oluşturma ve Dışa Aktarma | Çalışma Kitabı İşlemleri Rehberi](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

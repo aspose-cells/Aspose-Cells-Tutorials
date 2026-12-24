@@ -52,10 +52,6 @@ title: 使用 C# 生成 Excel 报表 – 步骤指南
 url: /zh/net/templates-reporting/generate-excel-report-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 生成 Excel 报表 – 完整 C# 教程
 
 是否曾经需要从订单列表 **generate Excel report**，但不知从何入手？你并不孤单。在许多行业应用中，最大的问题是将原始对象转换为非技术用户只需点击即可打开的精美电子表格。  
@@ -324,8 +320,3 @@ detail.Cells["A1"].PutValue("Order Summary");
 - [如何使用 Aspose.Cells for .NET 在 Excel 中创建复选框 | 数据验证教程](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose Cells .NET 填充 Excel 数据](/cells/hongkong/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
 - [如何使用 Aspose.Cells Java 将 Excel 创建并导出为 HTML | 工作簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

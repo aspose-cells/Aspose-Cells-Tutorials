@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เทคนิคการตรวจสอบข้อมูลขั้นสูง
-
 
 ## การแนะนำ
 
@@ -111,11 +104,3 @@ dataValidation.setFormula2("12/31/2023");
 ### ฉันสามารถหาเอกสารเพิ่มเติมเกี่ยวกับ Aspose.Cells สำหรับ Java ได้ที่ไหน
 
 คุณสามารถค้นหาเอกสารและข้อมูลอ้างอิงโดยละเอียดได้ที่ [การอ้างอิง API ของ Aspose.Cells สำหรับ Java](https://reference-aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

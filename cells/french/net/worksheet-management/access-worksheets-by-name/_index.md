@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Accéder aux feuilles de calcul par nom à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -82,12 +76,3 @@ Utiliser un `foreach` boucle à parcourir `workbook.Worksheets` et vérifiez le 
 Absolument ! Aspose.Cells prend en charge .NET Core, .NET Framework et .NET Standard.
 ### Puis-je modifier la mise en forme des cellules avec Aspose.Cells ?
 Oui, Aspose.Cells fournit de nombreuses options de formatage des cellules, notamment le style de police, la couleur, les bordures, etc.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

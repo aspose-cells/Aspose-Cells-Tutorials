@@ -54,10 +54,6 @@ title: Export Chart as PNG – Complete Guide to Convert Excel to HTML with Aspo
 url: /net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Chart as PNG – Complete Guide to Convert Excel to HTML with Aspose.Cells
 
 Ever wondered how to **export chart as PNG** directly from an Excel workbook while also turning the whole sheet into clean, responsive HTML? You're not the only one. Many developers hit a wall when they need a web‑ready report that shows charts without juggling separate image files. The good news is that Aspose.Cells makes this a breeze.
@@ -301,17 +297,10 @@ Ready for the next challenge? Try combining this approach with **export excel ch
 
 Feel free to drop a comment if you hit any snags, or share how you’ve adapted this pattern in your own projects. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Export Excel to HTML Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [Export Excel to HTML Without Frame Scripts Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

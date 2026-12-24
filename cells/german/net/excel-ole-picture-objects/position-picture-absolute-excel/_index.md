@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bildposition (absolut) in Excel
 
 ## Einführung
@@ -95,11 +89,3 @@ Aspose.Cells ist ein kommerzielles Produkt, aber Sie können mit einer kostenlos
 Sie können eine vorläufige Fahrerlaubnis beantragen über das [Seite mit temporärer Lizenz](https://purchase.aspose.com/temporary-license/) bereitgestellt von Aspose.
 ### Wo finde ich weitere Beispiele und Dokumentation?
 Der [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) enthält umfangreiche Ressourcen, einschließlich Codebeispielen und detaillierteren Funktionen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

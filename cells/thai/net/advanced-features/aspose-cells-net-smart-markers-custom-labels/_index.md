@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้ Aspose.Cells .NET: นำ Smart Markers และ Custom Labels มาใช้กับรายงาน Excel แบบไดนามิก
 
 ## การแนะนำ
@@ -188,12 +181,3 @@ Aspose.Cells สามารถบูรณาการกับระบบต�
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 พร้อมที่จะก้าวไปสู่ขั้นตอนถัดไปหรือยัง ลองใช้ Aspose.Cells สำหรับ .NET และเริ่มเปลี่ยนแปลงการสร้างรายงาน Excel ของคุณได้แล้ววันนี้!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

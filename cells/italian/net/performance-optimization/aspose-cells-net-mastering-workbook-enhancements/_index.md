@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare i miglioramenti di Workbook e Shape con Aspose.Cells per .NET
 
 Desideri migliorare le tue cartelle di lavoro Excel a livello di programmazione? Che tu stia automatizzando la generazione di report o creando fogli di calcolo interattivi, padroneggiare l'arte dell'automazione di Excel è fondamentale. Questa guida completa ti guiderà nell'utilizzo di Aspose.Cells per .NET per creare e configurare cartelle di lavoro, aggiungere forme come caselle di testo e applicare stili come WordArt.
@@ -193,11 +186,3 @@ Hai ora scoperto come creare, configurare e migliorare le cartelle di lavoro di 
 - **Forum di supporto**: [Fai domande](https://forum.aspose.com/c/cells/9)
 
 Ora che hai le conoscenze e gli strumenti per creare sofisticate cartelle di lavoro Excel, perché non provarci? Esplora le funzionalità di Aspose.Cells per .NET e scopri come può semplificare i tuoi flussi di lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

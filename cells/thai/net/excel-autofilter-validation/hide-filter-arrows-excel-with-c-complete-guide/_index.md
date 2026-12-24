@@ -22,10 +22,6 @@ title: ซ่อนลูกศรตัวกรองใน Excel ด้วย
 url: /th/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hide filter arrows excel – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า จะ **ซ่อนลูกศรตัวกรองใน Excel** อย่างไรโดยไม่ต้องคลิกแต่ละคอลัมน์ด้วยตนเอง? คุณไม่ได้เป็นคนเดียว—ลูกศรดรอปดาวน์เล็ก ๆ เหล่านั้นอาจทำให้รบกวนเมื่อคุณฝังเวิร์กชีตลงในรายงานหรือแชร์ไฟล์กับผู้ใช้ที่ไม่ใช่เทคนิค ข่าวดีคือคุณสามารถปิดมันได้โดยใช้โปรแกรมเพียงไม่กี่บรรทัดของ C#.
@@ -241,8 +237,3 @@ package.SaveAs(new FileInfo(outputPath));
 ขอให้สนุกกับการเขียนโค้ด, และขอให้สเปรดชีตของคุณเป็นระเบียบ!
 
 ![ตัวอย่างการซ่อนลูกศรตัวกรองใน Excel](https://example.com/images/hide-filter-arrows-excel.png "ซ่อนลูกศรตัวกรองใน Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

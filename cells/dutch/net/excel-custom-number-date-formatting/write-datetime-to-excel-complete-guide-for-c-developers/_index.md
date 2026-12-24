@@ -23,10 +23,6 @@ title: Datum/tijd naar Excel schrijven – Complete gids voor C#‑ontwikkelaars
 url: /nl/net/excel-custom-number-date-formatting/write-datetime-to-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Datum/tijd naar Excel schrijven – Complete gids voor C#‑ontwikkelaars
 
 Heb je ooit moeten **datum/tijd naar Excel schrijven** maar wist je niet welke API‑aanroep daadwerkelijk een juiste Excel‑datum opslaat? Je bent niet de enige. In veel bedrijfs‑tools moeten we een C# `DateTime` in een spreadsheet plaatsen, en het resultaat moet zich gedragen als een echte Excel‑datum—sorteerbaar, filterbaar en klaar voor draaitabellen.  
@@ -180,8 +176,3 @@ Met deze vier stappen kun je veilig **datum in werkblad invoegen** ongeacht het 
 Voel je vrij om te experimenteren—verwissel de Japanse era voor de Gregoriaanse kalender, wijzig de doelcel, of exporteer naar een ander bestandsformaat (CSV, ODS). Het kernidee blijft hetzelfde: parse, converteer, en **datum/tijd naar Excel schrijven** met vertrouwen.
 
 Happy coding, en moge je spreadsheets altijd correct sorteren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

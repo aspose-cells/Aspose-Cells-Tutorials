@@ -66,10 +66,6 @@ url: /java/charts-graphs/excel-chart-manipulation-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automate Excel chart manipulation in Java with Aspose.Cells
 
 ## Introduction
@@ -262,11 +258,3 @@ A: Visit the [official documentation](https://reference.aspose.com/cells/java/) 
 - [Automate Excel Chart Access Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/java/charts-graphs/excel-charts-access-aspose-cells-java/)
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/java/advanced-excel-charts/trendline-analysis/)
 - [Create Dynamic Excel Charts with Aspose.Cells Java&#58; A Comprehensive Guide for Developers](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

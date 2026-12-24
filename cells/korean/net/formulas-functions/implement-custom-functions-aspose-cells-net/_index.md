@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET용 Aspose.Cells에서 사용자 지정 함수를 구현하는 방법: 포괄적인 가이드
 
 ## 소개
@@ -192,11 +185,3 @@ A: Aspose.Cells로 만든 사용자 지정 함수는 라이브러리의 Excel �
 
 **질문: 사용자 정의 함수가 외부 데이터 소스에 액세스해야 하는 경우는 어떻게 되나요?**
 답변: 이러한 소스에 액세스할 때 잠재적인 지연 시간과 오류 처리를 고려하여 논리를 구성하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

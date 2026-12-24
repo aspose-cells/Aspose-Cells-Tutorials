@@ -58,10 +58,6 @@ title: Docker에서 컨테이너 포트 노출 – 전체 Dockerfile 가이드
 url: /ko/python/import-and-export/expose-container-port-in-docker-full-dockerfile-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docker에서 컨테이너 포트 노출 – 전체 Dockerfile 가이드
 
 Python API를 컨테이너화할 때 **expose container port**가 어떻게 되는지 궁금하셨나요? 혼자가 아닙니다. 대부분의 개발자는 같은 문제에 직면합니다: 로컬에서는 앱이 실행되지만 Docker 안에 넣으면 외부에서 접근할 수 없습니다. 이 튜토리얼에서는 **expose container port**뿐만 아니라 **set working directory docker**, **dockerfile copy app**, **copy source into container**까지 포함한 완전한 Dockerfile을 단계별로 살펴보겠습니다—즉, **dockerize python api**를 손쉽게 수행하는 모든 요소를 제공합니다.
@@ -294,8 +290,3 @@ Python에서는 `os.getenv("SECRET_KEY")`로 읽을 수 있습니다.
 - [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step-by-Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Copy Data in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

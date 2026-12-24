@@ -46,10 +46,6 @@ title: C# में एरे फ़ॉर्मूला लिखें – �
 url: /hi/net/formulas-functions/write-array-formula-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में एरे फ़ॉर्मूला लिखें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपको कभी C# में **write array formula** लिखने की ज़रूरत पड़ी लेकिन यह नहीं पता था कि Excel से एक अच्छी तरह से रैप्ड लिस्ट कैसे प्राप्त करें? आप अकेले नहीं हैं। कई डेवलपर्स को बिना UI खोले *generate Excel array* परिणाम प्राप्त करने में दिक्कत होती है। इस ट्यूटोरियल में हम एक संक्षिप्त, अंत‑से‑अंत उदाहरण के माध्यम से चलेंगे जिसमें **writes an array formula**, **calculates Excel cell**, और **wraps list into columns** करके **create a 2‑column array** बनाया जाता है जिसे आप सहेज और जांच सकते हैं।
@@ -223,8 +219,3 @@ range.Calculate();
 - [Master Excel Array Formulas with Aspose.Cells Java: Streamline Calculations and Formatting](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
 - [Create Excel List Objects Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Import Multi Dimensional Array Excel Aspose Cells Java](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Créer une feuille principale en C# – Guide complet d'Aspose.Cells
 url: /fr/net/excel-workbook/create-master-sheet-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une feuille maître en C# – Guide complet Aspose.Cells
 
 Vous avez déjà eu besoin de **créer une feuille maître** dans un fichier Excel mais vous ne saviez pas comment gérer un ensemble de feuilles détaillées partageant le même nom de base ? Vous n'êtes pas seul. Dans de nombreux scénarios de reporting, vous vous retrouvez avec des dizaines d'onglets détaillés, et le comportement par défaut de la plupart des bibliothèques est de lever une exception lorsqu deux feuilles auraient le même nom.  
@@ -239,8 +235,3 @@ Absolument. La méthode `Save` écrit le package Open XML attendu par Excel. Vou
 | Conseil | Pourquoi c'est important |
 |--------|---------------------------|
 | **Dispose `Workbook | 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

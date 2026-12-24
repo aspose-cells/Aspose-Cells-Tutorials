@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel Dosyalarını XLSB Formatında Kaydetme
 
 ## giriiş
@@ -144,12 +137,3 @@ Aspose.Cells for .NET hakkında daha fazla bilgi için:
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kaynaklarla Aspose.Cells'in yeteneklerini daha derinlemesine inceleyebilir ve Excel işleme görevlerinizi kolaylaştırabilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

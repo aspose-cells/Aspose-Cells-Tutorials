@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menghentikan atau Membatalkan Perhitungan Rumus Buku Kerja
 
 ## Bevezetés
@@ -89,12 +83,3 @@ Sama sekali tidak! Aspose.Cells menyediakan dokumentasi dan contoh yang sangat b
 Ya! Anda dapat menerapkan berbagai logika dan kalkulasi berdasarkan kebutuhan aplikasi Anda, termasuk kondisi untuk menghentikan kalkulasi seperti yang ditunjukkan dalam tutorial ini.
 ### Hol találok támogatást az Aspose.Cells-hez?
 Anda bisa mendapatkan dukungan melalui forum Aspose [itt](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

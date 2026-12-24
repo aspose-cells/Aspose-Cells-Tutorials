@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中設定資料透視表的格式選項
 
 ## 介紹
@@ -112,11 +106,3 @@ workbook.Save(dataDir + "output.xls");
 Aspose.Cells 是一個付費庫，但可以免費試用。
 ### 在哪裡可以找到更多 Aspose.Cells 文件？
 查看 [Aspose.Cells 文檔](https://reference.aspose.com/cells/net/) 以獲得深入的指南和範例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

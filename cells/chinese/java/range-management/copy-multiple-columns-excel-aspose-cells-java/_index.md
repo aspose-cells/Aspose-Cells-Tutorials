@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells Java 复制 Excel 工作表中的多个列
 ## 介绍
 使用 Aspose.Cells for Java 高效地重新排列 Excel 中的数据。本指南全面介绍如何自动复制工作表中的多列，从而节省时间并减少错误。
@@ -126,11 +119,3 @@ workbook.save(outDir + "CMultipleColumns_out.xlsx");
 - [免费试用版下载](https://releases.aspose.com/cells/java/)
 - [临时执照申请](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

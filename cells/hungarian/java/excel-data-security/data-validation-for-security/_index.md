@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adatellenőrzés a biztonság érdekében
-
 
 ## Bevezetés
 
@@ -154,11 +147,3 @@ Igen, létrehozhatsz egyéni adatérvényesítési szabályokat az Aspose.Cells 
 ### Milyen fejlett adatérvényesítési technikák léteznek?
 
 A fejlett technikák közé tartozik a legördülő listák kaszkádolása és a képletek használata az érvényesítéshez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

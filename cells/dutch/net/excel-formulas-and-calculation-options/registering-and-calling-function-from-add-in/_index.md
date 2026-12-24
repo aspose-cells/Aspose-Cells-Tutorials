@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Functie registreren en aanroepen vanuit een invoegtoepassing in Excel
 
 ## Invoering
@@ -113,11 +107,3 @@ U kunt hun bezoeken [tijdelijke licentiepagina](https://purchase.aspose.com/temp
 Ja! U kunt meerdere functies vanuit hetzelfde invoegtoepassingsbestand registreren met behulp van de `RegisterAddInFunction` methode.
 ### Waar kan ik meer documentatie over Aspose.Cells vinden?  
 U kunt hun uitgebreide documentatie op de site bekijken [hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

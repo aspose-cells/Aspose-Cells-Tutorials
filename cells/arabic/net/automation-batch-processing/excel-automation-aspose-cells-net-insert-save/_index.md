@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة إدراج وحفظ بيانات Excel باستخدام Aspose.Cells .NET: دليل خطوة بخطوة
 ## مقدمة
 قد تكون إدارة ملفات Excel يدويًا مُرهقةً وعرضةً للأخطاء. أتمت مهامًا مثل إدراج الصفوف أو تحديث البيانات باستخدام Aspose.Cells لـ .NET، وهي مكتبة فعّالة تُبسّط هذه العمليات. سيساعدك هذا الدليل على أتمتة معالجة المصنفات من خلال فتح الملفات، وإدراج الصفوف، وحفظ التغييرات بكفاءة.
@@ -131,11 +124,3 @@ string outputFilePath = outputDir + "/output.out.xls";
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [انضم إلى منتدى Aspose](https://forum.aspose.com/c/cells/9)
 هل أنت مستعد للتحكم في أتمتة برنامج Excel الخاص بك؟ ابدأ بتطبيق هذه التقنيات اليوم وحسّن عمليات إدارة بياناتك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

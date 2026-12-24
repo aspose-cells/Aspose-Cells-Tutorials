@@ -69,10 +69,6 @@ title: Aspose.Cells işaretçileriyle Java’da Excel çalışma kitabı nasıl 
 url: /tr/java/templates-reporting/how-to-create-excel-workbook-java-with-aspose-cells-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells işaretçileriyle Excel çalışma kitabı Java oluşturma
 
 Eğer **Excel workbook Java** oluşturacak ve bir JSON dizisini tek bir hücreye yazacak kod ihtiyacınız varsa, bu öğretici size tam olarak nasıl yapılacağını gösterir. Aspose.Cells akıllı işaretçilerini kullanarak bir bütün diziye tek bir değer gibi davranabilir, manuel döngüler ve hücre‑hücre yazmalardan kaçınabilirsiniz.
@@ -234,8 +230,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells Java Kullanarak Excel'i HTML'ye Oluşturma ve Dışa Aktarma | Çalışma Kitabı İşlemleri Rehberi](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Aspose.Cells for Java ile Excel Çalışma Kitabını Görüntü Olarak Dışa Aktarma: Adım Adım Kılavuz](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Aspose.Cells for Java Kullanarak Excel Çalışma Kitabını SVG Olarak Oluşturma ve Kaydetme](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

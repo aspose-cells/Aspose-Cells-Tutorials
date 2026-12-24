@@ -32,10 +32,6 @@ title: Crea una tabella Excel dinamica – Guida allo Smart Marker
 url: /it/net/smart-markers-dynamic-data/create-dynamic-excel-table-smart-marker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea una Tabella Excel Dinamica – Guida ai Marker Intelligenti
 
 Hai mai avuto bisogno di **create dynamic excel table** che si espanda automaticamente per ogni record nel tuo set di dati? Non sei il solo. Che tu stia costruendo un cruscotto di vendite mensile o un pacchetto di fatture per cliente, la capacità di **populate excel from json** senza scrivere loop interminabili può farti risparmiare ore.
@@ -226,8 +222,3 @@ Prossimi passi? Prova ad aggiungere grafici che fanno riferimento alle tabelle d
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Create Dynamic Line Charts in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
 - [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

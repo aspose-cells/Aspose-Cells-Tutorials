@@ -52,10 +52,6 @@ title: 如何在 Excel 中使用 C# 强制公式计算并使用 lambda
 url: /zh/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中强制 Excel 公式计算并使用 Lambda
 
 如果您需要在 C# 中 **强制 Excel 工作簿的公式计算**，本指南提供了完整、可运行的解决方案。教程结束时，您还将了解如何 **生成溢出范围 Excel**、**在 Excel 中使用 lambda**，以及使用 Aspose.Cells 库在 **C# 中使用动态数组函数**。
@@ -207,7 +203,6 @@ sheet.Cells["C1"].Formula = "FILTER(A1:A5, A1:A5>3)";
 
 祝编码愉快！
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索在项目中的替代实现方式。每个资源都提供完整的可运行代码示例和逐步解释。
@@ -215,8 +210,3 @@ sheet.Cells["C1"].Formula = "FILTER(A1:A5, A1:A5>3)";
 - [在 C# 中强制公式计算 – Excel 自动化完整指南](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
 - [使用 Aspose.Cells for .NET 实现自定义计算引擎 | Excel 公式增强](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
 - [通过在 Aspose.Cells for .NET 中设置手动公式计算来优化 Excel 工作簿](/cells/english/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

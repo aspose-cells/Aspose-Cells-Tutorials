@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε και να αποκτήσετε πρόσβαση σε πλαίσια κειμένου στο Excel χρησιμοποιώντας το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -193,11 +186,3 @@ public static void AccessNamedTextBox()
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Με αυτόν τον ολοκληρωμένο οδηγό, είστε πλήρως εξοπλισμένοι για να ξεκινήσετε την προσθήκη και τη διαχείριση πλαισίων κειμένου στα βιβλία εργασίας του Excel χρησιμοποιώντας το Aspose.Cells για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

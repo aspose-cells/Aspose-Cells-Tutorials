@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aperçu avant impression du cahier d'exercices
 
 ## Introduction
@@ -149,11 +143,3 @@ Vous pouvez explorer une documentation complète sur [Documentation d'Aspose.Cel
 
 ### Que faire si je rencontre des problèmes lors de l’utilisation d’Aspose.Cells ?
 Si vous rencontrez des problèmes ou avez des questions, vous pouvez demander de l'aide via le forum Aspose : [Assistance Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

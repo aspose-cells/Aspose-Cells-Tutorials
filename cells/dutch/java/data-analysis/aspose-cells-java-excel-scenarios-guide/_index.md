@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-scenario's maken met Aspose.Cells voor Java: een uitgebreide handleiding
 
 ## Invoering
@@ -183,11 +176,3 @@ Zorg ervoor dat u het juiste werkblad wijzigt en controleer of uw code correct s
 - **Documentatie**: Ontdek gedetailleerde gidsen op [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)
 - **Download**: Download de nieuwste versie van [Aspose-downloads](https://releases.aspose.com/cells/java/)
 - **Aankoop**: Koop direct een licentie bij [Aspose Aankoop](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod Excelu do jednostránkového PDF pomocí Aspose.Cells pro .NET: Podrobný návod
 
 ## Zavedení
@@ -160,11 +153,3 @@ Dalšími kroky je prozkoumání dalších funkcí Aspose.Cells nebo jejich inte
 - **Bezplatná zkušební verze**Vyzkoušejte si funkce s bezplatnou zkušební verzí na [Soubory ke stažení Aspose](https://releases.aspose.com/cells/net/).
 - **Dočasná licence**Získejte jeden pro úplný přístup na [Dočasné licence Aspose](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Připojte se ke komunitě na [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Chiều rộng Chế độ xem Cột theo Pixel với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -85,11 +79,3 @@ Có! Aspose.Cells được thiết kế để xử lý hiệu quả các tệp E
 Chắc chắn rồi! Bạn có thể dùng thử Aspose.Cells miễn phí [đây](https://releases.aspose.com/).
 ### Tôi có thể tìm thấy sự trợ giúp hoặc hỗ trợ ở đâu?
 Để được hỗ trợ, hãy xem diễn đàn Aspose [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

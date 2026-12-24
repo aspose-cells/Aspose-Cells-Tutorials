@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az Excel üres cellaszűrésének automatizálása az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -141,11 +134,3 @@ A: Adja meg a jelszót a munkafüzet betöltésekor a következő használatáva
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje útját az Aspose.Cells for .NET segítségével, és fejlessze adatkezelési képességeit még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

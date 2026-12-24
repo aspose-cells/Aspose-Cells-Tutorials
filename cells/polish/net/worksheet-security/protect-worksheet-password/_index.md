@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zabezpiecz cały arkusz hasłem za pomocą Aspose.Cells
 
 ## Wstęp
@@ -112,11 +106,3 @@ Można ograniczyć takie czynności, jak modyfikowanie struktury, formatowanie k
 Oczywiście! Możesz łatwo zadzwonić `Unprotect` metodę na arkuszu kalkulacyjnym, gdy chcesz zdjąć ochronę.
 ### Czy mogę przetestować Aspose.Cells przed zakupem?
 Tak! Aspose.Cells oferuje [bezpłatny okres próbny](https://releases.aspose.com/) abyś mógł odkryć jego możliwości.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

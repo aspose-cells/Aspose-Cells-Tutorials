@@ -33,10 +33,6 @@ title: gridjs учебник для начинающих – Создание и
 url: /ru/python/integration-and-interoperability/gridjs-tutorial-for-beginners-build-interactive-worksheets-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # gridjs tutorial for beginners – Создание интерактивных листов в Python
 
 Задумывались ли вы когда‑нибудь, как превратить обычный лист в стиле Excel в стильную, готовую к использованию в веб‑сети таблицу без написания единой строки JavaScript? **gridjs tutorial for beginners** поможет вам. В этом руководстве мы создадим экземпляр `GridJs`, подключим лист, включим удобную функцию объяснения формул, точно настроим задержку всплывающих подсказок и, наконец, получим JSON конфигурации на клиенте для отладки или встраивания.
@@ -246,8 +242,3 @@ if __name__ == "__main__":
 - [Отображение формул Aspose Cells Java Tutorial](/cells/hindi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/)
 - [Как удалить строки в Excel с помощью Aspose.Cells для Java | Руководство и учебник](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Как создать флажки в Excel с помощью Aspose.Cells для .NET | Руководство по проверке данных](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

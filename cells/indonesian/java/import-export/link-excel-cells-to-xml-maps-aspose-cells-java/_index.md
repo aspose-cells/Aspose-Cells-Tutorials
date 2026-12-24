@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menghubungkan Sel Excel ke Peta XML Menggunakan Aspose.Cells Java
 
 ## Bevezetés
@@ -156,11 +149,3 @@ A5: Ya, setelah membeli lisensi. Uji coba gratis memungkinkan evaluasi dengan ba
 - **Ingyenes próbaverzió:** [Unduh Versi Gratis](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély:** [Dapatkan Lisensi Sementara Anda](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

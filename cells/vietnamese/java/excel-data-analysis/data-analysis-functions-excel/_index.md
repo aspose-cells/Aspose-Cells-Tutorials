@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chức năng phân tích dữ liệu Excel
-
 
 ## Giới thiệu về các hàm phân tích dữ liệu trong Excel sử dụng Aspose.Cells cho Java
 
@@ -115,11 +108,3 @@ Bạn có thể tùy chỉnh giao diện của bảng trục bằng cách sửa 
 ### Tôi có thể tìm thêm ví dụ và tài nguyên nâng cao ở đâu?
 
 Để biết thêm các ví dụ, hướng dẫn và tài nguyên nâng cao về Aspose.Cells cho Java, vui lòng truy cập [Tài liệu Aspose.Cells cho Java](https://reference.aspose.com/cells/java/). Bạn sẽ tìm thấy rất nhiều thông tin giúp bạn thành thạo việc phân tích dữ liệu Excel với Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

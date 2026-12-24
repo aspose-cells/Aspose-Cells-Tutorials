@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange kompatibilitet för Excel-filer programmatiskt i .NET
 
 ## Introduktion
@@ -248,11 +242,3 @@ Du kan använda `StringValue` egendom tillhörande en `Cell` objekt för att hä
 
 ### Kan jag anpassa cellformatering utöver radhöjd och bredd?  
 Absolut! Aspose.Cells tillåter omfattande cellformatering. Du kan ändra teckensnitt, färger, ramar, talformat och mycket mer genom `Style` klass.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

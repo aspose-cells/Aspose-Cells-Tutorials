@@ -61,12 +61,6 @@ url: /nl/java/basic-excel-functions/excel-vlookup-tutorial/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe vlookup uit te voeren met Aspose.Cells voor Java
 
 ## Introductie
@@ -191,17 +185,8 @@ Voor uitgebreide documentatie over Aspose.Cells voor Java, bezoek hun documentat
 **Getest met:** Aspose.Cells for Java 23.12  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe gegevens uit Excel‑cellen ophalen met Aspose.Cells Java: Een uitgebreide gids](/cells/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
 - [Excel‑gegevens sorteren automatiseren in Java met Aspose.Cells: Een uitgebreide gids](/cells/java/data-analysis/excel-data-sorting-aspose-cells-java/)
 - [URL uit Excel extraheren met Aspose.Cells voor Java – Data‑verbindingen laden](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

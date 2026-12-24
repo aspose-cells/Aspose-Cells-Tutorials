@@ -37,10 +37,6 @@ title: Cách lưu workbook dưới dạng CSV với định dạng số chính x
 url: /vi/java/excel-import-export/how-to-save-workbook-as-csv-with-precise-numeric-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu workbook dưới dạng CSV với định dạng số chính xác trong Java
 
 Nếu bạn cần **save workbook as CSV** và giữ các giá trị số dưới kiểm soát, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác. Dù bạn đang **export excel to CSV** cho các pipeline dữ liệu downstream hay chuyển đổi một workbook sang CSV cho báo cáo, các bước dưới đây sẽ cung cấp cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy.
@@ -216,8 +212,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Lưu Workbook dưới dạng CSV – Hướng dẫn Java đầy đủ để Export Excel sang CSV](/cells/english/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
 - [Lưu workbook dưới dạng CSV bằng Aspose.Cells cho Java – hướng dẫn từng bước](/cells/english/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
 - [Cách tải và lưu Excel dưới dạng CSV bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

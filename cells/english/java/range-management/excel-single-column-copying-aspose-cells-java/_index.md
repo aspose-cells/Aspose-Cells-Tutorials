@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficiently Copy a Single Column in Excel Using Aspose.Cells Java
 
 ## Introduction
@@ -149,12 +142,3 @@ Next steps could include exploring more advanced features of Aspose.Cells or int
 - Temporary License: [Request Here](https://purchase.aspose.com/temporary-license/)
 
 Dive into the world of programmatic Excel automation with Aspose.Cells Java and streamline your data handling tasks like never before!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

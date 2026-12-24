@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός αρχείων Excel
 
 ## Εισαγωγή
@@ -40,11 +34,3 @@
 Μάθετε πώς να φορτώνετε μόνο ορατά φύλλα από αρχεία Excel χρησιμοποιώντας το Aspose.Cells για .NET σε αυτόν τον οδηγό βήμα προς βήμα.
 ### [Δημιουργία αρχείου Excel προγραμματιστικά σε C# – σεμινάριο](./create-excel-file-programmatically-in-c-tutorial/)
 Μάθετε πώς να δημιουργήσετε ένα αρχείο Excel από το μηδέν χρησιμοποιώντας C# και Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

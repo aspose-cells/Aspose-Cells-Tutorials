@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hozzászólások olvasása Excelben az Aspose.Cells .NET segítségével
 
 ## Bevezetés
@@ -141,12 +134,3 @@ Mostanra már tisztában kell lenned azzal, hogyan kell hozzászólásláncokhoz
 - **Támogatás:** Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/cells/9) közösségi támogatásért.
 
 Ezzel az átfogó útmutatóval most már felkészülhetsz arra, hogy az Aspose.Cells for .NET segítségével fejleszd Excel-kezelési képességeidet. Jó programozást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

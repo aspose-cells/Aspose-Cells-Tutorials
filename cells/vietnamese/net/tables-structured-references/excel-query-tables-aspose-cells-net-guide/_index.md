@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ bảng truy vấn Excel với Aspose.Cells .NET
 
 ## Giới thiệu
@@ -163,11 +156,3 @@ A5: Có, hãy cân nhắc quản lý bộ nhớ và xử lý hàng loạt cho c�
 - **Dùng thử miễn phí:** [Nhận bản dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời:** [Nộp đơn xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

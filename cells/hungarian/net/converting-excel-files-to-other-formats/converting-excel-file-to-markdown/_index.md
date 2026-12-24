@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel fájlok programozott konvertálása Markdown formátumba .NET-ben
 
 ## Bevezetés
@@ -96,11 +90,3 @@ Az Aspose.Cells ingyenes próbaverziót kínál, de a teljes funkciók használa
 Abszolút. Több Excel-fájlt is végignézhetsz egy könyvtárban, és konvertálhatod őket Markdown vagy bármilyen más formátumba.
 ### A könyvtár támogatja a régebbi Excel formátumokat?  
 Igen, támogatja a régebbi formátumokat, mint például `.xls` valamint az újabbak, mint például `.xlsx`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

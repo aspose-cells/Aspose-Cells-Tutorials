@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ thao tác tệp Excel với Aspose.Cells .NET: Nhóm hàng và cột
 
 ## Giới thiệu
@@ -194,11 +187,3 @@ Bằng cách thành thạo nhóm hàng và cột trong Aspose.Cells, bạn có t
 - **Ủng hộ**: Tham gia diễn đàn cộng đồng Aspose để được trợ giúp.
 
 Bạn đã sẵn sàng nâng cao kỹ năng quản lý tệp Excel của mình chưa? Hãy bắt đầu triển khai các tính năng mạnh mẽ này với Aspose.Cells ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

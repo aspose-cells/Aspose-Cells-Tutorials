@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u de richting van een grafieklabel in Aspose.Cells voor .NET kunt wijzigen
 
 ## Invoering
@@ -181,11 +174,3 @@ Voor verdere verkenning kunt u dieper ingaan op de andere grafiekaanpassingsfunc
 - **Ondersteuningsforum:** [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9)
 
 Na het volgen van deze tutorial bent u nu in staat om uw grafieken te verbeteren met Aspose.Cells voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

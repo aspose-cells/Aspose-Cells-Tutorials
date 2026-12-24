@@ -35,10 +35,6 @@ title: Aspose.Cells를 사용하여 C#에서 피벗 테이블 복사하는 방�
 url: /ko/net/pivot-tables/how-to-copy-a-pivot-table-in-c-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 Aspose.Cells를 사용하여 피벗 테이블 복사하는 방법
 
 한 워크시트에서 다른 워크시트로 **피벗 테이블을 복사**해야 할 경우, C#와 Aspose.Cells를 사용한 **피벗 테이블 복사 방법**을 배우면 수작업 시간을 크게 절약할 수 있습니다. 이 방법을 사용하면 **서식이 포함된 행 복사**, 피벗 캐시 보존, 그리고 필요할 때 **피벗 테이블을 새 워크북으로 내보내기**도 할 수 있습니다.
@@ -251,8 +247,3 @@ namespace PivotTableCopyDemo
 - [새 워크북 만들기 – 피벗 테이블이 있는 워크시트 복사 방법](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [C#에서 피벗 테이블 복사 – 완전 단계별 가이드](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
 - [C#에서 피벗 테이블이 포함된 범위 복사 방법 – 완전 가이드](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

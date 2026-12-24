@@ -7,12 +7,6 @@ weight: 17
 url: /net/working-with-fonts-in-excel/customizing-super-script-effect/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Customizing Super Script Effect on Text in Excel
 
 ## Introduction
@@ -112,12 +106,3 @@ Yes! Aspose.Cells is compatible with both .NET Framework and .NET Core.
 You can participate in the community forum for assistance [here](https://forum.aspose.com/c/cells/9).
 ### Where can I download Aspose.Cells?
 You can easily download it from the website [here](https://releases.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

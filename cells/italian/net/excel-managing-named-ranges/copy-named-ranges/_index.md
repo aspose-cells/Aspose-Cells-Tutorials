@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copia intervalli denominati in Excel
 
 ## Introduzione
@@ -121,11 +115,3 @@ Aspose.Cells è disponibile in diverse versioni per vari linguaggi, tra cui Java
 Puoi visitare il [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) per ricevere assistenza o porre domande.
 ### Dove posso trovare la documentazione?
 IL [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/) fornisce informazioni complete su tutte le classi e i metodi disponibili.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

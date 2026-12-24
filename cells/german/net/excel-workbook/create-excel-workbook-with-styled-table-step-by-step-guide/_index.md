@@ -25,10 +25,6 @@ title: Excel‑Arbeitsmappe mit formatierter Tabelle erstellen – Schritt‑fü
 url: /de/net/excel-workbook/create-excel-workbook-with-styled-table-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe erstellen – Vollständiges Programmier‑Tutorial
 
 Haben Sie schon einmal **excel workbook erstellen** müssen, das direkt aus dem Code heraus professionell aussieht? Vielleicht holen Sie Daten aus einer Datenbank und möchten, dass die Datumsangaben im richtigen Format angezeigt werden, ohne später in Excel nachzuarbeiten. Das ist ein häufiges Problem – besonders wenn die Ausgabe im Posteingang eines Kunden landet und dieser erwartet, dass alles sofort einsatzbereit ist.
@@ -263,8 +259,3 @@ workbook.CalculateFormula();
 Sie haben nun ein komplettes, durchgängiges Rezept, um **create excel workbook**, **import datatable to excel**, **set column style**, **export data to excel** und **format excel cells date** zu realisieren – alles in weniger als einem Dutzend Zeilen C#‑Code. Der Ansatz ist schnell, zuverlässig und hält Formatierungsaspekte im Code, sodass die fertige Tabelle sofort für Business‑User bereitsteht, sobald sie geöffnet wird.
 
 Bereit für die nächste Herausforderung? Versuchen Sie, bedingte Formatierung hinzuzufügen, Diagramme einzufügen oder die
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργία & Προσδιορισμός Στυλ Ονομασμένων Εύρων στο Excel Χρησιμοποιώντας το Aspose.Cells για Java: Ένας Πλήρης Οδηγός
 
 ## Εισαγωγή
@@ -192,11 +185,3 @@ A5: Χρησιμοποιήστε αποτελεσματικές πρακτικέ
 - **Φόρουμ Υποστήριξης και Κοινότητας:** [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Αξιοποιώντας το Aspose.Cells για Java, μπορείτε να αναβαθμίσετε τις εργασίες αυτοματοποίησης του Excel σε ένα νέο επίπεδο αποτελεσματικότητας και σαφήνειας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

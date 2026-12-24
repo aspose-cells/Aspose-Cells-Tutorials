@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Megjelenítési formátumok testreszabása felhasználó által definiált számokkal
 
 ## Bevezetés
@@ -126,12 +120,3 @@ Az Aspose.Cells számos formátumot támogat, beleértve az XLSX, CSV és PDF f�
 Természetesen! Egyéni számformátumokat használhat a negatív számok különböző színekkel vagy szimbólumokkal történő megjelenítéséhez.
 ### Ingyenes az Aspose.Cells .NET-hez?
 Az Aspose.Cells ingyenes próbaverziót kínál, de a teljes funkcionalitás eléréséhez érvényes licencre van szükség. Szerezhet egy [ideiglenes jogosítvány itt](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

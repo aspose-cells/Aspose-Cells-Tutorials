@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Cells Java: Απόκρυψη και αποθήκευση καρτελών Excel χωρίς κόπο
 
 ## Εισαγωγή
@@ -165,12 +158,3 @@ workbook.save(outDir + "HideTabs_out.xls");
 - [Υποστήριξη](https://forum.aspose.com/c/cells/9)
 
 Ακολουθώντας αυτόν τον οδηγό, μπορείτε να διαχειριστείτε και να προσαρμόσετε αποτελεσματικά τα αρχεία Excel σας χρησιμοποιώντας το Aspose.Cells για Java. Δοκιμάστε να εφαρμόσετε αυτές τις λύσεις στα έργα σας σήμερα!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

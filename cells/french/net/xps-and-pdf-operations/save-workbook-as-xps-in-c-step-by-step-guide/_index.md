@@ -47,10 +47,6 @@ title: Enregistrer le classeur au format XPS en C# – Guide étape par étape
 url: /fr/net/xps-and-pdf-operations/save-workbook-as-xps-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer un classeur au format XPS en C# – Guide complet de programmation
 
 Vous avez déjà essayé d'**enregistrer un classeur au format XPS** et vous êtes heurté à un mur parce que la documentation était vague ? Vous n'êtes pas seul. Que vous ayez besoin d'une version XPS imprimable d'un rapport financier ou que vous expérimentiez simplement avec des formats vectoriels, transformer un classeur Excel en document XPS est étonnamment simple—une fois que vous connaissez les bons appels d'API.
@@ -251,17 +247,10 @@ Nous avons couvert tout ce dont vous avez besoin pour **enregistrer un classeur 
 
 N’hésitez pas à expérimenter, à casser des choses, et à poser des questions dans les commentaires. Bon codage, et profitez de la sortie nette et imprimable que le XPS vous offre !
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Export Excel to XPS with Aspose.Cells for Java&#58; A Step‑By‑Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-xps/)
 - [Export Excel Xps Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [Export Excel Xps Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-xps-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

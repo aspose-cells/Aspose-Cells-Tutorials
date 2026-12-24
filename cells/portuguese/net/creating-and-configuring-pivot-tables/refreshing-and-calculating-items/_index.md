@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atualizar e calcular itens na tabela dinâmica no .NET
 
 ## Introdução
@@ -86,11 +80,3 @@ Você pode encontrar documentação completa sobre o [Site de referência Aspose
 O Aspose.Cells suporta vários formatos, incluindo XLSX, XLS, CSV, PDF e muito mais.
 ### Como obtenho suporte para o Aspose.Cells?
 Você pode buscar ajuda nos fóruns da comunidade disponíveis para Aspose.Cells [aqui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создавать и оформлять рабочие книги Excel с помощью Aspose.Cells для .NET (руководство 2023 г.)
 
 ## Введение
@@ -215,11 +208,3 @@ A4: Да, используйте методы оптимизации памят�
 - **Скачать**: Получите последнюю версию с сайта [Релизы Aspose](https://releases.aspose.com/cells/net/)
 - **Покупка**Купите лицензию или получите пробную версию на [Покупка Aspose](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии [Загрузки Aspose](https://downloads.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

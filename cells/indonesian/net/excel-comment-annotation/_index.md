@@ -7,10 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Komentar dan Anotasi Excel
 
 ## Bevezetés
@@ -43,16 +39,10 @@ Pelajari cara menambahkan komentar ke sel Excel menggunakan Aspose.Cells dengan 
 ### [Menambahkan Komentar ke Excel dengan C# – Panduan Lengkap Langkah demi Langkah](./add-comment-to-excel-with-c-complete-step-by-step-guide/)
 Pelajari cara menambahkan komentar ke file Excel menggunakan C# dengan Aspose.Cells for .NET dalam panduan langkah demi langkah yang lengkap.
 
-
-
-
 ### [Masukkan komentar ke Excel dengan C# – panduan langkah demi langkah](./insert-comment-into-excel-with-c-step-by-step-guide/)
 Pelajari cara menambahkan komentar ke file Excel menggunakan C# dengan panduan langkah demi langkah menggunakan Aspose.Cells.
 ### [Cara menambahkan komentar ke Excel menggunakan Smart Markers Aspose.Cells](./how-to-add-comment-to-excel-using-aspose-cells-smart-markers/)
 Pelajari cara menambahkan komentar ke file Excel secara otomatis dengan Smart Markers menggunakan Aspose.Cells untuk .NET.
-
-
-
 
 ### [Buat Workbook Excel C# – Tambahkan Komentar & Simpan sebagai XLSX](./create-excel-workbook-c-add-comment-save-as-xlsx/)
 Pelajari cara membuat workbook Excel dengan C#, menambahkan komentar, dan menyimpannya sebagai file XLSX menggunakan Aspose.Cells untuk .NET.
@@ -71,10 +61,3 @@ Pelajari cara menambahkan komentar ke Excel menggunakan C# dengan panduan lengka
 Pelajari cara menyisipkan komentar di Excel menggunakan Aspose.Cells untuk .NET. Ikuti panduan langkah demi langkah untuk meningkatkan spreadsheet Anda.
 ### [Cara menyisipkan komentar Excel menggunakan Aspose.Cells smart markers](./how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
 Pelajari cara menyisipkan komentar ke file Excel menggunakan smart markers Aspose.Cells dengan C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

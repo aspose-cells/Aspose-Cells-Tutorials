@@ -45,10 +45,6 @@ title: Hoe de locale instellen in een Java-werkmap met Aspose.Cells
 url: /nl/java/workbook-operations/how-to-set-locale-in-a-java-workbook-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe locale instellen in een Java-werkmap met Aspose.Cells
 
 Locale instellen in een Java-werkmap is een veelvoorkomende vereiste wanneer je je spreadsheet moet aanpassen aan verschillende regio's. In deze gids leer je hoe je de locale instelt, de werkmaptaal wijzigt en de kalender op Japans zet met behulp van de Aspose.Cells API.
@@ -246,8 +242,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Aspose Cells datumformaat: hoe aangepaste datumopmaak instellen in Java](/cells/english/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/)
 - [Hoe taal instellen in Excel‑bestanden met Aspose.Cells .NET voor meertalige ondersteuning](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [Hoe celnummeropmaak instellen en Japanse datums converteren in C# met Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

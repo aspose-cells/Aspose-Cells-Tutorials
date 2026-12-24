@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisera Excel-rapporter med hjälp av smarta markörer och Aspose.Cells för .NET
 
 ## Introduktion
@@ -199,11 +192,3 @@ Du har bemästrat användningen av smarta markörer med en anpassad datakälla m
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här guiden är du nu rustad att utnyttja Aspose.Cells fulla potential för .NET i dina projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

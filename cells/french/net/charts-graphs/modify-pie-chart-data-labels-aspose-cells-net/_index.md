@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment modifier les étiquettes de données d'un graphique à secteurs avec Aspose.Cells .NET : guide complet
 
 ## Introduction
@@ -159,11 +152,3 @@ A5 : Boucle à travers chaque `NSeries` dans votre graphique et appliquez des �
 - **Essai gratuit :** [Obtenez un essai gratuit](https://releases.aspose.com/cells/net/)
 - **Licence temporaire :** [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** Pour toute question, visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

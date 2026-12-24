@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αυτοματοποιήστε τα σχόλια του Excel χρησιμοποιώντας το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -194,11 +187,3 @@ workbook.save(outDir + "/STheCofTOrListObject_out.xlsx", SaveFormat.XLSX);
 - **Υποστήριξη**: [Φόρουμ Aspose για Βοήθεια](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε το ταξίδι σας για την εξοικείωση με το Aspose.Cells για Java σήμερα και βελτιστοποιήστε τις ροές εργασίας σας στο Excel με ευκολία!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

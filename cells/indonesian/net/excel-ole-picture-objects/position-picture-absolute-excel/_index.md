@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Posisi Gambar (Absolut) di Excel
 
 ## Bevezetés
@@ -95,11 +89,3 @@ Aspose.Cells adalah produk komersial, tetapi Anda dapat memulai dengan uji coba 
 Anda dapat mengajukan permohonan lisensi sementara melalui [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) disediakan oleh Aspose.
 ### Hol találok további példákat és dokumentációt?
 A [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) berisi sumber daya yang luas, termasuk contoh kode dan fitur yang lebih terperinci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

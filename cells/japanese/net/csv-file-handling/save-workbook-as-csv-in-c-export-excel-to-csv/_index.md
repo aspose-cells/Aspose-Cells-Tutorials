@@ -22,10 +22,6 @@ title: C#でブックをCSVとして保存 – ExcelをCSVにエクスポート
 url: /ja/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でブックを CSV として保存 – Excel を CSV にエクスポート
 
 **ブックを CSV として保存**したいけど、数値の桁数を整える方法が分からない…ということはありませんか？同じ悩みを抱える方は多いです。データパイプラインのシナリオでは、**Excel を CSV にエクスポート**しつつ、特定の有効数字を保持したいことがよくありますが、Aspose.Cells ライブラリを使えばそれは簡単です。
@@ -247,8 +243,3 @@ C# で **ブックを CSV として保存** するための、実務レベルの
 - 必要に応じて CSV を再びブックに読み込むために、Aspose.Cells の `CsvLoadOptions` を調査する。
 
 精度を調整したり、カスタムヘッダーを追加したり、エクスポーターにフックを組み込んだりして、自由にカスタマイズしてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

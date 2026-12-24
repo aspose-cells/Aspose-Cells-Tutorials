@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握 Excel 工作簿自訂屬性管理
 
 ## 介紹
@@ -174,11 +167,3 @@ A5：Aspose.Cells 無縫支援傳統（.xls）和現代（.xlsx）Excel 格式�
 - **免費試用**：透過以下方式免費試用 Aspose.Cells [此連結](https://releases。aspose.com/cells/net/).
 - **臨時執照**：取得臨時許可證以獲得完全存取權限 [Aspose 的臨時許可證頁面](https://purchase。aspose.com/temporary-license/).
 - **支援**：加入社群並尋求協助 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

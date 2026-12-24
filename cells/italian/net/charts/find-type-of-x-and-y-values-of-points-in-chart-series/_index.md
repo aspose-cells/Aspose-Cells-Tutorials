@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trova il tipo di valori X e Y nei punti del grafico utilizzando Aspose.Cells  
 
 In questo tutorial imparerai come determinare i tipi di valori X e Y per i punti di un grafico in un file Excel utilizzando Aspose.Cells per .NET. Questo è utile quando si analizzano dinamicamente i dati di un grafico all'interno di un'applicazione .NET. Inizieremo caricando un file Excel contenente un grafico, accedendo al foglio di lavoro e al grafico, calcolando i dati del grafico ed estraendo i tipi di valore da un punto dati specifico. Infine, stamperemo questi valori sulla console per la verifica.  
@@ -19,11 +13,6 @@ Aspose.Cells per .NET semplifica l'utilizzo dei grafici Excel a livello di progr
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/find-type-of-x-and-y-values-of-points-in-chart-series" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione  
 
 Per utilizzare Aspose.Cells per .NET nel tuo progetto, segui questi passaggi:  
@@ -58,11 +47,3 @@ Per una prova gratuita, visita [Prova gratuita di Aspose](https://releases.aspos
 Per acquistare una licenza, vai a [Pagina di acquisto Aspose](https://purchase.aspose.com/buy).  
 Per la documentazione completa, visitare [Documentazione di Aspose.Cells per .NET](https://docs.aspose.com/cells/net/).  
 Per esplorare il riferimento API completo, consulta [Riferimento API Aspose.Cells per .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

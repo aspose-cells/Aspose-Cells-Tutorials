@@ -35,10 +35,6 @@ title: Vytvořte stylovaný Excel sešit v Javě – kompletní průvodce
 url: /cs/java/formatting/create-styled-excel-workbook-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření stylovaného Excel sešitu v Javě – Kompletní průvodce
 
 Už jste někdy potřebovali **create styled excel workbook** z Javy, ale cítili jste se zahlceni podrobnostmi formátování? Nejste v tom sami. Ať už načítáte data z databáze nebo exportujete zprávu, získat správný vzhled — symboly měn, masky dat, tučné záhlaví — může připadat jako úkol.  
@@ -255,8 +251,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: krok za krokem](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Jak vytvořit excel sešit s Aspose.Cells pro Java – přidání tvaru popisku](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
 - [Vytvoření Excel sešitu s tlačítkem pomocí Aspose.Cells pro Java: komplexní průvodce](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

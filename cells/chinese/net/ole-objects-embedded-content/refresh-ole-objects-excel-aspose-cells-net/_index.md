@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 刷新 Excel 中的 OLE 对象
 
 ## 介绍
@@ -168,11 +161,3 @@ wb.Save(outputDir + "RefreshOLEObjects_out.xlsx", SaveFormat.Xlsx);
 - **支持**： [Aspose 社区论坛](https://forum.aspose.com/c/cells/9)
 
 遵循本指南，您将能够高效地管理和刷新 Excel 工作簿中的 OLE 对象。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

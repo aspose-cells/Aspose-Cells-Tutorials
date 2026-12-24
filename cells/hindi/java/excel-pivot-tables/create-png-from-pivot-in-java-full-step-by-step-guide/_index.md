@@ -45,10 +45,6 @@ title: जावा में पिवट से PNG बनाएं – पू
 url: /hi/java/excel-pivot-tables/create-png-from-pivot-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में पिवट से PNG बनाएं – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है कि **create PNG from pivot** को बिना Excel मैन्युअली खोले कैसे बनाएं? शायद आपको रिपोर्ट में एक पिवट चार्ट एम्बेड करना है, या आप एक डैशबोर्ड बना रहे हैं जो .xlsx फ़ाइल से लाइव डेटा खींचता है। अच्छी खबर यह है कि आपको COM ऑब्जेक्ट्स या स्क्रीन‑स्क्रैपिंग से जूझना नहीं पड़ेगा—Java इसे साफ़-सुथरे ढंग से कर सकता है।
@@ -212,8 +208,3 @@ Aspose आपको आउटपुट इमेज पर सूक्ष्म
 - [Aspose.Cells for Java का उपयोग करके Excel वर्कबुक को इमेज के रूप में निर्यात: चरण‑दर‑चरण गाइड](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [जावा में Aspose.Cells के साथ पिवट टेबल ग्लोबलाइज़ेशन और PDF निर्यात को कस्टमाइज़ करें](/cells/english/java/data-analysis/customize-pivot-table-globalization-pdf-export-java/)
 - [.NET के लिए Aspose.Cells के साथ Excel पिवट टेबल संगतता कैसे प्रबंधित करें | डेटा विश्लेषण गाइड](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man konverterar Excel-filer till HTML med Aspose.Cells för .NET: Dölja överlagrat innehåll
 
 I dagens datadrivna värld är det viktigt att konvertera komplexa Excel-filer till webbvänliga format som HTML. Den här handledningen fokuserar på att använda Aspose.Cells för .NET för att läsa in en Excel-fil och spara den som HTML samtidigt som du hanterar överlagrat innehåll genom att dölja specifika element. Du lär dig hur du konfigurerar... `HtmlSaveOptions` för att uppnå denna funktionalitet, se till att dina konverterade filer är både visuellt tilltalande och funktionella.
@@ -140,11 +133,3 @@ A: Följ instruktionerna som medföljde ditt köp för att konfigurera och till�
 - **Gratis provperiod:** [Aspose Cells Gratis provperiod](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens:** [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tìm kiếm và thay thế hiệu quả trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -193,12 +186,3 @@ A5: Tận dụng khả năng của Aspose.Cells để tạo, thao tác và lưu 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và tận dụng tối đa Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

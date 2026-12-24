@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Celformules aanpassen met Aspose.Cells .NET
 In de huidige datagedreven wereld is het aanpassen en lokaliseren van spreadsheetformules cruciaal voor bedrijven die in verschillende regio's actief zijn. Deze tutorial laat zien hoe je Aspose.Cells .NET kunt gebruiken om de globalisatie-instellingen van celformules aan te passen, een krachtige functie voor ontwikkelaars die werken aan meertalige applicaties.
 
@@ -149,11 +142,3 @@ A5: Raadpleeg de officiële documentatie en communityforums voor aanvullende inz
 - **Ondersteuningsforum:** [Aspose Community Support](https://forum.aspose.com/c/cells/9)
 
 Je zou nu een goed begrip moeten hebben van hoe je aangepaste globalisatie-instellingen in Aspose.Cells .NET kunt implementeren en gebruiken. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

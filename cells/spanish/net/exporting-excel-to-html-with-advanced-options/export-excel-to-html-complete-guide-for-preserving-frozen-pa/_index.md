@@ -72,10 +72,6 @@ title: Exportar Excel a HTML – Guía completa para conservar paneles congelado
 url: /es/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-complete-guide-for-preserving-frozen-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar Excel a HTML – Guía completa para conservar paneles congelados
 
 ¿Alguna vez necesitaste **exportar Excel a HTML** pero temías que tus filas congeladas desaparecieran en el navegador? No eres el único. En muchos paneles de informes, esas filas de encabezado superiores permanecen visibles mientras haces scroll, y perder ese comportamiento hace que la UI se sienta rota. ¿La buena noticia? Con unas pocas líneas de C# puedes **convertir xlsx a HTML**, mantener esos paneles congelados y obtener un archivo limpio listo para el navegador.
@@ -321,8 +317,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Exportar Excel a HTML en .NET con Aspose.Cells: Guía paso a paso](/cells/english/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
 - [Cómo exportar Excel a HTML con líneas de cuadrícula usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Cómo exportar estilos de borde similares de Excel a HTML usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

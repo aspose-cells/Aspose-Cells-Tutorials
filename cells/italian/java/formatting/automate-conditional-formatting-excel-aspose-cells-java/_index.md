@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizza la formattazione condizionale in Excel con Aspose.Cells per Java
 
 ## Introduzione
@@ -182,11 +175,3 @@ I prossimi passi prevedono la sperimentazione di diversi tipi di condizioni e l'
 - Prova gratuita: [Prova Aspose gratuitamente](https://releases.aspose.com/cells/java/)
 - Licenza temporanea: [Acquisire una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - Supporto: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

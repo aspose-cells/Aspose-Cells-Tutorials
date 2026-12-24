@@ -45,10 +45,6 @@ title: πώς να αποθηκεύσετε PDF με επιλογείς παρα
 url: /el/net/conversion-to-pdf/how-to-save-pdf-with-font-variation-selectors-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να αποθηκεύσετε pdf με επιλογείς παραλλαγής γραμματοσειράς – πλήρης οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποθηκεύσετε pdf** διατηρώντας κάθε μικρή τυπογραφική λεπτομέρεια; Σε αυτό το tutorial θα σας καθοδηγήσουμε βήμα‑βήμα για να **αποθηκεύσετε pdf** χρησιμοποιώντας το Aspose.Words, με *επιλογείς παραλλαγής γραμματοσειράς* ενεργοποιημένους ώστε το εξαγόμενο έγγραφο σε pdf να φαίνεται pixel‑perfect.  
@@ -231,8 +227,3 @@ foreach (var file in files)
 - [Πώς να αποθηκεύσετε συγκεκριμένες σελίδες ενός αρχείου Excel ως PDF χρησιμοποιώντας το Aspose.Cells για .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Αποθήκευση βιβλίου εργασίας Excel ως PDF με προσαρμοσμένες γραμματοσειρές χρησιμοποιώντας το Aspose.Cells για .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Δημιουργία και αποθήκευση βιβλίου εργασίας Excel ως PDF σε ASP.NET χρησιμοποιώντας το Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

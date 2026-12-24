@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la gestion des fichiers Excel avec Aspose.Cells pour .NET : un guide complet
 
 Gérer efficacement les fichiers Excel est un défi courant pour les développeurs travaillant avec des applications basées sur les données. Grâce aux fonctionnalités robustes de **Aspose.Cells pour .NET**Vous pouvez créer, modifier et enregistrer des documents Excel en toute simplicité dans vos projets C#. Ce tutoriel vous guide dans l'utilisation d'Aspose.Cells pour gérer vos classeurs Excel, ajouter des parties XML personnalisées et enregistrer efficacement ces fichiers.
@@ -159,12 +152,3 @@ Vous savez maintenant comment utiliser Aspose.Cells pour .NET pour créer, modif
 - **Essai gratuit et licence temporaire**: [Essayez les fonctionnalités](https://releases.aspose.com/cells/net/)
 
 En suivant ce guide, vous serez parfaitement équipé pour gérer vos fichiers Excel en toute confiance grâce à Aspose.Cells pour .NET. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

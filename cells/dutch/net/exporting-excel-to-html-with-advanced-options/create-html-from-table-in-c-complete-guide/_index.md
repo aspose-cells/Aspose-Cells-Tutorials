@@ -48,10 +48,6 @@ title: HTML genereren vanuit een tabel in C# – Complete gids
 url: /nl/net/exporting-excel-to-html-with-advanced-options/create-html-from-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML maken van tabel in C# – Complete Gids
 
 Heb je je ooit afgevraagd hoe je **HTML van tabel**‑gegevens kunt **maken** die zich in een Excel‑werkmap bevinden? Misschien moet je een spreadsheet‑achtige tabel op een webpagina insluiten, of je wilt gewoon snel een alleen‑lezen weergave delen zonder het zware Excel‑bestand. In deze tutorial lopen we stap voor stap een praktische, end‑to‑end oplossing door die **excel table html exporteert**, **excel table html converteert**, en uiteindelijk **excel table html opslaat** als een bestand op schijf — allemaal met slechts een paar regels C#.
@@ -224,8 +220,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [How to Convert Excel Files to HTML Using Aspose.Cells for .NET: Hiding Overlaid Content](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

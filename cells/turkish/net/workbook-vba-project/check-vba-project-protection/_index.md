@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # VBA Projesinin Korunup Korunmadığını ve Görüntülemeye Karşı Kilitli Olup Olmadığını Kontrol Edin
 
 ## giriiş
@@ -72,12 +66,3 @@ Aspose.Cells, .NET framework içindeki C#, VB.NET ve diğerleri de dahil olmak �
 Aspose.Cells'i şu adresten satın alabilirsiniz: [satın alma sayfası](https://purchase.aspose.com/buy).
 ### Aspose.Cells için desteği nereden bulabilirim?
 Herhangi bir soru veya sorun için şu adresi ziyaret edin: [Aspose forumları](https://forum.aspose.com/c/cells/9) profesyonel yardım almak için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gruppera data med smarta markörer i Aspose.Cells .NET
 
 ## Introduktion
@@ -132,11 +126,3 @@ Du kan komma åt dokumentationen [här](https://reference.aspose.com/cells/net/)
 Absolut! Du kan ladda ner den kostnadsfria testversionen [här](https://releases.aspose.com/).
 ### Hur kan jag få support för Aspose.Cells?
 För eventuella frågor eller problem kan du besöka supportforumet [här](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

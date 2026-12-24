@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从工作表中删除主题评论
 
 ## 介绍
@@ -92,12 +86,3 @@ Aspose.Cells 支持 Excel 中的线程注释和常规注释。
 是的，Aspose.Cells 与所有版本的 Excel 兼容，包括 XLS 等旧格式和较新的 XLSX。
 ### 该库是否支持多线程？
 Aspose.Cells 主要设计用于单线程使用；但是，如果需要，您可以在应用程序逻辑中实现线程。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق عرض بيانات جدول المحور والترتيب في .NET
 
 ## مقدمة
@@ -107,11 +101,3 @@ Aspose.Cells هي مكتبة .NET تُمكّن المطورين من العمل 
 يمكنك الرجوع إلى الدليل الشامل [توثيق Aspose.Cells](https://reference.aspose.com/cells/net/) للحصول على إرشادات مفصلة ومراجع API.
 ### ماذا لو واجهت مشاكل؟
 إذا واجهت أي مشاكل، فلا تتردد في التواصل مع المجتمع والحصول على الدعم [منتدى Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: How to use wrapcols and embed fonts saving Excel to HTML
 url: /net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to use wrapcols and embed fonts saving Excel to HTML
 
 If you need to **how to use wrapcols** in an Aspose.Cells formula, this guide shows you the exact steps. You’ll also learn how to **embed fonts in HTML** and **save Excel as HTML** so the output looks identical across browsers.  
@@ -136,17 +132,10 @@ When `EmbedFonts` is `true`, Aspose.Cells converts each used TrueType/OpenType f
 
 > **Edge case:** If the source workbook references a font that is not installed on the server, Aspose.Cells will fall back to a default font and issue a warning. Ensure the required fonts are available
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [How to Embed Fonts in HTML – Convert Excel to HTML with C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
 - [How to Convert Excel Files to HTML Using Aspose.Cells for .NET: Hiding Overlaid Content](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

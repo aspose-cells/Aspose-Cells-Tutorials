@@ -5,13 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ रेंज प्रबंधन
 
 ## परिचय
@@ -164,11 +157,3 @@ Excel में रेंज के साथ काम करते समय, 
 - **संपादन श्रेणियाँ की अनुमति दें**: संरक्षित कार्यपत्रकों में विशिष्ट संपादन योग्य क्षेत्र परिभाषित करें
 
 इन उन्नत श्रेणी प्रबंधन तकनीकों में निपुणता प्राप्त करके, आप अधिक कुशल Excel स्वचालन समाधान बना सकते हैं जो व्यक्तिगत कक्षों के बजाय डेटा के तार्किक समूहों के साथ काम करते हैं, जिससे कोड की जटिलता कम होती है और प्रदर्शन में सुधार होता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

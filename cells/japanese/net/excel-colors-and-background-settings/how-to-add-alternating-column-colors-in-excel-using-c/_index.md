@@ -33,10 +33,6 @@ title: C# を使って Excel の列に交互に色を付ける方法
 url: /ja/net/excel-colors-and-background-settings/how-to-add-alternating-column-colors-in-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# を使用して Excel で交互に列の色を付ける方法
 
 アプリケーションから生成されるレポートで **alternating column colors excel** が必要な場合、このガイドでは完全なソリューションを示します。`DataTable` から Excel ファイルを作成し、C# スタイルでセルの背景色を設定し、各列に異なるスタイルを適用しながら **import datatable to excel** を行う方法が分かります。
@@ -251,8 +247,3 @@ class Program
 - [Set Column Background in Excel with C# – Complete Guide](/cells/english/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
 - [Add background color excel – Alternating Row Styles in C#](/cells/english/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
 - [Create Workbook C# – Import DataTable to Excel with Styles](/cells/english/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

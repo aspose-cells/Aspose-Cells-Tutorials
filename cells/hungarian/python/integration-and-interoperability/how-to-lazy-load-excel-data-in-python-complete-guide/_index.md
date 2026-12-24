@@ -52,10 +52,6 @@ title: Hogyan töltsünk be lusta módon Excel adatokat Pythonban – Teljes út
 url: /hu/python/integration-and-interoperability/how-to-lazy-load-excel-data-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk le lusta módon Excel adatokat Pythonban – Teljes útmutató
 
 A nagy Excel munkafüzetek lusta betöltése Pythonban gyakori kihívás mindazok számára, akik gigabájtoknyi sorokkal dolgoznak. Nyitott már egy táblázatot, és látta, ahogy a szkript leáll? Ebben az útmutatóban megtudja, hogyan **how to lazy load** adatokat töltsön be hatékonyan, **how to bind worksheet** objektumokat, **how to limit columns**‑t, és **how to get config**‑t a kliens‑oldali GridJs komponenshez – mindezt a egyszerű `load excel workbook python` munkafolyamat használatával.
@@ -240,8 +236,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan töltsünk be Excel fájlokat hatékonyan az Aspose.Cells segítségével .NET‑ben](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
 - [Hogyan töltsünk be Excel fájlokat diagramok nélkül az Aspose.Cells for Java‑val: Átfogó útmutató](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [Hogyan töltsünk be és módosítsunk Excel fájlokat az Aspose.Cells for .NET‑el: Átfogó útmutató](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -87,10 +87,6 @@ url: /nl/java/advanced-excel-charts/combined-chart-types/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiek exporteren naar PNG en gegevensreeksen toevoegen voor gecombineerde grafiek
 
 In deze tutorial **voegt u gegevensreeksen** toe aan een Excel-werkmap, **combineert u lijn- en kolomgrafiek**-elementen, en leert u hoe u **grafiek exporteert naar PNG** met Aspose.Cells for Java. We lopen elke stap door—van het instellen van de werkmap, het toevoegen van de grafiek aan een werkblad, het aanpassen van de legenda, tot **het opslaan van de werkmap als XLSX** en het genereren van een PNG-afbeelding van de grafiek. Aan het einde heeft u een kant-en-klare gecombineerde grafiek die u kunt insluiten in rapporten of dashboards.
@@ -240,11 +236,3 @@ A: Uitgebreide documentatie en extra voorbeelden zijn beschikbaar op de Aspose�
 - [Hoe labels toe te voegen aan Excel‑grafieken met Aspose.Cells for Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
 - [Hoe een Excel‑grafiek te maken met trendlijn en te exporteren naar afbeelding met Aspose.Cells for Java](/cells/java/advanced-excel-charts/trendline-analysis/)
 - [Excel‑grafieken exporteren naar PDF met Aspose.Cells for Java: Gids voor aangepaste paginagroottes](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

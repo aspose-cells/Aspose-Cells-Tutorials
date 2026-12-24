@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить список шрифтов, используемых в электронной таблице
 
 ## Введение
@@ -75,12 +69,3 @@ for (int i = 0; i < fnts.Length; i++)
 Если вам нужна помощь, [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9) это отличный ресурс.
 ### Совместим ли Aspose.Cells с .NET Core?
 Да, Aspose.Cells также совместим с проектами .NET Core.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

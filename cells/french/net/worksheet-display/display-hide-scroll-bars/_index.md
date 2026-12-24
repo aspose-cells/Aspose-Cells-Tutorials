@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afficher ou masquer les barres de défilement dans la feuille de calcul
 
 ## Introduction
@@ -95,11 +89,3 @@ Bien qu'Aspose.Cells propose un essai gratuit, pour accéder à toutes les fonct
 La bibliothèque prend en charge une large gamme de fonctionnalités telles que la lecture, l'écriture, le formatage de feuilles de calcul et l'exécution de calculs complexes.
 ### Où puis-je trouver plus de documentation ?  
 Vous trouverez une documentation complète sur toutes les fonctionnalités d'Aspose.Cells [ici](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operacje łączenia i konfiguracji
 
 ## Wstęp
@@ -30,11 +24,3 @@ Gotowy do skoku? Odwiedź naszą [Konfigurowanie właściwości dokumentu Link t
 Dowiedz się, jak łączyć właściwości dokumentu z zawartością w programie Excel przy użyciu Aspose.Cells dla .NET. Samouczek krok po kroku dla programistów.
 ### [Utworzenie instancji GridJsOptions – Konfiguracja opcji siatki w JavaScript](./create-gridjsoptions-instance-configure-grid-options-javascr/)
 Dowiedz się, jak utworzyć instancję GridJsOptions i skonfigurować opcje siatki w JavaScript przy użyciu Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

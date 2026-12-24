@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XAdESSignature-ondersteuning in werkmap met Aspose.Cells
 
 ## Invoering
@@ -106,11 +100,3 @@ Ja, Aspose.Cells werkt voornamelijk met Excel-bestanden, maar ondersteunt ook di
 Absoluut! Je kunt een gratis proefperiode krijgen. [hier](https://releases.aspose.com/).
 ### Waar kan ik meer voorbeelden en tutorials vinden?
 U kunt meer voorbeelden en gedetailleerde documentatie bekijken op de [Aspose.Cells website](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

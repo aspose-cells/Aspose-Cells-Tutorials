@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbetsbok VBA-projekt
 
 ## Introduktion
@@ -44,11 +38,3 @@ Lär dig hur du effektivt kopierar VBA Macro User Form Designer i Aspose.Cells f
 Lär dig hur du kontrollerar VBA-projektskyddsstatus i Excel med Aspose.Cells för .NET, från skapande till verifiering. Enkel guide med kodexempel.
 ### [Lösenordsskydda VBA-projektet i Excel-arbetsboken med Aspose.Cells](./password-protect-vba-project/)
 Lösenordsskydda enkelt ditt VBA-projekt i Excel med Aspose.Cells för .NET. Följ den här steg-för-steg-guiden för förbättrad säkerhet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

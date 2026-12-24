@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells for Java: Access Pivot Table Data in Excel Files
 
 ## Introduction
@@ -185,11 +178,3 @@ Explore further by delving into additional features and capabilities of Aspose.C
 - [Free Trial and Temporary License](https://releases.aspose.com/cells/java/)
 
 Dive deeper into Aspose.Cells, expand your Java skills, and revolutionize how you interact with Excel data!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u Excel-rijen kopiëren met Aspose.Cells voor .NET implementeert: een stapsgewijze handleiding
 
 ## Invoering
@@ -170,11 +163,3 @@ Je hebt nu geleerd hoe je efficiënt rijen in Excel kunt kopiëren met Aspose.Ce
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Met deze hulpmiddelen en de hierboven beschreven stappen bent u helemaal klaar om Aspose.Cells voor .NET te gebruiken om uw Excel-automatiseringstaken te verbeteren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

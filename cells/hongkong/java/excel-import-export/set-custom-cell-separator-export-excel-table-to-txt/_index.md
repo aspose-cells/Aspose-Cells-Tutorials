@@ -34,10 +34,6 @@ title: 設定自訂儲存格分隔符 – 匯出 Excel 表格為 TXT
 url: /zh-hant/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定自訂儲存格分隔符 – 匯出 Excel 表格為 TXT
 
 設定自訂儲存格分隔符是當你想從 Excel 工作表取得整潔文字匯出的祕密武器。是否曾想過如何 **export excel table to txt** 而不會得到一團亂七八糟的逗號與換行？在本教學中，我們將使用 Aspose.Cells for Java，從載入活頁簿到 **save worksheet as txt file**，一步步說明整個流程，讓你自行選擇分隔符。
@@ -172,8 +168,3 @@ Banana|5|0.30|1.50
 - [使用 Aspose.Cells 儲存 Excel 為自訂分隔符的文字檔](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [使用 Aspose Cells Net 儲存 Excel 文字自訂分隔符](/cells/german/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [使用 Aspose Cells Net 儲存 Excel 文字自訂分隔符](/cells/french/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

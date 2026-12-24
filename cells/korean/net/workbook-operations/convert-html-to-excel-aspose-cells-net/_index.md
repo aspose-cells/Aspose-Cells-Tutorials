@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 HTML을 Excel로 변환
 
 ## 소개
@@ -194,11 +187,3 @@ HTML 파일을 Excel 통합 문서로 변환할 준비가 되셨나요? [Aspose 
 - [무료 체험판을 받아보세요](https://releases.aspose.com/cells/net/)
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

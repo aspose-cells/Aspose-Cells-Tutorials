@@ -25,10 +25,6 @@ title: Προσθήκη χρώματος φόντου στο Excel – Εναλ�
 url: /el/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη χρώματος φόντου excel – Εναλλασσόμενα Στυλ Γραμμών σε C#
 
 Έχετε ποτέ χρειαστεί να **add background color excel** γραμμές αλλά δεν ήσασταν σίγουροι πώς να το κάνετε χωρίς χίλιες γραμμές πολύπλοκου κώδικα; Δεν είστε μόνοι—οι περισσότεροι προγραμματιστές συναντούν αυτό το εμπόδιο όταν προσπαθούν για πρώτη φορά να κάνουν τα φύλλα εργασίας τους να φαίνονται περισσότερο από μια ακατέργαστη συλλογή δεδομένων.  
@@ -287,8 +283,3 @@ class Program
 ```
 
 Εκτελέστε το πρόγραμμα, ανοίξτε το `Report.xlsx`, και θα δείτε το εναλλασσόμενο φόντο ακριβώς όπως περιγράφεται.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

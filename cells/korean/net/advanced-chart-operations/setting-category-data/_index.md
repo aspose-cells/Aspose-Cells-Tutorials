@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 카테고리 데이터 설정
 
 ## 소개
@@ -190,11 +184,3 @@ Aspose.Cells는 Microsoft Excel 없이도 Excel 파일을 관리할 수 있는 .
 
 ### Aspose.Cells를 사용한 더 많은 예는 어디에서 볼 수 있나요?
 더 많은 예제와 자세한 설명서를 다음에서 살펴보실 수 있습니다. [Aspose.Cells 문서 페이지](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

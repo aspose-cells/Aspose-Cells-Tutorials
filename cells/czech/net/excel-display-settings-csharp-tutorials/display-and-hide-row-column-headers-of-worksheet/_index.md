@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zobrazit a skrýt záhlaví řádků a sloupců v pracovním listu
 
 ## Zavedení
@@ -133,11 +127,3 @@ Ano, Aspose poskytuje podporu prostřednictvím svých fór, ke kterým máte p�
 
 ### Jak mohu získat dočasnou licenci pro Aspose.Cells?  
 O dočasnou licenci pro účely hodnocení můžete požádat na adrese [tento odkaz](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

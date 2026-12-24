@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как отключить проверку совместимости Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -175,12 +168,3 @@ A5: Проверьте разрешения для каталога, убеди�
 - **Форум поддержки**: [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните свой путь к оптимизации управления файлами Excel с помощью Aspose.Cells для .NET уже сегодня!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

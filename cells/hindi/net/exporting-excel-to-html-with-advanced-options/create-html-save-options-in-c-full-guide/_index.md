@@ -56,10 +56,6 @@ title: C# में HTML सहेजने के विकल्प बना�
 url: /hi/net/exporting-excel-to-html-with-advanced-options/create-html-save-options-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create HTML Save Options in C# – Complete Tutorial
 
 क्या आपने कभी सोचा है कि **HTML सेव विकल्प** कैसे बनाएं जो हर फ़ॉन्ट को Excel जैसा ही दिखाए? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है कि निर्यातित HTML कस्टम फ़ॉन्ट्स को छोड़ देता है, जिससे पेज साधारण दिखता है। अच्छी खबर? कुछ ही लाइनों के C# कोड से आप **सभी फ़ॉन्ट्स को HTML में एम्बेड** कर सकते हैं और **वर्कबुक को HTML के रूप में सेव** कर सकते हैं बिना किसी समस्या के।
@@ -232,8 +228,3 @@ Directory.CreateDirectory(Path.GetDirectoryName(outputPath));
 - [Prefixing Table Elements Styles with Html Save Options](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
 - [Set Default Font in Excel-to-HTML Conversion with Aspose.Cells for .NET | Workbook Operations Guide](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

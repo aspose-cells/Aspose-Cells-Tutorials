@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Autoriser l'apostrophe de début dans le classeur à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -120,11 +114,3 @@ Absolument ! Vous pouvez commencer avec un essai gratuit. [ici](https://release
 UN `WorkbookDesigner` est une classe dans Aspose.Cells qui est utilisée pour travailler avec des fichiers Excel modèles qui contiennent des marqueurs intelligents pour la liaison de données.
 ### Où puis-je trouver de l’aide si j’ai des questions ?  
 Vous pouvez visiter le forum d'assistance Aspose [ici](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide concernant toute question ou problème.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

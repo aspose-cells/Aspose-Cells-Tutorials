@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การจัดการไดเรกทอรีและเวิร์กบุ๊กหลักใน .NET โดยใช้ Aspose.Cells สำหรับการทำงานอัตโนมัติของ Excel
 
 ## การแนะนำ
@@ -196,11 +189,3 @@ Aspose.Cells รองรับรูปแบบ Excel หลากหลาย
 - **ฟอรั่มการสนับสนุน:** [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ด้วยคู่มือนี้ คุณจะสามารถสร้างและจัดการไดเรกทอรีและปรับแต่งเวิร์กบุ๊ก Excel โดยใช้ Aspose.Cells ใน .NET ได้แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

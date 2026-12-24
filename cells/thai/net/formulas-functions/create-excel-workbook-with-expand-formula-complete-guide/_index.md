@@ -33,10 +33,6 @@ title: สร้างเวิร์กบุ๊ก Excel ด้วยสูต
 url: /th/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook ด้วยสูตร EXPAND – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **สร้าง excel workbook** ด้วยโปรแกรมได้อย่างไรและให้สูตรเดียวเติมเต็มตารางทั้งหมดให้คุณ? คุณไม่ได้เป็นคนเดียว ในหลายกรณีของการรายงานหรือการส่งออกข้อมูล คุณต้องวาง workbook ลงในโฟลเดอร์ Downloads ของผู้ใช้, โรยสูตรลงในเซลล์ต่าง ๆ, แล้วให้สูตรทำงานโดยอัตโนมัติ  
@@ -229,8 +225,3 @@ class Program
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Excel Automation with Aspose.Cells .NET&#58; Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

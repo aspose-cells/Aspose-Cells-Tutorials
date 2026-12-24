@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tự động đổi tên các cột trùng lặp khi xuất dữ liệu Excel
 
 ## Giới thiệu
@@ -105,11 +99,3 @@ Bạn có thể tùy chỉnh `RenameStrategy` để phù hợp hơn với nhu c�
 Diễn đàn cộng đồng Aspose là nguồn tài nguyên tuyệt vời để khắc phục sự cố và tư vấn: [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
 ### Có giấy phép tạm thời nào cho Aspose.Cells không?
 Có! Bạn có thể xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/) để dùng thử tất cả các tính năng mà không có hạn chế.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

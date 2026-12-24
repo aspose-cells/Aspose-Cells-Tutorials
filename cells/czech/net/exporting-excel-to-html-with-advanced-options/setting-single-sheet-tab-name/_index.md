@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení názvu záložky jednoho listu při exportu HTML
 
 ## Zavedení
@@ -115,11 +109,3 @@ Pro rozsáhlou dokumentaci navštivte [Dokumentace k Aspose.Cells](https://refer
 Ten/Ta/To [Fóra Aspose](https://forum.aspose.com/c/cells/9) poskytovat podporu komunitě, kde můžete klást otázky a hledat řešení.
 ### Je možné spravovat skryté listy v HTML exportu?  
 Rozhodně! Nastavením `options.ExportHiddenWorksheet = true;`, skryté listy jsou zahrnuty v exportu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

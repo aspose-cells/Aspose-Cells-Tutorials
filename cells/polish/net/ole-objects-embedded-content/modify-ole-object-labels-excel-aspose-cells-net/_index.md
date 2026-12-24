@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak uzyskać dostęp i modyfikować etykietę obiektu OLE za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -142,12 +135,3 @@ Teraz wiesz, jak uzyskać dostęp i modyfikować etykiety obiektów OLE za pomoc
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/cells/9)
 
 Zacznij wdrażać te techniki już dziś, aby wykorzystać pełen potencjał automatyzacji programu Excel dzięki Aspose.Cells dla platformy .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

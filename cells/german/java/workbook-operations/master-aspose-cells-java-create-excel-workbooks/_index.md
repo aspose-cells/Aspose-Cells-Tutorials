@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java meistern: Excel-Arbeitsmappen effizient erstellen und verwalten
 
 ## Einführung
@@ -172,11 +165,3 @@ Um Ihre Fähigkeiten weiter zu verbessern, erkunden Sie die zusätzlichen Funkti
 - [Kostenlose Testversion](https://releases.aspose.com/cells/java/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

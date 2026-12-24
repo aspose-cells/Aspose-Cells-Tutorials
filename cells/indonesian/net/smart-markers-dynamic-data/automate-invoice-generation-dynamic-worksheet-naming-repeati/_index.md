@@ -24,10 +24,6 @@ title: Otomatisasi Pembuatan Faktur – Penamaan Lembar Kerja Dinamis & Pengulan
 url: /id/net/smart-markers-dynamic-data/automate-invoice-generation-dynamic-worksheet-naming-repeati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengotomatiskan Pembuatan Faktur – Penamaan Worksheet Dinamis & Pengulangan di C#
 
 Pernah bertanya-tanya bagaimana **mengotomatiskan pembuatan faktur** tanpa harus menyalin sheet secara manual untuk setiap pesanan? Anda tidak sendirian. Banyak pengembang menemui kendala ketika mereka membutuhkan worksheet terpisah per faktur namun juga menginginkan nama sheet mencerminkan nomor pesanan. Pada tutorial ini kita akan menyelesaikan masalah tersebut menggunakan `SmartMarkerProcessor` dari SmartMarker dan menunjukkan **cara menamai worksheet** secara dinamis sekaligus membahas **cara mengulang worksheet** untuk setiap record. Pada akhir tutorial Anda akan memiliki contoh C# yang siap dijalankan yang menghasilkan workbook di mana setiap faktur berada pada tab yang sudah dinamai dengan rapi.
@@ -294,8 +290,3 @@ Kita baru saja **mengotomatiskan pembuatan faktur** dengan memanfaatkan fitur re
 Dari pengambilan data, penyiapan template, konfigurasi `SmartMarkerOptions`, hingga penanganan kasus pojok, kini Anda memiliki solusi lengkap yang dapat dijalankan. Selanjutnya, coba tambahkan tabel item, terapkan conditional formatting, atau ekspor data yang sama ke PDF untuk pipeline penagihan yang sepenuhnya otomatis.
 
 Siap meningkatkan level? Jelajahi topik terkait seperti “ekspor massal Excel dengan Aspose.Cells”, “konversi PDF worksheet”, atau “mengirim faktur yang dihasilkan langsung dari C#”. Langit adalah batasnya—selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

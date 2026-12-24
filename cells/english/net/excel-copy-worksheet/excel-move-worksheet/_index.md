@@ -7,12 +7,6 @@ weight: 40
 url: /net/excel-copy-worksheet/excel-move-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Move Worksheet
 
 ## Introduction
@@ -136,11 +130,3 @@ You can visit the [Aspose support forum](https://forum.aspose.com/c/cells/9) to 
 
 ### Can I generate Excel reports with Aspose.Cells?
 Yes! Aspose.Cells provides powerful functionalities to create and generate complex Excel reports seamlessly.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

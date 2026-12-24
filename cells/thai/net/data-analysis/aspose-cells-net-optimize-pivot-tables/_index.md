@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การเพิ่มประสิทธิภาพตารางสรุปข้อมูลด้วย Aspose.Cells .NET
 
 ## การแนะนำ
@@ -158,11 +151,3 @@ Console.WriteLine("Pivot table options set successfully.");
 - **ซื้อ**:รับใบอนุญาตของคุณผ่าน [พอร์ทัลการซื้อ Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**:เริ่มต้นด้วยการทดลองใช้ฟรีหรือขอใบอนุญาตชั่วคราวได้จากลิงก์ที่เกี่ยวข้อง
 - **สนับสนุน**: หากมีข้อสงสัยใด ๆ โปรดไปที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

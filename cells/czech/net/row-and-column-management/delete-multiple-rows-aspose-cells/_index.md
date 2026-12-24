@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smazání více řádků v Aspose.Cells .NET
 
 ## Zavedení
@@ -98,11 +92,3 @@ Ano, ale budete je muset smazat jednotlivě nebo ve více hovorech, abyste `Dele
 Ano, pro komerční použití potřebujete platnou licenci. Můžete si ji zakoupit nebo vyzkoušet [dočasná licence](https://purchase.aspose.com/temporary-license/) pokud hodnotíte knihovnu.
 ### Jak mohu vrátit zpět smazání, pokud omylem odstraním nesprávné řádky?  
 V Aspose.Cells není vestavěná funkce pro vrácení zpět. Před provedením jakýchkoli úprav je nejlepší si ponechat zálohu původního souboru.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

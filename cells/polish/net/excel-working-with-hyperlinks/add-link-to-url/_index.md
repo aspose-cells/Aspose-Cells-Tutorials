@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj łącze do adresu URL w programie Excel
 
 ## Wstęp
@@ -107,11 +101,3 @@ Aspose.Cells oferuje bogaty zestaw funkcji do tworzenia, edytowania i konwertowa
 Oczywiście! Możesz ustawić właściwości formatowania komórek, aby zmienić czcionkę, kolor lub style, używając biblioteki Aspose.Cells.
 ### Czy istnieje wsparcie społeczności dla Aspose.Cells?  
 Tak! Sprawdź ich [forum wsparcia](https://forum.aspose.com/c/cells/9) aby uzyskać pomoc i porady od społeczności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

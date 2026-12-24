@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 修改 Excel 中的圖表資料標籤形狀
 在本教學中，我們將探討如何使用 Aspose.Cells for .NET 修改 Excel 圖表中資料標籤的形狀類型。圖表中的資料標籤有助於提供更好的視覺化效果，改變其形狀可以提高可讀性。此範例示範如何存取現有的 Excel 圖表、擷取系列資料標籤以及將其形狀類型變更為氣泡橢圓（楔形橢圓標註）。只需幾行 C# 程式碼，您就可以有效地增強 Excel 圖表的視覺吸引力。  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/set-shape-type-of-data-labels-of-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明：  
 
 若要在您的專案中使用 Aspose.Cells for .NET，請依照下列步驟操作：  
@@ -51,11 +40,3 @@
 要購買許可證，請訪問 [Aspose 購買頁面](https://purchase。aspose.com/buy).  
 如需完整文檔，請訪問 [Aspose.Cells for .NET文檔](https://docs。aspose.com/cells/net/).  
 若要探索完整的 API 參考，請查看 [Aspose.Cells for .NET API參考](https://reference。aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

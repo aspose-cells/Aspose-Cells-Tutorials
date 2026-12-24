@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách áp dụng hiệu ứng đổ bóng trong Java bằng Aspose.Cells
 
 Cải thiện biểu đồ và hình dạng Excel của bạn bằng cách áp dụng hiệu ứng đổ bóng chuyên nghiệp bằng Aspose.Cells for Java. Hướng dẫn toàn diện này hướng dẫn bạn các bước cần thiết để chuyển đổi dữ liệu của bạn thành những câu chuyện trực quan hấp dẫn.
@@ -163,12 +156,3 @@ Bây giờ bạn đã biết cách áp dụng hiệu ứng đổ bóng bằng As
 - **Diễn đàn hỗ trợ**:Tham gia cộng đồng trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hướng dẫn này giúp bạn cải thiện tài liệu Excel một cách sáng tạo và hiệu quả bằng cách sử dụng Aspose.Cells for Java. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

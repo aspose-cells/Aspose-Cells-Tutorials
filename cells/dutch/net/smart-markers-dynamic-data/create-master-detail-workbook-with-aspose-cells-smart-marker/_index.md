@@ -28,10 +28,6 @@ title: Maak Master-Detail-werkmap met Aspose.Cells Smart Marker
 url: /nl/net/smart-markers-dynamic-data/create-master-detail-workbook-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Master‑Detail Werkmap maken met Aspose.Cells Smart Marker
 
 Heb je ooit een **master‑detail werkmap** moeten maken, maar liep je vast op het moment dat je voor elke gegevensrij een blad moest dupliceren? Je bent niet de enige. In veel rapportagescenario's eindig je met repetitieve VBA of handmatig kopiëren‑en‑plakken, wat zowel foutgevoelig als tijdrovend is.  
@@ -263,17 +259,10 @@ namespace MasterDetailDemo
 
 ## Afronding
 
-
 ## Wat kun je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Master Excel File Manipulation Using Aspose.Cells for Java | Workbook Operations Guide](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Excel Automation with Aspose.Cells Java: Master Workbook Creation and Column/Row Visibility](/cells/english/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

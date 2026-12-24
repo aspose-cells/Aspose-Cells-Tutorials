@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeta med Excel-färger programmatiskt
 
 ## Introduktion
@@ -158,11 +152,3 @@ Absolut! Du kan få support från Aspose-forumet, som du har åtkomst till. [hä
 
 ### Kan jag få en tillfällig licens för Aspose.Cells?
 Ja, Aspose låter dig få en tillfällig licens för utvärderingsändamål. Du kan hitta den. [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

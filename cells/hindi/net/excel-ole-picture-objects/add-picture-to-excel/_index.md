@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल वर्कशीट में चित्र जोड़ें
 
 ## परिचय
@@ -94,11 +88,3 @@ workbook.Save(dataDir + "output.xls"); // निर्दिष्ट निर�
 सुनिश्चित करें कि छवि पथ सही है और छवि फ़ाइल निर्दिष्ट निर्देशिका में स्थित है।
 ### क्या मैं एकाधिक कक्षों पर छवियाँ रख सकता हूँ?
 हाँ! आप इच्छित पंक्ति और स्तंभ अनुक्रमणिका निर्दिष्ट करके छवियों को एकाधिक कक्षों को कवर करने के लिए स्थान दे सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

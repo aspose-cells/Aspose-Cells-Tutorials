@@ -23,10 +23,6 @@ title: Powtarzanie danych w Excel – wypełnij szablon przy użyciu SmartMarker
 url: /pl/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # powtarzanie danych w Excel – Wypełnianie szablonu za pomocą SmartMarker
 
 Czy kiedykolwiek potrzebowałeś **powtarzać dane w Excel** i nie byłeś pewien, jak uniknąć ręcznego kopiowania‑wklejania? Nie jesteś sam. W wielu scenariuszach raportowania masz listę elementów, które muszą automatycznie rozciągać się na wiersze, a ręczne wykonywanie tego to przepis na błędy.
@@ -209,8 +205,3 @@ class Program
 ## Zakończenie
 
 Teraz wiesz, jak efektywnie **repeat data in excel** wykorzystując SmartMarkerProcessor. Definiując prosty obiekt danych, ładując skoroszyt szablonu i wywołując `Process`, możesz **populate excel template**, **repeat rows in excel**, i ogólnie **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

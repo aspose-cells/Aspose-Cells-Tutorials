@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Het beheersen van aangepaste themakleuren in Aspose.Cells Java: een uitgebreide tutorial
 ## Invoering
 Wilt u de visuele aantrekkingskracht van uw Excel-rapporten vergroten door aangepaste themakleuren te implementeren? Met Aspose.Cells voor Java is het creëren van een gepersonaliseerd kleurenschema zowel eenvoudig als effectief. Deze tutorial begeleidt u bij het instellen en toepassen van aangepaste themakleuren via Java. Door dit stapsgewijze proces te volgen, leert u hoe u moeiteloos de esthetische kwaliteit van uw spreadsheets kunt verbeteren.
@@ -133,11 +126,3 @@ In deze tutorial heb je geleerd hoe je aangepaste themakleuren in Aspose.Cells i
 - Koop een licentie: [Aankooppagina](https://purchase.aspose.com/buy)
 - Gratis proefperiode: [Probeer Aspose gratis](https://releases.aspose.com/cells/java/)
 - Tijdelijke licentie: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

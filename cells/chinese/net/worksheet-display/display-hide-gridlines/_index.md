@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在工作表中显示或隐藏网格线
 
 ## 介绍
@@ -86,12 +80,3 @@ Aspose.Cells 提供免费试用，但如需更广泛用途或高级功能，则�
 当然！Aspose.Cells 功能强大，提供丰富的操作工作表的属性，例如设置单元格格式、添加公式等等。
 ### 我可以在哪里获得有关使用 Aspose.Cells 的支持？
 有关 Aspose.Cells 的支持和问题，您可以访问 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Как сохранить XLSB – добавить пользовате�
 url: /ru/net/document-properties/how-to-save-xlsb-add-custom-property-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить XLSB – добавить пользовательское свойство в C#
 
 Когда‑нибудь задумывались **how to save xlsb** файлы, одновременно пряча кусочек метаданных внутри? Возможно, вы создаёте движок отчётности, которому нужен скрытый ProjectId, или просто хотите пометить листы для последующей обработки. **How to save xlsb** не высший пилотаж, но сочетание с пользовательским свойством добавляет небольшую изюминку, которую многие разработчики упускают.
@@ -250,8 +246,3 @@ A: Не напрямую. Пользователи могут увидеть е�
 Не стесняйтесь экспериментировать, менять имена свойств или заменять бинарный формат на XLSX, если нужна более широкая совместимость. Есть сложный сценарий? Оставьте комментарий, и мы разберёмся вместе. Счастливого кодинга!  
 
 ![how to save xlsb example](
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

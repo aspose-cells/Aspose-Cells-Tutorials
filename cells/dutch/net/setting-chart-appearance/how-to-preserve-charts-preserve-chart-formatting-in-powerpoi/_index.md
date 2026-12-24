@@ -51,10 +51,6 @@ title: Hoe grafieken te behouden – grafiekopmaak behouden in PowerPoint C#
 url: /nl/net/setting-chart-appearance/how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe grafieken te behouden – preserve chart formatting in PowerPoint C#
 
 Heb je je ooit afgevraagd **hoe je grafieken kunt behouden** wanneer je een PowerPoint‑bestand programmatisch moet exporteren of bewerken? Misschien heb je een snelle opslaan geprobeerd en is de grafiek omgezet in een statische afbeelding, waardoor de bewerkbaarheid die je verwachtte verloren ging.  
@@ -203,8 +199,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Excel‑grafieken exporteren naar PDF met Aspose.Cells voor .NET&#58; Een stapsgewijze gids](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Hoe Excel‑grafieken converteren naar SVG met Aspose.Cells voor .NET (stapsgewijze gids)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Hoe grafieken maken in Excel met Aspose.Cells voor .NET&#58; Een ontwikkelaarsgids](/cells/english/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells Java 在 Excel 中创建和配置文本框
 
 ## 介绍
@@ -147,11 +140,3 @@ wb.save("output_directory/CTBoxHDLineAlignment_out.xlsx");
 - **支持社区：** [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 通过遵循本指南，您现在就可以开始将 Aspose.Cells Java 集成到您的项目中，以增强 Excel 自动化和格式化功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

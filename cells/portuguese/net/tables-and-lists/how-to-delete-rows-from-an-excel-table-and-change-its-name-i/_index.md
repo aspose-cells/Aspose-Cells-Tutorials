@@ -35,10 +35,6 @@ title: Como excluir linhas de uma tabela do Excel e alterar seu nome em C#
 url: /pt/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como excluir linhas de uma tabela do Excel e alterar seu nome em C#
 
 Se você precisa **excluir linhas de uma tabela do Excel** ao trabalhar com C#, este guia mostra as etapas exatas necessárias. Você verá como **carregar uma pasta de trabalho do Excel em C#**, remover linhas específicas de uma tabela e, em seguida, **atualizar o nome da tabela do Excel** para que o arquivo permaneça consistente.
@@ -251,8 +247,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Como renomear tabela no Excel com C# – Guia passo a passo](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Criar tabela Excel em C# – Guia passo a passo](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
 - [Obter a primeira tabela de uma pasta de trabalho Excel em C# – Guia completo](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

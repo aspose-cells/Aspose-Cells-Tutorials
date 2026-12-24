@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать срез для сводной таблицы в Aspose.Cells .NET
 
 ## Введение
@@ -107,11 +101,3 @@ Aspose.Cells — платная библиотека, но вы можете п�
 Вы можете проверить [Документация Aspose.Cells](https://reference.aspose.com/cells/net/) для более подробной информации.
 ### Есть ли способ получить поддержку Aspose.Cells?
 Конечно! Вы можете обратиться за поддержкой по адресу [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

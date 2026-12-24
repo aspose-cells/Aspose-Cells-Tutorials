@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare le formule di array e i calcoli personalizzati con Aspose.Cells Java
 
 ## Introduzione
@@ -233,11 +226,3 @@ Pronti a fare il passo successivo? Approfondite argomenti più avanzati o integr
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Scarica Aspose.Cells per Java](https://releases.aspose.com/cells/java/)
 - [Acquista una licenza](https://purchase.aspose.com/pricing/aspose.cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

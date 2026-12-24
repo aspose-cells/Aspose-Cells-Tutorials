@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie mit Java und Aspose.Cells einem Bild in Excel eine Signaturzeile hinzu
 
 ## Einführung
@@ -175,12 +168,3 @@ Wir empfehlen Ihnen, diese Lösungen zu implementieren und zu prüfen, wie sie I
 - **Dokumentation:** Entdecken Sie detaillierte Anleitungen unter [Aspose-Referenz](https://reference.aspose.com/cells/java/).
 - **Download-Bibliothek:** Zugriff auf die neuesten Versionen von [Seite „Veröffentlichungen“](https://releases.aspose.com/cells/java/).
 - **Kauflizenz:** Besuchen [Aspose-Zellen kaufen](https://purchase.aspose.com/buy) um Ihre unbefristete Lizenz zu erhalten.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

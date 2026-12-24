@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání pole se seznamem do listu v Excelu
 
 ## Zavedení
@@ -146,11 +140,3 @@ Aspose.Cells podporuje ukládání souborů v různých formátech, jako jsou XL
 Ne, neexistuje žádné striktní omezení; můžete přidat tolik seznamů, kolik váš projekt vyžaduje.
 ### Jak získám podporu pro Aspose.Cells?
 Podporu můžete získat od [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ซ่อนหรือแสดงแท็บในเวิร์กชีตโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -129,11 +123,3 @@ workbook.Save(dataDir + "output.xls");
 
 ### ฉันจะได้รับการสนับสนุนได้อย่างไรหากประสบปัญหา?
 คุณสามารถขอความช่วยเหลือจากฟอรัมสนับสนุนเฉพาะที่พบได้ [ที่นี่](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

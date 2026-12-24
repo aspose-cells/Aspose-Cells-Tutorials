@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين خلفية ملونة في ملف ODS
 
 ## مقدمة
@@ -105,11 +99,3 @@ Aspose.Cells هي مكتبة .NET مصممة لإنشاء جداول بيانا�
 بالتأكيد! يمكنك الحصول على نسخة تجريبية مجانية من Aspose.Cells من [صفحة تجربة Aspose.Cells](https://releases.aspose.com/).
 ### ما هي أنواع الملفات التي يمكنني إنشاؤها باستخدام Aspose.Cells؟
 يمكنك إنشاء تنسيقات مختلفة لجداول البيانات، بما في ذلك XLSX، وXLS، وODS، وغيرها الكثير.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

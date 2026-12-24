@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel で非プリミティブ図形にアクセスする
 
 ## 導入
@@ -128,11 +122,3 @@ Visual StudioのNuGetパッケージマネージャーからインストール�
 Aspose.Cells は、マシンに Excel をインストールしなくても、Excel スプレッドシートをプログラムで操作できる強力な機能を提供します。
 ### Aspose.Cells のサポートはどこで見つかりますか?
 Asposeコミュニティフォーラムからヘルプとサポートを受けることができます [ここ](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-sheets als afbeeldingen weergeven met Aspose.Cells voor Java
 ## Invoering
 Heb je moeite met het visualiseren van Excel-gegevens in je Java-applicaties? Deze handleiding leert je hoe je Excel-sheets kunt omzetten in afbeeldingen met behulp van de krachtige Aspose.Cells voor Java-bibliotheek. Of je nu een ontwikkelaar bent die rapportagefuncties verbetert of Excel-visuals naadloos wilt integreren, deze tutorial begeleidt je bij elke stap.
@@ -145,11 +138,3 @@ Je hebt geleerd hoe je Excel-sheets als afbeeldingen kunt weergeven met Aspose.C
 - **Gratis proefperiode:** [Aspose gratis proefversies](https://releases.aspose.com/cells/java/)
 - **Tijdelijke licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 Met deze hulpmiddelen en tips bent u goed op weg om het renderen van Excel-sheets in Java met Aspose.Cells onder de knie te krijgen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

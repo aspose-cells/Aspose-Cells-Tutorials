@@ -20,10 +20,6 @@ title: C#でピボットを複製する方法 – 完全ステップバイステ
 url: /ja/net/pivot-tables/how-to-duplicate-pivot-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でピボットを複製する方法 – 完全ステップバイステップガイド
 
 Excel でピボットテーブルを手動でドラッグせずにプログラムで **ピボットを複製する方法** を考えたことはありませんか？ あなただけではありません。多くのレポートパイプラインでは、同じピボットレイアウトを新しい行セットに適用する必要があり、手作業は時間の無駄です。  
@@ -199,8 +195,3 @@ worksheet.Cells.CopyRows(sourceStart, sourceEnd, destStart, new CopyOptions { Co
 - ASP.NET Core API に組み込み、ユーザーがファイルをアップロードすると即座にピボット複製版を返す機能を実装する。
 
 コーディングを楽しんで、Excel 自動化がますますスムーズになることを願っています！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

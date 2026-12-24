@@ -62,10 +62,6 @@ url: /ru/java/advanced-excel-charts/3d-charts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить диаграмму Excel как изображение и создать 3D круговые диаграммы в Java
 
 ## Введение в 3D диаграммы
@@ -192,13 +188,6 @@ Aspose.Cells for Java может извлекать данные из баз д�
 - [aspose cells java – Создание диаграммы Excel с аннотациями](/cells/java/advanced-excel-charts/chart-annotations/)
 - [Добавление меток данных к диаграмме Excel с Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 
-
-
-
-
-
-
-
 ```java
 // Initialize Aspose.Cells license
 License license = new License();
@@ -243,10 +232,3 @@ chart.getChartTitle().setText("3D Bar Chart");
 ```java
 workbook.save("3D_Chart.xlsx");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

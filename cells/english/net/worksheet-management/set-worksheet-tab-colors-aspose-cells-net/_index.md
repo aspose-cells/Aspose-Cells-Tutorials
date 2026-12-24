@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Manipulation with Aspose.Cells .NET: Setting Worksheet Tab Colors
 
 ## Introduction
@@ -170,12 +163,3 @@ You've learned how to open, access, and modify Excel workbooks using Aspose.Cell
 - **Support Forum:** [Join the Discussion](https://forum.aspose.com/c/cells/9)
 
 Happy coding, and let your Excel files shine with clarity and organization!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,12 +12,6 @@ url: /hu/java/cell-operations/master-cell-manipulation-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan vágjunk ki cellákat az Excelben az Aspose.Cells for Java használatával
 
 A nagy táblázatok hatékony kezelése kritikus feladat a napi adatkezeléssel foglalkozó fejlesztők számára. Ebben az útmutatóban gyorsan és megbízhatóan megismerheti, **hogyan vágjon ki cellákat** az Aspose.Cells for Java használatával, segítve **optimalizálja a nagy Excel** fájlok manuális másolás‑beillesztés nélkül.
@@ -157,11 +151,3 @@ V: Teljes mértékben. Szálbiztos műveleteket, kiterjedt formátumtámogatást
 **Utolsó frissítés:** 2026-03-20  
 **Tesztelve:** Aspose.Cells 25.3 for Java  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

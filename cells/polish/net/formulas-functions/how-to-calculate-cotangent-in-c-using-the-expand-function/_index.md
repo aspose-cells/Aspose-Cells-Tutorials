@@ -65,10 +65,6 @@ title: Jak obliczyć cotangens w C# przy użyciu funkcji EXPAND
 url: /pl/net/formulas-functions/how-to-calculate-cotangent-in-c-using-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak obliczyć cotangens w C# przy użyciu funkcji EXPAND
 
 Jeśli potrzebujesz **how to calculate cotangent** w pliku .xlsx z C#, ten przewodnik daje Ci kompletną, gotową‑do‑uruchomienia rozwiązanie. Zobaczysz, jak **add formula to cell**, wykorzystać funkcję **EXPAND** do generowania dynamicznych tablic oraz w końcu **evaluate all formulas**, aby skoroszyt zawierał obliczone wyniki.
@@ -234,17 +230,10 @@ Kolejne kroki, które możesz rozważyć:
 
 Śmiało eksperymentuj z innymi funkcjami matematycznymi (`SIN`, `COS`, `TAN`, `COT`) i łącz je z `EXPAND`, aby budować potężne kalkulatory oparte na arkuszach kalkulacyjnych bezpośrednio z C#. Powodzenia
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkryć alternatywne podejścia implementacyjne w własnych projektach.
 
 - [How to Calculate Cotangent in Excel with C# – Step‑by‑Step Guide](/cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
 - [How to Evaluate Formulas in C# – Complete Aspose.Cells Guide](/cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
 - [How to Expand Array in C# with Aspose.Cells – Step‑by‑Step Guide](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

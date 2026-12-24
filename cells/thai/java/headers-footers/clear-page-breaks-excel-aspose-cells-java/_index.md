@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ล้างการแบ่งหน้าใน Excel โดยใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -194,11 +187,3 @@ sheet.getVerticalPageBreaks().clear();
 **ขั้นตอนต่อไป:**
 - ทดลองใช้เวิร์กชีตและสมุดงานที่แตกต่างกันเพื่อฝึกฝนเทคนิคเหล่านี้
 - สำรวจคุณลักษณะเพิ่มเติมของ Aspose.Cells สำหรับ Java เพื่อปรับปรุงความสามารถในการจัดการเอกสาร Excel ของคุณให้ดียิ่งขึ้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

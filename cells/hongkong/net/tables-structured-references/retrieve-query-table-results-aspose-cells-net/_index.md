@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 擷取查詢表格結果：逐步指南
 
 ## 介紹
@@ -161,11 +154,3 @@ Console.WriteLine(wb.Worksheets[0].QueryTables[0].ResultRange.Address);
 - **臨時執照申請**：申請臨時駕照 [Aspose 臨時許可證頁面](https://purchase.aspose.com/temporary-license/)
 
 踏上 Aspose.Cells .NET 之旅，開啟 Excel 資料處理的新可能性！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

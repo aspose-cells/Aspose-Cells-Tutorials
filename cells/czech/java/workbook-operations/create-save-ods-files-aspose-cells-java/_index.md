@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytváření a ukládání souborů ODS pomocí Aspose.Cells pro Javu
 
 ## Jak vytvářet a ukládat soubory ODS pomocí Aspose.Cells pro Javu: Průvodce pro vývojáře
@@ -210,11 +203,3 @@ A5: Ano, Aspose.Cells lze bez problémů integrovat s různými Java frameworky 
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na svou cestu s Aspose.Cells pro Javu ještě dnes a zjednodušte si správu tabulek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

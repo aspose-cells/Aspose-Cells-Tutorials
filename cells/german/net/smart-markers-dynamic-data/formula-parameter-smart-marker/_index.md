@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formelparameter im Smart Marker-Feld Aspose.Cells verwenden
 
 ## Einführung
@@ -114,12 +108,3 @@ Ja, Sie können Aspose.Cells kostenlos nutzen, indem Sie auf eine Testversion zu
 Sie können verschiedene Excel-Dateiformate erstellen, bearbeiten und speichern, darunter XLSX, XLS, CSV und mehr.
 ### Wo erhalte ich Support für Aspose.Cells?  
 Für Unterstützung besuchen Sie die [Support-Forum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

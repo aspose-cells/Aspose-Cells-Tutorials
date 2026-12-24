@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat odkaz k URL v Excelu
 
 ## Zavedení
@@ -107,11 +101,3 @@ Aspose.Cells nabízí robustní sadu funkcí pro vytváření, manipulaci a pře
 Rozhodně! Vlastnosti formátování buněk můžete nastavit pro změnu písma, barvy nebo stylů pomocí knihovny Aspose.Cells.
 ### Existuje komunitní podpora pro Aspose.Cells?  
 Ano! Podívejte se na jejich [fórum podpory](https://forum.aspose.com/c/cells/9) o pomoc a rady od komunity.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

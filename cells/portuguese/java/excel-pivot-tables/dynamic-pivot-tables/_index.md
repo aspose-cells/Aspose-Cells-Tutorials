@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabelas Dinâmicas
-
 
 Tabelas dinâmicas são uma ferramenta poderosa na análise de dados, permitindo resumir e manipular dados em uma planilha. Neste tutorial, exploraremos como criar tabelas dinâmicas usando a API Aspose.Cells para Java.
 
@@ -109,11 +102,3 @@ Sim, você pode aplicar filtros a tabelas dinâmicas para exibir subconjuntos de
 ### P5: O Aspose.Cells oferece suporte aos recursos avançados de tabela dinâmica do Excel?
 
 Sim, o Aspose.Cells oferece amplo suporte para os recursos avançados de tabela dinâmica do Excel, permitindo que você crie tabelas dinâmicas complexas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

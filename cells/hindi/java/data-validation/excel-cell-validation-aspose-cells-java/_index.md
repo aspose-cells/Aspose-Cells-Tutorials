@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java के साथ Excel सेल सत्यापन में महारत हासिल करें
 
 ## परिचय
@@ -211,11 +204,3 @@ public class ValidateCellD1 {
 - एक बार में संसाधित कोशिकाओं की संख्या को सीमित करके कार्यपुस्तिका लोडिंग और हेरफेर को अनुकूलित करें।
 - सत्यापन नियमों को प्रबंधित करने के लिए कुशल डेटा संरचनाओं का उपयोग करें।
 - बाधाओं की पहचान करने और तदनुसार अनुकूलन करने के लिए अपने एप्लिकेशन की प्रोफाइल बनाएं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

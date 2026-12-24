@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τη διαχείριση βιβλίων εργασίας Excel με το Aspose.Cells για .NET
 ## Ένας οδηγός βήμα προς βήμα
 ### Εισαγωγή
@@ -153,11 +146,3 @@ workBook.Save(outputDir + "Demo.svg");
 - **Άδεια Αγοράς:** [Αγοράστε μια άδεια χρήσης](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης:** [Ξεκινήστε με το Aspose.Cells](https://releases.aspose.com/cells/net/)
 Εξερευνήστε αυτούς τους πόρους για να εμβαθύνετε την κατανόησή σας σχετικά με το Aspose.Cells για .NET και να βελτιώσετε τις δεξιότητές σας στη διαχείριση βιβλίων εργασίας του Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 프로그래밍 방식으로 TIFF 문서 변환 진행 상황 추적
 
 ## 소개
@@ -114,11 +108,3 @@ Aspose.Cells는 Excel 파일을 프로그래밍 방식으로 조작할 수 있�
 방문할 수 있습니다 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 커뮤니티와 Aspose 팀으로부터 도움을 받았습니다.
 ### Aspose.Cells를 시작하려면 어떻게 해야 하나요?  
 라이브러리를 다운로드하여 확인할 수 있습니다. [선적 서류 비치](https://reference.aspose.com/cells/net/) 튜토리얼과 예제를 보려면 여기를 클릭하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

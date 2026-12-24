@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw obszar wydruku programu Excel
 
 ## Wstęp
@@ -123,11 +117,3 @@ Pełna dokumentacja jest dostępna na stronie [Strona dokumentacji Aspose.Cells]
 
 ### Gdzie mogę uzyskać pomoc techniczną dotyczącą Aspose.Cells?
 W przypadku pytań lub problemów możesz skontaktować się z nami pod adresem [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

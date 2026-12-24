@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Presisi Angka: Menetapkan Angka Penting dengan Aspose.Cells .NET
 
 Apakah Anda lelah berhadapan dengan ketepatan angka yang tidak konsisten saat bekerja dengan file Excel? Baik itu kesalahan pembulatan atau digit yang berlebihan yang mengacaukan spreadsheet Anda, menjaga keakuratan data numerik sangat penting dalam banyak aplikasi. Tutorial ini akan memandu Anda menggunakan Aspose.Cells for .NET untuk mengatur jumlah digit signifikan dalam file Excel Anda, memastikan representasi data yang akurat dan bersih.
@@ -169,11 +162,3 @@ Cobalah menerapkan solusi ini dalam proyek Anda hari ini untuk menjaga ketepatan
 - **Támogatás**: https://forum.aspose.com/c/sel/9
 
 Dengan menerapkan langkah-langkah ini, Anda akan memiliki pemahaman yang kuat tentang penanganan digit signifikan dalam file Excel menggunakan Aspose.Cells for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: Salva cartella di lavoro come XLSX – Genera XLSX da JSON
 url: /it/java/excel-import-export/save-workbook-as-xlsx-generate-xlsx-from-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva cartella di lavoro come XLSX – Genera XLSX da JSON
 
 Ti è mai capitato di dover **salvare una cartella di lavoro come xlsx** ma di avere a disposizione solo dati JSON? Non sei l'unico a incontrare questo ostacolo. Che tu stia recuperando risposte API, leggendo un file di configurazione o semplicemente sperimentando con report Excel basati sui dati, trasformare JSON in un foglio di calcolo ordinato è una richiesta frequente.
@@ -243,8 +239,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come salvare file XLSX usando Aspose.Cells per .NET: Guida passo‑passo](/cells/english/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
 - [Come salvare una cartella di lavoro Excel in Java usando Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [Come creare e salvare una cartella di lavoro Excel come SVG usando Aspose.Cells per Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

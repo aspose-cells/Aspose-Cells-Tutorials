@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके Excel डेटा फ़िल्टरिंग को कैसे लागू करें
 
 ## परिचय
@@ -197,11 +190,3 @@ A5: पर जाएँ [Aspose अस्थायी लाइसेंस प�
 - **सहायता**: पर सहायता प्राप्त करें [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
 
 इस व्यापक गाइड के साथ, आप अपनी परियोजनाओं में Aspose.Cells for Java को प्रभावी ढंग से लागू करने के लिए सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

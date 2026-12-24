@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Importowanie niestandardowych obiektów do połączonych komórek programu Excel za pomocą Aspose.Cells dla języka Java
 ## Wstęp
 Czy kiedykolwiek stanąłeś przed wyzwaniem wydajnego importowania danych do plików Excela, szczególnie w przypadku scalonych komórek? To zadanie może być zniechęcające bez odpowiednich narzędzi. Na szczęście dzięki Aspose.Cells for Java możesz usprawnić ten proces bez wysiłku. Ten kompleksowy przewodnik przeprowadzi Cię przez proces importowania niestandardowych obiektów do scalonych obszarów w arkuszach Excela przy użyciu Aspose.Cells. Opanowując tę funkcjonalność, zwiększysz swoje możliwości obsługi danych w aplikacjach Java.
@@ -164,12 +157,3 @@ Gotowy pójść dalej? Spróbuj wdrożyć te techniki w swoich projektach!
 - **Licencja tymczasowa:** [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
 Teraz, gdy dysponujesz wiedzą i narzędziami, możesz skupić się na swoich projektach i zobaczyć, jak Aspose.Cells może odmienić Twoje możliwości przetwarzania danych!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

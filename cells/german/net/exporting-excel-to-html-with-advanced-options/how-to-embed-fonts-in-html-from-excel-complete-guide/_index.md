@@ -25,10 +25,6 @@ title: Wie man Schriftarten aus Excel in HTML einbettet – Komplettanleitung
 url: /de/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Schriftarten in HTML aus Excel einbettet – Vollständige Anleitung
 
 Haben Sie sich schon einmal gefragt, **wie man Schriftarten** in einer HTML‑Datei einbettet, die aus einer Excel‑Arbeitsmappe erzeugt wurde? Sie sind nicht allein. Viele Entwickler stoßen auf das Problem, dass das exportierte HTML auf ihrem Rechner gut aussieht, aber auf einem anderen Gerät die ursprüngliche Typografie verliert. Die gute Nachricht? Die Lösung ist mit Aspose.Cells ziemlich unkompliziert, und Sie können Ihre Schriftarten direkt in die HTML‑Ausgabe einbetten.
@@ -196,8 +192,3 @@ In diesem Leitfaden haben wir behandelt, **wie man Schriftarten** in HTML einbet
 - **Dynamische HTML‑Erzeugung in ASP.NET Core** – streamen Sie das HTML direkt zum Browser, ohne das Dateisystem zu berühren.
 
 Experimentieren Sie gern mit den Optionen, hinterlassen Sie einen Kommentar, falls Sie auf ein Problem stoßen, und viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

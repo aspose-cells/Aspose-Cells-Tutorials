@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells ile Boşlukları Kaldırın ve Excel Sayfalarını Resim Olarak İşleyin
 
 ## giriiş
@@ -191,11 +184,3 @@ A2: Her sayfa varsayılan olarak ayrı bir görüntü olarak işlenir. Gerekirse
 
 **S3: Aspose.Cells for Java'da desteklenen görüntü biçimleri nelerdir?**
 C3: Desteklenen formatlar arasında EMF, PNG, JPEG, BMP ve GIF bulunur.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

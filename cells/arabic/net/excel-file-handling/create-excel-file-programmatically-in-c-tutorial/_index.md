@@ -35,10 +35,6 @@ title: إنشاء ملف إكسل برمجيًا باستخدام C# – دلي�
 url: /ar/net/excel-file-handling/create-excel-file-programmatically-in-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف إكسل برمجياً في C# – دليل
 
 إذا كنت بحاجة إلى **إنشاء ملف إكسل برمجياً** يمكنك القيام بذلك ببضع أسطر من كود C#. يوضح هذا الدليل كيفية إنشاء مصنف Excel باستخدام Aspose.Cells، وتحليل تاريخ ياباني باستخدام **DateTime.ParseExact بصيغة مخصصة**، وكتابة ذلك التاريخ في خلية ورقة عمل، وأخيراً **حفظ ملف الإكسل بأسلوب C#**. في النهاية ستحصل على ملف *.xlsx* جاهز للاستخدام يحتوي على تاريخ ميلادي محول بشكل صحيح.
@@ -204,8 +200,3 @@ class Program
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

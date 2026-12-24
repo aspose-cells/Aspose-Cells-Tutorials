@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ الملفات بتنسيقات مختلفة
 
 ## مقدمة
@@ -66,11 +60,3 @@
 اكتشف كيفية حفظ ملفات XLSX باستخدام Aspose.Cells لـ .NET مع هذا الدليل المفصل. سهّل إدارة ملفات Excel لديك.
 ### [كيفية إكمال برنامج تعليمي Flat OPC باستخدام Aspose.Cells في C#](./how-to-complete-a-flat-opc-tutorial-with-aspose-cells-in-c/)
 تعلم كيفية إكمال برنامج Flat OPC باستخدام Aspose.Cells في C# خطوة بخطوة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

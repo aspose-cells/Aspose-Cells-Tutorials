@@ -50,10 +50,6 @@ title: Δημιουργία εικόνας Docker και εκτέλεση κον
 url: /el/python/import-and-export/build-docker-image-and-run-docker-container-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Docker Image και Εκτέλεση Docker Container – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **build docker image** για μια απλή web εφαρμογή και μετά να την εκτελέσετε χωρίς προβλήματα; Δεν είστε μόνοι—πολλοί προγραμματιστές συναντούν το ίδιο εμπόδιο όταν αρχίζουν με τον containerization. Σε αυτόν τον οδηγό θα περάσουμε από όλη τη διαδικασία, από τη συγγραφή ενός Dockerfile μέχρι την έκθεση της σωστής θύρας και, τέλος, τη χρήση του `docker run` για να αντιστοιχίσουμε τη θύρα στο host σας. Στο τέλος θα ξέρετε ακριβώς πώς να **run docker container** με σωστή αντιστοίχιση θυρών και θα καταλάβετε γιατί η έκθεση θύρας στο Docker είναι σημαντική.
@@ -281,17 +277,10 @@ docker rmi myflaskapp
 
 Happy container
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Master Image Rendering in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
 - [How to Add an Image to a Chart with Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [How to Add Image Hyperlinks in .NET Workbooks Using Aspose.Cells for Enhanced Interactivity](/cells/english/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

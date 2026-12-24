@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Κύριος χειρισμός αρχείων Excel με Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -133,11 +126,3 @@ string strHtml5 = cell.GetHtmlString(true);
 - **Αγορά & Άδεια Χρήσης**: [Αγοράστε το Aspose.Cells](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**Εξερευνήστε τις λειτουργίες πριν δεσμευτείτε με μια προσωρινή άδεια χρήσης.
 - **Υποστήριξη**: Για ερωτήσεις, επισκεφθείτε την [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

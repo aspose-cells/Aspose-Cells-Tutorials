@@ -38,10 +38,6 @@ title: Сохранить рабочую книгу в CSV – Полное 
 url: /ru/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить рабочую книгу как CSV – Полное руководство по экспорту Excel в CSV с контролируемым количеством знаков
 
 Когда‑нибудь задавались вопросом **как ограничить CSV**‑вывод при экспорте рабочей книги Excel? Возможно, вы пытались **записать число в ячейку**, и полученный CSV получался «мутным», с огромным количеством десятичных знаков, которые не нужны. Хорошая новость: с Aspose.Cells вы можете **сохранить рабочую книгу как CSV**, точно контролируя количество значимых цифр. В этом руководстве мы пройдём каждый шаг, от создания рабочей книги до настройки `CsvSaveOptions`, чтобы файл содержал именно те данные, которые вам нужны.
@@ -205,8 +201,3 @@ else
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

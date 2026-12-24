@@ -24,10 +24,6 @@ title: 'Eksport danych do Excela: wypełnianie szablonu z tablicy w C#'
 url: /pl/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksport danych do Excela: wypełnianie szablonu z tablicy w C#
 
 Czy kiedykolwiek potrzebowałeś **eksportować dane do Excela**, ale nie wiedziałeś, jak zamienić zwykłą tablicę w ładnie sformatowany skoroszyt? Nie jesteś sam — większość programistów napotyka ten problem, gdy po raz pierwszy próbuje udostępnić dane osobom nietechnicznym. Dobrą wiadomością jest to, że kilka linii C# pozwala **załadować szablon Excela**, dodać swoje dane i natychmiast **wygenerować raport Excel**, który wygląda profesjonalnie.
@@ -228,8 +224,3 @@ Właśnie przeszliśmy przez kompletną metodę **eksportu danych do Excela** pr
 Co dalej? Spróbuj zamienić anonimowy typ na prawdziwą klasę `Order`, dodaj bardziej złożone znaczniki, np. `${OrderDate:MM/dd/yyyy}`, lub zintegrować tę logikę z Web API, które zwraca plik na żądanie. Ten sam wzorzec sprawdzi się przy fakturach, arkuszach inwentarzowych czy każdym innym tabelarycznym wyjściu, które musisz udostępnić.
 
 Masz pytania lub trudny scenariusz? zostaw komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertir Excel en TIFF avec Aspose.Cells pour .NET : guide complet
 
 ## Introduction
@@ -145,11 +138,3 @@ Prêt à mettre cela en pratique ? Consultez les ressources ci-dessous pour plu
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 La mise en œuvre de cette solution peut considérablement améliorer les capacités de vos applications .NET, vous garantissant ainsi de disposer d'un outil robuste pour convertir facilement des classeurs Excel en images TIFF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

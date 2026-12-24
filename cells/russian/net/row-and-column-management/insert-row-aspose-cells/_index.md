@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставить строку в Aspose.Cells .NET
 
 ## Введение
@@ -94,11 +88,3 @@ Aspose.Cells поддерживает различные форматы файл
 Aspose.Cells предлагает бесплатную пробную версию, но для использования в производстве требуется лицензия. Вы можете получить ее [здесь](https://purchase.aspose.com/buy).
 ### Где я могу найти поддержку Aspose.Cells?
 Вы можете получить поддержку и задать вопросы в [Форум Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

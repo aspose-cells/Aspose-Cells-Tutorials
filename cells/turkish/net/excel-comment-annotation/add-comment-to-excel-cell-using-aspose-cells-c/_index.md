@@ -52,10 +52,6 @@ title: Aspose.Cells C# kullanarak Excel hücresine yorum ekle
 url: /tr/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells C# kullanarak Excel Hücresine Yorum Ekleme
 
 Excel dosyasını manuel olarak açmadan **Excel hücresine yorum ekleme**yi hiç merak ettiniz mi? Tek başınıza değilsiniz—birçok geliştirici rapor oluşturma veya kalite‑kontrol sayfalarını otomatikleştirirken bu engelle karşılaşıyor. İyi haber? Aspose.Cells’ın Smart Marker motoru sayesinde tek bir C# satırıyla herhangi bir hücreye yorum ekleyebilirsiniz.
@@ -218,8 +214,3 @@ Yorumlara resim ekleme veya yazar adlarını özelleştirme gibi merak ettiğini
 - [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

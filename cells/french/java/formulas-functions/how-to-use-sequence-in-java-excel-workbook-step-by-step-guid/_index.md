@@ -46,10 +46,6 @@ title: Comment utiliser SEQUENCE dans un classeur Excel Java – Guide étape pa
 url: /fr/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser SEQUENCE dans un classeur Excel Java – Guide étape par étape
 
 Vous vous êtes déjà demandé **comment utiliser la séquence** pour remplir une plage de cellules sans écrire de boucle ? Vous n'êtes pas le seul. Dans les versions modernes d’Excel, la fonction `SEQUENCE` crée une plage dynamique de nombres, et avec Java vous pouvez injecter cette puissance directement dans un classeur.  
@@ -221,8 +217,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Save Excel Workbook with Aspose.Cells for Java – Complete Guide](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Aspose.Cells Java&#58; How to Add XML Maps and Save as XLSX (2023 Guide)](/cells/english/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

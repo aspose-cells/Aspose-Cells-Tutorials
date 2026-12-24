@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中為儲存格新增驗證區域
 
 ## 介紹
@@ -134,11 +128,3 @@ Aspose 提供各種程式語言的函式庫，包括 C#、Java、Python 等。
 
 ### 我可以在哪裡獲得 Aspose.Cells 的支援？
 您可以透過他們的 [支援論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lire l'image d'arrière-plan ODS
 
 ## Introduction
@@ -98,11 +92,3 @@ Oui, vous pouvez parcourir plusieurs feuilles de calcul et leurs arrière-plans 
 Absolument ! Aspose.Cells prend en charge de nombreux formats tels que XLS, XLSX, CSV, etc.
 ### Où puis-je trouver de l’aide si je suis bloqué ?
 Vous pouvez visiter le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour l'aide de la communauté et des développeurs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

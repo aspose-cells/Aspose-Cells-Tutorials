@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Åtkomst till information om webbtillägg
 
 ## Introduktion
@@ -131,11 +125,3 @@ Aspose.Cells stöder flera språk, inklusive C#, VB.NET och ASP.NET.
 
 ### Kan jag prova Aspose.Cells gratis?
 Absolut! Du kan få en gratis provperiod genom att besöka [den här länken](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

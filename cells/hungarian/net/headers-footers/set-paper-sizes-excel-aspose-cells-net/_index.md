@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Papírméretek beállítása és testreszabása Excelben az Aspose.Cells .NET használatával
 
 mai digitális világban a nyomtatási elrendezések testreszabása elengedhetetlen a professzionális dokumentumok, például jelentések, számlák vagy adathalmaz prezentációk esetében. Ez az oktatóanyag bemutatja, hogyan állíthatja be és szabhatja testre a papírméreteket Excelben az Aspose.Cells for .NET segítségével – ez egy hatékony táblázatkezelő könyvtár.
@@ -202,11 +195,3 @@ Ebben az oktatóanyagban megtanultad, hogyan állíthatsz be és jeleníthetsz m
 - **Ingyenes próbaverzió**: [Próbáld ki az Aspose.Cells-t](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

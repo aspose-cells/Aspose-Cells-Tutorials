@@ -47,10 +47,6 @@ title: Aspose.Cells for Java'da yinelenen detay sayfaları nasıl oluşturulur
 url: /tr/java/worksheet-management/how-to-create-duplicate-detail-sheets-in-aspose-cells-for-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java'da yinelenen detay sayfaları nasıl oluşturulur
 
 Bir Excel çalışma kitabında **yinelenen detay sayfaları** oluşturmanız gerekiyorsa, Aspose.Cells for Java bu işlemi oldukça basitleştirir. Bu öğreticide, SmartMarkerProcessor kullanarak detay sayfaları oluştururken aynı sayfa adının birden çok kez kullanılmasına izin vermenin tam yolunu gösteriyoruz; böylece aynı adı paylaşan birden fazla sayfa içeren bir çalışma kitabı üretebilirsiniz.
@@ -210,8 +206,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili
 - [Create & Access Excel Sheets, Add PDF Bookmarks Using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Create Access Excel Sheets Add Pdf Bookmarks Aspose Cells Java](/cells/german/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Create Access Excel Sheets Add Pdf Bookmarks Aspose Cells Java](/cells/french/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

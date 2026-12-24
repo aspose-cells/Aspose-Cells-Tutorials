@@ -56,10 +56,6 @@ title: كيفية نسخ النطاق باستخدام CopyOptions في Aspose.C
 url: /ar/net/range-management/how-to-copy-range-using-copyoptions-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية نسخ النطاق باستخدام CopyOptions في Aspose.Cells
 
 إذا كنت بحاجة إلى **copy range using CopyOptions** في Aspose.Cells، فإن هذا الدليل يوضح لك بالضبط كيفية تكرار مجموعة من الخلايا مع الحفاظ على جميع التنسيقات والجداول المحورية المدمجة دون تغيير. يواجه العديد من المطورين صعوبة في الحفاظ على النمط عند نقل البيانات بين أوراق العمل، وتقوم فئة `CopyOptions` بحل هذه المشكلة دون خطوات يدوية إضافية.
@@ -265,8 +261,3 @@ target.Save("target.xlsx");
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/french/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

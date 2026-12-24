@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Garis Tanda Tangan ke Gambar di Excel Menggunakan Java dan Aspose.Cells
 
 ## Bevezetés
@@ -175,12 +168,3 @@ Kami menganjurkan Anda untuk mencoba menerapkan solusi ini dan melihat bagaimana
 - **Dokumentáció:** Jelajahi panduan terperinci di [Referensi Aspose](https://reference.aspose.com/cells/java/).
 - **Könyvtár letöltése:** Akses versi terbaru dari [Kiadások oldala](https://releases.aspose.com/cells/java/).
 - **Licenc vásárlása:** Látogatás [Vásároljon Aspose sejteket](https://purchase.aspose.com/buy) untuk mendapatkan lisensi permanen Anda.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

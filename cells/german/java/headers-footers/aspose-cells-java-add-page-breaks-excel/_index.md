@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Seitenumbrüche in Excel mit Aspose.Cells für Java hinzufügen: Eine umfassende Anleitung
 
 Im Bereich Datenmanagement und Reporting ist die übersichtliche Darstellung von Informationen entscheidend. Lange Tabellenkalkulationen können oft unhandlich werden, wenn sie nicht richtig formatiert sind. Dieses Tutorial befasst sich mit dieser Herausforderung und zeigt, wie Sie mit Aspose.Cells für Java effizient horizontale und vertikale Seitenumbrüche in Excel-Dateien einfügen.
@@ -181,12 +174,3 @@ Durch die Beherrschung der Seitenumbruchfunktionen von Aspose.Cells für Java k�
 - [Unterstützung](https://forum.aspose.com/c/cells/9)
 
 Mit dieser umfassenden Anleitung sind Sie auf dem besten Weg, die Leistungsfähigkeit von Aspose.Cells für Java in Ihren Excel-Projekten zu nutzen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

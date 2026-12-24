@@ -38,10 +38,6 @@ title: Hogyan menthetünk Excel fájlt DOCX formátumban az Aspose.Cells haszná
 url: /hu/java/integration-interoperability/how-to-save-excel-as-docx-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan menthetjük az Excel fájlt DOCX formátumban az Aspose.Cells segítségével C#-ban
 
 Ha **Excel fájlt szeretne DOCX formátumba menteni**, ez az útmutató lépésről lépésre bemutatja a szükséges műveleteket C#-ban. Akár **Excel-t Word-dokumentummá szeretne konvertálni** további szerkesztéshez, akár egy Excel diagramot szeretne beágyazni egy Word jelentésbe, az alábbi megoldás mindkét forgatókönyvet minimális kóddal kezeli.
@@ -243,8 +239,6 @@ class Program
 
 ### Várt konzolkimenet
 
-
-
 ## Mit érdemes következőként megtanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási módokat saját projektjeiben.
@@ -252,8 +246,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan konvertáljunk Excel fájlokat DOCX formátumba Aspose.Cells for .NET használatával C#-ban](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
 - [Excel munkafüzet létrehozása és mentése PDF formátumban ASP.NET-ben Aspose.Cells használatával](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Hogyan hozzunk létre és mentsünk egy Excel munkafüzetet ODS formátumban Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

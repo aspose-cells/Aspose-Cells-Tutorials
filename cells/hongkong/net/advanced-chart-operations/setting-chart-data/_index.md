@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定圖表數據
 
 ## 介紹
@@ -166,11 +160,3 @@ Aspose.Cells 是一個 .NET 函式庫，可讓使用者建立、操作、轉換�
 
 ### 如何獲得 Aspose.Cells 的技術支援？  
 如需支持，您可以訪問 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

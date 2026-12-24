@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till radioknapp i kalkylblad i Excel
 
 ## Introduktion
@@ -141,11 +135,3 @@ Den länkade cellen (t.ex. A1) visar indexet för den valda alternativknappen. D
 Nej, det finns ingen hård gräns för antalet alternativknappar du kan lägga till. Det är dock bra att hålla gränssnittet användarvänligt.
 ### Kan jag använda Aspose.Cells med andra programmeringsspråk?  
 Ja, Aspose.Cells stöder flera programmeringsspråk, inklusive Java. Men den här handledningen fokuserar specifikt på .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

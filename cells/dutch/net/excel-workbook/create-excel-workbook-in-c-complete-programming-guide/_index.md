@@ -50,10 +50,6 @@ title: Excel-werkmap maken in C# – Complete programmeergids
 url: /nl/net/excel-workbook/create-excel-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Excel Workbook in C# – Complete Programmeergids
 
 Heb je je ooit afgevraagd hoe je een **Excel workbook** in C# kunt maken zonder te worstelen met COM‑interoperabiliteit of rommelige CSV‑trucs? Je bent niet de enige. Veel ontwikkelaars hebben een schone, .NET‑native manier nodig om een .xlsx‑bestand te genereren, een getal in een cel te plaatsen en vervolgens die waarde als een mooi opgemaakte string te exporteren.  
@@ -276,8 +272,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Master Workbook Operations in Aspose.Cells .NET&#58; Load Excel Files and Trace Cell Precedents Effectively](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
 - [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Master Aspose.Cells for .NET&#58; Advanced Excel Workbook and Cell Management](/cells/english/net/advanced-features/excel-aspose-cells-net-create-manage/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

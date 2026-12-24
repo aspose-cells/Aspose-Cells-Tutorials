@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir orientação da página do Excel
 
 ## Introdução
@@ -115,11 +109,3 @@ Você pode solicitar uma licença temporária em [aqui](https://purchase.aspose.
 
 ### O Aspose.Cells pode manipular arquivos grandes do Excel?
 Sim, o Aspose.Cells é otimizado para lidar com arquivos grandes e pode executar várias operações com eficiência.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

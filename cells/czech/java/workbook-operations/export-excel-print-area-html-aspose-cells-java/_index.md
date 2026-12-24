@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells v Javě: Načítání a export tiskové oblasti Excelu do HTML
 
 ## Zavedení
@@ -228,11 +221,3 @@ Jste připraveni implementovat tato řešení? Ponořte se do dokumentace poskyt
 - **Bezplatná zkušební verze:** Získejte přístup k zkušebním licencím pro testování funkcí na adrese [Bezplatné zkušební verze Aspose](https://releases.aspose.com/cells/java/)
 - **Dočasná licence:** Požádejte o dočasnou licenci pro prodloužené hodnocení na adrese [Stránka s licencí](https://purchase.aspose.com/temporary-license/).
 - **Podpora:** Získejte pomoc od komunity nebo týmu podpory Aspose na jejich [Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

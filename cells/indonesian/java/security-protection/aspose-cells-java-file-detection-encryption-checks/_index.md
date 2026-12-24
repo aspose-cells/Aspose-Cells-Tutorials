@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Deteksi File dan Pemeriksaan Enkripsi dengan Aspose.Cells Java
 
 ## Bevezetés
@@ -187,11 +180,3 @@ Siap untuk menerapkan keterampilan ini? Cobalah menerapkannya dalam proyek Anda 
 - **Támogatási fórum:** [Aspose.Cells támogatás](https://forum.aspose.com/c/cells/9)
 
 Tingkatkan pemrograman Java Anda ke tingkat berikutnya dengan memanfaatkan kekuatan Aspose.Cells. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

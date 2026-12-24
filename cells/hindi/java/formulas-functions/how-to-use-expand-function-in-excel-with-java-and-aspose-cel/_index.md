@@ -36,10 +36,6 @@ title: जावा और Aspose.Cells के साथ एक्सेल म�
 url: /hi/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java और Aspose.Cells के साथ Excel में EXPAND फ़ंक्शन का उपयोग कैसे करें
 
 यदि आपको Java से स्प्रेडशीट बनाते समय **Excel में EXPAND फ़ंक्शन का उपयोग** करना है, तो यह गाइड आपको सटीक चरण दिखाता है। आप देखेंगे कि कैसे एक वर्कबुक बनाएं, `EXPAND` डायनामिक‑ऐरे फ़ॉर्मूला डालें, गणना को मजबूर करें, और परिणाम पढ़ें—सभी Aspose.Cells for Java के साथ।
@@ -201,8 +197,3 @@ A1 = 42
 - [Expand Array in Excel with Java – Step‑by‑Step Guide](/cells/english/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
 - [Dynamic Array Formulas in Java: Create Excel Workbook and Calculate All Formulas](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
 - [How to Use SEQUENCE in Java Excel Workbook – Step‑by‑Step Guide](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

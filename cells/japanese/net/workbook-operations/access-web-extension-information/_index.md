@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用して Excel Web 拡張機能情報にアクセスする
 
 ## 導入
@@ -102,11 +96,3 @@ Aspose.Cells は、Microsoft Excel を必要とせずに Excel ファイルの�
 探索することができます [ドキュメント](https://reference.aspose.com/cells/net/) 詳細なガイドとリソースについては、こちらをご覧ください。
 ### Aspose.Cells の無料トライアルはありますか?
 はい！無料トライアルをご利用いただけます [ここ](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

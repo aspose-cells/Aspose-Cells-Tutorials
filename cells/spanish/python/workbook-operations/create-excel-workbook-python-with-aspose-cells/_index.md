@@ -32,10 +32,6 @@ title: Crear libro de Excel con Python y Aspose.Cells
 url: /es/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear Excel Workbook Python con Aspose.Cells
 
 ¿Alguna vez te has preguntado cómo **create Excel workbook python** sin luchar con objetos COM o trucos con CSV? No estás solo. En muchos proyectos con gran cantidad de datos necesitas una forma limpia y programática de crear una hoja de cálculo, volcar filas de números y dejar que Excel haga el trabajo pesado, como sumar columnas con una sola fórmula.  
@@ -203,8 +199,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Create Excel Workbook with Pie Chart Using Aspose.Cells .NET - Comprehensive Guide](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
 - [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: تطبيق الخط العريض على مربع النص – دليل C#
 url: /ar/net/working-with-fonts-in-excel/apply-bold-font-to-a-textbox-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق خط عريض على مربع النص – دليل C# كامل
 
 هل احتجت يوماً إلى **تطبيق خط عريض** على مربع نص لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك. في العديد من أطر واجهة المستخدم يبدو الـ API مشتتًا قليلًا، وكلمة “عريض” قد تُخفى خلف خصائص مثل `Bold`، `Weight`، أو حتى تعداد `FontStyle` منفصل.  
@@ -231,8 +227,3 @@ namespace BoldFontDemo
 جرّب، كرّر، ودع واجهتك تتحدث بصوت أعلى باستخدام النص العريض حيثما كان ذلك مهمًا. برمجة سعيدة!  
 
 ![لقطة شاشة لنافذة تعرض مربع نص بخط عريض “Note” – مثال تطبيق خط عريض](https://example.com/images/bold-font-textbox.png "مثال تطبيق خط عريض")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ustawić komentarze w obiektach listy programu Excel za pomocą Aspose.Cells dla języka Java
 
 dziedzinie zarządzania danymi skuteczne adnotowanie arkuszy kalkulacyjnych jest niezbędne dla przejrzystości i współpracy. Jeśli napotkałeś problemy z dodawaniem komentarzy bezpośrednio do określonych obiektów w skoroszycie programu Excel przy użyciu języka Java, ten przewodnik Ci pomoże. Przyjrzymy się, jak ustawiać komentarze dla obiektów tabeli lub listy w arkuszu programu Excel za pomocą Aspose.Cells for Java — Twojego kompleksowego rozwiązania do zaawansowanych manipulacji w programie Excel.
@@ -171,11 +164,3 @@ Gratulacje! Nauczyłeś się, jak ustawiać komentarze na obiektach listy Excela
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Zapoznaj się z tymi zasobami, kontynuując przygodę z Aspose.Cells dla Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

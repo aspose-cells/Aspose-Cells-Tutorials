@@ -22,10 +22,6 @@ title: วิธีสร้าง Workbook ใน C# – เขียนค่�
 url: /th/net/excel-workbook/how-to-create-workbook-in-c-write-value-format-number/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง Workbook ใน C# – เขียนค่าและจัดรูปแบบตัวเลข
 
 การสร้าง workbook ใน C# เป็นงานทั่วไปเมื่อคุณต้องการสร้างไฟล์ Excel อย่างรวดเร็ว ในคู่มือนี้เราจะอธิบายวิธีเขียนค่าไปยังเซลล์และจัดรูปแบบตัวเลขของเซลล์เพื่อให้แผ่นงานสุดท้ายดูเรียบร้อย
@@ -224,8 +220,3 @@ A: Yes. Use `Cells["A:A"]` to get the whole column and then `SetStyle`.
 ต่อไปคุณอาจสำรวจ **format cell number** สำหรับวันที่, เปอร์เซ็นต์, หรือการจัดรูปแบบตามเงื่อนไข—แต่ละอย่างสร้างบนหลักการเดียวกันที่เราได้ครอบคลุมแล้ว ค้นคว้าเอกสาร Aspose.Cells เพื่อดูตัวเลือกการสไตล์ที่ลึกซึ้งยิ่งขึ้น หรือลองรวมหลาย worksheet เข้าไว้ใน workbook เดียวเพื่อรายงานที่มีความหลากหลายมากขึ้น
 
 Happy coding, and remember: a well‑formatted spreadsheet is just
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

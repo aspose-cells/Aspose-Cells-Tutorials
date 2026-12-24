@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Защитите определенные ячейки на листе Excel
 
 ## Введение
@@ -158,11 +152,3 @@ Aspose.Cells для .NET — это мощная библиотека для п�
 
 ### Где я могу найти более подробную документацию по Aspose.Cells?  
 Подробнее об Aspose.Cells для .NET можно узнать в документации. [здесь](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

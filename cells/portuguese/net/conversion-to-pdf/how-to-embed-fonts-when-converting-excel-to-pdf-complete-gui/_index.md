@@ -25,10 +25,6 @@ title: Como Incorporar Fontes ao Converter Excel para PDF – Guia Completo
 url: /pt/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Incorporar Fontes ao Converter Excel para PDF – Guia Completo
 
 Já se perguntou **como incorporar fontes** para que sua conversão de Excel‑para‑PDF tenha exatamente a mesma aparência em qualquer máquina? Você não está sozinho. Fontes ausentes são os culpados silenciosos que transformam uma planilha perfeitamente formatada em uma bagunça ilegível assim que é aberta em um visualizador de PDF.  
@@ -221,8 +217,3 @@ Experimente: tente incorporar uma fonte corporativa personalizada, experimente a
 - Investigue a **conformidade PDF/A** se precisar de PDFs de nível de arquivamento.  
 
 Tem mais perguntas ou um caso complicado? Deixe um comentário abaixo, e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

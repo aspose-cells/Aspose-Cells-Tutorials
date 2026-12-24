@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mantieni i separatori per le righe vuote in Excel
 
 ## Introduzione
@@ -83,11 +77,3 @@ Aspose.Cells supporta vari formati, tra cui CSV, XLSX, PDF e altri.
 Puoi fare riferimento alla versione completa [documentazione](https://reference.aspose.com/cells/net/) forum di supporto della comunità [Qui](https://forum.aspose.com/c/cells/9).
 ### Come posso ottenere una licenza temporanea per Aspose.Cells?
 È possibile ottenere una licenza temporanea per scopi di valutazione [Qui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

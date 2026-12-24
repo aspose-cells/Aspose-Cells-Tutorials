@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geben Sie den Autor an, während Sie die Excel-Arbeitsmappe schreibschützen
 
 ## Einführung
@@ -119,11 +113,3 @@ Absolut! Aspose.Cells funktioniert nahtlos sowohl in Desktop- als auch in Webanw
 
 ### Was muss ich tun, wenn ich Unterstützung benötige?  
 Bei Fragen und zur Fehlerbehebung ist die Aspose-Community sehr hilfreich. Sie können ihre besuchen [Support-Forum](https://forum.aspose.com/c/cells/9) um Hilfe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

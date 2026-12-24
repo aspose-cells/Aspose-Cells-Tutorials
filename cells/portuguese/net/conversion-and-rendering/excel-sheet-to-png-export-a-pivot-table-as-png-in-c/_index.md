@@ -24,10 +24,6 @@ title: Planilha do Excel para PNG – Exportar uma Tabela Dinâmica como PNG em 
 url: /pt/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel sheet to png – Exportar uma Tabela Dinâmica como PNG em C#
 
 Já precisou transformar uma **excel sheet to png** mas não sabia como capturar apenas a tabela dinâmica? Você não está sozinho. Em muitos pipelines de relatório, a visualização de uma pivot é a estrela, e exportá‑la como PNG permite incorporá‑la em e‑mails, dashboards ou documentação sem precisar incluir a planilha inteira.
@@ -224,8 +220,3 @@ Qual o próximo passo? Experimente trocar o PNG por um PDF de alta resolução (
 Tem alguma variação que gostaria de compartilhar? Deixe um comentário, ou acompanhe o próximo tutorial onde exploraremos **export worksheet to image** para capturas de tela de planilhas inteiras, incluindo gráficos e formatação condicional. Happy coding!  
 
 <img src="pivot.png" alt="excel sheet to png example of pivot table export">
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java के साथ Excel डेटा सॉर्टिंग में महारत हासिल करें
 
 ## परिचय
@@ -212,11 +205,3 @@ Aspose.Cells को अन्य प्रणालियों जैसे ड
 - **सहयता मंच**: [Aspose.Cells समर्थन](https://forum.aspose.com/c/cells/9)
 
 इस व्यापक गाइड का पालन करके, आप Aspose.Cells का उपयोग करके अपने जावा अनुप्रयोगों में Excel डेटा सॉर्टिंग को आत्मविश्वास से कार्यान्वित और अनुकूलित कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

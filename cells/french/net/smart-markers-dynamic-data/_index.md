@@ -7,10 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Marqueurs intelligents dans Aspose.Cells pour les données dynamiques
 
 ## Introduction
@@ -158,10 +154,3 @@ Apprenez à insérer un espace réservé de marqueur intelligent dans un classeu
 
 ### [Comment créer un fichier Excel à partir de données JSON avec Aspose.Cells et Smart Marker](./how-to-create-excel-from-json-data-with-aspose-cells-and-sma/)
 Apprenez à convertir des données JSON en classeur Excel en utilisant Aspose.Cells et les Smart Markers, étape par étape.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

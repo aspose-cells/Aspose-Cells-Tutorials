@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Masterverzeichnis und Excel-Dateiverwaltung in .NET mit Aspose.Cells
 
 ## Einführung
@@ -215,12 +208,3 @@ Verwenden Sie Try-Catch-Blöcke, um potenzielle `IOException` oder `Unauthorized
 - **Kostenlose Testversion**: [Holen Sie sich eine kostenlose Testversion von Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz**: [Erhalten Sie eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

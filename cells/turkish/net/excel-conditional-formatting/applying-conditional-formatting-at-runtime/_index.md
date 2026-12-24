@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Çalışma Zamanında Koşullu Biçimlendirme Uygulama
 
 ## giriiş
@@ -159,12 +153,3 @@ Destek almak için şu adresi ziyaret edebilirsiniz: [Aspose destek forumu](http
 
 ### Aspose.Cells'i kullanmak için lisansa ihtiyacım var mı?
 Evet, ticari kullanım için lisans gereklidir, ancak geçici bir lisans talep edebilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

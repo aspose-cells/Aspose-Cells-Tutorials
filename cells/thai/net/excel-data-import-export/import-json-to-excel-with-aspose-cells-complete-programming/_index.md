@@ -44,10 +44,6 @@ title: นำเข้า JSON ไปยัง Excel ด้วย Aspose.Cells �
 url: /th/net/excel-data-import-export/import-json-to-excel-with-aspose-cells-complete-programming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # นำเข้า JSON ไปยัง Excel – คู่มือการเขียนโปรแกรมแบบครบถ้วน
 
 เคยสงสัย **วิธีนำเข้า JSON ไปยัง Excel** โดยไม่ต้องเขียนตัวแปลงเองหรือไม่? คุณไม่ได้เป็นคนเดียวที่มีความรู้สึกเช่นนั้น นักพัฒนาจำนวนมากมักเจออุปสรรคเมื่อจำเป็นต้องแปลงข้อมูล JSON ให้เป็นสเปรดชีตที่เป็นระเบียบสำหรับงานรายงานหรือการวิเคราะห์ข้อมูล ข่าวดีคือ? ด้วย Aspose.Cells คุณสามารถ **แปลง JSON เป็น XLSX** ได้เพียงไม่กี่บรรทัด และกระบวนการทั้งหมดนั้นเร็วและปลอดภัยต่อประเภทข้อมูล
@@ -296,8 +292,3 @@ Console.WriteLine($"First imported name: {firstName}");
 - [นำเข้า JSON ไปยัง Excel อย่างมีประสิทธิภาพด้วย Aspose.Cells สำหรับ Java: คู่มือฉบับสมบูรณ์](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [นำเข้าข้อมูล JSON ไปยัง Excel ด้วย Aspose.Cells Java: คู่มือฉบับสมบูรณ์](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [นำเข้า JSON ไปยัง Excel อย่างง่ายดายด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

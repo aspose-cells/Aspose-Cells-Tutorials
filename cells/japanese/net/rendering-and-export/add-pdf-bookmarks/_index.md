@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells で名前付き宛先を持つ PDF ブックマークを追加する
 
 ## 導入
@@ -117,11 +111,3 @@ Aspose.Cells は、Excel ファイルを操作するための強力なライブ�
 XLSX、XLS、CSV、PDF など、さまざまな形式で動作します。
 ### 問題が発生した場合、どこでサポートを受けることができますか?
 サポートは [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

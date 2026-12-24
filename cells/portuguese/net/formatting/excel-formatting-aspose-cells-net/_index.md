@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a formatação de células do Excel e o gerenciamento de pastas de trabalho com Aspose.Cells para .NET
 
 ## Introdução
@@ -199,12 +192,3 @@ A5: Você pode acessar um abrangente [fórum de suporte](https://forum.aspose.co
 - **Apoiar**:Para perguntas e suporte da comunidade, visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguindo este guia, você estará bem equipado para lidar com dados do Excel com mais eficiência usando o Aspose.Cells para .NET. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: C# ile Excel'de akıllı işaretçi yer tutucusunu ekle
 url: /tr/net/smart-markers-dynamic-data/insert-smart-marker-placeholder-in-excel-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Excel'e akıllı işaretçi yer tutucusu ekleme
 
 Eğer bir Excel çalışma sayfasına **smart marker placeholder** eklemeniz gerekiyorsa, bu öğretici C# kullanarak tam adımları gösterir. Faturalar, raporlar veya kişiselleştirilmiş elektronik tablolar oluşturuyor olsanız da, smart markers verileri hücrelere manuel formül yazmadan bağlamanızı sağlar. Temiz ve tekrarlanabilir bir çözüm göstermek için **Aspose.Cells** ve **SmartMarkerProcessor** kullanacağız.
@@ -233,8 +229,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells smart markers kullanarak Excel yorum ekleme](/cells/english/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
 - [Aspose.Cells for .NET ile Excel'e Resim Ekleme: Adım Adım Kılavuz](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Aspose.Cells Smart Marker ile JSON'dan Excel Oluşturma](/cells/english/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -14,13 +14,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Create Non-Sequenced Ranges Using Aspose.Cells .NET
 
 ## Introduction
@@ -203,11 +196,3 @@ For further reading and resources:
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 By following this tutorial, you're well on your way to efficiently managing and leveraging non-sequenced ranges in Excel using Aspose.Cells for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

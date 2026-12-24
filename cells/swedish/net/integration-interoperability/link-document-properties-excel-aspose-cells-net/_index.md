@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET: Länka dokumentegenskaper i Excel
 
 **Introduktion**
@@ -197,11 +190,3 @@ För att utforska Aspose.Cells ytterligare, överväg att experimentera med andr
 - **Supportforum**: Interagera med andra användare och experter på [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Utforska vidare, implementera kreativt och fortsätt förbättra dina Excel-baserade applikationer med Aspose.Cells för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

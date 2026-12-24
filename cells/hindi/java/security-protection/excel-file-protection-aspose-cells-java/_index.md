@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ जावा में अपनी एक्सेल फ़ाइलों को सुरक्षित करें
 
 ## परिचय
@@ -183,11 +176,3 @@ Aspose.Cells द्वारा प्रदान की जाने वाल
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells के साथ अपने जावा अनुप्रयोगों में आगे की खोज करें और नई संभावनाओं को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

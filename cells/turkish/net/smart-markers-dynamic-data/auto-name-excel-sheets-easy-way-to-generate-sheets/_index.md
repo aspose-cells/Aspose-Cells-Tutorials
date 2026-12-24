@@ -23,10 +23,6 @@ title: Excel Sayfalarını Otomatik İsimlendir – Sayfaları Oluşturmanın Ko
 url: /tr/net/smart-markers-dynamic-data/auto-name-excel-sheets-easy-way-to-generate-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Sayfalarını Otomatik İsimlendirme – Tam C# Öğreticisi
 
 Hiç **excel sayfalarını otomatik isimlendirme** işlemini, her sekmeyi manuel olarak yeniden adlandıran bir döngü yazmadan yapmayı düşündünüz mü? Tek başınıza değilsiniz. Birçok raporlama projesinde çalışma sayfası sayısı çalışma zamanında artar ve isimlerin düzenli tutulması bir sıkıntı haline gelir. İyi haber? Aspose.Cells’in **SmartMarkers** özelliği sayesinde isimlendirmeyi kütüphaneye bırakabilir ve hatta **sayfaları nasıl oluşturacağınızı** anında öğrenebilirsiniz.
@@ -255,8 +251,3 @@ Programı çalıştırın, ortaya çıkan *AutoNamedSheets.xlsx* dosyasını aç
 Artık Aspose.Cells SmartMarkers kullanarak **excel sayfalarını otomatik isimlendirme** yöntemini biliyorsunuz ve C# içinde **sayfaları nasıl oluşturacağınızı** dinamik olarak görmüş oldunuz. Temel fikir basit: `SmartMarkerOptions.DetailSheetNewName` ayarlayın, bir koleksiyon besleyin ve kütüphanenin geri kalanını halletmesine izin verin. Bu yaklaşım gereksiz döngüleri ortadan kaldırır, benzersiz adlar garantiler ve sorunsuz ölçeklenir.
 
 Bir sonraki adıma hazır mısınız? Veri kaynağını bir `Data` ile değiştirerek deneyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Comment intégrer des polices lors de la conversion d’Excel en HTML ave
 url: /fr/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-converting-excel-to-html-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment intégrer des polices lors de la conversion d'Excel en HTML avec Aspose.Cells
 
 Intégrer des polices dans le HTML lors de la conversion d’un classeur Excel est essentiel pour préserver l’aspect original sur tous les navigateurs. Si vous devez convertir Excel en HTML tout en conservant les polices personnalisées, ce guide montre le processus complet. Vous verrez également comment exporter Excel en HTML et pourquoi l’intégration des polices dans le HTML est importante pour un rendu cohérent.
@@ -239,8 +235,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment exporter Excel en HTML – Guide étape par étape](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [Comment intégrer des polices dans le HTML – Guide complet C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [Comment intégrer des polices lors de la conversion d’Excel en PDF – Guide étape par étape](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /tr/java/advanced-features/aspose-cells-java-excel-hyperlinks-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'den Hipermetin Bağlantılarını Nasıl Çıkarılır – Gelişmiş Yönetim
 
 Bugünün veri odaklı dünyasında, **Excel'den hipermetin bağlantılarını nasıl çıkarılır** sorusu, Excel raporlamasını otomatikleştiren herkes için temel bir gereksinimdir. Finansal bir gösterge paneli, veri taşıma aracı ya da belge oluşturma hizmeti geliştiriyor olun, hipermetin bağlantılarıyla dolu çalışma kitaplarıyla başa çıkmak yaygın bir zorluktur. Bu öğreticide, bir Excel çalışma kitabını nasıl yükleyeceğinizi, çalışma sayfalarına erişeceğinizi ve Aspose.Cells for Java kullanarak **Excel'den hipermetin bağlantılarını nasıl alacağınızı** öğreneceksiniz. Sonunda, hipermetin işleme yeteneğini kendi uygulamalarınıza entegre etmeye ve büyük ölçekli senaryolar için **Excel dosyalarını toplu işleme** yapmaya hazır olacaksınız.
@@ -275,11 +271,3 @@ Daha fazla sorunuz varsa, lütfen [Aspose destek forumunu](https://forum.aspose.
 - [Aspose.Cells for Java ile Excel'e Hipermetin Ekleme – Adım Adım Kılavuz](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [Büyük Excel Dosyalarını İşleme: Aspose.Cells ile Hipermetin Yönetimi](/cells/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
 - [Aspose.Cells for Java Kullanarak Excel Çalışma Kitaplarında Gizli Dış Bağlantıları Bulma](/cells/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

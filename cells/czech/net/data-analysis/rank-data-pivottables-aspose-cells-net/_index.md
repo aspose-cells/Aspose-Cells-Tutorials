@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak seřadit data v kontingenčních tabulkách .NET pomocí Aspose.Cells
 
 ## Zavedení
@@ -194,11 +187,3 @@ Ano, Aspose.Cells lze integrovat do webových aplikací napsaných v C# nebo jin
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Implementujte tyto postupy, abyste plně využili Aspose.Cells ve svých .NET aplikacích a vylepšili své možnosti správy dat v Excelu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

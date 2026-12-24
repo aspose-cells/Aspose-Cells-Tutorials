@@ -26,10 +26,6 @@ title: एक्सेल में नंबर फ़ॉर्मेट ला
 url: /hi/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # apply number format excel – How to Style Excel Columns in C#
 
 क्या आपने कभी सोचा है कि **apply number format excel** को कैसे लागू किया जाए जबकि आप पहले से ही एक `DataTable` पर लूप कर रहे हैं? आप अकेले नहीं हैं। अधिकांश डेवलपर्स को वही समस्या आती है जब उन्हें एक ही इम्पोर्ट ऑपरेशन में नीले‑फ़ॉन्ट हेडर *और* मुद्रा‑स्टाइल कॉलम चाहिए होता है। अच्छी खबर? कुछ ही C# लाइनों और सही स्टाइल ऑब्जेक्ट्स के साथ, आप इसे शीट के पोस्ट‑प्रोसेसिंग के बिना कर सकते हैं।
@@ -272,8 +268,3 @@ class ExcelStyler
 - **set column number format** को डेट, प्रतिशत, या कस्टम साइंटिफिक नोटेशन के लिए आज़माएँ।
 
 क्या आपने कोई ट्विस्ट आज़माया? कमेंट्स में शेयर करें—आइए इसे साथ मिलकर बेहतर बनाते रहें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

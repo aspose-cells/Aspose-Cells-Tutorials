@@ -25,10 +25,6 @@ title: Come creare una cartella di lavoro – Sfondo azzurro chiaro, importazion
 url: /it/net/excel-data-import-export/how-to-create-workbook-light-blue-background-data-import/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un Workbook – Sfondo azzurro chiaro, importazione dati
 
 Ti sei mai chiesto **how to create workbook** in C# che abbia un aspetto un po' più gradevole subito fuori dalla scatola? Forse hai estratto una `DataTable` da un database e sei stanco delle celle bianche e noiose di default. In questo tutorial vedremo come creare un nuovo workbook, aggiungere uno sfondo azzurro chiaro a una colonna e importare dati con intestazioni—tutto usando lo stile predefinito fornito da Excel.
@@ -192,8 +188,3 @@ sheet.Cells.ImportDataTable(dataTable, false, 1, 0); // start at row 2 (index 1)
 ```
 
 ## Esempio completo funzionante (All
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

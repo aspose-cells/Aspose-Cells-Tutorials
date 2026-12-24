@@ -61,10 +61,6 @@ title: Calculate cotangent in C# using dynamic array formulas
 url: /net/formulas-functions/how-to-calculate-cotangent-in-c-using-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to calculate cotangent in C# using the EXPAND function
 
 If you need to **how to calculate cotangent** in a .xlsx file from C#, this guide gives you a complete, ready‑to‑run solution. You’ll see how to **add formula to cell**, leverage the **EXPAND** function to generate dynamic arrays, and finally **evaluate all formulas** so the workbook contains the calculated results.
@@ -230,17 +226,10 @@ Next steps you might explore:
 
 Feel free to experiment with other mathematical functions (`SIN`, `COS`, `TAN`, `COT`) and combine them with `EXPAND` to build powerful spreadsheet‑driven calculators directly from C#. Happy
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Calculate Cotangent in Excel with C# – Step‑by‑Step Guide]({{< relref "cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid.md" >}})
 - [How to Evaluate Formulas in C# – Complete Aspose.Cells Guide]({{< relref "cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide.md" >}})
 - [How to Expand Array in C# with Aspose.Cells – Step‑by‑Step Guide]({{< relref "cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid.md" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

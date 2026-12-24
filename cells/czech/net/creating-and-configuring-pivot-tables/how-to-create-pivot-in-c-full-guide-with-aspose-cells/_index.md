@@ -22,10 +22,6 @@ title: Jak vytvořit kontingenční tabulku v C# – Kompletní průvodce s Aspo
 url: /cs/net/creating-and-configuring-pivot-tables/how-to-create-pivot-in-c-full-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit kontingenční tabulku v C# – Kompletní tutoriál Aspose.Cells
 
 Už jste se někdy zamýšleli **jak vytvořit kontingenční tabulku** v C# bez zbytečného boje s COM interop? Nejste jediní. V mnoha aplikacích založených na datech potřebujeme rychlý způsob, jak převést surová prodejní čísla na přehledné shrnutí, a Aspose.Cells to dělá hračkou.  
@@ -247,8 +243,3 @@ Uložte soubor, spusťte jej a otevřete vygenerovaný **PivotRefresh.xlsx** –
 ## Závěr
 
 Probrali jsme **jak vytvořit kontingenční tabulky** programově, jak **přidat data**, jak **povolit automatické obnovení** a nakonec jak **uložit sešit jako xlsx** pomocí Aspose.Cells. Kód
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

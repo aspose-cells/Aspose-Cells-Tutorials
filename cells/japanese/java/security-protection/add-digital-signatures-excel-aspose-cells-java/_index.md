@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して Excel ファイルにデジタル署名を追加する方法
 
 ## 導入
@@ -189,11 +182,3 @@ Aspose.Cells for Javaを使ってExcelブックにデジタル署名を追加す
 **次のステップ:**
 - さまざまな種類の証明書を試してみる
 - より高度なスプレッドシート操作のために Aspose.Cells が提供する追加機能をご覧ください
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

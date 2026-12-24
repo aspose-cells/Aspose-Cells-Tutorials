@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slicer maken voor draaitabel in Aspose.Cells .NET
 
 ## Invoering
@@ -107,11 +101,3 @@ Aspose.Cells is een betaalde bibliotheek, maar u kunt deze gratis uitproberen ti
 Je kunt de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) voor meer details.
 ### Is er een manier om ondersteuning voor Aspose.Cells te krijgen?
 Absoluut! Je kunt contact opnemen voor ondersteuning via [Aspose's forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

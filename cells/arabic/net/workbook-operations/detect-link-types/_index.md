@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # اكتشاف أنواع الارتباطات في المصنف
 
 ## مقدمة
@@ -90,11 +84,3 @@ Aspose.Cells عبارة عن مكتبة .NET قوية مصممة لإنشاء م
 تأكد من أن ملف Excel الخاص بك يحتوي على ارتباطات تشعبية وأنك تشير إلى النطاق الصحيح في ورقة العمل.
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.Cells؟
 ال [التوثيق](https://reference.aspose.com/cells/net/) يعد مصدرًا رائعًا لمعرفة المزيد عن ميزاته.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

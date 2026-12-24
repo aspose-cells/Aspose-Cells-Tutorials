@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gegevensvalidatie in Excel onder de knie krijgen met Aspose.Cells .NET
 
 ## Invoering
@@ -204,11 +197,3 @@ In deze tutorial hebt u geleerd hoe u mappen aanmaakt, een nieuwe Excel-werkmap 
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door deze handleiding te volgen, bent u nu in staat om geavanceerde gegevensvalidatiefuncties te implementeren in uw Excel-werkmappen met Aspose.Cells voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

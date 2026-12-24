@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvářet a formátovat kontingenční tabulky pomocí Aspose.Cells pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -214,12 +207,3 @@ Při práci s velkými datovými sadami:
 - "Vytvoření kontingenčních tabulek pomocí Aspose.Cells"
 - "Formátování dat v Excelu pomocí Aspose.Cells"
 - Analýza dat v .NET aplikacích pomocí Aspose.Cells
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

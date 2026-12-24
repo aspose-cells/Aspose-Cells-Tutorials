@@ -25,10 +25,6 @@ title: Come salvare un file XLSB con una proprietà personalizzata – Guida pas
 url: /it/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come salvare XLSB con una proprietà personalizzata – Tutorial completo C#
 
 Ti sei mai chiesto **come salvare XLSB** dopo aver allegato un pezzo di metadati al foglio? Forse stai creando una dashboard finanziaria e devi etichettare ogni foglio di lavoro con il suo dipartimento, oppure vuoi semplicemente incorporare informazioni aggiuntive che non fanno parte dei dati delle celle. In breve, devi **aprire un file XLSB**, **creare una proprietà personalizzata**, e poi **salvare la cartella di lavoro** senza rompere il formato binario.
@@ -241,8 +237,3 @@ Pronto per la prossima sfida? Prova a enumerare tutte le proprietà personalizza
 Se hai trovato utile questo tutorial, metti un like, condividilo con i colleghi, o lascia un commento qui sotto con il tuo caso d'uso. Buona programmazione, e che i tuoi fogli di calcolo siano sempre ben annotati!  
 
 ![Diagram showing the flow of opening an XLSB file, adding a custom property, and saving the workbook – how to save xlsb](https://example.com/images/save-xlsb-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

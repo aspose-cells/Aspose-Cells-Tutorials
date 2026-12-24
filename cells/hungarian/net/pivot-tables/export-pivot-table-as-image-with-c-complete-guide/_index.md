@@ -60,10 +60,6 @@ title: Pivot tábla exportálása képként C#‑al – Teljes útmutató
 url: /hu/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot tábla exportálása képként C#‑val – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **exportálhatod a pivot táblát képként** közvetlenül egy Excel munkafüzetből anélkül, hogy képernyőképet készítenél? Nem vagy egyedül. Sok jelentéskészítési szituációban – gondolj az automatizált műszerfalakra vagy e‑mail mellékletekre – egy tiszta kép a pivot tábláról sokkal kényelmesebb, mint egy nyers `.xlsx` fájl.  
@@ -262,8 +258,3 @@ Van még kérdésed vagy bonyolult szituációd? Írj kommentet alább, és jó 
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Master Pivot Table Formatting in .NET Using Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

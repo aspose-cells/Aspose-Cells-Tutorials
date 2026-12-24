@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beágyazott molekulafájlok kinyerése Excelből az Aspose.Cells for Java segítségével
 
 ## Bevezetés
@@ -168,11 +161,3 @@ Próbáld ki még ma ezt a kinyerési funkciót, és emeld adatkezelési készs�
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Fedezd fel ezeket az erőforrásokat, hogy elmélyítsd a tudásodat és maximalizáld az Aspose.Cells for Java lehetőségeit a projektjeidben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

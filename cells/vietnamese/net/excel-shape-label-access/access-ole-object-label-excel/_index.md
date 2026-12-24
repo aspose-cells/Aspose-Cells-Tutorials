@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy cập Nhãn đối tượng OLE trong Excel
 
 ## Giới thiệu
@@ -131,11 +125,3 @@ Vâng! Bạn có thể thử nó [đây](https://releases.aspose.com/).
 Chắc chắn rồi! Bạn có thể lặp lại `ws.OleObjects` để truy cập tất cả các đối tượng OLE nhúng trong một bảng tính.
 ### Làm thế nào để mua giấy phép sử dụng Aspose.Cells?  
 Bạn có thể mua giấy phép trực tiếp từ [đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Dilimleyiciler Yönetimi
 
 ## giriiş
@@ -51,11 +45,3 @@ Ayrıntılı adım adım kılavuzumuzla Aspose.Cells for .NET'i kullanarak Excel
 Aspose.Cells for .NET ile dilimleyicileri işleme konusunda uzmanlaşın. Ayrıntılı kılavuzumuzu takip edin ve görsel olarak çekici Excel sunumlarını zahmetsizce oluşturun.
 ### [Aspose.Cells .NET'te Dilimleyicileri Güncelleyin](./update-slicers/)
 Bu adım adım kılavuzla Aspose.Cells for .NET kullanarak Excel'de dilimleyicileri nasıl güncelleyeceğinizi öğrenin ve veri analizi becerilerinizi geliştirin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: JSON exportálása Excelbe az Aspose.Cells segítségével Java-ban
 url: /hu/java/excel-import-export/export-json-to-excel-with-aspose-cells-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JSON exportálása Excelbe Aspose.Cells használatával Java-ban
 
 Ha **JSON-t kell exportálni Excelbe**, ez az útmutató egy teljes megoldást mutat be az Aspose.Cells for Java használatával. Megmutatja, hogyan lehet JSON-t beilleszteni Excelbe, JSON-t Excelbe konvertálni, és végül **a munkafüzetet XLSX formátumban menteni** anélkül, hogy elhagyná az IDE-t.
@@ -269,8 +265,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [JSON adatok importálása Excelbe Aspose.Cells Java&#58; Átfogó útmutató](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Hogyan illesszünk be több sort Excelbe Aspose.Cells for Java használatával](/cells/english/java/cell-operations/excel-automation-aspose-cells-java-insert-multiple-rows/)
 - [Hogyan illesszünk be képeket Excelbe Java és Aspose.Cells használatával](/cells/english/java/images-shapes/insert-image-into-excel-java-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

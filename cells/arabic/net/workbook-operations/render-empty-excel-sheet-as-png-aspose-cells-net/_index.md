@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية عرض ورقة عمل فارغة كصورة PNG باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -160,12 +153,3 @@ sr.ToImage(0, "YOUR_OUTPUT_DIRECTORY\OutputBlankPageWhenNothingToPrint.png");
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 استفد من هذه الموارد لتعميق فهمك وتطبيقك لـ Aspose.Cells لـ .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

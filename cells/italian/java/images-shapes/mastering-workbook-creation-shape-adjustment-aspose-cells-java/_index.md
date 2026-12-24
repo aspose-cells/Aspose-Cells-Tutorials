@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la creazione di cartelle di lavoro e la regolazione delle forme con Aspose.Cells Java
 
 ## Introduzione
@@ -177,12 +170,3 @@ Prova a implementare questa soluzione nel tuo prossimo progetto e scopri come As
 - **Prova gratuita**: [Inizia qui](https://releases.aspose.com/cells/java/)
 - **Licenza temporanea**: [Ottieni la tua patente temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

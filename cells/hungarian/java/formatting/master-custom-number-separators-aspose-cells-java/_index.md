@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sajátítsd el az egyéni számelválasztókat az Excelben az Aspose.Cells for Java segítségével
 ## Bevezetés
 Nagyméretű adathalmazokkal való munka során Excel-fájlokban elengedhetetlen az áttekinthetőség – különösen a számok formázásakor. Az alapértelmezett beállítások gyakran vesszőket használnak tizedesjelként, és pontokat ezresként, ami megzavarhatja a különböző formátumokhoz szokott nemzetközi felhasználókat. Az Aspose.Cells for Java segítségével az egyéni számelválasztók elsajátításával testreszabhatja Excel-fájljait, hogy zökkenőmentesen megfeleljenek a különböző regionális szabványoknak.
@@ -125,12 +118,3 @@ További információkért az alábbi forrásokat böngészheti:
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose közösségi támogatás](https://forum.aspose.com/c/cells/9)
 Ez az oktatóanyag lehetővé teszi, hogy egyéni számformázással fejlessze Excel-alapú alkalmazásait, biztosítva, hogy az adatok a lehető legtisztább és legrelevánsabb módon jelenjenek meg bármely közönség számára. Kezdje el a kísérletezést még ma!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

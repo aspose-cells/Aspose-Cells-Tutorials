@@ -37,10 +37,6 @@ title: Aspose.Cells ile C#'ta bir pivot tablo nasıl kopyalanır
 url: /tr/net/pivot-tables/how-to-copy-a-pivot-table-in-c-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose.Cells Kullanarak Pivot Tablo Nasıl Kopyalanır
 
 Bir çalışma sayfasından diğerine **pivot tablo kopyalamanız** gerekiyorsa, C# ile Aspose.Cells kullanarak **pivot tablo nasıl kopyalanır** öğrenmek size saatlerce manuel çalışma kazandırabilir. Bu yöntem ayrıca **biçimlendirmeli satırları kopyalamanıza**, pivot önbelleğini korumanıza ve hatta **pivot tabloyu yeni bir çalışma kitabına dışa aktarmanıza** olanak tanır.
@@ -254,8 +250,3 @@ Bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsa
 - [Yeni Çalışma Kitabı Oluştur – Pivot Tablo İçeren Çalışma Sayfasını Kopyalama](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [C# ile Pivot Tablo Kopyalama – Tam Adım Adım Kılavuz](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
 - [C# ile Pivot Tablolarla Aralık Kopyalama – Tam Kılavuz](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

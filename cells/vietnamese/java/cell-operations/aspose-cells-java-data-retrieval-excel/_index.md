@@ -12,12 +12,6 @@ url: /vi/java/cell-operations/aspose-cells-java-data-retrieval-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose cells performance: Truy xuất dữ liệu ô Excel bằng Java
 
 ## Giới thiệu
@@ -231,11 +225,3 @@ A: Sử dụng `LoadOptions.setLoadFilter(new LoadFilter())` để chỉ định
 **Cập nhật lần cuối:** 2026-03-07  
 **Kiểm tra với:** Aspose.Cells 25.3  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

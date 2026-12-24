@@ -24,10 +24,6 @@ title: Buat File Excel Secara Programatik – Tambahkan Komentar & Simpan sebaga
 url: /id/net/excel-comment-annotation/create-excel-file-programmatically-add-comments-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat File Excel Secara Programatis – Panduan Lengkap
 
 Pernah perlu **membuat file Excel secara programatis** tetapi tidak yakin harus mulai dari mana? Mungkin Anda pernah menatap lembar kerja kosong dan berpikir, *“Bagaimana cara menambahkan komentar ke B2 tanpa membuka Excel?”* Anda tidak sendirian. Pada tutorial ini kami akan membimbing Anda melalui langkah‑langkah tepat untuk membuat file `.xlsx`, menaburkan komentar ke sebuah sel menggunakan Smart Markers, dan akhirnya menyimpan hasilnya ke disk.
@@ -193,8 +189,3 @@ Semua hal ini dibangun di atas konsep yang sama yang telah kami bahas—memuat w
 Kami baru saja menelusuri seluruh siklus **pembuatan file Excel secara programatis**, mulai dari memuat templat, **menambahkan komentar ke sel**, menggunakan **Smart Markers**, hingga **menyimpan workbook sebagai XLSX**. Kodenya singkat, konsepnya jelas, dan Anda dapat menyesuaikannya untuk skenario otomasi apa pun—baik laporan QA, ringkasan keuangan, atau dasbor harian.
 
 Cobalah, ubah teks komentar, coba koleksi marker, dan lihat betapa cepatnya Anda dapat menghasilkan file Excel yang rapi tanpa pernah membuka UI. Jika menemukan kendala, tinggalkan komentar di bawah; selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

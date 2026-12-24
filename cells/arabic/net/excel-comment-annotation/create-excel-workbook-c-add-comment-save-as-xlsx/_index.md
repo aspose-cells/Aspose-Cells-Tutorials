@@ -22,10 +22,6 @@ title: إنشاء مصنف إكسل C# – إضافة تعليق وحفظ كمل
 url: /ar/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel باستخدام C# – إضافة تعليق وحفظ كملف XLSX
 
 هل احتجت يوماً إلى **إنشاء مصنف Excel باستخدام C#** وإرفاق ملاحظة داخل خلية، لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك—المطورون يسألون باستمرار *كيف يمكن إضافة تعليق* دون فتح Excel يدويًا.  
@@ -195,8 +191,3 @@ comment.Note = "Directly added comment";
 إضافة تعليق إلى ملف Excel من خلال C# لا يجب أن تكون مهمة شاقة. باستخدام محرك Smart Marker في Aspose.Cells تحصل على طريقة مختصرة، مدفوعة بالبيانات لـ **إضافة تعليق Excel**، **إنشاء تعليق Excel**، و**حفظ المصنف كملف xlsx** بأقل قدر من الشيفرة المتكررة.  
 
 جرّبه، عدّل JSON، وشاهد كيف تتحول البيانات الخام إلى جدول بيانات مصقول غني بالتعليقات. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

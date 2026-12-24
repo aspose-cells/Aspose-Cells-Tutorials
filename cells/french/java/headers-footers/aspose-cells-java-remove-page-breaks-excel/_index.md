@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment supprimer les sauts de page dans Excel avec Aspose.Cells pour Java
 
 ## Introduction
@@ -144,11 +137,3 @@ Dans ce tutoriel, vous avez appris à gérer et supprimer efficacement les sauts
 - **Essai gratuit**: [Obtenez un essai gratuit d'Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **Permis temporaire**: [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Communauté de soutien Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

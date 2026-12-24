@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 在 Excel 中新增箭頭：逐步指南
 
 ## 介紹
@@ -192,11 +185,3 @@ workbook.Save(dataDir + "EnhancedReport.xlsx");
 - **購買許可證**：取得商業使用的完整許可 [這裡](https://purchase。aspose.com/buy).
 - **免費試用**：下載臨時版本以測試功能 [Aspose 免費試用](https://releases。aspose.com/cells/net/).
 - **支援**：如有疑問，請加入 Aspose 社群論壇 [Aspose 支援論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

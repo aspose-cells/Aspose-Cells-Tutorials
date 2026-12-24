@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come caricare una cartella di lavoro con un formato numerico CultureInfo specifico utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -167,11 +160,3 @@ Come passaggi successivi, sperimentate diverse culture o esplorate le funzionali
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Intraprendi oggi stesso il tuo viaggio con Aspose.Cells per .NET e affronta con sicurezza le sfide di formattazione regionale!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

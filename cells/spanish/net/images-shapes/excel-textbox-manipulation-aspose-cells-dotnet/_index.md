@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando la manipulación de cuadros de texto en Excel con Aspose.Cells para .NET: una guía completa
 
 ## Introducción
@@ -151,11 +144,3 @@ Explore otras funcionalidades que ofrece Aspose.Cells, como la manipulación de 
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Adopte el poder de Aspose.Cells para .NET y revolucione sus tareas de manipulación de archivos de Excel hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

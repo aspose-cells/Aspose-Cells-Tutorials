@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la manipolazione dei fogli Excel con Aspose.Cells .NET: copiare e spostare fogli di lavoro all'interno e tra cartelle di lavoro
 
 ## Introduzione
@@ -196,12 +189,3 @@ Esplora ulteriori funzionalità di Aspose.Cells, come le capacità di formattazi
 ## Risorse
 - [Documentazione](https://reference.aspose.com/cells/net/)
 - [Scarica](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

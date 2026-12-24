@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Automatisierung mit Aspose.Cells Java: Erstellen einer Master-Arbeitsmappe und Spalten-/Zeilensichtbarkeit
 
 ## Einführung
@@ -225,12 +218,3 @@ Sie sollten nun ein solides Verständnis für die Erstellung und Bearbeitung von
 - [Antrag auf eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 
 Jetzt, da Sie über alle Ressourcen und Kenntnisse verfügen, können Sie mit der Optimierung Ihrer Excel-Workflows mit Aspose.Cells für Java beginnen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

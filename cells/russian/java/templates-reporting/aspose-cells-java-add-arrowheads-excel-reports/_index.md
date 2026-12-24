@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение отчетов Excel: добавление стрелок в Aspose.Cells для Java
 
 ## Введение
@@ -218,11 +211,3 @@ A: Доступ к ним осуществляется с помощью `getWor
 
 **В: Существуют ли соображения производительности при обработке больших книг?**
 A: Да, оптимизируйте код, минимизируя создание объектов в циклах и контролируйте использование памяти, чтобы предотвратить утечки. Используйте эффективные структуры данных, предоставляемые Aspose.Cells, для лучшей производительности.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

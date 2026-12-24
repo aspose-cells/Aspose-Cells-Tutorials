@@ -25,10 +25,6 @@ title: Maak een nieuw werkboek en exporteer naar CSV – Stapsgewijze C#‑gids
 url: /nl/net/csv-file-handling/create-new-workbook-and-export-to-csv-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een nieuw werkboek en exporteer naar CSV – Complete C# Tutorial
 
 Heb je ooit **nieuw werkboek maken** in C# moeten doen en je afgevraagd *hoe CSV te exporteren* zonder precisie te verliezen? Je bent niet de enige. In veel data‑pipeline projecten is de laatste stap een schoon CSV‑bestand, en het correct krijgen van de opmaak kan een hoofdpijn zijn.  
@@ -213,8 +209,3 @@ We hebben alles behandeld wat je nodig hebt om **create new workbook**, het te v
 Voel je vrij om met die ideeën te experimenteren, en laat een reactie achter als je tegen problemen aanloopt. Veel plezier met coderen, en moge je CSV‑exports altijd het juiste aantal significante cijfers behouden!
 
 ![Illustratie van een C#-werkboek dat wordt opgeslagen als een CSV‑bestand – create new workbook](/images/create-new-workbook-csv.png "illustratie nieuw werkboek")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

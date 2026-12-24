@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحميل ملفات CSV باستخدام المحللات المخصصة في Java مع Aspose.Cells
 
 ## مقدمة
@@ -242,12 +235,3 @@
 
 5. **أين يمكنني العثور على الدعم إذا واجهت مشاكل؟**
    - قم بزيارة [منتدى أسبوزي](https://forum.aspose.com/) للحصول على المساعدة من خبراء المجتمع.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

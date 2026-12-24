@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET-gegevensintegratie met Aspose.Cells onder de knie krijgen: slimme markeringen en XML-laadtechnieken
 
 ## Invoering
@@ -209,11 +202,3 @@ Om de efficiëntie te behouden, kunt u overwegen om gegevens in batches te verwe
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)
 - [Download Aspose.Cells voor .NET](https://releases.aspose.com/cells/net/)
 - [Aankooplicentie-opties](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Wie man mehrere Arbeitsblätter in einer Excel-Datei mit C# erstellt
 url: /de/net/worksheet-management/how-to-create-multiple-sheets-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man mehrere Arbeitsblätter in einer Excel-Datei mit C# erstellt
 
 Wenn Sie aus C# **mehrere Arbeitsblätter** in einer Excel-Arbeitsmappe erstellen müssen, bietet Ihnen dieses Tutorial eine sofort einsatzbereite Lösung. Am Ende der Anleitung haben Sie ein Programm, das ein Master‑Arbeitsblatt erzeugt, Detail‑Arbeitsblätter über Smart Markers erstellt und das Ergebnis als **XLSX**‑Datei speichert – wobei **duplizierte Arbeitsblattnamen** sicher behandelt werden.
@@ -249,8 +245,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel-Arbeitsmappe in C# erstellen – Schritt‑für‑Schritt‑Anleitung zum Schreiben von Daten und Speichern als XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
 - [Neue Arbeitsmappe in C# erstellen – Formel hinzufügen und Excel‑Datei speichern](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Excel‑Arbeitsmappe erstellen und in C# in eine Datei speichern](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

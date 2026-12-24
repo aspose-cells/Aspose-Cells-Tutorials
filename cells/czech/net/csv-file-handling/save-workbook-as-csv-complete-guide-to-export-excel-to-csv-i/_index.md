@@ -57,10 +57,6 @@ title: Uložení sešitu jako CSV – Kompletní průvodce exportem Excelu do CS
 url: /cs/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení sešitu jako CSV – Kompletní průvodce exportem Excel do CSV v C#
 
 Už jste se někdy zamýšleli, jak **uložit sešit jako CSV** bez ztráty přesnosti? Možná jste zkusili přetáhnout soubor Excel do textového editoru a skončili s poškozenými čísly. Ta frustrace je reálná, zejména když potřebujete, aby vědecká notace zůstala nedotčena pro následnou analytiku. V tomto tutoriálu projdeme přesné kroky, jak **exportovat Excel do CSV** pomocí C#, nakonfigurovat výstup tak, aby čísla zachovávala pět‑cifernou přesnost, a jednou provždy odpovíme na otázku „jak uložit Excel jako CSV“.
@@ -265,17 +261,10 @@ Pokud se vám tento průvodce hodil, dejte mu hvězdičku na GitHubu, sdílejte 
 
 ![ilustrace uložení sešitu jako csv](https://example.com/images/save-workbook-as-csv.png "ilustrace uložení sešitu jako csv")
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Aspose Cells Java Load Save Excel Csv](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Trim Save Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

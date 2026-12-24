@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan csatolhatunk Excel cellákat XML térképekhez Aspose.Cells Java használatával
 
 ## Bevezetés
@@ -156,11 +149,3 @@ V5: Igen, licenc megvásárlása után. Az ingyenes próbaverzió korlátozások
 - **Ingyenes próbaverzió:** [Töltse le az ingyenes verziót](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély:** [Szerezd meg az ideiglenes jogosítványodat](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

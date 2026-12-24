@@ -25,10 +25,6 @@ title: Δημιουργία Νέου Φύλλου Εργασίας και Εξα
 url: /el/net/csv-file-handling/create-new-workbook-and-export-to-csv-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Νέου Workbook και Εξαγωγή σε CSV – Πλήρες Tutorial C#
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε νέο workbook** σε C# μόνο για να αναρωτηθείτε *πώς να εξάγετε CSV* χωρίς να χάσετε την ακρίβεια; Δεν είστε ο μόνος. Σε πολλά έργα data‑pipeline το τελικό βήμα είναι ένα καθαρό αρχείο CSV, και η σωστή μορφοποίηση μπορεί να είναι πονοκέφαλο.  
@@ -213,8 +209,3 @@ namespace CsvExportDemo
 Μη διστάσετε να πειραματιστείτε με αυτές τις ιδέες, και αφήστε ένα σχόλιο αν αντιμετωπίσετε προβλήματα. Καλή προγραμματιστική, και εύχομαι οι εξαγωγές CSV σας πάντα να διατηρούν τον σωστό αριθμό significant digits! 
 
 ![Illustration of a C# workbook being saved as a CSV file – create new workbook](/images/create-new-workbook-csv.png "create new workbook illustration")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

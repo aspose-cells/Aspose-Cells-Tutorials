@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل ملفات Excel إلى HTML تفاعلي باستخدام أداة Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -149,11 +142,3 @@ workbook.Save(outputDir + "AddTooltipToHtmlSample_out.html", options);
 - **نسخة تجريبية مجانية**:اختبار الميزات ذات القدرات المحدودة في [تجارب أسبوزي](https://releases.aspose.com/cells/net/).
 - **طلب ترخيص مؤقت**:تقدم بطلب للحصول على حق الوصول المؤقت إلى الميزات الكاملة.
 - **منتدى الدعم**:انضم إلى المناقشات واحصل على المساعدة من المجتمع على [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

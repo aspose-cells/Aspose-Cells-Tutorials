@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट के विभाजित पैन
 
 ## परिचय
@@ -114,11 +108,3 @@ book.Save(dataDir + "output.xls");
 
 ### क्या मैं लाइसेंस के बिना Aspose.Cells का उपयोग कर सकता हूँ?  
 हां, लेकिन इसमें सीमाएं हैं। पूर्ण अनुभव के लिए, इसका उपयोग करना सबसे अच्छा है [अस्थायी](https://purchase.aspose.com/tempयाary-license/) or [खरीदा लाइसेंस](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

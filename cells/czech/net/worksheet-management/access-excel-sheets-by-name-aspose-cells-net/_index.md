@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přístup k excelovým tabulkám podle názvu pomocí Aspose.Cells v .NET
 
 ## Zavedení
@@ -154,11 +147,3 @@ Prozkoumejte další funkce Aspose.Cells, jako je vytváření grafů nebo prov�
 - [Stáhnout zkušební verzi zdarma](https://releases.aspose.com/cells/net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

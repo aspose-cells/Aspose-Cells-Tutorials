@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # الوصول بكفاءة إلى أوراق عمل Excel حسب الاسم باستخدام Aspose.Cells في Java
 
 ## مقدمة
@@ -151,11 +144,3 @@ Cell cell = worksheet.getCells().get(0, 0); // الوصول إلى الخلية 
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 لا تتردد في استكشاف هذه الموارد بينما تواصل رحلتك مع Aspose.Cells وJava. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

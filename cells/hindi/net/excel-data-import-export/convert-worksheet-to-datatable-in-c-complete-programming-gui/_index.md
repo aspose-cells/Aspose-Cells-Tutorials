@@ -30,10 +30,6 @@ title: C# में वर्कशीट को डेटा टेबल म�
 url: /hi/net/excel-data-import-export/convert-worksheet-to-datatable-in-c-complete-programming-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Worksheet को DataTable में बदलें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपको **worksheet को DataTable में बदलने** की ज़रूरत पड़ी है लेकिन सही API नहीं पता थी? आप अकेले नहीं हैं—कई डेवलपर्स को रिपोर्ट ऑटोमेट करने या Excel डेटा को डेटाबेस में डालते समय यही समस्या आती है। अच्छी खबर? कुछ ही लाइनों के C# कोड से आप Excel फ़ाइल को `DataTable` में पढ़ सकते हैं और LINQ क्वेरी, bulk insert या जो भी आगे चाहिए, कर सकते हैं।
@@ -234,8 +230,3 @@ foreach (Worksheet ws in workbook.Worksheets)
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Export Excel Data to DataTable Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
 - [Export HTML Strings from Excel to DataTable using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

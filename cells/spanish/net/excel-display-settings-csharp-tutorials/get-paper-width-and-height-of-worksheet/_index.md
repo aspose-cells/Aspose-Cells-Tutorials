@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener el ancho y la altura del papel de la hoja de trabajo
 
 ## Introducción
@@ -114,11 +108,3 @@ Los conocimientos básicos de codificación ayudan, pero puedes seguir tutoriale
 
 ### ¿Dónde puedo encontrar más ejemplos?
 El [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/) Ofrece una gran cantidad de ejemplos y tutoriales.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

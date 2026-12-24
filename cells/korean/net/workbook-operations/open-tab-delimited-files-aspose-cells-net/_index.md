@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 탭으로 구분된 파일을 여는 방법
 
 탭으로 구분된 파일을 효율적으로 여는 것은 어려울 수 있으며, 특히 대용량 데이터 세트나 특정 구성을 다룰 때 더욱 그렇습니다. 이 종합 가이드에서는 Aspose.Cells for .NET을 사용하여 C# 애플리케이션에서 이러한 파일을 원활하게 여는 방법을 안내합니다.
@@ -147,12 +140,3 @@ Aspose.Cells for .NET을 설정하고 사용하여 탭으로 구분된 파일을
 - **무료 체험판 및 임시 라이센스**: [Aspose를 무료로 사용해 보세요](https://releases.aspose.com/cells/net/) | [임시 면허](https://purchase.aspose.com/temporary-license/)
 
 이 튜토리얼이 Aspose.Cells for .NET을 시작하는 데 도움이 되었기를 바랍니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

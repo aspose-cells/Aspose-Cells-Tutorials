@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменить круговую диаграмму
 
 ## Введение
@@ -183,11 +177,3 @@ Aspose.Cells для .NET — это мощная библиотека, пред�
 
 ### Необходимо ли мне установить Microsoft Excel для использования Aspose.Cells?  
 Нет, Aspose.Cells работает независимо от Microsoft Excel. Вам не нужно устанавливать его в вашей системе.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

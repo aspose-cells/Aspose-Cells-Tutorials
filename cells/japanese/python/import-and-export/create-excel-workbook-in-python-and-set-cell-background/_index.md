@@ -67,10 +67,6 @@ title: PythonでExcelワークブックを作成し、セルの背景を設定�
 url: /ja/python/import-and-export/create-excel-workbook-in-python-and-set-cell-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでExcelブックを作成し、セルの背景色を設定する
 
 PythonでExcelブックを作成し、数行のコードだけで条件付き書式を適用します。このチュートリアルでは、**Excelの作成方法**をプログラムで示し、セルの背景色の設定、Excel列の自動調整、そしてAspose.Cellsライブラリを使用してExcelに日付を入力する方法を示します。
@@ -230,8 +226,3 @@ Workbook saved to: YOUR_DIRECTORY/TimePeriodDemo.xlsx
 - [Excelブック作成 Python – 完全ガイド](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
 - [Excelブック作成 Python – 完全ステップバイステップガイド](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
 - [Excelブック作成 Python – Lambda を使用した完全ガイド](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

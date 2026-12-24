@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 加载工作簿时过滤定义的名称
 
 ## 介绍
@@ -115,11 +109,3 @@ Aspose.Cells 是一个功能强大的 .NET 库，允许您以编程方式创建�
 
 ### 在哪里可以找到更多示例和文档？
 您可以在 Aspose.Cells 参考页面上找到全面的文档和更多示例 [这里](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

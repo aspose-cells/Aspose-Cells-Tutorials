@@ -32,10 +32,6 @@ title: Excel'i Mail Birleştirme İçin Nasıl Kullanılır – Tam C# Rehberi
 url: /tr/net/templates-reporting/how-to-use-excel-for-mail-merge-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i Mail Merge için Nasıl Kullanılır – Tam C# Rehberi
 
 Hiç **Excel'i mail merge için nasıl kullanacağınızı** merak ettiniz mi ve her seferinde Excel'i manuel olarak açmak zorunda kalmadınız mı? Tek başınıza değilsiniz. Birçok kurumsal panoda, önceden biçimlendirilmiş bir çalışma sayfasına veri serpiştirip sonucu bir müşteriye ya da raporlama sistemine göndermemiz gerekir. İyi haber? Birkaç C# satırıyla boş bir çalışma kitabını tam özellikli bir mail‑merge şablonuna dönüştürebilir ve motorun ağır işi yapmasını sağlayabilirsiniz.
@@ -260,8 +256,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak ilgil
 - [Aspose.Cells for .NET ile Excel Hücresine Adı ile Nasıl Erişilir: Adım Adım Kılavuz](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [Aspose.Cells for .NET ile Excel Hücrelerine Kenarlık Ekleme: Adım Adım Kılavuz](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET ile Excel'de Sayfa Sonu Eklemek – Kapsamlı Kılavuz](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

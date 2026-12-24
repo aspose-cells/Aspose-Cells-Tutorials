@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-Tablolarda Yazı Tipleriyle Çalışma
 
 ## giriiş
@@ -40,11 +34,3 @@ Aspose.Cells for .NET kullanarak PDF kaydetme seçenekleri için varsayılan yaz
 Aspose.Cells for .NET kullanarak çalışma kitabı oluşturma için özel yazı tiplerini nasıl belirleyeceğinizi öğrenin. Mükemmel PDF çıktısını garantilemek için adım adım bir kılavuz.
 ### [Izgarada Metin Kutusu Yazı Tipini Değiştir – Tam Adım Adım Kılavuz](./change-textbox-font-in-a-grid-complete-step-by-step-guide/)
 Aspose.Cells for .NET kullanarak ızgarada metin kutusunun yazı tipini nasıl değiştireceğinizi adım adım öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

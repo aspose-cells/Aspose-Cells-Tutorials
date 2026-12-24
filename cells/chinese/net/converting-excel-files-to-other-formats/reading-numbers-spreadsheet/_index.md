@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中以编程方式读取数字电子表格
 
 ## 介绍
@@ -89,11 +83,3 @@ Aspose.Cells 提供免费试用，但您需要购买许可证才能继续使用�
 请确保使用正确的加载选项，并且文件路径准确无误。如需更多支持，请访问 [Aspose 支持论坛](https://forum。aspose.com/c/cells/9).
 ### 如何获得 Aspose.Cells 的临时许可证？  
 您可以申请临时驾照 [这里](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

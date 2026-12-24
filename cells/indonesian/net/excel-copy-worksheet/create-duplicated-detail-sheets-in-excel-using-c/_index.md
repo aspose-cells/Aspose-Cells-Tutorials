@@ -53,10 +53,6 @@ title: Buat lembar detail duplikat di Excel menggunakan C#
 url: /id/net/excel-copy-worksheet/create-duplicated-detail-sheets-in-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat lembar detail duplikat di Excel menggunakan C#
 
 Jika Anda perlu **membuat lembar detail duplikat** dalam sebuah workbook Excel, panduan ini akan membawa Anda melalui seluruh proses. Anda akan melihat cara **menghasilkan beberapa worksheet** dari kumpulan data master‑detail dan menghasilkan laporan Excel yang rapi langsung dari tabel.
@@ -250,8 +246,6 @@ Membuka `DuplicatedDetailSheets.xlsx` harus menampilkan struktur persis seperti 
 
 ## Kode sumber lengkap (siap disalin)
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
@@ -259,8 +253,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Menamai Lembar Secara Otomatis – Generate Multiple Sheets in C#](/cells/english/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
 - [Cara Membuat Worksheet – Panduan Langkah‑per‑Langkah untuk Generasi Excel Dinamis](/cells/english/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
 - [Cara Menghasilkan Laporan Excel di C# – Panduan Lengkap Menggunakan SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

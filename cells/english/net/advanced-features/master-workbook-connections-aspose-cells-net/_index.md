@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Workbook Connections with Aspose.Cells for .NET: Advanced Data Handling in Excel
 
 ## Introduction
@@ -235,11 +228,3 @@ You've now mastered how to load Excel workbooks and inspect their external data 
 - **Free Trial**: [Test Features](https://releases.aspose.com/cells/net/)
 - **Temporary License**: [Request Here](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

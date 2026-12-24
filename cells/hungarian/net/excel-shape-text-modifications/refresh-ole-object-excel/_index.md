@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OLE objektum frissítése Excelben
 
 ## Bevezetés
@@ -76,11 +70,3 @@ Igen, bármelyik IDE, ami támogatja a C# és .NET keretrendszereket, jól fog m
 Az Aspose.Cells nem ingyenes, de van egy ingyenes próbaverziója. Letöltheted. [itt](https://releases.aspose.com/).
 ### Hol kaphatok támogatást az Aspose.Cells-hez?
 Az Aspose támogatási fórum kiváló forrás bármilyen kérdés vagy hibaelhárítás esetén, amivel segítségre lehet szüksége ([Támogatási fórum](https://forum.aspose.com/c/cells/9)).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

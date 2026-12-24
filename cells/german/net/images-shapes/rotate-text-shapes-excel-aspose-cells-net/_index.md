@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So drehen Sie Text mit Formen in Excel mit Aspose.Cells für .NET
 
 ## Einführung
@@ -138,11 +131,3 @@ A: Besuchen [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/
 - **Unterstützung**: Bei Fragen besuchen Sie das Support-Forum unter [Aspose Forum](https://forum.aspose.com/c/cells/9).
 
 Beginnen Sie noch heute mit der Verbesserung Ihrer Excel-Dokumente, indem Sie Aspose.Cells für .NET nutzen und entdecken Sie neue Möglichkeiten der Datenpräsentation!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

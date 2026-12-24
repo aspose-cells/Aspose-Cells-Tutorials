@@ -30,10 +30,6 @@ title: 'Image de tableau croisé dynamique Excel : exporter en PNG avec Java'
 url: /fr/java/excel-pivot-tables/excel-pivot-table-image-export-to-png-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image de tableau croisé dynamique Excel – Exporter un tableau croisé dynamique au format PNG en Java
 
 Vous avez déjà eu besoin de transformer une **excel pivot table image** en PNG prêt à être partagé mais vous ne saviez pas par où commencer ? Vous n’êtes pas seul. Dans de nombreux pipelines de reporting, le tableau croisé dynamique est la vedette, tandis que le reste de l’équipe ne veut qu’une image statique. La bonne nouvelle ? En quelques lignes de Java et Aspose.Cells, vous pouvez **set image format png** et obtenir exactement ce dont vous avez besoin.
@@ -241,8 +237,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Export Excel Workbook as Image Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

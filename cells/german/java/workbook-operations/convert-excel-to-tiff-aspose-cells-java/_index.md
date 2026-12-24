@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Umfassende Anleitung: Konvertieren Sie Excel in TIFF mit Aspose.Cells Java
 
 ## Einführung
@@ -181,11 +174,3 @@ A5: Absolut! Es ist mit den meisten Java-basierten Systemen kompatibel und läss
 - **Kostenlose Testversion**: [Starten Sie Ihre kostenlose Testversion](https://releases.aspose.com/cells/java/)
 - **Antrag auf eine temporäre Lizenz**: [Hier anfordern](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose Support-Community](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

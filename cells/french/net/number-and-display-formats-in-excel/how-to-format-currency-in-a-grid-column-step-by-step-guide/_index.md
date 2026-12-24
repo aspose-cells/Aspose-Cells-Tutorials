@@ -26,10 +26,6 @@ title: Comment formater la devise dans une colonne de grille – Guide étape pa
 url: /fr/net/number-and-display-formats-in-excel/how-to-format-currency-in-a-grid-column-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment formater la devise dans une colonne de grille – Tutoriel complet de programmation
 
 Vous êtes-vous déjà demandé **comment formater la devise** dans une colonne de grille sans perdre patience ? Vous n'êtes pas le seul. Quand vous voyez un nombre brut comme `1234.5` et que vous aimeriez qu’il apparaisse magiquement sous la forme `$1,234.50`, la solution se résume généralement à quelques lignes de configuration.  
@@ -230,8 +226,3 @@ Si vous êtes prêt à aller plus loin, essayez :
 
 - **Cultures dynamiques** – changez la chaîne de format en fonction de la locale de l’utilisateur.  
 - **Conditional
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

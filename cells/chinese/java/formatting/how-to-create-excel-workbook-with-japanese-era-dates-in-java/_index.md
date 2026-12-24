@@ -32,10 +32,6 @@ title: 如何在 Java 中创建包含日本纪元日期的 Excel 工作簿
 url: /zh/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中创建包含日本纪元日期的 Excel 工作簿
 
 如果您需要 **创建 Excel 工作簿** 来存储日本纪元日期，本指南将展示完整步骤。您将看到如何将单元格格式设为 General、为 Excel 单元格应用样式，最后 **保存工作簿 XLSX**，以便日期能够被正确解释。
@@ -189,7 +185,6 @@ Workbook saved successfully to JapaneseEra.xlsx
 
 欢迎尝试不同的文化、定制数字格式或批量数据导入。祝编码愉快！
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在已有技巧之上进一步深化。每篇资源都提供完整可运行的代码示例以及逐步解释，助您掌握更多 API 功能并探索替代实现方案。
@@ -197,8 +192,3 @@ Workbook saved successfully to JapaneseEra.xlsx
 - [Excel Workbook Initialization & Cell Styling using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/formatting/excel-workbook-initialization-cell-styling-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

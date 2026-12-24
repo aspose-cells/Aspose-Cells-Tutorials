@@ -55,10 +55,6 @@ title: Colori Alternati delle Righe nei Fogli di Lavoro C# – Guida Completa
 url: /it/net/excel-colors-and-background-settings/alternating-row-colors-in-c-worksheets-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Colori di riga alternati nei fogli di lavoro C# – Guida completa
 
 Ti sei mai chiesto come rendere il tuo esportazione Excel più curata usando **alternating row colors**? Non sei solo—gli sviluppatori chiedono costantemente come *add background color* alle righe senza scrivere milioni di righe di codice.  
@@ -226,8 +222,3 @@ Provalo nella tua prossima routine di esportazione—i tuoi utenti ti ringrazier
 - [Imposta l'altezza delle righe nel foglio di lavoro con Aspose.Cells per .NET](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
 - [Converti i nomi delle celle Excel in indici di riga e colonna usando Aspose.Cells per .NET](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
 - [Imposta i colori delle schede del foglio di lavoro in Excel usando Aspose.Cells .NET - Guida completa](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

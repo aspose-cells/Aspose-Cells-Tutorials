@@ -55,12 +55,6 @@ url: /el/java/charts-graphs/automate-chart-axis-units-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Διαγράμματος σε PDF και Αυτόματη Ρύθμιση Μονάδων Άξονα σε Java
 
 ## Εισαγωγή
@@ -222,8 +216,3 @@ A: Καλέστε `chart.getCategoryAxis().setMajorUnit(10.0)` (ή `setMinorUnit
 - [Εξαγωγή Διαγραμμάτων Excel σε PDF με Aspose.Cells για Java: Οδηγός Προσαρμοσμένων Μεγεθών Σελίδας](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
 - [Πώς να Δημιουργήσετε και να Εξάγετε Διαγράμματα σε Java Χρησιμοποιώντας Aspose.Cells: Πλήρης Οδηγός](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)
 - [Εξαγωγή Ετικετών Άξονα Διαγράμματος Excel με Aspose.Cells Java: Αναλυτικός Οδηγός](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

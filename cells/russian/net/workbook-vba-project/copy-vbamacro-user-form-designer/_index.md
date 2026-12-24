@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Копировать хранилище конструктора пользовательских форм VBAMacro в рабочую книгу с помощью Aspose.Cells
 
 ## Введение
@@ -136,11 +130,3 @@ Aspose.Cells поддерживает широкий спектр формато
 Вы можете исследовать [Документация Aspose.Cells](https://reference.aspose.com/cells/net/) для получения дополнительных примеров и подробных объяснений.
 ### Как решить проблемы при использовании Aspose.Cells?
 Вам следует посетить [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9) за помощь от сообщества и службы поддержки Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

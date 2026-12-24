@@ -13,12 +13,6 @@ url: /zh/java/charts-graphs/add-textbox-excel-chart-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells Java 向 Excel 图表添加文本框
 
 ## 介绍
@@ -248,10 +242,3 @@ A: 官方 Aspose.Cells 文档和示例库包含大量场景，包括动态系列
 **最后更新：** 2026-04-05  
 **测试环境：** Aspose.Cells Java 25.3  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

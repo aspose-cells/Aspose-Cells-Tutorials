@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में प्रोग्रामेटिक रूप से सर्कुलर संदर्भ का पता लगाना
 
 ## परिचय
@@ -125,11 +119,3 @@ public class CircularMonitor : AbstractCalculationMonitor
 हां, Aspose.Cells एक निःशुल्क परीक्षण प्रदान करता है जिसका उपयोग आप इसकी सुविधाओं का पता लगाने के लिए कर सकते हैं।
 ### मैं Aspose.Cells के बारे में अधिक जानकारी कहां पा सकता हूं?
 आप यहां जा सकते हैं [Aspose.Cells दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/) विस्तृत जानकारी और उदाहरण के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

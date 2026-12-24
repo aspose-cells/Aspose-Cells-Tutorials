@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare l'unione e lo stile delle celle in Aspose.Cells per .NET: guida per sviluppatori
 
 ## Introduzione
@@ -224,11 +217,3 @@ R4: Sebbene le anteprime dirette non siano disponibili, è possibile salvare e a
 
 **D5: Come posso gestire in modo efficiente set di dati di grandi dimensioni con Aspose.Cells?**
 R5: Per ottenere prestazioni ottimali con set di dati di grandi dimensioni, si consiglia di utilizzare tecniche che consentono di utilizzare molta memoria, come l'elaborazione dei dati in streaming.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

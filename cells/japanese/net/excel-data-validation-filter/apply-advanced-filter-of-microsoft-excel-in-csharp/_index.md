@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Microsoft Excel の高度なフィルターを適用する
 
 ## 導入
@@ -45,7 +39,6 @@ using Aspose.Cells;
 ```
 
 それが終わったら、コーディングを始める準備が整います。
-
 
 ## ステップ1: ソースブックを読み込む
 
@@ -112,11 +105,3 @@ Aspose.Cells は、.NET アプリケーションで Excel ファイルを操作�
 
 ### Aspose.Cells の一時ライセンスを取得するにはどうすればよいですか?
 購入ページから一時ライセンスをリクエストできます。 [ここ](https://purchase。aspose.com/temporary-license/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

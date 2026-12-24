@@ -36,10 +36,6 @@ title: Hoe een Excel-bestand te maken vanuit een sjabloon en herhaalde bladen te
 url: /nl/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Excel maken vanuit sjabloon en herhaalde werkbladen genereren
 
 Als je **Excel maken vanuit sjabloon** nodig hebt en automatisch een werkblad wilt dupliceren voor elke rij in een `DataSet`, laat deze tutorial je precies zien hoe. Met de smart markers van Aspose.Cells kun je **dataset exporteren naar werkbladen**, het werkblad herhalen, en eindigen met een werkmap die **meerdere werkbladen** bevat zonder zelf code met lussen te schrijven.
@@ -228,8 +224,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells Java: Create and Save Excel Workbooks - A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Create and Customize Excel Workbooks Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

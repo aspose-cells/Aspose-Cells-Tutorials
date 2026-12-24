@@ -44,10 +44,6 @@ title: जावा में WRAPCOLS का उपयोग कैसे क�
 url: /hi/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में WRAPCOLS का उपयोग कैसे करें – Excel Array Formulas के लिए पूर्ण गाइड
 
 क्या आप कभी सोचते थे **how to use WRAPCOLS** जब आप Java से स्प्रेडशीट्स को ऑटोमेट कर रहे हों? आप अकेले नहीं हैं। चाहे आप मानों की एक सपाट सूची को एक व्यवस्थित 3‑कॉलम तालिका में बदल रहे हों या डेटा को पुनः आकार देने का तेज़ तरीका चाहिए, WRAPCOLS फ़ंक्शन एक जीवनरक्षक है।  
@@ -214,8 +210,3 @@ A: वर्तमान में POI एरे फ़ॉर्मूले क
 - [Aspose.Cells for Java&#58; How to Create and Format Excel Workbooks Efficiently](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [How to Apply Styles to Excel Cells Using Aspose.Cells for Java - Complete Guide](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo copiar la configuración de página de la hoja de cálculo de origen a la de destino mediante Aspose.Cells .NET
 
 ## Introducción
@@ -201,12 +194,3 @@ Te animamos a que intentes implementar esta solución en tus propios proyectos. 
 - **Comprar una licencia:** [Comprar ahora](https://purchase.aspose.com/buy)
 - **Prueba gratuita:** [Empezar](https://releases.aspose.com/cells/net/)
 - **Licencia temporal:** [Aplicar aquí](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

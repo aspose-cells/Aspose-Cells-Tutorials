@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo usar Aspose.Cells para .NET: Exportar estilos de borde similares de Excel a HTML
 
 ## Introducción
@@ -140,11 +133,3 @@ Para mejorar aún más sus habilidades, considere explorar características adic
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Embárquese hoy mismo en su viaje con Aspose.Cells para .NET y transforme su forma de manejar las exportaciones de datos de Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

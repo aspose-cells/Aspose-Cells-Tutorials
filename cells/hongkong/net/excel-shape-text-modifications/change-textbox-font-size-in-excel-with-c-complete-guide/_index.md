@@ -45,10 +45,6 @@ title: 使用 C# 在 Excel 中更改文字方塊字體大小 – 完整指南
 url: /zh-hant/net/excel-shape-text-modifications/change-textbox-font-size-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用 C# 調整文字方塊字型大小 – 完整指南
 
 需要在 C# 中 **變更 Excel 工作表的文字方塊字型大小** 嗎？您來對地方了。無論是產生報表、打造儀表板，或只是微調範本，調整文字方塊的外觀都能讓您的試算表看起來更專業。
@@ -247,8 +243,3 @@ If you prefer a quick visual cue, imagine the following diagram:
 - [Changing Font Size in Excel](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
 - [How to Customize Font Size in Excel Cells Using Aspose.Cells .NET | Complete Guide](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
 - [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

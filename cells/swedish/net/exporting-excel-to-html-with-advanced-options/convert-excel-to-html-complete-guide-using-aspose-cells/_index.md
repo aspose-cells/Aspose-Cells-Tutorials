@@ -62,10 +62,6 @@ title: Konvertera Excel till HTML – Komplett guide med Aspose.Cells
 url: /sv/net/exporting-excel-to-html-with-advanced-options/convert-excel-to-html-complete-guide-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera Excel till HTML – Komplett guide med Aspose.Cells
 
 Har du någonsin undrat hur man **konverterar Excel till HTML** utan att förlora utseendet och känslan i ditt ursprungliga blad? Du är inte ensam. Många utvecklare behöver ett pålitligt sätt att omvandla kalkylblad till webbklarade sidor, särskilt när de vill behålla funktioner som frysta rutor intakta.
@@ -274,8 +270,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Convert HTML to Excel Using Aspose.Cells .NET&#58; A Comprehensive Guide](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

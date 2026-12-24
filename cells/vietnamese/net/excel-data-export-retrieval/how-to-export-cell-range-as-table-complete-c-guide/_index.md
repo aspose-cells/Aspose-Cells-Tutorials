@@ -36,10 +36,6 @@ title: Cách xuất vùng ô thành bảng – Hướng dẫn C# đầy đủ
 url: /vi/net/excel-data-export-retrieval/how-to-export-cell-range-as-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Xuất Phạm Vi Ô Thành Bảng – Hướng Dẫn Đầy Đủ C#
 
 Bạn đã bao giờ tự hỏi **cách xuất phạm vi ô thành bảng** mà không phải đau đầu vì các vấn đề định dạng chưa? Bạn không phải là người duy nhất. Dù bạn đang đưa dữ liệu vào một pipeline báo cáo hay chỉ cần một bản dump kiểu CSV nhanh chóng, việc nắm vững quy trình xuất dữ liệu có thể tiết kiệm cho bạn hàng giờ sao chép‑dán thủ công.
@@ -210,8 +206,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [How to Export Excel Files in .NET Using Aspose.Cells&#58; A Comprehensive Guide](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

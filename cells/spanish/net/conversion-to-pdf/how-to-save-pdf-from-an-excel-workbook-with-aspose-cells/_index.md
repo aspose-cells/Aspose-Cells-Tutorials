@@ -69,10 +69,6 @@ title: Cómo guardar PDF desde un libro de Excel con Aspose.Cells
 url: /es/net/conversion-to-pdf/how-to-save-pdf-from-an-excel-workbook-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar PDF desde un libro de Excel con Aspose.Cells
 
 Si necesitas **how to save PDF** desde un libro de Excel, esta guía te muestra un flujo de trabajo listo para producción usando Aspose.Cells para .NET. Aprenderás cómo expandir un rango dinámicamente, preservar los selectores de variación de fuentes Unicode al guardar, importar un documento Markdown directamente a una hoja de cálculo y aplicar lógica Smart Marker con expresiones condicionales.
@@ -269,8 +265,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo guardar páginas específicas de un archivo Excel como PDF usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Guardar libro de Excel como PDF con fuentes personalizadas usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Cómo exportar PDF desde Excel – Guía completa para guardar libro como PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

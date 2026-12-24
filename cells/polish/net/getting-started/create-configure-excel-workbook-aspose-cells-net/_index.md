@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak utworzyć i skonfigurować skoroszyt programu Excel za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -158,12 +151,3 @@ Nauczyłeś się, jak tworzyć i konfigurować skoroszyt programu Excel przy uż
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Zacznij wdrażać te rozwiązania w swoich projektach i wykorzystaj Aspose.Cells for .NET, aby usprawnić zadania związane z zarządzaniem plikami Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

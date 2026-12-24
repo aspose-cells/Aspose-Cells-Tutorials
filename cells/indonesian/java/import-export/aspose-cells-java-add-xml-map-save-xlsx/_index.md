@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: Tambahkan Peta XML dan Simpan sebagai XLSX
 
 Dalam dunia yang digerakkan oleh data saat ini, mengelola dan mentransformasikan data secara efisien sangat penting bagi bisnis dari semua ukuran. Apakah Anda seorang perusahaan yang ingin menyederhanakan operasi atau pengembang yang mengerjakan proyek integrasi data yang canggih, menguasai seni memanipulasi file Excel secara terprogram dapat meningkatkan produktivitas secara signifikan. Tutorial ini akan memandu Anda menggunakan Aspose.Cells Java untuk menambahkan peta XML ke buku kerja dan menyimpannya sebagai file XLSX, membuka kemampuan pemrosesan data yang canggih.
@@ -139,11 +132,3 @@ Anda kini telah menguasai fungsi-fungsi utama Java Aspose.Cells, mulai dari meng
 - [Licenc vásárlása](https://purchase.aspose.com/buy)
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedély információk](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Tạo workbook Excel bằng C# và chuyển đổi cột thành hàng
 url: /vi/net/row-and-column-management/create-excel-workbook-c-and-transpose-column-to-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo workbook Excel bằng C# và chuyển cột thành hàng
 
 Nếu bạn cần **tạo workbook excel c#** và ngay lập tức chuyển một danh sách dọc thành một hàng ngang, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ thấy một ví dụ hoàn chỉnh, sẵn sàng chạy sử dụng Aspose.Cells, buộc công thức tính toán, và để workbook ở chế độ tự động tính toán các thay đổi trong tương lai.
@@ -233,8 +229,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Mastering Row and Column Styling in Excel with Aspose.Cells .NET&#58; A Comprehensive Guide for Developers](/cells/english/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
 - [Create Excel Workbook with Pie Chart Using Aspose.Cells .NET - Comprehensive Guide](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

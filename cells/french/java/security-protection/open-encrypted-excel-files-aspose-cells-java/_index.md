@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Déverrouiller des fichiers Excel chiffrés avec Aspose.Cells pour Java : guide complet
 
 ## Introduction
@@ -169,11 +162,3 @@ Nous vous encourageons à mettre en pratique ce que vous avez appris aujourd'hui
 - **Achat:** Pour un accès complet, achetez une licence sur [Achat Aspose](https://purchase.aspose.com/buy).
 - **Essai gratuit :** Commencez par un essai gratuit pour explorer les fonctionnalités sans engagement.
 - **Soutien:** Rejoignez la communauté Aspose sur leurs forums d'assistance pour obtenir de l'aide et des discussions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

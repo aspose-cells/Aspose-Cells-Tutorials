@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ODS फ़ाइल के लिए चार्ट उपशीर्षक प्राप्त करें
 
 ## परिचय
@@ -143,11 +137,3 @@ Aspose.Cells एक शक्तिशाली .NET लाइब्रेरी
 
 ### मैं Aspose.Cells के लिए समर्थन कहां पा सकता हूं?
 सहायता Aspose फोरम के माध्यम से उपलब्ध है, जहां आप प्रश्न पूछ सकते हैं और मौजूदा समाधान पा सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

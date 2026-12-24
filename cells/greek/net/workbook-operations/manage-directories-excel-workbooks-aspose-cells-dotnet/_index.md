@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τη διαχείριση καταλόγων .NET και βιβλίων εργασίας Excel με το Aspose.Cells
 
 Η διαχείριση καταλόγων και η δημιουργία σύνθετων βιβλίων εργασίας του Excel είναι συνηθισμένες εργασίες στην ανάπτυξη λογισμικού, ειδικά όταν πρόκειται για εφαρμογές με μεγάλο όγκο δεδομένων. Αυτό το σεμινάριο θα σας καθοδηγήσει στη διαδικασία ελέγχου ύπαρξης καταλόγων, δημιουργίας καταλόγων, εάν χρειάζεται, και διαχείρισης βιβλίων εργασίας του Excel χρησιμοποιώντας το Aspose.Cells για .NET.
@@ -202,11 +195,3 @@ workbook.Save(outputDir + "/output.xls");
 - [Φόρουμ Υποστήριξης Κοινότητας](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε το ταξίδι σας στη διαχείριση κύριου καταλόγου και βιβλίων εργασίας του Excel σήμερα με το Aspose.Cells για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

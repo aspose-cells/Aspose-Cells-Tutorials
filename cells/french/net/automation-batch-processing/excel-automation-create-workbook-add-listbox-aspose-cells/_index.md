@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser l'automatisation d'Excel : créer un classeur et ajouter une zone de liste à l'aide d'Aspose.Cells pour .NET
 
 ## Introduction
@@ -207,12 +200,3 @@ Prêt à approfondir le sujet ? Essayez d'appliquer ces concepts à votre proch
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Lancez-vous dès aujourd'hui dans votre voyage pour maîtriser l'automatisation Excel avec Aspose.Cells pour .NET !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

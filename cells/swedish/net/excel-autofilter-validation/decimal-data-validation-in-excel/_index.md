@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Decimaldatavalidering i Excel
 
 ## Introduktion
@@ -78,7 +72,6 @@ Workbook workbook = new Workbook();
 Tänk på en arbetsbok som en tom duk för dina data. Vid det här laget har den inget innehåll men är redo att målas upp.
 
 ## Steg 4: Skapa och öppna arbetsbladet
-
 
 Nu ska vi skapa ett kalkylblad och komma åt det första arket i arbetsboken:
 
@@ -218,11 +211,3 @@ Med Aspose.Cells kan du validera olika datatyper, inklusive heltal, decimaler, d
 
 ### Var kan jag hitta mer dokumentation om Aspose.Cells?
 Du kan utforska den omfattande dokumentationen [här](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

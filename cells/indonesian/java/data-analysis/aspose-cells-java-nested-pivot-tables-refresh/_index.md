@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Panduan Lengkap untuk Menyegarkan dan Menghitung Tabel Pivot Bersarang menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -201,11 +194,3 @@ Dalam panduan ini, Anda telah mempelajari cara mengelola tabel pivot bertingkat 
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan lengkap ini, Anda akan siap untuk menangani tugas manajemen data Excel yang rumit menggunakan Aspose.Cells untuk Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

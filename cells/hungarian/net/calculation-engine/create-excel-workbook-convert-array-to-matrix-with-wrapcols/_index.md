@@ -24,10 +24,6 @@ title: Excel munkafüzet létrehozása – Tömb konvertálása mátrixszá WRAP
 url: /hu/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása – Tömb mátrixszá alakítása WRAPCOLS-szal
 
 Valaha is szükséged volt **Excel munkafüzet** létrehozására a semmiből, és hirtelen akadályba ütköztél az adatok átalakításakor? Nem vagy egyedül. Sok fejlesztő egyszerű tömbhöz nyúl, csak hogy rájöjjön, az Excel megfelelő 2‑D tartományt vár.
@@ -192,8 +188,3 @@ Ezek a kiegészítések megőrzik a fő elképzelést – **Excel munkafüzet l�
 ---
 
 **Összegzés:** Most már egy tömör, teljesen működő módod van egy Excel fájl létrehozására, a lapos adatok `WRAPCOLS`‑szal átalakítására, az értékek számításának biztosítására, és az eredmény lemezre írására. Vedd a kódot, módosítsd a tömböt, és engedd, hogy a következő adat‑export feladatod gyerekjáték legyen. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

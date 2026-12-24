@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение преобразования Excel в PDF: Aspose.Cells .NET для идеальной подгонки столбцов
 
 ## Введение
@@ -143,11 +136,3 @@ book.Save(OutputDir + "/" + pdfFileName, saveOptions);
 - **Бесплатная пробная версия**: Начните с пробной версии, чтобы изучить возможности [здесь](https://releases.aspose.com/cells/net/).
 - **Временная лицензия**: Запросить временную лицензию [здесь](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Присоединяйтесь к форумам сообщества Aspose для получения помощи и обсуждений по адресу [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

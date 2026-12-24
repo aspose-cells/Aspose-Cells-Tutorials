@@ -53,10 +53,6 @@ title: Aspose.Cells ile Java’da wrapcols nasıl kullanılır
 url: /tr/java/range-management/how-to-use-wrapcols-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Aspose.Cells'de wrapcols Nasıl Kullanılır
 
 Eğer bir Excel çalışma kitabındaki verileri yeniden şekillendirmek için **how to use wrapcols**'a ihtiyacınız varsa, bu öğretici tam süreci gösterir. WRAPCOLS formülünün dikey bir aralığı bir dizi sütuna nasıl dönüştürdüğünü göreceksiniz, bu da listeleri yan yana sunmayı kolaylaştırır.
@@ -213,8 +209,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Java'da bir listeyi birden fazla sütuna dönüştürmek için wrapcols nasıl kullanılır](/cells/english/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
 - [Java'da WRAPCOLS Kullanımı – Excel Dizi Formüllerine Tam Kılavuz](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
 - [Java'da WRAPCOLS Kullanımı – Tam Excel WRAPCOLS Örneği](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

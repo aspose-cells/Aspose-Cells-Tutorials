@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καθορισμός HTML CrossType σε HTML εξόδου μέσω προγραμματισμού στο .NET
 
 ## Εισαγωγή
@@ -95,11 +89,3 @@ Console.WriteLine("SpecifyHtmlCrossTypeInOutputHTML executed successfully.\r\n")
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση στο Aspose.Cells [εδώ](https://reference.aspose.com/cells/net/).
 ### Τι πρέπει να κάνω εάν αντιμετωπίσω σφάλμα κατά την αποθήκευση του αρχείου HTML;  
 Βεβαιωθείτε ότι οι διαδρομές καταλόγου είναι σωστές και ότι έχετε δικαιώματα εγγραφής για τον κατάλογο εξόδου. Εάν το πρόβλημα επιμένει, ανατρέξτε στο φόρουμ υποστήριξης του Aspose για βοήθεια.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

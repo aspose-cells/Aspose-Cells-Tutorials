@@ -32,10 +32,6 @@ title: Tworzenie skoroszytu Excel w Javie – Kompletny przewodnik krok po kroku
 url: /pl/java/workbook-operations/create-excel-workbook-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel w Javie – Kompletny przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś, jak **create Excel workbook Java** aplikacje bez walki z niskopoziomowymi strumieniami plików? Nie jesteś sam. Wielu programistów napotyka trudności, gdy muszą generować arkusze kalkulacyjne w locie, szczególnie gdy używane są formuły takie jak `WRAPCOLS`.
@@ -269,8 +265,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

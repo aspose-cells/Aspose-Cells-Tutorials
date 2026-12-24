@@ -7,10 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Satır ve Sütun Yönetimi
 
 ## giriiş
@@ -111,10 +107,3 @@ Aspose.Cells for .NET kullanarak Excel'de hücreleri yukarı kaydırmayı adım 
 Aspose.Cells for .NET ile Excel tablosundaki satırları silerken başlık satırını korumanın adım adım rehberi.
 ### [C# ile Excel Tablosundan Satır Silme – Adım Adım Kılavuz](./how-to-delete-rows-from-excel-table-using-c/)
 Aspose.Cells for .NET kullanarak C# ile bir Excel tablosundan satırları nasıl sileceğinizi adım adım öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

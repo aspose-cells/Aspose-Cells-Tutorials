@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การโหลดและบันทึกไฟล์ Excel พร้อมตัวเลือก
 
 ## การแนะนำ
@@ -35,11 +29,3 @@
 เรียนรู้วิธีสร้างเวิร์กบุ๊กใหม่ใน C# และโหลดไฟล์ Excel ที่ใช้ปฏิทินญี่ปุ่นด้วย Aspose.Cells สำหรับ .NET
 ### [อ่านไฟล์ Excel C# – วิธีโหลดเวิร์กบุ๊ก Excel C# อย่างมีประสิทธิภาพ](./read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 เรียนรู้วิธีอ่านไฟล์ Excel ด้วย C# และโหลดเวิร์กบุ๊กอย่างมีประสิทธิภาพโดยใช้ Aspose.Cells สำหรับ .NET
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

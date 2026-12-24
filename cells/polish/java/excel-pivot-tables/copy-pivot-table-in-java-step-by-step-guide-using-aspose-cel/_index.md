@@ -53,10 +53,6 @@ title: Kopiowanie tabeli przestawnej w Javie – przewodnik krok po kroku z uży
 url: /pl/java/excel-pivot-tables/copy-pivot-table-in-java-step-by-step-guide-using-aspose-cel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiowanie tabeli przestawnej w Javie – przewodnik krok po kroku z użyciem Aspose.Cells
 
 Jeśli potrzebujesz **skopiować tabelę przestawną** z jednego arkusza do drugiego w Javie, ten przewodnik pokaże Ci dokładnie, jak to zrobić przy użyciu Aspose.Cells. Niezależnie od tego, czy generujesz raporty programowo, czy budujesz narzędzie do migracji danych, zobaczysz kompletny, gotowy do uruchomienia przykład, który zachowuje definicję i dane tabeli przestawnej.
@@ -201,8 +197,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak zaktualizować źródło tabeli przestawnej Excel przy użyciu Aspose.Cells dla Java: Kompletny przewodnik](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Manipulacja tabelą przestawną Excel Aspose Cells Java](/cells/hongkong/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [Utwórz nowy skoroszyt Excel – kopiowanie i duplikowanie tabeli przestawnej](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

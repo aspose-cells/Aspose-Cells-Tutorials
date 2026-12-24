@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment définir le facteur de zoom d'une feuille de calcul avec Aspose.Cells pour Java
 
 ## Introduction
@@ -146,12 +139,3 @@ Les prochaines étapes pourraient inclure l’exploration de manipulations Excel
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Lancez-vous dès aujourd'hui dans l'amélioration de la gestion de vos fichiers Excel en exploitant les puissantes fonctionnalités d'Aspose.Cells pour Java !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

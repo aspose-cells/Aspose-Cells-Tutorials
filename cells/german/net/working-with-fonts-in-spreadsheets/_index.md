@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeiten mit Schriftarten in Tabellenkalkulationen
 
 ## Einführung
@@ -40,11 +34,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells für .NET Standardschriftarten für PDF-S
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET benutzerdefinierte Schriftarten für die Arbeitsmappendarstellung festlegen. Eine Schritt-für-Schritt-Anleitung für eine perfekte PDF-Ausgabe.
 ### [Schriftart der Textbox in einem Raster ändern – Komplett‑Anleitung Schritt für Schritt](./change-textbox-font-in-a-grid-complete-step-by-step-guide/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET die Schriftart von Textfeldern in einem Raster ändern – eine vollständige Schritt‑für‑Schritt‑Anleitung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

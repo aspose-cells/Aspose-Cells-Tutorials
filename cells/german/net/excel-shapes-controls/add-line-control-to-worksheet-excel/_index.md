@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zeilensteuerung zum Arbeitsblatt in Excel hinzufügen
 
 ## Einführung
@@ -135,11 +129,3 @@ Aspose.Cells ist eine kostenpflichtige Bibliothek, aber Sie können mit einem [k
 Absolut! Sie können die Farbeigenschaften von Linien über die Linien- `LineColor` Eigentum.
 ### Wo kann ich technischen Support anfordern?
 Unterstützung erhalten Sie von der [Aspose-Forum](https://forum.aspose.com/c/cells/9) wo Community-Mitglieder und Aspose-Teammitglieder den Benutzern helfen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

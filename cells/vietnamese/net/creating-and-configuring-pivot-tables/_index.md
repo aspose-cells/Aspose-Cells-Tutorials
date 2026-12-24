@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo và cấu hình bảng Pivot
 
 ## Giới thiệu
@@ -93,11 +87,3 @@ Tìm hiểu cách phân tích cú pháp bản ghi bộ nhớ đệm trục trong
 Tìm hiểu cách sắp xếp theo chương trình Pivot Tables trong .NET bằng Aspose.Cells. Hướng dẫn từng bước bao gồm thiết lập, cấu hình, sắp xếp và lưu kết quả dưới dạng tệp Excel và PDF.
 ### [Định dạng hiển thị dữ liệu bảng Pivot trong .NET](./pivot-table-data-display-format-ranking/)
 Tìm hiểu cách tạo và quản lý thứ hạng định dạng hiển thị dữ liệu Bảng Pivot trong .NET bằng Aspose.Cells với hướng dẫn từng bước này.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells .NET: Bỏ bảo vệ và lưu sổ làm việc Excel
 
 ## Giới thiệu
@@ -172,11 +165,3 @@ Các bước tiếp theo bao gồm khám phá các chức năng nâng cao hơn n
 - **Giấy phép tạm thời:** Yêu cầu giấy phép tạm thời để truy cập đầy đủ tính năng [đây](https://purchase.aspose.com/temporary-license/)
 
 Với hướng dẫn này, giờ đây bạn đã có thể tự tin xử lý các tệp Excel bằng Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

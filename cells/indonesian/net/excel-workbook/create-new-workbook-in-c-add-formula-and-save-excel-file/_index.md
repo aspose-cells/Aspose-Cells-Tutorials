@@ -24,10 +24,6 @@ title: Buat Workbook Baru di C# – Tambahkan Rumus dan Simpan File Excel
 url: /id/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Workbook Baru di C# – Tambahkan Rumus dan Simpan File Excel
 
 Pernah bertanya-tanya bagaimana cara **create new workbook** dari kode tanpa pernah membuka Excel? Anda tidak sendirian. Banyak pengembang menemui kebuntuan ketika harus menghasilkan spreadsheet secara dinamis—mungkin untuk laporan, ekspor, atau dump data cepat.  
@@ -230,8 +226,3 @@ Anda kini tahu cara **create new workbook**, **add formula to cell**, dan **save
 Apa selanjutnya? Coba ganti array konstan dengan referensi rentang, bereksperimen dengan dimensi `EXPAND` yang berbeda, atau rangkai beberapa formula di berbagai sheet. Pola yang sama berlaku untuk chart, styling, bahkan pivot table—jadi teruslah menjelajah.
 
 Jika Anda mengalami kendala, tinggalkan komentar di bawah. Selamat coding, dan nikmati kekuatan Excel secara programatik!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

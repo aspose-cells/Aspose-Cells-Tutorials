@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-werkmappen maken en vormgeven met Aspose.Cells voor .NET (handleiding 2023)
 
 ## Invoering
@@ -215,11 +208,3 @@ A5: De [Aspose.Cells GitHub-repository](https://github.com/aspose-cells) biedt u
 - **Download**: Download de nieuwste versie van [Aspose-releases](https://releases.aspose.com/cells/net/)
 - **Aankoop**Koop een licentie of ontvang een proefversie op [Aspose Aankoop](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: Begin met een gratis proefperiode op [Aspose-downloads](https://downloads.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

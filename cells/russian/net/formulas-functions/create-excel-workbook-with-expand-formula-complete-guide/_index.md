@@ -34,10 +34,6 @@ title: Создайте книгу Excel с формулой EXPAND — по�
 url: /ru/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel Workbook с формулой EXPAND – Полное руководство
 
 Когда‑нибудь задумывались, как **create excel workbook** программно и позволить одной формуле заполнить всю таблицу? Вы не одиноки. Во многих сценариях отчётности или экспорта данных нужно поместить workbook в папку «Загрузки» пользователя, разбросать формулу по ячейкам и заставить её вычисляться автоматически.  
@@ -230,8 +226,3 @@ class Program
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Excel Automation with Aspose.Cells .NET&#58; Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

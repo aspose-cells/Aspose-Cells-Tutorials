@@ -32,10 +32,6 @@ title: Crea formattazione condizionale in Excel con Aspose.Cells – Guida passo
 url: /it/net/excel-conditional-formatting/create-conditional-formatting-in-excel-with-aspose-cells-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Formattazione Condizionale in Excel con Aspose.Cells – Guida Passo‑Passo
 
 Ti sei mai chiesto come **creare formattazione condizionale** in un file Excel senza aprire l'interfaccia? Non sei solo. Molti sviluppatori hanno bisogno di **creare excel workbook** al volo, e farlo programmaticamente fa risparmiare ore di lavoro manuale. In questo tutorial ti mostreremo esattamente come **creare formattazione condizionale**, formattare le celle e persino classificare i valori più alti—tutto con la potente libreria Aspose.Cells per .NET.
@@ -240,8 +236,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Automatizzare la Formattazione Condizionale di Excel con Aspose.Cells per Java&#58; Guida Completa](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
 - [Come Creare & Formattare Celle Excel con Aspose.Cells per Java&#58; Guida Passo‑Passo](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Creare un Workbook Excel usando Aspose.Cells in Java&#58; Guida Passo‑Passo](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

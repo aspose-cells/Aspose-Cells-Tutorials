@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวเลือกการพิมพ์อื่น ๆ ในเวิร์กชีต
 
 ## การแนะนำ
@@ -112,11 +106,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังส�
 คุณสามารถขอใบอนุญาตชั่วคราวได้จาก Aspose [หน้าใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Cells ได้ที่ไหน  
 คุณสามารถรับความช่วยเหลือจากชุมชน Aspose ได้ที่ [ฟอรั่มสนับสนุน](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

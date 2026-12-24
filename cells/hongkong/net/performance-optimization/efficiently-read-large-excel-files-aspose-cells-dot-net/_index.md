@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 有效率地讀取大型 Excel 文件
 
 ## 介紹
@@ -150,12 +143,3 @@ namespace EfficientExcelReading
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/cells/9) 查詢和討論
 
 本指南全面介紹如何使用 Aspose.Cells 讀取大型 Excel 文件，確保在您的 .NET 應用程式中提供高效的解決方案。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

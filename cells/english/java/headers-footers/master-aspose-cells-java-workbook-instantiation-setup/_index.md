@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Instantiating and Configuring Excel Workbooks for Page Setup
 
 ## Introduction
@@ -208,11 +201,3 @@ To further enhance your skills, consider exploring additional features of the As
 - **Download:** Get the latest version from [Aspose's download page](https://releases.aspose.com/cells/java/).
 - **Purchase:** Acquire licenses directly through [Aspose's purchase portal](https://purchase.aspose.com/buy).
 - **Free Trial:** Test out features with a free trial.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

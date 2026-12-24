@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Sao chép bảng tính
 
 ## Giới thiệu
@@ -47,11 +41,3 @@ Aspose.Cells for .NET cung cấp chức năng mạnh mẽ để thao tác các t
 | [Tạo các trang chi tiết sao chép trong Excel bằng C#](./create-duplicated-detail-sheets-in-excel-using-c/) | Hướng dẫn cách tạo các sheet chi tiết sao chép trong Excel bằng C# với Aspose.Cells. |  
 | [Cách sao chép Worksheet trong C# với Aspose.Cells – Hướng dẫn đầy đủ](./how-to-copy-worksheet-in-c-with-aspose-cells-complete-guide/) | Tìm hiểu cách sao chép worksheet trong C# bằng Aspose.Cells qua hướng dẫn chi tiết, ví dụ thực tế và mẹo tối ưu. |  
 | [Sao chép Sổ làm việc trong C# – Xuất Bảng sang Worksheet Khác](./copy-workbook-in-c-export-table-to-another-worksheet/) | Hướng dẫn sao chép một workbook và xuất dữ liệu bảng sang worksheet khác bằng C# và Aspose.Cells. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

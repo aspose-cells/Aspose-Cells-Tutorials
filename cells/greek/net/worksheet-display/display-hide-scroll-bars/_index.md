@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εμφάνιση ή απόκρυψη γραμμών κύλισης στο φύλλο εργασίας
 
 ## Εισαγωγή
@@ -95,11 +89,3 @@ fstream.Close();
 Η βιβλιοθήκη υποστηρίζει ένα ευρύ φάσμα λειτουργιών όπως ανάγνωση, γραφή, μορφοποίηση υπολογιστικών φύλλων και εκτέλεση σύνθετων υπολογισμών.
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση;  
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση για όλα τα χαρακτηριστικά και τις λειτουργίες του Aspose.Cells [εδώ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

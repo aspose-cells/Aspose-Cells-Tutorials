@@ -25,10 +25,6 @@ title: Skapa Excel-arbetsbok från JSON – Steg‑för‑steg‑guide
 url: /sv/net/excel-data-import-export/create-excel-workbook-from-json-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok från JSON – Komplett C#-handledning
 
 Har du någonsin behövt **create excel workbook** från en JSON‑payload men varit osäker på var du ska börja? Du är inte ensam; många utvecklare stöter på samma problem när de försöker omvandla API‑data till ett snyggt kalkylblad. Den goda nyheten? Med några rader C# och Aspose.Cells kan du **export json to xlsx**, **generate excel from json**, och **populate excel from json** utan att jonglera med tredjeparts‑konverterare.
@@ -238,8 +234,3 @@ Du vet nu **how to create excel workbook** från en JSON‑sträng, **export jso
 Nästa steg? Prova att byta ut den statiska JSON‑en mot ett API‑anrop, lägg till villkorlig formatering baserat på poäng, eller generera flera blad för olika datadomäner. Samma mönster fungerar för CSV, XML eller till och med databassresultat – byt bara källsträngen och justera SmartMarker‑tokenen.
 
 Lycka till med kodningen, och må dina kalkylblad alltid vara prydliga!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

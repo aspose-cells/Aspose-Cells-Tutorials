@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Modifier les cibles des liens HTML avec Aspose.Cells en Java : guide complet
 
 ## Introduction
@@ -198,12 +191,3 @@ Essayez d’implémenter cette solution dans vos projets dès aujourd’hui et v
 - **Essai gratuit :** [Essayez Aspose.Cells gratuitement](https://releases.aspose.com/cells/java/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Communauté de soutien Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

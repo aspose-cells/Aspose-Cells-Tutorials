@@ -48,10 +48,6 @@ title: Comment ajouter des propriétés personnalisées à un classeur Excel
 url: /fr/net/document-properties/how-to-add-custom-properties-to-an-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter des propriétés personnalisées à un classeur Excel
 
 Si vous devez **ajouter des propriétés personnalisées** à un classeur Excel, ce guide vous montre exactement comment le faire avec Aspose.Cells for .NET. Vous apprendrez également comment ajouter un ID de projet, définir le nom d’un réviseur, et plus tard **lire les propriétés personnalisées** depuis le fichier.
@@ -278,8 +274,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un classeur Excel – Ajouter des propriétés personnalisées et enregistrer en XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [Comment accéder aux propriétés de document personnalisées dans Excel en utilisant Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Maîtriser les propriétés personnalisées Excel avec Aspose.Cells .NET pour une gestion de données améliorée](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

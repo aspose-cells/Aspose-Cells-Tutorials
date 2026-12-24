@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí funkcí Excelu v .NET s Aspose.Cells pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -188,11 +181,3 @@ Dodržováním tohoto průvodce jste získali přehled o nastavování adresář
 - **Bezplatná zkušební verze**: [Vyzkoušejte Aspose.Cells pro .NET](https://releases.aspose.com/cells/net/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fóra Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

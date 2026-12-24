@@ -8,12 +8,6 @@ url: /fr/java/advanced-features/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geler les volets Excel Java – Tutoriels avancés Aspose.Cells
 
 Si vous créez des solutions de feuilles de calcul sophistiquées avec **Aspose.Cells for Java**, maîtriser des fonctionnalités comme **freeze panes**—et savoir **how to freeze panes**—peut améliorer considérablement l’expérience de l’utilisateur final. Ce hub regroupe tous les tutoriels Excel avancés dont vous avez besoin pour créer des classeurs interactifs et axés sur les données—allant des slicers et des hyperliens aux connexions de données externes et, bien sûr, au gel des volets dans Excel avec Java.
@@ -141,11 +135,3 @@ R : Appelez `worksheet.freezePanes(0, 0)` pour effacer toute configuration de 
 **Dernière mise à jour :** 2026-02-14  
 **Testé avec :** Aspose.Cells for Java (latest)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

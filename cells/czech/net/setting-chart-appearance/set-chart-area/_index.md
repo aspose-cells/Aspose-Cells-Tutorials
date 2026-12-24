@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavit oblast grafu
 
 ## Zavedení
@@ -183,11 +177,3 @@ Pomoc a podporu můžete vyhledat v komunitě a na dostupných fórech Aspose.Ce
 
 ### Jak si mohu zakoupit licenci?
 Licenci si můžete zakoupit přímo na webových stránkách Aspose. [zde](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

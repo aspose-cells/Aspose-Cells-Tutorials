@@ -5,13 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gestione degli intervalli con Aspose.Cells per .NET
 
 ## Introduzione
@@ -164,11 +157,3 @@ Gestisci ciò che gli utenti possono vedere:
 - **Consenti modifica intervalli**: Definisci aree modificabili specifiche nei fogli di lavoro protetti
 
 Padroneggiando queste tecniche avanzate di gestione degli intervalli, è possibile creare soluzioni di automazione Excel più efficienti che funzionano con gruppi logici di dati anziché con singole celle, riducendo la complessità del codice e migliorando le prestazioni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implémenter un format de papier personnalisé pour la feuille de calcul pour le rendu
 
 ## Introduction
@@ -145,11 +139,3 @@ Vous pouvez nous contacter via le forum d'assistance Aspose [ici](https://forum.
 
 ### Puis-je personnaliser d’autres aspects de la feuille de calcul avec Aspose.Cells ?
 Absolument ! Aspose.Cells offre un ensemble complet de fonctionnalités pour personnaliser les feuilles de calcul, notamment des styles, des formules et bien plus encore.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

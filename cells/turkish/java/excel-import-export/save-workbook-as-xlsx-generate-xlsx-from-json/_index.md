@@ -65,10 +65,6 @@ title: Çalışma Kitabını XLSX Olarak Kaydet – JSON'dan XLSX Oluştur
 url: /tr/java/excel-import-export/save-workbook-as-xlsx-generate-xlsx-from-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Kitabını XLSX Olarak Kaydet – JSON’dan XLSX Oluştur
 
 Hiç **save workbook as xlsx** yapmanız gerekti ama elinizde sadece JSON verisi mi vardı? Bu duvara çarpan tek kişi siz değilsiniz. API yanıtları alıyor, bir yapılandırma dosyası okuyor ya da veri‑odaklı Excel raporlarıyla deneme yapıyor olun, JSON’u düzenli bir elektronik tabloya dönüştürmek sıkça istenen bir durum.
@@ -243,8 +239,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.Cells for .NET ile XLSX Dosyalarını Kaydetme: Adım Adım Rehber](/cells/english/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
 - [Aspose.Cells Kullanarak Java’da Excel Çalışma Kitabını Kaydetme](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [Aspose.Cells for Java ile Excel Çalışma Kitabını SVG Olarak Oluşturma ve Kaydetme](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

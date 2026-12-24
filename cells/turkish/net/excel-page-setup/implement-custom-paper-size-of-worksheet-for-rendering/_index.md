@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # İşleme İçin Çalışma Sayfasının Özel Kağıt Boyutunu Uygulayın
 
 ## giriiş
@@ -145,11 +139,3 @@ Aspose destek forumu aracılığıyla bize ulaşabilirsiniz [Burada](https://for
 
 ### Aspose.Cells ile çalışma sayfasının diğer yönlerini özelleştirebilir miyim?
 Kesinlikle! Aspose.Cells, stiller, formüller ve çok daha fazlası dahil olmak üzere çalışma sayfalarını özelleştirmek için sağlam bir özellik seti sunar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

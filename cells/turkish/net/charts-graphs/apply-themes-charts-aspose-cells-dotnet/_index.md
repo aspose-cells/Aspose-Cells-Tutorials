@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel Grafiklerine Temalar Nasıl Uygulanır
 
 ## giriiş
@@ -154,11 +147,3 @@ Bu teknikleri bugün uygulamaya başlayın!
 - **İndirmek**: En son sürümü şu adresten edinin: [Aspose Sürümleri](https://releases.aspose.com/cells/net/).
 - **Satın almak**: Sürekli kullanım için bir lisansı güvence altına alın [Aspose Satın Alma](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme ve Geçici Lisans**: Aspose.Cells'i ücretsiz deneme veya geçici lisansla deneyin [Aspose Ücretsiz Deneme](https://releases.aspose.com/cells/net/) Ve [Geçici Lisans](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

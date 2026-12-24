@@ -5,13 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # บทช่วยสอนเกี่ยวกับวัตถุ Excel OLE และเนื้อหาที่ฝังตัวสำหรับ Aspose.Cells Java
 
 เรียนรู้ส่วนประกอบเอกสารที่ซับซ้อนด้วยบทช่วยสอน Aspose.Cells ของเราสำหรับวัตถุ OLE และเนื้อหาที่ฝังไว้ใน Java คำแนะนำโดยละเอียดเหล่านี้จะแสดงวิธีการแทรก แยก และจัดการวัตถุที่ฝังไว้ จัดการไฟล์ที่เชื่อมโยง และทำงานกับเอกสารประกอบด้วยโปรแกรม บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด Java ที่ใช้งานได้จริง ซึ่งจะแสดงวิธีการนำเอกสาร Excel ที่มีเนื้อหาฝังไว้จากแหล่งต่างๆ มาใช้ เพิ่มประสิทธิภาพให้กับสเปรดชีตของคุณด้วยมัลติมีเดียและองค์ประกอบแบบโต้ตอบ
@@ -22,7 +15,6 @@
 - การนำไปใช้ทีละขั้นตอนพร้อมตัวอย่างโค้ดที่สมบูรณ์
 - แนวทางปฏิบัติที่ดีที่สุดและเทคนิคการเพิ่มประสิทธิภาพ
 - โซลูชันสำหรับความท้าทายทั่วไปในวัตถุ ole และเนื้อหาที่ฝังตัว
-
 
 ## บทช่วยสอนที่พร้อมใช้งาน
 
@@ -57,12 +49,3 @@
 - [ดาวน์โหลด Aspose.Cells สำหรับ Java](https://releases.aspose.com/cells/java/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

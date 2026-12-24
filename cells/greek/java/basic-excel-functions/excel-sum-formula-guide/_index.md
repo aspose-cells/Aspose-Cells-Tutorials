@@ -55,12 +55,6 @@ url: /el/java/basic-excel-functions/excel-sum-formula-guide/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία αρχείου Excel Java – Οδηγός τύπου SUM στο Excel
 
 ## Εισαγωγή
@@ -231,11 +225,3 @@ A: Μπορείτε να έχετε πρόσβαση σε εκτενή τεκμ�
 - [Πώς να Αυτοματοποιήσετε το Excel με το Aspose.Cells for Java - Ένας Πλήρης Οδηγός](/cells/java/automation-batch-processing/aspose-cells-java-excel-automation-tutorial/)
 - [Κατακτήστε το Στυλ Κελιών Excel σε Java με το Aspose.Cells&#58; Ένας Πλήρης Οδηγός](/cells/java/formatting/mastering-cell-styling-aspose-cells-java/)
 - [Κατακτήστε τα Δυναμικά Φύλλα Excel σε Java με το Aspose.Cells&#58; Ένας Πλήρης Οδηγός](/cells/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

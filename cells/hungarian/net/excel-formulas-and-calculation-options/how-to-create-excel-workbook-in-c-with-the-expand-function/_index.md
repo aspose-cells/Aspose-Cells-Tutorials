@@ -38,10 +38,6 @@ title: Hogyan készítsünk Excel munkafüzetet C#-ban az EXPAND függvénnyel
 url: /hu/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-with-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre Excel munkafüzetet C#‑ban az EXPAND függvénnyel
 
 Ha **programozottan szeretnél Excel munkafüzetet létrehozni**, ez az útmutató egy teljes, azonnal futtatható megoldást mutat be. Megtanulod, hogyan **töltsd fel egy oszlopot számokkal**, alkalmazd az **EXPAND** függvényt az adatok vízszintes kifeszítéséhez, **kényszerítsd a képlet számítását**, és végül **mentsd a munkafüzetet XLSX‑ként**.
@@ -211,8 +207,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Calculate Cotangent in Excel with C# – Create Workbook, Use EXPAND,](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

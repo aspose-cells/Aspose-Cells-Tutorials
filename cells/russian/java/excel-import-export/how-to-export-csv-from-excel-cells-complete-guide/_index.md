@@ -47,10 +47,6 @@ title: Как экспортировать CSV из ячеек Excel – Пол
 url: /ru/java/excel-import-export/how-to-export-csv-from-excel-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать CSV из ячеек Excel – Полное руководство
 
 Как экспортировать CSV из листа Excel – вопрос, который возникает каждый раз, когда конвейер данных требует плоского файла. В этом руководстве мы пройдемся по **экспорту CSV** с помощью Aspose.Cells for Java и покажем, **как задать количество знаков**, чтобы ваши числа сохраняли требуемую точность. Независимо от того, ищете ли вы **export excel data csv**, **export excel cells csv** или **export selected cells csv**, нижеописанные шаги помогут вам выполнить задачу без проблем.
@@ -199,8 +195,3 @@ Bob,88.34,2023-01-16
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

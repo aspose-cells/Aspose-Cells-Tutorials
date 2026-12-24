@@ -53,10 +53,6 @@ title: كيفية إنشاء ملف xlsb بخصائص ورقة عمل مخصصة
 url: /ar/net/saving-and-exporting-excel-files-with-options/how-to-create-xlsb-file-with-custom-worksheet-properties-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء ملف xlsb بخصائص ورقة عمل مخصصة في C#
 
 إذا كنت بحاجة إلى **إنشاء ملف xlsb** برمجيًا، فإن هذا الدليل يوفر حلًا كاملاً. سترى بالضبط **كيفية إضافة الخصائص** إلى ورقة عمل Excel ثم **حفظ المصنف كـ xlsb** باستخدام Aspose.Cells. تعمل الخطوات مع .NET 6 وما بعده، ولا تتطلب تثبيت Excel يدوي.
@@ -180,8 +176,3 @@ workbook.Save("CustomPropsExplicit.xlsb", options);
 - [Create Excel Workbook C# – Add Custom Property & Save XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
 - [How to Save XLSB and Add Custom Document Properties in C#](/cells/english/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/)
 - [How to Save XLSB with Custom Properties in C# – Step‑by‑Step Guide](/cells/english/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Hoe SmartMarkerProcessor te gebruiken voor dynamische bladnaamgeving
 url: /nl/java/worksheet-management/how-to-use-smartmarkerprocessor-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe SmartMarkerProcessor te gebruiken voor dynamische bladnaamgeving
 
 Heb je je ooit afgevraagd **hoe je SmartMarkerProcessor** kunt gebruiken wanneer je een heleboel detailbladen uit een sjabloon moet genereren? Je bent niet de enige—ontwikkelaars lopen constant tegen het probleem aan dat bladnamen overzichtelijk moeten blijven terwijl de data tientallen rijen produceert. Het goede nieuws? Met een paar regels Java kun je SmartMarkerProcessor het zware werk laten doen en elke gegenereerde werkblad automatisch een betekenisvolle naam geven.
@@ -230,8 +226,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Use Aspose.Cells for Excel Slicer Automation in Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
 - [How to Use Aspose to Manage Excel Hyperlinks in Java](/cells/english/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
 - [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ title: Java'da Yeni Çalışma Kitabını Kaydet – Çalışma Kitapları Aras�
 url: /tr/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Yeni Çalışma Kitabı Kaydet – Çalışma Kitapları Arasında Aralık Kopyalama Öğreticisi
 
 Bir Excel dosyasından diğerine veri taşıdıktan sonra **yeni çalışma kitabını kaydetmek** gerektiğinde, özgün biçimlendirmeyi nasıl koruyacağınızı bilemediniz mi? Yalnız değilsiniz. Birçok kurumsal uygulamada bir şablondan kullanıcı‑oluşturmuş bir dosyaya **Excel aralığını aktarmamız** gerekir ve püf noktası, biçimlendirmeyi yolculuk boyunca korumaktır.
@@ -212,8 +208,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells Java’da Çalışma Kitabı Kapsamı ile Adlandırılmış Aralık Nasıl Uygulanır – Gelişmiş Excel Veri Yönetimi](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Aspose.Cells for Java ile Excel Çalışma Kitabını Kaydet – Tam Kılavuz](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [Aspose.Cells ile Java’da Excel Dosyasını Kaydet – Çalışma Kitabı Otomasyonunda Uzmanlaşma](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

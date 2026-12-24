@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tratamento de avisos do Excel no .NET com retornos de chamada Aspose.Cells
 
 ## Introdução
@@ -179,12 +172,3 @@ Pronto para aprimorar seu aplicativo? Explore a documentação do Aspose.Cells e
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Ao utilizar o Aspose.Cells para .NET, você pode melhorar significativamente suas capacidades de manipulação de arquivos do Excel com um gerenciamento de alertas eficaz. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

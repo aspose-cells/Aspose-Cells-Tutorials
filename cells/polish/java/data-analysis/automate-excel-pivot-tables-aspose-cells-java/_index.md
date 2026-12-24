@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatyzacja tabel przestawnych programu Excel przy użyciu Aspose.Cells Java do analizy danych
 
 ## Wstęp
@@ -176,12 +169,3 @@ Gotowy, żeby to wypróbować? Zanurz się w [Dokumentacja Aspose.Cells](https:/
 - **Zakup:** Kup licencję na [Strona zakupu Aspose](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna:** Testuj funkcje za pomocą [Bezpłatna licencja próbna](https://releases.aspose.com/cells/java/)
 - **Licencja tymczasowa:** Złóż wniosek o tymczasowy dostęp za pośrednictwem [Strona licencji tymczasowej](https://purchase.aspose.com/temporary)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: Aspose.Cells ile Java'da aralıktan PNG nasıl oluşturulur
 url: /tr/java/images-shapes/how-to-create-png-from-range-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Aspose.Cells kullanarak aralıktan PNG oluşturma
 
 Bir Excel çalışma kitabında **aralıktan PNG oluşturmanız** gerekiyorsa, bu öğretici bunu tam olarak nasıl yapacağınızı gösterir. Kılavuzun sonunda **verileri PNG olarak dışa aktarabilir**, bir Excel aralık görüntüsü kaydedebilir ve dosyayı raporlar veya web sayfalarında yeniden kullanabilirsiniz.
@@ -277,8 +273,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose.Cells Java Kullanarak Excel Çalışma Sayfasını PNG Olarak Dışa Aktarma](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Aspose.Cells for Java Kullanarak Excel'i PNG'ye Dönüştürme: Adım Adım Kılavuz](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
 - [Aspose.Cells Java Kullanarak Excel'de Birleşik Aralık Oluşturma: Kapsamlı Rehber](/cells/english/java/range-management/create-union-range-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके कार्यपुस्तिका को सुरक्षित रखते समय लेखक निर्दिष्ट करें
 
 ## परिचय
@@ -85,12 +79,3 @@ Aspose.Cells एक शक्तिशाली .NET लाइब्रेरी
 हां, Aspose.Cells डेस्कटॉप, वेब और सेवा-उन्मुख परियोजनाओं सहित विभिन्न .NET अनुप्रयोगों के साथ संगत है।
 ### मैं Aspose.Cells पर अधिक दस्तावेज़ कहां पा सकता हूं?
 विस्तृत दस्तावेज यहां उपलब्ध हैं [Aspose.Cells संदर्भ गाइड](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

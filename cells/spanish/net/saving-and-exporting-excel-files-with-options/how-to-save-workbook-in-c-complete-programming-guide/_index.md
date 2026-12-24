@@ -60,10 +60,6 @@ title: Cómo guardar un libro de trabajo en C# – Guía completa de programaci�
 url: /es/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar un libro de trabajo en C# – Guía completa de programación
 
 ¿Alguna vez te has preguntado **cómo guardar un libro de trabajo** después de realizar cambios programáticamente? Tal vez hayas cargado una hoja de Excel, ajustado algunas celdas, y ahora necesites el archivo de vuelta en disco—*sin* perder los resultados más recientes de las fórmulas. ¿La buena noticia? Es bastante sencillo, especialmente con una biblioteca robusta como Aspose.Cells.
@@ -209,8 +205,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo guardar archivos Excel en varios formatos usando Aspose.Cells .NET (Guía 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [Cómo cargar un libro de trabajo Excel sin nombres definidos usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Cómo guardar páginas específicas de un archivo Excel como PDF usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

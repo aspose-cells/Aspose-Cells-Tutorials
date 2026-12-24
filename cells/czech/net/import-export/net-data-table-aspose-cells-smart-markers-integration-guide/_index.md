@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Integrace .NET DataTable s inteligentními značkami Aspose.Cells: Podrobný návod
 
 ## Zavedení
@@ -176,12 +169,3 @@ Pro další zkoumání zvažte experimentování se složitějšími šablonami 
 - **Stáhnout**: [Vydání Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Zakoupit licenci**: [Koupit Aspose.Cells](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**: [Získejte bezplatnou zkušební verzi](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

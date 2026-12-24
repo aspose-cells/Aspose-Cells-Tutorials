@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 공유 통합 문서에서 수정 로그 기록 업데이트
 
 ## 소개
@@ -95,12 +89,3 @@ Aspose.Cells for .NET은 .NET 애플리케이션 내에서 Excel 파일을 만�
 도움이 필요하면 방문하세요 [Aspose.Cells 포럼](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells를 어떻게 구매하나요?
 안전하게 구매하실 수 있습니다 [여기](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

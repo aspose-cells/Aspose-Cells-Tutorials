@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách sửa đổi kiểu Excel bằng Aspose.Cells trong .NET
 
 ## Giới thiệu
@@ -177,12 +170,3 @@ Sẵn sàng nâng cao kỹ năng quản lý Excel của bạn lên một tầm c
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hãy thoải mái khám phá các tài nguyên này để biết thêm thông tin chuyên sâu và hỗ trợ. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

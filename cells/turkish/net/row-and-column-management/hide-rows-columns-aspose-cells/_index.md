@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET'te Satırları ve Sütunları Gizle
 
 ## giriiş
@@ -102,11 +96,3 @@ Hayır, satırları veya sütunları gizlemek onları yalnızca görünmez kıla
 Evet, döngüye girerek `Worksheets` Çalışma kitabındaki koleksiyonu kullanarak, birden fazla sayfaya gizleme ve gösterme eylemleri uygulayabilirsiniz.
 ### Aspose.Cells for .NET'i kullanmak için lisansa ihtiyacım var mı?  
 Aspose geçici lisans seçeneği sunuyor [Burada](https://purchase.aspose.com/temporary-license/) denemek istiyorsanız. Tam lisans için, kontrol edin [fiyatlandırma detayları](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

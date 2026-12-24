@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Rotating Text with Shapes in Excel
 
 ## Introduction
@@ -206,11 +199,3 @@ In this tutorial, we've explored how to manipulate text within shapes in Excel u
 - Temporary license: [Aspose License](https://purchase.aspose.com/temporary-license/)
 
 Experiment with these techniques, and take your Excel document manipulations to the next level using Aspose.Cells for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

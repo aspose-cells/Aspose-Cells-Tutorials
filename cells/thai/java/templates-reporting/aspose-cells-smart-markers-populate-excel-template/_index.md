@@ -44,10 +44,6 @@ title: Aspose Cells Smart Markers – เติมข้อมูลเทมเ
 url: /th/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Smart Markers – เติมข้อมูลในเทมเพลต Excel
 
 เคยสงสัยไหมว่า **populate excel template** จะทำอย่างไรโดยไม่ต้องเขียนลูปไม่มีที่สิ้นสุดและการกำหนดค่าเซลล์ทีละเซลล์? คำตอบมักจะเป็น **Aspose Cells Smart Markers** ซึ่งเป็นวิธีการเชิงประกาศเพื่อผูกอ็อบเจ็กต์ Java ของคุณโดยตรงเข้าสู่เวิร์กบุ๊ก Excel ในบทแนะนำนี้ เราจะพาไปโหลดเวิร์กบุ๊ก, กำหนดเทมเพลต smart‑marker แบบ master‑detail, ใส่โมเดลข้อมูล, และสุดท้ายบันทึกผลลัพธ์เป็นไฟล์ **generate excel report** ที่เต็มรูปแบบ.
@@ -219,8 +215,6 @@ processor.apply(wb.getWorksheets().get(0), dataModel);
 ### 1. การจัดการชุดข้อมูลขนาดใหญ่
 เมื่อคุณต้องสร้างรายงานที่มีหลายหมื่นแถว, ให้เปิดใช้งาน streaming:
 
-
-
 ## สิ่งที่คุณควรเรียนต่อไป
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณ.
@@ -228,8 +222,3 @@ processor.apply(wb.getWorksheets().get(0), dataModel);
 - [วิธีอัตโนมัติ Excel Smart Markers ด้วย Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [เชี่ยวชาญ Aspose.Cells Java: ใช้งาน Smart Markers & Formulas สำหรับการอัตโนมัติ Excel](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [เติมข้อมูล Excel ด้วย Aspose.Cells และ Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java에서 Aspose.Cells 및 이미지를 사용하여 Excel 통합 문서를 만드는 방법
 
 ## 소개
@@ -207,12 +200,3 @@ Aspose.Cells를 사용하여 대규모 데이터 세트나 수많은 이미지�
 ## 결론
 
 이 가이드를 따라 하면 Java와 Aspose.Cells를 사용하여 Excel 통합 문서에 이미지를 통합하는 방법을 배우게 됩니다. 이 기술은 시각적 콘텐츠로 보고서와 프레젠테이션을 더욱 돋보이게 하는 데 매우 유용합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

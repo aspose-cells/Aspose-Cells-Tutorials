@@ -23,10 +23,6 @@ title: Lisanslı Çalışma Kitabı Oluştur – Aspose.Cells Java Tam Kılavuzu
 url: /tr/java/getting-started/create-licensed-workbook-full-aspose-cells-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lisanslı Çalışma Kitabı Oluşturma – Tam Aspose.Cells Java Rehberi
 
 Lisans hatalarıyla karşılaşmadan **lisanslı çalışma kitabı oluşturma** nasıl yapılır hiç merak ettiniz mi? Tek başınıza değilsiniz—birçok geliştirici Aspose.Cells ile ilk kez çalıştıklarında bu duvara çarpar. İyi haber? Çözüm basit ve bu rehber sizi adım adım yönlendirecek.
@@ -215,8 +211,3 @@ Sonraki adımda şunları keşfetmek isteyebilirsiniz:
 - Büyük veri setleriyle çalışma – şablonlama için `WorkbookDesigner` kullanın.
 
 Denemekten çekinmeyin, eğer bir sorunla karşılaşırsanız aşağıya yorum bırakın. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

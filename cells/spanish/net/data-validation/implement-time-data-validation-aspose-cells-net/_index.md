@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo implementar la validación de datos de tiempo usando Aspose.Cells para .NET
 
 ## Introducción
@@ -181,11 +174,3 @@ A5: Por supuesto. Itera sobre cada hoja de cálculo. `Validations` Colección pa
 - **Apoyo**: [Foro de la comunidad](https://forum.aspose.com/c/cells/9)
 
 Esta guía completa le proporciona los conocimientos y las herramientas para implementar la validación de datos de tiempo en Excel con Aspose.Cells para .NET. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

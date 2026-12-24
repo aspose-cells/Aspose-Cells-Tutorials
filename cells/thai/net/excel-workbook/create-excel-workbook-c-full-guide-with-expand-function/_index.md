@@ -62,10 +62,6 @@ title: สร้าง Excel Workbook ด้วย C# – คู่มือเ�
 url: /th/net/excel-workbook/create-excel-workbook-c-full-guide-with-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook C# – คู่มือเต็มพร้อมฟังก์ชัน Expand
 
 เคยสงสัยไหมว่า **create Excel workbook C#** อย่างไรโดยไม่ต้องต่อสู้กับ COM interop หรือจัดการ XML? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ .NET เราต้องสร้างสเปรดชีต เติมสูตร แล้วส่งให้ผู้ใช้ที่ไม่ใช่เทคนิค ข่าวดีคือ ด้วยไลบรารีสมัยใหม่อย่าง **Aspose.Cells** กระบวนการทั้งหมดเป็นเรื่องง่าย
@@ -235,8 +231,3 @@ A: ได้—`workbook.Save(stream, SaveFormat.Xlsx);` มีประโย�
 - [วิธีสร้าง Workbook Scoped Named Ranges ใน Excel ด้วย Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [วิธีสร้างและใช้ Union Ranges ใน Excel ด้วย Aspose.Cells .NET (คู่มือ C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
 - [สร้าง Excel Workbook พร้อม Charts ด้วย Aspose.Cells .NET | คู่มือขั้นตอน](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

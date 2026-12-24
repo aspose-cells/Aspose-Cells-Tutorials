@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells Java: Ẩn và lưu các tab Excel một cách dễ dàng
 
 ## Giới thiệu
@@ -165,12 +158,3 @@ Sẵn sàng thực hiện bước tiếp theo? Khám phá thêm các tính năng
 - [Ủng hộ](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, bạn có thể quản lý và tùy chỉnh hiệu quả các tệp Excel của mình bằng Aspose.Cells for Java. Hãy thử triển khai các giải pháp này vào dự án của bạn ngay hôm nay!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak renderować arkusze Excela jako obrazy za pomocą Aspose.Cells dla Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -175,11 +168,3 @@ Opanowując Aspose.Cells for Java, możesz podnieść poziom swojej wizualizacji
 - [Bezpłatna wersja próbna](https://releases.aspose.com/cells/java/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: 使用 C# 匯出 Excel 圖表至 PowerPoint — 完整 Aspose.Cells 指�
 url: /zh-hant/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 將 Excel 圖表匯出至 PowerPoint – 完整 Aspose.Cells 教學
 
 如果您需要 **將 Excel 圖表匯出至 PowerPoint**，本教學將示範如何使用 Aspose.Cells 與 Aspose.Slides 於 C# 完成。您將取得一個可完整編輯的 PPTX，保留圖表資料與形狀，讓轉換後的檔案可直接進行後續設計工作。
@@ -276,8 +272,3 @@ license.SetLicense("Aspose.Cells.lic");
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Export Excel Cells to Image Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

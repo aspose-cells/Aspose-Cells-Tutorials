@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni il foglio di lavoro Excel in base al nome - Tutorial C#
 
 ## Introduzione
@@ -127,11 +121,3 @@ Mentre c'è un [prova gratuita](https://releases.aspose.com/) disponibile, prima
 
 ### Dove posso trovare supporto per Aspose.Cells?
 Puoi ottenere supporto tramite il loro [forum di supporto](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

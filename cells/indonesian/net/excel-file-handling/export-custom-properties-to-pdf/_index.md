@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Properti Kustom ke PDF dari Excel
 
 ## Bevezetés
@@ -100,11 +94,3 @@ Lisensi diperlukan untuk penggunaan komersial, tetapi Anda juga dapat mencoba pr
 Anda dapat menemukan dukungan komunitas dan mengajukan pertanyaan di forum Aspose [itt](https://forum.aspose.com/c/cells/9).
 ### Bisakah saya menyesuaikan hasil PDF yang disimpan?
 Abszolút! A `PdfSaveOptions` Kelas menyediakan berbagai properti yang memungkinkan penyesuaian terperinci pada keluaran PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

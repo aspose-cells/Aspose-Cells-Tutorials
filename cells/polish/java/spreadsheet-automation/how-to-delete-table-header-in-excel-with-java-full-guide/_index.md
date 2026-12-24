@@ -43,10 +43,6 @@ title: Jak usunąć nagłówek tabeli w Excelu przy użyciu Javy – pełny prze
 url: /pl/java/spreadsheet-automation/how-to-delete-table-header-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak usunąć nagłówek tabeli w Excelu przy użyciu Javy – Pełny przewodnik
 
 **Jak usunąć nagłówek tabeli w Excelu przy użyciu Javy** to pytanie, które pojawia się często, gdy zaczynasz automatyzować arkusze kalkulacyjne. Być może generujesz raport i domyślny nagłówek jest tylko szumem, albo potrzebujesz **usuwać wiele wierszy w Excelu**, aby usunąć przestarzałe dane. Niezależnie od sytuacji, znajdziesz tutaj jasną drogę naprzód, a nawet pokażemy, jak **usunąć pierwszy wiersz danych** bez łamania struktury tabeli.
@@ -242,8 +238,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Efficient Row Management in Excel using Aspose.Cells for Java: Insert and Delete Rows](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [How to Remove Blank Rows from Excel Files using Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

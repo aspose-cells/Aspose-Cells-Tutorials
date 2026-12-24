@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Excel-Berechnungsmodul für .NET-Anwendungen
 
 ## Überblick
@@ -76,13 +71,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells in C# Excel-Formeln vollständig auswerte
 - Business Intelligence-Lösungen, die benutzerdefinierte Formelimplementierungen erfordern
 
 Entdecken Sie unsere Tutorials, um die Funktionen der Berechnungs-Engine in Aspose.Cells für .NET zu meistern und Ihre Excel-Automatisierung auf die nächste Stufe zu heben.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

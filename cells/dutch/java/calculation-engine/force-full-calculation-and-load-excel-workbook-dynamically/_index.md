@@ -35,10 +35,6 @@ title: Forceer volledige berekening en laad Excel‑werkmap dynamisch
 url: /nl/java/calculation-engine/force-full-calculation-and-load-excel-workbook-dynamically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Volledige berekening forceren en Excel-werkmap dynamisch laden
 
 Als je **volledige berekening moet forceren** bij het werken met Excel‑bestanden in C#, laat deze gids je precies zien hoe je dat doet met Aspose.Cells. Of je werkmap nu dynamische matrix‑formules, vluchtige functies of aangepaste VBA‑achtige logica bevat, een volledige herberekening garandeert dat elke cel de nieuwste gegevens weergeeft.
@@ -196,8 +192,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe formuleberekening forceren in Java met Aspose.Cells](/cells/english/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
 - [Hoe een Excel‑werkmap laden zonder gedefinieerde namen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Hoe formuleberekening forceren en lambda gebruiken in Excel met C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

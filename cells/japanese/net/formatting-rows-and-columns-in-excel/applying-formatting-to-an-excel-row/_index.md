@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プログラムで Excel の行に書式を適用する
 
 ## 導入
@@ -123,12 +117,3 @@ Aspose.Cellsは幅広い機能を備えており、ここで紹介したメソ�
 はい、行と同様に、列にも `Columns` コレクションを選択し、スタイルを適用します。
 ### Aspose.Cells を .NET Core アプリケーションで使用できますか?  
 はい、Aspose.Cells は .NET Core と完全に互換性があり、さまざまなプラットフォームで使用できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

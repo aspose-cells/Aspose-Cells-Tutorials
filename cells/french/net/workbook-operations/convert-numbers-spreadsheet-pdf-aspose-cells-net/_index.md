@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment convertir des feuilles de calcul Numbers en PDF avec Aspose.Cells .NET
 
 ## Introduction
@@ -151,11 +144,3 @@ Prêt à implémenter cette solution dans votre prochain projet ? Essayez-la et
 - **Essai gratuit :** [Sorties d'Aspose](https://releases.aspose.com/cells/net/)
 - **Licence temporaire :** [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

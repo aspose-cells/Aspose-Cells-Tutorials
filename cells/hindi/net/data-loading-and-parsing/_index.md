@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ाइल लोडिंग और पार्सिंग
 
 ## परिचय
@@ -81,11 +75,3 @@ Aspose.Cells का उपयोग करके मार्कडाउन फ
 .NET के लिए Aspose.Cells का उपयोग करके C# में Excel वर्कबुक बनाएं और सेल्स से तिथियों को पढ़ें।
 ### [C# में जापानी युग तिथि को पार्स करना – पूर्ण गाइड](./parse-japanese-era-date-in-c-complete-guide/)
 C# में Aspose.Cells का उपयोग करके जापानी युग तिथि को कैसे पार्स करें, इस पूर्ण गाइड में चरण-दर-चरण सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

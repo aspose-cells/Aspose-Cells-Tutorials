@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ausschneiden und Einfügen von Zellen im Arbeitsblatt
 
 ## Einführung
@@ -94,11 +88,3 @@ Absolut! Mit Aspose.Cells können Sie Bereiche einfach bearbeiten und mehrere Ze
 Umfangreiche Dokumentation finden Sie [Hier](https://reference.aspose.com/cells/net/) für zusätzliche Funktionen und Beispiele.
 ### Wie erhalte ich Unterstützung, wenn Probleme auftreten?  
 Wenn Sie Hilfe benötigen, können Sie jederzeit Kontakt aufnehmen über [Aspose-Forum](https://forum.aspose.com/c/cells/9) für die Unterstützung durch die Community und Experten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

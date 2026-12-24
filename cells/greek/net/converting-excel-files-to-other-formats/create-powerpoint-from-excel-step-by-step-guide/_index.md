@@ -25,10 +25,6 @@ title: Δημιουργία PowerPoint από το Excel – Οδηγός βήμ
 url: /el/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PowerPoint από Excel – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε PowerPoint από Excel** αλλά δεν ήσασταν σίγουροι ποιο API να καλέσετε; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν θέλουν να μετατρέψουν τα λογιστικά φύλλα σε παρουσιάσεις χωρίς χειροκίνητη αντιγραφή‑επικόλληση.  
@@ -188,8 +184,3 @@ namespace ExcelToPowerPointDemo
 - Ενσωμάτωση του κώδικα σε ένα ASP.NET Core API ώστε οι χρήστες να μπορούν να ανεβάσουν ένα αρχείο Excel και να λαμβάνουν άμεσα ένα PPTX.
 
 Δοκιμάστε το, προσαρμόστε το μέγεθος της διαφάνειας, προσθέστε έναν προσαρμοσμένο τίτλο—υπάρχει άφθονος χώρος για να κάνετε το αποτέλεσμα δικό σας. Έχετε ερωτήσεις ή αντιμετωπίζετε κάποιο πρόβλημα; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: Hogyan inicializáljunk egyéni adatfolyam-szolgáltatót a hatékony fájlkezelés érdekében
 
 ## Bevezetés
@@ -180,12 +173,3 @@ Készen áll a megoldás megvalósítására? Próbálja meg még ma beállítan
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével jó úton haladsz az Aspose.Cells Java-beli használatának elsajátítása és az alkalmazásod fájlkezelési képességeinek fejlesztése felé. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

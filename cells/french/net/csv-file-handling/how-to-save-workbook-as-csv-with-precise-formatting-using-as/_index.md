@@ -38,10 +38,6 @@ title: Comment enregistrer un classeur au format CSV avec un formatage précis e
 url: /fr/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un classeur au format CSV avec un formatage précis à l'aide d'Aspose.Cells
 
 Si vous devez **save workbook as CSV** tout en conservant uniquement un nombre spécifique de chiffres significatifs, ce guide vous montre exactement comment procéder. Vous apprendrez à configurer les **CSV export options**, à définir le nombre de **significant digits**, et à générer un fichier CSV numérique propre en quelques lignes de C#.
@@ -223,8 +219,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Enregistrer le classeur au format texte CSV](/cells/english/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Comment charger et enregistrer Excel au format CSV avec Aspose.Cells pour Java : guide complet](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Rogner et enregistrer les fichiers Excel au format CSV avec Aspose.Cells en Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

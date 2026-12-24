@@ -38,10 +38,6 @@ title: Δημιουργία βιβλίου εργασίας Excel σε Python μ
 url: /el/python/formatting/create-excel-workbook-in-python-with-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία βιβλίου εργασίας Excel σε Python με μορφοποίηση υπό όρους
 
 Αν χρειάζεστε **create Excel workbook python** για μια εργασία αναφοράς, αυτός ο οδηγός σας δείχνει πώς να δημιουργήσετε ένα βιβλίο εργασίας και να εφαρμόσετε έναν κανόνα μορφοποίησης υπό όρους που επισημαίνει τις ημερομηνίες του χθες. Θα δείτε τον ακριβή κώδικα, γιατί υπάρχει κάθε γραμμή, και πώς να προσαρμόσετε τη λύση για άλλες χρονικές περιόδους.
@@ -230,8 +226,6 @@ print(f"Workbook saved to {output_path}")
 
 Αν θέλετε να επιβεβαιώσετε τη μορφοποίηση χωρίς να ανοίξετε το Excel, μπορείτε να ελέγξετε το στυλ ενός κελιού μετά την αποθήκευση:
 
-
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -239,8 +233,3 @@ print(f"Workbook saved to {output_path}")
 - [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Create Excel Workbook and Add Labels with Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

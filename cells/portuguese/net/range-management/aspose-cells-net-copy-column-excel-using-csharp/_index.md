@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como copiar uma única coluna no Excel usando C# com Aspose.Cells .NET
 
 ## Introdução
@@ -152,12 +145,3 @@ Para aprofundar seu conhecimento, experimente diferentes métodos fornecidos pel
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Sinta-se à vontade para explorar esses recursos enquanto expande suas habilidades com o Aspose.Cells para .NET. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

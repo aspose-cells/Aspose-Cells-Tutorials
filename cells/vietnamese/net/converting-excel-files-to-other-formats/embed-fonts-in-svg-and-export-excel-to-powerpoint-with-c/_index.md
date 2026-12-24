@@ -47,10 +47,6 @@ title: Nhúng phông chữ trong SVG và xuất Excel sang PowerPoint bằng C#
 url: /vi/net/converting-excel-files-to-other-formats/embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhúng phông chữ trong SVG và xuất Excel sang PowerPoint bằng C#
 
 Nếu bạn cần **nhúng phông chữ trong SVG** khi làm việc với các tệp Excel trong C#, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, từ đầu đến cuối. Bạn cũng sẽ học cách **xuất Excel sang PowerPoint**, **lưu workbook dưới dạng SVG**, và **điền dữ liệu Excel từ JSON** bằng cách sử dụng Aspose.Cells cho .NET.
@@ -228,8 +224,6 @@ Smart Marker quét mẫu để tìm các placeholder được bao quanh bởi `$
 
 Dưới đây là một ứng dụng console tối thiểu minh họa bốn kịch bản trong một tệp thực thi. Bạn có thể chạy nó sau khi điều chỉnh các đường dẫn tệp.
 
-
-
 ## Bạn nên học gì tiếp theo?
 
 Những tutorial sau đây bao quát các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -237,8 +231,3 @@ Những tutorial sau đây bao quát các chủ đề liên quan chặt chẽ, d
 - [Cách nhúng phông chữ trong SVG khi chuyển đổi tệp Excel sang SVG và PowerPoint](/cells/english/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
 - [Lưu Excel Workbook dưới dạng PDF với Phông chữ tùy chỉnh bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Nhúng Phông chữ trong HTML – Xuất Excel Workbook sang HTML với Aspose.Cells](/cells/english/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

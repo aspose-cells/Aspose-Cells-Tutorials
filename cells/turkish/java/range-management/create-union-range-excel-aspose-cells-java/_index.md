@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak Excel'de Bir Birleşim Aralığı Nasıl Oluşturulur
 
 ## giriiş
@@ -173,12 +166,3 @@ Daha detaylı bilgi için şu kaynakları inceleyin:
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzu takip ederek, Excel'de birleşik aralıklar oluşturmak için Aspose.Cells Java'yı etkin bir şekilde kullanmak için iyi bir donanıma sahip olursunuz. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

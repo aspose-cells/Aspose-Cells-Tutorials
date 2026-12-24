@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel में पेज ब्रेक कैसे जोड़ें
 
 आधुनिक डेटा-संचालित दुनिया में, बड़ी स्प्रेडशीट को कुशलतापूर्वक प्रबंधित करना महत्वपूर्ण है। रिपोर्ट और दस्तावेज़ अक्सर जटिल हो जाते हैं, जिससे पठनीयता और संगठन को बढ़ाने के लिए पेज ब्रेक आवश्यक हो जाते हैं। यह मार्गदर्शिका आपको दिखाएगी कि अपने Excel कार्यपुस्तिकाओं में क्षैतिज और ऊर्ध्वाधर पेज ब्रेक डालने के लिए Aspose.Cells for .NET का उपयोग कैसे करें, अपने वर्कफ़्लो को सुव्यवस्थित करें और डेटा प्रस्तुति में सुधार करें।
@@ -177,11 +170,3 @@ Aspose.Cells द्वारा प्रस्तुत अन्य सुव�
 - [मुफ्त परीक्षण](https://releases.aspose.com/cells/net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

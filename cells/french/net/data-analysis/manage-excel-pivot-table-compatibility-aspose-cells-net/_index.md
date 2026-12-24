@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment gérer la compatibilité des tableaux croisés dynamiques Excel avec Aspose.Cells pour .NET
 ## Introduction
 Travailler avec des fichiers Excel implique souvent des problèmes de compatibilité lors de la gestion des tableaux croisés dynamiques entre différentes versions ou plateformes d'Excel. Les différences de gestion des données entre les anciennes versions, comme Excel 2003, et les versions plus récentes peuvent entraîner des complications. Ce guide vous explique comment gérer ces difficultés avec Aspose.Cells pour .NET.
@@ -163,12 +156,3 @@ R : Oui, vous pouvez ajuster les styles comme la taille de la police, la couleur
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Commencez à maîtriser la gestion des fichiers Excel avec Aspose.Cells pour .NET dès aujourd'hui !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

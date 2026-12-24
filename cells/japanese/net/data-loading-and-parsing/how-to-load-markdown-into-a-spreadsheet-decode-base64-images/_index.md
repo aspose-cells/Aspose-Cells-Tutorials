@@ -19,10 +19,6 @@ title: Markdown をスプレッドシートに読み込む方法 – Base64 画�
 url: /ja/net/data-loading-and-parsing/how-to-load-markdown-into-a-spreadsheet-decode-base64-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown をスプレッドシートにロードする方法 – Base64 画像をデコード
 
 **Markdown をスプレッドシートにロードする方法** は、ドキュメントを分析・フィルタリングしたり、非技術的なステークホルダーと共有したりするためにデータ化する際の一般的なハードルです。Markdown に埋め込まれた画像が Base64 文字列として保存されている場合、インポート時に Base64 画像をデコードして、ワークブックに文字化けしたテキストではなく実際の画像が表示されるようにしたいでしょう。
@@ -179,8 +175,3 @@ foreach (Picture pic in workbook.Worksheets[0].Pictures)
 次のステップに進みませんか？生成されたワークシートにカスタムスタイルを適用したり、見出しレベルを変えて実験したり、ワークブックを CSV にエクスポートして下流のデータパイプラインに渡したりしてみてください。今回習得した「Markdown のロード」「Base64 画像の処理」「ワークシートのカウント」は、さまざまな自動化シナリオの基礎となります。
 
 Happy coding, and feel free to drop a comment if you hit any snags!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

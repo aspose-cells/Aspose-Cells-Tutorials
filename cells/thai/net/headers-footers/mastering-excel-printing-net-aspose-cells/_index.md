@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การพิมพ์ Excel ใน .NET ด้วย Aspose.Cells: ตั้งแต่การโหลดไปจนถึงการเรนเดอร์
 
 ในโลกปัจจุบันที่ข้อมูลเป็นปัจจัยสำคัญ การจัดการและพิมพ์เวิร์กบุ๊ก Excel อย่างมีประสิทธิภาพถือเป็นความท้าทายที่นักพัฒนาซอฟต์แวร์ต้องเผชิญ ด้วย Aspose.Cells สำหรับ .NET คุณสามารถทำให้กระบวนการเหล่านี้ทำงานโดยอัตโนมัติได้อย่างง่ายดาย โดยรับรองผลลัพธ์การพิมพ์ที่มีคุณภาพสูง คำแนะนำที่ครอบคลุมนี้จะแนะนำคุณตั้งแต่ขั้นตอนการโหลดเวิร์กบุ๊ก Excel การกำหนดค่าตัวเลือกการแสดงผลแผ่นงาน ไปจนถึงการส่งไปยังเครื่องพิมพ์ ซึ่งทั้งหมดนี้ทำได้โดยใช้ Aspose.Cells ใน .NET
@@ -167,12 +160,3 @@ sheetRender.ToPrinter(printerSettings); // พิมพ์แผ่นงาน�
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 เริ่มทดลองใช้ Aspose.Cells สำหรับ .NET วันนี้เพื่อปรับปรุงความสามารถในการจัดการ Excel ของคุณ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 删除空白并将 Excel 工作表渲染为图像
 
 ## 介绍
@@ -191,11 +184,3 @@ A2：默认情况下，每张图纸都会渲染为一张单独的图片。如有
 
 **问题3：Aspose.Cells for Java 支持哪些图像格式？**
 A3：支持的格式包括 EMF、PNG、JPEG、BMP 和 GIF。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 프로그래밍으로 Excel 파일 만들기 – 주석 추가 및 XLSX�
 url: /ko/net/excel-comment-annotation/create-excel-file-programmatically-add-comments-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프로그램으로 Excel 파일 만들기 – 완전 가이드
 
 프로그램으로 **Excel 파일을 만들** 필요가 있었지만 어디서 시작해야 할지 몰랐던 적이 있나요? 아마 빈 워크시트를 바라보며 *“Excel을 열지 않고 B2에 주석을 어떻게 넣지?”* 라고 생각했을 수도 있습니다. 혼자가 아닙니다. 이 튜토리얼에서는 `.xlsx` 파일을 생성하고, Smart Markers를 사용해 셀에 주석을 추가한 다음, 최종적으로 결과를 디스크에 저장하는 정확한 단계를 안내합니다.
@@ -189,8 +185,3 @@ class Program
 우리는 이제 **프로그램으로 Excel 파일을 만드는** 전체 수명 주기를 살펴보았습니다. 템플릿 로드, **셀에 주석 추가**, **Smart Markers** 사용, 그리고 최종적으로 **워크북을 XLSX로 저장**까지. 코드는 짧고 개념은 명확하며, QA 보고서, 재무 요약, 일일 대시보드 등 어떤 자동화 시나리오에도 적용할 수 있습니다.
 
 한 번 실행해 보고, 주석 텍스트를 수정하고, 마커 컬렉션을 시도해 보세요. UI를 열지 않고도 깔끔한 Excel 파일을 빠르게 생성할 수 있습니다. 문제가 발생하면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

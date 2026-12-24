@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xuất các hàng Excel có thể nhìn thấy bằng Aspose.Cells cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -151,11 +144,3 @@ Bây giờ bạn đã hiểu rõ cách sử dụng Aspose.Cells cho .NET để t
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí [đây](https://releases.aspose.com/cells/net/).
 - **Giấy phép tạm thời**Đăng ký để kiểm tra các khả năng nâng cao mà không có hạn chế.
 - **Ủng hộ**: Nếu có bất kỳ thắc mắc nào, hãy liên hệ qua diễn đàn hỗ trợ chính thức.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

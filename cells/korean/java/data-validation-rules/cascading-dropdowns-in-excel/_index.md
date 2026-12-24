@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel의 계단식 드롭다운
-
 
 ## Excel에서 계단식 드롭다운 소개
 
@@ -128,11 +121,3 @@ Java에 대한 기본적인 이해가 도움이 되지만, Aspose.Cells for Java
 ### Aspose.Cells for Java에 대한 추가 리소스와 문서는 어디에서 찾을 수 있나요?
 
 Aspose.Cells for Java에 대한 포괄적인 설명서와 리소스에 액세스할 수 있습니다. [여기](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

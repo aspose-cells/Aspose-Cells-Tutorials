@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用してチャートのトレンドラインの数式を抽出する方法
 
 ## 導入
@@ -187,11 +180,3 @@ Aspose.Cellsを使ってExcelグラフから近似曲線の式を抽出する方
 - **サポート**ご質問は、 [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 このガイドに従うことで、Aspose.Cells for .NET を使用して Excel の自動化機能を強化する準備が整います。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

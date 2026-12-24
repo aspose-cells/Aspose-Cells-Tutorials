@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pivot mezők csoportosítása Excelben az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -183,11 +176,3 @@ Készen állsz a következő lépésre? Fedezd fel az Aspose.Cells további funk
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Indulj el az Aspose.Cells utazására még ma, és add ki az Excel-adataidban rejlő összes lehetőséget!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

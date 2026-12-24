@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geneste objecten verwerken met slimme markeringen Aspose.Cells
 
 ## Invoering
@@ -103,11 +97,3 @@ Je kunt een [gratis proefperiode hier](https://releases.aspose.com/) voordat u e
 Voel je vrij om toegang te krijgen tot de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor eventuele vragen.
 ### Kan ik complexe geneste datastructuren verwerken?  
 Absoluut! Aspose.Cells is ontworpen om complexe geneste objecten efficiënt te verwerken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

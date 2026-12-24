@@ -23,10 +23,6 @@ title: Cách xuất dữ liệu Excel – Hướng dẫn C# từng bước
 url: /vi/net/excel-data-export-retrieval/how-to-export-excel-data-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất dữ liệu Excel – Hướng dẫn đầy đủ C#
 
 Bạn đã bao giờ tự hỏi **how to export Excel** dữ liệu mà không cần mở bảng tính bằng tay? Có thể bạn cần xuất một bảng thành một tệp văn bản đơn giản cho hệ thống cũ, hoặc bạn muốn một xuất CSV nhanh cho các pipeline phân tích dữ liệu. Trong hướng dẫn này, chúng tôi sẽ đi qua một giải pháp thực tế, từ đầu đến cuối, **writes a string to file** và chỉ cho bạn cách **convert Excel table** dữ liệu thành định dạng văn bản có phân cách bằng C#.
@@ -244,8 +240,3 @@ Hãy thoải mái thử nghiệm—đổi dấu phân cách, bao gồm tiêu đ�
 Bạn có thêm các kịch bản muốn giải quyết? Có thể bạn cần **write string to file** bất đồng bộ, hoặc muốn nén đầu ra ngay lập tức. Hãy xem các hướng dẫn tiếp theo của chúng tôi về *asynchronous file I/O in C#* và *zipping files with .NET* để tiếp tục tiến bộ.
 
 Chúc lập trình vui vẻ! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

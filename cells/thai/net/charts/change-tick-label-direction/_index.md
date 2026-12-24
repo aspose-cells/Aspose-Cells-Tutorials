@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปลี่ยนทิศทางของป้ายเครื่องหมายถูกในแผนภูมิใน Excel โดยใช้ Aspose.Cells 
 
 ตัวอย่างนี้สาธิตวิธีการปรับเปลี่ยนทิศทางของป้ายกำกับติ๊กของแผนภูมิในเวิร์กชีต Excel โดยใช้ Aspose.Cells สำหรับ .NET คุณสามารถปรับปรุงการอ่านข้อมูลแผนภูมิได้โดยการปรับทิศทางข้อความของป้ายกำกับติ๊กของแกนหมวดหมู่ โค้ดจะโหลดเวิร์กบุ๊ก Excel ที่มีอยู่ เข้าถึงเวิร์กชีตแรก เรียกค้นแผนภูมิ กำหนดทิศทางของป้ายกำกับติ๊กเป็นแนวนอน จากนั้นบันทึกเวิร์กบุ๊กที่ปรับเปลี่ยน วิธีการนี้ช่วยให้ควบคุมทิศทางของป้ายกำกับแผนภูมิในแอปพลิเคชัน .NET ของคุณได้อย่างแม่นยำ 
  
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/change-tick-label-direction" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง  
 หากต้องการเรียกใช้ตัวอย่างนี้ ให้ทำตามขั้นตอนเหล่านี้:  
 
@@ -45,11 +34,3 @@
 หากต้องการซื้อใบอนุญาต ให้ไปที่ [หน้าสั่งซื้อ Aspose](https://purchase-aspose.com/buy).  
 สำหรับเอกสารประกอบทั้งหมด กรุณาเยี่ยมชม [เอกสาร Aspose.Cells สำหรับ .NET](https://docs-aspose.com/cells/net/).  
 หากต้องการสำรวจข้อมูลอ้างอิง API แบบเต็ม โปรดดู [เอกสารอ้างอิง API Aspose.Cells สำหรับ .NET](https://reference-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

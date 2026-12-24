@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare il rilevamento degli assi dei grafici con Aspose.Cells .NET
 
 ## Introduzione
@@ -152,11 +145,3 @@ R: Valuta la possibilità di richiedere una licenza temporanea o di rinnovare qu
 - **Supporto:** [Forum di Aspose](https://forum.aspose.com/c/cells/9)
 
 Buona codifica e gestione dei grafici con Aspose.Cells per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

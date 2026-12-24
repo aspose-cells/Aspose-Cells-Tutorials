@@ -47,10 +47,6 @@ title: Jak obliczać formuły w C# – Kompletny przewodnik Aspose.Cells
 url: /pl/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ocenić formuły w C# – Kompletny przewodnik Aspose.Cells
 
 Zastanawiałeś się kiedyś **jak ocenić formuły** w arkuszu kalkulacyjnym bez otwierania Excela? Być może musisz wygenerować raport na serwerze lub budujesz pipeline danych, który w locie tworzy pliki Excel. Krótko mówiąc, potrzebujesz niezawodnego sposobu na programowe obliczanie komórek.  
@@ -298,8 +294,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Implement Named Range Formulas in .NET using Aspose.Cells for Excel Automation](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [How to Create and Style Named Ranges in Excel Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

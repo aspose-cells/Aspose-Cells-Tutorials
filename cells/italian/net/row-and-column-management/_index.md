@@ -7,10 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestione di righe e colonne
 
 ## Introduzione
@@ -43,7 +39,6 @@ Ammettiamolo, non tutti i dati rimangono rilevanti nel tempo. Quando si ripulisc
 
 ## Tutorial sulla gestione di righe e colonne
 ### [How to delete rows from Excel table using C#](./how-to-delete-rows-from-excel-table-using-c/)
-
 
 ### [Copia colonne utilizzando Aspose.Cells per .NET](./copying-columns/)
 Scopri una guida passo passo per copiare colonne in Excel utilizzando Aspose.Cells per .NET. Semplifica le tue attività sui dati con istruzioni chiare.
@@ -96,13 +91,6 @@ Scopri come creare una cartella di lavoro Excel in C# e trasporre una colonna in
 Scopri come generare dinamicamente righe in Excel per ripetere elementi usando C# e Aspose.Cells.
 ### [Come inserire righe in GridJs – Aggiungere più righe alla griglia in modo efficiente](./how-to-insert-rows-in-gridjs-add-multiple-rows-grid-efficien/)
 
-
-
-
-
-
-
-
 ### [Inserire righe in Excel con C# – Guida passo‑passo](./insert-rows-in-excel-with-c-step-by-step-guide/)
 Scopri come inserire righe in Excel usando C# con Aspose.Cells per .NET. Guida dettagliata passo passo.
 ### [Elimina righe da una tabella Excel con C# – Guida passo‑passo](./delete-rows-excel-table-with-c-step-by-step-guide/)
@@ -124,10 +112,3 @@ Scopri come spostare le celle verso l'alto in Excel usando C# e Aspose.Cells con
 Scopri come eliminare righe in Excel con C# mantenendo intatta l'intestazione della tabella.
 
 ### [Come eliminare righe da una tabella Excel con C#](./how-to-delete-rows-from-excel-table-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh định dạng hiển thị với số do người dùng xác định
 
 ## Giới thiệu
@@ -126,12 +120,3 @@ Aspose.Cells hỗ trợ nhiều định dạng, bao gồm XLSX, CSV và PDF. Ch�
 Hoàn toàn có thể! Bạn có thể sử dụng định dạng số tùy chỉnh để hiển thị số âm với nhiều màu sắc hoặc ký hiệu khác nhau.
 ### Aspose.Cells cho .NET có miễn phí không?
 Aspose.Cells cung cấp bản dùng thử miễn phí, nhưng để có đầy đủ chức năng, bạn sẽ cần một giấy phép hợp lệ. Bạn có thể nhận được [giấy phép tạm thời ở đây](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

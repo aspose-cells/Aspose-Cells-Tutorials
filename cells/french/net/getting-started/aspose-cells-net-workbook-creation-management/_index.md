@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la création et la gestion de classeurs Excel avec Aspose.Cells .NET
 
 ## Introduction
@@ -191,11 +184,3 @@ Les prochaines étapes pourraient inclure l’exploration de fonctionnalités av
 - **Essai gratuit**: Testez les fonctionnalités avec un essai gratuit sur le [Téléchargement d'essai](https://releases.aspose.com/cells/net/).
 - **Permis temporaire**:Obtenir un permis temporaire auprès de [ici](https://purchase.aspose.com/temporary-license/).
 - **Soutien**:Rejoignez les discussions et demandez de l'aide sur le [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

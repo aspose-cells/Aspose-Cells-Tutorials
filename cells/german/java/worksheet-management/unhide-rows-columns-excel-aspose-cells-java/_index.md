@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So blenden Sie Zeilen und Spalten in Excel mit Aspose.Cells Java ein: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -230,12 +223,3 @@ Zu den nächsten Schritten gehört die Erkundung weiterer Funktionen von Aspose.
 
 **F5: Wie kann ich häufige Probleme bei der Arbeit mit Aspose.Cells beheben?**
 - Beziehen Sie sich auf ihre [Dokumentation](https://reference.aspose.com/cells/java) und Community-Foren für Unterstützung.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

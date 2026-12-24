@@ -25,10 +25,6 @@ title: Δημιουργία Αντικειμένου Κύριων Δεδομέν
 url: /el/net/smart-markers-dynamic-data/create-master-data-object-step-by-step-guide-to-generate-det/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αντικειμένου Master Data – Πλήρης Οδηγός
 
 Κάποτε χρειάστηκε να **δημιουργήσετε αντικείμενο master data** για ένα φύλλο εργασίας Excel αλλά δεν ήξερες πώς να το συνδέσεις με ένα φύλλο λεπτομερειών SmartMarker; Δεν είσαι μόνος. Σε πολλές περιπτώσεις αναφοράς το master object οδηγεί ένα δυναμικό φύλλο λεπτομερειών, και η σωστή σύνδεση μπορεί να μοιάζει με συναρμολόγηση παζλ χωρίς εικόνα.
@@ -212,8 +208,3 @@ worksheet.SmartMarkerProcessor.StartSmartMarkerProcessing(orders, smartMarkerOpt
 - Εξαγωγή του παραγόμενου βιβλίου εργασίας σε PDF με `workbook.SaveAsPdf(...)`
 
 Νιώσε ελεύθερος/η να πειραματιστείς, να σπάσεις πράγματα και μετά να τα επανασυνδέσεις. Αυτός είναι ο πιο γρήγορος τρόπος να κυριαρχήσεις στην αυτοματοποίηση φύλλων εργασίας. Καλό κώδικα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

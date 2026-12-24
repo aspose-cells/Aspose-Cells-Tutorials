@@ -62,12 +62,6 @@ url: /hu/java/charts-graphs/aspose-cells-java-pivot-charts-excel-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Diagram Példa: Pivot Diagramok Mesterfokon Java-ban
 
 A mai adat‑központú világban a nyers számok átalakítása tiszta vizuális betekintéssé elengedhetetlen. Ez az útmutató bemutatja a **aspose cells chart example**-t, amelyre szükség van dinamikus pivot diagramok építéséhez Excelben Java-val. A útmutató végére képes lesz betölteni egy munkafüzetet, hozzáadni egy dedikált diagramlapot, összekapcsolni egy pivot táblát, és exportálni az eredményt — mindezt néhány kódsorral.
@@ -303,10 +297,3 @@ Workbook workbook = new Workbook(dataDir + "/pivotTable_test.xls");
 - [Pivot Táblák Mesterfokon Excelben Aspose.Cells for Java használatával: Átfogó Útmutató az Adat Elemzéshez](/cells/java/data-analysis/excel-pivot-tables-aspose-cells-java-tutorial/)
 - [Munkafüzet Létrehozása és Diagramok Hozzáadása Aspose.Cells for Java-val: Átfogó Útmutató](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Excel Diagram Testreszabása Java-ban: Aspose.Cells Mesterfokon a Zökkenőmentes Adatvizualizációhoz](/cells/java/charts-graphs/excel-chart-customization-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

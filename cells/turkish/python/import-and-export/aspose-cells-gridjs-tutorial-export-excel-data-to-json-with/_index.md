@@ -52,10 +52,6 @@ title: Aspose Cells GridJs öğreticisi – Excel verilerini tembel yükleme ile
 url: /tr/python/import-and-export/aspose-cells-gridjs-tutorial-export-excel-data-to-json-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells GridJs öğreticisi – Excel verilerini JSON olarak tembel yükleme ile dışa aktar
 
 Büyük bir elektronik tabloyu tarayıcıyı yavaşlatmadan **Excel verilerini JSON** olarak dışa aktarmayı hiç merak ettiniz mi? Bu Aspose Cells GridJs öğreticisinde, **worksheet'i JSON'a dışa aktarma** işlemini tembel yükleme (lazy loading) kullanarak, sadece ihtiyacınız olan satırların talep üzerine alınmasını sağlayan, tamamen çalışır bir çözümü adım adım inceleyeceğiz.
@@ -265,8 +261,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Import JSON Data into Excel Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Load CSV & Export to JSON Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Export Excel Data Using Aspose.Cells .NET&#58; A Complete Guide for Seamless Data Export](/cells/english/net/import-export/export-excel-data-aspose-cells-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

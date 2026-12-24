@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء المجاميع الفرعية في Excel
 
 ## مقدمة
@@ -90,11 +84,3 @@ Aspose.Cells for .NET هي مكتبة قوية تسمح للمطورين بال�
 أنت تستطيع [جرب نسخة تجريبية مجانية](https://releases.aspose.com/) قم بزيارة Aspose.Cells لاستكشاف ميزاته قبل اتخاذ قرار الشراء.
 ### ما هي خيارات الدعم المتاحة؟
 لأي مشكلة، يمكنك زيارة [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9) للحصول على المساعدة ومشاركة الأفكار مع مجتمع المستخدمين والمطورين.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

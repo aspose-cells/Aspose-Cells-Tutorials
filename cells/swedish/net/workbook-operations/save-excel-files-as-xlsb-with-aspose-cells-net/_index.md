@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Spara Excel-filer som XLSB-format med Aspose.Cells .NET
 
 ## Introduktion
@@ -144,12 +137,3 @@ För mer information om Aspose.Cells för .NET:
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Med dessa resurser kan du fördjupa dig i Aspose.Cells funktioner och effektivisera dina Excel-bearbetningsuppgifter.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديث كائن OLE في Excel
 
 ## مقدمة
@@ -76,11 +70,3 @@ wb.Save(dataDir + "RefreshOLEObjects_out.xlsx", SaveFormat.Xlsx);
 Aspose.Cells ليس مجانيًا، ولكن تتوفر نسخة تجريبية مجانية. يمكنك تنزيله. [هنا](https://releases.aspose.com/).
 ### أين يمكنني الحصول على الدعم لـ Aspose.Cells؟
 منتدى دعم Aspose هو مورد ممتاز لأي أسئلة أو استكشاف الأخطاء وإصلاحها التي قد تحتاج إلى مساعدة بها ([منتدى الدعم](https://forum.aspose.com/c/cells/9)).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

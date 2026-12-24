@@ -7,12 +7,6 @@ weight: 20
 url: /net/creating-and-configuring-pivot-tables/setting-format-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Setting Format Options of Pivot Table in .NET
 
 ## Introduction
@@ -112,11 +106,3 @@ Yes, Aspose.Cells allows you to create, modify, and manipulate Pivot Tables.
 Aspose.Cells is a paid library, but a free trial is available.
 ### Where can I find more Aspose.Cells documentation?
 Check out the [Aspose.Cells documentation](https://reference.aspose.com/cells/net/) for in-depth guides and examples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

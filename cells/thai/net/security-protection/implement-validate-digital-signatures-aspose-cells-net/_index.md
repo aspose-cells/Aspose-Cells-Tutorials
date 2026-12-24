@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การใช้งานและตรวจสอบลายเซ็นดิจิทัลใน .NET โดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -155,12 +148,3 @@ foreach (DigitalSignature ds in signedWorkbook.DigitalSignatures)
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/cells/9)
 
 เมื่อปฏิบัติตามคำแนะนำที่ครอบคลุมนี้แล้ว คุณจะพร้อมที่จะใช้งานและตรวจสอบลายเซ็นดิจิทัลใน .NET โดยใช้ Aspose.Cells ได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

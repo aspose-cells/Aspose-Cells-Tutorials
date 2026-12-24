@@ -55,10 +55,6 @@ title: Criar planilhas a partir de lista com Aspose.Cells Java – Guia Completo
 url: /pt/java/worksheet-management/create-worksheets-from-list-with-aspose-cells-java-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar planilhas a partir de lista com Aspose.Cells Java – Guia Completo
 
 Já se perguntou como **criar planilhas a partir de lista** sem escrever centenas de linhas de código repetitivo? Você não está sozinho. Quando você precisa de uma nova planilha para cada pedido, fatura ou linha de dados, fazer isso manualmente é um pesadelo. A boa notícia? Aspose.Cells para Java torna tudo muito simples, e você ainda pode permitir que o mecanismo **permita nomes de planilha duplicados** quando isso se adequar ao seu cenário.
@@ -294,8 +290,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Create and Customize Excel Workbooks Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
 - [Hide Excel Worksheets Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

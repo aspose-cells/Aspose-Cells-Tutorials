@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Farbigen Hintergrund in ODS-Datei festlegen
 
 ## Einführung
@@ -105,11 +99,3 @@ Sie können es herunterladen von der [Aspose.Cells-Downloadseite](https://releas
 Absolut! Sie erhalten eine kostenlose Testversion von Aspose.Cells von der [Aspose.Cells-Testseite](https://releases.aspose.com/).
 ### Welche Dateitypen kann ich mit Aspose.Cells erstellen?
 Sie können verschiedene Tabellenkalkulationsformate erstellen, darunter XLSX, XLS, ODS und viele mehr.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

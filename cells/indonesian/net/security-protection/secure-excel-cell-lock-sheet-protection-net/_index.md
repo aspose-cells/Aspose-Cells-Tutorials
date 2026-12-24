@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cellák zárolása és munkalapok védelme Excelben az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -147,11 +140,3 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan zárolhatunk egyes celláka
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Implementálja ezeket a funkciókat még ma, és fokozza Excel-munkafüzetei biztonságát az Aspose.Cells for .NET segítségével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

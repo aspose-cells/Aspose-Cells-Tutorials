@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργήστε γράφημα Excel με το Aspose.Cells για .NET
 Αυτό το παράδειγμα δείχνει πώς να δημιουργήσετε ένα βιβλίο εργασίας του Excel, να το συμπληρώσετε με δείγματα δεδομένων και να δημιουργήσετε ένα γράφημα στηλών χρησιμοποιώντας το Aspose.Cells για .NET. Ο οδηγός βήμα προς βήμα καλύπτει τη δημιουργία ενός βιβλίου εργασίας, την προσθήκη δεδομένων, τον ορισμό ετικετών κατηγορίας και τη διαμόρφωση του γραφήματος. Το Aspose.Cells παρέχει ένα ισχυρό API για την αυτοματοποίηση της δημιουργίας και του χειρισμού αρχείων Excel σε εφαρμογές .NET, διευκολύνοντας τη δημιουργία δυναμικών γραφημάτων μέσω προγραμματισμού.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/setting-category-data" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης  
 
 Για να χρησιμοποιήσετε το Aspose.Cells για .NET, ακολουθήστε τα εξής βήματα:  
@@ -46,11 +35,3 @@
      Aspose.Cells.License license = new Aspose.Cells.License();
      license.SetLicense("Aspose.Cells.lic");
      ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

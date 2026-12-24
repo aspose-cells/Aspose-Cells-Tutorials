@@ -32,10 +32,6 @@ title: 將資料集轉換為 Excel 並填入 Excel 模板
 url: /zh-hant/net/templates-reporting/convert-dataset-to-excel-and-populate-an-excel-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 DataSet 轉換為 Excel 並填入 Excel 範本
 
 如果您需要 **將 DataSet 轉換為 Excel** 並自動填入既有工作簿，本教學將示範如何使用 Aspose.Cells for .NET 完成。您將學會 **載入 Excel 範本**、以資料取代智慧標記，並在幾行程式碼內 **從範本產生 Excel**。
@@ -202,7 +198,6 @@ class Program
 
 ---
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南的技巧密切相關，能幫助您進一步精通 API 功能並探索其他實作方式：
@@ -210,8 +205,3 @@ class Program
 - [Add Comment Excel – How to Populate an Excel Template with Smart Markers in](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [How to Load Template and Create Excel Report with SmartMarker](/cells/hindi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
 - [Excel Template and Reporting Tutorials for Aspose.Cells Java](/cells/english/java/templates-reporting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

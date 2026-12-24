@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργία και Προσαρμογή Κύριου Βιβλίου Εργασίας σε Java χρησιμοποιώντας Aspose.Cells
 
 ## Εισαγωγή
@@ -166,12 +159,3 @@ wb.save(outDir + "/outputSpecifyFarEastAndLatinNameOfFontInTextOptionsOfShape.xl
 - **Φόρουμ υποστήριξης:** [Κοινότητα Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Με αυτόν τον ολοκληρωμένο οδηγό, είστε άρτια εξοπλισμένοι για να δημιουργείτε και να προσαρμόζετε βιβλία εργασίας του Excel χρησιμοποιώντας το Aspose.Cells για Java. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

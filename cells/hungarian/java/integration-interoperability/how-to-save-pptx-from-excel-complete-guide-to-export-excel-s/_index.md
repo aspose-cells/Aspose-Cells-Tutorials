@@ -47,10 +47,6 @@ title: Hogyan mentsünk PPTX-et Excelből – Teljes útmutató az Excel munkala
 url: /hu/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse a PPTX-et Excelből – Teljes útmutató az Excel munkalap PowerPointba exportálásához
 
 Gondolkodtál már azon, **hogyan mentse a pptx** fájlt közvetlenül egy Excel munkafüzetből anélkül, hogy másolás‑beillesztés akrobáziákkal kellene bajlódni? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy adatgazdag táblázatot prezentációra kész deckké kell alakítania, és a manuális út gyorsan időrablóvá válik.
@@ -279,8 +275,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan konvertáljunk Excel-t PowerPoint-ba az Aspose.Cells for .NET használatával: Teljes útmutató](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Hogyan mentsünk Excel fájlokat különböző formátumokban az Aspose.Cells Java használatával](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [Hogyan konvertáljunk Excel-t PDF-be Java-ban az Aspose.Cells használatával: Lépésről‑lépésre útmutató](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

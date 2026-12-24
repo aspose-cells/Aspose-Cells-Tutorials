@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Upravit rozsahy v listu aplikace Excel
 
 ## Zavedení
@@ -158,11 +152,3 @@ Ačkoli se tento tutoriál zaměřuje na .NET, Aspose.Cells je k dispozici pro n
 
 ### Kde najdu více informací o Aspose.Cells?  
 Můžete si prohlédnout celou dokumentaci [zde](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

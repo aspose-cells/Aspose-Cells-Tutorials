@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeiten mit Hyperlinks in Excel
 
 ## Einführung
@@ -35,11 +29,3 @@ Erfahren Sie in dieser Schritt-für-Schritt-Anleitung, wie Sie mit Aspose.Cells 
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET interne Links zu Zellen in Excel-Tabellen hinzufügen. Verbessern Sie mühelos die Navigation in Ihren Tabellen.
 ### [Link zur URL in Excel hinzufügen](./add-link-to-url/)
 Erfahren Sie in diesem ausführlichen Tutorial, wie Sie mit Aspose.Cells für .NET ganz einfach einen URL-Hyperlink in Excel hinzufügen. Optimieren Sie Ihre Tabellenkalkulationen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

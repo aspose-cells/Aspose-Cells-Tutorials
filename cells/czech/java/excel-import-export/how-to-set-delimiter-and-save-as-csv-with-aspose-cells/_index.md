@@ -59,10 +59,6 @@ title: Jak nastavit oddělovač a uložit jako CSV pomocí Aspose.Cells
 url: /cs/java/excel-import-export/how-to-set-delimiter-and-save-as-csv-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit oddělovač a uložit jako CSV pomocí Aspose.Cells
 
 Pokud potřebujete **jak nastavit oddělovač** při exportu dat z Excel sešitu, tento průvodce vám ukáže kompletní řešení od začátku do konce pomocí Aspose.Cells pro Java. Naučíte se, jak nakonfigurovat oddělovač CSV, omezit počet významných číslic, exportovat CSV řetězec a obnovit dynamické pole vzorců po načtení sešitu.
@@ -305,8 +301,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak načíst a uložit Excel jako CSV pomocí Aspose.Cells pro Java: Komplexní průvodce](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Jak načíst CSV soubor pomocí Aspose.Cells pro Java: Komplexní průvodce](/cells/english/java/workbook-operations/load-csv-aspose-cells-java-tutorial/)
 - [Jak načíst CSV soubory pomocí vlastních parserů v Javě s Aspose.Cells](/cells/english/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

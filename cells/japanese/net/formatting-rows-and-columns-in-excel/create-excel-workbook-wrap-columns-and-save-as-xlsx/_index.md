@@ -21,10 +21,6 @@ title: Excelブックを作成 – 列を折り返してXLSXで保存
 url: /ja/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークブックの作成 – 列をラップして XLSX として保存
 
 プログラムで **Excel ワークブックを作成** したいと思ったことはありませんか？データをきれいにマルチカラムレイアウトに収める方法が知りたくなるのは当然です。このチュートリアルでは、ワークブックの作成、`WRAPCOLS` 関数を使用して **Excel で列をラップ** する方法、エンジンに結果の計算を強制する方法、そして最終的に **ワークブックを XLSX として保存** して任意のスプレッドシートプログラムで開く手順を解説します。
@@ -204,8 +200,3 @@ class Program
 - このロジックを ASP.NET Core エンドポイントに統合し、ユーザーがワンクリックでカスタマイズレポートをダウンロードできるようにします。
 
 列数、ソース範囲、出力パスは自由に調整して、プロジェクトの要件に合わせてください。問題が発生したら下にコメントを残してください—ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C#에서 Excel 맞춤 숫자 형식 – 완전 가이드
 url: /ko/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 맞춤 숫자 형식 Excel – 풀스택 C# 튜토리얼
 
 C#에서 직접 **custom number format excel** 스타일을 적용하는 방법이 궁금했나요? DataTable을 스프레드시트에 덤프했지만 일반 숫자만 보이고 색상이나 통화 서식이 없었을 수도 있습니다. 이해관계자를 위한 깔끔한 보고서가 필요할 때 흔히 겪는 문제입니다.
@@ -288,8 +284,3 @@ Aspose는 `columnStyles` 배열에 매칭되는 항목이 없는 열에 기본 �
 ## 결론
 
 우리는 C#에서 **custom number format excel** 파일을 다루는 모든 과정을 다루었습니다: `DataTable`에서 데이터를 가져오고, **import datatable to excel**를 수행하며, **set column background color**를 적용하고, **format column as currency**를 사용한 뒤, 마지막으로 **save workbook as x
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

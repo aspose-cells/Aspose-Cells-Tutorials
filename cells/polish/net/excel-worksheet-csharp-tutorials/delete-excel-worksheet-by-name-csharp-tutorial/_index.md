@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuń arkusz kalkulacyjny Excel według nazwy Samouczek C#
 
 ## Wstęp
@@ -117,11 +111,3 @@ Po usunięciu arkusza kalkulacyjnego i zapisaniu zmian nie można go przywróci�
 
 ### Gdzie mogę znaleźć więcej materiałów na temat Aspose.Cells?
 Możesz sprawdzić kompleksowe [dokumentacja](https://reference.aspose.com/cells/net/) możesz odkryć więcej funkcji i możliwości.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

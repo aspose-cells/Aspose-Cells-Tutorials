@@ -48,12 +48,6 @@ url: /ko/java/basic-excel-functions/countif-function-in-excel/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 파일 만들기 Java – Excel에서 COUNTIF 함수 사용
 
 ## Aspose.Cells for Java를 사용한 Excel에서 COUNTIF 함수 소개
@@ -221,12 +215,3 @@ A: 고급 튜토리얼과 문서는 [here](https://reference.aspose.com/cells/ja
 - [Aspose.Cells for Java&#58; Excel 워크북을 효율적으로 만들고 서식 지정하는 방법](/cells/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [Aspose.Cells for Java를 사용하여 Excel에서 하이퍼링크 만들기 - 단계별 가이드](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [Aspose.Cells for Java 마스터하기&#58; Excel 워크북 및 피벗테이블 효율적으로 만들기](/cells/java/data-analysis/aspose-cells-java-excel-pivottables/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

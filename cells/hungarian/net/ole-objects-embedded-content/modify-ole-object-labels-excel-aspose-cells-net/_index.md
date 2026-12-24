@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # OLE objektum címkéjének elérése és módosítása az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -142,12 +135,3 @@ Most már megtanultad, hogyan érheted el és módosíthatod az OLE objektumok c
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Kezdje el alkalmazni ezeket a technikákat még ma, hogy kiaknázhassa az Excel automatizálásában rejlő összes lehetőséget az Aspose.Cells for .NET segítségével!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

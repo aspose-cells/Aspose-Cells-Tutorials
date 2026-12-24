@@ -23,10 +23,6 @@ title: Yeni Çalışma Kitabı Oluştur ve Excel'i Hassasiyetle TXT'ye Dışa Ak
 url: /tr/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yeni Çalışma Kitabı Oluştur – Excel’i TXT’ye Kesin Sayısal Formatlama ile Dışa Aktarma
 
 Hiç **yeni çalışma kitabı** (workbook) nesnelerini C#’ta oluşturup anında düz metin dosyasına dökmeyi düşündünüz mü? Tek başınıza değilsiniz. Birçok veri‑akışı senaryosunda **Excel’i TXT’ye dışa aktarmamız** gerekir ve sayıları okunabilir tutmak, yani ondalık noktadan sonra görünen basamak sayısını sınırlamak önemlidir.  
@@ -217,8 +213,3 @@ Denemeler yapın—`SignificantDigits` değerini değiştirin, daha fazla sayfa 
 ---
 
 ![Create new workbook example](/images/create-new-workbook.png "Screenshot showing a C# IDE with the create new workbook code")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,14 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
 # Dölj rutnät i Excel med Aspose.Cells .NET
 
 ## Introduktion
@@ -151,12 +143,3 @@ Genom att följa den här handledningen har du lärt dig hur du använder Aspose
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Börja experimentera med Aspose.Cells idag och ta din Excel-filhantering till nästa nivå!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

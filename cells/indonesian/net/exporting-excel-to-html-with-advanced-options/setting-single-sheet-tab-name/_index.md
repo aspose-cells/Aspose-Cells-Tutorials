@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Nama Tab Lembar Tunggal dalam Ekspor HTML
 
 ## Bevezetés
@@ -115,11 +109,3 @@ Untuk dokumentasi lengkap, kunjungi [Aspose.Cells dokumentáció](https://refere
 A [Aspose fórumok](https://forum.aspose.com/c/cells/9) menyediakan dukungan komunitas tempat Anda dapat mengajukan pertanyaan dan menemukan solusi.
 ### Apakah mungkin untuk mengelola lembar tersembunyi dalam ekspor HTML?  
 Tentu saja! Dengan mengatur `options.ExportHiddenWorksheet = true;`, lembar tersembunyi disertakan dalam ekspor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

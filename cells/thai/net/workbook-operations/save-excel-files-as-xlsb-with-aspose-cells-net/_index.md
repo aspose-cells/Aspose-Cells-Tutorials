@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # บันทึกไฟล์ Excel เป็นรูปแบบ XLSB โดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -144,12 +137,3 @@ workbook.Save(dataDir + "output.xlsb", SaveFormat.Xlsb);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 ด้วยทรัพยากรเหล่านี้ คุณสามารถเจาะลึกความสามารถของ Aspose.Cells และปรับปรุงงานการประมวลผล Excel ของคุณ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

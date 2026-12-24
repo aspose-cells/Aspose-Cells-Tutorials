@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用选项将表转换为区域
 
 ## 介绍
@@ -86,11 +80,3 @@ Aspose.Cells 是一个功能强大的库，旨在在 .NET 应用程序中以编�
 当然！丰富的文档和大量的示例，让初学者也能快速上手。
 ### 在哪里可以找到对 Aspose.Cells 的支持？
 您可以在 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

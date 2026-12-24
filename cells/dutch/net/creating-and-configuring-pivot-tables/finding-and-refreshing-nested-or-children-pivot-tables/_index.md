@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geneste of onderliggende draaitabellen in .NET vinden en vernieuwen
 
 ## Invoering
@@ -94,11 +88,3 @@ Absoluut! Naast draaitabellen kunt u ook grafieken, formules en opmaak bewerken,
 Basiskennis van C# of .NET is nuttig om Aspose.Cells effectief te kunnen gebruiken.
 ### Hoe krijg ik hulp als ik problemen ondervind?
 Je kunt de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp of ondersteuning van de gemeenschap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

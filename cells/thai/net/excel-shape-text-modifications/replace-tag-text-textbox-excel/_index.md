@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทนที่แท็กด้วยข้อความในกล่องข้อความใน Excel
 
 ## การแนะนำ
@@ -128,11 +122,3 @@ Aspose.Cells จัดการข้อความเป็นหลัก อ
 คุณสามารถบันทึกในรูปแบบต่างๆ รวมถึง XLSX, PDF, CSV เป็นต้น
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Cells ได้ที่ไหน
 คุณสามารถค้นหาการสนับสนุนและถามคำถามได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

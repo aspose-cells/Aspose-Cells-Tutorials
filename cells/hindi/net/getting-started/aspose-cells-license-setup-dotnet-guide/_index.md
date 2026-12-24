@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET में Aspose.Cells लाइसेंस कैसे सेट करें और सत्यापित करें
 
 ## परिचय
@@ -180,11 +173,3 @@ Aspose.Cells को और अधिक जानने के लिए:
 - **अस्थायी लाइसेंस:** [यहां अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 
 इन संसाधनों का पता लगाने के लिए स्वतंत्र महसूस करें और आज अपनी परियोजनाओं में Aspose.Cells को लागू करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

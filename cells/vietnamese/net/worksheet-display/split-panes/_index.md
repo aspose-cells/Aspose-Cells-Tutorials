@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chia ô trong trang tính bằng Aspose.Cells
 
 ## Giới thiệu
@@ -81,12 +75,3 @@ Chắc chắn rồi! Bằng cách thiết lập các ô đang hoạt động kh�
 Vâng, sử dụng `RemoveSplit()` phương pháp xóa các ô chia tách khỏi bảng tính của bạn.
 ### Tôi có cần giấy phép để sử dụng Aspose.Cells không?  
 Có, trong khi bạn có thể dùng thử Aspose.Cells với bản dùng thử miễn phí, bạn cần có giấy phép để truy cập không giới hạn. Bạn có thể xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

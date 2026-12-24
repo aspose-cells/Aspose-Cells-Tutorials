@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การป้องกันด้วยรหัสผ่าน Excel
-
 
 ## บทนำสู่การป้องกันรหัสผ่านของ Excel
 
@@ -131,11 +124,3 @@ public class ExcelPasswordProtection {
 ### มีข้อจำกัดใด ๆ ในการป้องกันด้วยรหัสผ่านในไฟล์ Excel หรือไม่
 
 การป้องกันด้วยรหัสผ่านในไฟล์ Excel ถือเป็นมาตรการรักษาความปลอดภัยที่แข็งแกร่ง แต่จำเป็นต้องเลือกใช้รหัสผ่านที่แข็งแกร่งและรักษาให้เป็นความลับเพื่อเพิ่มความปลอดภัยให้สูงสุด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

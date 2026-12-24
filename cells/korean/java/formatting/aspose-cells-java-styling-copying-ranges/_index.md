@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 마스터 데이터 프레젠테이션: Aspose.Cells Java에서 범위 스타일 지정 및 복사
 
 ## 소개
@@ -178,11 +171,3 @@ Aspose.Cells Java를 사용하여 범위를 만들고 스타일을 지정하고,
 - [무료 체험](https://releases.aspose.com/cells/java/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

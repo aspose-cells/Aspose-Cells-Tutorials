@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 페이지 크기 가져오기
 
 ## 소개
@@ -149,11 +143,3 @@ Aspose.Cells는 Microsoft Excel이 없어도 Excel 파일을 만들고, 조작�
 
 ### Aspose.Cells에 대한 지원은 어떻게 받을 수 있나요?
 Aspose 지원 포럼을 방문하여 도움을 받을 수 있습니다. [Aspose.Cells 지원](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να μετατρέψετε φύλλα Excel σε εικόνες TIFF χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -187,11 +180,3 @@ sr.ToImage(pageIndex, outputFile);
 
 ## Πόροι
 - **Απόδειξη με έγγραφα**Εξερευνήστε ολοκληρωμένους οδηγούς στο [Τεκμηρίωση Aspose.Cells](https://docs.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

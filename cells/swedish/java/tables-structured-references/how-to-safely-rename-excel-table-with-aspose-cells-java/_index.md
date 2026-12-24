@@ -51,10 +51,6 @@ title: Hur man på ett säkert sätt byter namn på en Excel‑tabell med Aspose
 url: /sv/java/tables-structured-references/how-to-safely-rename-excel-table-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så säkert byter du namn på Excel‑tabell med Asprose.Cells Java
 
 Om du behöver **rename excel table** utan att orsaka namnkonflikter på arbetsboksnivå visar den här guiden exakt hur du gör det i Java. Aspose.Cells kan upptäcka en namnkollision och kasta ett undantag, så du måste hantera situationen för att hålla arbetsboken stabil.
@@ -235,8 +231,3 @@ De följande handledningarna täcker närliggande ämnen som bygger vidare på t
 - [Master Excel Query Table Management Using Aspose.Cells in Java: A Comprehensive Guide](/cells/english/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Excel Query Table Management Aspose Cells Java](/cells/hongkong/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

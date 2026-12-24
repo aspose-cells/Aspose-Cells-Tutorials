@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 为已签名的 Excel 文件添加数字签名
 
 ## 介绍
@@ -158,11 +152,3 @@ Aspose.Cells 支持多种格式，包括 `.pfx` 用于证书。
 
 ### 如何获得 Aspose.Cells 的临时许可证？
 您可以从 [Aspose的购买页面](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

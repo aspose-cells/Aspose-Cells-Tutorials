@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestimmen Sie, ob die Papiergröße des Arbeitsblatts automatisch ist
 
 ## Einführung
@@ -119,11 +113,3 @@ Wie im Handbuch gezeigt, können Sie die `IsAutomaticPaperSize` Eigentum der `Pa
 
 ### Wo finde ich weitere Informationen zu Aspose.Cells?
 Sie finden umfassende Dokumentationen und Tutorials [Hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

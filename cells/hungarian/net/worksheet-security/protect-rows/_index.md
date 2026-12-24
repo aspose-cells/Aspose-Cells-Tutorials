@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sorok védelme a munkalapban az Aspose.Cells használatával
 
 ## Bevezetés
@@ -112,11 +106,3 @@ Igen! Az oszlopok feloldása helyett az egyes cellák stílustulajdonságainak m
 Ha egy sor védett, az Excel megakadályozza a zárolt cellák szerkesztését, amíg fel nem oldja a munkalap védelmét.
 ### Levédhetek bizonyos tartományokat egymás után?  
 Igen! A sorban lévő egyes tartományokat zárolhatja a beállítással. `IsLocked` tulajdonság a tartományon belüli adott cellákhoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

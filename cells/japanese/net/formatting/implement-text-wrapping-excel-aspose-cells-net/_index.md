@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel でテキストの折り返しを実装する
 
 ## 導入
@@ -220,11 +213,3 @@ A5: コミュニティ メンバーと専門家がサポートを提供する As
 - **サポートフォーラム**： [Aspose サポート](https://forum.aspose.com/c/cells/9)
 
 これですべてのツールと知識が揃ったので、Aspose.Cells for .NET を使用して Excel プロジェクトにテキストの折り返しを実装してみましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

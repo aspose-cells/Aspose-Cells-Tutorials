@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuka File melalui Stream
 
 ## Bevezetés
@@ -78,11 +72,3 @@ Anda dapat menemukan dukungan dan bantuan komunitas di [Aspose Fórum](https://f
 Tentu saja! Anda dapat memeriksa [ingyenes próba](https://releases.aspose.com/) untuk melihat apakah itu memenuhi kebutuhan Anda.
 ### Hogyan vásárolhatom meg az Aspose.Cells-t?
 Anda dapat membeli Aspose.Cells langsung dari [vásárlási link](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

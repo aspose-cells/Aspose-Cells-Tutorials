@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ quản lý tệp Excel với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -236,11 +229,3 @@ Khám phá thêm các khả năng của Aspose.Cells bằng cách kiểm tra [t�
 
 1. **Tôi phải xử lý các tệp Excel lớn như thế nào?**
    - Sử dụng xử lý hàng loạt và phương pháp không đồng bộ để quản lý các tập dữ liệu lớn một cách hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

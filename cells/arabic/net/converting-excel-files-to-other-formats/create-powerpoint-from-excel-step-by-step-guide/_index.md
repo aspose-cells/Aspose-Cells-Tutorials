@@ -23,10 +23,6 @@ title: إنشاء عرض بوربوينت من إكسل – دليل خطوة ب
 url: /ar/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PowerPoint من Excel – دليل برمجة كامل
 
 هل احتجت يومًا إلى **إنشاء PowerPoint من Excel** لكن لم تكن متأكدًا أي API تستدعي؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يرغبون في تحويل جداول البيانات إلى عروض شرائح دون النسخ واللصق اليدوي.  
@@ -200,8 +196,3 @@ namespace ExcelToPowerPointDemo
 - دمج الكود في API ASP.NET Core بحيث يمكن للمستخدمين رفع ملف Excel والحصول على PPTX فورًا.
 
 جرّبه، عدّل حجم الشريحة، أضف عنوانًا مخصصًا—هناك مساحة كبيرة لتخصيص المخرجات كما تريد. هل لديك أسئلة أو واجهت مشكلة؟ اترك تعليقًا أدناه، وتمنياتنا بالبرمجة السعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

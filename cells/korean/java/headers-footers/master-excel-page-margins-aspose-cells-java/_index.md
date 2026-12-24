@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java에서 Aspose.Cells를 사용하여 Excel 페이지 여백을 설정하는 방법
 
 ## 소개
@@ -173,11 +166,3 @@ Aspose.Cells Java로 작업할 때 성능을 최적화하기 위해 다음 팁�
    - 이 제품은 높은 성능과 다양한 Excel 형식을 지원하는 포괄적인 기능을 제공하므로 다양한 요구 사항에 맞게 다재다능하게 활용할 수 있습니다.
 5. **프로젝트에서 종속성 누락과 관련된 오류를 어떻게 해결합니까?**
    - 빌드 구성(Maven 또는 Gradle)에 Aspose.Cells에 대한 올바른 종속성 항목이 포함되어 있는지 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

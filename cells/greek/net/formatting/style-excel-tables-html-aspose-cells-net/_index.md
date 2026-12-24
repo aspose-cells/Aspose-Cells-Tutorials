@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να διαμορφώσετε πίνακες Excel σε HTML χρησιμοποιώντας Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -133,11 +126,3 @@ wb.Save("outputTableCssId.html", opts);
 - Δωρεάν δοκιμή: [Δοκιμάστε τα Aspose Cells](https://releases.aspose.com/cells/net/)
 - Προσωρινή άδεια: [Αίτημα Προσωρινής Άδειας Χρήσης](https://purchase.aspose.com/temporary-license/)
 - Υποστήριξη: [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

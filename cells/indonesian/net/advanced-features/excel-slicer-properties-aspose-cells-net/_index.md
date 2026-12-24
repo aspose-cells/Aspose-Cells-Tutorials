@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengoptimalkan Properti Pemotong Excel Menggunakan Aspose.Cells .NET untuk Pemfilteran Data Dinamis
 
 ## Bevezetés
@@ -205,12 +198,3 @@ Dalam tutorial ini, Anda telah mempelajari cara mengoptimalkan properti slicer E
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Jangan ragu untuk menjelajahi sumber daya ini dan menghubungi komunitas Aspose jika Anda menemui kendala apa pun. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

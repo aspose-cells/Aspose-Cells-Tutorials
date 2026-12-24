@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การสร้างเวิร์กบุ๊กและการนำ PivotTable ไปใช้โดยใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -176,11 +169,3 @@ Aspose.Cells สำหรับ Java สามารถรวมเข้าก�
 ## ทรัพยากร
 - **เอกสารประกอบ:** [เอกสาร Java ของ Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **ดาวน์โหลด:** รับ Aspose.Cells เวอร์ชันล่าสุดสำหรับ Java ได้จากเว็บไซต์อย่างเป็นทางการ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

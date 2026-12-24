@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इंडेक्स द्वारा एक्सेल वर्कशीट हटाएं C# ट्यूटोरियल
 
 ## परिचय
@@ -135,11 +129,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जो डेवल�
 
 ### मैं Aspose.Cells पर अधिक विस्तृत दस्तावेज़ कहां पा सकता हूं?
 आप दस्तावेज़ की जांच कर सकते हैं [यहाँ](https://reference.aspose.com/cells/net/) व्यापक गाइड और अतिरिक्त सुविधाओं के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengimplementasikan Kelas Produk Java dengan Integrasi Aspose.Cells
 
 ## Bevezetés
@@ -209,11 +202,3 @@ Siap untuk meningkatkan keterampilan integrasi Java dan Excel Anda? Cobalah mene
 
 **4. negyedév:** Bagaimana cara menyesuaikan keluaran data di Excel menggunakan Aspose.Cells?
 - **A4:** Gunakan opsi gaya sel yang disediakan oleh Aspose.Cells untuk memformat angka, teks, dan lainnya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

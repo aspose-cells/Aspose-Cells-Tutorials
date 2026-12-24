@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la manipulation des zones de texte Excel avec Aspose.Cells pour .NET : un guide complet
 
 ## Introduction
@@ -151,11 +144,3 @@ Explorez d'autres fonctionnalités offertes par Aspose.Cells, telles que la mani
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Adoptez la puissance d'Aspose.Cells pour .NET et révolutionnez vos tâches de manipulation de fichiers Excel dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

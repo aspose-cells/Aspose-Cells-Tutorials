@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # اكتشاف أنواع قيم X وY في مخططات .NET باستخدام Aspose.Cells: دليل شامل
 ## مقدمة
 يُعدّ فهم طبيعة نقاط بيانات مخططك البياني بدقة أمرًا بالغ الأهمية في تصور البيانات. سواء كنت محلل أعمال أو مطورًا، فإن معرفة ما إذا كانت قيم X وY في مخططك البياني تواريخ أو فئات أو أرقامًا يمكن أن يؤثر على عمليات التحليل واتخاذ القرار. يرشدك هذا الدليل إلى كيفية استخدام Aspose.Cells لـ .NET لتحديد أنواع القيم هذه في مخططات Excel بكفاءة.
@@ -121,11 +114,3 @@ Console.WriteLine("FindTypeOfXandYValuesOfPointsInChartSeries executed successfu
 - **شراء التراخيص**:تعرف على المزيد حول شراء ترخيص أو الحصول على نسخة تجريبية مجانية على [شراء Aspose](https://purchase.aspose.com/buy)
 - **الدعم والمنتديات**:يمكنك الوصول إلى دعم المجتمع والمنتديات للحصول على مساعدة إضافية.
 باستخدام هذه الموارد، ستكون جاهزًا تمامًا لتحسين قدرات تصور البيانات باستخدام Aspose.Cells في تطبيقات .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

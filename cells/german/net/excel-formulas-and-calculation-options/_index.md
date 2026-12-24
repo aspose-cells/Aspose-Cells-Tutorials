@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Formeln und Berechnungsoptionen
 
 ## Einführung
@@ -105,11 +99,3 @@ Erfahren Sie, wie Sie mit WRAPCOLS in C# Excel‑Arrays umformen und Arbeitsmapp
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET ein Excel‑Arbeitsbuch in C# erstellen und Formeln programmgesteuert festlegen.
 ### [Excel-Formel mit dynamischem Summenbereich unter Verwendung von Variablen auswerten](./evaluate-excel-formula-with-a-dynamic-sum-range-using-variab/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET eine Excel‑Formel dynamisch auswerten, indem Sie den Summenbereich über Variablen steuern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

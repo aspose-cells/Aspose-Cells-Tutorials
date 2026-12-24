@@ -24,10 +24,6 @@ title: Как внедрить шрифты в HTML из Excel – Полное 
 url: /ru/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как внедрить шрифты в HTML из Excel – Полное руководство
 
 Когда‑то задумывались **как внедрить шрифты** в HTML‑файл, сгенерированный из книги Excel? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда экспортированный HTML выглядит нормально на их машине, но теряет оригинальную типографику на другом устройстве. Хорошая новость? Решение довольно простое с Aspose.Cells, и вы можете «запекать» шрифты прямо в выводимый HTML.
@@ -195,8 +191,3 @@ htmlSaveOptions.FontsList = new string[] { "Calibri", "Times New Roman" };
 - **Динамическая генерация HTML в ASP.NET Core** — потоковая передача HTML напрямую в браузер без записи на диск.
 
 Экспериментируйте с параметрами, оставляйте комментарии, если столкнётесь с проблемой, и удачной разработки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

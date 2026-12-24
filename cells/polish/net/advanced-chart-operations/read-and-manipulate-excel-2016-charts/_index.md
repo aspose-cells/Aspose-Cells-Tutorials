@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odczyt i manipulacja wykresami programu Excel 2016
 
 ## Wstęp
@@ -150,11 +144,3 @@ Tak, Aspose oferuje bezpłatny okres próbny, do którego możesz uzyskać dost�
 
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Cells?
 Wsparcie i dyskusje społecznościowe znajdziesz na forum Aspose [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

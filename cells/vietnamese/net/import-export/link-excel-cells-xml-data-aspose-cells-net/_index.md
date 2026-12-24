@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Liên kết các ô Excel với dữ liệu XML bằng Aspose.Cells .NET
 ## Giới thiệu
 Việc tích hợp dữ liệu động từ nguồn XML vào bảng tính Excel của bạn có thể là một thách thức, đặc biệt là khi cần cập nhật theo thời gian thực. Với Aspose.Cells for .NET, bạn có thể dễ dàng liên kết các ô Excel với các thành phần bản đồ XML, tăng cường tự động hóa trong quy trình làm việc dữ liệu của bạn. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Aspose.Cells để liên kết các ô Excel với dữ liệu XML một cách hiệu quả.
@@ -127,11 +120,3 @@ A: Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và hợp l�
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose - Hỗ trợ Cells](https://forum.aspose.com/c/cells/9)
 Bằng cách làm theo hướng dẫn toàn diện này, bạn sẽ được trang bị đầy đủ để tích hợp Aspose.Cells vào các ứng dụng .NET của mình để tự động hóa Excel tốt hơn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

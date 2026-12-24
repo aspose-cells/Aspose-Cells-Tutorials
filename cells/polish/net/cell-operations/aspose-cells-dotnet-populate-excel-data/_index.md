@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wypełnić komórki programu Excel za pomocą Aspose.Cells dla platformy .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -177,11 +170,3 @@ Zachęcamy do wdrożenia tych rozwiązań w swoich projektach. Wypróbuj je i po
 - **Bezpłatna wersja próbna**: [Bezpłatne wersje próbne Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

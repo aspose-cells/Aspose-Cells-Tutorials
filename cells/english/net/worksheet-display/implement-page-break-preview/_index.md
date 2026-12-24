@@ -7,12 +7,6 @@ weight: 19
 url: /net/worksheet-display/implement-page-break-preview/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implement Page Break Preview in Worksheet
 
 ## Introduction
@@ -97,11 +91,3 @@ Yes, you can! Just change the worksheet index or use the worksheet name to selec
 Yes, Aspose.Cells is compatible with .NET Framework and .NET Core, making it versatile for various .NET applications.
 ### How can I get support if I run into issues?  
 Aspose provides [support forums](https://forum.aspose.com/c/cells/9) where you can get help with any issues or questions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

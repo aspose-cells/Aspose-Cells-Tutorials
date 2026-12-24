@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη συμβολοσειράς HTML5 από κελί στο Excel μέσω προγραμματισμού
 
 ## Εισαγωγή
@@ -92,11 +86,3 @@ Console.WriteLine("GetHTML5StringFromCell executed successfully.");
 Το Aspose.Cells είναι βελτιστοποιημένο για απόδοση και μπορεί να χειριστεί μεγάλα υπολογιστικά φύλλα αποτελεσματικά, καθιστώντας το κατάλληλο για εφαρμογές εταιρικού επιπέδου.
 ### Πού μπορώ να βρω περισσότερα παραδείγματα χρήσης του Aspose.Cells;  
 Μπορείτε να ανατρέξετε στο πλήρες [Τεκμηρίωση Aspose.Cells](https://reference.aspose.com/cells/net/) για περισσότερα παραδείγματα και αναλυτικά tutorials.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

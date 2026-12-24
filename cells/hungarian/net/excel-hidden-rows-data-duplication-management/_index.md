@@ -7,12 +7,6 @@
 "weight": 42
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rejtett sorok az Excelben és az adatduplikáció kezelése
 
 ## Bevezetés
@@ -36,11 +30,3 @@ Következőként beszéljünk az adatduplikációról, egy gyakori, mégis gyakr
 Ismerje meg, hogyan kérheti le a rejtett sorindexeket az Excel automatikus szűrőjének frissítése után az Aspose.Cells for .NET használatával. Egyszerűsítse az adatkezelést.
 ### [Ismétlődő oszlopok automatikus átnevezése Excel-adatok exportálásakor](./rename-duplicate-columns-automatically-while-exporting-worksheet-data-in-excel/)
 Automatikusan átnevezheted az ismétlődő oszlopokat az Excelben az Aspose.Cells for .NET segítségével! Kövesd lépésről lépésre szóló útmutatónkat az adatexportálás egyszerűsítéséhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

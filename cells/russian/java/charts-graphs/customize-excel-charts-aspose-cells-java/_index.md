@@ -75,10 +75,6 @@ url: /ru/java/charts-graphs/customize-excel-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как настроить диаграммы Excel с использованием цветовых тем с помощью Aspose.Cells Java
 
 ## Введение
@@ -275,11 +271,3 @@ A7: Да — получите заголовок диаграммы через `
 - [Как применить темы к сериям диаграмм в Excel с помощью Aspose.Cells Java](/cells/java/formatting/apply-themes-chart-series-aspose-cells-java/)
 - [Как изменить цвета темы Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/java/formatting/change-excel-theme-colors-aspose-cells-java/)
 - [Мастерство Excel с Aspose.Cells Java: Создание рабочей книги и настройка диаграмм](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

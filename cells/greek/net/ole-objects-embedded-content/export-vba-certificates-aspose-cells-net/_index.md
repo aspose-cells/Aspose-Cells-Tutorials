@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εξάγετε πιστοποιητικά VBA από το Excel χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -155,11 +148,3 @@ File.WriteAllBytes(outputDir + "outputExportVBACertificateToFile_Certificate", c
 - **Δωρεάν δοκιμή**: [Δοκιμάστε το Aspose.Cells δωρεάν](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια**: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

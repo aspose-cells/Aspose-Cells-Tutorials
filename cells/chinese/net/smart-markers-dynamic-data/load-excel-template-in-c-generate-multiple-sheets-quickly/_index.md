@@ -49,10 +49,6 @@ title: 在 C# 中加载 Excel 模板 – 快速生成多个工作表
 url: /zh/net/smart-markers-dynamic-data/load-excel-template-in-c-generate-multiple-sheets-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中加载 Excel 模板 – 快速生成多个工作表
 
 Ever wondered how to **load excel template** in C# and instantly produce a workbook with a sheet for every employee, customer, or transaction? You're not the only one. In many reporting scenarios you start with a nicely formatted template, then you need to **fill excel with data** and **generate multiple sheets** without writing a loop that clones worksheets manually.  
@@ -223,7 +219,6 @@ namespace ExcelSmartMarkerDemo
         public string Department { get set
 ```
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能，并在自己的项目中探索替代实现方案。
@@ -231,8 +226,3 @@ namespace ExcelSmartMarkerDemo
 - [如何使用 Aspose.Cells for .NET 合并并重命名 Excel 工作表：分步指南](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [如何使用 Aspose.Cells .NET 将 Excel 工作表转换为图像（分步指南）](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
 - [如何使用 Aspose.Cells for .NET 将 XML 数据导入 Excel：分步指南](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

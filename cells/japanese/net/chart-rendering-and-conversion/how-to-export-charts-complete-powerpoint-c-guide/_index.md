@@ -53,10 +53,6 @@ title: チャートのエクスポート方法 – 完全なPowerPoint C#ガイ�
 url: /ja/net/chart-rendering-and-conversion/how-to-export-charts-complete-powerpoint-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # チャートのエクスポート方法 – 完全版 PowerPoint C# ガイド
 
 PowerPoint のデッキから **チャートのエクスポート方法** を、後で編集できる状態を失わずに行いたいと思ったことはありませんか？ あなただけではありません。多くのレポートパイプラインでは、チャートデータが PPTX 内に保存されており、ファイルを渡した相手が値を微調整したりラベルを変更したりする必要があります。良いニュースは、数行の C# コードで編集可能性を保持でき、埋め込み OLE オブジェクトも同時にエクスポートできることです。
@@ -229,8 +225,3 @@ OOXML 標準に対応しているバージョン（PowerPoint 2007 以降）�
 - [Aspose.Cells for .NET を使用した Excel チャートの PDF へのエクスポート方法 – ステップバイステップガイド](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Aspose.Cells for .NET を使用した Excel チャートの SVG 変換方法 – ステップバイステップガイド](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Aspose.Cells .NET で Excel チャートにテーマを適用する方法 – ステップバイステップガイド](/cells/english/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

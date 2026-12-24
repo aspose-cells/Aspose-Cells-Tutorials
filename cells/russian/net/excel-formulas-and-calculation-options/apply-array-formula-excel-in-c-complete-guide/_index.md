@@ -51,10 +51,6 @@ title: Применение массивных формул Excel в C# – П�
 url: /ru/net/excel-formulas-and-calculation-options/apply-array-formula-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение массивных формул в Excel из C# – Полный учебный курс
 
 Когда‑то вам нужно было **apply array formula excel**, но вы не знали, как сделать это из кода C#? Вы не одиноки. Многие разработчики сталкиваются с проблемой, пытаясь сгенерировать таблицу, содержащую динамические массивные формулы, такие как `EXPAND` или `COT`.
@@ -252,17 +248,10 @@ for (int i = 0; i < values.Length; i++)
 
 Удачной разработки! 🚀
 
-
 ## Что изучать дальше?
-
 
 Ниже представлены руководства, тесно связанные с темами, раскрытыми в этом уроке. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Create Save Excel File Aspose Cells Dotnet](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells สำหรับ .NET
 
 ในโลกปัจจุบันที่ข้อมูลเป็นปัจจัยสำคัญ การทำให้ Excel ทำงานอัตโนมัติจะช่วยประหยัดเวลาการทำงานด้วยมือได้หลายชั่วโมง ไม่ว่าจะเป็นการสร้างรายงานหรือการจัดการชุดข้อมูลขนาดใหญ่ การมีเครื่องมือที่เหมาะสมถือเป็นสิ่งสำคัญ คู่มือที่ครอบคลุมนี้จะช่วยให้คุณใช้ประโยชน์จากความสามารถของ Aspose.Cells สำหรับ .NET เพื่อโหลดเวิร์กบุ๊กที่มีอยู่และคำนวณความกว้างของข้อความในเซลล์ Excel ได้อย่างมีประสิทธิภาพ
@@ -168,11 +161,3 @@ Aspose.Cells สำหรับ .NET ไม่ใช่แค่เพียง�
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ด้วย Aspose.Cells สำหรับ .NET การทำให้งาน Excel เป็นแบบอัตโนมัตินั้นง่ายกว่าที่เคย ลองนำฟีเจอร์เหล่านี้ไปใช้ในโครงการถัดไปของคุณ และสัมผัสกับประสิทธิภาพที่ฟีเจอร์เหล่านี้มอบให้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

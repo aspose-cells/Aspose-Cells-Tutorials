@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 允許在工作簿中使用前導撇號
 
 ## 介紹
@@ -120,11 +114,3 @@ Aspose.Cells for .NET 是一個功能強大的程式庫，旨在以程式設計�
 一個 `WorkbookDesigner` 是 Aspose.Cells 中的一個類別，用於處理包含資料綁定智慧標記的範本 Excel 檔案。
 ### 如果我有疑問，可以在哪裡找到支援？  
 您可以造訪 Aspose 支援論壇 [這裡](https://forum.aspose.com/c/cells/9) 尋求有關任何問題或問題的協助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

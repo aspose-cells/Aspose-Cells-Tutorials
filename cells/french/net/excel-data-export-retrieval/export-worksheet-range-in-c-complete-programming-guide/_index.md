@@ -24,10 +24,6 @@ title: Exporter une plage de feuille de calcul en C# – Guide complet de progra
 url: /fr/net/excel-data-export-retrieval/export-worksheet-range-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporter une plage de feuille de calcul en C# – Guide de programmation complet
 
 Vous avez déjà eu besoin d'**exporter une plage de feuille de calcul** mais la sortie par défaut ne correspondait pas à ce que vous vouliez ? Vous n'êtes pas seul — de nombreux développeurs rencontrent ce problème lorsqu'ils essaient d'extraire un bloc de cellules vers un fichier CSV ou JSON. La bonne nouvelle ? En quelques lignes de C# vous pouvez non seulement **exporter une plage Excel** mais aussi **personnaliser l'exportation des cellules** pour qu'elle corresponde à n'importe quel format en aval.
@@ -180,8 +176,3 @@ Nous avons couvert **comment exporter une plage de feuille de calcul** avec un c
 Prochaines étapes ? Remplacez l'encapsulation entre crochets par un format compatible JSON, ou expérimentez une logique conditionnelle qui ignore les lignes masquées. Vous pouvez également explorer l'exportation directe vers un `MemoryStream` pour les réponses d'API web—sans fichiers temporaires.
 
 Si vous avez suivi le guide, vous disposez maintenant d'un modèle solide et réutilisable pour exporter n'importe quelle plage de feuille de calcul exactement comme vous le souhaitez. Bon codage, et n'hésitez pas à laisser un commentaire si vous rencontrez un problème !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

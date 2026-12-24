@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vyloučení nepoužívaných stylů při exportu Excelu do HTML
 
 ## Zavedení
@@ -109,11 +103,3 @@ Ano! Aspose.Cells podporuje převod souborů aplikace Excel do různých formát
 Pomoc můžete získat od komunity a fóra podpory Aspose.Cells. [zde](https://forum.aspose.com/c/cells/9).
 ### Je možné zahrnout nepoužité styly, pokud je potřebuji?  
 Rozhodně! Jednoduše nastavené `opts.ExcludeUnusedStyles` na `false` zahrnout všechny styly, ať už použité, nebo nepoužité.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

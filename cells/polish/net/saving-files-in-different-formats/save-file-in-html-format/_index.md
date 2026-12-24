@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz plik w formacie HTML
 
 ## Wstęp
@@ -85,11 +79,3 @@ Dzięki Aspose.Cells możesz zapisywać pliki w różnych formatach, w tym PDF, 
 Oczywiście! Pomoc można znaleźć w [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9).
 ### Jak uzyskać tymczasową licencję?
 Możesz poprosić o tymczasową licencję za pomocą tego linku: [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

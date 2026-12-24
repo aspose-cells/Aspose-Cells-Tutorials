@@ -72,12 +72,6 @@ url: /cs/java/basic-excel-functions/excel-text-functions-demystified/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spojit buňky pomocí textových funkcí Excelu v Javě
 
 V tomto tutoriálu se dozvíte **jak spojit buňky** a pracovat s dalšími nezbytnými textovými funkcemi Excelu pomocí API Aspose.Cells pro Java. Ať už potřebujete sloučit jména, vytvořit dynamické URL nebo vyčistit importovaná data, zvládnutí těchto funkcí učiní vaše tabulky mnohem výkonnějšími a váš Java kód přehlednějším.
@@ -274,12 +268,3 @@ cell.setFormula("=FIND(\"for\", A5)");
 - [Jak převést text na čísla v Excelu pomocí Aspose.Cells pro Java](/cells/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
 - [Mistrovská manipulace s buňkami sešitu pomocí Aspose.Cells v Javě: Kompletní průvodce automatizací Excelu](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Mistrovské funkce Excel Add-In s Aspose.Cells pro Java](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 표에 슬라이서를 추가하는 방법
 ## 소개
 슬라이서를 사용하여 동적 데이터 필터를 추가하여 Excel 보고서를 더욱 풍부하게 만드세요. 이 종합 가이드에서는 프로그래밍 방식으로 Excel 표에 슬라이서를 추가하는 방법을 보여줍니다. **.NET용 Aspose.Cells**정적 시트를 대화형 대시보드로 전환합니다.
@@ -140,11 +133,3 @@ Aspose.Cells를 다른 시스템과 통합하면 보고서 생성을 자동화�
 - [무료 체험](https://releases.aspose.com/cells/net/)
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - [Aspose.Cells 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

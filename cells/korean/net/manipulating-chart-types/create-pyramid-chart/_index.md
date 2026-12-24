@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 피라미드 차트 만들기
 
 ## 소개
@@ -178,11 +172,3 @@ Aspose.Cells를 원활하게 사용하려면 Visual Studio와 같은 .NET 개발
 
 ### Aspose.Cells에 대한 지원은 어떻게 받을 수 있나요?
 지원을 받으려면 다음을 방문하세요. [Aspose.Cells 지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

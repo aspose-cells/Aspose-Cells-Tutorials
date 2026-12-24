@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Proteja libros de Excel en .NET con Aspose.Cells: Implemente protección contra escritura y atribución de autor
 
 ## Introducción
@@ -164,11 +157,3 @@ A5: Sí, se integra perfectamente con varios componentes .NET para una configura
 - **Foro de soporte**: [Soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Embárquese en su viaje para proteger y administrar libros de Excel de manera efectiva con Aspose.Cells .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

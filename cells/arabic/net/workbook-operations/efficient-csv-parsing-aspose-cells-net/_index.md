@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التحليل المخصص في .NET: تحميل ملفات CSV بكفاءة باستخدام Aspose.Cells
 
 ## مقدمة
@@ -238,11 +231,3 @@ namespace CsvLoadingExample
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 مع هذا الدليل الشامل، أنت الآن جاهز لمواجهة تحديات تحليل ملفات CSV باستخدام Aspose.Cells لـ .NET مع محللات مخصصة. انطلق وابدأ بتطوير سير عمل معالجة بياناتك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

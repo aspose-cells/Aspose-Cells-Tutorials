@@ -22,10 +22,6 @@ title: Save Excel as Text – Complete C# Guide to Export Excel to TXT
 url: /net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Excel as Text – Complete C# Guide
 
 Ever needed to **save Excel as text** but weren’t sure which API call to use? You’re not alone. Many developers hit a wall when they try to **export Excel to txt** because the default interop libraries are clunky and slow.  
@@ -215,8 +211,3 @@ Feel free to experiment—changing the delimiter, tweaking digit precision, or e
 ---
 
 *Happy coding! If you run into any hiccups, drop a comment below or ping the Aspose community forums. We’re all in this together.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

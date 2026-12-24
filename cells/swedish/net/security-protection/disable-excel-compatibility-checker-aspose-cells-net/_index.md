@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här inaktiverar du Excel-kompatibilitetskontrollen med Aspose.Cells för .NET
 
 ## Introduktion
@@ -175,12 +168,3 @@ A5: Kontrollera katalogbehörigheter, se till att korrekta sökvägar anges och 
 - **Supportforum**: [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa för att effektivisera Excel-filhantering med Aspose.Cells för .NET idag!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

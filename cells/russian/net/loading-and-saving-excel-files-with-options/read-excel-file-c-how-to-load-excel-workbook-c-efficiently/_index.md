@@ -49,10 +49,6 @@ title: Чтение Excel‑файла в C# – Как эффективно з
 url: /ru/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Чтение Excel‑файла C# – Полное руководство по загрузке рабочей книги Excel
 
 Задумывались ли вы, как **читать Excel‑файл C#** без борьбы с COM‑interop или грязными CSV‑трюками? Вы не одиноки. Во многих проектах — будь то генератор финансовых отчётов или инструмент миграции данных — вам понадобится **загрузить рабочую книгу Excel C#** быстро, надёжно и без потери данных.  
@@ -284,8 +280,3 @@ namespace ExcelReaderDemo
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Efficient Excel File Handling: Load Files Without Charts Using Aspose.Cells .NET](/cells/english/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

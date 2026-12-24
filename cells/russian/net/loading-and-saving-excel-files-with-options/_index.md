@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузка и сохранение файлов Excel с параметрами
 
 ## Введение
@@ -36,11 +30,3 @@
 Узнайте, как создать новую книгу и загрузить Excel, используя японский календарь, с помощью Aspose.Cells для .NET.
 ### [Чтение файла Excel C# – Как эффективно загрузить книгу Excel в C#](./read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 Узнайте, как быстро и эффективно загрузить книгу Excel в приложении C# с помощью Aspose.Cells для .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

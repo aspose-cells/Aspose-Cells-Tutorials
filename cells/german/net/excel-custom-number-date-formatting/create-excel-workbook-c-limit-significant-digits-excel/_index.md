@@ -29,10 +29,6 @@ title: Excel-Arbeitsmappe erstellen C# – Signifikante Stellen in Excel begrenz
 url: /de/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe mit C# erstellen – Signifikante Stellen in Excel begrenzen
 
 Haben Sie jemals **create excel workbook c#** benötigt, waren sich aber nicht sicher, wie Sie die Zahlen ordentlich halten? Sie sind nicht der Einzige. Wenn Sie einen rohen double in eine Zelle schreiben, zeigt Excel gerne jede Dezimalstelle an – großartig für Wissenschaftler, weniger für Geschäftsberichte.  
@@ -157,17 +153,10 @@ Passen Sie das Beispiel gern an, fügen Sie Diagramme hinzu oder exportieren Sie
 
 Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان جداول البيانات المحورية في .NET باستخدام Aspose.Cells: دليل شامل
 
 قد تُشكّل إدارة مجموعات البيانات المعقدة واحتياجات التقارير الديناميكية في Excel تحديًا، خاصةً عند العمل مع جداول البيانات المحورية. ومع ذلك، يُقدّم Aspose.Cells لـ .NET ميزات فعّالة لتبسيط هذه المهام. في هذا الدليل الشامل، ستتعلّم كيفية تحميل ملف Excel، والوصول إلى خصائص جداول البيانات المحورية وتكوينها، وتعيين صفحات تصفية التقارير حسب الفهرس والاسم، وحفظ التغييرات بكفاءة باستخدام Aspose.Cells.
@@ -151,11 +144,3 @@ wb.Save(outputDir + "outputSamplePivotTable.xlsx");
 - [تنزيلات تجريبية مجانية](https://releases.aspose.com/cells/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

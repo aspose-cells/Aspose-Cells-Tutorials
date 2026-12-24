@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Ungroup Rows & Columns in Excel Using Aspose.Cells Java
 
 ## Introduction
@@ -171,12 +164,3 @@ To further explore Aspose.Cells capabilities or integrate more advanced features
 - [Free Trial and Temporary License](https://releases.aspose.com/cells/java/)
 
 Feel free to reach out on the [Aspose Forum](https://forum.aspose.com/c/cells/9) if you have further questions or need assistance. Start implementing these solutions today and streamline your Excel data management with Aspose.Cells Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

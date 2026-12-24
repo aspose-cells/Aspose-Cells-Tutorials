@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة زر إلى ورقة العمل في Excel
 
 ## مقدمة
@@ -123,11 +117,3 @@ Aspose.Cells لـ .NET مكتبة فعّالة تُتيح إمكانيات لا 
 بالتأكيد! يمكنك إضافة أي عدد من الأزرار حسب حاجتك عن طريق الاتصال بـ `AddButton` الطريقة عدة مرات.
 ### هل يمكنني تخصيص مظهر الزر بشكل أكبر؟
 نعم، يمكنك تعديل العديد من الخصائص، بما في ذلك لون الخلفية، ونمط الحدود، والمزيد.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

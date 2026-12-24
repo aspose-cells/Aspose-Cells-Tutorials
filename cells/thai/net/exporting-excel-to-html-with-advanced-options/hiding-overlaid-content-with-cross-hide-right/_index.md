@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การซ่อนเนื้อหาที่ทับซ้อนกันด้วยการซ่อนแบบไขว้ขวาขณะบันทึกเป็น HTML
 
 ## การแนะนำ
@@ -88,11 +82,3 @@ Aspose.Cells เป็นไลบรารี .NET ที่ทรงพลั�
 คุณสามารถหาการสนับสนุนได้ที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) ที่คุณสามารถสอบถามและแบ่งปันประสบการณ์ได้
 ### ฉันจะซื้อ Aspose.Cells ได้อย่างไร?
 คุณสามารถซื้อ Aspose.Cells ได้โดยไปที่ [หน้าการซื้อ](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

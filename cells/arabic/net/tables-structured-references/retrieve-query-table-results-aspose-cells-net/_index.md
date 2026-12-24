@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استرداد نتائج جدول الاستعلام باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -161,11 +154,3 @@ Console.WriteLine(wb.Worksheets[0].QueryTables[0].ResultRange.Address);
 - **طلب ترخيص مؤقت**:تقدم بطلب للحصول على ترخيص مؤقت في [صفحة ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/)
 
 ابدأ رحلتك مع Aspose.Cells .NET، واكتشف إمكانيات جديدة في معالجة بيانات Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

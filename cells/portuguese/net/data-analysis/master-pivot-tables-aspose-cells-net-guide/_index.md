@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine tabelas dinâmicas no .NET usando Aspose.Cells: um guia completo
 
 ## Introdução
@@ -193,12 +186,3 @@ R: Use práticas eficientes de gerenciamento de memória, como descartar objetos
 ## Recursos
 - **Documentação:** [Referência Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Download:** [Aspose.Cells para .NET](https://www.nuget.org/packages/Aspose.Cells/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

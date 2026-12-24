@@ -31,10 +31,6 @@ title: Excel‑Arbeitsmappe mit dynamischer Formatierung in Java erstellen – V
 url: /de/java/formatting/create-excel-workbook-with-dynamic-formatting-in-java-full-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe mit dynamischer Formatierung in Java erstellen – Vollständige Anleitung
 
 Haben Sie sich jemals gefragt, wie man **create excel workbook** programmgesteuert erstellt und dabei *conditional* Zahlenformate anwendet? Vielleicht bauen Sie eine Reporting‑Engine, die Preise über einem bestimmten Schwellenwert hervorheben muss, oder Sie müssen einfach Rechnungen ohne manuelles Nachbearbeiten generieren. Die gute Nachricht? Mit ein paar Zeilen Java und Aspose.Cells können Sie genau das tun – ohne Excel‑UI erforderlich.
@@ -245,8 +241,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man eine Excel‑Arbeitsmappe als SVG mit Aspose.Cells für Java erstellt und speichert](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Excel‑Arbeitsmappe erstellen und speichern Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Excel‑Arbeitsmappe erstellen und speichern Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

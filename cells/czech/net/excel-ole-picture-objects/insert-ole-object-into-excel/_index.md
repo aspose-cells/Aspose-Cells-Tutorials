@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení objektu OLE do Excelu
 
 ## Zavedení
@@ -132,11 +126,3 @@ V závislosti na vaší aplikaci můžete použít různé formáty včetně obr
 Aspose.Cells pro .NET je primárně navržen pro platformu .NET. Funkce se však mohou lišit v různých prostředích Windows, Mac nebo cloudu.
 ### Jak mohu získat pomoc, pokud narazím na problémy?
 Podporu můžete získat prostřednictvím [Fórum Aspose](https://forum.aspose.com/c/cells/9) kde vývojáři sdílejí poznatky a řešení.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

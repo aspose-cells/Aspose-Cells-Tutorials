@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET kullanarak Excel'de Piramit Grafiği Oluşturma: Adım Adım Kılavuz
 
 ## giriiş
@@ -181,11 +174,3 @@ Evet, Aspose.Cells .NET uygulamalarından doğrudan PDF, HTML ve resim dosyalar�
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET ile yolculuğunuza bugün başlayın ve Excel'de veri görselleştirmeyi yönetme biçiminizi değiştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

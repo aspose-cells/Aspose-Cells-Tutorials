@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में टेक्स्ट की दिशा को घुमाना और बदलना
 
 ## परिचय
@@ -127,11 +121,3 @@ Aspose.Cells XLSX, CSV और PDF जैसे विभिन्न प्र�
 आपके प्रोजेक्ट में केवल Aspose.Cells लाइब्रेरी को जोड़ना आवश्यक है।
 ### मैं Aspose.Cells पर अधिक जानकारी कहां पा सकता हूं?  
 आप जाँच कर सकते हैं [प्रलेखन](https://reference.aspose.com/cells/net/) व्यापक गाइड और एपीआई संदर्भ के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Δημιουργία νέου βιβλίου εργασίας Excel – �
 url: /el/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Νέου Φύλλου Excel – Αντιγραφή & Διπλασιασμός Πίνακα Pivot
 
 Έχετε χρειαστεί ποτέ να **create new Excel workbook** που μεταφέρει έναν σύνθετο πίνακα pivot από ένα υπάρχον αρχείο; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το εμπόδιο όταν αυτοματοποιούν τις διαδικασίες αναφοράς. Τα καλά νέα είναι ότι με λίγες γραμμές C# και τη βιβλιοθήκη Aspose.Cells μπορείτε γρήγορα να **how to copy pivot**, **duplicate pivot table**, και **save workbook as new** χωρίς να ανοίξετε το Excel χειροκίνητα.
@@ -200,8 +196,3 @@ class Program
 * Εξαγωγή του workbook σε PDF ή CSV για downstream συστήματα.
 
 Δοκιμάστε το, προσαρμόστε το εύρος, και αφήστε την αυτοματοποίηση να αφαιρέσει το βαρετό έργο από τη ροή αναφοράς σας. Καλή προγραμματιστική! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

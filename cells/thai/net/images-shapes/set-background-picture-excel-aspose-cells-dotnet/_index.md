@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการตั้งค่ารูปภาพพื้นหลังในแผ่นงาน Excel โดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -196,11 +189,3 @@ workbook.Save(OutputDir + "/outputBackImageSheet.html", SaveFormat.Html);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 คู่มือที่ครอบคลุมนี้ควรช่วยให้คุณนำคุณลักษณะของการตั้งค่ารูปภาพพื้นหลังในแผ่นงาน Excel โดยใช้ Aspose.Cells สำหรับ .NET ไปใช้ได้สำเร็จ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

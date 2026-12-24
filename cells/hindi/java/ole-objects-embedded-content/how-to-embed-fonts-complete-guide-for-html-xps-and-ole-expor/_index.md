@@ -24,10 +24,6 @@ title: फ़ॉन्ट एम्बेड करने का तरीका
 url: /hi/java/ole-objects-embedded-content/how-to-embed-fonts-complete-guide-for-html-xps-and-ole-expor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ॉन्ट एम्बेड करने का तरीका – HTML, XPS, और OLE एक्सपोर्ट के लिए पूर्ण गाइड
 
 क्या आपने कभी सोचा है **how to embed fonts** जब आप Excel वर्कबुक को वेब पेज या प्रिंटेबल दस्तावेज़ में बदलते हैं? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है कि आउटपुट उनके मशीन पर ठीक दिखता है लेकिन दूसरे पर फॉन्ट की कमी के कारण टूट जाता है।  
@@ -227,8 +223,3 @@ Smart Markers आपको डेटा स्रोत (Map, JSON, DataTable) �
 1. Chrome/Firefox में `embeddedFonts.html` खोलें। टेबल को एम्बेडेड फ़ॉन्ट (जैसे Arial) का उपयोग करके दिखना चाहिए, भले ही वह फ़ॉन्ट मशीन पर स्थापित न हो।  
 2. `withVariations.xps` को Windows XPS Viewer में खोलें। 👍 जैसे इमोजी सही ढंग से रेंडर होने चाहिए।  
 3. `oleEditable.pptx` को PowerPoint में खोलें। OLE आकार पर डबल‑क्लिक करें;
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 进行数据验证
 
 ## 介绍
@@ -136,11 +129,3 @@ Excel 提供了几种类型的数据验证，可以使用 Aspose.Cells 以编程
 4. **文档验证规则**：保留已实施验证的清晰文档
 
 通过掌握 Aspose.Cells for .NET 的数据验证技术，您可以创建 Excel 电子表格，指导用户准确输入数据、防止错误并保持高数据质量 - 所有这些都以编程方式完成，而无需安装 Excel。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

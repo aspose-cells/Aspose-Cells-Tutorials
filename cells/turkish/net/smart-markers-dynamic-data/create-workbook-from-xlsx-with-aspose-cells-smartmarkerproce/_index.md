@@ -43,10 +43,6 @@ title: Aspose.Cells SmartMarkerProcessor ile XLSX'den Çalışma Kitabı Oluştu
 url: /tr/net/smart-markers-dynamic-data/create-workbook-from-xlsx-with-aspose-cells-smartmarkerproce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSX'den Aspose.Cells SmartMarkerProcessor ile Çalışma Kitabı Oluşturma
 
 Hiç **XLSX'den çalışma kitabı oluşturma** ihtiyacı duydunuz mu ama hangi API çağrısıyla başlayacağınızdan emin değildiniz? Yalnız değilsiniz—çoğu geliştirici, basit bir dosya okuma işleminden tam kapsamlı bir şablon motoruna geçerken bu engelle karşılaşır.
@@ -213,8 +209,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.Cells for .NET Kullanarak Excel Çalışma Kitabını ODS Olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose.Cells .NET Kullanarak Excel'de Çalışma Kitabı Kapsamlı Adlandırılmış Aralıklar Oluşturma](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Excel Otomasyonu: Aspose.Cells for .NET Kullanarak Çalışma Kitabı Oluşturma ve ListBox Ekleme](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

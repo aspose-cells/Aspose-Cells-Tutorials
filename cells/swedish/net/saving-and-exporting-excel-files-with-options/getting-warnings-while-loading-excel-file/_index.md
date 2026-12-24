@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Får varningar när jag laddar Excel-fil i .NET
 
 ## Introduktion
@@ -92,11 +86,3 @@ Du kan köpa Aspose.Cells direkt från deras [köpsida](https://purchase.aspose.
 Du kan hantera olika varningar, som dubbletter av definierade namn, formelvarningar och stilvarningar, med hjälp av `WarningCallback`.
 ### Var kan jag hitta dokumentation om Aspose.Cells?
 Du kan kolla in den omfattande [dokumentation här](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้ Aspose.Cells ใน Java: การนำตัวกรองโหลดแบบกำหนดเองมาใช้และการส่งออกแผ่นงาน Excel เป็นรูปภาพ
 
 ## การแนะนำ
@@ -187,12 +180,3 @@ class ExportWorksheetsToImages {
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 เมื่อทำตามคำแนะนำนี้แล้ว คุณก็พร้อมที่จะใช้ประโยชน์จากความสามารถของ Aspose.Cells สำหรับ Java ในโปรเจ็กต์ของคุณแล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

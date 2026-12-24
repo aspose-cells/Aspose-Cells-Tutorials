@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuwanie paneli z arkusza kalkulacyjnego za pomocą Aspose.Cells
 
 ## Wstęp
@@ -79,11 +73,3 @@ Tak, poprzez pętlenie przez wiele arkuszy roboczych i stosowanie `RemoveSplit()
 Możesz odwiedzić [Forum wsparcia Aspose.Cells](https://forum.aspose.com/c/cells/9) aby zadać pytania i uzyskać pomoc od ekspertów.
 ### Czy Aspose.Cells działa z .NET Core?  
 Tak, Aspose.Cells jest kompatybilny zarówno z .NET Core, jak i .NET Framework, co czyni go uniwersalnym rozwiązaniem dla różnych konfiguracji projektów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

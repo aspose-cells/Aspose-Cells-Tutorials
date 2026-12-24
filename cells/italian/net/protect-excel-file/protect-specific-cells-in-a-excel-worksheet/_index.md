@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteggere celle specifiche in un foglio di lavoro Excel
 
 ## Introduzione
@@ -158,11 +152,3 @@ Puoi salvare il tuo file Excel in vari formati, tra cui XLSX, XLS, CSV e altri. 
 
 ### Dove posso trovare una documentazione più dettagliata su Aspose.Cells?  
 Puoi esplorare di più su Aspose.Cells per .NET nella documentazione [Qui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

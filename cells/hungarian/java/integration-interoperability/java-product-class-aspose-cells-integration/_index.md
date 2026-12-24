@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan implementáljunk egy Java Product osztályt Aspose.Cells integrációval
 
 ## Bevezetés
@@ -209,11 +202,3 @@ Készen állsz fejleszteni Java és Excel integrációs készségeidet? Próbál
 
 **4. negyedév:** Hogyan szabhatom testre az adatkimenetet az Excelben az Aspose.Cells használatával?
 - **A4:** Az Aspose.Cells által biztosított cellastílus-beállítások segítségével formázhatja a számokat, a szöveget és egyebeket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

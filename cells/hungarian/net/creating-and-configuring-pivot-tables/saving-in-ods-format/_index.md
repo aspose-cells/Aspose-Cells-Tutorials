@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot tábla mentése ODS formátumban programozottan .NET-ben
 
 ## Bevezetés
@@ -133,11 +127,3 @@ Számos formátumot támogat, beleértve az XLSX-et, XLS-t, ODS-t, PDF-et és so
 Segítséget találhatsz a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
 ### Van ideiglenes jogosítvány?
 Igen, kérhet ideiglenes engedélyt az Aspose weboldalán keresztül. [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

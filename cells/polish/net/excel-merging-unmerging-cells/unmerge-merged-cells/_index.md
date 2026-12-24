@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozdzielanie połączonych komórek w programie Excel
 
 ## Wstęp
@@ -151,11 +145,3 @@ Tak, Aspose.Cells jest kompatybilny z .NET Core, co czyni go wszechstronnym rozw
 
 ### Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Cells?  
 Pełną dokumentację można znaleźć na stronie [Strona referencyjna Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

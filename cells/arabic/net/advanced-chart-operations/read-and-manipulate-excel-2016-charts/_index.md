@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة ومعالجة مخططات Excel 2016
 
 ## مقدمة
@@ -150,11 +144,3 @@ Aspose.Cells for .NET هي مكتبة للعمل مع ملفات Excel برمج�
 
 ### أين يمكنني الحصول على الدعم لـ Aspose.Cells؟
 يمكنك العثور على الدعم ومناقشات المجتمع في منتدى Aspose [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

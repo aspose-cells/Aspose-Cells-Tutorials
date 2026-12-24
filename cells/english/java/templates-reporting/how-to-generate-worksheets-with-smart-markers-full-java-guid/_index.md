@@ -50,10 +50,6 @@ title: How to generate worksheets with Smart Markers – Full Java Guide
 url: /java/templates-reporting/how-to-generate-worksheets-with-smart-markers-full-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to generate worksheets with Smart Markers – Full Java Guide
 
 Ever wondered **how to generate worksheets** automatically from a single Excel template? You’re not the only one. Many developers hit a wall when they need a separate sheet for each item in a list—think employee reports, monthly statements, or product catalogs. The good news? Smart markers let you do it with just a few lines of code.
@@ -218,17 +214,10 @@ Feel free to experiment—swap out the `Employee` list for customers, orders, or
 
 ---
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Automate Excel Smart Markers with Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [How to Add Worksheets in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

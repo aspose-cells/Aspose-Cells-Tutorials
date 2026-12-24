@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Workbook and Pivot Table Manipulation with Aspose.Cells Java
 
 ## Introduction
@@ -213,12 +206,3 @@ Ready to dive deeper? Visit the [Aspose documentation](https://reference.aspose.
    - Absolutely! It integrates well within various Java environments and frameworks.
 
 Explore more at [Aspose’s official resources](https://releases.aspose.com/cells/java/) and if you need help, don't hesitate to ask the community on their [support forum](https://forum.aspose.com/c/cells/9). Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

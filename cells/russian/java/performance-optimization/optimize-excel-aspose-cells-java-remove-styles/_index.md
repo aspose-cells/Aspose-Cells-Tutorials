@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Оптимизация файлов Excel с помощью Aspose.Cells Java: удаление неиспользуемых стилей для повышения производительности
 
 ## Введение
@@ -192,11 +185,3 @@ A4: Распространенные проблемы включают ошиб�
 - **Бесплатная пробная версия**Тестируйте функции с помощью бесплатной пробной версии на [Бесплатная пробная версия Aspose](https://releases.aspose.com/cells/java/).
 - **Временная лицензия**: Подайте заявку на временную лицензию на их [временная страница лицензии](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**Присоединяйтесь к форуму сообщества для получения поддержки по адресу [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

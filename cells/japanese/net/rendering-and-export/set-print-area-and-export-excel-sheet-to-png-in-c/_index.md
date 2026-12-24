@@ -32,10 +32,6 @@ title: C#で印刷範囲を設定し、ExcelシートをPNGにエクスポート
 url: /ja/net/rendering-and-export/set-print-area-and-export-excel-sheet-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 印刷範囲を設定して Excel シートを PNG にエクスポートする（C#）
 
 Excel シートを PNG にエクスポートする前に **印刷範囲を設定** する必要がある場合、このガイドで手順を示します。画像エクスポートオプションを設定し、ワークシートの印刷範囲を調整し、結果を画像として保存する完全な C# の例が確認できます。
@@ -198,8 +194,3 @@ if (worksheet.Pictures.Count == 0)
 - [Excel を PNG にエクスポートする方法 – 完全ステップバイステップガイド](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
 - [C# と Aspose.Cells を使用して Excel 範囲を画像としてエクスポートする方法](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
 - [Excel シートを PNG に – C# でピボットテーブルを PNG としてエクスポートする方法](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

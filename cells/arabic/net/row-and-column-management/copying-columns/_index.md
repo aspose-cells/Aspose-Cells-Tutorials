@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نسخ الأعمدة باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -86,11 +80,3 @@ excelWorkbook1.Save(dataDir + "output.xls");
 نعم، من خلال تحميل مصنفات عمل منفصلة، يمكنك بسهولة نسخ البيانات من ورقة عمل مصنف واحد إلى آخر.
 ### كيف يمكنني الحصول على الدعم إذا واجهت مشاكل؟  
 يمكنك زيارة [منتدى دعم Aspose.Cells](https://forum.aspose.com/c/cells/9) للحصول على المساعدة والتوجيه.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

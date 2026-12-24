@@ -33,10 +33,6 @@ title: สร้าง workbook Excel และเพิ่มวันที่
 url: /th/net/excel-workbook/create-excel-workbook-and-add-date-to-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างไฟล์ Excel workbook และเพิ่มวันที่ลงใน worksheet ด้วย C#
 
 หากคุณต้องการ **create excel workbook** ด้วยโปรแกรม คำแนะนำนี้จะแสดงวิธี **write date to excel** และ **save excel file** เป็นไฟล์ *.xlsx* คุณจะได้เห็นตัวอย่างที่ทำงานได้เต็มรูปแบบซึ่งทำการแยกสตริงยุคจักรพรรดิญี่ปุ่นและเก็บ `DateTime` ที่ได้ไว้ในเซลล์ A1.
@@ -222,8 +218,3 @@ class Program
 - [สร้าง Excel Workbook C# – เพิ่มคอมเมนต์และบันทึกเป็น XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [สร้าง Workbook ใหม่ใน C# – เพิ่มสูตรและบันทึกไฟล์ Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [สร้าง Excel Workbook – ห่อคอลัมน์และบันทึกเป็น XLSX](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

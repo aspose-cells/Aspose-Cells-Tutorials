@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # รักษาความปลอดภัยเวิร์กบุ๊ก Excel ใน .NET ด้วย Aspose.Cells: ใช้การป้องกันการเขียนและการระบุผู้เขียน
 
 ## การแนะนำ
@@ -164,11 +157,3 @@ A5: ใช่แล้ว สามารถบูรณาการกับส
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มต้นการเดินทางของคุณเพื่อรักษาความปลอดภัยและจัดการเวิร์กบุ๊ก Excel อย่างมีประสิทธิภาพด้วย Aspose.Cells .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

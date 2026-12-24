@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Samengevoegde cellen in Excel ontkoppelen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -156,11 +149,3 @@ In deze handleiding hebt u geleerd hoe u Aspose.Cells voor .NET kunt gebruiken o
 - **Gratis proefperiode**: [Aan de slag](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie**: [Solliciteer hier](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Aspose Community Support](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

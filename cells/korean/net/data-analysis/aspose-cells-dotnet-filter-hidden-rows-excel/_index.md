@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET 마스터하기: 숨겨진 행 인덱스 필터링 및 검색
 
 오늘날 데이터 중심 환경에서 Excel 파일을 효율적으로 사용하는 것은 기업과 개발자 모두에게 매우 중요합니다. 보고서를 자동화하든 데이터 세트를 분석하든, Excel 스프레드시트를 프로그래밍 방식으로 조작할 수 있다면 엄청난 시간을 절약할 수 있습니다. 이 튜토리얼에서는 Aspose.Cells .NET을 사용하여 필터를 적용하고 숨겨진 행 인덱스를 효율적으로 가져오는 방법을 안내합니다.
@@ -172,11 +165,3 @@ for (int i = 0; i < rowIndices.Length; i++)
 - **구매 및 체험**: 라이센스에 대해서는 다음을 방문하세요. [Aspose 구매](https://purchase.aspose.com/buy) 그리고 시도해보세요 [무료 체험판 라이센스](https://releases.aspose.com/cells/net/)
 
 지금 당장 Aspose.Cells for .NET을 사용하여 Excel 데이터 조작을 마스터하는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

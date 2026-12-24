@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Укажите автора при записи защищенной книги с помощью Aspose.Cells
 
 ## Введение
@@ -85,12 +79,3 @@ Aspose.Cells — это мощная библиотека .NET, которая �
 Да, Aspose.Cells совместим с различными приложениями .NET, включая настольные, веб- и сервисно-ориентированные проекты.
 ### Где я могу найти дополнительную документацию по Aspose.Cells?
 Подробная документация доступна на сайте [Справочное руководство Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

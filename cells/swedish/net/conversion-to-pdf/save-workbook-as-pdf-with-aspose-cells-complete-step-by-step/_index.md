@@ -24,10 +24,6 @@ title: Spara arbetsbok som PDF med Aspose.Cells – Komplett steg‑för‑steg�
 url: /sv/net/conversion-to-pdf/save-workbook-as-pdf-with-aspose-cells-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara arbetsbok som pdf – Komplett steg‑för‑steg‑guide
 
 Har du någonsin behövt **save workbook as pdf** men varit osäker på vilket bibliotek som behåller dina siffror intakta? Du är inte ensam. I många projekt måste vi omvandla Excel‑data till en polerad PDF, och att göra det på rätt sätt sparar timmar av felsökning.  
@@ -241,8 +237,3 @@ Har du en variant du vill prova? Kanske du behöver lösenordsskydda PDF‑filen
 ![spara arbetsbok som pdf skärmbild](/images/save-workbook-as-pdf.png){alt="exempel på spara arbetsbok som pdf som visar den genererade PDF-filen"}
 
 *Lycklig kodning! Om du stöter på problem, lämna en kommentar nedan så felsöker vi tillsammans.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

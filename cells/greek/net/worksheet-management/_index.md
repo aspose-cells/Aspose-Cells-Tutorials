@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση φύλλων εργασίας Excel με Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -155,11 +149,3 @@
 ### [Πώς να χρησιμοποιήσετε το SmartMarkerProcessor – Μετονομασία υπάρχοντος φύλλου στο Excel](./how-to-use-smartmarkerprocessor-rename-existing-sheet-in-exc/)
 
 ### [Πώς να δημιουργήσετε πολλαπλά φύλλα σε ένα αρχείο Excel χρησιμοποιώντας C#](./how-to-create-multiple-sheets-in-an-excel-file-using-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

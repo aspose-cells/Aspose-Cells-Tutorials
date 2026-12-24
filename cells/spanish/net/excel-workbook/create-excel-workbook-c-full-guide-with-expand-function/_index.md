@@ -62,10 +62,6 @@ title: Crear libro de Excel en C# – Guía completa con función Expandir
 url: /es/net/excel-workbook/create-excel-workbook-c-full-guide-with-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear libro de Excel C# – Guía completa con la función Expand
 
 ¿Alguna vez te has preguntado cómo **crear libro de Excel C#** sin luchar con COM interop o manipular XML? No eres el único. En muchos proyectos .NET necesitamos generar una hoja de cálculo, llenarla con fórmulas y entregarla a usuarios no técnicos. ¿La buena noticia? Con una biblioteca moderna como **Aspose.Cells** todo el proceso es pan comido.
@@ -235,8 +231,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo crear rangos con nombre de libro de trabajo en Excel usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Cómo crear y usar rangos de unión en Excel con Aspose.Cells .NET (Guía C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
 - [Crear libro de Excel con gráficos usando Aspose.Cells .NET | Guía paso a paso](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

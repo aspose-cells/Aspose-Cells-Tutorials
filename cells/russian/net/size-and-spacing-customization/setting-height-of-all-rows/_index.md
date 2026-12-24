@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить высоту всех строк в Excel с помощью Aspose.Cells
 
 ## Введение
@@ -95,11 +89,3 @@ Aspose.Cells — мощная библиотека, которая позвол�
 Да, Aspose.Cells можно использовать в любой среде .NET, что делает его универсальным для различных сценариев применения.
 ### Как я могу получить поддержку по Aspose.Cells?
 Вы можете обратиться за помощью или задать вопросы в [Форум Aspose](https://forum.aspose.com/c/cells/9) посвящается пользователям Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

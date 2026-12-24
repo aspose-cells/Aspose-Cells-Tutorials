@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définition du nom de l'onglet d'une seule feuille dans l'exportation HTML
 
 ## Introduction
@@ -115,11 +109,3 @@ Pour une documentation complète, visitez le [Documentation d'Aspose.Cells](http
 Le [Forums Aspose](https://forum.aspose.com/c/cells/9) fournir un soutien communautaire où vous pouvez poser des questions et trouver des solutions.
 ### Est-il possible de gérer les feuilles cachées dans l'export HTML ?  
 Absolument ! En définissant `options.ExportHiddenWorksheet = true;`, les feuilles cachées sont incluses dans l'exportation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

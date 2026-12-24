@@ -25,10 +25,6 @@ title: Xuất Excel sang HTML – Bảo tồn các hàng cố định trong C#
 url: /vi/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel to HTML – Preserve Frozen Rows in C#
 
 Bạn đã bao giờ cần **export Excel to HTML** và tự hỏi liệu các hàng đã đóng băng mà bạn đã tốn hàng giờ để thiết lập có còn tồn tại sau khi chuyển đổi không? Bạn không phải là người duy nhất. Trong nhiều bảng điều khiển báo cáo, các hàng ở trên cùng luôn được cố định khi người dùng cuộn, và việc mất bố cục đó trong chế độ xem HTML là một vấn đề thực sự gây phiền phức.  
@@ -204,8 +200,3 @@ Nhớ lại các bước chính:
 Từ đây bạn có thể khám phá thêm — có thể batch‑process toàn bộ thư mục, chèn CSS tùy chỉnh, hoặc nhúng HTML vào một cổng báo cáo lớn hơn. Mẫu này hoạt động cho **save workbook as html** trong bất kỳ dự án .NET nào, dù bạn đang hướng tới một tiện ích desktop hay một dịch vụ đám mây.
 
 Có câu hỏi về việc xử lý biểu đồ, hình ảnh, hoặc bảo vệ dữ liệu nhạy cảm khi xuất? Hãy để lại bình luận hoặc xem các tutorial liên quan của chúng tôi về **convert xlsx to html** với style tùy chỉnh và **export excel with freeze** cho workbook đa sheet. Chúc bạn lập trình vui vẻ, và tận hưởng quá trình chuyển đổi mượt mà từ Excel sang web!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

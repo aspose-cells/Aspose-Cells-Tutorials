@@ -47,10 +47,6 @@ title: Hogyan exportáljunk Excel‑tartományt képként C# és az Aspose.Cells
 url: /hu/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk Excel-tartományt képként C# és Aspose.Cells használatával
 
 Ha **excel tartományt képként szeretnél exportálni** egy .NET alkalmazásban, ez az útmutató egy teljes, azonnal futtatható megoldást mutat be. Akár egy műszerfalat publikálsz, egy pivot táblát ágyazol be egy weboldalba, vagy egy jelentés bélyegképét generálod, néhány C# sorral bármely munkalap területet PNG‑vé (vagy JPEG‑vé) alakíthatod.
@@ -268,8 +264,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Excel cellák képpé exportálása Aspose.Cells .NET használatával: lépésről‑lépésre útmutató](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
 - [Excel munkafüzet képpé exportálása Aspose.Cells for Java használatával](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Hogyan exportáljunk egy Excel munkalapot PNG‑be Aspose.Cells Java használatával](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία και μορφοποίηση γραφημάτων 3D στο Excel χρησιμοποιώντας το Aspose.Cells 
 
 Το Aspose.Cells για .NET είναι μια ισχυρή βιβλιοθήκη που επιτρέπει στους προγραμματιστές να δημιουργούν, να χειρίζονται και να μορφοποιούν αρχεία Excel μέσω προγραμματισμού. Αυτό το παράδειγμα δείχνει πώς να δημιουργήσετε ένα νέο βιβλίο εργασίας Excel, να εισαγάγετε δεδομένα σε ένα φύλλο εργασίας, να προσθέσετε ένα γράφημα και να εφαρμόσετε μορφοποίηση 3D στη σειρά γραφημάτων. Ακολουθώντας αυτόν τον οδηγό, θα μάθετε πώς να ρυθμίζετε δεδομένα κατηγορίας, να διαμορφώνετε ιδιότητες γραφήματος και να βελτιώνετε την οπτικοποίηση με εφέ 3D χρησιμοποιώντας C#.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/applying-3d-format" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης  
 Για να χρησιμοποιήσετε το Aspose.Cells για .NET, ακολουθήστε τα εξής βήματα:  
 
@@ -47,11 +36,3 @@
      using System;
      using System.Drawing;
      ```  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

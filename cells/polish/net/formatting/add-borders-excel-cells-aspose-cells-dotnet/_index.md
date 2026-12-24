@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodać obramowania do komórek programu Excel za pomocą Aspose.Cells dla platformy .NET
 dzisiejszym świecie opartym na danych, jasne i skuteczne prezentowanie informacji jest kluczowe. Niezależnie od tego, czy tworzysz pulpity nawigacyjne, sprawozdania finansowe czy plany projektów, dodanie obramowań może znacznie poprawić atrakcyjność wizualną dokumentów. Ten samouczek przeprowadzi Cię przez używanie Aspose.Cells dla .NET do dodawania stylowych obramowań do komórek Excela za pomocą C#.
 
@@ -148,11 +141,3 @@ Dodawanie obramowań do komórek za pomocą Aspose.Cells dla .NET to prosty proc
 - **Bezpłatna wersja próbna**:Wypróbuj bibliotekę dzięki dostępnej bezpłatnej wersji próbnej [Tutaj](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa**:Poproś o tymczasową licencję, aby uzyskać pełny dostęp do wszystkich funkcji [Tutaj](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**:Dołącz do dyskusji lub zadawaj pytania na [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

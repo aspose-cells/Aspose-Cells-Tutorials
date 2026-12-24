@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल फ़ॉर्मेटिंग और स्टाइलिंग
 
 ## परिचय
@@ -80,11 +74,3 @@ Aspose.Cells for .NET की दुनिया में आपका स्व
 C# और Aspose.Cells का उपयोग करके कस्टम फ़ॉर्मेटिंग के साथ Excel वर्कबुक बनाएं और उसे XLSX फ़ाइल के रूप में सहेजें।
 ### [Excel फ़ाइल बनाना C# – कोशिकाओं को स्टाइल करें और मुद्रा फ़ॉर्मेट सेट करें](./create-excel-file-c-style-cells-and-set-currency-format/)
 .NET के लिए Aspose.Cells का उपयोग करके Excel फ़ाइल बनाएं, कोशिकाओं को स्टाइल करें और मुद्रा फ़ॉर्मेट सेट करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

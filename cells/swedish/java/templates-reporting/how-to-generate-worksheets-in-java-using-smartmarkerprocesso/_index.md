@@ -56,10 +56,6 @@ title: Hur man genererar arbetsblad i Java med SmartMarkerProcessor
 url: /sv/java/templates-reporting/how-to-generate-worksheets-in-java-using-smartmarkerprocesso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man genererar kalkylblad i Java med SmartMarkerProcessor
 
 Om du behöver **how to generate worksheets** i en Excel‑fil, visar den här guiden en komplett, färdig‑att‑köra lösning. Vid slutet av de två första meningarna kommer du att förstå hur man genererar kalkylblad och dynamiska Excel‑ark från en samling objekt, och du kommer att ha ett fungerande kodexempel som automatiserar Excel‑skapande med ett enda metodanrop.
@@ -244,8 +240,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man genererar dynamiska bladnamn i Excel med Java](/cells/english/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
 - [Hur man skapar Excel från mall och genererar upprepade blad](/cells/english/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
 - [Hur man genererar rapport med Excel Smart Markers – Fullständig Java‑guide](/cells/english/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

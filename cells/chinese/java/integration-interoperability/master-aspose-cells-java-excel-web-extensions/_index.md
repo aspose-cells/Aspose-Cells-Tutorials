@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java：访问和管理 Excel Web 扩展
 
 ## 介绍
@@ -193,11 +186,3 @@ Workbook workbook = new Workbook(dataDir + "WebExtensionsSample.xlsx");
 - **免费试用**： [开始免费试用](https://releases.aspose.com/cells/java/)
 - **临时执照**： [获取临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 论坛](https://forum.aspose.co)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

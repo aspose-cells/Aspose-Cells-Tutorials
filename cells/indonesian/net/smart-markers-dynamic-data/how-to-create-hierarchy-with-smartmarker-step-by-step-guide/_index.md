@@ -24,10 +24,6 @@ title: Cara Membuat Hierarki dengan SmartMarker – Panduan Langkah demi Langkah
 url: /id/net/smart-markers-dynamic-data/how-to-create-hierarchy-with-smartmarker-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Hierarki dengan SmartMarker – Panduan Lengkap
 
 Pernah bertanya‑tanya **bagaimana cara membuat hierarki** di dalam template SmartMarker tanpa membuat rambut rontok? Anda tidak sendirian. Dalam banyak skenario pelaporan Anda memerlukan hubungan induk‑anak—misalnya departemen dan orang‑orang yang bekerja di dalamnya. Kabar baiknya, SmartMarker membuatnya menjadi sangat mudah begitu Anda mengetahui langkah‑langkah yang tepat.
@@ -231,8 +227,3 @@ Siap untuk tantangan berikutnya? Coba ganti tipe anonim dengan kelas POCO yang k
 ![How to create hierarchy diagram](image.png){alt="Diagram cara membuat hierarki yang menunjukkan hubungan departemen‑karyawan"}
 
 *Selamat coding! Jika Anda mengalami kendala, tinggalkan komentar di bawah—saya siap membantu.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

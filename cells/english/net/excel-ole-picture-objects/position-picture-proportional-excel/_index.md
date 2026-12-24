@@ -7,12 +7,6 @@ weight: 14
 url: /net/excel-ole-picture-objects/position-picture-proportional-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Position Picture (Proportional) in Excel
 
 ## Introduction
@@ -111,11 +105,3 @@ You can access the comprehensive [documentation](https://reference.aspose.com/ce
 Aspose.Cells supports various formats including JPEG, PNG, BMP, GIF, and TIFF.
 ### How can I get support for Aspose.Cells?
 For any queries, feel free to visit the [support forum](https://forum.aspose.com/c/cells/9) where you can ask your questions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

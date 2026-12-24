@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Detect the File Format of Encrypted Files Using Aspose.Cells Java
 
 ## Introduction
@@ -208,11 +201,3 @@ Next steps include experimenting with different file types, integrating this fun
 - **Temporary License:** [Get Temporary License](https://purchase.aspose.com/temporary-license/)
 
 By following this guide, you're now equipped to implement file format detection for encrypted files using Aspose.Cells in Java. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

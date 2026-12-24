@@ -58,10 +58,6 @@ title: Rozebrat datum a čas s japonským obdobím vlády císaře pomocí Aspos
 url: /cs/net/excel-custom-number-date-formatting/parse-datetime-with-japanese-emperor-reign-using-aspose-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozparsování DateTime s japonským císařským obdobím pomocí Aspose.Cells
 
 Pokud potřebujete **parsovat DateTime s japonským císařským obdobím** v .NET aplikaci, tento průvodce vám přesně ukáže, jak to provést pomocí Aspose.Cells. Povolením japonského kalendáře era, zápisem řetězce založeného na éře a načtením výsledné hodnoty `DateTime` získáte spolehlivé, kulturně citlivé datumy bez ruční manipulace s řetězci.
@@ -255,8 +251,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Parsování japonských dat podle éry v Excelu – Kompletní průvodce pro vývojáře C#](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
 - [Jak parsovat japonská data v C# – Kompletní průvodce](/cells/english/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
 - [Jak implementovat validaci data v .NET pomocí Aspose.Cells: Komplexní průvodce](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

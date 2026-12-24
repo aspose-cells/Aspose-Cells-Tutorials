@@ -21,10 +21,6 @@ title: 在 C# 中创建 Excel 报表 – 步骤指南
 url: /zh/net/templates-reporting/create-excel-report-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建 Excel 报表 – 步骤指南
 
 需要 **创建 Excel 报表** 并使用实时数据吗？你并不是唯一为此抓头的人。在本教程中，我们将演示 **如何使用 SmartMarker 启用的模板填充 Excel**，随后 **将数据导出为 Excel**，生成一个可以交给利益相关者的精美工作簿。
@@ -232,8 +228,3 @@ namespace ExcelReportDemo
 动手试一试，修改数据源，观察报表在几秒钟内重新生成。接下来，你可以探索在工作簿中添加图表、条件格式，甚至直接生成 PDF——这些都是你刚掌握概念的自然延伸。
 
 有问题或遇到棘手情形？在下方留言，我们一起讨论。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

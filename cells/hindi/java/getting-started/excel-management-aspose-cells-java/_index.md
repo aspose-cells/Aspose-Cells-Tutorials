@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java के साथ वर्कबुक प्रबंधन में महारत हासिल करें: Excel फ़ाइलों को आसानी से इंस्टेंटिएट करें और सेव करें
 
 ## परिचय
@@ -201,11 +194,3 @@ Aspose.Cells के साथ अपनी विशेषज्ञता को
 - **मुफ्त परीक्षण:** [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/cells/java/)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

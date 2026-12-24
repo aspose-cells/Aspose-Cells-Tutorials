@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimalkan Rendering Excel dengan Aspose.Cells .NET: Kuasai Penyelarasan dan Ketepatan Teks
 
 ## Bevezetés
@@ -206,11 +199,3 @@ Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cell
 - **Ingyenes próbaverzió**:Jelajahi Aspose.Cells secara gratis dengan [versi percobaan](https://releases.aspose.com/cells/net/).
 - **Ideiglenes engedély**: Dapatkan lisensi sementara dari [Aspose ideiglenes engedélyek](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**:Berinteraksi dengan komunitas dan dapatkan bantuan di [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

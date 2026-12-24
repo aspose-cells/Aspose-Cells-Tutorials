@@ -59,10 +59,6 @@ title: Cách sử dụng wrapcols để chuyển đổi danh sách thành nhiề
 url: /vi/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng wrapcols để chuyển danh sách thành nhiều cột trong Java
 
 Nếu bạn cần **cách sử dụng wrapcols** trong dự án Java, hướng dẫn này sẽ chỉ cho bạn các bước chính xác. Bạn sẽ học cách đặt công thức, chuyển danh sách thành các cột, và tạo bố cục đa cột mà không cần sao chép‑dán thủ công.
@@ -224,8 +220,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Use WRAPCOLS in Java – Complete Guide to Excel Array Formulas](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
 - [How to Use WRAPCOLS in Java – Complete Excel WRAPCOLS Example](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
 - [How to Use Reduce in Excel with Java – Lambda Formula Guide](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

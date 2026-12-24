@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตั้งค่าตัวเลือกรูปแบบของตารางสรุปข้อมูลใน .NET
 
 ## การแนะนำ
@@ -112,11 +106,3 @@ workbook.Save(dataDir + "output.xls");
 Aspose.Cells เป็นไลบรารีที่ต้องชำระเงิน แต่สามารถทดลองใช้งานฟรีได้
 ### ฉันสามารถหาเอกสาร Aspose.Cells เพิ่มเติมได้ที่ไหน
 ตรวจสอบออก [เอกสารประกอบ Aspose.Cells](https://reference.aspose.com/cells/net/) สำหรับคำแนะนำและตัวอย่างแบบเจาะลึก
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

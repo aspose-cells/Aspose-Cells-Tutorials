@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ Excel सूची ऑब्जेक्ट बनाएँ
 
 प्रभावी डेटा विश्लेषण, रिपोर्टिंग और स्वचालन कार्यों के लिए गतिशील और इंटरैक्टिव एक्सेल वर्कशीट बनाना आवश्यक है। .NET के लिए Aspose.Cells के साथ, आप अपनी Excel फ़ाइलों में कुल और फ़िल्टर वाली तालिकाओं जैसे सूची ऑब्जेक्ट को कुशलतापूर्वक प्रोग्रामेटिक रूप से जोड़ सकते हैं। यह चरण-दर-चरण मार्गदर्शिका आपको दिखाएगी कि Excel में सूची ऑब्जेक्ट बनाने और हेरफेर करने के लिए Aspose.Cells का उपयोग कैसे करें।
@@ -167,12 +160,3 @@ workbook.Save(dataDir + "output.xls");
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/cells/net/)
 
 Aspose.Cells के साथ अपनी समझ और क्षमताओं को और बेहतर बनाने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

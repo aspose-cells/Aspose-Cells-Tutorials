@@ -50,10 +50,6 @@ title: تحميل قالب Excel في C# – إنشاء عدة أوراق بسر
 url: /ar/net/smart-markers-dynamic-data/load-excel-template-in-c-generate-multiple-sheets-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل قالب Excel في C# – إنشاء أوراق متعددة بسرعة
 
 هل تساءلت يومًا كيف **load excel template** في C# وتنتج فورًا مصنفًا يحتوي على ورقة لكل موظف أو عميل أو معاملة؟ لست وحدك. في العديد من سيناريوهات التقارير تبدأ بقالب منسق بشكل جيد، ثم تحتاج إلى **fill excel with data** و **generate multiple sheets** دون كتابة حلقة تستنسخ الأوراق يدويًا.
@@ -208,8 +204,6 @@ Sheet1 (3)   → Carol Lee    | HR      | 63000
 
 ## مثال كامل جاهز للنسخ واللصق
 
-
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -217,8 +211,3 @@ Sheet1 (3)   → Carol Lee    | HR      | 63000
 - [كيفية دمج وإعادة تسمية أوراق Excel باستخدام Aspose.Cells لـ .NET : دليل خطوة بخطوة](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [كيفية تحويل أوراق Excel إلى صور باستخدام Aspose.Cells .NET (دليل خطوة بخطوة)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
 - [كيفية استيراد بيانات XML إلى Excel باستخدام Aspose.Cells لـ .NET : دليل خطوة بخطوة](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

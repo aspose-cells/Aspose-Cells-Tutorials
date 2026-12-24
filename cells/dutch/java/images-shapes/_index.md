@@ -5,13 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-afbeeldingen en -vormen tutorials voor Aspose.Cells Java
 
 Onze tutorials over afbeeldingen en vormen laten zien hoe u Excel-spreadsheets kunt verbeteren met visuele elementen met Aspose.Cells in Java. Deze praktische handleidingen begeleiden u bij het invoegen en opmaken van afbeeldingen, het maken van aangepaste vormen, het implementeren van diagrammen en het beheren van tekenobjecten in werkbladen. Elke tutorial bevat gedetailleerde Java-codevoorbeelden voor veelvoorkomende scenario's voor visuele verbetering, zodat u aantrekkelijkere spreadsheettoepassingen kunt bouwen die gegevens effectief combineren met grafische elementen.
@@ -22,7 +15,6 @@ Onze tutorials over afbeeldingen en vormen laten zien hoe u Excel-spreadsheets k
 - Stapsgewijze implementatie met volledige codevoorbeelden
 - Best practices en optimalisatietechnieken
 - Oplossingen voor veelvoorkomende uitdagingen op het gebied van afbeeldingen en vormen
-
 
 ## Beschikbare tutorials
 
@@ -148,12 +140,3 @@ Leer hoe u een specifiek bereik in een Excel-werkblad kunt exporteren naar een a
 - [Download Aspose.Cells voor Java](https://releases.aspose.com/cells/java/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 첫 페이지 번호 설정
 
 ## 소개
@@ -125,11 +119,3 @@ Aspose.Cells를 다음에서 다운로드할 수 있습니다. [웹사이트](ht
 
 ### 클라우드 환경에서 Aspose.Cells를 사용할 수 있나요?
 네, Aspose.Cells는 .NET 런타임이 지원되는 한 클라우드 기반 설정을 포함하여 모든 .NET 애플리케이션에 통합될 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

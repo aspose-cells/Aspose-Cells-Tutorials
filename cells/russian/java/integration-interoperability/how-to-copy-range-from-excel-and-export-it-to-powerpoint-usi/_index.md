@@ -37,10 +37,6 @@ title: Как скопировать диапазон из Excel и экспор
 url: /ru/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как скопировать диапазон из Excel и экспортировать его в PowerPoint с помощью Java
 
 Если вам нужно **how to copy range** из книги Excel, а затем **export excel to PowerPoint**, это руководство предоставляет полное, готовое к запуску решение. Вы увидите, как точно скопировать диапазон, содержащий сводную таблицу, создать новый лист для копии и, наконец, **convert Excel to PPTX** одним вызовом метода.
@@ -229,8 +225,3 @@ mvn compile exec:java -Dexec.mainClass=ExcelToPowerPoint
 - [Как экспортировать Excel в PowerPoint – пошаговое руководство](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
 - [Как скопировать несколько столбцов в Excel с помощью Aspose.Cells Java: полное руководство](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Как конвертировать Excel в PowerPoint с помощью Aspose.Cells для .NET: полное руководство](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

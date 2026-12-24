@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何在 Java 中检索 Aspose.Cells 版本：分步指南
 
 ## 介绍
@@ -148,12 +141,3 @@ public class FeatureCheckVersion {
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 我们希望本指南对您有所帮助。如需更多信息和帮助，请随时通过支持论坛联系我们，或浏览 Aspose 网站上提供的更多文档。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

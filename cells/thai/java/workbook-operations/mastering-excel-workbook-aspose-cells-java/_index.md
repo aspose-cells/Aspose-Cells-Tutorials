@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การสร้างและกำหนดรูปแบบเวิร์กบุ๊ก Excel ใน Java ด้วย Aspose.Cells
 
 ## การแนะนำ
@@ -254,12 +247,3 @@ Aspose.Cells สำหรับ Java เปิดโอกาสให้คุ�
 - คีย์เวิร์ดหลัก: "Aspose.Cells Java"
 - คำสำคัญรอง 1: “การสร้างสมุดงาน Excel”
 - คีย์เวิร์ดรอง 2: “การจัดรูปแบบเซลล์ Excel ด้วย Java”
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

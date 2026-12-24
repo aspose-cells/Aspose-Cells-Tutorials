@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la largeur de toutes les colonnes avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -89,11 +83,3 @@ Oui ! Aspose.Cells prend en charge plusieurs formats de fichiers Excel, notamme
 Absolument ! Vous pouvez essayer la version d'essai gratuite sur [ce lien](https://releases.aspose.com/).
 ### Comment obtenir de l'aide pour Aspose.Cells ?
 Vous pouvez demander de l'aide sur le [Forum Aspose](https://forum.aspose.com/c/cells/9), où une communauté et une équipe serviables sont prêtes à vous aider.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhập dữ liệu vào Excel với Định dạng mẫu DB Num tùy chỉnh
 
 ## Giới thiệu
@@ -170,11 +164,3 @@ Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm XLSX, XLS, C
 
 ### Tôi có thể tìm thêm sự hỗ trợ ở đâu?  
 Nếu bạn cần hỗ trợ, hãy ghé thăm họ [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9) để được cộng đồng và các chuyên gia giúp đỡ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

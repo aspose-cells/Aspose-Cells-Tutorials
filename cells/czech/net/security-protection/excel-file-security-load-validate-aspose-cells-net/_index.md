@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zabezpečení souborů v Excelu: Načtení a ověřování hesel pomocí Aspose.Cells pro .NET
 ## Zavedení
 dnešním prostředí založeném na datech je zabezpečení citlivých informací klíčové. Ať už spravujete finanční výkazy nebo důvěrné projektové dokumenty, ochrana souborů Excelu před neoprávněným přístupem je prvořadá. Tento tutoriál vás provede načítáním šifrovaných sešitů Excelu a ověřováním hesel pomocí Aspose.Cells pro .NET pro bezproblémové zvýšení zabezpečení.
@@ -122,11 +115,3 @@ Jste připraveni implementovat? Vyzkoušejte tyto techniky a zvyšte zabezpečen
 - **Bezplatná zkušební verze**: [Vyzkoušejte Aspose.Cells zdarma](https://releases.aspose.com/cells/net/)
 - **Dočasná licence**: [Získat dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

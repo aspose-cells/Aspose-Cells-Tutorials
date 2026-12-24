@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Стратегии блокировки ячеек
-
 
 ## Введение
 
@@ -140,11 +133,3 @@ worksheet.protect(ProtectionType.ALL);
 ### Как я могу протестировать свои стратегии блокировки ячеек?
 
 Чтобы обеспечить эффективность стратегий блокировки ячеек, тщательно протестируйте их с различными сценариями и ролями пользователей. Убедитесь, что ваши правила блокировки соответствуют вашим целям безопасности данных.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

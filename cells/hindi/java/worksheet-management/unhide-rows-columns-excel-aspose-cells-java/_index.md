@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके Excel में पंक्तियों और स्तंभों को कैसे छिपाएँ: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -230,12 +223,3 @@ public class UnhideRowsColumns {
 
 **प्रश्न 5: Aspose.Cells के साथ काम करते समय मैं सामान्य समस्याओं का निवारण कैसे कर सकता हूँ?**
 - उनका संदर्भ लें [प्रलेखन](https://reference.aspose.com/cells/java) और समर्थन के लिए सामुदायिक मंच।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σχόλιο και σχολιασμός Excel
 
 ## Εισαγωγή
@@ -43,13 +39,7 @@
 ### [Προσθήκη σχολίου στο Excel με C# – Πλήρης Οδηγός Βήμα‑Βήμα](./add-comment-to-excel-with-c-complete-step-by-step-guide/)
 Μάθετε πώς να προσθέτετε σχόλια στο Excel χρησιμοποιώντας C# και το Aspose.Cells για .NET. Οδηγός βήμα‑βήμα για πλήρη έλεγχο.
 
-
-
-
 ### [Πώς να προσθέσετε σχόλιο σε Excel χρησιμοποιώντας τα Aspose.Cells smart markers](./how-to-add-comment-to-excel-using-aspose-cells-smart-markers/)
-
-
-
 
 ### [Δημιουργία βιβλίου εργασίας Excel με C# – Προσθήκη σχολίου & αποθήκευση ως XLSX](./create-excel-workbook-c-add-comment-save-as-xlsx/)
 Μάθετε πώς να δημιουργήσετε ένα βιβλίο εργασίας Excel σε C#, να προσθέσετε σχόλιο και να το αποθηκεύσετε ως αρχείο XLSX χρησιμοποιώντας το Aspose.Cells.
@@ -72,10 +62,3 @@
 Μάθετε πώς να προσθέσετε σχόλιο σε φύλλο Excel χρησιμοποιώντας C# με αναλυτικές οδηγίες βήμα‑βήμα.
 ### [Πώς να εισάγετε σχόλιο στο Excel χρησιμοποιώντας τα smart markers του Aspose.Cells](./how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
 Μάθετε πώς να εισάγετε σχόλια στο Excel με τη χρήση των smart markers του Aspose.Cells για .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

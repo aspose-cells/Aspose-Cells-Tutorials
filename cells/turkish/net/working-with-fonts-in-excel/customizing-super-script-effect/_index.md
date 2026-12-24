@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Metin Üzerindeki Üst Komut Efektini Özelleştirme
 
 ## giriiş
@@ -112,12 +106,3 @@ Evet! Aspose.Cells hem .NET Framework hem de .NET Core ile uyumludur.
 Yardım için topluluk forumuna katılabilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells'i nereden indirebilirim?
 Bunu web sitesinden kolayca indirebilirsiniz [Burada](https://releases.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

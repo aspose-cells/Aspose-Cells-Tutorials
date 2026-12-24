@@ -56,10 +56,6 @@ title: Excel से SVG रूपांतरण में फ़ॉन्ट्
 url: /hi/java/excel-import-export/how-to-embed-fonts-in-excel-to-svg-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel से SVG रूपांतरण में फ़ॉन्ट एम्बेड करने का तरीका
 
 क्या आपने कभी **फ़ॉन्ट एम्बेड करने** के बारे में सोचा है जब आप एक Excel वर्कबुक को SVG इमेज में बदलते हैं? आप अकेले नहीं हैं—डेवलपर्स अक्सर इस समस्या का सामना करते हैं जब परिणामी SVG मूल फ़ॉन्ट स्टाइलिंग खो देता है या वैरिएशन सेलेक्टर्स को हटा देता है। अच्छी खबर यह है कि कुछ लाइनों के कोड से आप प्रत्येक ग्लिफ़ को ठीक उसी तरह संरक्षित कर सकते हैं जैसा वह स्प्रेडशीट में दिखता है।
@@ -174,8 +170,3 @@ Java प्रोग्राम चलाने के बाद, `out.svg` क
 - [Aspose.Cells for .NET का उपयोग करके Excel को SVG में बदलें: चरण‑दर‑चरण गाइड](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [Aspose.Cells for .NET का उपयोग करके Excel फ़ाइलों से फ़ॉन्ट्स निकालना कैसे करें](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Aspose.Cells for .NET का उपयोग करके Excel में फ़ॉन्ट स्टाइल सेट करना कैसे (चरण‑दर‑चरण गाइड)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

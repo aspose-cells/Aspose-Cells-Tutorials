@@ -57,10 +57,6 @@ title: Odstranit řádky tabulky Word – kompletní průvodce C#
 url: /cs/net/tables-and-lists/delete-rows-word-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odstranění řádků tabulky Word – Kompletní průvodce C#
 
 Už jste někdy potřebovali **delete rows word table**, ale nevedeli ste, kde začít? Nejste sami; mnoho vývojářů narazí na tento problém při čištění generovaných reportů nebo zmenšování tabulek řízených daty. Dobrá zpráva? S několika řádky C# a Aspose.Words můžete snadno odstranit nechtěné řádky, ať už jde o jeden řádek nebo jejich dávku. V tomto průvodci si projdeme *how to delete rows* a dokonce se podíváme na složitější případ **delete multiple rows word** najednou.
@@ -236,8 +232,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak odstranit řádky v Excelu pomocí Aspose.Cells pro Java | Průvodce a tutoriál](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Jak odstranit prázdné řádky v Excelu pomocí Aspose.Cells .NET pro čištění dat](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [Jak vložit a odstranit řádky v Excelu s Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

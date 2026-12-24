@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sicurezza del foglio di lavoro
 
 ## Introduzione
@@ -77,11 +71,3 @@ Scopri come bloccare le celle in Excel utilizzando Aspose.Cells per .NET con que
 Scopri come bloccare la riga di intestazione in un foglio Excel usando Aspose.Cells per .NET con C#.
 ### [Specificare l'autore durante la protezione in scrittura della cartella di lavoro tramite Aspose.Cells](./specify-author-write-protect-workbook/)
 In questa esercitazione dettagliata scoprirai come specificare un autore durante la protezione in scrittura di una cartella di lavoro di Excel utilizzando Aspose.Cells per .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

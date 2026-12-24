@@ -36,10 +36,6 @@ title: How to enable GridJS in a Java Excel workflow and serve files for the web
 url: /java/integration-interoperability/how-to-enable-gridjs-in-a-java-excel-workflow-and-serve-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to enable GridJS in a Java Excel workflow and serve files for the web
 
 If you need to **how to enable GridJS** for a spreadsheet that will be displayed in a browser, this guide shows you exactly how. You’ll learn to **load Excel workbook Java**, turn on the GridJS collaborative flag, and **save Excel for web** in a format that GridJS can consume instantly.
@@ -203,17 +199,10 @@ You now know **how to enable GridJS** in a Java application, how to **load Excel
 
 ![Diagram illustrating how to enable GridJS while loading an Excel workbook Java and saving it for web](/assets/images/gridjs-workflow.png){: .align-center width="600" alt="Diagram showing how to enable GridJS in a Java Excel workflow"}
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Save Excel Files in Various Formats Using Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

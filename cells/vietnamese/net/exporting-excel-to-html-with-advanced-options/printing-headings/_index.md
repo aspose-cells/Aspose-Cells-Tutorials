@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # In Tiêu đề theo chương trình trong Excel
 
 ## Giới thiệu
@@ -79,11 +73,3 @@ Trong khi bạn có thể sử dụng Aspose.Cells với bản dùng thử miễ
 Bạn có thể truy cập diễn đàn hỗ trợ [đây](https://forum.aspose.com/c/cells/9) để giải đáp mọi thắc mắc và nhu cầu khắc phục sự cố của bạn.
 ### Aspose.Cells có thể sử dụng với các ngôn ngữ lập trình khác không?  
 Có, Aspose.Cells có phiên bản dành cho Java, Python và các ngôn ngữ khác, cho phép phát triển đa dạng trên nhiều nền tảng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

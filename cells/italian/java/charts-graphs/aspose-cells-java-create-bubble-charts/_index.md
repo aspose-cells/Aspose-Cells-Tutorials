@@ -12,12 +12,6 @@ url: /it/java/charts-graphs/aspose-cells-java-create-bubble-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un grafico: Grafico a bolle Excel con Aspose.Cells Java
 
 Potenzia i tuoi report Excel con grafici a bolle dinamici usando Aspose.Cells per Java. In questo tutorial, imparerai **come creare oggetti grafico** che visualizzano i dati come grafici a bolle, rendendo le tue presentazioni più approfondite e interattive. Ti guideremo passo dopo passo—dalla configurazione dell'ambiente di sviluppo alla configurazione dei dati del grafico e infine al salvataggio della cartella di lavoro.
@@ -203,11 +197,3 @@ A: Visita la [pagina della licenza temporanea di Aspose](https://purchase.aspose
 **Ultimo aggiornamento:** 2026-04-02  
 **Testato con:** Aspose.Cells 25.3 for Java  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

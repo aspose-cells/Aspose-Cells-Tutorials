@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Externe bronnen beheren met behulp van werkmapinstellingen
 
 ## Invoering
@@ -118,12 +112,3 @@ Ja! U kunt een gratis proefversie van Aspose.Cells bekijken via hun website. [re
 Aspose.Cells ondersteunt verschillende Excel-indelingen, waaronder XLS, XLSX, CSV en meer.
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?
 U kunt het Aspose-ondersteuningsforum bezoeken op [Aspose Forum](https://forum.aspose.com/c/cells/9) voor hulp.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Dátum és idő formázása ISO formátumba C#-ban – Teljes útmutató
 url: /hu/net/number-and-display-formats-in-excel/format-datetime-to-iso-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dátum és idő formázása ISO formátumba C#‑ban – Teljes útmutató
 
 Valaha szükséged volt **format datetime to iso**-ra, de a forrás egy Excel munkafüzetben van? Lehet, hogy a cella egy japán korszakot tartalmaz, például “令和3年5月1日”, és azon kapkodod a fejed, hogy hogyan alakítsd át egy tiszta `2021‑05‑01` karakterlánccá. Nem vagy egyedül. Ebben az útmutatóban **extract date from excel**‑t fogunk végrehajtani, feldolgozzuk a japán korszakot, majd **display iso date**-t jelenítünk meg a konzolon – mindezt néhány C# és Aspose.Cells sorral.
@@ -222,8 +218,3 @@ Ezután esetleg szeretnéd:
 Nyugodtan kísérletezz különböző dátumformátumokkal, időzónákkal vagy akár egyedi naptárakkal. Az Aspose.Cells rugalmassága miatt ritkán ütközöl akadályba.
 
 Boldog kódolást, és legyenek a dátumaid mindig tökéletesen ISO‑kompatibilisek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

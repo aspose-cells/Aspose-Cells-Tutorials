@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como configurar uma pasta de trabalho ODS e adicionar fundos gráficos no Aspose.Cells para .NET
 
 ## Introdução
@@ -174,11 +167,3 @@ A5: Use o `Workbook` métodos de classe para definir várias propriedades, como 
 - **Teste grátis**: [Lançamentos do Aspose para .NET](https://releases.aspose.com/cells/net/)
 - **Licença Temporária**: [Solicitação de Licença Temporária Aspose](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: [Comunidade de Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

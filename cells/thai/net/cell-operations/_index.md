@@ -5,13 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การดำเนินการเซลล์ด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -107,11 +100,3 @@
 
 ### [วิธีเขียนวันที่ใน Excel ด้วย C# – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์](./how-to-write-date-excel-in-c-complete-programming-guide/)
 เรียนรู้วิธีการเขียนวันที่ลงในไฟล์ Excel ด้วย C# อย่างละเอียด พร้อมตัวอย่างโค้ดและเคล็ดลับการจัดรูปแบบที่แม่นยำ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

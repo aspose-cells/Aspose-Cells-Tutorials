@@ -24,10 +24,6 @@ title: Hoe de cotangens te berekenen in Excel met C# – Werkboek maken, EXPAND 
 url: /nl/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe de cotangens te berekenen in Excel met C# – Complete gids
 
 Heb je je ooit afgevraagd **hoe je cotangens** direct in een Excel‑bestand gegenereerd door C# kunt berekenen? Misschien bouw je een financieel model, een wetenschappelijk rapport, of automatiseer je gewoon een saaie spreadsheet‑taak. Het goede nieuws? Je kunt het in een paar regels code doen—geen handmatige formules, geen copy‑paste acrobatiek.
@@ -210,8 +206,3 @@ We hebben **hoe je cotangens** in een door C# gegenereerde Excel‑sheet bereken
 Volgende stappen? Vervang de hoek in de `COT`‑formule door een referentiecel (`=COT(PI()*A1/180)`) zodat gebruikers graden kunnen invoeren. Of verken andere wiskundige functies zoals `SIN`, `COS` en `ATAN2`—ze werken allemaal op dezelfde manier in een gegenereerde werkmap.
 
 Veel plezier met coderen, en moge je spreadsheets foutloos blijven! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 如何建立工作簿 – 淺藍背景，資料匯入
 url: /zh-hant/net/excel-data-import-export/how-to-create-workbook-light-blue-background-data-import/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何建立 Workbook – 淡藍背景與資料匯入
 
 有沒有想過 **如何在 C# 中建立 workbook**，讓它一開始就看起來更美觀？或許你已經從資料庫取得了 `DataTable`，卻對那一成不變的白色儲存格感到厭倦。在本教學中，我們將一步步示範如何建立新的 workbook、為某一欄加入淡藍背景，並在保留 Excel 預設樣式的同時匯入帶有標題的資料。
@@ -189,8 +185,3 @@ sheet.Cells.ImportDataTable(dataTable, false, 1, 0); // start at row 2 (index 1)
 ```
 
 ## 完整範例（全部
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Create Conditional Formatting in Excel with Aspose.Cells – Step‑by‑
 url: /net/excel-conditional-formatting/create-conditional-formatting-in-excel-with-aspose-cells-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Conditional Formatting in Excel with Aspose.Cells – Step‑by‑Step Guide
 
 Ever wondered how to **create conditional formatting** in an Excel file without opening the UI? You're not alone. Many developers need to **create excel workbook** files on the fly, and doing it programmatically saves hours of manual work. In this tutorial we'll show you exactly how to **create conditional formatting**, style cells, and even rank the top values—all with the powerful Aspose.Cells library for .NET.
@@ -241,17 +237,10 @@ We’ve just walked through a complete, end‑to‑end example of how to **creat
 
 Give the code a spin, tweak the thresholds, and watch how quickly you can generate polished reports for any business scenario. Got a twist you’d like to share? Drop a comment below—happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Automate Excel Conditional Formatting Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java&#58; A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

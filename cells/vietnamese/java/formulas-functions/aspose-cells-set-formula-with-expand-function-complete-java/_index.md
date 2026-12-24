@@ -35,10 +35,6 @@ title: Aspose.Cells đặt công thức với hàm EXPAND – hướng dẫn Jav
 url: /vi/java/formulas-functions/aspose-cells-set-formula-with-expand-function-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells set formula with EXPAND function – complete Java guide
 
 Nếu bạn cần **aspose cells set formula** một cách lập trình, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ học cách sử dụng hàm EXPAND để tạo một phạm vi động mở rộng năm hàng và năm cột từ một ô bắt đầu, toàn bộ bằng mã Java.
@@ -231,8 +227,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Mastering Aspose.Cells Java: How to interrupt formula calculation in Excel](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Convert Excel Tables to Ranges Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
 - [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

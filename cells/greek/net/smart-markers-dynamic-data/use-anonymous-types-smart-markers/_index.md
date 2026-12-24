@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση ανώνυμων τύπων με έξυπνους δείκτες Aspose.Cells
 
 ## Εισαγωγή
@@ -120,12 +114,3 @@ report.Workbook.Save(dataDir + "Smart Marker Customobjects.xls");
 Υποστηρίζει ένα ευρύ φάσμα μορφών αρχείων, όπως XLS, XLSX, CSV και πολλά άλλα.
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.Cells;
 Για περισσότερες λεπτομέρειες, δείτε το [απόδειξη με έγγραφα](https://reference.aspose.com/cells/net/) ή επισκεφθείτε το [φόρουμ υποστήριξης](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

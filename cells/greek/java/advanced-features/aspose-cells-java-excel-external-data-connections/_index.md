@@ -69,10 +69,6 @@ url: /el/java/advanced-features/aspose-cells-java-excel-external-data-connection
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία συνδέσεων δεδομένων Excel με Aspose.Cells για Java
 
 Σε σύγχρονες εφαρμογές που εστιάζουν στα δεδομένα, **create excel data connections** προγραμματιστικά ώστε να μπορείτε να αντλείτε ζωντανά δεδομένα από βάσεις δεδομένων απευθείας σε βιβλία εργασίας. Η προσθήκη της εξάρτησης Aspose.Cells Maven σας παρέχει ένα ενιαίο, καλά τεκμηριωμένο API που διαχειρίζεται τα πάντα, από την καταγραφή των υπαρχουσών συνδέσεων έως την εξαγωγή πλήρων αλφαριθμητικών σύνδεσης—όλα χωρίς να απαιτείται Microsoft Office στον διακομιστή. Αυτό το εκπαιδευτικό υλικό σας καθοδηγεί στη ρύθμιση, την ανάκτηση και τη πρακτική χρήση, ώστε να ενσωματώσετε το Excel με το SQL back‑end σας με σιγουριά.
@@ -263,10 +259,3 @@ A: A valid Aspose.Cells license removes evaluation limitations and enables full 
 - [Εξαγωγή URL από Excel με Aspose.Cells για Java – Φόρτωση Συνδέσεων Δεδομένων](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
 - [Aspose.Cells Java: Αριστεία στις Συνδέσεις Βιβλίου Εργασίας Excel για Ενσωμάτωση Δεδομένων και Ανάλυση](/cells/java/import-export/aspose-cells-java-excel-connections/)
 - [Τροποποίηση Συνδέσεων Δεδομένων Excel με Aspose.Cells για Java – Οδηγός Βήμα‑Βήμα](/cells/java/advanced-features/master-excel-data-connections-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

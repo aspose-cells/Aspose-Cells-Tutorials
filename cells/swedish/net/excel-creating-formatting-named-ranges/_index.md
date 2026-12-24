@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa och formatera namngivna områden i Excel
 
 ## Introduktion
@@ -44,11 +38,3 @@ Sammanfattningsvis erbjuder Aspose.Cells för .NET kraftfulla verktyg för att e
 Lär dig hur du enkelt skapar ett namngivet cellområde i Excel med hjälp av Aspose.Cells för .NET med den här steg-för-steg-guiden. Effektivisera din datahantering.
 ### [Formatera intervall i Excel](./format-ranges/)
 Bemästra konsten att formatera områden i Excel med Aspose.Cells för .NET med vår omfattande steg-för-steg-guide. Förbättra din datapresentation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

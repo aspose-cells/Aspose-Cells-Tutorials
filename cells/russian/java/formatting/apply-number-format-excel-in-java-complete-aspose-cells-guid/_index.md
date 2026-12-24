@@ -49,10 +49,6 @@ title: Применение числового формата Excel в Java — 
 url: /ru/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение числового формата Excel в Java – Полное руководство по Aspose.Cells
 
 Когда‑нибудь задавались вопросом, как **apply number format excel** напрямую из кода Java? Возможно, вы генерируете финансовые отчёты или вам нужен быстрый способ оформить столбец сумм без ручного открытия Excel. Хорошие новости? С Aspose.Cells вы можете сделать это в паре строк, и вы также узнаете, как **apply currency style excel**, **create excel workbook java**, и **import datatable to excel** в одной удобной процедуре.
@@ -194,8 +190,3 @@ A: Да. Просто измените расширение в `workbook.save("M
 - [Как применять стили к ячейкам Excel с помощью Aspose.Cells для Java – Полное руководство](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
 - [Объединение ячеек и применение стилей в Excel с помощью Aspose.Cells для Java – Полное руководство](/cells/english/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
 - [Aspose.Cells для Java: Как эффективно создавать и форматировать рабочие книги Excel](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

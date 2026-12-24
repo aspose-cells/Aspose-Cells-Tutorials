@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm hộp danh sách vào trang tính trong Excel
 
 ## Giới thiệu
@@ -115,11 +109,3 @@ Bạn có thể truy cập và xóa hộp danh sách khỏi `Shapes` bộ sưu t
 Vâng, chỉ cần thay đổi `LinkedCell` thuộc tính vào bất kỳ ô nào khác mà bạn muốn hiển thị giá trị đã chọn.
 ### Làm thế nào để thêm nhiều mục hơn vào hộp danh sách?  
 Chỉ cần cập nhật phạm vi đầu vào bằng cách chèn thêm giá trị vào các ô được chỉ định và hộp danh sách sẽ tự động cập nhật.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

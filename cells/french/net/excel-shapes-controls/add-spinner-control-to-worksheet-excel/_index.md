@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un contrôle Spinner à une feuille de calcul dans Excel
 
 ## Introduction
@@ -128,11 +122,3 @@ Aspose.Cells propose un essai gratuit, mais une licence payante est requise pour
 Pour obtenir de l'aide, visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) où vous pouvez poser des questions et trouver des réponses.
 ### Est-il possible d'ajouter plusieurs Spinners à la même feuille de calcul ?
 Absolument ! Vous pouvez ajouter autant de Spinners que nécessaire en suivant les mêmes étapes pour chaque commande.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

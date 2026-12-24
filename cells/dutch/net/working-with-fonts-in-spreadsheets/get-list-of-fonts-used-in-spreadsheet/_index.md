@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lijst met gebruikte lettertypen in spreadsheet ophalen
 
 ## Invoering
@@ -75,12 +69,3 @@ Ja, u kunt een gratis proefversie krijgen van de [downloadlink](https://releases
 Als u hulp nodig heeft, [Aspose-ondersteuningsforum](https://forum.aspose.com/c/cells/9) is een geweldige bron.
 ### Is Aspose.Cells compatibel met .NET Core?
 Ja, Aspose.Cells is ook compatibel met .NET Core-projecten.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

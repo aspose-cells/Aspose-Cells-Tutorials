@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xuất thuộc tính bảng tính và sổ làm việc Excel sang HTML bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -176,12 +169,3 @@ Bạn đã sẵn sàng thử chưa? Hãy triển khai giải pháp này vào d�
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách sử dụng Aspose.Cells cho .NET, bạn có thể xử lý xuất Excel sang HTML một cách chính xác và hiệu quả. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

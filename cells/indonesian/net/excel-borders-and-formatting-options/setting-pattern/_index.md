@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Pola Secara Terprogram di Excel
 
 ## Bevezetés
@@ -102,11 +96,3 @@ Anda dapat membuat dan memanipulasi berbagai format Excel, termasuk XLS, XLSX, C
 Tentu saja! Jika Anda mengalami masalah, Anda dapat mencari bantuan dari komunitas Aspose [itt](https://forum.aspose.com/c/cells/9).
 ### Bagaimana saya dapat menerapkan pola yang berbeda pada rentang sel yang berbeda?
 Anda dapat menentukan beberapa `CellArea` objek dan menerapkan aturan dan gaya pemformatan bersyarat yang berbeda ke setiap area sesuai kebutuhan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

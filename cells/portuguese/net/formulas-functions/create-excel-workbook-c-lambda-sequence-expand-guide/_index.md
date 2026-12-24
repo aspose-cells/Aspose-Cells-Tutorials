@@ -24,10 +24,6 @@ title: Criar Pasta de Trabalho Excel C# – Guia de Lambda, SEQUENCE e EXPAND
 url: /pt/net/formulas-functions/create-excel-workbook-c-lambda-sequence-expand-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel C# – Guia Lambda, SEQUENCE & EXPAND
 
 Já precisou **criar pasta de trabalho Excel C#** para um relatório automatizado, mas não sabia quais chamadas de API usar? Você não está sozinho—muitos desenvolvedores encontram a mesma barreira ao mergulhar pela primeira vez na geração programática de Excel. Neste guia você verá um exemplo completo e executável que cobre tudo, desde a nova **função SEQUENCE Excel** até a poderosa **função LAMBDA Excel**, e ainda como **expandir array Excel** resultados.  
@@ -206,8 +202,3 @@ E ao abrir *NewFunctions.xlsx* você verá os mesmos números distribuídos nas 
 
 - **Salvar em um stream ao invés de um arquivo?**  
   `work
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

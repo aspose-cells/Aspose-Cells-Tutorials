@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET için Aspose.Cells ile Aşağıda Özet Satırı Oluşturun
 
 ## giriiş
@@ -80,12 +74,3 @@ Kesinlikle! İhtiyacınız olduğu kadar çok satırı gruplayabilirsiniz. Sadec
 XLSX, XLS, CSV ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
 ### Aspose.Cells hakkında daha fazla bilgiyi nerede bulabilirim?  
 Ziyaret edebilirsiniz [belgeleme](https://reference.aspose.com/cells/net/) Ayrıntılı kılavuzlar ve API referansları için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

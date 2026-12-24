@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validasi Data Daftar di Excel
-
 
 ## Pengenalan Validasi Data Daftar di Excel
 
@@ -136,11 +129,3 @@ Ya, Aspose.Cells untuk Java bersifat serbaguna dan dapat menangani skenario vali
 ### Bisakah saya menyesuaikan tampilan pesan kesalahan di Excel?
 
 Ya, Anda dapat menyesuaikan pesan kesalahan yang ditampilkan saat pengguna memasukkan data yang tidak valid. Aspose.Cells untuk Java memungkinkan Anda mengatur pesan kesalahan khusus untuk memberikan instruksi yang jelas kepada pengguna.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

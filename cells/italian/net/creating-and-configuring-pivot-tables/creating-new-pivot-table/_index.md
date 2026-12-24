@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare una nuova tabella pivot a livello di programmazione in .NET
 
 ## Introduzione
@@ -137,11 +131,3 @@ Puoi controllare il [documentazione](https://reference.aspose.com/cells/net/) pe
 
 ### Come posso ottenere supporto per Aspose.Cells?
 Puoi ottenere supporto tramite [Forum di Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

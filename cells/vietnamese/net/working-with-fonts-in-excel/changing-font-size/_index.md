@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi kích thước phông chữ trong Excel
 
 ## Giới thiệu
@@ -123,11 +117,3 @@ Chắc chắn rồi! Bạn có thể tìm thấy sự giúp đỡ và hỗ trợ
 Bạn có thể lưu ở nhiều định dạng khác nhau, bao gồm XLS, XLSX, CSV và nhiều định dạng khác.
 ### Tôi có thể mua Aspose.Cells ở đâu?
 Bạn có thể mua giấy phép từ [trang mua hàng](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

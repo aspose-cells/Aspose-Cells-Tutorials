@@ -50,10 +50,6 @@ title: Cómo repetir la hoja de cálculo en Excel con SmartMarkerProcessor
 url: /es/net/smart-markers-dynamic-data/how-to-repeat-worksheet-in-excel-with-smartmarkerprocessor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo repetir una hoja de cálculo en Excel con SmartMarkerProcessor
 
 Si necesitas **cómo repetir una hoja de cálculo** al generar informes de Excel, esta guía te muestra una solución completa y ejecutable. Al final del tutorial podrás **poblar Excel con array** de datos, **generar múltiples hojas de cálculo** y **poblar hoja de cálculo desde una lista** usando la biblioteca SmartMarkerProcessor.
@@ -269,8 +265,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to Repeat Worksheets – Complete Guide for Excel Automation](/cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
 - [Create Worksheet Per Item – How to Repeat Worksheet in C#](/cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 - [How to expand array in Excel and populate a template](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

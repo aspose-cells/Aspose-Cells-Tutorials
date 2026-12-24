@@ -48,10 +48,6 @@ title: C#でWRAPCOLSを使用して行を列に分割する方法
 url: /ja/net/row-and-column-management/how-to-use-wrapcols-to-split-a-row-into-columns-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で WRAPCOLS を使用して行を列に分割する方法
 
 C# プロジェクトで **WRAPCOLS の使い方** が必要な場合、このガイドは完全に実行可能なソリューションを示します。行を列に分割し、Excel ワークブックを自動化し、Excel の数式計算をトリガーし、最後に C# スタイルで Excel ファイルを保存する方法が分かります。
@@ -241,8 +237,3 @@ class WrapColsDemo
 - [how to use wrapcols in C# – Full Guide with Excel WRAPROWS & Recalculate Formulas](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [How to Use WRAPCOLS – Complete Guide for C# Excel Automation](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
 - [How to Use WRAPCOLS in C# – Reshape an Array to a Matrix in Excel](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

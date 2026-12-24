@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo aplicar rayas diagonales inversas en Excel con Aspose.Cells para .NET
 
 ## Introducción
@@ -164,11 +157,3 @@ Siguiendo esta guía, ha aprendido a usar Aspose.Cells para aplicar franjas diag
 - **Prueba gratuita**: [Obtenga una versión de prueba gratuita](https://releases.aspose.com/cells/net/)
 - **Licencia temporal**: [Solicitar Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**:Únete a la [Foros de Aspose](https://forum.aspose.com/c/cells/9) Para asistencia y discusiones.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

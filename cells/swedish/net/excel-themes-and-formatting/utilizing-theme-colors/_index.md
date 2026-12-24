@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda temafärger i Excel programmatiskt
 
 ## Introduktion
@@ -125,11 +119,3 @@ Nej, Aspose.Cells fungerar oberoende av Excel, vilket gör att du kan arbeta med
 Ja, du kan också ställa in anpassade RGB- eller HEX-färger, men att använda temafärger säkerställer kompatibilitet med Excels fördefinierade teman.
 ### Hur får jag en gratis provversion av Aspose.Cells?
 Du kan få en gratis provperiod från [Aspose.Cells gratis provsida](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

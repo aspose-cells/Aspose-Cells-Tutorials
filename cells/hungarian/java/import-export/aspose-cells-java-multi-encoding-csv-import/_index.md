@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Többszörös kódolású CSV-fájlok betöltése Aspose.Cells Java-val
 ## Import és export
 ### Adatimportálás mesterfokon: Többszörösen kódolt CSV-fájlok zökkenőmentes kezelése Aspose.Cells for Java használatával
@@ -150,11 +143,3 @@ Próbálja ki ezt a megoldást még ma, és egyszerűsítse adatimportálási fo
 - **Támogatás**: [Aspose Fórum Támogatás](https://forum.aspose.com/c/cells/9)
 
 Indulj el az Aspose.Cells utadra még ma, és sajátítsd el a komplex adatok hatékony kezelésének művészetét!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells에서 수식 전파를 통해 Excel 수식 자동화
 
 ## 소개
@@ -208,11 +201,3 @@ Aspose.Cells가 제공하는 다양한 기능을 마음껏 실험하고 탐색�
 ## FAQ 섹션
 1. **Excel에서 전파 수식이란 무엇인가요?**
    새로운 데이터 행이 추가되면 전파 수식이 자동으로 업데이트되어 수동 개입 없이도 지속적인 정확성을 보장합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

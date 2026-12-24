@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Benutzerdefinierte Dezimalzahlenformatierung mit Aspose.Cells in Java meistern
 Nutzen Sie die leistungsstarke Zahlenformatierung im Excel-Stil in Ihren Java-Anwendungen mit Aspose.Cells. Diese umfassende Anleitung führt Sie durch die Implementierung der benutzerdefinierten Dezimalzahlenformatierung (DBNum) und sorgt so für eine präzise und professionelle Datenpräsentation.
 
@@ -179,11 +172,3 @@ Bereit für den nächsten Schritt? Implementieren Sie diese Funktionen in Ihren 
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Cells und verbessern Sie die Art und Weise, wie Sie Excel-Daten in Java verarbeiten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

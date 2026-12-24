@@ -62,10 +62,6 @@ title: Hoe een werkmap opslaan als CSV en cellen opmaken
 url: /nl/net/csv-file-handling/how-to-save-workbook-as-csv-and-format-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een werkmap op te slaan als CSV en cellen op te maken
 
 Als je een **werkmap als CSV wilt opslaan** terwijl je numerieke precisie behoudt, laat deze gids je precies zien hoe. We laten ook zien hoe je **een apostrof voor cel** waarden kunt plaatsen en **CultureInfo ja-JP** kunt instellen voor Japanse era‑datums, allemaal met Aspose.Cells .NET.
@@ -268,8 +264,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Hoe een werkmap op te slaan als CSV met precieze opmaak met Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
 - [Hoe een Excel‑werkmap te exporteren naar CSV met Aspose.Cells in C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ODS फ़ाइल में रंगीन पृष्ठभूमि सेट करें
 
 ## परिचय
@@ -105,11 +99,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जिसे एक�
 बिलकुल! आप Aspose.Cells का निःशुल्क परीक्षण प्राप्त कर सकते हैं [Aspose.Cells परीक्षण पृष्ठ](https://releases.aspose.com/).
 ### मैं Aspose.Cells के साथ किस प्रकार की फ़ाइलें बना सकता हूँ?
 आप XLSX, XLS, ODS, आदि सहित विभिन्न स्प्रेडशीट प्रारूप बना सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

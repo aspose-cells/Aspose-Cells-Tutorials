@@ -7,12 +7,6 @@ weight: 10
 url: /net/worksheet-operations/get-hyperlinks-in-a-range/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Hyperlinks in a Range in .NET
 
 ## Introduction
@@ -113,11 +107,3 @@ The trial may have some functionality limitations, such as watermarks on saved f
 Basic programming knowledge in C# or .NET is recommended to effectively utilize the library.
 ### How can I get support if I have issues with Aspose.Cells?
 You can access the support forum [here](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

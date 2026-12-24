@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar un cuadro de texto a una hoja de cálculo en Excel
 
 ## Introducción
@@ -158,11 +152,3 @@ Puede acceder a la documentación completa en [Documentación de Aspose.Cells](h
 ¡Por supuesto! Si necesitas ayuda, visita [Foro de Aspose](https://forum.aspose.com/c/cells/9) para obtener ayuda.
 ### ¿Puedo utilizar Aspose.Cells sin una licencia?
 Aunque puedes usar una versión de prueba gratuita, para acceder a todas las funciones, necesitarás comprar una licencia. Consulta los precios. [aquí](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

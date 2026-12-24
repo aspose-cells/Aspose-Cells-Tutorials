@@ -47,10 +47,6 @@ title: वर्कबुक को सहेजते समय HTML में 
 url: /hi/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कबुक को सेव करते समय HTML में फ़ॉन्ट एम्बेड कैसे करें
 
 यदि आपको स्प्रेडशीट निर्यात करते समय **HTML में फ़ॉन्ट एम्बेड करने** की आवश्यकता है, तो यह ट्यूटोरियल आपको एक पूर्ण, तैयार‑चलाने योग्य समाधान दिखाता है। चाहे आप रिपोर्टिंग पोर्टल बना रहे हों या क्लाइंट‑साइड एनालिटिक्स व्यू, फ़ॉन्ट एम्बेड करने से यह सुनिश्चित होता है कि उत्पन्न HTML मूल वर्कबुक जैसा ही दिखे, चाहे दर्शक के सिस्टम में फ़ॉन्ट इंस्टॉल हों या न हों।
@@ -290,8 +286,3 @@ class Program
 - [HTML में फ़ॉन्ट एम्बेड करने का तरीका – पूर्ण C# गाइड](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [Excel को HTML में एक्सपोर्ट करने का तरीका – चरण‑दर‑चरण गाइड](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [PDF में फ़ॉन्ट एम्बेड करने का तरीका – C# में वर्कबुक को PDF के रूप में सेव करें](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

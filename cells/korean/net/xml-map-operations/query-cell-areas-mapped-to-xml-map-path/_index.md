@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 XML 맵 경로에 매핑된 쿼리 셀 영역
 
 ## 소개
@@ -104,11 +98,3 @@ for (int i = 0; i < ret.Count; i++)
 물론입니다! 쿼리된 데이터를 추출하여 다른 Excel 파일이나 Aspose.Cells에서 지원하는 다른 형식으로 저장할 수 있습니다.
 ### Excel(.xlsx) 이외의 형식으로 XML 맵을 쿼리하는 것이 가능합니까?  
 XML 매핑은 .xlsx 파일에서 지원됩니다. 다른 형식의 경우 기능이 제한되거나 지원되지 않을 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

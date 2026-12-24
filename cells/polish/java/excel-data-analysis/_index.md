@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analiza danych w programie Excel
-
 
 ## Wprowadzenie do analizy danych w programie Excel z Aspose.Cells dla języka Java
 
@@ -39,11 +32,3 @@ Poznaj analizę danych w programie Excel z Aspose.Cells dla języka Java: przewo
 Odblokuj doskonałość analizy danych dzięki Aspose.Cells dla Java. Twórz oszałamiające wykresy i raporty w programie Excel.
 ### [Formuły analizy danych w programie Excel](./data-analysis-excel-formulas/)
 Odblokuj moc analizy danych w programie Excel dzięki Aspose.Cells dla języka Java. Poznaj podstawowe formuły i techniki.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

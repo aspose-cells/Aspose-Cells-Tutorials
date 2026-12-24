@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiển thị hàng và cột trong Aspose.Cells .NET
 
 ## Giới thiệu
@@ -108,11 +102,3 @@ Chắc chắn rồi! Bạn có thể tải xuống phiên bản dùng thử mi�
 Bạn có thể bỏ ẩn nhiều hàng trong một vòng lặp, chỉ định các độ cao khác nhau khi cần. Chỉ cần nhớ điều chỉnh chỉ số hàng trong vòng lặp của bạn.
 ### Tôi phải làm gì nếu gặp lỗi khi làm việc với tệp Excel?  
 Nếu bạn gặp sự cố, hãy kiểm tra thông báo lỗi để tìm manh mối. Bạn cũng có thể tìm kiếm sự trợ giúp từ diễn đàn hỗ trợ Aspose để khắc phục sự cố.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

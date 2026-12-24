@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az elérhető színek palettájának használata Excelben
 
 ## Bevezetés
@@ -148,11 +142,3 @@ Természetesen! Módosíthatod a `Style` tárgy `BackgroundColor` tulajdonság a
 
 ### Hol találok további példákat és dokumentációt?
 Látogassa meg az Aspose.Cells for .NET dokumentációját ([https://reference.aspose.com/cells/net/](https://reference.aspose.com/cells/net/)) részletes információkért és kódpéldákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

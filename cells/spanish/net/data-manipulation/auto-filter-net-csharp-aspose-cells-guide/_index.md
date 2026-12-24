@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementación de Autofiltro en .NET C# con Aspose.Cells: una guía completa
 
 ## Introducción
@@ -150,11 +143,3 @@ Ya ha aprendido a usar Aspose.Cells para .NET eficazmente para aplicar autofiltr
 - **Licencia temporal:** [Solicitar aquí](https://purchase.aspose.com/temporary-license/)
 
 ¡Sumérjase en la gestión automatizada de datos de Excel y mejore su productividad hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

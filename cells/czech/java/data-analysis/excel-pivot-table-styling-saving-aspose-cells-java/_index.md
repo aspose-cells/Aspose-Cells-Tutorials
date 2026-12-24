@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizujte stylování a ukládání kontingenčních tabulek v Excelu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -207,11 +200,3 @@ tomto tutoriálu jste se naučili, jak efektivně vytvářet, načítat a manipu
 ## Zdroje
 - [Dokumentace k Aspose.Cells v Javě](https://reference.aspose.com/cells/java/)
 - [Stáhněte si Aspose.Cells pro Javu](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

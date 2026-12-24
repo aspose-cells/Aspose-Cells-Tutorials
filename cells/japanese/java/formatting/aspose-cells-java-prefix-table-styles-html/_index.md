@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して HTML の表スタイルにプレフィックスを付ける方法
 
 ## 導入
@@ -180,12 +173,3 @@ wb.save(outDir + "outputTableCssId.html", opts);
 - **無料トライアル:** [無料トライアルから始めましょう](https://releases.aspose.com/cells/java/)
 - **一時ライセンス:** [一時ライセンスを申請する](https://purchase.aspose.com/temporary-license/)
 - **サポート：** [Asposeフォーラムに参加してヘルプを入手してください](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

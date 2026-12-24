@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu các tập tin ở các định dạng khác nhau
 
 ## Giới thiệu
@@ -66,11 +60,3 @@ Tìm hiểu cách lưu tệp XLS dễ dàng bằng Aspose.Cells cho .NET. Hướ
 Khám phá cách lưu tệp XLSX bằng Aspose.Cells cho .NET với hướng dẫn từng bước này. Đơn giản hóa việc quản lý Excel của bạn một cách dễ dàng.
 ### [Cách hoàn thành hướng dẫn flat OPC với Aspose.Cells trong C#](./how-to-complete-a-flat-opc-tutorial-with-aspose-cells-in-c/)
 Khám phá cách thực hiện hướng dẫn flat OPC bằng Aspose.Cells trong C# qua các bước chi tiết.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

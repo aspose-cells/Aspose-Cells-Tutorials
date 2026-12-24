@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen der Excel-Seiteneinrichtung mit Aspose.Cells .NET
 
 In der heutigen datengetriebenen Welt ist die effektive Präsentation von Informationen entscheidend. Ob Sie Berichte erstellen oder Dokumente für den Druck vorbereiten – die richtigen Seiteneinstellungen können die Lesbarkeit und Professionalität deutlich verbessern. Mit Aspose.Cells für .NET erhalten Sie leistungsstarke Funktionen, um die Seitenausrichtung Ihres Arbeitsblatts anzupassen, Inhalte auf mehrere Seiten auszurichten, benutzerdefinierte Papierformate festzulegen und vieles mehr. In diesem Tutorial erfahren Sie, wie Sie diese Funktionen nutzen, um Ihre Excel-Dokumente mit Aspose.Cells in einer .NET-Umgebung zu optimieren.
@@ -175,11 +168,3 @@ A: Nein, Aspose.Cells bietet umfassende Anpassungsmöglichkeiten für verschiede
 - [Informationen zur kostenlosen Testversion und zur temporären Lizenz](https://releases.aspose.com/cells/net/)
 
 Mit dieser Anleitung können Sie Ihre Excel-Dokumente mit den leistungsstarken Seiteneinrichtungsfunktionen von Aspose.Cells für .NET optimieren. Entdecken Sie diese Optionen, um Ihren Dokumentvorbereitungsprozess zu optimieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

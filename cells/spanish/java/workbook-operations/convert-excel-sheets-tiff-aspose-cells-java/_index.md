@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convierte hojas de Excel a imágenes TIFF con Aspose.Cells en Java
 ## Operaciones del libro de trabajo
 ### Cómo cargar y renderizar hojas de Excel como imágenes TIFF con Aspose.Cells para Java
@@ -161,11 +154,3 @@ Para mayor exploración, consulte estos enlaces:
 - **Prueba gratuita**: [Comience con la prueba gratuita](https://releases.aspose.com/cells/java/)
 - **Licencia temporal**: [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte**: [Comunidad de soporte de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

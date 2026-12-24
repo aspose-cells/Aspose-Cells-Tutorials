@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod sešitů aplikace Excel do stylizovaných PDF pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -180,12 +173,3 @@ Tento tutoriál vás provede vytvářením a stylováním sešitů aplikace Exce
 
 ## Zdroje
 - **Dokumentace**Prozkoumejte podrobné návody k použití na adrese [Dokumentace Aspose](https://docs.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

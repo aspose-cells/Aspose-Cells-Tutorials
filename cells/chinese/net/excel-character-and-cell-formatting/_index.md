@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 字符和单元格格式
 
 ## 介绍
@@ -36,11 +30,3 @@ Aspose.Cells for .NET 是一个功能强大的库，可帮助开发人员轻松�
 通过我们的分步教程学习如何使用 Aspose.Cells for .NET 在 Excel 中格式化选定的字符。
 ### [在 Excel 中以编程方式激活单元格](./making-a-cell-active/)
 通过本综合指南了解如何使用 Aspose.Cells for .NET 以编程方式在 Excel 中设置活动单元格。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

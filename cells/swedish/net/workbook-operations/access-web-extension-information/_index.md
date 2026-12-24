@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Få åtkomst till information om Excels webbtillägg med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -102,11 +96,3 @@ Absolut! Aspose.Cells kan hantera olika datatyper som formler, diagram och pivot
 Du kan utforska [dokumentation](https://reference.aspose.com/cells/net/) för detaljerade guider och resurser.
 ### Finns det en gratis provversion av Aspose.Cells?
 Ja! Du kan få en gratis provperiod [här](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

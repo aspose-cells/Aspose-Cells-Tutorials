@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Обрезка и сохранение файлов Excel в формате CSV с помощью Aspose.Cells в Java
 
 В сегодняшней среде, управляемой данными, эффективное управление и преобразование файлов Excel в формат CSV имеет важное значение для бесшовной обработки и интеграции данных. Это руководство проведет вас через использование библиотеки Aspose.Cells в Java для загрузки книги Excel, удаления ненужных пустых строк и столбцов и сохранения ее в виде файла CSV, и все это без ущерба для производительности или точности.
@@ -154,11 +147,3 @@ wb.save(outDir + "outputTrimBlankColumns.csv", opts);
 - [Бесплатная пробная загрузка](https://releases.aspose.com/cells/java/)
 - [Приобретение временной лицензии](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

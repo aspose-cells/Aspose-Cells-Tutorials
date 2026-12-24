@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tự động hóa Excel với Aspose.Cells .NET: Làm chủ tính toán sổ làm việc và công thức
 
 Trong thế giới dữ liệu ngày nay, việc tự động hóa các tác vụ lặp đi lặp lại trong Excel có thể giúp bạn tiết kiệm thời gian và giảm lỗi, nâng cao năng suất trong toàn bộ tổ chức của bạn. Cho dù bạn là nhà phát triển muốn tích hợp chức năng Excel vào ứng dụng của mình hay là nhà phân tích muốn hợp lý hóa quy trình làm việc, thì việc thành thạo tự động hóa Excel là điều quan trọng. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách tạo sổ làm việc và tính toán công thức bằng Aspose.Cells cho .NET, cung cấp cho bạn các kỹ năng cần thiết để tự động hóa các tác vụ Excel của mình một cách hiệu quả.
@@ -178,11 +171,3 @@ A4: Hoàn toàn đúng. Nó tích hợp liền mạch với bất kỳ dự án 
 A5: Ghé thăm [tài liệu chính thức](https://reference.aspose.com/cells/net/) và khám phá các diễn đàn cộng đồng để biết mẹo và sự hỗ trợ.
 
 Sẵn sàng bắt đầu tự động hóa các tác vụ Excel của bạn với Aspose.Cells? Hãy tham gia, thử nghiệm và xem bạn có thể mang lại hiệu quả như thế nào cho quy trình quản lý dữ liệu của mình!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

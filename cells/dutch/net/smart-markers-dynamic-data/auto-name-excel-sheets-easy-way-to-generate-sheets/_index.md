@@ -23,10 +23,6 @@ title: Automatisch benoemen van Excel‑bladen – Gemakkelijke manier om bladen
 url: /nl/net/smart-markers-dynamic-data/auto-name-excel-sheets-easy-way-to-generate-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatisch Naamgeven aan Excel-bladen – Complete C# Tutorial
 
 Heb je je ooit afgevraagd hoe je **excel sheets automatisch kunt benoemen** zonder een lus te schrijven die elke tab handmatig hernoemt? Je bent niet de enige. In veel rapportageprojecten groeit het aantal bladen tijdens runtime, en het netjes houden van de namen wordt een pijnpunt. Het goede nieuws? Met Aspose.Cells' **SmartMarkers** kun je de bibliotheek het benoemen laten afhandelen, en het laat je zelfs **hoe je bladen genereert** on‑the‑fly.
@@ -235,8 +231,3 @@ Voer het programma uit, open het resulterende *AutoNamedSheets.xlsx*, en je zult
 Je weet nu **hoe je excel sheets automatisch kunt benoemen** met Aspose.Cells SmartMarkers, en je hebt ook een solide patroon gezien voor **hoe je bladen dynamisch kunt genereren** in C#. Het kernidee is simpel: configureer `SmartMarkerOptions.DetailSheetNewName`, lever een collectie aan, en laat de bibliotheek de rest doen. Deze aanpak elimineert boilerplate‑lussen, garandeert unieke namen, en schaalt moeiteloos.
 
 Klaar voor de volgende stap? Probeer de gegevensbron te vervangen door een `Data
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Detekce typů hodnot X a Y v grafech .NET pomocí Aspose.Cells: Komplexní průvodce
 ## Zavedení
 Pochopení přesné povahy datových bodů vašeho grafu je pro vizualizaci dat klíčové. Ať už jste obchodní analytik nebo vývojář, znalost toho, zda jsou hodnoty X a Y vašeho grafu data, kategorie nebo čísla, může ovlivnit procesy analýzy a rozhodování. Tato příručka vás provede používáním Aspose.Cells pro .NET k efektivní identifikaci těchto typů hodnot v grafech aplikace Excel.
@@ -121,11 +114,3 @@ Návštěva [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) požáde
 - **Zakoupit licence**Více informací o zakoupení licence nebo získání bezplatné zkušební verze naleznete na [Nákup Aspose](https://purchase.aspose.com/buy)
 - **Podpora a fóra**: Pro další pomoc vyhledejte podporu a fóra komunity.
 S těmito zdroji jste připraveni vylepšit své možnosti vizualizace dat pomocí Aspose.Cells v aplikacích .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

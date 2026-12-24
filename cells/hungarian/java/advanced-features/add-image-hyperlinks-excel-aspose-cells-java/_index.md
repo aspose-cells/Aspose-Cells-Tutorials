@@ -62,10 +62,6 @@ url: /hu/java/advanced-features/add-image-hyperlinks-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kattintható képes Excel létrehozása az Aspose.Cells for Java segítségével
 
 ## Bevezetés
@@ -250,12 +246,3 @@ Most már tudod, hogyan adj hozzá hiperhivatkozást a képekhez Excelben az Asp
 - [Hogyan hozzunk létre hiperhivatkozásokat Excelben az Aspose.Cells for Java használatával – Lépésről‑lépésre útmutató](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [Hogyan formázzuk az Excel cellákat és adjunk hozzá hiperhivatkozásokat az Aspose.Cells for Java segítségével](/cells/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
 - [Kép hozzáadása Excel megjegyzéshez az Aspose.Cells for Java segítségével: Teljes útmutató](/cells/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

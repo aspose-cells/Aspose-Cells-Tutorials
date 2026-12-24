@@ -27,10 +27,6 @@ title: C# と Aspose.Cells で和暦の解析を有効にする
 url: /ja/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と Aspose.Cells で和暦解析を有効にする
 
 日本のクライアント向けに Excel ファイルを生成する際に **enable japanese era parsing** が必要になったことはありませんか？ あなただけではありません—多くの開発者がレガシーな日本のカレンダー（令和、平成など）がデータに現れたときに壁にぶつかります。良いニュースは、Aspose.Cells を使えば、そうした和暦の日付を認識し、標準的なグレゴリオ暦の日付に変換するのがとても簡単になる、ということです。
@@ -188,8 +184,3 @@ class EnableJapaneseEraParsingDemo
 - [Aspose.Cells for .NET を使用したカルチャ固有の日付で Excel ワークブックを読み込む](/cells/english/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
 - [Aspose.Cells .NET を使用した Excel ファイルで言語を設定して多言語サポートを行う方法](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [Aspose Cells Net でワークブックのカルチャ固有の日付を読み込む](/cells/chinese/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

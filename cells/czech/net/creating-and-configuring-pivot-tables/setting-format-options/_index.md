@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení možností formátování kontingenční tabulky v .NET
 
 ## Zavedení
@@ -112,11 +106,3 @@ Ano, Aspose.Cells umožňuje vytvářet, upravovat a manipulovat s kontingenčn�
 Aspose.Cells je placená knihovna, ale k dispozici je bezplatná zkušební verze.
 ### Kde najdu další dokumentaci k Aspose.Cells?
 Podívejte se na [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net/) pro podrobné návody a příklady.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

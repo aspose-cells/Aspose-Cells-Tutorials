@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Query and Manipulate XML Map Data in Excel
 
 ## Introduction
@@ -154,11 +147,3 @@ By mastering the Aspose.Cells library for querying XML map data in Excel, you ca
 - **Support Forum**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 By following this tutorial, you'll be well-equipped to harness the power of Aspose.Cells for Java in querying XML map data within Excel files. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

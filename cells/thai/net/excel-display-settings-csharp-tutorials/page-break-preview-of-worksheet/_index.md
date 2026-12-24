@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแบ่งหน้าตัวอย่างแผ่นงาน
 
 ## การแนะนำ
@@ -47,7 +41,6 @@ using Aspose.Cells;
 ### สร้างไฟล์ C# ใหม่
 
 เปิด Visual Studio หรือ IDE ของคุณ และสร้างไฟล์ C# ใหม่หากยังไม่ได้ทำ นี่คือจุดที่เราจะเขียนโค้ดการใช้งาน
-
 
 ตอนนี้เรามาดูโค้ดสำหรับเปิดใช้งานการแสดงตัวอย่างการแบ่งหน้าในไฟล์ Excel ทีละขั้นตอนกัน
 
@@ -135,11 +128,3 @@ Aspose.Cells คือ .NET API ที่ช่วยให้นักพัฒ
 
 ### ฉันสามารถใช้การดูตัวอย่างตัวแบ่งหน้ากับเวิร์กชีตหลาย ๆ แผ่นได้หรือไม่
 ใช่ คุณสามารถวนซ้ำผ่านเวิร์กชีตของสมุดงานของคุณและนำคุณสมบัติเดียวกันไปใช้กับแต่ละแผ่นได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

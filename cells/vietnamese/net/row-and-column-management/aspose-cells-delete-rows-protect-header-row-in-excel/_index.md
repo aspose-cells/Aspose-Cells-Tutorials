@@ -21,10 +21,6 @@ title: Aspose Cells Xóa Hàng – Bảo Vệ Hàng Tiêu Đề trong Excel
 url: /vi/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Delete Rows – Bảo Vệ Hàng Tiêu Đề Trong Excel
 
 Bạn đã bao giờ cố gắng **aspose cells delete rows** từ một bảng chỉ để phát hiện rằng tiêu đề đã biến mất? Đó là một bẫy phổ biến khi thao tác các sheet Excel bằng chương trình. Trong hướng dẫn này, chúng tôi sẽ trình bày một giải pháp hoàn chỉnh, có thể chạy được, giúp **bảo vệ hàng tiêu đề**, cho bạn biết cách **retrieve first table**, và an toàn **delete Excel table rows** mà không làm hỏng cấu trúc.
@@ -257,8 +253,3 @@ Sẵn sàng nâng cấp? Hãy thử kết hợp cách tiếp cận này với AP
 Nếu bạn thấy hướng dẫn này hữu ích, hãy bấm thích, chia sẻ với đồng nghiệp, hoặc để lại bình luận với các giải pháp trường hợp đặc biệt của bạn. Chúc lập trình vui vẻ!  
 
 ![Aspose Cells Delete Rows Example – Header Row Protected](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

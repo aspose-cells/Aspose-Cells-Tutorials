@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak eksportować właściwości skoroszytu i arkusza kalkulacyjnego programu Excel do formatu HTML przy użyciu Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -176,12 +169,3 @@ Gotowy, aby to wypróbować? Wdróż rozwiązanie w swoich projektach już dziś
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Dzięki wykorzystaniu Aspose.Cells dla .NET możesz obsługiwać eksporty Excel-do-HTML z precyzją i wydajnością. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

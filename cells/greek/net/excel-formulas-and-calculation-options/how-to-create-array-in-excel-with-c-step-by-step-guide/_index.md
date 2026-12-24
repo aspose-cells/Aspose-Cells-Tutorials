@@ -48,10 +48,6 @@ title: Πώς να δημιουργήσετε πίνακα στο Excel με C# 
 url: /el/net/excel-formulas-and-calculation-options/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Δημιουργήσετε Πίνακα (Array) στο Excel με C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να δημιουργήσετε πίνακα** μέσα σε ένα φύλλο Excel χωρίς να ανοίξετε το UI; Δεν είστε ο μόνος—οι προγραμματιστές ρωτούν συνεχώς *πώς να δημιουργήσετε πίνακα* προγραμματιστικά όταν χρειάζονται μαζικά δεδομένα, προτυποποιημένες αναφορές ή δυναμικούς πίνακες ελέγχου. Τα καλά νέα; Με λίγες γραμμές C# μπορείτε να δημιουργήσετε ένα βιβλίο εργασίας, να προσθέσετε έναν τύπο που επεκτείνεται σε πίνακα, να επαναϋπολογίσετε και να αποθηκεύσετε το αρχείο—όλα χωρίς να αγγίξετε το Excel χειροκίνητα.
@@ -230,8 +226,3 @@ class Program
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [How to Create and Style Named Ranges in Excel Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
 - [How to Create and Use Union Ranges in Excel with Aspose.Cells .NET (C# Guide)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

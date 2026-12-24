@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # استرداد معرفات فريدة لأوراق العمل باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -185,12 +178,3 @@ A3: معرفات فريدة متسقة ضمن جلسة المصنف نفسها �
 - **منتدى الدعم**: [منتدى خلايا أسبوزي](https://forum.aspose.com/c/cells/9)
 
 ابدأ في الاستفادة من Aspose.Cells for Java اليوم لتحسين قدراتك في معالجة بيانات Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

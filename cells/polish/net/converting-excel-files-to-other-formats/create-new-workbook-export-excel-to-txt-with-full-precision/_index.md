@@ -24,10 +24,6 @@ title: Utwórz nowy skoroszyt – Eksportuj Excel do TXT z pełną precyzją
 url: /pl/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz nowy skoroszyt – Eksportuj Excel do TXT z pełną precyzją
 
 Kiedykolwiek potrzebowałeś **create new workbook** w C#, aby po prostu wyeksportować dane do pliku tekstowego? Być może pobierasz raport ze starszego systemu, a narzędzie downstream akceptuje jedynie plik `.txt`. Dobra wiadomość? Nie musisz poświęcać precyzji liczbowej i z pewnością nie musisz ręcznie tworzyć ciągów CSV.
@@ -183,8 +179,3 @@ Każdy z nich opiera się na tym samym schemacie `Workbook` → `Worksheet` → 
 Jeśli podążałeś za instrukcją, teraz wiesz dokładnie, jak **create new workbook**, wypełnić go i **save worksheet as txt**, zachowując każdy potrzebny znak dziesiętny. To mały fragment kodu, ale rozwiązuje zaskakująco powszechny problem, gdy starsze pipeline’y wymagają wejść w formacie tekstowym.
 
 Wypróbuj go, dostosuj opcje i niech dane płyną dokładnie tak, jak potrzebujesz. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

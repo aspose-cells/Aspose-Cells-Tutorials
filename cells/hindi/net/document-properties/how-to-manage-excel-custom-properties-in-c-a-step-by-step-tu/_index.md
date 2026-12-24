@@ -56,10 +56,6 @@ title: C# में Excel कस्टम प्रॉपर्टीज़ क�
 url: /hi/net/document-properties/how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel कस्टम प्रॉपर्टीज़ ट्यूटोरियल – C# डेवलपर्स के लिए पूर्ण गाइड
 
 यदि आपको Excel वर्कबुक के भीतर reviewer नाम, version नंबर, या project पहचानकर्ता जैसी मेटाडाटा संग्रहीत करनी हो, तो यह **excel custom properties tutorial** आपको C# के साथ इसे कैसे करना है, बिल्कुल दिखाता है। गाइड के अंत तक आप *.xlsb* फ़ाइल में Aspose.Cells लाइब्रेरी का उपयोग करके कस्टम प्रॉपर्टीज़ को जोड़ना, प्राप्त करना और स्थायी बनाना सीख जाएंगे।
@@ -256,8 +252,3 @@ namespace ExcelCustomPropertiesDemo
 - [Create Excel Workbook – Add Custom Properties and Save as XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Master Excel Custom Properties Using Aspose.Cells .NET for Enhanced Data Management](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

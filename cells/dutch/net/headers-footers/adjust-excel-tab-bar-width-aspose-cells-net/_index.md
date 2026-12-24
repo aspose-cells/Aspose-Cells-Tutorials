@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # De breedte van de tabbladbalk in Excel aanpassen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -186,11 +179,3 @@ Wij moedigen u aan om deze oplossingen in uw eigen projecten te implementeren en
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 We hopen dat deze handleiding nuttig was bij het aanpassen van de breedte van de Excel-tabbalk met Aspose.Cells voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

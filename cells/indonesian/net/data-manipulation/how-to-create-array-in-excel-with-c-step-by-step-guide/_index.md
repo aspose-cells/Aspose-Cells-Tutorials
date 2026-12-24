@@ -24,10 +24,6 @@ title: Cara membuat array di Excel dengan C# – Panduan Langkah demi Langkah
 url: /id/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat array di Excel dengan C# – Panduan Langkah demi Langkah
 
 Pernah bertanya‑tanya **cara membuat array** di Excel menggunakan C# tanpa menghabiskan berjam‑jam menelusuri dokumentasi? Anda tidak sendirian. Banyak pengembang menemui kebuntuan ketika mereka membutuhkan rentang spill dinamis, nilai trigonometri cepat, atau sekadar file XLSX yang bersih disimpan ke disk. Pada tutorial ini kami akan menyelesaikan masalah itu langsung—dengan membangun sebuah workbook kecil yang menulis rumus array yang dapat berkembang, menyisipkan perhitungan kotangen, dan menyimpan semuanya sebagai file XLSX.  
@@ -210,8 +206,3 @@ Itulah dia—**cara membuat array** di Excel dengan C# dari awal, menghasilkan n
 4. Simpan hasil dengan `SaveFormat.Xlsx` untuk mendapatkan file yang dapat dibaca secara universal.
 
 Siap untuk langkah selanjutnya? Coba ganti `COT(PI()/4)`
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

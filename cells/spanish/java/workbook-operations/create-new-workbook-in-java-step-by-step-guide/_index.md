@@ -30,10 +30,6 @@ title: Crear un nuevo libro de trabajo en Java – Guía paso a paso
 url: /es/java/workbook-operations/create-new-workbook-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un Nuevo Libro de Trabajo en Java – Guía Completa de Programación
 
 ¿Alguna vez te has preguntado cómo **crear un nuevo libro de trabajo** en Java sin lidiar con flujos de archivos de bajo nivel? No estás solo. Ya sea que estés construyendo un motor de informes o necesites generar un archivo Excel específico para un proyecto, la capacidad de crear programáticamente un libro de Excel es una habilidad imprescindible.  
@@ -201,14 +197,8 @@ Siéntete libre de experimentar: cambia el nombre de la propiedad, añade gráfi
 
 ## ¿Qué Deberías Aprender a Continuación?
 
-
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java | Guía de Operaciones de Libro de Trabajo](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Cómo crear y guardar un libro de Excel como SVG usando Aspose.Cells para Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Crear y guardar libro de Excel Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

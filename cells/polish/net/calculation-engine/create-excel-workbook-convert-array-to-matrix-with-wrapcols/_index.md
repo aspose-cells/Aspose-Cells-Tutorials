@@ -22,10 +22,6 @@ title: Utwórz skoroszyt Excel – konwertuj tablicę na macierz przy użyciu WR
 url: /pl/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel – konwersja tablicy na macierz przy użyciu WRAPCOLS
 
 Czy kiedykolwiek musiałeś **utworzyć skoroszyt Excel** od zera i nagle napotkałeś problem przy przekształcaniu danych? Nie jesteś sam. Wielu programistów sięga po prostą tablicę, tylko po to, by odkryć, że Excel oczekuje prawidłowego zakresu 2‑D.  
@@ -190,8 +186,3 @@ Te rozszerzenia zachowują podstawową ideę — **utwórz skoroszyt Excel**, **
 ---
 
 **Podsumowanie:** Masz teraz zwięzły, w pełni funkcjonalny sposób na stworzenie pliku Excel, przekształcenie płaskich danych przy użyciu `WRAPCOLS`, zapewnienie, że wartości zostaną obliczone, i zapisanie wyniku na dysku. Pobierz kod, zmodyfikuj tablicę i niech Twój kolejny eksport danych będzie pestką. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

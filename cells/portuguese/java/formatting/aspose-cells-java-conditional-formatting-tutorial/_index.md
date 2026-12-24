@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a formatação condicional no Aspose.Cells Java: um guia completo
 
 ## Introdução
@@ -182,11 +175,3 @@ Sim, você pode referenciar células em diferentes planilhas usando referências
 
 **T4: Como posso garantir a compatibilidade com versões mais antigas do Excel ao salvar pastas de trabalho?**
 Especifique o formato de salvamento desejado (por exemplo, XLS ou XLSX) para manter a compatibilidade com várias versões do Excel. O Aspose.Cells suporta vários formatos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

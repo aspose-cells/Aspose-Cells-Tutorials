@@ -58,10 +58,6 @@ title: Πώς να εξάγετε το Excel σε HTML – Πλήρης οδηγ
 url: /el/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε το Excel σε HTML – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε το Excel** αρχεία απευθείας σε μορφή έτοιμη για το web χωρίς να χάσετε τις ιδιαιτερότητες της διάταξης; Δεν είστε μόνοι—οι προγραμματιστές χρειάζεται συνεχώς να μοιράζονται λογιστικά φύλλα με χρήστες που ίσως δεν έχουν εγκατεστημένο το Excel. Τα καλά νέα είναι ότι με λίγες γραμμές κώδικα μπορείτε **να μετατρέψετε το λογιστικό φύλλο σε HTML**, να διατηρήσετε τα παγωμένα πλαίσια ανέπαφα, και να καταλήξετε σε ένα καθαρό αρχείο HTML που αγαπούν οι browsers.
@@ -271,8 +267,3 @@ namespace ExcelToHtmlDemo
 - [Πώς να Εξάγετε το Excel σε HTML με Γραμμές Πλέγματος Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Πώς να Εξάγετε Παρόμοιες Στυλ Περιγράμματος από Excel σε HTML χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [Εξαγωγή Ιδιοτήτων Βιβλίου Εργασίας και Φύλλου Excel σε HTML Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

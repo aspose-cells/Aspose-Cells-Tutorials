@@ -20,10 +20,6 @@ title: 如何保存 XLSB – 在 C# 中添加自定义属性
 url: /zh/net/document-properties/how-to-save-xlsb-add-custom-property-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中保存 XLSB – 添加自定义属性
 
 有没有想过 **how to save xlsb** 文件的同时，还能埋入一段元数据？也许你正在构建一个需要隐藏 ProjectId 的报表引擎，或者只是想给工作表打上标签以便后续处理。**how to save xlsb** 并不是火箭科学，但与自定义属性结合会出现一个许多开发者容易忽视的小细节。
@@ -265,8 +261,3 @@ A: 不会直接显示。用户可以通过 **文件 → 信息 → 属性 → �
 欢迎随意实验、修改属性名称，或在需要更广兼容性时改用 XLSX。如果遇到棘手场景，欢迎留言讨论，我们一起排查。祝编码愉快！
 
 ![how to save xlsb example](
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

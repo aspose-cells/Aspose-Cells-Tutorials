@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod listu aplikace Excel na obrázek pomocí Aspose.Cells pro .NET
 
 Excel je mocný nástroj, ale někdy potřebujete listy v obrazové podobě pro prezentace nebo zprávy. V této komplexní příručce vám ukážeme, jak převést list aplikace Excel do obrázku pomocí Aspose.Cells pro .NET. Na konci tohoto tutoriálu budete vědět, jak pomocí Aspose.Cells vylepšit své možnosti vizualizace dat.
@@ -167,11 +160,3 @@ tomto tutoriálu jste se naučili, jak pomocí Aspose.Cells for .NET převést e
 - **Bezplatná zkušební verze**: [Vyzkoušejte bezplatnou verzi](https://releases.aspose.com/cells/net/)
 
 Doufáme, že vám tento tutoriál pomůže efektivně využívat Aspose.Cells pro .NET k vylepšení vašich možností práce s daty v Excelu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

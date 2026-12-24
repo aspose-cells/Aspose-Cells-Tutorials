@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET入门
 
 ## 介绍
@@ -65,12 +58,3 @@ Aspose.Cells for .NET 提供全面的 Excel 文档处理功能，使您能够：
 
 ### [使用 Aspose.Cells .NET 设置目录并创建工作簿](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 学习如何使用 Aspose.Cells for .NET 以编程方式构建项目目录并创建 Excel 工作簿。本教程演示了 .NET 应用程序中文件组织和工作簿管理的最佳实践。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

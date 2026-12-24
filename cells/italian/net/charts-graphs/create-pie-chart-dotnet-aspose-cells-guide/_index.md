@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare un grafico a torta in .NET utilizzando Aspose.Cells: una guida passo passo
 
 ## Introduzione
@@ -264,11 +257,3 @@ Pronti a portare le vostre competenze di visualizzazione dati a un livello super
 - **Supporto:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida, sarai ora in grado di creare grafici a torta visivamente accattivanti nelle applicazioni .NET utilizzando Aspose.Cells. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

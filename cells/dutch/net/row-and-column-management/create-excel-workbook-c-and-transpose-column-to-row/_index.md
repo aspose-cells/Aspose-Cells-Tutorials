@@ -36,10 +36,6 @@ title: Excel-werkmap maken in C# en kolom naar rij transponeren
 url: /nl/net/row-and-column-management/create-excel-workbook-c-and-transpose-column-to-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Excel-werkmap C# en transposeer kolom naar rij
 
 Als je **een Excel-werkmap c# wilt maken** en direct een verticale lijst naar een horizontale rij wilt omzetten, laat deze tutorial je precies zien hoe. Je ziet een compleet, kant‑klaar voorbeeld dat Aspose.Cells gebruikt, de formule dwingt te berekenen, en de werkmap instelt op automatisch berekenen voor toekomstige wijzigingen.
@@ -233,8 +229,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Mastering Row and Column Styling in Excel with Aspose.Cells .NET&#58; A Comprehensive Guide for Developers](/cells/english/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
 - [Create Excel Workbook with Pie Chart Using Aspose.Cells .NET - Comprehensive Guide](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

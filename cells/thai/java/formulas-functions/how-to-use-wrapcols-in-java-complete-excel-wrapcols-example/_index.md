@@ -50,10 +50,6 @@ title: วิธีใช้ WRAPCOLS ใน Java – ตัวอย่าง�
 url: /th/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ WRAPCOLS ใน Java – ตัวอย่าง Excel WRAPCOLS ครบถ้วน
 
 เคยสงสัย **วิธีใช้ WRAPCOLS** เมื่อคุณต้องแปลงอาร์เรย์ง่าย ๆ ให้เป็นตารางที่เป็นระเบียบใน Excel หรือไม่? คุณไม่ได้เป็นคนเดียวที่เจออุปสรรคเมื่อตอนแรกเห็นฟังก์ชัน `WRAPCOLS` แล้วคิดว่า “จะเขียนสูตรนี้ลงในเซลล์จาก Java อย่างไร?” ข่าวดีคือ? มันค่อนข้างตรงไปตรงมาถ้าคุณรู้ขั้นตอนที่ถูกต้อง
@@ -244,8 +240,3 @@ public class WrapColsDemo {
 - [How to Select Cell Ranges in Excel Using Aspose.Cells for Java (2023 Guide)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

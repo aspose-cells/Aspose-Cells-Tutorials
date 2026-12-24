@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Uw Excel-ervaring verbeteren: XML lezen en linten aanpassen met Aspose.Cells .NET
 
 In de huidige datagedreven wereld betekent het maximaliseren van de productiviteit vaak het aanpassen van uw tools aan specifieke workflows. Hier komt de kracht van het automatiseren van de aanpassing van het Excel-lint met behulp van XML-bestanden om de hoek kijken. Met Aspose.Cells voor .NET kunt u moeiteloos XML-configuraties lezen en toepassen op uw Excel-werkmappen, waardoor u uw interactie met spreadsheets radicaal verandert.
@@ -178,11 +171,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u XML-bestanden kunt lezen e
 - [Ondersteuningsforums](https://forum.aspose.com/c/cells/9)
 
 Na het volgen van deze tutorial bent u nu in staat om uw Excel-toepassingen te verbeteren met Aspose.Cells voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

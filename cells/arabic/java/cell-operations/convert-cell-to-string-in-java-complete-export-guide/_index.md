@@ -56,10 +56,6 @@ title: تحويل عمود Excel إلى سلسلة في Java – دليل الت
 url: /ar/java/cell-operations/convert-cell-to-string-in-java-complete-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل عمود إكسل إلى سلسلة في جافا – دليل التصدير
 
 هل احتجت إلى **تحويل عمود إكسل إلى سلسلة** عند العمل مع ملفات إكسل في جافا؟ إنها مشكلة شائعة—خاصة عندما تحتوي البيانات المصدرية على أرقام تريد الحفاظ عليها تمامًا كما هي، مثل المعرفات أو القيم العلمية. في هذا الدرس سنستعرض حلًا عمليًا لا يقتصر فقط على إجبار قيمة الخلية على الحفظ كسلسلة، بل يُظهر أيضًا **كيفية تصدير خلية إكسل كنص** باستخدام إعدادات مخصصة مثل الصيغة العلمية.
@@ -275,10 +271,3 @@ Exported display: 1.23E+04
 - [تحويل مؤشرات صف وعمود خلية إكسل باستخدام Aspose.Cells Java](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [تحويل إكسل إلى نص باستخدام Aspose.Cells for Java: دليل شامل](/cells/java/workbook-operations/convert-excel-text-aspose-cells-java/)
 - [كيفية تحويل الفهرس إلى أسماء خلايا باستخدام Aspose.Cells for Java](/cells/java/cell-operations/aspose-cells-java-cell-index-to-name-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دمج الخلايا في نطاق مسمى في Excel
 
 ## مقدمة
@@ -185,11 +179,3 @@ wb1.Save(dataDir + "outputMergeCellsInNamedRange.xlsx");
 
 ### كيف يمكنني الوصول إلى خلية مدمجة بعد الدمج؟  
 بعد الدمج، لا يزال بإمكانك الوصول إلى الخلية المدمجة باستخدام إحداثيات الزاوية العلوية اليسرى.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo exportar una hoja de cálculo de Excel a PNG con Aspose.Cells Java
 
 ## Introducción
@@ -168,12 +161,3 @@ Explore características adicionales de Aspose.Cells, como la conversión de PDF
 - **Prueba gratuita:** [Comience una prueba gratuita](https://releases.aspose.com/cells/java/)
 - **Licencia temporal:** [Solicitar Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo:** [Foros de Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

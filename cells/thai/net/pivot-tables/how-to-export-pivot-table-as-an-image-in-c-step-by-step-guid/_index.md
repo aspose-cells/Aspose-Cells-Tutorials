@@ -23,10 +23,6 @@ title: วิธีส่งออก Pivot Table เป็นภาพใน C#
 url: /th/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออก Pivot Table เป็นภาพใน C# – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีส่งออก pivot table เป็นภาพใน C#** โดยไม่ต้องใช้เครื่องมือจับภาพจากบุคคลที่สามหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักต้องการภาพที่ชัดเจนของ pivot chart เพื่อฝังใน PDF, หน้าเว็บ หรือรายงานอีเมล ข่าวดีคือ? ด้วยไม่กี่บรรทัดของโค้ดคุณสามารถดึง pivot ออกจากไฟล์ Excel แล้วบันทึกเป็น PNG ได้.
@@ -275,8 +271,3 @@ namespace PivotExportDemo
 เราได้ครอบคลุมทุกสิ่งที่คุณต้องรู้เกี่ยวกับ **วิธีส่งออก pivot table เป็นภาพใน C#**: การโหลด workbook, การดึงช่วง pivot, และการบันทึกเป็นไฟล์ภาพ. ตัวอย่างที่ทำงานได้เต็มรูปแบบด้านบนแสดงขั้นตอนที่แน่นอน, อธิบาย “ทำไม” ของแต่ละการเรียก, และชี้ให้เห็นข้อผิดพลาดทั่วไป.
 
 ลองใช้กับไฟล์ Excel ของคุณเอง, ปรับความละเอียด, หรือวนลูปหลาย pivot—ยังมีที่ว่างมาก
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

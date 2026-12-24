@@ -55,10 +55,6 @@ title: C# में कस्टम वर्कशीट प्रॉपर्�
 url: /hi/net/saving-and-exporting-excel-files-with-options/how-to-create-xlsb-file-with-custom-worksheet-properties-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में कस्टम वर्कशीट प्रॉपर्टीज़ के साथ xlsb फ़ाइल कैसे बनाएं
 
 यदि आपको प्रोग्रामेटिकली **xlsb फ़ाइल बनानी** है, तो यह गाइड एक पूर्ण समाधान प्रदान करता है। आप देखेंगे कि Excel वर्कशीट में **प्रॉपर्टीज़ कैसे जोड़ें** और फिर Aspose.Cells के साथ **वर्कबुक को xlsb के रूप में सहेजें**। ये चरण .NET 6 और बाद के संस्करणों के साथ काम करते हैं, और इन्हें मैन्युअल Excel इंस्टॉलेशन की आवश्यकता नहीं होती।
@@ -184,8 +180,3 @@ workbook.Save("CustomPropsExplicit.xlsb", options);
 - [Excel वर्कबुक बनाएं C# – कस्टम प्रॉपर्टी जोड़ें और XLSB सहेजें](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
 - [C# में XLSB कैसे सहेजें और कस्टम डॉक्यूमेंट प्रॉपर्टीज़ जोड़ें](/cells/english/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/)
 - [C# में कस्टम प्रॉपर्टीज़ के साथ XLSB कैसे सहेजें – चरण‑दर‑चरण गाइड](/cells/english/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

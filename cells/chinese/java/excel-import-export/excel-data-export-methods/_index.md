@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel数据导出方法
-
 
 在当今数据驱动的世界中，掌握使用 Aspose.Cells for Java 导出 Excel 数据的方法对于高效的数据管理和操作至关重要。本指南不仅会讲解理论知识，还会针对所讨论的每种方法提供实用的源代码示例。
 
@@ -188,11 +181,3 @@ public class ExcelToXML {
 在本指南中，我们探索了使用 Aspose.Cells for Java 导出 Excel 数据的方法，并提供了每种方法的源代码示例。无论您是开发人员还是业务专业人员，掌握这些方法都能让您轻松处理 Excel 数据。
 
 现在，您已掌握了实践知识和源代码示例，可以使用 Aspose.Cells for Java 轻松实现出色的数据导出。立即开始探索、实验并提升您的数据导出能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

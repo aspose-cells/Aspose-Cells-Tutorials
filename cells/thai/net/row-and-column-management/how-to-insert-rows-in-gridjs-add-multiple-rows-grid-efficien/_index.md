@@ -21,10 +21,6 @@ title: วิธีแทรกแถวใน GridJs – เพิ่มหล�
 url: /th/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-grid-efficien/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแทรกแถวใน GridJs – เพิ่มหลายแถวใน Grid อย่างมีประสิทธิภาพ
 
 เคยสงสัยไหมว่า **how to insert rows** ในตาราง GridJs ขนาดใหญ่โดยไม่ทำให้ UI ค้าง? บางทีคุณอาจเจออุปสรรคเมื่อต้อง **add rows** ทีละแถวและประสิทธิภาพพังลง ข่าวดีคือ GridJs มี batch API ที่ให้คุณ **add multiple rows grid** ในหนึ่งคำสั่ง ทำให้การทำงานเร็วแม้ต้องจัดการกับข้อมูลเป็นล้านรายการ
@@ -249,8 +245,3 @@ namespace GridJsDemo
 ต่อไปคุณอาจต้องการสำรวจ **how to delete rows**, implement **undo/redo** สำหรับการแก้ไขแบบ batch, หรือรวม GridJs กับบริการ back‑end ที่สตรีมข้อมูลตามความต้องการ. ทุกหัวข้อเหล่านี้ต่อเนื่องจากแนวคิดที่คุณเพิ่งเรียน
 
 อย่ากลัวที่จะทดลอง—เปลี่ยนขนาด batch, ลองแทรกที่จุดเริ่มต้นของกริด, หรือรวมหลาย batch ในทรานแซคชันเดียว. ยิ่งคุณเล่นมากเท่าไหร่ คุณก็จะยิ่งสบายใจกับการจัดการข้อมูลขนาดใหญ่
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

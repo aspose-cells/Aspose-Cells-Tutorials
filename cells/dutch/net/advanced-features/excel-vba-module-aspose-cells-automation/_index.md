@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-automatisering onder de knie krijgen: VBA-module toevoegen aan Excel-werkmappen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -156,11 +149,3 @@ Hoewel complexe VBA-scripts krachtig zijn, is het essentieel om ze grondig te te
 - **Ondersteuningsforum:** [Aspose Cells Ondersteuning](https://forum.aspose.com/c/cells/9)
 
 Met deze uitgebreide handleiding bent u goed toegerust om VBA-modules in Excel te implementeren met Aspose.Cells voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

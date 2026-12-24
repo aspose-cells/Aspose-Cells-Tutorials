@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här avaktiverar du skyddet från Excel-kalkylblad med Aspose.Cells för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -172,11 +165,3 @@ Genom att följa den här guiden har du lärt dig hur du effektivt avskyddar Exc
 - **Köp en licens:** [Köp nu](https://purchase.aspose.com/buy)
 - **Gratis provperiod och tillfällig licens:** [Kom igång](https://releases.aspose.com/cells/net/) och [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** För frågor, besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

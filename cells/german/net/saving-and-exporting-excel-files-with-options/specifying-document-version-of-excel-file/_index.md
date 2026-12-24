@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmgesteuertes Festlegen der Dokumentversion einer Excel-Datei in .NET
 
 ## Einführung
@@ -81,11 +75,3 @@ Sie können Aspose.Cells erkunden mit einem [kostenlose Testversion](https://rel
 Ja, Aspose.Cells kann sowohl in Desktop- als auch in Webanwendungen verwendet werden. Es ist äußerst vielseitig und lässt sich gut in .NET-Web-Frameworks integrieren.
 ### Wo erhalte ich Support für Aspose.Cells?  
 Sie können auf die Community und den Support zugreifen über die [Aspose.Cells Support-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

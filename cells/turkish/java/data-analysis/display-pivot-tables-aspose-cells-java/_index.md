@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java ile Pivot Tabloları Görüntüleyin: Kompakt, Anahat ve Tablo Formları
 
 ## giriiş
@@ -185,12 +178,3 @@ Aspose.Cells'in kapsamlı özelliklerine dalarak daha gelişmiş özelliklerini 
 - **Geçici Lisans:** [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/) 
 
 Bu çözümleri projelerinizde uygulamaya çalışın ve Aspose.Cells Java'nın güçlü yeteneklerini keşfedin. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να δημιουργήσετε και να διαχειριστείτε την επιλογή "Επιτρέπονται οι επεξεργασίες εύρους" στο Excel χρησιμοποιώντας το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -164,11 +157,3 @@ book.Save(Path.Combine(outputDir, "protectedrange.out.xls"));
 - **Δωρεάν δοκιμή**: [Έναρξη δωρεάν δοκιμής](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια**: [Λήψη προσωρινής άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

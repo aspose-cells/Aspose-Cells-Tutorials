@@ -13,12 +13,6 @@ url: /fr/java/cell-operations/manage-excel-cell-quote-prefix-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conserver le préfixe de guillemet des cellules Excel avec Aspose.Cells pour Java
 
 Gérer les valeurs des cellules dans les fichiers Excel de manière programmatique est une tâche courante, et **preserve quote prefix excel** est souvent requis lorsque vous devez conserver les apostrophes initiales. Dans ce tutoriel, vous verrez comment Aspose.Cells pour Java facilite le contrôle de la fonctionnalité de préfixe de guillemet, garantissant que vos données restent exactement comme prévu.
@@ -182,14 +176,6 @@ R : Absolument—Aspose.Cells fournit des API pour créer, modifier, calculer 
 - **Support** : [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide, vous êtes maintenant équipé pour **preserve quote prefix excel** les cellules de manière fiable à l’aide d’Aspose.Cells pour Java. Implémentez ces techniques dans vos projets pour maintenir l’intégrité des données et rationaliser l’automatisation d’Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Melakukan Penggantian Regex di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap
 
 ## Bevezetés
@@ -171,11 +164,3 @@ Pertimbangkan untuk menjelajahi fitur Aspose.Cells lainnya, seperti validasi dat
 - Ingyenes próbaverzió: [Dapatkan Uji Coba Gratis](https://releases.aspose.com/cells/java/)
 - Ideiglenes engedély: [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - Támogatás: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

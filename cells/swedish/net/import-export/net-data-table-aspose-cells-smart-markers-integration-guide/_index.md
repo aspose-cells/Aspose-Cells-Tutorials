@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Integrera .NET DataTable med Aspose.Cells smarta markörer: Steg-för-steg-guide
 
 ## Introduktion
@@ -176,12 +169,3 @@ För vidare utforskning kan du experimentera med mer komplexa mallar eller integ
 - **Ladda ner**: [Aspose.Cells-utgåvor](https://releases.aspose.com/cells/net/)
 - **Köplicens**: [Köp Aspose.Cells](https://purchase.aspose.com/buy)
 - **Gratis provperiod**: [Få gratis provperiod](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

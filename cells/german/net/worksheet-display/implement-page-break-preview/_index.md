@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementieren Sie die Seitenumbruchvorschau im Arbeitsblatt
 
 ## Einführung
@@ -97,11 +91,3 @@ Ja, das ist möglich! Ändern Sie einfach den Arbeitsblattindex oder verwenden S
 Ja, Aspose.Cells ist mit .NET Framework und .NET Core kompatibel und somit vielseitig für verschiedene .NET-Anwendungen einsetzbar.
 ### Wie erhalte ich Unterstützung, wenn Probleme auftreten?  
 Aspose bietet [Support-Foren](https://forum.aspose.com/c/cells/9) Hier erhalten Sie Hilfe bei allen Problemen oder Fragen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

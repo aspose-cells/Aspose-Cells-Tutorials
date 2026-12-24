@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování dat pomocí funkce Array v Excelu
 
 ## Zavedení
@@ -120,11 +114,3 @@ Ano, alternativy zahrnují EPPlus a NPOI, ale Aspose.Cells je známý svými roz
 Podporu můžete získat na fóru Aspose [zde](https://forum.aspose.com/c/cells/9) pro jakékoli řešení problémů nebo konkrétní dotazy.
 ### Kde najdu podrobnou dokumentaci?
 Podrobná dokumentace je k dispozici [zde](https://reference.aspose.com/cells/net/) pro všechny vlastnosti a funkcionality.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

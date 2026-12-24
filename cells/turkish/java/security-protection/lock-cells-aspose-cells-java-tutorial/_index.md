@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells Kullanarak Excel'de Hücreleri Kilitleme
 Aspose.Cells for Java kullanarak bir Excel çalışma kitabındaki hücreleri kilitlemeyi öğrenerek güvenli veri yönetiminin potansiyelini açığa çıkarın. Bu kapsamlı kılavuz, ortamınızı kurmaktan hücre korumasını uygulamaya kadar her şeyi kapsar.
 
@@ -161,12 +154,3 @@ C5: Bellek kullanımını etkili bir şekilde yönetmek için akış özellikler
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Veri yönetimi yolculuğunuzda Aspose.Cells for Java ile bir sonraki adımı atın ve bu güçlü özellikleri bugün uygulamaya başlayın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

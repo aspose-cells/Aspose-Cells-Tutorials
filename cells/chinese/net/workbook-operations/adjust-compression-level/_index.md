@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 调整工作簿中的压缩级别
 
 ## 介绍
@@ -104,11 +98,3 @@ Aspose.Cells 支持多种压缩级别，从 1 级（最低压缩）到 9 级（�
 是的！您可以免费试用 Aspose.Cells [这里](https://releases。aspose.com/).
 ### 在哪里可以找到对 Aspose.Cells 的支持？  
 如有任何疑问或需要支持，您可以访问 Aspose 支持论坛 [这里](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

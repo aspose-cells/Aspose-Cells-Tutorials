@@ -31,10 +31,6 @@ title: Werkmap opslaan als CSV in C# – Complete programmeergids
 url: /nl/net/csv-file-handling/save-workbook-as-csv-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkmap opslaan als CSV in C# – Complete Programmeergids
 
 Heb je je ooit afgevraagd hoe je **save workbook as CSV** kunt uitvoeren zonder kostbare numerieke precisie te verliezen? Je bent niet de enige. In veel rapportage‑pijplijnen komt de behoefte om **export worksheet to CSV** dagelijks naar voren, en ontwikkelaars moeten vaak vechten om de decimalen intact te houden.  
@@ -288,7 +284,6 @@ Total,9876.54
 
 ## Conclusie
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -296,8 +291,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Save Workbook To Text Csv Format](/cells/hongkong/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Aspose Cells Java Load Save Excel Csv](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel में Enums को स्ट्रिंग में कैसे बदलें
 ## परिचय
 एक्सेल फ़ाइलों को प्रोग्रामेटिक रूप से संभालना जटिल हो सकता है, खासकर जब आपको डेटा प्रतिनिधित्व पर सटीक नियंत्रण की आवश्यकता होती है। यह ट्यूटोरियल आपको लाइब्रेरी संस्करण प्रदर्शित करने और HTML क्रॉस टाइप एनम मानों को स्ट्रिंग में बदलने के लिए जावा के लिए Aspose.Cells का उपयोग करने के बारे में मार्गदर्शन करता है। ये कार्यक्षमताएँ एक्सेल फ़ाइलों के प्रबंधन में सटीकता और लचीलापन बढ़ाती हैं।
@@ -151,11 +144,3 @@ Aspose.Cells का उपयोग करते समय प्रदर्श
 - [निःशुल्क परीक्षण डाउनलोड](https://releases.aspose.com/cells/java/)
 - [अस्थायी लाइसेंस जानकारी](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

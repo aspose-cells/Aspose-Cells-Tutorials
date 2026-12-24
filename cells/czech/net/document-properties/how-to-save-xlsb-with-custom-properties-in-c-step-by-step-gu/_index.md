@@ -23,10 +23,6 @@ title: Jak uložit XLSB s vlastními vlastnostmi v C# – krok za krokem
 url: /cs/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit XLSB s vlastními vlastnostmi v C# – krok za krokem průvodce
 
 Už jste se někdy zamýšleli **jak uložit XLSB** a zároveň zachovat další metadata připojená k listu? Nejste v tom jediní. V mnoha podnikovém scénářích potřebujete binární soubor Excel, který stále nese vaše vlastní páry klíč/hodnota – například ID smlouvy, příznak zpracování nebo verzi.
@@ -225,8 +221,3 @@ From here you might explore:
 Vyzkoušejte tyto nápady a rychle se stanete hlavní osobou pro automatizaci Excelu ve vašem týmu. Máte otázky nebo složitý scénář? Zanechte komentář níže a šťastné programování!  
 
 ![Jak uložit XLSB s vlastní vlastností](/images/how-to-save-xlsb.png)   <!-- Image alt includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

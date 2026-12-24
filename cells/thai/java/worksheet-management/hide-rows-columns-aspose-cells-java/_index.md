@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการซ่อนแถวและคอลัมน์ใน Excel โดยใช้ Aspose.Cells สำหรับ Java
 
 ในโลกธุรกิจที่เปลี่ยนแปลงตลอดเวลา การจัดการสเปรดชีตที่มีประสิทธิภาพถือเป็นสิ่งสำคัญ ไม่ว่าคุณจะกำลังสร้างรายงานหรือจัดระเบียบข้อมูล การซ่อนแถวหรือคอลัมน์ที่เจาะจงสามารถปรับปรุงการอ่านและปรับกระบวนการให้เหมาะสมได้อย่างมาก คู่มือฉบับสมบูรณ์นี้จะแนะนำคุณเกี่ยวกับการใช้ไลบรารี Aspose.Cells ร่วมกับ Java เพื่อซ่อนแถวและคอลัมน์ในไฟล์ Excel ได้อย่างราบรื่น
@@ -147,11 +140,3 @@ workbook.save(outDir + "/HidingRowsandColumns_out.xls");
 - [ซื้อใบอนุญาตหรือรับรุ่นทดลองใช้ฟรี](https://purchase.aspose.com/buy)
 
 พร้อมที่จะปรับปรุงการจัดการไฟล์ Excel ของคุณหรือยัง นำโซลูชันเหล่านี้ไปใช้ในโครงการของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Otomatik Filtre Şu Şekilde Başlar
 
 ## giriiş
@@ -155,11 +149,3 @@ Verileri değere, koşula (örneğin şununla başlar veya şununla biter) göre
 
 ### Aspose.Cells for .NET hakkında daha fazla bilgiyi nerede bulabilirim?  
 Belgeleri kontrol edebilirsiniz [Burada](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

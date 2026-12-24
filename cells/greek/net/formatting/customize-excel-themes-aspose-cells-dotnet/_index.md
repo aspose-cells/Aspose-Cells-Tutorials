@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Προσαρμογή θεμάτων Excel χρησιμοποιώντας το Aspose.Cells .NET: Ένας ολοκληρωμένος οδηγός για προγραμματιστές
 
 ## Εισαγωγή
@@ -156,11 +149,3 @@ workbook.Save(dataDir + "output.out.xlsx");
 - **Δωρεάν δοκιμή:** Ξεκινήστε με μια δοκιμή για να αξιολογήσετε τα χαρακτηριστικά στο [Δωρεάν δοκιμή Aspose](https://releases.aspose.com/cells/net/)
 
 Η εφαρμογή προσαρμοσμένων θεμάτων στο Excel χρησιμοποιώντας το Aspose.Cells για .NET μπορεί να μεταμορφώσει την παρουσίαση δεδομένων σας. Δοκιμάστε το και δείτε τη διαφορά στα έργα σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

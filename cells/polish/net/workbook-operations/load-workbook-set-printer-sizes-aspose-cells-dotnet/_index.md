@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak załadować skoroszyt programu Excel i ustawić rozmiary drukarki za pomocą Aspose.Cells dla .NET
 ## Wstęp
 Czy chcesz generować raporty z danych programu Excel i dostosowywać je do konkretnych wymagań drukowania bezpośrednio w aplikacji .NET? Ten kompleksowy przewodnik przeprowadzi Cię przez korzystanie z potężnego **Aspose.Cells dla .NET** biblioteka. Dowiesz się, jak ładować skoroszyty z strumieni pamięci, ustawiać niestandardowe rozmiary drukarki, takie jak A3 lub A5, i eksportować je do formatu PDF — wszystko to bez opuszczania środowiska programistycznego.
@@ -141,11 +134,3 @@ A: Aspose.Cells sprawnie obsługuje duże arkusze kalkulacyjne, ale należy upew
 - **Forum wsparcia:** [Wsparcie społeczności Aspose](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, możesz wykorzystać moc Aspose.Cells do wydajnego zarządzania i drukowania danych Excela z dostosowanymi ustawieniami w swoich aplikacjach .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

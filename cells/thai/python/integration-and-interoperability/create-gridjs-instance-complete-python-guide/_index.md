@@ -29,10 +29,6 @@ title: สร้างอินสแตนซ์ GridJs – คู่มือ 
 url: /th/python/integration-and-interoperability/create-gridjs-instance-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างอินสแตนซ์ GridJs – คู่มือฉบับเต็มสำหรับ Python
 
 เคยสงสัยไหมว่าจะ **สร้างอินสแตนซ์ gridjs** จาก Python อย่างไรโดยไม่ต้องบิดหัว? คุณไม่ได้เป็นคนเดียว ไม่ว่าจะเป็นการสร้างแดชบอร์ดผู้ดูแลระบบ, แคตาล็อกสินค้า, หรือสเปรดชีตแบบเร็ว ๆ การทำให้ GridJs ทำงานได้คืออุปสรรคแรก  
@@ -249,8 +245,3 @@ if __name__ == "__main__":
 - [วิธีสร้างและกำหนดค่า Excel Workbook ด้วย Aspose.Cells .NET: คู่มือขั้นตอนโดยละเอียด](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [สร้าง PDF แผนภูมิขนาดกำหนดเองด้วย Aspose.Cells .NET: คู่มือขั้นตอนโดยละเอียด](/cells/english/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
 - [วิธีสร้างฟังก์ชันค่าคงที่แบบกำหนดเองใน Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

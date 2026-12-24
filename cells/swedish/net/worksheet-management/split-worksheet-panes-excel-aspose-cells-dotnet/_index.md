@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här delar du upp kalkylbladsrutor i Excel med hjälp av Aspose.Cells .NET
 
 **Förbättra din dataanalys genom att dela upp kalkylbladsrutor med Aspose.Cells för .NET**
@@ -181,11 +174,3 @@ Optimera prestandan genom att begränsa antalet delningar och använda effektiva
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa med Aspose.Cells för .NET och revolutionera hur du hanterar Excel-data!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

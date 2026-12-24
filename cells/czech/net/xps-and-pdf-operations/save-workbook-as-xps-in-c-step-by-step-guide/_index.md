@@ -45,10 +45,6 @@ title: Uložení sešitu jako XPS v C# – krok za krokem
 url: /cs/net/xps-and-pdf-operations/save-workbook-as-xps-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení sešitu jako XPS v C# – Kompletní programovací průvodce
 
 Už jste někdy zkoušeli **uložit sešit jako XPS** a narazili na nejasnou dokumentaci? Nejste v tom sami. Ať už potřebujete tisknutelnou XPS verzi finanční zprávy nebo jen experimentujete s vektorovými formáty, převod Excel sešitu na XPS dokument je překvapivě jednoduchý – jakmile znáte správné API volání.
@@ -256,8 +252,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Export Excel do XPS s Aspose.Cells pro Java: Průvodce krok za krokem](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-xps/)
 - [Export Excel Xps Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [Export Excel Xps Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-xps-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

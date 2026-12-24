@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Névtelen típusok használata intelligens jelölőkkel Aspose.Cells
 
 ## Bevezetés
@@ -120,12 +114,3 @@ Az Aspose.Cells egy fizetős termék, de ingyenes próbaverzióval felfedezheted
 Számos fájlformátumot támogat, beleértve az XLS, XLSX, CSV és egyebeket.
 ### Hol találok több információt az Aspose.Cells-ről?
 További részletekért tekintse meg a [dokumentáció](https://reference.aspose.com/cells/net/) vagy látogassa meg a [támogató fórum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建具有所需页面大小的图表 PDF
 
 ## 介绍
@@ -147,11 +141,3 @@ Aspose.Cells for .NET 用于在 .NET 应用程序中以编程方式创建、编�
 
 ### 如何购买 Aspose.Cells？  
 您可以从 [购买页面](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

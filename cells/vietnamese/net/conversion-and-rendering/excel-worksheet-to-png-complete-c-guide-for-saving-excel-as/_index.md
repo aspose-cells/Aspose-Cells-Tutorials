@@ -32,10 +32,6 @@ title: Bảng tính Excel sang PNG – Hướng dẫn C# toàn diện để lưu
 url: /vi/net/conversion-and-rendering/excel-worksheet-to-png-complete-c-guide-for-saving-excel-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảng tính Excel sang PNG – Hướng dẫn C# đầy đủ để Lưu Excel dưới dạng Hình ảnh
 
 Bạn đã bao giờ tự hỏi làm thế nào để chuyển một **excel worksheet to png** mà không cần chụp màn hình? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần **save excel as image** cho báo cáo, tệp đính kèm email, hoặc phản hồi API, và thực hiện việc này bằng cách lập trình trong C# sạch sẽ hơn rất nhiều so với việc dùng clipboard.
@@ -231,8 +227,3 @@ Có câu hỏi hoặc gặp trường hợp đặc biệt? Để lại bình lu�
 - [Cách xuất một Worksheet Excel sang PNG bằng Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Render Hình ảnh Worksheet Excel Aspose Cells Net](/cells/german/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
 - [Render Hình ảnh Worksheet Excel Aspose Cells Net](/cells/french/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak nastavit velikost papíru v Excelu .NET pomocí Aspose.Cells
 
 ## Zavedení
@@ -160,12 +153,3 @@ Pro další kroky zvažte hlouběji se ponořit do dalších funkcí, které Asp
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Pro podrobnější informace a podporu si prohlédněte tyto zdroje. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

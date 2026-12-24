@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta lista över teckensnitt som används i kalkylblad
 
 ## Introduktion
@@ -75,12 +69,3 @@ Ja, du kan få en gratis provperiod från [nedladdningslänk](https://releases.a
 Om du behöver hjälp, [Aspose supportforum](https://forum.aspose.com/c/cells/9) är en utmärkt resurs.
 ### Är Aspose.Cells kompatibelt med .NET Core?
 Ja, Aspose.Cells är även kompatibelt med .NET Core-projekt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

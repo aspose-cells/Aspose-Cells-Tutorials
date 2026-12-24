@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # وضع الصورة (المطلق) في Excel
 
 ## مقدمة
@@ -95,11 +89,3 @@ Aspose.Cells هو منتج تجاري، ولكن يمكنك البدء بإصد�
 يمكنك التقدم بطلب للحصول على ترخيص مؤقت عبر [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/) تم تقديمه بواسطة Aspose.
 ### أين يمكنني العثور على المزيد من الأمثلة والوثائق؟
 ال [توثيق Aspose.Cells](https://reference.aspose.com/cells/net/) يحتوي على موارد واسعة النطاق، بما في ذلك أمثلة التعليمات البرمجية والميزات الأكثر تفصيلاً.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

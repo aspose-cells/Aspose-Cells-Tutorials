@@ -24,10 +24,6 @@ title: Konversi markdown ke Excel – Panduan Lengkap C#
 url: /id/net/conversion-and-rendering/convert-markdown-to-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi markdown ke Excel – Panduan Lengkap C#
 
 Pernah membutuhkan untuk **mengonversi markdown ke Excel** tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Dalam banyak alur pelaporan, tim menerima data berupa tabel markdown dan kemudian harus menempelkannya ke spreadsheet secara manual—menyakitkan dan rawan kesalahan.  
@@ -220,8 +216,3 @@ Pendekatan ini menghilangkan penyalinan‑tempel manual, menjamin format yang ko
 - Bereksperimen dengan opsi styling (font, warna) melalui `importOptions.PreserveFormatting`.  
 
 Punya pertanyaan lebih lanjut tentang **cara mengimpor markdown** atau membutuhkan bantuan dengan penanganan gambar besar? Tinggalkan komentar di bawah atau lihat dokumentasi Aspose.Cells untuk kustomisasi lebih mendalam. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

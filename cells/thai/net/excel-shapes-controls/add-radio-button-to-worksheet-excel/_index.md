@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มปุ่มตัวเลือกลงในเวิร์กชีตใน Excel
 
 ## การแนะนำ
@@ -141,11 +135,3 @@ excelbook.Save(dataDir + "book1.out.xls");
 ไม่ ไม่มีการจำกัดจำนวนปุ่มตัวเลือกที่คุณสามารถเพิ่มได้ อย่างไรก็ตาม การทำให้ส่วนต่อประสานเป็นมิตรต่อผู้ใช้ก็เป็นสิ่งที่ดี
 ### ฉันสามารถใช้ Aspose.Cells กับภาษาการเขียนโปรแกรมอื่นได้หรือไม่  
 ใช่ Aspose.Cells รองรับภาษาการเขียนโปรแกรมหลายภาษา รวมถึง Java แต่บทช่วยสอนนี้มุ่งเน้นเฉพาะที่ .NET โดยเฉพาะ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

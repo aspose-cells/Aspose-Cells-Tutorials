@@ -50,10 +50,6 @@ title: Munkalap másolása pivot táblával C#-ban az Aspose.Cells segítségév
 url: /hu/net/excel-copy-worksheet/copy-worksheet-with-pivot-in-c-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalap másolása pivot táblával C#-ban az Aspose.Cells használatával
 
 Ha **pivot táblával rendelkező munkalapot** kell másolni egy Excel fájlból a másikba, ez az útmutató teljes megoldást nyújt. Megmutatjuk, hogyan **másolhatja a pivot táblát egy új munkafüzetbe**, hogyan tölti be a forrásfájlt, és hogyan őrzi meg a pivot adatait manuális újraalkotás nélkül.
@@ -246,8 +242,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Új Excel munkafüzet létrehozása – Pivot tábla másolása és duplikálása](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Munkalap másolása egy munkafüzetről a másikra az Aspose.Cells használatával](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Hogyan másoljuk a pivot táblát C#-ban – Excel konvertálása PPTX-be, tartomány másolása és szövegdoboz létrehozása](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cella programozott aktiválása Excelben
 
 ## Bevezetés
@@ -115,12 +109,3 @@ Abszolút! Az Aspose.Cells-t úgy tervezték, hogy hatékonyan kezelje a nagy Ex
 Nem, az Aspose.Cells a Microsoft Exceltől függetlenül működik, így Excel fájlokat hozhat létre és kezelhet bármely szerveren vagy környezetben.
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Az Aspose.Cells támogatását a következőn keresztül érheti el: [Aspose Fórum](https://forum.aspose.com/c/cells/9), ahol kérdéseket tehet fel és megoszthatja tapasztalatait más felhasználókkal.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: JSON importálása Excelbe C#‑ban – lépésről‑lépésre útmutat�
 url: /hu/net/smart-markers-dynamic-data/import-json-to-excel-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JSON importálása Excelbe C#‑ban – lépésről‑lépésre útmutató
 
 Ha C#‑ban kell JSON‑t Excelbe importálni, ez a bemutató végigvezeti a teljes folyamaton. Megtanulja, hogyan töltsön be JSON‑t egy DataSet‑be, alkalmazzon egy smart marker‑t, és mentse az eredményt xlsx fájlként. Ugyanaz a megközelítés lehetővé teszi a JSON‑t xlsx‑re konvertálni jelentéscsatornákhoz vagy adat‑migrációs szkriptekhez.
@@ -220,8 +216,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [JSON könnyed importálása Excelbe Aspose.Cells for .NET használatával](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)
 - [JSON adat importálása Excelbe Aspose.Cells Java‑val: átfogó útmutató](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Hatékony JSON importálása Excelbe Aspose.Cells for Java‑val: átfogó útmutató](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

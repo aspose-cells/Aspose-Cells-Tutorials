@@ -24,10 +24,6 @@ title: Δημιουργία PPT από το Excel – Πλήρης Οδηγός 
 url: /el/net/converting-excel-files-to-other-formats/create-ppt-from-excel-full-c-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PPT από Excel – Πλήρης Οδηγός Αυτοματοποίησης C#
 
 Έχετε ποτέ αναρωτηθεί πώς να **create PPT from Excel** χωρίς να ανοίγετε το PowerPoint χειροκίνητα; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται να μετατρέπουν τα υπολογιστικά φύλλα σε παρουσιάσεις σε πραγματικό χρόνο, είτε για εβδομαδιαίες αναφορές, πίνακες ελέγχου πωλήσεων, είτε για αυτοματοποιημένα ενημερωτικά δελτία μέσω email. Τα καλά νέα; Με λίγες γραμμές C# μπορείτε να **convert Excel to PPT**, και ακόμη να **automate Excel to PPT** ως μέρος μιας μεγαλύτερης ροής εργασίας.
@@ -267,8 +263,3 @@ A: Aspose.Cells reads the visible data and charts but ignores VBA macros. If you
 
 **Q: Can I target PowerPoint 97‑2003 (`.ppt`) instead of `.pptx`?**  
 A: Yes—just change the `SaveFormat` enum: `presentation.Save(output
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

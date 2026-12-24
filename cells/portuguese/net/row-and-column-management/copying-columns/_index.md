@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar colunas usando Aspose.Cells para .NET
 
 ## Introdução
@@ -86,11 +80,3 @@ Não, o Aspose.Cells opera independentemente do Excel, então você não precisa
 Sim, ao carregar pastas de trabalho separadas, você pode facilmente copiar dados da planilha de uma pasta de trabalho para outra.
 ### Como obtenho suporte se tiver problemas?  
 Você pode visitar o [Fórum de suporte do Aspose.Cells](https://forum.aspose.com/c/cells/9) para ajuda e orientação.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

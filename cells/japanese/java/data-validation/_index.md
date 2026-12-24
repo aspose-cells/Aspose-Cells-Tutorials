@@ -5,13 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 向け Excel データ検証チュートリアル
 
 データ検証チュートリアルでは、Aspose.Cells for Java を使用して Excel スプレッドシートのデータ整合性を確保する方法をご紹介します。これらのステップバイステップガイドでは、様々な検証ルールの作成方法、入力メッセージのカスタマイズ方法、エラーアラートの設定方法、そして検証動作をプログラムで制御する方法を解説します。各チュートリアルには、一般的な検証シナリオに対応した完全な Java コードサンプルが含まれており、無効な入力を防ぎながら、ユーザーを正しいデータ入力へと導くアプリケーションの構築に役立ちます。
@@ -22,7 +15,6 @@
 - 完全なコード例によるステップバイステップの実装
 - ベストプラクティスと最適化手法
 - データ検証における一般的な課題に対するソリューション
-
 
 ## 利用可能なチュートリアル
 
@@ -56,8 +48,6 @@ Aspose.Cells for Javaを使ってExcelのエラーチェックオプションを
 ### [Aspose.Cells for Java を使用して Excel のドロップダウンを検証する方法](./validate-excel-dropdowns-aspose-cells-java/)
 Aspose.Cells for Java を使用して、Excel セル内のドロップダウンリストを検証する方法を学びましょう。包括的なガイドでデータ検証プロセスを効率化しましょう。
 
-
-
 ## 追加リソース
 
 - [Aspose.Cells for Java ドキュメント](https://docs.aspose.com/cells/java/)
@@ -65,12 +55,3 @@ Aspose.Cells for Java を使用して、Excel セル内のドロップダウン�
 - [Aspose.Cells for Javaをダウンロード](https://releases.aspose.com/cells/java/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

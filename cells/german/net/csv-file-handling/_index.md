@@ -7,10 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Handhabung von CSV-Dateien
 
 ## Einführung
@@ -27,7 +23,6 @@ Stellen Sie sich vor, Sie veranstalten eine Party – Sie müssen wissen, wie vi
 
 Weitere Informationen finden Sie in unseren ausführlichen Tutorials auf [Öffnen von CSV-Dateien](./csv-file-opening-csv-files/) Und [Verwendung bevorzugter Parser](./csv-file-opening-csv-files-with-preferred-parser/). Viel Spaß beim Programmieren und möge Ihre CSV-Verarbeitung immer effizient sein!
 
-
 ## Tutorials zur Handhabung von CSV-Dateien
 ### [CSV-Dateien öffnen](./csv-file-opening-csv-files/)
 Erfahren Sie in unserer umfassenden Schritt-für-Schritt-Anleitung, wie Sie CSV-Dateien mit Aspose.Cells für .NET öffnen. Meistern Sie die Datenmanipulation.
@@ -40,16 +35,10 @@ Erfahren Sie, wie Sie ein neues Arbeitsbuch erstellen und es mit Aspose.Cells f�
 ### [CSV aus Excel mit Aspose.Cells in C# erstellen](./how-to-create-csv-from-excel-using-aspose-cells-in-c/)
 Erfahren Sie, wie Sie Excel-Arbeitsmappen in CSV-Dateien konvertieren.
 
-
-
-
 ### [Excel-Arbeitsmappe mit Aspose.Cells in C# als CSV exportieren](./how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET eine Excel-Arbeitsmappe in eine CSV-Datei exportieren.
 ### [Excel nach CSV exportieren in C# mit Aspose.Cells](./how-to-export-excel-to-csv-in-c-with-aspose-cells/)
 Erfahren Sie, wie Sie Excel-Dateien mit Aspose.Cells für .NET in CSV-Dateien exportieren – ein klarer C#‑Leitfaden.
-
-
-
 
 ### [Tabelle in CSV exportieren – Vollständiger C#-Leitfaden mit benutzerdefinierten Zahlenformaten](./export-table-to-csv-complete-c-guide-with-custom-number-form/)
 Erfahren Sie, wie Sie Tabellen mit benutzerdefinierten Zahlenformaten in CSV-Dateien exportieren, inklusive vollständigem C#-Beispiel.
@@ -77,10 +66,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells für .NET Arbeitsmappen vollständig als 
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET eine Arbeitsmappe als CSV speichern – ein klarer Schritt‑für‑Schritt‑Leitfaden.
 ### [Arbeitsmappe als CSV speichern und Zellen formatieren](./how-to-save-workbook-as-csv-and-format-cells/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET eine Arbeitsmappe als CSV speichern und dabei Zellen formatieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

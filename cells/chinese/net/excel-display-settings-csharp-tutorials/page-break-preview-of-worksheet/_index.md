@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 工作表的分页预览
 
 ## 介绍
@@ -47,7 +41,6 @@ using Aspose.Cells;
 ### 创建新的 C# 文件
 
 打开 Visual Studio 或 IDE，创建一个新的 C# 文件（如果还没有创建）。我们将在这里编写实现代码。
-
 
 现在，让我们逐步分解在 Excel 文件中启用分页预览的代码。
 
@@ -135,11 +128,3 @@ Aspose.Cells 是一个 .NET API，允许开发人员创建、操作和转换 Exc
 
 ### 我可以在多个工作表上应用分页预览吗？
 是的，您可以循环遍历工作簿的工作表并对每个工作表单独应用相同的属性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

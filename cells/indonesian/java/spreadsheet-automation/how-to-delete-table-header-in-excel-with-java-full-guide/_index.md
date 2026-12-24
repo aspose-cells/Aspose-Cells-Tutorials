@@ -43,10 +43,6 @@ title: Cara Menghapus Header Tabel di Excel dengan Java – Panduan Lengkap
 url: /id/java/spreadsheet-automation/how-to-delete-table-header-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menghapus Header Tabel di Excel dengan Java – Panduan Lengkap
 
 **How to delete table header in Excel using Java** adalah pertanyaan yang sering muncul ketika Anda mulai mengotomatisasi spreadsheet. Mungkin Anda sedang membuat laporan dan header default hanya mengganggu, atau mungkin Anda perlu **delete multiple rows Excel** untuk membersihkan data usang. Apa pun kasusnya, Anda akan menemukan jalur yang jelas di sini, dan kami bahkan akan menunjukkan cara **remove first data row** tanpa merusak struktur tabel.
@@ -242,8 +238,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Menghapus Baris di Excel Menggunakan Aspose.Cells untuk Java | Panduan & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Manajemen Baris Efisien di Excel menggunakan Aspose.Cells untuk Java: Menyisipkan dan Menghapus Baris](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [Cara Menghapus Baris Kosong dari File Excel menggunakan Aspose.Cells untuk Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

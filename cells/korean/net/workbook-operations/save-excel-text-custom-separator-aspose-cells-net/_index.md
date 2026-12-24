@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 사용자 지정 구분 기호가 있는 텍스트 파일로 Excel 파일을 저장하는 방법
 
 ## 소개
@@ -181,11 +174,3 @@ Aspose.Cells를 사용할 때 성능을 최적화하려면:
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET을 활용하면 Excel 데이터를 효율적으로 관리하고 애플리케이션에 원활하게 통합할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

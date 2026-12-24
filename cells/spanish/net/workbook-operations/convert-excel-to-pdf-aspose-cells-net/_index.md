@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convierta libros de Excel en archivos PDF con estilo mediante Aspose.Cells para .NET
 
 ## Introducción
@@ -180,12 +173,3 @@ Este tutorial le guiará en la creación y el diseño de libros de Excel con Asp
 
 ## Recursos
 - **Documentación**:Explora guías de uso detalladas en [Documentación de Aspose](https://docs.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

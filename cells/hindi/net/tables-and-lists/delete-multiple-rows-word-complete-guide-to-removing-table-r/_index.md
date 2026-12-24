@@ -31,10 +31,6 @@ title: वर्ड में कई पंक्तियों को हट�
 url: /hi/net/tables-and-lists/delete-multiple-rows-word-complete-guide-to-removing-table-r/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Delete Multiple Rows Word – Complete Guide to Removing Table Rows
 
 क्या आपको **डिलीट मल्टिपल रोज़ वर्ड** दस्तावेज़ों की आवश्यकता कभी पड़ी है लेकिन सही API कॉल नहीं पता था? आप अकेले नहीं हैं—बहुत से डेवलपर्स को वही समस्या आती है जब वे हेडर को बरकरार रखते हुए टेबल को छोटा करना चाहते हैं।  
@@ -206,8 +202,3 @@ class Program
 - [Aspose.Cells for .NET के साथ Excel में पंक्तियों को जोड़ने और हटाने का तरीका: एक व्यापक गाइड](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Aspose.Cells .NET के साथ Excel में कई पंक्तियों को डिलीट करने का व्यापक गाइड](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [Aspose.Cells .NET में कई पंक्तियों को डिलीट करना](/cells/english/net/row-and-column-management/delete-multiple-rows-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

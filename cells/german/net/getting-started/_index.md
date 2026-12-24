@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erste Schritte mit Aspose.Cells für .NET
 
 ## Einführung
@@ -65,12 +58,3 @@ Entdecken Sie spezielle Techniken zum Initialisieren von Excel-Arbeitsmappen und
 
 ### [Richten Sie Verzeichnisse ein und erstellen Sie Arbeitsmappen mit Aspose.Cells .NET](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 Erfahren Sie, wie Sie Ihre Projektverzeichnisse richtig strukturieren und Excel-Arbeitsmappen programmgesteuert mit Aspose.Cells für .NET erstellen. Dieses Tutorial zeigt Best Practices für die Dateiorganisation und Arbeitsmappenverwaltung in .NET-Anwendungen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

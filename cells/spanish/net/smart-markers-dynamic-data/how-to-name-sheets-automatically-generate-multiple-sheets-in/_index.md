@@ -22,10 +22,6 @@ title: Cómo nombrar hojas automáticamente – Generar múltiples hojas en C#
 url: /es/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo nombrar hojas automáticamente – Generar múltiples hojas en C#
 
 ¿Alguna vez te has preguntado **cómo nombrar hojas** en un libro de Excel sin tener que hacer clic manualmente en “Renombrar” cada vez? No estás solo. En muchos escenarios de informes terminas con docenas de hojas de detalle que necesitan nombres sistemáticos, y hacerlo a mano es una pesadilla.  
@@ -236,8 +232,3 @@ Ahora sabes **cómo nombrar hojas** en un libro de trabajo C#, cómo **generar m
 ¿Qué sigue? Prueba cambiar la fuente de datos por una consulta a base de datos, experimenta con formatos de sufijo personalizados o encadena múltiples grupos de SmartMarker para un motor de informes completo. El cielo es el límite cuando dejas que la biblioteca maneje el trabajo repetitivo de nombrado.
 
 Si encontraste útil esta guía, dale una estrella en GitHub, compártela con tus compañeros, o deja un comentario abajo con tus propios trucos de nombrado. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

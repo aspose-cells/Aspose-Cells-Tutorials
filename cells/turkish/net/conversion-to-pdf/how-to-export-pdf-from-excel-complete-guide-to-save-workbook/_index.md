@@ -45,10 +45,6 @@ title: Excel'den PDF Nasıl Dışa Aktarılır – Çalışma Kitabını PDF Ola
 url: /tr/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'den PDF Dışa Aktarma – Çalışma Kitabını PDF Olarak Kaydetme Tam Kılavuzu
 
 Excel çalışma kitabından doğrudan **PDF nasıl dışa aktarılır** diye hiç merak ettiniz mi, üçüncü‑taraf çevrimiçi araçlarla uğraşmadan? Yalnız değilsiniz. Birçok kurumsal uygulamada bir elektronik tabloyu anında profesyonel görünümlü bir PDF'ye dönüştürmeniz gerekir ve bunu programlı olarak yapmak, büyük ölçüde manuel çabayı tasarruf eder.
@@ -233,8 +229,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells for .NET kullanarak Excel'i PDF/A'ya Dönüştürme (Kapsamlı Kılavuz)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET kullanarak Excel Dosyasının Belirli Sayfalarını PDF Olarak Kaydetme](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Aspose.Cells for .NET kullanarak Excel'den PDF Dosya Boyutunu Optimize Etme](/cells/english/net/workbook-operations/optimize-excel-pdf-size-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

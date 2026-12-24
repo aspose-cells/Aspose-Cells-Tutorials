@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تعيين عرض أعمدة Excel بالبكسل باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -185,12 +178,3 @@ workbook.Save(outDir + "SetColumnWidthInPixels_Out.xlsx");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 نأمل أن يكون هذا البرنامج التعليمي مفيدًا ويساعدك على الاستفادة من إمكانيات Aspose.Cells لـ .NET في مشاريعك. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: تسمية أوراق إكسل تلقائيًا – طريقة سهلة �
 url: /ar/net/smart-markers-dynamic-data/auto-name-excel-sheets-easy-way-to-generate-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تسمية أوراق Excel تلقائيًا – دليل C# الكامل
 
 هل تساءلت يومًا كيف **auto name excel sheets** دون كتابة حلقة تعيد تسمية كل تبويب يدويًا؟ لست وحدك. في العديد من مشاريع التقارير يتزايد عدد الأوراق أثناء التشغيل، والحفاظ على الأسماء مرتبة يصبح نقطة ألم. الخبر السار؟ مع **SmartMarkers** في Aspose.Cells يمكنك ترك المكتبة تتولى التسمية لك، وحتى تسمح لك **how to generate sheets** أثناء التشغيل.
@@ -252,8 +248,3 @@ class AutoNameExcelSheetsDemo
 أنت الآن تعرف **how to auto name excel sheets** باستخدام Aspose.Cells SmartMarkers، وقد رأيت أيضًا نمطًا قويًا لـ **how to generate sheets** بشكل ديناميكي في C#. الفكرة الأساسية بسيطة: قم بتكوين `SmartMarkerOptions.DetailSheetNewName`، وزود المكتبة بمجموعة، ودعها تتولى البقية. هذا النهج يلغي الحاجة إلى حلقات متكررة، يضمن أسماء فريدة، ويتوسع بسلاسة.
 
 هل أنت مستعد للخطوة التالية؟ جرّب استبدال مصدر البيانات بـ `Data
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

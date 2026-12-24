@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostazione del modello a livello di programmazione in Excel
 
 ## Introduzione
@@ -102,11 +96,3 @@ Utilizzando Aspose.Cells è possibile creare e manipolare vari formati Excel, tr
 Assolutamente! Se riscontri problemi, puoi chiedere aiuto alla community di Aspose. [Qui](https://forum.aspose.com/c/cells/9).
 ### Come posso applicare modelli diversi a intervalli di celle diversi?
 È possibile definire più `CellArea` oggetti e applicare diverse regole di formattazione condizionale e stili a ciascuna area, in base alle esigenze.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

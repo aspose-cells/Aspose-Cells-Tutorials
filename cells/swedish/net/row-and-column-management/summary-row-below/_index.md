@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa sammanfattningsrad nedan med Aspose.Cells för .NET
 
 ## Introduktion
@@ -80,12 +74,3 @@ Absolut! Du kan gruppera så många rader du behöver. Justera bara parametrarna
 Den stöder olika format inklusive XLSX, XLS, CSV och mer.
 ### Var kan jag hitta mer information om Aspose.Cells?  
 Du kan besöka [dokumentation](https://reference.aspose.com/cells/net/) för detaljerade guider och API-referenser.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

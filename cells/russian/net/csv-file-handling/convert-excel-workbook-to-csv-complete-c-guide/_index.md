@@ -44,10 +44,6 @@ title: Преобразование книги Excel в CSV – Полное р
 url: /ru/net/csv-file-handling/convert-excel-workbook-to-csv-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертация книги Excel в CSV – Полное руководство на C#
 
 Задумывались ли вы когда‑нибудь, как **convert Excel workbook to CSV** без потери необходимой точности? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда пытаются *write Excel data to CSV file* и получают искажённые числа или сломанные разделители.
@@ -238,8 +234,3 @@ ID,Amount
 - [Конвертация Excel в CSV с помощью Aspose.Cells .NET: Полное руководство](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Как конвертировать файлы Excel в MHTML с помощью Aspose.Cells для .NET: Пошаговое руководство](/cells/english/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
 - [Как конвертировать листы Excel в изображения с помощью Aspose.Cells .NET (Пошаговое руководство)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

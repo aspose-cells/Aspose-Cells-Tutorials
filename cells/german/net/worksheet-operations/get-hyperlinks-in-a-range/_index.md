@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abrufen von Hyperlinks in einem Bereich in .NET
 
 ## Einführung
@@ -113,11 +107,3 @@ Die Testversion weist möglicherweise einige Funktionseinschränkungen auf, beis
 Zur effektiven Nutzung der Bibliothek werden grundlegende Programmierkenntnisse in C# oder .NET empfohlen.
 ### Wie kann ich Support erhalten, wenn ich Probleme mit Aspose.Cells habe?
 Sie können auf das Support-Forum zugreifen [Hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

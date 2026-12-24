@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menerapkan Objek Data Terenkapsulasi di Java dengan Aspose.Cells
 
 ## Bevezetés
@@ -219,11 +212,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara membuat objek data ter
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Jangan ragu untuk menjelajahi sumber daya ini untuk informasi dan dukungan lebih lanjut.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

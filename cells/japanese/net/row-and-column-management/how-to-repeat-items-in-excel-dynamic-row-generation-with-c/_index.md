@@ -19,10 +19,6 @@ title: Excelで項目を繰り返す方法 – C#による動的行生成
 url: /ja/net/row-and-column-management/how-to-repeat-items-in-excel-dynamic-row-generation-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel でアイテムを繰り返す方法 – C# による動的行生成
 
 手動で行をコピーせずに **Excel でアイテムを繰り返す方法** を知りたくありませんか？たとえば、注文リストがあり、各注文に複数の明細がある場合、シートを自動で拡張する方法が必要です。このチュートリアルでは、まさにそれを実演します。Aspose.Cells の強力な Smart Marker 機能を使って、Excel テンプレートを **C# で動的に行生成** し、**Excel テンプレートを C# で埋め込む** 方法を紹介します。
@@ -228,8 +224,3 @@ new { Name = "Banana", Price = 0.59M }
 このガイドが役に立ったら、GitHub でスターを付けたり、チームメンバーと共有したり、コメントを残したりしてください。Happy coding、そして自動化された Excel 生成の力を存分に楽しんでください！
 
 ![Screenshot of generated Excel rows showing how to repeat items in Excel](/images/repeat-items-excel.png "how to repeat items in Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

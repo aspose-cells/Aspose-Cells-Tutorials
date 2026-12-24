@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementar título de impresión en la hoja de trabajo
 
 ## Introducción
@@ -79,11 +73,3 @@ Puedes consultar la documentación [aquí](https://reference.aspose.com/cells/ne
 Puedes descargarlo desde [este enlace](https://releases.aspose.com/cells/net/).
 ### ¿Hay alguna forma de obtener soporte para Aspose.Cells?
 Sí, para obtener ayuda, puedes visitar el [Foro de Aspose](https://forum.aspose.com/c/cells/9) para obtener ayuda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

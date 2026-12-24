@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 모양의 글로우 효과 읽기
 
 ## 소개
@@ -91,11 +85,3 @@ Aspose.Cells for .NET은 개발자가 .NET 애플리케이션 내에서 Excel �
 Aspose 지원 포럼에서 도움을 요청할 수 있습니다. [여기](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells에 대한 임시 라이센스를 얻을 수 있는 방법이 있나요?  
 네! 임시 면허를 취득할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

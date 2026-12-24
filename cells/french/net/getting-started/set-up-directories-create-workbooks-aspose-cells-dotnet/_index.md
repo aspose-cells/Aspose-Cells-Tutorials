@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment configurer des répertoires et créer des classeurs avec Aspose.Cells .NET
 
 Dans le développement logiciel moderne, la gestion efficace des répertoires de fichiers et l'automatisation de la création de classeurs Excel sont des compétences essentielles pour le traitement des données. Ce tutoriel vous guide dans la création de répertoires par programmation et l'utilisation d'Aspose.Cells pour .NET pour créer et manipuler des classeurs Excel sans avoir à installer Microsoft Office.
@@ -244,11 +237,3 @@ Explorez ces ressources pour approfondir vos connaissances :
 - **Essai gratuit**: [Essai gratuit d'Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Permis temporaire**: [Demander un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

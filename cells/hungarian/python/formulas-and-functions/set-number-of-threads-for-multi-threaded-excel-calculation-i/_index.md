@@ -31,10 +31,6 @@ title: A szálak számának beállítása a több szálas Excel számításhoz P
 url: /hu/python/formulas-and-functions/set-number-of-threads-for-multi-threaded-excel-calculation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Állítsa be a szálak számát a többmagos Excel számításhoz Pythonban
 
 Gondolta már, hogyan **állíthatja be a szálak számát**, hogy az Excel képletek gyorsabban dolgozzanak? Nem csak Ön küzd ezzel—sok adat‑mérnök akad el, amikor nagy munkafüzetek lelassítják a CPU-t. A jó hír? Néhány Python sorral **engedélyezhető a többmagos számítás** és **drámaian növelhető az Excel számítási sebessége**.
@@ -244,8 +240,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Optimize Excel Calculations Using Aspose.Cells Java: Mastering Calculation Chains for Efficient Workbook Processing](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Set Excel First Page Number](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

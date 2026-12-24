@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Felmeddelanden för datavalidering
-
 
 ## Introduktion till felmeddelanden för datavalidering: En omfattande guide
 
@@ -109,11 +102,3 @@ Ja, du kan automatisera processen att generera felmeddelanden baserat på specif
 ### Hur kan jag hantera valideringsfel på ett smidigt sätt i min applikation?
 
 Du kan upptäcka valideringsfel och visa anpassade felmeddelanden för användarna, vilket vägleder dem att korrigera sina inmatningar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

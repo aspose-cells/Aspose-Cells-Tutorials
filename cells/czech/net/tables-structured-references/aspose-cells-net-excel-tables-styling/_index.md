@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvářet a upravovat styly tabulek v Excelu pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -202,12 +195,3 @@ Jste připraveni to vyzkoušet? Začněte tato řešení implementovat ve svých
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto návodu jste udělali významný krok k zvládnutí Aspose.Cells pro .NET. Prozkoumejte dále a odemkněte jeho plný potenciál!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: DOCX에서 HTML에 폰트를 삽입하는 방법 – 완전 가이드
 url: /ko/net/conversion-and-rendering/how-to-embed-fonts-in-html-from-a-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에 DOCX 폰트 삽입 방법 – 완전 가이드
 
 DOCX 파일을 HTML로 변환하면서 **폰트를 삽입하는 방법**이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 변환된 HTML은 자신의 컴퓨터에서는 정상적으로 보이지만 다른 환경에서는 필요한 폰트가 없어 깨지는 문제를 겪습니다. 좋은 소식은 몇 줄의 코드만으로 모든 폰트를 HTML에 직접 삽입해 원본 Word 문서와 동일하게 렌더링할 수 있다는 점입니다—외부 폰트 파일이 전혀 필요 없습니다.
@@ -264,8 +260,3 @@ Aspose.Words 를 사용해 **DOCX를 HTML로 변환**하면서 **폰트를 삽�
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

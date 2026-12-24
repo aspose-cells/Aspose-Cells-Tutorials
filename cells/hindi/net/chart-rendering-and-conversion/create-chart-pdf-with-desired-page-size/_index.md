@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इच्छित पृष्ठ आकार के साथ चार्ट पीडीएफ बनाएं
 
 ## परिचय
@@ -147,11 +141,3 @@ Aspose.Cells for .NET का उपयोग .NET अनुप्रयोगो
 
 ### मैं Aspose.Cells कैसे खरीद सकता हूँ?  
 आप Aspose.Cells को यहाँ से खरीद सकते हैं [खरीद पृष्ठ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

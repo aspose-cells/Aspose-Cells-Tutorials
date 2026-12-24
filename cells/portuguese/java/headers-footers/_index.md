@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutoriais de Cabeçalhos e Rodapés do Excel para Aspose.Cells Java
 
 Domine o layout da página e as configurações de impressão com nossos tutoriais detalhados do Aspose.Cells para cabeçalhos e rodapés em Java. Estes guias práticos demonstram como criar documentos profissionais do Excel prontos para impressão, configurando a orientação da página, margens, opções de escala e cabeçalhos e rodapés personalizados. Cada tutorial inclui exemplos práticos de código Java que mostram como implementar paginação e layout consistentes em várias planilhas, garantindo que suas planilhas tenham uma aparência perfeita tanto na tela quanto na impressão.
@@ -22,7 +15,6 @@ Domine o layout da página e as configurações de impressão com nossos tutoria
 - Implementação passo a passo com exemplos de código completos
 - Melhores práticas e técnicas de otimização
 - Soluções para desafios comuns em cabeçalhos e rodapés
-
 
 ## Tutoriais disponíveis
 
@@ -92,8 +84,6 @@ Aprenda a configurar seu arquivo Excel para o tamanho de papel A4 usando o Aspos
 ### [Configuração do tamanho do papel principal no Aspose.Cells Java: configure cabeçalhos e rodapés facilmente](./set-paper-size-aspose-cells-java-guide/)
 Aprenda a definir e recuperar tamanhos de papel como A4, A3, A2 e Carta usando o Aspose.Cells para Java. Este guia aborda tudo, desde a instalação até as configurações avançadas.
 
-
-
 ## Recursos adicionais
 
 - [Documentação do Aspose.Cells para Java](https://docs.aspose.com/cells/java/)
@@ -101,12 +91,3 @@ Aprenda a definir e recuperar tamanhos de papel como A4, A3, A2 e Carta usando o
 - [Baixe Aspose.Cells para Java](https://releases.aspose.com/cells/java/)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

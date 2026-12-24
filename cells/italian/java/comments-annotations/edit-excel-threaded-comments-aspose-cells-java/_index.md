@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Modificare i commenti concatenati di Excel utilizzando Aspose.Cells in Java
 
 Excel è essenziale per la collaborazione e la gestione dei dati, ma modificare i commenti in sequenza a livello di codice può essere complicato. Questo tutorial illustra l'utilizzo della libreria Aspose.Cells per modificare in modo efficiente i commenti in sequenza in un file Excel con Java.
@@ -161,12 +154,3 @@ Se questo tutorial ti è stato utile, prova a implementare queste tecniche nei t
 - **Prova gratuita**: [Prova Aspose.Cells gratuitamente](https://releases.aspose.com/cells/java/)
 - **Licenza temporanea**: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

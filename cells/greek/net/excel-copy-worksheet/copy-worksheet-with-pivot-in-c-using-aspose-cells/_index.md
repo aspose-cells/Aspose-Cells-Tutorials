@@ -51,10 +51,6 @@ title: Αντιγραφή φύλλου εργασίας με συγκεντρω�
 url: /el/net/excel-copy-worksheet/copy-worksheet-with-pivot-in-c-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντιγραφή φύλλου εργασίας με περιστροφικό πίνακα σε C# χρησιμοποιώντας Aspose.Cells
 
 Αν χρειάζεστε να **copy worksheet with pivot** από ένα αρχείο Excel σε άλλο, αυτός ο οδηγός παρέχει μια πλήρη λύση. Θα δείτε πώς να **copy pivot to new workbook**, να φορτώσετε το αρχείο προέλευσης και να διατηρήσετε όλα τα δεδομένα του περιστροφικού πίνακα χωρίς χειροκίνητη δημιουργία.
@@ -247,8 +243,3 @@ Copy completed. Open the file to verify the pivot table.
 - [Δημιουργία Νέου Βιβλίου Εργασίας Excel – Αντιγραφή & Διπλασιασμός Πίνακα Pivot](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Αντιγραφή Φύλλου Εργασίας από Ένα Βιβλίο σε Άλλο χρησιμοποιώντας Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Πώς να Αντιγράψετε Πίνακα Pivot σε C# – Μετατροπή Excel σε PPTX, Αντιγραφή Περιοχής & Δημιουργία Πλαισίου Κειμένου](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

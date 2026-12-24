@@ -5,12 +5,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल ऑटोमेशन और बैच प्रोसेसिंग
 
 ## परिचय
@@ -199,11 +193,3 @@ Aspose.Cells Net के लिए एक कोड ट्यूटोरिय�
 
 ### [Aspose.Cells .NET के साथ निर्देशिकाएँ सेट करें और कार्यपुस्तिकाएँ बनाएँ](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 Aspose.Cells Net के लिए एक कोड ट्यूटोरियल
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

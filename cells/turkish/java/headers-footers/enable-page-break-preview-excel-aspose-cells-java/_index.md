@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells Kullanarak Excel'de Sayfa Sonu Önizlemesi Nasıl Etkinleştirilir
 
 ## giriiş
@@ -192,11 +185,3 @@ Bu öğreticiyi takip ederek, Aspose.Cells for Java kullanarak Excel dosyaların
 - **Ücretsiz Deneme ve Geçici Lisans:** Ücretsiz deneme veya geçici lisansla özellikleri deneyin [bu bağlantı](https://releases.aspose.com/cells/java/)
 
 Bu kapsamlı kılavuzla, sayfa sonu önizlemelerini etkin bir şekilde etkinleştirmek için Aspose.Cells for Java'yı kullanmak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

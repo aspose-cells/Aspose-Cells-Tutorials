@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells を使用して Java で Excel の小計を自動化する
 ## 導入
 大規模なデータセットを管理するには、多くの場合、データを効率的に集計する必要があります。プログラムで小計を適用することは、特にJavaでスプレッドシートを操作する場合に、これを実現する強力な方法です。このチュートリアルでは、Excelファイルで小計を追加するプロセスを自動化する方法を説明します。 **Java 用 Aspose.Cells**Aspose.Cells の強力な API を活用することで、Java アプリケーションから直接データ分析タスクを効率化できます。
@@ -150,11 +143,3 @@ Aspose.Cells には JDK 8 以上が必要です。
 - **無料トライアル**： [Aspose.Cells 無料トライアル](https://releases.aspose.com/cells/java/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

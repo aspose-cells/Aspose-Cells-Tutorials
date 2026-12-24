@@ -33,10 +33,6 @@ title: Cách mở rộng mảng trong Excel và điền vào mẫu
 url: /vi/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách mở rộng mảng trong Excel và điền vào mẫu
 
 Nếu bạn cần **how to expand array** trong Excel khi điền một mẫu đã được thiết kế trước, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, từ đầu đến cuối. Sử dụng hàm `EXPAND` cùng với Smart Markers của Aspose.Cells, bạn có thể chuyển một tham chiếu ô duy nhất thành một phạm vi 5 × 5 và tự động thay thế các marker như `{IsActive}` bằng dữ liệu thực.
@@ -194,8 +190,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 - [Xuất dữ liệu ra Excel: Điền mẫu từ một mảng trong C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [Cách tạo mảng trong Excel với C# – Hướng dẫn từng bước](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
 - [Xử lý dữ liệu bằng hàm mảng trong Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

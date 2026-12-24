@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Manipulation d'Excel dans .NET avec Aspose.Cells : déverrouillage de la mise en forme conditionnelle
 
 ## Introduction
@@ -204,11 +197,3 @@ Vous disposez désormais des outils nécessaires pour automatiser les manipulati
 - **Forum d'assistance**: [Assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Lancez-vous dans votre voyage vers la maîtrise de la manipulation d'Excel .NET avec Aspose.Cells et transformez votre façon de gérer les tâches de visualisation de données !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

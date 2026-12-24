@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Detect Empty Worksheets in .NET Using Aspose.Cells
 
 Welcome to our comprehensive guide on detecting empty worksheets using Aspose.Cells for .NET. This functionality is essential when dealing with large workbooks, as identifying unpopulated sheets can save time and resources. In this tutorial, you'll learn how to efficiently identify empty worksheets in a workbook using C#.
@@ -178,11 +171,3 @@ Ready to take on more? Try implementing these techniques in your next project!
 - [Free Trial](https://releases.aspose.com/cells/net/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

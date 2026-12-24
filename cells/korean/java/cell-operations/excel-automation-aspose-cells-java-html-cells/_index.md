@@ -11,13 +11,6 @@ url: /ko/java/cell-operations/excel-automation-aspose-cells-java-html-cells/
 weight: 1
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java를 사용하여 워크북 만들기: 셀에 HTML 삽입
 
 ## Introduction
@@ -212,14 +205,6 @@ A: 물론입니다. 이 라이브러리는 순수 Java이며 JRE가 설치된 �
 - [Free Trial Download](https://releases.aspose.com/cells/java/)
 - [Acquire Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Community Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

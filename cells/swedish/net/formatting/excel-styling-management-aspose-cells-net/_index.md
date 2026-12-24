@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Styling and Management med Aspose.Cells för .NET: En omfattande guide
 
 **Introduktion**
@@ -166,11 +159,3 @@ Utforska mer avancerade funktioner i Aspose.Cells genom att dyka in i [dokumenta
 - **Nedladdningsbibliotek:** Få åtkomst till den senaste versionen av Aspose.Cells [här](https://releases.aspose.com/cells/net/).
 - **Köplicens:** Skaffa en fullständig licens för kontinuerlig användning [här](https://purchase.aspose.com/buy).
 - **Gratis provperiod:** Utvärdera funktioner med en gratis provperiod genom att ladda ner [här](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

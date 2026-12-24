@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a instanciação de pastas de trabalho e o estilo de células com Aspose.Cells para Java
 
 ## Introdução
@@ -183,11 +176,3 @@ A: Visite o [Site Aspose](https://purchase.aspose.com/temporary-license/) para o
 - **Teste grátis**: Comece com um teste gratuito em [Downloads do Aspose](https://releases.aspose.com/cells/java/).
 - **Licença Temporária**: Garanta sua licença temporária em [Licenças Temporárias Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**: Junte-se à comunidade ou obtenha ajuda através de [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

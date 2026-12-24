@@ -70,10 +70,6 @@ title: كيفية إنشاء دفتر عمل وعرض بيانات إكسل كـ
 url: /ar/python/formulas-and-functions/how-to-create-workbook-and-render-excel-data-as-html-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء دفتر عمل وعرض بيانات Excel كـ HTML – دليل شامل
 
 هل تساءلت يومًا **كيف تنشئ دفتر عمل** برمجيًا ثم تعرض تلك الورقة في المتصفح دون الحاجة إلى إضافة Excel ثقيلة؟ لست وحدك. يحتاج العديد من المطورين إلى *تحويل Excel إلى HTML* في الوقت الفعلي، خاصةً عند بناء لوحات التحكم أو بوابات التقارير. في هذا الدرس سنستعرض بناء دفتر عمل، **ملء ورقة العمل بالبيانات**، وأخيرًا **عرض بيانات Excel بطريقة صديقة للويب** باستخدام مُعالج GridJs الذي يدعم التحميل الكسول.
@@ -260,8 +256,3 @@ if __name__ == "__main__":
 - [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات دفتر العمل](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [كيفية تصدير بيانات Excel إلى HTML5 باستخدام Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [كيفية تصفية البيانات بفعالية أثناء تحميل دفاتر Excel باستخدام Aspose.Cells في Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

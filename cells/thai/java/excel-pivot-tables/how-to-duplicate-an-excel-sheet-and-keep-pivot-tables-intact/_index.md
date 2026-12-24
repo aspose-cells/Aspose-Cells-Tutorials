@@ -57,10 +57,6 @@ title: วิธีทำสำเนาแผ่นงาน Excel และค
 url: /th/java/excel-pivot-tables/how-to-duplicate-an-excel-sheet-and-keep-pivot-tables-intact/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำสำเนาแผ่นงาน Excel และคงตาราง Pivot ไว้ครบถ้วนใน Java
 
 หากคุณต้องการ **duplicate Excel sheet** พร้อมกับคงตาราง Pivot ทั้งหมดให้ทำงานอยู่ คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจน คุณจะได้เห็นวิธีแก้ไขสั้น ๆ ที่คัดลอกแผ่นงาน, คัดลอกช่วงเฉพาะ, และแม้กระทั่งคัดลอกตาราง Pivot ไปยังเวิร์กบุ๊กอื่น—ทั้งหมดใน Java ธรรมดาโดยใช้ Aspose.Cells.
@@ -209,8 +205,3 @@ System.out.println("Pivot cache ID: " + pt.getCacheIndex());
 - [วิธีทำสำเนาแผ่นงานและคงตาราง Pivot ใน Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
 - [วิธีคัดลอกตาราง Pivot ใน Java – คู่มือ Aspose.Cells ฉบับสมบูรณ์](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [วิธีคัดลอกช่วงและคงตาราง Pivot ใน Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

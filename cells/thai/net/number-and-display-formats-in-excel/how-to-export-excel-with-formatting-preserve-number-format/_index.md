@@ -22,10 +22,6 @@ title: วิธีส่งออก Excel พร้อมการจัดร
 url: /th/net/number-and-display-formats-in-excel/how-to-export-excel-with-formatting-preserve-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการส่งออก Excel พร้อมการจัดรูปแบบ – รักษารูปแบบตัวเลข
 
 เคยสงสัย **วิธีการส่งออก Excel** ข้อมูลโดยคงลักษณะของแต่ละเซลล์ให้เหมือนกับที่เห็นในเวิร์กบุ๊กหรือไม่? บางครั้งคุณอาจต้องส่งรายงานให้ลูกค้า, เติมข้อมูลให้กับคอนโทรลกริด, หรือเพียงแค่เก็บค่าลงฐานข้อมูล จุดอ่อนที่มักเจอคือการสูญเสียการจัดรูปแบบตัวเลขหรือสูตรที่กลายเป็นสตริงธรรมดา  
@@ -245,8 +241,3 @@ Press any key to exit...
 ลองเล่นกับรูปแบบต่าง ๆ (สกุลเงิน, เปอร์เซ็นต์) และบล็อกข้อมูลขนาดใหญ่ หากเจอข้อผิดพลาดใด ๆ ให้กลับไปดูตาราง **ข้อผิดพลาดทั่วไป** – มันครอบคลุมปัญหาที่พบบ่อยที่สุดเมื่อ **ส่งออก Excel พร้อมการจัดรูปแบบ**
 
 ขอให้เขียนโค้ดสนุกและสเปรดชีตที่ส่งออกออกมาดูดีเท่าต้นฉบับเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

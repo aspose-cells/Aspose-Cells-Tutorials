@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल प्रिंट विकल्प सेट करें
 
 ## परिचय
@@ -164,11 +158,3 @@ Aspose.Cells एक शक्तिशाली .NET लाइब्रेरी
 
 ### क्या Aspose.Cells बड़ी Excel फ़ाइलों के लिए उपयुक्त है?  
 बिल्कुल! Aspose.Cells को बड़ी Excel फ़ाइलों को कुशलतापूर्वक संभालने के लिए डिज़ाइन किया गया है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formázás és stílusok Excelben
 
 ## Bevezetés
@@ -81,11 +75,3 @@ Tanulja meg, hogyan formázhatja az Excel oszlopokat C#‑ban DataTable importá
 Ismerje meg, hogyan hozhat létre Excel munkafüzetet C#‑ban egyedi formázással, majd mentheti XLSX formátumban az Aspose.Cells segítségével.
 ### [Excel fájl létrehozása C#-ban – cellák formázása és pénznemformátum beállítása](./create-excel-file-c-style-cells-and-set-currency-format/)
 Tanuld meg, hogyan hozhatsz létre Excel fájlt C#-ban, formázhatsz cellákat és beállíthatod a pénznemformátumot az Aspose.Cells for .NET segítségével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

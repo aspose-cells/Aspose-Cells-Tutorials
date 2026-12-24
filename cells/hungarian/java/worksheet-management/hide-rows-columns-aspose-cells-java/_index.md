@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sorok és oszlopok elrejtése Excelben az Aspose.Cells for Java használatával
 
 A dinamikus üzleti világban a hatékony táblázatkezelés kulcsfontosságú. Akár jelentéseket készít, akár adatokat rendez, bizonyos sorok vagy oszlopok elrejtése jelentősen javíthatja az olvashatóságot és egyszerűsítheti a folyamatokat. Ez az átfogó útmutató végigvezet az Aspose.Cells könyvtár Java-val való használatán, hogy zökkenőmentesen elrejthesse a sorokat és oszlopokat az Excel-fájlokban.
@@ -147,11 +140,3 @@ Megtanultad, hogyan használhatod az Aspose.Cells függvényt Java-ban bizonyos 
 - [Licenc vásárlása vagy ingyenes próbaverzió beszerzése](https://purchase.aspose.com/buy)
 
 Készen állsz az Excel fájlkezelésed fejlesztésére? Alkalmazd ezeket a megoldásokat még ma a projektjeidben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

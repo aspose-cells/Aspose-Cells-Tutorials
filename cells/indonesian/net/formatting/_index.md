@@ -5,13 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pemformatan Excel dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -38,23 +31,6 @@ Dengan tutorial ini, Anda akan belajar cara:
 - Optimalkan pemformatan untuk kinerja yang lebih baik
 
 ## Tutorial Pemformatan Populer
-
-{{< tutorial-card link="./adding-borders-to-range/" title="Menambahkan Batas ke Rentang di Excel menggunakan Aspose.Cells" imgSrc="./adding-borders-to-range/images/thumb.png" >}}
-
-{{< tutorial-card link="./colors-and-background/" title="Terapkan Warna & Latar Belakang di Excel menggunakan Aspose.Cells" imgSrc="./colors-and-background/images/thumb.png" >}}
-
-{{< tutorial-card link="./merging-cells/" title="Menggabungkan Sel di Excel menggunakan Aspose.Cells untuk .NET" imgSrc="./merging-cells/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-color/" title="Mengatur Warna Font di Sel Excel menggunakan Aspose.Cells" imgSrc="./setting-font-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-name/" title="Mengatur Nama Font di Excel menggunakan Aspose.Cells" imgSrc="./setting-font-name/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-size/" title="Mengatur Ukuran Font di Excel Menggunakan Aspose.Cells" imgSrc="./setting-font-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./text-alignment-horizontal/" title="Penyelarasan Teks Horizontal di Excel dengan Aspose.Cells" imgSrc="./text-alignment-horizontal/images/thumb.png" >}}
-
-{{< tutorial-card link="./wrapping-text/" title="Membungkus Teks dalam Sel Excel Menggunakan Aspose.Cells" imgSrc="./wrapping-text/images/thumb.png" >}}
-
 
 ## Semua Tutorial Pemformatan
 
@@ -273,11 +249,3 @@ Pelajari cara menerapkan dan memvalidasi format angka kustom menggunakan Aspose.
 
 ### [Cara Membungkus Teks di Excel Menggunakan Aspose.Cells untuk .NET | Tutorial Pemformatan](./wrap-text-excel-aspose-cells-net)
 Pelajari cara membungkus teks dalam file Excel menggunakan Aspose.Cells untuk .NET, memastikan pemformatan profesional dan keterbacaan yang ditingkatkan dengan menjaga konten sel tetap terlihat tanpa memperluas lebar kolom.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

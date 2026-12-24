@@ -5,17 +5,10 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykresy i grafy w programie Excel
 
 Wykresy i grafy to potężne narzędzia wizualne, które przekształcają złożone dane w łatwe do zrozumienia spostrzeżenia. Aspose.Cells dla .NET zapewnia deweloperom kompleksowy zestaw narzędzi do programowego tworzenia, manipulowania i ulepszania wykresów programu Excel z niezrównaną elastycznością. Te samouczki przeprowadzą Cię przez zaawansowane techniki tworzenia wykresów, od podstawowego tworzenia wykresów po wyrafinowaną personalizację i automatyzację. Dowiedz się, jak generować dynamiczne wykresy, stosować niestandardowe style, wchodzić w interakcje z elementami wykresów i eksportować wizualizacje w różnych formatach. Niezależnie od tego, czy tworzysz pulpity biznesowe, raporty naukowe czy interaktywne prezentacje danych, odkryjesz, jak wykorzystać Aspose.Cells, aby ożywić swoje dane za pomocą profesjonalnych reprezentacji wizualnych.
     
-
 ## Samouczki dotyczące wykresów i grafów
 
 ### [Jak dodać niestandardowe etykiety do punktów danych wykresu przy użyciu Aspose.Cells dla .NET](./add-custom-labels-chart-data-points-aspose-cells-net)
@@ -200,13 +193,3 @@ Dowiedz się, jak zautomatyzować konwersję wykresów programu Excel do wysokie
 
 ### [Zmiana źródła danych wykresu programu Excel za pomocą Aspose.Cells .NET: kompleksowy przewodnik](./update-excel-chart-data-source-aspose-cells-net)
 Dowiedz się, jak zaktualizować źródło danych wykresu Excela za pomocą Aspose.Cells dla .NET dzięki temu szczegółowemu przewodnikowi. Idealne do automatyzacji dynamicznych zestawów danych.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

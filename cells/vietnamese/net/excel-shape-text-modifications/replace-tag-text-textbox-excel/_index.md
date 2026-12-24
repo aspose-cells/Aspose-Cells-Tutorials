@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay thế Tag bằng Text trong TextBox trong Excel
 
 ## Giới thiệu
@@ -128,11 +122,3 @@ Aspose.Cells chủ yếu xử lý văn bản. Tuy nhiên, bạn có thể thao t
 Bạn có thể lưu ở nhiều định dạng khác nhau bao gồm XLSX, PDF, CSV, v.v.
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Cells ở đâu?
 Bạn có thể tìm thấy sự hỗ trợ và đặt câu hỏi trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

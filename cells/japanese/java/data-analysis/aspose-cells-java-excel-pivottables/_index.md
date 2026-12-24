@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用したワークブックの作成とピボットテーブルの実装をマスターする
 
 ## 導入
@@ -176,11 +169,3 @@ Aspose.Cells for Javaを使用して、Excelブックを作成し、データを
 ## リソース
 - **ドキュメント:** [Aspose.Cells Java ドキュメント](https://reference.aspose.com/cells/java/)
 - **ダウンロード:** Aspose.Cells for Java の最新バージョンを公式サイトから入手してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

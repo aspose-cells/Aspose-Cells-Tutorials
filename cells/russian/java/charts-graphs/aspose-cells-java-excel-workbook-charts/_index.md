@@ -14,12 +14,6 @@ url: /ru/java/charts-graphs/aspose-cells-java-excel-workbook-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Автоматизация Excel на Java: создание книг и диаграмм с помощью Aspose
 
 ## Введение
@@ -235,11 +229,3 @@ A: Да — вы можете создавать или сохранять VBA�
 **Последнее обновление:** 2026-04-11  
 **Тестировано с:** Aspose.Cells 25.3 (Java)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

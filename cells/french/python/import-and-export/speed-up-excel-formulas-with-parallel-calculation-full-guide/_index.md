@@ -56,10 +56,6 @@ title: Accélérez les formules Excel grâce au calcul parallèle – Guide comp
 url: /fr/python/import-and-export/speed-up-excel-formulas-with-parallel-calculation-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Accélérer les formules Excel avec le calcul parallèle – Guide complet
 
 **Accélérez les formules Excel** en activant le calcul parallèle dans Aspose.Cells. Dans ce tutoriel, vous verrez exactement **comment activer le traitement parallèle**, **recalculer toutes les formules**, et finalement **améliorer la vitesse de calcul d’Excel** pour des classeurs volumineux.  
@@ -242,17 +238,10 @@ Prêt pour le prochain défi ? Essayez de combiner cette approche avec l’API
 
 Des questions ou envie de partager vos propres histoires d’accélération ? Laissez un commentaire ci‑dessous – je suis curieux de savoir comment ces astuces fonctionnent dans votre environnement. Bon codage !
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos projets.
 
 - [Excel Formulas and Calculation Options](/cells/english/net/excel-formulas-and-calculation-options/)
 - [Excel Formulas And Calculation Options](/cells/german/net/excel-formulas-and-calculation-options/)
 - [Direct Calculation Formulas in Excel using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้ Aspose.Cells .NET สำหรับการเรียงลำดับข้อมูลเชิงตัวเลขใน Excel
 
 การจัดเรียงข้อมูลตัวเลขอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับการเพิ่มข้อมูลเชิงลึกและประสิทธิผล คู่มือนี้จะแสดงวิธีการใช้ Aspose.Cells สำหรับ .NET เพื่อจัดเรียงข้อมูลตัวเลขในไฟล์ Excel โดยใช้ C# ไม่ว่าจะจัดการข้อมูลทางการเงินหรือชุดข้อมูลอื่นๆ การฝึกฝนทักษะนี้จะช่วยประหยัดเวลาและเพิ่มความแม่นยำได้
@@ -170,12 +163,3 @@ workbook.Save(dataDir + "outputSortAsNumber.xlsx");
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/cells/net/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

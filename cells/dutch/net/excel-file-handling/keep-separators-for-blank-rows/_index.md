@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Scheidingstekens voor lege rijen in Excel behouden
 
 ## Invoering
@@ -83,11 +77,3 @@ Aspose.Cells ondersteunt verschillende formaten, waaronder CSV, XLSX, PDF en mee
 U kunt verwijzen naar de uitgebreide [documentatie](https://reference.aspose.com/cells/net/) en community supportforum [hier](https://forum.aspose.com/c/cells/9).
 ### Hoe krijg ik een tijdelijke licentie voor Aspose.Cells?
 U kunt een tijdelijke licentie verkrijgen voor evaluatiedoeleinden [hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les propriétés personnalisées dans les classeurs Aspose.Cells.NET
 
 Dans un monde où les données sont omniprésentes, la personnalisation et la gestion efficace des classeurs Excel sont essentielles pour les entreprises comme pour les développeurs. Que vous cherchiez à améliorer l'organisation de vos données ou à ajouter des métadonnées spécifiques à vos feuilles de calcul, maîtriser les propriétés personnalisées dans les classeurs .NET avec Aspose.Cells peut changer la donne. Dans ce tutoriel, nous vous guiderons dans l'ajout de propriétés personnalisées simples et de type DateTime à un classeur Excel avec Aspose.Cells pour .NET.
@@ -186,11 +179,3 @@ Essayez de mettre en œuvre ces solutions dès aujourd’hui pour rationaliser v
 - **Soutien**: [Rejoignez le forum Aspose](https://forum.aspose.com/c/cells/9)
 
 N'hésitez pas à explorer ces ressources pour des sujets plus avancés et bénéficier du soutien de la communauté. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: 在 C# 中建立新工作簿 – 匯出 Excel 為 CSV 的完整指南
 url: /zh-hant/net/csv-file-handling/create-new-workbook-in-c-full-guide-to-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立新工作簿 – 完整的 Excel 匯出為 CSV 指南
 
 是否曾需要在 C# 中 **create new workbook**，卻不確定如何將一個極小的數字寫入儲存格，然後匯出為乾淨的 CSV？您並不孤單——許多開發者在首次處理 Excel 自動化與資料交換格式時，都會碰到這個問題。
@@ -193,8 +189,3 @@ class Program
 - [使用 Aspose.Cells .NET 建立含圖表的 Excel 工作簿 | 步驟指南](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 建立並儲存 Excel 工作簿為 ODS](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [建立與儲存 Excel 工作簿 Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

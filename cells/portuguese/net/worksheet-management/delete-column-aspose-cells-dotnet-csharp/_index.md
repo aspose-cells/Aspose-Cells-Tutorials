@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como excluir uma coluna usando Aspose.Cells .NET em C#
 
 Na gestão de dados, atualizar e manipular arquivos do Excel programaticamente é frequentemente essencial. Excluir colunas de planilhas com base em alterações de requisitos ou entradas incorretas é uma tarefa comum. Este guia ajudará você a excluir colunas facilmente usando o Aspose.Cells para .NET em seus aplicativos C#.
@@ -173,12 +166,3 @@ Excluir uma coluna de uma planilha do Excel usando o Aspose.Cells em C# é efici
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Utilizando o Aspose.Cells para .NET, você pode gerenciar arquivos do Excel com eficiência em seus aplicativos C#, com facilidade e precisão. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanılarak Uluslararası Makro Sayfaları Nasıl Algılanır
 
 ## giriiş
@@ -184,12 +177,3 @@ Daha fazla bilgi ve kaynak için şuraya göz atın:
 - [Destek ve Topluluk Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kapsamlı kılavuzu takip ederek, Aspose.Cells kullanarak .NET uygulamalarınızda uluslararası makro sayfası algılamayı uygulamak için iyi bir donanıma sahip olursunuz. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ title: Πώς να αποθηκεύσετε PDF από ένα βιβλίο ερ�
 url: /el/net/conversion-to-pdf/how-to-save-pdf-from-an-excel-workbook-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε PDF από ένα βιβλίο εργασίας Excel με Aspose.Cells
 
 Αν χρειάζεστε **πώς να αποθηκεύσετε PDF** από ένα βιβλίο εργασίας Excel, αυτός ο οδηγός σας παρουσιάζει μια ροή εργασίας έτοιμη για παραγωγή χρησιμοποιώντας το Aspose.Cells για .NET. Θα μάθετε πώς να επεκτείνετε δυναμικά μια περιοχή, να διατηρήσετε τους επιλογείς παραλλαγής γραμματοσειράς Unicode κατά την αποθήκευση, να εισάγετε ένα έγγραφο Markdown απευθείας σε ένα φύλλο εργασίας και να εφαρμόσετε λογική Smart Marker με εκφράσεις υπό συνθήκη.
@@ -277,8 +273,3 @@ class Program
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [How to Export PDF from Excel – Complete Guide to Save Workbook as PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

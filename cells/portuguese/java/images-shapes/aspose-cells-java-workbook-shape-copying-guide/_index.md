@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Manipulação de livro de exercícios e cópia de formas com Aspose.Cells para Java
 
 ## Introdução
@@ -183,11 +176,3 @@ O Aspose.Cells para Java pode ser usado em vários cenários:
 Ao trabalhar com pastas de trabalho grandes ou formas complexas:
 - Otimize o uso de memória aproveitando as APIs de streaming do Aspose.Cells para lidar com arquivos grandes de forma eficiente.
 - Minimize o número de operações de forma agrupando-as sempre que possível, reduzindo o tempo de processamento e o consumo de recursos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

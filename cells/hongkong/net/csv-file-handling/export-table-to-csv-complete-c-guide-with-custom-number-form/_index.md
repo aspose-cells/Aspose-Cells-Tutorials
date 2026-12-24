@@ -21,10 +21,6 @@ title: 將表格匯出為 CSV – 完整 C# 指南與自訂數字格式
 url: /zh-hant/net/csv-file-handling/export-table-to-csv-complete-c-guide-with-custom-number-form/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 匯出表格至 CSV – 完整 C# 教學與自訂數字格式
 
 有沒有曾經需要 **匯出表格至 CSV**，卻不確定如何讓數字保持整齊？你並不孤單。在許多資料匯出情境下，你會希望數字格式化得好看、CSV 寫入磁碟，且活頁簿與公式保持同步。本教學將完整說明 **如何匯出表格至 CSV**、**設定自訂數字格式**、**將 CSV 寫入檔案**，以及 **啟用自動計算**，讓一切保持即時更新。
@@ -266,8 +262,3 @@ A: 不會。Aspose.Cells 23.9 以上支援 .NET Standard 2.0+，因此可順
 ## 小結
 
 我們說明了如何 **匯出表格至 CSV** 同時保留 **自訂數字格式**，以及 **將 CSV 寫入檔案**、**啟用自動計算**，讓活頁簿保持同步。最後還示範了日文元號日期的解析與寫入。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

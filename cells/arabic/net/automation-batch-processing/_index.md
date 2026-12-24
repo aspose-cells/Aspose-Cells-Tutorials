@@ -5,12 +5,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # أتمتة Excel ومعالجة الدفعات
 
 ## مقدمة
@@ -199,11 +193,3 @@
 
 ### [إعداد الدلائل وإنشاء المصنفات باستخدام Aspose.Cells .NET](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 برنامج تعليمي لبرمجة Aspose.Cells Net
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

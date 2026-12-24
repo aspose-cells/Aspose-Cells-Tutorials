@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como copiar planilhas do Excel entre pastas de trabalho usando Aspose.Cells para .NET
 
 No mundo atual, movido a dados, gerenciar e manipular planilhas do Excel com eficiência é inestimável. Seja você um desenvolvedor automatizando relatórios ou um analista otimizando fluxos de trabalho, copiar planilhas entre arquivos do Excel pode economizar tempo e reduzir erros. Este tutorial orienta você no uso do Aspose.Cells para .NET para copiar planilhas entre pastas de trabalho do Excel sem problemas.
@@ -188,11 +181,3 @@ Pronto para experimentar? Implemente a solução no seu próximo projeto e veja 
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Explore estes recursos para aprofundar seu conhecimento e aprimorar suas habilidades de trabalho com o Aspose.Cells para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

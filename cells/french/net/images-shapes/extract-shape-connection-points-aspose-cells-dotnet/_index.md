@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extraction des points de connexion de forme avec Aspose.Cells pour .NET
 ## Introduction
 Dans l'univers de l'automatisation Excel, l'extraction des points de connexion de formes est une tâche cruciale pour les développeurs travaillant sur des diagrammes et organigrammes complexes. Ce tutoriel exploite la puissante bibliothèque Aspose.Cells pour .NET pour récupérer efficacement ces points en C#. Que vous automatisiez des rapports ou créiez des outils de visualisation de données, comprendre comment accéder aux points de connexion de formes peut considérablement améliorer les fonctionnalités de votre application.
@@ -118,11 +111,3 @@ Vous avez appris à extraire des points de connexion de formes avec Aspose.Cells
 - [Version d'essai gratuite](https://releases.aspose.com/cells/net/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

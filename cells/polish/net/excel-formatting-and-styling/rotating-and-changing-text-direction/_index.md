@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obracanie i zmiana kierunku tekstu w programie Excel
 
 ## Wstęp
@@ -127,11 +121,3 @@ Aspose.Cells obsługuje różne formaty, takie jak XLSX, CSV i PDF.
 Do projektu należy dodać tylko bibliotekę Aspose.Cells.
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.Cells?  
 Możesz sprawdzić [dokumentacja](https://reference.aspose.com/cells/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

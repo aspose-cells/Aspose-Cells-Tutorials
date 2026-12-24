@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ الملف بتنسيق PDF
 
 ## مقدمة
@@ -90,11 +84,3 @@ if (Respose != null)
 يمكنك التواصل معهم من خلال [منتدى الدعم](https://forum.aspose.com/c/cells/9) للحصول على المساعدة.
 ### أين يمكنني العثور على المزيد من الأمثلة لاستخدام Aspose.Cells؟
 ال [وثائق Aspose](https://reference.aspose.com/cells/net/) يعد مصدرًا ممتازًا للعديد من أمثلة التعليمات البرمجية والبرامج التعليمية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

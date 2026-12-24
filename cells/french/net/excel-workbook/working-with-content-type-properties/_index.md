@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Travailler avec les propriétés du type de contenu
 
 ## Introduction
@@ -129,11 +123,3 @@ Absolument ! Vous pouvez ajouter des objets complexes aux propriétés de type 
 
 ### Où puis-je trouver plus de documentation ?
 Pour des conseils plus détaillés, reportez-vous à la [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

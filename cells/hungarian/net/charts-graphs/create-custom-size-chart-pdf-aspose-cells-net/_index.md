@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Egyéni mérettáblázat PDF létrehozása az Aspose.Cells .NET segítségével: Lépésről lépésre útmutató
 
 ## Bevezetés
@@ -138,11 +131,3 @@ Készen állsz mélyebbre merülni? Próbáld ki ezeket a technikákat a projekt
 - **Ingyenes próbaverzió:** Kezdje egy ingyenes próbaverzióval a funkciók tesztelését.
 - **Ideiglenes engedély:** Igényeljen ideiglenes hozzáférést az Aspose.Cells teljes körű kiértékeléséhez.
 - **Támogatás:** Bármilyen kérdés esetén látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

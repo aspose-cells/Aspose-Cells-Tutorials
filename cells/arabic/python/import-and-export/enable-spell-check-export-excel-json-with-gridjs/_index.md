@@ -31,10 +31,6 @@ title: تفعيل التدقيق الإملائي وتصدير Excel JSON باس
 url: /ar/python/import-and-export/enable-spell-check-export-excel-json-with-gridjs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تمكين تدقيق الإملاء وتصدير Excel JSON باستخدام GridJs
 
 هل احتجت يومًا إلى **تمكين تدقيق الإملاء** في واجهة جدول بيانات ويب وتساءلت كيف تحصل على البيانات بصيغة JSON في الوقت نفسه؟ لست وحدك. يواجه العديد من المطورين نفس المشكلة عندما يحاولون **تصدير Excel JSON** من مصنف مع الحفاظ على ميزات متقدمة مثل التحقق من الصيغ.
@@ -262,7 +258,6 @@ python export_gridjs.py
 
 ![تمكين تدقيق الإملاء في GridJs](/images/enable-spell-check-gridjs.png "لقطة شاشة تُظهر تمكين تدقيق الإملاء في واجهة GridJs UI")
 
-
 ## ما الذي يجب أن تتعلمه لاحقًا؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
@@ -270,8 +265,3 @@ python export_gridjs.py
 - [تصدير Excel إلى JSON](/cells/english/java/excel-import-export/export-excel-to-json/)
 - [استيراد بيانات JSON إلى Excel باستخدام Aspose.Cells Java: دليل شامل](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [كيفية تصفية البيانات بفعالية أثناء تحميل مصنفات Excel باستخدام Aspose.Cells في Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

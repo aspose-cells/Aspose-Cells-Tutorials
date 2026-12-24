@@ -37,10 +37,6 @@ title: Cara menerapkan format angka khusus di Excel dengan Java
 url: /id/java/formatting/how-to-apply-a-custom-number-format-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menerapkan format angka khusus di Excel dengan Java
 
 Jika Anda perlu **custom number format** sebuah kolom dalam lembar kerja Excel, panduan ini menunjukkan secara tepat cara melakukannya menggunakan Java. Baik Anda membuat laporan keuangan atau mengekspor data akuntansi, memformat kolom pertama sebagai mata uang membuat output langsung dapat dibaca.
@@ -274,8 +270,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Set Number Format Excel di Java – Panduan Lengkap](/cells/english/java/formatting/set-number-format-excel-in-java-complete-guide/)
 - [Terapkan Number Format Excel di Java – Panduan Lengkap Aspose.Cells](/cells/english/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
 - [Cara membuat workbook excel dengan format mata uang dan font tebal di Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

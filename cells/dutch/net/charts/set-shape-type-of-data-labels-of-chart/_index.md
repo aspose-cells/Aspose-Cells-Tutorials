@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wijzig de vorm van grafiekgegevenslabels in Excel met Aspose.Cells
 In deze tutorial laten we zien hoe je het vormtype van gegevenslabels in een Excel-grafiek kunt aanpassen met Aspose.Cells voor .NET. Gegevenslabels in grafieken zorgen voor een betere visualisatie en het aanpassen van hun vorm kan de leesbaarheid verbeteren. Dit voorbeeld laat zien hoe je een bestaande Excel-grafiek opent, de gegevenslabels van de reeks ophaalt en hun vormtype wijzigt in een ovale tekstballon (een ellipsvormige tekstballon). Met een paar regels C#-code kun je de visuele aantrekkingskracht van je Excel-grafieken efficiënt verbeteren.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/set-shape-type-of-data-labels-of-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies:  
 
 Volg deze stappen om Aspose.Cells voor .NET in uw project te gebruiken:  
@@ -51,11 +40,3 @@ Voor een gratis proefperiode, bezoek [Aspose gratis proefperiode](https://releas
 Om een licentie te kopen, ga naar [Aspose Aankooppagina](https://purchase.aspose.com/buy).  
 Voor volledige documentatie, bezoek [Aspose.Cells voor .NET-documentatie](https://docs.aspose.com/cells/net/).  
 Voor de volledige API-referentie kunt u terecht op [Aspose.Cells voor .NET API-referentie](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

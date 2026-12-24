@@ -30,10 +30,6 @@ title: 啟用拼寫檢查並以 GridJs 匯出 Excel JSON
 url: /zh-hant/python/import-and-export/enable-spell-check-export-excel-json-with-gridjs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 啟用拼寫檢查與使用 GridJs 匯出 Excel JSON
 
 是否曾需要在基於網頁的試算表 UI 中 **啟用拼寫檢查**，同時想知道如何將資料以 JSON 形式匯出？你並不孤單。許多開發者在嘗試從活頁簿 **匯出 Excel JSON** 且同時保留公式驗證等進階功能時，常會卡在同一個問題上。
@@ -268,8 +264,3 @@ GridJs 會自動遍歷每個工作表，產生的 JSON 會有 `sheets` 陣列。
 - [匯出 Excel 為 JSON](/cells/english/java/excel-import-export/export-excel-to-json/)
 - [使用 Aspose.Cells Java 將 JSON 資料匯入 Excel 的完整指南](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [在 Java 中使用 Aspose.Cells 高效過濾載入 Excel 活頁簿的資料](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

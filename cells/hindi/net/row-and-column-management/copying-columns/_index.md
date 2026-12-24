@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Cells का उपयोग करके कॉलम कॉपी करें
 
 ## परिचय
@@ -86,11 +80,3 @@ excelWorkbook1.Save(dataDir + "output.xls");
 हां, अलग-अलग कार्यपुस्तिकाओं को लोड करके, आप आसानी से एक कार्यपुस्तिका की वर्कशीट से दूसरे में डेटा कॉपी कर सकते हैं।
 ### यदि मुझे कोई समस्या आती है तो मैं सहायता कैसे प्राप्त कर सकता हूँ?  
 आप यहां जा सकते हैं [Aspose.Cells समर्थन मंच](https://forum.aspose.com/c/cells/9) सहायता और मार्गदर्शन के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

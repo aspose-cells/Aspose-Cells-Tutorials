@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells का उपयोग करके जावा में Microsoft Excel 97/2003 फ़ाइलें कैसे खोलें
 
 ## परिचय
@@ -146,11 +139,3 @@ Aspose.Cells को विभिन्न अनुप्रयोगों म�
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 
 आज Aspose.Cells के साथ जावा में एक्सेल फाइलों का प्रबंधन शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

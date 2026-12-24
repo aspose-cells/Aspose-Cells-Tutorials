@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan lehet felismerni a titkosított fájlok formátumát az Aspose.Cells Java használatával?
 
 ## Bevezetés
@@ -201,11 +194,3 @@ következő lépések közé tartozik a különböző fájltípusokkal való kí
 - **Ideiglenes engedély:** [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 
 Az útmutató követésével most már képes leszel fájlformátum-észlelésre titkosított fájlok esetén az Aspose.Cells használatával Java-ban. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

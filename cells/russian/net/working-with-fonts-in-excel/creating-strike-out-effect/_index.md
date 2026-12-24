@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание эффекта зачеркивания текста в Excel
 
 ## Введение
@@ -125,11 +119,3 @@ Aspose.Cells — это мощная библиотека для управле�
 Да, вы можете найти множество примеров и фрагментов кода в [Документация Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### Где я могу получить поддержку по Aspose.Cells?
 Вы можете получить общественную поддержку и помощь от [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

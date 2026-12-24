@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar las funciones de Excel .NET con Aspose.Cells para .NET: una guía completa
 
 ## Introducción
@@ -188,11 +181,3 @@ Al seguir esta guía, ha adquirido conocimientos sobre cómo configurar director
 - **Prueba gratuita**: [Pruebe Aspose.Cells para .NET](https://releases.aspose.com/cells/net/)
 - **Licencia temporal**: [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foros de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

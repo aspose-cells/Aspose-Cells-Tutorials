@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak skrýt řádky a sloupce v Excelu pomocí Aspose.Cells pro Javu
 
 V dynamickém obchodním světě je efektivní správa tabulek klíčová. Ať už generujete sestavy nebo organizujete data, skrytí konkrétních řádků nebo sloupců může výrazně zlepšit čitelnost a zefektivnit procesy. Tato komplexní příručka vás provede používáním knihovny Aspose.Cells s Javou pro bezproblémové skrytí řádků a sloupců v souborech Excelu.
@@ -147,11 +140,3 @@ Naučili jste se, jak používat Aspose.Cells v Javě ke skrytí konkrétních �
 - [Zakupte si licenci nebo získejte bezplatnou zkušební verzi](https://purchase.aspose.com/buy)
 
 Jste připraveni vylepšit správu souborů v Excelu? Implementujte tato řešení ve svých projektech ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

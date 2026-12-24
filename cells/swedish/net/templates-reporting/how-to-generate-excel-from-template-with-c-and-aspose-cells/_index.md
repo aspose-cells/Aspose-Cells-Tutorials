@@ -33,10 +33,6 @@ title: Hur man genererar Excel från mall med C# och Aspose.Cells
 url: /sv/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generera Excel från mall i C# – komplett steg‑för‑steg‑guide
 
 Om du behöver **generera Excel från mall** i ett .NET‑projekt visar den här handledningen en färdig‑att‑köra‑lösning. Med Aspose.Cells Smart Markers kan du fylla en fördesignad arbetsbok med master‑detail‑data och skapa en polerad rapport utan att skriva några Excel‑specifika formler själv.
@@ -319,8 +315,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man genererar Excel‑rapport genom att slå ihop en Excel‑mall med Smart Markers](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/)
 - [Hur man genererar Excel‑rapport i C# – Fullständig guide med SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
 - [Aspose Cells Smart Markers: Generera Excel från modell i C#](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Sayfasındaki Satırı Koru
 
 ## giriiş
@@ -142,11 +136,3 @@ Kesinlikle! Aspose.Cells çalışma kitaplarını CSV, PDF ve HTML gibi çeşitl
 
 ### Aspose.Cells için desteği nereden alabilirim?
 Ziyaret edebilirsiniz [Aspose destek forumu](https://forum.aspose.com/c/cells/9) yardım ve toplum rehberliği için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

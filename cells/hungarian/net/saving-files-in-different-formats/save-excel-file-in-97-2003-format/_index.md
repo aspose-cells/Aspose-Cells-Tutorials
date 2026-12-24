@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel fájl mentése 97-2003 formátumban
 
 ## Bevezetés
@@ -81,11 +75,3 @@ Igen, kipróbálhatod egy ingyenes próbaverzióval [itt](https://releases.aspos
 Az Excel fájlokat különféle formátumokban mentheti, például XLS, XLSX, CSV, PDF és egyebekben.
 ### Hol kaphatok támogatást az Aspose.Cells-hez?
 Látogassa meg a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

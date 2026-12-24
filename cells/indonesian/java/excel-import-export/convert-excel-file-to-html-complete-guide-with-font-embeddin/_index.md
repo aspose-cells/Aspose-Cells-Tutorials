@@ -57,10 +57,6 @@ title: Mengonversi File Excel ke HTML – Panduan Lengkap dengan Penyematan Font
 url: /id/java/excel-import-export/convert-excel-file-to-html-complete-guide-with-font-embeddin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi File Excel ke HTML – Panduan Lengkap dengan Penyematan Font
 
 Pernah perlu **convert Excel file to HTML** tetapi khawatir fontnya akan terlihat tidak sesuai di peramban? Anda tidak sendirian. Dalam banyak skenario pelaporan tata letaknya sempurna di Excel, namun output HTML berakhir dengan font generik, merusak desain.  
@@ -264,7 +260,6 @@ Punya file Excel yang rumit dan sulit diatasi? Tinggalkan komentar di bawah, dan
 
 ![Contoh output mengonversi file Excel ke HTML](https://example.com/images/convert-excel-to-html.png "konversi file excel ke html")
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -272,8 +267,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Mengonversi Excel ke HTML Menggunakan Aspose.Cells Java: Panduan Langkah demi Langkah](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Mengonversi Excel ke HTML dengan Tooltip Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Mengekspor Komentar saat Menyimpan File Excel ke HTML](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

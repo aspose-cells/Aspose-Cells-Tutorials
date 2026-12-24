@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Set Text Alignment in Excel using Aspose.Cells for .NET
 
 ## Introduction
@@ -170,11 +163,3 @@ A: Explore the [Aspose documentation](https://reference.aspose.com/cells/net/) f
 - **Support Forum:** [Aspose Cells Forum](https://forum.aspose.com/c/cells/9)
 
 Now that you're equipped with the knowledge of text alignment in Excel using Aspose.Cells for .NET, apply these skills to your projects!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

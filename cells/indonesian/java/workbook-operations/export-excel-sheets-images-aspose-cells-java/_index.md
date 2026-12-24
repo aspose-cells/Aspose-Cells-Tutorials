@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengekspor Lembar Excel ke Gambar Menggunakan Aspose.Cells untuk Java
 ## Panduan Lengkap
 ### Bevezetés
@@ -151,11 +144,3 @@ Siap menerapkan solusi ini dalam proyek Anda? Cobalah potongan kode yang disedia
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 Pelajari lebih dalam Aspose.Cells dan mulailah mengekspor lembar Excel Anda sebagai gambar hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

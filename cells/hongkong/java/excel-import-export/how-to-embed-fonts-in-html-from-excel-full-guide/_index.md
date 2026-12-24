@@ -43,10 +43,6 @@ title: 如何從 Excel 嵌入字型至 HTML – 完整指南
 url: /zh-hant/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 HTML 中嵌入字型 – 完整指南
 
 有沒有想過 **如何在需要將試算表分享為網頁時嵌入字型**？你並不是唯一有此需求的人。當你將 Excel 活頁簿匯出為 HTML 時，預設行為往往會拋棄原本的字型，導致只剩下系統預設字型，與原始檔案相差甚遠。
@@ -214,8 +210,3 @@ public class ExcelToHtmlWithFonts {
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Export Excel to HTML using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
 - [How to Disable Frame Scripts and Document Properties in HTML Export Using Aspose.Cells for Java](/cells/english/java/workbook-operations/disable-frame-scripts-html-export-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

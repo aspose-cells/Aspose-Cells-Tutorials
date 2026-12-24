@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Alt Toplamlar Oluşturma
 
 ## giriiş
@@ -90,11 +84,3 @@ Kesinlikle! Aspose.Cells, grafikler oluşturma, çalışma sayfalarını yönetm
 Yapabilirsiniz [ücretsiz denemeyi deneyin](https://releases.aspose.com/) Satın almaya karar vermeden önce özelliklerini keşfetmek için Aspose.Cells'i inceleyin.
 ### Hangi destek seçenekleri mevcut?
 Herhangi bir sorun için şu adresi ziyaret edebilirsiniz: [Aspose destek forumu](https://forum.aspose.com/c/cells/9) Kullanıcı ve geliştiricilerden oluşan bir toplulukla yardım almak ve fikirlerinizi paylaşmak.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

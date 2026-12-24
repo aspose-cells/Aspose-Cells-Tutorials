@@ -47,10 +47,6 @@ title: กำหนดพื้นที่เซลล์ใน Aspose.Cells �
 url: /th/net/range-management/define-cell-area-in-aspose-cells-and-copy-excel-range-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดพื้นที่เซลล์ใน Aspose.Cells และคัดลอกช่วง Excel ด้วย C#
 
 หากคุณต้องการ **define cell area** สำหรับช่วงแล้วคัดลอกช่วงนั้นในแผ่นงานเดียวกัน คู่มือนี้จะแสดงวิธีทำอย่างละเอียดด้วย Aspose.Cells สำหรับ .NET ไม่ว่าคุณจะย้ายรายงานที่ขับเคลื่อนด้วย pivot หรือทำสำเนาบล็อกข้อมูล คุณจะได้เรียนรู้กระบวนการทั้งหมดในไม่กี่ขั้นตอน
@@ -213,8 +209,3 @@ class Program
 - [Excel Aspose Cells Dotnet คัดลอกข้อมูลช่วง](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet คัดลอกข้อมูลช่วง](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet คัดลอกข้อมูลช่วง](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan hozhat létre és menthet el egy munkafüzetet Excel 97-2003 formátumban az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -242,11 +235,3 @@ Fedezd fel ezeket az erőforrásokat az Aspose.Cells-szel kapcsolatos ismereteid
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével felkészült leszel az Excel fájlok létrehozására és kezelésére az Aspose.Cells segítségével a .NET alkalmazásaidban. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

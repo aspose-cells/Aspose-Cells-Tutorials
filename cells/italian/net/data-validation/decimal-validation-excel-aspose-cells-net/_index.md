@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come implementare la convalida decimale nelle celle di Excel utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -172,11 +165,3 @@ I prossimi passi potrebbero includere l'esplorazione di funzionalità più avanz
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Inizia subito a implementare queste tecniche per semplificare i processi di gestione dei dati Excel con Aspose.Cells per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

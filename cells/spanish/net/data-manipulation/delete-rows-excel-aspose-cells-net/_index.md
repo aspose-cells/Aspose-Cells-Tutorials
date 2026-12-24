@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Eliminar varias filas en Excel con Aspose.Cells .NET
 
 ## Introducción
@@ -139,11 +132,3 @@ Para mayor lectura y exploración:
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 ¡Implemente esta solución hoy y vea cómo Aspose.Cells para .NET puede mejorar sus capacidades de manejo de datos de Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

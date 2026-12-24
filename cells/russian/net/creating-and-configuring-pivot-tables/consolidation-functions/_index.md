@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Функции консолидации программным способом в .NET
 
 ## Введение
@@ -99,11 +93,3 @@ Aspose.Cells — это библиотека .NET, которая позволя
 Конечно! Вы можете обратиться за помощью к ним [форум поддержки](https://forum.aspose.com/c/cells/9).
 ### Где я могу приобрести лицензию на Aspose.Cells?
 Вы можете купить лицензию [здесь](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

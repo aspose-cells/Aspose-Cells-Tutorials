@@ -44,10 +44,6 @@ title: Tạo PNG từ Pivot trong Java – Hướng dẫn chi tiết từng bư�
 url: /vi/java/excel-pivot-tables/create-png-from-pivot-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PNG từ Pivot trong Java – Hướng Dẫn Chi Tiết Từng Bước
 
 Bạn đã bao giờ tự hỏi làm thế nào **tạo PNG từ pivot** mà không cần mở Excel thủ công chưa? Có thể bạn cần nhúng biểu đồ pivot vào báo cáo, hoặc đang xây dựng một bảng điều khiển lấy dữ liệu trực tiếp từ tệp .xlsx. Tin tốt là bạn không phải vật lộn với các đối tượng COM hay chụp màn hình—Java có thể thực hiện việc này một cách sạch sẽ.
@@ -206,14 +202,8 @@ Có câu hỏi về các trường hợp đặc biệt, giấy phép, hoặc t�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều có mã nguồn đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API khác và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Customize Pivot Table Globalization & PDF Export in Java with Aspose.Cells](/cells/english/java/data-analysis/customize-pivot-table-globalization-pdf-export-java/)
 - [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

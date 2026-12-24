@@ -25,10 +25,6 @@ title: Comment utiliser WRAPCOLS en C# – Créer un classeur Excel avec les fon
 url: /fr/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser WRAPCOLS en C# – Créer un classeur Excel avec les fonctions Wrap
 
 Vous vous êtes déjà demandé **comment utiliser WRAPCOLS** lorsque vous automatisez Excel avec C# ? Vous n'êtes pas seul—de nombreux développeurs se heurtent à un mur lorsqu'ils doivent transformer une plage horizontale en tableau vertical sans écrire des tonnes de code. La bonne nouvelle, c’est qu’Aspose.Cells rend cela très simple.
@@ -206,8 +202,3 @@ Vous verrez donc une colonne de valeurs commençant à **C1** et une ligne de va
 * **Astuce pro :** Enveloppez la création du classeur dans un bloc `using` si vous ciblez .NET Core 3.1+ afin de garantir que toutes les ressources soient libérées rapidement.
 * **Attention :** Appliquer la même formule sur une grande plage sans appeler `CalculateFormula()` peut entraîner des goulets d’étranglement de performance. Traitez les formules par lots lorsque c’est possible.
 * **Tip:** If you need to read back the calculated values in code, call `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

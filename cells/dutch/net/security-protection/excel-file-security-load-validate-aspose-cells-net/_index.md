@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beveiliging van Excel-bestanden: wachtwoorden laden en valideren met Aspose.Cells voor .NET
 ## Invoering
 In de huidige datagedreven omgeving is het beveiligen van gevoelige informatie cruciaal. Of u nu financiële rapporten of vertrouwelijke projectdocumenten beheert, het beschermen van uw Excel-bestanden tegen ongeautoriseerde toegang is van het grootste belang. Deze tutorial begeleidt u bij het laden van versleutelde Excel-werkmappen en het valideren van wachtwoorden met Aspose.Cells voor .NET om de beveiliging naadloos te verbeteren.
@@ -122,11 +115,3 @@ Klaar om te implementeren? Probeer deze technieken uit en verbeter vandaag nog d
 - **Gratis proefperiode**: [Probeer Aspose.Cells gratis](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

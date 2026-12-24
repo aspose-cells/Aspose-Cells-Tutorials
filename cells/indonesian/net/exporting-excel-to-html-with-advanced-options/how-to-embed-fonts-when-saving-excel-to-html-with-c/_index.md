@@ -71,10 +71,6 @@ title: Cara menyematkan font saat menyimpan Excel ke HTML dengan C#
 url: /id/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyematkan font saat menyimpan Excel ke HTML dengan C#
 
 Menyematkan font saat menyimpan workbook Excel ke HTML adalah kebutuhan umum untuk mempertahankan tampilan persis spreadsheet Anda di berbagai browser. Jika Anda perlu mengekspor Excel ke HTML sambil menjaga jenis huruf aslinya, panduan ini menunjukkan solusi lengkap yang siap dijalankan.
@@ -278,8 +274,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara menyematkan font saat mengekspor Excel ke HTML dengan C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/)
 - [Cara menyematkan font saat mengekspor Excel ke HTML – Panduan Lengkap C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/)
 - [Cara menggunakan wrapcols dan menyematkan font saat menyimpan Excel ke HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

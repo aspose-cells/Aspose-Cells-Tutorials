@@ -66,10 +66,6 @@ title: إنشاء ملف إكسل في جافا – دليل شامل خطوة �
 url: /ar/java/workbook-operations/generate-excel-file-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف Excel باستخدام Java – دليل خطوة بخطوة كامل
 
 هل تساءلت يومًا كيف **generate Excel file Java** دون التعامل مع واجهات POI منخفضة المستوى؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى إنشاء دفتر عمل Excel، وتطبيق وظائف جديدة، وتصديره كملف *.xlsx* في تدفق واحد نظيف.  
@@ -253,8 +249,3 @@ public class NewFunctionsDemo {
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Save Excel File Java with Aspose.Cells – Mastering Workbook Automation](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

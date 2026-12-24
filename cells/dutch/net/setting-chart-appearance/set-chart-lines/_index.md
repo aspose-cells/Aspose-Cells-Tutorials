@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafieklijnen instellen
 
 ## Invoering
@@ -203,11 +197,3 @@ Ja, Aspose ondersteunt verschillende typen grafieken, waaronder lijn-, cirkel- e
 
 ### Hoe krijg ik een tijdelijke licentie voor Aspose.Cells?  
 U kunt een aanvraag indienen voor een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) via de Aspose-website.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

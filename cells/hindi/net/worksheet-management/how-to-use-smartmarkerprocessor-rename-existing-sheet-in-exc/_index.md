@@ -47,10 +47,6 @@ title: SmartMarkerProcessor का उपयोग कैसे करें –
 url: /hi/net/worksheet-management/how-to-use-smartmarkerprocessor-rename-existing-sheet-in-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartMarkerProcessor का उपयोग कैसे करें – Excel में मौजूदा शीट का नाम बदलें
 
 क्या आप कभी सोचते थे **SmartMarkerProcessor का उपयोग कैसे करें** ताकि डेटा भरते समय मौजूदा शीट का नाम बदला जा सके? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब उनके टेम्पलेट में पहले से ही “Detail” वर्कशीट मौजूद होती है और SmartMarker इंजन उसी नाम की एक और शीट बनाने की कोशिश करता है। अच्छी खबर? कुछ ही लाइनों के कोड से आप **Excel शीट का नाम बदलने को स्वचालित** कर सकते हैं बिना अपने वर्कफ़्लो को तोड़े।
@@ -269,8 +265,3 @@ Worksheets after processing:
 - [Aspose.Cells for .NET का उपयोग करके Excel शीट्स को मर्ज और रीनेम कैसे करें: चरण-दर-चरण गाइड](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Aspose.Cells का उपयोग करके .NET में Excel शीट IDs कैसे बदलें: एक व्यापक गाइड](/cells/english/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
 - [Aspose.Cells for .NET का उपयोग करके Excel में पंक्तियों और कॉलम को समूहित कैसे करें](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

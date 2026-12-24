@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengubah Lembar Excel menjadi Gambar Menggunakan Aspose.Cells .NET: Panduan Lengkap
 
 ## Bevezetés
@@ -192,11 +185,3 @@ Kísérletezzen különböző `ImageOrPrintOptions` pengaturan atau mengintegras
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) 
 
 Panduan ini menyediakan panduan komprehensif tentang cara mengubah lembar kerja Excel menjadi gambar menggunakan Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

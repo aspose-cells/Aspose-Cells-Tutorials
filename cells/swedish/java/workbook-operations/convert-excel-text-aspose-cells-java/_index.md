@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertera Excel-ark till text med Aspose.Cells för Java
 
 ## Introduktion
@@ -240,12 +233,3 @@ A5: Kontrollera vanliga problem som sökvägsfel, otillräckliga behörigheter e
 - **Gratis provperiod**: [Utvärdera funktioner](https://releases.aspose.com/cells/java/)
 - **Tillfällig licens**: [Ansök om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

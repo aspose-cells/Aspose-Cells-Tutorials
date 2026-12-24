@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells 在 .NET 中创建饼图：分步指南
 
 ## 介绍
@@ -264,11 +257,3 @@ class SaveWorkbook {
 - **支持：** [Aspose 论坛](https://forum.aspose.com/c/cells/9)
 
 按照本指南操作，您现在就可以使用 Aspose.Cells 在 .NET 应用程序中创建美观的饼图了。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

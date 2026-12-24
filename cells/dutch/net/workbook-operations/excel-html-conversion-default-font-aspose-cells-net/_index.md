@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Standaardlettertype-instellingen in Excel naar HTML-conversie beheersen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -182,11 +175,3 @@ Je hebt geleerd hoe je een standaardlettertype instelt tijdens het converteren v
 - **Aankoop**: [Koop Aspose.Cells](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: [Proefversie downloaden](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie**: [Licentieaanvraag](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

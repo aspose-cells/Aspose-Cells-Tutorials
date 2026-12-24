@@ -24,10 +24,6 @@ title: Hogyan hozzunk létre munkafüzetet C#-ban – Érték írása és szám 
 url: /hu/net/excel-workbook/how-to-create-workbook-in-c-write-value-format-number/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre munkafüzetet C#‑ban – Érték írása és számformátum beállítása
 
 A munkafüzet létrehozása C#‑ban gyakori feladat, amikor futás közben kell Excel fájlokat generálni. Ebben az útmutatóban végigvezetünk, hogyan írjunk értéket egy cellába és hogyan formázzuk a cella számát, hogy a végső lap kifinomultnak tűnjön.
@@ -224,8 +220,3 @@ Most már tudod, **how to create workbook** objektumokat C#‑ban, **write value
 A következő lépésként felfedezheted a **format cell number**‑t dátumokhoz, százalékokhoz vagy feltételes formázáshoz – mindegyik az általunk lefedett alapelveken épül. Merülj el az Aspose.Cells dokumentációjában a mélyebb stíluslehetőségekért, vagy próbáld meg több munkalapot egyetlen munkafüzetbe kombinálni a gazdagabb jelentések érdekében.
 
 Boldog kódolást, és ne feledd: egy jól formázott táblázat csak
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

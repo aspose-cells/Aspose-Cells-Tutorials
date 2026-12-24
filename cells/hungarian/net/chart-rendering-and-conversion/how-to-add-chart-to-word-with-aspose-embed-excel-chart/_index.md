@@ -67,10 +67,6 @@ title: Hogyan adjunk hozzá diagramot a Wordhöz az Aspose segítségével – E
 url: /hu/net/chart-rendering-and-conversion/how-to-add-chart-to-word-with-aspose-embed-excel-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk diagrammot a Word dokumentumhoz az Aspose‑szal – Excel diagram beágyazása
 
 Ha gyorsan **diagramot szeretne hozzáadni a Wordhöz**, ez a bemutató egy teljes, azonnal futtatható megoldást nyújt. Megmutatjuk, hogyan ágyazhat be egy Excel diagramot egy Word fájlba, hogyan exportálhatja a diagramot az Exceltől a Wordhez, és végül **diagramot menthet Word dokumentumba** néhány C# sorral.
@@ -265,17 +261,10 @@ Következő lépések, amelyeket érdemes felfedezni:
 - Diagrambeillesztés kombinálása szöveggenerálással a teljesen automatizált jelentések előállításához.
 - Aspose.Slides használata, ha szüksége van
 
-
 ## Mit tanuljon meg legközelebb?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
 - [How to Save DOCX from Excel – Complete Guide to Export Charts to Word](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
 - [Create Excel Workbook with Pie Chart Using Aspose.Cells .NET - Comprehensive Guide](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
 - [Create a Bubble Chart in Excel Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

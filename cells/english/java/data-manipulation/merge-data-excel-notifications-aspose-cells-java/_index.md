@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Implement Aspose.Cells Java for Merging Data with Notifications
 
 ## Introduction
@@ -226,12 +219,3 @@ Here are some real-world scenarios where merging data with notifications can be 
 ## Conclusion
 
 By following this guide, you have learned how to effectively use Aspose.Cells for Java to merge data into Excel templates while receiving real-time notifications. This functionality is invaluable in scenarios requiring dynamic content updates with oversight on each step.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保護 Excel 工作表中的行
 
 ## 介紹
@@ -142,11 +136,3 @@ Aspose.Cells 是一個強大的 .NET 程式庫，可讓使用者以程式設計�
 
 ### 我可以在哪裡獲得 Aspose.Cells 的支援？
 您可以訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求援助和社區指導。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

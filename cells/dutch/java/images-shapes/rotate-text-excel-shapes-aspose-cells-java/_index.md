@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java onder de knie krijgen: tekst roteren met vormen in Excel
 
 ## Invoering
@@ -199,11 +192,3 @@ In deze tutorial hebben we onderzocht hoe je tekst in vormen in Excel kunt bewer
 - Tijdelijke licentie: [Aspose-licentie](https://purchase.aspose.com/temporary-license/)
 
 Experimenteer met deze technieken en til uw Excel-documentmanipulaties naar een hoger niveau met Aspose.Cells voor Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

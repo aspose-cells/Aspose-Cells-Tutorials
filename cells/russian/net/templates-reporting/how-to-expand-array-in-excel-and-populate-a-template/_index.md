@@ -33,10 +33,6 @@ title: Как расширить массив в Excel и заполнить ш�
 url: /ru/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как расширить массив в Excel и заполнить шаблон
 
 Если вам нужно **расширить массив** в Excel при заполнении заранее подготовленного шаблона, это руководство покажет полное решение от начала до конца. С помощью функции `EXPAND` вместе с Smart Markers от Aspose.Cells вы можете превратить одну ссылку на ячейку в диапазон 5 × 5 и автоматически заменить маркеры, такие как `{IsActive}`, на актуальные данные.
@@ -194,8 +190,3 @@ Workbook saved successfully.
 - [Экспорт данных в Excel: Заполнение шаблона из массива в C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [Как создать массив в Excel с помощью C# — пошаговое руководство](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
 - [Обработка данных с использованием функции массива в Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

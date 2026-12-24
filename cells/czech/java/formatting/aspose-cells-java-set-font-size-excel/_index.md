@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Nastavení velikosti písma v Excelu pomocí Aspose.Cells v Javě: Komplexní průvodce
 
 ## Zavedení
@@ -189,12 +182,3 @@ Jste připraveni posunout své dovednosti na další úroveň? Zkuste tato řeš
 - **Stáhnout:** Získejte přístup k nejnovější verzi Aspose.Cells pro Javu z [stránka s vydáním](https://releases.aspose.com/cells/java/).
 - **Nákup:** Kupte si licenci přímo od [stránka nákupu](https://purchase.aspose.com/buy) pokud potřebujete plný přístup.
 - **Bezplatná zkušební verze:** Začněte s bezplatnou zkušební verzí stažením
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

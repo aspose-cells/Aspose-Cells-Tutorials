@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java：实例化和配置 Excel 工作簿的页面设置
 
 ## 介绍
@@ -203,11 +196,3 @@ Aspose.Cells 提供超越基本工作簿操作的多种功能：
 - **下载：** 获取最新版本 [Aspose的下载页面](https://releases。aspose.com/cells/java/).
 - **购买：** 直接通过以下方式获取许可证 [Aspose 的购买门户](https://purchase。aspose.com/buy).
 - **免费试用：** 通过免费试用来测试其功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

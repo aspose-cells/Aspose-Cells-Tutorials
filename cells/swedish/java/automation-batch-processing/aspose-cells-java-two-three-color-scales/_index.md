@@ -14,12 +14,6 @@ url: /sv/java/automation-batch-processing/aspose-cells-java-two-three-color-scal
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatisera Excel-rapporter med Aspose.Cells Java
 
 ## Introduktion
@@ -227,11 +221,3 @@ A: Anropa `License license = new License(); license.setLicense("Aspose.Cells.lic
 **Senast uppdaterad:** 2026-03-09  
 **Testad med:** Aspose.Cells 25.3 for Java  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

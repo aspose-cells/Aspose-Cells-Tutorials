@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So implementieren Sie Arbeitsblattschutzeinstellungen in .NET mit Aspose.Cells
 ## Einführung
 Die Verwaltung sensibler Daten in Tabellenkalkulationen ist entscheidend, um unbeabsichtigte Änderungen oder Löschungen zu verhindern. Dieser umfassende Leitfaden zeigt Ihnen, wie Sie **Aspose.Cells für .NET** um Ihre Excel-Tabellen wirksam zu sichern und sicherzustellen, dass nur autorisierte Benutzer Änderungen vornehmen können, während bestimmte Aktionen zugelassen werden.
@@ -137,11 +130,3 @@ A5: Implementieren Sie Try-Catch-Blöcke um Dateivorgänge, um Ausnahmen ordnung
 - [Kostenloser Testzugang](https://releases.aspose.com/cells/net/)
 - [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

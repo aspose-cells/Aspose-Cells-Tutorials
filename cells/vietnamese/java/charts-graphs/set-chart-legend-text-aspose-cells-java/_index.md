@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thiết lập văn bản chú giải biểu đồ trong Aspose.Cells Java
 ## Biểu đồ & Đồ thị
 
@@ -150,11 +143,3 @@ Bây giờ, bạn đã có thể thoải mái tùy chỉnh chú giải biểu đ
 - **Mua**: Mua giấy phép sử dụng sản xuất tại [Mua Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí & Giấy phép tạm thời**: Đánh giá các tính năng bằng bản dùng thử miễn phí hoặc giấy phép tạm thời.
 - **Ủng hộ**Để được trợ giúp, hãy truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

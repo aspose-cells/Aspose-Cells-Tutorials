@@ -26,10 +26,6 @@ title: 'Hogyan lehet szöveget tördelni az Excelben: Szöveg tördelése cellá
 url: /hu/net/excel-data-alignment-formatting/how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan csomagoljuk be a szöveget Excelben: Szöveg tördelése cellában, automatikus méretezés és mentés
 
 Gondoltad már, **hogyan lehet szöveget tördelni** egy Excel munkalapon anélkül, hogy kézzel állítanád be az oszlopszélességeket? Nem vagy egyedül. Sok jelentéskészítési helyzetben egy hosszú leírásnak egyetlen cellában kell maradnia, mégis azt szeretnéd, hogy az oszlop épp annyira bővüljön, hogy minden sor rendezett módon látható legyen. A jó hír? Az Aspose.Cells segítségével programozottan tördelheted a szöveget egy cellában, automatikusan méretezheted az oszlopot a tördelés figyelembevételével, majd **elmentheted az Excel fájlt** egy folytonos lépésben.
@@ -196,8 +192,3 @@ All of these topics naturally extend the concepts covered here and will help you
 ---
 
 *Boldog kódolást! Ha bármilyen akadályba ütközöl, hagyj egy megjegyzést alább vagy írj nekem a Twitteren @YourHandle. Tartsuk rendben a táblázatokat és a kódot is még rendezettebben.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

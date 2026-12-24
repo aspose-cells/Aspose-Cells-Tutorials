@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-táblázatok konvertálása képekké az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -173,12 +166,3 @@ A következő lépések magukban foglalhatják ezen képességek integrálását
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje el Excel-adatait képekként megjeleníteni még ma, és tárja fel az új lehetőségeket az elemzések megosztására és bemutatására!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

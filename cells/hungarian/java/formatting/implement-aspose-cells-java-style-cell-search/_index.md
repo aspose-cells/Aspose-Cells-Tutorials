@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells implementálása Java-ban: Stílusalapú cellakeresés elsajátítása Excelben
 
 ## Bevezetés
@@ -191,12 +184,3 @@ A3: Igen, vásárlás előtt ingyenes próbaverzióval tesztelheti a funkcióit.
 A5: Használja a `save()` módszer egy `Workbook` objektum, megadva a kimeneti útvonalat.
 
 További forrásokért látogasson el a következő oldalra: [Az Aspose hivatalos dokumentációja](https://reference.aspose.com/cells/java/)vagy ha konkrét kérdései vannak, forduljon hozzájuk [támogató fórum](https://forum.aspose.com/c/cells/9)Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

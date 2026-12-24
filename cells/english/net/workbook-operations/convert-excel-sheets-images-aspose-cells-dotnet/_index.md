@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Convert Excel Sheets to Images Using Aspose.Cells .NET
 
 ## Introduction
@@ -214,11 +207,3 @@ EMF (Enhanced Metafile) format maintains high quality and supports vector graphi
 
 ### 3. Can I adjust image resolution when rendering?
 Yes, you can set the `Resolution` property in `ImageOrPrintOptions` to customize output resolution.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

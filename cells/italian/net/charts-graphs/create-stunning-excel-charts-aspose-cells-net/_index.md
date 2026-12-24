@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la creazione di grafici Excel con Aspose.Cells per .NET
 
 ## Introduzione
@@ -219,11 +212,3 @@ classe WorkbookSaving {
 3. **Ricerca accademica**: Presentare in modo efficace i risultati della ricerca utilizzando grafici personalizzati in articoli o presentazioni accademiche.
 
 4. **Previsioni finanziarie**: Sviluppa modelli finanziari con grafici dinamici per prevedere tendenze e risultati futuri per una migliore pianificazione strategica.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

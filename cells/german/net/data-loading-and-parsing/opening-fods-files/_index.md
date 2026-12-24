@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # FODS Dateien öffnen
 
 ## Einführung
@@ -80,11 +74,3 @@ Absolut! Aspose.Cells unterstützt sowohl .NET Framework als auch .NET Core.
 Sie können auf die vollständige Dokumentation zugreifen [Hier](https://reference.aspose.com/cells/net/).
 ### Was soll ich tun, wenn beim Öffnen einer FODS-Datei ein Fehler auftritt?
 Überprüfen Sie den Dateipfad, stellen Sie sicher, dass er existiert und dass er nicht beschädigt ist. Sie können auch Hilfe auf der [Aspose-Supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

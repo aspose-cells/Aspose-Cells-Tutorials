@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Boog toevoegen aan werkblad in Excel
 
 ## Invoering
@@ -121,11 +115,3 @@ Ja, u kunt Aspose.Cells uitproberen met behulp van hun [Gratis proefperiode](htt
 Aspose.Cells ondersteunt meerdere talen, waaronder C#, VB.NET en meer.
 ### Waar kan ik ondersteuning krijgen voor Aspose.Cells?
 U kunt ondersteuning krijgen via de [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

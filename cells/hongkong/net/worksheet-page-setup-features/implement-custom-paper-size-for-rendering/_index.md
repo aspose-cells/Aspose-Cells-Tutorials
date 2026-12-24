@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在工作表中實作自訂紙張尺寸以進行渲染
 
 ## 介紹
@@ -95,11 +89,3 @@ Aspose.Cells for .NET 是一個功能強大的程式庫，可讓開發人員在 
 Aspose.Cells 提供免費試用；但是，試用期結束後若要繼續使用則需要購買許可證。您可以探索更多 [這裡](https://purchase。aspose.com/buy).
 ### 如果遇到問題，我可以在哪裡獲得支援？
 您可以在 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

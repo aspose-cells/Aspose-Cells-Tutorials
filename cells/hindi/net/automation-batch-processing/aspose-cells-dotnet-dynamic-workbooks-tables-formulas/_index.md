@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ गतिशील Excel कार्यपुस्तिकाएँ
 
 ## परिचय
@@ -182,11 +175,3 @@ Aspose.Cells .NET का उपयोग करते समय इष्टत�
    - एक शक्तिशाली लाइब्रेरी जो डेवलपर्स को .NET वातावरण में एक्सेल स्प्रेडशीट के साथ काम करने में सक्षम बनाती है, तथा कार्यपुस्तिका निर्माण, डेटा हेरफेर और सूत्र गणना जैसी सुविधाएं प्रदान करती है।
 2. **मैं .NET के लिए Aspose.Cells कैसे स्थापित करूं?**
    - ऊपर दिए गए .NET CLI या पैकेज मैनेजर कंसोल कमांड का उपयोग करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

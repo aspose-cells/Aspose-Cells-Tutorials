@@ -65,10 +65,6 @@ title: Cách tính cotang trong C# bằng hàm EXPAND
 url: /vi/net/formulas-functions/how-to-calculate-cotangent-in-c-using-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tính cotangent trong C# bằng hàm EXPAND
 
 Nếu bạn cần **how to calculate cotangent** trong một tệp .xlsx từ C#, hướng dẫn này cung cấp cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ thấy cách **add formula to cell**, tận dụng hàm **EXPAND** để tạo các mảng động, và cuối cùng **evaluate all formulas** để workbook chứa các kết quả đã tính.
@@ -241,8 +237,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tính Cotangent trong Excel với C# – Hướng dẫn từng bước](/cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
 - [Cách đánh giá công thức trong C# – Hướng dẫn đầy đủ Aspose.Cells](/cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
 - [Cách mở rộng mảng trong C# với Aspose.Cells – Hướng dẫn từng bước](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

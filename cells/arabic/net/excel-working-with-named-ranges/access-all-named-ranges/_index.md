@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الوصول إلى جميع النطاقات المسماة في Excel
 
 ## مقدمة
@@ -81,11 +75,3 @@ Console.WriteLine("AccessAllNamedRanges executed successfully.");
 يمكنك زيارة [وثائق Aspose](https://reference.aspose.com/cells/net/) لمزيد من المعلومات التفصيلية.
 ### ماذا يجب أن أفعل إذا واجهت مشاكل؟
 إذا واجهت أي مشكلة، يمكنك طلب الدعم في [منتدى Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

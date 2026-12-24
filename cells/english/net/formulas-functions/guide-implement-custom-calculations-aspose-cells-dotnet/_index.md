@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementing Custom Calculations in Aspose.Cells for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -175,11 +168,3 @@ By implementing a custom calculation engine with Aspose.Cells for .NET, you unlo
 - **Download:** Get your copy from [this link](https://releases.aspose.com/cells/net/).
 - **Purchase:** For full licenses, visit [Aspose's purchasing page](https://purchase.aspose.com/buy).
 - **Free Trial & Temporary License:** Access trial and temporary licensing options at the [downloads page](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

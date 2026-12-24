@@ -67,10 +67,6 @@ title: ฝังฟอนต์ใน HTML – คู่มือครบวง
 url: /th/net/conversion-and-rendering/embed-fonts-in-html-complete-guide-to-converting-docx-to-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ฝังฟอนต์ใน HTML – คู่มือฉบับสมบูรณ์สำหรับการแปลง DOCX เป็น HTML พร้อมการสนับสนุนฟอนต์เต็มรูปแบบ
 
 เคยสงสัยไหมว่าจะแฝงฟอนต์ใน HTML อย่างไรเมื่อคุณกำลังแปลงเอกสาร Word? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาหลายคนเจออุปสรรคเมื่อ HTML ที่ส่งออกดูดีบนเครื่องของตนเองแต่พังบนเครื่องอื่นเพราะฟอนต์หาย ข่าวดีคือ? การฝังฟอนต์ใน HTML เป็นเรื่องง่ายเมื่อคุณรู้ตัวเลือกที่ถูกต้อง
@@ -307,8 +303,3 @@ Happy coding, and may your HTML always render with the perfect typography!
 - [How to Configure HTML Cross-Type Settings in Aspose.Cells .NET for Excel-to-HTML Conversion](/cells/english/net/workbook-operations/configure-html-cross-type-aspose-cells-net/)
 - [How to Control Comments in .NET HTML Export Using Aspose.Cells](/cells/english/net/comments-annotations/net-html-export-comment-control-aspose-cells/)
 - [How to Implement a Custom Stream Provider for HTML Export in Aspose.Cells .NET](/cells/english/net/import-export/custom-stream-provider-html-export-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

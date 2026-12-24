@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη συνδέσμου σε διεύθυνση URL στο Excel
 
 ## Εισαγωγή
@@ -107,11 +101,3 @@ Console.WriteLine("AddingLinkToURL executed successfully.");
 Απολύτως! Μπορείτε να ορίσετε ιδιότητες μορφοποίησης κελιών για να αλλάξετε γραμματοσειρά, χρώμα ή στυλ χρησιμοποιώντας τη βιβλιοθήκη Aspose.Cells.
 ### Υπάρχει υποστήριξη από την κοινότητα για το Aspose.Cells;  
 Ναι! Δείτε τους [φόρουμ υποστήριξης](https://forum.aspose.com/c/cells/9) για βοήθεια και συμβουλές από την κοινότητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

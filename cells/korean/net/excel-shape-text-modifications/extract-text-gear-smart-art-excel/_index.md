@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 Gear Type Smart Art에서 텍스트 추출
 
 ## 소개
@@ -121,11 +115,3 @@ Aspose.Cells는 무료 체험판을 제공하지만, 장기 사용 시 구매가
 물론입니다! 커뮤니티 지원은 다음에서 받으실 수 있습니다. [Aspose.Cells 포럼](https://forum.aspose.com/c/cells/9).
 ### 이 방법을 사용하여 다른 SmartArt 유형을 추출할 수 있나요?
 네, 약간의 수정만으로 코드의 조건을 변경하여 다양한 SmartArt 도형에서 텍스트를 추출할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

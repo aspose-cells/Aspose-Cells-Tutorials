@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Автоматическое подгонка строк для объединенных ячеек Aspose.Cells .NET
 
 ## Введение
@@ -146,11 +140,3 @@ Aspose.Cells — это мощная библиотека .NET, которая �
 Aspose.Cells, разработанный в основном для .NET, также может использоваться с другими языками, совместимыми с .NET, такими как C# и VB.NET.
 ### Где я могу найти поддержку Aspose.Cells?
 Помощь и ресурсы можно найти на форуме Aspose. [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

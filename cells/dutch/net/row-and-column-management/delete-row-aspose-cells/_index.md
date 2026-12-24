@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een rij verwijderen in Aspose.Cells .NET
 
 ## Invoering
@@ -87,12 +81,3 @@ Gebruik `worksheet.Cells.DeleteColumn(columnIndex)` waar `columnIndex` is de nul
 Absoluut. U kunt voorwaardelijke instructies gebruiken om rijen te identificeren en te verwijderen op basis van gegevens of waarden in specifieke cellen.
 ### Hoe kan ik Aspose.Cells gratis krijgen?  
 U kunt Aspose.Cells gratis uitproberen door een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) of het downloaden van de [gratis proefversie](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

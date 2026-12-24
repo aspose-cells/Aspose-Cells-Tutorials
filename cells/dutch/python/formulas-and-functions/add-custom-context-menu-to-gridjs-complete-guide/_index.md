@@ -32,10 +32,6 @@ title: Voeg aangepast contextmenu toe aan GridJs – Complete gids
 url: /nl/python/formulas-and-functions/add-custom-context-menu-to-gridjs-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepast contextmenu toevoegen aan GridJs – Complete gids
 
 Wil je **een aangepast contextmenu** toevoegen aan een GridJs‑component? In deze tutorial lopen we je precies dat stap voor stap na, en laten we je zien hoe je **export grid to CSV** met een **download CSV file blob**. Of je nu een snel admin‑paneel bouwt of een volledige rapportagedashboard, een rechtermuisklik‑menu dat gebruikers in staat stelt gegevens als CSV te halen, kan een echte productiviteitsboost zijn.
@@ -202,8 +198,6 @@ Hieronder staat de volledige, uitvoerbare code die je kunt kopiëren‑plakken i
 
 **`app.py`**
 
-
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -211,8 +205,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Load Csv Files Custom Parsers Aspose Cells Java](/cells/hindi/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
 - [Csv Export Java Code](/cells/hindi/java/excel-import-export/csv-export-java-code/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

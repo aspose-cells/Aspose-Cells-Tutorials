@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java Workbook AutoRecovery: Quản lý các tệp Excel bằng Aspose.Cells
 
 **Giới thiệu**
@@ -180,11 +173,3 @@ Bạn đã sẵn sàng kiểm soát các tệp Excel của mình chưa? Hãy th�
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử đầy đủ tính năng trong 30 ngày qua [Dùng thử miễn phí Aspose](https://releases.aspose.com/cells/java/).
 - **Giấy phép tạm thời**: Lấy một cái để đánh giá [đây](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**:Tham gia thảo luận và tìm kiếm sự giúp đỡ trong [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

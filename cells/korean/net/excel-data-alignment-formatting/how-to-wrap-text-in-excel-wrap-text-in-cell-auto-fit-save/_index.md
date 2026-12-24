@@ -22,10 +22,6 @@ title: 'Excel에서 텍스트 줄 바꿈 방법: 셀에 텍스트 줄 바꿈, �
 url: /ko/net/excel-data-alignment-formatting/how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 텍스트 줄 바꿈하기: 셀에서 텍스트 줄 바꿈, 자동 맞춤 및 저장
 
 Excel 워크시트에서 열 너비를 수동으로 조정하지 않고 **텍스트 줄 바꿈** 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 보고 시나리오에서 긴 설명을 하나의 셀에 유지해야 하지만, 각 줄이 깔끔하게 표시될 정도로 열이 충분히 확장되길 원합니다. 좋은 소식은? Aspose.Cells를 사용하면 셀 안에서 프로그래밍 방식으로 텍스트를 줄 바꿈하고, 줄 바꿈된 라인을 고려하여 열을 자동 맞춤할 수 있으며, **Excel 파일을 저장**까지 한 번에 수행할 수 있습니다.
@@ -191,8 +187,3 @@ A: 이 작업은 셀 수에 비례해 O(n) 시간 복잡도를 가집니다. 대
 ---
 
 *코딩 즐겁게! 문제가 발생하면 아래에 댓글을 남기거나 트위터 @YourHandle 로 알려 주세요. 스프레드시트를 깔끔하게, 코드는 더 깔끔하게 유지합시다.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

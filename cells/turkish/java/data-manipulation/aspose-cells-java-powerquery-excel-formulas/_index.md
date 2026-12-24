@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'yı Kullanarak Excel PowerQuery Formüllerine Erişim ve İşlem
 
 Veri yönetimi ve analitiği alanında, Excel çalışma kitaplarından içgörüler çıkarmak hayati önem taşır. Veri kaynaklarındaki artan karmaşıklıkla, profesyoneller genellikle Excel dosyalarındaki gömülü PowerQuery formülleriyle mücadele eder. Bu eğitim, bu tür görevleri basitleştirmek için tasarlanmış güçlü bir kitaplık olan Java için Aspose.Cells'i kullanarak bu formüllere erişmeniz ve bunları işlemeniz konusunda size rehberlik edecektir.
@@ -170,11 +163,3 @@ Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluk deste�
 - **Belgeleme**: Aspose.Cells özellikleri hakkında daha fazla bilgi edinmek için şu adresi ziyaret edin: [referans.aspose.com](https://reference.aspose.com/cells/java/).
 - **İndirmek**: Aspose.Cells'in en son sürümünü şu adresten edinin: [sürümler.aspose.com](https://releases.aspose.com/cells/java/).
 - **Satın almak**: Lisans satın alın veya deneme talebinde bulunun [satınalma.aspose.com](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

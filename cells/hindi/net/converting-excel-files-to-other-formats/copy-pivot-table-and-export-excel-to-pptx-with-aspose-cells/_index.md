@@ -37,10 +37,6 @@ title: Aspose.Cells के साथ पिवट टेबल कॉपी क�
 url: /hi/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells के साथ पिवट टेबल कॉपी करें और Excel को PPTX में एक्सपोर्ट करें
 
 यदि आपको एक वर्कशीट से दूसरी वर्कशीट में पिवट टेबल कॉपी करनी है और फिर Excel फ़ाइल को PowerPoint प्रस्तुति में एक्सपोर्ट करना है, तो यह गाइड आपको दिखाएगा कैसे। Aspose.Cells का उपयोग करके आप कुछ ही C# कोड लाइनों में एक संपादन योग्य PPTX जेनरेट कर सकते हैं और वर्कबुक को PPTX के रूप में सहेज सकते हैं।
@@ -196,8 +192,3 @@ Pivot table copied and workbook exported to PPTX successfully.
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

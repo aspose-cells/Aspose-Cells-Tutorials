@@ -7,12 +7,6 @@ weight: 110
 url: /net/excel-workbook/get-odata-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Odata Details
 
 ## Introduction
@@ -135,11 +129,3 @@ You can visit the [Aspose Forum](https://forum.aspose.com/c/cells/9) for support
 
 ### Where can I buy Aspose.Cells?
 You can purchase Aspose.Cells from their [purchase page](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

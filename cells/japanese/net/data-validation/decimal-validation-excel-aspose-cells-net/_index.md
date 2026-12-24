@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用して Excel セルに小数点以下の検証を実装する方法
 
 ## 導入
@@ -172,11 +165,3 @@ Excel セルの値をプログラムで検証する実際の使用例をいく�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 今すぐこれらのテクニックを実装し、Aspose.Cells for .NET を使用して Excel データ管理プロセスを効率化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

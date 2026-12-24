@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer tous les sauts de page d'une feuille de calcul à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -75,12 +69,3 @@ Pour bénéficier de toutes les fonctionnalités sans limitations, vous aurez be
 Absolument ! Aspose.Cells vous permet d'ajouter des sauts de page à chaque fois que nécessaire, grâce à des méthodes comme `AddHorizontalPageBreak` et `AddVerticalPageBreak`.
 ### Aspose.Cells prend-il en charge d’autres modifications de formatage ?  
 Oui, Aspose.Cells fournit une API robuste pour la manipulation de fichiers Excel, y compris le style, le formatage et le travail avec des formules complexes.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

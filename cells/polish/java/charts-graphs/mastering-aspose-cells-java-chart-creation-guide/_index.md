@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells dla Java: kompleksowy przewodnik po tworzeniu i formatowaniu wykresów
 
 ## Wstęp
@@ -243,12 +236,3 @@ public class SavingTheWorkbook {
 
 ## Wniosek
 Nauczyłeś się już, jak skonfigurować Aspose.Cells dla Java, tworzyć i manipulować skoroszytami Excela, wprowadzać dane do komórek, dodawać wykresy, konfigurować serie wykresów, formatować obszary wykresów i legendy oraz zapisywać skoroszyt. Te umiejętności pomogą Ci wydajnie generować dynamiczne i informacyjne wizualizacje w aplikacjach Java.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

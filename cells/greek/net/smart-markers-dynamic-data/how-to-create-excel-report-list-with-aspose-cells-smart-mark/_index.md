@@ -57,10 +57,6 @@ title: Πώς να δημιουργήσετε λίστα αναφοράς Excel 
 url: /el/net/smart-markers-dynamic-data/how-to-create-excel-report-list-with-aspose-cells-smart-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε λίστα αναφοράς Excel με smart markers του Aspose.Cells
 
 Αν χρειάζεστε **να δημιουργήσετε λίστα αναφοράς Excel** από δεδομένα παραγγελιών με ιεραρχία, αυτό το tutorial σας παρέχει μια έτοιμη λύση. Θα δείτε πώς να **εξάγετε παραγγελίες σε Excel** χρησιμοποιώντας τα smart markers του Aspose.Cells, ώστε όλη η διαδικασία να ολοκληρωθεί με μία μόνο κλήση μεθόδου.
@@ -292,8 +288,3 @@ class Item
 - [Δημιουργία αντικειμένων λίστας Excel χρησιμοποιώντας Aspose.Cells .NET: Οδηγός βήμα-βήμα](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Πώς να δημιουργήσετε και να μορφοποιήσετε πίνακες Excel χρησιμοποιώντας Aspose.Cells για .NET | Οδηγός βήμα-βήμα](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
 - [Πώς να εξάγετε ορατές γραμμές Excel χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός βήμα-βήμα](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvando a pasta de trabalho no formato de planilha Open XML estrito no .NET
 
 ## Introdução
@@ -94,11 +88,3 @@ Você pode verificar a documentação para obter guias detalhados e referências
 Se você tiver dúvidas ou precisar de ajuda, visite o fórum de suporte [aqui](https://forum.aspose.com/c/cells/9).
 ### Posso salvar a pasta de trabalho em formatos diferentes?
 Com certeza! O Aspose.Cells permite que você salve sua pasta de trabalho em vários formatos, como PDF, CSV e outros, dependendo das suas necessidades.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

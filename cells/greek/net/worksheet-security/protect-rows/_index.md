@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προστασία γραμμών σε φύλλο εργασίας χρησιμοποιώντας Aspose.Cells
 
 ## Εισαγωγή
@@ -112,11 +106,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 Όταν μια γραμμή προστατεύεται, το Excel θα αποτρέψει τυχόν επεξεργασίες στα κλειδωμένα κελιά, εκτός εάν καταργήσετε την προστασία του φύλλου.
 ### Μπορώ να προστατεύσω συγκεκριμένα εύρη σε μια σειρά;  
 Ναι! Μπορείτε να κλειδώσετε μεμονωμένα εύρη σε μια σειρά ορίζοντας το `IsLocked` ιδιότητα για συγκεκριμένα κελιά εντός του εύρους.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

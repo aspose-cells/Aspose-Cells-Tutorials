@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvářet a upravovat sešity aplikace Excel pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -199,11 +192,3 @@ A5: Aspose.Cells pro .NET je multiplatformní, takže jej můžete spustit na ja
 - **Fórum podpory:** [Podpora Aspose](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto komplexního průvodce můžete efektivně implementovat funkce správy sešitů aplikace Excel ve svých aplikacích .NET pomocí Aspose.Cells. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

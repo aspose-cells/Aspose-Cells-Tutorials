@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Acceder a todos los rangos con nombre en Excel
 
 ## Introducción
@@ -81,11 +75,3 @@ Aspose.Cells ofrece una prueba gratuita, pero para usarla completamente, se requ
 Puedes visitar el [Documentación de Aspose](https://reference.aspose.com/cells/net/) para obtener información más detallada.
 ### ¿Qué debo hacer si encuentro problemas?
 Si tiene algún problema, puede buscar ayuda en el [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Access Pivot Table External Data Sources in .NET Using Aspose.Cells
 
 ## Introduction
@@ -147,12 +140,3 @@ A5: Check your file paths and network permissions. Refer to Aspose’s documenta
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey to mastering data manipulation with Aspose.Cells for .NET today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

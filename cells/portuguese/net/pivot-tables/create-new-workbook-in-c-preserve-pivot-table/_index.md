@@ -23,10 +23,6 @@ title: Criar nova pasta de trabalho em C# – Preservar tabela dinâmica
 url: /pt/net/pivot-tables/create-new-workbook-in-c-preserve-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Nova Pasta de Trabalho em C# – Preservar Pivot Table
 
 Já precisou **criar nova pasta de trabalho** em C# que contenha uma cópia exata de uma **pivot table** de outro arquivo? Você não está sozinho. Em muitos pipelines de relatórios a **pivot table** é o coração da análise, e perder sua definição ao mover os dados é um pesadelo.
@@ -189,8 +185,3 @@ Acabamos de mostrar como **criar nova pasta de trabalho** em C# e **copiar a piv
 Próximos passos? Experimente mudar o intervalo copiado para incluir gráficos que referenciam a mesma **pivot**, ou teste `PasteOptions` para manter a formatação exatamente. O mesmo padrão funciona para outros objetos do Aspose.Cells, como tabelas e intervalos nomeados, então sinta‑se à vontade para expandir.
 
 Tem um caso especial — talvez uma **pivot** que puxa de um banco de dados externo, ou uma pasta de trabalho que vive na nuvem? Deixe um comentário abaixo, e vamos resolver juntos. Feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

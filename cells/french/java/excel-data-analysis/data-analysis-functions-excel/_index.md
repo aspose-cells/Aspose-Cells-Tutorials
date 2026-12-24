@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fonctions d'analyse de données Excel
-
 
 ## Introduction aux fonctions d'analyse de données dans Excel avec Aspose.Cells pour Java
 
@@ -115,11 +108,3 @@ Vous pouvez personnaliser l'apparence de votre tableau croisé dynamique en modi
 ### Où puis-je trouver des exemples et des ressources plus avancés ?
 
 Pour des exemples, des tutoriels et des ressources plus avancés sur Aspose.Cells pour Java, veuillez visiter le [Documentation d'Aspose.Cells pour Java](https://reference.aspose.com/cells/java/)Vous trouverez une multitude d'informations pour vous aider à maîtriser l'analyse des données Excel avec Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

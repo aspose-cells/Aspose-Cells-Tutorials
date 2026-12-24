@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kopírování tvarů mezi excelovými listy pomocí Aspose.Cells pro .NET: Kompletní průvodce
 
 ## Zavedení
@@ -146,11 +139,3 @@ Jste připraveni aplikovat to, co jste se naučili? Zkuste tyto techniky impleme
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 
 Prozkoumejte tyto zdroje pro pokročilejší funkce a podporu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

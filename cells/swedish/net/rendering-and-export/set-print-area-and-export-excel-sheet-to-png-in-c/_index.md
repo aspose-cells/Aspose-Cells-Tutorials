@@ -36,10 +36,6 @@ title: Ställ in utskriftsområde och exportera Excel‑ark till PNG i C#
 url: /sv/net/rendering-and-export/set-print-area-and-export-excel-sheet-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in utskriftsområde och exportera Excel‑blad till PNG i C#
 
 Om du behöver **set print area** innan du exporterar ett Excel‑blad till PNG, visar den här guiden hur du gör. Du får se ett komplett C#‑exempel som konfigurerar bildexportalternativ, justerar bladets utskriftsområde och sparar resultatet som en bild.
@@ -202,8 +198,3 @@ Följande handledningar täcker närliggande ämnen som bygger på de tekniker s
 - [Hur man exporterar Excel till PNG – fullständig steg‑för‑steg‑guide](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
 - [Hur man exporterar Excel‑område som bild med C# och Aspose.Cells](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
 - [excel‑blad till png – Exportera en pivottabell som PNG i C#](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: 以程式方式建立 XLSB 工作簿 – 完整 Java 指南
 url: /zh-hant/java/workbook-operations/create-xlsb-workbook-programmatically-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以 Java 程式方式建立 XLSB 工作簿 – 完整教學
 
 有沒有想過 **以程式方式建立 XLSB 工作簿**，而不必先開啟 Excel？你並不是唯一有此需求的人。許多開發者在需要一個帶有額外中繼資料（例如專案 ID、擁有者或任何自訂旗標）的二進位 Excel 檔案時，常會卡住，卻又必須徹底以程式碼為主。
@@ -189,8 +185,3 @@ public class XlsbCreator {
 - [Create Workbook and Set Custom Paper Size Using Aspose.Cells for Java](/cells/english/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

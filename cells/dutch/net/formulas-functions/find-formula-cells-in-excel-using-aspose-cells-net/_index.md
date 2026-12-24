@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Formulecellen in Excel zoeken en beheren met Aspose.Cells voor .NET
 
 Welkom bij onze uitgebreide handleiding over het gebruik van Aspose.Cells voor .NET. Ontdek hoe deze krachtige bibliotheek u kan helpen bij het programmatisch bewerken van Excel-bestanden, met name bij het werken met grote datasets en complexe formules.
@@ -119,11 +112,3 @@ Voor verdere verkenning:
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/) 
 
 Stroomlijn vandaag nog uw Excel-bestandsmanipulaties met Aspose.Cells voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

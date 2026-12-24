@@ -55,10 +55,6 @@ title: Thay đổi phông chữ của ô văn bản trong lưới – Hướng d
 url: /vi/net/working-with-fonts-in-spreadsheets/change-textbox-font-in-a-grid-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay Đổi Phông Chữ của Textbox trong Grid – Hướng Dẫn Chi Tiết Từng Bước
 
 Bạn đã bao giờ cần **thay đổi phông chữ của textbox** trong một data grid nhưng không biết thuộc tính nào cần chỉnh không? Bạn không phải là người duy nhất—hầu hết các nhà phát triển đều gặp khó khăn này khi xây dựng các bảng có thể chỉnh sửa hoặc dashboard. Trong tutorial này, chúng ta sẽ đi qua cách thay đổi phông chữ của textbox, đặt màu sắc một cách lập trình, và thậm chí điều chỉnh kích thước phông chữ theo từng ô.
@@ -290,8 +286,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách Thay Đổi Màu Phông Chữ trong Excel bằng Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/english/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Hướng Dẫn Thay Đổi Màu Phông Chữ Aspose Cells Java](/cells/german/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Hướng Dẫn Thay Đổi Màu Phông Chữ Aspose Cells Java](/cells/french/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

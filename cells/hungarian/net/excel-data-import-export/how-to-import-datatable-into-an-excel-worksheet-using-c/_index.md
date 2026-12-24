@@ -38,10 +38,6 @@ title: Hogyan importáljunk DataTable-t egy Excel munkalapra C#-val
 url: /hu/net/excel-data-import-export/how-to-import-datatable-into-an-excel-worksheet-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan importáljuk a DataTable‑t egy Excel munkalapra C#‑ban
 
 Ha **hogyan importáljunk datatable‑t** egy Excel munkalapra, ez az útmutató pontos lépéseket mutat be C#‑ban. Akár jelentéskészítő motorral dolgozol, akár rácsadatokat exportálsz, láthatod, hogyan őrizheted meg az oszlopfejléceket és a cellastílusokat az Aspose.Cells segítségével. A megoldás .NET 6+ környezetben működik, és csak néhány sor kódot igényel.
@@ -236,17 +232,10 @@ Most már egy komplett, termelés‑kész megoldással rendelkezel a **hogyan im
 
 Készen állsz a jelentéskészítési folyamat automatizálására? Cseréld le a minta `DataTable`‑t egy valós adatbázis‑lekérdezésre, kísérletezz egyedi cellastílusokkal, és integráld a metódust a meglévő szolgáltatási rétegedbe. Boldog kódolást!
 
-
 ## Mit érdemes legközelebb megtanulni?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is elsajátíthasd és alternatív megvalósítási megközelítéseket felfedezhess.
 
 - [How to Import Arrays into Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
 - [How to Import XML Data into Excel with Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
 - [How to Import HTML-Formatted DataTables into Excel Using Aspose.Cells for .NET](/cells/english/net/import-export/aspose-cells-net-data-table-import-html-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

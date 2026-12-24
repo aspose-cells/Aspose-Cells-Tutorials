@@ -80,10 +80,6 @@ url: /ar/java/charts-graphs/excel-chart-axis-checks-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحقق برمجيًا من محاور Excel باستخدام Aspose.Cells for Java
 
 ### مقدمة
@@ -271,12 +267,3 @@ compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 - [كيفية تغيير تسميات بيانات المخطط وتعديل مخططات Excel باستخدام Aspose.Cells for Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [إنشاء دفتر عمل Excel باستخدام Java و Aspose.Cells – إنشاء دفتر العمل وتخصيص المخطط](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [تحليل مخططات Excel باستخدام Aspose.Cells Java](/cells/java/charts-graphs/excel-chart-analysis-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

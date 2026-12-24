@@ -23,10 +23,6 @@ title: نسخ جدول محوري في C# – دليل كامل خطوة بخط�
 url: /ar/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نسخ جدول محوري في C# – دليل خطوة بخطوة كامل
 
 هل احتجت يومًا إلى **copy pivot table** من دفتر عمل إلى آخر وتساءلت ما إذا كانت منطقية الجدول المحوري ستبقى بعد النقل؟ لست وحدك. في العديد من خطوط تقاريرنا نولد دفتر عمل رئيسي، ثم نرسل نسخة خفيفة الوزن لا تزال تسمح للمستخدمين النهائيين بتقطيع البيانات. الخبر السار؟ ببضع أسطر من C# و Aspose.Cells يمكنك فعل ذلك بالضبط—دون الحاجة إلى أي تعديل يدوي.
@@ -230,8 +226,3 @@ foreach (PivotTable pt in sourceSheet.PivotTables)
 الآن بعد أن عرفت *how to copy pivot* برمجيًا، يمكنك أتمتة توزيع التقارير، بناء مولدات قوالب، أو دمج تحليلات Excel في خدمات .NET الأكبر. قد ترغب في استكشاف **export pivot table file** إلى صيغ أخرى (PDF, CSV) أو تضمين دفتر العمل في واجهة ويب API للتحليلات الفورية.
 
 هل لديك تعديل ترغب في مشاركته—ربما نسخ الجداول المحورية عبر إصدارات Excel مختلفة أو التعامل مع نماذج PowerPivot؟ اترك تعليقًا، ولنستمر في النقاش. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

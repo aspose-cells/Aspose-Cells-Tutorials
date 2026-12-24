@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق ومظهر الجداول المحورية برمجيًا في .NET
 
 ## مقدمة
@@ -109,11 +103,3 @@ Aspose.Cells هي مكتبة قوية للتعامل مع ملفات Excel في 
 بإمكانك إنشاء جدول محوري في Excel باستخدام علامة التبويب "إدراج" في شريط الأدوات وتحديد "جدول محوري" من الخيارات.
 ### أين يمكنني الحصول على الدعم لـ Aspose.Cells؟
 يمكنك العثور على المساعدة في منتدى Aspose [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

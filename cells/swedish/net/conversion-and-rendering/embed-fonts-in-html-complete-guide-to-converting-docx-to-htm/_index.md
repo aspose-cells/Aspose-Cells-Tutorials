@@ -71,10 +71,6 @@ title: Embed Fonts in HTML – Complete Guide to Converting DOCX to HTML with Fu
 url: /sv/net/conversion-and-rendering/embed-fonts-in-html-complete-guide-to-converting-docx-to-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bädda in typsnitt i HTML – Komplett guide för att konvertera DOCX till HTML med fullt typsnittsstöd
 
 Har du någonsin undrat hur man bäddar in typsnitt i HTML när du konverterar ett Word‑dokument? Du är inte ensam. Många utvecklare stöter på problem när den exporterade HTML‑koden ser bra ut på deras maskin men faller sönder på en annan eftersom typsnitten saknas. De goda nyheterna? Att bädda in typsnitt i HTML är en barnlek när du känner till rätt alternativ.
@@ -295,8 +291,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man konfigurerar HTML cross‑type‑inställningar i Aspose.Cells .NET för Excel‑till‑HTML‑konvertering](/cells/english/net/workbook-operations/configure-html-cross-type-aspose-cells-net/)
 - [Hur man styr kommentarer i .NET HTML‑export med Aspose.Cells](/cells/english/net/comments-annotations/net-html-export-comment-control-aspose-cells/)
 - [Hur man implementerar en anpassad strömleverantör för HTML‑export i Aspose.Cells .NET](/cells/english/net/import-export/custom-stream-provider-html-export-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

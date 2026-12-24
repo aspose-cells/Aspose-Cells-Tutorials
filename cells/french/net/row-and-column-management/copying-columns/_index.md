@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copier des colonnes à l'aide d'Aspose.Cells pour .NET
 
 ## Introduction
@@ -86,11 +80,3 @@ Non, Aspose.Cells fonctionne indépendamment d'Excel, vous n'avez donc pas besoi
 Oui, en chargeant des classeurs séparés, vous pouvez facilement copier des données d'une feuille de calcul d'un classeur vers une autre.
 ### Comment puis-je obtenir de l’aide si je rencontre des problèmes ?  
 Vous pouvez visiter le [Forum d'assistance Aspose.Cells](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide et des conseils.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

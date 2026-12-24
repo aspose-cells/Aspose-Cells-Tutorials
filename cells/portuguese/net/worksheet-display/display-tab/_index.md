@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exibir guia na planilha usando Aspose.Cells
 
 ## Introdução
@@ -80,11 +74,3 @@ Você pode comprar uma licença diretamente de [Página de compras da Aspose](ht
 Não, o Aspose.Cells foi projetado para funcionar independentemente do Microsoft Excel.
 ### Onde posso encontrar suporte adicional para o Aspose.Cells?
 Você pode obter suporte ou fazer perguntas no [Fóruns Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

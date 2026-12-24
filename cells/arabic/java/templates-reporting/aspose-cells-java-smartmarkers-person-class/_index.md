@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells Java: تنفيذ SmartMarkers باستخدام فئة Person لتقارير Excel الديناميكية
 
 ## مقدمة
@@ -200,12 +193,3 @@ public class SmartMarkerExample {
 - [يدعم](https://forum.aspose.com/c/cells/9)
 
 اتخذ الخطوة التالية وابدأ في تنفيذ Aspose.Cells في مشاريعك اليوم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

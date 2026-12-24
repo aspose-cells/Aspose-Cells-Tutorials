@@ -48,10 +48,6 @@ title: C#에서 Excel을 XPS로 변환 – 완전한 단계별 가이드
 url: /ko/net/xps-and-pdf-operations/convert-excel-to-xps-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 XPS로 변환하기 C# – 완전 단계별 가이드
 
 Excel을 **C#에서 XPS로 변환**해야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 보고 엔진을 구축하거나, 규정 준수를 위해 스프레드시트를 보관하거나, 단순히 인쇄 가능한 스냅샷을 원할 때, `.xlsx` 파일을 `.xps` 파일로 바꾸는 것은 유용한 트릭입니다.
@@ -213,8 +209,3 @@ Each of these builds on the same core concepts we covered, so you’ll find the 
 - [How to Convert Excel Sheets to XPS Format Using Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
 - [Convert Excel to XPS Format Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
 - [Convert Excel to XPS Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

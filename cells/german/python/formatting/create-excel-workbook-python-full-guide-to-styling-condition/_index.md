@@ -56,10 +56,6 @@ title: Excel-Arbeitsmappe mit Python erstellen – Vollständiger Leitfaden zu S
 url: /de/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe mit Python erstellen – Vollständige Anleitung zu Styling & bedingter Formatierung
 
 Haben Sie sich jemals gefragt, wie man **create Excel workbook Python** von Grund auf erstellt, ohne Excel selbst zu öffnen? Sie sind nicht allein. Viele Entwickler müssen Berichte, Dashboards oder sogar einfache Datenprotokolle on the fly erzeugen, und das programmgesteuert zu tun spart Stunden manueller Arbeit.
@@ -344,7 +340,6 @@ class ConditionalFormatting:
     def get_cell_area_by_name(name:
 ```
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -352,8 +347,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel-Automatisierung mit Aspose.Cells .NET: Arbeitsmappe erstellen & externe Links setzen](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Excel-Zellformatierung und Arbeitsmappenverwaltung mit Aspose.Cells für .NET meistern](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Excel-Automatisierung: Arbeitsmappe erstellen und ListBox hinzufügen mit Aspose.Cells für .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

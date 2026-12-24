@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 实现类似于本地范围公式的本地单元格公式
 
 ## 介绍
@@ -89,12 +83,3 @@ Console.WriteLine("Formula Local: " + cell.FormulaLocal);
 不， `GlobalizationSettings` 该类旨在覆盖 Excel 内置函数的行为，而不是创建自定义函数。如果需要创建自定义函数，可以使用 `UserDefinedFunction` Aspose.Cells 中的类。
 ### 所有版本的 Aspose.Cells for .NET 都提供此功能吗？
 是的， `GlobalizationSettings` 类和自定义函数名称的功能在 Aspose.Cells for .NET 的所有版本中均可用。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

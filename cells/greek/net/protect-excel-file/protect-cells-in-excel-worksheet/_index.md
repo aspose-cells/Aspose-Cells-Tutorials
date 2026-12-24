@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φύλλο εργασίας "Προστασία κελιών στο Excel"
 
 ## Εισαγωγή
@@ -165,11 +159,3 @@ wb.Save(dataDir + "output.xls", SaveFormat.Excel97To2003);
 
 ### Σε ποιες μορφές αρχείων μπορώ να αποθηκεύσω αρχεία Excel;
 Το Aspose.Cells υποστηρίζει πολλαπλές μορφές, όπως XLSX, XLS, CSV και άλλες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

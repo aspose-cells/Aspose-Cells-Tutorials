@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kiểm soát thanh cuộn Excel bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -173,11 +166,3 @@ Bây giờ bạn đã thành thạo việc kiểm soát khả năng hiển thị
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu tối ưu hóa quy trình làm việc Excel của bạn ngay hôm nay với Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

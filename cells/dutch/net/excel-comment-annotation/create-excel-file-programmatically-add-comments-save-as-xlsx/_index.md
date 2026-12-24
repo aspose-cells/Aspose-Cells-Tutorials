@@ -25,10 +25,6 @@ title: Excel-bestand programmatically maken – Opmerkingen toevoegen en opslaan
 url: /nl/net/excel-comment-annotation/create-excel-file-programmatically-add-comments-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-bestand programmatically maken – Complete gids
 
 Heb je ooit **een Excel-bestand programmatically moeten maken** maar wist je niet waar te beginnen? Misschien sta je naar een leeg werkblad te staren en dacht je: *“Hoe voeg ik een opmerking toe aan B2 zonder Excel te openen?”* Je bent niet de enige. In deze tutorial lopen we de exacte stappen door om een `.xlsx`‑bestand te maken, een opmerking op een cel te strooien met Smart Markers, en uiteindelijk het resultaat op schijf op te slaan.
@@ -192,8 +188,3 @@ Al deze bouwen voort op dezelfde concepten die we hebben behandeld—een werkmap
 We hebben zojuist de volledige levenscyclus van **creating an Excel file programmatically** doorlopen, van het laden van een sjabloon, **adding a comment to a cell**, het gebruik van **Smart Markers**, en uiteindelijk **saving the workbook as XLSX**. De code is kort, de concepten zijn duidelijk, en je kunt het aanpassen aan elke automatiseringsscenario—of het nu QA‑rapporten, financiële samenvattingen, of dagelijkse dashboards zijn.
 
 Probeer het, pas de opmerkingtekst aan, probeer een collectie van markers, en zie hoe snel je gepolijste Excel‑bestanden kunt genereren zonder ooit de UI te openen. Als je tegen een probleem aanloopt, laat dan een opmerking achter; happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

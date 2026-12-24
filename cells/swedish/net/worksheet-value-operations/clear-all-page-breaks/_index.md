@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rensa alla sidbrytningar från kalkylbladet med Aspose.Cells
 
 ## Introduktion
@@ -75,12 +69,3 @@ För full funktionalitet utan begränsningar behöver du en licens. Du kan [få 
 Absolut! Aspose.Cells låter dig lägga till sidbrytningar igen när det behövs med hjälp av metoder som `AddHorizontalPageBreak` och `AddVerticalPageBreak`.
 ### Stöder Aspose.Cells andra formateringsändringar?  
 Ja, Aspose.Cells tillhandahåller ett robust API för att manipulera Excel-filer, inklusive styling, formatering och arbete med komplexa formler.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi Excel sang HTML và ẩn bình luận bằng Aspose.Cells Java
 
 ## Giới thiệu
@@ -159,12 +152,3 @@ Bạn đã học cách tải sổ làm việc Excel, cấu hình tùy chọn lư
 - **Tải về**: Nhận phiên bản mới nhất từ [Trang phát hành](https://releases.aspose.com/cells/java/)
 - **Mua & Dùng thử**: Khám phá giá cả và nhận giấy phép dùng thử trên [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) hoặc [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**:Tham gia thảo luận trong [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้าง Slicers ใน PivotTables โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -195,12 +188,3 @@ wb.Save(outputDir + "outputCreateSlicerToPivotTable.xlsb", SaveFormat.Xlsb);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 การใช้ประโยชน์จากทรัพยากรเหล่านี้จะช่วยให้คุณพัฒนาทักษะการใช้ Aspose.Cells เพื่อจัดการข้อมูล Excel แบบไดนามิกได้ดียิ่งขึ้น ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

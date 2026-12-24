@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange maximalt antal rader för delad formel i Excel
 
 ## Introduktion
@@ -105,11 +99,3 @@ Aspose.Cells erbjuder en gratis provperiod, men för fortsatt användning måste
 Aspose.Cells möjliggör sömlös hantering av Excel-filer, inklusive att skapa, modifiera och konvertera filer utan att Microsoft Excel behöver installeras.
 ### Var kan jag hitta mer dokumentation för Aspose.Cells?
 Du kan utforska omfattande dokumentation [här](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přístup k maximálnímu rozsahu zobrazení v sešitech aplikace Excel pomocí Aspose.Cells v Javě
 ## Zavedení
 Navigace ve velkých sešitech aplikace Excel může být náročná, zejména pokud je nutné určit maximální rozsah zobrazení listu. Tento tutoriál využívá Aspose.Cells pro Javu k efektivnímu přístupu a pochopení tohoto klíčového aspektu.
@@ -118,11 +111,3 @@ Jste připraveni to uvést do praxe? Zkuste toto řešení implementovat ve své
 - **Bezplatná zkušební verze:** [Ke stažení bezplatné zkušební verze Aspose](https://releases.aspose.com/cells/java/)
 - **Dočasná licence:** [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** [Komunita podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

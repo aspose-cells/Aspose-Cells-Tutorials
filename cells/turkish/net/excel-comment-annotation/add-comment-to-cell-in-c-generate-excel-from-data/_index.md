@@ -31,10 +31,6 @@ title: C#'de hücreye yorum ekle – Veriden Excel oluştur
 url: /tr/net/excel-comment-annotation/add-comment-to-cell-in-c-generate-excel-from-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hücreye yorum ekleme C# – Veriden Excel oluşturma
 
 C# ile otomatik olarak bir Excel dosyası oluştururken **hücreye yorum ekleme** ihtiyacı hiç duydunuz mu? Veri‑odaklı raporlarla uğraşan tek kişi siz değilsiniz ve bu küçük notların tam yerlerinde görünmesini istiyorsunuz. İyi haber şu ki, birkaç satır kodla **veriden Excel oluşturabilir** ve **çalışma kitabını xlsx olarak kaydedebilirsiniz** zahmetsizce.
@@ -181,8 +177,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Add Excel Worksheet To Existing Workbook Csharp Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

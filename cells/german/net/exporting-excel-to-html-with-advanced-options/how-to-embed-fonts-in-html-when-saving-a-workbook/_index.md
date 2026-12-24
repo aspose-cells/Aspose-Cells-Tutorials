@@ -49,10 +49,6 @@ title: Wie man beim Speichern einer Arbeitsmappe Schriftarten in HTML einbettet
 url: /de/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Schriftarten in HTML einbettet, wenn ein Arbeitsbuch gespeichert wird
 
 Wenn Sie **wie man Schriftarten in HTML einbettet** beim Exportieren einer Tabelle, zeigt Ihnen dieses Tutorial eine komplette, sofort einsatzbereite Lösung. Egal, ob Sie ein Reporting‑Portal oder eine clientseitige Analyse‑Ansicht bauen, das Einbetten von Schriftarten stellt sicher, dass das gerenderte HTML exakt wie das ursprüngliche Arbeitsbuch aussieht, unabhängig von den auf dem Rechner des Betrachters installierten Schriftarten.
@@ -295,8 +291,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to Embed Fonts in HTML – Complete C# Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [How to Export Excel to HTML – Step‑by‑Step Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [How to Embed Fonts in PDF – Save Workbook as PDF in C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

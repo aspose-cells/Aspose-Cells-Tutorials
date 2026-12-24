@@ -61,10 +61,6 @@ title: Wie man Zellen zwischen Excel‑Arbeitsmappen in Java kopiert
 url: /de/java/workbook-operations/how-to-copy-cells-between-excel-workbooks-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Zellen zwischen Excel-Arbeitsmappen in Java kopiert
 
 Wenn Sie **Zellen** von einer Excel-Arbeitsmappe zu einer anderen mit Java kopieren müssen, zeigt Ihnen dieser Leitfaden eine zuverlässige Methode dafür. Sie lernen, wie man **Excel-Arbeitsmappe in Java lädt**, einen Bereich, der eine Pivot-Tabelle enthalten kann, kopiert und schließlich **Arbeitsmappendatei speichert** mit den kopierten Daten.
@@ -279,8 +275,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Neues Arbeitsbuch in Java speichern – Kopieren von Bereichen zwischen Arbeitsmappen Tutorial](/cells/english/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
 - [Wie man Pivot-Tabellen zwischen Excel-Arbeitsmappen in Java kopiert](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
 - [Wie man Bereiche in Java kopiert – Pivot-Tabelle mit Aspose.Cells kopieren](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

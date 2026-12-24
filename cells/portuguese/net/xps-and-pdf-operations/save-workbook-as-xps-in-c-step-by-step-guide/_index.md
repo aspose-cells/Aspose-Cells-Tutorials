@@ -46,10 +46,6 @@ title: Salvar a pasta de trabalho como XPS em C# – Guia passo a passo
 url: /pt/net/xps-and-pdf-operations/save-workbook-as-xps-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar Pasta de Trabalho como XPS em C# – Guia Completo de Programação
 
 Já tentou **salvar pasta de trabalho como XPS** e encontrou dificuldades porque a documentação era vaga? Você não está sozinho. Seja porque precisa de uma versão XPS imprimível de um relatório financeiro ou está apenas experimentando formatos baseados em vetor, transformar uma planilha Excel em um documento XPS é surpreendentemente simples — depois que você conhece as chamadas de API corretas.
@@ -257,8 +253,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 - [Export Excel to XPS with Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-xps/)
 - [Export Excel Xps Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [Export Excel Xps Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-xps-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

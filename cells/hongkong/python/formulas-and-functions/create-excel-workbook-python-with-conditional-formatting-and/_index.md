@@ -52,10 +52,6 @@ title: 使用 Python 建立 Excel 工作簿，並套用條件格式與儲存格�
 url: /zh-hant/python/formulas-and-functions/create-excel-workbook-python-with-conditional-formatting-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用條件格式化與儲存格背景色的 Python 建立 Excel 活頁簿
 
 如果您需要快速 **create Excel workbook python**，本指南會精確說明如何操作。您將看到一個完整、可執行的範例，加入 **excel conditional formatting python**、變更 **cell background color python**，以及 **format cells date python** 以突顯「Yesterday」的日期。
@@ -276,7 +272,6 @@ Workbook saved to YOUR_DIRECTORY/TimePeriodDemo.xlsx
 | **使用自訂日期格式** | 將 `style.number = 30` 改為 `style.custom = "dd-mmm-yyyy"`，以獲得更易讀的格式。 |
 | **在同一範圍上使用多個條件** |  |
 
-
 ## 接下來您可以學習什麼？
 
 以下教學涵蓋與本指南緊密相關的主題，建立在所示技術之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
@@ -284,8 +279,3 @@ Workbook saved to YOUR_DIRECTORY/TimePeriodDemo.xlsx
 - [Create Excel Workbook Python – Complete Guide with Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

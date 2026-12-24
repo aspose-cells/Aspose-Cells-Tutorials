@@ -33,10 +33,6 @@ title: Come creare una cartella di lavoro Excel con smart markers per un report 
 url: /it/net/smart-markers-dynamic-data/how-to-create-excel-workbook-with-smart-markers-for-a-dynami/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare una cartella di lavoro Excel con smart markers per un report Excel dinamico
 
 Se hai bisogno di **creare una cartella di lavoro Excel** in modo programmatico, questa guida ti mostra esattamente come fare. Utilizzando gli smart markers puoi **inserire dati in Excel** senza scrivere codice cella‑per‑cella, il che rende la generazione di un **report Excel dinamico** veloce e manutenibile.
@@ -210,14 +206,8 @@ Buona programmazione e divertiti a costruire automazioni Excel flessibili con As
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API e a esplorare approcci alternativi nei tuoi progetti.
 
 - [Creare una cartella di lavoro Excel programmaticamente usando Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [Creare una cartella di lavoro Excel C# – Guida completa all’inserimento di array nelle celle](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
 - [Creare una cartella di lavoro Excel e scrivere dati in C# – Guida passo‑passo completa](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

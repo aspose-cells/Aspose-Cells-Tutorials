@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Automatisierung mit Aspose.Cells .NET meistern: Arbeitsmappen erstellen, formatieren und speichern
 
 ## Einführung
@@ -199,12 +192,3 @@ Um die Funktionen von Aspose.Cells weiter zu erkunden, sollten Sie in die umfass
 - **Herunterladen**: Beginnen Sie mit Aspose.Cells mit dem [Veröffentlichungsseite](https://releases.aspose.com/cells/net/)
 - **Kaufen**: Entdecken Sie Lizenzierungsoptionen auf der [Kaufseite](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion**: Laden Sie eine Testversion herunter, um die Funktionen zu testen unter [Aspose-Veröffentlichungen](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

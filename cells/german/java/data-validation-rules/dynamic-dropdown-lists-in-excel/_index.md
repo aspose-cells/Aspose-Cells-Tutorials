@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dynamische Dropdown-Listen in Excel
-
 
 ## Einführung in dynamische Dropdown-Listen in Excel
 
@@ -113,11 +106,3 @@ Ja, Sie können das Arbeitsblatt schützen und gleichzeitig Benutzern die Intera
 ### Gibt es Beschränkungen hinsichtlich der Anzahl der Elemente in der Dropdown-Liste?
 
 Die Anzahl der Elemente in der Dropdownliste ist durch die maximale Arbeitsblattgröße von Excel begrenzt. Es empfiehlt sich jedoch, die Liste prägnant und kontextbezogen zu halten, um die Benutzerfreundlichkeit zu verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تنسيقات الأرقام المضمنة في Aspose.Cells لـ .NET
 
 في عالمنا اليوم الذي يعتمد على البيانات، يُعد إنشاء ملفات Excel وإدارتها برمجيًا مهارةً أساسيةً للمطورين. إذا كُلِّفت بتنسيق الأرقام في ملف Excel باستخدام لغة C#، فهذا الدليل الشامل حول تطبيق تنسيقات الأرقام المُدمجة مع Aspose.Cells لـ .NET هو الحل الأمثل لك. سيرشدك هذا البرنامج التعليمي خلال إعداد Aspose.Cells واستخدامه لتخصيص العروض الرقمية، مما يضمن دقة عرض بياناتك وجاذبيتها البصرية.
@@ -175,11 +168,3 @@ workbook.Save("path/to/your/book1.out.xls", SaveFormat.Excel97To2003);
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية من [تنزيلات Aspose](https://releases.aspose.com/cells/net/).
 - **رخصة مؤقتة**:احصل على ترخيص مؤقت لتقييم الميزات الكاملة في [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:احصل على المساعدة بشأن [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

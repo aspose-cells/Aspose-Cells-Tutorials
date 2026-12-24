@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में चित्र की स्थिति (पूर्ण)
 
 ## परिचय
@@ -95,11 +89,3 @@ Aspose.Cells एक वाणिज्यिक उत्पाद है, ल�
 आप अस्थायी लाइसेंस के लिए आवेदन कर सकते हैं [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/) Aspose द्वारा प्रदान किया गया.
 ### मैं और अधिक उदाहरण और दस्तावेज कहां पा सकता हूं?
 The [Aspose.Cells दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/) इसमें व्यापक संसाधन शामिल हैं, जिनमें कोड उदाहरण और अधिक विस्तृत विशेषताएं शामिल हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

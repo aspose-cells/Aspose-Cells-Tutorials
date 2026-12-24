@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 .NET에서 피벗 테이블을 만드는 방법: 포괄적인 가이드
 
 ## 소개
@@ -173,12 +166,3 @@ cells.Workbook.Save("pivotTable_test_out.xls");
 - [커뮤니티 지원 포럼](https://forum.aspose.com/c/cells/9) 
 
 이러한 리소스를 활용하여 Aspose.Cells에 대한 이해를 높이고 애플리케이션을 더욱 강화하세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

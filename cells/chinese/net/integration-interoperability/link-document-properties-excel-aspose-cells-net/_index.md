@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells .NET：在 Excel 中链接文档属性
 
 **介绍**
@@ -197,11 +190,3 @@ workbook.Save(outputDir + "out_sample-document-properties.xlsx");
 - **支持论坛**：与其他用户和专家交流 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 进一步探索，创造性地实施，并继续使用 Aspose.Cells for .NET 增强基于 Excel 的应用程序！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

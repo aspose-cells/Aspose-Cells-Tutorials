@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grupowanie danych za pomocą inteligentnych znaczników w Aspose.Cells .NET
 
 ## Wstęp
@@ -132,11 +126,3 @@ Możesz uzyskać dostęp do dokumentacji [Tutaj](https://reference.aspose.com/ce
 Oczywiście! Możesz pobrać bezpłatną wersję próbną [Tutaj](https://releases.aspose.com/).
 ### Gdzie mogę uzyskać pomoc techniczną dotyczącą Aspose.Cells?
 W przypadku pytań lub problemów możesz odwiedzić forum wsparcia [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

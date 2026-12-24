@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konfigurieren Sie den Zeilenabstand von Textfeldern mit Aspose.Cells .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -157,11 +150,3 @@ Zu den nächsten Schritten könnte die Integration dieser Techniken in größere
 
 5. **Wie formatiere ich Text innerhalb einer Form?**
    - Zugriff auf die `TextBody` Eigenschaft der Form, um Texteigenschaften wie den Zeilenabstand zu ändern, wie in diesem Lernprogramm gezeigt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

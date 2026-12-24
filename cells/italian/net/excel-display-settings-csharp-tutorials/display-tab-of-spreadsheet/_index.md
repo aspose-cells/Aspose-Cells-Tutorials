@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visualizza la scheda del foglio di calcolo
 
 ## Introduzione
@@ -101,11 +95,3 @@ Sì, Aspose.Cells supporta la conversione di file Excel in vari formati come PDF
 
 ### Esiste una prova gratuita per Aspose.Cells?
 Sì, puoi scaricare un [prova gratuita qui](https://releases.aspose.com/) per esplorare tutte le funzionalità di Aspose.Cells prima dell'acquisto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan konvertálhat Excelt PowerPointtá az Aspose.Cells for .NET segítségével?
 
 ## Bevezetés
@@ -187,12 +180,3 @@ További olvasmányokért és letöltésekért:
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Böngészd át ezeket az anyagokat, hogy mélyebben megértsd az Aspose.Cells-t és annak képességeit. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

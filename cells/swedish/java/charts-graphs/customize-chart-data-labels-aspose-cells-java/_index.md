@@ -69,10 +69,6 @@ url: /sv/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Behärska anpassning av diagram i Java med Aspose.Cells: ändra datalabels former
 
 ## Introduktion
@@ -229,8 +225,6 @@ A: Iterera över `ws.getCharts()` och applicera samma `setShapeType`‑logik på
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
 
-
-
 ```java
 Workbook wb = new Workbook("YOUR_DATA_DIRECTORY/sampleSetShapeTypeOfDataLabelsOfChart.xlsx");
 ```
@@ -251,11 +245,3 @@ wb.save("YOUR_OUTPUT_DIRECTORY/outputSetShapeTypeOfDataLabelsOfChart.xlsx");
 - [Ändra Excel-diagramdatapetiketter med Aspose.Cells Java](/cells/java/charts-graphs/modify-excel-chart-data-labels-aspose-cells-java/)
 - [Hur man ändrar storlek på etiketter i Excel-diagram med Aspose.Cells för Java](/cells/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/)
 - [Lägg till etiketter i Excel-diagram med Aspose Cells för Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

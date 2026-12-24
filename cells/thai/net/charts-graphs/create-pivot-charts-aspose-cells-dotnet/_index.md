@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้างและกำหนดค่า Pivot Charts ใน Excel โดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -188,11 +181,3 @@ workbook.Save(outputDir + "outputCreatePivotChart.xlsx");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 โปรดอย่าลังเลที่จะสำรวจทรัพยากรเหล่านี้เพื่อดูข้อมูลโดยละเอียดเพิ่มเติมและการสนับสนุนในการเดินทางของคุณกับ Aspose.Cells สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

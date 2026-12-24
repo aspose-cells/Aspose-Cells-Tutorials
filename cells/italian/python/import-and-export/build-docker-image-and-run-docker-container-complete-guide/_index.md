@@ -50,10 +50,6 @@ title: Costruire l'immagine Docker e avviare il contenitore Docker – Guida com
 url: /it/python/import-and-export/build-docker-image-and-run-docker-container-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Costruire un'immagine Docker ed eseguire un contenitore Docker – Guida completa
 
 Ti sei mai chiesto come **creare un'immagine Docker** per una semplice web app e poi farla partire senza intoppi? Non sei solo: molti sviluppatori incontrano lo stesso ostacolo quando si avvicinano per la prima volta alla containerizzazione. In questo tutorial percorreremo l’intero processo, dalla scrittura di un Dockerfile all’esposizione della porta corretta, fino all’uso di `docker run` per mappare quella porta al tuo host. Alla fine saprai esattamente come **eseguire un contenitore Docker** con la corretta mappatura delle porte e comprenderai perché esporre una porta in Docker è importante.
@@ -281,17 +277,10 @@ Cosa fare dopo? Prova a sostituire l’app Flask con un binario Go, aggiungi var
 
 Buona containerizzazione
 
-
 ## Cosa dovresti imparare dopo?
-
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Master Image Rendering in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
 - [How to Add an Image to a Chart with Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [How to Add Image Hyperlinks in .NET Workbooks Using Aspose.Cells for Enhanced Interactivity](/cells/english/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

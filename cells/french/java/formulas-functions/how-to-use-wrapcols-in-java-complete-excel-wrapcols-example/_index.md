@@ -52,10 +52,6 @@ title: Comment utiliser WRAPCOLS en Java – Exemple complet de WRAPCOLS dans Ex
 url: /fr/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser WRAPCOLS en Java – Exemple complet d'Excel WRAPCOLS
 
 Vous êtes-vous déjà demandé **comment utiliser WRAPCOLS** lorsque vous devez transformer un tableau simple en un tableau propre dans Excel ? Vous n'êtes pas le seul. De nombreux développeurs se heurtent à un mur lorsqu'ils voient pour la première fois la fonction `WRAPCOLS` et se demandent : « Comment écrire réellement cette formule dans une cellule depuis Java ? » La bonne nouvelle ? C’est assez simple une fois que vous connaissez les bonnes étapes.
@@ -239,17 +235,10 @@ Si vous rencontrez des problèmes, laissez un commentaire ci‑dessous ou explor
 
 ![exemple d’utilisation de wrapcols](/images/wrapcols-demo.png "exemple d’utilisation de wrapcols en Java – capture d’écran des données débordées")
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Select Cell Ranges in Excel Using Aspose.Cells for Java (2023 Guide)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

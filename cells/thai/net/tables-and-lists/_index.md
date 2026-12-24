@@ -7,10 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตารางและรายการ
 
 ## การแนะนำ
@@ -67,10 +63,3 @@
 เรียนรู้วิธีลบหลายแถวในตาราง Word อย่างง่ายดายด้วย Aspose.Words สำหรับ .NET
 
 ### [วิธีลบตารางจาก Excel ด้วย C# – คู่มือทีละขั้นตอน](./how-to-delete-table-from-excel-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Vytvořte podmíněnou hodnotu buňky pomocí Aspose.Cells Smart Marker
 url: /cs/net/smart-markers-dynamic-data/create-conditional-cell-value-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření podmíněné hodnoty buňky pomocí Aspose.Cells Smart Marker
 
 Už jste se někdy zamýšleli, jak **vytvořit podmíněnou hodnotu buňky** v souboru Excel, aniž byste museli psát milion řádků VBA? Nejste v tom sami. Mnoho vývojářů potřebuje vyplňovat šablony podle obchodních pravidel – například „Premium“ vs. „Standard“ ceny – a přitom udržet sešit Excel čistý a snadno spravovatelný.
@@ -249,14 +245,8 @@ namespace ConditionalCellDemo
 
 Run
 
-
 ## Související tutoriály
 
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

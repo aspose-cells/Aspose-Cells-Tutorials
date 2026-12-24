@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod Excelu do PDF s přizpůsobením sloupců v Javě pomocí Aspose.Cells
 
 ## Zavedení
@@ -194,11 +187,3 @@ Jste připraveni to vyzkoušet? Začněte s implementací těchto kroků ještě
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/java/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

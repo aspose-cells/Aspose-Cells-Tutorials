@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak stosować motywy do wykresów programu Excel za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -154,11 +147,3 @@ Zacznij wdrażać te techniki już dziś!
 - **Pobierać**:Pobierz najnowszą wersję z [Wydania Aspose](https://releases.aspose.com/cells/net/).
 - **Zakup**:Zabezpiecz licencję na dalsze użytkowanie za pośrednictwem [Zakup Aspose](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna i licencja tymczasowa**:Wypróbuj Aspose.Cells z bezpłatną wersją próbną lub licencją tymczasową na stronie [Bezpłatna wersja próbna Aspose](https://releases.aspose.com/cells/net/) I [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

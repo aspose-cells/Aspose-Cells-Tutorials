@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment implémenter des sous-totaux personnalisés dans Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -166,12 +159,3 @@ Ce tutoriel explique comment implémenter des sous-totaux personnalisés avec As
 - [Forum de soutien communautaire](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide, vous serez désormais équipé pour exploiter la puissance d'Aspose.Cells pour .NET et créer des sous-totaux personnalisés, entre autres. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel'e Filigran Nasıl Eklenir
 
 Günümüzün dijital dünyasında, elektronik tablolar gibi belgeleri paylaşırken hassas verilerinizi korumak hayati önem taşır. Filigran eklemek (incelikli ama güçlü bir görsel ipucu) gizliliği veya sahipliği gösterebilir. Bu kapsamlı kılavuz, Excel sayfalarında filigran metin efektleri eklemek ve özelleştirmek için Aspose.Cells for .NET'i kullanma konusunda size yol gösterir.
@@ -171,12 +164,3 @@ Daha fazla özelleştirme seçeneğini keşfedin [Aspose.Cells belgeleri](https:
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Artık bilgi sahibi olduğunuza göre, bu teknikleri pratiğe dökmenin ve Excel belgelerinizi etkili bir şekilde güvence altına almanın zamanı geldi!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

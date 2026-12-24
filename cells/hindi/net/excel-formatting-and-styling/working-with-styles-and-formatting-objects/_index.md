@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # शैलियों और फ़ॉर्मेटिंग ऑब्जेक्ट्स के साथ कार्य करना
 
 ## परिचय
@@ -233,11 +227,3 @@ Aspose.Cells एक सशुल्क उत्पाद है; हाला�
 
 ### मैं Aspose.Cells के लिए समर्थन कहां पा सकता हूं?  
 आप के माध्यम से सहायता प्राप्त कर सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) यदि आपको कोई समस्या आती है या आपके कोई प्रश्न हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

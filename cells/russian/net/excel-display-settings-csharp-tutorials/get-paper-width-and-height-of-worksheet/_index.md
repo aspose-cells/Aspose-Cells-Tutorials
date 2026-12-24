@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить ширину и высоту листа бумаги
 
 ## Введение
@@ -114,11 +108,3 @@ Aspose.Cells предоставляет возможность устанавл�
 
 ### Где я могу найти больше примеров?
 The [Документация Aspose.Cells](https://reference.aspose.com/cells/net/) предлагает множество примеров и учебных пособий.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az alakzatmargók beállítása Excelben az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -209,12 +202,3 @@ Következő lépésként érdemes lehet megfontolni az Aspose.Cells fejlettebb f
 - **Dokumentáció**Részletes útmutatók itt: [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)
 - **Letöltés**: Szerezd meg a legújabb verziókat innen: [Aspose kiadások](https://releases.aspose.com/cells/java/)
 - **Vásárlás**Licenc vásárlásához látogassa meg az Aspose hivatalos weboldalát.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Paralel Hesaplama ile Excel Formüllerini Hızlandırın – Tam Kılavuz
 url: /tr/python/import-and-export/speed-up-excel-formulas-with-parallel-calculation-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paralel Hesaplama ile Excel Formüllerini Hızlandırma – Tam Kılavuz
 
 **Excel formüllerini hızlandırın** Aspose.Cells'ta paralel hesaplamayı etkinleştirerek. Bu öğreticide **paralel** işlemenin **nasıl etkinleştirileceğini**, **tüm formülleri yeniden hesaplamayı** ve nihayetinde **büyük çalışma kitapları için Excel hesaplama hızını artırmayı** tam olarak göreceksiniz.  
@@ -247,8 +243,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakın 
 - [Excel Formulas and Calculation Options](/cells/english/net/excel-formulas-and-calculation-options/)
 - [Excel Formulas And Calculation Options](/cells/german/net/excel-formulas-and-calculation-options/)
 - [Direct Calculation Formulas in Excel using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

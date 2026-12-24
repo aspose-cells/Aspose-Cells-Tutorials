@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างแผนภูมิเส้น
 
 ## การแนะนำ
@@ -164,11 +158,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีอัน�
 
 ### ฉันจะซื้อใบอนุญาตได้อย่างไร?  
 สามารถซื้อใบอนุญาตได้อย่างง่ายดายผ่านทาง [หน้าการซื้อ](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

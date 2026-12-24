@@ -5,13 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Formatage Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -38,23 +31,6 @@ Avec ces tutoriels, vous apprendrez à :
 - Optimiser le formatage pour de meilleures performances
 
 ## Tutoriels de formatage populaires
-
-{{< tutorial-card link="./adding-borders-to-range/" title="Ajout de bordures à une plage dans Excel à l'aide d'Aspose.Cells" imgSrc="./adding-borders-to-range/images/thumb.png" >}}
-
-{{< tutorial-card link="./colors-and-background/" title="Appliquer des couleurs et des arrière-plans dans Excel à l'aide d'Aspose.Cells" imgSrc="./colors-and-background/images/thumb.png" >}}
-
-{{< tutorial-card link="./merging-cells/" title="Fusion de cellules dans Excel avec Aspose.Cells pour .NET" imgSrc="./merging-cells/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-color/" title="Définir la couleur de police dans les cellules Excel à l'aide d'Aspose.Cells" imgSrc="./setting-font-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-name/" title="Définition du nom de la police dans Excel à l'aide d'Aspose.Cells" imgSrc="./setting-font-name/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-size/" title="Définir la taille de la police dans Excel à l'aide d'Aspose.Cells" imgSrc="./setting-font-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./text-alignment-horizontal/" title="Alignement horizontal du texte dans Excel avec Aspose.Cells" imgSrc="./text-alignment-horizontal/images/thumb.png" >}}
-
-{{< tutorial-card link="./wrapping-text/" title="Envelopper le texte dans les cellules Excel à l'aide d'Aspose.Cells" imgSrc="./wrapping-text/images/thumb.png" >}}
-
 
 ## Tous les tutoriels de formatage
 
@@ -273,11 +249,3 @@ Découvrez comment implémenter et valider des formats de nombres personnalisés
 
 ### [Comment ajuster le texte dans Excel avec Aspose.Cells pour .NET | Tutoriel de mise en forme](./wrap-text-excel-aspose-cells-net)
 Découvrez comment encapsuler du texte dans des fichiers Excel à l'aide d'Aspose.Cells pour .NET, garantissant une mise en forme professionnelle et une lisibilité améliorée en gardant le contenu des cellules visible sans augmenter la largeur des colonnes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

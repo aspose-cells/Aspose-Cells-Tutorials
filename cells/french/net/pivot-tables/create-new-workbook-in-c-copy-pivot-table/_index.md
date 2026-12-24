@@ -47,10 +47,6 @@ title: Créer un nouveau classeur en C# – Copier le tableau croisé dynamique
 url: /fr/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un nouveau classeur en C# – Copier le tableau croisé dynamique
 
 Vous avez déjà eu besoin de **create new workbook** en C# simplement pour déplacer une tranche de données incluant un tableau croisé dynamique ? Vous n'êtes pas le seul. Dans de nombreux pipelines de reporting, vous récupérez quelques lignes, peut‑être quelques colonnes, et vous vous attendez à ce que le tableau croisé dynamique reste exactement tel quel—sans références cassées, sans calculs manquants.  
@@ -247,8 +243,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Create a New Pivot Table Programmatically in .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
 - [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

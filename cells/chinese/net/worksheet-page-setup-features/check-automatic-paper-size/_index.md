@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 检查工作表的纸张大小是否自动
 
 ## 介绍
@@ -94,11 +88,3 @@ Aspose.Cells 是一个功能强大的库，专为在 .NET 应用程序中操作 
 您可以使用各种 Excel 格式，包括 XLS、XLSX、CSV 等。
 ### 在哪里可以找到对 Aspose.Cells 的支持？
 您可以找到支持论坛和资源 [这里](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

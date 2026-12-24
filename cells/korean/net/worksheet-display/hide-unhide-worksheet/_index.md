@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 워크시트 숨기기, 숨기기 해제
 
 ## 소개
@@ -93,11 +87,3 @@ Aspose.Cells for .NET은 .NET 애플리케이션 내에서 Excel 파일의 조�
 간단히 확인하시면 됩니다 `IsVisible` 워크시트의 속성입니다. 반환되는 경우 `false`, 워크시트가 숨겨져 있습니다.
 ### Aspose.Cells 문제에 대한 지원은 어디에서 받을 수 있나요?
 문제나 질문이 있으시면 다음을 방문하세요. [Aspose.Cells 지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

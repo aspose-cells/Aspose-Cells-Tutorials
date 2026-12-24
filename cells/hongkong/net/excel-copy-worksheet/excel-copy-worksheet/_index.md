@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 複製工作表
 
 ## 介紹
@@ -134,11 +128,3 @@ Aspose.Cells 支援多種 Excel 格式，包括 `.xls`， `.xlsx`， `.csv`， `
 
 ### 我可以在 .NET Core 上執行 Aspose.Cells 嗎？
 是的，Aspose.Cells 與 .NET Framework 和 .NET Core 完全相容，使其適用於跨平台應用程式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

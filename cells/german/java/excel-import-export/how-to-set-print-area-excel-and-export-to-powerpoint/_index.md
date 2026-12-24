@@ -37,10 +37,6 @@ title: Wie man den Druckbereich in Excel festlegt und nach PowerPoint exportiert
 url: /de/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man den Druckbereich in Excel festlegt und nach PowerPoint exportiert
 
 Wenn Sie den **Druckbereich in Excel festlegen** müssen, bevor Sie die Daten in einer Präsentation teilen, zeigt Ihnen dieses Tutorial genau, wie es geht. Sie sehen, wie Sie den Druckbereich konfigurieren und dann **Excel nach PPTX exportieren**, wobei Textfelder editierbar bleiben, sodass die resultierende PowerPoint‑Datei bereit für weitere Bearbeitungen ist.
@@ -162,7 +158,6 @@ Durch das Beherrschen von **Druckbereich in Excel festlegen**, **Excel nach PPTX
 
 ---
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -170,8 +165,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man einen Druckbereich in Excel mit Aspose.Cells für .NET festlegt](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Druckbereich in Excel mit Aspose Cells .NET festlegen](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Druckbereich in Excel mit Aspose Cells .NET festlegen](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

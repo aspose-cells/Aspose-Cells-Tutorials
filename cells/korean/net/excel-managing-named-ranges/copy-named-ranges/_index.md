@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 명명된 범위 복사
 
 ## 소개
@@ -121,11 +115,3 @@ Aspose.Cells는 Java와 Python을 포함한 다양한 언어에 대해 여러 �
 방문할 수 있습니다 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 도움이 필요하거나 질문이 있으시면 문의해 주세요.
 ### 문서는 어디서 찾을 수 있나요?
 그만큼 [Aspose.Cells 문서](https://reference.aspose.com/cells/net/) 사용 가능한 모든 클래스와 방법에 대한 포괄적인 정보를 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

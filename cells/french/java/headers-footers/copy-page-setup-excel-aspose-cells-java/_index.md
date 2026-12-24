@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Copier les paramètres de mise en page entre les feuilles de calcul Excel à l'aide d'Aspose.Cells Java
 
 ## Introduction
@@ -179,11 +172,3 @@ Dans les prochaines étapes, envisagez d’explorer d’autres fonctionnalités 
 - **Essai gratuit :** [Commencez avec un essai gratuit](https://releases.aspose.com/cells/java/)
 - **Licence temporaire :** [Demande temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Soutien communautaire Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

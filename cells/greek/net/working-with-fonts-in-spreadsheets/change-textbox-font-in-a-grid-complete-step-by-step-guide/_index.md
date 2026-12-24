@@ -57,10 +57,6 @@ title: Αλλαγή γραμματοσειράς πλαισίου κειμένο
 url: /el/net/working-with-fonts-in-spreadsheets/change-textbox-font-in-a-grid-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή Γραμματοσειράς Πεδίου Κειμένου σε Πλέγμα – Οδηγός Βήμα‑βήμα
 
 Έχετε χρειαστεί ποτέ να **αλλάξετε τη γραμματοσειρά του πεδίου κειμένου** μέσα σε ένα πλέγμα δεδομένων αλλά δεν ήξερατε ποια ιδιότητα να τροποποιήσετε; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν δημιουργούν επεξεργάσιμους πίνακες ή dashboards. Σε αυτό το tutorial θα περάσουμε από το πώς να αλλάξετε τη γραμματοσειρά του πεδίου κειμένου, να ορίσετε το χρώμα του προγραμματιστικά, και ακόμη να ρυθμίσετε το μέγεθος της γραμματοσειράς κελί‑με‑κελί.
@@ -294,8 +290,3 @@ textbox.font = original; // revert
 - [How to Change Font Color in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Change Font Color Aspose Cells Java Tutorial](/cells/german/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Change Font Color Aspose Cells Java Tutorial](/cells/french/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

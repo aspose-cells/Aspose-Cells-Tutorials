@@ -23,10 +23,6 @@ title: Create New Workbook and Export to CSV – Step‑by‑Step C# Guide
 url: /net/csv-file-handling/create-new-workbook-and-export-to-csv-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create New Workbook and Export to CSV – Complete C# Tutorial
 
 Ever needed to **create new workbook** in C# only to wonder *how to export CSV* without losing precision? You’re not the only one. In many data‑pipeline projects the final step is a clean CSV file, and getting the formatting right can be a headache.  
@@ -211,8 +207,3 @@ We’ve covered everything you need to **create new workbook**, populate it, tun
 Feel free to experiment with those ideas, and drop a comment if you hit any snags. Happy coding, and may your CSV exports always keep the right number of significant digits! 
 
 ![Illustration of a C# workbook being saved as a CSV file – create new workbook](/images/create-new-workbook-csv.png "create new workbook illustration")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

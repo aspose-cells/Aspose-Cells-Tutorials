@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके VBA कोड हस्ताक्षरित है या नहीं, इसकी जांच कैसे करें?
 
 ## परिचय
@@ -158,11 +151,3 @@ Aspose.Cells का उपयोग करते समय, इष्टतम �
 - **अस्थायी लाइसेंस**: के माध्यम से एक अस्थायी लाइसेंस सुरक्षित करें [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/)
 
 .NET के लिए Aspose.Cells के साथ Excel फ़ाइलों में VBA प्रोजेक्ट्स को प्रभावी ढंग से सुरक्षित और प्रबंधित करने के लिए अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

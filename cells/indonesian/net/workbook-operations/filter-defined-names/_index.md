@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definiált nevek szűrése munkafüzet betöltése közben
 
 ## Bevezetés
@@ -89,12 +83,3 @@ Abszolút! Az Aspose.Cells kiváló Excel fájlok programozott létrehozásához
 Igen! Ingyenesen kipróbálhatod az Aspose.Cells-t a próbaverzió elérhető. [itt](https://releases.aspose.com/).
 ### Hol találok támogatást az Aspose.Cells-hez?  
 Az Aspose fórumon támogatást találhatsz és kapcsolatba léphetsz a közösséggel. [itt](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

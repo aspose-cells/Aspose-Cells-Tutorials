@@ -55,10 +55,6 @@ title: Преобразование Markdown в Excel – полное руко
 url: /ru/java/excel-import-export/convert-markdown-to-excel-complete-guide-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать Markdown в Excel – Полное руководство с использованием Aspose.Cells
 
 Когда‑нибудь вам нужно было **convert markdown to excel**, но вы не знали, как сохранить встроенные изображения? Вы не одиноки — многие разработчики сталкиваются с этой проблемой при автоматизации конвейеров отчетов. В этом руководстве мы пройдем практическое решение, которое не только **convert markdown to excel**, но также **load markdown with images**, и, наконец, **save workbook as xlsx** без потери ни одного пикселя.
@@ -226,8 +222,3 @@ Here’s the company logo:
 - [How to Load and Save Excel as Markdown Using Aspose.Cells for Java](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
 - [Convert Excel to Markdown with Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
 - [Aspose Cells Java Excel To Markdown](/cells/german/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

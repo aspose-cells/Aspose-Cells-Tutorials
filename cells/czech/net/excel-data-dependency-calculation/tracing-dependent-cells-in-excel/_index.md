@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trasování závislých buněk v Excelu
 
 ## Zavedení
@@ -148,11 +142,3 @@ Rozhodně! Aspose.Cells je navržen pro efektivní práci s velkými soubory apl
 
 ### Mohu si koupit Aspose.Cells?
 Ano! Aspose.Cells si můžete zakoupit prostřednictvím jejich [koupit stránku](https://purchase.aspose.com/buy) pro flexibilní možnosti licencování.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

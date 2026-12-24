@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel'de Birleştirilmiş Hücreleri Ayırma
 
 ## giriiş
@@ -156,11 +149,3 @@ Bu kılavuzda, Excel'de birleştirilmiş hücreleri ayırmak için Aspose.Cells 
 - **Ücretsiz Deneme**: [Başlayın](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans**: [Buraya Başvurun](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose Topluluk Desteği](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

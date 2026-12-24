@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη επέκτασης Web σε βιβλίο εργασίας χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -98,12 +92,3 @@ Console.WriteLine("AddWebExtension executed successfully.");
 Μπορείτε να ζητήσετε βοήθεια από την κοινότητα Aspose στο [φόρουμ υποστήριξης](https://forum.aspose.com/c/cells/9).
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση για το Aspose.Cells;
 Μπορείτε να αποκτήσετε πρόσβαση στην πλήρη τεκμηρίωση του Aspose.Cells [εδώ](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Pembuatan Buku Kerja dan Manajemen Hyperlink dengan Aspose.Cells .NET
 
 Dalam dunia yang digerakkan oleh data saat ini, mengelola dan memanipulasi file Excel secara terprogram secara efisien merupakan pengubah permainan bagi bisnis dan pengembang. Dengan kekuatan Aspose.Cells untuk .NET, Anda dapat menyederhanakan tugas-tugas ini dengan mudah. Panduan komprehensif ini akan memandu Anda membuat buku kerja, memperoleh referensi lembar kerja, menambahkan hyperlink, dan menyimpan pekerjaan Anda menggunakan Aspose.Cells. Di akhir tutorial ini, Anda akan menguasai fitur-fitur penting yang meningkatkan kemampuan penanganan file Excel Anda.
@@ -167,11 +160,3 @@ Jelajahi fungsi yang lebih canggih di [Aspose.Cells dokumentáció](https://refe
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 
 Mulailah perjalanan Anda dengan Aspose.Cells untuk .NET hari ini dan buka potensi penuh otomatisasi file Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

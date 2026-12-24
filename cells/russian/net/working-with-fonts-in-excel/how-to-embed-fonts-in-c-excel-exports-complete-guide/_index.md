@@ -23,10 +23,6 @@ title: Как встраивать шрифты в экспорт Excel из C# 
 url: /ru/net/working-with-fonts-in-excel/how-to-embed-fonts-in-c-excel-exports-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как встраивать шрифты в экспорт Excel из C# – Полное руководство
 
 Когда‑то задавались вопросом **как встраивать шрифты** в экспорт Excel, чтобы результат выглядел одинаково на любой машине? Вы не одиноки. Если вы отправляете лист клиенту, у которого не установлены те же шрифты, документ может выглядеть искажённым, особенно если в нём есть специальные Unicode‑символы. В этом руководстве мы пошагово рассмотрим практическое решение, которое не только показывает **как встраивать шрифты**, но также охватывает **export excel to svg**, **how to write unicode** и **how to export xps** с помощью Aspose.Cells.  
@@ -172,8 +168,3 @@ namespace FontEmbeddingDemo
 Готовы к следующему вызову? Попробуйте встроить пользовательский TrueType‑шрифт, который не установлен на сервере, или поэкспериментируйте с экспортом в PDF при сохранении встроенных шрифтов. Оба пути опираются на те же принципы, которые мы изучили здесь.
 
 Счастливого кодинга, и пусть ваши экспортируемые документы всегда выглядят пиксельно‑идеально!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

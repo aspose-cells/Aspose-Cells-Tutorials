@@ -22,10 +22,6 @@ title: Uložení Excelu jako HTML se zmraženými panely – Kompletní průvodc
 url: /cs/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložit Excel jako HTML – Kompletní průvodce C#
 
 Už jste někdy potřebovali **uložit Excel jako HTML**, ale obávali se, že zmražené řádky nebo sloupce zmizí? Nejste v tom sami. V tomto průvodci si ukážeme **jak exportovat Excel do HTML** a zachovat zmražené panely pomocí populární knihovny Aspose.Cells pro .NET.
@@ -246,8 +242,3 @@ class FullExportDemo
 ```
 
 Spusťte program (`dotnet run`) a získáte
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

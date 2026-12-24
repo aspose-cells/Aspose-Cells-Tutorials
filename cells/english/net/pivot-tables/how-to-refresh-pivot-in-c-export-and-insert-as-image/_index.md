@@ -22,10 +22,6 @@ title: How to Refresh Pivot in C# – Export and Insert as Image
 url: /net/pivot-tables/how-to-refresh-pivot-in-c-export-and-insert-as-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Refresh Pivot in C# – Export and Insert as Image
 
 How to refresh pivot in C# is a frequent hurdle when you’re automating Excel reports. In this guide you’ll see exactly **how to refresh pivot**, export it as a PNG, and drop that image into a worksheet placeholder—all with a single, runnable program.
@@ -256,8 +252,3 @@ You now know **how to refresh pivot** in C#, export that refreshed view as an im
 Ready for the next challenge? Try combining **how to export pivot** with batch processing of multiple files, or explore the **refresh pivot table code** for dynamic data sources like databases or CSV feeds. The same pattern applies: load, refresh, export, insert, save.
 
 Happy coding, and may your Excel automations stay fresh and picture‑perfect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

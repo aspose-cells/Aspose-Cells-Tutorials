@@ -34,10 +34,6 @@ title: Cách xóa các hàng trong Excel bằng C# – bảo vệ tiêu đề b�
 url: /vi/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách xóa hàng trong Excel bằng C# – bảo vệ tiêu đề bảng
 
 Nếu bạn cần biết **cách xóa hàng** trong một worksheet Excel bằng C#, hướng dẫn này sẽ cho bạn một cách tiếp cận an toàn để bảo vệ tiêu đề bảng. Bạn cũng sẽ thấy cách **đọc file excel c#** mà không kéo tiêu đề vào dataset, hiệu quả **bỏ qua các hàng tiêu đề** khi xử lý sheet.
@@ -179,8 +175,6 @@ Sau khi xóa, bạn có thể muốn xuất dữ liệu còn lại vào một `D
 
 ## Ví dụ đầy đủ, có thể chạy ngay  
 
-
-
 ## Bạn nên học gì tiếp theo?
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -188,8 +182,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách chèn và xóa hàng trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Cách bảo vệ hàng trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn đầy đủ](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
 - [Cách xóa các hàng trống trong Excel bằng Aspose.Cells .NET để làm sạch dữ liệu](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

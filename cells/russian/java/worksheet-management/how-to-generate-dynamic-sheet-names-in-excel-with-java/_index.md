@@ -51,10 +51,6 @@ title: Как генерировать динамические имена ли�
 url: /ru/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как генерировать динамические имена листов в Excel с помощью Java
 
 Если вам нужны **динамические имена листов** при заполнении шаблона Excel в Java, это руководство проведёт вас через весь процесс. Вы увидите, как *создавать несколько листов* из коллекции данных и как каждый лист автоматически получает уникальное имя. К концу вы получите работающий пример, который создаёт листы из данных и сохраняет результат с требуемой схемой именования.
@@ -216,8 +212,3 @@ public class DynamicSheetNamesExample {
 - [Master Dynamic Excel Sheets in Java with Aspose.Cells: A Comprehensive Guide](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/german/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/french/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

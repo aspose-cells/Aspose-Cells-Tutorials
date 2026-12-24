@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Numbers táblázatok programozott olvasása .NET-ben
 
 ## Bevezetés
@@ -89,11 +83,3 @@ Az Aspose.Cells ingyenes próbaverziót kínál, de a hosszabb használathoz lic
 Győződjön meg arról, hogy a megfelelő betöltési beállításokat használja, és hogy a fájl elérési útja pontos. További segítségért látogasson el a következő oldalra: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?  
 Ideiglenes jogosítványt lehet igényelni [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

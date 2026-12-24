@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai Aspose.Cells Java: Chuyển đổi Excel sang PDF bằng Versioning
 
 ## Giới thiệu
@@ -190,11 +183,3 @@ Thử nghiệm các tính năng bổ sung của Aspose.Cells như chuyển đổ
 - Ủng hộ: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Hướng dẫn này cung cấp tổng quan toàn diện về cách sử dụng Aspose.Cells for Java để chuyển đổi tệp Excel sang PDF, đảm bảo bạn có các công cụ và kiến thức cần thiết để triển khai giải pháp này một cách hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

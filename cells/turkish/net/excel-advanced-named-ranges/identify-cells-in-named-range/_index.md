@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Adlandırılmış Aralıktaki Hücreleri Tanımlama
 
 ## giriiş
@@ -135,11 +129,3 @@ Zorunlu olmamakla birlikte, C# veya .NET hakkında temel bilgiye sahip olmak, ö
 
 ### Aspose.Cells hakkında daha fazla bilgiyi nerede bulabilirim?
 Kontrol et [Aspose.Cells belgeleri](https://reference.aspose.com/cells/net/) kapsamlı kılavuzlar ve API referansları için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells في Java: إضافة الصور والصيغ إلى مصنفات Excel
 
 ## مقدمة
@@ -301,11 +294,3 @@ workbook.save(outDir + "IPCellReference_out.xlsx");
 
 - تأكد من أن الكود نظيف وقابل للتجزئة لسهولة الصيانة.
 - قم بتحديث Aspose.Cells بانتظام للاستفادة من أحدث الميزات وتحسينات الأداء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

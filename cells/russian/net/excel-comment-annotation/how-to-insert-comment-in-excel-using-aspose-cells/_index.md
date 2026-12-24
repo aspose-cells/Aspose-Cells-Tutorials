@@ -52,10 +52,6 @@ title: Как вставить комментарий в Excel с помощью
 url: /ru/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вставить комментарий в Excel с помощью Aspose.Cells
 
 Задумывались ли вы когда‑нибудь **как вставить комментарий** в лист Excel, не открывая файл вручную? Вы не одиноки. Многие разработчики нуждаются в генерации Excel из файлов‑шаблонов, добавлении аннотаций и доставке результата конечным пользователям — всё это в коде. В этом руководстве мы пройдём практический пример, который не только показывает **как вставить комментарий**, но и демонстрирует, как генерировать Excel из шаблона, создавать шаблон книги Excel и заполнять данные шаблона Excel с помощью умных маркеров Aspose.Cells.
@@ -271,8 +267,3 @@ excelComment.IsVisible = false; // hide by default
 - [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [How to Automate Excel Smart Markers with Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [How to Implement Aspose.Cells Smart Markers in C# for Dynamic Excel Reporting](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

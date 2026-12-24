@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 审计文件访问
-
 
 ## 审计文件访问简介
 
@@ -135,11 +128,3 @@ public class Main {
 ### 除了打开和保存文件之外，我还可以记录哪些其他操作？
 
 您可以扩展 `ExcelFileManager` 类来记录其他操作，如编辑、删除或共享文件，具体取决于应用程序的要求。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

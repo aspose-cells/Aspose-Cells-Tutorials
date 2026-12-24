@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získat rozsah s externími odkazy v pracovním listu
 
 ## Zavedení
@@ -103,12 +97,3 @@ Podporuje širokou škálu formátů souborů, včetně XLS, XLSX, CSV a další
 Ano, můžete použít `GetReferredAreas` metoda pro přístup k externím referencím propojeným s pojmenovaným rozsahem.
 ### Existuje bezplatná zkušební verze pro Aspose.Cells?
 Ano, můžete začít s [bezplatná zkušební verze zde](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

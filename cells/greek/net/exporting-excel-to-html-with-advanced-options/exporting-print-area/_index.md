@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή περιοχής εκτύπωσης σε μορφή Html στο Excel μέσω προγραμματισμού
 
 ## Εισαγωγή
@@ -104,11 +98,3 @@ Console.WriteLine("ExportPrintAreaToHtml executed successfully.");
 Απολύτως! Το Aspose.Cells παρέχει ισχυρές δυνατότητες αυτοματοποίησης για διάφορες λειτουργίες του Excel.
 ### Πού μπορώ να βρω περισσότερη βοήθεια ή τεκμηρίωση;
 Δείτε το [Τεκμηρίωση Aspose.Cells](https://reference.aspose.com/cells/net/) ή επισκεφθείτε το [φόρουμ υποστήριξης](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

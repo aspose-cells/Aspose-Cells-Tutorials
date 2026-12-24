@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dosyaları Yol Üzerinden Açma
 
 ## giriiş
@@ -86,11 +80,3 @@ Kesinlikle! Birden fazla oluşturabilirsiniz `Workbook` Farklı dosyalar için n
 Aspose.Cells .xls, .xlsx, .csv ve diğer Excel formatlarını açabilir.
 ### Aspose.Cells belgelerini nerede bulabilirim?
 Kapsamlı dokümanları bulabilirsiniz [Burada](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

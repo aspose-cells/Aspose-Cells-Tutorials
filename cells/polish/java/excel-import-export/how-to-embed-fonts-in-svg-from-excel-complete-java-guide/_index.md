@@ -62,10 +62,6 @@ title: Jak osadzić czcionki w SVG z Excela – kompletny przewodnik Java
 url: /pl/java/excel-import-export/how-to-embed-fonts-in-svg-from-excel-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzić czcionki w SVG z Excela – Kompletny przewodnik Java
 
 Osadzanie czcionek w SVG z skoroszytu Excel jest częstym pytaniem wśród programistów, którzy potrzebują wyraźnych, skalowalnych grafik na potrzeby sieci. Niezależnie od tego, czy przekształcasz pulpit nawigacyjny sprzedaży w ilustrację wektorową, czy po prostu chcesz, aby wykresy oparte na Excelu wyglądały identycznie w przeglądarce, prawidłowe ustawienie czcionek jest kluczowe. W tym samouczku przeprowadzimy Cię przez **export Excel to SVG**, dbając o to, aby każdy glif został osadzony, dzięki czemu finalny plik będzie naprawdę samodzielny.
@@ -236,8 +232,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Konwertuj Excel do SVG przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [Konwertuj arkusze Excel do SVG przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/english/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
 - [Jak konwertować wykresy Excel do SVG przy użyciu Aspose.Cells dla .NET (Przewodnik krok po kroku)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

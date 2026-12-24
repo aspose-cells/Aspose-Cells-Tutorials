@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्रोत से गंतव्य वर्कशीट तक पेज सेटअप सेटिंग्स की प्रतिलिपि बनाएँ
 
 ## परिचय
@@ -92,11 +86,3 @@ Aspose.Cells एक्सेल फाइलों के प्रबंधन 
 हां, यदि आप Aspose.Cells की पूर्ण क्षमताओं का परीक्षण करना चाहते हैं, तो आप आवेदन कर सकते हैं [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) पुस्तकालय का उपयोग सीमित समय के लिए करें।
 ### क्या मैं अपने पेज सेटअप विकल्पों को अनुकूलित कर सकता हूँ?
 बिल्कुल! Aspose.Cells पेज सेटअप को अनुकूलित करने के लिए विकल्पों की एक विस्तृत श्रृंखला प्रदान करता है - जिसमें मार्जिन, हेडर, फ़ुटर और बहुत कुछ शामिल है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

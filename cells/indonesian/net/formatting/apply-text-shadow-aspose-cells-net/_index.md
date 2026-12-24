@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Bayangan Teks di Excel Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -142,11 +135,3 @@ V: Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) 
 - **Ingyenes próbaverzió**Mulailah dengan uji coba gratis untuk mengevaluasi Aspose.Cells.
 - **Ideiglenes engedély**Minta satu jika Anda memerlukan akses tambahan.
 - **Támogatás**: Jangkau kami [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells .NET: Memfilter dan Mengambil Indeks Baris Tersembunyi
 
 Dalam dunia yang digerakkan oleh data saat ini, bekerja secara efisien dengan file Excel sangat penting bagi bisnis dan pengembang. Baik Anda mengotomatiskan laporan atau menganalisis kumpulan data, kemampuan untuk memanipulasi spreadsheet Excel secara terprogram dapat menghemat waktu yang tak terhitung banyaknya. Tutorial ini akan memandu Anda menggunakan Aspose.Cells .NET untuk menerapkan filter dan mengambil indeks baris tersembunyi secara efisien.
@@ -172,11 +165,3 @@ Siap untuk melangkah lebih jauh? Jelajahi lebih banyak fitur Aspose.Cells dengan
 - **Vásárlás és próba**:Untuk lisensi, kunjungi [Aspose vásárlás](https://purchase.aspose.com/buy) dan coba dengan [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 
 Mulailah perjalanan Anda untuk menguasai manipulasi data Excel menggunakan Aspose.Cells untuk .NET hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

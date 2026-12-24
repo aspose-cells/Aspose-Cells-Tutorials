@@ -61,10 +61,6 @@ url: /id/java/advanced-excel-charts/3d-charts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan diagram Excel sebagai gambar dan membuat diagram pai 3D di Java
 
 ## Pengantar diagram 3D
@@ -190,13 +186,6 @@ A: Ya. Gunakan `chart.toImage("chart.pdf", ImageFormat.getPdf())` atau simpan se
 - [aspose cells java – Buat Diagram Excel dengan Anotasi](/cells/java/advanced-excel-charts/chart-annotations/)
 - [Tambahkan Label Data ke Diagram Excel dengan Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 
-
-
-
-
-
-
-
 ```java
 // Initialize Aspose.Cells license
 License license = new License();
@@ -241,10 +230,3 @@ chart.getChartTitle().setText("3D Bar Chart");
 ```java
 workbook.save("3D_Chart.xlsx");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

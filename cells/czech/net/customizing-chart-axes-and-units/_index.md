@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přizpůsobení os a jednotek grafu
 
 ## Zavedení
@@ -33,11 +27,3 @@ Nyní, když jste zvládli práci s automatickými jednotkami, je čas věnovat 
 Naučte se, jak v Excelu jako profesionál pracovat s automatickými jednotkami os grafu pomocí Aspose.Cells pro .NET! Součástí je podrobný návod.
 ### [Přečíst popisky os po výpočtu grafu](./read-axis-labels-after-calculating-chart/)
 Odemkněte svůj potenciál s Aspose.Cells pro .NET. Naučte se snadno číst popisky os grafu v našem podrobném návodu krok za krokem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat obloukové tvary v Excelu pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -193,12 +186,3 @@ Pro další zkoumání zvažte integraci této funkce do větších aplikací ne
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Posuňte automatizaci Excelu na další úroveň experimentováním s těmito výkonnými funkcemi v `Aspose.Cells for .NET`!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

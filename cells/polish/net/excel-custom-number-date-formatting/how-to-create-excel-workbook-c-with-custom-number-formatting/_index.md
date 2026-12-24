@@ -54,10 +54,6 @@ title: Jak utworzyć skoroszyt Excel w C# z niestandardowym formatowaniem liczb
 url: /pl/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-c-with-custom-number-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć skoroszyt Excel w C# z własnym formatowaniem liczb
 
 Jeśli potrzebujesz **utworzyć skoroszyt Excel w C#**, który wyświetla liczby dokładnie tak, jak chcesz, ten przewodnik pokaże Ci, jak to zrobić w kilku prostych krokach. Nauczysz się zastosować własny format liczbowy, ustawić liczbę miejsc dziesiętnych w komórce i w końcu **zapisać skoroszyt jako xlsx** do dalszego wykorzystania.
@@ -285,8 +281,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Create Excel Workbook C# – Apply Currency Format and Import DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
 - [Create Excel Workbook C# – Step‑by‑Step Guide with Conditional Formatting](/cells/english/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
 - [Create Excel Workbook C# – Add Comment & Save as XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: 使用 Python 建立 Excel 活頁簿 – Aspose.Cells 完整指南
 url: /zh-hant/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 的完整 Python Excel 工作簿建立指南
 
 有沒有想過如何在不手動開啟 Excel 的情況下，編寫看起來很專業的 **create Excel workbook python** 腳本？你並不是唯一有此需求的人。無論是建立報表儀表板或是自動化每日資料匯出，從 Python 產生 Excel 檔案的能力都是一個顛覆性的改變。
@@ -195,7 +191,6 @@ print(f"Workbook saved to {output_file}")
 
 *祝開發順利！若遇到任何問題，歡迎在下方留言或查閱 Aspose.Cells for Python 文件以深入了解。*
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能進一步擴展你在專案中的實作方式。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能與替代實作方式。
@@ -203,8 +198,3 @@ print(f"Workbook saved to {output_file}")
 - [使用 Aspose.Cells Java 自動調整 Excel 行列寬度以實現無縫工作簿管理](/cells/english/java/range-management/aspose-cells-java-auto-fit-rows-columns/)
 - [使用 Aspose.Cells Java 建立 Excel 工作簿：步驟指南](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [使用 Aspose.Cells for .NET 自動調整 Excel 欄寬：自動適應欄位寬度](/cells/english/net/range-management/excel-automation-auto-fit-columns-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

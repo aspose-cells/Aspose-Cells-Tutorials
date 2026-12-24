@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt màu nền trong tệp ODS
 
 ## Giới thiệu
@@ -105,11 +99,3 @@ Bạn có thể tải nó xuống từ [Trang tải xuống Aspose.Cells](https:
 Chắc chắn rồi! Bạn có thể dùng thử Aspose.Cells miễn phí từ [Trang dùng thử Aspose.Cells](https://releases.aspose.com/).
 ### Tôi có thể tạo những loại tệp nào bằng Aspose.Cells?
 Bạn có thể tạo nhiều định dạng bảng tính khác nhau, bao gồm XLSX, XLS, ODS và nhiều định dạng khác nữa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

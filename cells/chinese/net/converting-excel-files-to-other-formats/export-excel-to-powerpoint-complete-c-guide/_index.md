@@ -21,10 +21,6 @@ title: 将 Excel 导出到 PowerPoint – 完整 C# 指南
 url: /zh/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Excel 导出为 PowerPoint – 完整 C# 指南
 
 需要 **将 Excel 导出为 PowerPoint** 吗？您来对地方了。无论是制作每周销售报告还是自动化报表流水线，将 Excel 工作表转换为 PowerPoint 幻灯片都能为您节省大量的复制粘贴时间。
@@ -238,8 +234,3 @@ namespace ExcelToPowerPointDemo
 尝试运行代码，调整打印区域，观察 Excel 数据如何神奇地出现在 PowerPoint 中——无需手动复制粘贴。如果遇到问题，请查阅 Aspose.Cells 文档或在下方留言。祝编码愉快！  
 
 ![导出 Excel 到 PowerPoint 工作流示意图](/images/export-excel-to-powerpoint.png "导出 Excel 到 PowerPoint 工作流")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

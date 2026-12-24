@@ -51,10 +51,6 @@ title: Расширение массива в Excel с помощью Java – 
 url: /ru/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Расширение массива в Excel с помощью Java – Полное руководство по программированию
 
 Когда‑нибудь задумывались, как **расширить массив в Excel** без ручного перетаскивания ячеек? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно программно создать динамический диапазон — особенно пока новая функция Excel `EXPAND` ещё свежа. В этом руководстве мы покажем, **как использовать EXPAND**, вставить формулу в лист и заставить результат «разлиться» на нужные строки. К концу вы сможете **расширять массив до строк** одной строкой кода на Java.
@@ -275,17 +271,10 @@ public class ExpandArrayDemo {
 
 Есть вопросы или хотите поделиться интересным кейсом? Оставляйте комментарий ниже.
 
-
 ## Что стоит изучить дальше?
-
 
 В следующих руководствах рассматриваются тесно связанные темы, которые расширяют техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы вы могли освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
 
 - [Как вставлять строки в книги Excel с помощью Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [Как вставлять столбец в Excel с помощью Aspose.Cells for Java — Полное руководство](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
 - [Как выбирать диапазоны ячеек в Excel с помощью Aspose.Cells for Java (руководство 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

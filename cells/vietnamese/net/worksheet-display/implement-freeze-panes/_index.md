@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Triển khai Freeze Panes trong Worksheet
 
 ## Giới thiệu
@@ -102,11 +96,3 @@ Chắc chắn rồi! Chỉ cần gọi `FreezePanes` phương pháp một lần 
 Có, các ngăn đóng băng sẽ được lưu giữ ở hầu hết các định dạng Excel (ví dụ: XLS, XLSX) được Aspose.Cells hỗ trợ.
 ### Tôi có thể rã đông các ô kính không?
 Để xóa các khung đóng băng, chỉ cần gọi `UnfreezePanes()` trên phiếu bài tập.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

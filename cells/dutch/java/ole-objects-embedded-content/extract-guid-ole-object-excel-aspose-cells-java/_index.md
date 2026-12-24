@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een GUID uit een OLE-object in Excel extraheren met Aspose.Cells voor Java
 
 ## Invoering
@@ -192,12 +185,3 @@ A5: Bezoek [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor
 - **Aankoop**: [Aspose Aankooppagina](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: [Aspose gratis proefversie downloads](https://releases.aspose.com/cells/java/)
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

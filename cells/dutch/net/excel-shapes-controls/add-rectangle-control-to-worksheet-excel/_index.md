@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechthoekbesturingselement toevoegen aan werkblad in Excel
 
 ## Invoering
@@ -108,11 +102,3 @@ Ja, Aspose.Cells ondersteunt .NET Core, evenals .NET Framework en andere .NET-ge
 Ja, u kunt de rechthoek binnen specifieke rijen en kolommen plaatsen, of de `PlacementType` om te bepalen hoe het verankerd wordt.
 ### Is er een gratis proefversie beschikbaar voor Aspose.Cells?  
 Ja, je kunt een [gratis proefperiode](https://releases.aspose.com/) vanaf de website om de functies van de bibliotheek te testen voordat u tot aankoop overgaat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแสดงแถวและคอลัมน์ใน Excel โดยใช้ Aspose.Cells Java: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -230,12 +223,3 @@ public class UnhideRowsColumns {
 
 **คำถามที่ 5: ฉันจะแก้ไขปัญหาทั่วไปเมื่อทำงานกับ Aspose.Cells ได้อย่างไร**
 - อ้างถึงพวกเขา [เอกสารประกอบ](https://reference.aspose.com/cells/java) และฟอรัมชุมชนเพื่อการสนับสนุน
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

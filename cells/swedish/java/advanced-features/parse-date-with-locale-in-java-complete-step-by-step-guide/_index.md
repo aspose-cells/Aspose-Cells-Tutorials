@@ -59,10 +59,6 @@ title: Parsa datum med lokal i Java – Komplett steg‑för‑steg‑guide
 url: /sv/java/advanced-features/parse-date-with-locale-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analysera datum med lokalanpassning i Java – Komplett steg‑för‑steg‑guide
 
 Har du någonsin behövt **parse date with locale** i Java men varit osäker på vilka klasser du ska använda? Du är inte ensam—att hantera icke‑gregorianska kalendrar eller regionala format kan kännas som att avkoda ett hemligt språk. I den här handledningen går vi igenom ett verkligt exempel: att omvandla en japansk era‑sträng som `R5/04/01` till ett standard‑gregorianskt `2023‑04‑01` `Date`‑objekt. I slutet har du ett återanvändbart mönster för alla lokalanpassade datumformat.
@@ -250,8 +246,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Mästra datavisualisering i Excel: nummer- och anpassad datumformatering med Aspose.Cells för Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Effektiv konvertering av Excel till PDF med anpassade datumformat med Aspose.Cells för Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
 - [Mästra 1904-datumsystemet i Excel med Aspose.Cells Java för effektiva celloperationer](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

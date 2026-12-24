@@ -23,10 +23,6 @@ title: Rijen invoegen in Excel met C# – Stapsgewijze handleiding
 url: /nl/net/row-and-column-management/insert-rows-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rijen invoegen in Excel met C# – Stapsgewijze handleiding
 
 Heb je ooit **rijen in Excel** moeten invoegen maar wist je niet waar te beginnen? Je bent niet de enige—de meeste ontwikkelaars lopen tegen die muur aan wanneer ze voor het eerst spreadsheets automatiseren. Het goede nieuws is dat je met een paar regels C# rijen op elke positie kunt invoegen, rijen in bulk kunt invoegen en zelfs 500 rijen in één keer kunt toevoegen zonder prestatieverlies.
@@ -198,8 +194,3 @@ Probeer het uit—pas de variabelen `startRow` en `rowsToInsert` aan, experiment
 Als je nieuwsgierig bent naar gerelateerde onderwerpen, bekijk dan tutorials over **how to insert columns**, **apply conditional formatting via code**, of **export Excel data to JSON**. Elk bouwt voort op dezelfde principes die je nu onder de knie hebt.
 
 Happy coding, and may your spreadsheets stay tidy!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

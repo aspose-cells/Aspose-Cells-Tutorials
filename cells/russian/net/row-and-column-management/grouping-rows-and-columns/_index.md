@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Группировка строк и столбцов в Excel с помощью Aspose.Cells
 
 ## Введение
@@ -106,12 +100,3 @@ fstream.Close();
 Да, пока доступна пробная версия, вам понадобится лицензия для разблокировки полной функциональности. Вы можете получить временную лицензию [здесь](https://purchase.aspose.com/temporary-license/).
 ### Можно ли группировать строки и столбцы с помощью условной логики?  
 Да! Вы можете создать условную группировку, включив логику в свой код перед группировкой, в зависимости от данных в каждой строке или столбце.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

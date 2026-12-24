@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Summieren von Werten mit benannten Bereichen in Aspose.Cells Java: Ein umfassendes Tutorial
 
 ## Einführung
@@ -179,11 +172,3 @@ Dieses Tutorial zeigt Ihnen, wie Sie benannte Bereiche mit SUM-Funktionen in Asp
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Dieses Tutorial bietet Ihnen ein umfassendes Verständnis der Implementierung benannter Bereiche und Summenfunktionen mit Aspose.Cells für Java. Probieren Sie es aus, um das volle Potenzial der Excel-Automatisierung in Ihren Anwendungen auszuschöpfen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

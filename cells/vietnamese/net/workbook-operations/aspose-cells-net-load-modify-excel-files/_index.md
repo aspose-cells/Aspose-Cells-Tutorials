@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tải và sửa đổi các tệp Excel hiệu quả với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -236,11 +229,3 @@ A4: Aspose.Cells hỗ trợ nhiều định dạng tệp Excel, bao gồm cả c
 
 **Câu hỏi 5: Tôi có thể tạo biểu đồ bằng Aspose.Cells cho .NET không?**
 A5: Có, Aspose.Cells cung cấp khả năng tạo biểu đồ toàn diện để trực quan hóa dữ liệu một cách hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

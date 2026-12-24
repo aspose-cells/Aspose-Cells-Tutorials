@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo và lưu PivotTable bằng Aspose.Cells Java ở định dạng ODS
 ## Công cụ phân tích dữ liệu
 Trong thế giới phân tích dữ liệu phát triển nhanh, việc có các công cụ mạnh mẽ để quản lý và diễn giải các tập dữ liệu lớn là rất quan trọng. Cho dù bạn đang làm việc trên các báo cáo tài chính hay phân tích xu hướng tiếp thị, việc tạo PivotTable sâu sắc có thể chuyển đổi dữ liệu thô thành thông tin chi tiết có thể hành động. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Aspose.Cells for Java—một thư viện mạnh mẽ giúp đơn giản hóa tự động hóa Excel trong các ứng dụng Java—để tạo và lưu PivotTable dưới dạng tệp ODS.
@@ -155,11 +148,3 @@ Bây giờ bạn đã thành thạo việc tạo và lưu PivotTable bằng Aspo
 - [Truy cập dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

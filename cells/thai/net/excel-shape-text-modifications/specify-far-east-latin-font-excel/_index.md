@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ระบุแบบอักษรตะวันออกไกลและละตินใน Excel
 
 ## การแนะนำ
@@ -107,11 +101,3 @@ Aspose.Cells เป็นไลบรารี .NET สำหรับการ�
 คุณสามารถขอความช่วยเหลือและค้นหาแหล่งข้อมูลอันมีค่าได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
 ### ฉันสามารถซื้อ Aspose.Cells ได้ที่ไหน?
 คุณสามารถซื้อ Aspose.Cells ได้โดยตรงจาก [เว็บไซต์อาโพส](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

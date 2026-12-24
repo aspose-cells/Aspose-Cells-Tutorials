@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 디렉터리를 설정하고 통합 문서를 만드는 방법
 
 최신 소프트웨어 개발에서 파일 디렉터리를 효율적으로 관리하고 Excel 통합 문서 생성을 자동화하는 것은 데이터 처리 작업에 필수적인 기술입니다. 이 튜토리얼에서는 프로그래밍 방식으로 디렉터리를 생성하고 Aspose.Cells for .NET을 사용하여 Microsoft Office를 설치하지 않고도 Excel 통합 문서를 생성하고 조작하는 방법을 안내합니다.
@@ -244,11 +237,3 @@ Aspose.Cells 애플리케이션이 효율적으로 실행되도록 하려면 다
 - **무료 체험**: [Aspose.Cells 무료 체험판](https://releases.aspose.com/cells/net/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

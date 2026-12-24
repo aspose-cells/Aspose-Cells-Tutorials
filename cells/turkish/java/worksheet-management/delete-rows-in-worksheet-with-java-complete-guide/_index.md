@@ -51,10 +51,6 @@ title: Java ile Çalışma Sayfasındaki Satırları Sil – Tam Kılavuz
 url: /tr/java/worksheet-management/delete-rows-in-worksheet-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasında Satırları Sil – Tam Java Öğreticisi
 
 Hiç **çalışma sayfasında satırları sil**meniz gerekti, ancak tablo başlığı hareket etmeyi reddettiği için bir engelle karşılaştınız mı? Tek başınıza değilsiniz. Birçok Excel otomasyon senaryosunda ilk satır yapılandırılmış bir tabloya aittir ve `deleteRows` çağrısı naifçe yapıldığında bir istisna fırlatır ya da başlığı dokunulmaz bırakır.  
@@ -274,8 +270,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells for Java ile Excel'de Verimli Satır Yönetimi: Satır Ekleme ve Silme](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [Aspose.Cells for Java kullanarak Excel Dosyalarından Boş Satırları Nasıl Kaldırılır](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
 - [Aspose.Cells for Java ile Excel'de Satırları Nasıl Silinir | Kılavuz ve Öğretici](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatizace a dávkové zpracování v Excelu
 
 ## Zavedení
@@ -199,11 +193,3 @@ Výukový program pro Aspose.Cells.Net
 
 ### [Nastavení adresářů a vytváření sešitů pomocí Aspose.Cells .NET](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 Výukový program pro Aspose.Cells.Net
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

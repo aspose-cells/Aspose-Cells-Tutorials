@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar och öppnar Excel-ark och lägger till PDF-bokmärken med Aspose.Cells för Java
 
 ## Introduktion
@@ -198,11 +191,3 @@ Den här handledningen visar hur man använder Aspose.Cells för Java för att l
 - Tillfällig licens: [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/) 
 
 Börja din resa med Aspose.Cells idag och förändra hur du interagerar med Excel-data!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

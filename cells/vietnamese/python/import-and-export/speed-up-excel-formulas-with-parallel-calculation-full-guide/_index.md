@@ -55,10 +55,6 @@ title: Tăng tốc công thức Excel bằng tính toán song song – Hướng 
 url: /vi/python/import-and-export/speed-up-excel-formulas-with-parallel-calculation-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tăng Tốc Công Thức Excel với Tính Toán Song Song – Hướng Dẫn Đầy Đủ
 
 **Tăng tốc công thức Excel** bằng cách bật tính toán song song trong Aspose.Cells. Trong hướng dẫn này, bạn sẽ thấy **cách bật tính toán song song**, **tính lại tất cả công thức**, và cuối cùng **cải thiện tốc độ tính toán Excel** cho các workbook lớn.  
@@ -243,14 +239,8 @@ Có câu hỏi hoặc muốn chia sẻ câu chuyện tăng tốc của bạn? Đ
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm ví dụ mã hoàn chỉnh với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Excel Formulas and Calculation Options](/cells/english/net/excel-formulas-and-calculation-options/)
 - [Excel Formulas And Calculation Options](/cells/german/net/excel-formulas-and-calculation-options/)
 - [Direct Calculation Formulas in Excel using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

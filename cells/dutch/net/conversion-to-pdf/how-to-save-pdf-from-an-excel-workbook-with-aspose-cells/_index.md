@@ -68,10 +68,6 @@ title: Hoe PDF opslaan vanuit een Excel-werkmap met Aspose.Cells
 url: /nl/net/conversion-to-pdf/how-to-save-pdf-from-an-excel-workbook-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF opslaan vanuit een Excel-werkmap met Aspose.Cells
 
 Als je **hoe PDF op te slaan** vanuit een Excel-werkmap nodig hebt, laat deze gids je een productieklare workflow zien met Aspose.Cells voor .NET. Je leert hoe je een bereik dynamisch kunt uitbreiden, Unicode‑fontvariatie‑selectoren kunt behouden bij het opslaan, een Markdown‑document rechtstreeks in een werkblad kunt importeren, en Smart Marker‑logica kunt toepassen met voorwaardelijke expressies.
@@ -276,8 +272,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe specifieke pagina's van een Excel‑bestand opslaan als PDF met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Excel‑werkmap opslaan als PDF met aangepaste lettertypen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Hoe PDF exporteren vanuit Excel – Complete gids om werkmap op te slaan als PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

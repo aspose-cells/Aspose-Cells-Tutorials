@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách truy cập các phạm vi được đặt tên trong Excel bằng Aspose.Cells cho .NET
 ## Giới thiệu
 Truy cập hiệu quả vào các phạm vi dữ liệu cụ thể là rất quan trọng khi xử lý các bảng tính phức tạp. Cho dù bạn đang tự động hóa báo cáo hay trích xuất thông tin chi tiết, việc xác định các phạm vi được đặt tên trở nên cần thiết. Hướng dẫn này sẽ hướng dẫn bạn sử dụng Aspose.Cells cho .NET để truy cập và thao tác một phạm vi được đặt tên cụ thể trong tệp Excel bằng C#. Đến cuối hướng dẫn này, bạn sẽ có thể sắp xếp hợp lý các tác vụ bảng tính của mình một cách dễ dàng.
@@ -133,11 +126,3 @@ Sẵn sàng khám phá thêm? Hãy thử triển khai giải pháp này vào d�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Khám phá thế giới tự động hóa Excel với Aspose.Cells và nâng cao năng suất lên một tầm cao mới!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

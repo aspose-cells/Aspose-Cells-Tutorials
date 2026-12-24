@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создать пользовательскую статическую функцию значения в Aspose.Cells Java
 
 ## Введение
@@ -179,12 +172,3 @@ public class Main {
 ## Раздел часто задаваемых вопросов
 1. **Что такое Aspose.Cells для Java?**
    - Библиотека, позволяющая разработчикам программно создавать, изменять и конвертировать файлы Excel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 파일을 DOCX로 변환하는 방법
 
 Excel 스프레드시트를 Word 문서로 직접 변환하는 데 지치셨나요? Excel 파일을 Word로 변환하는 작업은 시간이 많이 걸리고 오류가 발생하기 쉽습니다. 특히 대용량 데이터 세트나 복잡한 서식을 사용하는 경우 더욱 그렇습니다. 이 튜토리얼에서는 C#에서 Aspose.Cells for .NET을 사용하여 이 과정을 자동화하는 방법을 보여줍니다. Aspose.Cells의 강력한 기능을 활용하면 스프레드시트를 편집 가능한 Word 문서로 쉽고 효율적으로 변환할 수 있습니다.
@@ -149,11 +142,3 @@ A5: 물론입니다! 스케줄링 도구나 스크립트와 통합하여 변환 
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이러한 리소스를 탐색하여 Aspose.Cells에 대한 이해를 심화하고 애플리케이션에서 그 기능을 확장해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

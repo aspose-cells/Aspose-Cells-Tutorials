@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية فتح الملفات المفصولة بعلامات تبويب باستخدام Aspose.Cells لـ .NET
 
 قد يكون فتح الملفات المفصولة بعلامات تبويب بكفاءة أمرًا صعبًا، خاصةً عند التعامل مع مجموعات بيانات كبيرة أو تكوينات محددة. سيرشدك هذا الدليل الشامل إلى كيفية استخدام Aspose.Cells لـ .NET لفتح هذه الملفات بسلاسة في تطبيقات C#.
@@ -147,12 +140,3 @@ var workbook = new Workbook();
 - **نسخة تجريبية مجانية وترخيص مؤقت**: [جرب Aspose مجانًا](https://releases.aspose.com/cells/net/) | [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 
 نأمل أن يكون هذا البرنامج التعليمي مفيدًا لك في البدء باستخدام Aspose.Cells لـ .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

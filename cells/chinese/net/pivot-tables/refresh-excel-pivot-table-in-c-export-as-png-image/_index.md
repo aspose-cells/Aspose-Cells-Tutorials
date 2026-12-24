@@ -20,10 +20,6 @@ title: 在 C# 中刷新 Excel 数据透视表 – 导出为 PNG 图像
 url: /zh/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中刷新 Excel 数据透视表 – 导出为 PNG 图像
 
 是否曾经需要在 C# 应用程序中**刷新 Excel 数据透视表**并将其转换为图片？你并不是唯一为此抓头的人。在本教程中，我们将逐步演示如何**刷新 Excel 数据透视表**、**在 C# 中加载 Excel 工作簿**，以及最终**将数据透视表导出为图像**——全部使用简洁、可运行的代码片段。
@@ -224,8 +220,3 @@ class PivotExportDemo
 随意尝试、探索，或在评论中提问——祝编码愉快！
 
 ![刷新 Excel 数据透视表截图](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

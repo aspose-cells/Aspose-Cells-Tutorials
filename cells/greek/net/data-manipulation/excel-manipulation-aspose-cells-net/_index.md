@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τον χειρισμό αρχείων Excel με το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -157,11 +150,3 @@ A5: Επισκεφθείτε το [Φόρουμ Aspose](https://forum.aspose.com
 - **Αγορά:** Για να αγοράσετε μια άδεια χρήσης, επισκεφθείτε την ιστοσελίδα [Πύλη αγορών Aspose](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή:** Ξεκινήστε με μια δωρεάν δοκιμή στο [Δωρεάν δοκιμές Aspose](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια:** Λήψη προσωρινής άδειας από το [σελίδα προσωρινής άδειας](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

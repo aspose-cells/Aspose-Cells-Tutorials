@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντιγραφή φύλλων εργασίας μεταξύ δύο βιβλίων εργασίας χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -92,11 +86,3 @@ destinationWorkbook.Save(dataDir + "CopyWorksheetsBetweenWorkbooks_out.xls");
 Φυσικά! Μετά την αντιγραφή, χρησιμοποιήστε `destinationWorkbook.Worksheets[0].Name = "NewSheetName";` για να μετονομάσετε το φύλλο εργασίας.
 ### Χρειάζομαι άδεια χρήσης για να χρησιμοποιήσω το Aspose.Cells;  
 Μπορείτε να δοκιμάσετε το Aspose.Cells με ένα [δωρεάν προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) ή αγοράστε μια πλήρη άδεια χρήσης για απεριόριστη πρόσβαση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

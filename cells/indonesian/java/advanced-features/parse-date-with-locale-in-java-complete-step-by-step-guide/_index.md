@@ -60,10 +60,6 @@ title: Mengurai Tanggal dengan Locale di Java – Panduan Lengkap Langkah demi L
 url: /id/java/advanced-features/parse-date-with-locale-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengurai Tanggal dengan Locale di Java – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernahkah Anda perlu **mengurai tanggal dengan locale** di Java tetapi tidak yakin kelas mana yang harus digunakan? Anda tidak sendirian—menghadapi kalender non‑Gregorian atau format regional dapat terasa seperti memecahkan bahasa rahasia. Dalam tutorial ini kami akan membahas contoh dunia nyata: mengubah string era Jepang seperti `R5/04/01` menjadi objek `Date` Gregorian standar `2023‑04‑01`. Pada akhir tutorial Anda akan memiliki pola yang dapat digunakan kembali untuk format tanggal spesifik locale apa pun.
@@ -251,8 +247,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Mastering Data Presentation in Excel: Number and Custom Date Formatting with Aspose.Cells for Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Efficiently Convert Excel to PDF with Custom Date Formats Using Aspose.Cells for Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
 - [Master the 1904 Date System in Excel Using Aspose.Cells Java for Effective Cell Operations](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

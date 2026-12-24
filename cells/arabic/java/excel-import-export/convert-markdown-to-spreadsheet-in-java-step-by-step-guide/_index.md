@@ -32,10 +32,6 @@ title: تحويل ماركداون إلى جدول بيانات في جافا �
 url: /ar/java/excel-import-export/convert-markdown-to-spreadsheet-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل markdown إلى جدول بيانات في Java – دليل خطوة‑بخطوة
 
 إذا كنت بحاجة إلى **convert markdown to spreadsheet** برمجيًا، يوضح لك هذا الدليل بالضبط كيفية ذلك. سترى مثالًا كاملًا بلغة Java يستورد ملف Markdown مباشرةً إلى مصنف Excel، ثم يحفظ النتيجة كملف `.xlsx`.
@@ -257,7 +253,6 @@ class MarkdownExcelConverterTest {
 
 ---
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -265,8 +260,3 @@ class MarkdownExcelConverterTest {
 - [How to Load Markdown into Excel – Import Markdown File with Aspose.Cells](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
 - [How to Load and Save Excel as Markdown Using Aspose.Cells for Java](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

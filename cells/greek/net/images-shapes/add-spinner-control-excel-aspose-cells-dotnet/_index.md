@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Προσθήκη ελέγχου περιστροφής στο Excel με το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -157,12 +150,3 @@ A5: Βεβαιωθείτε ότι ο χειρισμός σφαλμάτων στ�
 - **Φόρουμ Υποστήριξης**: [Κοινότητα Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Ακολουθώντας αυτό το σεμινάριο, είστε σε καλό δρόμο για τη δημιουργία δυναμικών και διαδραστικών εφαρμογών Excel χρησιμοποιώντας το Aspose.Cells για .NET. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

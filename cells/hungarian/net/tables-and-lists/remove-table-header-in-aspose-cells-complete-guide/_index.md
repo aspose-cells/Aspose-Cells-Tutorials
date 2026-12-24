@@ -25,10 +25,6 @@ title: Táblázatfejléc eltávolítása az Aspose.Cells-ben – Teljes útmutat
 url: /hu/net/tables-and-lists/remove-table-header-in-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # táblázatfejléc eltávolítása Aspose.Cells‑ben – Teljes útmutató
 
 Szüksége van **táblázatfejléc eltávolítására** egy Excel munkalapon az Aspose.Cells használatával? Nem egyedül van. Sok fejlesztő elakad, amikor megpróbál **hogyan töröljünk sorokat** egy ListObject‑ből, és `InvalidOperationException`-t kap.  
@@ -172,8 +168,3 @@ Mindkét eredmény bizonyítja, hogy sikeresen **eltávolítottuk a táblázatfe
 Mi a következő? Próbálja meg kombinálni ezeket a technikákat **delete rows excel table** automatizálási szkriptekkel, amelyek több lapot dolgoznak fel, vagy fedezze fel a `ListObject.Clear()`‑t egy soros törléshez. Érdemes megvizsgálni a **hogyan töröljünk sorokat** feltétel alapján (például sorok törlése, ahol egy oszlop értéke null), – ugyanazok az elvek érvényesek.  
 
 Van egy saját megoldása erre a problémára? Hagyjon megjegyzést, és folytassuk a beszélgetést. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells para Java: Carregue e extraia texto de pastas de trabalho do Excel com eficiência
 
 ## Introdução
@@ -198,11 +191,3 @@ Os próximos passos incluem explorar recursos adicionais do Aspose.Cells, como a
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Embarque em sua jornada com o Aspose.Cells para Java hoje mesmo e libere todo o potencial do processamento de arquivos do Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

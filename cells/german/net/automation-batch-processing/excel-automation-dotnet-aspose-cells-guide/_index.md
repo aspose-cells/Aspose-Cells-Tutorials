@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Automatisierung in .NET mit Aspose.Cells meistern: Ein umfassender Leitfaden
 
 ## Einführung
@@ -192,12 +185,3 @@ Weitere Informationen und Unterstützung:
 - „.NET Excel-Stapelverarbeitung“
 - „Arbeitsblätter mit .NET automatisieren“
 - "Fenster in Aspose.Cells einfrieren"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar uma função de valor estático personalizada em Aspose.Cells Java
 
 ## Introdução
@@ -179,12 +172,3 @@ Neste tutorial, exploramos como estender o `AbstractCalculationEngine` no Aspose
 ## Seção de perguntas frequentes
 1. **O que é Aspose.Cells para Java?**
    - Uma biblioteca que permite aos desenvolvedores criar, modificar e converter arquivos do Excel programaticamente.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

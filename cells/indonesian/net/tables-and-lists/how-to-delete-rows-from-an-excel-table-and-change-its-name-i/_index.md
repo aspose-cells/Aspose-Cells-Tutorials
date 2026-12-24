@@ -36,10 +36,6 @@ title: Cara menghapus baris dari tabel Excel dan mengubah namanya di C#
 url: /id/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghapus baris dari tabel Excel dan mengubah namanya di C#
 
 Jika Anda perlu **menghapus baris dari tabel Excel** saat bekerja dengan C#, panduan ini menunjukkan langkah‑langkah tepat yang diperlukan. Anda akan melihat cara **memuat workbook Excel di C#**, menghapus baris tertentu dari sebuah tabel, dan kemudian **memperbarui nama tabel Excel** sehingga file tetap konsisten.
@@ -250,8 +246,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Mengganti Nama Tabel di Excel dengan C# – Panduan Langkah‑per‑Langkah](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Membuat Tabel Excel di C# – Panduan Langkah‑per‑Langkah](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
 - [Mendapatkan Tabel Pertama dari Workbook Excel di C# – Panduan Lengkap](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

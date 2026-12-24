@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ชื่อเรื่อง: การเรียนรู้ความกว้างของคอลัมน์ใน Excel ด้วย Aspose.Cells .NET
 
 ## การแนะนำ
@@ -184,11 +177,3 @@ fstream.Close();
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจของคุณและรับประโยชน์สูงสุดจาก Aspose.Cells สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # JavaでAspose.Cellsのバージョンを取得する方法：ステップバイステップガイド
 
 ## 導入
@@ -148,12 +141,3 @@ JavaアプリケーションでAspose.Cellsライブラリのバージョンを�
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 このガイドがお役に立てば幸いです。さらに詳しい情報やサポートが必要な場合は、サポートフォーラムにお問い合わせいただくか、Aspose のウェブサイトで公開されているその他のドキュメントをご覧ください。楽しいコーディングを！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握 Excel 自动化：综合教程
 
 ## 介绍
@@ -242,12 +235,3 @@ Aspose.Cells 中的智能标记允许动态数据插入和分组，从而方便�
 - “使用 Aspose.Cells 实现 Excel 自动化”
 - “Aspose.Cells .NET”
 - “Excel 中的智能标记处理”
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

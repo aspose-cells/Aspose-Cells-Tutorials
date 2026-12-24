@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение формул массивов в .NET с помощью Aspose.Cells: подробное руководство
 
 ## Введение
@@ -149,11 +142,3 @@ Aspose.Cells легко интегрируется с другими систе�
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Отправьтесь в путешествие с Aspose.Cells и раскройте весь потенциал автоматизации электронных таблиц в .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

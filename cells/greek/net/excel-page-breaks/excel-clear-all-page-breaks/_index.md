@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Εκκαθάριση όλων των αλλαγών σελίδας
 
 ## Εισαγωγή
@@ -113,11 +107,3 @@ workbook.Save(dataDir + "ClearAllPageBreaks_out.xls");
 
 ### Ποιες μορφές υποστηρίζει το Aspose.Cells;
 Το Aspose.Cells υποστηρίζει διάφορες μορφές υπολογιστικών φύλλων, όπως XLS, XLSX, CSV και άλλα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

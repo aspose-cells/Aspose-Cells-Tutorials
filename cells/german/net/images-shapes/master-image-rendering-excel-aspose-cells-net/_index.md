@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Meistern Sie die Bildwiedergabe in Excel mit Aspose.Cells für .NET
 
 ## So legen Sie das Pixelformat fest und rendern Bilder mit Aspose.Cells für .NET
@@ -161,12 +154,3 @@ Sie haben nun die Einrichtung von Aspose.Cells für .NET zur Steuerung der Bildw
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Experimentieren Sie ruhig mit dem Code und den Konfigurationen, um ihn an Ihre spezifischen Bedürfnisse anzupassen. Bei Problemen wenden Sie sich gerne an die Aspose-Foren. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

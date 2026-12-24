@@ -27,10 +27,6 @@ title: تصدير جدول محوري إلى PNG في جافا – دليل بر
 url: /ar/java/excel-pivot-tables/export-pivot-table-to-png-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير جدول محوري إلى PNG في Java – دليل برمجي كامل
 
 هل احتجت يومًا إلى **export pivot table** من مصنف Excel لكنك لم تكن متأكدًا من كيفية الحصول على ملف صورة نظيف؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عند بناء لوحات التقارير. الخبر السار هو أنه ببضع أسطر من كود Java يمكنك تحويل أي جدول محوري إلى **Excel pivot image** واضح يُحفظ بصيغة PNG.  
@@ -259,8 +255,3 @@ public class PivotTableExporter {
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Automate Excel Pivot Table Styling and Saving with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
 - [Excel Pivot Table Manipulation with Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

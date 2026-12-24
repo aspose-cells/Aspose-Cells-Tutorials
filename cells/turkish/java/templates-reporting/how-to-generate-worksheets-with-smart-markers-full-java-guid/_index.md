@@ -52,10 +52,6 @@ title: Smart Markers ile çalışma sayfaları nasıl oluşturulur – Tam Java 
 url: /tr/java/templates-reporting/how-to-generate-worksheets-with-smart-markers-full-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akıllı İşaretçilerle Çalışma Sayfaları Oluşturma – Tam Java Rehberi
 
 Tek bir Excel şablonundan **çalışma sayfalarını otomatik olarak nasıl oluşturacağınızı** hiç merak ettiniz mi? Tek başınıza değilsiniz. Bir listedeki her öğe için ayrı bir sayfa gerektiğinde birçok geliştirici bir çıkmaza giriyor—çalışan raporları, aylık beyanlar veya ürün katalogları gibi. İyi haber? Akıllı işaretçiler sadece birkaç satır kodla bunu yapmanıza olanak tanıyor.
@@ -220,7 +216,6 @@ Denemekten çekinmeyin—`Employee` listesini müşteriler, siparişler veya her
 
 ---
 
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, tam çalışan kod örnekleri ve adım adım açıklamalar içerir; böylece ek API özelliklerini ustalaşabilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
@@ -228,8 +223,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.Cells for Java ile Excel Akıllı İşaretçileri Otomatikleştirme](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Aspose.Cells for Java Kullanarak Excel’e Çalışma Sayfası Ekleme: Tam Kılavuz](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [Aspose.Cells ile Java’da Excel’i PDF’ye Dönüştürme: Adım Adım Kılavuz](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maak een Excel-werkmap met een cirkeldiagram met Aspose.Cells .NET
 
 ## Invoering
@@ -234,11 +227,3 @@ Het maken van Excel-werkmappen met cirkeldiagrammen met Aspose.Cells voor .NET i
 - "Aspose.Cells voor .NET"
 - "Excel-werkmap maken"
 - "Excel-cirkeldiagram"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

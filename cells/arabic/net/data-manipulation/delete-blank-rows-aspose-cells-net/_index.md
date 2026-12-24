@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية حذف الصفوف الفارغة في Excel باستخدام Aspose.Cells .NET لتنظيف البيانات
 
 ## مقدمة
@@ -171,11 +164,3 @@ wb.Save(OutputDir + "/outputDeletingBlankRows.xlsx");
 - **نسخة تجريبية مجانية**:اختبر الميزات من خلال الإصدار التجريبي المجاني المتوفر على موقع الويب الخاص بهم.
 - **رخصة مؤقتة**:تقدم بطلب للحصول على ترخيص مؤقت لتقييم الوظائف الكاملة.
 - **يدعم**:للحصول على مزيد من المساعدة، قم بزيارة منتدى دعم Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cắt và dán ô trong trang tính
 
 ## Giới thiệu
@@ -94,11 +88,3 @@ Chắc chắn rồi! Aspose.Cells cho phép bạn thao tác các phạm vi một
 Bạn có thể tìm thấy tài liệu mở rộng [đây](https://reference.aspose.com/cells/net/) để biết thêm các tính năng và ví dụ.
 ### Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?  
 Nếu bạn cần trợ giúp, bạn luôn có thể liên hệ qua [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng và chuyên gia hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

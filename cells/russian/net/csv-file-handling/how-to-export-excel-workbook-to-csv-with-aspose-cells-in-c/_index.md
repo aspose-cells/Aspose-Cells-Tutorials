@@ -47,10 +47,6 @@ title: Как экспортировать книгу Excel в CSV с помощ
 url: /ru/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт рабочей книги Excel в CSV с помощью Aspose.Cells на C#
 
 Если вам нужно **экспортировать рабочую книгу Excel в CSV**, это руководство покажет, как сделать это с помощью Aspose.Cells на C#. Вы также увидите, как **конвертировать файл xlsx в CSV**, контролируя десятичные разделители и значимые цифры.
@@ -319,8 +315,3 @@ Sample Numbers
 - [Экспорт Excel в CSV с пустыми строками с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Конвертация Excel в CSV с использованием Aspose.Cells .NET: Полное руководство](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Сохранить рабочую книгу как CSV в C# — Экспорт Excel в CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

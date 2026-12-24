@@ -32,10 +32,6 @@ title: Python के साथ Excel में गुणन तालिका �
 url: /hi/python/import-and-export/create-multiplication-table-in-excel-with-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में Python के साथ गुणन तालिका बनाएं – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि Excel में **create multiplication table** को बिना प्रत्येक सेल को मैन्युअल रूप से टाइप किए कैसे बनाया जाए? आप अकेले नहीं हैं। कई रिपोर्टिंग परिदृश्यों में आपको उत्पादों की तेज़ 5×5 (या बड़ी) ग्रिड चाहिए होती है, और इसे हाथ से बनाना समय की बर्बादी है।  
@@ -206,8 +202,3 @@ Row5     5    10    15    20    25
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Aspose.Cells .NET Tutorial: How to Create and Modify Excel Workbooks Easily](/cells/english/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
 - [How to Create and Style Named Ranges in Excel Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

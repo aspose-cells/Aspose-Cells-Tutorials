@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τη διαχείριση μεταδεδομένων βιβλίου εργασίας σε Java με το Aspose.Cells
 
 ## Εισαγωγή
@@ -179,11 +172,3 @@ A5: Επίσκεψη [Φόρουμ υποστήριξης του Aspose](https:/
 - **Δωρεάν δοκιμή:** Ξεκινήστε με μια δωρεάν δοκιμαστική περίοδο για να δοκιμάσετε τις δυνατότητες του Aspose.Cells.
 - **Προσωρινή Άδεια:** Υποβάλετε αίτηση για προσωρινή άδεια για εις βάθος αξιολόγηση.
 - **Υποστήριξη:** Πρόσβαση σε υποστήριξη από την κοινότητα και τους επαγγελματίες μέσω του [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

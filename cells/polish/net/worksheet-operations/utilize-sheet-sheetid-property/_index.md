@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykorzystaj właściwość Sheet_SheetId OpenXml w arkuszu kalkulacyjnym
 
 ## Wstęp
@@ -97,12 +91,3 @@ Nie, ale znajomość OpenXml może ułatwić pracę z plikami Excel.
 Możesz uzyskać wsparcie na [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9).
 ### Czy mogę tworzyć pliki Excela od podstaw, używając Aspose.Cells?
 Oczywiście! Aspose.Cells pozwala programowo tworzyć, modyfikować i konwertować pliki Excel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

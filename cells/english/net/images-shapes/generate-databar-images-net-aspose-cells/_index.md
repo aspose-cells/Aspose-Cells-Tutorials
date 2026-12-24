@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Generate Data Bars in .NET Using Aspose.Cells
 
 ## Introduction
@@ -173,11 +166,3 @@ For more detailed information, visit the following resources:
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your data visualization journey with Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

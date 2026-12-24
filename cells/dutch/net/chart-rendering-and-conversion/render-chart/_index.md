@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiek weergeven
 
 ## Invoering
@@ -40,7 +34,6 @@ using Aspose.Cells.Rendering;
 ```
 
 Met deze naamruimten krijgt u toegang tot de functionaliteit van de Aspose.Cells-bibliotheek, zodat u naadloos grafieken kunt maken en bewerken.
-
 
 Nu we de vereisten en imports hebben besproken, duiken we in de details van het renderen van een grafiek! We delen het op in duidelijke, beheersbare stappen.
 
@@ -187,11 +180,3 @@ U kunt gemeenschapsondersteuning en -bronnen vinden op de [Aspose Ondersteunings
 
 ### Heb ik een licentie nodig om Aspose.Cells te gebruiken?
 Ja, voor voortgezet gebruik na de proefperiode is een licentie vereist, maar u kunt een tijdelijke licentie aanvragen [hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

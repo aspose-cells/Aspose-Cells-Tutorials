@@ -54,10 +54,6 @@ title: Tạo báo cáo Excel bằng C# – Hướng dẫn từng bước
 url: /vi/net/templates-reporting/generate-excel-report-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Báo Cáo Excel – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ cần **tạo báo cáo Excel** từ danh sách đơn hàng nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất. Trong nhiều ứng dụng doanh nghiệp, vấn đề lớn nhất là biến các đối tượng thô thành một bảng tính được định dạng đẹp mắt mà người dùng không chuyên có thể mở chỉ bằng một cú nhấp chuột.  
@@ -328,8 +324,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách Tạo Checkbox trong Excel bằng Aspose.Cells for .NET | Hướng Dẫn Data Validation](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose Cells Dotnet Populate Excel Data](/cells/hongkong/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
 - [Cách Tạo và Xuất Excel ra HTML Sử dụng Aspose.Cells Java | Hướng Dẫn Workbook Operations](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

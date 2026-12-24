@@ -37,10 +37,6 @@ title: Cách tạo định dạng có điều kiện trong Excel bằng Python
 url: /vi/python/formatting/how-to-create-conditional-formatting-in-excel-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo định dạng có điều kiện trong Excel bằng Python
 
 Nếu bạn cần **tạo định dạng có điều kiện** trong một tệp Excel khi làm việc bằng Python, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chi tiết. Bạn sẽ học cách **create excel workbook python**‑style, xác định phạm vi định dạng và làm nổi bật các ngày mà không rời khỏi IDE.
@@ -209,8 +205,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo Excel workbook Python định dạng có điều kiện ngày](/cells/english/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
 - [Cách áp dụng định dạng có điều kiện thời gian trong Excel bằng Python](/cells/english/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
 - [Tạo Excel Workbook Python – Hướng dẫn đầy đủ về Styling & Conditional Formatting](/cells/english/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

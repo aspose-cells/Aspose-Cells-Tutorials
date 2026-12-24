@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقليص حجم النص ليناسب حجم الخلية في Excel
 
 ## مقدمة
@@ -112,11 +106,3 @@ Aspose.Cells عبارة عن مكتبة .NET قوية لإنشاء جداول ب
 يمكنك الوصول إلى الدعم من خلال [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
 ### هل يمكنني شراء ترخيص مؤقت لـ Aspose.Cells؟  
 نعم يمكنك الحصول على [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) إذا كنت ترغب في استخدامه بعد الفترة التجريبية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

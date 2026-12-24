@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将自定义属性从 Excel 导出为 PDF
 
 ## 介绍
@@ -100,11 +94,3 @@ Console.WriteLine("ExportCustomPropertiesToPDF executed successfully.");
 您可以在 Aspose 论坛中找到社区支持并提出问题 [这里](https://forum。aspose.com/c/cells/9).
 ### 我可以自定义保存的 PDF 输出吗？
 绝对！ `PdfSaveOptions` 该类提供了各种属性，允许对 PDF 输出进行详细定制。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

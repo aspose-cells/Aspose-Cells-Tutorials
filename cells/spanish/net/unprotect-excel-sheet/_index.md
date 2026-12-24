@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Desproteger hoja de Excel
 
 ## Introducción
@@ -33,18 +27,9 @@ A veces, una simple desprotección puede generar importantes ganancias de produc
 
 Con estos tutoriales, no solo aprenderá a desbloquear y desproteger hojas de Excel, sino que también comprenderá las versátiles funciones de Aspose.Cells para .NET. Ya sea para uso personal o profesional, estas habilidades mejorarán su experiencia con Excel. ¿Listo para profundizar? ¡Consulte cada tutorial enlazado arriba y transforme su forma de gestionar archivos de Excel hoy mismo!
 
-
 ## Tutoriales 
 | Título | Descripción |
 | --- | --- |
 | [Desbloquear hoja de cálculo de Excel protegida con contraseña](./unlock-password-protected-excel-worksheet/) Aprenda a desbloquear una hoja de cálculo de Excel protegida con contraseña usando Aspose.Cells para .NET. Tutorial paso a paso en C#.  
 | [Desbloquear hoja de Excel protegida](./unlock-protected-excel-sheet/) | Aprenda a desbloquear hojas de Excel protegidas usando Aspose.Cells para .NET en este tutorial paso a paso para principiantes. |  
 | [Desproteger una hoja de Excel simple](./unprotect-simple-excel-sheet/) Aprenda a desproteger fácilmente hojas de Excel con Aspose.Cells para .NET con esta guía paso a paso. Recupere el acceso a sus datos rápidamente.  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

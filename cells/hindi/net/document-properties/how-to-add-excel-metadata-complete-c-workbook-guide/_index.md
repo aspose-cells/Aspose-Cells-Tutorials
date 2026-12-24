@@ -43,10 +43,6 @@ title: Excel मेटाडेटा कैसे जोड़ें – पू
 url: /hi/net/document-properties/how-to-add-excel-metadata-complete-c-workbook-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel मेटाडाटा कैसे जोड़ें – पूर्ण C# वर्कबुक गाइड
 
 क्या आपने कभी सोचा है **कि Excel मेटाडाटा** को फ़ाइल में बिना स्प्रेडशीट को मैन्युअली खोले कैसे जोड़ें? आप अकेले नहीं हैं जो इस पर सिर खुजाते हैं। कई बिज़नेस ऐप्स में आपको वर्कबुक को प्रोजेक्ट आईडी, मालिक का नाम, या संस्करण संख्या जैसी चीज़ों से टैग करना पड़ता है, और इसे प्रोग्रामेटिकली करने से दोहराव वाले काम में घंटों की बचत होती है।
@@ -221,7 +217,6 @@ namespace ExcelMetadataDemo
 
 ![Excel फ़ाइल प्रॉपर्टीज़ में कस्टम मेटाडाटा दिखाते हुए स्क्रीनशॉट – Excel मेटाडाटा कैसे जोड़ें](/images/excel-metadata-screenshot.png "Excel मेटाडाटा कैसे जोड़ें")
 
-
 ## आगे आप क्या सीखें?
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
@@ -229,8 +224,3 @@ namespace ExcelMetadataDemo
 - [Add Excel Worksheet To Existing Workbook C# Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

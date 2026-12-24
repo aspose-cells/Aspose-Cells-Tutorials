@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convert Excel Pie Chart to Image Using Aspose.Cells .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -139,12 +132,3 @@ You've now learned how to convert pie charts from Excel files into images using 
 - **Support Forum**: [Aspose Support](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey with Aspose.Cells and elevate how you handle data visualization in .NET applications today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

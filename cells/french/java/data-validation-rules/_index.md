@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Règles de validation des données
-
 
 ## Comprendre les règles de validation des données
 Les règles de validation des données sont un aspect crucial de la création et de la gestion de feuilles Excel. Avec Aspose.Cells pour Java, vous pouvez améliorer vos compétences Excel et garantir l'exactitude des données sans effort. Dans cette série de tutoriels, nous explorons en profondeur l'univers des règles de validation des données et vous guidons à chaque étape du processus.
@@ -44,11 +37,3 @@ Apprenez la validation des données dans Excel avec Aspose.Cells pour Java. Impl
 Apprenez à implémenter la validation conditionnelle des données avec Aspose.Cells pour Java. Guide étape par étape avec code source pour une gestion précise des données dans les feuilles de calcul Excel.
 ### [Message d'entrée dans la validation des données](./input-message-in-data-validation/)
 Découvrez comment améliorer la validation des données dans Excel avec Aspose.Cells pour Java. Guide étape par étape avec des exemples de code pour améliorer la précision des données et guider l'utilisateur.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

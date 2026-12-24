@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Apply Strikeout Text in Excel Using Aspose.Cells .NET with C#
 
 ## Introduction
@@ -173,11 +166,3 @@ A: Visit the [Aspose forum](https://forum.aspose.com/c/cells/9) to share your th
 - **Free Trial**: Try Aspose.Cells with their free trial available [here](https://releases.aspose.com/cells/net/).
 - **Temporary License**: Apply for a temporary license via the [temporary license page](https://purchase.aspose.com/temporary-license/).
 - **Support**: For any questions, head over to the [support forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

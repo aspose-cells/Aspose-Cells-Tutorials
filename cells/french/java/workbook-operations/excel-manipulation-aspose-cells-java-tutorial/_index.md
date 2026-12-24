@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser l'instanciation des classeurs et le style des cellules avec Aspose.Cells pour Java
 
 ## Introduction
@@ -183,11 +176,3 @@ A : Visitez le [Site Web d'Aspose](https://purchase.aspose.com/temporary-license
 - **Essai gratuit**: Commencez par un essai gratuit à partir de [Téléchargements d'Aspose](https://releases.aspose.com/cells/java/).
 - **Permis temporaire**: Sécurisez votre permis temporaire à [Licences temporaires Aspose](https://purchase.aspose.com/temporary-license/).
 - **Soutien**:Rejoignez la communauté ou obtenez de l'aide via [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

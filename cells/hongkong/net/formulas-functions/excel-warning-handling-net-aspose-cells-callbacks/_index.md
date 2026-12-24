@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 回呼在 .NET 中處理 Excel 警告
 
 ## 介紹
@@ -179,12 +172,3 @@ book.Save(OutputDir + "/outputDuplicateDefinedName.xlsx");
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過利用 Aspose.Cells for .NET，您可以透過有效的警告管理顯著提高您的 Excel 檔案處理能力。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

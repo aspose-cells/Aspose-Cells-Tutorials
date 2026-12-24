@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Läsa och manipulera Excel 2016-diagram
 
 ## Introduktion
@@ -150,11 +144,3 @@ Ja, Aspose erbjuder en gratis provperiod som du kan få tillgång till [här](ht
 
 ### Var kan jag få support för Aspose.Cells?
 Du kan hitta stöd och diskussioner i communityt på Aspose-forumet. [här](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So speichern Sie Excel-Dateien in verschiedenen Formaten mit Aspose.Cells Java
 
 ## Einführung
@@ -174,11 +167,3 @@ Sind Sie bereit, Ihre Arbeitsmappen in verschiedenen Formaten zu speichern? Prob
 - **Support-Forum**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich mit Aspose.Cells Java auf Ihre Reise und verändern Sie die Art und Weise, wie Sie Excel-Dateien in verschiedenen Formaten verwalten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

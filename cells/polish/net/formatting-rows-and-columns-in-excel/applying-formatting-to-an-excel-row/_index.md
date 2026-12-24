@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stosowanie formatowania do wiersza programu Excel programowo
 
 ## Wstęp
@@ -123,12 +117,3 @@ Możesz przejść przez wiele wierszy za pomocą pętli `for` zapętlić i zasto
 Tak, podobnie jak w przypadku wierszy, do kolumn można uzyskać dostęp za pomocą `Columns` kolekcję i stosować do nich style.
 ### Czy mogę używać Aspose.Cells z aplikacjami .NET Core?  
 Tak, Aspose.Cells jest w pełni kompatybilny z platformą .NET Core, co pozwala na korzystanie z niego na różnych platformach.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

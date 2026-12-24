@@ -30,10 +30,6 @@ title: Créer un modèle de classeur avec Aspose.Cells – Guide complet
 url: /fr/net/templates-reporting/create-workbook-template-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un modèle de classeur avec Aspose.Cells – Guide complet
 
 Vous vous êtes déjà demandé comment **créer un modèle de classeur** qui peut s'étendre automatiquement pour chaque département, région ou ligne de produit ? Vous n'êtes pas le seul. Dans de nombreux scénarios de reporting, vous avez besoin d'un seul fichier Excel qui répète une feuille de calcul pour chaque ligne de données — pensez aux feuilles de ventes mensuelles ou aux effectifs RH.  
@@ -240,8 +236,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment charger un classeur Excel sans noms définis avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Comment charger un classeur Excel et définir les tailles d’imprimante avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Créer un classeur Excel avec Aspose.Cells en Java : guide étape par étape](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

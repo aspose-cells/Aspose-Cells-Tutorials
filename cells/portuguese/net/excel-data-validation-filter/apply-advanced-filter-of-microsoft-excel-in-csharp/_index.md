@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar filtro avançado do Microsoft Excel em C#
 
 ## Introdução
@@ -45,7 +39,6 @@ using Aspose.Cells;
 ```
 
 Depois de fazer isso, você estará pronto para começar a codificar.
-
 
 ## Etapa 1: carregue sua pasta de trabalho de origem
 
@@ -112,11 +105,3 @@ Com certeza! Você pode obter suporte da comunidade no [Fórum Aspose](https://f
 
 ### Como obtenho uma licença temporária para o Aspose.Cells?
 Você pode solicitar uma licença temporária na página de compra [aqui](https://purchase.aspose.com/temporary-license/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

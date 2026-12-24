@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeta med hyperlänkar i Excel
 
 ## Introduktion
@@ -35,11 +29,3 @@ Lär dig hur du lägger till externa fillänkar i Excel med Aspose.Cells för .N
 Lär dig lägga till interna länkar till celler i Excel-ark med Aspose.Cells för .NET. Förbättra navigeringen i dina kalkylblad utan ansträngning.
 ### [Lägg till länk till URL i Excel](./add-link-to-url/)
 Upptäck hur du enkelt lägger till en URL-hyperlänk i Excel med Aspose.Cells för .NET med den här detaljerade handledningen. Effektivisera dina kalkylblad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

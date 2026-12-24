@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 書式を維持したままExcelのセルの配置を変更する
 
 ## 導入
@@ -184,11 +178,3 @@ Aspose.Cells は、主に、それぞれのライブラリを通じて .NET、Ja
 
 ### 複数のスタイルを一度に適用できますか?
 はい、複数のスタイル オブジェクトを作成し、必要に応じて順番に、または条件に応じて適用できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

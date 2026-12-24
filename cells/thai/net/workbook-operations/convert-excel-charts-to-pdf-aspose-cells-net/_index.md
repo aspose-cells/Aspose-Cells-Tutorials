@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แปลงแผนภูมิ Excel เป็น PDF ด้วย Aspose.Cells สำหรับ .NET: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -190,12 +183,3 @@ chart.ToPdf(ms);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 การใช้ Aspose.Cells สำหรับ .NET ช่วยให้คุณสามารถผสานข้อมูล Excel ลงในแอปพลิเคชันได้อย่างราบรื่น และแชร์ข้อมูลดังกล่าวในรูปแบบที่เข้าถึงได้ทั่วไป เช่น PDF ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

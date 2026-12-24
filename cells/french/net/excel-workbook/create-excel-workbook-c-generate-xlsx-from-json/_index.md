@@ -25,10 +25,6 @@ title: Créer un classeur Excel C# – Générer un XLSX à partir de JSON
 url: /fr/net/excel-workbook/create-excel-workbook-c-generate-xlsx-from-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel C# – Générer un XLSX à partir de JSON
 
 Vous avez déjà eu besoin de **créer un classeur Excel c#** à partir d’une charge JSON et vous vous êtes demandé pourquoi le processus semblait lourd ? Vous n’êtes pas seul. Dans ce tutoriel, nous allons parcourir une solution propre, de bout en bout, qui **génère Excel à partir de JSON** et vous permet de **sauvegarder le classeur au format xlsx** en quelques lignes de code seulement.
@@ -209,8 +205,3 @@ Vous savez maintenant comment **créer un classeur Excel c#**, y injecter du JSO
 Ensuite, essayez d’ajouter une ligne d’en‑tête, d’appliquer des styles de cellule, ou de charger un modèle pré‑conçu pour rendre la sortie plus professionnelle. Vous pouvez également explorer l’exportation de plusieurs feuilles en alimentant un objet JSON contenant des tableaux pour chaque feuille—parfait pour les tâches **convertir JSON en feuille de calcul** impliquant des relations maître‑détail.
 
 N’hésitez pas à ajuster le code, à expérimenter avec des jeux de données plus importants, et à partager vos résultats. Bon codage, et profitez de la transformation du JSON en magnifiques classeurs Excel !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

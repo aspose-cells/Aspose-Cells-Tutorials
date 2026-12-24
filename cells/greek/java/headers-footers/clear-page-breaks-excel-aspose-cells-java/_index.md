@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εκκαθάριση αλλαγών σελίδας στο Excel χρησιμοποιώντας το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -194,11 +187,3 @@ sheet.getVerticalPageBreaks().clear();
 **Επόμενα βήματα:**
 - Πειραματιστείτε με διαφορετικά φύλλα εργασίας και βιβλία εργασίας για να εξασκηθείτε σε αυτές τις τεχνικές.
 - Εξερευνήστε πρόσθετες δυνατότητες του Aspose.Cells για Java για να βελτιώσετε περαιτέρω τις δυνατότητες χειρισμού εγγράφων Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

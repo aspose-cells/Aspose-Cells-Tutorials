@@ -33,10 +33,6 @@ title: C#でwrapcolsを使ってExcelのデータを折り返す方法
 url: /ja/net/formatting-rows-and-columns-in-excel/how-to-use-wrapcols-in-c-to-wrap-data-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でwrapcolsを使用してExcelのデータを折り返す方法
 
 If you need to **how to use wrapcols** to reorganize a vertical list into multiple columns, this guide shows you the exact steps. You’ll also learn how to **calculate Excel formulas** so the result is stored in the file you save.
@@ -198,8 +194,3 @@ for (int row = 0; row < 3; row++)
 
 - [C#でWRAPCOLSを使用してExcel配列とワークブック保存を行う方法](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
 - [C#でWRAPCOLSを使用してExcelワークブックを作成し、データを分割する方法](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

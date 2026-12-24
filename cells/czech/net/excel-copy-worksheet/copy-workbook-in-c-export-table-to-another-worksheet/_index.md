@@ -49,10 +49,6 @@ title: Kopírování sešitu v C# – Export tabulky do jiného listu
 url: /cs/net/excel-copy-worksheet/copy-workbook-in-c-export-table-to-another-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopírování sešitu v C# – Export tabulky do jiného listu
 
 Už jste se někdy zamýšleli, jak **copy workbook in C#** a zároveň přesunout konkrétní oblast dat do nového listu? Nejste v tom sami. Mnoho vývojářů narazí na tento problém při automatizaci reportů, faktur nebo migrací dat. Dobrá zpráva? Několika řádky kódu Aspose.Cells můžete jak duplikovat sešit, tak **export table to another worksheet** v jednom přehledném postupu.
@@ -199,8 +195,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Kopírování listu z jednoho sešitu do druhého pomocí Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Kopírování listů v rámci sešitu pomocí Aspose.Cells pro .NET – krok za krokem](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Kopírování dat v rámci sešitu pomocí Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

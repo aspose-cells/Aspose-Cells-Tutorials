@@ -23,10 +23,6 @@ title: Vytvoření Excel sešitu v C# – Přidání vlastní vlastnosti a ulož
 url: /cs/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit Excel sešit C# – Přidat vlastní vlastnost a uložit jako XLSB
 
 Potřebujete **vytvořit Excel sešit C#** a vložit vlastní metadata? V tomto návodu projdeme přidání vlastní vlastnosti, **uložení sešitu jako XLSB** a následné **získání hodnoty vlastní vlastnosti** – vše s krátkým, připraveným k použití kódem.  
@@ -198,8 +194,3 @@ Nyní víte, jak **vytvořit Excel sešit C#**, vložit vlastní vlastnost, **ul
 Klidně upravte příklad, zaměňte číselné ID za GUID nebo experimentujte s různými formáty souborů. API je přímočaré; skutečná síla spočívá v tom, jak využijete skrytá metadata ve své obchodní logice.
 
 Šťastné programování! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

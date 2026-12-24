@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen Sie Excel-Szenarien mit Aspose.Cells für Java: Ein umfassender Leitfaden
 
 ## Einführung
@@ -183,11 +176,3 @@ Stellen Sie sicher, dass Sie das richtige Arbeitsblatt bearbeiten und überprüf
 - **Dokumentation**: Entdecken Sie detaillierte Anleitungen unter [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)
 - **Herunterladen**: Holen Sie sich die neueste Version von [Aspose Downloads](https://releases.aspose.com/cells/java/)
 - **Kaufen**: Kaufen Sie eine Lizenz direkt bei [Aspose Kauf](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

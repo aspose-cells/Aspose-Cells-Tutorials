@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zautomatyzuj kopiowanie wierszy programu Excel za pomocą Aspose.Cells .NET: kompletny przewodnik
 
 ## Wstęp
@@ -157,12 +150,3 @@ A5: Wydajność jest generalnie podobna, ale zaleca się przeprowadzenie testów
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Teraz, gdy masz wszystkie informacje na wyciągnięcie ręki, dlaczego nie wdrożyć tych technik w swoim kolejnym projekcie? Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

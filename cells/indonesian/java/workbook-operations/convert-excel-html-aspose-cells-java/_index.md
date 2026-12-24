@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengonversi Excel ke HTML di Java Menggunakan Aspose.Cells: Panduan Langkah demi Langkah
 
 ## Bevezetés
@@ -158,11 +151,3 @@ Untuk informasi dan sumber daya lebih lanjut, lihat tautan berikut:
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda untuk menyederhanakan konversi Excel ke HTML hari ini dengan Aspose.Cells untuk Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συγχώνευση κελιών σε ονομασμένη περιοχή στο Excel
 
 ## Εισαγωγή
@@ -185,11 +179,3 @@ wb1.Save(dataDir + "outputMergeCellsInNamedRange.xlsx");
 
 ### Πώς μπορώ να αποκτήσω πρόσβαση σε ένα συγχωνευμένο κελί μετά τη συγχώνευση;  
 Μετά τη συγχώνευση, εξακολουθείτε να έχετε πρόσβαση στο συγχωνευμένο κελί χρησιμοποιώντας τις συντεταγμένες της επάνω αριστερής γωνίας του.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

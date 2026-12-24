@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة النطاق المسمى في Excel
 
 ## مقدمة
@@ -222,11 +216,3 @@ Aspose.Cells هي مكتبة .NET مصممة للتعامل مع ملفات Exce
 
 ### أين يمكنني الحصول على الدعم إذا واجهت مشاكل؟
 يمكنك زيارة [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9) للحصول على المساعدة بشأن أي استفسارات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

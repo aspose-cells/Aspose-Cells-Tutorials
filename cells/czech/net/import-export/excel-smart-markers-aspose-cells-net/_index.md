@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementace inteligentních značek v Excelu s Aspose.Cells pro .NET
 
 Zjistěte, jak snadno inicializovat nový sešit aplikace Excel a zpracovat inteligentní značky pomocí Aspose.Cells pro .NET. Tento tutoriál vás provede nastavením, poskytováním dat a ukládáním zpracovaných souborů aplikace Excel.
@@ -182,11 +175,3 @@ Jste připraveni automatizovat své úkoly v Excelu? Implementujte Aspose.Cells 
 - [Stáhnout zkušební verzi zdarma](https://releases.aspose.com/cells/net/)
 - [Informace o dočasné licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory komunity](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

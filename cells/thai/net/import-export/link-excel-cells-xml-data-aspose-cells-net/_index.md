@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเชื่อมโยงเซลล์ Excel กับข้อมูล XML ด้วย Aspose.Cells .NET
 ## การแนะนำ
 การรวมข้อมูลไดนามิกจากแหล่ง XML ลงในสเปรดชีต Excel ของคุณอาจเป็นเรื่องท้าทาย โดยเฉพาะอย่างยิ่งเมื่อจำเป็นต้องมีการอัปเดตแบบเรียลไทม์ ด้วย Aspose.Cells สำหรับ .NET คุณสามารถเชื่อมโยงเซลล์ Excel กับองค์ประกอบแผนที่ XML ได้อย่างง่ายดาย ซึ่งช่วยเพิ่มประสิทธิภาพการทำงานอัตโนมัติในเวิร์กโฟลว์ข้อมูลของคุณ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells เพื่อเชื่อมโยงเซลล์ Excel กับข้อมูล XML อย่างมีประสิทธิภาพ
@@ -127,11 +120,3 @@ A: ตรวจสอบโครงสร้าง XML อีกครั้ง
 - **ใบอนุญาตชั่วคราว**- [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่ม Aspose - การสนับสนุนเซลล์](https://forum.aspose.com/c/cells/9)
 หากปฏิบัติตามคำแนะนำที่ครอบคลุมนี้ คุณก็พร้อมที่จะรวม Aspose.Cells เข้ากับแอปพลิเคชัน .NET ของคุณเพื่อให้ Excel ทำงานอัตโนมัติได้ดีขึ้น ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

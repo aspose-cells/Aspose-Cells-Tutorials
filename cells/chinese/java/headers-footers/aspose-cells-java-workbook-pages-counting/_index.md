@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 计算工作簿和工作表页面
 
 在当今快节奏的数字世界中，高效管理文档至关重要。无论您是开发人员还是数据分析师，了解工作簿或工作表的页数都至关重要。借助 Aspose.Cells for Java 的强大功能，计算页数变得无缝衔接，从而优化文档处理和呈现。本教程将指导您使用 Aspose.Cells Java 实现一项功能，该功能可计算并打印工作簿及其工作表的总页数。
@@ -195,11 +188,3 @@ A5：是的，Aspose.Cells 可以轻松地使用 Maven 或 Gradle 集成到项�
 - **免费试用**： [从免费试用开始](https://releases.aspose.com/cells/java/)
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 社区论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

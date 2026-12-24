@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zadání autora při ochraně sešitu aplikace Excel proti zápisu
 
 ## Zavedení
@@ -119,11 +113,3 @@ Rozhodně! Aspose.Cells funguje bez problémů jak v desktopových, tak i webov�
 
 ### Co mám dělat, když potřebuji podporu?  
 případě dotazů a řešení problémů je velmi nápomocná komunita Aspose. Můžete navštívit jejich [fórum podpory](https://forum.aspose.com/c/cells/9) o pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

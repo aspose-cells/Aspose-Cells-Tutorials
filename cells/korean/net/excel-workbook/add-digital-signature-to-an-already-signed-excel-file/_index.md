@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미 서명된 Excel 파일에 디지털 서명 추가
 
 ## 소개
@@ -158,11 +152,3 @@ Aspose.Cells는 다음을 포함한 다양한 형식을 지원합니다. `.pfx` 
 
 ### Aspose.Cells에 대한 임시 라이선스를 어떻게 받을 수 있나요?
 임시 면허를 요청할 수 있습니다. [Aspose 구매 페이지](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

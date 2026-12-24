@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 将主题应用于 Excel 图表
 
 ## 介绍
@@ -154,11 +147,3 @@ Console.WriteLine("ApplyingThemesInChart executed successfully.");
 - **下载**：从获取最新版本 [Aspose 版本](https://releases。aspose.com/cells/net/).
 - **购买**：通过以下方式获得继续使用的许可证 [Aspose 购买](https://purchase。aspose.com/buy).
 - **免费试用和临时许可证**：免费试用 Aspose.Cells 或获取临时许可证 [Aspose 免费试用](https://releases.aspose.com/cells/net/) 和 [临时执照](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

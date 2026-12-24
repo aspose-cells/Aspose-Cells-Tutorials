@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modificar gráfico circular
 
 ## Introducción
@@ -183,11 +177,3 @@ Puede encontrar ayuda en los foros de Aspose, donde los miembros de la comunidad
 
 ### ¿Necesito tener instalado Microsoft Excel para utilizar Aspose.Cells?  
 No, Aspose.Cells funciona independientemente de Microsoft Excel. No es necesario tenerlo instalado en el sistema.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

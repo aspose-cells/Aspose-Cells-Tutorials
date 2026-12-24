@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τον χειρισμό συμβάντων αντικειμένων Draw στο Excel με το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -190,12 +183,3 @@ void Run() throws Exception {
 - **Φόρουμ υποστήριξης:** [Κάντε ερωτήσεις](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε να εφαρμόζετε αυτές τις λειτουργίες σήμερα και δείτε τη μεταμόρφωση στις δυνατότητες χειρισμού του Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

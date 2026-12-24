@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells'i uygulayın: Excel'de Stil Tabanlı Hücre Aramasında Ustalaşma
 
 ## giriiş
@@ -191,12 +184,3 @@ A4: Hücre stillerinin tam olarak eşleştiğinden ve çalışma sayfasının do
 A5: Şunu kullanın: `save()` bir yöntem üzerinde `Workbook` çıktı yolunu belirten nesne.
 
 Daha fazla kaynak için şu adresi ziyaret edebilirsiniz: [Aspose'un resmi belgeleri](https://reference.aspose.com/cells/java/)veya özel sorularınız varsa, onlara ulaşın [destek forumu](https://forum.aspose.com/c/cells/9). Keyifli kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

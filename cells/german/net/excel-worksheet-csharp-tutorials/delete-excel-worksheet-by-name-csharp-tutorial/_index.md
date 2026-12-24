@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsblatt nach Namen löschen C#-Tutorial
 
 ## Einführung
@@ -117,11 +111,3 @@ Sobald ein Arbeitsblatt gelöscht und die Änderungen gespeichert wurden, könne
 
 ### Wo finde ich weitere Ressourcen zu Aspose.Cells?
 Sie können sich die umfassende [Dokumentation](https://reference.aspose.com/cells/net/) verfügbar, um weitere Features und Funktionen zu erkunden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Vertikális tömb létrehozása Excelben Java‑val – Teljes lépésrő
 url: /hu/java/spreadsheet-automation/create-vertical-array-excel-with-java-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Függőleges tömb létrehozása Excelben Java‑val – Teljes lépésről‑lépésre útmutató
 
 Valaha is elgondolkodtál, hogyan **create vertical array Excel** közvetlenül Java kódból? Nem vagy egyedül – sok fejlesztő akad el, amikor dinamikus számlistára van szüksége anélkül, hogy kézzel gépelné be a cellákba. A jó hír? Néhány Java sorral és a megfelelő képlettel pillanatok alatt legenerálhatod ezt a tömböt.
@@ -230,17 +226,10 @@ Kísérletezz nyugodtan – változtasd a paramétereket, adj hozzá több lapot
 
 Happy coding, and may your spreadsheets always be perfectly populated!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

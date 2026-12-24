@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Masquer des feuilles de calcul Excel avec Aspose.Cells Java : guide étape par étape
 
 La gestion des feuilles de calcul est essentielle dans l'environnement actuel axé sur les données, que vous soyez responsable de bureau ou développeur de logiciels. Il arrive que certaines informations d'un fichier Excel doivent être masquées pour des raisons de sécurité ou de simplicité. Ce guide vous explique comment masquer des feuilles de calcul dans des fichiers Excel à l'aide d'Aspose.Cells Java, en vous fournissant des outils et des techniques performants.
@@ -145,11 +138,3 @@ Vous savez maintenant comment masquer des feuilles de calcul dans des fichiers E
 - [Essai gratuit](https://releases.aspose.com/cells/java/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elaborazione batch di Excel
-
 
 Gestire più file Excel in un processo batch può richiedere molto tempo ed essere soggetto a errori se eseguito manualmente. In questo tutorial, esploreremo come semplificare le attività di elaborazione batch di Excel utilizzando Aspose.Cells per Java, una potente API Java per lavorare con i file Excel.
 
@@ -111,11 +104,3 @@ L'automazione dell'elaborazione batch di Excel con Aspose.Cells per Java semplif
    Esplora la documentazione API su [https://reference.aspose.com/cells/java/](https://reference.aspose.com/cells/java/) per informazioni approfondite ed esempi.
 
 Ottimizza le attività di elaborazione batch di Excel e aumenta la produttività utilizzando Aspose.Cells per Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

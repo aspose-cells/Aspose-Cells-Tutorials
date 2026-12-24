@@ -34,10 +34,6 @@ title: Hur man utökar ett område i Excel med Java
 url: /sv/java/range-management/how-to-expand-range-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man expanderar område i Excel med Java
 
 Om du behöver **hur man expanderar område** i ett Excel‑ark från Java, ger den här guiden en komplett, körbar lösning. Du får se hur du automatiserar Excel‑beräkningar, läser en Excel‑fil med Java och använder `EXPAND`‑funktionen utan att lämna din IDE.
@@ -179,8 +175,3 @@ De följande tutorialerna behandlar närbesläktade ämnen som bygger vidare på
 
 - [Hur man använder expand-funktionen i Java Excel‑behandling](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
 - [Hur man använder Expand i Java – Komplett Excel‑guide](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

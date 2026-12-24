@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come proteggere le righe in Excel utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -156,11 +149,3 @@ Per esplorare ulteriormente le potenzialità di Aspose.Cells, valuta l'opportuni
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Esplora queste risorse per approfondire la tua comprensione e le tue capacità con Aspose.Cells per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

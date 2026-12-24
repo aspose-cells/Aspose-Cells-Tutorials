@@ -45,10 +45,6 @@ title: 如何在 C# 中重命名表 – 完整指南
 url: /zh/net/tables-and-lists/how-to-rename-table-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中重命名表格 – 完整指南
 
 是否曾经想过在编写 C# 自动化代码时，**how to rename table** 在 Word 文档中？你并非唯一遇到此问题的开发者——当表格已经有名称时，API 会抛出异常。在本教程中，我们将演示一种简洁且防御性的方式来重命名该表格，安全地 **set table name c#**，以及在冲突时 **assign unique name to table**。
@@ -296,8 +292,3 @@ Document saved successfully.
 - [如何使用 Aspose.Cells for .NET 合并并重命名 Excel 工作表：一步步指南](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [如何使用 Aspose.Cells 在 .NET 中按名称删除 Excel 工作表以实现高效文件管理](/cells/english/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
 - [如何使用 Aspose.Cells for .NET 在 HTML 中自定义单个工作表标签名称](/cells/english/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

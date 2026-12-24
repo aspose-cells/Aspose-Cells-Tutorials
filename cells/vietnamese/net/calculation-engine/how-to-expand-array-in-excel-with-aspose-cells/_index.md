@@ -47,10 +47,6 @@ title: Cách mở rộng mảng trong Excel bằng Aspose.Cells
 url: /vi/net/calculation-engine/how-to-expand-array-in-excel-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách mở rộng mảng trong Excel với Aspose.Cells
 
 Nếu bạn cần **cách mở rộng mảng** trong một worksheet Excel từ C#, hướng dẫn này sẽ chỉ ra các bước chính xác. Bạn sẽ tạo một workbook Excel, sử dụng các hàm mảng động như `EXPAND` và `REDUCE`, áp dụng một **lambda** accumulator, và cuối cùng **ghi file Excel** ra đĩa. Cách tiếp cận này hoạt động với Aspose.Cells 23.10 trở lên và không yêu cầu cài đặt Excel thủ công.
@@ -193,8 +189,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to create Excel workbook C# with a dynamic array formula](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 - [How to expand array in Excel and populate a template](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
 - [How to Expand Array in C# with Aspose.Cells – Step‑by‑Step Guide](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: 使用 Aspose.Cells 在 C# 中複製含樞紐分析表的工作表
 url: /zh-hant/net/excel-copy-worksheet/copy-worksheet-with-pivot-in-c-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中使用 Aspose.Cells 複製含樞紐分析表的工作表
 
 如果您需要將 **copy worksheet with pivot** 從一個 Excel 檔案複製到另一個檔案，本指南提供完整解決方案。您將看到如何 **copy pivot to new workbook**、載入來源檔案，並在不需手動重新建立的情況下保留所有樞紐分析表資料。
@@ -242,8 +238,3 @@ Copy completed. Open the file to verify the pivot table.
 - [建立新 Excel 活頁簿 – 複製與重製樞紐分析表](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [使用 Aspose.Cells 從一個活頁簿複製工作表到另一個](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [在 C# 中複製樞紐分析表 – 轉換 Excel 為 PPTX、複製範圍與建立文字方塊](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να αντιγράψετε μια μεμονωμένη γραμμή στο Excel χρησιμοποιώντας το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -170,11 +163,3 @@ A5: Τα μεγάλα αρχεία και οι σύνθετες λειτουργ
 - **Φόρουμ Υποστήριξης**: [Φόρουμ Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Εξερευνήστε αυτούς τους πόρους για να εμβαθύνετε την κατανόησή σας σχετικά με το Aspose.Cells για Java και να αξιοποιήσετε πλήρως τις δυνατότητες χειρισμού του Excel στις εφαρμογές σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

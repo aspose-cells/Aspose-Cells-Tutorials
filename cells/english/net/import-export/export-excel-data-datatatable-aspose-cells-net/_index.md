@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Export Excel Data to DataTable with Aspose.Cells for .NET
 
 Efficiently manage Excel data by exporting it into a more flexible DataTable format using Aspose.Cells for .NET. Whether you're working on financial reports, inventory lists, or any dataset stored in an Excel file, this guide will show you how to seamlessly convert your Excel data for further analysis and integration.
@@ -174,11 +167,3 @@ Ensure your file paths are correct, the worksheet indexes exist, and review any 
 - **Free Trial**: [Try Aspose Cells for Free](https://releases.aspose.com/cells/net/)
 - **Temporary License**: [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: [Ask Questions on the Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

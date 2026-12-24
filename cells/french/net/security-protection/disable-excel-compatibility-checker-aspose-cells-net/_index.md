@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment désactiver le vérificateur de compatibilité Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -175,12 +168,3 @@ A5 : Vérifiez les autorisations du répertoire, assurez-vous que les chemins c
 - **Forum d'assistance**: [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Lancez-vous dès aujourd'hui dans votre voyage pour rationaliser la gestion des fichiers Excel avec Aspose.Cells pour .NET !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

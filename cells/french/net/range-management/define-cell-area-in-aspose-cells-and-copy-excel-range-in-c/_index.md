@@ -51,10 +51,6 @@ title: Définir la zone de cellules dans Aspose.Cells et copier une plage Excel 
 url: /fr/net/range-management/define-cell-area-in-aspose-cells-and-copy-excel-range-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir une zone de cellules dans Aspose.Cells et copier une plage Excel en C#
 
 Si vous devez **définir une zone de cellules** pour une plage puis copier cette plage sur la même feuille de calcul, ce guide vous montre exactement comment le faire avec Aspose.Cells pour .NET. Que vous déplaciez un rapport piloté par un tableau croisé dynamique ou que vous dupliquiez un bloc de données, vous apprendrez le processus complet en quelques étapes seulement.
@@ -217,8 +213,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

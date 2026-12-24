@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí sešitu a manipulace s tvary v Javě s Aspose.Cells
 
 ## Zavedení
@@ -203,11 +196,3 @@ Jste připraveni posunout své dovednosti v automatizaci Excelu v Javě na dalš
 - [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Stáhnout Aspose.Cells](https://releases.aspose.com/cells/java/)
 - [Zakoupit licenci](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

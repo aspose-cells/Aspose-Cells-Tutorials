@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gestion des répertoires principaux et des fichiers Excel dans .NET avec Aspose.Cells
 
 ## Introduction
@@ -215,12 +208,3 @@ Utilisez des blocs try-catch pour gérer le potentiel `IOException` ou `Unauthor
 - **Essai gratuit**: [Obtenez un essai gratuit d'Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Permis temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

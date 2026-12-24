@@ -31,10 +31,6 @@ title: Cách sao chép bảng tổng hợp trong Java bằng Aspose.Cells
 url: /vi/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sao chép bảng pivot trong Java bằng Aspose.Cells
 
 Bạn đã bao giờ tự hỏi **cách sao chép pivot** bảng trong một tệp Excel mà không cần mở workbook thủ công chưa? Bạn không phải là người duy nhất. Trong nhiều quy trình báo cáo, bạn cần **nhân bản bảng pivot Excel** ngay lập tức—có thể để tạo một bản sao, di chuyển nó sang một sheet mới, hoặc tạo mẫu cho người dùng downstream.
@@ -194,8 +190,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Cách Tạo Bảng Pivot trong Excel Sử Dụng Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Thao Tác Bảng Pivot Excel với Aspose.Cells Java: Hướng Dẫn Toàn Diện](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [Cách Cập Nhật Nguồn Bảng Pivot Excel với Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

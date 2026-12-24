@@ -23,10 +23,6 @@ title: Utwórz Word z Excela – szybki przewodnik C#
 url: /pl/net/converting-excel-files-to-other-formats/create-word-from-excel-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dokument Word z Excela – Kompletny samouczek programistyczny
 
 Kiedykolwiek potrzebowałeś **utworzyć dokument Word z Excela**, ale nie wiedziałeś, którego API użyć? Nie jesteś sam — wielu deweloperów napotyka ten sam problem, gdy próbują przekształcić arkusz kalkulacyjny w elegancki raport Word.  
@@ -172,8 +168,3 @@ Co dalej? Rozważ następujące pomysły:
 - **Eksportuj do PDF** po kroku DOCX, aby uzyskać wersję tylko do odczytu (`doc.Save(pdfPath, SaveFormat.Pdf)`).  
 
 Śmiało eksperymentuj i nie wahaj się zostawić komentarza, jeśli napotkasz scenariusz, którego nie omówiliśmy. Szczęśliwego kodowania i przyjemnego przekształcania arkuszy kalkulacyjnych w eleganckie raporty Word!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

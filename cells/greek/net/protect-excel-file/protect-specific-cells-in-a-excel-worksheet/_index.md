@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προστασία συγκεκριμένων κελιών σε ένα φύλλο εργασίας του Excel
 
 ## Εισαγωγή
@@ -158,11 +152,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 
 ### Πού μπορώ να βρω πιο λεπτομερή τεκμηρίωση για το Aspose.Cells;  
 Μπορείτε να εξερευνήσετε περισσότερα σχετικά με το Aspose.Cells για .NET στην τεκμηρίωση. [εδώ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

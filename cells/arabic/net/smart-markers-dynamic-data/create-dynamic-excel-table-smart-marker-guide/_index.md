@@ -30,10 +30,6 @@ title: إنشاء جدول إكسل ديناميكي – دليل العلامة
 url: /ar/net/smart-markers-dynamic-data/create-dynamic-excel-table-smart-marker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء جدول Excel ديناميكي – دليل Smart Marker
 
 هل احتجت يومًا إلى **إنشاء جدول Excel ديناميكي** يتوسع تلقائيًا لكل سجل في مجموعة البيانات الخاصة بك؟ لست وحدك. سواء كنت تبني لوحة تحكم مبيعات شهرية أو حزمة فواتير حسب العملاء، فإن القدرة على **ملء Excel من JSON** دون كتابة حلقات لا نهائية يمكن أن توفر ساعات.
@@ -206,8 +202,3 @@ namespace DynamicExcelDemo
 - [إنشاء جدول محوري في Excel باستخدام Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [إنشاء مخططات خطية ديناميكية في Excel باستخدام Aspose.Cells for .NET&#58; دليل خطوة بخطوة](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
 - [كيفية إنشاء مربعات اختيار في Excel باستخدام Aspose.Cells for .NET | درس التحقق من البيانات](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

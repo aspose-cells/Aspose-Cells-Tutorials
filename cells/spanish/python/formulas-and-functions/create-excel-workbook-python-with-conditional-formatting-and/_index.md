@@ -57,10 +57,6 @@ title: Crear libro de Excel en Python con formato condicional y color de fondo d
 url: /es/python/formulas-and-functions/create-excel-workbook-python-with-conditional-formatting-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear Excel workbook python con formato condicional y color de fondo de celda
 
 Si necesitas **create Excel workbook python** rápidamente, esta guía te muestra exactamente cómo. Verás un ejemplo completo y ejecutable que agrega **excel conditional formatting python**, cambia el **cell background color python**, y **format cells date python** para resaltar “Yesterday”.  
@@ -288,8 +284,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Create Excel Workbook Python – Complete Guide with Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

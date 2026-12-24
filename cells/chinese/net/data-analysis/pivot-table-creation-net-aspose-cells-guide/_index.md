@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells 在 .NET 中创建数据透视表：综合指南
 
 ## 介绍
@@ -173,12 +166,3 @@ cells.Workbook.Save("pivotTable_test_out.xls");
 - [社区支持论坛](https://forum.aspose.com/c/cells/9) 
 
 利用这些资源加深您的理解，并增强您使用 Aspose.Cells 的应用程序。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

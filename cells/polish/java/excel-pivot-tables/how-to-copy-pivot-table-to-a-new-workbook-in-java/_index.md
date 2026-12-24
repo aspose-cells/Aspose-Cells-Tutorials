@@ -57,10 +57,6 @@ title: Jak skopiować tabelę przestawną do nowego skoroszytu w Javie
 url: /pl/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak skopiować tabelę przestawną do nowego skoroszytu w Javie
 
 Jeśli potrzebujesz **skopiować tabelę przestawną** z jednego pliku Excel do drugiego, ten przewodnik pokaże Ci kompletną, gotową do uruchomienia rozwiązanie. Zobaczysz, jak zachować definicję tabeli przestawnej, utrzymać wszystkie formatowania i uniknąć typowych pułapek przy kopiowaniu zakresu Excel.
@@ -190,8 +186,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Create New Workbook in Java – Full Guide to Copy Pivot Table](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
 - [Copy Pivot Table Between Workbooks – Step‑by‑Step Java Guide](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
 - [How to copy range and preserve a pivot table in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

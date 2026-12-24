@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel fájlműveletek elsajátítása Java-ban az Aspose.Cells használatával
 
 ## Bevezetés
@@ -188,11 +181,3 @@ Próbáld ki ezeket a megoldásokat a projektjeidben, és nézd meg, hogyan egys
 - **Dokumentáció:** Részletes API-referenciákat itt talál: [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/).
 - **Letöltés:** Szerezd meg az Aspose.Cells legújabb Java verzióját innen: [Kiadások oldala](https://releases.aspose.com/cells/java/).
 - **Vásárlás és licencelés:** Vásárlási vagy licencelési kérdésekkel kapcsolatban látogassa meg a [vásárlási oldal](https://purchase.aspose.com/buy) és [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

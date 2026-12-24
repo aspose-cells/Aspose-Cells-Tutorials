@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java ile Alman Yerelinde Adlandırılmış Aralık Formüllerini Yönetin
 
 ## giriiş
@@ -163,11 +156,3 @@ Becerilerinizi daha da ileriye taşımak için Aspose.Cells'in daha gelişmiş �
 - **Satın almak**: Kapsamlı kullanım için tam lisans edinmeyi düşünün [Aspose Satın Alma](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme ve Geçici Lisans**: Özellikleri bir [ücretsiz deneme](https://releases.aspose.com/cells/java/) veya bir tane elde edin [geçici lisans](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Topluluğa katılın ve destek alın [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

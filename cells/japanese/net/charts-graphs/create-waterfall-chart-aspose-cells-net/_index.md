@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells を使用して .NET でウォーターフォール チャートを作成する方法: ステップバイステップ ガイド
 
 ## 導入
@@ -174,11 +167,3 @@ A: 使用 `chart.NSeries[0].UpBars.Area.ForegroundColor` そして `chart.NSerie
 
 **Q: Aspose.Cells for .NET を Web アプリケーションで使用できますか?**
 A: はい、Aspose.Cells for .NET は Web アプリを含む様々な種類のアプリケーションに統合できます。必要な権限と設定が完了していることをご確認ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

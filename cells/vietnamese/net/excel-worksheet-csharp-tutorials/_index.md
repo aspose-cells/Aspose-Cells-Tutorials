@@ -6,12 +6,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn sử dụng Excel Worksheet C#
 
 ## Giới thiệu
@@ -40,11 +34,3 @@ Truy cập vào các bảng tính cụ thể theo tên hoặc chỉ mục đôi 
 | [Lấy bảng tính Excel theo tên Hướng dẫn C#](./get-excel-worksheet-by-name-csharp-tutorial/) | Truy cập các bảng tính Excel theo tên trong C# với hướng dẫn từng bước, sử dụng Aspose.Cells cho .NET để có hiệu quả mã tốt hơn. |  
 | [Tạo Bảng tính Mới trong C# – Hướng Dẫn Toàn Diện về Công Thức Mảng Động](./create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/) | Tìm hiểu cách tạo bảng tính mới trong Excel bằng C# với Aspose.Cells, bao gồm hướng dẫn chi tiết về công thức mảng động. |  
 | [Tạo các trang tính từ danh sách – Hướng dẫn mẫu Excel C#](./create-worksheets-from-list-c-excel-template-guide/) | Hướng dẫn cách tạo nhiều trang tính trong Excel từ danh sách dữ liệu bằng C# và Aspose.Cells. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

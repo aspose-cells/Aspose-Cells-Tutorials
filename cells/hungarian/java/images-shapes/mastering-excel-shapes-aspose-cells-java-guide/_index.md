@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel alakzatok elsajátítása Java-ban az Aspose.Cells segítségével: Teljes körű útmutató
 
 ## Bevezetés
@@ -192,11 +185,3 @@ Fedezze fel a témát az Aspose.Cells haladóbb funkcióinak megismerésével, v
 - **Ingyenes próbaverzió**: Kezdj el kísérletezni egy ingyenes próbaverzióval még ma.
 - **Ideiglenes engedély**: Ideiglenes teljes hozzáférést igényelhet a funkciókhoz.
 - **Támogatási fórum**: Csatlakozz a beszélgetésekhez és kérj segítséget a következő oldalon: [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

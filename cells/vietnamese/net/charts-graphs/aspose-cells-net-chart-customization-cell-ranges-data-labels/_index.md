@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ tùy chỉnh biểu đồ với Aspose.Cells: Hiển thị phạm vi ô dưới dạng nhãn dữ liệu
 
 ## Giới thiệu
@@ -164,11 +157,3 @@ Hãy thử áp dụng các kỹ thuật này và xem chúng có thể cải thi�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Khám phá tài liệu và các nguồn tài nguyên được cung cấp để nâng cao hơn nữa kỹ năng của bạn với Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

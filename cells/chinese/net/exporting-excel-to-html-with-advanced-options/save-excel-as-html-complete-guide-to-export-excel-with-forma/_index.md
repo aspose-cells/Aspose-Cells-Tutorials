@@ -52,10 +52,6 @@ title: 将 Excel 保存为 HTML – 完整的带格式导出 Excel 指南
 url: /zh/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Excel 保存为 HTML – 完整的 Excel 导出并保留格式指南
 
 是否曾想过如何 **将 Excel 保存为 HTML** 而不丢失颜色、边框或数字格式？你并不是唯一有此需求的人。在许多报表场景中，你需要工作簿的网页就绪视图，而最快的方法就是直接将文件导出为 HTML。
@@ -272,8 +268,3 @@ for (int i = 0; i < wb.Worksheets.Count; i++)
 - [如何使用 Aspose.Cells for .NET 将 Excel 导出为带网格线的 HTML](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [使用 Aspose.Cells for Java 导出 Excel 为保留边框样式的 HTML](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
 - [使用 Aspose.Cells .NET 将 HTML 转换为 Excel：完整指南](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

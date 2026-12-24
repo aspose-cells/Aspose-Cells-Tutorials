@@ -34,10 +34,6 @@ title: วิธีคัดลอก Pivot Table ใน Java ด้วย Aspos
 url: /th/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคัดลอก Pivot Table ใน Java ด้วย Aspose.Cells
 
 หากคุณต้องการ **คัดลอก Pivot Table** จากเวิร์กบุ๊กหนึ่งไปยังอีกเวิร์กบุ๊กหนึ่ง คู่มือนี้จะแสดงขั้นตอนที่แน่นอนใน Java ไม่ว่าคุณจะสร้างเครื่องมือรายงานหรือย้ายข้อมูล คุณจะได้เห็นวิธีที่เชื่อถือได้ในการรักษาแคชของ Pivot, ฟิลด์, และการจัดรูปแบบไว้ครบถ้วน
@@ -188,8 +184,3 @@ System.out.println("Destination fields: " + destPt.getFields().size());
 - [How to copy range and preserve a pivot table in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
 - [How to copy a pivot table between worksheets in Java](/cells/english/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
 - [How to copy pivot table to a new workbook in Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Aspose.Cells के साथ Python में Excel वर्कबु�
 url: /hi/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells के साथ Python में Excel Workbook बनाएं
 
 क्या आपने कभी सोचा है कि **create Excel workbook python** शैली को COM ऑब्जेक्ट्स के साथ झंझट किए या CSV हैक्स से जूझे बिना कैसे बनाया जाए? आप अकेले नहीं हैं। कई डेटा‑भारी प्रोजेक्ट्स में आपको एक साफ़, प्रोग्रामेटिक तरीका चाहिए जिससे आप एक स्प्रेडशीट तैयार कर सकें, संख्याओं की पंक्तियों को डाल सकें, और Excel को भारी काम (जैसे एक फ़ॉर्मूला से कॉलम का योग) करने दें।
@@ -203,8 +199,3 @@ workbook.save("column_sums.xlsx")
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Create Excel Workbook with Pie Chart Using Aspose.Cells .NET - Comprehensive Guide](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
 - [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

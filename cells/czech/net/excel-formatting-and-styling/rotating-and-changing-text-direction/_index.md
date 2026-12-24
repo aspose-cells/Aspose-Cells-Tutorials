@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otočení a změna směru textu v Excelu
 
 ## Zavedení
@@ -127,11 +121,3 @@ Aspose.Cells podporuje různé formáty jako XLSX, CSV a PDF.
 Do projektu stačí přidat pouze knihovnu Aspose.Cells.
 ### Kde najdu více informací o Aspose.Cells?  
 Můžete zkontrolovat [dokumentace](https://reference.aspose.com/cells/net/) pro komplexní průvodce a reference API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

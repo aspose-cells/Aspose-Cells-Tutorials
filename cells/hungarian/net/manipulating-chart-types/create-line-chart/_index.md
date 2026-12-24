@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonaldiagram létrehozása
 
 ## Bevezetés
@@ -164,11 +158,3 @@ Természetesen! Válaszokat találhatsz és kérdéseket is feltehetsz a [Aspose
 
 ### Hogyan vásárolhatok licencet?  
 A licencek egyszerűen megvásárolhatók a [vásárlási oldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

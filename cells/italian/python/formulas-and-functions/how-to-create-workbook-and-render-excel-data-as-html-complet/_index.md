@@ -73,10 +73,6 @@ title: Come creare una cartella di lavoro e rendere i dati Excel in HTML – Gui
 url: /it/python/formulas-and-functions/how-to-create-workbook-and-render-excel-data-as-html-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come Creare un Workbook e Renderizzare i Dati Excel come HTML – Guida Completa
 
 Ti sei mai chiesto **come creare un workbook** programmaticamente e poi mostrare quel foglio di calcolo in un browser senza un ingombrante add‑in di Excel? Non sei solo. Molti sviluppatori hanno bisogno di *convertire Excel in HTML* al volo, soprattutto quando costruiscono dashboard o portali di reporting. In questo tutorial vedremo come creare un workbook, **popolare il foglio di lavoro con dati**, e infine **visualizzare i dati Excel in modo web‑friendly** usando un renderer GridJs a caricamento lazy.
@@ -263,8 +259,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Come Creare ed Esportare Excel in HTML Usando Aspose.Cells Java | Guida Operazioni Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Come Esportare Dati Excel in HTML5 Usando Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [Come Filtrare Efficientemente i Dati Durante il Caricamento di Workbook Excel Usando Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

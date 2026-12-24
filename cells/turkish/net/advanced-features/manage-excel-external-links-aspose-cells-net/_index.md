@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel'de Harici Bağlantıları Ustalaştırma: Geliştiriciler İçin Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -142,11 +135,3 @@ Artık Aspose.Cells for .NET kullanarak Excel'de harici bağlantıları etkili b
 - [Ücretsiz Deneme](https://releases.aspose.com/cells/net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

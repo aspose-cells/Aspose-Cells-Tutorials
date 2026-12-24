@@ -20,10 +20,6 @@ title: 在 C# 中複製樞紐分析表 – 逐步指南
 url: /zh-hant/net/pivot-tables/copy-pivot-table-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中複製樞紐分析表 – 完整程式指南
 
 是否曾需要 **copy pivot table** 從工作簿的一個區域移到另一個區域，但又不確定如何在不失去底層資料連結的情況下完成？你並不孤單。許多開發者在自動化 Excel 報表時都會卡在這裡，尤其是當樞紐分析表位於較大的資料區塊內時。好消息是？使用 Aspose.Cells，你可以 **exactly as it appears** 複製樞紐分析表，同時也會學會如何 **copy excel range**、**duplicate excel pivot**，甚至 **copy pivot to sheet**，只需幾行 C# 程式碼。
@@ -232,8 +228,3 @@ worksheet.Cells.CopyRange(
 隨意實驗：變更目標座標、複製至全新工作簿，或在多個工作表上迴圈產生彙總報表。可能性無窮，而有了現在的基礎，你將能將程式碼套用到幾乎所有 Excel 自動化任務。
 
 祝編程愉快，願你的樞紐分析表永遠保持完美同步！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

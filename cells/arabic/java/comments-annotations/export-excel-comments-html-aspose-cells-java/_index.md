@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تصدير تعليقات Excel إلى HTML باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -202,11 +195,3 @@ try {
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 تم تصميم هذا الدليل الشامل لمساعدتك في تنفيذ وظيفة تصدير التعليقات بشكل فعال، مما يضمن أن توفر تطبيقاتك تجارب مستخدم محسنة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Verify VBA Project Signature in Excel Files Using Aspose.Cells .NET for Enhanced Security
 
 ## Introduction
@@ -175,12 +168,3 @@ Aspose.Cells is feature-rich, but review licensing terms for specific use cases,
 - **Support Forum:** [Aspose Support Community](https://forum.aspose.com/c/cells/9)
 
 We hope this tutorial empowers you to enhance your Excel file handling capabilities with Aspose.Cells for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

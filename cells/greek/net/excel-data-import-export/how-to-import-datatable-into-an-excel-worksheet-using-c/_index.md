@@ -38,10 +38,6 @@ title: Πώς να εισάγετε DataTable σε ένα φύλλο εργασ�
 url: /el/net/excel-data-import-export/how-to-import-datatable-into-an-excel-worksheet-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εισάγετε DataTable σε ένα φύλλο εργασίας Excel χρησιμοποιώντας C#
 
 Αν χρειάζεστε **how to import datatable** σε ένα φύλλο εργασίας Excel, αυτός ο οδηγός δείχνει τα ακριβή βήματα σε C#. Είτε δημιουργείτε μια μηχανή αναφορών είτε εξάγετε δεδομένα πλέγματος, θα δείτε πώς να διατηρήσετε τις επικεφαλίδες των στηλών και τα στυλ των κελιών αμετάβλητα με το Aspose.Cells. Η λύση λειτουργεί με .NET 6+ και απαιτεί μόνο λίγες γραμμές κώδικα.
@@ -241,8 +237,3 @@ namespace DataTableImportDemo
 - [Πώς να εισάγετε Arrays σε Excel χρησιμοποιώντας Aspose.Cells for .NET: Οδηγός βήμα‑βήμα](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
 - [Πώς να εισάγετε δεδομένα XML σε Excel με Aspose.Cells for .NET: Οδηγός βήμα‑βήμα](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
 - [Πώς να εισάγετε DataTables μορφοποιημένα σε HTML σε Excel χρησιμοποιώντας Aspose.Cells for .NET](/cells/english/net/import-export/aspose-cells-net-data-table-import-html-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmgesteuertes Anpassen von Excel-Designs
 
 ## Einführung
@@ -96,11 +90,3 @@ Nein! Sie können beliebig viele benutzerdefinierte Designs erstellen. Achten Si
 Sie können es in verschiedenen Formaten wie XLSX, XLS, CSV und mehr speichern!
 ### Wo finde ich Dokumentation zu Aspose.Cells?  
 Eine umfassende Dokumentation finden Sie [Hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

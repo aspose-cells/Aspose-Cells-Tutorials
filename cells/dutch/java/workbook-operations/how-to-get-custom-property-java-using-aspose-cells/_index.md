@@ -60,10 +60,6 @@ title: Hoe een aangepaste eigenschap op te halen met Java via Aspose.Cells
 url: /nl/java/workbook-operations/how-to-get-custom-property-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe custom property java op te halen met Aspose.Cells
 
 Als je **get custom property java** nodig hebt voor een XLSB-werkmap, laat deze tutorial je een volledige oplossing zien. We lopen stap voor stap door hoe je **retrieve custom property value** van een werkblad kunt ophalen met Aspose.Cells voor Java.
@@ -233,8 +229,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe aangepaste Excel‑properties te exporteren naar PDF met Aspose.Cells voor Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Excel‑werkmap custom property beheer met Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [Hoe een custom statische waardefunctie te maken in Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

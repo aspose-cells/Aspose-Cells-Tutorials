@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحسين مصنفات Excel الخاصة بك باستخدام Aspose.Cells Java: إضافة ملحق ويب وجزء مهام
 
 ## مقدمة
@@ -206,12 +199,3 @@ workbook.save(outDir + "AddWebExtension_Out.xlsx");
 - **نسخة تجريبية مجانية وترخيص مؤقت**:تقييم واختبار مع التراخيص المتاحة على [تنزيلات Aspose](https://releases.aspose.com/cells/java/) و [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/).
 
 يمكّنك هذا الدليل من دمج ملحقات الويب القوية وأجزاء المهام في مصنفات Excel الخاصة بك، مما يعزز الوظائف وكفاءة سير العمل باستخدام Aspose.Cells لـ Java.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

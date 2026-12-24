@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавить цифровую подпись в уже подписанный файл Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -164,12 +157,3 @@ workbook.Save(outputDir + "outputDigitallySignedByCells.xlsx");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Имея в своем распоряжении эти ресурсы, вы полностью готовы начать интегрировать цифровые подписи в файлы Excel с помощью Aspose.Cells для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

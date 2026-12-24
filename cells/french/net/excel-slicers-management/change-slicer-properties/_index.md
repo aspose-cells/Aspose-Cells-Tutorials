@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifier les propriétés du slicer dans Aspose.Cells .NET
 
 ## Introduction
@@ -167,11 +161,3 @@ Absolument ! Vous pouvez nous contacter sur le [forum d'assistance](https://foru
 
 ### Puis-je également utiliser Aspose.Cells pour créer des graphiques ?
 Oui ! Aspose.Cells dispose de fonctionnalités étendues pour créer et manipuler des graphiques, en plus des segments et des tableaux de données.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

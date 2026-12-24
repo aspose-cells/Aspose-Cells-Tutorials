@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a criação e manipulação de pastas de trabalho usando Aspose.Cells .NET
 
 Gerencie pastas de trabalho do Excel com eficiência em aplicativos .NET com a poderosa biblioteca Aspose.Cells. Este guia detalhado orientará você na criação de uma nova pasta de trabalho, no acesso a planilhas, na adição de dados a células, na inserção de imagens com referências de células e no salvamento do seu trabalho com facilidade.
@@ -168,11 +161,3 @@ Explore mais com estes recursos:
 - **Teste gratuito e licença:** [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 
 Pronto para levar seus aplicativos .NET ao próximo nível com a automação do Excel? Comece a experimentar hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

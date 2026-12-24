@@ -24,10 +24,6 @@ title: Πώς να εισάγετε γραμμές στο GridJs – Προσθ�
 url: /el/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εισάγετε Γραμμές στο GridJs – Προσθέστε Πολλαπλές Γραμμές Γρήγορα
 
 Έχετε αναρωτηθεί ποτέ **πώς να εισάγετε γραμμές** σε ένα data‑grid του GridJs χωρίς να γράψετε έναν βρόχο που διαρκεί για πάντα; Δεν είστε ο μόνος. Σε πολλές επιχειρησιακές εφαρμογές θα φτάσετε σε σημείο όπου χρειάζεται να δημιουργήσετε χώρο για μαζική εισαγωγή, ένα πρότυπο ή απλώς ένα placeholder για μελλοντικά δεδομένα. Τα καλά νέα; Το GridJs σας παρέχει μια ενιαία μέθοδο που κάνει τη σκληρή δουλειά για εσάς.
@@ -205,8 +201,3 @@ namespace GridJsDemo
 Τι θα κάνετε στη συνέχεια; Δοκιμάστε να συνδυάσετε αυτήν την τεχνική με μαζικές εισαγωγές δεδομένων από αρχεία CSV, ή πειραματιστείτε με δημιουργία γραμμών υπό συνθήκες βάσει εισόδου χρήστη. Αν σας ενδιαφέρει η διαγραφή γραμμών, η ταξινόμηση ή η εφαρμογή conditional formatting, αυτά είναι φυσικές επεκτάσεις του ίδιου API.
 
 Καλή προγραμματιστική δουλειά, και οι grids σας να παραμένουν πάντα τέλεια διαμορφωμένες!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

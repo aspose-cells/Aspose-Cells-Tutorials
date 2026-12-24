@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm chữ ký số vào tệp Excel đã ký
 
 ## Giới thiệu
@@ -111,12 +105,3 @@ Chắc chắn rồi! Bạn có thể tạo chứng chỉ tự ký cho mục đí
 Nếu bạn thử thêm chữ ký số vào một tài liệu chưa được ký, thao tác này sẽ không có vấn đề gì, nhưng chữ ký gốc sẽ không có.
 ### Tôi có thể tìm thêm thông tin về Aspose.Cells ở đâu?
 Bạn có thể kiểm tra [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

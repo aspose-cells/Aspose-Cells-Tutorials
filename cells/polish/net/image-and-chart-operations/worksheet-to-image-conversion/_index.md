@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwersja arkusza kalkulacyjnego na obraz w .NET
 
 ## Wstęp
@@ -114,11 +108,3 @@ Aspose.Cells obsługuje różne formaty obrazów, w tym JPEG, PNG, BMP i GIF.
 Możesz uzyskać dostęp do forum pomocy technicznej dla Aspose.Cells [Tutaj](https://forum.aspose.com/c/cells/9).
 ### Jak uzyskać tymczasową licencję na Aspose.Cells?
 Tymczasową licencję można uzyskać, odwiedzając ich stronę [tymczasowa strona licencji](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

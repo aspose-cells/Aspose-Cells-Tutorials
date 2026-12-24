@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Öffnen Sie Excel 95/5.0-Dateien in Java mit Aspose.Cells
 
 ## Einführung
@@ -172,11 +165,3 @@ Das Öffnen von Excel 95/5.0 XLS-Dateien mit Aspose.Cells Java ist unkompliziert
 - **Kostenlose Testversion**: Testen Sie Aspose.Cells mit einer kostenlosen Testversion [Hier](https://releases.aspose.com/cells/java/).
 - **Temporäre Lizenz**: Erwerben Sie eine temporäre Lizenz für erweiterte Tests [Hier](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Treten Sie dem Community-Forum bei, um Fragen zu stellen und Erkenntnisse auszutauschen [Hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

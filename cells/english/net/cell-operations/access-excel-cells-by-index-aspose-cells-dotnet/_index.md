@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Access Excel Cells by Row and Column Index Using Aspose.Cells for .NET
 
 ## Introduction
@@ -155,11 +148,3 @@ A5: It supports a wide range of formats including XLS, XLSX, CSV, and more. Visi
 - **Free Trial**: Start with the trial version from [Downloads Section](https://releases.aspose.com/cells/net/)
 - **Temporary License**: Apply for it [here](https://purchase.aspose.com/temporary-license/)
 - **Support**: Join the community or ask questions at [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

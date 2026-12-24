@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как изменить ячейку Excel с помощью Aspose.Cells .NET: подробное руководство
 
 ## Введение
@@ -179,11 +172,3 @@ license.SetLicense("Aspose.Cells.lic");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Изучите эти ресурсы, чтобы углубить свои знания и использовать весь потенциал Aspose.Cells для .NET в своих проектах. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

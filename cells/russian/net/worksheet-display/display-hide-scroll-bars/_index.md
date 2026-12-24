@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отображение или скрытие полос прокрутки на рабочем листе
 
 ## Введение
@@ -95,11 +89,3 @@ Aspose.Cells — это библиотека .NET, которая позволя
 Библиотека поддерживает широкий спектр функций, таких как чтение, запись, форматирование электронных таблиц и выполнение сложных вычислений.
 ### Где я могу найти дополнительную документацию?  
 Вы можете найти подробную документацию по всем функциям и возможностям Aspose.Cells. [здесь](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

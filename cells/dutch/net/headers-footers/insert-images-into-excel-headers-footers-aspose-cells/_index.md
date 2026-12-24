@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Afbeeldingen in kop- en voetteksten invoegen met Aspose.Cells .NET
 
 ## Invoering
@@ -183,11 +176,3 @@ De volgende stappen omvatten het experimenteren met verschillende header-/voette
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Deze uitgebreide gids geeft je de kennis om Aspose.Cells voor .NET vol vertrouwen in je projecten te gebruiken. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

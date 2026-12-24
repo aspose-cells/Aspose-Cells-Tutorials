@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel C# pour supprimer une feuille de calcul Excel par index
 
 ## Introduction
@@ -135,11 +129,3 @@ Si vous n'avez pas enregistré le classeur après l'avoir supprimé, vous pouvez
 
 ### Où puis-je trouver une documentation plus détaillée sur Aspose.Cells ?
 Vous pouvez consulter la documentation [ici](https://reference.aspose.com/cells/net/) pour des guides complets et des fonctionnalités supplémentaires.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

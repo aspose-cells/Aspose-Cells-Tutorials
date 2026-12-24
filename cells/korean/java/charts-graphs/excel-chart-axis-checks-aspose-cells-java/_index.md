@@ -80,10 +80,6 @@ url: /ko/java/charts-graphs/excel-chart-axis-checks-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java를 사용한 Excel 축 프로그래밍 방식 검사
 
 ### 소개
@@ -271,12 +267,3 @@ A: `WorkbookSettings`를 사용해 메모리 최적화 로딩을 활성화하고
 - [How to Change Chart Data Labels and Modify Excel Charts Using Aspose.Cells for Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Create Excel Workbook Java with Aspose.Cells – Workbook Creation and Chart Customization](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Excel Chart Analysis with Aspose.Cells Java](/cells/java/charts-graphs/excel-chart-analysis-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

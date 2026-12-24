@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить уникальный идентификатор рабочего листа
 
 ## Введение
@@ -85,11 +79,3 @@ Aspose.Cells — это библиотека .NET, которая позволя
 Вы можете работать с различными форматами Excel, включая XLSX, XLS, CSV и другие.
 ### Существует ли бесплатная пробная версия Aspose.Cells?
 Да! Вы можете попробовать бесплатно перед покупкой лицензии. Ознакомьтесь с бесплатной пробной версией [здесь](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

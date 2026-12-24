@@ -62,10 +62,6 @@ title: Hücre sayı formatını ayarla ve C#'ta Japon tarihlerini dönüştür
 url: /tr/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta hücre sayı biçimini ayarlama ve Japon tarihlerini dönüştürme
 
 ## Ne öğreneceksiniz
@@ -242,8 +238,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [C#'ta Excel tarih biçimini ayarla – Tam Adım‑Adım Kılavuz](/cells/english/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/)
 - [Aspose.Cells ile Excel sayı biçimini nasıl uygularsınız](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
 - [C#'ta Excel'de özel sayı biçimini nasıl uygularsınız](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

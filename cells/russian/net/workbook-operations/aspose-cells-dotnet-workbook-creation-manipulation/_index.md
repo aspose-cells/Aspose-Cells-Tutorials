@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение создания и обработки рабочих книг с использованием Aspose.Cells .NET
 
 Эффективно управляйте рабочими книгами Excel в приложениях .NET с помощью мощной библиотеки Aspose.Cells. Это подробное руководство проведет вас через создание новой рабочей книги, доступ к рабочим листам, добавление данных в ячейки, вставку изображений со ссылками на ячейки и беспрепятственное сохранение вашей работы.
@@ -168,11 +161,3 @@ Aspose.Cells для .NET — универсальный инструмент с 
 - **Бесплатная пробная версия и лицензия:** [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 
 Готовы вывести свои .NET-приложения на новый уровень с помощью автоматизации Excel? Начните экспериментировать уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

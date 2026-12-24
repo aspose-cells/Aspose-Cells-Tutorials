@@ -29,10 +29,6 @@ title: Aspose.Cells와 함께 C#에서 일본 연호 파싱 활성화
 url: /ko/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose.Cells를 사용하여 일본 연호 파싱 활성화
 
 일본 고객을 위한 Excel 파일을 생성할 때 **일본 연호 파싱을 활성화**해야 했던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 레거시 일본 달력(令和, 平成 등)이 데이터에 나타날 때 난관에 부딪힙니다. 좋은 소식은 Aspose.Cells를 사용하면 이러한 연호 날짜를 쉽게 인식하고 표준 그레고리안 값으로 변환할 수 있다는 것입니다.
@@ -190,8 +186,3 @@ class EnableJapaneseEraParsingDemo
 - [Load Excel Workbooks with Culture-Specific Dates using Aspose.Cells for .NET](/cells/english/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
 - [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [Load Workbook Culture Specific Dates Aspose Cells Net](/cells/chinese/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Přidat barvu pozadí v Excelu – střídavé styly řádků v C#
 url: /cs/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání barvy pozadí v Excelu – střídavé styly řádků v C#
 
 Už jste někdy potřebovali **add background color excel** řádky, ale nebyli jste si jisti, jak to udělat bez tisíce řádků komplikovaného kódu? Nejste v tom sami — většina vývojářů narazí na tuto překážku, když se poprvé snaží, aby jejich tabulky vypadaly víc než jen surový výpis dat.  
@@ -287,8 +283,3 @@ class Program
 ```
 
 Spusťte program, otevřete `Report.xlsx` a uvidíte střídavé pozadí přesně tak, jak je popsáno.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

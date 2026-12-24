@@ -59,10 +59,6 @@ title: Buat Workbook Baru dan Salin Pivot Table di Java – Panduan Lengkap Lang
 url: /id/java/excel-pivot-tables/create-new-workbook-and-copy-pivot-table-in-java-full-step-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Workbook Baru dan Salin Tabel Pivot di Java – Panduan Langkah‑per‑Langkah Lengkap
 
 Pernah bertanya-tanya bagaimana cara **create new workbook** sambil mempertahankan tabel pivot yang kompleks dari file yang ada? Jika Anda pernah menatap lembar Excel, berpikir “Saya butuh pivot ini di workbook lain,” dan menggaruk kepala, Anda tidak sendirian. Kabar baiknya, dengan Aspose.Cells for Java Anda dapat menduplikasi tabel pivot hanya dengan beberapa baris kode.
@@ -252,8 +248,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara Membuat Tabel Pivot di Excel Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Cara Memperbarui Sumber Tabel Pivot Excel dengan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Manipulasi Tabel Pivot Excel dengan Aspose.Cells Java: Panduan Komprehensif](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

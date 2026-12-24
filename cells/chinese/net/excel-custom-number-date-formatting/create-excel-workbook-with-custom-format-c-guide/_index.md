@@ -75,10 +75,6 @@ title: 使用自定义格式创建 Excel 工作簿 – C# 指南
 url: /zh/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建带自定义格式的 Excel 工作簿 – C# 指南
 
 是否曾需要从头 **create excel workbook**，在单元格中放入一个数字，然后将该文件作为 CSV 发送？你并不是唯一遇到这种情况的人。在许多报告流水线中，生成 Excel 文件的全部目的就是交给只能识别 CSV 的其他系统，而正确设置格式往往很麻烦。
@@ -222,8 +218,3 @@ A: Aspose.Cells 支持 .NET Standard 2.0 及更高版本，因此 .NET 6 �
 - [创建并保存 Excel 工作簿 Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [创建并保存 Excel 工作簿 PDF Aspnet Aspose Cells](/cells/hindi/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Excel 自动化 创建工作簿 添加 Listbox Aspose Cells](/cells/hindi/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

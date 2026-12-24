@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET onder de knie krijgen: Documenteigenschappen koppelen in Excel
 
 **Invoering**
@@ -197,11 +190,3 @@ Om de mogelijkheden van Aspose.Cells verder te verkennen, kunt u experimenteren 
 - **Ondersteuningsforums**: Betrek andere gebruikers en experts bij [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Ontdek verder, implementeer creatief en blijf uw Excel-gebaseerde toepassingen verbeteren met Aspose.Cells voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel-filmanipulation med Aspose.Cells .NET
 
 ## Introduktion
@@ -157,11 +150,3 @@ A5: Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) för communitysu
 - **Köpa:** För att köpa en licens, besök [Aspose köpportal](https://purchase.aspose.com/buy)
 - **Gratis provperiod:** Börja med en gratis provperiod på [Aspose Gratis Testperioder](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens:** Skaffa en tillfällig licens från [sida för tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

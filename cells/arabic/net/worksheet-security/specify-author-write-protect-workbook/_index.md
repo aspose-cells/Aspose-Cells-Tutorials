@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد المؤلف أثناء حماية المصنف من الكتابة باستخدام Aspose.Cells
 
 ## مقدمة
@@ -85,12 +79,3 @@ Aspose.Cells هي مكتبة .NET قوية تسمح للمطورين بإنشا�
 نعم، Aspose.Cells متوافق مع تطبيقات .NET المختلفة، بما في ذلك سطح المكتب والويب والمشاريع الموجهة للخدمة.
 ### أين يمكنني العثور على مزيد من الوثائق حول Aspose.Cells؟
 تتوفر وثائق شاملة في [دليل مرجعي لـ Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

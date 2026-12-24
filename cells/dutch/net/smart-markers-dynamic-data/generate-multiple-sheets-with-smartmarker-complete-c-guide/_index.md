@@ -46,10 +46,6 @@ title: Meerdere bladen genereren met SmartMarker – Complete C#-gids
 url: /nl/net/smart-markers-dynamic-data/generate-multiple-sheets-with-smartmarker-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Genereer meerdere werkbladen met SmartMarker – Complete C# Gids
 
 Heb je ooit **meerdere werkbladen** moeten genereren vanuit één sjabloon, maar wist je niet hoe je het proces echt dynamisch kon maken? Je bent niet de enige—veel ontwikkelaars lopen tegen dit obstakel aan bij het werken met Excel-automatisering. Gelukkig maakt de **SmartMarker**‑engine van Aspose.Cells het een fluitje van een cent om **dynamische werkbladen** on‑the‑fly te **creëren**, zonder low‑level loopcode te schrijven.
@@ -257,8 +253,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Excel‑bladen samenvoegen en hernoemen met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Hoe Excel‑bladen combineren tot één tekstbestand met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
 - [Excel‑bladen naar PDF converteren met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

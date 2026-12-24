@@ -64,12 +64,6 @@ url: /pl/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odczyt pliku Excel w Javie – Zaawansowana manipulacja komórkami skoroszytu przy użyciu Aspose.Cells
 
 ## Wprowadzenie
@@ -266,17 +260,8 @@ W tym przewodniku omówiliśmy wszystko, co potrzebne do **odczytu pliku Excel w
 **Tested With:** Aspose.Cells for Java 25.3  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Mistrzostwo operacji na skoroszytach Excel z Aspose.Cells Java: Kompletny przewodnik dla programistów](/cells/java/workbook-operations/aspose-cells-java-excel-workbook-creation/)
 - [Mistrzostwo Aspose.Cells Java w zarządzaniu skoroszytami Excel: Kompletny przewodnik](/cells/java/workbook-operations/aspose-cells-java-excel-workbook-manipulation/)
 - [Mistrzostwo stylizacji komórek Excel z Aspose.Cells dla Javy: Kompletny przewodnik](/cells/java/formatting/aspose-cells-java-cell-styling-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

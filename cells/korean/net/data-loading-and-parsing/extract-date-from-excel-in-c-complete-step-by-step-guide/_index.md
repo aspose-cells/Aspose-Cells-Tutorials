@@ -23,10 +23,6 @@ title: C#로 Excel에서 날짜 추출 – 완전 단계별 가이드
 url: /ko/net/data-loading-and-parsing/extract-date-from-excel-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 날짜 추출 – 전체 프로그래밍 워크스루
 
 Excel에서 날짜를 **추출**해야 했지만 문화별 형식을 어떻게 처리해야 할지 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 일본 스프레드시트에서 회계 기간을 가져오든, 보고 파이프라인을 위해 날짜를 단순히 정규화하든, 핵심은 워크북을 올바르게 로드하고, 올바른 셀을 읽으며, .NET에 사용할 문화를 알려주는 것입니다.
@@ -213,8 +209,3 @@ A: 물론 가능합니다. 범위(`Cells["A1:A100"]`)를 순회하면서 동일�
 ---  
 
 ![Excel에서 날짜 추출 예시](image.png "Excel에서 날짜 추출"){: alt="excel에서 날짜 추출"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: C#에서 Excel 워크북을 만들고 WRAPCOLS로 데이터를 분할하�
 url: /ko/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 WRAPCOLS를 사용하여 Excel 워크북을 만들고 데이터를 분할하는 방법
 
 프로그래밍으로 **Excel 워크북을 만들** 필요가 있다면, 이 가이드는 정확히 어떻게 수행하는지와 `WRAPCOLS` 함수를 사용하여 열에 **배열 데이터를 분할**하는 방법을 보여줍니다. 완전하고 실행 가능한 예제를 제공하여 데이터가 세 열에 배분된 `.xlsx` 파일을 생성합니다.
@@ -255,8 +251,3 @@ class ExcelWrapColsDemo
 - [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Create Excel Workbook – Convert Array to Matrix with WRAPCOLS](/cells/english/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
 - [Create Excel Workbook C# – Step‑by‑Step Guide](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

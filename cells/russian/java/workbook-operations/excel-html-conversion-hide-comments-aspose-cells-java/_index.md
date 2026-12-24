@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Конвертируйте Excel в HTML и скройте комментарии с помощью Aspose.Cells Java
 
 ## Введение
@@ -159,12 +152,3 @@ wb.save(outDir + "/outputDisableDownlevelRevealedComments_true.html", opts);
 - **Скачать**: Получите последнюю версию с сайта [Страница релизов](https://releases.aspose.com/cells/java/)
 - **Покупка и пробная версия**: Изучите цены и получите пробную лицензию на [Страница покупки Aspose](https://purchase.aspose.com/buy) или [Временная лицензия](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Присоединяйтесь к обсуждению в [Форум Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

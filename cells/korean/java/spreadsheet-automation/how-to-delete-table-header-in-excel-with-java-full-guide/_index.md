@@ -41,10 +41,6 @@ title: Java로 Excel에서 테이블 헤더 삭제하는 방법 – 전체 가�
 url: /ko/java/spreadsheet-automation/how-to-delete-table-header-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 Excel에서 테이블 헤더 삭제하기 – 전체 가이드
 
 **How to delete table header in Excel using Java**는 스프레드시트를 자동화하기 시작할 때 자주 등장하는 질문입니다. 보고서를 생성하면서 기본 헤더가 방해가 되거나, 혹은 **delete multiple rows Excel**를 사용해 오래된 데이터를 정리해야 할 수도 있습니다. 어떤 경우든 여기서 명확한 해결책을 찾을 수 있으며, 테이블 구조를 손상시키지 않고 **remove first data row**를 수행하는 방법도 보여드리겠습니다.
@@ -240,8 +236,3 @@ Workbook saved as sample_modified.xlsx
 - [Aspose.Cells for Java를 사용하여 Excel에서 행 삭제하기 | 가이드 및 튜토리얼](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용한 Excel 효율적인 행 관리: 행 삽입 및 삭제](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [Aspose.Cells for Java를 사용하여 Excel 파일에서 빈 행 제거하기](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

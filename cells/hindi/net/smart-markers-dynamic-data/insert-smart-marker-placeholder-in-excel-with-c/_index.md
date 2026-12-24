@@ -35,10 +35,6 @@ title: C# के साथ Excel में स्मार्ट मार्क
 url: /hi/net/smart-markers-dynamic-data/insert-smart-marker-placeholder-in-excel-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ Excel में smart marker placeholder डालें
 
 यदि आपको Excel worksheet में **smart marker placeholder** डालने की आवश्यकता है, तो यह ट्यूटोरियल C# का उपयोग करके सटीक चरण दिखाता है। चाहे आप invoices, reports, या personalized spreadsheets बना रहे हों, smart markers आपको डेटा को सेल्स से बाइंड करने की अनुमति देते हैं बिना मैन्युअल फ़ॉर्मूले लिखे। हम **Aspose.Cells** और **SmartMarkerProcessor** का उपयोग करके एक साफ़, दोहराने योग्य समाधान प्रदर्शित करेंगे।
@@ -234,8 +230,3 @@ class Program
 - [How to insert Excel comment using Aspose.Cells smart markers](/cells/english/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
 - [How to Insert Images into Excel using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Create Excel from JSON with Aspose.Cells Smart Marker](/cells/english/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

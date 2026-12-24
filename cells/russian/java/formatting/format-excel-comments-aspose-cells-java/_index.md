@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение форматирования комментариев Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -202,12 +195,3 @@ Aspose.Cells для Java предлагает различные практич�
 
 **3. Как эффективно обрабатывать большие файлы Excel?**
 - Оптимизируйте использование памяти и структуры данных, как описано в разделе «Соображения производительности».
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

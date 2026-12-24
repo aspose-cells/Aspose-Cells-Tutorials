@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 優化 .NET Excel 工作簿中的記憶體使用情況
 
 ## 介紹
@@ -160,11 +153,3 @@ Workbook wb = new Workbook();
 - **免費試用：** 下載免費試用版 [Aspose 版本](https://releases。aspose.com/cells/net/).
 - **臨時執照：** 透過以下方式申請臨時許可證 [Aspose 購買](https://purchase。aspose.com/temporary-license/).
 - **支持：** 加入社群並尋求協助 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

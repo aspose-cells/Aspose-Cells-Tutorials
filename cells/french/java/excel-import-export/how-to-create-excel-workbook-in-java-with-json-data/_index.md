@@ -52,10 +52,6 @@ title: Comment créer un classeur Excel en Java avec des données JSON
 url: /fr/java/excel-import-export/how-to-create-excel-workbook-in-java-with-json-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un classeur Excel en Java avec des données JSON
 
 Si vous devez **create Excel workbook java** les développeurs sont souvent confrontés au défi de charger des données JSON dans une feuille de calcul. Ce guide vous montre comment **populate Excel from JSON**, y compris comment **convert JSON array excel** et **populate workbook from json** de manière propre et réutilisable.
@@ -268,8 +264,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Créer Excel à partir de JSON – Guide complet Java avec Aspose.Cells](/cells/english/java/excel-import-export/create-excel-from-json-full-java-guide-with-aspose-cells/)
 - [Comment utiliser les smart markers d'Aspose pour convertir JSON en Excel en Java](/cells/english/java/excel-import-export/how-to-use-aspose-smart-markers-to-convert-json-to-excel-in/)
 - [Charger un fichier JSON Java – Guide complet pour convertir JSON en Excel](/cells/english/java/excel-import-export/load-json-file-java-full-guide-to-convert-json-to-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

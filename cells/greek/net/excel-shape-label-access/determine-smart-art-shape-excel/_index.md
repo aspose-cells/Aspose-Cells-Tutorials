@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσδιορίστε εάν το Shape είναι Smart Art στο Excel
 
 ## Εισαγωγή
@@ -96,11 +90,3 @@ Console.WriteLine("Is Smart Art Shape: " + sh.IsSmartArt);
 Μπορείτε να απευθυνθείτε για βοήθεια στο [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση για το Aspose.Cells;
 Διατίθεται πλήρης τεκμηρίωση [εδώ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

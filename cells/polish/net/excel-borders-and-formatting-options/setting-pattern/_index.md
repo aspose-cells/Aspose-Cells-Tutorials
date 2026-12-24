@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawianie wzorca programowo w programie Excel
 
 ## Wstęp
@@ -102,11 +96,3 @@ Za pomocą Aspose.Cells można tworzyć i edytować różne formaty plików Exce
 Oczywiście! Jeśli napotkasz jakiekolwiek problemy, możesz zwrócić się o pomoc do społeczności Aspose [Tutaj](https://forum.aspose.com/c/cells/9).
 ### Jak mogę zastosować różne wzorce do różnych zakresów komórek?
 Można zdefiniować wiele `CellArea` obiektów i w razie potrzeby stosować różne reguły formatowania warunkowego i style do każdego obszaru.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة مربع القائمة إلى ورقة العمل في Excel
 
 ## مقدمة
@@ -115,11 +109,3 @@ workbook.Save(dataDir + "book1.out.xls");
 نعم، قم بتغيير فقط `LinkedCell` نقل الخاصية إلى أي خلية أخرى تريد عرض القيمة المحددة فيها.
 ### كيف أضيف المزيد من العناصر إلى مربع القائمة؟  
 كل ما عليك فعله هو تحديث نطاق الإدخال عن طريق إدراج المزيد من القيم في الخلايا المحددة، وسيتم تحديث مربع القائمة تلقائيًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une image à une feuille de calcul Excel
 
 ## Introduction
@@ -94,11 +88,3 @@ Oui ! Vous pouvez essayer Aspose.Cells gratuitement avant de l'acheter. Il suff
 Assurez-vous que le chemin de l’image est correct et que le fichier image se trouve dans le répertoire spécifié.
 ### Puis-je placer des images sur plusieurs cellules ?
 Oui ! Vous pouvez positionner les images de manière à couvrir plusieurs cellules en spécifiant les indices de ligne et de colonne souhaités.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

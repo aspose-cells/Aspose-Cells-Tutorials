@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat obrázek do listu aplikace Excel
 
 ## Zavedení
@@ -94,11 +88,3 @@ Ano! Před nákupem si můžete Aspose.Cells zdarma vyzkoušet. Stačí se podí
 Ujistěte se, že cesta k obrázku je správná a že se soubor s obrázkem nachází v zadaném adresáři.
 ### Mohu umístit obrázky přes více buněk?
 Ano! Obrázky můžete umístit tak, aby pokrývaly více buněk, a to zadáním požadovaných indexů řádků a sloupců.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

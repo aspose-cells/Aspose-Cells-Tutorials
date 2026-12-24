@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # รวม .NET DataTable เข้ากับ Aspose.Cells Smart Markers: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -176,12 +169,3 @@ workbook.Save(System.IO.Path.Combine(outputDir, "output.xlsx"), SaveFormat.Xlsx)
 - **ดาวน์โหลด**- [การเปิดตัว Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **ซื้อใบอนุญาต**- [ซื้อ Aspose.Cells](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**- [รับทดลองใช้งานฟรี](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

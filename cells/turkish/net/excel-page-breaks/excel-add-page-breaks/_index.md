@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Sayfa Sonları Ekle
 
 ## giriiş
@@ -127,11 +121,3 @@ Evet! Sadece şunu kullanın `Add` birden fazla hücrenin ek kesintiler oluştur
 ### Aspose desteği için bir topluluk var mı?
 
 Kesinlikle! Destek ve tartışmalar için Aspose topluluk forumuna erişebilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

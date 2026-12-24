@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování dat pomocí vestavěných funkcí v Excelu
 
 ## Zavedení
@@ -115,11 +109,3 @@ Kompletní dokumentaci naleznete [zde](https://reference.aspose.com/cells/net/).
 Ne, Aspose.Cells funguje nezávisle na Microsoft Excelu.
 ### Jak mohu podpořit dotaz týkající se Aspose.Cells?
 Své otázky můžete zveřejňovat v [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

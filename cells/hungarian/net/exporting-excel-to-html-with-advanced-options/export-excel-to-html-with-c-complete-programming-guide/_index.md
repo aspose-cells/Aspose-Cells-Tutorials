@@ -54,10 +54,6 @@ title: Excel exportálása HTML-be C#‑val – Teljes programozási útmutató
 url: /hu/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel exportálása HTML-be C#‑vel – Teljes programozási útmutató
 
 Gondolkodtál már azon, hogyan **exportálj Excel-t HTML-be** anélkül, hogy a hiányzó formázás miatt a hajad kihullna? Nem vagy egyedül. Akár jelentésportált építesz, akár gyors módra van szükséged, hogy a táblázat adatait egy weboldalba ágyazd, egy `.xlsx` fájl tiszta HTML‑re konvertálása igazi időmegtakarítás lehet.
@@ -252,17 +248,10 @@ Ha bármilyen akadályba ütközöl vagy ötleteid vannak a további fejlesztés
 
 ---
 
-
 ## Mit érdemes legközelebb megtanulni?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is elsajátíthasd, illetve alternatív megvalósítási módokat felfedezhess.
 
 - [Export Excel to HTML Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

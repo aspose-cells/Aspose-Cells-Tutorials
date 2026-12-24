@@ -37,10 +37,6 @@ title: Tartomány másolása munkafüzetek között Java‑ban – lépésről�
 url: /hu/java/range-management/copy-range-between-workbooks-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tartomány másolása munkafüzetek között Java-ban – lépésről‑lépésre útmutató
 
 Ha Java-ban **copy range between workbooks**-t kell végrehajtani, az Aspose.Cells tiszta API-t biztosít, amely kezeli az összetett objektumokat, például a pivot táblákat és képeket. Ez az útmutató bemutatja, hogyan **copy pivot table workbook**, **export picture to PowerPoint**, és **remove AutoFilter from Excel table**, miközben a kód könnyen olvasható és karbantartható marad.
@@ -222,8 +218,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Képek másolása munkalapok között Excelben az Aspose.Cells for Java használatával: Átfogó útmutató](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Oldalbeállítások másolása munkalapok között Excelben az Aspose.Cells Java használatával](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
 - [Excel munkalapok másolása munkafüzetek között](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

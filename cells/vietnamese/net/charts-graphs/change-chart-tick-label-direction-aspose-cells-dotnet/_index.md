@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thay đổi hướng nhãn đánh dấu biểu đồ trong Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -181,11 +174,3 @@ Trong suốt hướng dẫn này, bạn đã học cách thay đổi hướng nh
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có thể cải thiện biểu đồ của mình bằng Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

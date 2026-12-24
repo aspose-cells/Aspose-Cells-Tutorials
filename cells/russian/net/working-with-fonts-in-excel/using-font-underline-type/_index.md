@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование подчеркивания шрифта в Excel
 
 ## Введение
@@ -124,11 +118,3 @@ Aspose.Cells для .NET — это надежная библиотека для
 Aspose.Cells поддерживает различные форматы, включая XLS, XLSX, CSV и многие другие.
 ### Где я могу найти помощь или поддержку по Aspose.Cells?
 Вы можете получить доступ к поддержке сообщества и форумам на веб-сайте Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

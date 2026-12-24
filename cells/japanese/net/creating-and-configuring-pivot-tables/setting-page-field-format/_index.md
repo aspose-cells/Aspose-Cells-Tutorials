@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET でプログラム的にページ フィールドの書式を設定する
 
 ## 導入
@@ -116,11 +110,3 @@ Aspose.Cells は、開発者がプログラムによって Excel ファイルを
 詳細なサポートとフォーラムについては、 [Aspose サポート](https://forum。aspose.com/c/cells/9).
 ### 一時ライセンスを取得するにはどうすればいいですか?
 一時ライセンスは以下から取得できます。 [ここ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

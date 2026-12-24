@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak blokować komórki i chronić arkusze w programie Excel za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -147,11 +140,3 @@ W tym samouczku sprawdziliśmy, jak blokować poszczególne komórki i chronić 
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Wdroż te funkcje już dziś i zwiększ bezpieczeństwo skoroszytów programu Excel, korzystając z Aspose.Cells for .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

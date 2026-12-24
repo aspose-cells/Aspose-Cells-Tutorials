@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells .NET voor het maken van grafieken: een uitgebreide handleiding voor het maken van Excel-grafieken in C#
 
 ## Invoering
@@ -198,12 +191,3 @@ Deze tutorial biedt een stapsgewijze handleiding voor het maken en beheren van g
 
 ## Bronnen
 - **Documentatie:** Ontdek meer op [Officiële documentatie van Aspose](https://docs.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

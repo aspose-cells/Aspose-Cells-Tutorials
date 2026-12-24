@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine pastas de trabalho do Excel com Aspose.Cells .NET
 ## Como criar e gerenciar pastas de trabalho do Excel usando Aspose.Cells .NET
 ### Introdução
@@ -147,12 +140,3 @@ Pronto para dar o próximo passo? Experimente implementar essas soluções em se
    - Além de XLSX, ele suporta vários formatos, incluindo CSV, PDF e mais, proporcionando flexibilidade nas opções de saída.
 5. **Como posso solucionar problemas com fórmulas que não calculam corretamente?**
    - Certifique-se de que todas as referências estejam corretas, use `book.CalculateFormula()` para forçar o recálculo e verificar se há erros na sintaxe da fórmula.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení okrajů v Excelu
 
 ## Zavedení
@@ -147,11 +141,3 @@ Nastavení okrajů se bohužel obecně vztahuje na celý list, nikoli na jednotl
 
 ### V jakých formátech mohu uložit soubor Excel?
 Aspose.Cells podporuje různé formáty, včetně XLS, XLSX, CSV a PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

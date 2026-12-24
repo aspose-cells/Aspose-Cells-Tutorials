@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reemplazo de expresiones regulares en el libro de trabajo usando Aspose.Cells
 
 ## Introducción
@@ -136,11 +130,3 @@ Aspose.Cells está diseñado para .NET; sin embargo, puede ejecutar aplicaciones
 
 ### ¿Dónde puedo encontrar soporte para Aspose.Cells?
 Puede obtener ayuda visitando el [Foro de Aspose](https://forum.aspose.com/c/cells/9) Para ayuda y preguntas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

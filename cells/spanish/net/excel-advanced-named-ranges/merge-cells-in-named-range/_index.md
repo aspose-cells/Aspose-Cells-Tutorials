@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Combinar celdas en un rango con nombre en Excel
 
 ## Introducción
@@ -185,11 +179,3 @@ No, un rango fusionado actúa como una sola celda, por lo que no se pueden aplic
 
 ### ¿Cómo puedo acceder a una celda fusionada después de fusionarla?  
 Después de fusionar, aún puedes acceder a la celda fusionada utilizando las coordenadas de su esquina superior izquierda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

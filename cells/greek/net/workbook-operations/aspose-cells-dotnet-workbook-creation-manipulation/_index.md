@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τη δημιουργία και τον χειρισμό βιβλίων εργασίας χρησιμοποιώντας το Aspose.Cells .NET
 
 Διαχειριστείτε αποτελεσματικά βιβλία εργασίας του Excel σε εφαρμογές .NET με την ισχυρή βιβλιοθήκη Aspose.Cells. Αυτός ο λεπτομερής οδηγός θα σας καθοδηγήσει στη δημιουργία ενός νέου βιβλίου εργασίας, στην πρόσβαση σε φύλλα εργασίας, στην προσθήκη δεδομένων σε κελιά, στην εισαγωγή εικόνων με αναφορές κελιών και στην απρόσκοπτη αποθήκευση της εργασίας σας.
@@ -168,11 +161,3 @@ catch (Exception ex)
 - **Δωρεάν δοκιμή και άδεια χρήσης:** [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 
 Είστε έτοιμοι να αναβαθμίσετε τις εφαρμογές .NET με τον αυτοματισμό του Excel; Ξεκινήστε να πειραματίζεστε σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

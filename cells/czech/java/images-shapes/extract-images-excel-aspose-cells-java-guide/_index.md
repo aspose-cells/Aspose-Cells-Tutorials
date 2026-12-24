@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak extrahovat obrázky z Excelu pomocí Aspose.Cells v Javě: Průvodce pro vývojáře
 
 ## Zavedení
@@ -165,12 +158,3 @@ S obrázkem můžete dále manipulovat pomocí nativních knihoven obrázků Jav
 - **Nákup**: [Koupit Aspose.Cells](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze a dočasná licence**: [Stažení a licencování](https://releases.aspose.com/cells/java/) / [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Komunita podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

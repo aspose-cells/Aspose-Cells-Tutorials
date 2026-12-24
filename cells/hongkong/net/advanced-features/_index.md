@@ -5,13 +5,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET 中的進階 Excel 功能
 
 當基本的電子表格操作不夠用時，Aspose.Cells for .NET 會為 Excel 最複雜的功能提供全面支援。這些教學探討了將標準工作簿轉變為具有增強互動性、資料連接性和自動化功能的強大業務工具的高級功能。了解如何實施專業級 Excel 解決方案，充分利用 Microsoft 電子表格平台的潛力。
@@ -19,7 +12,6 @@
 您將發現使用切片器建立互動式資料儀表板、管理超連結以改善導航、處理外部連接以維護即時資料饋送、操作 VBA 巨集實現自動化以及實現自訂函數以擴展運算能力的技術。這些進階功能可讓您建立更複雜的 Excel 解決方案，以更好地滿足複雜的業務需求和使用者期望。
 
 無論您需要使用切片器增強資料過濾、使用超連結維護文件關係、使用 VBA 程式碼自動執行任務，還是使用自訂實作擴充 Excel 的功能，這些教學課程都提供了使用 Aspose.Cells for .NET 以程式設計方式掌握這些進階功能所需的指導。
-
 
 ## 進階功能教學
 
@@ -111,13 +103,3 @@ Aspose.Cells Net 代碼教程
 
 ### [如何使用 Aspose.Cells for .NET 更新 Excel 切片器項目](./update-excel-slicers-aspose-cells-net)
 了解如何使用 Aspose.Cells for .NET 以程式設計方式更新 Excel 切片器項目，並附帶有關設定、實作和儲存變更的逐步指南。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

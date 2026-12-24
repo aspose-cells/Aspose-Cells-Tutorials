@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Especificar fuentes para la representación del libro de trabajo
 
 ## Introducción
@@ -99,11 +93,3 @@ Generalmente, ¡sí! Puedes usar cualquier fuente instalada en tu sistema o incl
 Si no especifica la carpeta de fuentes o si la carpeta es incorrecta, es posible que el PDF de salida no represente correctamente las fuentes deseadas.
 ### ¿Cómo puedo obtener soporte para Aspose.Cells?  
 Puede acceder al soporte o hacer preguntas en el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

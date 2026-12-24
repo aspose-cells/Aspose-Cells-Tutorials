@@ -53,10 +53,6 @@ title: Java'da Aspose.Cells ile Excel'den tarih okuma – tam rehber
 url: /tr/java/cell-operations/parse-japanese-era-date-from-excel-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'den Tarih Okuma Java ile Aspose.Cells – Tam Kılavuz
 
 Japonya dönemi dizgileri içeren Excel çalışma sayfalarından **tarih okumanız** gerekiyorsa, doğru yere geldiniz. Birçok eski muhasebe veya devlet elektronik tablosunda tarih “令和3年5月10日” şeklinde saklanır ve bunu standart Gregorian `LocalDateTime`'a dönüştürmek hataya açık olabilir. Bu öğreticide, adım adım, dönem‑duyarlı ayrıştırmayı nasıl etkinleştireceğinizi, hücre değerini nasıl okuyacağınızı ve Aspose.Cells for Java kullanarak **Excel'den tarih‑zaman çıkarma** işlemini gösteriyoruz.
@@ -278,11 +274,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Java'da Excel'den Japon Dönemi Tarihi Ayrıştırma – Tam Kılavuz](/cells/java/cell-operations/parse-japanese-era-date-from-excel-in-java-full-guide/)
 - [Aspose.Cells ile Java'da Excel Dosyası Okuma – Tam Kılavuz](/cells/java/automation-batch-processing/aspose-cells-java-excel-manipulation/)
 - [Aspose.Cells for Java ile Excel Çalışma Kitabını Kaydetme – Tam Kılavuz](/cells/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

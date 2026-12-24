@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Pivot Tabloların Programatik Biçimlendirilmesi ve Görünümü
 
 ## giriiş
@@ -109,11 +103,3 @@ Aspose.Cells, şu şekilde erişilebilen çeşitli önceden tanımlanmış still
 Excel'de pivot tablo oluşturmak için araç çubuğundaki "Ekle" sekmesini kullanıp, seçeneklerden "PivotTable"ı seçebilirsiniz.
 ### Aspose.Cells için desteği nereden alabilirim?
 Aspose forumunda yardım bulabilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

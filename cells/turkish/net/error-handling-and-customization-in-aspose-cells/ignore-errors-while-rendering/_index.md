@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells ile Excel'den PDF'e İşlemede Hataları Göz Ardı Edin
 
 ## giriiş
@@ -84,11 +78,3 @@ Geçici bir lisans alabilirsiniz [Burada](https://purchase.aspose.com/temporary-
 Beklenmeyen davranışlar ortaya çıkarsa, [Aspose destek forumları](https://forum.aspose.com/c/cells/9) rehberlik veya yardım için.
 ### Aspose.Cells'in ücretsiz deneme sürümü var mı?
 Evet! Aspose.Cells'i indirerek ücretsiz deneyebilirsiniz [Burada](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

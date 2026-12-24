@@ -46,10 +46,6 @@ title: كيفية استخدام Expand في جافا – دليل إكسل ال
 url: /ar/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام Expand في Java – دليل Excel الكامل
 
 هل تساءلت يومًا **كيف تستخدم expand** عندما تقوم بأتمتة Excel باستخدام Java؟ لست وحدك—فالمطورون يسألون باستمرار كيف يوسعون المصفوفة إلى صفوف دون كتابة حلقات لا نهائية. الخبر السار هو أنه يمكنك القيام بذلك باستخدام صيغة واحدة فقط، وكود Java لإدخال تلك الصيغة في مصنف هو قصير بشكل مفاجئ.
@@ -265,8 +261,3 @@ public class ExpandDemoFull {
 - [كيفية إدراج صفوف في مصنفات Excel باستخدام Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [كيفية حذف صفوف في Excel باستخدام Aspose.Cells for Java | دليل وتعليم](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [كيفية حفظ ملفات Excel بصيغ مختلفة باستخدام Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

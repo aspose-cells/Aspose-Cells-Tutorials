@@ -22,10 +22,6 @@ title: C#로 Excel 워크북 만들기 – 날짜 입력 및 XLSX로 저장하�
 url: /ko/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크북 만들기 C# – 날짜 쓰기 및 XLSX로 저장
 
 Ever needed to **create Excel workbook C#** from scratch and weren’t sure how to get a proper date value into a cell? You're not alone. In many business apps the first thing you do is spit out a spreadsheet, and the moment you try to insert a Japanese era date the API throws a curveball.  
@@ -233,8 +229,3 @@ We’ve walked through a complete **create Excel workbook C#** scenario: initial
 Ready for the next step? Try exporting a whole data table, add formulas, or generate charts—all with the same Aspose.Cells API. If you run into quirks, the community around Aspose is active, and the official docs provide deeper dives into styling, pivot tables, and more.
 
 Happy coding, and may your spreadsheets always open without a single “We found a problem” warning! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Hogyan használjuk a Reduce-et Excelben Java-val – Lambda képlet útmu
 url: /hu/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a Reduce-et Excelben Java‑val – Lambda képlet útmutató
 
 Gondolkodtál már azon, **hogyan használjuk a reduce-et** Excelben, amikor Java‑kódot írsz? Nem vagy egyedül. Sok fejlesztő akad el, amikor megpróbálja kombinálni az Excel új dinamikus tömb függvényeit a Java‑alapú automatizálással, és a válasz nem olyan titokzatos, mint elsőre tűnik.
@@ -236,8 +232,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Az Aspose.Cells Java mesterfogásai: Hogyan szakítsuk meg a képlet számítást Excel munkafüzetekben](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Hogyan konvertáljunk Excel cellaneveket indexekre az Aspose.Cells for Java segítségével: Lépésről‑lépésre útmutató](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Hogyan hozzunk létre és formázzunk Excel cellákat az Aspose.Cells for Java segítségével: Lépésről‑lépésre útmutató](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Set Conditional Cell Borders in .NET Using Aspose.Cells
 
 In the realm of data management, presenting information clearly is crucial. Conditional formatting allows you to visually distinguish specific data effortlessly using Aspose.Cells for .NET. Whether preparing reports or analyzing spreadsheets, setting cell borders conditionally enhances efficiency and visual appeal.
@@ -157,11 +150,3 @@ You've learned how to apply conditional formatting with dashed borders in Excel 
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 By following this guide, you can effectively use Aspose.Cells to enhance your Excel files with conditional formatting, improving both data visibility and decision-making processes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

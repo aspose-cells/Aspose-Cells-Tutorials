@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 掌握 .NET 工作簿中的條件格式
 
 ## 介紹
@@ -206,11 +199,3 @@ Workbook workbook = new Workbook();
      ```java
      fcs.addCondition(FormatConditionType.CELL_VALUE, OperatorType.GREATER, "100", null);
      ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

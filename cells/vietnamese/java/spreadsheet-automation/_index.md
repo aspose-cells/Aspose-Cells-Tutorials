@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tự động hóa bảng tính
-
 
 Khám phá sức mạnh của Aspose.Cells for Java trong Hướng dẫn tự động hóa bảng tính của chúng tôi. Học cách sắp xếp hợp lý các tác vụ dữ liệu, thao tác bảng tính và tạo báo cáo dễ dàng.
 
@@ -74,11 +67,3 @@ Hướng dẫn chi tiết cách loại bỏ Autofilter khỏi bảng Excel bằn
 ### [Cách sử dụng Aspose.Cells: Thêm thuộc tính tùy chỉnh & Lưu XLSB](./how-to-use-aspose-cells-add-custom-property-save-xlsb/)
 Hướng dẫn cách thêm thuộc tính tùy chỉnh vào tệp Excel và lưu dưới định dạng XLSB bằng Aspose.Cells cho Java.
 ### [Cách tạo sheet từ danh sách trong Java bằng Smart Markers](./how-to-create-sheets-from-list-in-java-using-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

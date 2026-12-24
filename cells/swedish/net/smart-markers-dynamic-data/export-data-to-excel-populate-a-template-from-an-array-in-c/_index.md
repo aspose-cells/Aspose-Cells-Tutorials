@@ -23,10 +23,6 @@ title: 'Exportera data till Excel: Fyll i en mall från en array i C#'
 url: /sv/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera data till Excel: Fyll i en mall från en array i C#
 
 Har du någonsin behövt **exportera data till Excel** men varit osäker på hur du förvandlar en enkel array till en snyggt formaterad arbetsbok? Du är inte ensam – de flesta utvecklare stöter på detta hinder när de första gången ska dela data med icke‑tekniska intressenter. Den goda nyheten är att med några få rader C# kan du **ladda en Excel‑mall**, strö in dina data och omedelbart **generera en Excel‑rapport** som ser professionell ut.
@@ -227,8 +223,3 @@ Vi har just gått igenom en komplett lösning för **exportera data till Excel**
 Vad blir nästa steg? Prova att byta ut den anonyma typen mot en riktig `Order`‑klass, lägg till mer komplexa markörer som `${OrderDate:MM/dd/yyyy}`, eller integrera logiken i ett Web API som returnerar filen på begäran. Samma mönster fungerar för fakturor, lagerblad eller någon tabellbaserad utskrift du behöver dela.
 
 Har du frågor eller ett knepigt scenario? lämna en kommentar nedan, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Kullanılarak Bir Çalışma Sayfasındaki Tüm Satırların Yüksekliği Nasıl Ayarlanır
 
 ## giriiş
@@ -157,12 +150,3 @@ C5: Optimize edilmiş bellek kullanım teknikleri sayesinde büyük veri kümele
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells'i daha derinlemesine incelemek ve Excel dosya yönetimi yeteneklerinizi geliştirmek için bu kaynakları inceleyin.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

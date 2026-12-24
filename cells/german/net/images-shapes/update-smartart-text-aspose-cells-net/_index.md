@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So automatisieren Sie die Aktualisierung von SmartArt-Text in Excel-Arbeitsmappen mit Aspose.Cells .NET
 
 ## Einführung
@@ -165,12 +158,3 @@ Zu den nächsten Schritten gehört es, weitere Funktionen von Aspose.Cells zu er
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Entdecken Sie diese Ressourcen, um Ihr Verständnis und die Implementierung von Aspose.Cells für .NET in Ihren Projekten zu vertiefen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

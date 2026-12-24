@@ -23,10 +23,6 @@ title: Nomear Automaticamente Planilhas do Excel – Forma Fácil de Gerar Plani
 url: /pt/net/smart-markers-dynamic-data/auto-name-excel-sheets-easy-way-to-generate-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nomear Automaticamente Planilhas do Excel – Tutorial Completo em C#
 
 Já se perguntou como **auto name excel sheets** sem escrever um loop que renomeia manualmente cada aba? Você não está sozinho. Em muitos projetos de relatórios a quantidade de planilhas cresce em tempo de execução, e manter os nomes organizados se torna um ponto crítico. A boa notícia? Com os **SmartMarkers** do Aspose.Cells você pode deixar a biblioteca cuidar da nomeação para você, e ainda permite **how to generate sheets** em tempo real.
@@ -253,8 +249,3 @@ Execute o programa, abra o *AutoNamedSheets.xlsx* resultante e você verá o rec
 Agora você sabe **how to auto name excel sheets** usando Aspose.Cells SmartMarkers, e também viu um padrão sólido para **how to generate sheets** dinamicamente em C#. A ideia central é simples: configure `SmartMarkerOptions.DetailSheetNewName`, forneça uma coleção e deixe a biblioteca fazer o resto. Essa abordagem elimina loops repetitivos, garante nomes únicos e escala de forma elegante.
 
 Pronto para o próximo passo? Experimente trocar a fonte de dados por um `Data
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

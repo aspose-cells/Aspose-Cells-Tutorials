@@ -37,10 +37,6 @@ title: Aspose.Cells kullanarak çalışma kitabını kesin formatlama ile CSV ol
 url: /tr/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak çalışma kitabını CSV olarak kesin biçimlendirme ile kaydetme
 
 Eğer **workbook as CSV** kaydederken yalnızca belirli bir anlamlı basamak sayısını korumanız gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. **CSV export options** yapılandırmayı, **significant digits** sayısını ayarlamayı ve sadece birkaç C# satırıyla temiz bir sayısal CSV dosyası oluşturmayı öğreneceksiniz.
@@ -222,8 +218,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Çalışma Kitabını Metin CSV Formatına Kaydet](/cells/english/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Aspose.Cells for Java ile Excel'i CSV Olarak Yükleme ve Kaydetme: Kapsamlı Rehber](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Aspose.Cells ile Java'da Excel Dosyalarını Kes ve CSV Olarak Kaydet](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

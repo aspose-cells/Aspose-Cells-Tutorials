@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maak een aangepaste PDF-maattabel met Aspose.Cells .NET: stapsgewijze handleiding
 
 ## Invoering
@@ -138,11 +131,3 @@ Klaar om er dieper in te duiken? Probeer deze technieken vandaag nog in uw proje
 - **Gratis proefperiode:** Begin met een gratis proefperiode om functies te testen.
 - **Tijdelijke licentie:** Vraag tijdelijke toegang aan om Aspose.Cells volledig te evalueren.
 - **Steun:** Voor vragen kunt u terecht op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

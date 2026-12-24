@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 행 높이 조정
 
 Excel에서 정보를 명확하게 표현하는 것은 효과적인 데이터 관리에 필수적입니다. .NET을 사용하는 개발자의 경우, Excel 행 높이를 프로그래밍 방식으로 조정하면 가독성과 서식의 일관성을 모두 향상시킬 수 있습니다. 이 가이드에서는 Aspose.Cells for .NET을 사용하여 Excel 행 높이를 효율적으로 설정하는 방법을 단계별로 설명합니다.
@@ -162,12 +155,3 @@ A5: 네, ASP.NET 애플리케이션과 완벽하게 호환되며 서버 측 Exce
 - **무료 체험**: [Aspose.Cells 시작하기](https://releases.aspose.com/cells/net/)
 - **임시 면허**: [여기에서 요청하세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

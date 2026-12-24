@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel exportálása XPS-be az Aspose.Cells for Java segítségével: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -185,12 +178,3 @@ Készen állsz kipróbálni? Merülj el benne! [Aspose.Cells dokumentáció](htt
 - **Támogatási fórum:** [Aspose sejtek támogatása](https://forum.aspose.com/c/cells/9)
 
 Ezzel az útmutatóval felkészülhetsz arra, hogy elkezdj Excel fájlokat konvertálni az Aspose.Cells segítségével Java nyelven. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

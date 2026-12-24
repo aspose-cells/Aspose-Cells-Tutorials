@@ -51,10 +51,6 @@ title: Πώς να γεμίσετε ένα πρότυπο Excel με δεδομ�
 url: /el/java/templates-reporting/how-to-populate-excel-template-with-data-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να γεμίσετε ένα πρότυπο Excel με δεδομένα χρησιμοποιώντας το Aspose.Cells
 
 Αν χρειάζεστε να **populate Excel template with data**, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε. Θα δείτε επίσης πώς να **generate Excel report from template** μόλις επιλυθούν οι δείκτες, ώστε να μπορείτε να παραδώσετε ένα ολοκληρωμένο βιβλίο εργασίας σε χρήστες ή σε downstream συστήματα.
@@ -265,8 +261,3 @@ for (int i = 0; i < customerGroups.size(); i++) {
 - [Δεσμεύση Δεδομένων Προτύπου σε Excel: Populate Templates with C#](/cells/english/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
 - [Εξαγωγή Δεδομένων σε Excel: Populate a Template from an Array in C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [επανάληψη δεδομένων σε excel – Populate template with SmartMarker](/cells/english/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

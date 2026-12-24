@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Behúzási beállítások konfigurálása Excelben
 
 ## Bevezetés
@@ -109,11 +103,3 @@ Az ingyenes próbaverziót letöltheted a következő címről: [Aspose oldal](h
 Az Aspose.Cells számos Excel formátumot támogat, beleértve a régebbi verziókat, például az Excel 97-2003-at is.
 ### Hol találok további dokumentációt?
 Átfogó dokumentációt találhat a következő címen: [Aspose referenciaoldala](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

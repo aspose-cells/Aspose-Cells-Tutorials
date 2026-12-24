@@ -56,10 +56,6 @@ title: Comment créer un CSV à partir d'Excel en utilisant Aspose.Cells en C#
 url: /fr/net/csv-file-handling/how-to-create-csv-from-excel-using-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un CSV à partir d'Excel avec Aspose.Cells en C#
 
 Si vous devez **créer un CSV à partir d'Excel** dans un projet .NET, ce guide vous montre exactement comment convertir un classeur Excel en fichier CSV avec seulement quelques lignes de code C#. Vous verrez comment **convertir Excel en CSV**, configurer le nombre de chiffres significatifs, et **enregistrer Excel en CSV** d'une manière qui fonctionne pour des fichiers volumineux de niveau production.
@@ -229,8 +225,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Enregistrer le classeur en CSV en C# – Exporter Excel en CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
 - [Convertir Excel en CSV avec Aspose.Cells .NET : Guide complet](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Convertir CSV en Excel avec Aspose.Cells pour Java – Guide des opérations Workbook & Cell](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

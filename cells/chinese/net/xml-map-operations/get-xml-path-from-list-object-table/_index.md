@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 从列表对象表获取 XML 路径
 
 ## 介绍
@@ -84,11 +78,3 @@ Console.WriteLine(url);
 是的，Aspose.Cells 与 .NET Core、.NET Framework 和其他各种平台完全兼容，使其适用于不同的项目。
 ### 我需要许可证才能使用 Aspose.Cells for .NET 吗？
 是的，Aspose.Cells 需要许可证才能用于生产用途。您可以获取 [临时执照](https://purchase.aspose.com/temporary-license/) 或从购买完整许可证 [Aspose购买页面](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

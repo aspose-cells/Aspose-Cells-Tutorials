@@ -46,10 +46,6 @@ title: C#로 Excel에서 배열 만들기 – 단계별 가이드
 url: /ko/net/excel-formulas-and-calculation-options/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#로 Excel에서 배열 만들기 – 완전 가이드
 
 Excel 시트를 UI를 열지 않고 **how to create array** 할 수 있을지 궁금하셨나요? 당신만 그런 것이 아닙니다—개발자들은 대량 데이터, 템플릿 보고서, 동적 대시보드가 필요할 때마다 프로그래밍 방식으로 *how to create array* 를 자주 묻습니다. 좋은 소식은? 몇 줄의 C# 코드만으로 워크북을 만들고, 배열로 확장되는 수식을 삽입하고, 재계산한 뒤 파일을 저장할 수 있어 Excel을 직접 열 필요가 없습니다.
@@ -228,8 +224,3 @@ Feel free to experiment, tweak the formula, or integrate this snippet into a lar
 - [Aspose.Cells .NET을 사용하여 Excel에서 워크북 범위 지정 명명된 범위 만들기](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Aspose.Cells .NET을 사용하여 Excel에서 명명된 범위 만들기 및 스타일 적용 | 단계별 가이드](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
 - [Aspose.Cells .NET(C# 가이드)으로 Excel에서 유니온 범위 만들기 및 사용](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

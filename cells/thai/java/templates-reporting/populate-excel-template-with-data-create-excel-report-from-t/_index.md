@@ -67,10 +67,6 @@ title: เติมข้อมูลลงในเทมเพลต Excel –
 url: /th/java/templates-reporting/populate-excel-template-with-data-create-excel-report-from-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เติมข้อมูลลงในเทมเพลต Excel – สร้างรายงาน Excel จากเทมเพลต
 
 เคยต้องการ **populate Excel template with data** แต่ไม่แน่ใจว่าห้องสมุดใดจะจัดการงานหนักได้หรือไม่? คุณไม่ได้เป็นคนเดียว เมื่อคุณสร้างแดชบอร์ดรายเดือน, ใบแจ้งหนี้, หรือสเปรดชีตที่ขับเคลื่อนด้วยข้อมูลใด ๆ การทำด้วยมือจะกลายเป็นความฝันร้ายอย่างรวดเร็ว  
@@ -303,8 +299,3 @@ Smart Markers เคารพการจัดรูปแบบของเซ
 - [เติมข้อมูล Excel ด้วยข้อมูลแบบซ้อนกันโดยใช้ Aspose.Cells for Java: คู่มือฉบับสมบูรณ์](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [ส่งออกข้อมูล XML จาก Excel โดยใช้ Aspose.Cells ใน Java: คู่มือแบบขั้นตอน](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
 - [วิธีสร้างและจัดรูปแบบเซลล์ Excel ด้วย Aspose.Cells for Java: คู่มือแบบขั้นตอน](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

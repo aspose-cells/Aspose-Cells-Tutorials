@@ -26,10 +26,6 @@ title: Benutzerdefiniertes Zellenformat in C# festlegen – Vollständiger Leitf
 url: /de/net/excel-custom-number-date-formatting/set-cell-custom-format-in-c-complete-guide-to-writing-readin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zellformat benutzerdefiniert festlegen – Daten in Excel mit C# schreiben & lesen
 
 Haben Sie jemals **set cell custom format** in einer Excel‑Datei aus C# festlegen müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein. In vielen Reporting‑Tools oder Daten‑Export‑Utilities muss das Datum in einer bestimmten locale erscheinen – denken Sie an Japanese era dates, fiscal calendars oder ISO‑8601 strings.  
@@ -202,8 +198,3 @@ Wir haben gezeigt, wie man **set cell custom format** in C# verwendet, um Japane
 - Versuchen Sie **reading large CSV files** und konvertieren Sie sie mit derselben date handling logic nach Excel.  
 
 Experimentieren Sie gern mit verschiedenen locales, custom patterns oder sogar time zones. Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar – happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

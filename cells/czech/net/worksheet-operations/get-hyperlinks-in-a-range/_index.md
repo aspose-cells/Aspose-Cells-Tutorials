@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání hypertextových odkazů v rozsahu v .NET
 
 ## Zavedení
@@ -113,11 +107,3 @@ Zkušební verze může mít určitá funkční omezení, například vodoznaky 
 Pro efektivní využití knihovny se doporučují základní znalosti programování v C# nebo .NET.
 ### Jak mohu získat podporu, pokud mám problémy s Aspose.Cells?
 Můžete se připojit k fóru podpory [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

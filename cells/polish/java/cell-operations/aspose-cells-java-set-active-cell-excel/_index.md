@@ -12,12 +12,6 @@ url: /pl/java/cell-operations/aspose-cells-java-set-active-cell-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie danych do komórki w Excelu przy użyciu Aspose.Cells dla Javy
 
 W dzisiejszych aplikacjach opartych na danych operacje **add data to cell** są kluczową częścią automatyzacji przepływów pracy w Excelu. Niezależnie od tego, czy tworzysz model finansowy, importer danych z ankiety, czy silnik raportowania, możliwość programowego umieszczania wartości i późniejszego ustawiania aktywnej komórki znacznie usprawnia doświadczenie użytkownika. Ten przewodnik przeprowadzi Cię przez instalację Aspose.Cells dla Javy, dodawanie danych do komórki oraz użycie biblioteki do ustawiania aktywnej komórki, zapisywania skoroszytu i kontrolowania początkowego widoku.
@@ -151,11 +145,3 @@ A: Tak, możesz dostosować widoczne okno przy użyciu `setFirstVisibleRow` i `s
 **Ostatnia aktualizacja:** 2026-03-07  
 **Testowano z:** Aspose.Cells 25.3 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

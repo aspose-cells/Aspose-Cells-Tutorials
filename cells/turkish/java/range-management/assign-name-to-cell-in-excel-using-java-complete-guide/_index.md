@@ -46,10 +46,6 @@ title: Java ile Excel'de Hücreye İsim Atama – Tam Kılavuz
 url: /tr/java/range-management/assign-name-to-cell-in-excel-using-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Hücreye İsim Atama Java Kullanarak – Tam Kılavuz
 
 Hiç Excel çalışma sayfasında UI'yi açmadan **assign name to cell** yapmanın nasıl olduğunu merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, formüllerin ve diğer kodların dostça bir tanımlayıcıyla başvurabileceği tek bir hücreyi programatik olarak etiketlemenin bir yoluna ihtiyaç duyuyor. Bu öğreticide, sadece bir hücreye isim atamakla kalmayıp aynı zamanda **add named range Excel**, **create named cell** ve nihayet **save workbook as XLSX** nasıl yapılır gösteren temiz bir Java çözümünü adım adım inceleyeceğiz.
@@ -217,8 +213,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Aspose.Cells for Java Kullanarak Excel Hücre İsimlerini İndekslerine Dönüştürme: Adım Adım Kılavuz](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Aspose.Cells ile Java'da Çalışma Kitabı Hücre Manipülasyonunu Ustalaştırma: Excel Otomasyonu İçin Tam Kılavuz](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Aspose.Cells Java ile Excel Çalışma Kitabı ve Hücre İterasyonu: Geliştirici Kılavuzu](/cells/english/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

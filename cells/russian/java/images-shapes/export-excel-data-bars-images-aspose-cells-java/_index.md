@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как экспортировать панели данных Excel в виде изображений с помощью Aspose.Cells Java
 
 ## Введение
@@ -211,11 +204,3 @@ workbook.save(outDir + "/databar.xlsx", SaveFormat.XLSX);
 - [Бесплатная пробная версия](https://releases.aspose.com/cells/java/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Поддержка сообщества](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

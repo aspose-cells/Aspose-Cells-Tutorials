@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertieren Sie Excel mit Fit Columns in Java mithilfe von Aspose.Cells in PDF
 
 ## Einführung
@@ -194,11 +187,3 @@ Bereit zum Ausprobieren? Beginnen Sie noch heute mit der Umsetzung dieser Schrit
 - [Kostenlose Testversion](https://releases.aspose.com/cells/java/)
 - [Antrag auf eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

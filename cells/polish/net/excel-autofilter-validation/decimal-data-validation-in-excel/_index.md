@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Walidacja danych dziesiętnych w programie Excel
 
 ## Wstęp
@@ -78,7 +72,6 @@ Workbook workbook = new Workbook();
 Wyobraź sobie skoroszyt jako puste płótno na swoje dane. W tym momencie nie ma on żadnej zawartości, ale jest gotowy do pomalowania.
 
 ## Krok 4: Utwórz i uzyskaj dostęp do arkusza kalkulacyjnego
-
 
 Teraz utwórzmy arkusz kalkulacyjny i uzyskajmy dostęp do pierwszego arkusza w skoroszycie:
 
@@ -218,11 +211,3 @@ Za pomocą Aspose.Cells można sprawdzać poprawność różnych typów danych, 
 
 ### Gdzie mogę znaleźć więcej dokumentacji Aspose.Cells?
 Możesz zapoznać się z obszerną dokumentacją [Tutaj](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Automation with Aspose.Cells .NET: A Comprehensive Tutorial
 
 ## Introduction
@@ -247,12 +240,3 @@ You've now learned how to automate repetitive tasks in Excel using Aspose.Cells 
 - "Excel Automation with Aspose.Cells"
 - "Aspose.Cells .NET"
 - "Smart Marker Processing in Excel"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

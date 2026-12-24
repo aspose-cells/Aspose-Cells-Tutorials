@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zautomatyzuj tworzenie i konwersję wykresów w .NET za pomocą Aspose.Cells
 ## Wykresy i grafy
 AKTUALNY URL SEO: automate-chart-creation-conversion-aspose-cells-dotnet
@@ -150,11 +143,3 @@ Wykresy można eksportować do różnych formatów obrazów, takich jak EMF, PNG
 - **Wsparcie**: [Fora Aspose](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij swoją podróż, aby usprawnić tworzenie wykresów i konwersję w aplikacjach .NET z Aspose.Cells. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

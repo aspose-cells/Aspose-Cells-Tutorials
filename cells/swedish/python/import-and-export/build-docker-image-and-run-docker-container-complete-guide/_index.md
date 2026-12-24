@@ -49,10 +49,6 @@ title: Bygg Docker‑image och kör Docker‑container – Komplett guide
 url: /sv/python/import-and-export/build-docker-image-and-run-docker-container-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bygg Docker Image och Kör Docker Container – Komplett Guide
 
 Har du någonsin undrat hur man **build docker image** för en enkel webbapp och sedan får den igång utan problem? Du är inte ensam—många utvecklare stöter på samma hinder när de första gången provar containerisering. I den här handledningen går vi igenom hela processen, från att skriva en Dockerfile till att exponera rätt port och slutligen använda `docker run` för att mappa den porten till din värd. I slutet kommer du exakt att veta hur man **run docker container** med korrekt portmappning, och du kommer att se varför exponering av en port i Docker är viktigt.
@@ -287,8 +283,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Master Image Rendering in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
 - [How to Add an Image to a Chart with Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [How to Add Image Hyperlinks in .NET Workbooks Using Aspose.Cells for Enhanced Interactivity](/cells/english/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

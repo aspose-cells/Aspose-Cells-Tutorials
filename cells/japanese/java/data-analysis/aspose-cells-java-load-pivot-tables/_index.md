@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java をマスターする: Excel でピボット テーブルを効率的に読み込み、アクセスする
 
 ## 導入
@@ -199,11 +192,3 @@ A1: 大きなファイルの場合は、ワークブックの必要な部分だ�
 
 **Q2: Aspose.Cells for Java をクラウド サービスで使用できますか?**
 A2: はい、Aspose.Cells はさまざまなクラウド プラットフォームでホストされているアプリケーションに統合できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

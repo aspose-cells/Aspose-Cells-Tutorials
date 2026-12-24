@@ -50,10 +50,6 @@ title: Japon Takvim Tarihleriyle Excel Çalışma Kitabı Oluşturma – Tam Kı
 url: /tr/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Japon Takvim Tarihleriyle Excel Çalışma Kitabı Oluşturma – Tam Kılavuz
 
 Japon dönem takvimine saygı gösteren bir **Excel çalışma kitabı** oluşturmanız hiç gerekti mi? Tek başınıza değilsiniz—birçok geliştirici, “令和3年5月1日” gibi tarihleri ayrıştırıp bir elektronik tabloya yerleştirmeye çalışırken bir duvara çarpıyor. İyi haber? Doğru adımları bildiğinizde bu iş çok kolay.
@@ -243,17 +239,10 @@ Deneyimlemekten çekinmeyin: tarih dizesini değiştirin, farklı bir hücre den
 
 İyi kodlamalar, ve elektronik tablolarınız her zaman doğru dönemi göstersin!
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakın konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalarla tam çalışan kod örnekleri içerir.
 
 - [Aspose.Cells .NET ile Excel Otomasyonu: Çalışma Kitabı Oluşturma & Harici Bağlantılar Ayarlama](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Aspose.Cells for .NET ile Excel Çalışma Kitabını ODS Olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose.Cells for .NET ile Excel Çalışma Kitabını Yükleme & Yazıcı Boyutlarını Ayarlama](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalapok eltávolítása index alapján az Aspose.Cells használatával
 
 ## Bevezetés
@@ -87,12 +81,3 @@ Nem, a munkalap eltávolítása után az véglegesen törlődik az adott munkaf�
 Igen, az Aspose.Cells több fájlformátumot is képes kezelni, beleértve az XLSX, CSV és PDF fájlokat.
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?  
 Kaphatsz egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) értékelésre, amely korlátozott ideig teljes funkcionalitást biztosít.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

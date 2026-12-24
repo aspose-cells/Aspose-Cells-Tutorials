@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiorna la cronologia del registro delle revisioni nella cartella di lavoro condivisa
 
 ## Introduzione
@@ -95,12 +89,3 @@ Sì! Puoi ottenere una versione di prova gratuita per testarne le funzionalità.
 Se hai bisogno di aiuto, visita il [Forum di Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### Come posso acquistare Aspose.Cells?
 Puoi acquistarlo in modo sicuro [Qui](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

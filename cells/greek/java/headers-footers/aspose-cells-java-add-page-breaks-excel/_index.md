@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Προσθήκη αλλαγών σελίδας στο Excel χρησιμοποιώντας το Aspose.Cells για Java: Ένας πλήρης οδηγός
 
 Στον τομέα της διαχείρισης δεδομένων και της αναφοράς, η σαφής παρουσίαση των πληροφοριών είναι το κλειδί. Συχνά, τα μεγάλα υπολογιστικά φύλλα μπορεί να γίνουν δυσκίνητα αν δεν μορφοποιηθούν σωστά. Αυτό το σεμινάριο αντιμετωπίζει αυτήν την πρόκληση, δείχνοντας πώς να χρησιμοποιήσετε το Aspose.Cells για Java για να προσθέσετε αποτελεσματικά οριζόντιες και κάθετες αλλαγές σελίδας σε αρχεία Excel.
@@ -181,12 +174,3 @@ public class AddVerticalPageBreak {
 - [Υποστήριξη](https://forum.aspose.com/c/cells/9)
 
 Ακολουθώντας αυτόν τον ολοκληρωμένο οδηγό, είστε σε καλό δρόμο για να αξιοποιήσετε τη δύναμη του Aspose.Cells για Java στα έργα σας που σχετίζονται με το Excel. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

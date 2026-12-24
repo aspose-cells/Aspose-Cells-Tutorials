@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan állítsunk be diagramjelmagyarázatot az Aspose.Cells Java-ban
 ## Táblázatok és grafikonok
 
@@ -150,11 +143,3 @@ Mostanra már magabiztosan testreszabhatja a diagramjelmagyarázatokat az Aspose
 - **Vásárlás**: Vásároljon licencet termelési célra a következő címen: [Aspose vásárlás](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc**: Értékelje a funkciókat ingyenes próbaverzióval vagy ideiglenes licenccel.
 - **Támogatás**Segítségért látogassa meg a következőt: [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

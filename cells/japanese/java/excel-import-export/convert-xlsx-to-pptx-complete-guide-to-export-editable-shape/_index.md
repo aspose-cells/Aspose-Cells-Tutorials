@@ -59,10 +59,6 @@ title: XLSX を PPTX に変換 – 編集可能な図形をエクスポートす
 url: /ja/java/excel-import-export/convert-xlsx-to-pptx-complete-guide-to-export-editable-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSX を PPTX に変換 – 編集可能なシェイプをエクスポートする完全ガイド
 
 美しいチャートや図をフラットな画像に変換せずに **XLSX を PPTX に変換** できるか、考えたことはありませんか？ あなただけではありません。受取人がシェイプを微調整したり、テキストボックスのサイズを変更したり、コネクタを調整したりできる PowerPoint デッキが必要になると、多くの開発者が壁にぶつかります。良いニュースは、Aspose がこの作業を簡単にし、このチュートリアルでは **シェイプのエクスポート方法** と **シェイプを編集可能に保つ方法** を正確に示します。
@@ -250,8 +246,3 @@ PPTX を開いてシェイプを編集しようとすると、PowerPoint で新�
 - [Aspose.Cells を使用した Java での Excel から PDF への変換方法：ステップバイステップガイド](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Aspose.Cells を使用した Java での SmartArt をグループシェイプに変換する方法：包括的ガイド](/cells/english/java/images-shapes/convert-smartart-group-shapes-java/)
 - [Aspose.Cells Java を使用した Excel でのシェイプの追加とスタイリング方法](/cells/english/java/images-shapes/aspose-cells-java-add-styling-shapes-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 38
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sortieren und Exportieren von Excel-Daten
 
 ## Einführung
@@ -36,11 +30,3 @@ Mit dem [HTML-Stringwerte von Zellen in DataTable im Excel-Tutorial exportieren]
 Erfahren Sie in diesem umfassenden Tutorial, wie Sie Daten in Excel mithilfe einer benutzerdefinierten Sortierliste mit Aspose.Cells für .NET sortieren.
 ### [Exportieren Sie den HTML-String-Wert von Zellen in die DataTable in Excel](./export-html-string-value-of-cells-to-datatable-in-excel/)
 Erfahren Sie in einem einfachen Schritt-für-Schritt-Tutorial, wie Sie mit Aspose.Cells für .NET HTML-Stringwerte aus Excel-Zellen in eine DataTable exportieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

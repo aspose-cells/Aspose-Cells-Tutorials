@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat kopírování tvarů mezi pracovními listy pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -226,11 +219,3 @@ Pro další zkoumání navštivte dokumentaci k jejich [oficiální webové str�
 4. **Dokáže Aspose.Cells zpracovat složité tvary, jako jsou obrázky a grafy?**
    
    Ano, podporuje kopírování široké škály tvarů, včetně obrázků, grafů a textových polí.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

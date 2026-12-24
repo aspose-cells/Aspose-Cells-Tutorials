@@ -34,10 +34,6 @@ title: hur man tar bort rader i Excel med C# – skydda tabellrubriken
 url: /sv/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man tar bort rader i Excel med C# – skydda tabellrubriken
 
 Om du behöver veta **hur man tar bort rader** i ett Excel‑ark med C#, visar den här guiden ett säkert tillvägagångssätt som skyddar tabellrubriken. Du får också se hur du **read excel file c#** utan att dra in rubriken i ditt dataset, vilket effektivt **skip header rows** när du bearbetar bladet.
@@ -179,8 +175,6 @@ Efter borttagning kan du vilja exportera de återstående data till en `DataTabl
 
 ## Fullt, körbart exempel  
 
-
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -188,8 +182,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man infogar och tar bort rader i Excel med Aspose.Cells för .NET: En omfattande guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Hur man skyddar rader i Excel med Aspose.Cells för .NET: En komplett guide](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
 - [Hur man tar bort tomma rader i Excel med Aspose.Cells .NET för datarengöring](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

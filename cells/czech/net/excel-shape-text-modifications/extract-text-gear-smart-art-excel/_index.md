@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z inteligentního umění typu ozubeného kola v Excelu
 
 ## Zavedení
@@ -121,11 +115,3 @@ Aspose.Cells nabízí bezplatnou zkušební verzi, ale pro delší používání
 Rozhodně! Podporu komunity najdete na [Fórum Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### Mohu touto metodou extrahovat další typy obrázků SmartArt?
 Ano, s drobnými úpravami můžete extrahovat text z různých tvarů SmartArt změnou podmínek v kódu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

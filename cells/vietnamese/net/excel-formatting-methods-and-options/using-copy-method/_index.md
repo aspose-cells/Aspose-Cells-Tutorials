@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng phương pháp sao chép theo chương trình trong Excel
 
 ## Giới thiệu
@@ -114,11 +108,3 @@ Aspose.Cells cung cấp bản dùng thử miễn phí, nhưng để tiếp tục
 Bạn có thể tìm kiếm sự hỗ trợ thông qua diễn đàn hỗ trợ Aspose được tìm thấy [đây](https://forum.aspose.com/c/cells/9).
 ### Tôi có thể tải xuống thư viện Aspose.Cells ở đâu?
 Bạn có thể tải xuống thư viện từ trang phát hành [đây](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

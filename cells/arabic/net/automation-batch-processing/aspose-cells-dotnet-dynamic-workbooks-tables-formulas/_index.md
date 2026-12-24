@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # مصنفات Excel الديناميكية مع Aspose.Cells .NET
 
 ## مقدمة
@@ -182,11 +175,3 @@ book.Save(outputDir + "outputFormulaPropagation.xlsx");
    - مكتبة قوية تتيح للمطورين العمل مع جداول بيانات Excel في بيئة .NET، وتوفر ميزات مثل إنشاء المصنفات، ومعالجة البيانات، وحسابات الصيغ.
 2. **كيف أقوم بتثبيت Aspose.Cells لـ .NET؟**
    - استخدم أوامر .NET CLI أو Package Manager Console الموضحة أعلاه.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

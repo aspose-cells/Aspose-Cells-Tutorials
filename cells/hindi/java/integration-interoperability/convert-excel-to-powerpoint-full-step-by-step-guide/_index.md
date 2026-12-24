@@ -65,10 +65,6 @@ title: एक्सेल को पावरपॉइंट में बदल
 url: /hi/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को PowerPoint में बदलें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है कि **Excel को PowerPoint में बदलें** बिना प्रत्येक चार्ट को मैन्युअली कॉपी किए? आप अकेले नहीं हैं—रिपोर्टिंग डैशबोर्ड या ऑटोमेटेड प्रेजेंटेशन पाइपलाइन बनाते डेवलपर्स को यह समस्या अक्सर आती है। अच्छी खबर यह है कि कुछ ही लाइनों के Java कोड से यह भारी काम आपके लिए हो सकता है, जिससे पूरी वर्कबुक कुछ सेकंड में एक सुडौल PPTX फ़ाइल में बदल जाती है।
@@ -255,8 +251,3 @@ public class ExcelToPowerPointDemo {
 - [Aspose.Cells Java का उपयोग करके Excel को HTML में कैसे बनाएं और एक्सपोर्ट करें | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Aspose.Cells in Java का उपयोग करके Excel चार्ट्स को SVG में कैसे कन्वर्ट करें](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
 - [Aspose.Cells for Java के साथ Excel चार्ट्स को PDF में एक्सपोर्ट करें : कस्टम पेज साइज गाइड](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

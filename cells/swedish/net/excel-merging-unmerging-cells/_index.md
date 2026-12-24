@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sammanfoga och avsammanfoga celler i Excel
 
 ## Introduktion
@@ -28,11 +22,3 @@ I vår handledning om [avsammanfoga sammanfogade celler i Excel](./unmerge-merge
 ## Sammanfoga och avsammanfoga celler i Excel-handledningar
 ### [Dela upp sammanslagna celler i Excel](./unmerge-merged-cells/)
 Separera enkelt sammanslagna celler i Excel med Aspose.Cells för .NET. Följ vår steg-för-steg-guide för att skapa bättre kalkylblad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

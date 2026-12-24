@@ -33,10 +33,6 @@ title: วิธีแปลง Excel เป็น HTML พร้อมการ
 url: /th/net/exporting-excel-to-html-with-advanced-options/how-to-convert-excel-to-html-with-full-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง Excel เป็น HTML พร้อมการจัดรูปแบบเต็มใน C#
 
 หากคุณต้องการ **แปลง Excel เป็น HTML** พร้อมคงสไตล์ของเซลล์, แผ่นที่ตรึง, และสูตรไว้โดยไม่เปลี่ยนแปลง, คู่มือนี้จะแสดงวิธีแก้ไขที่สมบูรณ์ คุณจะได้เรียนรู้วิธี **บันทึกเวิร์กบุ๊กเป็น HTML** ด้วย Aspose.Cells ซึ่งเป็นไลบรารีที่เชื่อถือได้สำหรับการทำงานอัตโนมัติของ Excel.
@@ -197,8 +193,3 @@ namespace ExcelToHtmlDemo
 - [วิธีส่งออก Excel เป็น HTML – คงแผ่นที่ตรึงใน C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [บันทึก Excel เป็น HTML – คู่มือครบถ้วนสำหรับการส่งออก Excel พร้อมการจัดรูปแบบ](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
 - [ส่งออกคุณสมบัติของเวิร์กบุ๊กและเวิร์กชีต Excel เป็น HTML ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

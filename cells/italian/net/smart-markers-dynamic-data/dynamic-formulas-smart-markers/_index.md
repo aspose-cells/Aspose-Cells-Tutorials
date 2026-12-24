@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilizzare formule dinamiche in Smart Markers Aspose.Cells
 
 ## Introduzione 
@@ -82,11 +76,3 @@ Puoi consultare la documentazione completa [Qui](https://reference.aspose.com/ce
 Sì! Puoi scaricare una versione di prova gratuita da [Pagina di download di Aspose.Cells](https://releases.aspose.com/).
 ### Cosa devo fare se riscontro problemi durante l'utilizzo di Aspose.Cells?  
 Puoi cercare supporto tramite [Forum di Aspose](https://forum.aspose.com/c/cells/9) per ricevere assistenza per qualsiasi problema o domanda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

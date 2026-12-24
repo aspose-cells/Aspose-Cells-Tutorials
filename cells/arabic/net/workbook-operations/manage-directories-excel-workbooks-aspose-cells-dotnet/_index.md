@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إدارة دليل .NET ومصنفات Excel باستخدام Aspose.Cells
 
 تُعد إدارة الأدلة وإنشاء مصنفات Excel معقدة من المهام الشائعة في تطوير البرمجيات، خاصةً عند التعامل مع التطبيقات كثيفة البيانات. سيشرح لك هذا البرنامج التعليمي عملية التحقق من وجود الأدلة، وإنشاء الأدلة عند الحاجة، وإدارة مصنفات Excel باستخدام Aspose.Cells لـ .NET.
@@ -202,11 +195,3 @@ workbook.Save(outputDir + "/output.xls");
 - [منتدى دعم المجتمع](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك لإتقان إدارة الدليل ومصنفات Excel اليوم مع Aspose.Cells لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

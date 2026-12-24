@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells v Javě: Hledání buněk pomocí regulárních výrazů
 
 ### Zavedení
@@ -159,11 +152,3 @@ Jste připraveni udělat další krok? Zkuste tyto techniky implementovat do sv�
 - **Bezplatná zkušební verze:** Začněte svou bezplatnou zkušební verzi stažením z [Bezplatné zkušební verze Aspose](https://releases.aspose.com/cells/java/).
 - **Dočasná licence:** Žádost o dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/).
 - **Podpora:** Připojte se k fóru komunity Aspose na adrese [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

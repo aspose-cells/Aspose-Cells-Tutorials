@@ -29,10 +29,6 @@ title: 使用 Aspose.Cells 在 Excel 中建立條件格式化 – 步驟指南
 url: /zh-hant/net/excel-conditional-formatting/create-conditional-formatting-in-excel-with-aspose-cells-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用 Aspose.Cells 建立條件格式 – 步驟指南
 
 有沒有想過如何在不開啟使用者介面的情況下**create conditional formatting**於 Excel 檔案中？你並不孤單。許多開發人員需要即時**create excel workbook**，而以程式方式完成則能省下大量手動操作的時間。在本教學中，我們將示範如何**create conditional formatting**、設定儲存格樣式，甚至為最高分排名——全部使用功能強大的 Aspose.Cells .NET 函式庫。
@@ -247,8 +243,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Automate Excel Conditional Formatting Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java&#58; A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

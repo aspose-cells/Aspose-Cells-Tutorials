@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otevírání šifrovaných souborů aplikace Excel
 
 ## Zavedení
@@ -87,11 +81,3 @@ Aspose.Cells podporuje různé formáty, včetně .xls, .xlsx, .xlsm a dalších
 Ano, Aspose.Cells je kompatibilní s .NET Core a .NET Framework.
 ### Kde mohu získat podporu, pokud narazím na problémy?
 Můžete požádat o pomoc na [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9), kde uživatelé i vývojáři diskutují o problémech.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

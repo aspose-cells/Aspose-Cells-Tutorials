@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopieren Sie mit Aspose.Cells ein Arbeitsblatt von einer Arbeitsmappe in eine andere
 
 ## Einführung
@@ -120,12 +114,3 @@ Sie können die `Cells` -Eigenschaft, um auf bestimmte Zellen in einem Arbeitsbl
 Sie können benutzerdefinierten Code verwenden, um Werte Zelle für Zelle zu kopieren, wenn Sie die Formatierung ausschließen möchten.
 ### Kann ich diese Funktion ohne Lizenz testen?  
 Ja, Aspose bietet eine [kostenlose Testversion](https://releases.aspose.com/) um seine Funktionen ohne Einschränkungen zu erkunden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

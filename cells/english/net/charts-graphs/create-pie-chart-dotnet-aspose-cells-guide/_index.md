@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create a Pie Chart in .NET Using Aspose.Cells: A Step-by-Step Guide
 
 ## Introduction
@@ -271,11 +264,3 @@ Ready to take your data visualization skills to the next level? Dive deeper by e
 - **Support:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 By following this guide, you're now equipped to create visually appealing pie charts in .NET applications using Aspose.Cells. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

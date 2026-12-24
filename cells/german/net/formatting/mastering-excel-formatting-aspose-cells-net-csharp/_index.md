@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Datenpräsentation mit Aspose.Cells .NET meistern: Eine Schritt-für-Schritt-Anleitung zum Formatieren von Excel-Zellen in C#
 
 ## Einführung
@@ -194,11 +187,3 @@ Erwägen Sie für weitere Erkundungen die Integration von Aspose.Cells mit ander
 - **Kostenlose Testversion:** [Testen Sie Aspose.Cells kostenlos](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz:** [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

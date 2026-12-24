@@ -7,12 +7,6 @@
 "weight": 38
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phân loại và xuất dữ liệu Excel
 
 ## Giới thiệu
@@ -36,11 +30,3 @@ Với [Hướng dẫn xuất chuỗi giá trị HTML của ô sang DataTable tro
 Tìm hiểu cách sắp xếp dữ liệu trong Excel bằng danh sách sắp xếp tùy chỉnh với Aspose.Cells cho .NET trong hướng dẫn toàn diện này.
 ### [Xuất giá trị chuỗi HTML của ô vào DataTable trong Excel](./export-html-string-value-of-cells-to-datatable-in-excel/)
 Tìm hiểu cách xuất giá trị chuỗi HTML từ ô Excel sang DataTable bằng Aspose.Cells cho .NET trong hướng dẫn từng bước đơn giản.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

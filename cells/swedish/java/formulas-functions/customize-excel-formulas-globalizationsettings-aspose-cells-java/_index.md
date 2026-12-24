@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Anpassa Excel-formler med GlobalizationSettings med Aspose.Cells för Java
 ## Introduktion
 I dagens globaliserade värld måste programvara anpassas sömlöst mellan olika språk och regioner. När du arbetar med kalkylblad i Java med Aspose.Cells kan du stöta på behovet av att matcha formelnamn med lokaliseringskrav. Den här handledningen guidar dig genom att anpassa Excel-formler genom att implementera `GlobalizationSettings` i Aspose.Cells för Java.
@@ -147,11 +140,3 @@ Vid det här laget borde du ha en god förståelse för hur man anpassar Excel-f
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 Dra nytta av dessa resurser för att ytterligare förbättra din förståelse och implementeringsfärdigheter med Aspose.Cells för Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells .NET do zarządzania skoroszytami i katalogami w programie Excel
 
 ## Wstęp
@@ -194,12 +187,3 @@ A5: Uzyskaj licencję za pośrednictwem bezpłatnego okresu próbnego lub zakupu
 Więcej informacji znajdziesz w [Zasoby Aspose.Cells](https://reference.aspose.com/cells/net/). 
 
 Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

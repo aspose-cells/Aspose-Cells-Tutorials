@@ -77,12 +77,6 @@ url: /hu/java/charts-graphs/aspose-cells-java-excel-charts-customization/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Java elsajátítása: Excel diagramok létrehozása és testreszabása
 
 ## Bevezetés
@@ -296,17 +290,8 @@ A: Igen, a könyvtár teljes mértékben kompatibilis a Java 8‑tól a Java 1
 **Tesztelve a következővel:** Aspose.Cells 24.10 for Java  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Excel munkafüzet létrehozása Aspose.Cells for Java használatával: Lépésről lépésre útmutató](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Dinamikus Excel diagramok létrehozása Aspose.Cells Java-val: Átfogó útmutató fejlesztőknek](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Buborékdiagramok létrehozása Excelben Aspose.Cells for Java használatával: Lépésről lépésre útmutató](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

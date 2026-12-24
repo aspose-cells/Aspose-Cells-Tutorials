@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Egyéni számformátumok megvalósítása és validálása az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -184,12 +177,3 @@ További információkért tekintse meg ezeket a linkeket:
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/cells/9) 
 
 Az Aspose.Cells .NET-hez való megvalósítása nemcsak az Excel fájlkezelési képességeit javítja, hanem az egyéni számformátumok robusztus validálását is biztosítja, ami megbízhatóbb alkalmazásokhoz vezet. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

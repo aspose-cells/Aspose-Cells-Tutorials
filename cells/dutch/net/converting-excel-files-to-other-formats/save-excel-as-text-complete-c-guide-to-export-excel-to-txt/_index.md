@@ -24,10 +24,6 @@ title: Excel opslaan als tekst – Complete C#‑gids voor het exporteren van Ex
 url: /nl/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel opslaan als tekst – Complete C#-gids
 
 Heb je ooit **Excel als tekst moeten opslaan** maar wist je niet welke API‑aanroep je moest gebruiken? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze proberen **Excel naar txt te exporteren** omdat de standaard interop‑bibliotheken onhandig en traag zijn.  
@@ -211,8 +207,3 @@ Je weet nu hoe je **Excel naar txt kunt exporteren**, **spreadsheet naar txt kun
 Voel je vrij om te experimenteren—het scheidingsteken te wijzigen, de cijferprecisie aan te passen, of zelfs de output direct naar een netwerksocket te streamen. De API is flexibel, en zodra je de basis onder de knie hebt, is uitbreiden een fluitje van een cent.
 
 *Veel plezier met coderen! Als je tegen problemen aanloopt, laat dan een reactie achter of ping de Aspose community‑forums. We zitten hier allemaal samen in.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

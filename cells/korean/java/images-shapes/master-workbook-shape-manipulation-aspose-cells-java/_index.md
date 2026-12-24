@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 Java에서 워크북 및 모양 조작 마스터하기
 
 ## 소개
@@ -203,11 +196,3 @@ Java 기반 Excel 자동화 기술을 한 단계 업그레이드할 준비가 �
 - [Aspose.Cells 문서](https://reference.aspose.com/cells/java/)
 - [Aspose.Cells 다운로드](https://releases.aspose.com/cells/java/)
 - [라이센스 구매](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบ Slicers ใน Aspose.Cells .NET
 
 ## การแนะนำ
@@ -101,11 +95,3 @@ Console.WriteLine("Removing Slicer executed successfully.");
 Aspose.Cells เสนอบริการ [ทดลองใช้งานฟรี](https://releases.aspose.com/) เวอร์ชันนี้แต่คุณต้องมีใบอนุญาตแบบชำระเงินจึงจะใช้งานได้เต็มรูปแบบ
 ### ฉันสามารถใช้ Aspose.Cells กับแอปพลิเคชัน .NET Core ได้หรือไม่
 ใช่ Aspose.Cells รองรับ .NET Core ดังนั้นคุณจึงสามารถใช้กับโปรเจ็กต์ .NET Core ของคุณได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

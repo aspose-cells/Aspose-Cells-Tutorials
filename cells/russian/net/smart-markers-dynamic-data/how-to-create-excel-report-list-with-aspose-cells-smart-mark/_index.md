@@ -56,10 +56,6 @@ title: Как создать список отчетов Excel с помощью
 url: /ru/net/smart-markers-dynamic-data/how-to-create-excel-report-list-with-aspose-cells-smart-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать список отчетов Excel с помощью умных маркеров Aspose.Cells
 
 Если вам нужно **создать список отчетов Excel** из вложенных данных заказов, этот учебник предоставляет готовое решение. Вы увидите, как **экспортировать заказы в Excel** с помощью умных маркеров Aspose.Cells, так что весь процесс завершается одним вызовом метода.
@@ -289,8 +285,3 @@ class Item
 - [Создать объекты списка Excel с помощью Aspose.Cells .NET: пошаговое руководство](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Как создать и стилизовать таблицы Excel с помощью Aspose.Cells для .NET \| пошаговое руководство](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
 - [Как экспортировать видимые строки Excel с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

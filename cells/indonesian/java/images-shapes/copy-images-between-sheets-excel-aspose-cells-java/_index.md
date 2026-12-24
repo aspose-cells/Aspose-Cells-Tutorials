@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menyalin Gambar Antar Lembar di Excel Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -203,11 +196,3 @@ Untuk lebih memahami Anda, jelajahi lebih banyak fitur Aspose.Cells atau integra
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan menjelajahi sumber daya ini, Anda dapat mempelajari Aspose.Cells for Java lebih dalam dan meningkatkan kemampuan otomatisasi Excel Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatize o Excel com Aspose.Cells no .NET
 
 ## Introdução
@@ -189,11 +182,3 @@ Abordamos como usar o Aspose.Cells para .NET para automatizar tarefas do Excel d
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Explore esses recursos para aprimorar ainda mais seu conhecimento e suas capacidades com o Aspose.Cells para .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 12
 url: /net/excel-borders-and-formatting-options/setting-pattern/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Setting Pattern Programmatically in Excel
 
 ## Introduction
@@ -102,11 +96,3 @@ You can create and manipulate various Excel formats, including XLS, XLSX, CSV, a
 Absolutely! If you run into any issues, you can seek help from the Aspose community [here](https://forum.aspose.com/c/cells/9).
 ### How can I apply different patterns to different cell ranges?
 You can define multiple `CellArea` objects and apply different conditional formatting rules and styles to each area as needed.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

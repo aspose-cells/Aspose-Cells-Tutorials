@@ -22,10 +22,6 @@ title: Как создать сводную таблицу в C# – полн�
 url: /ru/net/creating-and-configuring-pivot-tables/how-to-create-pivot-in-c-full-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать сводную таблицу в C# – Полный учебник Aspose.Cells
 
 Когда‑то задумывались **как создать сводную таблицу** в C# без мучений с COM‑interop? Вы не одиноки. Во многих приложениях, работающих с данными, нужен быстрый способ превратить сырые цифры продаж в аккуратный отчёт, и Aspose.Cells делает это проще простого.  
@@ -247,8 +243,3 @@ class PivotRefreshTutorial
 ## Подведение итогов
 
 Мы рассмотрели, **как создать сводную таблицу** программно, как **добавлять данные**, как **включать автообновление**, и наконец, как **сохранить рабочую книгу как xlsx** с помощью Aspose.Cells.  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

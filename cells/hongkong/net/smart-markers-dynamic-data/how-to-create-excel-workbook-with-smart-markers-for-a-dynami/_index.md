@@ -29,10 +29,6 @@ title: 如何使用智慧標記建立動態 Excel 報表的 Excel 活頁簿
 url: /zh-hant/net/smart-markers-dynamic-data/how-to-create-excel-workbook-with-smart-markers-for-a-dynami/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用智慧標記建立動態 excel report 的 excel workbook
 
 如果您需要以程式方式 **create excel workbook**，本指南將完整說明操作步驟。透過智慧標記，您可以 **insert data into excel**，無需逐格編寫程式碼，從而快速且易於維護地產生 **dynamic excel report**。
@@ -209,8 +205,3 @@ Smart markers 需要結構與標記層級相符的資料來源。此處我們使
 - [使用 Smart Markers 程式化建立 Excel 活頁簿](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [C# 建立 Excel 活頁簿 – 完整陣列插入儲存格指南](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
 - [建立 Excel 活頁簿並以 C# 寫入資料 – 完整步驟指南](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

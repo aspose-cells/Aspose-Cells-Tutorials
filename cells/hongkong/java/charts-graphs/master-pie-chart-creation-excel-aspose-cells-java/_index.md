@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 在 Excel 中建立圓餅圖
 ## 介紹
 在 Excel 中創建引人入勝且資訊豐富的餅圖可以將原始數據轉化為強大的見解，使您能夠迅速做出明智的業務決策。您是否在使用 Microsoft Excel 的內建功能時遇到困難，或者尋求與您的 Java 應用程式無縫整合的可擴展解決方案？ Aspose.Cells for Java 可以為您提供協助。
@@ -178,11 +171,3 @@ workbook.save(outDir + "/HTCPChart_out.xls", SaveFormat.EXCEL_97_TO_2003);
    - 絕對地！您可以透過調整 `ChartType`。
 3. **如何使用 Java 處理 Excel 中的大型資料集？**
    - 使用高效的資料載入技術並考慮對非常大的檔案進行串流傳輸。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

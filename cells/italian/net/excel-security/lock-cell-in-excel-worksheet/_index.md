@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Blocca cella nel foglio di lavoro Excel
 
 ## Introduzione
@@ -121,11 +115,3 @@ Assolutamente! Puoi sbloccare le celle impostando `IsLocked` proprietà a `false
 
 ### Aspose.Cells è gratuito?
 Aspose.Cells offre una prova gratuita per gli utenti. Tuttavia, per un utilizzo continuativo, è necessario acquistare una licenza. Visita [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy) per maggiori dettagli.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

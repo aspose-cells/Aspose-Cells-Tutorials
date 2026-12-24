@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 ODS 文件中获取单元验证
 
 ## 介绍
@@ -85,12 +79,3 @@ Aspose.Cells主要支持.NET语言，包括C#和VB.NET。
 您可以在社区论坛中寻求帮助 [这里](https://forum。aspose.com/c/cells/9).
 ### 如何在 ODS 文件中应用单元格验证？
 您可以使用 `Validation` 的财产 `Cell` Aspose.Cells 库中的类。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

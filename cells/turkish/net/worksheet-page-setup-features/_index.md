@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfası Sayfa Düzeni Özellikleri
 
 ## giriiş
@@ -82,11 +76,3 @@ Aspose.Cells for .NET kullanarak bir Excel çalışma sayfasında yazdırma alan
 Bu kolay takip edilebilir kılavuzda Aspose.Cells for .NET'te çalışma sayfaları için baskı kalitesinin nasıl uygulanacağını öğrenin. Excel belgelerini verimli bir şekilde yönetmek için mükemmeldir.
 ### [Çalışma Sayfasında Baskı Başlığını Uygula](./implement-print-title/)
 Bu basit adım adım eğitimi kullanarak Aspose.Cells for .NET ile Excel çalışma sayfalarında baskı başlıklarını nasıl uygulayacağınızı öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

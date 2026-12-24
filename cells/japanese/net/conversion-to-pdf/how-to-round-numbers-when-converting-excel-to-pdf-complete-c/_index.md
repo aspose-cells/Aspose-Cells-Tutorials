@@ -61,10 +61,6 @@ title: Excel を PDF に変換する際の数値の丸め方 – 完全 C# ガ�
 url: /ja/net/conversion-to-pdf/how-to-round-numbers-when-converting-excel-to-pdf-complete-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel を PDF に変換する際の数値の丸め方法 – 完全 C# ガイド
 
 Excel ワークブックを PDF に変換するときに **数値をどのように丸めるか** を考えたことはありますか？ あなただけではありません。開発者はしばしば財務データを整える必要があったり、科学データを読みやすくしたりしますが、デフォルトの変換では扱いにくい小数点が大量に残ってしまうことがあります。
@@ -220,8 +216,3 @@ priceRange.ApplyStyle(priceRange.Style, new StyleFlag { NumberFormat = true });
 - [Excel を PDF/A に変換する方法（Aspose.Cells for .NET 完全ガイド）](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET を使用して Excel チャートを PDF にエクスポートする手順](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Aspose.Cells for .NET で Excel の特定ページだけを PDF に保存する方法](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel OLE と画像オブジェクト
 
 ## 導入
@@ -46,11 +40,3 @@ Aspose.Cells for .NET を使用して Excel ファイルから OLE オブジェ�
 Aspose.Cells for .NET を使用して、Excel で画像を縦横比を維持したまま配置する方法を学びましょう。スプレッドシートをより魅力的に見せることができます。
 ### [Excelの参照画像セル](./reference-picture-cell-excel/)
 このステップバイステップのチュートリアルでは、Aspose.Cells for .NET を使用して Excel の画像セルを参照する方法を学習します。スプレッドシートの機能を強化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

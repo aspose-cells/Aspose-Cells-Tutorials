@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ekspor Excel ke HTML Mempertahankan Gaya Batas Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -208,11 +201,3 @@ Siap untuk menyelami lebih dalam? Cobalah menerapkan solusi ini dalam proyek And
 - **Dokumentáció**Részletes útmutatók itt: [Situs Referensi Aspose](https://reference.aspose.com/cells/java/).
 - **Letöltés**: Szerezd meg a legújabb verziót innen: [Aspose kiadások](https://releases.aspose.com/cells/java/).
 - **Vásárlás**: Beli lisensi di [Aspose Vásárlási Oldal](https://purchase.aspose.com/temporary-license/) hosszú távú használatra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके सूत्रों के साथ कुशल CSV आयात
 
 ## परिचय
@@ -136,11 +129,3 @@ workbook.Save("YOUR_OUTPUT_DIRECTORY/outputImportCSVWithFormulas.xlsx");
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 आज ही .NET के लिए Aspose.Cells के साथ डेटा आयात को सुव्यवस्थित करने की अपनी यात्रा शुरू करें, और Excel में अपने CSV डेटासेट की पूरी क्षमता को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

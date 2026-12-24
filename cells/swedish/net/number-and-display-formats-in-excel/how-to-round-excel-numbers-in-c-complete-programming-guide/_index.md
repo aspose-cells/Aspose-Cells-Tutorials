@@ -69,10 +69,6 @@ title: Hur man avrundar Excel‑nummer i C# – komplett programmeringsguide
 url: /sv/net/number-and-display-formats-in-excel/how-to-round-excel-numbers-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man avrundar Excel-nummer i C# – komplett programmeringsguide
 
 Om du behöver **how to round Excel numbers** i ett automatiserat arbetsflöde, visar den här guiden dig de exakta stegen. Med Aspose.Cells för .NET kan du **load Excel workbook C#**, definera antalet **significant digits Excel** som ska behållas, och sedan **export Excel with precision** till en ny fil.  
@@ -260,8 +256,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [How to Load HTML into Excel with Aspose.Cells for .NET: A Precision Guide](/cells/english/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

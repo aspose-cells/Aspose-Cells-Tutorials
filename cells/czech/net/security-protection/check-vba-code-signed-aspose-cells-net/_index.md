@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zkontrolovat, zda je kód VBA podepsán pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -158,11 +151,3 @@ Zkuste implementovat tyto kroky ve vaší vlastní .NET aplikaci pro zvýšení 
 - **Dočasná licence**Zajistěte si dočasnou licenci prostřednictvím [Stránka s dočasnou licencí](https://purchase.aspose.com/temporary-license/)
 
 Vydejte se na cestu k efektivnímu zabezpečení a správě projektů VBA v souborech Excel s Aspose.Cells pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

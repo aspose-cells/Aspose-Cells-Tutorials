@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μορφοποίηση αναλυτών στο Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -114,11 +108,3 @@ Console.WriteLine("FormattingSlicer executed successfully.");
 Απολύτως! Οι αναλυτές επιτρέπουν στους χρήστες να φιλτράρουν και να εξερευνούν διαδραστικά δεδομένα μέσα στα αρχεία Excel σας.
 ### Σε ποιες μορφές μπορώ να αποθηκεύσω το βιβλίο εργασίας μου;  
 Το Aspose.Cells υποστηρίζει διάφορες μορφές όπως XLSX, XLS και CSV, μεταξύ άλλων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

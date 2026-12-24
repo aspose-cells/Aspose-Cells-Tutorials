@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellen samenvoegen en opmaken in Excel
 
 ## Invoering
@@ -95,11 +89,3 @@ Ja! Je kunt een gratis proefperiode krijgen van [hier](https://releases.aspose.c
 Ondersteuning vind je op de Aspose [ondersteuningsforum](https://forum.aspose.com/c/cells/9).
 ### Is er een tijdelijke licentie voor Aspose.Cells?
 Ja, u kunt een tijdelijke licentie verkrijgen [hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

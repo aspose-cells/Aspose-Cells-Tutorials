@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo personalizar el efecto de superíndice en el texto de Excel
 
 ## Introducción
@@ -112,12 +106,3 @@ Aunque hay una prueba gratuita disponible, se requiere una licencia válida para
 Puedes participar en el foro de la comunidad para obtener ayuda. [aquí](https://forum.aspose.com/c/cells/9).
 ### ¿Dónde puedo descargar Aspose.Cells?
 Puedes descargarlo fácilmente desde el sitio web. [aquí](https://releases.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

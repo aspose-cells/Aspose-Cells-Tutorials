@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar och sparar en arbetsbok i Excel 97-2003-format med hjälp av Aspose.Cells .NET
 
 ## Introduktion
@@ -242,11 +235,3 @@ Utforska dessa resurser för att fördjupa din förståelse av Aspose.Cells:
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här guiden är du väl rustad för att hantera skapande och manipulering av Excel-filer med Aspose.Cells i dina .NET-applikationer. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как сортировать файлы Excel по цвету ячеек с помощью Aspose.Cells Java: подробное руководство
 
 ## Введение
@@ -180,11 +173,3 @@ Aspose.Cells может интегрироваться с приложениям
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Начните свое путешествие с Aspose.Cells сегодня и измените свой подход к работе с файлами Excel в Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

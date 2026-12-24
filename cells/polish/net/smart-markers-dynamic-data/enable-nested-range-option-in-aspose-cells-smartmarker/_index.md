@@ -33,10 +33,6 @@ title: Włącz opcję zagnieżdżonego zakresu w Aspose.Cells SmartMarker
 url: /pl/net/smart-markers-dynamic-data/enable-nested-range-option-in-aspose-cells-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Włącz opcję zagnieżdżonych zakresów w Aspose.Cells SmartMarker
 
 Zastanawiałeś się kiedyś, jak **włączyć opcję zagnieżdżonych zakresów** w Aspose.Cells SmartMarkerProcessor? Włączenie tej funkcji pozwala pracować z danymi hierarchicznymi, takimi jak zamówienia i pozycje zamówień, bez problemów.  
@@ -247,8 +243,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Obsługa zagnieżdżonych obiektów przy użyciu Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Wypełnianie Excela danymi zagnieżdżonymi przy użyciu Aspose.Cells dla Javy: kompleksowy przewodnik](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Wypełnianie Excela danymi zagnieżdżonymi Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

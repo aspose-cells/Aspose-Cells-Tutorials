@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 中的动态下拉列表
-
 
 ## Excel 中的动态下拉列表简介
 
@@ -113,11 +106,3 @@ workbook.save("DynamicDropdownExample.xlsx");
 ### 下拉列表中的项目数量有限制吗？
 
 下拉列表中的项目数量受 Excel 最大工作表大小的限制。不过，为了提升用户体验，最好保持列表简洁且与上下文相关。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 링크 유형 감지
 
 ## 소개
@@ -153,11 +147,3 @@ Excel 파일 내에서 내부, 외부, 이메일, 심지어 다른 문서에 대
 
 ### Aspose.Cells에 대한 지원은 어디에서 받을 수 있나요?  
 지원에 대해서는 Aspose 포럼을 확인하세요. [여기](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

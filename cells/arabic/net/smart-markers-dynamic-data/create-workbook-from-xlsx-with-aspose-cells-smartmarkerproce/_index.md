@@ -42,10 +42,6 @@ title: إنشاء دفتر عمل من ملف XLSX باستخدام Aspose.Cells
 url: /ar/net/smart-markers-dynamic-data/create-workbook-from-xlsx-with-aspose-cells-smartmarkerproce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل من XLSX باستخدام Aspose.Cells SmartMarkerProcessor
 
 هل احتجت يومًا إلى **إنشاء دفتر عمل من XLSX** لكن لم تكن متأكدًا من أي استدعاء API تبدأ به؟ لست وحدك—معظم المطورين يواجهون هذا العائق عند الانتقال من قراءة ملف بسيطة إلى محرك قوالب كامل.  
@@ -212,8 +208,3 @@ namespace WorkbookFromXlsxDemo
 - [كيفية إنشاء وحفظ دفتر عمل Excel كملف ODS باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [كيفية إنشاء نطاقات مسماة محلية لدفتر العمل في Excel باستخدام Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [أتمتة Excel: إنشاء دفتر عمل وإضافة ListBox باستخدام Aspose.Cells لـ .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

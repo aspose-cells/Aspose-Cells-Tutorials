@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak File Mol yang Tertanam
 
 ## Bevezetés
@@ -68,7 +62,6 @@ string outputDir = "Your Document Directory";
 ```
 
 Ini menginisialisasi buku kerja menggunakan berkas Excel yang berisi berkas MOL tertanam Anda.
-
 
 Mari kita uraikan proses ekstraksi menjadi langkah-langkah yang mudah diikuti.
 
@@ -147,11 +140,3 @@ Sementara kami mendemonstrasikan penggunaan Visual Studio, Anda dapat menggunaka
 
 ### Hol találok támogatást az Aspose.Cells-hez?  
 Anda dapat mengakses [Aspose támogatási fórumok](https://forum.aspose.com/c/cells/9) untuk panduan dan pemecahan masalah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

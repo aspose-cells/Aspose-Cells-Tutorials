@@ -24,10 +24,6 @@ title: Membuat Workbook Excel C# – Panduan Langkah demi Langkah
 url: /id/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Excel Workbook C# – Panduan Langkah‑demi‑Langkah
 
 Pernah membutuhkan kode **create Excel workbook C#** yang menulis rumus dan menyimpan file, tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Dalam tutorial ini kami akan membahas contoh lengkap yang dapat dijalankan yang menunjukkan **how to use expand**, **how to calculate cotangent**, dan tepatnya **how to write formula to cell** menggunakan library Aspose.Cells yang populer. Pada akhir tutorial Anda akan memiliki file .xlsx yang dapat dibuka di Excel dan melihat hasilnya secara langsung.
@@ -214,8 +210,3 @@ Selanjutnya, Anda mungkin ingin menjelajahi:
 * Mengekspor workbook ke PDF atau CSV untuk alur pelaporan.
 
 Cobalah ide-ide tersebut, bereksperimen dengan fungsi Excel lainnya, dan biarkan otomatisasi melakukan pekerjaan berat. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

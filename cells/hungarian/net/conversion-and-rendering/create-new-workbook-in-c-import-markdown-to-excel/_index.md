@@ -24,10 +24,6 @@ title: Új munkafüzet létrehozása C#-ban – Markdown importálása Excelbe
 url: /hu/net/conversion-and-rendering/create-new-workbook-in-c-import-markdown-to-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új munkafüzet létrehozása C#‑ban – Markdown importálása Excelbe
 
 Gondolkodtál már azon, hogyan **create new workbook**-ot hozhatsz létre egy Markdown forrásból anélkül, hogy a hajadba nyúlnál? Nem vagy egyedül. Sok fejlesztő akad el, amikor egyszerű szöveges dokumentációt kell szép formázott Excel‑lapra alakítani, különösen, ha az adat egy `.md` fájlban van.  
@@ -260,7 +256,4 @@ Következő lépések:
 
 Próbáld ki, finomítsd a formázást, és hagyd, hogy a táblázat‑automatizálás végezze a nehéz munkát helyetted. Van kérdésed, vagy egy makacs Markdown fájl, ami nem akar importálódni? Írj egy megjegyzést alább — jó kódolást!
 
-![Diagram, amely a Markdown fájlból az Excel munkafüzetbe történő áramlást ábrázolja]({{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+![Diagram, amely a Markdown fájlból az Excel munkafüzetbe történő áramlást ábrázolja](

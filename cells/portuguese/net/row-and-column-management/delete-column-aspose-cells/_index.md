@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excluir uma coluna no Aspose.Cells .NET
 
 ## Introdução
@@ -91,11 +85,3 @@ Não há função de desfazer integrada, mas você pode criar um backup do arqui
 Excluir uma coluna desloca as colunas restantes para a esquerda, o que pode afetar referências ou fórmulas.
 ### É possível excluir linhas em vez de colunas?  
 Com certeza! Use `DeleteRow()` para remover linhas de maneira semelhante.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

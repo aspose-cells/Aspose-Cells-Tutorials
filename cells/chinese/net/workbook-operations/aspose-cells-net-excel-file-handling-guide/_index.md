@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握 .NET 中的 Excel 文件处理：分步指南
 
 ## 介绍
@@ -175,11 +168,3 @@ A5：是的，Aspose.Cells 与 .NET Framework 和 .NET Core 应用程序完全�
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 本指南将帮助您掌握在项目中有效使用 Aspose.Cells for .NET 的知识。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

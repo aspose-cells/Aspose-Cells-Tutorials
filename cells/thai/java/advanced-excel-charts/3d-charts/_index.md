@@ -60,10 +60,6 @@ url: /th/java/advanced-excel-charts/3d-charts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกแผนภูมิ Excel เป็นภาพและสร้างแผนภูมิวงกลม 3 มิติใน Java
 
 ## บทนำสู่แผนภูมิ 3 มิติ
@@ -183,13 +179,6 @@ A: ใช่ ใช้ `chart.toImage("chart.pdf", ImageFormat.getPdf())` หร
 - [aspose cells java – สร้างแผนภูมิ Excel พร้อมคำอธิบาย](/cells/java/advanced-excel-charts/chart-annotations/)
 - [เพิ่มป้ายข้อมูลในแผนภูมิ Excel ด้วย Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 
-
-
-
-
-
-
-
 ```java
 // Initialize Aspose.Cells license
 License license = new License();
@@ -234,10 +223,3 @@ chart.getChartTitle().setText("3D Bar Chart");
 ```java
 workbook.save("3D_Chart.xlsx");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

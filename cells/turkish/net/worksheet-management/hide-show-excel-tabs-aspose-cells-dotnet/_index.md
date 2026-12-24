@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells'i Kullanarak Excel'de Sekmeleri Gizle veya Göster
 
 ## giriiş
@@ -176,11 +169,3 @@ A5: Kontrol edin [resmi belgeler](https://reference.aspose.com/cells/net/) ve Gi
 - **Ücretsiz Deneme**: [Ücretsiz Deneme Alın](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans**: [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose.Cells Desteği](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

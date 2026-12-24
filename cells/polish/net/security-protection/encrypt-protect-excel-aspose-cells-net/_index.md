@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Szyfrowanie i zabezpieczanie plików Excela za pomocą Aspose.Cells dla .NET: kompleksowy przewodnik po ochronie danych
 
 ## Wstęp
@@ -159,11 +152,3 @@ A5: Aspose.Cells obsługuje solidne hasła o długości do 255 znaków.
 - **Bezpłatna wersja próbna:** [Wypróbuj Aspose.Cells za darmo](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa:** [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie:** [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

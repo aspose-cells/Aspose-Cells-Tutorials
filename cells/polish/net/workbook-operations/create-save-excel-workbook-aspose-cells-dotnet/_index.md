@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak utworzyć i zapisać skoroszyt programu Excel za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -172,11 +165,3 @@ A5: Odwiedź ich oficjalną dokumentację pod adresem [Dokumentacja Aspose.Cells
 - **Wsparcie**:Dołącz do dyskusji na temat [Forum Aspose](https://forum.aspose.com/c/cells/9) o wsparcie społeczności. 
 
 Rozpocznij już dziś przygodę z tworzeniem dynamicznych rozwiązań w programie Excel przy użyciu Aspose.Cells for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

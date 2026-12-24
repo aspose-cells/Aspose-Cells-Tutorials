@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中对单元格区域应用边框
 
 ## 介绍
@@ -96,11 +90,3 @@ Aspose.Cells 是一个功能强大的库，用于在 .NET 应用程序中创建�
 Aspose.Cells 可以处理各种 Excel 格式，包括 XLS、XLSX、ODS 等。
 ### 我如何获得 Aspose.Cells 问题的支持？
 您可以通过访问 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

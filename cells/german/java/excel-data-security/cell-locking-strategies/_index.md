@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Strategien zur Zellverriegelung
-
 
 ## Einführung
 
@@ -140,11 +133,3 @@ Ja, Sie können Zellen basierend auf bestimmten Kriterien mit Aspose.Cells für 
 ### Wie kann ich meine Zellsperrstrategien testen?
 
 Um die Wirksamkeit Ihrer Zellsperrstrategien sicherzustellen, testen Sie diese gründlich mit verschiedenen Szenarien und Benutzerrollen. Stellen Sie sicher, dass Ihre Sperrregeln Ihren Datensicherheitszielen entsprechen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

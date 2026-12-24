@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertire Excel in PDF compatibile utilizzando Aspose.Cells in Java
 
 ## Introduzione
@@ -197,11 +190,3 @@ Pronti a mettere in pratica ciò che avete imparato? Provate a implementare ques
 
 5. **Dove posso trovare maggiori informazioni sui diversi standard PDF/A?**
    - Puoi esplorare il [Organizzazione internazionale per la normazione (ISO)](https://www.iso.org/standards.html) sito web per la documentazione dettagliata sui vari livelli di conformità PDF/A.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So öffnen und bearbeiten Sie Microsoft Excel 2007 XLSX-Dateien mit Aspose.Cells für .NET
 
 **Einführung**
@@ -170,11 +163,3 @@ Ausführlichere Informationen finden Sie in diesen Ressourcen:
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Cells für .NET und schöpfen Sie das volle Potenzial der Excel-Dateibearbeitung in Ihren Anwendungen aus!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

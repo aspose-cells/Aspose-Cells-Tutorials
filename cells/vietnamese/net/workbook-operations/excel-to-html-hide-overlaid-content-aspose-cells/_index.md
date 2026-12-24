@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chuyển đổi tệp Excel sang HTML bằng Aspose.Cells cho .NET: Ẩn nội dung phủ lên
 
 Trong thế giới dữ liệu ngày nay, việc chuyển đổi các tệp Excel phức tạp thành các định dạng thân thiện với web như HTML là điều cần thiết. Hướng dẫn này tập trung vào việc sử dụng Aspose.Cells cho .NET để tải tệp Excel và lưu dưới dạng HTML trong khi quản lý nội dung được phủ bằng cách ẩn các thành phần cụ thể. Bạn sẽ học cách cấu hình `HtmlSaveOptions` để đạt được chức năng này, hãy đảm bảo các tệp được chuyển đổi của bạn vừa đẹp mắt vừa có chức năng.
@@ -140,11 +133,3 @@ A: Thực hiện theo hướng dẫn đi kèm khi mua sản phẩm để thiết
 - **Dùng thử miễn phí:** [Dùng thử miễn phí Aspose Cells](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Criação e personalização de gráficos do Excel com Aspose.Cells para Java: um guia completo
 
 ## Introdução
@@ -225,11 +218,3 @@ R4: Use identificadores de estilo predefinidos ou crie estilos personalizados us
 
 **P5: Quais são algumas práticas recomendadas para gerenciar arquivos grandes do Excel com Aspose.Cells em Java?**
 A5: Otimize os intervalos de dados, minimize a complexidade dos gráficos e gerencie a memória de forma eficaz descartando objetos quando não forem necessários.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

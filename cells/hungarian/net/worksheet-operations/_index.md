@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalap műveletek
 
 ## Bevezetés
@@ -78,11 +72,3 @@ Ismerd meg, hogyan hozhatsz létre munkalapokat dinamikusan az Aspose.Cells for 
 Ismerd meg, hogyan nevezheted át a munkalapokat C#-ban az Aspose.Cells for .NET segítségével lépésről lépésre útmutatóval.
 ### [Munkalap létrehozása elemenként – Hogyan ismételjünk meg munkalapot C#-ban](./create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 Ismerje meg, hogyan hozhat létre új munkalapokat minden elemhez C#-ban az Aspose.Cells for .NET segítségével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

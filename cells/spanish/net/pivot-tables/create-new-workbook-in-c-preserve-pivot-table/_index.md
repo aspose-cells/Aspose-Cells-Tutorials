@@ -23,10 +23,6 @@ title: Crear nuevo libro de trabajo en C# – Conservar tabla dinámica
 url: /es/net/pivot-tables/create-new-workbook-in-c-preserve-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear nuevo libro de trabajo en C# – Conservar tabla dinámica
 
 ¿Alguna vez necesitaste **crear nuevo libro de trabajo** en C# que contenga una copia exacta de una tabla dinámica de otro archivo? No eres el único. En muchos flujos de informes la tabla dinámica es el corazón del análisis, y perder su definición al mover los datos es una pesadilla.
@@ -189,8 +185,3 @@ Acabamos de mostrar cómo **crear nuevo libro de trabajo** en C# y **copiar tabl
 ¿Próximos pasos? Prueba cambiar el rango copiado para incluir gráficos que referencien la misma tabla dinámica, o experimenta con `PasteOptions` para retener el formato exactamente. El mismo patrón funciona para otros objetos de Aspose.Cells como tablas y rangos con nombre, así que siéntete libre de ampliarlo.
 
 ¿Tienes un caso especial—tal vez una tabla dinámica que extrae datos de una base externa, o un libro de trabajo que vive en la nube? Deja un comentario abajo y lo abordaremos juntos. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

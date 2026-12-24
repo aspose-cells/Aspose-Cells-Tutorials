@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Excel sang MHTML trong .NET
 
 ## Giới thiệu
@@ -119,11 +113,3 @@ Bạn có thể tìm thấy các chủ đề hỗ trợ trên [Diễn đàn Aspo
 
 ### Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?
 Bạn có thể xin giấy phép tạm thời bằng cách truy cập [liên kết này](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

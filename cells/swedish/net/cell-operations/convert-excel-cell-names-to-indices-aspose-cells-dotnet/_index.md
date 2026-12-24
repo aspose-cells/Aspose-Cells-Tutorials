@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertera Excel-cellnamn till rad- och kolumnindex med Aspose.Cells för .NET
 
 ## Introduktion
@@ -158,12 +151,3 @@ A5: Testversionen innehåller alla funktioner men lägger till vattenstämplar i
 - [Forum för samhällsstöd](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa med Aspose.Cells och förbättra dina .NET-applikationer idag!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

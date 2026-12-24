@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisera Excel-kommentarer med Aspose.Cells Java
 
 ## Introduktion
@@ -194,11 +187,3 @@ Nästa steg inkluderar att utforska mer avancerade funktioner i Aspose.Cells, so
 - **Stöd**: [Aspose-forum för hjälp](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa mot att bemästra Aspose.Cells för Java idag och effektivisera dina Excel-arbetsflöden med lätthet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Çalışma Kitabı SmartMarker Oluştur – Excel Çalışma Kitabını D
 url: /tr/java/templates-reporting/create-workbook-smartmarker-populate-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Kitabı SmartMarker Oluştur – Excel Çalışma Kitabını Doldur
 
 Hiç **çalışma kitabı smartmarker** mantığını oluşturmanız gerektiğinde nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz—birçok geliştirici, anlık olarak Excel dosyaları üretmeye çalışırken bu engelle karşılaşıyor. İyi haber? İki temel fikri kavradığınızda oldukça basit: SmartMarker‑destekli bir çalışma kitabı başlatmak ve ardından verileri besleyerek *Excel çalışma kitabı* hücrelerini otomatik olarak doldurmak.
@@ -174,8 +170,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Create an Excel Workbook with a Button using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

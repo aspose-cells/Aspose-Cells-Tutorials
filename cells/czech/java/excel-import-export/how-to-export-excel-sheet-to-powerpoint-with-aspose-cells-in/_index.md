@@ -35,10 +35,6 @@ title: Jak exportovat list Excelu do PowerPointu pomocí Aspose.Cells v Javě
 url: /cs/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat list Excelu do PowerPointu pomocí Aspose.Cells v Javě
 
 Pokud potřebujete **jak exportovat list Excelu do PowerPointu**, tento tutoriál vám poskytne kompletní, připravené‑k‑spuštění řešení. Uvidíte přesně, jak **převést sešit Excelu do prezentace PowerPoint** při zachování editovatelných textových polí a základního formátování.
@@ -195,8 +191,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak exportovat Excel do PowerPoint – krok za krokem průvodce](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
 - [Jak převést Excel do PDF v Javě pomocí Aspose.Cells: krok za krokem průvodce](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Jak exportovat list Excelu do PNG pomocí Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

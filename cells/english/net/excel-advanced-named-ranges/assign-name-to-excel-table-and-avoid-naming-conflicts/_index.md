@@ -31,10 +31,6 @@ title: Assign name to Excel table and avoid naming conflicts
 url: /net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Assign name to Excel table and avoid naming conflicts
 
 If you need to **assign name to Excel table** in a C# project, this guide shows you the exact steps. You will also see **how to define named range** correctly and understand the impact when you **add table to worksheet**.
@@ -220,17 +216,10 @@ Experiment with different naming schemes, multiple worksheets, or dynamic ranges
 
 *Ready to automate more Excel tasks? Explore related topics such as “working with charts in Aspose.Cells”, “exporting workbook to PDF”, and “using formulas programmatically”.*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Convert Table to Range in Excel](/cells/english/net/tables-and-lists/converting-table-to-range/)
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

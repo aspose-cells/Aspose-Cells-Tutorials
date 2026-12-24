@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Название: Мастер преобразования Excel в HTML с пользовательскими настройками изображений с использованием Aspose.Cells .NET
 
 ## Введение
@@ -160,11 +153,3 @@ book.Save($"{OutputDir}/output.html", saveOptions);
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Благодаря этому всеобъемлющему руководству вы теперь готовы реализовать высококачественные преобразования Excel в HTML с помощью Aspose.Cells для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

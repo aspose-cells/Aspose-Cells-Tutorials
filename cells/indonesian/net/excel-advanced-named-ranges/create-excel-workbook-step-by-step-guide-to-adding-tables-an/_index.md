@@ -25,10 +25,6 @@ title: Buat Buku Kerja Excel – Panduan Langkah-demi-Langkah Menambahkan Tabel 
 url: /id/net/excel-advanced-named-ranges/create-excel-workbook-step-by-step-guide-to-adding-tables-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Workbook Excel – Panduan Lengkap C# untuk Tabel dan Penamaan
 
 Pernah perlu **create excel workbook** secara programatis dan bertanya-tanya mengapa nama tabel Anda tiba‑tiba bentrok dengan named range? Anda tidak sendirian. Dalam banyak proyek otomasi, saat Anda mencoba memberi tabel identifier yang ramah, Excel melempar *named range error* yang menghentikan seluruh proses.
@@ -188,8 +184,3 @@ Silakan bereksperimen—ubah range, tambahkan lebih banyak tabel, atau coba skem
 ---
 
 *Selamat coding, semoga workbook Anda tidak pernah bentrok lagi!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

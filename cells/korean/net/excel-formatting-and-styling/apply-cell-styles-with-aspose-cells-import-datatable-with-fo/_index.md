@@ -56,10 +56,6 @@ title: Aspose.Cells로 셀 스타일 적용 – 서식이 포함된 DataTable �
 url: /ko/net/excel-formatting-and-styling/apply-cell-styles-with-aspose-cells-import-datatable-with-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells로 셀 스타일 적용 – DataTable 가져오기와 서식 지정
 
 Excel 시트에 `DataTable`을 가져올 때 **셀 스타일을 적용**하는 방법이 궁금했나요? 여러분만 그런 것이 아닙니다. 많은 보고서 시나리오에서 데이터가 처음부터 보기 좋게 나오길 원합니다—나중에 수동으로 서식을 지정할 필요가 없도록 말이죠. 좋은 소식은 Aspose.Cells 덕분에 **서식과 함께 가져오기**가 매우 간편해져서 행을 빨강이나 파랑, 굵게 등 원하는 대로 만들 수 있다는 점입니다.
@@ -275,8 +271,3 @@ for (int i = 1; i <= dataTable.Rows.Count; i++) // start at 1 to skip header
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step‑By‑Step Guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [How to Apply Text Shadow in Excel Using Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/formatting/apply-text-shadow-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment copier des feuilles dans un classeur avec Aspose.Cells pour .NET
 ## Introduction
 Vous souhaitez automatiser et rationaliser vos opérations Excel en C# ? Que vous gériez de grands ensembles de données ou automatisiez des rapports, la possibilité de copier des feuilles au sein d'un classeur peut considérablement améliorer votre productivité. Cette fonctionnalité est essentielle pour la réplication et l'organisation des données sans modification manuelle des feuilles de calcul. Dans ce guide, nous découvrirons comment Aspose.Cells pour .NET permet une copie efficace des feuilles à partir du code.
@@ -127,11 +120,3 @@ Dans ce tutoriel, vous avez appris à utiliser Aspose.Cells pour .NET pour copie
 - **Achat et essai gratuit**Commencez par un essai ou achetez une licence sur [Achat Aspose](https://purchase.aspose.com/buy) et [Essais gratuits](https://releases.aspose.com/cells/net/).
 - **Soutien**:Rejoignez la communauté sur [Forum Aspose](https://forum.aspose.com/c/cells/9) pour toute question.
 Lancez-vous dès aujourd'hui dans votre voyage pour rationaliser les opérations Excel avec Aspose.Cells !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

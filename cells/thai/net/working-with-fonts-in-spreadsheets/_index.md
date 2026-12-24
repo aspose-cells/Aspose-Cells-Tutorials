@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การทำงานกับแบบอักษรในสเปรดชีต
 
 ## การแนะนำ
@@ -40,11 +34,3 @@
 เรียนรู้วิธีการระบุแบบอักษรที่กำหนดเองสำหรับการเรนเดอร์เวิร์กบุ๊กโดยใช้ Aspose.Cells สำหรับ .NET คำแนะนำทีละขั้นตอนเพื่อให้แน่ใจว่าผลลัพธ์ PDF ออกมาสมบูรณ์แบบ
 ### [เปลี่ยนแบบอักษรของ Textbox ใน Grid – คู่มือขั้นตอนเต็ม](./change-textbox-font-in-a-grid-complete-step-by-step-guide/)
 เรียนรู้วิธีเปลี่ยนแบบอักษรของ Textbox ภายใน Grid อย่างละเอียดด้วยขั้นตอนที่ชัดเจน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

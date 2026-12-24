@@ -51,10 +51,6 @@ title: Copy rows from one worksheet to another – Complete C# Guide
 url: /net/row-and-column-management/copy-rows-from-one-worksheet-to-another-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copy rows from one worksheet to another – Complete C# Guide
 
 Ever needed to **copy rows from one worksheet to another** but weren’t sure how to keep the formulas and pivot tables intact? You’re not alone. In many reporting pipelines we have to pull a slice of data from a master sheet and drop it into a fresh workbook for downstream processing. The good news? With Aspose.Cells you can do it programmatically, and the whole operation takes just a handful of lines.
@@ -218,17 +214,10 @@ What’s next? Try extending the snippet to:
 
 Feel free to experiment, and if you hit a snag, drop a comment below. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Copy Rows in Excel Using Aspose.Cells for .NET&#58; A C# Guide](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
 - [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

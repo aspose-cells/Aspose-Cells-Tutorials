@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение автоматизации Excel с помощью Aspose.Cells Java: загрузка рабочих книг и получение результатов таблицы запросов
 
 ## Введение
@@ -186,12 +179,3 @@ system.out.println("Result Range Address: " + resultRangeAddress);
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Воспользуйтесь мощью автоматизации с Aspose.Cells Java и измените способ взаимодействия с файлами Excel в своих приложениях. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

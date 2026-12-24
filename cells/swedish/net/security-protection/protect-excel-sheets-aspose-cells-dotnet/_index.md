@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man implementerar inställningar för kalkylbladsskydd i .NET med hjälp av Aspose.Cells
 ## Introduktion
 Att hantera känsliga data i kalkylblad är avgörande för att förhindra oavsiktliga ändringar eller borttagningar. Den här omfattande guiden visar dig hur du använder **Aspose.Cells för .NET** för att effektivt säkra dina Excel-ark, och säkerställa att endast behöriga användare kan göra ändringar samtidigt som specifika åtgärder tillåts.
@@ -137,11 +130,3 @@ A5: Implementera try-catch-block runt filoperationer för att hantera undantag p
 - [Gratis provperiod](https://releases.aspose.com/cells/net/)
 - [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

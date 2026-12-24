@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Datenmaskierungstechniken
-
 
 ## Einführung
 
@@ -131,11 +124,3 @@ Die Auswirkungen der Datenmaskierung auf die Leistung hängen weitgehend von der
 ### Wie kann ich mehr über bewährte Methoden zur Datenmaskierung erfahren?
 
 Um Best Practices für Datenmaskierung und Datensicherheit kennenzulernen, sollten Sie branchenspezifische Richtlinien zu Rate ziehen und sich von Datensicherheitsexperten beraten lassen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

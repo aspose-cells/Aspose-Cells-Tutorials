@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ocultar hojas de cálculo de Excel con Aspose.Cells Java: Guía paso a paso
 
 Gestionar hojas de cálculo es esencial en el entorno actual, basado en datos, tanto para administradores de oficina como para desarrolladores de software. A veces, es necesario ocultar cierta información de un archivo de Excel por seguridad o simplicidad. Esta guía le guiará en el proceso de ocultar hojas de cálculo en archivos de Excel con Aspose.Cells Java, brindándole herramientas y técnicas eficaces.
@@ -145,11 +138,3 @@ Ya aprendió a ocultar hojas de cálculo en archivos de Excel con Aspose.Cells J
 - [Prueba gratuita](https://releases.aspose.com/cells/java/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

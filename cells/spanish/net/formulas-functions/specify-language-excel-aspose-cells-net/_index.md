@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo especificar el idioma de un archivo de Excel usando Aspose.Cells .NET
 En el entorno empresarial global actual, gestionar documentos en varios idiomas es crucial. Ya sea que prepare informes para partes interesadas internacionales o garantice el cumplimiento de las normativas locales, configurar el idioma de sus archivos de Excel puede ser una tarea sencilla pero esencial. Esta guía le guiará en el uso de Aspose.Cells para .NET para especificar el idioma de un archivo de Excel sin esfuerzo.
 
@@ -141,11 +134,3 @@ Para obtener información más detallada y funciones avanzadas, consulte los sig
 - **Prueba gratuita**: [Pruebe Aspose.Cells gratis](https://releases.aspose.com/cells/net/)
 - **Licencia temporal**: [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte**: [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

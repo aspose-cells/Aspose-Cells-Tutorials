@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí implementace učitelské třídy v Javě s integrací Aspose.Cells
 
 ## Zavedení
@@ -148,12 +141,3 @@ Dodržováním tohoto návodu jste se naučili implementovat `Teacher` třída, 
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Zvládnutím těchto konceptů a využitím Aspose.Cells budete dobře vybaveni k řešení složitých úkolů správy dat v aplikacích Java. Přejeme vám hodně štěstí při programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

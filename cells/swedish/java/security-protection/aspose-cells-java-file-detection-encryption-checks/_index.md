@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra fildetektering och krypteringskontroller med Aspose.Cells Java
 
 ## Introduktion
@@ -187,11 +180,3 @@ Redo att omsätta dessa färdigheter i praktiken? Försök att implementera dem 
 - **Supportforum:** [Aspose.Cells-stöd](https://forum.aspose.com/c/cells/9)
 
 Ta din Java-programmering till nästa nivå genom att utnyttja kraften i Aspose.Cells. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

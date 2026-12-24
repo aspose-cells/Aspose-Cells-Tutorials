@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come impostare gli stili dei caratteri in Excel utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -173,11 +166,3 @@ Pronti a migliorare i vostri file Excel? Iniziate a sperimentare con Aspose.Cell
 - **Prova gratuita**: Prova le funzionalità senza limitazioni. [Inizia qui](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea**: Estendi il tuo periodo di prova con una licenza temporanea. [Fai domanda ora](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: Unisciti alla community per domande e discussioni. [Visita il forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

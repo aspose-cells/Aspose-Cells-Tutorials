@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 自动执行 Excel 数据透视表的数据分析
 
 ## 介绍
@@ -176,12 +169,3 @@ Aspose.Cells 可以通过以下应用程序彻底改变您的数据管理：
 - **购买：** 在购买许可证 [Aspose 购买页面](https://purchase.aspose.com/buy)
 - **免费试用：** 使用测试功能 [免费试用许可证](https://releases.aspose.com/cells/java/)
 - **临时执照：** 通过申请临时访问权限 [临时许可证页面](https://purchase.aspose.com/temporary)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

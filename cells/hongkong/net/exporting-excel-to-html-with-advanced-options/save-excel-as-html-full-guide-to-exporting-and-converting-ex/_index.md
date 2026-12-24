@@ -30,10 +30,6 @@ title: 將 Excel 儲存為 HTML – 完整的 Excel 檔案匯出與轉換指南
 url: /zh-hant/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-full-guide-to-exporting-and-converting-ex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Excel 儲存為 HTML – 完整 C# 匯出教學
 
 有沒有試過 **將 Excel 儲存為 HTML**，結果卻得到一個充滿內嵌樣式的亂碼頁面？你並不孤單。在許多專案中——例如報表儀表板或基於網頁的資料檢視器——能夠 **將 Excel 匯出為 HTML** 是每日的痛點。好消息是？只要幾行 C# 程式碼加上合適的函式庫，你就能乾淨地 **將 Excel 轉換為 HTML**，保留版面配置、凍結窗格，甚至公式。
@@ -243,8 +239,3 @@ class Program
 - [Export Excel to HTML Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

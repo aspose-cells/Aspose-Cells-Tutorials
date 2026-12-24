@@ -7,10 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 自定义数字和日期格式
 
 ## 介绍
@@ -99,10 +95,3 @@
 通过本完整 C# 示例，学习如何在导出 DataTable 时格式化 Excel 中的日期列。
 ### [C# 中的日本日历转换 – 完整指南](./japanese-calendar-conversion-in-c-full-guide/)
 通过本完整指南，学习如何在 C# 中将日本日历转换为公历或其他格式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

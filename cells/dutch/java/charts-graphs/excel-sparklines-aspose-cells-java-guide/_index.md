@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Sparklines in Java onder de knie krijgen met Aspose.Cells
 Benut het volledige potentieel van uw Excel-gegevens door moeiteloos sparklines te maken en te beheren met Aspose.Cells voor Java. Deze uitgebreide handleiding begeleidt u bij het lezen, wijzigen en opslaan van werkmappen en het toevoegen van dynamische visualisaties om de inzichten in uw gegevens te verbeteren.
 
@@ -164,11 +157,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u de kracht van Aspose.Cells
 - Gratis proefperiode: [Probeer Aspose Cells](https://releases.aspose.com/cells/java/)
 - Tijdelijke licentie: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - Steun: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

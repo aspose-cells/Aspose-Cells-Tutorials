@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مسح حقول المحور برمجيًا في .NET
 
 ## مقدمة
@@ -156,11 +150,3 @@ Aspose.Cells هي مكتبة مدفوعة الأجر، ولكن يمكنك ال�
 
 ### هل يوجد مجتمع للمساعدة مع Aspose.Cells؟
 بالتأكيد! يمكنك العثور على دعم مجتمع Aspose [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

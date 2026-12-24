@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναδίπλωση μεγάλου κειμένου μέσα σε κελιά στο Excel
 
 ## Εισαγωγή
@@ -109,11 +103,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Excel97To2003);
 Το Aspose.Cells υποστηρίζει διάφορες μορφές, όπως XLSX, CSV και PDF, μεταξύ άλλων.
 ### Πού μπορώ να βρω λεπτομερή τεκμηρίωση για το Aspose.Cells;  
 Δείτε το [απόδειξη με έγγραφα](https://reference.aspose.com/cells/net/) για περισσότερες πληροφορίες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

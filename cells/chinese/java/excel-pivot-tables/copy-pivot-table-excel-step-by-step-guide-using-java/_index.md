@@ -47,10 +47,6 @@ title: 复制 Excel 数据透视表 – 使用 Java 的逐步指南
 url: /zh/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 复制透视表 Excel – Java 教程
 
 有没有想过如何在不丢失底层数据连接的情况下 **copy pivot table excel** 文件？你并不是唯一有此困惑的人。许多开发者在尝试将透视表从一个工作簿移动到另一个工作簿时会遇到障碍，结果只能得到一个静态范围或出现断开的引用。
@@ -263,8 +259,3 @@ public class CopyPivotTableExcel {
 - [如何使用 Aspose.Cells for Java 更新 Excel 透视表源：综合指南](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 自动化 Excel 透视表样式和保存：综合指南](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
 - [使用 Aspose.Cells Java 操作 Excel 透视表：综合指南](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

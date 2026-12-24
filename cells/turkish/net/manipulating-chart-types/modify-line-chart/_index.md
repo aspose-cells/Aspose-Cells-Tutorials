@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çizgi Grafiğini Değiştir
 
 ## giriiş
@@ -166,11 +160,3 @@ Belgelere göz atın [Burada](https://reference.aspose.com/cells/net/).
 
 ### Aspose.Cells kullanırken bir sorunla karşılaşırsam ne olur?
 Aspose destek forumunda yardım almayı unutmayın [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

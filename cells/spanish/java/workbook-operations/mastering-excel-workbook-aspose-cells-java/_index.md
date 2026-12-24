@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creación y aplicación de estilos a libros de Excel en Java con Aspose.Cells
 
 ## Introducción
@@ -254,12 +247,3 @@ Para una exploración más profunda, considere explorar funciones más avanzadas
 - Palabra clave principal: "Aspose.Cells Java"
 - Palabra clave secundaria 1: "Creación de un libro de Excel"
 - Palabra clave secundaria 2: "Aplicar estilo a celdas de Excel con Java"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

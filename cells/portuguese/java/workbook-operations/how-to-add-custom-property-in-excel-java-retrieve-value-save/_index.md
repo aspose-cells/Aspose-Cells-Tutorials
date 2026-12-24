@@ -32,10 +32,6 @@ title: Como adicionar propriedade personalizada no Excel (Java) – Recuperar va
 url: /pt/java/workbook-operations/how-to-add-custom-property-in-excel-java-retrieve-value-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Adicionar Propriedade Personalizada no Excel (Java) – Recuperar Valor e Salvar como XLSB
 
 Adicionar uma propriedade personalizada no Excel usando Java é uma necessidade comum quando você quer marcar planilhas com metadados. Neste tutorial também vamos recuperar o valor da propriedade personalizada e **salvar a pasta de trabalho como XLSB**, fornecendo uma solução completa, de ponta a ponta, que pode ser inserida em qualquer projeto.
@@ -222,8 +218,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Gerenciamento de Propriedades Personalizadas de Pasta de Trabalho Excel Usando Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [Como Exportar Propriedades Personalizadas do Excel para PDF Usando Aspose.Cells para Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Como Acessar Propriedades de Documento Personalizadas no Excel Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

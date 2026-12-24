@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Manipulasi File Excel dengan Aspose.Cells di Java
 ## Bevezetés
 Bekerja dengan file Excel secara terprogram dapat menjadi tantangan, terutama saat menyangkut tugas seperti memuat atau menyimpan dokumen dan mengelola bentuk dalam lembar kerja. Dengan pustaka Aspose.Cells yang canggih di Java, tantangan ini menjadi lebih mudah dikelola dan efisien. Tutorial ini memandu Anda menggunakan Aspose.Cells untuk Java untuk memuat dan menyimpan file Excel serta memanipulasi posisi urutan Z bentuk dalam lembar kerja Anda.
@@ -161,11 +154,3 @@ Pastikan jalur keluaran Anda valid dan periksa apakah izinnya memadai. Tinjau pe
 - **Ingyenes próbaverzió:** [Ingyenes próbaverzió indítása](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély:** [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Dukungan Sel Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

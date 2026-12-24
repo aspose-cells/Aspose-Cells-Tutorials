@@ -23,10 +23,6 @@ title: 'Cara Menggunakan WRAPCOLS: Membuat Tata Letak Dua Kolom di C#'
 url: /id/net/row-and-column-management/how-to-use-wrapcols-create-a-two-column-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan WRAPCOLS: Membuat Tata Letak Dua‑Kolom di C#
 
 Pernah bertanya-tanya **bagaimana cara menggunakan WRAPCOLS** ketika Anda membutuhkan tampilan dua kolom cepat di dalam lembar kerja bergaya Excel? Anda tidak sendirian. Banyak pengembang menemui kendala ketika mencoba membagi daftar yang dihasilkan menjadi kolom rapi tanpa menulis loop untuk setiap sel. Kabar baiknya? Dengan fungsi `WRAPCOLS` Anda dapat menaruh satu formula di `A1` dan membiarkan Excel (atau mesin yang kompatibel) melakukan pekerjaan berat.
@@ -230,8 +226,3 @@ Selanjutnya, Anda mungkin ingin menjelajahi:
 - **Mengekspor ke CSV** setelah tata letak selesai, untuk pemrosesan selanjutnya.
 
 Cobalah, ubah jumlah kolom, dan lihat seberapa cepat Anda dapat membuat prototipe spreadsheet yang kompleks. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

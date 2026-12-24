@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Het vormtype van gegevenslabels in grafieken instellen met Aspose.Cells .NET
 
 ## Invoering
@@ -151,11 +144,3 @@ Probeer deze oplossing vandaag nog uit en transformeer uw gegevenspresentaties!
 - **Gratis proefperiode**: Begin vandaag nog met een gratis proefperiode op [Aspose gratis proefversies](https://releases.aspose.com/cells/net/).
 - **Tijdelijke licentie**: Evalueer Aspose.Cells volledig door een tijdelijke licentie te verkrijgen van [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Neem deel aan discussies of zoek hulp in de [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

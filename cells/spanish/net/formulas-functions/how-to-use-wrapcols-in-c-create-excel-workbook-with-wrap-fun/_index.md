@@ -22,10 +22,6 @@ title: Cómo usar WRAPCOLS en C# – Crear libro de Excel con funciones de ajust
 url: /es/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar WRAPCOLS en C# – Crear libro de Excel con funciones de envoltura
 
 ¿Alguna vez te has preguntado **cómo usar WRAPCOLS** cuando automatizas Excel con C#? No estás solo—muchos desarrolladores se quedan atascados cuando necesitan convertir un rango horizontal en una matriz vertical sin escribir mucho código. La buena noticia es que Aspose.Cells lo hace muy sencillo.
@@ -205,8 +201,3 @@ Al anticipar estas variaciones, puedes adaptar el patrón central a casi cualqui
 * **Pro tip:** Envuelve la creación del libro en un bloque `using` si apuntas a .NET Core 3.1+ para asegurar que todos los recursos se liberen rápidamente.  
 * **Cuidado con:** Establecer la misma fórmula en un rango grande sin llamar a `CalculateFormula()` puede generar cuellos de botella de rendimiento. Procesa fórmulas por lotes cuando sea posible.  
 * **Tip:** Si necesitas leer de nuevo los valores calculados en código, llama a `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

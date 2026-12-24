@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak obracać tekst z kształtami w programie Excel przy użyciu Aspose.Cells dla .NET
 
 ## Wstęp
@@ -138,11 +131,3 @@ A: Odwiedź [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/)
 - **Wsparcie**:W przypadku pytań odwiedź forum pomocy technicznej pod adresem [Forum Aspose](https://forum.aspose.com/c/cells/9).
 
 Zacznij już dziś ulepszać swoje dokumenty Excel, wykorzystując Aspose.Cells for .NET i odkryj nowe możliwości w zakresie prezentacji danych!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

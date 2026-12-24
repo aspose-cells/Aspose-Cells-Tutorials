@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在圖表系列中套用 Microsoft 主題顏色
 
 ## 介紹
@@ -176,11 +170,3 @@ Aspose.Cells 是一個用於在 .NET 應用程式中操作 Excel 檔案的強大
 
 ### 如果我遇到問題，可以獲得支援嗎？
 是的！您可以造訪 Aspose 論壇 [這裡](https://forum.aspose.com/c/cells/9) 獲得社區支持並獲得問題的協助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

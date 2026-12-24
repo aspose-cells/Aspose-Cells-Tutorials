@@ -52,10 +52,6 @@ title: تصدير المخطط كصورة – دليل شامل لتحويل إ�
 url: /ar/java/excel-import-export/export-chart-as-image-complete-guide-to-convert-excel-to-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير المخطط كصورة – دليل كامل لتحويل Excel إلى Word
 
 هل تساءلت يومًا كيف يمكنك تصدير المخطط كصورة من مصنف Excel وإدراجه مباشرةً في مستند Word؟ لست وحدك—المطورون يسألون باستمرار: “كيف يمكنني تصدير المخطط من XLSX وإدراجه في DOCX دون فقدان الجودة؟”
@@ -241,8 +237,3 @@ saveOptions.setImageOrPrintOptions(imgOptions);
 - [Convert Excel Chart to Image with Aspose.Cells .NET](/cells/english/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Convert Excel Pie Chart to Image Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

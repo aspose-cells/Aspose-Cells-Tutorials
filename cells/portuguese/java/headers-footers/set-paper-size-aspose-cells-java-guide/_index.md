@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Configuração do tamanho do papel principal no Aspose.Cells Java: configure cabeçalhos e rodapés facilmente
 
 ## Como definir o tamanho do papel usando Aspose.Cells Java: um guia para desenvolvedores
@@ -222,11 +215,3 @@ Em seguida, explore mais recursos do Aspose.Cells ou mergulhe em configurações
 **Leitura adicional:**
 - [Documentação do Aspose.Cells](https://docs.aspose.com/cells/java/)
 - [Fundamentos da Programação Java](https://docs.oracle.com/javase/tutorial/index.html)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

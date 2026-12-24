@@ -55,10 +55,6 @@ title: 如何將 Excel 匯出為 SVG – 完整 Java 指南
 url: /zh-hant/java/excel-import-export/how-to-export-excel-to-svg-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 Excel 匯出為 SVG – 完整 Java 教學
 
 有沒有想過 **如何在不使用第三方轉換工具的情況下將 Excel 匯出為 SVG**？你並不是唯一有此需求的人。許多開發者需要將試算表資料以乾淨的向量圖形式呈現在報告、儀表板或網頁圖形中。好消息是？使用 Aspose.Cells for Java，你只需要幾行程式碼就能 **從 Excel 產生 SVG**——不必手動調整。
@@ -279,8 +275,3 @@ A: 對於巨量活頁簿，建議使用 `SaveOptions` 限制匯出列/欄，或�
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells in Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

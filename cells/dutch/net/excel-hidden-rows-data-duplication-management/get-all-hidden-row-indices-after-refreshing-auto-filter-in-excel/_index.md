@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verborgen rij-indexen ophalen na het vernieuwen van het automatische filter in Excel
 
 ## Invoering
@@ -138,11 +132,3 @@ U kunt ondersteuning zoeken bij de Aspose-community via de [Aspose-forum](https:
 
 ### Waar kan ik de documentatie voor Aspose.Cells vinden?
 De volledige documentatie is beschikbaar [hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

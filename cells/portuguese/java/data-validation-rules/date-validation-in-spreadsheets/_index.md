@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validação de Data em Planilhas
-
 
 ## Introdução
 
@@ -115,11 +108,3 @@ Sim, o Aspose.Cells para Java oferece uma ampla gama de recursos para trabalhar 
 ### Onde posso encontrar mais recursos e exemplos para Aspose.Cells para Java?
 
 Você pode consultar o [Referência da API Aspose.Cells para Java](https://reference.aspose.com/cells/java/) para documentação e exemplos abrangentes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

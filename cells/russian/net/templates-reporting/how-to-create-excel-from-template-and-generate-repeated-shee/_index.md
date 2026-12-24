@@ -36,10 +36,6 @@ title: Как создать Excel из шаблона и генерироват
 url: /ru/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать Excel из шаблона и генерировать повторяющиеся листы
 
 Если вам нужно **create Excel from template** и автоматически дублировать лист для каждой строки в `DataSet`, этот учебник покажет вам, как это сделать. С помощью умных маркеров Aspose.Cells вы можете **export dataset to sheets**, повторять лист и получить книгу, содержащую **multiple worksheets**, без написания собственного кода цикла.
@@ -228,8 +224,3 @@ namespace ExcelTemplateRepeater
 - [Создать книгу Excel с помощью Aspose.Cells в Java: пошаговое руководство](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells Java: создание и сохранение книг Excel — пошаговое руководство](/cells/english/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Создание и настройка книг Excel с использованием Aspose.Cells Java: пошаговое руководство](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

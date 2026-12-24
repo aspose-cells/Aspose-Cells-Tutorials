@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como definir a cor da fonte em arquivos .NET Excel usando Aspose.Cells
 
 ## Introdução
@@ -182,11 +175,3 @@ Para obter informações mais detalhadas e recursos sobre Aspose.Cells para .NET
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Ao utilizar o Aspose.Cells para .NET, você pode aprimorar significativamente a funcionalidade e a aparência dos seus arquivos do Excel. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

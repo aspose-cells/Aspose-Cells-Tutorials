@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт свойств рабочей книги и листа документа в HTML
 
 ## Введение
@@ -144,11 +138,3 @@ Aspose.Cells поддерживает различные форматы, вкл�
 
 ### Доступна ли пробная версия?  
 Да, вы можете получить бесплатную пробную версию Aspose.Cells по ссылке [веб-сайт](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

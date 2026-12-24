@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Автоматизируйте обновление графики SmartArt в Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -175,11 +168,3 @@ A4: Альтернативный текст повышает доступнос�
 - **Лицензия на покупку**: Рассмотрите возможность приобретения лицензии для полного доступа к функциям.
 - **Бесплатная пробная версия**: Протестируйте Aspose.Cells с помощью бесплатной пробной версии, доступной на их веб-сайте.
 - **Форумы поддержки**: Присоединяйтесь к обсуждениям и обращайтесь за помощью по адресу [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

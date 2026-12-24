@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Waarden optellen met benoemde bereiken in Aspose.Cells Java: een uitgebreide tutorial
 
 ## Invoering
@@ -179,11 +172,3 @@ Deze tutorial demonstreerde hoe je benoemde bereiken kunt gebruiken met SOM-func
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Deze tutorial biedt je een uitgebreid inzicht in het implementeren van benoemde bereiken en somfuncties met Aspose.Cells voor Java. Probeer het uit en benut de volledige mogelijkheden van Excel-automatisering in je applicaties!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 將 Excel 轉換為 PDF/A-1a
 
 ## 介紹
@@ -168,11 +161,3 @@ A5：是的，Aspose.Cells 提供了廣泛的選項來客製化 PDF 文件的外
 - **免費試用**：從 [免費試用許可證](https://releases.aspose.com/cells/net/) 測試功能。
 - **臨時執照**申請更多時間 [臨時執照](https://purchase。aspose.com/temporary-license/).
 - **支援**：加入社群並提出問題 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

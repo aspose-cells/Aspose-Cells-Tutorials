@@ -43,10 +43,6 @@ title: فتح ملف XLSX في جافا – دليل شامل لتحميل ال�
 url: /ar/java/calculation-engine/open-xlsx-file-in-java-complete-guide-to-load-workbook-recal/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فتح ملف XLSX في Java – دليل كامل لتحميل المصنف وإعادة حساب الصيغ
 
 هل احتجت يوماً إلى **فتح ملف XLSX** في Java لكنك لم تكن متأكدًا من المكتبة التي تختارها أو كيفية جعل الصيغ تُحدَّث تلقائيًا؟ لست وحدك. يواجه العديد من المطورين هذه المشكلة عندما يحاولون *قراءة ملف Excel في Java* لأغراض التقارير أو مهام نقل البيانات.
@@ -240,8 +236,3 @@ public class ExcelFormulaRecalc {
 - [إتقان معالجة ملفات Excel باستخدام Aspose.Cells للـ Java | دليل عمليات المصنف](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [إتقان عمليات ملفات Excel في Java باستخدام Aspose.Cells](/cells/english/java/workbook-operations/excel-file-operations-aspose-cells-java/)
 - [إتقان إدارة ملفات Excel XLSB في Java مع Aspose.Cells: تحميل وتعديل اتصالات قاعدة البيانات](/cells/english/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

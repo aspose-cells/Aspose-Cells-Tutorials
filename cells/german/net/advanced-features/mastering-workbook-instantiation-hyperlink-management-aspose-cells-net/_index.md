@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen der Arbeitsmappen-Instanziierung und Hyperlink-Verwaltung mit Aspose.Cells .NET
 
 In der heutigen datengetriebenen Welt ist die effiziente, programmgesteuerte Verwaltung und Bearbeitung von Excel-Dateien für Unternehmen und Entwickler gleichermaßen von entscheidender Bedeutung. Mit Aspose.Cells für .NET können Sie diese Aufgaben mühelos optimieren. Diese umfassende Anleitung führt Sie durch das Erstellen von Arbeitsmappen, das Abrufen von Arbeitsblattreferenzen, das Hinzufügen von Hyperlinks und das Speichern Ihrer Arbeit mit Aspose.Cells. Am Ende dieses Tutorials beherrschen Sie wichtige Funktionen, die Ihre Excel-Dateiverwaltung verbessern.
@@ -167,11 +160,3 @@ Entdecken Sie erweiterte Funktionen in der [Aspose.Cells-Dokumentation](https://
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Cells für .NET und schöpfen Sie das volle Potenzial der Excel-Dateiautomatisierung aus!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

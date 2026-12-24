@@ -46,10 +46,6 @@ title: Xóa các hàng trong bảng Excel – hướng dẫn C# đầy đủ
 url: /vi/net/row-and-column-management/delete-rows-from-excel-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa hàng khỏi bảng Excel – hướng dẫn đầy đủ bằng C#
 
 Nếu bạn cần **xóa hàng khỏi bảng Excel** trong một dự án .NET, hướng dẫn này sẽ chỉ cho bạn cách thực hiện một cách đáng tin cậy. Dù bạn đang dọn dẹp dữ liệu đã nhập hay cắt giảm một báo cáo, bạn sẽ thấy cách loại bỏ các hàng dữ liệu trong Excel trong khi API tự động **protect header row excel** khỏi việc xóa nhầm.
@@ -215,8 +211,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Delete Multiple Rows in Excel with Aspose.Cells .NET: A Comprehensive Guide for Data Manipulation](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

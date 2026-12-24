@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में वर्कशीट में स्पिनर नियंत्रण जोड़ें
 
 ## परिचय
@@ -128,11 +122,3 @@ Aspose.Cells एक निःशुल्क परीक्षण प्रद�
 सहायता के लिए, यहां जाएं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) जहाँ आप प्रश्न पूछ सकते हैं और उत्तर पा सकते हैं।
 ### क्या एक ही वर्कशीट में एकाधिक स्पिनर्स जोड़ना संभव है?
 बिल्कुल! आप प्रत्येक नियंत्रण के लिए समान चरणों का पालन करके आवश्यकतानुसार जितने चाहें उतने स्पिनर जोड़ सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

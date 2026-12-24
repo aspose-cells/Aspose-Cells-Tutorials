@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มช่องกาเครื่องหมายใน Excel โดยใช้ Aspose.Cells สำหรับ Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -223,11 +216,3 @@ public class Main {
 
 **คำถามที่ 4: ฉันจะจัดการช่องกาเครื่องหมายในสมุดงานที่แชร์ได้อย่างไร**
 - ตรวจสอบให้แน่ใจว่ามีการอนุญาตที่ถูกต้อง และพิจารณาการล็อกเซลล์เฉพาะเพื่อป้องกันการเปลี่ยนแปลงที่ไม่ต้องการเมื่อใช้กล่องกาเครื่องหมายในสภาพแวดล้อมที่ใช้ร่วมกัน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET onder de knie krijgen: Excel-grafieken en gekoppelde vormen efficiënt vernieuwen met C#
 
 ## Invoering
@@ -183,11 +176,3 @@ Klaar om je Excel-vaardigheden naar een hoger niveau te tillen? Implementeer dez
 - [Download Aspose.Cells voor .NET](https://releases.aspose.com/cells/net/)
 - [Koop Aspose.Cells-licentie](https://purchase.aspose.com/buy)
 - [Gratis proefversie en tijdelijke licentie](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

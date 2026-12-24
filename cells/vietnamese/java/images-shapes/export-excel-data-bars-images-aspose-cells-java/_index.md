@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xuất thanh dữ liệu Excel dưới dạng hình ảnh bằng Aspose.Cells Java
 
 ## Giới thiệu
@@ -211,11 +204,3 @@ Trong hướng dẫn này, bạn đã học cách tận dụng Aspose.Cells for 
 - [Dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Hỗ trợ cộng đồng](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

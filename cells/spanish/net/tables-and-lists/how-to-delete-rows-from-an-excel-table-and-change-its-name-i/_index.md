@@ -35,10 +35,6 @@ title: Cómo eliminar filas de una tabla de Excel y cambiar su nombre en C#
 url: /es/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo eliminar filas de una tabla de Excel y cambiar su nombre en C#
 
 Si necesita **eliminar filas de una tabla de Excel** mientras trabaja con C#, esta guía muestra los pasos exactos requeridos. Verá cómo **cargar un libro de Excel en C#**, eliminar filas específicas de una tabla y luego **actualizar el nombre de la tabla de Excel** para que el archivo permanezca consistente.
@@ -251,8 +247,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo renombrar una tabla en Excel con C# – Guía paso a paso](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Crear tabla de Excel en C# – Guía paso a paso](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
 - [Obtener la primera tabla de un libro de Excel en C# – Guía completa](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

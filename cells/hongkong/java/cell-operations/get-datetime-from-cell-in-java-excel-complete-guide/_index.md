@@ -43,10 +43,6 @@ title: 如何在 Java 中使用 Aspose.Cells 從儲存格讀取 Excel 日期
 url: /zh-hant/java/cell-operations/get-datetime-from-cell-in-java-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Cells 讀取 Excel 儲存格的日期
 
 如果您需要 **how to read Excel** 以日本元號字串儲存的值，您來對地方了。許多舊版活頁簿包含類似「Reiwa 3/04/01」的日期，將其正確轉換為 `java.time.LocalDateTime` 可能感覺像在破譯密碼。Aspose.Cells for Java 能理解這些元號表示，且也允許您 **write value to excel** 儲存格而不失去格式。在本指南中，您將獲得完整的逐步說明，今天即可貼入任何 Maven 專案使用。
@@ -264,11 +260,3 @@ settings.setUseJapaneseEraCalendar(false);
 - [aspose cells performance: 使用 Java 取得 Excel 儲存格資料](/cells/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
 - [使用 Aspose.Cells for Java 變更 Excel 1904 日期系統](/cells/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
 - [精通 Aspose.Cells Java 檔案處理：高效讀寫與資料處理](/cells/java/workbook-operations/java-file-handling-aspose-cells-read-write-process/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

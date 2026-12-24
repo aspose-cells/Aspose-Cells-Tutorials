@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何在 Aspose.Cells Java 中建立自訂靜態值函數
 
 ## 介紹
@@ -179,12 +172,3 @@ public class Main {
 ## 常見問題部分
 1. **什麼是 Aspose.Cells for Java？**
    - 允許開發人員以程式設計方式建立、修改和轉換 Excel 檔案的程式庫。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

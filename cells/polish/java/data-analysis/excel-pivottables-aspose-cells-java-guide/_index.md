@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie tabel przestawnych programu Excel z Aspose.Cells w języku Java: kompleksowy przewodnik po analizie danych
 
 ## Wstęp
@@ -188,11 +181,3 @@ A5: Odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9) Jeśli potrzebuj
 - **Zakup**:Uzyskaj pełną licencję, aby odblokować wszystkie funkcje na [Strona zakupu Aspose](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna**:Przetestuj Aspose.Cells z ich [Bezpłatna wersja próbna](https://releases.aspose.com/cells/java/).
 - **Licencja tymczasowa**:Bezpieczny tymczasowy dostęp do kompleksowych testów w [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

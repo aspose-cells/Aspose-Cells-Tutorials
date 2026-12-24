@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen Sie mit Aspose.Cells .NET ein Blasendiagramm in Excel
 
 ## Einführung
@@ -182,12 +175,3 @@ Wir haben die Grundlagen zur Erstellung eines Blasendiagramms mit Aspose.Cells f
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Mit dieser Anleitung sind Sie nun bestens gerüstet, um mit Aspose.Cells für .NET Blasendiagramme in Excel zu erstellen und zu bearbeiten. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

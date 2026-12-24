@@ -57,10 +57,6 @@ title: 在 C# 中设置单元格数字格式并转换日本日期
 url: /zh/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 设置单元格数字格式并在 C# 中转换日本日期
 
 如果您需要在 C# Excel 自动化项目中 **设置单元格数字格式**，本指南将展示如何 **应用 Excel 日期格式** 并执行 **C# Excel 日期转换** 以处理日本纪元日期。您将获得一个完整、可运行的示例，将令和时代字符串（例如 `R3/04/01`）转换为公历日期 `2021‑04‑01`。
@@ -239,8 +235,3 @@ wb.CalculateFormula();
 - [set excel date format in C# – Complete Step‑by‑Step Guide](/cells/english/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/)
 - [How to apply number format excel with Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
 - [How to apply a custom number format excel in C#](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u de Aspose.Cells-versie in Java kunt ophalen: een stapsgewijze handleiding
 
 ## Invoering
@@ -148,12 +141,3 @@ Je hebt nu geleerd hoe je de versie van de Aspose.Cells-bibliotheek in een Java-
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 We hopen dat deze handleiding nuttig is geweest. Voor meer informatie en hulp kunt u contact opnemen via de supportforums of de documentatie op de website van Aspose raadplegen. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

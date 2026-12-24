@@ -59,10 +59,6 @@ title: Jak exportovat grafy z Excelu do PowerPointu pomocí C#
 url: /cs/net/chart-rendering-and-conversion/how-to-export-excel-charts-to-powerpoint-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat grafy z Excelu do PowerPointu pomocí C#
 
 Pokud potřebujete **exportovat grafy z Excelu do PowerPointu**, tento průvodce vás provede kompletním, připraveným řešením. Ať už vytváříte reportingový dashboard nebo automatizujete prezentace, uvidíte, jak několik řádků C# kódu udrží tvary vašich grafů plně editovatelné po konverzi.
@@ -226,8 +222,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Export grafu z Excelu do PowerPointu s C# – kompletní průvodce Aspose.Cells](/cells/english/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
 - [Jak exportovat Excel do PowerPointu s C# – kompletní průvodce](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
 - [Jak exportovat tvary z Excelu do PowerPointu – kompletní průvodce](/cells/english/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

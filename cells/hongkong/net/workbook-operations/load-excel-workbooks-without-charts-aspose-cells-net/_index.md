@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells .NET：載入不包含圖表資料的工作簿
 
 在當今數據驅動的世界中，高效管理 Excel 工作簿對於希望簡化資料處理工作流程的企業至關重要。但是，載入大型 Excel 檔案有時會佔用大量資源且不必要，尤其是當您不需要工作簿的每個元素（如圖表）時。本教學將指導您利用 Aspose.Cells for .NET 載入 Excel 工作簿，同時排除圖表資料 - 此功能可顯著提高效能和效率。
@@ -165,11 +158,3 @@ workbook.Save(OutputDir + "outputLoadTemplateWithoutCharts.pdf", SaveFormat.Pdf)
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 執行這些步驟以使用 Aspose.Cells for .NET 增強應用程式的資料處理能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

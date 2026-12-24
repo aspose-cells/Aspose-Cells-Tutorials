@@ -6,12 +6,6 @@ url: "/java/advanced-features/"
 date: 2026-02-14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Freeze Panes Excel Java – Advanced Aspose.Cells Tutorials
 
 If you’re building sophisticated spreadsheet solutions with **Aspose.Cells for Java**, mastering features like **freeze panes**—and knowing **how to freeze panes**—can dramatically improve the end‑user experience. This hub gathers all the advanced Excel tutorials you need to create interactive, data‑driven workbooks—ranging from slicers and hyperlinks to external data connections and, of course, freezing panes in Excel using Java.
@@ -142,11 +136,3 @@ A: Call `worksheet.freezePanes(0, 0)` to clear any existing freeze configuration
 **Last Updated:** 2026-02-14  
 **Tested With:** Aspose.Cells for Java (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

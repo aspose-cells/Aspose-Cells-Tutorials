@@ -7,12 +7,6 @@ url: /ar/java/calculation-engine/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام Aspose Cells – دروس محرك Excel للـ Java
 
 إذا كنت تبني تطبيقات Java تحتاج إلى قراءة أو كتابة أو معالجة دفاتر عمل Excel، فإن **كيفية استخدام Aspose Cells** هي سؤال ستواجهه مبكرًا. توفر Aspose.Cells for Java محرك حساب قوي يمكنه تقييم الصيغ المعقدة، ومعالجة الدوال المخصصة، ومنحك تحكمًا دقيقًا في سلوك إعادة الحساب. في هذا الدليل سنستعرض أكثر السيناريوهات شيوعًا، ونظهر لك أين تجد الأمثلة الجاهزة، ونشرح لماذا يُعد محرك الحساب حجر الزاوية لأتمتة Excel الموثوقة.
@@ -108,11 +102,3 @@ weight: 22
 **آخر تحديث:** 2026-01-27  
 **تم الاختبار مع:** Aspose.Cells للـ Java 24.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دمج الخلايا وإلغاء دمجها في Excel
 
 ## مقدمة
@@ -28,11 +22,3 @@
 ## دمج الخلايا وإلغاء دمجها في دروس Excel
 ### [إلغاء دمج الخلايا المدمجة في Excel](./unmerge-merged-cells/)
 فكّ دمج الخلايا بسهولة في Excel باستخدام Aspose.Cells لـ .NET. اتبع دليلنا خطوة بخطوة لإنشاء جداول بيانات أفضل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: c# δημιουργία αρχείου Excel – Οδηγός βήμα π
 url: /el/net/excel-formulas-and-calculation-options/c-create-excel-file-step-by-step-guide-with-conditional-logi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# create excel file – Πλήρης Εκπαιδευτικό Σεμινάριο με Συνθήκη Λογικής
 
 Έχετε ποτέ χρειαστεί να **c# create excel file** που επισημαίνει αυτόματα τις τιμές ως “High” ή “Low” χωρίς να γράψετε macro; Δεν είστε ο μόνος. Σε πολλές περιπτώσεις αναφοράς έχετε μια λίστα αριθμών, αλλά ο επιχειρηματικός κανόνας—price > 100 → “High”, αλλιώς “Low”—πρέπει να ενσωματωθεί απευθείας στο φύλλο εργασίας.  
@@ -195,8 +191,3 @@ worksheet.Cells["B1"].PutValue(
 - Συνδυασμός Smart Markers με γραφήματα για πιο πλούσιους πίνακες ελέγχου.
 
 Δοκιμάστε το, προσαρμόστε τις συνθήκες, και δείτε πόσο γρήγορα μπορείτε να μετατρέψετε ακατέργαστους αριθμούς σε ένα επαγγελματικό αναφορά Excel. Αν αντιμετωπίσετε προβλήματα, αφήστε ένα σχόλιο παρακάτω—καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití barvy motivu Microsoft v sérii grafů
 
 ## Zavedení
@@ -176,11 +170,3 @@ Můžete si prohlédnout dokumentaci k Aspose.Cells [zde](https://reference.aspo
 
 ### Je k dispozici podpora, pokud narazím na problémy?
 Ano! Můžete navštívit fórum Aspose [zde](https://forum.aspose.com/c/cells/9) pro podporu komunity a pro získání pomoci s vašimi dotazy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

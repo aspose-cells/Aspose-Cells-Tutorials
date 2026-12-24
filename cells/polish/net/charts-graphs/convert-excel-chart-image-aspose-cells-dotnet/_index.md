@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak przekonwertować wykres programu Excel na obraz za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -155,11 +148,3 @@ Gotowy, aby zacząć konwertować swoje wykresy? Spróbuj i odkryj elastycznoś�
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Po wykonaniu tego samouczka jesteś teraz wyposażony w narzędzia do płynnej konwersji wykresów Excela na obrazy przy użyciu Aspose.Cells dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

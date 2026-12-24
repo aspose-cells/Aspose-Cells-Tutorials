@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu tệp ở định dạng PDF
 
 ## Giới thiệu
@@ -90,11 +84,3 @@ Ngoài PDF, bạn có thể lưu tệp ở nhiều định dạng khác nhau nh�
 Bạn có thể liên hệ thông qua họ [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
 ### Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?
 Các [Tài liệu Aspose](https://reference.aspose.com/cells/net/) là nguồn tài nguyên tuyệt vời cho nhiều ví dụ mã và hướng dẫn khác nhau.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

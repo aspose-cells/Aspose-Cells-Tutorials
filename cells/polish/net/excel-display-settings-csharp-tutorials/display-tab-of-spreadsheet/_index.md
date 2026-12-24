@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyświetl zakładkę arkusza kalkulacyjnego
 
 ## Wstęp
@@ -101,11 +95,3 @@ Tak, Aspose.Cells obsługuje konwersję plików Excel do różnych formatów, ta
 
 ### Czy istnieje bezpłatna wersja próbna Aspose.Cells?
 Tak, możesz pobrać [bezpłatna wersja próbna tutaj](https://releases.aspose.com/) aby zapoznać się ze wszystkimi funkcjami Aspose.Cells przed zakupem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

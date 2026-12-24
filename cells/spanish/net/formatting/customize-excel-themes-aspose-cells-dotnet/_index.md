@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Personalizar temas de Excel con Aspose.Cells .NET: una guía completa para programadores
 
 ## Introducción
@@ -156,11 +149,3 @@ Siguiendo este tutorial, aprendiste a personalizar temas de Excel con Aspose.Cel
 - **Prueba gratuita:** Comience con una prueba para evaluar las funciones en [Prueba gratuita de Aspose](https://releases.aspose.com/cells/net/)
 
 Implementar temas personalizados en Excel con Aspose.Cells para .NET puede transformar la presentación de tus datos. ¡Pruébalo y nota la diferencia en tus proyectos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

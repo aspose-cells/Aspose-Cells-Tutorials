@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة أوراق العمل إلى جدول بيانات المصمم باستخدام Aspose.Cells
 
 ## مقدمة
@@ -103,12 +97,3 @@ fstream.Close();
 بالتأكيد! فقط اضبط `Name` ممتلكات `Worksheet` اعترض على الاسم الجديد.
 ### 5. هل يتطلب Aspose.Cells تثبيت Microsoft Excel؟
 لا، Aspose.Cells عبارة عن مكتبة مستقلة، وبالتالي ليست هناك حاجة إلى تثبيت Excel على جهازك.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot Tablosunu .NET'te Programatik Olarak ODS Formatında Kaydetme
 
 ## giriiş
@@ -133,11 +127,3 @@ XLSX, XLS, ODS, PDF ve daha birçok formatı destekler.
 Yardımı şu adreste bulabilirsiniz: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9).
 ### Geçici lisans var mı?
 Evet, Aspose sitesi üzerinden geçici lisans başvurusunda bulunabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

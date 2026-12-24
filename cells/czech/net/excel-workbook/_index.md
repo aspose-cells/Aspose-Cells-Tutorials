@@ -7,10 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sešit aplikace Excel
 
 ## Zavedení
@@ -63,7 +59,6 @@ Stručně řečeno, Aspose.Cells pro .NET otevírá svět možností každému, 
 
 Tak proč nevyužít této příležitosti a nezlepšit si své dovednosti v Excelu? Každý tutoriál nejen poskytuje instrukce, ale také vás zapojuje do procesu učení. S těmito nástroji na dosah ruky budete dobře vybaveni k řešení jakýchkoli výzev, které vám přijdou do cesty. 
 
-
 ## Návody 
 | Název | Popis |
 | --- | --- |
@@ -93,21 +88,7 @@ Tak proč nevyužít této příležitosti a nezlepšit si své dovednosti v Exc
 | [Vytvořit Excel sešit v C# – Kompletní průvodce s funkcí Expand](./create-excel-workbook-c-full-guide-with-expand-function/) | Kompletní návod, jak vytvořit sešit Excel v C# s využitím funkce Expand. |
 | [Vytvořit excelový sešit a uložit jej do souboru v C#](./create-excel-workbook-and-save-it-to-file-in-c/) | Naučte se, jak pomocí Aspose.Cells pro .NET v C# vytvořit sešit Excel a uložit jej do souboru. |
 
-
-
-
-
-
-
-
 | [Vytvořit sešit Excel s formátovanou tabulkou – krok‑za‑krokem](./create-excel-workbook-with-styled-table-step-by-step-guide/) | Naučte se, jak pomocí Aspose.Cells pro .NET vytvořit sešit Excel s formátovanou tabulkou, včetně nastavení stylů a formátování, krok za krokem. |  
-
-
-
-
-
-
-
 
 | [Vytvořit nový sešit v C# – přidat vzorec a uložit soubor Excel](./create-new-workbook-in-c-add-formula-and-save-excel-file/) | Naučte se, jak vytvořit nový sešit, přidat vzorec a uložit soubor Excel pomocí Aspose.Cells pro .NET v C#. |
 | [Vytvořit Excel sešit C# – Generovat XLSX z JSON](./create-excel-workbook-c-generate-xlsx-from-json/) | Naučte se, jak pomocí Aspose.Cells v C# vytvořit soubor XLSX přímo z JSON dat. |
@@ -122,10 +103,3 @@ Tak proč nevyužít této příležitosti a nezlepšit si své dovednosti v Exc
 | [Jak vytvořit sešit v C# – Zapsat hodnotu a formátovat číslo](./how-to-create-workbook-in-c-write-value-format-number/) | Naučte se vytvořit nový sešit v C#, zapsat hodnotu a nastavit formát čísla pomocí Aspose.Cells pro .NET. |
 | [Vytvořit sešit aplikace Excel pomocí Aspose.Cells – Kompletní průvodce](./create-excel-workbook-with-aspose-cells-full-guide/) | Kompletní návod, jak pomocí Aspose.Cells pro .NET vytvořit nový sešit aplikace Excel s podrobnými ukázkami kódu. |
 | [Vytvořit sešit Excel a přidat datum do listu v C#](./create-excel-workbook-and-add-date-to-worksheet-in-c/) | Naučte se vytvořit nový sešit Excel a přidat aktuální datum do listu pomocí Aspose.Cells pro .NET v C#. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

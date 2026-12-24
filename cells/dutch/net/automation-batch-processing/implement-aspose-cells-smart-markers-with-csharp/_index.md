@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u Aspose.Cells Smart Markers implementeert met C# voor dynamische Excel-rapportage
 
 ## Invoering
@@ -160,11 +153,3 @@ A5: Absoluut. Je kunt verschillende Aspose.Cells-functies gebruiken om het uitei
 - **Steun**: [Aspose Forum - Cellen Sectie](https://forum.aspose.com/c/cells/9)
 
 Duik in Aspose.Cells .NET en verander vandaag nog de manier waarop u met Excel-documenten omgaat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

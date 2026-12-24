@@ -53,10 +53,6 @@ title: Skapa Excel-arbetsbok och spara den till fil i C#
 url: /sv/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok och spara den till fil i C#
 
 Om du behöver **create excel workbook** från grunden, visar den här handledningen hur du gör det i C# med Aspose.Cells. Du får se ett koncist, end‑to‑end‑exempel som inte bara skapar arbetsboken utan också **save workbook to file** och demonstrerar hur man **create excel file programmatically**.
@@ -221,8 +217,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

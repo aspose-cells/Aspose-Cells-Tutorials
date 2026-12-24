@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zamień tag na tekst w polu tekstowym w programie Excel
 
 ## Wstęp
@@ -128,11 +122,3 @@ Aspose.Cells zajmuje się głównie tekstem. Jednak możesz manipulować obrazam
 Można zapisać go w różnych formatach, w tym XLSX, PDF, CSV itp.
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.Cells?
 Wsparcie i zadawanie pytań można znaleźć na stronie [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

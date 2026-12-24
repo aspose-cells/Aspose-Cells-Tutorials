@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách cấu hình thứ tự trang trong Excel bằng Aspose.Cells .NET
 
 Cấu hình thứ tự trang của một tài liệu Excel là điều cần thiết để đạt được bố cục mong muốn, đặc biệt là khi chuẩn bị báo cáo hoặc bài thuyết trình. Aspose.Cells for .NET cung cấp các công cụ mạnh mẽ giúp quá trình này diễn ra liền mạch trong các ứng dụng của bạn. Hướng dẫn này sẽ hướng dẫn bạn cách cấu hình cài đặt thứ tự trang bằng Aspose.Cells for .NET để đảm bảo kiểm soát chính xác bố cục in của sổ làm việc.
@@ -164,11 +157,3 @@ Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn 
 - **Dùng thử miễn phí & Giấy phép tạm thời**: [Yêu cầu ở đây](https://releases.aspose.com/cells/net/)
 
 Để được hỗ trợ, vui lòng liên hệ qua [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

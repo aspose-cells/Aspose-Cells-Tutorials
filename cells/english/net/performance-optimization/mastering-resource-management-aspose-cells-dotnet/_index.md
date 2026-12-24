@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimize .NET Resource Management with Aspose.Cells: A Comprehensive Guide
 
 ## Introduction
@@ -155,12 +148,3 @@ Explore further functionalities of Aspose.Cells by delving into its comprehensiv
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Implement these resource management techniques in your .NET projects today and see the difference it makes to your application's efficiency and stability!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

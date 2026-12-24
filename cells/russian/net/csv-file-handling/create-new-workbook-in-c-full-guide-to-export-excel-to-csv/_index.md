@@ -31,10 +31,6 @@ title: Создание новой рабочей книги в C# – Полн
 url: /ru/net/csv-file-handling/create-new-workbook-in-c-full-guide-to-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание новой книги в C# – Полное руководство по экспорту Excel в CSV
 
 Когда‑то вам нужно было **создать новую книгу** в C#, но вы не знали, как поместить небольшое число в ячейку и затем экспортировать его как чистый CSV? Вы не одиноки — многие разработчики сталкиваются с этим, когда впервые начинают работать с автоматизацией Excel и форматами обмена данными.
@@ -191,8 +187,3 @@ class Program
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

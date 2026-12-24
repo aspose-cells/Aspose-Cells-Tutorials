@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Κατανόηση της δημιουργίας και διαμόρφωσης βιβλίων εργασίας με το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -234,11 +227,3 @@ workbook.Save(outputDir + "outputCopyRangeWithStyle.xlsx");
 - **Λήψη**: Αποκτήστε πρόσβαση στην τελευταία έκδοση από [Aspose Releases](https://releases.aspose.com/cells/net/).
 - **Αγορά & Δοκιμαστικές Άδειες Χρήσης**Εξερευνήστε επιλογές αγοράς και δοκιμαστικές άδειες χρήσης στο [Αγορά Aspose](https://purchase.aspose.com/buy) και [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/) σελίδες.
 - **Φόρουμ Υποστήριξης**: Συμμετέχετε σε συζητήσεις ή κάντε ερωτήσεις στο [Κοινότητα Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

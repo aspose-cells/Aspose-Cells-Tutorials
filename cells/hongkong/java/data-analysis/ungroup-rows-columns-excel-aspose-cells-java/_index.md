@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells Java 在 Excel 中取消行和列的分組
 
 ## 介紹
@@ -166,12 +159,3 @@ workbook.save(outDir + "UngroupingColumns_out.xls"); // 對於列
 - [免費試用和臨時許可證](https://releases.aspose.com/cells/java/)
 
 歡迎隨時聯絡我們 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 如果您還有其他問題或需要協助。立即開始實施這些解決方案並使用 Aspose.Cells Java 簡化您的 Excel 資料管理！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

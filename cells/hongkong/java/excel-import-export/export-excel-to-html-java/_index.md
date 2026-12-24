@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Excel 匯出為 HTML Java
 
 在今天的教學中，我們將深入研究使用 Aspose.Cells for Java API 將 Excel 檔案匯出為 HTML 格式的過程。本逐步指南將引導您完成整個過程，從設定開發環境到編寫程式碼以及從 Excel 電子表格產生 HTML 檔案。那麼，就讓我們開始吧！
@@ -65,7 +59,6 @@ workbook.save("output.html", SaveFormat.HTML);
 
 如需更多進階功能和自訂選項，請參閱 Aspose.Cells for Java 文件。
 
-
 ## 常見問題解答
 
 ###	Q：我可以將格式複雜的 Excel 檔案匯出為 HTML 嗎？
@@ -82,11 +75,3 @@ workbook.save("output.html", SaveFormat.HTML);
 
 ### Q：在哪裡可以找到更多 Aspose.Cells for Java 的範例和資源？
    - 答：請造訪 Aspose.Cells 文件和論壇，以獲取大量範例、教學和支援。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

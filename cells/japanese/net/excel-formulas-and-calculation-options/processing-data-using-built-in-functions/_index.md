@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelの組み込み関数を使ったデータ処理
 
 ## 導入
@@ -115,11 +109,3 @@ Aspose.Cells for .NET は、開発者が .NET アプリケーション内で Exc
 いいえ、Aspose.Cells は Microsoft Excel とは独立して動作します。
 ### Aspose.Cells に関するクエリをサポートするにはどうすればよいですか?
 ご質問は [Aspose サポートフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

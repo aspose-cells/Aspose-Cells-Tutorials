@@ -52,10 +52,6 @@ title: Pivot tábla másolása C#‑ban az Aspose.Cells segítségével – telj
 url: /hu/net/pivot-tables/copy-pivot-table-in-c-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot tábla másolása C#-ban az Aspose.Cells segítségével – teljes útmutató
 
 Ha **copy pivot table**-t kell áthelyezned egy helyről a másikra egy Excel munkafüzetben C# használatával, ez a tutorial megmutatja, hogyan teheted. Egy tömör, vég‑től‑végig megoldást láthatsz, amely betölti a munkafüzetet, megkettőzi a pivot táblát, és megőrzi minden formázási részletet.
@@ -204,8 +200,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Új Excel munkafüzet létrehozása – Pivot tábla másolása és megkettőzése](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Pivot tábla létrehozása Excelben az Aspose.Cells for .NET használatával](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Hatékonyan módosítsd az Excel pivot tábla elrendezéseit az Aspose.Cells for .NET használatával](/cells/english/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

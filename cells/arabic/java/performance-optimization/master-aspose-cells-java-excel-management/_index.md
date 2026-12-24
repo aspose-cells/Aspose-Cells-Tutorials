@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إدارة Excel بكفاءة في Java باستخدام Aspose.Cells: دليل شامل
 
 ## مقدمة
@@ -211,12 +204,3 @@ wb.save(outDir + "outputSheetId.xlsx");
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك مع Aspose.Cells لـ Java وقم بتحسين طريقة إدارة بيانات Excel في تطبيقاتك!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

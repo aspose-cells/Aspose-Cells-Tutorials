@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel में OLE ऑब्जेक्ट्स को प्रबंधित करने के लिए मार्गदर्शिका
 
 ## .NET के लिए Aspose.Cells का उपयोग करके एम्बेडेड OLE ऑब्जेक्ट्स का क्लास आइडेंटिफ़ायर कैसे प्राप्त करें और सेट करें
@@ -158,11 +151,3 @@ wb.Save("updatedWorkbook.xls");
 - **मुफ्त परीक्षण**: Aspose.Cells सुविधाओं का परीक्षण करने के लिए परीक्षण संस्करण डाउनलोड करें [यहाँ](https://releases.aspose.com/cells/net/).
 - **अस्थायी लाइसेंस**: मूल्यांकन उद्देश्यों के लिए अस्थायी लाइसेंस का अनुरोध करें [यहाँ](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: अधिक सहायता के लिए, यहां जाएं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

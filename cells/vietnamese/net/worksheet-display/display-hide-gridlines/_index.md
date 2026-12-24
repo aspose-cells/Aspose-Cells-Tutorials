@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiển thị hoặc ẩn đường lưới trong trang tính
 
 ## Giới thiệu
@@ -86,12 +80,3 @@ Aspose.Cells cung cấp bản dùng thử miễn phí, nhưng để sử dụng 
 Chắc chắn rồi! Aspose.Cells rất linh hoạt và cung cấp nhiều thuộc tính để thao tác trên bảng tính, chẳng hạn như định dạng ô, thêm công thức và nhiều hơn nữa.
 ### Tôi có thể nhận hỗ trợ sử dụng Aspose.Cells ở đâu?
 Để được hỗ trợ và giải đáp thắc mắc về Aspose.Cells, bạn có thể truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

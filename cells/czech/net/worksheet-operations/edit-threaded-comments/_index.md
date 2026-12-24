@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Úprava komentářů ve vláknech v pracovním listu
 
 ## Zavedení
@@ -103,12 +97,3 @@ Můžete začít s bezplatnou zkušební verzí [zde](https://releases.aspose.co
 K kompletní dokumentaci máte přístup [zde](https://reference.aspose.com/cells/net/).
 ### Co když narazím na problémy při používání Aspose.Cells?
 V případě jakýchkoli dotazů nebo potřeby pomoci neváhejte navštívit fórum podpory. [zde](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

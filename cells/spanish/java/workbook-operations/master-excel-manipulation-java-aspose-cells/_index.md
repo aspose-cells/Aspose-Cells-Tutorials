@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar la manipulación de Excel en Java: gestión de formas y controles ActiveX con Aspose.Cells
 
 ## Introducción
@@ -220,11 +213,3 @@ Intente implementar estas soluciones en su próximo proyecto y explore más func
 - **Foro de soporte**: [Comunidad de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Embárcate hoy mismo en tu viaje para dominar la manipulación de Excel en Java con Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

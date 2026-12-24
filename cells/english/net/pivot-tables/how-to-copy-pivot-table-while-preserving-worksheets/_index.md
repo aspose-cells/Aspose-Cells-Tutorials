@@ -70,10 +70,6 @@ title: How to copy pivot table while preserving worksheets
 url: /net/pivot-tables/how-to-copy-pivot-table-while-preserving-worksheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to copy pivot table while preserving worksheets
 
 If you need to **how to copy pivot table** from one workbook to another without losing the underlying pivot cache, this guide provides a ready‑to‑run solution. You’ll also see how to **copy worksheet with pivot** and how to **save workbook as pptx** while keeping editable text boxes intact. All examples use the latest Aspose.Cells for .NET, so you can drop the code into any C# project and see immediate results.
@@ -319,17 +315,10 @@ Next, consider exploring:
 
 Feel free to experiment with different ranges, multiple worksheets, or larger JSON structures. The Aspose.Cells API gives you fine‑grained control, so you can adapt these examples to any real‑world scenario. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step‑By‑Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

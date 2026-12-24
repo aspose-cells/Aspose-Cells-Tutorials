@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel'de Aspose.Cells .NET ile Birleşim Aralıkları Nasıl Oluşturulur ve Kullanılır (C# Kılavuzu)
 
 ## giriiş
@@ -211,12 +204,3 @@ Bu eğitimde, Aspose.Cells .NET kullanarak Excel çalışma kitaplarında birle�
 - [Ücretsiz Deneme İndir](https://releases.aspose.com/cells/net/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

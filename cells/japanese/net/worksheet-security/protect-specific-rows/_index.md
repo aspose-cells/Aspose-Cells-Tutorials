@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用してワークシート内の特定の行を保護する
 
 ## 導入
@@ -119,11 +113,3 @@ Aspose.Cells for .NET を使用して Excel ワークシート内の特定の行
 はい、すべてのセルに保護を適用し、ロックされていないセルを残さないようにすることで、ワークシート全体を保護できます。
 ### ワークシートの保護を解除するにはどうすればよいですか?  
 保護を解除するには、 `Unprotect` メソッドをワークシート上で実行し、保護パスワード（設定されている場合）を入力します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

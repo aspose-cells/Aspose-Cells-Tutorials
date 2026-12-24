@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # البحث عن خلايا الصيغة وإدارتها في Excel باستخدام Aspose.Cells لـ .NET
 
 مرحبًا بكم في دليلنا الشامل حول استخدام Aspose.Cells لـ .NET. اكتشف كيف تساعدك هذه المكتبة القوية في التعامل مع ملفات Excel برمجيًا، خاصةً عند التعامل مع مجموعات بيانات ضخمة وصيغ معقدة.
@@ -119,11 +112,3 @@ Cell cell = worksheet.Cells.Find("=SUM(A1:A20)", null, findOptions);
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) 
 
 ابدأ بتبسيط عمليات معالجة ملفات Excel الخاصة بك باستخدام Aspose.Cells لـ .NET اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

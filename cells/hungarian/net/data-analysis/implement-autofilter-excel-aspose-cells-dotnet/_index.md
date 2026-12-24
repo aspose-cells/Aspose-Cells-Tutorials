@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan implementáljunk AutoFiltert Excelben az Aspose.Cells for .NET használatával?
 
 ## Bevezetés
@@ -190,11 +183,3 @@ Fontold meg a fejlettebb szűrési lehetőségek feltárását, vagy az Aspose.C
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Kísérletezz ezekkel a koncepciókkal, és fedezd fel az Aspose.Cells for .NET teljes potenciálját a projektjeidben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

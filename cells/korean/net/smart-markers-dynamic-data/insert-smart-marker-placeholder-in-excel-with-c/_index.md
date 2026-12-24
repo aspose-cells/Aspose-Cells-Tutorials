@@ -34,10 +34,6 @@ title: C#로 Excel에 스마트 마커 자리표시자 삽입
 url: /ko/net/smart-markers-dynamic-data/insert-smart-marker-placeholder-in-excel-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Excel에 스마트 마커 자리 표시자 삽입하기
 
 Excel 워크시트에 **스마트 마커 자리 표시자**를 삽입해야 하는 경우, 이 튜토리얼에서는 C#를 사용한 정확한 단계들을 보여줍니다. 청구서, 보고서 또는 개인화된 스프레드시트를 생성하든, 스마트 마커를 사용하면 수동 수식을 작성하지 않고도 데이터를 셀에 바인딩할 수 있습니다. 여기서는 **Aspose.Cells**와 **SmartMarkerProcessor**를 사용하여 깔끔하고 반복 가능한 솔루션을 시연합니다.
@@ -233,8 +229,3 @@ class Program
 - [How to insert Excel comment using Aspose.Cells smart markers](/cells/english/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
 - [How to Insert Images into Excel using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Create Excel from JSON with Aspose.Cells Smart Marker](/cells/english/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

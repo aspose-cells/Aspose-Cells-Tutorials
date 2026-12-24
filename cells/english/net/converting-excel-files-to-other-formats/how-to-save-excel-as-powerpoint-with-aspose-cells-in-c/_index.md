@@ -37,10 +37,6 @@ title: Programmatically save Excel as PowerPoint using Aspose.Cells API in C#
 url: /net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save Excel as PowerPoint with Aspose.Cells in C#
 
 If you need to **save Excel as PowerPoint** programmatically, this tutorial gives you a complete, ready‑to‑run solution. Whether you are building a reporting engine or an automated slide generator, the steps below let you convert an Excel worksheet into an editable PPTX slide in just a few lines of code.
@@ -209,8 +205,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Save Excel as PowerPoint using C# and Aspose.Cells](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
 - [Save PPTX from Excel – Complete Guide to Export Excel Sheet PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
 - [Convert Excel to PowerPoint – Full Step‑by‑Step Guide](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Cómo guardar Excel como TXT usando Aspose.Cells en C#
 url: /es/net/converting-excel-files-to-other-formats/how-to-save-excel-as-txt-using-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar Excel como TXT usando Aspose.Cells en C#
 
 Si necesitas **guardar Excel como TXT** rápidamente, este tutorial muestra el proceso completo en menos de cinco minutos. Verás cómo exportar Excel a TXT, escribir un valor en una celda y establecer los dígitos significativos para que el archivo de texto contenga exactamente los datos que esperas.
@@ -219,8 +215,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Save Excel as Text – Complete C# Guide to Export Excel to TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
 - [Create New Workbook and Export Excel to TXT with Precision](/cells/english/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/)
 - [Create new workbook – Export Excel to TXT with Full Precision](/cells/english/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

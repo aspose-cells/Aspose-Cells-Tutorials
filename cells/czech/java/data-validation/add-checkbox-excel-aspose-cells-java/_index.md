@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat zaškrtávací políčko v Excelu pomocí Aspose.Cells pro Javu: Komplexní průvodce
 
 ## Zavedení
@@ -223,11 +216,3 @@ Doporučujeme vám implementovat tato řešení do vašich projektů. Přejeme v
 
 **Q4: Jak spravuji zaškrtávací políčka ve sdílených sešitech?**
 - Zajistěte správná oprávnění a zvažte uzamčení konkrétních buněk, abyste zabránili nechtěným změnám při používání zaškrtávacích políček ve sdílených prostředích.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

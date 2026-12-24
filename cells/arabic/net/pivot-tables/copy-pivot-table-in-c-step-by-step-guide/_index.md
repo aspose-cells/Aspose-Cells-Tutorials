@@ -24,10 +24,6 @@ title: نسخ جدول محوري في C# – دليل خطوة بخطوة
 url: /ar/net/pivot-tables/copy-pivot-table-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نسخ جدول محوري في C# – دليل برمجة كامل
 
 هل احتجت يومًا إلى **copy pivot table** من جزء من دفتر العمل إلى آخر، لكن لم تكن متأكدًا من كيفية القيام بذلك دون فقدان اتصالات البيانات الأساسية؟ لست وحدك. يواجه العديد من المطورين هذه المشكلة عند أتمتة تقارير Excel، خاصة عندما يكون المحور داخل كتلة بيانات أكبر. الخبر السار؟ باستخدام Aspose.Cells يمكنك نسخ جدول المحور **بالضبط كما هو**، وستتعلم أيضًا كيفية **copy excel range**، **duplicate excel pivot**، وحتى **copy pivot to sheet** ببضع أسطر من C#.
@@ -236,8 +232,3 @@ worksheet.Cells.CopyRange(
 لا تتردد في التجربة: غيّر إحداثيات الهدف، انسخ إلى دفتر عمل جديد، أو كرّر العملية عبر عدة أوراق لإنشاء تقرير موحد. الإمكانيات لا حصر لها، ومع الأساس الذي اكتسبته الآن ستتمكن من تعديل الكود لأي مهمة أتمتة Excel.
 
 برمجة سعيدة، ولتظل جداولك المحورية دائمًا متزامنة تمامًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

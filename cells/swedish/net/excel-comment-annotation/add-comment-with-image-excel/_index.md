@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till en kommentar med bild i Excel
 
 ## Introduktion
@@ -118,11 +112,3 @@ Aspose.Cells erbjuder en gratis provperiod, men för full funktionalitet måste 
 Ja, du kan anpassa teckensnitt, storlek och färg på kommentarstexten, och du kan även ändra form och storlek på själva kommentaren.
 ### Var kan jag hitta mer dokumentation om Aspose.Cells?
 Du hittar omfattande dokumentation om Aspose.Cells [här](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Werkmap opslaan als CSV in C# – Excel exporteren naar CSV
 url: /nl/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkmap opslaan als CSV in C# – Excel exporteren naar CSV
 
 Altijd al een **werkmap als CSV opslaan** willen, maar niet zeker weten hoe je de getallen netjes houdt? Je bent niet de enige. In veel data‑pipeline scenario's moeten we **Excel exporteren naar CSV** terwijl we een specifiek aantal significante cijfers behouden, en de Aspose.Cells‑bibliotheek maakt dit kinderspel.
@@ -249,8 +245,3 @@ Je hebt nu een solide, productie‑klare recept voor **het opslaan van een werkm
 - Verken Aspose.Cells’ `CsvLoadOptions` als je ooit CSV‑bestanden terug in een werkmap moet lezen.
 
 Voel je vrij om de precisie aan te passen, aangepaste headers toe te voegen, of de exporter te koppelen
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

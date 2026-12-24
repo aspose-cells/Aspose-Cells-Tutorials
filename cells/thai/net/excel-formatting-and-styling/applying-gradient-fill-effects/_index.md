@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้เอฟเฟกต์การเติมแบบไล่ระดับใน Excel
 
 ## การแนะนำ
@@ -137,11 +131,3 @@ Aspose.Cells เป็นไลบรารีที่แข็งแกร่�
 รุ่นทดลองใช้งานฟรีมีข้อจำกัดบางประการ รวมถึงลายน้ำบนไฟล์เอาต์พุต ควรพิจารณาซื้อใบอนุญาตเพื่อใช้ฟังก์ชันการทำงานเต็มรูปแบบ
 ### ฉันสามารถหาเอกสาร Aspose.Cells ได้ที่ไหน
 คุณสามารถค้นหาเอกสารประกอบที่ครอบคลุมได้ [ที่นี่](https://reference-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

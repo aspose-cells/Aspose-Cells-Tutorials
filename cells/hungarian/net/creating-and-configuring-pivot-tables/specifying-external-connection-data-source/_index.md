@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Külső kapcsolat adatforrásának megadása .NET-ben
 
 ## Bevezetés
@@ -90,11 +84,3 @@ Abszolút! Segítséget kérhetsz az Aspose közösségtől a következőn keres
 Igen! Az Aspose.Cells funkciókat kínál a pivot táblák olvasásához, módosításához és létrehozásához, valamint a külső adatforrásokkal való interakcióhoz.
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?  
 Pályázatot tehet egy [ideiglenes jogosítvány itt](https://purchase.aspose.com/temporary-license/) értékelési célokra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

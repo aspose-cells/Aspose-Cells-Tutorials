@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo và định dạng sổ làm việc Excel bằng Aspose.Cells cho .NET (Hướng dẫn năm 2023)
 
 ## Giới thiệu
@@ -215,11 +208,3 @@ A5: Các [Kho lưu trữ GitHub Aspose.Cells](https://github.com/aspose-cells) c
 - **Tải về**: Nhận phiên bản mới nhất từ [Aspose phát hành](https://releases.aspose.com/cells/net/)
 - **Mua**Mua giấy phép hoặc dùng thử tại [Mua Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí trên [Tải xuống Aspose](https://downloads.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

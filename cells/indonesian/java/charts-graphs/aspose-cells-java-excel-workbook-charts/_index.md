@@ -14,12 +14,6 @@ url: /id/java/charts-graphs/aspose-cells-java-excel-workbook-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otomatisasi Excel Java: Membuat Workbook & Grafik menggunakan Aspose
 
 ## Pendahuluan
@@ -235,11 +229,3 @@ A: Ya – Anda dapat membuat atau mempertahankan makro VBA dalam workbook XLSM.
 **Last Updated:** 2026-04-11  
 **Tested With:** Aspose.Cells 25.3 (Java)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

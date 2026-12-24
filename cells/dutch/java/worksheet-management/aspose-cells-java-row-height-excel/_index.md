@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatiseer de aanpassing van de rijhoogte in Excel met Aspose.Cells voor Java
 
 ## Invoering
@@ -189,11 +182,3 @@ Klaar om het uit te proberen? Pas wat je vandaag hebt geleerd toe in je volgende
 - **Aankoopopties**: Vind licentiegegevens op [Aspose Aankoop](https://purchase.aspose.com/buy).
 - **Gratis proefperiode**: Test Aspose.Cells uit met hun gratis proefversie beschikbaar [hier](https://releases.aspose.com/cells/java/).
 - **Ondersteuningsforums**: Doe mee aan discussies en stel vragen in de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

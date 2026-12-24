@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabele przestawne programu Excel
 
 Tabele przestawne programu Excel to potężne narzędzia do analizy danych i raportowania. Dzięki Aspose.Cells for Java możesz wykorzystać ich pełny potencjał i zostać ekspertem od tabel przestawnych. W tym samouczku przeprowadzimy Cię przez podstawowe koncepcje i operacje.
@@ -82,11 +76,3 @@ Dowiedz się, jak skopiować tabelę przestawną w Javie przy użyciu Aspose.Cel
 
 ### [Jak skopiować tabelę przestawną w Javie przy użyciu Aspose.Cells](./how-to-copy-pivot-table-in-java-with-aspose-cells/)
 Dowiedz się, jak skopiować tabelę przestawną w Javie przy użyciu Aspose.Cells, aby łatwo duplikować raporty i zachować formatowanie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

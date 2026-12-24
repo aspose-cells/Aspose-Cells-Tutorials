@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ thao tác dữ liệu với Aspose.Cells .NET: Xuất bảng tính và bảng dữ liệu với định dạng
 
 ## Giới thiệu
@@ -248,11 +241,3 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy thử triển khai các giải ph�
 
 - **Tài liệu**: [Tài liệu Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Tải về**: [Aspose.Cells phát hành](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ title: Repeat worksheets using markers in a spreadsheet
 url: /net/smart-markers-dynamic-data/how-to-repeat-worksheet-in-excel-with-smartmarkerprocessor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Repeat worksheets using markers in a spreadsheet
 
 If you need to **repeat worksheets** when generating Excel reports, this guide shows you a complete, runnable solution. By the end of the tutorial you’ll be able to **populate Excel with array** data, **generate multiple worksheets**, and **populate worksheet from list** using the SmartMarkerProcessor library.
@@ -260,8 +256,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Repeat Worksheets – Complete Guide for Excel Automation]({{< relref "cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation" >}})
 - [Create Worksheet Per Item – How to Repeat Worksheet in C#]({{< relref "cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c" >}})
 - [How to expand array in Excel and populate a template]({{< relref "cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

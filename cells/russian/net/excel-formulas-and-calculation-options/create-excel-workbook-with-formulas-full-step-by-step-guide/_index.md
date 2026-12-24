@@ -47,10 +47,6 @@ title: Создание Excel‑книги с формулами – Полно�
 url: /ru/net/excel-formulas-and-calculation-options/create-excel-workbook-with-formulas-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание рабочей книги Excel с формулами – Полное руководство
 
 Когда‑нибудь задавались вопросом, как **создать рабочую книгу Excel** программно и чтобы формулы оставались активными при открытии файла? Вы не одиноки. Независимо от того, создаёте ли вы движок отчётности, генератор счетов или просто автоматизируете ежедневный выгруз, возможность задавать формулу ячейки, вычислять формулу π и затем **экспортировать Excel с формулами** экономит часы ручной доработки.
@@ -230,7 +226,6 @@ namespace ExcelFormulaDemo
 
 ![Скриншот примера создания рабочей книги Excel](excel-workbook-example.png "Пример создания рабочей книги Excel, показывающий формулы в A1 и B1")
 
-
 ## Что стоит изучить дальше?
 
 Следующие руководства охватывают смежные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
@@ -238,8 +233,3 @@ namespace ExcelFormulaDemo
 - [Автоматизация Excel с Aspose.Cells .NET: освоение рабочих книг и вычислений формул](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Автоматизация Excel с Aspose.Cells .NET: создание рабочей книги и установка внешних ссылок](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Как создать и сохранить рабочую книгу Excel в формате ODS с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

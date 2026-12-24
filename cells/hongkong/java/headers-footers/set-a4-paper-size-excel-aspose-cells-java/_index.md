@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 在 Excel 中設定 A4 紙張尺寸：綜合指南
 
 ## 介紹
@@ -189,11 +182,3 @@ workbook.save(outDir + "/ManagePaperSize_out.xls");
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 立即踏上 Aspose.Cells Java 之旅，釋放 Excel 檔案操作的全部潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

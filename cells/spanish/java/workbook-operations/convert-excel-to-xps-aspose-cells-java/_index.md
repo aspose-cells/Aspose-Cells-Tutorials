@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertir Excel a formato XPS con Aspose.Cells para Java: guía paso a paso
 
 ¿Quieres automatizar la conversión de tus documentos de Excel al formato XPS? Ya sea para archivarlos o para garantizar la compatibilidad entre plataformas, Aspose.Cells para Java puede agilizar este proceso. Este tutorial te guiará por los pasos para convertir archivos de Excel al formato XPS sin esfuerzo. Si lo sigues, aprenderás a:
@@ -171,11 +164,3 @@ Ya aprendió a convertir archivos de Excel a formato XPS con Aspose.Cells para J
 - **Foro de soporte:** [Ayuda de la comunidad](https://forum.aspose.com/c/cells/9)
 
 Explora estos recursos para mejorar tu comprensión y tus capacidades con Aspose.Cells para Java. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

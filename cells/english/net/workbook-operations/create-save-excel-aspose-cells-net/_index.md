@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guide to Creating and Saving Excel Files with Aspose.Cells for .NET
 
 ## Introduction
@@ -170,11 +163,3 @@ For more detailed help, visit the [Aspose support forum](https://forum.aspose.co
 - **Purchase:** Interested in a full license? Visit [Aspose Purchase Page](https://purchase.aspose.com/buy)
 - **Free Trial:** Start with a free trial at [Aspose Free Trials](https://releases.aspose.com/cells/net/)
 - **Temporary License:** Request a temporary license for extended evaluation at [Aspose Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

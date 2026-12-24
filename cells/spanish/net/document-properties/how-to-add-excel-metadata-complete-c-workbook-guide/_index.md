@@ -46,10 +46,6 @@ title: Cómo agregar metadatos de Excel – Guía completa del libro de trabajo 
 url: /es/net/document-properties/how-to-add-excel-metadata-complete-c-workbook-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar metadatos de Excel – Guía completa de libro de trabajo C#
 
 ¿Alguna vez te has preguntado **cómo agregar metadatos de Excel** a un archivo sin abrir la hoja de cálculo manualmente? No eres el único que se rasca la cabeza con esto. En muchas aplicaciones empresariales necesitas etiquetar un libro de trabajo con cosas como un ID de proyecto, el nombre del propietario o el número de versión, y hacerlo programáticamente ahorra horas de trabajo repetitivo.
@@ -224,17 +220,10 @@ Siéntete libre de modificar los nombres de las propiedades, añadir más valore
 
 ![Captura de pantalla que muestra las propiedades del archivo Excel con metadatos personalizados – cómo agregar metadatos de excel](/images/excel-metadata-screenshot.png "cómo agregar metadatos de excel")
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Agregar hoja de cálculo de Excel a un libro de trabajo existente Tutorial C#](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [Cómo crear y guardar un libro de trabajo de Excel como ODS usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Cómo crear y guardar un libro de trabajo de Excel como SVG usando Aspose.Cells para Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

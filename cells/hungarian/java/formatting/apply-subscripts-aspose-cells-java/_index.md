@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Alkalmazzon előiratokat Excelben az Aspose.Cells for Java használatával
 
 A mai adatvezérelt világban kulcsfontosságú az információk világos és pontos bemutatása. Az Excel-feladatok automatizálása során a fejlesztők egyik gyakori kihívása a speciális szövegformázás, például az alsó vagy felső indexek programozott alkalmazása a cellákban. Ez az átfogó útmutató bemutatja, hogyan használhatod az Aspose.Cells könyvtárat Java nyelven az alsó indexek formázásának egyszerű alkalmazásához.
@@ -148,11 +141,3 @@ A következő lépések közé tartozik más szövegformázási lehetőségek, p
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Kísérletezz az Aspose.Cells for Java programmal, hogy hatékony Excel automatizálási képességeket hozz létre, és ne habozz elolvasni az átfogó dokumentációt további információkért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

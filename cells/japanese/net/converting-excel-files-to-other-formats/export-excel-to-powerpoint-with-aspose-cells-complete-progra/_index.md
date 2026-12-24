@@ -66,10 +66,6 @@ title: Aspose.Cells を使用した Excel から PowerPoint へのエクスポ�
 url: /ja/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-with-aspose-cells-complete-progra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用した Excel から PowerPoint へのエクスポート – 完全プログラミングガイド
 
 プログラムで **Excel を PowerPoint にエクスポート** する必要がある場合、このガイドでは Aspose.Cells for .NET を使用してその方法を詳しく解説します。また、**コード内で Excel の数式を計算** する方法、ピボットテーブルを定義を失わずにコピーする方法、そして動的配列用の新しい Office‑365 EXPAND 関数の使用方法も学べます。
@@ -224,8 +220,3 @@ workbook.Save("YOUR_DIRECTORY/result.xlsx");
 - [Aspose.Cells for .NET を使用した Excel データエクスポートの自動化&#58; ステップバイステップガイド](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
 - [Aspose.Cells for .NET を使用した Excel チャートの PDF へのエクスポート&#58; ステップバイステップガイド](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Aspose.Cells .NET を使用した Excel セルの画像へのエクスポート&#58; ステップバイステップガイド](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

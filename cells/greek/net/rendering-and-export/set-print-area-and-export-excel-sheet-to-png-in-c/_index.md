@@ -36,10 +36,6 @@ title: Ορισμός περιοχής εκτύπωσης και εξαγωγή 
 url: /el/net/rendering-and-export/set-print-area-and-export-excel-sheet-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός περιοχής εκτύπωσης και εξαγωγή φύλλου Excel σε PNG με C#
 
 Αν χρειάζεται να **ορίσετε περιοχή εκτύπωσης** πριν εξάγετε ένα φύλλο Excel σε PNG, αυτός ο οδηγός σας δείχνει πώς. Θα δείτε ένα πλήρες παράδειγμα C# που διαμορφώνει τις επιλογές εξαγωγής εικόνας, προσαρμόζει την περιοχή εκτύπωσης του φύλλου εργασίας και αποθηκεύει το αποτέλεσμα ως εικόνα.
@@ -202,8 +198,3 @@ if (worksheet.Pictures.Count == 0)
 - [How to export Excel to PNG – full step‑by‑step guide](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
 - [How to export excel range as image with C# and Aspose.Cells](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
 - [excel sheet to png – Export a Pivot Table as PNG in C#](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyesuaikan Pengaturan Orientasi untuk Teks di Excel
 
 ## Bevezetés
@@ -159,11 +153,3 @@ Tentu saja! Anda bisa mendapatkan dukungan dari forum Aspose yang didedikasikan 
 
 ### Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Cells?
 Anda dapat meminta lisensi sementara di halaman pembelian Aspose [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

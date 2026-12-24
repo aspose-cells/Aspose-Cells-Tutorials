@@ -23,10 +23,6 @@ title: Smazání řádků v tabulce Excel pomocí C# – krok za krokem
 url: /cs/net/row-and-column-management/delete-rows-excel-table-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odstranění řádků v Excel tabulce pomocí C# – Kompletní programovací tutoriál
 
 Už jste někdy potřebovali **delete rows excel table** z sešitu, ale nebyli jste si jisti, kterou API volání použít? Nejste jediní – většina vývojářů narazí na stejnou překážku, když poprvé zkusí programově zmenšit tabulku.  
@@ -237,8 +233,3 @@ Kompletní řešení je v kódu výše – zkopírujte, vložte a spusťte ho 
 * Automatizovat hromadné aktualizace napříč desítkami sešitů pomocí jednoduché smyčky `foreach (var file in Directory.GetFiles(...))`.
 
 Máte další otázky ohledně automatizace Excelu v C#? Zanechte komentář a pojďme konverzaci posunout dál. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

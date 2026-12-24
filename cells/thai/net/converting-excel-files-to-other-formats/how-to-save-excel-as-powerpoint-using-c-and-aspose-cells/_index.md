@@ -33,10 +33,6 @@ title: วิธีบันทึก Excel เป็น PowerPoint ด้วย
 url: /th/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก Excel เป็น PowerPoint ด้วย C# และ Aspose.Cells
 
 หากคุณต้องการ **บันทึก Excel เป็น PowerPoint** ในโครงการ .NET คู่มือนี้จะแสดงวิธีแก้ไขที่สมบูรณ์พร้อมใช้งาน คุณจะได้เห็นวิธีโหลดไฟล์ XLSX ทำให้กล่องข้อความทั้งหมดบนแผ่นงานสามารถแก้ไขได้ และส่งออกผลลัพธ์เป็นไฟล์ PPTX — ทั้งหมดด้วยเพียงไม่กี่บรรทัดของ C#.
@@ -202,8 +198,3 @@ Conversion complete. PPTX saved to: YOUR_DIRECTORY\output.pptx
 - [วิธีแปลง Excel เป็น PowerPoint ด้วย Aspose.Cells สำหรับ .NET: คู่มือครบถ้วน](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [วิธีคัดลอก Pivot Table ใน C# – แปลง Excel เป็น PPTX, คัดลอกช่วงและทำกล่องข้อความ](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [วิธีบันทึกไฟล์ Excel ในหลายรูปแบบด้วย Aspose.Cells .NET (คู่มือ 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

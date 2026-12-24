@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel में आर्क आकृतियाँ कैसे जोड़ें
 
 ## परिचय
@@ -193,12 +186,3 @@ excelbook.Save(outputDir + "/book1.out.xls");
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 इन शक्तिशाली सुविधाओं के साथ प्रयोग करके अपने एक्सेल स्वचालन को अगले स्तर तक ले जाएं `Aspose.Cells for .NET`!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

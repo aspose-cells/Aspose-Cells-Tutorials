@@ -53,10 +53,6 @@ title: วิธีสร้างไฟล์ xlsb พร้อมคุณส�
 url: /th/net/saving-and-exporting-excel-files-with-options/how-to-create-xlsb-file-with-custom-worksheet-properties-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างไฟล์ xlsb พร้อมคุณสมบัติแผ่นงานที่กำหนดเองใน C#
 
 หากคุณต้องการ **สร้างไฟล์ xlsb** ด้วยโปรแกรม คำแนะนำนี้จะให้วิธีแก้ไขที่สมบูรณ์ คุณจะได้เห็น **วิธีเพิ่มคุณสมบัติ** ให้กับแผ่นงาน Excel แล้ว **บันทึกเวิร์กบุ๊กเป็น xlsb** ด้วย Aspose.Cells ขั้นตอนเหล่านี้ทำงานกับ .NET 6 ขึ้นไป และไม่ต้องติดตั้ง Excel ด้วยตนเอง
@@ -175,17 +171,10 @@ workbook.Save("CustomPropsExplicit.xlsb", options);
 
 *คุณได้เรียนรู้วิธีสร้างเวิร์กบุ๊ก *.xlsb* ใน C#, เพิ่มคุณสมบัติแผ่นงานที่กำหนดเอง, และบันทึกไฟล์ด้วย Aspose.Cells นำรูปแบบเหล่านี้ไปใช้กับรายงาน, แดชบอร์ด, หรือบริการแลกเปลี่ยนข้อมูลของคุณเอง*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Excel Workbook C# – Add Custom Property & Save XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
 - [How to Save XLSB and Add Custom Document Properties in C#](/cells/english/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/)
 - [How to Save XLSB with Custom Properties in C# – Step‑by‑Step Guide](/cells/english/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

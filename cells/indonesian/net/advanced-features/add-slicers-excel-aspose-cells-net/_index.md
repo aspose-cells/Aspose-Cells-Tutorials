@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Slicer ke Tabel Excel Menggunakan Aspose.Cells untuk .NET
 ## Bevezetés
 Tingkatkan laporan Excel Anda dengan menambahkan filter data dinamis menggunakan pemotong. Panduan lengkap ini akan menunjukkan kepada Anda cara menambahkan pemotong ke tabel Excel secara terprogram dengan **Aspose.Cells .NET-hez**, mengubah lembaran statis menjadi dasbor interaktif.
@@ -140,11 +133,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara memuat file Excel, men
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose.Cells támogatói fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

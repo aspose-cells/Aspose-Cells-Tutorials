@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การตั้งค่าขนาดกระดาษหลักใน Aspose.Cells Java: กำหนดค่าส่วนหัวและส่วนท้ายได้อย่างง่ายดาย
 
 ## วิธีตั้งค่าขนาดกระดาษโดยใช้ Aspose.Cells Java: คู่มือสำหรับนักพัฒนา
@@ -222,11 +215,3 @@ compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 **อ่านเพิ่มเติม:**
 - [เอกสารประกอบ Aspose.Cells](https://docs.aspose.com/cells/java/)
 - [พื้นฐานการเขียนโปรแกรมภาษา Java](https://docs.oracle.com/javase/tutorial/index.html)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

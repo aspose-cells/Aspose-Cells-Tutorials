@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisera justering av radhöjd i Excel med Aspose.Cells för Java
 
 ## Introduktion
@@ -189,11 +182,3 @@ Redo att testa det? Använd det du lärt dig idag i ditt nästa projekt!
 - **Köpalternativ**Hitta licensinformation på [Aspose-köp](https://purchase.aspose.com/buy).
 - **Gratis provperiod**Testa Aspose.Cells med deras kostnadsfria provperiod tillgänglig [här](https://releases.aspose.com/cells/java/).
 - **Supportforum**Delta i diskussioner och ställ frågor i [Aspose Supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

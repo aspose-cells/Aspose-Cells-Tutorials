@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 페이지 나누기
 
 ## 소개
@@ -35,11 +29,3 @@ Excel 파일을 인쇄할 때 페이지 나누기는 필수적입니다. 한 페
 | [Excel 페이지 나누기 추가](./excel-add-page-breaks/) | Aspose.Cells for .NET을 사용하여 Excel에서 페이지 나누기를 쉽게 추가하는 방법을 단계별 가이드를 통해 알아보세요. 스프레드시트를 간소화하세요. |  
 | [Excel 모든 페이지 나누기 지우기](./excel-clear-all-page-breaks/) | Aspose.Cells for .NET을 사용하여 Excel에서 모든 페이지 나누기를 지우는 간단한 가이드를 확인해 보세요. 빠른 결과를 얻으려면 단계별 튜토리얼을 따르세요. |  
 | [Excel에서 특정 페이지 나누기 제거](./excel-remove-specific-page-break/) | 이 포괄적인 단계별 가이드를 통해 Aspose.Cells for .NET을 사용하여 Excel 파일에서 특정 페이지 나누기를 제거하는 방법을 쉽게 알아보세요. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

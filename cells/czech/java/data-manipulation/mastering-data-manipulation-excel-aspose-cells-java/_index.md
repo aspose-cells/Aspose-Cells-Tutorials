@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí manipulace s daty v Excelu s Aspose.Cells v Javě
 
 ## Zavedení
@@ -211,12 +204,3 @@ Chcete-li si prohloubit znalosti, zvažte prozkoumání pokročilejších funkc�
 - **Nákup a licencování**Prozkoumejte možnosti nákupu a získejte dočasnou licenci na [Nákupní stránka Aspose](https://purchase.aspose.com/buy).
 
 Experimentujte s tím, co jste se dnes naučili, a neváhejte se obrátit na [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) pro jakékoli dotazy nebo pomoc. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

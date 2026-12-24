@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में दशमलव डेटा सत्यापन
 
 ## परिचय
@@ -78,7 +72,6 @@ Workbook workbook = new Workbook();
 वर्कबुक को अपने डेटा के लिए एक खाली कैनवास के रूप में सोचें। इस बिंदु पर, इसमें कोई सामग्री नहीं है, लेकिन यह पेंट करने के लिए तैयार है।
 
 ## चरण 4: वर्कशीट बनाएं और उस तक पहुंचें
-
 
 अब, आइए एक वर्कशीट बनाएं और वर्कबुक की पहली शीट तक पहुंचें:
 
@@ -218,11 +211,3 @@ Aspose.Cells के साथ, आप पूर्णांक, दशमलव,
 
 ### मैं और अधिक Aspose.Cells दस्तावेज़ कहां पा सकता हूं?
 आप विस्तृत दस्तावेज देख सकते हैं [यहाँ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

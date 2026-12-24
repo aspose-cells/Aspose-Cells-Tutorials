@@ -36,10 +36,6 @@ title: วิธีเปิดใช้งาน GridJS ในกระบว�
 url: /th/java/integration-interoperability/how-to-enable-gridjs-in-a-java-excel-workflow-and-serve-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปิดใช้งาน GridJS ในเวิร์กโฟลว์ Java Excel และให้บริการไฟล์สำหรับเว็บ
 
 หากคุณต้องการ **วิธีเปิดใช้งาน GridJS** สำหรับสเปรดชีตที่จะแสดงในเบราว์เซอร์ คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจน คุณจะได้เรียนรู้วิธี **โหลด Excel workbook Java**, เปิดใช้งานแฟล็ก collaborative ของ GridJS, และ **บันทึก Excel สำหรับเว็บ** ในรูปแบบที่ GridJS สามารถใช้งานได้ทันที.
@@ -210,8 +206,3 @@ Workbook saved for web at: YOUR_DIRECTORY/GridJsReady.xlsx
 - [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานกับ Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [วิธีบันทึกไฟล์ Excel ในรูปแบบต่าง ๆ ด้วย Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [วิธีโหลดและบันทึก Excel เป็น CSV ด้วย Aspose.Cells for Java: คู่มือฉบับสมบูรณ์](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

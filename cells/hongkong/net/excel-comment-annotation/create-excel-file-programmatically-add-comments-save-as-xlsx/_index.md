@@ -20,10 +20,6 @@ title: 程式化建立 Excel 檔案 – 加入註解並儲存為 XLSX
 url: /zh-hant/net/excel-comment-annotation/create-excel-file-programmatically-add-comments-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 程式化建立 Excel 檔案 – 完整指南
 
 有沒有曾經需要 **程式化建立 Excel 檔案**，卻不知道從哪裡開始？或是你盯著空白工作表想著「*我要怎樣在 B2 加入註解而不開啟 Excel？*」？你並不孤單。在本教學中，我們會一步步示範如何產生 `.xlsx` 檔案、使用 Smart Markers 在儲存格上加入註解，最後將結果寫入磁碟。
@@ -189,8 +185,3 @@ class Program
 我們已完整走過 **程式化建立 Excel 檔案** 的全流程：從載入範本、**在儲存格加入註解**、使用 **Smart Markers**，最後 **save workbook as XLSX**。程式碼簡潔、概念清晰，且可輕鬆套用於任何自動化情境——無論是 QA 報告、財務彙總或每日儀表板。
 
 快試試看，調整註解文字、使用多筆 marker，感受在不開啟 UI 的情況下快速產出精美 Excel 檔案的便利。如有任何問題，歡迎在下方留言。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

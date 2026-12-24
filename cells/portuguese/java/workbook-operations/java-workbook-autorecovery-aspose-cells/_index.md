@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Recuperação Automática da Pasta de Trabalho Java: Gerenciando Arquivos do Excel com Aspose.Cells
 
 **Introdução**
@@ -180,11 +173,3 @@ Pronto para assumir o controle dos seus arquivos do Excel? Experimente implement
 - **Teste grátis**: Comece com um teste completo de 30 dias via [Teste gratuito do Aspose](https://releases.aspose.com/cells/java/).
 - **Licença Temporária**: Obtenha um para avaliação [aqui](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**: Participe da discussão e busque ajuda no [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

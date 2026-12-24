@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में गेट स्टाइल या सेट स्टाइल के साथ फ़ॉर्मेटिंग
 
 ## परिचय
@@ -136,11 +130,3 @@ Aspose.Cells मुख्य रूप से फ़ाइल हेरफेर
 आप एक साथ कई कक्षों पर शैलियाँ लागू करने के लिए कक्ष संग्रहों के माध्यम से लूप कर सकते हैं।
 ### मैं Aspose.Cells पर आगे का दस्तावेज़ कहां पा सकता हूं?
 अतिरिक्त संसाधन और दस्तावेज़ यहां पाए जा सकते हैं [यहाँ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

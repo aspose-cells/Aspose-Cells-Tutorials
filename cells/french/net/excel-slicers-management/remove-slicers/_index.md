@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer les slicers dans Aspose.Cells .NET
 
 ## Introduction
@@ -101,11 +95,3 @@ Absolument ! Aspose.Cells vous permet de travailler avec différents formats Ex
 Aspose.Cells propose une [essai gratuit](https://releases.aspose.com/) version, mais vous aurez besoin d'une licence payante pour bénéficier de toutes les fonctionnalités.
 ### Puis-je utiliser Aspose.Cells avec des applications .NET Core ?
 Oui, Aspose.Cells prend en charge .NET Core, vous pouvez donc l'utiliser avec vos projets .NET Core.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

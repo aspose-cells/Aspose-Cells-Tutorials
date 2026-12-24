@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafik Eksenlerini ve Birimlerini Özelleştirme
 
 ## giriiş
@@ -33,11 +27,3 @@ Artık otomatik ünitelerin kullanımında ustalaştığınıza göre, bir diğe
 Aspose.Cells for .NET kullanarak Excel'de grafik ekseninin otomatik birimlerini nasıl kullanacağınızı bir profesyonel gibi öğrenin! Adım adım eğitim dahildir.
 ### [Tablo Hesaplandıktan Sonra Eksen Etiketlerini Oku](./read-axis-labels-after-calculating-chart/)
 Aspose.Cells for .NET ile potansiyelinizi açığa çıkarın. Ayrıntılı adım adım kılavuzumuzda grafik eksen etiketlerini kolayca nasıl okuyacağınızı öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

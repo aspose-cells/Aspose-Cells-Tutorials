@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý tệp Excel
 
 ## Giới thiệu
@@ -40,11 +34,3 @@ Tìm hiểu cách giữ dấu phân cách cho các hàng trống trong Excel b�
 Tìm hiểu cách chỉ tải các trang tính hiển thị từ tệp Excel bằng Aspose.Cells cho .NET trong hướng dẫn từng bước này.
 ### [Tạo tệp Excel bằng cách lập trình trong C# – hướng dẫn](./create-excel-file-programmatically-in-c-tutorial/)
 Hướng dẫn tạo tệp Excel bằng C# một cách tự động với Aspose.Cells cho .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

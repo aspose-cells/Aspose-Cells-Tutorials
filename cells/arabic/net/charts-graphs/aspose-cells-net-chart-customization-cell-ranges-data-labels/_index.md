@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تخصيص المخططات باستخدام Aspose.Cells: عرض نطاقات الخلايا كعناوين بيانات
 
 ## مقدمة
@@ -164,11 +157,3 @@ Console.WriteLine("ShowCellRangeAsDataLabels executed successfully.");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 انغمس في التوثيق والموارد المُقدمة لتطوير مهاراتك في Aspose.Cells لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

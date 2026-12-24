@@ -23,10 +23,6 @@ title: Crea una nuova cartella di lavoro in C# – Conserva la tabella pivot
 url: /it/net/pivot-tables/create-new-workbook-in-c-preserve-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un nuovo workbook in C# – Conserva la tabella pivot
 
 Hai mai dovuto **creare un nuovo workbook** in C# che contenga una copia esatta di una tabella pivot da un altro file? Non sei il solo. In molti flussi di reporting la tabella pivot è il cuore dell'analisi, e perderne la definizione quando sposti i dati è un incubo.
@@ -189,8 +185,3 @@ Abbiamo appena mostrato come **creare un nuovo workbook** in C# e **copiare la t
 Passi successivi? Prova a modificare l'intervallo copiato per includere grafici che fanno riferimento alla stessa pivot, o sperimenta con `PasteOptions` per mantenere la formattazione esattamente. Lo stesso pattern funziona per altri oggetti Aspose.Cells come tabelle e intervalli denominati, quindi sentiti libero di estenderlo.
 
 Hai un caso particolare — magari una pivot che estrae dati da un DB esterno, o un workbook che vive nel cloud? Lascia un commento qui sotto, e lo affronteremo insieme. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

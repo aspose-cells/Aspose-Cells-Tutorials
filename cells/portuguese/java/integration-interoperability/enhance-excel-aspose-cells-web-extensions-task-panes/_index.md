@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como aprimorar suas pastas de trabalho do Excel com Aspose.Cells Java: adicionando uma extensão da Web e um painel de tarefas
 
 ## Introdução
@@ -206,12 +199,3 @@ Verifique o Aspose [fórum de suporte](https://forum.aspose.com/c/cells/9) para 
 - **Teste gratuito e licença temporária**: Avalie e teste com licenças disponíveis em [Downloads do Aspose](https://releases.aspose.com/cells/java/) e [Licença Temporária](https://purchase.aspose.com/temporary-license/).
 
 Este guia permite que você integre extensões da Web e painéis de tarefas poderosos em suas pastas de trabalho do Excel, melhorando a funcionalidade e a eficiência do fluxo de trabalho usando o Aspose.Cells para Java.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

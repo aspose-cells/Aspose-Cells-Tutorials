@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preservar prefixo de aspas simples de valor de célula ou intervalo no Excel
 
 ## Introdução
@@ -205,11 +199,3 @@ Você pode visitar o [fórum de suporte](https://forum.aspose.com/c/cells/9) par
 
 ### Posso testar o Aspose.Cells sem comprar?  
 Com certeza! Você pode acessar um teste gratuito [aqui](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

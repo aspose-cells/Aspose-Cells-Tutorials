@@ -7,10 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สมุดงาน Excel
 
 ## การแนะนำ
@@ -63,7 +59,6 @@ Power Query เป็นเครื่องมือสำคัญในก�
 
 เหตุใดจึงไม่คว้าโอกาสนี้ไว้ในการพัฒนาทักษะ Excel ของคุณล่ะ บทช่วยสอนแต่ละบทไม่เพียงแต่ให้คำแนะนำเท่านั้น แต่ยังช่วยให้คุณมีส่วนร่วมในกระบวนการเรียนรู้ด้วย เมื่อมีเครื่องมือเหล่านี้อยู่ในมือ คุณจะพร้อมรับมือกับความท้าทายใดๆ ก็ตามที่เข้ามา 
 
-
 ## บทช่วยสอน 
 | ชื่อเรื่อง | คำอธิบาย |
 -
@@ -102,10 +97,3 @@ Power Query เป็นเครื่องมือสำคัญในก�
 - [สร้างไฟล์ Excel ด้วยโปรแกรม C# – คู่มือทีละขั้นตอน](./create-excel-file-programmatically-with-c-step-by-step-guide/) | เรียนรู้วิธีสร้างไฟล์ Excel อย่างเป็นโปรแกรมด้วย C# โดยใช้ Aspose.Cells สำหรับ .NET ผ่านคู่มือทีละขั้นตอน  
 - [สร้างสมุดงานใน C# – เขียนค่าและจัดรูปแบบตัวเลข](./how-to-create-workbook-in-c-write-value-format-number/) | เรียนรู้วิธีสร้างสมุดงานใน C# พร้อมเขียนค่าและจัดรูปแบบตัวเลขด้วย Aspose.Cells สำหรับ .NET  
 - [สร้างสมุดงาน Excel และเพิ่มวันที่ลงในแผ่นงานด้วย C#](./create-excel-workbook-and-add-date-to-worksheet-in-c/) | เรียนรู้วิธีสร้างสมุดงาน Excel และเพิ่มวันที่ลงในแผ่นงานโดยใช้ C# กับ Aspose.Cells สำหรับ .NET  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

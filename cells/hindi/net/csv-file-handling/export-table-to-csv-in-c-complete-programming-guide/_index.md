@@ -61,10 +61,6 @@ title: C# में टेबल को CSV में निर्यात क�
 url: /hi/net/csv-file-handling/export-table-to-csv-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में टेबल को CSV में एक्सपोर्ट करें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपको कभी **export table to CSV** करने की ज़रूरत पड़ी, लेकिन डिफ़ॉल्ट आउटपुट आपके काम का नहीं रहा? शायद आप प्रीफ़िक्स में करंसी सिंबल जोड़ना चाहते थे, डिलिमिटर बदलना चाहते थे, या कुछ कॉलम को स्किप करना चाहते थे। इस ट्यूटोरियल में हम आपको दिखाएंगे कि कैसे **export table to CSV** को शक्तिशाली `TableExportOptions` क्लास और एक कस्टम *cell export handler* की मदद से किया जाए—बिना किसी एक्सटर्नल स्क्रिप्ट के।
@@ -307,8 +303,3 @@ class Program
 - [Load CSV & Export to JSON Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

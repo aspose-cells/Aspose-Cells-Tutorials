@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में फ़ॉन्ट का आकार बदलना
 
 ## परिचय
@@ -123,11 +117,3 @@ Aspose.Cells .NET अनुप्रयोगों में Excel फ़ाइ
 आप XLS, XLSX, CSV, आदि सहित विभिन्न प्रारूपों में सहेज सकते हैं।
 ### मैं Aspose.Cells कहां से खरीद सकता हूं?
 आप लाइसेंस यहाँ से खरीद सकते हैं [खरीद पृष्ठ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

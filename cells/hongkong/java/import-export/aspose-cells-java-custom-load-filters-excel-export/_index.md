@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java：實作自訂載入篩選器並將 Excel 工作表匯出為映像
 
 ## 介紹
@@ -187,12 +180,3 @@ class ExportWorksheetsToImages {
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過遵循本指南，您現在就可以在專案中利用 Aspose.Cells for Java 的強大功能。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

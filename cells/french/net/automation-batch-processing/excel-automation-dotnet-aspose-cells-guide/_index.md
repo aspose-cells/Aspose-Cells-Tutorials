@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser l'automatisation Excel dans .NET avec Aspose.Cells : un guide complet
 
 ## Introduction
@@ -192,12 +185,3 @@ Pour plus de lecture et d’assistance :
 - « Traitement par lots .NET Excel »
 - « Automatiser les feuilles de calcul avec .NET »
 - Gel des volets dans Aspose.Cells
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

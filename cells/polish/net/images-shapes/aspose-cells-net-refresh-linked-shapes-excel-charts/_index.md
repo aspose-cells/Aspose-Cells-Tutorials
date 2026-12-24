@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells .NET: Odświeżanie wykresów Excela i powiązanych kształtów w sposób efektywny za pomocą języka C#
 
 ## Wstęp
@@ -183,11 +176,3 @@ Gotowy, aby przenieść swoje umiejętności Excela na wyższy poziom? Wdrażaj 
 - [Pobierz Aspose.Cells dla .NET](https://releases.aspose.com/cells/net/)
 - [Kup licencję Aspose.Cells](https://purchase.aspose.com/buy)
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

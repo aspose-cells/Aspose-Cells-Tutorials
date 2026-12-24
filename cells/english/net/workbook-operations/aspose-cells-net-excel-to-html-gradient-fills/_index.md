@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convert Excel Gradient Fills to HTML Using Aspose.Cells for .NET
 
 ## Introduction
@@ -151,11 +144,3 @@ A5: A free trial or temporary license suffices for evaluation. A full license is
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Begin exporting your Excel files with gradient fills into HTML using Aspose.Cells for .NET today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

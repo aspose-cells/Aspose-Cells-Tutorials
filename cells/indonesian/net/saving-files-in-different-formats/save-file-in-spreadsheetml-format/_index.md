@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan File dalam Format SpreadsheetML
 
 ## Bevezetés
@@ -75,11 +69,3 @@ Ya, Aspose.Cells menawarkan uji coba gratis, tetapi untuk penggunaan jangka panj
 Az Aspose.Cells elsősorban a .NET nyelveket támogatja, beleértve a C#-t és a VB.NET-et.
 ### Di mana saya dapat menemukan lebih banyak sumber daya dan dukungan?
 Anda dapat mengakses penuh [dokumentáció](https://reference.aspose.com/cells/net/), atau mencari bantuan di [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

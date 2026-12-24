@@ -5,17 +5,9 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel 中的影像和形狀
 視覺元素將 Excel 文件從單純的資料儲存庫轉變為引人注目、內容豐富的簡報。 Aspose.Cells for .NET 為開發人員提供了強大、靈活的 API，以程式設計方式建立、修改和管理圖像、圖表、SmartArt 和其他圖形元件。無論您是產生報表、建立互動式儀表板還是增強資料視覺化，這些教學課程都將引導您完成進階影像和形狀處理技術。從添加自訂插圖到應用複雜的樣式和渲染效果，您將學習如何利用 Aspose.Cells 以最少的編碼工作量創建專業、視覺上引人入勝的電子表格。
     
-
 ## 圖像和形狀教程
 
 ### [如何使用 Aspose.Cells for .NET 在 Excel 中新增弧形：逐步指南](./add-arc-shapes-excel-aspose-cells)
@@ -176,13 +168,3 @@ Aspose.Cells Net 代碼教程
 
 ### [如何使用 Aspose.Cells .NET 自動更新 Excel 中的 SmartArt 文本](./update-smartart-text-aspose-cells-net)
 了解如何使用 Aspose.Cells for .NET 自動更新 Excel 工作簿中的 SmartArt 文本，從而節省時間並減少錯誤。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

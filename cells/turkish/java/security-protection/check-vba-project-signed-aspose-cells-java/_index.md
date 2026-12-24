@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells Kullanarak Bir VBA Projesinin Excel Çalışma Kitabında İmzalanıp İmzalanmadığını Kontrol Etme
 
 ## giriiş
@@ -151,11 +144,3 @@ Excel çalışma kitaplarınızı güvence altına almaya hazır mısınız? Bu 
 - [Ücretsiz Deneme](https://releases.aspose.com/cells/java/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutoriales de encabezados y pies de página de Excel para Aspose.Cells Java
 
 Domine el diseño de página y la configuración de impresión con nuestros detallados tutoriales de Aspose.Cells para encabezados y pies de página en Java. Estas guías prácticas le muestran cómo crear documentos profesionales de Excel listos para imprimir mediante la configuración de la orientación de página, los márgenes, las opciones de escala y la personalización de encabezados y pies de página. Cada tutorial incluye ejemplos de código Java que muestran cómo implementar una paginación y un diseño consistentes en varias hojas de cálculo, garantizando que sus hojas de cálculo se vean perfectas tanto en pantalla como impresas.
@@ -22,7 +15,6 @@ Domine el diseño de página y la configuración de impresión con nuestros deta
 - Implementación paso a paso con ejemplos de código completos
 - Mejores prácticas y técnicas de optimización
 - Soluciones a desafíos comunes en encabezados y pies de página
-
 
 ## Tutoriales disponibles
 
@@ -92,8 +84,6 @@ Aprenda a configurar su archivo de Excel para papel A4 con Aspose.Cells Java. Es
 ### [Configuración del tamaño del papel en Aspose.Cells Java: Configure encabezados y pies de página fácilmente](./set-paper-size-aspose-cells-java-guide/)
 Aprenda a configurar y recuperar tamaños de papel como A4, A3, A2 y Carta con Aspose.Cells para Java. Esta guía abarca todo, desde la configuración hasta las configuraciones avanzadas.
 
-
-
 ## Recursos adicionales
 
 - [Documentación de Aspose.Cells para Java](https://docs.aspose.com/cells/java/)
@@ -101,12 +91,3 @@ Aprenda a configurar y recuperar tamaños de papel como A4, A3, A2 y Carta con A
 - [Descargar Aspose.Cells para Java](https://releases.aspose.com/cells/java/)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

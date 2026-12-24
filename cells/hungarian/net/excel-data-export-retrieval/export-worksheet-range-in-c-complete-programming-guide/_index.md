@@ -24,10 +24,6 @@ title: Munkalap tartomány exportálása C#-ban – Teljes programozási útmuta
 url: /hu/net/excel-data-export-retrieval/export-worksheet-range-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalap tartomány exportálása C#‑ban – Teljes programozási útmutató
 
 Valaha is szükséged volt **export worksheet range** funkcióra, de az alapértelmezett kimenet nem felelt meg az elvárásaidnak? Nem vagy egyedül – sok fejlesztő ütközik ebbe a helyzetbe, amikor egy cellatömböt szeretne CSV vagy JSON fájlba exportálni. A jó hír? Néhány C#‑sorral nem csak **export excel range**‑t tudsz végrehajtani, hanem a cellák exportálását is testre szabhatod, hogy bármilyen downstream formátumnak megfeleljen.
@@ -180,8 +176,3 @@ A `CellExport` kezelőben hozzáférsz a `e.ColumnIndex`‑hez. Egy `switch`‑e
 Mi a következő lépés? Cseréld le a zárójel‑burkolatot egy JSON‑barát formátumra, vagy kísérletezz feltételes logikával, amely elrejti a rejtett sorokat. Érdemes lehet közvetlenül `MemoryStream`‑be exportálni web‑API válaszokhoz – így nincs szükség ideiglenes fájlokra.
 
 Ha végigkövetted a lépéseket, most már van egy stabil, újrahasználható mintád bármely munkalap tartomány exportálására pontosan úgy, ahogy szükséges. Boldog kódolást, és nyugodtan hagyj kommentet, ha elakadsz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

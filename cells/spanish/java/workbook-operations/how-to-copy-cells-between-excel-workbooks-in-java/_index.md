@@ -59,10 +59,6 @@ title: Cómo copiar celdas entre libros de Excel en Java
 url: /es/java/workbook-operations/how-to-copy-cells-between-excel-workbooks-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo copiar celdas entre libros de Excel en Java
 
 Si necesitas **copiar celdas** de un libro de Excel a otro usando Java, esta guía te muestra una forma fiable de hacerlo. Aprenderás cómo **load Excel workbook Java**, copiar un rango que puede contener una tabla dinámica, y finalmente **save workbook file** con los datos copiados.
@@ -277,8 +273,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Guardar nuevo libro en Java – Tutorial de copiar rango entre libros](/cells/english/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
 - [Cómo copiar tablas dinámicas entre libros de Excel en Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
 - [Cómo copiar rango en Java – Copiar tabla dinámica con Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

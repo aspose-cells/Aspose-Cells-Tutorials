@@ -24,10 +24,6 @@ title: Créer un classeur Excel C# – Insérer du JSON et enregistrer en XLSX
 url: /fr/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel C# – Insérer du JSON et enregistrer en XLSX
 
 Vous avez déjà eu besoin de **create Excel workbook C#** et de déposer du JSON directement dans une cellule ? Vous n'êtes pas le seul—les développeurs rencontrent souvent le même problème lorsqu'ils ont des charges utiles d'API ou des fichiers de configuration qui doivent être placés dans une feuille de calcul pour le reporting ou le partage.  
@@ -228,8 +224,3 @@ Vous savez maintenant comment **create excel workbook c#**, intégrer une charge
 Prêt pour l’étape suivante ? Essayez de convertir le tableau JSON en une table propre (définissez `ArrayAsSingle = false`) ou explorez le style de la feuille après l’insertion. La même approche fonctionne pour CSV, XML, ou même des objets personnalisés—il suffit d’ajuster le type de Smart Marker.
 
 Bon codage, et n’hésitez pas à expérimenter ! Si vous rencontrez des problèmes, laissez un commentaire ci‑dessous ou consultez la documentation officielle d’Aspose pour approfondir les Smart Markers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

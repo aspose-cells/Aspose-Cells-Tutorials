@@ -55,10 +55,6 @@ title: चार्ट को इमेज के रूप में निर�
 url: /hi/java/excel-import-export/export-chart-as-image-complete-guide-to-convert-excel-to-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट को इमेज के रूप में एक्सपोर्ट करें – एक्सेल से वर्ड में कन्वर्ट करने की पूरी गाइड
 
 क्या आपने कभी सोचा है कि एक्सेल वर्कबुक से चार्ट को इमेज के रूप में एक्सपोर्ट करके सीधे वर्ड डॉक्यूमेंट में डालें? आप अकेले नहीं हैं—डेवलपर्स लगातार पूछते हैं, “XLSX से चार्ट को एक्सपोर्ट करके DOCX में एम्बेड कैसे करें बिना क्वालिटी खोए?”  
@@ -244,8 +240,3 @@ saveOptions.setImageOrPrintOptions(imgOptions);
 - [Convert Excel Chart to Image with Aspose.Cells .NET](/cells/english/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Convert Excel Pie Chart to Image Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

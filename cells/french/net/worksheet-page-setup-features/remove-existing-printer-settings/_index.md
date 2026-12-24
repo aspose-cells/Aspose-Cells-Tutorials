@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer les paramètres d'imprimante existants des feuilles de calcul
 
 ## Introduction
@@ -114,11 +108,3 @@ Oui ! Comme nous l'avons démontré dans le tutoriel, vous pouvez parcourir cha
 Non, la suppression des paramètres de l’imprimante n’affecte pas les données réelles de vos feuilles de calcul.
 ### Où puis-je trouver de l'aide concernant Aspose.Cells ?
 Vous pouvez trouver du soutien et des ressources communautaires sur le [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Pivot Tablosunu PNG Olarak Nasıl Dışa Aktarılır – Tam Java Rehberi
 url: /tr/java/excel-pivot-tables/how-to-export-pivot-table-as-png-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot Tablosunu PNG Olarak Dışa Aktarma – Tam Java Rehberi
 
 Hiç **pivot** verilerini bir Excel çalışma kitabından stilini kaybetmeden dışa aktarmayı düşündünüz mü? Belki bu pivot grafiğine bir rapor, e‑posta eki ya da bir gösterge tablosunda hızlı bir küçük resim olarak ihtiyacınız var. Bu öğreticide **aralığı PNG olarak kaydet** adımlarını Aspose.Cells for Java kullanarak adım adım gösterecek ve her satırın neden önemli olduğunu açıklayacağız. Fazla laf yok, bugün kopyala‑yapıştır yapabileceğiniz çalıştırılabilir bir çözüm.
@@ -217,17 +213,10 @@ Bir sorunla karşılaşırsanız dosya yollarını tekrar kontrol edin, en yeni 
 
 ![how to export pivot example](pivot_export_example.png "how to export pivot example – Java Aspose.Cells PNG export")
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [How to Create Pivot Tables in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

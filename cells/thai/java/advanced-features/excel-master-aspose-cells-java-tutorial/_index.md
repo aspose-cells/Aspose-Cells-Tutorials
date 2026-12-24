@@ -62,12 +62,6 @@ url: /th/java/advanced-features/excel-master-aspose-cells-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างไฟล์ Excel ด้วย Java และจัดรูปแบบด้วย Aspose.Cells
 
 การสร้างไฟล์ Excel ด้วยโปรแกรมอาจรู้สึกท่วมท้น โดยเฉพาะเมื่อคุณต้อง **create excel file java** สำหรับการรายงาน การป้อนข้อมูล หรือการทำอัตโนมัติของเอกสาร ในคู่มือนี้เราจะพาคุณผ่านการสร้าง workbook การตั้งค่าเซลล์ การใช้สไตล์ฟอนต์ที่หลากหลาย และสุดท้าย **save excel workbook java**—ทั้งหมดด้วย Aspose.Cells for Java. เมื่อเสร็จคุณจะมีเทมเพลตที่ใช้ซ้ำได้ซึ่งสามารถขยายต่อสำหรับสถานการณ์การรายงานที่สำคัญต่อธุรกิจใด ๆ
@@ -241,16 +235,8 @@ A: The practical limit is governed by system memory; typical applications succes
 **ทดสอบด้วย:** Aspose.Cells 25.3 for Java  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [การจัดการ Excel ขั้นสูงด้วย Aspose.Cells for Java: การทำงานกับ Workbook และการจัดสไตล์เซลล์](/cells/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [เชี่ยวชาญ Aspose.Cells for Java: คู่มือการจัดการสไตล์และฟอนต์ Excel ขั้นสูง](/cells/java/formatting/aspose-cells-java-style-font-management/)
 - [บันทึกไฟล์ Excel ด้วย Java ด้วย Aspose.Cells – เชี่ยวชาญการทำอัตโนมัติของ Workbook](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

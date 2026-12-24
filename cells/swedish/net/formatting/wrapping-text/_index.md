@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Radbryt text i Excel-celler med hjälp av Aspose.Cells 
 
 Att radbryta text i Excel-celler säkerställer att långa textposter är helt synliga utan att kolumnbredden ökas. Med Aspose.Cells för .NET kan du programmatiskt tillämpa textradbrytning på valfri cell i ett Excel-kalkylblad. Den här handledningen guidar dig genom att skapa en ny Excel-arbetsbok, lägga till ett kalkylblad, infoga text i en cell och aktivera textradbrytning. Genom att följa dessa steg kan du effektivt formatera Excel-dokument i dina C#-applikationer.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/wrapping-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar:  
 För att använda Aspose.Cells för .NET, följ dessa steg:  
 
@@ -44,11 +33,3 @@ För att använda Aspose.Cells för .NET, följ dessa steg:
 För att köpa en licens, gå till [Aspose köpsida](https://purchase.aspose.com/buy).  
 För fullständig dokumentation, besök [Aspose.Cells för .NET-dokumentation](https://docs.aspose.com/cells/net/).  
 För att utforska hela API-referensen, kolla in [Aspose.Cells för .NET API-referens](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

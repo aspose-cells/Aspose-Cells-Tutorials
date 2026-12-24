@@ -54,10 +54,6 @@ title: كيفية معالجة قالب Excel وتسمية الأوراق تلق
 url: /ar/net/templates-reporting/how-to-process-excel-template-and-automatically-name-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية معالجة قالب Excel وتسمية الأوراق تلقائيًا في C#
 
 إذا كنت بحاجة إلى **معالجة قالب Excel** في تطبيق .NET، يوضح لك هذا الدليل طريقة موثوقة لإنشاء دفاتر العمل و**تسمية الأوراق تلقائيًا**. باستخدام `SmartMarkerProcessor` من GroupDocs.Parser يمكنك ربط البيانات بالقالب، إنشاء أوراق تفصيلية عند الحاجة، والحفاظ على تنظيم دفتر العمل دون الحاجة لإعادة التسمية يدويًا.
@@ -299,8 +295,3 @@ class ExcelTemplateProcessor
 - [Create Excel from Template – Step‑by‑Step Guide for .NET Developers](/cells/english/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Link Sheets in Excel with SmartMarker – Step‑by‑Step Guide](/cells/english/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

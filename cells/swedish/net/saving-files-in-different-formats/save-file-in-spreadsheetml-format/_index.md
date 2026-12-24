@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara fil i SpreadsheetML-format
 
 ## Introduktion
@@ -75,11 +69,3 @@ Ja, Aspose.Cells erbjuder en gratis provperiod, men för långvarig användning 
 Aspose.Cells stöder främst .NET-språk, inklusive C# och VB.NET.
 ### Var kan jag hitta fler resurser och stöd?
 Du kan få tillgång till hela [dokumentation](https://reference.aspose.com/cells/net/)eller sök hjälp i [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية نسخ عمود واحد في Excel باستخدام C# مع Aspose.Cells .NET
 
 ## مقدمة
@@ -152,12 +145,3 @@ workbook.Save(outputDir + "outputCopyingSingleColumn.xlsx");
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 لا تتردد في استكشاف هذه الموارد لتطوير مهاراتك مع Aspose.Cells لـ .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

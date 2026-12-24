@@ -13,12 +13,6 @@ url: /pl/java/cell-operations/aspose-cells-java-split-names-columns/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanowanie **aspose cells java**: Rozdzielanie nazw na kolumny
 
 Witamy w naszym kompleksowym **aspose cells java** tutorialu. W tym przewodniku nauczysz się **jak rozdzielić nazwiska**, które są przechowywane w jednej kolumnie Excela, na dwie oddzielne kolumny — imię i nazwisko — przy użyciu potężnej funkcji tekst‑do‑kolumn. Niezależnie od tego, czy porządkujesz listę kontaktów, przygotowujesz dane do importu do CRM, czy po prostu potrzebujesz szybkiego sposobu na przekształcenie arkuszy, ten tutorial pokaże Ci dokładnie, jak **zapisz skoroszyt xlsx** po transformacji.
@@ -171,14 +165,6 @@ A: Obsługuje szeroką gamę formatów plików Excel, w tym XLSX, XLS, CSV i wie
 - **Temporary License**: [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 
 Miłego kodowania i czerpania pełnej mocy **aspose cells java** w swoich projektach!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

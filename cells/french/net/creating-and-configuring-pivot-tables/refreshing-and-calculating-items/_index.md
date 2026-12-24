@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Actualiser et calculer les éléments d'un tableau croisé dynamique dans .NET
 
 ## Introduction
@@ -86,11 +80,3 @@ Vous trouverez une documentation complète sur le [Site de référence Aspose](h
 Aspose.Cells prend en charge divers formats, notamment XLSX, XLS, CSV, PDF, etc.
 ### Comment obtenir de l'aide pour Aspose.Cells ?
 Vous pouvez demander de l'aide dans les forums communautaires disponibles pour Aspose.Cells [ici](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

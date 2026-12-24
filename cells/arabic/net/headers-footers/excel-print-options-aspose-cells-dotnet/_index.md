@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان خيارات الطباعة في Excel باستخدام Aspose.Cells .NET: دليل شامل
 
 ## مقدمة
@@ -215,11 +208,3 @@ workbook.Save(outputDir + "outputSettingPrintOrder.xlsx");
 
 **س: كيف أتعامل مع ملفات Excel الكبيرة باستخدام Aspose.Cells؟**
 أ: تقسيم مهام المعالجة أو زيادة موارد النظام لإدارة الملفات الأكبر حجمًا بشكل فعال.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

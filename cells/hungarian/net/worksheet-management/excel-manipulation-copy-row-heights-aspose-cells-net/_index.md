@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-manipuláció elsajátítása: Sormagasságok másolása az Aspose.Cells for .NET segítségével
 
 Az Excel egy hatékony eszköz, amelyet a szakemberek világszerte használnak az adatok hatékony kezelésére. Azonban a több munkalapon egységes formázás fenntartása kihívást jelenthet. Ez az oktatóanyag végigvezeti Önt a használatán. **Aspose.Cells .NET-hez** zökkenőmentesen másolhatja a sorok magasságát egyik tartományból a másikba az Excelben, biztosítva az egységességet és javítva a munkafolyamatot.
@@ -198,11 +191,3 @@ Fedezze fel az Aspose.Cells további funkcióit az Excel-munkafolyamatok tovább
 - **Ingyenes próbaverzió és ideiglenes licenc**: Értékelje a terméket ingyenes próbaverzióval vagy ideiglenes licenccel [itt](https://releases.aspose.com/cells/net/).
 
 Kezdje el az Excel elsajátításának útját még ma, kihasználva az Aspose.Cells for .NET erejét!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

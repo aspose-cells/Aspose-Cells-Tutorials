@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stosowanie formatowania warunkowego w czasie wykonywania w programie Excel
 
 ## Wstęp
@@ -159,12 +153,3 @@ Możesz uzyskać pomoc odwiedzając stronę [Forum wsparcia Aspose](https://foru
 
 ### Czy potrzebuję licencji, aby korzystać z Aspose.Cells?
 Tak, licencja jest wymagana do użytku komercyjnego, ale możesz poprosić o licencję tymczasową [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

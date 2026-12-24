@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xác minh và bảo vệ mật khẩu bảng tính bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -185,11 +178,3 @@ Chúng tôi khuyến khích bạn triển khai các giải pháp này trong các
 - **Dùng thử miễn phí**: [Bắt đầu tại đây](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

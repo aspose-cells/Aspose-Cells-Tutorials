@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till PDF-bokmärken med namngivna destinationer i Aspose.Cells
 
 ## Introduktion
@@ -117,11 +111,3 @@ Du kan köpa en licens direkt från deras [köpsida](https://purchase.aspose.com
 Den kan fungera med olika format, inklusive XLSX, XLS, CSV, PDF och många andra.
 ### Var kan jag få hjälp om jag stöter på problem?
 Du kan hitta stöd i [Aspose-forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

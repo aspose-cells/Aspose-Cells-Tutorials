@@ -7,14 +7,7 @@ weight: 19
 url: /java/data-validation-rules/advanced-data-validation-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Advanced Data Validation Techniques
-
 
 ## Introduction
 
@@ -111,11 +104,3 @@ Yes, you can define dropdown lists with predefined options for list data validat
 ### Where can I find more documentation on Aspose.Cells for Java?
 
 You can find detailed documentation and references at [Aspose.Cells for Java API References](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

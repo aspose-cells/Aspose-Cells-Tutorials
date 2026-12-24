@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a automação do Excel com Aspose.Cells para .NET
 
 No mundo atual, movido a dados, automatizar tarefas do Excel pode economizar inúmeras horas de esforço manual. Seja gerando relatórios ou gerenciando grandes conjuntos de dados, ter as ferramentas certas à disposição é crucial. Este guia completo ajudará você a aproveitar o poder do Aspose.Cells para .NET para carregar uma pasta de trabalho existente e calcular a largura do texto em células do Excel com eficiência.
@@ -168,11 +161,3 @@ Pronto para se aprofundar? Confira os recursos abaixo para ampliar seus conhecim
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Com o Aspose.Cells para .NET, automatizar tarefas do Excel ficou mais fácil do que nunca. Experimente implementar esses recursos no seu próximo projeto e comprove a eficiência!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

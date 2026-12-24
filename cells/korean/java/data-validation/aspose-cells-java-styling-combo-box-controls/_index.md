@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 마스터하기: 셀 스타일 지정 및 ComboBox 컨트롤 추가
 ## 소개
 Java를 사용하여 Excel 작업을 자동화하거나 스프레드시트 기능을 향상시키는 데 어려움을 겪고 계신가요? **자바용 Aspose.Cells** Excel 워크시트를 프로그래밍 방식으로 만들고, 스타일을 지정하고, 관리할 수 있습니다. 이 튜토리얼에서는 Aspose.Cells for Java를 사용하여 Excel 워크시트에 셀 스타일을 지정하고 콤보 상자 컨트롤을 추가하는 등 필수 기능을 안내합니다.
@@ -136,11 +129,3 @@ comboBox.setShadow(true);
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java로 여정을 시작하고 Excel 자동화의 모든 잠재력을 활용하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la création de classeurs et l'ajustement de formes avec Aspose.Cells Java
 
 ## Introduction
@@ -177,12 +170,3 @@ Essayez d’implémenter cette solution dans votre prochain projet et découvrez
 - **Essai gratuit**: [Commencez ici](https://releases.aspose.com/cells/java/)
 - **Permis temporaire**: [Obtenez votre permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

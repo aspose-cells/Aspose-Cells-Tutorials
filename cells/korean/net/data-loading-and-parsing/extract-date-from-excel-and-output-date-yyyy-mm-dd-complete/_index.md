@@ -21,10 +21,6 @@ title: Excel에서 날짜를 추출하고 yyyy‑mm‑dd 형식으로 출력 –
 url: /ko/net/data-loading-and-parsing/extract-date-from-excel-and-output-date-yyyy-mm-dd-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 날짜 추출 – ISO 형식 yyyy‑mm‑dd 로 출력하기
 
 Excel에서 **날짜를 추출**해야 하는데 일본 연호 날짜를 어떻게 처리하고 `yyyy‑mm‑dd` 문자열을 얻어야 할지 몰라 고민한 적 있나요? 혼자가 아닙니다. 많은 데이터 마이그레이션 프로젝트에서 원본 워크북은 일본 천황 연호 달력을 사용하고, 하위 시스템은 `2024-04-01` 같은 ISO‑준수 날짜를 기대합니다.  
@@ -223,8 +219,3 @@ loadOptions.Calendar = new HebrewCalendar();         // for Hebrew dates
 우리는 **Excel에서 날짜를 추출**하고, 일본 연호 값을 처리하며, **출력 날짜 yyyy‑mm‑dd** 로 변환해 **display date iso format** 에 맞추는 모든 과정을 살펴보았습니다. 이 솔루션은 독립형이며, Aspose.Cells 를 지원하는 모든 .NET 버전에서 동작하고, 한 줄만 바꾸면 다른 달력에도 쉽게 확장할 수 있습니다.
 
 다른 달력을 사용하고 계신가요? 혹은 여러 열에서 날짜를 가져와야 하나요? `ExtractIsoDate` 헬퍼를 자유롭게 수정하거나 아래 댓글에 남겨 주세요. 즐거운 코딩 되시고, 날짜가 언제나 완벽한 ISO 형식을 유지하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

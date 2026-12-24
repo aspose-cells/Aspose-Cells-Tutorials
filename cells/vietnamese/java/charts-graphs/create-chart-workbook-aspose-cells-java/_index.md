@@ -48,10 +48,6 @@ url: /vi/java/charts-graphs/create-chart-workbook-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tệp xlsx java với biểu đồ Aspose.Cells
 
 ## Giới thiệu
@@ -266,11 +262,3 @@ Bây giờ bạn đã có một công thức hoàn chỉnh, sẵn sàng cho môi
 - [Thành thạo Aspose.Cells trong Java: Cài đặt Workbook & Trực quan hoá Dữ liệu với Biểu đồ](/cells/java/charts-graphs/aspose-cells-java-setup-data-visualization/)
 - [Thành thạo Excel với Aspose.Cells Java: Tạo Workbook và Tùy chỉnh Biểu đồ](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Thêm Nhãn Dữ liệu vào Biểu đồ Excel với Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

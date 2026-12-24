@@ -23,10 +23,6 @@ title: Jak odświeżyć tabelę przestawną i wstawić obraz do Excela – Kompl
 url: /pl/net/pivot-tables/how-to-refresh-pivot-and-insert-image-into-excel-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odświeżyć tabelę przestawną i wstawić obraz do Excela – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak odświeżyć tabelę przestawną**, gdy źródłowe dane się zmieniają, a następnie wkleić świeży wykres lub obraz tabeli bezpośrednio do tego samego arkusza? Nie jesteś jedyny. W wielu procesach raportowania dane znajdują się w bazie danych, tabela przestawna pobiera je, a końcowy plik Excel musi wyświetlać najnowsze liczby jako obraz — aby użytkownicy końcowi nie mogli przypadkowo edytować źródła.  
@@ -235,8 +231,3 @@ Następnie możesz rozważyć:
 Śmiało eksperymentuj — zamień PNG na JPEG, zmień DPI lub dodaj wiele obrazów. Główna idea pozostaje niezmienna: utrzymuj dane aktualne, przechwyć je jako obraz i osadź tam, gdzie potrzebujesz.
 
 Miłego kodowania! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

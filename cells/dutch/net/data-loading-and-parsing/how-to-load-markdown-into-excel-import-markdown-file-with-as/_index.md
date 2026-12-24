@@ -24,10 +24,6 @@ title: Hoe Markdown in Excel te laden – Markdown‑bestand importeren met Aspo
 url: /nl/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Markdown te Laden in Excel – Complete C# Tutorial
 
 Heb je je ooit afgevraagd **hoe je markdown** in een Excel‑werkmap kunt laden zonder derde‑partij converters te gebruiken? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze een `.md`‑bestand rechtstreeks in een spreadsheet moeten laden voor rapportage of data‑analyse. Het goede nieuws? Met Aspose.Cells kun je **markdown‑bestand importeren** met één enkele aanroep, vervolgens **markdown converteren** naar een Excel‑blad en alles netjes houden.
@@ -296,8 +292,3 @@ A: Aspose.Cells biedt momenteel alleen import, geen export. Je kunt zelf over de
 ## Conclusie
 
 We hebben behandeld **hoe je markdown laadt** in een Excel‑werkmap met behulp van Aspose.Cells, en laten zien **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

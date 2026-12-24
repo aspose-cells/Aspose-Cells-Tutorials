@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatize modificações do Excel com Aspose.Cells no .NET
 ## Introdução
 Deseja otimizar seu fluxo de trabalho automatizando as modificações no Excel usando o .NET? Seja você um desenvolvedor trabalhando em projetos de integração de dados ou alguém que atualiza planilhas com frequência, dominar a manipulação programática de arquivos do Excel pode aumentar significativamente a produtividade. Este guia completo demonstrará como carregar um arquivo Excel existente, inserir colunas e salvar a pasta de trabalho atualizada — tudo isso com o Aspose.Cells para .NET.
@@ -140,11 +133,3 @@ Pronto para começar a automatizar suas tarefas do Excel? Mergulhe no mundo do A
 - [Teste grátis](https://releases.aspose.com/cells/net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Apoiar](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 如何在 C# 中创建工作簿 – 步骤指南
 url: /zh/net/excel-workbook/how-to-create-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中创建工作簿 – 完整编程教程
 
 是否曾经想过在 C# 中 **如何创建工作簿** 而不需要花费数小时寻找示例？你并不孤单。在许多项目中——无论是构建报表引擎、发票生成器，还是数据导出工具——能够即时生成 Excel 文件都是极大的生产力提升。
@@ -255,8 +251,3 @@ foreach (Worksheet sheet in wb.Worksheets)
 * **技巧提示：**使用有意义的工作表名称（如 `Detail_${MasterId}`）可让终端用户更容易导航。  
 * **注意：**当两条主记录共享相同 ID 时会出现重复工作表名称。确保你的主键真正唯一。  
 * **性能提示：**如果要生成数千行，请在处理前调用 `Workbook.BeginUpdate()`，处理后调用 `Workbook.EndUpdate`  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

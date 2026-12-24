@@ -30,10 +30,6 @@ title: Aspose.Cells를 사용한 Python으로 Excel 워크북 만들기
 url: /ko/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용한 Python Excel 워크북 만들기
 
 COM 객체와 씨름하거나 CSV 해킹을 다루지 않고 **create Excel workbook python** 스타일로 Excel 워크북을 만들고 싶었던 적이 있나요? 당신만 그런 것이 아닙니다. 데이터가 많은 프로젝트에서는 스프레드시트를 깔끔하게 프로그래밍 방식으로 생성하고, 숫자 행을 채워넣으며, Excel이 열 합계를 한 번의 수식으로 계산하는 등 무거운 작업을 대신하도록 해야 합니다.  
@@ -201,8 +197,3 @@ workbook.save("column_sums.xlsx")
 - [Aspose.Cells .NET으로 차트가 포함된 Excel 워크북 만들기 | 단계별 가이드](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Aspose.Cells .NET으로 파이 차트가 포함된 Excel 워크북 만들기 - 종합 가이드](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
 - [Aspose.Cells for Java를 사용해 Excel 워크북 만들기 및 병합하기 | 완전 가이드](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

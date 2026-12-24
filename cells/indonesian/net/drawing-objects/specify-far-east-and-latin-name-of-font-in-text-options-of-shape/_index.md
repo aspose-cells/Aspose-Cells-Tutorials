@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Buku Kerja Excel dengan Font Timur Jauh & Latin
 
 Contoh ini menunjukkan cara menggunakan Aspose.Cells for .NET untuk membuat buku kerja Excel, menambahkan kotak teks ke lembar kerja, dan mengatur nama fon Timur Jauh dan Latin untuk teks di dalam kotak teks tersebut. Kode tersebut menunjukkan inisialisasi ruang kerja, manipulasi elemen lembar kerja, dan penyimpanan buku kerja dengan format fon tertentu yang disesuaikan untuk berbagai persyaratan bahasa.
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/specify-far-east-and-latin-name-of-font-in-text-options-of-shape" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások
 1. Az Aspose.Cells telepítése .NET-hez: 
    - Gunakan NuGet Package Manager di proyek Visual Studio Anda:
@@ -40,11 +29,3 @@ Contoh ini menunjukkan cara menggunakan Aspose.Cells for .NET untuk membuat buku
 Untuk membeli lisensi, kunjungi [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).  
 Untuk dokumentasi lengkap, kunjungi [Aspose.Cells .NET dokumentációhoz](https://docs.aspose.com/cells/net/).  
 Untuk menjelajahi referensi API lengkap, lihat [Aspose.Cells .NET API-referencia](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

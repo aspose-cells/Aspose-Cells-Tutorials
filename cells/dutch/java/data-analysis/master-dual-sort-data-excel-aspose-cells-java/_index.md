@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficiënt dubbel sorteren van gegevens in Excel met Aspose.Cells voor Java: een stapsgewijze handleiding
 
 ## Invoering
@@ -192,12 +185,3 @@ Voor verdere verkenning van de mogelijkheden van Aspose.Cells kunt u de uitgebre
 - [Gratis proefversies downloaden](https://releases.aspose.com/cells/java/)
 - [Informatie over tijdelijke licenties](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

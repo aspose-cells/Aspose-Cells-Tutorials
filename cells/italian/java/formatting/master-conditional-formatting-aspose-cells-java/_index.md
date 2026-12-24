@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementare Aspose.Cells Java: Padroneggiare la formattazione condizionale con le formule
 
 ## Introduzione
@@ -232,11 +225,3 @@ R: Sì, l'utilizzo della sua API di streaming aiuta a gestire in modo efficace l
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Seguendo questi passaggi e risorse, sarai pronto a implementare Aspose.Cells per Java nei tuoi progetti in modo efficace. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

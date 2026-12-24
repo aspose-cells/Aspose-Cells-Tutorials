@@ -7,12 +7,6 @@ weight: 16
 url: /net/advanced-chart-operations/setting-chart-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Setting Chart Data
 
 ## Introduction
@@ -166,11 +160,3 @@ Absolutely! You can access a free trial [here](https://releases.aspose.com/).
 
 ### How do I get technical support for Aspose.Cells?  
 For support, you can visit the [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

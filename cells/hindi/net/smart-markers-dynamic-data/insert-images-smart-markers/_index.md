@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells में इमेज मार्कर के साथ इमेज डालें
 
 ## परिचय
@@ -120,12 +114,3 @@ Aspose.Cells .NET के लिए एक शक्तिशाली लाइ�
 हां, उत्पादन उपयोग के लिए आपको लाइसेंस की आवश्यकता होगी। आप एक अस्थायी लाइसेंस प्राप्त कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
 ### मैं Aspose.Cells के लिए तकनीकी सहायता कैसे प्राप्त करूं?
 तकनीकी प्रश्नों के लिए आप यहां जा सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

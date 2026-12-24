@@ -23,10 +23,6 @@ title: C# ile Excel Tablosundaki Satırları Sil – Adım Adım Rehber
 url: /tr/net/row-and-column-management/delete-rows-excel-table-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Excel Tablosundan Satır Silme – Tam Programlama Öğreticisi
 
 Bir çalışma kitabından **delete rows excel table** işlemini yapmak istediğinizde hangi API çağrısını kullanacağınızdan emin olmadınız mı? Tek başınıza değilsiniz—çoğu geliştirici, bir tabloyu programlı olarak küçültmeye ilk kez çalıştıklarında aynı duvara çarpar.  
@@ -223,8 +219,3 @@ Tam çözüm yukarıdaki kod snippet’inde yer alıyor—kopyalayıp yapıştı
 * Basit bir `foreach (var file in Directory.GetFiles(...))` döngüsüyle onlarca çalışma kitabında toplu güncellemeler otomatikleştirin.
 
 C#’ta Excel otomasyonu hakkında daha fazla sorunuz mu var? Bir yorum bırakın, sohbeti sürdürelim. Mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

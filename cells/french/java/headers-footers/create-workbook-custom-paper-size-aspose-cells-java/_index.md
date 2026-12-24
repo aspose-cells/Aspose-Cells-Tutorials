@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer un classeur et définir un format de papier personnalisé avec Aspose.Cells pour Java
 
 ## Introduction
@@ -173,12 +166,3 @@ Pour explorer davantage les fonctionnalités d'Aspose.Cells, plongez dans le [do
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Plongez dans Aspose.Cells pour Java et améliorez vos projets d'automatisation Excel dès aujourd'hui !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

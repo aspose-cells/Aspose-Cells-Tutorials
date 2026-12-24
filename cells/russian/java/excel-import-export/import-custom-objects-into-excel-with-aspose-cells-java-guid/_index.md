@@ -37,10 +37,6 @@ title: Импорт пользовательских объектов в Excel �
 url: /ru/java/excel-import-export/import-custom-objects-into-excel-with-aspose-cells-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Импорт пользовательских объектов в Excel с помощью Aspose.Cells – руководство для Java
 
 Если вам нужно **импортировать пользовательские объекты** в лист Excel, это руководство проведёт вас через весь процесс с использованием Aspose.Cells для Java. Вы увидите, как **импортировать данные в Excel**, применить стиль жирного заголовка и создать готовый к распространению файл `.xlsx`.
@@ -194,8 +190,3 @@ System.out.println("Workbook saved to: " + outputPath);
 - [Import Custom Objects into Merged Excel Cells Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
 - [Import ArrayList Data into Excel with Aspose.Cells for Java](/cells/english/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
 - [Excel Data Import and Export Tutorials for Aspose.Cells Java](/cells/english/java/import-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí extrakce dat v Excelu: Komplexní průvodce používáním Aspose.Cells pro .NET
 
 ## Zavedení
@@ -189,11 +182,3 @@ Zajistěte, aby hodnoty buněk byly kompatibilní s `Double` konverze typů a el
 
 **2. Mohu exportovat nečíselná data pomocí Aspose.Cells?**
 Ano, použijte vhodné datové typy nebo je převeďte na řetězce pro zajištění kompatibility.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

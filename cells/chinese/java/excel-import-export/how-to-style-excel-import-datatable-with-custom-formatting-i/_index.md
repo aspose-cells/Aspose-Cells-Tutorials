@@ -30,10 +30,6 @@ title: 如何为Excel设置样式——在Java中导入DataTable并进行自定�
 url: /zh/java/excel-import-export/how-to-style-excel-import-datatable-with-custom-formatting-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中为 Excel 设置样式 – 将 DataTable 导入并自定义格式
 
 是否曾想过 **如何在不手动打开文件的情况下** 以编程方式为 Excel 工作表设置样式？你并不孤单。许多开发者需要生成报告，其中第一列加粗，第二列显示日期，其余列保持简洁布局。在本指南中，我们将通过一个完整、可运行的示例，演示 **将 DataTable 导入 Excel**、为标题加粗、为日期列设置格式，最后 **将 DataTable 导出为 XLSX**。  
@@ -214,7 +210,6 @@ System.out.println("Header bold? " + isBold);
 
 *图片替代文字：“使用 Java 和 Aspose.Cells 创建的已加粗标题和已格式化日期列的 Excel 工作表”。*
 
-
 ## 接下来该学习什么？
 
 以下教程与本指南所示技术紧密相关，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式。
@@ -222,8 +217,3 @@ System.out.println("Header bold? " + isBold);
 - [如何使用 Aspose.Cells for Java 创建并格式化 Excel 单元格：一步步指南](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [如何使用 Aspose.Cells for Java 为 Excel 单元格设置样式并添加超链接](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
 - [Aspose.Cells for Java：高效创建与格式化 Excel 工作簿的实战](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

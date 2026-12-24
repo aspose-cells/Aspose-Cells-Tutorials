@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Nhóm các trường Pivot trong Excel với Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -183,11 +176,3 @@ Khám phá thêm bằng cách tìm hiểu sâu hơn về các tính năng khác 
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

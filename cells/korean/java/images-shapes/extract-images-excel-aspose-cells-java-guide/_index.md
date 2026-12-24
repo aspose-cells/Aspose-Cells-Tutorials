@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 Excel에서 이미지를 추출하는 방법: 개발자 가이드
 
 ## 소개
@@ -165,12 +158,3 @@ Java의 기본 이미지 라이브러리를 사용하여 이미지를 추가로 
 - **구입**: [Aspose.Cells 구매](https://purchase.aspose.com/buy)
 - **무료 체험판 및 임시 라이센스**: [다운로드 및 라이센스](https://releases.aspose.com/cells/java/) / [임시 면허](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 지원 커뮤니티](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

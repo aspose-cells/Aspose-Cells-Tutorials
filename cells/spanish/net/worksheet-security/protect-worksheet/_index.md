@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteger toda la hoja de cálculo con Aspose.Cells
 
 ## Introducción
@@ -90,11 +84,3 @@ Sí, puedes desproteger una hoja de cálculo usando el `Unprotect` método y pro
 Puede recorrer las hojas de trabajo de su libro y aplicar protección a cada una de ellas individualmente.
 ### ¿Cómo puedo comprobar si una hoja de cálculo está protegida?  
 Puede comprobar si una hoja de cálculo está protegida mediante el uso de `IsProtected` propiedad de la `Worksheet` clase.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Cara Menggunakan WRAPCOLS di Excel – Contoh Lengkap C#
 url: /id/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-excel-complete-c-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan WRAPCOLS di Excel – Contoh Lengkap C#
 
 Pernah bertanya‑tanya **bagaimana cara menggunakan WRAPCOLS** untuk menyebarkan array satu‑dimensi ke dalam grid sel? Anda bukan satu‑satunya. Banyak pengembang menemui kebuntuan ketika mereka perlu **menghasilkan baris dari array** tanpa menulis loop untuk setiap sel.  
@@ -186,8 +182,3 @@ Tutorial berikut membahas topik terkait yang memperluas teknik yang ditunjukkan 
 - [Menguasai Aspose.Cells Java: Cara Menginterupsi Perhitungan Rumus di Workbook Excel](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Cara Mengekspor Baris Excel yang Terlihat Menggunakan Aspose.Cells untuk .NET: Panduan Langkah‑per‑Langkah](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [Cara Membuat dan Menggunakan Union Ranges di Excel dengan Aspose.Cells .NET (Panduan C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

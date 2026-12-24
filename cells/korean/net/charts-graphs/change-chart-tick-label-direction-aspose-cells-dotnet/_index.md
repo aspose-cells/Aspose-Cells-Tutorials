@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET에서 차트 눈금 레이블 방향을 변경하는 방법
 
 ## 소개
@@ -181,11 +174,3 @@ Console.WriteLine("Tick label direction changed successfully.");
 - **지원 포럼:** [Aspose 지원](https://forum.aspose.com/c/cells/9)
 
 이 튜토리얼을 따라 하면 이제 Aspose.Cells for .NET을 사용하여 차트를 더욱 멋지게 만들 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

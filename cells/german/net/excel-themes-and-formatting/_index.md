@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Designs und -Formatierung
 
 ## Einführung
@@ -38,11 +32,3 @@ Erfahren Sie in diesem umfassenden Handbuch, wie Sie Excel-Designs mit Aspose.Ce
 Erfahren Sie in diesem leicht verständlichen Tutorial, wie Sie mit Aspose.Cells für .NET Designfarben in Excel abrufen und festlegen. Vollständige Schritt-für-Schritt-Anleitung und Codebeispiele inklusive.
 ### [Programmgesteuerte Verwendung von Designfarben in Excel](./utilizing-theme-colors/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET Designfarben in Excel programmgesteuert anwenden. Folgen Sie unserer ausführlichen Anleitung mit Codebeispielen und Schritt-für-Schritt-Anleitungen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

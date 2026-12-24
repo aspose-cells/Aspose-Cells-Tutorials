@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận ID duy nhất của Worksheet
 
 ## Giới thiệu
@@ -85,11 +79,3 @@ Chắc chắn rồi! Aspose.Cells hoạt động độc lập và không yêu c�
 Bạn có thể làm việc với nhiều định dạng Excel khác nhau, bao gồm XLSX, XLS, CSV, v.v.
 ### Có bản dùng thử miễn phí cho Aspose.Cells không?
 Có! Bạn có thể dùng thử miễn phí trước khi mua giấy phép. Kiểm tra bản dùng thử miễn phí [đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

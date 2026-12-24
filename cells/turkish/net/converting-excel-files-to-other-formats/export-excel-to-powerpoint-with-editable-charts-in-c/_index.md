@@ -69,10 +69,6 @@ title: C#'ta düzenlenebilir grafiklerle Excel'i PowerPoint'e aktar
 url: /tr/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-with-editable-charts-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i PowerPoint'e Düzenlenebilir Grafiklerle C# ile Dışa Aktarma
 
 Excel'i PowerPoint'e düzenlenebilir grafiklerle dışa aktarmak, tablo görsellerini sunumlarda yeniden kullanmanız gerektiğinde yaygın bir gereksinimdir. Bu kılavuz, Aspose.Cells for .NET kullanarak **export Excel to PowerPoint** işlemini grafik düzenlenebilirliğini koruyarak nasıl yapacağınızı gösterir.
@@ -221,8 +217,3 @@ Farklı grafik tipleriyle denemeler yapın, veri etiketleri ekleyin veya bu iş 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [Aspose.Cells for .NET Kullanarak Excel'i PowerPoint'e Dönüştürme: Tam Kılavuz](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

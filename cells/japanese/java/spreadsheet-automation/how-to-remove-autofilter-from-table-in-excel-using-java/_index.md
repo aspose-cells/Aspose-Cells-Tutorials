@@ -33,10 +33,6 @@ title: Java を使用して Excel のテーブルからオートフィルタを�
 url: /ja/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ExcelでJavaを使用してテーブルからオートフィルタを削除する方法
 
 If you need to **remove autofilter from table** in an Excel workbook, this guide shows you exactly how. You’ll learn to **disable autofilter in Excel**, load the workbook with Java, and optionally hide the filter arrows for a cleaner look.
@@ -172,8 +168,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Java で Excel からオートフィルタを削除する完全ガイド](/cells/english/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/)
 - [Java を使用して Excel のオートフィルタをクリアする方法 – 完全ガイド](/cells/english/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/)
 - [Java で Excel のオートフィルタをオフにする方法 – 完全ガイド](/cells/english/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

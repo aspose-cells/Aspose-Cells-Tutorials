@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como desfazer a mesclagem de células no Excel usando Aspose.Cells para Java: um guia passo a passo
 
 ## Introdução
@@ -151,11 +144,3 @@ Pronto para levar suas habilidades de gerenciamento de planilhas para o próximo
 - **Licença Temporária**: Obtenha uma licença temporária para testes prolongados de [Licença Temporária Aspose](https://purchase.aspose.com/temporary-license/)
 
 Com este guia, você estará bem equipado para lidar com operações do Excel em Java usando Aspose.Cells. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

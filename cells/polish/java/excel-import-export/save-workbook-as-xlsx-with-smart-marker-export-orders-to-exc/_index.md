@@ -51,10 +51,6 @@ title: Zapisz skoroszyt jako XLSX z Smart Marker – Eksportuj zamówienia do Ex
 url: /pl/java/excel-import-export/save-workbook-as-xlsx-with-smart-marker-export-orders-to-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz skoroszyt jako XLSX z Smart Marker – Eksport zamówień do Excela
 
 Czy kiedykolwiek potrzebowałeś **zapisz skoroszyt jako xlsx**, ale nie wiedziałeś, jak przekształcić kolekcję zamówień w schludne arkusze Excela? Nie jesteś sam. W wielu scenariuszach raportowania dane znajdują się w obiektach i chcesz elegancki arkusz kalkulacyjny bez ręcznego tworzenia wierszy i kolumn.  
@@ -324,8 +320,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Javie: Przewodnik krok po kroku](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Zapisz skoroszyt Excel przy użyciu Aspose.Cells dla Javy – Kompletny przewodnik](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [Jak załadować i zapisać Excel jako CSV przy użyciu Aspose.Cells dla Javy: Kompleksowy przewodnik](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

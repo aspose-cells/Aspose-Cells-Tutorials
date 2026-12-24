@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Benutzerdefinierte Zahlentrennzeichen in Excel mit Aspose.Cells für Java beherrschen
 ## Einführung
 Bei der Arbeit mit großen Datensätzen in Excel-Dateien ist Übersichtlichkeit unerlässlich – insbesondere bei der Formatierung von Zahlen. Die Standardeinstellungen verwenden oft Kommas als Dezimaltrennzeichen und Punkte für Tausender, was internationale Benutzer, die an andere Formate gewöhnt sind, verwirren kann. Indem Sie benutzerdefinierte Zahlentrennzeichen mit Aspose.Cells für Java beherrschen, können Sie Ihre Excel-Dateien nahtlos an verschiedene regionale Standards anpassen.
@@ -125,12 +118,3 @@ Weitere Informationen finden Sie in den folgenden Ressourcen:
 - [Antrag auf eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Community-Unterstützung](https://forum.aspose.com/c/cells/9)
 Mit diesem Tutorial können Sie Ihre Excel-basierten Anwendungen mit benutzerdefinierter Zahlenformatierung optimieren und so sicherstellen, dass Daten für jedes Publikum klar und relevant dargestellt werden. Experimentieren Sie noch heute!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

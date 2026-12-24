@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 동적 Excel 보고서
-
 
 동적 Excel 보고서는 데이터 변경에 따라 데이터를 조정하고 업데이트할 수 있는 강력한 방법입니다. 이 가이드에서는 Aspose.Cells for Java API를 사용하여 동적 Excel 보고서를 만드는 방법을 살펴보겠습니다. 
 
@@ -88,7 +81,6 @@ worksheet.calculateFormula(true);
 
 이제 특정 요구 사항에 맞는 동적 보고서를 만들 수 있는 기반이 마련되었습니다. 다양한 기능을 실험해 보면서 강력하고 데이터 기반의 Excel 보고서를 만들어 보세요.
 
-
 ## 자주 묻는 질문
 
 ### 1. Java에서 Aspose.Cells를 사용하면 어떤 이점이 있나요?
@@ -110,12 +102,3 @@ Aspose.Cells for Java는 Excel 파일을 프로그래밍 방식으로 작업할 
 ### 5. 동적 보고서를 다른 형식으로 내보낼 수 있나요?
 
 네, Aspose.Cells for Java를 사용하면 동적 Excel 보고서를 PDF, HTML 등 다양한 형식으로 내보내 쉽게 공유하고 배포할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

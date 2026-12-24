@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض علامة التبويب في ورقة العمل باستخدام Aspose.Cells
 
 ## مقدمة
@@ -80,11 +74,3 @@ Aspose.Cells عبارة عن مكتبة .NET قوية لإنشاء ملفات Ex
 لا، تم تصميم Aspose.Cells للعمل بشكل مستقل عن Microsoft Excel.
 ### أين يمكنني العثور على دعم إضافي لـ Aspose.Cells؟
 يمكنك الحصول على الدعم أو طرح الأسئلة في [منتديات Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

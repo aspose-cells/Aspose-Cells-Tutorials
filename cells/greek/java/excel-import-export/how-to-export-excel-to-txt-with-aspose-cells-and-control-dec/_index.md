@@ -37,10 +37,6 @@ title: Πώς να εξάγετε το Excel σε TXT με το Aspose.Cells κ�
 url: /el/java/excel-import-export/how-to-export-excel-to-txt-with-aspose-cells-and-control-dec/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε το Excel σε TXT με το Aspose.Cells και να ελέγξετε την ακρίβεια των δεκαδικών
 
 Αν χρειάζεστε να **εξάγετε το Excel σε TXT** και να διασφαλίσετε ότι η έξοδος σέβεται έναν συγκεκριμένο αριθμό δεκαδικών θέσεων, αυτός ο οδηγός παρέχει μια πλήρη λύση. Θα δείτε πώς να περιορίσετε τις δεκαδικές θέσεις, να διατηρήσετε τα σημαντικά ψηφία και να **αποθηκεύσετε το βιβλίο εργασίας ως TXT** χρησιμοποιώντας τη βιβλιοθήκη Aspose.Cells για Java.
@@ -186,8 +182,3 @@ public class ExportExcelToTxtDemo {
 - [Πώς να δημιουργήσετε και να εξάγετε το Excel σε HTML χρησιμοποιώντας το Aspose.Cells Java | Οδηγός λειτουργιών βιβλίου εργασίας](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Αποθήκευση Excel ως κείμενο – Πλήρης οδηγός C# για εξαγωγή Excel σε TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
 - [Εξαγωγή βιβλίου εργασίας Excel ως εικόνα χρησιμοποιώντας το Aspose.Cells for Java&#58; Οδηγός βήμα‑βήμα](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

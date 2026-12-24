@@ -67,10 +67,6 @@ title: วิธีปัดเศษตัวเลข Excel ใน C# – ค�
 url: /th/net/number-and-display-formats-in-excel/how-to-round-excel-numbers-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีปัดเศษตัวเลข Excel ใน C# – คู่มือการเขียนโปรแกรมเต็มรูปแบบ
 
 หากคุณต้องการ **how to round Excel numbers** ในกระบวนการทำงานอัตโนมัติ คู่มือนี้จะแสดงขั้นตอนที่แม่นยำให้คุณเห็น โดยใช้ Aspose.Cells for .NET คุณสามารถ **load Excel workbook C#**, กำหนดจำนวน **significant digits Excel** ที่ต้องการเก็บไว้ และจากนั้น **export Excel with precision** ไปยังไฟล์ใหม่ได้  
@@ -253,17 +249,10 @@ A: ปรับค่า `SignificantDigits` ให้ตรงกับจำ�
 
 *คุณเพิ่งเชี่ยวชาญการปัดเศษตัวเลข Excel ด้วยโปรแกรมแล้ว ใช้แพทเทิร์นนี้ ปรับความแม่นยำตามต้องการ และเพลิดเพลินกับผลลัพธ์ตัวเลขที่เชื่อถือได้ในทุกโครงการ .NET ของคุณ*
 
-
 ## สิ่งที่คุณควรเรียนต่อไป
-
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโครงการของคุณ
 
 - [How to Load HTML into Excel with Aspose.Cells for .NET: A Precision Guide](/cells/english/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

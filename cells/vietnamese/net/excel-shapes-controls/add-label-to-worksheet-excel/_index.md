@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm nhãn vào trang tính trong Excel
 
 ## Giới thiệu
@@ -104,11 +98,3 @@ Có, trong khi bạn có thể dùng thử Aspose.Cells miễn phí với nhữn
 Có, bạn có thể tùy chỉnh phông chữ, kích thước và màu sắc của văn bản trên nhãn, cũng như kiểu nền và đường viền của nhãn.
 ### Tôi phải xử lý lỗi như thế nào khi lưu bảng tính?
 Đảm bảo rằng thư mục bạn đang lưu tồn tại và bạn có quyền ghi. Bạn cũng có thể xử lý các ngoại lệ trong mã của mình để phát hiện bất kỳ sự cố nào.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

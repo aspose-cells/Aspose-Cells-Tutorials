@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ PDF आउटपुट में रिक्त पृष्ठों से कैसे बचें
 
 ## परिचय
@@ -165,11 +158,3 @@ Aspose.Cells का उपयोग करते समय प्रदर्श
 - **सहायता**: [Aspose फ़ोरम](https://forum.aspose.com/c/cells/9)
 
 आज ही समाधान लागू करने का प्रयास करें और देखें कि Aspose.Cells आपकी दस्तावेज़ प्रसंस्करण क्षमताओं को कैसे बढ़ा सकता है!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

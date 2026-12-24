@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Các thao tác Excel hiệu quả trong Java: Tải sổ làm việc & Đếm ô với Aspose.Cells
 
 ## Giới thiệu
@@ -153,12 +146,3 @@ Bây giờ bạn có thể thoải mái tải sổ làm việc Excel và đếm 
 - **Mua & Cấp phép**: Khám phá các tùy chọn cấp phép thông qua [trang mua hàng](https://purchase.aspose.com/buy).
 
 Hãy bắt đầu hành trình làm chủ khả năng thao tác bảng tính với Aspose.Cells và cải tiến các ứng dụng Java của bạn ngay hôm nay!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

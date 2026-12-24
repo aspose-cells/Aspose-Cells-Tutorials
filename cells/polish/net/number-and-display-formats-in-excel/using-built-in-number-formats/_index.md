@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programowe używanie wbudowanych formatów liczbowych w programie Excel
 
 ## Wstęp
@@ -124,12 +118,3 @@ Oczywiście! Możesz stosować style do całych wierszy lub kolumn za pomocą `R
 Możesz użyć `Range` obiekt umożliwiający zaznaczenie wielu komórek i zastosowanie do nich wszystkich stylów jednocześnie.
 ### Czy muszę mieć zainstalowany program Microsoft Excel, aby korzystać z Aspose.Cells?
 Nie, Aspose.Cells działa niezależnie od programu Microsoft Excel, więc nie musisz instalować programu Excel na swoim komputerze.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

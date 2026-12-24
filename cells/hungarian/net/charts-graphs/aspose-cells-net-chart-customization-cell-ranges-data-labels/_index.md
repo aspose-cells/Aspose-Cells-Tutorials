@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Diagram testreszabásának elsajátítása az Aspose.Cells segítségével: Cellatartományok megjelenítése adatcímkékként
 
 ## Bevezetés
@@ -164,11 +157,3 @@ Próbáld ki ezeket a technikákat, és nézd meg, hogyan javíthatják Excel-al
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Merülj el a rendelkezésre álló dokumentációban és forrásokban, hogy tovább fejleszd az Aspose.Cells for .NET ismereteidet. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

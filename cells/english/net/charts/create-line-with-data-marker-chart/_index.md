@@ -7,23 +7,12 @@ keywords: [Aspose.Cells for .NET, create line chart, data markers, workbook, .NE
 url: /net/charts/create-line-with-data-marker-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create a Line Chart with Data Markers in Aspose.Cells
 
 This tutorial demonstrates how to create a line chart with data markers in an Excel workbook using Aspose.Cells for .NET. You'll learn how to generate random data, insert it into a worksheet, and configure a visually appealing chart with customizable styles. The guide covers everything from setting up your workbook to saving the final file. Whether you're automating Excel reports or enhancing data visualization, this step-by-step example will help you implement line charts effortlessly using C#.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/create-line-with-data-marker-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions:  
 
 To use Aspose.Cells for .NET in your project, follow these steps:  
@@ -56,11 +45,3 @@ For a free trial, visit [Aspose Free Trial](https://releases.aspose.com/).
 To purchase a license, go to [Aspose Purchase Page](https://purchase.aspose.com/buy).  
 For complete documentation, visit [Aspose.Cells for .NET Documentation](https://docs.aspose.com/cells/net/).  
 To explore the full API reference, check out [Aspose.Cells for .NET API Reference](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

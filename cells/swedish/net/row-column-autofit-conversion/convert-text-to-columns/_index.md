@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera text till kolumner i Aspose.Cells .NET
 
 ## Introduktion
@@ -100,12 +94,3 @@ Vid eventuella frågor eller problem kan du besöka [Aspose supportforum](https:
 Absolut! Med enkla exempel och omfattande dokumentation kan även nybörjare snabbt lära sig det.
 ### Vilka andra funktioner erbjuder Aspose.Cells?
 Utöver textmanipulation stöder Aspose.Cells skapande av diagram, datavalidering, formelberäkningar och mycket mer!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Hur man upprepar objekt i Excel – Dynamisk radgenerering med C#
 url: /sv/net/row-and-column-management/how-to-repeat-items-in-excel-dynamic-row-generation-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man upprepar objekt i Excel – Dynamisk radgenerering med C#
 
 Har du någonsin undrat **hur man upprepar objekt i Excel** utan att manuellt kopiera rader? Kanske har du en lista med beställningar, var och en med flera radposter, och du behöver ett snyggt kalkylblad som expanderar automatiskt. I den här handledningen kommer du att se exakt det: vi kommer att generera Excel‑rader dynamiskt och **populate an Excel template C#** med den kraftfulla Smart Marker‑funktionen i Aspose.Cells.
@@ -230,8 +226,3 @@ Vad blir nästa steg? Prova att lägga till totaler, villkorsstyrd formatering e
 Om du tyckte att den här guiden var hjälpsam, ge den en stjärna på GitHub, dela den med kollegor eller lämna en kommentar nedan. Lycka till med kodandet, och njut av kraften i automatiserad Excel‑generering! 
 
 ![Skärmbild av genererade Excel‑rader som visar hur man upprepar objekt i Excel](/images/repeat-items-excel.png "hur man upprepar objekt i Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

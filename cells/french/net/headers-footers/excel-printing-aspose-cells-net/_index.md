@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les fonctionnalités d'impression d'Excel avec Aspose.Cells .NET
 
 ## Introduction
@@ -236,11 +229,3 @@ Ces fonctionnalités d’impression sont particulièrement utiles dans des scén
 4. **Matériel pédagogique**:Production de supports imprimés clairs à usage pédagogique.
 
 En maîtrisant ces fonctionnalités, vous pouvez améliorer considérablement la qualité et l’efficacité de vos présentations de documents Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

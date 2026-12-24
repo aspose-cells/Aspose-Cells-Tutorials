@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ochrana excelových listů pomocí Aspose.Cells pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -196,11 +189,3 @@ Pro další zkoumání a podrobnou dokumentaci k Aspose.Cells:
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Doufáme, že vám tento průvodce pomůže implementovat robustní bezpečnostní opatření pro vaše soubory Excelu pomocí Aspose.Cells. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 셀 병합 및 병합 해제
 
 ## 소개
@@ -28,11 +22,3 @@ Aspose.Cells가 이 과정을 어떻게 간소화하는지 궁금하실 겁니�
 ## Excel에서 셀 병합 및 병합 해제 자습서
 ### [Excel에서 병합된 셀 병합 해제](./unmerge-merged-cells/)
 Aspose.Cells for .NET을 사용하여 Excel에서 병합된 셀을 쉽게 병합 해제하세요. 단계별 가이드를 따라 더 나은 스프레드시트를 만들어 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

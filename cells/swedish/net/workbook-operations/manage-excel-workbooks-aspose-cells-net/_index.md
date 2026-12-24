@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel-arbetsbokshantering med Aspose.Cells för .NET
 ## En steg-för-steg-guide
 ### Introduktion
@@ -153,11 +146,3 @@ Redo att ta dina Excel-kunskaper till nästa nivå? Börja experimentera med Asp
 - **Köplicens:** [Köp en licens](https://purchase.aspose.com/buy)
 - **Gratis provperiod och tillfällig licens:** [Kom igång med Aspose.Cells](https://releases.aspose.com/cells/net/)
 Utforska dessa resurser för att fördjupa din förståelse av Aspose.Cells för .NET och förbättra dina kunskaper i hantering av Excel-arbetsböcker.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

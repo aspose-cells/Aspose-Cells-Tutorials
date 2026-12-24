@@ -7,12 +7,6 @@
 "weight": 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obliczanie zakresu i adresu w programie Excel
 
 ## Wstęp
@@ -27,17 +21,8 @@ Czy kiedykolwiek chciałeś połączyć kilka niesąsiadujących komórek w jede
 
 Następnie porozmawiajmy o podstawach manipulacji zakresem! Czy kiedykolwiek zdarzyło Ci się zgubić w morzu danych, próbując śledzić, gdzie się znajdują? Samouczek na temat [Pobierz adres, liczbę komórek i przesunięcie dla całego zakresu programu Excel](./get-address-cell-count-and-offset-for-entire-excel-range/) jest zaprojektowany, aby pomóc Ci odzyskać grunt pod nogami w programie Excel. Rozkładamy na czynniki pierwsze, jak pobrać adres zakresu, policzyć liczbę komórek, które obejmuje, i obliczyć przesunięcia szybko i dokładnie. Pomyśl o tym jak o posiadaniu GPS-a dla swoich danych — koniec z zgadywaniem, gdzie wszystko jest. Do końca tego przewodnika nie tylko zrozumiesz teorię, ale także pobrudzisz sobie ręce praktycznymi przykładami, które pokazują rzeczywiste zastosowania.
 
-
 ## Samouczki dotyczące obliczania zakresu i adresu w programie Excel
 ### [Utwórz zakres Unii komórek w programie Excel](./create-union-range-of-cells-in-excel/)
 Dowiedz się, jak utworzyć zakres unii komórek w programie Excel przy użyciu Aspose.Cells dla .NET w prostych krokach. Udoskonalaj swoje umiejętności programistyczne w programie Excel.
 ### [Pobierz adres, liczbę komórek i przesunięcie dla całego zakresu programu Excel](./get-address-cell-count-and-offset-for-entire-excel-range/)
 Dowiedz się, jak manipulować zakresami programu Excel za pomocą Aspose.Cells dla .NET. Uzyskaj informacje na temat adresów, przesunięć i innych dzięki naszemu prostemu samouczkowi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creazione e stile di cartelle di lavoro Excel in Java con Aspose.Cells
 
 ## Introduzione
@@ -254,12 +247,3 @@ Per approfondire ulteriormente, valuta l'idea di approfondire funzionalità più
 - Parola chiave primaria: "Aspose.Cells Java"
 - Parola chiave secondaria 1: "Creazione cartella di lavoro Excel"
 - Parola chiave secondaria 2: "stilizzare le celle di Excel con Java"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

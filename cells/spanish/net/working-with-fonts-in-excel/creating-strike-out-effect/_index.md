@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un efecto de tachado en el texto de Excel
 
 ## Introducción
@@ -125,11 +119,3 @@ Puedes comprar una licencia para Aspose.Cells a través de su sitio web [Comprar
 Sí, puedes encontrar muchos ejemplos y fragmentos de código en el [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### ¿Dónde puedo obtener soporte para Aspose.Cells?
 Puede obtener apoyo y ayuda de la comunidad en [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Jak skopiować arkusz i zachować tabele przestawne w Javie
 url: /pl/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zduplikować arkusz i zachować tabele przestawne w Javie
 
 Duplikowanie arkusza przy zachowaniu jego tabeli przestawnej jest częstą potrzebą przy automatyzacji raportowania w Excelu. Ten przewodnik pokazuje, jak skopiować tabelę przestawną do nowego skoroszytu przy użyciu Aspose.Cells for Java, a także jak zachować tabelę przestawną przy tworzeniu skoroszytu z arkusza.
@@ -181,8 +177,6 @@ Dodając arkusz do nowego `Workbook` po pełnym zdefiniowaniu tabeli przestawnej
 
 Poniżej znajduje się pełny program, który zawiera wszystkie omówione kroki. Zapisz go jako `CopyPivotTable.java`, dostosuj ścieżki do plików i uruchom w wybranym IDE lub za pomocą `javac`/`java`.
 
-
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -190,8 +184,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak tworzyć tabele przestawne w Excelu przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Jak zaktualizować źródło tabeli przestawnej w Excelu przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Jak wdrożyć segmentatory w tabelach przestawnych przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

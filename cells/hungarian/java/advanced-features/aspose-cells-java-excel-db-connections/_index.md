@@ -16,12 +16,6 @@ url: /hu/java/advanced-features/aspose-cells-java-excel-db-connections/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel DB kapcsolatok kezelése egy dinamikus Excel irányítópulthoz az Aspose.Cells for Java segítségével
 
 Manapság az adat‑központú alkalmazásokban az **Excel DB kapcsolatok kezelése** kritikus készség, különösen, ha **dinamikus excel irányítópultot** szeretnél építeni, amely automatikusan frissül élő adatbázisokból. Ez a bemutató végigvezet az Aspose.Cells for Java használatán, hogy **listázd az excel adatkapcsolatokat**, lekérd a **db kapcsolati részleteket**, és **módosítsd az excel db kapcsolat** paramétereit, így az irányítópultok manuális beavatkozás nélkül maradnak naprakészek.
@@ -206,11 +200,3 @@ A: Használd a `dbConn.setCommand("NEW SQL QUERY")` metódust, majd mentsd el a 
 **Utoljára frissítve:** 2026-03-17  
 **Tesztelve:** Aspose.Cells for Java 25.3  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

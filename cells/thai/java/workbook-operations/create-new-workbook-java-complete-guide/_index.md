@@ -57,10 +57,6 @@ title: สร้างสมุดงานใหม่ใน Java – คู่
 url: /th/java/workbook-operations/create-new-workbook-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Workbook Java ใหม่ – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **create new workbook java** สำหรับโมดูลการรายงานแต่ไม่แน่ใจว่าจะเริ่มจากตรงไหนหรือไม่? ในบทแนะนำนี้เราจะพาคุณผ่านขั้นตอนการสร้าง workbook java ใหม่และจากนั้น **save workbook as xlsb** ด้วยไลบรารี Aspose.Cells ที่ทรงพลัง. เมื่อเสร็จคุณจะเข้าใจวิธี **save Excel binary format** อย่างเชื่อถือได้ แม้จะเพิ่มคุณสมบัติเฉพาะของแผ่นงาน.
@@ -270,7 +266,6 @@ Workbook saved successfully to C:/temp/ReportWithProps.xlsb
 - แผ่นงานชื่อ **Report**  
 - สองแถวของข้อมูลผลไม้
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบต่าง ๆ ในโครงการของคุณ.
@@ -278,8 +273,3 @@ Workbook saved successfully to C:/temp/ReportWithProps.xlsb
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

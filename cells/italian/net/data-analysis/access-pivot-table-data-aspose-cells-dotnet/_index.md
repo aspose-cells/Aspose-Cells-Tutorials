@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Accedere alle origini dati esterne della tabella pivot in .NET utilizzando Aspose.Cells
 
 ## Introduzione
@@ -142,12 +135,3 @@ A5: Controlla i percorsi dei file e le autorizzazioni di rete. Consulta la docum
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Intraprendi oggi stesso il tuo viaggio per padroneggiare la manipolazione dei dati con Aspose.Cells per .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

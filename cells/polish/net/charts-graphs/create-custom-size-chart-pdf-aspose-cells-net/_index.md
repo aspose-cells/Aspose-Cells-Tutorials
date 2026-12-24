@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Utwórz niestandardową tabelę rozmiarów w formacie PDF za pomocą Aspose.Cells .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -138,11 +131,3 @@ Gotowy na głębsze zanurzenie? Spróbuj wdrożyć te techniki w swoich projekta
 - **Bezpłatna wersja próbna:** Zacznij od bezpłatnego okresu próbnego, aby przetestować funkcje.
 - **Licencja tymczasowa:** Złóż wniosek o tymczasowy dostęp w celu pełnej oceny Aspose.Cells.
 - **Wsparcie:** razie pytań odwiedź stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

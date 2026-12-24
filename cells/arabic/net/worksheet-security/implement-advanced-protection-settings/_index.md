@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ إعدادات الحماية المتقدمة في ورقة العمل باستخدام Aspose.Cells
 
 ## مقدمة
@@ -105,12 +99,3 @@ Aspose.Cells for .NET هي مكتبة قوية لإنشاء ملفات Excel و�
 نعم، يسمح لك Aspose.Cells بقفل وفتح الخلايا بشكل انتقائي حسب الحاجة.
 ### أين يمكنني العثور على الدعم لـ Aspose.Cells؟
 يمكنك زيارة [منتدى أسبوزي](https://forum.aspose.com/c/cells/9) للحصول على الدعم المجتمعي والاستفسارات.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

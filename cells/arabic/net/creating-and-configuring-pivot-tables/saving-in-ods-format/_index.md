@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ جدول محوري بتنسيق ODS برمجيًا في .NET
 
 ## مقدمة
@@ -133,11 +127,3 @@ Aspose.Cells هي مكتبة متطورة تتيح لك إنشاء ملفات Ex
 يمكنك العثور على المساعدة على [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
 ### هل يوجد ترخيص مؤقت متاح؟
 نعم يمكنك التقدم بطلب للحصول على ترخيص مؤقت من خلال موقع Aspose [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

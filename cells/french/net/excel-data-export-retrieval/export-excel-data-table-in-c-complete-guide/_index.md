@@ -24,10 +24,6 @@ title: Exporter un tableau de données Excel en C# – Guide complet
 url: /fr/net/excel-data-export-retrieval/export-excel-data-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporter le tableau de données Excel – Guide complet C#
 
 Besoin d'**exporter une table de données Excel** depuis un classeur vers un `DataTable` .NET ? Vous êtes au bon endroit—ce guide vous montre exactement comment le faire, conserver les en‑têtes de colonnes, limiter les décimales et ne récupérer que les 100 premières lignes.  
@@ -207,8 +203,3 @@ Exécutez le programme, et vous verrez les 100 premières lignes de votre feuill
 |----------|---------|
 | **Et si ma feuille contient des cellules fusionnées ?** | `ExportDataTable` aplatit les cellules fusionnées en prenant la valeur de la cellule en haut à gauche. Si vous avez besoin d'un traitement personnalisé, désfusionnez d'abord ou lisez les objets `Cell` bruts. |
 | **Puis-je exporter vers un `DataSet` à la place ?** | Oui—utilisez `ExportDataTable` |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

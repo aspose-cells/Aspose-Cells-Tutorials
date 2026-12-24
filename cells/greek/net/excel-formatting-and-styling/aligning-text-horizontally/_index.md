@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Οριζόντια ευθυγράμμιση κειμένου σε κελιά του Excel
 
 ## Εισαγωγή
@@ -96,11 +90,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Excel97To2003); // Αποθ�
 Το Aspose.Cells υποστηρίζει ένα ευρύ φάσμα μορφών Excel, συμπεριλαμβανομένων των XLS, XLSX και άλλων.
 ### Πού μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Μπορείτε να βρείτε βοήθεια στο [Φόρουμ υποστήριξης Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

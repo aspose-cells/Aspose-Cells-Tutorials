@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arkusz kalkulacyjny do kopiowania w programie Excel
 
 ## Wstęp
@@ -47,11 +41,3 @@ Aspose.Cells for .NET oferuje potężną funkcjonalność do manipulowania plika
 | [Kopiowanie skoroszytu w C# – Eksport tabeli do innego arkusza](./copy-workbook-in-c-export-table-to-another-worksheet/) | Dowiedz się, jak skopiować cały skoroszyt i wyeksportować tabelę do innego arkusza przy użyciu Aspose.Cells w C#. |  
 | [Utwórz zduplikowane arkusze szczegółowe w Excelu przy użyciu C#](./create-duplicated-detail-sheets-in-excel-using-c/) | Dowiedz się, jak w C# utworzyć zduplikowane arkusze szczegółowe w Excelu przy użyciu Aspose.Cells. |  
 | [Kopiowanie arkusza kalkulacyjnego z tabelą przestawną w C# przy użyciu Aspose.Cells](./copy-worksheet-with-pivot-in-c-using-aspose-cells/) | Dowiedz się, jak skopiować arkusz kalkulacyjny zawierający tabelę przestawną w C# przy użyciu Aspose.Cells w prostym przewodniku krok po kroku. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

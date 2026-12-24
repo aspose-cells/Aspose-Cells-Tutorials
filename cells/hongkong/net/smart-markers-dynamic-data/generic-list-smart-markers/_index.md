@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在智慧標記 Aspose.Cells 中使用通用列表
 
 ## 介紹
@@ -170,12 +164,3 @@ Aspose.Cells 是一個 .NET 函式庫，用於建立和管理 Excel 文件，無
 智慧標記是 Excel 範本中的佔位符，在 Aspose.Cells 處理時會被實際資料取代。
 ### Aspose.Cells 適合大型資料集嗎？
 絕對地！ Aspose.Cells 針對效能進行了最佳化，使其能夠有效地處理大型資料集。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Ta bort specifik sidbrytning
 
 ## Introduktion
@@ -126,11 +120,3 @@ Absolut! Ändra bara indexnumret i `workbook.Worksheets[index]` för att rikta i
 
 ### Är Aspose.Cells ett gratis verktyg?  
 Aspose.Cells erbjuder en gratis provperiod, men för full funktionalitet måste du köpa en licens. Du kan kolla in det. [här](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

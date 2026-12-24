@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells für Java: Stil- und PivotTable-Anpassung
 ## Einführung
 Wenn Sie mit Daten in Excel-Tabellen in Java arbeiten, können Sie durch die Gestaltung und Anpassung von Pivot-Tabellen Ihre Berichte von banal zu visuell ansprechend gestalten. Diese Anleitung zeigt Ihnen, wie Sie mit Aspose.Cells für Java benutzerdefinierte Stile erstellen und auf Pivot-Tabellen anwenden, um die Lesbarkeit und ein professionelles Erscheinungsbild zu verbessern.
@@ -177,11 +170,3 @@ In dieser Anleitung erfahren Sie, wie Sie Ihre Excel-Berichte mit Aspose.Cells f
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)
 - [Laden Sie Aspose.Cells für Java herunter](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

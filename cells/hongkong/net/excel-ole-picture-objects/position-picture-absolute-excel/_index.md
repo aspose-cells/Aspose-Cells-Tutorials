@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 中的位置圖片（絕對）
 
 ## 介紹
@@ -95,11 +89,3 @@ Aspose.Cells 是一款商業產品，但你可以先從網站上的免費試用�
 您可以透過 [臨時執照頁面](https://purchase.aspose.com/temporary-license/) 由 Aspose 提供。
 ### 在哪裡可以找到更多範例和文件？
 這 [Aspose.Cells 文檔](https://reference.aspose.com/cells/net/) 包含豐富的資源，包括程式碼範例和更詳細的功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

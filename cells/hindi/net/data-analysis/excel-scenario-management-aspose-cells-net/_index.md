@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel परिदृश्य प्रबंधन में महारत हासिल करें
 
 ## परिचय
@@ -157,12 +150,3 @@ Console.WriteLine("Scenario management executed successfully.\r\n");
 - **सहयता मंच**: समुदाय के साथ जुड़ें [Aspose समर्थन](https://forum.aspose.com/c/cells/9) 
 
 इस गाइड के साथ, आप अपनी परियोजनाओं में .NET के लिए Aspose.Cells का लाभ उठाने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

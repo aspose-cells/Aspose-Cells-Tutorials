@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークブックの設定
 
 ## 導入
@@ -54,11 +48,3 @@ Aspose.Cells for .NET を使用して、ドイツ語ロケールで名前付き�
 Aspose.Cells for .NET を使用して、C# で日本語環境向けの Excel ワークブックを作成する方法をステップバイステップで解説します。
 ### [C# で日本の元号パースを有効にする (Aspose.Cells)](./enable-japanese-era-parsing-in-c-with-aspose-cells/)
 Aspose.Cells for .NET を使用して、C# で日本の元号（和暦）を正しく解析し、日付処理を行う方法を解説します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

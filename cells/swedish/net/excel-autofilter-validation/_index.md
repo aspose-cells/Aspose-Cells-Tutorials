@@ -7,10 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Autofilter och Validering
 
 ## Introduktion
@@ -56,10 +52,3 @@ Lär dig hur du tar bort filterpilarna i Excel med C# och Aspose.Cells i en full
 Lär dig hur du lägger till en tabell, rensar autofilter och sparar Excel-filen med Aspose.Cells i .NET.
 ### [Ta bort autofilter från Excel i C# – komplett guide](./remove-autofilter-from-excel-in-c-complete-guide/)
 Lär dig hur du tar bort autofilter i Excel med C# och Aspose.Cells för .NET i vår kompletta guide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

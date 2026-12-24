@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy cập Thuộc tính Tài liệu trong .NET
 
 ## Giới thiệu
@@ -78,11 +72,3 @@ Trong khi bạn có thể dùng thử miễn phí, bạn cần có giấy phép 
 Có, bạn có thể truy cập các nguồn hỗ trợ mở rộng, bao gồm diễn đàn và tài liệu, có sẵn [đây](https://forum.aspose.com/c/cells/9).
 ### Làm thế nào tôi có thể nhận được giấy phép tạm thời cho Aspose.Cells?
 Bạn có thể nộp đơn xin giấy phép tạm thời để đánh giá sản phẩm bằng cách truy cập [liên kết này](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

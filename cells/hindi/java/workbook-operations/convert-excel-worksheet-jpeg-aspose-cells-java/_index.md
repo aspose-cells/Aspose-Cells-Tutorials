@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells का उपयोग करके जावा में Excel वर्कशीट को JPEG में बदलें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -171,12 +164,3 @@ A4: हाँ, JPEG संपीड़न स्तर को समायोज
 A5: आप इसे यहां पा सकते हैं [Aspose डाउनलोड पृष्ठ](https://releases.aspose.com/cells/java/)सुनिश्चित करें कि आपके पास वैध लाइसेंस या ट्रायल है।
 
 इस गाइड के साथ, अब आप Aspose.Cells for Java का उपयोग करके अपने Excel डेटा को छवियों में आसानी से परिवर्तित करने के लिए सुसज्जित हैं। इन तकनीकों को अपने प्रोजेक्ट में खोजना और एकीकृत करना शुरू करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

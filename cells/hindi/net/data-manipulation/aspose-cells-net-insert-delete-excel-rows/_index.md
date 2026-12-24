@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET में महारत हासिल करना: Excel पंक्तियों को कुशलतापूर्वक सम्मिलित और हटाएँ
 
 ## परिचय
@@ -167,11 +160,3 @@ Aspose.Cells for .NET को विभिन्न अनुप्रयोग�
 - **क्रय लाइसेंस:** व्यावसायिक उपयोग के लिए, लाइसेंस खरीदने पर विचार करें [यहाँ](https://purchase.aspose.com/buy).
 - **निःशुल्क परीक्षण एवं अस्थायी लाइसेंस:** निःशुल्क परीक्षण से शुरुआत करें या अस्थायी लाइसेंस का अनुरोध करें [यहाँ](https://releases.aspose.com/cells/net/) और [यहाँ](https://purchase.aspose.com/temporary-license/), क्रमश।
 - **सहायता:** सहायता के लिए, Aspose फ़ोरम पर जाएँ [Aspose समर्थन](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

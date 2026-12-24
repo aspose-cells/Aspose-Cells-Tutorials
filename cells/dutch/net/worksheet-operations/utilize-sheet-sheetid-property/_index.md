@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gebruik de Sheet_SheetId-eigenschap van OpenXml in een werkblad
 
 ## Invoering
@@ -97,12 +91,3 @@ Nee, maar kennis van OpenXml kan uw ervaring met Excel-bestanden verbeteren.
 U kunt ondersteuning krijgen op de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/cells/9).
 ### Kan ik Excel-bestanden helemaal opnieuw maken met Aspose.Cells?
 Absoluut! Met Aspose.Cells kunt u programmatisch Excel-bestanden maken, wijzigen en converteren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

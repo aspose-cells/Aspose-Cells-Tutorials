@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как игнорировать ошибки при преобразовании Excel в PDF с помощью Aspose.Cells .NET
 
 ## Введение
@@ -175,11 +168,3 @@ wb.Save(outputDir + "outputErrorExcel2Pdf.pdf", opts);
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Следуя этому руководству, вы теперь должны быть уверены в том, что сможете реализовать Aspose.Cells для .NET в своих проектах, чтобы изящно обрабатывать преобразования Excel в PDF. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

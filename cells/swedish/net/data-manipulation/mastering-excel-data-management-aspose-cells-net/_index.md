@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Data Management with Aspose.Cells .NET: En omfattande guide för utvecklare och analytiker
 
 ## Introduktion
@@ -156,11 +149,3 @@ A5: Utforska dess API för sömlös integration med databaser, molntjänster och
 - **Stöd**Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) för samhällsstöd.
 
 Börja din resa med Aspose.Cells idag och förändra hur du hanterar Excel-data i .NET-applikationer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

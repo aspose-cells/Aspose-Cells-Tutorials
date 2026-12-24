@@ -31,10 +31,6 @@ title: Tworzenie pionowej tablicy w Excelu w Javie – pełny przewodnik krok po
 url: /pl/java/spreadsheet-automation/create-vertical-array-excel-with-java-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz pionową tablicę w Excelu przy użyciu Javy – Kompletny przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś, jak **create vertical array Excel** bezpośrednio z kodu Java? Nie jesteś jedyny — wielu programistów napotyka problem, gdy potrzebują dynamicznej listy liczb bez ręcznego wpisywania ich do komórek. Dobre wieści? Kilka linii Javy i odpowiednia formuła pozwolą wygenerować tę tablicę w mgnieniu oka.
@@ -235,8 +231,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Javie: Przewodnik krok po kroku](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Jak tworzyć i eksportować Excel do HTML przy użyciu Aspose.Cells Java \| Przewodnik po operacjach skoroszytu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Jak utworzyć i zapisać skoroszyt Excel jako SVG przy użyciu Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 如何使用 SmartMarker 建立層級 – 步驟指南
 url: /zh-hant/net/smart-markers-dynamic-data/how-to-create-hierarchy-with-smartmarker-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 SmartMarker 建立階層 – 完整指南
 
 有沒有想過 **如何在 SmartMarker 範本中建立階層**，卻又不想抓狂？你並不是唯一的。許多報表情境都需要父子關係——比如部門與其所屬員工。好消息是，只要掌握正確步驟，SmartMarker 就能讓這件事變得輕而易舉。
@@ -227,8 +223,3 @@ class Program
 ![How to create hierarchy diagram](image.png){alt="顯示部門與員工關係的階層圖示"}
 
 *祝程式開發愉快！若遇到任何問題，歡迎在下方留言，我很樂意協助。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

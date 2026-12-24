@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifica i commenti concatenati nel foglio di lavoro
 
 ## Introduzione
@@ -103,12 +97,3 @@ Puoi iniziare con una prova gratuita disponibile [Qui](https://releases.aspose.c
 Puoi accedere alla documentazione completa [Qui](https://reference.aspose.com/cells/net/).
 ### Cosa succede se riscontro problemi durante l'utilizzo di Aspose.Cells?
 Per qualsiasi domanda o assistenza, non esitate a visitare il forum di supporto [Qui](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

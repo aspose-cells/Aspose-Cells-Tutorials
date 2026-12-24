@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel에 텍스트 상자 추가 및 줄 간격 설정
 
 ## 소개
@@ -280,12 +273,3 @@ Aspose.Cells for Java를 사용하여 Excel 통합 문서에 텍스트 상자를
 - "Excel에서 줄 간격 설정"
 - "스타일이 적용된 텍스트가 있는 Excel 통합 문서"
 - "자바와 Aspose.Cells"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

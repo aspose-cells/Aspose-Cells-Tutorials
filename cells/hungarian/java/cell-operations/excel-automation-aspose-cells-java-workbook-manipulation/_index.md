@@ -13,12 +13,6 @@ url: /hu/java/cell-operations/excel-automation-aspose-cells-java-workbook-manipu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellák keresése érték alapján Excelben az Aspose.Cells Java-val: Munkafüzet létrehozása és fejlett cella manipuláció
 
 ## Introduction
@@ -253,11 +247,3 @@ A: Yes, a commercial license is required for production deployments. A free tria
 **Last Updated:** 2026-03-20  
 **Tested With:** Aspose.Cells 25.3 (Java)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 Excel에서 글꼴을 로드하고 추출하는 방법
 
 ## 소개
@@ -164,12 +157,3 @@ for (int i = 0; i < fnts.length; i++) {
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 다음 자료를 살펴보고 이해를 높이고 구현을 개선해 보세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,12 +13,6 @@ url: /vi/java/automation-batch-processing/aspose-cells-java-two-three-color-scal
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tự động hoá Báo cáo Excel với Aspose.Cells Java
 
 ## Giới thiệu
@@ -228,11 +222,3 @@ Khi làm việc với bộ dữ liệu lớn:
 **Cập nhật lần cuối:** 2026-03-09  
 **Đã kiểm tra với:** Aspose.Cells 25.3 cho Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

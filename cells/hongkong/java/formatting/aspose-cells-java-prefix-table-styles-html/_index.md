@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 在 HTML 中新增表格樣式前綴
 
 ## 介紹
@@ -180,12 +173,3 @@ wb.save(outDir + "outputTableCssId.html", opts);
 - **免費試用：** [從免費試用開始](https://releases.aspose.com/cells/java/)
 - **臨時執照：** [申請臨時執照](https://purchase.aspose.com/temporary-license/)
 - **支持：** [加入 Aspose 論壇尋求協助](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

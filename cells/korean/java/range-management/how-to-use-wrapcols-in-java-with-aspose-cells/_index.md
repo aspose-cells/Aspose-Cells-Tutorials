@@ -53,10 +53,6 @@ title: Java와 Aspose.Cells에서 wrapcols를 사용하는 방법
 url: /ko/java/range-management/how-to-use-wrapcols-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose.Cells에서 wrapcols 사용 방법
 
 Excel 워크북에서 데이터를 재구성하기 위해 **how to use wrapcols**가 필요하다면, 이 튜토리얼은 전체 과정을 보여줍니다. WRAPCOLS 수식이 세로 범위를 여러 열로 변환하여 목록을 나란히 표시하기 쉽게 만드는 방법을 확인할 수 있습니다.
@@ -206,7 +202,6 @@ Excel 계산 엔진에 의존하지 않고 **convert range to columns** 작업�
 
 ---
 
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 숙달하고 프로젝트에 적용할 수 있는 대체 구현 방식을 탐색하는 데 도움이 됩니다.
@@ -214,8 +209,3 @@ Excel 계산 엔진에 의존하지 않고 **convert range to columns** 작업�
 - [Java에서 리스트를 여러 열로 변환하기 위해 wrapcols 사용 방법](/cells/english/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
 - [Java에서 WRAPCOLS 사용 – Excel 배열 수식 완전 가이드](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
 - [Java에서 WRAPCOLS 사용 – 완전한 Excel WRAPCOLS 예제](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

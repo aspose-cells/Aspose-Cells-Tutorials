@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Excel Aralıklarını Verimli Şekilde Oluşturun ve Yönetin
 
 ## giriiş
@@ -178,11 +171,3 @@ Bir sonraki adımı atmaya hazır mısınız? Bu çözümleri bugün projelerini
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET'i daha derinlemesine incelemek ve Excel otomasyon becerilerinizi geliştirmek için bu kaynaklardan yararlanın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

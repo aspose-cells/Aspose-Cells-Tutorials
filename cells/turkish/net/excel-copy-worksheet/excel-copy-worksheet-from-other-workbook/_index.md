@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Sayfasını Diğer Çalışma Kitabından Kopyala
 
 ## giriiş
@@ -149,11 +143,3 @@ Ayrıntılı dokümanları bulabilirsiniz [Burada](https://reference.aspose.com/
 
 ### Aspose.Cells kullanıcıları için herhangi bir destek mevcut mu?  
 Kesinlikle! Destek alabilirsiniz [Aspose forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

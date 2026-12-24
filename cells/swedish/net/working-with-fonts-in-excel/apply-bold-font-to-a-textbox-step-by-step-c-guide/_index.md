@@ -23,10 +23,6 @@ title: Applicera fet stil på en textruta – Steg‑för‑steg C#‑guide
 url: /sv/net/working-with-fonts-in-excel/apply-bold-font-to-a-textbox-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applicera fet stil på en textruta – Komplett C#-handledning
 
 Har du någonsin behövt **applicera fet stil** till en textruta men varit osäker på var du ska börja? Du är inte ensam. I många UI-ramverk känns API:et lite splittrat, och ordet “bold” kan gömma sig bakom egenskaper som `Bold`, `Weight` eller till och med en separat `FontStyle`‑enum.  
@@ -232,8 +228,3 @@ Klar för nästa utmaning? Prova att kombinera denna teknik med:
 Experimentera, iterera, och låt ditt UI tala högre med fet text där det räknas. Lycka till med kodandet!  
 
 ![Screenshot of a window displaying a bold “Note” textbox – apply bold font example](https://example.com/images/bold-font-textbox.png "apply bold font example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 모양의 연결점 가져오기
 
 ## 소개
@@ -107,11 +101,3 @@ System.Console.WriteLine("GetShapeConnectionPoints executed successfully.");
 ```csharp
 Workbook workbook = new Workbook("path_to_file.xlsx");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

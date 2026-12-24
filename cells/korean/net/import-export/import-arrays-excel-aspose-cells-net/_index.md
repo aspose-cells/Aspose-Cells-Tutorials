@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 배열을 Excel로 가져오는 방법: 단계별 가이드
 
 Excel 스프레드시트에 데이터를 직접 입력하는 데 지치셨나요? 이 작업을 자동화하면 시간을 절약하고 오류를 줄일 수 있습니다. 이 가이드에서는 Aspose.Cells for .NET을 사용하여 배열을 Excel 파일로 직접 가져오는 방법을 보여줍니다.
@@ -180,12 +173,3 @@ Aspose.Cells for .NET을 사용하여 Excel 데이터 입력을 자동화하는 
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 포괄적인 가이드를 통해 이제 프로젝트에서 Aspose.Cells for .NET을 활용할 수 있습니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

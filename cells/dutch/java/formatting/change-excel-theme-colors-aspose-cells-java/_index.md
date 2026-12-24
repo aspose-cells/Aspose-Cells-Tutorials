@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u de kleuren van uw Excel-thema kunt wijzigen met Aspose.Cells voor Java: een uitgebreide handleiding
 
 ## Invoering
@@ -195,12 +188,3 @@ De volgende stappen omvatten het experimenteren met andere functies van Aspose.C
 - [Gratis proefperiode](https://releases.aspose.com/cells/java/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

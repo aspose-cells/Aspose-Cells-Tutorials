@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimisation de la mémoire du classeur principal avec Aspose.Cells pour Java
 
 La gestion efficace de grands ensembles de données dans des feuilles de calcul est un défi courant pour les développeurs. Avec Aspose.Cells pour Java, vous pouvez optimiser l'utilisation de la mémoire de votre classeur afin de gérer facilement des opérations de données volumineuses. Ce tutoriel vous guide dans la création et la configuration de classeurs à l'aide de l'API Java Aspose.Cells, en mettant l'accent sur l'optimisation des paramètres de mémoire.
@@ -137,11 +130,3 @@ En suivant ce tutoriel, vous avez appris à créer et configurer des classeurs a
 - **Essai gratuit :** Expérimentez les fonctionnalités en utilisant un essai gratuit de [Sorties d'Aspose](https://releases.aspose.com/cells/java/)
 - **Licence temporaire :** Obtenez un accès temporaire à toutes les fonctionnalités sur [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** Engagez-vous auprès de la communauté pour obtenir de l'aide sur [Forums Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

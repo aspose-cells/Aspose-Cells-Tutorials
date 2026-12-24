@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 열의 형식 설정 사용자 지정
 
 ## 소개
@@ -127,11 +121,3 @@ Aspose.Cells for .NET은 개발자가 Excel 파일을 프로그래밍 방식으�
 네, Aspose.Cells for .NET은 .NET Framework와 .NET Core를 모두 지원합니다.
 ### 구매하기 전에 Aspose.Cells를 사용해 볼 수 있나요?  
 네, 당신은 얻을 수 있습니다 [무료 체험](https://releases.aspose.com/) 또는 요청 [임시 면허](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: 'Excel REDUCE függvény példa: Faktoriális számítása Pythonban'
 url: /hu/python/formulas-and-functions/excel-reduce-function-example-compute-factorial-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel REDUCE függvény példa: faktoriális számítása Python segítségével
 
 Gondoltad már, hogyan lehet egy tiszta **Excel REDUCE function example**-t kapni anélkül, hogy VBA makrókkal küzdenél? Nem vagy egyedül. Ebben az útmutatóban végigvezetünk a REDUCE függvény és a SEQUENCE függvény együtt használatán a faktoriális kiszámításához – mindezt egy Python szkriptből, amely egy Excel munkafüzethez kapcsolódik.
@@ -160,8 +156,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [How to Use Excel IF Function](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [How To Use Excel If Function](/cells/german/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [How To Use Excel If Function](/cells/french/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

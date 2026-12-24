@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 將 Excel 工作表轉換為文字
 
 ## 介紹
@@ -240,12 +233,3 @@ A5：檢查常見問題，例如檔案路徑錯誤、權限不足或不支援的
 - **免費試用**： [評估特徵](https://releases.aspose.com/cells/java/)
 - **臨時執照**： [申請臨時執照](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**： [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

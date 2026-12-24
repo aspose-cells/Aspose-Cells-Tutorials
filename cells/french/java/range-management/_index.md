@@ -5,13 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutoriels de gestion des plages Excel avec Aspose.Cells pour Java
 
 Découvrez comment manipuler efficacement des plages de cellules dans Excel grâce à nos tutoriels Java complets sur Aspose.Cells. Ces guides pas à pas vous expliquent comment sélectionner, copier, déplacer et mettre en forme plusieurs cellules simultanément, effectuer des calculs basés sur des plages et automatiser des opérations entre blocs de cellules. Chaque tutoriel fournit des exemples pratiques de code Java pour les tâches courantes de manipulation de plages, vous aidant ainsi à créer des applications plus performantes capables de traiter les données d'une feuille de calcul en bloc plutôt que cellule par cellule.
@@ -22,7 +15,6 @@ Découvrez comment manipuler efficacement des plages de cellules dans Excel grâ
 - Mise en œuvre étape par étape avec des exemples de code complets
 - Meilleures pratiques et techniques d'optimisation
 - Solutions aux défis courants de la gestion des pâturages
-
 
 ## Tutoriels disponibles
 
@@ -113,12 +105,3 @@ Apprenez à appliquer la fonction wrapcols pour gérer le texte dans les cellule
 - [Télécharger Aspose.Cells pour Java](https://releases.aspose.com/cells/java/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

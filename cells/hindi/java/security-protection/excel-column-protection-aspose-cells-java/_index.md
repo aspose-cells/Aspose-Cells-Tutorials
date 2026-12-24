@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells के साथ Excel कॉलम सुरक्षा में महारत हासिल करना
 
 Aspose.Cells for Java के साथ कॉलम सुरक्षा सुविधाओं में महारत हासिल करके अपनी Excel कार्यपुस्तिकाओं की पूरी क्षमता को अनलॉक करें। यह व्यापक गाइड आपको कॉलम को अनलॉक और लॉक करने के साथ-साथ संपूर्ण वर्कशीट की सुरक्षा करने के बारे में बताएगी।
@@ -223,11 +216,3 @@ Aspose.Cells के साथ काम करते समय, इष्टत�
 - [नवीनतम संस्करण डाउनलोड करें](https://releases.aspose.com/cells/java/)
 - [लाइसेंस खरीदें](https://purchase.aspose.com/buy)
 - [निःशुल्क परीक्षण पैक](#)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

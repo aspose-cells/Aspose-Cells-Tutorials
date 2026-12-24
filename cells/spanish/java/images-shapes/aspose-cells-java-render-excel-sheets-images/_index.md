@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo renderizar hojas de Excel como imágenes con Aspose.Cells para Java: una guía completa
 
 ## Introducción
@@ -175,11 +168,3 @@ Al dominar Aspose.Cells para Java, podrá optimizar su visualización de datos a
 - [Versión de prueba gratuita](https://releases.aspose.com/cells/java/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

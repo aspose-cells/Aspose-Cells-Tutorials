@@ -37,10 +37,6 @@ title: Hogyan másoljuk a pivot táblát Excelben C# és Aspose.Cells segítség
 url: /hu/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan másolhatunk pivot táblát Excelben C# és Aspose.Cells használatával
 
 Ha **copy pivot table**-t kell egy munkafüzetből a másikba másolni, ez a bemutató egy teljes, futtatható megoldást mutat be. Látni fogod pontosan, hogyan töltsd be a forrásfájlt, határozd meg a pivotot tartalmazó tartományt, másold a sorokat (beleértve a pivot definíciót), és mentsd el az eredményt. Akár jelentéskészítő folyamatot automatizálsz, akár migrációs eszközt építesz, az alábbi lépések néhány C# sorral lehetővé teszik a pivot tábla duplikálását.
@@ -253,8 +249,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Copy Pivot Table in C# – Complete Step‑by‑Step Guide](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [copy rows excel – Preserve Pivot Table While Duplicating Rows](/cells/english/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

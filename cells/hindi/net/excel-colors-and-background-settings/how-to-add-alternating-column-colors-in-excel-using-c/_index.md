@@ -36,10 +36,6 @@ title: C# का उपयोग करके Excel में वैकल्प
 url: /hi/net/excel-colors-and-background-settings/how-to-add-alternating-column-colors-in-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# का उपयोग करके Excel में वैकल्पिक कॉलम रंग कैसे जोड़ें
 
 यदि आपको अपने एप्लिकेशन से जेनरेट किए गए रिपोर्ट में **alternating column colors excel** चाहिए, तो यह गाइड एक पूर्ण समाधान दिखाती है। आप देखेंगे कि कैसे `DataTable` से Excel फ़ाइल बनाते हैं, सेल बैकग्राउंड कलर C# स्टाइल में सेट करते हैं, और प्रत्येक कॉलम पर अलग‑अलग स्टाइल लागू करते हुए datatable को Excel में इम्पोर्ट करते हैं।
@@ -254,8 +250,3 @@ class Program
 - [Set Column Background in Excel with C# – Complete Guide](/cells/english/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
 - [Add background color excel – Alternating Row Styles in C#](/cells/english/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
 - [Create Workbook C# – Import DataTable to Excel with Styles](/cells/english/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

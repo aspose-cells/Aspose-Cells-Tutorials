@@ -64,12 +64,6 @@ url: /es/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leer archivo Excel Java – Manipulación maestra de celdas de libro de trabajo con Aspose.Cells
 
 ## Introducción
@@ -266,17 +260,8 @@ En esta guía cubrimos todo lo que necesitas para **read Excel file Java** y **w
 **Probado con:** Aspose.Cells for Java 25.3  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Dominar operaciones de libros de Excel con Aspose.Cells Java&#58; Guía completa para desarrolladores](/cells/java/workbook-operations/aspose-cells-java-excel-workbook-creation/)
 - [Dominar Aspose.Cells Java para la gestión de libros de Excel: Guía completa](/cells/java/workbook-operations/aspose-cells-java-excel-workbook-manipulation/)
 - [Dominar el estilo de celdas de Excel con Aspose.Cells para Java&#58; Guía completa](/cells/java/formatting/aspose-cells-java-cell-styling-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

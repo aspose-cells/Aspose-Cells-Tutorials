@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tiêu đề: Làm chủ việc xóa trang tính bằng Aspose.Cells Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -195,11 +188,3 @@ Bây giờ bạn đã biết cách xóa một bảng tính theo tên của nó b
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị tốt để quản lý các bảng tính Excel bằng Aspose.Cells trong Java một cách hiệu quả. Hãy bắt đầu triển khai ngay hôm nay và xem cách nó có thể cải thiện các dự án của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

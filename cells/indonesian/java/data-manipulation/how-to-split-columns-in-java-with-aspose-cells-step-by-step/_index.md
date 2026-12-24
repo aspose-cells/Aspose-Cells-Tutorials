@@ -36,10 +36,6 @@ title: Cara memisahkan kolom di Java dengan Aspose.Cells – panduan langkah dem
 url: /id/java/data-manipulation/how-to-split-columns-in-java-with-aspose-cells-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memisahkan kolom di Java dengan Aspose.Cells – panduan langkah demi langkah
 
 Jika Anda perlu **cara memisahkan kolom** dalam lembar kerja Excel secara programatis, panduan ini menunjukkan proses lengkap dengan Aspose.Cells untuk Java. Anda juga akan belajar cara **memisahkan string menjadi kolom**, **mengotomatiskan evaluasi formula Excel**, dan **menulis formula ke sel** menggunakan kode yang singkat dan siap produksi.
@@ -222,8 +218,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [aspose cells java – Memisahkan Nama ke Kolom](/cells/english/java/cell-operations/aspose-cells-java-split-names-columns/)
 - [Auto-Fit Kolom Excel di Java Menggunakan Aspose.Cells](/cells/english/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
 - [Cara Menghapus Kolom Kosong di Excel Menggunakan Aspose.Cells Java&#58; Panduan Komprehensif](/cells/english/java/worksheet-management/delete-blank-columns-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

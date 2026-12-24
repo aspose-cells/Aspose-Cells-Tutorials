@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alterando o tamanho da fonte no Excel
 
 ## Introdução
@@ -123,11 +117,3 @@ Com certeza! Você pode encontrar ajuda e suporte no [Fórum Aspose](https://for
 Você pode salvar em vários formatos, incluindo XLS, XLSX, CSV e outros.
 ### Onde posso comprar o Aspose.Cells?
 Você pode comprar a licença do [página de compra](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

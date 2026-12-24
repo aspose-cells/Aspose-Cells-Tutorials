@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rileva il foglio macro internazionale nella cartella di lavoro
 
 ## Introduzione
@@ -84,11 +78,3 @@ Sì, puoi trovare la documentazione completa per Aspose.Cells [Qui](https://refe
 Aspose.Cells supporta vari formati Excel, tra cui `.xls`, `.xlsx`, `.xlsm`, `.csv`e altro ancora.
 ### Dove posso ottenere supporto per Aspose.Cells?
 Puoi accedere al supporto tramite il forum Aspose [Qui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

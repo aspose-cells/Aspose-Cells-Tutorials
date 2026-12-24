@@ -24,10 +24,6 @@ title: Πώς να δεσμεύσετε δεδομένα σε C# – Δημιο�
 url: /el/net/excel-data-import-export/how-to-bind-data-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Συνδέσετε Δεδομένα σε C# – Δημιουργία Βιβλίου Εργασίας Excel
 
 Έχετε αναρωτηθεί ποτέ **πώς να συνδέσετε δεδομένα** σε ένα γράφημα σε C# χωρίς να τρελαίνεστε; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν πρέπει να δημιουργήσουν προγραμματιστικά αρχεία Excel που πραγματικά *μοιάζουν* με αυτά που θα φτιάχνανε χειροκίνητα.  
@@ -190,8 +186,3 @@ class WaterfallDemo
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να προσθέσετε πολλαπλές σειρές, πειραματιστείτε με στοίβα γραφημάτων, ή αυτοματοποιήστε τη δημιουργία μηνιαίων αναφορών που αποστέλλονται μέσω email σε ενδιαφερόμενους. Ο ουρανός είναι το όριο μόλις κυριαρχήσετε τα βασικά της αυτοματοποίησης Excel με το Aspose.Cells.
 
 Καλό κώδικα, και ας αποδίδουν πάντα τέλεια τα spreadsheets σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

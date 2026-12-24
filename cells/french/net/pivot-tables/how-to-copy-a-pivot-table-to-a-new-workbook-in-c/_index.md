@@ -76,10 +76,6 @@ title: Comment copier un tableau croisé dynamique dans un nouveau classeur en C
 url: /fr/net/pivot-tables/how-to-copy-a-pivot-table-to-a-new-workbook-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment copier un tableau croisé dynamique vers un nouveau classeur en C#
 
 Si vous avez besoin de **how to copy pivot table** d'un fichier Excel vers un nouveau classeur, ce guide vous montre les étapes exactes. Vous apprendrez comment **load excel workbook c#**, définir la plage source, et **copy range to new workbook** tout en conservant le tableau croisé dynamique intact.
@@ -285,8 +281,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Create New Workbook in C# – Copy Pivot Table](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
 - [How to copy pivot table in Excel with C# and Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [Copy pivot table to new workbook, export shape to PowerPoint](/cells/english/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel-scenariehantering med Aspose.Cells för .NET
 
 ## Introduktion
@@ -157,12 +150,3 @@ Kolla in [Aspose-dokumentation](https://reference.aspose.com/cells/net/) eller d
 - **Supportforum**: Engagera dig i samhället på [Aspose-stöd](https://forum.aspose.com/c/cells/9) 
 
 Med den här guiden är du väl rustad att utnyttja Aspose.Cells för .NET i dina projekt. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

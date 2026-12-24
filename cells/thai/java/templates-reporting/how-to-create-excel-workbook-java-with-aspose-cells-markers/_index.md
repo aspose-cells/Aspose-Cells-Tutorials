@@ -69,10 +69,6 @@ title: วิธีสร้างเวิร์กบุ๊ก Excel ด้ว
 url: /th/java/templates-reporting/how-to-create-excel-workbook-java-with-aspose-cells-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง Excel workbook Java ด้วย Aspose.Cells markers
 
 หากคุณต้องการ **สร้าง Excel workbook Java** ที่เขียนอาร์เรย์ JSON ลงในเซลล์เดียว คู่มือฉบับนี้จะแสดงวิธีทำอย่างละเอียด ด้วยการใช้ smart markers ของ Aspose.Cells คุณสามารถจัดการอาร์เรย์ทั้งหมดเป็นค่าเดียวได้ ลดการใช้ลูปและการเขียนเซลล์ทีละเซลล์
@@ -232,8 +228,3 @@ workbook.save("JsonSingleValue.xlsx");
 - [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานกับ Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [ส่งออก Excel Workbook เป็นภาพโดยใช้ Aspose.Cells for Java: คู่มือขั้นตอนโดยละเอียด](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [วิธีสร้างและบันทึก Excel Workbook เป็น SVG ด้วย Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

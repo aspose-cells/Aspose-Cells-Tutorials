@@ -71,10 +71,6 @@ title: Πώς να χρησιμοποιήσετε το AutoFilter σε αυτο�
 url: /el/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε το AutoFilter σε C# Excel Automation – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε το AutoFilter** όταν δημιουργείτε αρχεία Excel από κώδικα C#; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν χρειάζεται να κρύψουν γραμμές που δεν ταιριάζουν με ένα συγκεκριμένο κριτήριο.  
@@ -298,8 +294,3 @@ class Program
 - [Πώς να Εφαρμόσετε το AutoFilter σε Excel χρησιμοποιώντας Aspose.Cells για .NET (Οδηγός Ανάλυσης Δεδομένων)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [Πώς να Χρησιμοποιήσετε Autofilter Not Contains σε Aspose.Cells .NET για Ανάλυση Δεδομένων Excel](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
 - [Πώς να Εφαρμόσετε το Excel Autofilter 'EndsWith' Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

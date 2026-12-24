@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إنشاء مصنفات العمل وتعديل الشكل باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -177,12 +170,3 @@ workbook.save(outDir + "CAVOfShape_out.xlsx");
 - **نسخة تجريبية مجانية**: [ابدأ هنا](https://releases.aspose.com/cells/java/)
 - **رخصة مؤقتة**: [احصل على رخصتك المؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

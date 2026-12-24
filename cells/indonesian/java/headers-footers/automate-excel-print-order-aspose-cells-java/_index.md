@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengotomatiskan Urutan Cetak Excel Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -179,12 +172,3 @@ Anda telah mempelajari cara mengotomatiskan konfigurasi perintah cetak dalam buk
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan sumber daya ini, Anda siap untuk mulai menerapkan Aspose.Cells dalam proyek Java Anda. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 프로그래밍 방식으로 테마 색상 활용
 
 ## 소개
@@ -125,11 +119,3 @@ workbook.Save(dataDir + "output.out.xlsx");
 네, 사용자 정의 RGB 또는 HEX 색상을 설정할 수도 있지만 테마 색상을 사용하면 Excel의 미리 정의된 테마와의 호환성이 보장됩니다.
 ### Aspose.Cells 무료 체험판을 받으려면 어떻게 해야 하나요?
 무료 체험판을 받아보실 수 있습니다. [Aspose.Cells 무료 체험 페이지](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

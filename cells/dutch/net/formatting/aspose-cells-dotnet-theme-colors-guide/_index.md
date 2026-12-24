@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells .NET-themakleuren: een uitgebreide handleiding voor Excel-styling
 
 ## Invoering
@@ -158,12 +151,3 @@ Ontdek de verdere mogelijkheden van Aspose.Cells door de uitgebreide documentati
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Probeer deze technieken eens uit in uw volgende project en zie welk verschil ze maken!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

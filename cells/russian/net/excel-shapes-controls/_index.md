@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Формы и элементы управления Excel
 
 ## Введение
@@ -50,7 +44,6 @@ Aspose.Cells for .NET — это ваша библиотека, к которо�
 С Aspose.Cells вы можете сделать гораздо больше, чем просто ввод данных. Хотите добавить [Групповой ящик](./add-group-box-to-worksheet-excel/) чтобы сохранить связанные элементы управления вместе или [Флажок](./add-checkbox-to-worksheet-excel/) отмечать задачи как выполненные? Это всего лишь несколько строк кода. А если вам нужно создать интерактивные формы, [Радиокнопка](./add-radio-button-to-worksheet-excel/) В руководстве показано, как легко добавлять варианты с одним выбором.
 
 ## Упрощение сложного взаимодействия данных
-
 
 The [Полоса прокрутки](./add-scroll-bar-to-worksheet-excel/) Функция идеально подходит для больших наборов данных, где пользователям нужно быстро перемещаться, не теряя своего положения. И с подробными руководствами по каждому элементу управления, от базовых форм, таких как [Стрелки](./add-arrow-head-to-shape-excel/) к сложным объектам, таким как [Элементы управления прямоугольником](./add-rectangle-control-to-worksheet-excel/), вы узнаете, как улучшить каждый аспект ваших файлов Excel.
 
@@ -97,11 +90,3 @@ The [Полоса прокрутки](./add-scroll-bar-to-worksheet-excel/) Фу
 В этом подробном руководстве вы научитесь добавлять и настраивать элементы управления строками на листах Excel с помощью Aspose.Cells для .NET.
 ### [Добавить управление дугой с точками соединения](./add-arc-control-with-connection-points/)
 В этом подробном руководстве вы узнаете, как добавлять элементы управления дугами с точками соединения с помощью Aspose.Cells для .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

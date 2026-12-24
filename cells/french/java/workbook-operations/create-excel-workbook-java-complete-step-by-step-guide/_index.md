@@ -32,10 +32,6 @@ title: Créer un classeur Excel en Java – Guide complet étape par étape
 url: /fr/java/workbook-operations/create-excel-workbook-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel Java – Guide complet étape par étape
 
 Vous êtes‑vous déjà demandé comment **create Excel workbook Java** des applications sans vous battre avec des flux de fichiers bas‑niveau ? Vous n’êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu’ils doivent générer des feuilles de calcul à la volée, surtout lorsque des formules comme `WRAPCOLS` sont impliquées.  
@@ -251,8 +247,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment créer et enregistrer un classeur Excel au format SVG avec Aspose.Cells pour Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Créer et enregistrer un classeur Excel Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Créer et enregistrer un classeur Excel Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

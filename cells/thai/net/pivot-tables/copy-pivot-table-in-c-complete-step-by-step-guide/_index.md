@@ -23,10 +23,6 @@ title: คัดลอก Pivot Table ใน C# – คู่มือขั้�
 url: /th/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คัดลอก Pivot Table ใน C# – คู่มือขั้นตอนเต็ม
 
 เคยต้องการ **copy pivot table** จากเวิร์กบุ๊กหนึ่งไปยังอีกเวิร์กบุ๊กหนึ่งและสงสัยว่าตรรกะของ pivot จะคงอยู่หลังการย้ายหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลาย ๆ กระบวนการรายงาน เราจะสร้างเวิร์กบุ๊กหลัก แล้วส่งสำเนาแบบเบาที่ยังให้ผู้ใช้ปลายทางสามารถ slice ข้อมูลได้ ข่าวดีคือ ด้วยไม่กี่บรรทัดของ C# และ Aspose.Cells คุณสามารถทำเช่นนั้นได้โดยไม่ต้องปรับแต่งด้วยมือ
@@ -230,8 +226,3 @@ foreach (PivotTable pt in sourceSheet.PivotTables)
 เมื่อคุณรู้แล้วว่า *how to copy pivot* อย่างโปรแกรมเมติก คุณสามารถอัตโนมัติการแจกจ่ายรายงาน, สร้างตัวสร้างแม่แบบ, หรือรวมการวิเคราะห์ Excel เข้าไปในบริการ .NET ขนาดใหญ่ต่อไป คุณอาจสำรวจ **export pivot table file** ไปยังรูปแบบอื่น (PDF, CSV) หรือฝังเวิร์กบุ๊กลงในเว็บ API เพื่อการวิเคราะห์แบบเรียลไทม์
 
 มีเคล็ดลับหรือประสบการณ์ที่อยากแบ่งปัน—เช่นการคัดลอก pivot ข้ามเวอร์ชัน Excel ต่าง ๆ หรือการจัดการ PowerPivot models? แสดงความคิดเห็นได้เลย และเราจะต่อเนื่องการสนทนานี้ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

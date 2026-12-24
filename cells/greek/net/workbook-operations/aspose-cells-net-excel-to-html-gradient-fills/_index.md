@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Μετατροπή διαβαθμισμένων γεμισμάτων Excel σε HTML χρησιμοποιώντας Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -146,11 +139,3 @@ A5: Μια δωρεάν δοκιμαστική ή προσωρινή άδεια 
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε την εξαγωγή των αρχείων Excel με γεμίσματα διαβάθμισης σε HTML χρησιμοποιώντας το Aspose.Cells για .NET σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

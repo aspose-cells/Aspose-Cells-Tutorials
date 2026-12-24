@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine los libros de trabajo de Excel con Aspose.Cells .NET
 ## Cómo crear y administrar libros de Excel con Aspose.Cells .NET
 ### Introducción
@@ -147,12 +140,3 @@ Ya domina la creación, la gestión y el uso de libros de Excel con Aspose.Cells
    - Además de XLSX, admite varios formatos, incluidos CSV, PDF y más, lo que proporciona flexibilidad en las opciones de salida.
 5. **¿Cómo puedo solucionar problemas con fórmulas que no se calculan correctamente?**
    - Asegúrese de que todas las referencias sean correctas, utilice `book.CalculateFormula()` para forzar el recálculo y comprobar si hay errores en la sintaxis de la fórmula.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

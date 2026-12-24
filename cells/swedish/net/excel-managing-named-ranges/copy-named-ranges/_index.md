@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiera namngivna områden i Excel
 
 ## Introduktion
@@ -121,11 +115,3 @@ Aspose.Cells erbjuder olika versioner för olika språk, inklusive Java och Pyth
 Du kan besöka [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för hjälp eller för att ställa frågor.
 ### Var kan jag hitta dokumentationen?
 De [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) ger omfattande information om alla tillgängliga klasser och metoder.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

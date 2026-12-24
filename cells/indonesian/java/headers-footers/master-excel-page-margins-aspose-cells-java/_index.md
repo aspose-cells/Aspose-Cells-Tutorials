@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengatur Margin Halaman Excel Menggunakan Aspose.Cells di Java
 
 ## Bevezetés
@@ -173,11 +166,3 @@ Panduan ini telah membekali Anda dengan pengetahuan untuk mengatur margin halama
    - Aplikasi ini menawarkan fungsionalitas komprehensif dengan kinerja tinggi dan dukungan untuk berbagai format Excel, membuatnya serbaguna untuk berbagai kebutuhan.
 5. **Bagaimana cara mengatasi kesalahan terkait hilangnya dependensi pada proyek saya?**
    - Pastikan konfigurasi build Anda (Maven atau Gradle) menyertakan entri dependensi yang benar untuk Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

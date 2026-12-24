@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Effektiv inläsning av specifika ark med Aspose.Cells för Java
 
 ## Introduktion
@@ -203,12 +196,3 @@ Redo att ta dina kunskaper i Java/Excel-hantering till nästa nivå? Försök at
 - **Gratis provperiod**: [Börja här](https://releases.aspose.com/cells/java/)
 - **Tillfällig licens**: [Ansök nu](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Gemenskapsforum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

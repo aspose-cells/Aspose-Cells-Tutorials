@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τον χειρισμό του Excel: Αντιγραφή ύψους γραμμών με το Aspose.Cells για .NET
 
 Το Excel είναι ένα ισχυρό εργαλείο που χρησιμοποιείται από επαγγελματίες παγκοσμίως για την αποτελεσματική διαχείριση δεδομένων. Ωστόσο, η διατήρηση συνεπούς μορφοποίησης σε πολλά φύλλα μπορεί να είναι δύσκολη. Αυτό το σεμινάριο θα σας καθοδηγήσει στη χρήση **Aspose.Cells για .NET** για να αντιγράφετε απρόσκοπτα τα ύψη των γραμμών από το ένα εύρος στο άλλο στο Excel, διασφαλίζοντας ομοιομορφία και βελτιώνοντας τη ροή εργασίας σας.
@@ -198,11 +191,3 @@ workbook.Save(dataDir + "output_out.xlsx", SaveFormat.Xlsx);
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**Αξιολογήστε το προϊόν με δωρεάν δοκιμή ή προσωρινή άδεια χρήσης [εδώ](https://releases.aspose.com/cells/net/).
 
 Ξεκινήστε το ταξίδι σας προς την τελειοποίηση του Excel σήμερα, αξιοποιώντας τη δύναμη του Aspose.Cells για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automação do Excel e Processamento em Lote
 
 ## Introdução
@@ -199,11 +193,3 @@ Um tutorial de código para Aspose.Cells Net
 
 ### [Configurar diretórios e criar pastas de trabalho com Aspose.Cells .NET](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 Um tutorial de código para Aspose.Cells Net
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

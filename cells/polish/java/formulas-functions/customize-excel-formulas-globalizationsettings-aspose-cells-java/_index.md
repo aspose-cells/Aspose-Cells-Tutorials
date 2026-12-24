@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dostosuj formuły programu Excel za pomocą GlobalizationSettings przy użyciu Aspose.Cells dla języka Java
 ## Wstęp
 W dzisiejszym zglobalizowanym świecie oprogramowanie musi płynnie dostosowywać się do różnych języków i regionów. Podczas pracy z arkuszami kalkulacyjnymi w Javie przy użyciu Aspose.Cells możesz napotkać potrzebę dopasowania nazw formuł do wymagań lokalizacji. Ten samouczek przeprowadzi Cię przez proces dostosowywania formuł programu Excel poprzez implementację `GlobalizationSettings` w Aspose.Cells dla Java.
@@ -147,11 +140,3 @@ Teraz powinieneś mieć już solidną wiedzę na temat dostosowywania formuł pr
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 Skorzystaj z tych zasobów, aby jeszcze bardziej rozwinąć swoje umiejętności rozumienia i implementacji Aspose.Cells dla Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

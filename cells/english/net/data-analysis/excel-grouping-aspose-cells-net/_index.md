@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Use Aspose.Cells for .NET to Group Rows and Columns in Excel
 
 ## Introduction
@@ -174,11 +167,3 @@ Explore more Aspose.Cells features like charting or pivot tables to further impr
 - **Free Trial**: [Try Aspose.Cells for Free](https://releases.aspose.com/cells/net/)
 - **Temporary License**: [Request Here](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

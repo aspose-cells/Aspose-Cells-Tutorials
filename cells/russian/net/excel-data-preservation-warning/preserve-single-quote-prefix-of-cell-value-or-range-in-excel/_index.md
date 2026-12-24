@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранение префикса одинарной кавычки для значения ячейки или диапазона в Excel
 
 ## Введение
@@ -205,11 +199,3 @@ Console.WriteLine("Quote Prefix of Cell A1: " + st.QuotePrefix);
 
 ### Могу ли я попробовать Aspose.Cells без покупки?  
 Конечно! Вы можете получить доступ к бесплатной пробной версии [здесь](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

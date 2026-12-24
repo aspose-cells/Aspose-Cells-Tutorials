@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel에서 버블 차트 만들기
 
 ## 소개
@@ -182,12 +175,3 @@ Aspose.Cells for .NET을 사용하여 거품형 차트를 만드는 데 필요�
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 가이드를 따라 하면 이제 Aspose.Cells for .NET을 사용하여 Excel에서 거품형 차트를 만들고 조작하는 데 필요한 모든 것을 갖추게 될 것입니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

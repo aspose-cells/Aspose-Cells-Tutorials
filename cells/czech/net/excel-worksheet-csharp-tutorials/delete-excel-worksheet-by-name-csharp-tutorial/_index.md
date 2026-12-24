@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smazat list Excelu podle názvu - tutoriál C#
 
 ## Zavedení
@@ -117,11 +111,3 @@ Jakmile je list odstraněn a změny jsou uloženy, nelze jej obnovit, pokud nem�
 
 ### Kde najdu další zdroje o Aspose.Cells?
 Můžete si prohlédnout komplexní [dokumentace](https://reference.aspose.com/cells/net/) k dispozici pro prozkoumání dalších funkcí a možností.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

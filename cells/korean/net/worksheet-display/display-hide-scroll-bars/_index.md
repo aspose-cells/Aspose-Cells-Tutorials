@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트에서 스크롤 막대 표시 또는 숨기기
 
 ## 소개
@@ -95,11 +89,3 @@ Aspose.Cells는 무료 체험판을 제공하지만, 모든 기능을 사용하�
 라이브러리는 읽기, 쓰기, 스프레드시트 서식 지정, 복잡한 계산 수행 등 광범위한 기능을 지원합니다.
 ### 더 많은 문서는 어디에서 찾을 수 있나요?  
 Aspose.Cells의 모든 기능과 기능에 대한 포괄적인 문서를 찾을 수 있습니다. [여기](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

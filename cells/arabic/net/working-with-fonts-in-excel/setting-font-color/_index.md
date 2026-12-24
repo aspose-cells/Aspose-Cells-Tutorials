@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط لون الخط في Excel
 
 ## مقدمة
@@ -122,11 +116,3 @@ Aspose.Cells هي مكتبة .NET تسمح لك بإنشاء جداول بيان
 توفر الوثائق مجموعةً غنيةً من الأمثلة والأدلة. يمكنك الاطلاع عليها. [هنا](https://reference.aspose.com/cells/net/).
 ### ماذا لو كنت بحاجة إلى الدعم؟  
 إذا واجهتك مشكلات، يمكنك زيارة [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9) للحصول على المساعدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

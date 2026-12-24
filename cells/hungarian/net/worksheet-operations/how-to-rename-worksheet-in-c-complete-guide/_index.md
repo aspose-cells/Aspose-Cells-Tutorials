@@ -32,10 +32,6 @@ title: Hogyan nevezzen át munkalapot C#-ban – Teljes útmutató
 url: /hu/net/worksheet-operations/how-to-rename-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan nevezhetünk át munkalapot C#‑ban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan nevezhetünk át munkalapot** programozottan anélkül, hogy megnyitnánk az Excelt? Nem vagy egyedül. Sok fejlesztőnek kell gyorsan jelentéseket generálnia, és az első kérdésük gyakran az, hogyan nevezhetünk át munkalapot valami értelmesre, például „Report”. Ebben az útmutatóban egy teljes, futtatható példán keresztül mutatjuk be, hogyan nevezhetünk át munkalapot, valamint néhány extra trükköt, mint az Excel munkafüzet létrehozása, a munkalap nevének beállítása, és akár egy jelentés‑munkalap létrehozása, amely később újra felhasználható.
@@ -229,8 +225,3 @@ Ha bármilyen problémába ütköztél – például „invalid sheet name” hi
 - [How to Split Worksheet Panes in Excel Using Aspose.Cells .NET for Enhanced Data Analysis](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Set Worksheet Tab Colors in Excel Using Aspose.Cells .NET - A Comprehensive Guide](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
 - [How to Check Worksheet Password Protection in Excel using Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

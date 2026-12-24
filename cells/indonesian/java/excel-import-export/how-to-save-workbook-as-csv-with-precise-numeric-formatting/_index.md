@@ -37,10 +37,6 @@ title: Cara menyimpan workbook sebagai CSV dengan format numerik yang tepat di J
 url: /id/java/excel-import-export/how-to-save-workbook-as-csv-with-precise-numeric-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan workbook sebagai CSV dengan format numerik yang tepat di Java
 
 Jika Anda perlu **save workbook as CSV** dan menjaga nilai numerik tetap terkendali, panduan ini menunjukkan secara tepat cara melakukannya. Baik Anda mengekspor Excel ke CSV untuk pipeline data hilir maupun mengonversi workbook ke CSV untuk pelaporan, langkah‑langkah di bawah ini memberikan solusi lengkap yang siap dijalankan.
@@ -218,8 +214,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Save Workbook as CSV – Complete Java Guide to Export Excel to CSV](/cells/english/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
 - [Save workbook as CSV using Aspose.Cells for Java – step‑by‑step guide](/cells/english/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

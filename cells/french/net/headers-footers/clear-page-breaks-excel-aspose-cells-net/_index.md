@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Supprimer les sauts de page dans Excel avec Aspose.Cells pour .NET : guide complet
 
 ## Introduction
@@ -149,11 +142,3 @@ Nous vous encourageons à essayer cette solution et à explorer les nombreuses f
 - **Forum d'assistance :** [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 En tirant parti d'Aspose.Cells pour .NET, améliorez la gestion de vos fichiers Excel et assurez une présentation transparente des données dans vos projets.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

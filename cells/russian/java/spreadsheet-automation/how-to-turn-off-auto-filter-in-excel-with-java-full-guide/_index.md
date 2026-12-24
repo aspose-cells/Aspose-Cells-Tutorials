@@ -57,10 +57,6 @@ title: Как отключить автофильтр в Excel с помощью
 url: /ru/java/spreadsheet-automation/how-to-turn-off-auto-filter-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как отключить автофильтр в Excel с помощью Java – Полное руководство
 
 Вы когда‑нибудь задумывались **как отключить автофильтр** в книге Excel, не открывая файл вручную? Вы не одиноки. Во многих автоматизированных конвейерах нам нужно *удалить автофильтр excel* строки, очистить стрелки выпадающих списков или просто отправить чистую копию отчёта. Хорошая новость? Пара строк кода на Java позволяют отключить фильтр в любой таблице, и в результате вы получаете аккуратную таблицу, готовую к распространению.
@@ -244,8 +240,3 @@ table.setShowAutoFilter(true);
 - [Как отфильтровать пустые ячейки в Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
 - [Как эффективно фильтровать данные при загрузке книг Excel с помощью Aspose.Cells в Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [Получить индексы скрытых строк после обновления автофильтра в Excel](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

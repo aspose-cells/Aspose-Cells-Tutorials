@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में प्रोग्रामेटिक रूप से शीर्षकों को प्रिंट करना
 
 ## परिचय
@@ -79,11 +73,3 @@ Aspose.Cells for .NET एक शक्तिशाली लाइब्रे�
 आप सहायता फ़ोरम तक पहुँच सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9) आपके सभी प्रश्नों और समस्या निवारण आवश्यकताओं के लिए।
 ### क्या Aspose.Cells को अन्य प्रोग्रामिंग भाषाओं के साथ प्रयोग किया जा सकता है?  
 हां, Aspose.Cells में जावा, पायथन और अन्य भाषाओं के लिए संस्करण हैं, जो विभिन्न प्लेटफार्मों पर बहुमुखी विकास की अनुमति देते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

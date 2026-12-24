@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้เส้นขอบกับช่วงเซลล์ใน Excel
 
 ## การแนะนำ
@@ -96,11 +90,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังส�
 Aspose.Cells สามารถทำงานกับรูปแบบ Excel ต่างๆ ได้ รวมถึง XLS, XLSX, ODS และอื่นๆ อีกมากมาย
 ### ฉันจะได้รับการสนับสนุนสำหรับปัญหา Aspose.Cells ได้อย่างไร
 คุณสามารถรับการสนับสนุนได้โดยการเยี่ยมชม [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

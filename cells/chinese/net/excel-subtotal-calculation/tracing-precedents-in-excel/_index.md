@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中追踪先例
 
 ## 介绍
@@ -94,12 +88,3 @@ Aspose.Cells 是一个 .NET 库，用于在没有 Microsoft Excel 的情况下�
 是的，Aspose.Cells 支持 .NET Core，因此您可以在各种 .NET 框架中使用它。
 ### 在哪里可以找到对 Aspose.Cells 的支持？  
 您可以在 [Aspose 支持论坛](https://forum。aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

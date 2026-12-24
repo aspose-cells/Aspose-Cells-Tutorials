@@ -22,10 +22,6 @@ title: 如何在 C# 中复制数据透视表 – 将 Excel 转换为 PPTX，复�
 url: /zh/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中复制数据透视表 – 完整的 Excel 到 PPTX 指南
 
 在一个工作簿到另一个工作簿复制数据透视表是自动化 Excel 报表时常见的问题。在本教程中，我们将使用 **Aspose.Cells for .NET** 演示三个真实场景：复制数据透视表范围、将工作表导出为带可编辑文本框的 PPTX 文件，以及通过 Smart Markers 将 JSON 数组填充到单元格中。
@@ -226,8 +222,3 @@ A: 可以。遍历每个工作表，使用相同的 `ImageOrPrintOptions` 调用
 
 **Q: 如果我的 JSON 数组包含嵌套对象怎么办？**  
 A: 将 `ArrayAsSingle` 设置为 false，并使用自定义模板遍历 ...
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

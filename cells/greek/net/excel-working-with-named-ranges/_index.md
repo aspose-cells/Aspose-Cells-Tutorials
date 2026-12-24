@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εργασία με ονομασμένες περιοχές στο Excel
 
 ## Εισαγωγή
@@ -38,11 +32,3 @@
 Μάθετε πώς να αποκτάτε πρόσβαση σε συγκεκριμένες ονομασμένες περιοχές στο Excel χρησιμοποιώντας το Aspose.Cells για .NET με αυτό το ολοκληρωμένο, βήμα προς βήμα σεμινάριο και δείγμα κώδικα.
 ### [Ορισμός ονομασμένης περιοχής στο Excel με C# – δημιουργία βιβλίου εργασίας](./define-named-range-in-excel-with-c-create-workbook/)
 Μάθετε πώς να ορίσετε ονομασμένη περιοχή σε νέο βιβλίο εργασίας Excel χρησιμοποιώντας C# και Aspose.Cells για .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

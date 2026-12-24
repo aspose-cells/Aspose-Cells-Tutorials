@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh cài đặt hướng cho văn bản trong Excel
 
 ## Giới thiệu
@@ -159,11 +153,3 @@ Chắc chắn rồi! Bạn có thể nhận được hỗ trợ từ diễn đà
 
 ### Làm thế nào để có được giấy phép tạm thời cho Aspose.Cells?
 Bạn có thể yêu cầu giấy phép tạm thời trên trang mua hàng Aspose [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

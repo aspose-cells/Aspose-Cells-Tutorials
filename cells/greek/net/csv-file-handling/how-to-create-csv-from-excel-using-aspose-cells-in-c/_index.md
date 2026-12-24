@@ -56,10 +56,6 @@ title: Πώς να δημιουργήσετε CSV από το Excel χρησιμ
 url: /el/net/csv-file-handling/how-to-create-csv-from-excel-using-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε CSV από το Excel χρησιμοποιώντας Aspose.Cells σε C#
 
 Αν χρειάζεστε **να δημιουργήσετε CSV από το Excel** σε ένα έργο .NET, αυτός ο οδηγός σας δείχνει ακριβώς πώς να μετατρέψετε ένα βιβλίο εργασίας Excel σε αρχείο CSV με μόνο μερικές γραμμές κώδικα C#. Θα δείτε πώς να **μετατρέψετε το Excel σε CSV**, να ρυθμίσετε τον αριθμό των σημαντικών ψηφίων και να **αποθηκεύσετε το Excel ως CSV** με τρόπο που λειτουργεί για μεγάλα αρχεία παραγωγικής κλίμακας.
@@ -229,8 +225,3 @@ class ExcelToCsvDemo
 - [Αποθηκεύστε το βιβλίο εργασίας ως CSV σε C# – Εξαγωγή Excel σε CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
 - [Μετατροπή Excel σε CSV χρησιμοποιώντας Aspose.Cells .NET: Πλήρης Οδηγός](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Μετατροπή CSV σε Excel με Aspose.Cells για Java – Οδηγός Βιβλίου Εργασίας & Κελιών](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

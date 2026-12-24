@@ -74,10 +74,6 @@ url: /ru/java/advanced-excel-charts/waterfall-charts/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Водопадные диаграммы
 
 ## Введение в водопадные диаграммы с использованием Aspose.Cells for Java
@@ -170,14 +166,6 @@ A: Да. После изменения значений ячеек просто 
 **Tested with:** Aspose.Cells for Java (latest)  
 **Author:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.cells.*;
 ```
@@ -222,11 +210,3 @@ workbook.save("WaterfallChart.xlsx");
 - [Настройка подписей данных в диаграммах Excel с помощью Aspose.Cells for Java: пошаговое руководство](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [Добавление подписей данных к диаграмме Excel с Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Как создавать и экспортировать диаграммы в Java с помощью Aspose.Cells: полное руководство](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

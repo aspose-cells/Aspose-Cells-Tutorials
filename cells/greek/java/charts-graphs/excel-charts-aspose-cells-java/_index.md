@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργία και μορφοποίηση γραφημάτων Excel με το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -243,11 +236,3 @@ public class SaveExcelFile {
 
 - **Απόδειξη με έγγραφα**: [Aspose.Cells για αναφορά Java](https://reference.aspose.com/cells/java/)
 - **Λήψη**: [Σελίδα λήψης του Aspose.Cells για Java](https://downloads.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

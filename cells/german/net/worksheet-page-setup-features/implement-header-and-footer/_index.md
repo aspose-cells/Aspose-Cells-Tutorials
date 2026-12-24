@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopf- und Fußzeile im Arbeitsblatt implementieren
 
 ## Einführung
@@ -57,7 +51,6 @@ Workbook excel = new Workbook();
 
 Hier haben wir eine `Workbook` Objekt, das unsere Excel-Datei darstellt. Das `PageSetup` Im Arbeitsblatt können wir die Kopf- und Fußzeilenoptionen ändern.
 
-
 ## Schritt 2: Zugriff auf die Eigenschaften von Arbeitsblatt und Seiteneinrichtung
 
 In Aspose.Cells hat jedes Arbeitsblatt eine `PageSetup` Eigenschaft, die Layout-Funktionen steuert, einschließlich Kopf- und Fußzeilen. Lassen Sie uns die `PageSetup` Objekt für unser Arbeitsblatt.
@@ -69,7 +62,6 @@ PageSetup pageSetup = excel.Worksheets[0].PageSetup;
 
 Damit `pageSetup` enthält jetzt alle Einstellungen, die zum Anpassen von Kopf- und Fußzeilen erforderlich sind.
 
-
 ## Schritt 3: Linken Bereich der Kopfzeile festlegen
 
 Überschriften in Excel sind in drei Abschnitte unterteilt: links, Mitte und rechts. Legen Sie zunächst im linken Abschnitt den Arbeitsblattnamen fest.
@@ -80,7 +72,6 @@ pageSetup.SetHeader(0, "&A");
 ```
 
 Verwenden `&A` Ermöglicht die dynamische Anzeige des Arbeitsblattnamens. Dies ist besonders hilfreich, wenn eine Arbeitsmappe mehrere Blätter enthält und jede Kopfzeile den Blatttitel widerspiegeln soll.
-
 
 ## Schritt 4: Datum und Uhrzeit in der Mitte der Kopfzeile hinzufügen
 
@@ -96,7 +87,6 @@ In diesem Code:
 - `&T` fügt die aktuelle Uhrzeit ein.
 - `"Times New Roman,Bold"` wendet Times New Roman in Fettdruck auf diese Elemente an.
 
-
 ## Schritt 5: Dateinamen im rechten Bereich der Kopfzeile anzeigen
 
 Um die Kopfzeile zu vervollständigen, zeigen wir auf der rechten Seite den Dateinamen zusammen mit einer Schriftartanpassung an.
@@ -109,7 +99,6 @@ pageSetup.SetHeader(2, "&\"Times New Roman,Bold\"&12&F");
 - `&F` stellt den Dateinamen dar und macht deutlich, zu welcher Datei die ausgedruckten Seiten gehören.
 - `&12` ändert die Schriftgröße für diesen Abschnitt auf 12.
 
-
 ## Schritt 6: Fügen Sie dem linken Fußzeilenabschnitt Text mit benutzerdefinierter Schriftart hinzu
 
 Weiter geht's mit den Fußzeilen! Wir beginnen mit der Einrichtung des linken Fußzeilenabschnitts mit benutzerdefiniertem Text und einem bestimmten Schriftstil.
@@ -120,7 +109,6 @@ pageSetup.SetFooter(0, "Hello World! &\"Courier New\"&14 123");
 ```
 
 Der `&\"Courier New\"&14` Die Einstellung im obigen Code wendet die Schriftart "Courier New" mit Größe 14 auf den angegebenen Text an (`123`). Der restliche Text bleibt in der Standardschriftart der Fußzeile.
-
 
 ## Schritt 7: Seitenzahl in der Mitte der Fußzeile einfügen
 
@@ -133,7 +121,6 @@ pageSetup.SetFooter(1, "&P");
 
 Hier, `&P` Fügt die aktuelle Seitenzahl in den mittleren Bereich der Fußzeile ein. Es ist ein kleines Detail, aber entscheidend für professionell wirkende Dokumente.
 
-
 ## Schritt 8: Gesamtseitenzahl im rechten Fußzeilenbereich anzeigen
 
 Abschließend vervollständigen wir die Fußzeile, indem wir im rechten Abschnitt die Gesamtseitenzahl anzeigen.
@@ -145,7 +132,6 @@ pageSetup.SetFooter(2, "&N");
 
 - `&N` gibt die Gesamtseitenzahl an und informiert die Leser so über die Länge des Dokuments.
 
-
 ## Schritt 9: Speichern der Arbeitsmappe
 
 Nachdem Sie Ihre Kopf- und Fußzeilen eingerichtet haben, speichern Sie die Arbeitsmappe. Dies ist der letzte Schritt zum Erstellen einer Excel-Datei mit vollständig angepassten Kopf- und Fußzeilen.
@@ -156,7 +142,6 @@ excel.Save(dataDir + "SetHeadersAndFooters_out.xls");
 ```
 
 Diese Zeile speichert die Datei mit den benutzerdefinierten Kopf- und Fußzeilen in Ihrem angegebenen Verzeichnis.
-
 
 ## Abschluss
 
@@ -178,11 +163,3 @@ Ja, Sie können verschiedene dynamische Codes verwenden (wie `&D` für Datum ode
 
 ### Wie kann ich die Höhe der Kopf- oder Fußzeile anpassen?  
 Aspose.Cells bietet Optionen innerhalb der `PageSetup` Klasse zum Anpassen der Kopf- und Fußzeilenränder, sodass Sie die Abstände steuern können.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

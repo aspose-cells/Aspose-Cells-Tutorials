@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment filtrer les cellules vides dans Excel avec Aspose.Cells pour Java : guide complet
 
 ## Introduction
@@ -192,12 +185,3 @@ Nous vous encourageons à [essayez de mettre en œuvre cette solution](https://r
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide, vous pourrez implémenter en toute confiance le filtrage des cellules vides dans vos applications Java avec Aspose.Cells. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

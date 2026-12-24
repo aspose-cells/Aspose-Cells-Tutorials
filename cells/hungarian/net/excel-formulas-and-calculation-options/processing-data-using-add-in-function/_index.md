@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adatfeldolgozás bővítményfüggvények használatával Excelben
 
 ## Bevezetés
@@ -115,11 +109,3 @@ Természetesen! Ingyenes próbaverziót kaphatsz az Aspose.Cells-ből. [itt](htt
 Az Aspose.Cells támogatását a következő címen találod: [támogató fórum](https://forum.aspose.com/c/cells/9).
 ### Hol lehet Aspose.Cells-t vásárolni?
 Az Aspose.Cells közvetlenül a weboldalról vásárolható meg. [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

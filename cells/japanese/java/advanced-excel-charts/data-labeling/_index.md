@@ -62,12 +62,6 @@ url: /ja/java/advanced-excel-charts/data-labeling/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークブックから PDF を作成し、Aspose.Cells for Java でラベルを追加する
 
 このチュートリアルでは、Aspose.Cells for Java を使用して **Excel から PDF を作成** する方法をプログラムで学びます。新しい Excel ワークブックの作成、ヘッダー行の追加、列へのラベル付け、画像の挿入、そして最終的にシートを PDF ドキュメントにエクスポートする手順を順に解説します。適切なラベル付けにより、生の数値が意味のある情報に変わり、スプレッドシートの読みやすさ、分析、ステークホルダーとの共有が容易になります。
@@ -245,11 +239,3 @@ A: もちろんです。`worksheet.getPictures().add(row, column, "imagePath")` 
 - [Aspose.Cells for Java を使用して Excel シートを作成・アクセス、PDF ブックマークを追加する](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Aspose.Cells for Java を使用して Excel ワークブックを SVG として作成・保存する方法](/cells/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Aspose.Cells で Excel ファイルを Java に保存 – ワークブック自動化のマスター](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

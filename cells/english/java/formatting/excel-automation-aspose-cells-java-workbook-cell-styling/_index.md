@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Automation with Aspose.Cells for Java
 
 ## Introduction
@@ -233,11 +226,3 @@ In this guide, you've learned how to create and configure Excel workbooks, add w
    - Yes, you can apply styles to ranges using the `StyleFlag` class.
 3. **What file formats does Aspose.Cells support for Java?**
    - It supports various Excel formats, including XLSX and CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

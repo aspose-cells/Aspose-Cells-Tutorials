@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить XLS-файл
 
 ## Введение
@@ -104,11 +98,3 @@ if (response != null)
 Да, Aspose.Cells оптимизирован для производительности и может эффективно обрабатывать большие наборы данных.
 ### Где я могу найти более подробную документацию?
 Вы можете сослаться на документацию [здесь](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

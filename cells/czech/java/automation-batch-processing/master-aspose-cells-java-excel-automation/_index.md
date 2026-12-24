@@ -74,10 +74,6 @@ url: /cs/java/automation-batch-processing/master-aspose-cells-java-excel-automat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dávkově zpracovávat soubory Excel pomocí Aspose.Cells a Java
 
 V moderních datových pipelinech je **batch process excel files** běžnou požadavkem — ať už potřebujete generovat měsíční zprávy, migrovat staré sešity nebo aplikovat stejný VBA makro na tisíce tabulek. Aspose.Cells pro Java vám umožní automatizovat každý krok bez instalace Microsoft Office, poskytuje plnou kontrolu od jednoduché konzolové aplikace po cloud‑native mikroservisu. V tomto tutoriálu uvidíte, jak zobrazit verzi knihovny, vytvořit sešity od nuly, načíst soubory obsahující VBA makra a uživatelské formuláře, kopírovat listy, kopírovat prvky VBA projektu, přenést VBA moduly a nakonec uložit aktualizované soubory. Vše běží na libovolném OS, který podporuje Java 8+.
@@ -322,11 +318,3 @@ A: Jedna licence pokrývá všechna prostředí, kde je knihovna používána, p
 - [Zpracování více souborů Excel – úprava hyperodkazů pomocí Aspose.Cells Java](/cells/java/advanced-features/edit-excel-hyperlinks-aspose-cells-java/)
 - [Mistrovství automatizace Excel s Aspose.Cells pro Java: Kompletní průvodce](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-tutorial/)
 - [Mistrovství optimalizace sešitu Excel s Aspose.Cells Java: Výkon a vylepšení VBA](/cells/java/performance-optimization/excel-workbook-optimization-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

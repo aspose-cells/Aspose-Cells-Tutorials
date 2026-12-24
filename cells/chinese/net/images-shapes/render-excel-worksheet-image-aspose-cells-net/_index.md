@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 将 Excel 工作表转换为图像
 
 Excel 是一款功能强大的工具，但有时您需要将工作表转换为图像格式，以便用于演示文稿或报告。在本指南中，我们将向您展示如何使用 Aspose.Cells for .NET 将 Excel 工作表转换为图像。在本教程结束时，您将了解如何使用 Aspose.Cells 增强数据可视化功能。
@@ -167,11 +160,3 @@ bmp.Save(outputDir + "outputRenderWorksheetToGraphicContext.png", System.Drawing
 - **免费试用**： [试用免费版本](https://releases.aspose.com/cells/net/)
 
 希望本教程能帮助您有效利用 Aspose.Cells for .NET 增强您的 Excel 数据处理能力。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

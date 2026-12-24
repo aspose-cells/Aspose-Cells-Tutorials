@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a criação de pastas de trabalho e quebra de texto no Aspose.Cells para Java
 
 Deseja aproveitar o poder do Aspose.Cells para Java para criar pastas de trabalho dinâmicas no Excel? Este tutorial o guiará pela criação de uma pasta de trabalho, configuração de planilhas, ajuste das dimensões das células, adição de texto com quebras de linha explícitas, estilização de células para quebra de texto e salvamento do seu trabalho — tudo isso usando o Aspose.Cells. Ao final deste guia, você estará preparado para aproveitar esses recursos de forma eficaz em seus aplicativos Java.
@@ -218,11 +211,3 @@ Para mais exploração:
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguindo este guia, você estará bem preparado para implementar funcionalidades poderosas do Excel usando o Aspose.Cells para Java em seus projetos. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

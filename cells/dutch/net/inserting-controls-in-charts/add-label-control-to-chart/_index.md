@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Labelcontrole toevoegen aan grafiek
 
 ## Invoering
@@ -167,11 +161,3 @@ Als u het plaatsingstype instelt op vast, beweegt het mee met de grafiekgegevens
 
 ### Waar kan ik meer gedetailleerde Aspose.Cells-documentatie vinden?
 Bekijk de [documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en API-referenties.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Usuwanie wierszy z tabeli Excel – kompletny przewodnik C#
 url: /pl/net/row-and-column-management/delete-rows-from-excel-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuwanie wierszy z tabeli Excel – kompletny przewodnik C#
 
 Jeśli potrzebujesz **delete rows from Excel table** w projekcie .NET, ten tutorial pokaże Ci niezawodny sposób, aby to zrobić. Niezależnie od tego, czy czyszczysz zaimportowane dane, czy przycinasz raport, zobaczysz, jak **remove data rows excel** przy jednoczesnym automatycznym **protect header row excel** przez API przed przypadkowym usunięciem.
@@ -211,8 +207,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Usuwanie wielu wierszy w Excelu przy użyciu Aspose.Cells .NET: Kompletny przewodnik po manipulacji danymi](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [Jak wstawiać i usuwać wiersze w Excelu przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Jak usuwać puste wiersze w Excelu przy użyciu Aspose.Cells .NET do czyszczenia danych](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

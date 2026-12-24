@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser l'automatisation Excel : créer des graphiques et des formes dans des classeurs Excel à l'aide d'Aspose.Cells pour .NET
 
 ## Introduction
@@ -171,12 +164,3 @@ Dans ce tutoriel, vous avez appris à automatiser la création de classeurs Exce
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide, vous êtes désormais équipé pour créer des classeurs Excel sophistiqués avec Aspose.Cells pour .NET. Explorez et développez vos capacités d'automatisation dès aujourd'hui !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

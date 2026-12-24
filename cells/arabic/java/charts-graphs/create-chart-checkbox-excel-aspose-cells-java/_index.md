@@ -46,10 +46,6 @@ url: /ar/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مخطط Excel تفاعلي مع مربعات الاختيار
 
 ## مقدمة
@@ -341,12 +337,3 @@ public class ChartWithCheckbox {
 - [كيفية إضافة مربع اختيار في Excel باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/java/data-validation/add-checkbox-excel-aspose-cells-java/)
 - [إنشاء مخططات Excel ديناميكية باستخدام Aspose.Cells Java: دليل شامل للمطورين](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [إضافة تسميات بيانات إلى مخطط Excel باستخدام Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

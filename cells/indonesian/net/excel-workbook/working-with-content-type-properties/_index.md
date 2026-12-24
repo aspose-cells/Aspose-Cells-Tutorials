@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bekerja Dengan Properti Tipe Konten
 
 ## Bevezetés
@@ -129,11 +123,3 @@ Tentu saja! Anda dapat menambahkan objek kompleks ke properti tipe konten asalka
 
 ### Hol találok további dokumentációt?
 Untuk panduan lebih rinci, lihat [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

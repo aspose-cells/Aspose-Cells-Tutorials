@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dosya İşleme
 
 ## giriiş
@@ -36,11 +30,3 @@ Aspose.Cells kullanarak .NET'te dosya kaydetmenin gücünü açığa çıkarın.
 Örneklerle dolu bu adım adım kılavuzla, Aspose.Cells for .NET kullanarak bir Excel dosyasını bir akışa nasıl kaydedeceğinizi öğrenin.
 ### [Özel Ayırıcı ile Metin Dosyasını Kaydetme](./file-saving-text-file-with-custom-separator/)
 Aspose.Cells for .NET kullanarak özel ayırıcıyla bir metin dosyasını nasıl kaydedeceğinizi öğrenin. Adım adım kılavuz ve ipuçları dahildir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

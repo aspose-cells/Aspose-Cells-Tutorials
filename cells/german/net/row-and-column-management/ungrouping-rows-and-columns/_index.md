@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gruppieren Sie Zeilen und Spalten in Excel mit Aspose.Cells
 
 ## Einführung
@@ -102,11 +96,3 @@ Sobald Sie eine Excel-Datei speichern, kann der vorherige Zustand nicht wiederhe
 Unterstützung erhalten Sie unter [Aspose Support-Forum](https://forum.aspose.com/c/cells/9), wo Sie Fragen stellen und Lösungen finden können.
 ### Kann ich Aspose.Cells ohne Lizenz verwenden?
 Ja, Sie können Aspose.Cells mit bestimmten Einschränkungen kostenlos nutzen und mit einem [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/) für die volle Funktionalität.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

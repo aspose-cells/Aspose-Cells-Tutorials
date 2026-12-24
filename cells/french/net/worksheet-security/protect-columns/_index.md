@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protéger les colonnes d'une feuille de calcul à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -118,12 +112,3 @@ Pour supprimer la protection, appelez simplement `sheet.Unprotect()`. Vous pouve
 Oui, vous pouvez passer un mot de passe en tant que paramètre à `sheet.Protect("yourPassword")` pour garantir que seuls les utilisateurs autorisés peuvent déprotéger la feuille.
 ### Est-il possible de protéger des cellules individuelles au lieu de colonnes entières ?  
 Oui, vous pouvez verrouiller des cellules individuelles en accédant au style de chaque cellule et en leur appliquant la propriété de verrouillage.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

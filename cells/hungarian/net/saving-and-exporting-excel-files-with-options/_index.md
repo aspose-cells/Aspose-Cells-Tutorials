@@ -7,10 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel fájlok mentése és exportálása a Beállítások segítségével
 
 ## Bevezetés
@@ -50,13 +46,6 @@ Ismerje meg, hogyan menthet egy munkafüzetet C#-ban az Aspose.Cells segítség�
 
 ### [Hogyan hozzon létre xlsb fájlt egyéni munkalap tulajdonságokkal C#-ban](./how-to-create-xlsb-file-with-custom-worksheet-properties-in/)
 
-
-
-
-
-
-
-
 ### [Hogyan mentse el a munkafüzetet C#-ban – Teljes útmutató a szűrők törléséhez és az Excel exportálásához](./how-to-save-workbook-in-c-complete-guide-to-clearing-filters/)
 Ismerje meg, hogyan mentheti el a munkafüzetet C#-ban, törölheti a szűrőket, és exportálhatja az Excel fájlt az Aspose.Cells for .NET segítségével.
 ### [Lapos OPC fájl létrehozása C#-ban – Teljes útmutató](./create-flat-opc-file-with-c-complete-guide/)
@@ -66,10 +55,3 @@ Ismerje meg, hogyan hozhat létre lapos OPC fájlt C#-ban az Aspose.Cells segít
 Ismerje meg, hogyan menthet egy munkafüzetet C#-ban az Aspose.Cells for .NET segítségével lépésről lépésre útmutatóval.
 ### [Excel munkafüzet létrehozása C#-ban és mentése XLSB formátumban](./create-excel-workbook-c-and-save-as-xlsb/)
 Ismerje meg, hogyan hozhat létre Excel munkafüzetet C#-ban, és mentheti azt XLSB formátumban az Aspose.Cells for .NET segítségével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

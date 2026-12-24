@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelで名前付き範囲内のセルを結合する
 
 ## 導入
@@ -185,11 +179,3 @@ wb1.Save(dataDir + "outputMergeCellsInNamedRange.xlsx");
 
 ### 結合後に結合されたセルにアクセスするにはどうすればよいですか?  
 結合後も、左上隅の座標を使用して結合されたセルにアクセスできます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

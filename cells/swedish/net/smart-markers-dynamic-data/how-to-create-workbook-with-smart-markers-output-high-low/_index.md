@@ -24,10 +24,6 @@ title: Hur man skapar en arbetsbok med smarta markörer – Utdata hög låg
 url: /sv/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-output-high-low/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar arbetsbok med smarta markörer – Output High Low
 
 Har du någonsin undrat **how to create workbook** som automatiskt bestämmer om ett värde är “High” eller “Low”? Kanske bygger du en finansiell instrumentpanel och du behöver den logiken inbäddad direkt i Excel-filen. I den här handledningen går vi igenom exakt det—med hjälp av Aspose.Cells smart markers för att **output high low** värden, **create Excel programmatically**, och slutligen **save workbook xlsx** för distribution.
@@ -183,8 +179,3 @@ Nu har du ett robust, återanvändbart mönster för dynamisk Excel‑generering
 - **Add styling** – använd `Style`‑objekt för att färga “High”-celler röda, “Low”-celler gröna.
 
 Känn dig fri att experimentera, bryta saker, och återkom med frågor. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

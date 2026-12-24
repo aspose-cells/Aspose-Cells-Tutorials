@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gestión eficiente de comentarios encadenados en Excel con la API de Java Aspose.Cells
 
 ## Introducción
@@ -165,11 +158,3 @@ A1: Es una biblioteca que permite a los desarrolladores crear, modificar y admin
 A2: Utilice las dependencias de Maven o Gradle como se mostró anteriormente y asegúrese de tener la configuración JDK adecuada.
 **P3: ¿Puedo agregar varios autores para comentarios?**
 A3: Sí, puedes agregar varios autores para gestionar distintos comentaristas en tu libro de Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

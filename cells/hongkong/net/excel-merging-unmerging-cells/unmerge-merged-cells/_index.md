@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中取消合併儲存格
 
 ## 介紹
@@ -151,11 +145,3 @@ Aspose.Cells 是一個功能強大的程式庫，用於在 .NET 應用程式中�
 
 ### 在哪裡可以找到有關 Aspose.Cells 的更多文件？  
 您可以在 [Aspose.Cells 參考頁面](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

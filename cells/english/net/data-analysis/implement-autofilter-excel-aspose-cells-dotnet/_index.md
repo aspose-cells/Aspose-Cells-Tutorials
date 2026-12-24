@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Implement AutoFilter in Excel Using Aspose.Cells for .NET
 
 ## Introduction
@@ -195,11 +188,3 @@ Consider exploring more advanced filtering options or integrating Aspose.Cells w
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Experiment with these concepts and explore the full potential of Aspose.Cells for .NET in your projects!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

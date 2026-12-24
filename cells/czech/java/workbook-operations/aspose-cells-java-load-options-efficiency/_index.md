@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektivní načítání sešitů v Aspose.Cells Java: Zvládnutí vlastních možností načítání
 
 ## Zavedení
@@ -135,11 +128,3 @@ Prozkoumejte pokročilejší funkce Aspose.Cells nebo jej integrujte do svých p
 - [Bezplatný zkušební přístup](https://releases.aspose.com/cells/java/)
 - [Informace o dočasné licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

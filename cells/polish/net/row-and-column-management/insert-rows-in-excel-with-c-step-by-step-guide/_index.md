@@ -23,10 +23,6 @@ title: Wstawianie wierszy w Excelu przy użyciu C# – Przewodnik krok po kroku
 url: /pl/net/row-and-column-management/insert-rows-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstawianie wierszy w Excelu przy użyciu C# – Przewodnik krok po kroku
 
 Kiedykolwiek potrzebowałeś **insert rows in Excel**, ale nie wiedziałeś, od czego zacząć? Nie jesteś jedynym — większość programistów napotyka ten problem, gdy po raz pierwszy automatyzuje arkusze kalkulacyjne. Dobrą wiadomością jest to, że kilkoma liniami C# możesz wstawiać wiersze w dowolnym miejscu, wstawiać wiersze hurtowo i nawet dodać 500 wierszy jednorazowo bez spadku wydajności.
@@ -198,8 +194,3 @@ Wypróbuj to — zmodyfikuj zmienne `startRow` i `rowsToInsert`, eksperymentuj z
 Jeśli jesteś ciekawy powiązanych tematów, sprawdź samouczki o **how to insert columns**, **apply conditional formatting via code** lub **export Excel data to JSON**. Każdy z nich opiera się na tych samych zasadach, które właśnie opanowałeś.
 
 Szczęśliwego kodowania i niech Twoje arkusze pozostaną uporządkowane!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

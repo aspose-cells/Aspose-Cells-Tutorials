@@ -62,12 +62,6 @@ url: /ar/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة ملف Excel Java – إتقان معالجة خلايا دفتر العمل باستخدام Aspose.Cells
 
 ## مقدمة
@@ -260,16 +254,8 @@ boolean a2HasQuotePrefix = s2.getQuotePrefix();
 **تم الاختبار مع:** Aspose.Cells for Java 25.3  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## الدروس ذات الصلة
 
 - [إتقان عمليات دفتر عمل Excel باستخدام Aspose.Cells Java: دليل شامل للمطورين](/cells/java/workbook-operations/aspose-cells-java-excel-workbook-creation/)
 - [إتقان Aspose.Cells Java لإدارة دفتر عمل Excel: دليل شامل](/cells/java/workbook-operations/aspose-cells-java-excel-workbook-manipulation/)
 - [إتقان تنسيق خلايا Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/java/formatting/aspose-cells-java-cell-styling-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

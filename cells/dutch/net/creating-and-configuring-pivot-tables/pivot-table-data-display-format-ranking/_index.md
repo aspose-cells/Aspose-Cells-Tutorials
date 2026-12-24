@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rangschikking van draaitabelgegevensweergaveformaten in .NET
 
 ## Invoering
@@ -107,11 +101,3 @@ Ja, Aspose.Cells biedt robuuste functies voor het programmatisch maken en behere
 U kunt verwijzen naar de uitgebreide [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) voor gedetailleerde begeleiding en API-referenties.
 ### Wat als ik problemen tegenkom?
 Als u problemen ondervindt, kunt u contact opnemen met de community en ondersteuning op de [Aspose-forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

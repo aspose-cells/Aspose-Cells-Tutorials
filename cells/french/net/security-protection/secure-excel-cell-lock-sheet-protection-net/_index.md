@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment verrouiller des cellules et protéger des feuilles dans Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -147,11 +140,3 @@ Dans ce tutoriel, nous avons découvert comment verrouiller des cellules individ
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Implémentez ces fonctionnalités dès aujourd’hui et améliorez la sécurité de vos classeurs Excel à l’aide d’Aspose.Cells pour .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

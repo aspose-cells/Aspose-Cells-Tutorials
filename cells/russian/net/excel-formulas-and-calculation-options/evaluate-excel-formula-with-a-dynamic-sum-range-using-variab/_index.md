@@ -55,10 +55,6 @@ title: Вычисление формулы Excel с динамическим д�
 url: /ru/net/excel-formulas-and-calculation-options/evaluate-excel-formula-with-a-dynamic-sum-range-using-variab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Оценка формулы Excel с динамическим диапазоном суммы с использованием переменных
 
 Если вам нужно **evaluate Excel formula**, адаптирующаяся к меняющимся данным, это руководство покажет, как сделать это с помощью **dynamic sum range**. Используя **variables in the formula**, вы можете **automate sum formula** без жесткого указания адресов ячеек, делая ваши таблицы более поддерживаемыми, а код — более переиспользуемым.
@@ -236,8 +232,3 @@ The dynamic sum of B2:B10 is 54
 - [Создание Excel‑файла на Java – Руководство по формуле SUM в Excel](/cells/english/java/basic-excel-functions/excel-sum-formula-guide/)
 - [Как создать рабочую книгу Excel на C# с динамической формулой массива](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 - [Создание рабочей книги Excel с формулой EXPAND – Полное руководство](/cells/english/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

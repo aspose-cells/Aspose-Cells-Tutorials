@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells para Java: Guia Avançado de Gerenciamento de Estilos e Fontes do Excel
 
 ## Introdução
@@ -162,12 +155,3 @@ Para mais informações, consulte estes recursos:
 - **Fórum de Suporte**: [Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Explore estes recursos para aprofundar seu conhecimento e ampliar os recursos do Aspose.Cells em seus projetos Java. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

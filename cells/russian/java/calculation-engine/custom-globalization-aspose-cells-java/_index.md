@@ -47,12 +47,6 @@ url: /ru/java/calculation-engine/custom-globalization-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить глобализацию в Java с Aspose.Cells
 
 ## Введение
@@ -271,11 +265,3 @@ A: Незначительно. Библиотека ищет строку тол
 - [Aspose.Cells Java: Руководство по пользовательскому движку вычислений](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
 - [Как использовать Aspose Cells – Руководства по Excel Engine для Java](/cells/java/calculation-engine/)
 - [Aspose Cells Maven Dependency – Управление соединениями данных Excel с Aspose.Cells в Java](/cells/java/advanced-features/aspose-cells-java-excel-external-data-connections/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

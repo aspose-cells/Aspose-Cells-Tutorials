@@ -24,10 +24,6 @@ title: Grafiek exporteren naar PowerPoint met C# – Complete stapsgewijze handl
 url: /nl/net/chart-rendering-and-conversion/export-chart-to-powerpoint-with-c-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiek exporteren naar PowerPoint – Complete programmeertutorial
 
 Heb je je ooit afgevraagd hoe je **grafiek naar PowerPoint kunt exporteren** zonder de bewerkbaarheid te verliezen? In veel rapportagescenario's heb je een live‑grafiek nodig in een slide‑deck, maar handmatig kopiëren en plakken is een gedoe. Het goede nieuws: je kunt dit programmatic matig doen met een paar regels C#.
@@ -233,8 +229,3 @@ We hebben behandeld hoe je **grafiek naar PowerPoint kunt exporteren** met C#, d
 Als je tegen problemen aanloopt, laat dan een reactie achter of raadpleeg de officiële Aspose.Cells‑documentatie voor de nieuwste API‑wijzigingen. Veel programmeerplezier, en geniet van het omzetten van die Excel‑grafieken naar gepolijste PowerPoint‑presentaties met slechts een paar regels C#!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Tworzenie skoroszytu Excel w C# – Przewodnik krok po kroku
 url: /pl/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie skoroszytu Excel w C# – przewodnik krok po kroku
 
 Kiedykolwiek potrzebowałeś **tworzyć skoroszyt Excel w C#** kod, który zapisuje formuły i zapisuje plik, ale nie wiedziałeś od czego zacząć? Nie jesteś sam. W tym samouczku przejdziemy przez kompletny, gotowy do uruchomienia przykład, który pokazuje **jak używać EXPAND**, **jak obliczyć cotangens**, oraz dokładnie **jak zapisać formułę do komórki** przy użyciu popularnej biblioteki Aspose.Cells. Po zakończeniu będziesz mieć plik .xlsx, który możesz otworzyć w Excelu i od razu zobaczyć wyniki.
@@ -216,8 +212,3 @@ Następnie możesz rozważyć:
 * Eksportowanie skoroszytu do PDF lub CSV w celu integracji z pipeline’ami raportowymi.
 
 Wypróbuj te pomysły, eksperymentuj z innymi funkcjami Excela i pozwól automatyzacji wykonać ciężką pracę. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ title: วิธีบันทึกแผ่นงาน Excel เป็นภ
 url: /th/net/image-and-chart-operations/how-to-save-excel-sheet-as-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกแผ่น Excel เป็นรูปภาพ – คู่มือ C# ฉบับสมบูรณ์
 
 หากคุณเคยสงสัย **วิธีบันทึกแผ่น Excel เป็นรูปภาพ** คุณมาถูกที่แล้ว ไม่ว่าจะต้องการภาพสแนปช็อตอย่างรวดเร็วสำหรับรายงาน หรือฝังแผนภูมิในหน้าเว็บ การแปลงแผ่น Excel เป็น PNG นั้นง่ายกว่าที่คิดเมื่อใช้ไลบรารีที่เหมาะสม ในบทเรียนนี้เราจะครอบคลุมวิธี **ส่งออก Pivot Table เป็นรูปภาพ**, วิธี **บันทึก Workbook เป็น PNG**, และแม้กระทั่งวิธี **แปลงช่วง Excel เป็นรูปภาพ** สำหรับกรณีที่ต้องการเฉพาะ
@@ -284,7 +280,6 @@ class Program
 
 - **Do
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑โดย‑ขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณเอง
@@ -292,8 +287,3 @@ class Program
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Export Excel Workbook As Image Using Aspose Cells For Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

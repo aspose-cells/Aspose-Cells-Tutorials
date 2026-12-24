@@ -27,10 +27,6 @@ title: Menerapkan Format Angka di Excel – Panduan Langkah demi Langkah untuk M
 url: /id/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # apply number format excel – Cara Mengatur Gaya Kolom Excel di C#
 
 Pernah bertanya-tanya bagaimana cara **apply number format excel** saat Anda sudah melakukan looping melalui `DataTable`? Anda tidak sendirian. Kebanyakan pengembang menemui kendala ketika mereka membutuhkan header berwarna biru *dan* kolom dengan format mata uang dalam satu operasi impor yang sama. Kabar baiknya? Dengan beberapa baris C# dan objek style yang tepat, Anda dapat melakukannya tanpa harus memproses sheet setelahnya.
@@ -273,8 +269,3 @@ Silakan kembangkan pola ini: tambahkan styling kondisional, gabungkan sel untuk 
 - Coba **set column number format** untuk tanggal, persentase, atau notasi ilmiah khusus.
 
 Ada trik lain yang Anda coba? Bagikan di komentar—mari kita terus berbagi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

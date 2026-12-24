@@ -56,10 +56,6 @@ title: Come creare un file xlsb con proprietà personalizzate del foglio di lavo
 url: /it/net/saving-and-exporting-excel-files-with-options/how-to-create-xlsb-file-with-custom-worksheet-properties-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un file xlsb con proprietà personalizzate del foglio di lavoro in C#
 
 Se hai bisogno di **creare un file xlsb** programmaticamente, questa guida fornisce una soluzione completa. Vedrai esattamente **come aggiungere proprietà** a un foglio di lavoro Excel e poi **salvare la cartella di lavoro come xlsb** con Aspose.Cells. I passaggi funzionano con .NET 6 e versioni successive e non richiedono alcuna installazione manuale di Excel.
@@ -178,17 +174,10 @@ Queste estensioni ti permettono di costruire pipeline di automazione Excel robus
 
 *Hai imparato a creare un workbook *.xlsb* in C#, aggiungere proprietà personalizzate al foglio di lavoro e salvare il file usando Aspose.Cells. Applica i pattern sopra ai tuoi report, dashboard o servizi di scambio dati basati su dati.*
 
-
 ## Cosa dovresti imparare dopo?
-
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci alternativi di implementazione nei tuoi progetti.
 
 - [Create Excel Workbook C# – Add Custom Property & Save XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
 - [How to Save XLSB and Add Custom Document Properties in C#](/cells/english/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/)
 - [How to Save XLSB with Custom Properties in C# – Step‑by‑Step Guide](/cells/english/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

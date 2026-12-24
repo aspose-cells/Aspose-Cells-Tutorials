@@ -25,10 +25,6 @@ title: एक्सेल को पीडीएफ में बदलते �
 url: /hi/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को PDF में बदलते समय फ़ॉन्ट एम्बेड कैसे करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है **how to embed fonts** ताकि आपका Excel‑to‑PDF रूपांतरण हर मशीन पर बिल्कुल समान दिखे? आप अकेले नहीं हैं। गायब फ़ॉन्ट्स वही चुपचाप दोषी होते हैं जो एक पूरी तरह से स्टाइल की गई स्प्रेडशीट को PDF व्यूअर में एक गड़बड़ mess में बदल देते हैं।
@@ -221,8 +217,3 @@ pdfOptions.FontConfigs = fontConfigs;
 - यदि आपको आर्काइव‑ग्रेड PDFs चाहिए तो **PDF/A compliance** देखें।  
 
 और प्रश्न या कोई जटिल किनारा मामला है? नीचे टिप्पणी छोड़ें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

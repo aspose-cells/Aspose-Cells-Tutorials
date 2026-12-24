@@ -73,10 +73,6 @@ url: /ko/java/advanced-features/add-slicers-excel-aspose-cells-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에 Aspose.Cells for Java를 사용하여 슬라이서를 추가하는 방법
 
 ## 소개
@@ -275,14 +271,6 @@ A: `worksheet.getSlicers().removeAt(index)`를 사용하면 되며, 여기서 `i
 **테스트 환경:** Aspose.Cells 25.3 for Java  
 **작성자:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.cells.*;
 
@@ -360,11 +348,3 @@ public class SaveExcelWorkbookWithSlicer {
 - [Aspose.Cells for Java를 사용한 Excel 워크북 및 슬라이서 관리: 종합 가이드](/cells/java/workbook-operations/manage-excel-workbooks-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용한 Excel 피벗 테이블 마스터링: 데이터 분석 종합 가이드](/cells/java/data-analysis/excel-pivot-tables-aspose-cells-java-tutorial/)
 - [Aspose.Cells for Java를 사용하여 Excel 워크북 로드 중 데이터를 효율적으로 필터링하는 방법](/cells/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

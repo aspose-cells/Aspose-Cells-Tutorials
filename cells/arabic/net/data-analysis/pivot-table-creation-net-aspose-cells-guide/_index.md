@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء جداول محورية في .NET باستخدام Aspose.Cells: دليل شامل
 
 ## مقدمة
@@ -173,12 +166,3 @@ cells.Workbook.Save("pivotTable_test_out.xls");
 - [منتدى دعم المجتمع](https://forum.aspose.com/c/cells/9) 
 
 استفد من هذه الموارد لتعميق فهمك وتحسين تطبيقاتك باستخدام Aspose.Cells. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

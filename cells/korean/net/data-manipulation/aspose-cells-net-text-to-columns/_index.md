@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 .NET에서 텍스트를 열로 변환하는 방법
 
 ## 소개
@@ -161,12 +154,3 @@ wb.Save(outputDir + "outputTextToColumns.xlsx");
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells 관련 문의나 도움이 필요하시면 언제든지 지원 포럼을 통해 문의해 주세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

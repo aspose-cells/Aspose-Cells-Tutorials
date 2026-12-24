@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells .NET dla formatowania warunkowego w programie Excel
 
 ## Wstęp
@@ -180,12 +173,3 @@ Gratulacje! Nauczyłeś się, jak używać Aspose.Cells dla .NET, aby dodać pot
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Zacznij używać Aspose.Cells już dziś, aby usprawnić procesy obsługi danych w programie Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

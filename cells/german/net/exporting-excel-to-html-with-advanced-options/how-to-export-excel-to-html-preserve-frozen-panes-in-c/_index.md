@@ -24,10 +24,6 @@ title: Wie man Excel nach HTML exportiert – Gefrorene Bereiche in C# beibehalt
 url: /de/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Excel nach HTML exportiert – Gefrorene Bereiche beibehalten in C#
 
 Haben Sie sich schon einmal gefragt, **wie man Excel** in ein web‑freundliches Format exportiert, ohne die praktischen gefrorenen Zeilen oder Spalten zu verlieren? Sie sind nicht allein. Wenn Sie eine Tabelle auf einer Website teilen müssen, ist das Letzte, was Sie wollen, eine fehlerhafte Ansicht, bei der die Kopfzeile beim Scrollen verschwindet.  
@@ -257,8 +253,3 @@ Jetzt können Sie Tabellen in Ihrem Intranet‑Portal einbetten, Berichte mit Ku
 **Nächste Schritte:** Experimentieren Sie mit benutzerdefiniertem CSS, versuchen Sie, nur bestimmte Arbeitsblätter zu exportieren, oder integrieren Sie diese Logik in eine ASP.NET Core API, sodass Nutzer eine XLSX hochladen und sofort eine polierte HTML‑Vorschau erhalten.  
 
 Haben Sie Fragen zum *freeze panes export* oder zu anderen Excel‑zu‑HTML‑Eigenheiten? Hinterlassen Sie einen Kommentar unten, und happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

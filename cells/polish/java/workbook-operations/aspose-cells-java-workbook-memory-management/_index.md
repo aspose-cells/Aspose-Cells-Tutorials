@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells Java: Efektywne zarządzanie skoroszytem w pamięci
 
 ## Wstęp
@@ -188,11 +181,3 @@ Zachęcamy do dalszego eksplorowania i wdrażania tych rozwiązań w Twoich wła
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Pobierz Aspose.Cells](https://releases.aspose.com/cells/java/)
 - [Kup licencję](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

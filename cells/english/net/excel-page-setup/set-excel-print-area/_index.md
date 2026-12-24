@@ -7,12 +7,6 @@ weight: 140
 url: /net/excel-page-setup/set-excel-print-area/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Excel Print Area
 
 ## Introduction
@@ -123,11 +117,3 @@ Comprehensive documentation is available on the [Aspose.Cells documentation site
 
 ### How can I get support for Aspose.Cells?
 For any queries or issues, you can reach out on the [Aspose support forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

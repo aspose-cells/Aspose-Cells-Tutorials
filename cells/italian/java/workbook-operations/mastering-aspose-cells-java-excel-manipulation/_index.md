@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells per Java: guida completa alla manipolazione delle cartelle di lavoro di Excel
 
 ## Introduzione
@@ -194,12 +187,3 @@ Per esplorare ulteriormente le funzionalità di Aspose.Cells, approfondisci la s
 - **Forum di supporto**: [Supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Intraprendi oggi stesso il tuo viaggio con Aspose.Cells per Java e sfrutta appieno il potenziale della manipolazione dei file Excel nelle tue applicazioni!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

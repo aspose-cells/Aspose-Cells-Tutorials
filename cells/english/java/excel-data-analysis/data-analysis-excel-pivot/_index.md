@@ -7,14 +7,7 @@ weight: 13
 url: /java/excel-data-analysis/data-analysis-excel-pivot/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Data Analysis Excel Pivot
-
 
 ## Introduction to Aspose.Cells for Java
 
@@ -118,11 +111,3 @@ Absolutely! Aspose.Cells for Java allows you to automate data analysis tasks by 
 ### Are there any licensing requirements for Aspose.Cells for Java?
 
 Yes, Aspose.Cells for Java is a commercial library, and you will need a valid license to use it in your projects. Visit the Aspose website for licensing details and pricing information.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

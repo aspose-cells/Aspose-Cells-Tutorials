@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में कस्टम सॉर्ट सूची के साथ कॉलम में डेटा सॉर्ट करें
 
 ## परिचय
@@ -144,11 +138,3 @@ Aspose.Cells for .NET एक व्यापक लाइब्रेरी ह�
 
 ### क्या मैं Aspose.Cells के लिए उदाहरण या दस्तावेज़ डाउनलोड कर सकता हूँ?
 हाँ! Aspose व्यापक दस्तावेज़ीकरण और नमूना परियोजनाएँ प्रदान करता है जो आपकी बहुत सहायता कर सकती हैं। [Aspose.Cells दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

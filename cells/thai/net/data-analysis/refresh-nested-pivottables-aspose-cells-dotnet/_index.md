@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการรีเฟรช PivotTables แบบซ้อนกันโดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -150,12 +143,3 @@ Aspose.Cells นำเสนอความสามารถในการจ�
 - **ทดลองใช้งานฟรี**- [เริ่มต้นใช้งาน](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว**- [ขอคำร้องได้ที่นี่](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [เข้าร่วมการสนทนา](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

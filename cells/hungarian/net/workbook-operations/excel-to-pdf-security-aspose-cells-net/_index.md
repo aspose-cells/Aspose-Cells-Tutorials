@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel biztonságos konvertálása PDF-be az Aspose.Cells for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -205,11 +198,3 @@ A5: Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cel
 - **Támogatás:** Kérjen segítséget az Aspose közösségtől ([Link](https://forum.aspose.com/c/cells/9))
 
 Kezdje el a biztonságos dokumentumkonvertálás útját még ma az Aspose.Cells for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

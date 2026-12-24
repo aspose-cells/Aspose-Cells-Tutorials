@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalap görgetősávjainak megjelenítése és elrejtése
 
 ## Bevezetés
@@ -48,7 +42,6 @@ Most pedig bontsuk le a feladatot emészthető lépésekre.
 
 Itt adhatja meg annak az Excel fájlnak az elérési útját, amellyel dolgozni szeretne.
 
-
 ```csharp
 string dataDir = "YOUR DOCUMENT DIRECTORY";
 ```
@@ -58,7 +51,6 @@ Csere `YOUR DOCUMENT DIRECTORY` az Excel-fájl tényleges tárolási útvonaláv
 ## 2. lépés: Fájlfolyam létrehozása
 
 Itt létrehoz egy fájlfolyamot az Excel-fájl beolvasásához.
-
 
 ```csharp
 FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
@@ -70,7 +62,6 @@ A `FileStream` Az osztály lehetővé teszi fájlok olvasását és írását. E
 
 Ezután létre kell hoznia egy `Workbook` objektum, amely az Excel fájlt jelöli a kódban.
 
-
 ```csharp
 Workbook workbook = new Workbook(fstream);
 ```
@@ -80,7 +71,6 @@ Ez `Workbook` Az objektum mostantól az Excel-fájl összes adatát és beállí
 ## 4. lépés: A függőleges görgetősáv elrejtése
 
 Most jön a mókás rész! Elrejtheted a függőleges görgetősávot, hogy letisztultabb felületet hozz létre.
-
 
 ```csharp
 workbook.Settings.IsVScrollBarVisible = false;
@@ -92,7 +82,6 @@ Beállítással `IsVScrollBarVisible` hogy `false`, a függőleges görgetősáv
 
 A függőleges görgetéshez hasonlóan a vízszintes görgetősávot is elrejtheti.
 
-
 ```csharp
 workbook.Settings.IsHScrollBarVisible = false;
 ```
@@ -103,7 +92,6 @@ Itt a vízszintes görgetősávot is láthatatlanná tesszük. Ez nagyobb kontro
 
 A láthatósági beállítások módosítása után mentenie kell a módosításokat. 
 
-
 ```csharp
 workbook.Save(dataDir + "output.xls");
 ```
@@ -113,7 +101,6 @@ Ez a kód új néven menti a módosított munkafüzetet (`output.xls`). Ez megak
 ## 7. lépés: Zárja be a fájlfolyamot
 
 Végül, mindig ne felejtsd el bezárni a fájlfolyamokat a rendszer erőforrásainak felszabadítása érdekében.
-
 
 ```csharp
 fstream.Close();
@@ -141,11 +128,3 @@ Ellenőrizze a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/
 
 ### Mi van, ha problémákba ütközöm az Aspose.Cells használata közben?  
 Segítséget kérhetsz vagy problémákat jelenthetsz az Aspose támogatási fórumán. [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

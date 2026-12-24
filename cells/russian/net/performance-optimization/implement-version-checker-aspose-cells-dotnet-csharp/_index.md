@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать проверку версий для Aspose.Cells в C#: подробное руководство
 
 ## Введение
@@ -147,11 +140,3 @@ namespace Aspose.Cells.Examples.CSharp.Introduction
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Следуя этому всеобъемлющему руководству, вы сможете легко интегрировать Aspose.Cells для .NET в свои проекты и поддерживать надежную систему. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

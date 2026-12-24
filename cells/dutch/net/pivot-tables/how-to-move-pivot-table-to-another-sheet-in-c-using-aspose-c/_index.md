@@ -59,10 +59,6 @@ title: Hoe een draaitabel naar een ander werkblad te verplaatsen in C# met Aspos
 url: /nl/net/pivot-tables/how-to-move-pivot-table-to-another-sheet-in-c-using-aspose-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een draaitabel naar een ander blad verplaatsen in C# met Aspose.Cells
 
 Als je een **draaitabel naar een ander blad** in een .xlsx‑bestand moet verplaatsen, laat deze gids je de exacte stappen zien. Je leert ook hoe je **Excel-werkmap C#** laadt met Aspose.Cells, de bijbehorende draaitabel kopieert en het resultaat opslaat zonder verlies van dataconnecties.
@@ -282,8 +278,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Copy Pivot Table to Another Sheet – Complete C# Guide](/cells/english/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
 - [How to copy pivot table in Excel with C# and Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

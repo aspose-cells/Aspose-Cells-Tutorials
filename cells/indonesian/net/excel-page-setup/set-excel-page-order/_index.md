@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Urutan Halaman Excel
 
 ## Bevezetés
@@ -59,7 +53,6 @@ string dataDir = @"C:\Users\YourUsername\Desktop\ExcelFiles\";
 
 ## 2. lépés: Új munkafüzet létrehozása
 
-
 Selanjutnya, kita perlu membuat objek buku kerja baru. Objek ini akan berfungsi sebagai kanvas untuk bekerja.
 
 Berikut ini cara membuat buku kerja:
@@ -71,7 +64,6 @@ Workbook workbook = new Workbook();
 Ez a sor inicializálja a(z) egy új példányát. `Workbook` kelas, yang merupakan elemen inti untuk menangani file Excel di Aspose.Cells.
 
 ## Langkah 3: Akses Pengaturan Halaman
-
 
 Sekarang, kita perlu mengakses `PageSetup` properti lembar kerja. Ini akan memungkinkan Anda untuk menyesuaikan cara halaman dicetak.
 
@@ -85,7 +77,6 @@ Itt, `workbook.Worksheets[0]` mengacu pada lembar kerja pertama di buku kerja An
 
 ## Langkah 4: Mengatur Urutan Pencetakan
 
-
 A `PageSetup` objek, saatnya memberi tahu Excel bagaimana Anda ingin halaman dicetak. Anda memiliki opsi untuk mengatur urutan sebagai "Over Then Down" atau "Down Then Over."
 
 Berikut kode untuk mengatur urutan pencetakan:
@@ -97,7 +88,6 @@ pageSetup.Order = PrintOrderType.OverThenDown;
 Dalam contoh ini, memilih `PrintOrderType.OverThenDown` berarti Excel akan mencetak halaman mulai dari atas ke bawah untuk setiap kolom sebelum pindah ke kolom berikutnya. Anda juga dapat memilih `PrintOrderType.DownThenOver` jika Anda lebih suka pengaturan yang berbeda.
 
 ## 5. lépés: A munkafüzet mentése
-
 
 Akhirnya, saatnya menyimpan pekerjaan Anda! Langkah ini memastikan bahwa semua penyesuaian Anda tersimpan untuk penggunaan di masa mendatang.
 
@@ -129,11 +119,3 @@ Anda dapat memilih antara "Over Then Down" dan "Down Then Over" untuk urutan pen
 
 ### Hol találok további példákat az Aspose.Cells használatára?
 Anda dapat menjelajahi lebih banyak contoh dan fungsi di [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

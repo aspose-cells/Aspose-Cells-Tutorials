@@ -22,10 +22,6 @@ title: Jak vypočítat sešit v C# – Průvodce řazením a vzorci
 url: /cs/net/calculation-engine/how-to-calculate-workbook-in-c-sort-formula-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vypočítat sešit v C# – Průvodce řazením a vzorci
 
 Už jste se někdy zamýšleli **jak vypočítat hodnoty v sešitu** za běhu, aniž byste otevírali Excel? Nejste v tom sami. V mnoha automatizačních scénářích potřebujete vytvořit soubor Excel, vložit do něj čísla, seřadit je a získat výsledky zpět do vaší .NET aplikace – a to vše programově.  
@@ -212,8 +208,3 @@ Co dál? Vyzkoušejte kombinaci s dalšími funkcemi jako `FILTER`, `UNIQUE` neb
 Nebojte se experimentovat – měňte čísla, upravujte rozsahy nebo řetězte více vzorců dohromady. Automatizace je o rychlém iterování a nyní máte pevný základ, na kterém můžete stavět.
 
 Šťastné kódování a ať se vaše sešity vždy vypočítají přesně tak, jak očekáváte!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

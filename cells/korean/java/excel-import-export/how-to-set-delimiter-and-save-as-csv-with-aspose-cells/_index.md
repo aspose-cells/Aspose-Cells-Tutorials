@@ -59,10 +59,6 @@ title: Aspose.Cells를 사용하여 구분자를 설정하고 CSV로 저장하�
 url: /ko/java/excel-import-export/how-to-set-delimiter-and-save-as-csv-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 구분자를 설정하고 CSV로 저장하는 방법
 
 Excel 워크북에서 데이터를 내보낼 때 **구분자 설정 방법**이 필요하다면, 이 가이드는 Aspose.Cells for Java를 사용한 완전한 엔드‑투‑엔드 솔루션을 보여줍니다. CSV 구분자를 구성하고, 유효숫자 자리수를 제한하며, CSV 문자열을 내보내고, 워크북을 로드한 후 동적 배열 수식을 새로 고치는 방법을 배울 수 있습니다.
@@ -305,8 +301,3 @@ public class AsposeCsvFullDemo {
 - [Aspose.Cells for Java를 사용하여 Excel을 CSV로 로드 및 저장하는 방법: 종합 가이드](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Aspose.Cells for Java를 사용하여 CSV 파일을 로드하는 방법: 종합 가이드](/cells/english/java/workbook-operations/load-csv-aspose-cells-java-tutorial/)
 - [Aspose.Cells와 Java에서 사용자 지정 파서를 사용하여 CSV 파일을 로드하는 방법](/cells/english/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

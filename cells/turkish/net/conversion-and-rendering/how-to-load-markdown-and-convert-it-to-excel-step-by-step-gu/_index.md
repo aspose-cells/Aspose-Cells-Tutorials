@@ -24,10 +24,6 @@ title: Markdown'ı Nasıl Yükleyip Excel'e Dönüştürürsünüz – Adım Ad�
 url: /tr/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown'ı Yükleme ve Excel'e Dönüştürme – Adım Adım Kılavuz
 
 Markdown'ı **nasıl yükleyeceğinizi** ve anında bir Excel dosyası elde etmeyi hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, belgeleri, raporları veya Markdown ile yazılmış basit notları, iş kullanıcılarının manipüle edebileceği bir elektronik tabloya dönüştürmeleri gerektiğinde bir engelle karşılaşıyor.  
@@ -232,8 +228,3 @@ Sonraki adım ne? Betiği şu şekilde genişletmeyi deneyin:
 Denemekten çekinmeyin, bulgularınızı paylaşın veya yorumlarda sorular sorun. Kodlamanın tadını çıkarın ve markdown'ınızı güçlü elektronik tablolara dönüştürmenin keyfini yaşayın!  
 
 ![Markdown dosyasının MarkdownLoadOptions üzerinden Workbook'a ve sonunda bir Excel dosyasına akışını gösteren diyagram – markdown'ı yükleme ve Excel'e dönüştürme sürecini anlatıyor]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer le fichier Excel au format 97-2003
 
 ## Introduction
@@ -81,11 +75,3 @@ Oui, vous pouvez l'essayer avec un essai gratuit disponible [ici](https://releas
 Vous pouvez enregistrer des fichiers Excel dans différents formats tels que XLS, XLSX, CSV, PDF, etc.
 ### Où puis-je obtenir de l'aide pour Aspose.Cells ?
 Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

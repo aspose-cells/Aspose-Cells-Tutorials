@@ -26,10 +26,6 @@ title: Comment enregistrer un fichier XLSB avec des propriétés personnalisées
 url: /fr/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un fichier XLSB avec des propriétés personnalisées en C# – Guide étape par étape
 
 Vous vous êtes déjà demandé **comment enregistrer un XLSB** tout en conservant des métadonnées supplémentaires attachées à une feuille de calcul ? Vous n'êtes pas le seul. Dans de nombreux scénarios d'entreprise, vous avez besoin d'un fichier Excel binaire qui porte toujours vos propres paires clé/valeur — pensez à un ID de contrat, un drapeau de traitement ou une étiquette de version.  
@@ -228,8 +224,3 @@ Vous savez maintenant **comment enregistrer un XLSB** en C# tout en intégrant e
 Testez ces idées, et vous deviendrez rapidement la référence en automatisation Excel dans votre équipe. Vous avez des questions ou un scénario difficile ? Laissez un commentaire ci‑dessous, et bon codage !  
 
 ![Comment enregistrer un XLSB avec une propriété personnalisée](/images/how-to-save-xlsb.png)   <!-- Image alt includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

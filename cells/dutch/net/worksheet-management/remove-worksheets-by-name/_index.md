@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkbladen op naam verwijderen met Aspose.Cells
 
 ## Invoering
@@ -85,11 +79,3 @@ Nadat een werkblad is verwijderd en opgeslagen, kunt u het niet meer vanuit hetz
 ### Hoe krijg ik een tijdelijke licentie voor Aspose.Cells?
 U kunt een tijdelijke vergunning verkrijgen bij de [Aspose-aankooppagina](https://purchase.aspose.com/temporary-license/).
 Met Aspose.Cells voor .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

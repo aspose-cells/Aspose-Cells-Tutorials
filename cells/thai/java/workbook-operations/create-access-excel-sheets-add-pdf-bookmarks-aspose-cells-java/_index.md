@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้างและเข้าถึงแผ่นงาน Excel และเพิ่มบุ๊กมาร์ก PDF โดยใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -198,11 +191,3 @@ workbook.save(outDir + "/outputCreatePdfBookmarkEntryForChartSheet.pdf", save_op
 - ใบอนุญาตชั่วคราว: [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) 
 
 เริ่มต้นการเดินทางของคุณกับ Aspose.Cells วันนี้และเปลี่ยนแปลงวิธีการที่คุณโต้ตอบกับข้อมูล Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

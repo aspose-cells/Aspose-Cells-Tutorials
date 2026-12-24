@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में एन्क्रिप्टेड फ़ाइलों के फ़ाइल स्वरूप का पता लगाएं
 
 ## परिचय
@@ -84,11 +78,3 @@ Console.WriteLine("File Format: " + fileFormatInfo.FileFormatType);
 हां, आप निःशुल्क परीक्षण संस्करण डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/).
 ### मैं अधिक विस्तृत दस्तावेज कहां पा सकता हूं?
 आप Aspose.Cells पर व्यापक दस्तावेज़ीकरण देख सकते हैं [यहाँ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

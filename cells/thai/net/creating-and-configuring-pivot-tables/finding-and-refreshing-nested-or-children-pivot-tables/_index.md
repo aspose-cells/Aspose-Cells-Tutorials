@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การค้นหาและการรีเฟรชตารางสรุปข้อมูลแบบซ้อนหรือแบบย่อยใน .NET
 
 ## การแนะนำ
@@ -94,11 +88,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีอัน�
 ความรู้พื้นฐานเกี่ยวกับ C# หรือ .NET จะเป็นประโยชน์ต่อการใช้ Aspose.Cells ได้อย่างมีประสิทธิภาพ
 ### ฉันจะได้รับความช่วยเหลือได้อย่างไรหากประสบปัญหา?
 คุณสามารถตรวจสอบได้ [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9) เพื่อขอความช่วยเหลือจากชุมชนหรือการสนับสนุน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

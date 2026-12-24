@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a manipulação de pastas de trabalho com Aspose.Cells para .NET: Substituição de tags do Excel e exportação de PDF
 
 ## Introdução
@@ -203,12 +196,3 @@ Para explorar mais detalhadamente o Aspose.Cells:
 - **Fórum de suporte:** [Suporte Aspose](https://forum.aspose.com/c/cells/9) 
 
 Embarque em sua jornada com o Aspose.Cells para .NET hoje mesmo e desbloqueie poderosos recursos de manipulação do Excel em seus aplicativos!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

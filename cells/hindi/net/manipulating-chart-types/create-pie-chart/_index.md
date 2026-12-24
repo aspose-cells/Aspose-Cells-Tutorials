@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पाई चार्ट बनाएं
 
 ## परिचय
@@ -205,11 +199,3 @@ workbook.Save(outputDir + "outputHowToCreatePieChart.xlsx");
 
 ### क्या मैं एक ही कार्यपुस्तिका में एकाधिक चार्टों का निर्माण स्वचालित कर सकता हूँ?
 हां, आप एक ही एक्सेल फ़ाइल में आवश्यकतानुसार कई चार्ट बना और अनुकूलित कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

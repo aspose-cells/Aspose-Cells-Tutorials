@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Envelopper du texte long dans les cellules dans Excel
 
 ## Introduction
@@ -109,11 +103,3 @@ Absolument ! Vous pouvez parcourir la plage de cellules souhaitée et appliquer
 Aspose.Cells prend en charge divers formats, notamment XLSX, CSV et PDF, entre autres.
 ### Où puis-je trouver une documentation détaillée sur Aspose.Cells ?  
 Découvrez le [documentation](https://reference.aspose.com/cells/net/) pour plus d'informations.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

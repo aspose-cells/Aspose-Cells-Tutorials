@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Átfogó útmutató a munkafüzet-kezeléshez Aspose.Cells Java-val
 
 ## Bevezetés
@@ -150,12 +143,3 @@ V5: Ellenőrizze a hibanaplókat az esetleges kivételekért, győződjön meg a
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Reméljük, hasznosnak találta ezt az útmutatót. Merüljön el az Excel automatizálás világában az Aspose.Cells for Java segítségével, és szabadítsa fel a benne rejlő összes lehetőséget!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

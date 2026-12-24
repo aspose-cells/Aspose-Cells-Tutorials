@@ -53,10 +53,6 @@ title: 如何在 Excel 转 SVG 的转换中嵌入字体
 url: /zh/java/excel-import-export/how-to-embed-fonts-in-excel-to-svg-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 转 SVG 转换中嵌入字体
 
 是否曾想过在将 Excel 工作簿转换为 SVG 图像时 **如何嵌入字体**？你并非唯一遇到此问题的人——开发者常常在生成的 SVG 丢失原始字体样式或缺少变体选择器时卡住。好消息是，只需几行代码，就可以完整保留工作表中每个字形的显示效果。
@@ -171,8 +167,3 @@ imageOptions.setFontConfigs(fontConfigs);
 - [使用 Aspose.Cells for .NET 将 Excel 转换为 SVG：分步指南](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 从 Excel 文件中提取字体](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [如何使用 Aspose.Cells for .NET 在 Excel 中设置字体样式（分步指南）](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

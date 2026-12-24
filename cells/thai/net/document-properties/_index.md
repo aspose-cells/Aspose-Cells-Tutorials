@@ -7,10 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คุณสมบัติของเอกสาร
 
 ## การแนะนำ
@@ -39,22 +35,8 @@
 เรียนรู้วิธีบันทึกไฟล์ XLSB พร้อมคุณสมบัติกำหนดเองใน C# ด้วยคู่มือขั้นตอนโดยขั้นตอนของเรา
 ### [วิธีเพิ่มคุณสมบัติที่กำหนดเองในเวิร์กบุ๊ก Excel](./how-to-add-custom-properties-to-an-excel-workbook/)
 
-
-
-
-
-
-
-
 ### [วิธีบันทึก XLSB – เพิ่มคุณสมบัติที่กำหนดเองใน C#](./how-to-save-xlsb-add-custom-property-in-c/)
 เรียนรู้วิธีบันทึกไฟล์ XLSB พร้อมเพิ่มคุณสมบัติที่กำหนดเองโดยใช้ C# และ Aspose.Cells สำหรับ .NET
-
-
-
-
-
-
-
 
 ### [วิธีบันทึกไฟล์ XLSB พร้อมคุณสมบัติกำหนดเอง – คู่มือ C# ทีละขั้นตอน](./how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
 เรียนรู้วิธีบันทึกไฟล์ XLSB พร้อมคุณสมบัติกำหนดเองใน Aspose.Cells สำหรับ .NET ด้วยคู่มือ C# ทีละขั้นตอน
@@ -70,10 +52,3 @@
 เรียนรู้วิธีบันทึกไฟล์ XLSB และเพิ่มคุณสมบัติเอกสารแบบกำหนดเองด้วย Aspose.Cells สำหรับ .NET ใน C#
 ### [วิธีจัดการคุณสมบัติกำหนดเองของ Excel ใน C# – คู่มือขั้นตอนโดยขั้นตอน](./how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/)
 เรียนรู้วิธีจัดการคุณสมบัติกำหนดเองของไฟล์ Excel ด้วย C# ผ่านขั้นตอนที่ชัดเจนและง่ายต่อการทำตาม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

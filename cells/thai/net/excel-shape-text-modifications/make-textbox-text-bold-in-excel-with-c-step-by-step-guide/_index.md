@@ -21,10 +21,6 @@ title: ทำให้ข้อความใน TextBox เป็นตัว�
 url: /th/net/excel-shape-text-modifications/make-textbox-text-bold-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำให้ข้อความใน TextBox เป็นตัวหนาใน Excel ด้วย C# – คู่มือขั้นตอนโดยละเอียด
 
 ต้องการ **ทำให้ข้อความใน TextBox เป็นตัวหนา** ในไฟล์ Excel ด้วย C# หรือไม่? ในบทแนะนำนี้เราจะสาธิตวิธี *โหลดเวิร์กบุ๊ก Excel* , **เปลี่ยนขนาดฟอนต์ของ TextBox** , และจัดรูปแบบข้อความของรูปร่างด้วย Aspose.Cells  
@@ -210,8 +206,3 @@ class MakeTextboxBoldDemo
 มีไอเดียหรือเจอข้อผิดพลาดที่ไม่คาดคิด? แสดงความคิดเห็นและเราจะพูดคุยต่อกันนะครับ Happy coding! 
 
 ![ทำให้ข้อความใน textbox เป็นตัวหนาใน Excel ด้วย C#](/images/make-textbox-text-bold-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

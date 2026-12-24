@@ -37,10 +37,6 @@ title: Utiliser la fonction lambda Java pour créer un classeur Excel – Exempl
 url: /fr/java/workbook-operations/use-lambda-function-java-to-create-excel-workbook-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utiliser la fonction lambda Java pour créer un exemple de classeur Excel
 
 Vous voulez **use lambda function java** pour créer un classeur Excel ? Dans ce tutoriel, nous parcourrons un exemple complet utilisant Aspose.Cells qui non seulement crée le fichier mais montre également comment **use expand function excel**, **use reduce function excel**, et **calculate array functions excel** dans un seul script facile à suivre.
@@ -180,8 +176,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment utiliser Aspose Cells – Tutoriels du moteur Excel pour Java](/cells/english/java/calculation-engine/)
 - [Fonction SUM personnalisée dans Excel avec Aspose.Cells Java : améliorez vos calculs](/cells/english/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
 - [Comment utiliser Aspose.Cells pour l’automatisation des segments Excel en Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

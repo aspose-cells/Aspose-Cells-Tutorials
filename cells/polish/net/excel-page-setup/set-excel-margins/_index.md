@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw marginesy w programie Excel
 
 ## Wstęp
@@ -147,11 +141,3 @@ Niestety ustawienia marginesów dotyczą całego arkusza kalkulacyjnego, a nie p
 
 ### W jakich formatach mogę zapisać plik Excel?
 Aspose.Cells obsługuje różne formaty, w tym XLS, XLSX, CSV i PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

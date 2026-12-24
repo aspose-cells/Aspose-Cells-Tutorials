@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel에서 차트를 만드는 방법: 개발자 가이드
 
 ## 소개
@@ -236,11 +229,3 @@ workbook.Save(outputDir + "outputSettingCategoryData.xlsx");
    - 네, 막대형, 선형, 원형 등 다양한 차트 유형을 지원합니다.
 4. **Aspose.Cells에는 어떤 프로그래밍 언어를 사용할 수 있나요?**
    - 주로 C#과 VB.NET을 지원하지만 Java, Python 및 기타 언어에 대한 API도 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

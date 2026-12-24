@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come caricare una cartella di lavoro di Excel e impostare le dimensioni della stampante utilizzando Aspose.Cells per .NET
 ## Introduzione
 Desideri generare report da dati Excel e personalizzarli per specifiche esigenze di stampa direttamente nella tua applicazione .NET? Questa guida completa ti guiderà nell'utilizzo del potente strumento. **Aspose.Cells per .NET** libreria. Imparerai come caricare cartelle di lavoro dai flussi di memoria, impostare formati di stampante personalizzati come A3 o A5 ed esportarli in formato PDF, il tutto senza uscire dal tuo ambiente di sviluppo.
@@ -141,11 +134,3 @@ R: Aspose.Cells gestisce in modo efficiente cartelle di lavoro di grandi dimensi
 - **Forum di supporto:** [Supporto alla comunità Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida, potrai sfruttare la potenza di Aspose.Cells per gestire e stampare in modo efficiente i dati Excel con impostazioni personalizzate nelle tue applicazioni .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Registrazione e chiamata della funzione dal componente aggiuntivo in Excel
 
 ## Introduzione
@@ -113,11 +107,3 @@ Puoi visitare il loro [pagina della licenza temporanea](https://purchase.aspose.
 Sì! È possibile registrare più funzioni dallo stesso file aggiuntivo utilizzando `RegisterAddInFunction` metodo.
 ### Dove posso trovare ulteriore documentazione su Aspose.Cells?  
 Puoi esplorare la loro documentazione completa sul sito [Qui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

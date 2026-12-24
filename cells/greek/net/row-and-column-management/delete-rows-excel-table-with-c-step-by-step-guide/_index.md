@@ -24,10 +24,6 @@ title: Διαγραφή γραμμών πίνακα Excel με C# – Οδηγό
 url: /el/net/row-and-column-management/delete-rows-excel-table-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαγραφή Γραμμών Πίνακα Excel με C# – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε ποτέ χρειαστεί να **διαγράψετε γραμμές πίνακα excel** από ένα βιβλίο εργασίας αλλά δεν ήσασταν σίγουροι ποια κλήση API να χρησιμοποιήσετε; Δεν είστε οι μόνοι—οι περισσότεροι προγραμματιστές συναντούν το ίδιο εμπόδιο όταν προσπαθούν για πρώτη φορά να μειώσουν έναν πίνακα προγραμματιστικά.  
@@ -238,8 +234,3 @@ class Program
 * Αυτοματοποιήστε μαζικές ενημερώσεις σε δεκάδες βιβλία εργασίας με έναν απλό βρόχο `foreach (var file in Directory.GetFiles(...))`.
 
 Έχετε περισσότερες ερωτήσεις σχετικά με την αυτοματοποίηση Excel σε C#; Αφήστε ένα σχόλιο και ας συνεχίσουμε τη συζήτηση. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

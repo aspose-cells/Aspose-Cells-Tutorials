@@ -75,12 +75,6 @@ url: /el/java/basic-excel-functions/excel-text-functions-demystified/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να συνενώσετε κελιά χρησιμοποιώντας τις λειτουργίες κειμένου του Excel σε Java
 
 Σε αυτό το σεμινάριο θα ανακαλύψετε **πώς να συνενώσετε κελιά** και να εργαστείτε με άλλες βασικές λειτουργίες κειμένου του Excel χρησιμοποιώντας το API Aspose.Cells for Java. Είτε χρειάζεστε να συγχωνεύσετε ονόματα, να δημιουργήσετε δυναμικά URLs, είτε να καθαρίσετε εισαγόμενα δεδομένα, η εξοικείωση με αυτές τις λειτουργίες θα κάνει τα υπολογιστικά φύλλα σας πολύ πιο ισχυρά και τον κώδικα Java πιο καθαρό.
@@ -272,12 +266,3 @@ cell.setFormula("=FIND(\"for\", A5)");
 - [Πώς να μετατρέψετε κείμενο σε αριθμούς στο Excel χρησιμοποιώντας το Aspose.Cells for Java](/cells/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
 - [Αποκτήστε τον έλεγχο των κελιών του βιβλίου εργασίας με το Aspose.Cells σε Java: Ο πλήρης οδηγός για την αυτοματοποίηση του Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Κατακτήστε τις λειτουργίες προσθέτου Excel με το Aspose.Cells for Java](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

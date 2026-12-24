@@ -37,10 +37,6 @@ title: 'Excel-Arbeitsmappe in Java erstellen: Japanische Ära‑Daten verarbeite
 url: /de/java/workbook-operations/create-excel-workbook-java-handle-japanese-era-dates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe in Java erstellen: Japanische Ära-Daten verarbeiten
 
 If you need to **create excel workbook java** and work with Japanese era dates, this tutorial shows you exactly how. You’ll learn to input a date like “R3/05/01”, have Aspose.Cells interpret it as a Gregorian date, and then **save workbook as xlsx**.
@@ -179,8 +175,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Wie man eine Excel-Arbeitsmappe als SVG erstellt und speichert mit Aspose.Cells für Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Excel-Arbeitsmappe erstellen und speichern mit Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Excel-Arbeitsmappe erstellen und speichern mit Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

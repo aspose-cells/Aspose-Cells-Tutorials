@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 实现工作表的自定义纸张大小以进行渲染
 
 ## 介绍
@@ -145,11 +139,3 @@ wb.Save(outputDir + "outputCustomPaperSize.pdf");
 
 ### 我可以使用 Aspose.Cells 自定义工作表的其他方面吗？
 当然！Aspose.Cells 提供了一系列强大的功能来自定义工作表，包括样式、公式等等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

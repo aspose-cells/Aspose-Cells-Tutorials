@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ลบหลายแถวใน Excel ด้วย Aspose.Cells .NET
 
 ## การแนะนำ
@@ -139,11 +132,3 @@ fstream.Close();
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 นำโซลูชันนี้ไปใช้วันนี้และดูว่า Aspose.Cells สำหรับ .NET จะช่วยปรับปรุงความสามารถในการจัดการข้อมูล Excel ของคุณได้อย่างไร!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

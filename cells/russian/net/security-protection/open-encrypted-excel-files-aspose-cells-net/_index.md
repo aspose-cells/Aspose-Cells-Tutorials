@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как открыть зашифрованные файлы Excel с помощью Aspose.Cells для .NET: безопасное руководство
 
 Открытие зашифрованных файлов Excel имеет решающее значение для разработчиков, работающих с конфиденциальными данными. С Aspose.Cells для .NET вы можете безопасно и эффективно управлять этой задачей. Это руководство проведет вас через использование Aspose.Cells для открытия зашифрованных файлов Excel.
@@ -126,11 +119,3 @@ Aspose.Cells оптимизирован для повышения произво
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии, чтобы протестировать ее функции [здесь](https://releases.aspose.com/cells/net/).
 - **Временная лицензия**: Подать заявку на временную лицензию [здесь](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Присоединяйтесь к обсуждению и получите помощь от сообщества по адресу [Форумы поддержки Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

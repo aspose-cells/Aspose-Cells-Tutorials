@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo dividir paneles de una hoja de cálculo en Excel con Aspose.Cells .NET
 
 **Mejore su análisis de datos dividiendo los paneles de la hoja de cálculo con Aspose.Cells para .NET**
@@ -181,11 +174,3 @@ Optimice el rendimiento limitando la cantidad de divisiones y utilizando estruct
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Embárcate en tu viaje con Aspose.Cells para .NET y revoluciona la forma en que manejas los datos de Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

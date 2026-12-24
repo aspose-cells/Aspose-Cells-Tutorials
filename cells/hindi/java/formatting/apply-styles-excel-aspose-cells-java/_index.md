@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel कक्षों पर शैलियाँ कैसे लागू करें
 
 ## परिचय
@@ -204,12 +197,3 @@ Aspose.Cells के साथ काम करते समय, निम्न�
 - **सहयता मंच:** [Aspose.Cells समर्थन](https://forum.aspose.com/c/cells/9)
 
 हमें उम्मीद है कि यह ट्यूटोरियल जानकारीपूर्ण और उपयोगी रहा होगा। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

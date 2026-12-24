@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка осей и единиц измерения диаграммы
 
 ## Введение
@@ -33,11 +27,3 @@
 Узнайте, как профессионально работать с автоматическими единицами измерения осей диаграммы в Excel с помощью Aspose.Cells для .NET! Пошаговое руководство включено.
 ### [Прочитайте метки осей после расчета диаграммы](./read-axis-labels-after-calculating-chart/)
 Раскройте свой потенциал с Aspose.Cells для .NET. Узнайте, как легко читать метки осей диаграммы в нашем подробном пошаговом руководстве.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

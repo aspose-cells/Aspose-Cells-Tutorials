@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rileva i tipi di collegamento nella cartella di lavoro
 
 ## Introduzione
@@ -90,11 +84,3 @@ Sì, puoi creare intervalli che comprendono interi fogli di lavoro, righe specif
 Assicurati che il file Excel contenga collegamenti ipertestuali e che stia puntando all'intervallo corretto nel foglio di lavoro.
 ### Dove posso trovare maggiori informazioni su Aspose.Cells?
 IL [documentazione](https://reference.aspose.com/cells/net/) è una fantastica risorsa per scoprire di più sulle sue funzionalità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

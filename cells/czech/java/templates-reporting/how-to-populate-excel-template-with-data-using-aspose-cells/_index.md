@@ -50,10 +50,6 @@ title: Jak naplnit šablonu Excelu daty pomocí Aspose.Cells
 url: /cs/java/templates-reporting/how-to-populate-excel-template-with-data-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak naplnit šablonu Excelu daty pomocí Aspose.Cells
 
 Pokud potřebujete **naplnit šablonu Excelu daty**, tento průvodce vám přesně ukáže, jak to provést. Také uvidíte, jak **vygenerovat Excel report ze šablony**, jakmile jsou značky vyřešeny, takže můžete doručit hotový sešit uživatelům nebo podřadným systémům.
@@ -254,8 +250,3 @@ Další kroky, které můžete prozkoumat:
 - [Vazba dat šablony v Excelu: Naplnit šablony pomocí C#](/cells/english/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
 - [Export dat do Excelu: Naplnit šablonu z pole v C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [opakovat data v Excelu – Naplnit šablonu pomocí SmartMarker](/cells/english/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

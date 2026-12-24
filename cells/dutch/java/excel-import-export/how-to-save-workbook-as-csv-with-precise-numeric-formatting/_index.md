@@ -37,10 +37,6 @@ title: Hoe een werkmap opslaan als CSV met preciese numerieke opmaak in Java
 url: /nl/java/excel-import-export/how-to-save-workbook-as-csv-with-precise-numeric-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een werkmap op te slaan als CSV met precieze numerieke opmaak in Java
 
 Als je **workbook als CSV wilt opslaan** en numerieke waarden onder controle wilt houden, laat deze gids je precies zien hoe je dat doet. Of je nu Excel naar CSV exporteert voor downstream datapijplijnen of een werkmap naar CSV converteert voor rapportage, de onderstaande stappen bieden een complete, kant‑klaar oplossing.
@@ -216,8 +212,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Werkmap opslaan als CSV – Complete Java‑gids voor het exporteren van Excel naar CSV](/cells/english/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
 - [Werkmap opslaan als CSV met Aspose.Cells voor Java – stap‑voor‑stap gids](/cells/english/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
 - [Hoe Excel laden en opslaan als CSV met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

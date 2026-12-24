@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ tối ưu hóa bảng Pivot với Aspose.Cells .NET
 
 ## Giới thiệu
@@ -158,11 +151,3 @@ Sẵn sàng nâng cao khả năng phân tích dữ liệu của bạn? Triển k
 - **Mua**: Nhận giấy phép của bạn thông qua [Cổng thông tin mua hàng Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí & Giấy phép tạm thời**: Bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời tại liên kết tương ứng.
 - **Ủng hộ**: Đối với bất kỳ thắc mắc nào, hãy truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

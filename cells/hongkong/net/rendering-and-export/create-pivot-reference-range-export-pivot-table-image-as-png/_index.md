@@ -20,10 +20,6 @@ title: 建立樞紐參考範圍 – 匯出樞紐分析表圖像為 PNG
 url: /zh-hant/net/rendering-and-export/create-pivot-reference-range-export-pivot-table-image-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立樞紐參考範圍 – 匯出樞紐表圖像為 PNG
 
 需要在 Excel 活頁簿中使用 C# **建立樞紐參考範圍** 嗎？您也可以只用幾行程式碼 **匯出樞紐表圖像** 並 **將 Excel 範圍另存為 png**。依我的經驗，將即時的樞紐轉換為靜態圖像是一種方便的方式，可將分析嵌入報告、電郵或儀表板，而不必攜帶整個活頁簿。
@@ -224,8 +220,3 @@ doc.Save("YOUR_DIRECTORY/report.docx");
 接下來，您可以探索批次匯出、不同圖像格式（SVG、JPEG），甚至將 PNG 嵌入 PDF 或 Word 文件。只要將樞紐捕捉為靜態圖形，創意的可能性無限。
 
 有任何問題或特殊情境想討論？歡迎在下方留言，祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

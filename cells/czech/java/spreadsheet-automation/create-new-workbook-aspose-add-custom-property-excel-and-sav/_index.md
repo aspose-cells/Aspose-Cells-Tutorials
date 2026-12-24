@@ -54,10 +54,6 @@ title: Vytvořit nový sešit Aspose – přidat vlastní vlastnost Excel a ulo�
 url: /cs/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte nový sešit Aspose – přidejte vlastní vlastnost Excel a uložte jako XLSB
 
 Pokud potřebujete **create new workbook Aspose** v Java aplikaci, tento průvodce vám přesně ukáže, jak na to. Naučíte se **add custom property Excel**, získat hodnotu a **save workbook as XLSB** bez ztráty jakýchkoli metadat.
@@ -226,8 +222,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create Save Excel Workbook Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Excel Workbook and Add Labels with Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Tạo sổ làm việc Excel với công thức – Hướng dẫn chi ti
 url: /vi/net/excel-formulas-and-calculation-options/create-excel-workbook-with-formulas-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Sổ làm việc Excel với Công thức – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create excel workbook** một cách lập trình và giữ cho các công thức vẫn hoạt động khi mở tệp? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một engine báo cáo, một trình tạo hoá đơn, hay chỉ tự động hoá việc xuất dữ liệu hàng ngày, khả năng **set cell formula**, **calculate pi formula**, và sau đó **export excel with formulas** sẽ tiết kiệm cho bạn hàng giờ chỉnh sửa thủ công.
@@ -237,8 +233,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tự động hoá Excel với Aspose.Cells .NET&#58; Nắm vững Workbook & Công thức tính](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Tự động hoá Excel với Aspose.Cells .NET&#58; Tạo Workbook & Đặt Liên kết Ngoài](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Cách Tạo và Lưu Excel Workbook dưới dạng ODS bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

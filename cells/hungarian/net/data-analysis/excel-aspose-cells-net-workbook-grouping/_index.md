@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mester munkafüzet csoportosítása és összegzése Excelben az Aspose.Cells .NET segítségével
 
 Az Excel nélkülözhetetlen eszköz az adatelemzéshez, de a nagy adathalmazok kezelése kihívást jelenthet. Az Aspose.Cells for .NET segítségével könnyedén inicializálhatja a munkafüzeteket, csoportosíthatja a sorokat vagy oszlopokat, beállíthatja az összesítő oszlopokat, és hatékonyan mentheti a fájljait. Ez az útmutató végigvezeti Önt ezeken a funkciókon, amelyekkel javíthatja Excel-fájlkezelését.
@@ -193,11 +186,3 @@ Készen állsz arra, hogy Excel-készségeidet a következő szintre emeld? Pró
 ---
 
 Ezt az útmutatót követve jó úton haladsz az Excel fájlok kezelésének elsajátításához az Aspose.Cells for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

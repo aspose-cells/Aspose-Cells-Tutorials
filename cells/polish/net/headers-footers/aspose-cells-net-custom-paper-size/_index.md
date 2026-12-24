@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ustawić niestandardowy rozmiar papieru w Aspose.Cells .NET do renderowania PDF
 ## Wstęp
 Czy masz problemy z domyślnymi rozmiarami papieru podczas renderowania arkuszy kalkulacyjnych do plików PDF przy użyciu bibliotek .NET? Dzięki Aspose.Cells dla .NET możesz dostosować wymiary papieru, aby spełnić określone wymagania biznesowe lub drukowania. Ten samouczek przeprowadzi Cię przez ustawianie niestandardowego rozmiaru papieru do renderowania arkuszy kalkulacyjnych.
@@ -144,11 +137,3 @@ Gotowy, aby spróbować samemu? Zacznij wdrażać swoje ustawienia rozmiaru papi
 - **Licencja tymczasowa**: [Zapytaj tutaj](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 Przejmij kontrolę nad renderowaniem dokumentów dzięki Aspose.Cells i zacznij optymalizować swój przepływ pracy już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

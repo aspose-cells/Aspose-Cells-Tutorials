@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstawianie obrazów za pomocą znaczników obrazu w Aspose.Cells
 
 ## Wstęp
@@ -120,12 +114,3 @@ Możesz zanurzyć się w [Dokumentacja Aspose.Cells](https://reference.aspose.co
 Tak, do użytku produkcyjnego potrzebna będzie licencja. Możesz uzyskać tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
 ### Jak uzyskać pomoc techniczną dotyczącą Aspose.Cells?
 W przypadku pytań technicznych możesz odwiedzić stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

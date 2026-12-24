@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear una fila de resumen a la derecha con Aspose.Cells para .NET
 
 ## Introducción
@@ -94,11 +88,3 @@ Aspose.Cells puede trabajar con varios formatos de Excel, incluidos XLS, XLSX, C
 Puede obtener ayuda visitando el [Foro de soporte de Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### ¿Puedo crear gráficos con Aspose.Cells?
 ¡Por supuesto! Aspose.Cells permite crear una amplia gama de gráficos, lo que te permite visualizar tus datos eficazmente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

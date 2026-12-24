@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Einfügen einer Spalte in Aspose.Cells .NET
 
 ## Einführung
@@ -99,11 +93,3 @@ Ja, Sie können Spalten formatieren, indem Sie nach dem Einfügen Stile auf die 
 Die Daten in den Spalten rechts werden um eine Spalte verschoben, wobei alle vorhandenen Daten erhalten bleiben.
 ### Ist Aspose.Cells mit .NET Core kompatibel?  
 Ja, Aspose.Cells unterstützt .NET Core und ist daher vielseitig für verschiedene .NET-Anwendungen einsetzbar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

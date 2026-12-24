@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Het beheersen van tekenafstand in Excel-vormen met Aspose.Cells voor Java
 
 ## Invoering
@@ -180,11 +173,3 @@ Probeer deze technieken vandaag nog in uw projecten te implementeren!
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Zet de volgende stap in het beheersen van Aspose.Cells voor Java en ontgrendel nieuwe mogelijkheden bij het bewerken van Excel-bestanden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

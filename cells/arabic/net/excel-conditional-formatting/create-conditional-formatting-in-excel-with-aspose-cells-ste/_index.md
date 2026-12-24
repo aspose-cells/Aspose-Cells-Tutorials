@@ -30,10 +30,6 @@ title: إنشاء تنسيق شرطي في إكسل باستخدام Aspose.Cell
 url: /ar/net/excel-conditional-formatting/create-conditional-formatting-in-excel-with-aspose-cells-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء تنسيق شرطي في Excel باستخدام Aspose.Cells – دليل خطوة بخطوة
 
 هل تساءلت يومًا كيف يمكنك **إنشاء تنسيق شرطي** في ملف Excel دون فتح الواجهة؟ لست وحدك. يحتاج العديد من المطورين إلى **إنشاء مصنف Excel** بشكل سريع، وإن القيام بذلك برمجيًا يوفر ساعات من العمل اليدوي. في هذا الدرس سنوضح لك بالضبط كيف **إنشاء تنسيق شرطي**، وتنسيق الخلايا، وحتى ترتيب القيم العليا—كل ذلك باستخدام مكتبة Aspose.Cells القوية لـ .NET.
@@ -248,8 +244,3 @@ void CreateConditionalFormattingWorkbook()
 - [أتمتة تنسيق شرطي في Excel باستخدام Aspose.Cells للـ Java: دليل كامل](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
 - [كيفية إنشاء وتنسيق خلايا Excel باستخدام Aspose.Cells للـ Java: دليل خطوة بخطوة](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [إنشاء مصنف Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

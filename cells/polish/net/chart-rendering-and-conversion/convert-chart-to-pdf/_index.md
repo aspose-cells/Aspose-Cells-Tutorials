@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj wykres do pliku PDF
 
 ## Wstęp
@@ -175,11 +169,3 @@ Odwiedź [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) ab
 
 ### Czy jest dostępna bezpłatna wersja próbna?
 Tak! Możesz pobrać bezpłatną wersję próbną z [Tutaj](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

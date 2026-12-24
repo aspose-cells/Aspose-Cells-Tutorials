@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel'i Izgara Çizgileriyle HTML'ye Nasıl Aktarırım
 
 ## giriiş
@@ -181,12 +174,3 @@ Aspose.Cells .NET'i daha ayrıntılı incelemek için şu kaynakları inceleyin:
 - **Destek Forumu**: [Aspose Topluluk Desteği](https://forum.aspose.com/c/cells/9)
 
 Keyifli kodlamalar ve Aspose.Cells for .NET'in gücünün tadını çıkarın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

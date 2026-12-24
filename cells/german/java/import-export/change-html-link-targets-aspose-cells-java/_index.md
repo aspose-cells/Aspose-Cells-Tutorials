@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ändern Sie HTML-Linkziele mit Aspose.Cells in Java: Ein umfassender Leitfaden
 
 ## Einführung
@@ -198,12 +191,3 @@ Versuchen Sie noch heute, diese Lösung in Ihren Projekten zu implementieren und
 - **Kostenlose Testversion:** [Testen Sie Aspose.Cells kostenlos](https://releases.aspose.com/cells/java/)
 - **Temporäre Lizenz:** [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** [Aspose Support-Community](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

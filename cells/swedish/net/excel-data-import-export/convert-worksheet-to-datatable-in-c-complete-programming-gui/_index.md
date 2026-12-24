@@ -30,10 +30,6 @@ title: Konvertera kalkylblad till DataTable i C# – Komplett programmeringsguid
 url: /sv/net/excel-data-import-export/convert-worksheet-to-datatable-in-c-complete-programming-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera kalkylblad till DataTable i C# – Komplett programmeringsguide
 
 Har du någonsin behövt **konvertera kalkylblad till DataTable** men varit osäker på vilket API du ska anropa? Du är inte ensam – många utvecklare stöter på detta hinder när de automatiserar rapporter eller matar Excel‑data till en databas. Den goda nyheten? Med några få rader C# kan du läsa en Excel‑fil till en `DataTable` och vara redo att köra LINQ‑frågor, bulk‑insättningar eller vad som helst därefter.
@@ -234,8 +230,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Export Excel Data to DataTable Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
 - [Export HTML Strings from Excel to DataTable using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

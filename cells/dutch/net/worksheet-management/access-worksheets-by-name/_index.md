@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkbladen op naam openen met Aspose.Cells
 
 ## Invoering
@@ -82,12 +76,3 @@ Gebruik een `foreach` lus om doorheen te itereren `workbook.Worksheets` en contr
 Absoluut! Aspose.Cells ondersteunt .NET Core, .NET Framework en .NET Standard.
 ### Kan ik celopmaak bewerken met Aspose.Cells?
 Ja, Aspose.Cells biedt uitgebreide opties voor het opmaken van cellen, waaronder lettertype, kleur, randen en meer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Filtre automatique et validation Excel
 
 ## Introduction
@@ -43,13 +39,6 @@ Apprenez à extraire la première table d'un classeur Excel en C# avec Aspose.Ce
 ### [Comment utiliser AutoFilter en automatisation Excel C# – Guide complet étape par étape](./how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
 Apprenez à appliquer AutoFilter dans vos projets d'automatisation Excel C# grâce à un guide détaillé pas à pas.
 
-
-
-
-
-
-
-
 ### [Supprimer le filtre automatique dans Excel en C# – Guide complet étape par étape](./remove-autofilter-excel-in-c-complete-step-by-step-guide/)
 Apprenez à supprimer le filtre automatique d'un classeur Excel en C# avec Aspose.Cells grâce à ce guide complet pas à pas.
 ### [Supprimer le filtre automatique dans Excel avec C# – guide étape par étape](./remove-autofilter-in-excel-with-c-step-by-step-guide/)
@@ -64,10 +53,3 @@ Apprenez à ajouter un tableau, désactiver le filtre automatique et enregistrer
 Apprenez à retirer le filtre automatique d'Excel en C# avec Aspose.Cells pour .NET grâce à ce guide complet.
 ### [Désactiver le filtre automatique dans Excel avec C# – guide complet](./how-to-disable-autofilter-in-excel-with-c-complete-guide/)
 Apprenez à désactiver le filtre automatique d'un classeur Excel en C# avec Aspose.Cells grâce à ce guide complet pas à pas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

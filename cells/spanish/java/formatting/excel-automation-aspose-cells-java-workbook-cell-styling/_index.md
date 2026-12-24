@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando la automatización de Excel con Aspose.Cells para Java
 
 ## Introducción
@@ -228,11 +221,3 @@ En esta guía, aprendiste a crear y configurar libros de Excel, agregar hojas de
    - Sí, puedes aplicar estilos a rangos usando el `StyleFlag` clase.
 3. **¿Qué formatos de archivos admite Aspose.Cells para Java?**
    - Admite varios formatos de Excel, incluidos XLSX y CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

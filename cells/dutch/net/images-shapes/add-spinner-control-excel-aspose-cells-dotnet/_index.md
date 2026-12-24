@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Spinner-besturingselement toevoegen aan Excel met Aspose.Cells voor .NET
 
 ## Invoering
@@ -157,12 +150,3 @@ A5: Zorg voor een goede foutverwerking in uw code om uitzonderingen met betrekki
 - **Ondersteuningsforum**: [Aspose.Cells Gemeenschap](https://forum.aspose.com/c/cells/9)
 
 Met deze tutorial bent u goed op weg met het maken van dynamische en interactieve Excel-toepassingen met Aspose.Cells voor .NET. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

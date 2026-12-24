@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการละเว้นข้อผิดพลาดขณะเรนเดอร์ Excel เป็น PDF ด้วย Aspose.Cells .NET
 
 ## การแนะนำ
@@ -175,11 +168,3 @@ wb.Save(outputDir + "outputErrorExcel2Pdf.pdf", opts);
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เมื่อปฏิบัติตามคำแนะนำนี้แล้ว คุณก็ควรจะคุ้นเคยกับการใช้ Aspose.Cells สำหรับ .NET ในโปรเจ็กต์ของคุณเพื่อจัดการการแปลง Excel เป็น PDF ได้อย่างเรียบร้อย ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

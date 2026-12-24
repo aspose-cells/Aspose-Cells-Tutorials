@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java Kullanarak Excel Hücrelerini Resim Olarak Nasıl Dışa Aktarabilirim?
 
 ## giriiş
@@ -209,12 +202,3 @@ Daha fazla keşif için Aspose.Cells'in zengin özellik setini daha derinlemesin
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java'nın anlaşılmasını ve uygulanmasını geliştirmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

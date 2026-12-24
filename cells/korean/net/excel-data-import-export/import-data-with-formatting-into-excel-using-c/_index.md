@@ -21,10 +21,6 @@ title: C#를 사용하여 서식이 포함된 데이터를 Excel에 가져오기
 url: /ko/net/excel-data-import-export/import-data-with-formatting-into-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 서식이 포함된 데이터를 Excel에 가져오기
 
 Excel 워크북에 **서식이 포함된 데이터를 가져오기**가 필요했지만 항상 평범하고 지루한 시트만 나오셨나요? 혼자만 그런 것이 아닙니다. 대부분의 개발자는 기본 가져오기 기능이 원본 데이터에서 정성 들여 설정한 모든 색상과 스타일을 제거한다는 것을 알게 되면서 이 벽에 부딪힙니다.
@@ -283,8 +279,3 @@ class Program
 ## 결론
 
 이제 견고하고 완전한, end
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

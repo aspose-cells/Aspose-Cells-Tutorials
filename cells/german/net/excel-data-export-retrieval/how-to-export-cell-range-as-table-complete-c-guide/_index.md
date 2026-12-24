@@ -37,10 +37,6 @@ title: Wie man einen Zellbereich als Tabelle exportiert – Vollständiger C#‑
 url: /de/net/excel-data-export-retrieval/how-to-export-cell-range-as-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen Zellbereich als Tabelle exportiert – Vollständige C#‑Anleitung
 
 Haben Sie sich jemals gefragt, **wie man einen Zellbereich als Tabelle exportiert**, ohne sich über Formatierungsprobleme die Haare zu raufen? Sie sind nicht allein. Egal, ob Sie Daten in eine Reporting‑Pipeline einspeisen oder einfach einen schnellen CSV‑ähnlichen Dump benötigen, das Beherrschen des Exportprozesses kann Ihnen Stunden manuellen Kopier‑ und Einfügens ersparen.
@@ -211,8 +207,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man sichtbare Excel‑Zeilen mit Aspose.Cells für .NET exportiert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [Wie man Excel‑Dateien in .NET mit Aspose.Cells exportiert: Ein umfassender Leitfaden](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [Wie man mit Aspose.Cells für .NET per Namen auf eine Excel‑Zelle zugreift: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

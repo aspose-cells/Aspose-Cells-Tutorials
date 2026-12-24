@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Option „Berichtsfilterseiten anzeigen“ in .NET
 
 ## Einführung
@@ -110,11 +104,3 @@ Ja, Sie können Aspose.Cells kostenlos testen. Finden Sie es [Hier](https://rele
 Unterstützung erhalten Sie durch die [Aspose-Supportforum](https://forum.aspose.com/c/cells/9).
 ### Wo kann ich Aspose.Cells kaufen?
 Sie können eine Lizenz direkt auf deren [Webseite](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

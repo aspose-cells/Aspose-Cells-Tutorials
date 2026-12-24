@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells 中为图表工作表创建 PDF 书签
 
 ## 介绍
@@ -126,11 +120,3 @@ Aspose.Cells 是一个功能强大的 .NET 库，专为处理 Excel 文件操作
 当然！您可以按照代码中的类似结构，为任意数量的工作表创建书签。
 ### 我可以在哪里找到更多帮助？
 您可以查看 [Aspose 社区支持论坛](https://forum.aspose.com/c/cells/9) 如有任何问题或疑问。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

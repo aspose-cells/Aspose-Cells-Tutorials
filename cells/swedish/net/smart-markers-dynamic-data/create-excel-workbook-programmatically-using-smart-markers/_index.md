@@ -31,10 +31,6 @@ title: Skapa Excel-arbetsbok programatiskt med Smart Markers
 url: /sv/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel‑arbetsbok programatiskt med Smart Markers
 
 Om du behöver **skapa Excel‑arbetsbok programatiskt**, visar den här guiden exakt hur du gör det med Aspose.Cells .NET. Du får också reda på **hur du skapar flera detaljblad** från en enda datakälla och slutligen **sparar arbetsboken som xlsx‑fil** utan några manuella steg.  
@@ -242,17 +238,10 @@ Du vet nu **hur du skapar Excel‑arbetsbok programatiskt**, hur du **skapar fle
 
 Känn dig fri att experimentera med olika namngivningsscheman, styling eller extra kalkylblad – dina nya färdigheter för programmatisk Excel‑generering är redo för produktionsbruk. Lycka till med kodandet!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Create Excel Workbook C# – Add Comment & Save as XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Create Excel Workbook C# – Insert JSON and Save as XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

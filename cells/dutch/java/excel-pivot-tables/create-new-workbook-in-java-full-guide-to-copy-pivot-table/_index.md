@@ -51,10 +51,6 @@ title: Maak een nieuw werkboek in Java – Volledige gids voor het kopiëren van
 url: /nl/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een nieuw werkboek in Java – Volledige gids voor het kopiëren van een draaitabel
 
 Heb je je ooit afgevraagd hoe je **create new workbook** in Java kunt maken terwijl je een complexe draaitabel behoudt? Je bent niet de enige die zich hier zorgen over maakt. In veel rapportage‑apps moet je een draaitabel van een bronbestand naar een nieuw werkboek verplaatsen, misschien om het naar een klant te sturen of om verdere berekeningen uit te voeren. Het goede nieuws? Met een handvol regels kun je precies dat doen—geen handmatig kopiëren‑plakken nodig.
@@ -246,8 +242,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe draaitabellen te maken in Excel met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Hoe de bron van een Excel‑draaitabel bij te werken met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Hoe Excel te maken en te exporteren naar HTML met Aspose.Cells Java | Gids voor werkboek‑operaties](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

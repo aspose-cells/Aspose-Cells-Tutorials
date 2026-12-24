@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 차트 레이블 사용자 지정: 완전한 가이드
 
 ## 소개
@@ -152,12 +145,3 @@ Aspose.Cells를 CRM이나 ERP와 같은 다른 시스템과 통합하면 데이�
 - [무료 체험판 및 임시 라이센스](https://releases.aspose.com/cells/net/)
 
 Aspose.Cells를 통해 자동화된 Excel 솔루션의 세계로 뛰어들어 오늘부터 데이터 표현 역량을 강화하세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

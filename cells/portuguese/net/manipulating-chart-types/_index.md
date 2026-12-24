@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulando Tipos de Gráficos
 
 ## Introdução
@@ -55,11 +49,3 @@ Aprenda a aplicar as cores do tema Microsoft em séries de gráficos usando o As
 Aprenda a modificar gráficos de linhas no Excel usando o Aspose.Cells para .NET com este guia detalhado passo a passo.
 ### [Modificar gráfico de pizza](./modify-pie-chart/)
 Descubra o poder do Aspose.Cells para .NET para modificar seus gráficos de pizza do Excel sem esforço. Siga este tutorial para obter orientações passo a passo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

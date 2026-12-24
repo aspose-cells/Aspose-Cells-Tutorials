@@ -71,10 +71,6 @@ url: /pl/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanowanie dostosowywania wykresów w Javie z Aspose.Cells: zmiana kształtów etykiet danych
 
 ## Wprowadzenie
@@ -233,8 +229,6 @@ A: Iteruj po `ws.getCharts()` i zastosuj tę samą logikę `setShapeType` do kol
 **Testowano z:** Aspose.Cells 25.3 for Java  
 **Autor:** Aspose  
 
-
-
 ```java
 Workbook wb = new Workbook("YOUR_DATA_DIRECTORY/sampleSetShapeTypeOfDataLabelsOfChart.xlsx");
 ```
@@ -255,11 +249,3 @@ wb.save("YOUR_OUTPUT_DIRECTORY/outputSetShapeTypeOfDataLabelsOfChart.xlsx");
 - [Modyfikacja etykiet danych wykresu Excel przy użyciu Aspose.Cells Java](/cells/java/charts-graphs/modify-excel-chart-data-labels-aspose-cells-java/)
 - [Jak zmienić rozmiar etykiet w wykresach Excel przy użyciu Aspose.Cells dla Javy](/cells/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/)
 - [Dodawanie etykiet do wykresów Excel przy użyciu Aspose Cells dla Javy](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

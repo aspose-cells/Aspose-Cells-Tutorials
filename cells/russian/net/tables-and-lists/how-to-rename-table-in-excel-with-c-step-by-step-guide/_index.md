@@ -25,10 +25,6 @@ title: Как переименовать таблицу в Excel с помощь
 url: /ru/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как переименовать таблицу в Excel с помощью C# – Пошаговое руководство
 
 Когда‑нибудь задавались вопросом **how to rename table** в рабочей книге Excel программно? Возможно, вы автоматизируете ежемесячный отчёт, и значение по умолчанию “Table1” просто не подходит. Хорошая новость? Переименовать таблицу — проще простого, если использовать C# и библиотеку Aspose.Cells.  
@@ -242,8 +238,3 @@ A: Excel ограничивает имена таблиц 255 символами
 Попробуйте это в своих отчётах — возможно, переименуйте таблицу “RawData” во что‑то более бизнес‑ориентированное, или генерируйте имена на лету, основываясь на текущем месяце. Этот подход масштабируется, будь то один лист или целая коллекция рабочих книг.  
 
 Если этот гид оказался полезным, рассмотрите связанные темы, такие как **how to add a new table**, **how to delete a table**, или **how to format table styles programmatically**. Продолжайте экспериментировать и счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

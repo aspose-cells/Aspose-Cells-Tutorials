@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u versleutelde Excel-bestanden opent met Aspose.Cells voor .NET: een veilige handleiding
 
 Het openen van versleutelde Excel-bestanden is cruciaal voor ontwikkelaars die gevoelige gegevens verwerken. Met Aspose.Cells voor .NET kunt u deze taak veilig en efficiënt beheren. Deze handleiding begeleidt u bij het gebruik van Aspose.Cells om versleutelde Excel-bestanden te openen.
@@ -126,11 +119,3 @@ Ontdek verder op [Aspose-documentatie](https://reference.aspose.com/cells/net/) 
 - **Gratis proefperiode**: Begin met een gratis proefperiode om de functies te testen [hier](https://releases.aspose.com/cells/net/).
 - **Tijdelijke licentie**: Vraag een tijdelijke vergunning aan [hier](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Doe mee aan de discussie en krijg hulp van de community op [Aspose-ondersteuningsforums](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

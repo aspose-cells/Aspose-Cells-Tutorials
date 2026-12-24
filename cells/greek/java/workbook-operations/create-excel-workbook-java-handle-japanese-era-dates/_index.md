@@ -39,10 +39,6 @@ title: 'Δημιουργία βιβλίου εργασίας Excel σε Java: δ
 url: /el/java/workbook-operations/create-excel-workbook-java-handle-japanese-era-dates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία excel workbook java: διαχείριση ημερομηνιών ιαπωνικής εποχής
 
 Αν χρειάζεστε να **create excel workbook java** και να δουλέψετε με ημερομηνίες ιαπωνικής εποχής, αυτό το tutorial σας δείχνει ακριβώς πώς. Θα μάθετε να εισάγετε μια ημερομηνία όπως “R3/05/01”, να αφήσετε το Aspose.Cells να την ερμηνεύσει ως ημερομηνία Γρηγοριανού ημερολογίου, και στη συνέχεια **save workbook as xlsx**.
@@ -183,8 +179,3 @@ java -cp ".:path/to/aspose-cells-23.10.jar" JapaneseEraExample
 - [Πώς να δημιουργήσετε και να αποθηκεύσετε ένα βιβλίο εργασίας Excel ως SVG χρησιμοποιώντας το Aspose.Cells για Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Δημιουργία και αποθήκευση βιβλίου εργασίας Excel Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Δημιουργία και αποθήκευση βιβλίου εργασίας Excel Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

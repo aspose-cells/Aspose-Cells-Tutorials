@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Защитите весь рабочий лист паролем с помощью Aspose.Cells
 
 ## Введение
@@ -112,11 +106,3 @@ wb.Save(dataDir + "output.xls", SaveFormat.Excel97To2003);
 Конечно! Вы можете легко позвонить `Unprotect` метод на рабочем листе, когда вы хотите снять защиту.
 ### Могу ли я протестировать Aspose.Cells перед покупкой?
 Да! Aspose.Cells предлагает [бесплатная пробная версия](https://releases.aspose.com/) чтобы вы могли изучить его возможности.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

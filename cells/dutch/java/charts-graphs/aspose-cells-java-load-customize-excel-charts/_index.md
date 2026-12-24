@@ -56,12 +56,6 @@ url: /nl/java/charts-graphs/aspose-cells-java-load-customize-excel-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiek exporteren naar PNG met Aspose.Cells Java
 
 ## Inleiding
@@ -254,20 +248,11 @@ Door deze stappen onder de knie te krijgen, kun je betrouwbaar **grafiek exporte
 **Getest met:** Aspose.Cells 25.3 for Java  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe Excel‑grafieken exporteren als SVG met Aspose.Cells Java voor schaalbare vectorafbeeldingen](/cells/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Excel‑grafieken exporteren naar PDF met Aspose.Cells voor Java: gids voor aangepaste paginagroottes](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
 - [Hoe Excel‑grafieken aanpassen met themakleuren met Aspose.Cells Java](/cells/java/charts-graphs/customize-excel-charts-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```text
 // Direct answer (no code block needed here as per preservation rules)

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحرير الارتباطات التشعبية في مصنف العمل باستخدام Aspose.Cells لـ .NET: دليل شامل
 
 ## مقدمة
@@ -184,12 +177,3 @@ tworkbook.Save("outputEditingHyperlinksOfWorksheet.xlsx");
 - **منتدى الدعم:** [مجتمع دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك مع Aspose.Cells اليوم وأحدث ثورة في طريقة تعاملك مع ملفات Excel في تطبيقات .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

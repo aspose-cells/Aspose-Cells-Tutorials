@@ -24,10 +24,6 @@ title: Skapa ny arbetsbok – Exportera Excel till TXT med full precision
 url: /sv/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa ny arbetsbok – Exportera Excel till TXT med full precision
 
 Har du någonsin behövt **create new workbook** i C# bara för att dumpa data till en ren textfil? Kanske hämtar du en rapport från ett gammalt system och verktyget nedströms bara accepterar ett `.txt`‑flöde. De goda nyheterna? Du behöver inte offra numerisk precision, och du behöver definitivt inte hand‑koda CSV‑strängar.
@@ -203,8 +199,3 @@ Var och en av dessa bygger på samma `Workbook` → `Worksheet` → `TxtSaveOpti
 Om du har följt med, vet du nu exakt hur du **create new workbook**, fyller den och **save worksheet as txt** samtidigt som du behåller varje decimal som du bryr dig om. Det är en liten kodbit, men den löser ett förvånansvärt vanligt huvudvärk när äldre pipelines kräver ren‑text‑indata.
 
 Prova det, justera alternativen, och låt data flöda precis som du vill. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells في Java: إدارة اتصالات مصنفات Excel
 
 ## مقدمة
@@ -205,11 +198,3 @@ public class PrintRelatedListObjects {
 - قم بتحسين استخدام الذاكرة عن طريق إغلاق الكائنات غير المستخدمة على الفور.
 - قم بمعالجة البيانات في أجزاء إذا كنت تتعامل مع مجموعات بيانات ضخمة.
 - قم بتحديث Aspose.Cells for Java بشكل منتظم للاستفادة من تحسينات الأداء وإصلاحات الأخطاء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

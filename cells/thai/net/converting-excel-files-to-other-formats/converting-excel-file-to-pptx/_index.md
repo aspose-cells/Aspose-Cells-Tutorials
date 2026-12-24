@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลงไฟล์ Excel เป็น PPTX โดยโปรแกรมใน .NET
 
 ## การแนะนำ
@@ -107,11 +101,3 @@ Aspose.Cells จะรักษาแผนภูมิ ตาราง แล�
 
 ### เป็นไปได้ไหมที่จะทำการแปลงไฟล์หลาย ๆ ไฟล์โดยอัตโนมัติ?
 ใช่ คุณสามารถทำให้กระบวนการนี้เป็นแบบอัตโนมัติได้โดยการวนซ้ำผ่านรายการไฟล์ Excel และแปลงเป็น PPTX โดยใช้ขั้นตอนเดียวกัน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

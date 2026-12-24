@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak identyfikować arkusze dialogowe w programie Excel za pomocą Aspose.Cells .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -162,11 +155,3 @@ Następne kroki mogą obejmować eksplorację technik manipulacji danymi lub aut
 - **Bezpłatna wersja próbna i licencja tymczasowa**: Rozpocznij od bezpłatnego okresu próbnego lub poproś o tymczasową licencję, korzystając z odpowiednich linków.
 
 Dzięki temu kompleksowemu przewodnikowi jesteś dobrze wyposażony, aby skutecznie zintegrować i wykorzystać Aspose.Cells .NET w swoich projektach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

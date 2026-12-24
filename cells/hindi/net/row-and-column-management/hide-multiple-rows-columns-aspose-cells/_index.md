@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET में एकाधिक पंक्तियाँ और कॉलम छिपाएँ
 
 ## परिचय
@@ -109,11 +103,3 @@ fstream.Close();
 Aspose.Cells XLS, XLSX, CSV, और अधिक सहित विभिन्न फ़ाइल स्वरूपों का समर्थन करता है। [प्रलेखन](https://reference.aspose.com/cells/net/) पूरी सूची के लिए यहां क्लिक करें.
 ### मैं Aspose.Cells को निःशुल्क कैसे आज़मा सकता हूँ?  
 आप डाउनलोड कर सकते हैं [मुफ्त परीक्षण](https://releases.aspose.com/) या आवेदन करें [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) Aspose.Cells के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

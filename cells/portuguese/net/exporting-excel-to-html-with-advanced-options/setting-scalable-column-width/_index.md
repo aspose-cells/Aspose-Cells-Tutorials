@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definindo a largura da coluna escalável programaticamente no Excel
 
 ## Introdução
@@ -103,11 +97,3 @@ Você pode comprar uma licença diretamente da Aspose em seu [página de compra]
 Além de HTML, você pode converter arquivos do Excel para formatos como XLSX, CSV, PDF e muito mais!
 ### Como posso obter suporte para o Aspose.Cells?
 Você pode obter suporte visitando o Aspose [fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai Slicer trong Pivot Table bằng Aspose.Cells cho Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -210,11 +203,3 @@ Truy cập vào trình cắt cho phép tùy chỉnh hoặc kiểm tra thêm.
 **Giải thích:**
 - **Tham số và giá trị trả về:** Mất một `Worksheet` Và `PivotTable` làm đầu vào và không trả về giá trị nhưng sửa đổi bảng tính bằng cách thêm một bộ cắt.
 - **Mục đích:** Thêm một bộ lọc để tăng cường khả năng tương tác dữ liệu trong bảng tổng hợp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 Java Excel 로딩 최적화: 성능 향상을 위한 사용자 지정 워크시트 필터 구현
 
 ## 소개
@@ -190,11 +183,3 @@ Java 및 Excel 처리 능력을 한 단계 끌어올릴 준비가 되셨나요? 
 - **무료 체험:** 무료 체험판으로 시작하세요 [Aspose의 릴리스 페이지](https://releases.aspose.com/cells/java/).
 - **임시 면허:** 테스트를 위한 임시 라이센스를 얻으십시오. [Aspose의 임시 라이센스 포털](https://purchase.aspose.com/temporary-license/).
 - **지원하다:** 도움을 받고 문제를 논의하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

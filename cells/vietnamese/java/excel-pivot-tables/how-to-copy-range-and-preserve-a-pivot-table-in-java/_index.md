@@ -73,10 +73,6 @@ title: Cách sao chép phạm vi và giữ nguyên bảng tổng hợp trong Jav
 url: /vi/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sao chép phạm vi và bảo tồn bảng tổng hợp trong Java
 
 Nếu bạn cần **how to copy range** chứa một bảng tổng hợp, hướng dẫn này cho bạn một cách đáng tin cậy để giữ nguyên bảng tổng hợp. Nhiều nhà phát triển gặp khó khăn khi mất bảng tổng hợp khi xuất dữ liệu, nhưng cách tiếp cận dưới đây cho phép bạn **copy pivot table** dữ liệu mà không phá vỡ chức năng của nó. Khi kết thúc hướng dẫn này, bạn sẽ có thể **preserve pivot table** cấu trúc, **export pivot table** tệp, và hiểu **how to preserve pivot** trong các kịch bản khác nhau.
@@ -265,8 +261,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Sao chép Bảng Tổng hợp trong Java – Bảo tồn, Xuất ra PPTX](/cells/english/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
 - [Cách Cập nhật Nguồn Bảng Tổng hợp Excel với Aspose.Cells cho Java: Hướng dẫn Toàn diện](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Cách Xuất Bảng Tổng hợp dưới dạng Hình ảnh trong C# – Hướng dẫn Từng bước](/cells/english/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

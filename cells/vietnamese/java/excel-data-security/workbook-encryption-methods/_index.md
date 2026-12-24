@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phương pháp mã hóa sổ làm việc
-
 
 ## Giới thiệu về phương pháp mã hóa sổ làm việc
 
@@ -104,11 +97,3 @@ Không, không thể giải mã bảng tính được mã hóa nếu không có 
 ### Aspose.Cells for Java có hỗ trợ mã hóa cho các định dạng tệp khác không?
 
 Aspose.Cells for Java chủ yếu tập trung vào sổ làm việc Excel, nhưng nó cũng có thể hỗ trợ mã hóa cho các định dạng tệp khác. Kiểm tra tài liệu để biết thêm chi tiết.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

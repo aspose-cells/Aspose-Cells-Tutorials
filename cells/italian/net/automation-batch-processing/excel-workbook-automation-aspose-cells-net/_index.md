@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare l'automazione delle cartelle di lavoro di Excel con Aspose.Cells .NET: una guida completa
 
 ## Introduzione
@@ -181,11 +174,3 @@ R2: Sì, puoi applicare stili personalizzati e utilizzare formule contemporaneam
 A3: Utilizzare `FindOptions` con il `LookInType = LookInType.OriginalValues` possibilità di individuare i valori in base al loro contenuto originale.
 **D4: Quali sono le best practice per ottimizzare le prestazioni quando si lavora con file Excel di grandi dimensioni?**
 A4: Utilizzare tecniche efficienti di gestione della memoria, ridurre al minimo i ricalcoli non necessari e sfruttare i metodi di Aspose.Cells per la gestione dei big data.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

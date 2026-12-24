@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Het lint van de draaitabel uitschakelen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -182,11 +175,3 @@ A: Het uitschakelen van UI-elementen kan de prestaties enigszins verbeteren door
 - **Steun**: [Aspose Forums](https://forum.aspose.com/c/cells/9)
 
 We hopen dat deze tutorial nuttig is geweest. Probeer deze oplossingen in je projecten te implementeren en ontdek Aspose.Cells voor .NET verder!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

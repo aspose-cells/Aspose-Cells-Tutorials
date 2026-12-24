@@ -27,10 +27,6 @@ title: Excel‑Kommentar hinzufügen – Wie man eine Excel‑Vorlage mit Smart�
 url: /de/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Comment Excel – Komplett‑Anleitung zum Befüllen einer Excel‑Vorlage mit C#
 
 Haben Sie schon einmal **Add Comment Excel**‑Dateien „on the fly“ erstellen müssen, wussten aber nicht, wie Sie benutzerdefinierten Text in ein vordefiniertes Arbeitsblatt einfügen? Sie sind nicht allein. In vielen Reporting‑ oder QA‑Workflows ist die einfachste Lösung, einen Kommentar in eine Zelle zu setzen, ohne Excel manuell zu öffnen.  
@@ -217,8 +213,3 @@ Wir haben gerade einen konkreten Weg gezeigt, **Add Comment Excel**‑Dateien pr
 Was kommt als Nächstes? Versuchen Sie, mehrere Marker – Kommentare, Zellwerte, Bilder – in einer einzigen Vorlage zu verketten oder integrieren Sie diese Routine in einen Hintergrund‑Service, der tägliche QA‑Reports erzeugt. Das Muster skaliert, und dieselben Prinzipien gelten unabhängig von der Komplexität Ihrer Arbeitsmappe.
 
 Haben Sie ein Szenario, das hier nicht behandelt wurde? Hinterlassen Sie einen Kommentar, und wir schauen es uns gemeinsam an. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

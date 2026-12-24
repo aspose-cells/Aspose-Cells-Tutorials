@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ลบช่องว่างและเรนเดอร์แผ่นงาน Excel เป็นรูปภาพด้วย Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -191,11 +184,3 @@ A2: โดยค่าเริ่มต้น แผ่นงานแต่ล
 
 **คำถามที่ 3: รูปแบบภาพที่รองรับใน Aspose.Cells สำหรับ Java คืออะไร**
 A3: รูปแบบที่รองรับ ได้แก่ EMF, PNG, JPEG, BMP และ GIF
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

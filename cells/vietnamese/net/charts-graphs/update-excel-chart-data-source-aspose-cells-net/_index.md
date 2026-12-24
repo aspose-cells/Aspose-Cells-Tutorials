@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thay đổi nguồn dữ liệu biểu đồ Excel bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -175,11 +168,3 @@ Sẵn sàng áp dụng những gì bạn đã học? Triển khai các giải ph
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Khám phá các tài nguyên này để nâng cao hiểu biết và ứng dụng Aspose.Cells trong các dự án của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

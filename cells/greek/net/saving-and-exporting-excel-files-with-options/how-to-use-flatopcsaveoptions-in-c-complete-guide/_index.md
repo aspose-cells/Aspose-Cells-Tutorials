@@ -65,10 +65,6 @@ title: Πώς να χρησιμοποιήσετε το FlatOpcSaveOptions σε C
 url: /el/net/saving-and-exporting-excel-files-with-options/how-to-use-flatopcsaveoptions-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το FlatOpcSaveOptions σε C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε το FlatOpcSaveOptions** όταν χρειάζεστε μια XML αναπαράσταση ενός βιβλίου εργασίας Excel; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν δυσκολίες προσπαθώντας να εξάγουν ένα υπολογιστικό φύλλο σε μορφή Flat OPC επειδή η τεκμηρίωση είναι διασκορπισμένη και τα παραδείγματα φαίνονται ημιτελή.
@@ -307,8 +303,3 @@ namespace FlatOpcDemo
 - [How to Save .NET Workbooks as Strict Open XML Using Aspose.Cells](/cells/english/net/workbook-operations/save-net-workbook-strict-openxml-aspose-cells/)
 - [How to Save Excel Files in Multiple Formats Using Aspose.Cells .NET (2023 Guide)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [How to Import XML Data into Excel with Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

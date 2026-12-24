@@ -24,10 +24,6 @@ title: Δημιουργία βιβλίου εργασίας Excel C# – Εισ�
 url: /el/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Excel Workbook C# – Εισαγωγή JSON και Αποθήκευση ως XLSX
 
 Έχετε ποτέ χρειαστεί να **create Excel workbook C#** και να ρίξετε κάποιο JSON κατευθείαν σε ένα κελί; Δεν είστε μόνοι—οι προγραμματιστές συχνά αντιμετωπίζουν το ίδιο πρόβλημα όταν έχουν φορτία API ή αρχεία ρυθμίσεων που πρέπει να τοποθετηθούν σε ένα φύλλο εργασίας για αναφορές ή κοινή χρήση.  
@@ -242,8 +238,3 @@ workbook.Save("JsonSingleCell.xls", SaveFormat.Excel97To2003);
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να μετατρέψετε το JSON array σε έναν σωστό πίνακα (ορίστε `ArrayAsSingle = false`) ή εξερευνήστε το στυλ του φύλλου μετά την εισαγωγή. Η ίδια προσέγγιση λειτουργεί για CSV, XML, ή ακόμη και προσαρμοσμένα αντικείμενα—απλώς προσαρμόστε τον τύπο Smart Marker.  
 
 Καλό κώδικα, και νιώστε ελεύθεροι να πειραματιστείτε! Αν αντιμετωπίσετε προβλήματα, αφήστε ένα σχόλιο παρακάτω ή ρίξτε μια ματιά στην επίσημη τεκμηρίωση του Aspose για πιο βαθιές εξερευνήσεις των Smart Markers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

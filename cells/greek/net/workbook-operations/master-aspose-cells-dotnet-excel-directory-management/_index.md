@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Cells .NET για διαχείριση βιβλίων εργασίας και καταλόγων Excel
 
 ## Εισαγωγή
@@ -194,12 +187,3 @@ A5: Αποκτήστε την άδειά σας μέσω δωρεάν δοκιμ
 Για περισσότερες πληροφορίες, ανατρέξτε στο [Πόροι Aspose.Cells](https://reference.aspose.com/cells/net/). 
 
 Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

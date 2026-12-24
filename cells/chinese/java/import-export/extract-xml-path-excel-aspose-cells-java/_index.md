@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells Java 从 Excel 表中提取 XML 路径
 
 ## 介绍
@@ -152,11 +145,3 @@ XML 映射定义了 XML 文件中的数据如何映射到 Excel 工作簿中的�
 - **免费试用**： [免费试用 Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**： [Aspose 支持社区](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java ile Çalışma Kitabı Tasarımı ve SmartMarker İşlemede Ustalaşma
 
 Java için Aspose.Cells'i kullanarak çalışma kitapları tasarlamak ve akıllı işaretçileri verimli bir şekilde işlemek için kesin kılavuza hoş geldiniz! Excel otomasyon görevlerini, özellikle veri odaklı raporlarla uğraşırken, kolaylaştırmak istiyorsanız, bu eğitim size ihtiyacınız olan her şeyi anlatacaktır. Bu yolculuğun sonunda, SmartMarker teknolojisini kullanarak dinamik Excel raporları oluşturmada ustalaşacaksınız.
@@ -202,11 +195,3 @@ Sonraki adımlar daha karmaşık şablonlarla denemeler yapmayı veya bu teknikl
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 
 Java için Aspose.Cells'in gücünü kucaklayın ve veri işleme görevlerinizi kolaylıkla dönüştürün!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

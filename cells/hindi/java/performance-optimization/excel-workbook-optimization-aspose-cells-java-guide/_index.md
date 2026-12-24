@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java के साथ Excel कार्यपुस्तिका अनुकूलन में महारत हासिल करें
 
 ## परिचय
@@ -190,12 +183,3 @@ Aspose.Cells की विभिन्न विशेषताओं, जैस
 - **खरीदें या निःशुल्क आज़माएँ:** खरीद विकल्पों और निःशुल्क परीक्षणों के बारे में अधिक जानें [Aspose खरीद](https://purchase.aspose.com/buy) और [निःशुल्क परीक्षण](https://releases.aspose.com/cells/java/)
 
 यह गाइड जावा में Aspose.Cells के साथ अपनी Excel कार्यपुस्तिकाओं को अनुकूलित करने के लिए एक ठोस आधार प्रदान करता है। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

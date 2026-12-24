@@ -69,10 +69,6 @@ title: วิธีฝังฟอนต์เมื่อบันทึก Exc
 url: /th/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังฟอนต์เมื่อบันทึก Excel เป็น HTML ด้วย C#
 
 การฝังฟอนต์เมื่อบันทึกเวิร์กบุ๊ก Excel เป็น HTML เป็นความต้องการทั่วไปเพื่อรักษลักษณะการแสดงผลที่ตรงกันของสเปรดชีตของคุณบนเบราว์เซอร์ต่าง ๆ หากคุณต้องการส่งออก Excel เป็น HTML พร้อมคงฟอนต์เดิมไว้ คำแนะนำนี้จะแสดงวิธีแก้ไขที่สมบูรณ์พร้อมรันได้ทันที
@@ -276,8 +272,3 @@ class Program
 - [วิธีฝังฟอนต์เมื่อส่งออก Excel เป็น HTML ด้วย C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/)
 - [วิธีฝังฟอนต์เมื่อส่งออก Excel เป็น HTML – คู่มือฉบับสมบูรณ์ C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/)
 - [วิธีใช้ wrapcols และฝังฟอนต์เมื่อบันทึก Excel เป็น HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

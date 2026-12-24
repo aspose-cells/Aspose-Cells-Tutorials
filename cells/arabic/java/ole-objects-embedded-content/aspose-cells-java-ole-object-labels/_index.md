@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تعديل وتأكيد تسميات كائنات OLE في Excel باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -239,11 +232,3 @@ try (FileInputStream fis = new FileInputStream(dataDir + "/sampleAccessAndModify
 ## خاتمة
 
 باتباع هذا الدليل، ستتعلم كيفية تعديل تسميات كائنات OLE والتحقق منها باستخدام Aspose.Cells لجافا. ستساعدك هذه المهارات على إدارة ملفات Excel بكفاءة أكبر في مختلف السيناريوهات المهنية. لمزيد من الاستكشاف، يمكنك التعمق في ميزات Aspose.Cells الأخرى لإطلاق العنان لإمكانياتك في مهام إدارة البيانات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

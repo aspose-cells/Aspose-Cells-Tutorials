@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aangepaste functies implementeren in Aspose.Cells voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -192,11 +185,3 @@ A: Aangepaste functies die met Aspose.Cells zijn gemaakt, zijn specifiek voor de
 
 **V: Wat als mijn aangepaste functie toegang nodig heeft tot externe gegevensbronnen?**
 A: Zorg ervoor dat uw logica rekening houdt met mogelijke latentie en foutverwerking bij het benaderen van deze bronnen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

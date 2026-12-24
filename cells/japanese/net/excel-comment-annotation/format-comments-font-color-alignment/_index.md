@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # コメントの書式設定 - フォント、色、配置
 
 ## 導入
@@ -137,11 +131,3 @@ Aspose.Cellsの無料トライアルは以下からダウンロードできま�
 はい、このチュートリアルで説明されている同様のアプローチを使用して、セルの範囲をループし、プログラムでコメントを追加できます。
 ### Aspose.Cells のサポートはどこで受けられますか?
 サポートについては、Asposeフォーラムをご覧ください。 [ここ](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

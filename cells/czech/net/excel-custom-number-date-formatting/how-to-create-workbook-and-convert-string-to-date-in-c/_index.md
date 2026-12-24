@@ -23,10 +23,6 @@ title: Jak vytvořit sešit a převést řetězec na datum v C#
 url: /cs/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit sešit a převést řetězec na datum v C#
 
 Už jste se někdy zamýšleli **jak vytvořit sešit**, který změní prostý text jako `"R3-04-01"` na skutečnou hodnotu `DateTime`? Nejste v tom sami — mnoho vývojářů narazí na tento problém při načítání dat ze starých systémů nebo uživatelského vstupu. Dobrá zpráva? S několika řádky C# a Aspose.Cells to zvládnete během chvilky, bez ručního parsování.
@@ -186,8 +182,3 @@ Odtud můžete logiku rozšířit na celé sloupce, importovat CSV data nebo dok
 Jste připraveni posunout se dál? Vyzkoušejte vlastní číselný formát (`Number = 22`) pro zobrazení dat jako `yyyy-mm-dd`, nebo prozkoumejte utilitu `DateTimeConversion` v Aspose.Cells pro složitější scénáře.
 
 Šťastné programování! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

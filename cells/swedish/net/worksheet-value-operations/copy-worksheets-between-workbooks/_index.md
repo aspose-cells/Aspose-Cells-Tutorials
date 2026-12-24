@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiera kalkylblad mellan två arbetsböcker med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -92,11 +86,3 @@ Ja, du kan kopiera ett kalkylblad till en befintlig arbetsbok genom att ange kal
 Självklart! Använd efter kopiering `destinationWorkbook.Worksheets[0].Name = "NewSheetName";` för att byta namn på kalkylbladet.
 ### Behöver jag en licens för att använda Aspose.Cells?  
 Du kan prova Aspose.Cells med en [gratis tillfällig licens](https://purchase.aspose.com/temporary-license/) eller köp en fullständig licens för obegränsad åtkomst.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

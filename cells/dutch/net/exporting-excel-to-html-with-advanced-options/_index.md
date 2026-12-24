@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel exporteren naar HTML met geavanceerde opties
 
 ## Invoering
@@ -273,11 +267,3 @@ Leer hoe u lettertypen insluit in de HTML-uitvoer bij het exporteren van Excel m
 Leer hoe u lettertypen insluit in de HTML-uitvoer bij het exporteren van Excel met Aspose.Cells voor .NET
 ### [Hoe Excel naar HTML converteren met volledige opmaak in C#](./how-to-convert-excel-to-html-with-full-formatting-in-c/)
 Leer hoe u Excel‑bestanden volledig opgemaakt naar HTML converteert met C# en Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

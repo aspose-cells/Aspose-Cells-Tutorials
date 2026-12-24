@@ -68,10 +68,6 @@ title: Hoe een draaitabel te kopiëren in C# – Complete programmeergids
 url: /nl/net/pivot-tables/how-to-copy-pivot-table-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een draaitabel te kopiëren in C# – Complete programmeergids
 
 Heb je je ooit afgevraagd **hoe je een draaitabel** van het ene Excel‑bestand naar het andere kunt kopiëren zonder het onderliggende gegevensmodel te verliezen? Je bent niet de enige. In veel rapportage‑pijplijnen moet je een draaitabel dupliceren, naar een klant verzenden, of in een archief opslaan – in feite elke situatie waarin dezelfde analyse in een andere werkmap leeft.  
@@ -260,8 +256,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

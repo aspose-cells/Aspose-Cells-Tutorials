@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή κατεύθυνσης ετικέτας τικ
 
 ## Εισαγωγή
@@ -148,11 +142,3 @@ Console.WriteLine("ChangeTickLabelDirection executed successfully.");
 
 ### Μπορώ να πάρω προσωρινή άδεια οδήγησης;  
 Ναι, μπορείτε να ζητήσετε προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-pagina's in Java beperken met Aspose.Cells: een stapsgewijze handleiding
 
 ## Invoering
@@ -140,11 +133,3 @@ Om uw kennis te vergroten, kunt u de extra functies van Aspose.Cells verkennen, 
 - **Gratis proefperiode**: [Aspose.Cells gratis proefperiode](https://releases.aspose.com/cells/java/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum voor Cellen](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

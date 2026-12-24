@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení předvoleb obrázků pro HTML v .NET
 
 ## Zavedení
@@ -159,11 +153,3 @@ Aspose.Cells podporuje export do více obrazových formátů, včetně PNG, JPEG
 ### Jak získám podporu pro Aspose.Cells?
 
 Pro podporu můžete navštívit [Fórum Aspose](https://forum.aspose.com/c/cells/9) kde vám mohou pomoci komunitní a podpůrné týmy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

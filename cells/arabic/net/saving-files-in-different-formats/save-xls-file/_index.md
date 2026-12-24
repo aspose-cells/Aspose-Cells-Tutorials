@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ ملف XLS
 
 ## مقدمة
@@ -104,11 +98,3 @@ if (response != null)
 نعم، تم تحسين Aspose.Cells لتحسين الأداء ويمكنه التعامل مع مجموعات البيانات الكبيرة بكفاءة.
 ### أين يمكنني العثور على المزيد من الوثائق التفصيلية؟
 يمكنك الرجوع إلى الوثائق [هنا](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

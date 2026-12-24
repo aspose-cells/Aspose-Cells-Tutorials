@@ -49,12 +49,6 @@ url: /cs/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rekurzivní výpočet buněk pomocí Aspose.Cells Gradle v Javě
 
 ## Úvod
@@ -208,17 +202,8 @@ for (int i = 0; i < 1000000; i++) {
 }
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Optimalizace načítání Excelu v Javě pomocí Aspose.Cells&#58; Implementace vlastních filtrů listů pro zvýšený výkon](/cells/java/performance-optimization/java-excel-optimization-aspose-cells-filters/)
 - [Mistrovství v Aspose.Cells Java&#58; Implementace chytrých značek a vzorců pro automatizaci Excelu](/cells/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [Automatizace Excelu s Aspose.Cells Java&#58; Správa vlastností sešitu a efektivní ukládání souborů](/cells/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

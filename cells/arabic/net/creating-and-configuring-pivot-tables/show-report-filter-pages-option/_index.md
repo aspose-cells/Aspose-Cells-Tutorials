@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خيار إظهار صفحات تصفية التقارير في .NET
 
 ## مقدمة
@@ -110,11 +104,3 @@ Aspose.Cells هي مكتبة متعددة الاستخدامات لتطبيقا�
 يمكنك الحصول على الدعم من خلال [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
 ### أين يمكنني شراء Aspose.Cells؟
 يمكنك شراء الترخيص مباشرة من موقعهم [موقع إلكتروني](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

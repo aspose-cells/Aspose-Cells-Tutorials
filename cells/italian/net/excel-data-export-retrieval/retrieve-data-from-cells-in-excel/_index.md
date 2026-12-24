@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperare dati dalle celle in Excel
 
 ## Introduzione
@@ -46,7 +40,6 @@ Una volta importati questi namespace, sei pronto per iniziare a scrivere codice.
 
 Il primo passo è definire il percorso della directory dei documenti in cui si trova il file Excel. Questo è fondamentale perché indica all'applicazione dove trovare il file con cui si desidera lavorare.
 
-
 ```csharp
 // Percorso verso la directory dei documenti.
 string dataDir = "Your Document Directory";
@@ -57,7 +50,6 @@ Sostituire `"Your Document Directory"` con il percorso effettivo in cui ti trovi
 ## Passaggio 2: aprire la cartella di lavoro esistente
 
 Ora che hai impostato la directory dei documenti, il passo successivo è aprire la cartella di lavoro (file Excel) con cui vuoi lavorare.
-
 
 ```csharp
 // Apertura di una cartella di lavoro esistente
@@ -70,7 +62,6 @@ Qui creiamo un `Workbook` oggetto passando il percorso completo del file Excel. 
 
 Dopo aver aperto la cartella di lavoro, dovrai accedere al foglio di lavoro specifico da cui desideri recuperare i dati. In questo caso, accederemo al primo foglio di lavoro.
 
-
 ```csharp
 // Accesso al primo foglio di lavoro
 Worksheet worksheet = workbook.Worksheets[0];
@@ -81,7 +72,6 @@ IL `Worksheets` La raccolta consente di accedere a diversi fogli nella cartella 
 ## Passaggio 4: scorrere le celle
 
 Ora che hai il foglio di lavoro, è il momento di scorrere ogni cella per recuperare i dati. È qui che avviene la magia!
-
 
 ```csharp
 foreach (Cell cell1 in worksheet.Cells)
@@ -161,11 +151,3 @@ Puoi ottenere supporto visitando il [Forum di Aspose](https://forum.aspose.com/c
 
 ### È disponibile una licenza temporanea?  
 Sì, Aspose offre una licenza temporanea a scopo di valutazione. Puoi trovare maggiori informazioni. [Qui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

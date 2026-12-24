@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel'de Bir Kabarcık Grafiği Oluşturma
 
 ## giriiş
@@ -182,12 +175,3 @@ Aspose.Cells for .NET kullanarak bir kabarcık grafiği oluşturmak için temel 
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzu takip ederek, artık Aspose.Cells for .NET kullanarak Excel'de kabarcık grafikleri oluşturmak ve düzenlemek için iyi bir donanıma sahip olmalısınız. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

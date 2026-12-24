@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Používání předdefinovaných stylů a formátování v Excelu
 
 ## Zavedení
@@ -106,11 +100,3 @@ Zkušební verze může omezovat některé funkce, ale je to skvělý způsob, j
 Můžete upravovat písma, barvy, ohraničení a mnoho dalšího, což umožňuje rozsáhlé přizpůsobení tabulek.
 ### Kde najdu podrobnější dokumentaci?
 Zkontrolujte komplexní [dokumentace](https://reference.aspose.com/cells/net/) pro další příklady a funkce.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

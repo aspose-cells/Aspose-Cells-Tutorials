@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostazione del carattere a livello di programmazione in Excel
 
 ## Introduzione
@@ -114,11 +108,3 @@ Aspose.Cells è un prodotto commerciale, ma puoi provarlo gratuitamente con una 
 Sì! Puoi impostare la formattazione di un'intera riga o colonna in base al valore di una cella specifica utilizzando la formattazione condizionale.
 ### Dove posso trovare maggiori informazioni su Aspose.Cells?  
 Puoi trovare ampia documentazione e risorse su [Pagina di documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

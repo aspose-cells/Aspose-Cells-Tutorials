@@ -35,10 +35,6 @@ title: Java में wrapcols का उपयोग कैसे करें 
 url: /hi/java/advanced-features/how-to-use-wrapcols-in-java-reshape-array-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में wrapcols का उपयोग कैसे करें – Excel में एरे को पुनः आकार देना
 
 यदि आपको **how to use wrapcols** की आवश्यकता है ताकि आप मानों की एक सपाट सूची को कई‑पंक्तियों की रेंज में बदल सकें, तो यह गाइड आपको सटीक चरण दिखाता है। आप एक **excel wrapcols example** देखेंगे जो 1‑D एरे को 3‑पंक्ति × 2‑कॉलम ब्लॉक में पुनः आकार देता है, और आप सीखेंगे कि Aspose.Cells के साथ **save workbook to file** कैसे किया जाता है।
@@ -242,8 +238,3 @@ public class WrapColsDemo {
 - [Aspose.Cells for Java का उपयोग करके Excel फ़ाइल कैसे खोलें: एक पूर्ण गाइड](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [Aspose.Cells for Java का उपयोग करके Excel वर्कबुक कैसे बनाएं और मर्ज करें | पूर्ण गाइड](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
 - [Aspose.Cells for Java (वर्कबुक ऑपरेशन्स) का उपयोग करके Excel शीट्स को इमेजेज़ के रूप में रेंडर कैसे करें](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

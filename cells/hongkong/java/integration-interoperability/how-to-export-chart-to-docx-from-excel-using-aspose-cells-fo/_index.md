@@ -33,10 +33,6 @@ title: 如何使用 Aspose.Cells for Java 從 Excel 匯出圖表至 DOCX
 url: /zh-hant/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 從 Excel 工作簿匯出圖表至 docx
 
 如果您需要直接從 Excel 檔案 **export chart to docx**，本教學提供一個即用即跑的解決方案。完成本指南後，您還將了解如何 **convert Excel workbook to docx**，同時保留可編輯的圖表，讓產生的 Word 文件可在不失真情況下進行修改。
@@ -204,8 +200,3 @@ public class ExportEditableChartToDocx {
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Automate Excel Chart Access Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/charts-graphs/excel-charts-access-aspose-cells-java/)
 - [Customize Excel Chart Data Labels Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

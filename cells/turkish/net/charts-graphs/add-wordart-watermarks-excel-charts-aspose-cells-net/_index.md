@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel Grafiklerine WordArt Filigranları Ekleme: Adım Adım Kılavuz
 
 ## giriiş
@@ -191,11 +184,3 @@ Bu eğitimde, Aspose.Cells .NET kullanarak Excel grafiklerine WordArt filigranla
 - [Ücretsiz Deneme ve Geçici Lisans Bilgileri](https://releases.aspose.com/cells/net/)
 
 Bu kılavuzu takip ederek, artık .NET kullanarak Excel grafiklerine WordArt filigranları eklemek için Aspose.Cells'i nasıl kullanacağınıza dair sağlam bir anlayışa sahip olmalısınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

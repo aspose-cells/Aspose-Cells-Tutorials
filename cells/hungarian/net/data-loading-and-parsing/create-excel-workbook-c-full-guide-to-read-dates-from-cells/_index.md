@@ -50,10 +50,6 @@ title: Excel munkafüzet létrehozása C#-ban – Teljes útmutató a cellákban
 url: /hu/net/data-loading-and-parsing/create-excel-workbook-c-full-guide-to-read-dates-from-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása C# – Teljes útmutató a cellákból dátumok olvasásához
 
 Valaha szükséged volt **create Excel workbook C#**-ra, de nem tudtad, hogyan nyerj ki egy dátumot egy cellából? Nem vagy egyedül. Akár régi adatokat dolgozol fel, jelentéskészítő eszközt építesz, vagy csak automatizálsz egy táblázatot, a dátumok helyes kezelése komoly fejfájást okozhat – különösen, ha a forrás nem‑gregorián naptárat használ.
@@ -277,8 +273,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Mesteri Excel manipuláció Aspose.Cells használatával Java-hoz: Munkafüzet műveletek és cellastílusok útmutatója](/cells/english/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [Excel műveletek Aspose Cells Java munkafüzet cella iteráció](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
 - [Excel műveletek Aspose Cells Java munkafüzet betöltés cellaszámlálás](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

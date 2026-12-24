@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Integrasi Data dan Bagan di Excel dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -209,12 +202,3 @@ Pertimbangkan untuk menjelajah lebih jauh dengan mempelajari fitur yang lebih ca
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Pelajari Aspose.Cells untuk .NET dan mulailah mengubah alur kerja Excel Anda hari ini!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

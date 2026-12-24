@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة فواصل الصفحات في Excel
 
 ## مقدمة
@@ -127,11 +121,3 @@ Aspose.Cells هي مكتبة قوية لإنشاء ملفات Excel ومعالج
 ### هل يوجد مجتمع لدعم Aspose؟
 
 بالتأكيد! يمكنك الوصول إلى منتدى مجتمع Aspose للدعم والمناقشات. [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

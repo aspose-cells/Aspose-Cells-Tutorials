@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 將列印區域匯出為 HTML：綜合指南
 
 ## 介紹
@@ -195,11 +188,3 @@ workbook.Save("outputInlineCharts.html", saveOptions);
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過本指南，您可以開始使用 Aspose.Cells for .NET 將列印區域從 Excel 檔案匯出為 HTML。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

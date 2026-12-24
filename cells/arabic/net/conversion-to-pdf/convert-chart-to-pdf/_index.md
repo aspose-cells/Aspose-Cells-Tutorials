@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل المخطط إلى PDF في .NET
 
 ## مقدمة
@@ -104,11 +98,3 @@ Aspose.Cells هي مكتبة .NET قوية تسمح للمطورين بإنشا�
 نعم، بالإضافة إلى XLS/XLSX، يدعم Aspose.Cells مجموعة متنوعة من التنسيقات، بما في ذلك CSV وPDF وHTML والمزيد.
 ### هل يمكنني شراء ترخيص لـ Aspose.Cells؟
 بالتأكيد! يمكنك ذلك [شراء ترخيص](https://purchase.aspose.com/buy) على موقع Aspose للحصول على فوائد الإصدار الكامل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

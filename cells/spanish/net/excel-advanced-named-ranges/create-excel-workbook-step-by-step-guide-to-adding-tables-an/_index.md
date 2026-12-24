@@ -25,10 +25,6 @@ title: Crear libro de Excel – Guía paso a paso para agregar tablas y reglas d
 url: /es/net/excel-advanced-named-ranges/create-excel-workbook-step-by-step-guide-to-adding-tables-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear Libro de Excel – Guía Completa en C# sobre Tablas y Nombres
 
 ¿Alguna vez necesitaste **crear un libro de Excel** programáticamente y te preguntaste por qué el nombre de tu tabla colisiona repentinamente con un rango con nombre? No estás solo. En muchos proyectos de automatización, en el momento en que intentas darle a una tabla un identificador amigable, Excel lanza un *named range error* que detiene todo el proceso.
@@ -188,8 +184,3 @@ Siéntete libre de experimentar—cambia el rango, agrega más tablas, o juega c
 ---
 
 *¡Feliz codificación, y que tus libros nunca vuelvan a chocar!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

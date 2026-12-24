@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Inserir uma linha no Excel usando Aspose.Cells .NET: um guia completo para desenvolvedores C#
 ## Introdução
 Deseja automatizar o gerenciamento de arquivos do Excel com C#? O Aspose.Cells para .NET é a poderosa biblioteca que simplifica essas tarefas, oferecendo recursos abrangentes. Este guia o orientará na inserção de linhas em uma planilha do Excel usando o Aspose.Cells para .NET.
@@ -119,11 +112,3 @@ Agora você aprendeu a inserir linhas com eficiência em uma planilha do Excel u
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Embarque hoje mesmo em sua jornada para dominar a manipulação do Excel com o Aspose.Cells para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

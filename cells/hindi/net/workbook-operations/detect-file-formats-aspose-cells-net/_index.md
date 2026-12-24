@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ फ़ाइल प्रारूप पहचान में महारत हासिल करना
 
 ## परिचय
@@ -189,11 +182,3 @@ Console.WriteLine(finfo.FileFormatType);
 - [Aspose.Cells दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/)
 - [.NET के लिए Aspose.Cells डाउनलोड करें](https://releases.aspose.com/cells/net/)
 - [खरीद लाइसेंस](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

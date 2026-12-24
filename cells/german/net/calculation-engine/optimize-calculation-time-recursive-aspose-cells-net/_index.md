@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimieren der Excel-Berechnungszeit mithilfe rekursiver Optionen in Aspose.Cells für .NET
 
 ## Einführung
@@ -188,11 +181,3 @@ Optimieren Sie, indem Sie unnötige Neuberechnungen reduzieren, Ressourcen richt
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Nach diesem Tutorial sind Sie bestens gerüstet, um Excel-Berechnungen mit Aspose.Cells für .NET effizient durchzuführen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

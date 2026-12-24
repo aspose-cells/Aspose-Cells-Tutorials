@@ -36,10 +36,6 @@ title: Cómo crear Excel a partir de una plantilla y generar hojas repetidas
 url: /es/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear Excel a partir de una plantilla y generar hojas repetidas
 
 Si necesitas **create Excel from template** y duplicar automáticamente una hoja de cálculo para cada fila en un `DataSet`, este tutorial te muestra exactamente cómo. Usando los smart markers de Aspose.Cells puedes **export dataset to sheets**, repetir la hoja de cálculo y obtener un libro que contiene **multiple worksheets** sin escribir ningún código de bucle tú mismo.
@@ -230,8 +226,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Crear un libro de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells Java: Crear y guardar libros de Excel - Guía paso a paso](/cells/english/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Crear y personalizar libros de Excel usando Aspose.Cells Java: Guía paso a paso](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

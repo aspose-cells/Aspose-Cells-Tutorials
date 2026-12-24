@@ -36,10 +36,6 @@ title: जावा में एक्सेल वर्कबुक बना
 url: /hi/java/formatting/create-excel-workbook-java-and-apply-column-number-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel वर्कबुक जावा बनाएं और कॉलम नंबर फ़ॉर्मेट लागू करें
 
 यदि आपको **create Excel workbook java** बनाना है और संख्यात्मक कॉलम को स्टाइल करना है, तो यह गाइड आपको ठीक-ठीक दिखाएगा। आप सीखेंगे कि SQL डेटा को Excel में कैसे इम्पोर्ट करें, प्रत्येक कॉलम के लिए नंबर फ़ॉर्मेट कैसे सेट करें, और Aspose.Cells लाइब्रेरी का उपयोग करके **save workbook as XLSX** कैसे करें।
@@ -253,8 +249,3 @@ public class CreateExcelWorkbookJava {
 - [Aspose.Cells for Java का उपयोग करके Excel वर्कबुक को SVG के रूप में बनाना और सहेजना कैसे करें](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Excel वर्कबुक बनाएं और सहेजें Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Excel वर्कबुक बनाएं और सहेजें Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحديث صيغ Power Query في Excel باستخدام Aspose.Cells .NET
 
 ### مقدمة
@@ -189,11 +182,3 @@ Console.WriteLine("UpdatePowerQueryFormulaItem executed successfully.");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا البرنامج التعليمي، أصبحتَ الآن جاهزًا لاستخدام قوة Aspose.Cells لـ .NET في تحديث صيغ Power Query. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

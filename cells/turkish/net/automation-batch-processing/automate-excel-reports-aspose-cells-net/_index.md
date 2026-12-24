@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel Raporlarını Otomatikleştirin
 ## Kapsamlı Adım Adım Kılavuz
 ### giriiş
@@ -186,11 +179,3 @@ Bir sonraki adımı atmaya hazır mısınız? Bu çözümü bugün projelerinizd
 - [Ücretsiz Deneme İndir](https://releases.aspose.com/cells/net/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

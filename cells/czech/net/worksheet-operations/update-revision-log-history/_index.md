@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizovat historii protokolu revizí ve sdíleném sešitu
 
 ## Zavedení
@@ -95,12 +89,3 @@ Ano! Můžete si stáhnout bezplatnou zkušební verzi a vyzkoušet si její fun
 Pokud potřebujete pomoc, navštivte [Fórum Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### Jak si mohu koupit Aspose.Cells?
 Můžete si ho bezpečně koupit [zde](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

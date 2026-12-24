@@ -28,10 +28,6 @@ title: Применение числового формата в Excel – по�
 url: /ru/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применить числовой формат Excel – Как стилизовать столбцы Excel в C#
 
 Когда‑нибудь задавались вопросом, как **apply number format excel** во время обхода `DataTable`? Вы не одиноки. Большинство разработчиков сталкиваются с проблемой, когда нужен заголовок синего шрифта *и* столбец, отформатированный как валюта, в одной операции импорта. Хорошая новость? С несколькими строками C# и правильными объектами стиля вы можете сделать это без пост‑обработки листа.
@@ -274,8 +270,3 @@ class ExcelStyler
 - Попробуйте **set column number format** для дат, процентов или пользовательской научной нотации.
 
 Есть свой вариант? Делитесь в комментариях — давайте поддерживать
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

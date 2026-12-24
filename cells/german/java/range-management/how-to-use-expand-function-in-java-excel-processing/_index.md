@@ -37,10 +37,6 @@ title: Wie man die Expand‑Funktion in der Java‑Excel‑Verarbeitung verwende
 url: /de/java/range-management/how-to-use-expand-function-in-java-excel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die EXPAND‑Funktion in der Java‑Excel‑Verarbeitung verwendet
 
 Wenn Sie **wie man die EXPAND‑Funktion verwendet** beim Arbeiten mit Excel‑Dateien in Java benötigen, zeigt Ihnen dieser Leitfaden genau, wie es geht. Am Ende des Tutorials können Sie Excel‑Datei‑Java‑Projekte lesen und schreiben, die Zellbereiche dynamisch mit der `EXPAND`‑Formel erweitern.
@@ -222,17 +218,10 @@ Passen Sie das Beispiel gern an Ihre eigenen Projekte an, und lassen Sie die `EX
 
 *Viel Spaß beim Coden!*
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Features meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [How to Use SEQUENCE in Java Excel Workbook – Step‑by‑Step Guide](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
 - [How to Use WRAPCOLS in Java – Complete Excel WRAPCOLS Example](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
 - [How to Use Reduce in Excel with Java – Lambda Formula Guide](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

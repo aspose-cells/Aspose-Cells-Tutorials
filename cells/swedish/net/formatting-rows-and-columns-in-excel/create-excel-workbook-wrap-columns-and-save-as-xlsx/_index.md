@@ -23,10 +23,6 @@ title: Skapa Excel-arbetsbok – Radbryt kolumner och spara som XLSX
 url: /sv/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok – Wrappa kolumner och spara som XLSX
 
 Har du någonsin behövt **skapa en Excel-arbetsbok** programatiskt och undrat hur du får data att passa snyggt i en flerkolumnslayout? Du är inte ensam. I den här handledningen går vi igenom hur du skapar arbetsboken, applicerar `WRAPCOLS`‑formeln för att **wrappa kolumner i Excel**, tvingar motorn att beräkna resultatet, och slutligen **spara arbetsboken som XLSX** så att du kan öppna den i vilket kalkylprogram som helst.
@@ -206,8 +202,3 @@ Du vet nu **how to create Excel workbook**‑objekt i C#, hur du applicerar den 
 - Integrera denna logik i en ASP.NET Core‑endpoint så att användare kan ladda ner en anpassad rapport med ett enda klick.
 
 Känn dig fri att justera kolumnantalet, källintervallet eller utsökvägen för att passa dina egna projektbehov. Om du stöter på problem, lämna en kommentar nedan—lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

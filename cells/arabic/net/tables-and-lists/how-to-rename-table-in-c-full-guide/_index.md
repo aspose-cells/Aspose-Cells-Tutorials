@@ -47,10 +47,6 @@ title: كيفية إعادة تسمية جدول في C# – دليل كامل
 url: /ar/net/tables-and-lists/how-to-rename-table-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إعادة تسمية جدول في C# – دليل كامل
 
 هل تساءلت يومًا **how to rename table** في مستند Word أثناء كتابة كود أتمتة C#؟ لست وحدك—المطورون يواجهون باستمرار المشكلة التي يكون فيها الجدول يحمل اسمًا بالفعل وتقوم الـ API بإلقاء استثناء. في هذا الدرس سنستعرض طريقة نظيفة ودفاعية لإعادة تسمية ذلك الجدول، **set table name c#** بأمان، وحتى **assign unique name to table** عندما تحدث تصادمات.
@@ -298,8 +294,3 @@ Document saved successfully.
 - [كيفية دمج وإعادة تسمية أوراق Excel باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [كيفية إزالة أوراق Excel حسب الاسم باستخدام Aspose.Cells في .NET لإدارة ملفات فعّالة](/cells/english/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
 - [كيفية تخصيص اسم علامة تبويب ورقة واحدة في HTML باستخدام Aspose.Cells لـ .NET](/cells/english/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

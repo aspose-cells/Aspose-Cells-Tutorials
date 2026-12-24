@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 检测工作簿中的链接类型
 
 ## 介绍
@@ -90,11 +84,3 @@ Aspose.Cells 是一个功能强大的 .NET 库，旨在创建、操作和转换 
 确保您的 Excel 文件具有超链接，并且您指向工作表中的正确范围。
 ### 在哪里可以找到有关 Aspose.Cells 的更多信息？
 这 [文档](https://reference.aspose.com/cells/net/) 是了解其更多功能的绝佳资源。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

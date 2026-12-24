@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukrywanie nałożonej zawartości za pomocą funkcji Cross Hide Right podczas zapisywania w formacie HTML
 
 ## Wstęp
@@ -88,11 +82,3 @@ Oczywiście! Aspose.Cells obsługuje szereg formatów Excela, w tym XLS, XLSX i 
 Wsparcie można znaleźć na stronie [Forum Aspose](https://forum.aspose.com/c/cells/9) gdzie możesz zadawać pytania i dzielić się doświadczeniami.
 ### Jak kupić Aspose.Cells?
 Możesz zakupić Aspose.Cells odwiedzając stronę [strona zakupu](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

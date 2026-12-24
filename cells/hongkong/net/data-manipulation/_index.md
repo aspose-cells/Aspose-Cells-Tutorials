@@ -5,13 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 進行 Excel 資料操作
 
 有效的資料操作是電子表格處理應用程式的基石。 Aspose.Cells for .NET 為開發人員提供了強大的工具，以程式設計方式清理、轉換、合併和組織 Excel 檔案中的資料。這些教程演示了處理常見資料操作的實用技術，否則這些操作將需要手動幹預或複雜的巨集。
@@ -19,7 +12,6 @@
 您將學習如何實現高級文字處理的正規表示式替換、從清單物件中提取 XML 資料、處理重複列、自動執行搜尋和替換操作、將文字轉換為列以及應用程式過濾器進行資料分割。這些技能使您能夠建立有效處理大型資料集、標準化資訊格式並將原始資料轉換為有意義的見解的應用程式。透過自動執行這些資料操作任務，您可以顯著減少處理時間並最大限度地減少人為錯誤。
 
 無論您建立的是資料導入/匯出實用程式、資料清理工具還是商業智慧應用程序，這些教程都提供了在 .NET 應用程式中實現強大的 Excel 資料操作功能所需的程式碼範例和逐步指導。
-
 
 ## 資料操作教程
 
@@ -97,11 +89,3 @@
 
 ### [如何使用 C# 在 Excel 中建立陣列 – 步驟指南](./how-to-create-array-in-excel-with-c-step-by-step-guide/)
 本指南說明如何使用 C# 透過 Aspose.Cells 在 Excel 工作表中建立和操作陣列，提供完整步驟與程式碼範例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

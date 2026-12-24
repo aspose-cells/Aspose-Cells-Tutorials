@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 円グラフの変更
 
 ## 導入
@@ -183,11 +177,3 @@ Aspose フォーラムでサポートを受けることができ、コミュニ�
 
 ### Aspose.Cells を使用するには Microsoft Excel をインストールする必要がありますか?  
 いいえ、Aspose.CellsはMicrosoft Excelとは独立して動作します。システムにインストールする必要はありません。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

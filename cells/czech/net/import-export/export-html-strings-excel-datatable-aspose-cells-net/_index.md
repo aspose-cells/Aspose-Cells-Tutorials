@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Export HTML řetězců z Excelu do DataTable pomocí Aspose.Cells pro .NET
 ## Zavedení
 Hledáte způsob, jak bez problémů převést data z tabulky aplikace Excel do formátů vhodných pro web? `Aspose.Cells` Knihovna pro .NET tento proces zjednodušuje. Tato podrobná příručka vás provede exportem řetězcových hodnot HTML z buněk v souboru Excelu do DataTable pomocí knihovny Aspose.Cells pro .NET. Na konci budete zdatní v transformaci dat mezi formáty Excelu a webově kompatibilními formáty.
@@ -130,11 +123,3 @@ Prozkoumejte další `ExportTableOptions` nastavení pro přizpůsobení výstup
 - **Bezplatná zkušební verze**: [Zkušební verze](https://releases.aspose.com/cells/net/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel の小数点データの検証
 
 ## 導入
@@ -78,7 +72,6 @@ Workbook workbook = new Workbook();
 ワークブックは、データのための空白のキャンバスだと考えてください。この時点では何もコンテンツはありませんが、描画する準備は整っています。
 
 ## ステップ4: ワークシートを作成してアクセスする
-
 
 次に、ワークシートを作成し、ワークブックの最初のシートにアクセスします。
 
@@ -218,11 +211,3 @@ Aspose.Cells を使用すると、整数、小数、日付、リスト、カス�
 
 ### Aspose.Cells の詳細なドキュメントはどこで入手できますか?
 豊富なドキュメントを閲覧できます [ここ](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

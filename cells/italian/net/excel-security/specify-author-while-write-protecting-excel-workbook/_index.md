@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specificare l'autore durante la protezione in scrittura della cartella di lavoro di Excel
 
 ## Introduzione
@@ -119,11 +113,3 @@ Assolutamente! Aspose.Cells funziona perfettamente sia nelle applicazioni deskto
 
 ### Cosa devo fare se ho bisogno di supporto?  
 Per domande e risoluzione dei problemi, la community di Aspose è molto utile. Puoi visitare il loro sito [forum di supporto](https://forum.aspose.com/c/cells/9) per assistenza.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

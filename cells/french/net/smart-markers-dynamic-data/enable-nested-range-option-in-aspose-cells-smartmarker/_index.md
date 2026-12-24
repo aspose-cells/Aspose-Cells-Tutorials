@@ -33,10 +33,6 @@ title: Activer l’option de plage imbriquée dans Aspose.Cells SmartMarker
 url: /fr/net/smart-markers-dynamic-data/enable-nested-range-option-in-aspose-cells-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Activer l'option de plage imbriquée dans Aspose.Cells SmartMarker
 
 Vous êtes‑vous déjà demandé comment **activer l'option de plage imbriquée** dans Aspose.Cells SmartMarkerProcessor ? Activer cette fonctionnalité vous permet de travailler avec des données hiérarchiques comme les commandes et les lignes d'articles sans problème.  
@@ -247,8 +243,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Handle Nested Objects with Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Populate Excel with Nested Data Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Populate Excel Nested Data Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

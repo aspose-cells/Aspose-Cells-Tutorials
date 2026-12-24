@@ -56,10 +56,6 @@ title: Como gerar planilhas em Java usando SmartMarkerProcessor
 url: /pt/java/templates-reporting/how-to-generate-worksheets-in-java-using-smartmarkerprocesso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como gerar planilhas em Java usando SmartMarkerProcessor
 
 Se você precisa **gerar planilhas** em um arquivo Excel, este guia mostra uma solução completa e pronta‑para‑executar. Ao final das duas primeiras frases você entenderá como gerar planilhas e planilhas Excel dinâmicas a partir de uma coleção de objetos, e terá um exemplo de código funcional que automatiza a criação do Excel com uma única chamada de método.
@@ -248,8 +244,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como gerar nomes de planilhas dinâmicos no Excel com Java](/cells/english/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
 - [Como criar Excel a partir de modelo e gerar planilhas repetidas](/cells/english/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
 - [Como gerar relatório com Smart Markers no Excel – Guia completo em Java](/cells/english/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

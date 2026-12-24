@@ -24,10 +24,6 @@ title: Excel'den PowerPoint Oluşturma – Adım Adım C# Rehberi
 url: /tr/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'den PowerPoint Oluşturma – Tam C# Öğreticisi
 
 Hiç **Excel'den PowerPoint oluşturma** ihtiyacı duydunuz mu ama grafikleri düzenlenebilir tutacak bir kütüphane bulamadınız mı? Yalnız değilsiniz. Birçok raporlama senaryosunda bir elektronik tabloyu slayt destesine dönüştürmek isteyeceksiniz, ancak metin kutularını sonradan düzenleme yeteneğini kaybetmek istemezsiniz. Bu rehber, **Excel'i PowerPoint'e dönüştürmeyi** Aspose.Cells ve Aspose.Slides kullanarak tam olarak nasıl yapacağınızı gösterirken, **çalışma sayfasını resim olarak dışa aktarma** ve sonunda **sunumu PPTX olarak kaydetme** konularını da kapsar.
@@ -247,8 +243,3 @@ Artık Aspose'un güçlü API'lerini kullanarak **Excel'den PowerPoint oluşturm
 - **Gelişmiş stil:** Aspose.Slides ile özel slayt arka planları, geçişler veya animasyonlar ekleyin.
 
 Denemeler yapmaktan çekinmeyin — DPI'yi değiştirin, `ShapeType.Ellipse` yerine dairesel bir picture frame kullanın ya da bir slayta birden fazla resim gömün. Programatik kontrol elinizde olduğunda sınır yoktur.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

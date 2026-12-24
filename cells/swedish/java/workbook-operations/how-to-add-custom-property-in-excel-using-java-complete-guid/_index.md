@@ -64,10 +64,6 @@ title: Hur man lägger till anpassad egenskap i Excel med Java – Komplett guid
 url: /sv/java/workbook-operations/how-to-add-custom-property-in-excel-using-java-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till anpassad egenskap i Excel med Java – Komplett guide
 
 Har du någonsin undrat **how to add custom property** till en Excel-arbetsbok från Java? Kanske bygger du en rapporteringsmotor och behöver märka varje fil med en projektidentifierare, versionsnummer eller någon metadata som din nedströmsprocess kan läsa senare. De goda nyheterna? Det är ganska enkelt när du har rätt bibliotek till hands.
@@ -246,8 +242,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man exporterar anpassade Excel‑egenskaper till PDF med Aspose.Cells för Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Lägg till anpassade innehållstyp‑egenskaper till Excel‑arbetsböcker med Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Effektiv konvertering av Excel till PDF med anpassade datumformat med Aspose.Cells för Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

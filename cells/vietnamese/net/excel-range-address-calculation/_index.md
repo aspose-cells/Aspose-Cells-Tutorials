@@ -7,12 +7,6 @@
 "weight": 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tính toán phạm vi và địa chỉ trong Excel
 
 ## Giới thiệu
@@ -27,17 +21,8 @@ Bạn đã bao giờ muốn kết hợp nhiều ô không liền kề thành m�
 
 Tiếp theo, chúng ta hãy nói về những điều cốt yếu của thao tác phạm vi! Bạn đã bao giờ thấy mình lạc lõng trong biển dữ liệu, vật lộn để theo dõi mọi thứ ở đâu chưa? Hướng dẫn về [Lấy Địa chỉ, Số lượng Ô và Độ lệch cho Toàn bộ Phạm vi Excel](./get-address-cell-count-and-offset-for-entire-excel-range/) được thiết kế để giúp bạn lấy lại chỗ đứng trong Excel. Chúng tôi sẽ phân tích cách lấy địa chỉ của một phạm vi, đếm số ô mà nó bao gồm và tính toán độ lệch nhanh chóng và chính xác. Hãy nghĩ về nó như việc có một GPS cho dữ liệu của bạn—không còn phải đoán xem mọi thứ ở đâu nữa. Đến cuối hướng dẫn này, bạn sẽ không chỉ hiểu lý thuyết mà còn được thực hành với các ví dụ thực tế cho thấy các ứng dụng trong thế giới thực.
 
-
 ## Hướng dẫn tính toán phạm vi và địa chỉ trong Excel
 ### [Tạo dãy ô hợp nhất trong Excel](./create-union-range-of-cells-in-excel/)
 Tìm hiểu cách tạo một phạm vi ô hợp nhất trong Excel bằng Aspose.Cells cho .NET theo các bước đơn giản. Nâng cao kỹ năng Excel của bạn theo chương trình.
 ### [Lấy Địa chỉ, Số lượng Ô và Độ lệch cho Toàn bộ Phạm vi Excel](./get-address-cell-count-and-offset-for-entire-excel-range/)
 Tìm hiểu cách thao tác các phạm vi Excel bằng Aspose.Cells cho .NET. Nhận thông tin chi tiết về địa chỉ, độ lệch và nhiều thông tin khác với hướng dẫn dễ dàng của chúng tôi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

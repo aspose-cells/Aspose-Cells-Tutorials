@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D-s diagramok létrehozása és formázása Excelben az Aspose.Cells használatával 
 
 Az Aspose.Cells for .NET egy hatékony függvénykönyvtár, amely lehetővé teszi a fejlesztők számára Excel-fájlok programozott létrehozását, kezelését és formázását. Ez a példa bemutatja, hogyan hozhat létre új Excel-munkafüzetet, hogyan szúrhat be adatokat egy munkalapba, hogyan adhat hozzá diagramot, és hogyan alkalmazhat 3D formázást a diagramsorozatokra. Az útmutató követésével megtanulhatja, hogyan állíthat be kategóriaadatokat, hogyan konfigurálhatja a diagram tulajdonságait, és hogyan javíthatja a vizualizációt 3D effektusokkal C# használatával.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/applying-3d-format" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások  
 Az Aspose.Cells .NET-hez való használatához kövesse az alábbi lépéseket:  
 
@@ -47,11 +36,3 @@ Az Aspose.Cells .NET-hez való használatához kövesse az alábbi lépéseket:
      using System;
      using System.Drawing;
      ```  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

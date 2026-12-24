@@ -21,10 +21,6 @@ title: Parsowanie zagnieżdżonego JSON w C# – Tworzenie ładunku JSON w C#
 url: /pl/net/smart-markers-dynamic-data/parse-nested-json-c-create-json-payload-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parsowanie zagnieżdżonego JSON w C# – Tworzenie ładunku JSON w C#
 
 Kiedykolwiek potrzebowałeś **parse nested JSON C#**, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam — wielu programistów napotyka trudności, gdy ich dane zawierają tablice wewnątrz obiektów. Dobrą wiadomością jest to, że kilkoma liniami kodu możesz zarówno **create JSON payload C#**, jak i pozwolić SmartMarkers przejść przez zagnieżdżoną strukturę za Ciebie.
@@ -182,8 +178,3 @@ Przeszliśmy przez kompletny przykład **parse nested json c#**, od **create jso
 Śmiało eksperymentuj — zamień tablicę `Orders` na klientów, faktury lub dowolne hierarchiczne dane, które musisz **parse nested json c#**. Wzorzec pozostaje ten sam.
 
 Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

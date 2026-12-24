@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmatiskt identifiera självstängande taggar i Excel
 
 ## Introduktion
@@ -83,11 +77,3 @@ För support, besök [Aspose-forumet](https://forum.aspose.com/c/cells/9).
 Ja, Aspose.Cells är kompatibel med flera .NET-versioner, inklusive .NET Core.
 ### Hur kan jag köpa en licens för Aspose.Cells?  
 Du kan [köp en licens här](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

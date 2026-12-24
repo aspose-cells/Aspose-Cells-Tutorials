@@ -7,10 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe
 
 ## Einführung
@@ -63,7 +59,6 @@ Zusammenfassend eröffnet Aspose.Cells für .NET eine Welt voller Möglichkeiten
 
 Warum also nicht diese Chance nutzen, Ihre Excel-Kenntnisse zu verbessern? Jedes Tutorial bietet nicht nur Anleitung, sondern bindet Sie auch in den Lernprozess ein. Mit diesen Tools sind Sie bestens gerüstet für alle Herausforderungen, die auf Sie zukommen. 
 
-
 ## Anleitungen 
 | Titel | Beschreibung |
 | --- | --- |
@@ -92,17 +87,7 @@ Warum also nicht diese Chance nutzen, Ihre Excel-Kenntnisse zu verbessern? Jedes
 | [Erstellen einer Excel-Arbeitsmappe in C# – Vollständige Anleitung mit Aspose.Cells](./create-excel-workbook-c-complete-guide-with-aspose-cells/) | Erfahren Sie, wie Sie mit Aspose.Cells für .NET eine Excel-Arbeitsmappe in C# von Grund auf erstellen und speichern. |
 | [Excel-Arbeitsmappe in C# erstellen – Vollständiger Programmierleitfaden](./create-excel-workbook-in-c-complete-programming-guide/) | Erfahren Sie, wie Sie mit Aspose.Cells für .NET eine Excel-Arbeitsmappe in C# vollständig programmieren. |
 
-
-
-
 | [Excel-Arbeitsmappe mit formatierter Tabelle erstellen – Schritt-für-Schritt-Anleitung](./create-excel-workbook-with-styled-table-step-by-step-guide/) | Erfahren Sie, wie Sie mit Aspose.Cells für .NET eine Excel-Arbeitsmappe mit einer formatierten Tabelle erstellen. |  
-
-
-
-
-
-
-
 
 | [Neues Arbeitsbuch in C# erstellen – Formel hinzufügen und Excel-Datei speichern](./create-new-workbook-in-c-add-formula-and-save-excel-file/) | Erfahren Sie, wie Sie mit Aspose.Cells für .NET ein neues Arbeitsbuch in C# erstellen, eine Formel hinzufügen und die Datei speichern. |
 | [Excel-Arbeitsmappe erstellen C# – XLSX aus JSON generieren](./create-excel-workbook-c-generate-xlsx-from-json/) | Erfahren Sie, wie Sie mit Aspose.Cells für .NET in C# eine Excel-Arbeitsmappe aus JSON-Daten erzeugen und als XLSX speichern. |
@@ -118,10 +103,3 @@ Warum also nicht diese Chance nutzen, Ihre Excel-Kenntnisse zu verbessern? Jedes
 | [Excel-Arbeitsmappe mit Aspose.Cells erstellen – Vollständige Anleitung](./create-excel-workbook-with-aspose-cells-full-guide/) | Erfahren Sie Schritt für Schritt, wie Sie mit Aspose.Cells für .NET eine Excel-Arbeitsmappe von Grund auf erstellen. |
 | [Excel-Arbeitsmappe erstellen und Daten in C# schreiben – Vollständige Schritt‑für‑Schritt‑Anleitung](./create-excel-workbook-and-write-data-in-c-full-step-by-step/) | Erfahren Sie, wie Sie mit Aspose.Cells für .NET eine Excel-Arbeitsmappe erstellen und Daten in C# schreiben – Schritt für Schritt. |  
 | [Excel-Arbeitsmappe erstellen und in Datei speichern in C#](./create-excel-workbook-and-save-it-to-file-in-c/) | Erfahren Sie, wie Sie mit Aspose.Cells für .NET eine Excel-Arbeitsmappe in C# erstellen und sie in einer Datei speichern. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

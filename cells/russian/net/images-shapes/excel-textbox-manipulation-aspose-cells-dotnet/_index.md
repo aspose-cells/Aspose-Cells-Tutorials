@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение манипуляций с текстовыми полями Excel с помощью Aspose.Cells для .NET: подробное руководство
 
 ## Введение
@@ -151,11 +144,3 @@ string anotherTextContent = textbox1.Text;
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Воспользуйтесь возможностями Aspose.Cells для .NET и совершите революцию в своих задачах по работе с файлами Excel уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

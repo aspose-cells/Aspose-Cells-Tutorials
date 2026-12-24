@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java के साथ Excel से फ़ॉन्ट्स कैसे लोड और निकालें
 
 ## परिचय
@@ -164,12 +157,3 @@ for (int i = 0; i < fnts.length; i++) {
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 अपनी समझ को गहरा करने और अपने कार्यान्वयन को बेहतर बनाने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

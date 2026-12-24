@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel の表と構造化参照
 
 テーブルと構造化参照は、生データを整理された動的な情報に変換し、管理しやすいExcelの強力な機能です。Aspose.Cells for .NETは、開発者が複雑なテーブル操作を自動化し、動的な名前付き範囲を作成し、高度なデータ管理戦略を実装することを可能にします。これらのチュートリアルでは、構造化参照を活用してデータ分析、レポート作成、ビジネスインテリジェンスのワークフローを強化する方法を解説します。Excelのテーブルをプログラムで作成、スタイル設定、操作する方法、カスタムデータ範囲を実装する方法、そして最小限のコーディング作業でExcelのデータ整理機能の潜在能力を最大限に引き出す方法を習得しましょう。    
@@ -40,13 +34,3 @@ Aspose.Cells for .NET を使用して、Excel でカスタムデータテーブ�
 
 ### [Aspose.Cells for .NET を使用してクエリテーブルの結果を取得する方法: 包括的なガイド](./retrieve-query-table-results-aspose-cells-net)
 この包括的なガイドでは、Aspose.Cells for .NET を使用して Excel ファイルからクエリ テーブルの結果を効率的に取得する方法を学習します。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

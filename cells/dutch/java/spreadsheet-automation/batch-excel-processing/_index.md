@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Batchverwerking in Excel
-
 
 Het verwerken van meerdere Excel-bestanden in een batchproces kan tijdrovend en foutgevoelig zijn als dit handmatig wordt gedaan. In deze tutorial onderzoeken we hoe je batchverwerking van Excel-bestanden kunt stroomlijnen met Aspose.Cells voor Java, een krachtige Java API voor het werken met Excel-bestanden.
 
@@ -111,11 +104,3 @@ Automatisering van batchverwerking in Excel met Aspose.Cells voor Java vereenvou
    Bekijk de API-documentatie op [https://reference.aspose.com/cells/java/](https://reference.aspose.com/cells/java/) voor diepgaande informatie en voorbeelden.
 
 Optimaliseer uw batchverwerking van Excel en verhoog uw productiviteit met Aspose.Cells voor Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

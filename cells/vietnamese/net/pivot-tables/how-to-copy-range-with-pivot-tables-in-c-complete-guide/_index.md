@@ -22,10 +22,6 @@ title: Cách sao chép phạm vi với bảng tổng hợp trong C# – Hướng
 url: /vi/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sao chép phạm vi có bảng tổng hợp trong C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách sao chép phạm vi** chứa một bảng tổng hợp mà không làm mất liên kết tới dữ liệu nguồn chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, tôi đã gặp phải vấn đề này—các tệp Excel xuất hiện với các bảng tổng hợp phức tạp, và yêu cầu là di chuyển chúng hoặc sao chép dữ liệu sang nơi khác.  
@@ -195,8 +191,3 @@ Hãy thử với các tệp của bạn, điều chỉnh địa chỉ đích, v�
 ![Sơ đồ cho thấy phạm vi nguồn A1:G20 được sao chép tới A25 trong cùng một worksheet – cách sao chép phạm vi có bảng tổng hợp](/images/how-to-copy-range-diagram.png "cách sao chép phạm vi có bảng tổng hợp")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

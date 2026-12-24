@@ -47,10 +47,6 @@ url: /hu/java/advanced-excel-charts/chart-annotations/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram annotációk
 
 ## Bevezetés a diagram annotációkba az Aspose.Cells for Java használatával
@@ -197,11 +193,3 @@ További útmutatókat és dokumentációt az Aspose.Cells for Java-hoz a [Aspos
 - [Munkafüzet létrehozása és diagramok hozzáadása az Aspose.Cells for Java-val: Átfogó útmutató](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Szövegdoboz hozzáadása Excel diagramhoz az Aspose.Cells Java használatával](/cells/java/charts-graphs/add-textbox-excel-chart-aspose-cells-java/)
 - [Excel diagram adatcímkék testreszabása az Aspose.Cells for Java-val: Lépésről‑lépésre útmutató](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

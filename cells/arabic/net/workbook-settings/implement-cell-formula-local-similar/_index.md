@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ صيغة الخلية المحلية على غرار صيغة النطاق المحلية
 
 ## مقدمة
@@ -89,12 +83,3 @@ Console.WriteLine("Formula Local: " + cell.FormulaLocal);
 لا، ال `GlobalizationSettings` صُممت هذه الفئة لتجاوز سلوك دوال Excel المضمنة، وليس لإنشاء دوال مخصصة. إذا كنت بحاجة إلى إنشاء دوال مخصصة، يمكنك استخدام `UserDefinedFunction` الفئة في Aspose.Cells.
 ### هل هذه الميزة متاحة في جميع إصدارات Aspose.Cells لـ .NET؟
 نعم، `GlobalizationSettings` تتوفر الفئة والقدرة على تخصيص أسماء الوظائف في جميع إصدارات Aspose.Cells لـ .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

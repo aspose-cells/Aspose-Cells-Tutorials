@@ -35,10 +35,6 @@ title: Как экспортировать диаграмму в docx из E
 url: /ru/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт диаграммы в docx из рабочей книги Excel с помощью Java
 
 Если вам нужно **export chart to docx** напрямую из файла Excel, этот учебник покажет готовое решение. К концу руководства вы также узнаете, как **convert Excel workbook to docx**, сохраняя редактируемую диаграмму, чтобы полученный документ Word можно было изменять без потери точности.
@@ -206,8 +202,3 @@ public class ExportEditableChartToDocx {
 - [Как создать диаграмму Excel с линией тренда и экспортировать в изображение с помощью Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Автоматизация доступа к диаграммам Excel с помощью Aspose.Cells Java: пошаговое руководство](/cells/english/java/charts-graphs/excel-charts-access-aspose-cells-java/)
 - [Настройка подписей данных диаграмм Excel с помощью Aspose.Cells for Java: пошаговое руководство](/cells/english/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Excel Çalışma Kitabı Oluştur C# – Özel Özellik Ekle ve XLSB Olar
 url: /tr/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Kitabı Oluştur C# – Özel Özellik Ekle ve XLSB Olarak Kaydet
 
 Bir **Excel workbook C#** oluşturup bazı özel meta verileri eklemeniz mi gerekiyor? Bu rehberde bir özel özellik eklemeyi, **çalışma kitabını XLSB olarak kaydetmeyi** ve daha sonra **özel özellik değerini almaya** adım adım bakacağız—hepsi kısa ve doğrudan çalıştırılabilir kodla.  
@@ -198,8 +194,3 @@ Artık **Excel workbook C#** nasıl oluşturulur, bir özel özellik nasıl ekle
 Örneği istediğiniz gibi değiştirin, sayısal kimliği bir GUID ile değiştirin veya farklı dosya formatlarıyla deney yapın. API basit; gerçek güç ise gizli meta verileri iş mantığınızda nasıl kullandığınızda yatar.
 
 Kodlamanın keyfini çıkarın! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

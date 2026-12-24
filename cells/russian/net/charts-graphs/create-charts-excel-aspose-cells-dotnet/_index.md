@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создавать диаграммы в Excel с помощью Aspose.Cells для .NET: руководство разработчика
 
 ## Введение
@@ -236,11 +229,3 @@ workbook.Save(outputDir + "outputSettingCategoryData.xlsx");
    - Да, он поддерживает широкий спектр типов диаграмм, включая столбчатые, линейные, круговые и другие.
 4. **Какие языки программирования можно использовать с Aspose.Cells?**
    - В первую очередь он поддерживает C# и VB.NET, но также предлагает API для Java, Python и других языков.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

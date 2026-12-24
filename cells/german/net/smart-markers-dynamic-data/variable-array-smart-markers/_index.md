@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementieren Sie ein Variablenarray mit intelligenten Markierungen Aspose.Cells
 
 ## Einführung
@@ -94,12 +88,3 @@ Absolut! Smart Markers können für jeden Datentyp verwendet werden, den Sie in 
 Unterstützung finden Sie auf der [Aspose-Forum](https://forum.aspose.com/c/cells/9), wo Ihnen die Community und die Mitarbeiter bei Ihrer Anfrage weiterhelfen können.
 ### Gibt es eine kostenlose Testversion für Aspose.Cells?  
 Ja, Sie können Aspose.Cells kostenlos testen, indem Sie die Testversion herunterladen! [Laden Sie es hier herunter](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

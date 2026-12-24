@@ -48,10 +48,6 @@ title: 如何在 Python 中懒加载 Excel 数据 – 完整指南
 url: /zh/python/integration-and-interoperability/how-to-lazy-load-excel-data-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中惰性加载 Excel 数据 – 完整指南
 
 在 Python 中惰性加载大型 Excel 工作簿是处理数 GB 行数据的人的常见挑战。是否曾打开电子表格，看到脚本卡住？在本教程中，你将了解 **how to lazy load** 数据的高效方法，**how to bind worksheet** 对象，**how to limit columns**，以及 **how to get config** 用于客户端 GridJs 组件——全部使用简洁的 `load excel workbook python` 工作流。
@@ -247,7 +243,6 @@ if __name__ == "__main__":
 
 接下来可以尝试将 REST 端点换成 GraphQL 包装器，实验不同的 `page_size` 值，或在发送数据前添加列格式化（日期、货币）。同样的模式同样适用于 CSV 文件、Google Sheets，甚至数据库表——
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
@@ -255,8 +250,3 @@ if __name__ == "__main__":
 - [如何使用 Aspose.Cells 在 .NET 中高效加载 Excel 文件](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
 - [如何使用 Aspose.Cells for Java 在不带图表的情况下加载 Excel 文件：完整指南](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [如何使用 Aspose.Cells for .NET 加载和修改 Excel 文件：完整指南](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

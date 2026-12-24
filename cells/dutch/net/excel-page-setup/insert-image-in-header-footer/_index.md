@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding invoegen in koptekst/voettekst
 
 ## Invoering
@@ -157,11 +151,3 @@ Zorg ervoor dat het pad naar de afbeelding correct is en dat het bestand bestaat
 
 ### Waar kan ik aanvullende documentatie voor Aspose.Cells vinden?
 Gedetailleerde documentatie vindt u hier [hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

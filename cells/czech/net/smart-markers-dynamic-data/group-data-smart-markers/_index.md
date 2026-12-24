@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seskupování dat pomocí inteligentních značek v Aspose.Cells .NET
 
 ## Zavedení
@@ -132,11 +126,3 @@ Dokumentaci si můžete prohlédnout [zde](https://reference.aspose.com/cells/ne
 Rozhodně! Můžete si stáhnout bezplatnou zkušební verzi [zde](https://releases.aspose.com/).
 ### Jak mohu získat podporu pro Aspose.Cells?
 V případě jakýchkoli dotazů nebo problémů můžete navštívit fórum podpory [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

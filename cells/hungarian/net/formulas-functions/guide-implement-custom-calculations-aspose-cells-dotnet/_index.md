@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Egyéni számítások implementálása az Aspose.Cells for .NET-ben: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -170,11 +163,3 @@ Egyéni számítási motor Aspose.Cells for .NET segítségével történő megv
 - **Letöltés:** Szerezd meg a saját példányodat innen [ezt a linket](https://releases.aspose.com/cells/net/).
 - **Vásárlás:** A teljes licencekért látogasson el ide: [Az Aspose beszerzési oldala](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc:** Próbaverziós és ideiglenes licencelési lehetőségek a következő címen: [letöltési oldal](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

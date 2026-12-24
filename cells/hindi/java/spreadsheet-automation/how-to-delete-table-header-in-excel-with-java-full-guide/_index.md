@@ -43,10 +43,6 @@ title: जावा के साथ एक्सेल में टेबल �
 url: /hi/java/spreadsheet-automation/how-to-delete-table-header-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ Excel में टेबल हेडर कैसे हटाएँ – पूर्ण गाइड
 
 **How to delete table header in Excel using Java** वह प्रश्न है जो स्प्रेडशीट ऑटोमेशन शुरू करने पर अक्सर आता है। शायद आप एक रिपोर्ट बना रहे हैं और डिफ़ॉल्ट हेडर केवल बाधा है, या शायद आपको **delete multiple rows Excel** करके पुराना डेटा हटाना है। जो भी मामला हो, यहाँ आपको स्पष्ट समाधान मिलेगा, और हम आपको **remove first data row** कैसे करें, बिना टेबल संरचना को तोड़े, भी दिखाएंगे।
@@ -240,8 +236,3 @@ Workbook saved as sample_modified.xlsx
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Efficient Row Management in Excel using Aspose.Cells for Java: Insert and Delete Rows](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [How to Remove Blank Rows from Excel Files using Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

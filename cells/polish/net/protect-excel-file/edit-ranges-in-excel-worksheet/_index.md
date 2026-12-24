@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Edytuj zakresy w arkuszu kalkulacyjnym programu Excel
 
 ## Wstęp
@@ -158,11 +152,3 @@ Choć ten samouczek skupia się na platformie .NET, Aspose.Cells jest dostępny 
 
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.Cells?  
 Możesz zapoznać się z pełną dokumentacją [Tutaj](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

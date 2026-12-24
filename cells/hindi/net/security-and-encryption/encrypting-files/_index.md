@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में फ़ाइलों को एन्क्रिप्ट करना
 
 ## परिचय
@@ -90,11 +84,3 @@ Aspose.Cells एक शक्तिशाली .NET लाइब्रेरी
 समर्थन Aspose मंच के माध्यम से प्राप्त किया जा सकता है [Aspose समर्थन](https://forum.aspose.com/c/cells/9).
 ### मैं Aspose.Cells कैसे खरीदूं?
 आप यहां से लाइसेंस खरीद सकते हैं [खरीद पृष्ठ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

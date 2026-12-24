@@ -24,10 +24,6 @@ title: Criar pasta de trabalho do Excel a partir de JSON – Guia completo do As
 url: /pt/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel a partir de JSON – Guia Completo do Aspose.Cells
 
 Já precisou **criar uma pasta de trabalho Excel** a partir de um trecho de JSON, mas não sabia por onde começar? Você não está sozinho. Muitos desenvolvedores enfrentam o mesmo obstáculo quando têm um payload JSON e precisam de uma planilha organizada para relatórios ou troca de dados.  
@@ -252,8 +248,3 @@ Pronto para o próximo passo? Experimente alimentar um array JSON aninhado de ob
 Se tiver dúvidas ou encontrar algum obstáculo, deixe um comentário abaixo. Boa codificação e aproveite transformar JSON em planilhas bonitas! 
 
 ![Criar pasta de trabalho Excel com dados JSON](/images/create-excel-workbook-json.png "Ilustração de um array JSON sendo transformado em uma planilha Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

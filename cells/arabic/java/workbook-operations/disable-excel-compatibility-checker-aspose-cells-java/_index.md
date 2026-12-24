@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تعطيل مدقق التوافق في ملفات Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -134,11 +127,3 @@ workbook.save(dataDir + "DCChecker_out.xls");
 - [احصل على نسخة تجريبية مجانية](https://releases.aspose.com/cells/java/)
 - [الحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم المجتمع](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

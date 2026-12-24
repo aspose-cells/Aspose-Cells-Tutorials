@@ -47,10 +47,6 @@ title: Javaで新しいワークブックを作成 – ピボットテーブル�
 url: /ja/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで新しいブックを作成 – ピボットテーブルをコピーする完全ガイド
 
 複雑なピボットテーブルを保持しながら、Javaで **create new workbook** する方法を考えたことはありますか？この問題で頭を抱えているのはあなただけではありません。多くのレポートアプリでは、ピボットをソースファイルから新しいブックへ移動する必要があります。クライアントに送付したり、さらに計算を実行したりするためです。良いニュースは、数行のコードで手動のコピー＆ペーストなしにそれが可能になることです。
@@ -244,8 +240,3 @@ Pivot table copied successfully!
 - [How to Create Pivot Tables in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

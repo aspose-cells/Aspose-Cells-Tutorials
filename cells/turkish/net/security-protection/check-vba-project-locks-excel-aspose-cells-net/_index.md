@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Dosyalarındaki VBA Proje Kilitlerini Kontrol Etmek İçin Aspose.Cells for .NET Nasıl Kullanılır
 
 ## giriiş
@@ -153,11 +146,3 @@ Daha detaylı bilgi için:
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET yolculuğunuza başlarken bu kaynakları keşfedin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

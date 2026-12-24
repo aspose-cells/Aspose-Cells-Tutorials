@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportation d'Excel vers HTML avec options avancées
 
 ## Introduction
@@ -62,7 +56,6 @@ Le style des données tabulaires peut améliorer la lisibilité et l'esthétique
 ## Définition des noms d'onglets pour une seule feuille
 
 Enfin, parlons des petits détails qui font toute la différence. La possibilité de définir un nom d'onglet unique lors de l'exportation HTML peut simplifier l'interaction des utilisateurs avec vos rapports HTML. Cette petite modification permet une meilleure navigation, notamment pour les rapports complexes contenant plusieurs feuilles. Après tout, qui n'apprécie pas un peu d'organisation ? [Apprenez à rationaliser vos onglets ici](./setting-single-sheet-tab-name/).
-
 
 ## Tutoriels sur l'exportation d'Excel vers HTML avec les options avancées
 ### [Enregistrer Excel en HTML – Guide complet pour exporter Excel avec mise en forme](./save-excel-as-html-complete-guide-to-export-excel-with-forma/)
@@ -172,11 +165,3 @@ Apprenez à intégrer des polices lors de l'exportation d'Excel vers HTML avec C
 
 ### [Comment intégrer des polices lors de l'enregistrement d'Excel en HTML avec C#](./how-to-embed-fonts-when-saving-excel-to-html-with-c/)
 Apprenez à intégrer des polices lors de l'enregistrement d'un classeur Excel en HTML avec C# en utilisant Aspose.Cells pour .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

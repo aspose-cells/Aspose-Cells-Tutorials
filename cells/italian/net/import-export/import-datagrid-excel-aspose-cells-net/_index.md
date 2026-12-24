@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come importare un DataGrid in una cartella di lavoro di Excel utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -185,11 +178,3 @@ Per esplorare ulteriormente ciò che Aspose.Cells può offrire, ti consigliamo d
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Sfruttando Aspose.Cells per .NET, puoi migliorare significativamente la capacità della tua applicazione di interagire con i file Excel, offrendo una soluzione affidabile per le esigenze di esportazione e reporting dei dati. Prova a implementare questa guida nel tuo progetto oggi stesso!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

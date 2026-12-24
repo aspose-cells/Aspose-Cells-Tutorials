@@ -66,10 +66,6 @@ title: 使用 Aspose.Cells 將 Excel 匯出至 PowerPoint – 完整程式設計
 url: /zh-hant/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-with-aspose-cells-complete-progra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Excel 匯出至 PowerPoint（使用 Aspose.Cells）– 完整程式指南
 
 如果您需要以程式方式 **將 Excel 匯出至 PowerPoint**，本指南將向您展示如何使用 Aspose.Cells for .NET 完成此操作。您還將學習如何 **在程式碼中計算 Excel 公式**、在不遺失定義的情況下複製樞紐分析表，以及使用全新 Office‑365 EXPAND 函式處理動態陣列。
@@ -217,7 +213,6 @@ workbook.Save("YOUR_DIRECTORY/result.xlsx");
 
 ---
 
-
 ## What Should You Learn Next?
 
 以下教學與本指南緊密相關，能進一步深化您所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您在專案中掌握更多 API 功能或探索替代實作方式。
@@ -225,8 +220,3 @@ workbook.Save("YOUR_DIRECTORY/result.xlsx");
 - [Automate Excel Data Export Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Export Excel Cells to Image Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

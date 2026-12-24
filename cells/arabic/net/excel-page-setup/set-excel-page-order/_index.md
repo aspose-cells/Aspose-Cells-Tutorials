@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين ترتيب صفحات Excel
 
 ## مقدمة
@@ -59,7 +53,6 @@ string dataDir = @"C:\Users\YourUsername\Desktop\ExcelFiles\";
 
 ## الخطوة 2: إنشاء مصنف جديد
 
-
 بعد ذلك، علينا إنشاء كائن مصنف جديد. سيكون هذا الكائن بمثابة لوحة الرسم الخاصة بك.
 
 إليك كيفية إنشاء مصنف:
@@ -71,7 +64,6 @@ Workbook workbook = new Workbook();
 يقوم هذا الخط بتهيئة مثيل جديد لـ `Workbook` الفئة، والتي تعد العنصر الأساسي للتعامل مع ملفات Excel في Aspose.Cells.
 
 ## الخطوة 3: الوصول إلى إعدادات الصفحة
-
 
 الآن، نحن بحاجة إلى الوصول إلى `PageSetup` خاصية ورقة العمل. هذا يسمح لك بتعديل كيفية طباعة الصفحات.
 
@@ -85,7 +77,6 @@ PageSetup pageSetup = workbook.Worksheets[0].PageSetup;
 
 ## الخطوة 4: تعيين ترتيب الطباعة
 
-
 مع `PageSetup` بعد تحديد الكائن، حان الوقت لإعلام إكسل بكيفية طباعة الصفحات. يمكنك اختيار "فوق ثم أسفل" أو "أسفل ثم فوق".
 
 إليك الكود لتعيين ترتيب الطباعة:
@@ -97,7 +88,6 @@ pageSetup.Order = PrintOrderType.OverThenDown;
 في هذا المثال، يتم تحديد `PrintOrderType.OverThenDown` يعني أن إكسل سيطبع الصفحات من الأعلى إلى الأسفل لكل عمود قبل الانتقال إلى العمود التالي. يمكنك أيضًا اختيار `PrintOrderType.DownThenOver` إذا كنت تفضل ترتيبًا مختلفًا.
 
 ## الخطوة 5: حفظ المصنف
-
 
 أخيرًا، حان وقت حفظ عملك! تضمن هذه الخطوة حفظ جميع تخصيصاتك للاستخدام لاحقًا.
 
@@ -129,11 +119,3 @@ Aspose.Cells هي مكتبة .NET توفر ميزات للتعامل مع جدا
 
 ### أين يمكنني العثور على المزيد من الأمثلة لاستخدام Aspose.Cells؟
 يمكنك استكشاف المزيد من الأمثلة والوظائف في [توثيق Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

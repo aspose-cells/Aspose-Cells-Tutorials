@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här ändrar du källdata för pivottabeller med Aspose.Cells för .NET
 
 dagens datadrivna värld kan hantering och uppdatering av Excel-filer programmatiskt spara dig oräkneliga timmar som annars skulle läggas på manuella uppdateringar. Den här handledningen guidar dig genom att ändra källdata i en pivottabell med hjälp av Aspose.Cells-biblioteket för .NET – ett kraftfullt verktyg för att automatisera Excel-uppgifter.
@@ -191,12 +184,3 @@ A: Validera dina nya data innan du tillämpar dem, och se till att inga struktur
 - **Gratis provperiod**: [Kom igång med en gratis provperiod](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens**: [Ansök om en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

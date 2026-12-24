@@ -50,10 +50,6 @@ url: /sv/java/charts-graphs/create-chart-workbook-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar xlsx-fil i Java med Aspose.Cells-diagram
 
 ## Introduktion
@@ -268,11 +264,3 @@ Du har nu ett komplett, produktionsklart recept för att **skapa xlsx-fil java**
 - [Behärska Aspose.Cells i Java: Ställ in arbetsbok & visualisera data med diagram](/cells/java/charts-graphs/aspose-cells-java-setup-data-visualization/)
 - [Behärska Excel med Aspose.Cells Java: Skapa arbetsbok och anpassa diagram](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Lägg till datalabels i Excel‑diagram med Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

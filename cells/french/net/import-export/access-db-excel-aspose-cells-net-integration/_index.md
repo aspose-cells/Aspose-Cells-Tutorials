@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Intégrer une base de données Access à Excel à l'aide d'Aspose.Cells .NET
 
 ## Introduction
@@ -199,12 +192,3 @@ Prêt à vous lancer ? Essayez la solution dès aujourd'hui et découvrez comme
 
 - **Documentation**: [Documentation Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Télécharger**: [Aspose.Cells publie](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

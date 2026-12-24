@@ -49,10 +49,6 @@ title: Aspose Cells GridJs チュートリアル – 遅延ロードで Excel �
 url: /ja/python/import-and-export/aspose-cells-gridjs-tutorial-export-excel-data-to-json-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells GridJs チュートリアル – Lazy Loading を使用した Excel データ JSON エクスポート
 
 大容量のスプレッドシートから **Excel データ JSON をエクスポート** したいのに、ブラウザが固まってしまうことはありませんか？この Aspose Cells GridJs チュートリアルでは、**worksheet を JSON にエクスポート** する完全な実装例をステップバイステップで解説します。Lazy Loading を利用することで、必要な行だけをオンデマンドで取得できます。
@@ -262,8 +258,3 @@ grid_options.ExportFormulas = True
 - [Import JSON Data into Excel Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Load CSV & Export to JSON Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Export Excel Data Using Aspose.Cells .NET&#58; A Complete Guide for Seamless Data Export](/cells/english/net/import-export/export-excel-data-aspose-cells-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

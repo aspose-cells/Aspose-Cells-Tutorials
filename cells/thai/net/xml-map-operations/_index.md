@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การดำเนินการแผนที่ XML
 
 ## การแนะนำ
@@ -38,11 +32,3 @@
 เรียนรู้วิธีรับเส้นทาง XML จาก List Object Table ใน Excel โดยใช้ Aspose.Cells สำหรับ .NET คำแนะนำทีละขั้นตอนสำหรับนักพัฒนา .NET
 ### [คิวรีพื้นที่เซลล์ที่แมปกับเส้นทางแผนที่ XML โดยใช้ Aspose.Cells](./query-cell-areas-mapped-to-xml-map-path/)
 เรียนรู้วิธีการสอบถามพื้นที่เซลล์ที่แมปด้วย XML ใน Excel โดยใช้ Aspose.Cells สำหรับ .NET คำแนะนำทีละขั้นตอนนี้จะช่วยให้คุณแยกข้อมูล XML ที่มีโครงสร้างได้อย่างราบรื่น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

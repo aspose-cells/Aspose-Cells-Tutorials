@@ -25,10 +25,6 @@ title: Comment charger du Markdown dans une feuille de calcul – décoder les i
 url: /fr/net/data-loading-and-parsing/how-to-load-markdown-into-a-spreadsheet-decode-base64-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment charger du Markdown dans une feuille de calcul – Décoder les images Base64
 
 **Comment charger du markdown dans une feuille de calcul** est un obstacle fréquent lorsque vous devez transformer de la documentation en données pouvant être analysées, filtrées ou partagées avec des parties prenantes non techniques. Si votre markdown contient des images intégrées stockées sous forme de chaînes Base64, vous voudrez décoder ces images lors de l’importation afin que le classeur affiche les vraies images au lieu de texte illisible.
@@ -185,8 +181,3 @@ Vous savez maintenant **comment charger du markdown** dans une feuille de calcul
 Prêt pour l’étape suivante ? Essayez d’ajouter du style personnalisé aux feuilles générées, expérimentez avec différents niveaux de titres, ou explorez l’exportation du classeur vers CSV pour des pipelines de données en aval. Les concepts que vous venez de maîtriser—chargement de markdown, gestion des images Base64 et comptage des feuilles—sont des blocs de construction pour de nombreux scénarios d’automatisation.
 
 Bon codage, et n’hésitez pas à laisser un commentaire si vous rencontrez des difficultés !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

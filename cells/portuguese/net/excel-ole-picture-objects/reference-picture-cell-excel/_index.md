@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Célula de imagem de referência no Excel
 
 ## Introdução
@@ -112,11 +106,3 @@ Com certeza! Você pode obter um teste gratuito no [Página de teste gratuito do
 O Aspose.Cells suporta vários formatos, incluindo XLSX, XLS, CSV, PDF e muito mais.
 ### Como posso buscar suporte se tiver problemas?
 Você pode obter suporte através do [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9), onde a comunidade e a equipe da Aspose podem ajudar você com suas dúvidas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: How to create conditional formatting in Excel with Python
 url: /python/formatting/how-to-create-conditional-formatting-in-excel-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create conditional formatting in Excel with Python
 
 If you need to **create conditional formatting** in an Excel file while working in Python, this guide shows you exactly how to do it. You’ll learn to **create excel workbook python**‑style, define a formatting range, and highlight dates without leaving the IDE.
@@ -201,17 +197,10 @@ From here you can:
 
 Happy coding, and feel free to experiment with different colors, ranges, and date logic to suit your reporting needs!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Excel workbook Python date conditional formatting](/cells/english/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
 - [How to apply time period conditional formatting in Excel using Python](/cells/english/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
 - [Create Excel Workbook Python – Full Guide to Styling & Conditional Formatting](/cells/english/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

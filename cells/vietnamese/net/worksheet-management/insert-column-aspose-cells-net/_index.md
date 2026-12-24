@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chèn một cột vào Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện
 
 Trong thế giới kinh doanh phát triển nhanh, việc tự động hóa các tác vụ có thể tiết kiệm thời gian và giảm lỗi. Thao tác các tệp Excel theo chương trình là một kỹ năng quan trọng, đặc biệt là đối với việc tạo báo cáo hoặc cập nhật dữ liệu tài chính. Hướng dẫn toàn diện này sẽ chỉ cho bạn cách sử dụng Aspose.Cells cho .NET để chèn các cột vào tệp Excel một cách hiệu quả.
@@ -159,12 +152,3 @@ Bạn đã học cách chèn một cột vào tệp Excel bằng Aspose.Cells ch
 - **Ủng hộ**: Tham gia [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để hỗ trợ cộng đồng. 
 
 Hãy bắt đầu hành trình cùng Aspose.Cells ngay hôm nay và mở khóa các khả năng tự động hóa mạnh mẽ của Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

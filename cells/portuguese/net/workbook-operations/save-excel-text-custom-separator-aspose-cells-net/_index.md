@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como salvar um arquivo do Excel como um arquivo de texto com um separador personalizado usando Aspose.Cells .NET
 
 ## Introdução
@@ -181,11 +174,3 @@ Pronto para implementar esta solução em seus projetos? Comece hoje mesmo!
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Ao utilizar o Aspose.Cells para .NET, você pode gerenciar dados do Excel com eficiência e integrá-los perfeitamente aos seus aplicativos. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Преобразовать набор данных в Excel и запол
 url: /ru/net/templates-reporting/convert-dataset-to-excel-and-populate-an-excel-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразовать набор данных в Excel и заполнить шаблон Excel
 
 Если вам нужно **преобразовать набор данных в Excel** и автоматически заполнить существующую книгу, это руководство покажет, как сделать это с помощью Aspose.Cells for .NET. Вы узнаете, как **загрузить шаблон Excel**, заменить smart markers данными и **создать Excel из шаблона** всего в несколько строк кода.
@@ -206,17 +202,10 @@ class Program
 
 ---
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
 - [Add Comment Excel – How to Populate an Excel Template with Smart Markers in](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [How to Load Template and Create Excel Report with SmartMarker](/cells/hindi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
 - [Excel Template and Reporting Tutorials for Aspose.Cells Java](/cells/english/java/templates-reporting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

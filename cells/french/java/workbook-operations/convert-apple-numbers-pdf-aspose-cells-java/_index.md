@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertir des numéros Apple en PDF avec Aspose.Cells pour Java : guide complet
 
 ## Introduction
@@ -181,12 +174,3 @@ Essayez de mettre en œuvre la solution vous-même avec un essai gratuit et expl
 - [Essai gratuit et licence temporaire](https://releases.aspose.com/cells/java/)
 
 Explorez ces ressources pour approfondir vos connaissances et bénéficier d'un soutien accru. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

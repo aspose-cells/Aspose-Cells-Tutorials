@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat Awalan Gaya Tabel dalam HTML dengan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -180,12 +173,3 @@ Tutorial ini menunjukkan cara menggunakan Aspose.Cells untuk Java guna memformat
 - **Ingyenes próbaverzió:** [Mulailah dengan uji coba gratis](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Bergabunglah dengan forum Aspose untuk mendapatkan bantuan](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

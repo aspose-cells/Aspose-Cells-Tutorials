@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Czyszczenie pól Pivot programowo w .NET
 
 ## Wstęp
@@ -156,11 +150,3 @@ Możesz pracować z różnymi formatami plików Excel, takimi jak XLS, XLSX, CSV
 
 ### Czy istnieje społeczność oferująca pomoc dotyczącą Aspose.Cells?
 Oczywiście! Wsparcie społeczności Aspose można znaleźć [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Jak ustawić ustawienia regionalne w skoroszycie Java przy użyciu Aspose
 url: /pl/java/workbook-operations/how-to-set-locale-in-a-java-workbook-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić lokalizację w skoroszycie Java przy użyciu Aspose.Cells
 
 Ustawienie lokalizacji w skoroszycie Java jest powszechnym wymaganiem, gdy trzeba dostosować arkusz kalkulacyjny do różnych regionów. W tym przewodniku dowiesz się, jak ustawić lokalizację, zmienić język skoroszytu oraz ustawić kalendarz na japoński przy użyciu API Aspose.Cells.
@@ -247,8 +243,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Format dat w Aspose Cells: Jak ustawić niestandardowy format daty w Javie](/cells/english/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/)
 - [Jak ustawić język w plikach Excel przy użyciu Aspose.Cells .NET dla wsparcia wielojęzycznego](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [Jak ustawić format liczbowy komórki i konwertować japońskie daty w C# przy użyciu Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

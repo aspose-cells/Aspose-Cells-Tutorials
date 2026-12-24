@@ -13,12 +13,6 @@ url: /de/java/cell-operations/master-cell-merging-unmerging-java-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man zusammengeführte Header‑Excel mit Aspose.Cells für Java erstellt
 
 ## Einleitung
@@ -240,11 +234,3 @@ A: Nach dem Zusammenführen rufen Sie die obere linke Zelle ab und ändern deren
 **Zuletzt aktualisiert:** 2026-03-28  
 **Getestet mit:** Aspose.Cells 25.3 (Java)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

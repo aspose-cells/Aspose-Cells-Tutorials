@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 在 Aspose.Cells for Java 中实现自定义字体：确保工作簿渲染的一致性
 
 ## 介绍
@@ -200,11 +193,3 @@ public class SaveWorkbookAsPDF {
 
 4. **如何在 Maven 中更新 Aspose.Cells？**
    - 更改您的 `pom.xml` 文件到最新版本并刷新依赖项。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

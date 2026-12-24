@@ -70,12 +70,6 @@ url: /hu/java/automation-batch-processing/master-excel-automation-aspose-cells-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása Java‑ban – Nagy fájlok az Aspose.Cells‑szel
 
 Ebben az útmutatóban megtanulja, hogyan **excel munkafüzet létrehozása Java‑ban** miközben hatékonyan kezeli a hatalmas táblázatokat. Az Excel fájlok programozott kezelése kihívást jelenthet, különösen akkor, ha **nagy Excel fájlok** kezelésére van szükség. A megfelelő eszközzel – **Aspose.Cells for Java** – automatizálhatja a munkafüzetek létrehozását, módosítását és védelmét magabiztosan. Lépésről lépésre végigvezetjük a munkafüzet létrehozásán, egy üres fájl generálásán és jelszóval való védelmén, mindezt a nagy adathalmazok teljesítményét szem előtt tartva.
@@ -247,17 +241,8 @@ A: Tekintse meg a hivatalos [Aspose.Cells dokumentációja](https://reference.as
 **Tesztelve a következővel:** Aspose.Cells for Java 25.3  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Nagy Excel fájlok hatékony kezelése Java‑ban az Aspose.Cells‑sel](/cells/java/performance-optimization/aspose-cells-java-large-excel-files/)
 - [Munkafüzet-kezelés mestersége az Aspose.Cells for Java‑ban: Excel verziók és formátumok hatékony kezelése](/cells/java/workbook-operations/aspose-cells-java-workbook-management-guide/)
 - [Excel automatizálás Aspose.Cells Java‑val: Munkafüzet tulajdonságok kezelése és fájlok hatékony mentése](/cells/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

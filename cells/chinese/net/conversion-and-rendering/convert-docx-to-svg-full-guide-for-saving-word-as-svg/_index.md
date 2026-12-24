@@ -52,10 +52,6 @@ title: 将 docx 转换为 svg – 完整的 Word 保存为 SVG 指南
 url: /zh/net/conversion-and-rendering/convert-docx-to-svg-full-guide-for-saving-word-as-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 docx 转换为 svg – 完整分步指南
 
 你是否曾想过如何在不使用第三方转换器的情况下 **convert docx to svg**？你并不孤单。许多开发者需要将 Word 文件转换为干净、可伸缩的 SVG，以用于网页友好的图形，而使用 Aspose.Words for .NET 的解决方案其实相当简单。
@@ -263,8 +259,3 @@ A: 使用 `doc.GetPageInfo(pageNumber)` 获取单页信息，然后设置 `svgOp
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells in Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Динамические рабочие книги Excel с Aspose.Cells .NET
 
 ## Введение
@@ -182,11 +175,3 @@ Aspose.Cells для .NET можно использовать в различны
    - Мощная библиотека, позволяющая разработчикам работать с электронными таблицами Excel в среде .NET, предлагающая такие функции, как создание рабочих книг, обработка данных и вычисления формул.
 2. **Как установить Aspose.Cells для .NET?**
    - Используйте команды .NET CLI или консоли диспетчера пакетов, указанные выше.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

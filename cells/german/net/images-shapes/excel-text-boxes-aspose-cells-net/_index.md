@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Textfelder in Excel mit Aspose.Cells .NET meistern: Ein umfassender Leitfaden
 
 ## Einführung
@@ -189,11 +182,3 @@ Durch die Integration von Aspose.Cells für .NET können Sie Textfelder in Excel
 - **Kostenlose Testversion**: [Kostenlos testen](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz**: [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

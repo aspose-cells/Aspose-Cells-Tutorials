@@ -52,10 +52,6 @@ title: Laad Excel‑sjabloon in C# – Genereer snel meerdere werkbladen
 url: /nl/net/smart-markers-dynamic-data/load-excel-template-in-c-generate-multiple-sheets-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-sjabloon laden in C# – Meerdere bladen snel genereren
 
 Heb je je ooit afgevraagd hoe je **load excel template** in C# kunt **laden** en direct een werkmap kunt maken met een blad voor elke werknemer, klant of transactie? Je bent niet de enige. In veel rapportagescenario's begin je met een mooi opgemaakt sjabloon, waarna je **fill excel with data** en **generate multiple sheets** moet uitvoeren zonder een lus te schrijven die werkbladen handmatig kloont.  
@@ -240,7 +236,6 @@ namespace ExcelSmartMarkerDemo
         public string Department { get; set
 ```
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -248,8 +243,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Excel-bladen samenvoegen en hernoemen met Aspose.Cells voor .NET : Een stapsgewijze gids](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Hoe Excel-bladen naar afbeeldingen converteren met Aspose.Cells .NET (stapsgewijze gids)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
 - [Hoe XML-gegevens importeren in Excel met Aspose.Cells voor .NET : Een stapsgewijze gids](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

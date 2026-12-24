@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells Java: إدارة التعليقات بكفاءة في Excel
 
 ## مقدمة
@@ -172,11 +165,3 @@ workbook.save(outDir + "/ThreadedCommentsSample_Out.xlsx");
    - نعم، باستخدام أساليب مثل `addThreadedComment(String cellName, String text)` على `CommentCollection`.
 5. **كيف أتعامل مع المصنفات الكبيرة بكفاءة؟**
    - قم بتحميل الأوراق الضرورية فقط وقم بتحسين استخدام الذاكرة عن طريق معالجة البيانات في أجزاء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Ställ in anpassat talformat i Excel med Java – Komplett guide
 url: /sv/java/formatting/set-custom-number-format-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassa talformat i Excel med Java – Komplett guide
 
 Har du någonsin behövt **set custom number format** i ett Excel‑ark medan du arbetar i Java? Du är inte ensam. Oavsett om du bygger en rapporteringsmotor eller bara försöker visa japanska era‑datum korrekt, så sparar det här knepet otaliga timmar av efterbehandling. I den här handledningen går vi igenom ett verkligt exempel som **creates Excel workbook Java**, applicerar ett lokalanpassat format, räknar om formler och slutligen **gets DateTime from cell** för att **output datetime value**.
@@ -242,8 +238,6 @@ Om du öppnar arbetsboken med ett kalkylprogram ser du den formaterade texten, m
 
 Om du föredrar en enda fil utan extra kommentarer, här är den minimala versionen:
 
-
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -251,8 +245,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Mastering Data Presentation in Excel&#58; Number and Custom Date Formatting with Aspose.Cells for Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

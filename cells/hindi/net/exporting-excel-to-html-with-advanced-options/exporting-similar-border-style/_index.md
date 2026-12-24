@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में प्रोग्रामेटिक रूप से समान बॉर्डर शैली निर्यात करना
 
 ## परिचय
@@ -90,11 +84,3 @@ Aspose.Cells एक्सेल फाइलों के प्रबंधन 
 सहायता निम्नलिखित माध्यम से उपलब्ध है [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) सामुदायिक सहायता के लिए.
 ### मैं Aspose.Cells कैसे डाउनलोड करूं?
 आप इसे सीधे यहां से डाउनलोड कर सकते हैं [Aspose.Cells रिलीज़ पृष्ठ](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

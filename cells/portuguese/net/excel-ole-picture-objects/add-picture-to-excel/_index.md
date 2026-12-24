@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar imagem à planilha do Excel
 
 ## Introdução
@@ -94,11 +88,3 @@ Sim! Você pode experimentar o Aspose.Cells gratuitamente antes de fazer uma com
 Certifique-se de que o caminho da imagem esteja correto e que o arquivo de imagem esteja localizado no diretório especificado.
 ### Posso colocar imagens em várias células?
 Sim! Você pode posicionar imagens para cobrir várias células especificando os índices de linha e coluna desejados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

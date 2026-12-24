@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az Aspose.Cells Java implementálása: Excel konvertálása PDF-be verziókezeléssel
 
 ## Bevezetés
@@ -190,11 +183,3 @@ Kísérletezz az Aspose.Cells további funkcióival, például a diagramkonvert�
 - Támogatás: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Ez az útmutató átfogó áttekintést nyújt az Aspose.Cells for Java használatáról Excel-fájlok PDF-be konvertálásához, biztosítva, hogy rendelkezzen a megoldás hatékony megvalósításához szükséges eszközökkel és ismeretekkel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

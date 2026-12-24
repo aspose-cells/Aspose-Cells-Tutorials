@@ -48,10 +48,6 @@ title: Comment verrouiller la ligne d’en-tête Excel avec Aspose.Cells en C#
 url: /fr/net/worksheet-security/how-to-lock-excel-header-row-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment verrouiller la ligne d'en-tête Excel avec Aspose.Cells en C#
 
 Si vous devez **verrouiller la ligne d'en-tête Excel** afin que les utilisateurs ne puissent pas modifier les titres de colonnes, ce guide vous montre les étapes exactes. Vous verrez comment protéger l'en-tête d'un tableau, vérifier la protection, et **enregistrer le classeur protégé** sans configuration supplémentaire.
@@ -204,8 +200,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Aspose Cells Supprimer des lignes – Protéger la ligne d'en-tête dans Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [Comment supprimer des lignes dans Excel avec C# – protéger l'en-tête du tableau](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
 - [Comment verrouiller les cellules et protéger les feuilles dans Excel avec Aspose.Cells pour .NET](/cells/english/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

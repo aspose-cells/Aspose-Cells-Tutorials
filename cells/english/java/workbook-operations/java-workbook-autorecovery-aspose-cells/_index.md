@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java Workbook AutoRecovery: Managing Excel Files with Aspose.Cells
 
 **Introduction**
@@ -185,11 +178,3 @@ Ready to take control of your Excel files? Try implementing this solution in you
 - **Free Trial**: Start with a 30-day full-feature trial via [Aspose Free Trial](https://releases.aspose.com/cells/java/).
 - **Temporary License**: Obtain one for evaluation [here](https://purchase.aspose.com/temporary-license/).
 - **Support**: Join the discussion and seek help in the [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lägg till Spinner Control till Excel med Aspose.Cells för .NET
 
 ## Introduktion
@@ -157,12 +150,3 @@ A5: Säkerställ korrekt felhantering i din kod för att fånga undantag relater
 - **Supportforum**: [Aspose.Cells-gemenskapen](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här handledningen är du på god väg att skapa dynamiska och interaktiva Excel-applikationer med Aspose.Cells för .NET. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

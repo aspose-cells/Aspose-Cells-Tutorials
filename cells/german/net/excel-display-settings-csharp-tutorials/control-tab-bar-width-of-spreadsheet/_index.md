@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Breite der Registerkartenleiste des Arbeitsblatts steuern
 
 ## Einführung
@@ -115,11 +109,3 @@ Einfach zurücksetzen `workbook.Settings.SheetTabBarWidth` auf seinen Standardwe
 
 ### Unterstützt Aspose.Cells andere Anpassungsoptionen für die Registerkarten?
 Ja, Sie können die Registerkartenfarbe, Sichtbarkeit und andere Anzeigeoptionen auch mit Aspose.Cells für .NET steuern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

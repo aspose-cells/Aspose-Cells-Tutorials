@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een Excel-rij verwijderen met Aspose.Cells .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -194,11 +187,3 @@ Als u de mogelijkheden van Aspose.Cells verder wilt verkennen, kunt u de uitgebr
 - **Download**: Download de nieuwste versie van [Releases-pagina](https://releases.aspose.com/cells/net/).
 - **Aankoop en licenties**: Bezoek [Aspose Aankooppagina](https://purchase.aspose.com/buy) voor meer informatie.
 - **Gratis proefversie en tijdelijke licentie**Begin met een gratis proefperiode of ontvang een tijdelijke licentie op [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

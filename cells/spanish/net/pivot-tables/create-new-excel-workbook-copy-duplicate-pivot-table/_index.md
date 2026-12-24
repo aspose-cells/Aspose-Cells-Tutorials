@@ -25,10 +25,6 @@ title: Crear nuevo libro de Excel – Copiar y duplicar tabla dinámica
 url: /es/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear nuevo libro de Excel – Copiar y duplicar tabla dinámica
 
 ¿Alguna vez necesitaste **create new Excel workbook** que transfiera una tabla dinámica compleja desde un archivo existente? No eres el único—muchos desarrolladores se topan con este obstáculo al automatizar pipelines de informes. La buena noticia es que con unas pocas líneas de C# y la biblioteca Aspose.Cells puedes **how to copy pivot** rápidamente, **duplicate pivot table**, y **save workbook as new** sin abrir Excel manualmente.
@@ -200,8 +196,3 @@ A continuación, podrías explorar:
 * Exportar el libro a PDF o CSV para sistemas posteriores.
 
 ¡Pruébalo, ajusta el rango, y deja que la automatización elimine el trabajo pesado de tu flujo de informes! ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

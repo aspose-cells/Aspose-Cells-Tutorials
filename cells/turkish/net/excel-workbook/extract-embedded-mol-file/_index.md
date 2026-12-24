@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gömülü Mol Dosyasını Çıkar
 
 ## giriiş
@@ -68,7 +62,6 @@ string outputDir = "Your Document Directory";
 ```
 
 Bu, gömülü MOL dosyalarınızı içeren Excel dosyasını kullanarak çalışma kitabını başlatır.
-
 
 Çıkarma sürecini kolay takip edilebilir adımlara bölelim.
 
@@ -147,11 +140,3 @@ Biz Visual Studio kullanarak gösterdik ama siz projenizi çalıştırmak için 
 
 ### Aspose.Cells için desteği nereden bulabilirim?  
 Erişebilirsiniz [Aspose destek forumları](https://forum.aspose.com/c/cells/9) rehberlik ve sorun giderme için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

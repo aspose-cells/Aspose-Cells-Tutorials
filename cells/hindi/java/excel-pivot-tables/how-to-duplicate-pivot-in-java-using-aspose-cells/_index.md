@@ -56,10 +56,6 @@ title: Aspose.Cells का उपयोग करके जावा में �
 url: /hi/java/excel-pivot-tables/how-to-duplicate-pivot-in-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Aspose.Cells का उपयोग करके पिवट को डुप्लिकेट कैसे करें
 
 यदि आपको Java एप्लिकेशन में **how to duplicate pivot** की आवश्यकता है, तो यह गाइड आपको सटीक चरण दिखाता है। Excel वर्कबुक को लोड करके, पिवट के सेल एरिया को परिभाषित करके, और उस रेंज को नई वर्कबुक में कॉपी करके, आप पिवट टेबल को उसकी परिभाषा या डेटा खोए बिना स्थानांतरित कर सकते हैं।
@@ -240,8 +236,3 @@ public class DuplicatePivotExample {
 - [Aspose.Cells for Java का उपयोग करके Excel में पिवट टेबल्स कैसे बनाएं&#58; एक व्यापक गाइड](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Aspose.Cells for Java के साथ Excel पिवट टेबल स्रोत को कैसे अपडेट करें&#58; एक व्यापक गाइड](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Aspose.Cells for Java का उपयोग करके Excel वर्कबुक्स में पिवट फ़ील्ड्स को समूहित करना - व्यापक गाइड](/cells/english/java/data-analysis/aspose-cells-java-group-pivot-fields-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

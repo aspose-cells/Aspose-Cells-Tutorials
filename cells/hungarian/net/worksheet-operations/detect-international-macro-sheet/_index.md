@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nemzetközi makrólap észlelése a munkafüzetben
 
 ## Bevezetés
@@ -84,11 +78,3 @@ Igen, megtalálod az Aspose.Cells teljes dokumentációját. [itt](https://refer
 Az Aspose.Cells számos Excel formátumot támogat, beleértve a következőket: `.xls`, `.xlsx`, `.xlsm`, `.csv`, és még sok más.
 ### Hol kaphatok támogatást az Aspose.Cells-hez?
 Az Aspose fórumon keresztül igénybe veheted a támogatást. [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: Créer un nouveau classeur Excel – Guide d’exportation Unicode et XPS
 url: /fr/net/xps-and-pdf-operations/create-new-excel-workbook-unicode-xps-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un nouveau classeur Excel – Guide d’exportation Unicode et XPS
 
 Vous vous êtes déjà demandé comment **create new excel workbook** qui puisse gérer des caractères spéciaux et rester imprimable sous forme de fichier XPS ? Vous n'êtes pas le seul. De nombreux développeurs se heurtent à un mur lorsqu'ils doivent stocker un glyphe Unicode—comme un kanji japonais avec un sélecteur de variante—dans une cellule Excel, puis le délivrer sous forme d'un document XPS haute fidélité.  
@@ -241,14 +237,8 @@ Une question ou un cas d’utilisation intéressant ? Laissez un commentaire c
 
 ![Capture d’écran du résultat XPS affichant le caractère Unicode spécial – create new excel workbook](/images/xps-unicode-output.png)
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 - [Comment créer et exporter Excel en HTML avec Aspose.Cells Java \| Guide des opérations de classeur](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Créer et enregistrer un classeur Excel en PDF avec ASP.NET en utilisant Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Exporter un classeur Excel en image avec Aspose.Cells pour Java : guide étape par étape](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

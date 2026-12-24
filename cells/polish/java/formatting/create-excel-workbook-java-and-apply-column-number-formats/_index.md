@@ -37,10 +37,6 @@ title: Utwórz skoroszyt Excel w Javie i zastosuj formaty liczb w kolumnach
 url: /pl/java/formatting/create-excel-workbook-java-and-apply-column-number-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel w Javie i zastosuj formaty liczb w kolumnach
 
 If you need to **create Excel workbook java** and style numeric columns, this guide shows you exactly how. You’ll learn to import SQL data into Excel, set a number format for each column, and **save workbook as XLSX** using the Aspose.Cells library.
@@ -268,8 +264,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 在 Excel 中新增和定位圖像：綜合指南
 
 **介紹**
@@ -148,11 +141,3 @@ workbook.Save(outputPath); // 儲存工作簿
    - 驗證輸出目錄路徑是否正確且具有寫入權限。
 5. **我可以透過程式設計改變圖像的大小嗎？**
    - 是的，使用類似屬性 `picture.WidthScale` 和 `picture。HeightScale`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

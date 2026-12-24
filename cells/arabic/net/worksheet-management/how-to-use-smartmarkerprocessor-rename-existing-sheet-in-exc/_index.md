@@ -47,10 +47,6 @@ title: كيفية استخدام SmartMarkerProcessor – إعادة تسمية 
 url: /ar/net/worksheet-management/how-to-use-smartmarkerprocessor-rename-existing-sheet-in-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام SmartMarkerProcessor – إعادة تسمية ورقة موجودة في Excel
 
 هل تساءلت يومًا **how to use SmartMarkerProcessor** لإعادة تسمية ورقة موجودة أثناء تعبئة البيانات؟ لست وحدك. يواجه العديد من المطورين عقبة عندما يحتوي القالب الخاص بهم بالفعل على ورقة عمل تسمى “Detail” ويحاول محرك SmartMarker إنشاء ورقة أخرى بنفس الاسم. الخبر السار؟ ببضع أسطر من الشيفرة يمكنك **automate Excel sheet rename** دون إفساد سير العمل.
@@ -286,8 +282,3 @@ Worksheets after processing:
 - [كيفية دمج وإعادة تسمية أوراق Excel باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [كيفية تغيير معرفات أوراق Excel في .NET باستخدام Aspose.Cells: دليل شامل](/cells/english/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
 - [كيفية استخدام Aspose.Cells لـ .NET لتجميع الصفوف والأعمدة في Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

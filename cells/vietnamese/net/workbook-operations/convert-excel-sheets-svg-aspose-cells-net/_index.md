@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chuyển đổi bảng tính Excel sang SVG bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -183,11 +176,3 @@ Bây giờ bạn đã thành thạo việc chuyển đổi các bảng tính Exc
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị đầy đủ để tích hợp chuyển đổi SVG vào các dự án .NET của mình bằng Aspose.Cells. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

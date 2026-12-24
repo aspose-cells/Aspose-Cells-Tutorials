@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ODS 형식의 Aspose.Cells Java를 사용하여 피벗 테이블을 만들고 저장하는 방법
 ## 데이터 분석 도구
 빠르게 변화하는 데이터 분석 환경에서 방대한 데이터 세트를 관리하고 해석할 수 있는 강력한 도구를 갖추는 것은 매우 중요합니다. 재무 보고서를 작성하든 마케팅 트렌드를 분석하든, 통찰력 있는 피벗 테이블을 만들면 원시 데이터를 실행 가능한 인사이트로 전환할 수 있습니다. 이 튜토리얼에서는 Java 애플리케이션에서 Excel 자동화를 간소화하는 강력한 라이브러리인 Aspose.Cells for Java를 사용하여 피벗 테이블을 만들고 ODS 파일로 저장하는 방법을 안내합니다.
@@ -155,11 +148,3 @@ Aspose.Cells를 데이터베이스나 웹 애플리케이션과 같은 다른 �
 - [무료 체험판 액세스](https://releases.aspose.com/cells/java/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

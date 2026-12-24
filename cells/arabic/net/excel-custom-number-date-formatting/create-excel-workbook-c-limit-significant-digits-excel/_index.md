@@ -27,10 +27,6 @@ title: إنشاء مصنف إكسل C# – تحديد الأرقام ذات ال
 url: /ar/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel C# – تحديد الأرقام ذات الدلالة في Excel
 
 هل احتجت يومًا إلى **create excel workbook c#** لكن لم تكن متأكدًا من كيفية الحفاظ على الأرقام مرتبة؟ لست وحدك. عندما تضع قيمة double خام في خلية، يحب Excel إظهار كل الأرقام العشرية — وهذا مفيد للعلماء، لكنه ليس مثاليًا لتقارير الأعمال.  
@@ -162,8 +158,3 @@ class Program
 - [إنشاء وحفظ مصنف Excel كملف PDF في ASP.NET باستخدام Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [كيفية إنشاء وحفظ مصنف Excel كملف ODS باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [إنشاء مصنف Excel مع مخططات باستخدام Aspose.Cells .NET | دليل خطوة بخطوة](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

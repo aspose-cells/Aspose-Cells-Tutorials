@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Phân tích Sổ làm việc và Bảng tính trong Java với Aspose.Cells
 
 ## Giới thiệu
@@ -207,11 +200,3 @@ Có, bạn có thể tích hợp nó với các dịch vụ đám mây như AWS 
 
 **Câu hỏi 2: Làm thế nào để xử lý hiệu quả các bảng tính lớn?**
 Hãy cân nhắc sử dụng API phát trực tuyến và chia nhỏ quá trình xử lý thành các tác vụ nhỏ hơn để quản lý việc sử dụng bộ nhớ hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

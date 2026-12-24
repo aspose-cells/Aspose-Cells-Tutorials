@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como exportar arquivos do Excel como CSV com separadores de linhas em branco usando Aspose.Cells para .NET
 
 ## Introdução
@@ -133,12 +126,3 @@ Para aprimorar ainda mais suas habilidades, explore outros recursos oferecidos p
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Sinta-se à vontade para se aprofundar nos recursos fornecidos e explorar os amplos recursos do Aspose.Cells para .NET. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

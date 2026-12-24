@@ -24,10 +24,6 @@ title: Cách xuất Excel sang PowerPoint – Hướng dẫn từng bước
 url: /vi/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Xuất Excel sang PowerPoint – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách xuất Excel** sang PowerPoint mà không biến các biểu đồ đẹp mắt của mình thành hình ảnh tĩnh chưa? Bạn không phải là người duy nhất. Trong nhiều quy trình báo cáo, nhu cầu **chuyển đổi Excel sang PowerPoint** xuất hiện hàng ngày, và các thủ thuật sao chép‑dán thông thường thường làm hỏng bố cục hoặc khóa dữ liệu biểu đồ.  
@@ -186,8 +182,3 @@ Hãy tự do thay đổi đường dẫn, điều chỉnh tùy chọn xuất, ho
 ---
 
 *Chúc lập trình vui vẻ! Nếu gặp bất kỳ khó khăn nào khi **lưu Excel dưới dạng PowerPoint**, hãy để lại bình luận bên dưới hoặc kiểm tra tài liệu Aspose.Cells để cập nhật mới nhất.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

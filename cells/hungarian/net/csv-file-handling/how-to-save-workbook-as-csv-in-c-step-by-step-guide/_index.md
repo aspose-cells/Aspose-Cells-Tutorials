@@ -34,10 +34,6 @@ title: Hogyan menthetünk munkafüzetet CSV-ként C#-ban – lépésről lépés
 url: /hu/net/csv-file-handling/how-to-save-workbook-as-csv-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a munkafüzetet CSV‑ként C#‑ban – lépésről‑lépésre útmutató
 
 Ha gyorsan **save workbook as CSV**‑t kell elvégeznie, ez a tutorial pontosan megmutatja, hogyan. Egy teljes, futtatható példát fog látni, amely egy Excel‑fájlt CSV‑fájllá konvertál, miközben korlátozza a numerikus pontosságot.  
@@ -237,8 +233,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Save Workbook as CSV – Complete Guide to Export Excel to CSV in C#](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
 - [How to export Excel workbook to CSV with Aspose.Cells in C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
 - [How to save workbook as CSV with precise formatting using Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xóa một hàng Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -194,11 +187,3 @@ Bây giờ bạn đã biết cách xóa các hàng trong bảng tính Excel bằ
 - **Tải về**: Nhận phiên bản mới nhất từ [Trang phát hành](https://releases.aspose.com/cells/net/).
 - **Mua và cấp phép**: Thăm nom [Trang mua hàng Aspose](https://purchase.aspose.com/buy) để biết thêm thông tin.
 - **Dùng thử miễn phí & Giấy phép tạm thời**Bắt đầu với bản dùng thử miễn phí hoặc nhận giấy phép tạm thời tại [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

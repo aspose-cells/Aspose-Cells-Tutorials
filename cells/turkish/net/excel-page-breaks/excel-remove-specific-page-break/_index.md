@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Belirli Sayfa Sonunu Kaldır
 
 ## giriiş
@@ -126,11 +120,3 @@ Kesinlikle! Sadece dizin numarasını değiştirin `workbook.Worksheets[index]` 
 
 ### Aspose.Cells ücretsiz bir araç mıdır?  
 Aspose.Cells ücretsiz deneme sunuyor ancak tam işlevsellik için bir lisans satın almanız gerekecek. Bunu inceleyebilirsiniz [Burada](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

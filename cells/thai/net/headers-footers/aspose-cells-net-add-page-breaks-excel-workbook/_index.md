@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มตัวแบ่งหน้าใน Excel โดยใช้ Aspose.Cells สำหรับ .NET
 
 ในโลกยุคใหม่ที่ขับเคลื่อนด้วยข้อมูล การจัดการสเปรดชีตขนาดใหญ่ให้มีประสิทธิภาพถือเป็นสิ่งสำคัญ รายงานและเอกสารมักจะมีความซับซ้อน ทำให้การแบ่งหน้ามีความจำเป็นในการปรับปรุงการอ่านและการจัดระเบียบ คู่มือนี้จะแสดงวิธีการใช้ Aspose.Cells สำหรับ .NET เพื่อแทรกการแบ่งหน้าแนวนอนและแนวตั้งลงในเวิร์กบุ๊ก Excel ของคุณ ทำให้เวิร์กโฟลว์ของคุณมีประสิทธิภาพขึ้นและปรับปรุงการนำเสนอข้อมูล
@@ -177,11 +170,3 @@ workbook.Save(outputFilePath);
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/cells/net/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

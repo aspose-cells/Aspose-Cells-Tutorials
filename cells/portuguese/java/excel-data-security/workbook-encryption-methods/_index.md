@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Métodos de criptografia de pasta de trabalho
-
 
 ## Introdução aos métodos de criptografia de pasta de trabalho
 
@@ -104,11 +97,3 @@ Não, não é possível descriptografar uma pasta de trabalho criptografada sem 
 ### O Aspose.Cells para Java oferece suporte à criptografia para outros formatos de arquivo?
 
 O Aspose.Cells para Java se concentra principalmente em pastas de trabalho do Excel, mas também pode oferecer suporte à criptografia para outros formatos de arquivo. Consulte a documentação para mais detalhes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

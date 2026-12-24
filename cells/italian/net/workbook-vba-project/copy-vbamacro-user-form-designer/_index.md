@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copia l'archiviazione del progettista di moduli utente VBAMacro nella cartella di lavoro utilizzando Aspose.Cells
 
 ## Introduzione
@@ -136,11 +130,3 @@ Sebbene sia altamente consigliato per le sue funzionalità intuitive, qualsiasi 
 Puoi esplorare il [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/) per ulteriori esempi e spiegazioni approfondite.
 ### Come posso risolvere i problemi durante l'utilizzo di Aspose.Cells?
 Dovresti visitare il [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) per ricevere aiuto dalla comunità e dallo staff di supporto di Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

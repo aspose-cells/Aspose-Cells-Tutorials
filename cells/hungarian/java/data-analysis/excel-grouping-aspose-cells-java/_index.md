@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hatékony Excel sor- és oszlopcsoportosítás Java-ban az Aspose.Cells használatával
 
 ## Bevezetés
@@ -181,12 +174,3 @@ Ebben az oktatóanyagban végigvezettük az Excel-fájlok sorainak és oszlopain
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Indulj el az utazásra az Aspose.Cells for Java segítségével, és alakítsd át az Excel-adatok kezelését az alkalmazásaidban!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

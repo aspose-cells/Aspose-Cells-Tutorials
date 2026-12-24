@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Summing Values with Named Ranges in Aspose.Cells Java: A Comprehensive Tutorial
 
 ## Introduction
@@ -184,11 +177,3 @@ This tutorial demonstrated how to use named ranges with SUM functions in Aspose.
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 This tutorial offers you a comprehensive understanding of implementing named ranges and sum functions using Aspose.Cells for Java. Try it out to harness the full potential of Excel automation in your applications!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

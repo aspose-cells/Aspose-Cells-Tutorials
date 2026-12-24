@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Automation with Aspose.Cells .NET: Create, Format, and Save Workbooks
 
 ## Introduction
@@ -204,12 +197,3 @@ To further explore Aspose.Cells features, consider diving into its comprehensive
 - **Download**: Get started with Aspose.Cells using the [releases page](https://releases.aspose.com/cells/net/)
 - **Purchase**: Explore licensing options on the [purchase page](https://purchase.aspose.com/buy)
 - **Free Trial**: Download a trial to test features at [Aspose Releases](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

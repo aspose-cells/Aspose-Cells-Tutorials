@@ -13,12 +13,6 @@ url: /pt/java/cell-operations/excel-automation-aspose-cells-java-workbook-manipu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Encontrar Célula por Valor no Excel com Aspose.Cells Java: Criação de Workbook e Manipulação Avançada de Células
 
 ## Introdução
@@ -255,11 +249,3 @@ A: Sim, uma licença comercial é necessária para implantações em produção.
 **Última Atualização:** 2026-03-20  
 **Testado com:** Aspose.Cells 25.3 (Java)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

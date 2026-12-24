@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmgesteuerte Konsolidierungsfunktionen in .NET
 
 ## Einführung
@@ -99,11 +93,3 @@ Sie haben Zugriff auf eine umfassende Dokumentation [Hier](https://reference.asp
 Absolut! Sie können Hilfe auf ihrer [Support-Forum](https://forum.aspose.com/c/cells/9).
 ### Wo kann ich eine Lizenz für Aspose.Cells erwerben?
 Sie können eine Lizenz kaufen [Hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

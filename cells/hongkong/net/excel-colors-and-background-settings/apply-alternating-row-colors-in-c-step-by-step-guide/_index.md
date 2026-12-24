@@ -21,10 +21,6 @@ title: 在 C# 中套用交錯列顏色 – 步驟指南
 url: /zh-hant/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中套用交錯列顏色 – 完整教學
 
 是否曾需要 **apply alternating row colors** 於資料驅動的工作表，但不知從何下手？你並非唯一遇到這個問題的人——大多數開發者在首次想讓表格看起來更友善時，都會卡在這裡。好消息是，只要幾行 C# 程式碼，你就可以 **set row background color**，再加上一層 **add light yellow background**，即可得到即時提升可讀性的精緻格線。
@@ -242,8 +238,3 @@ A: 能。若你的函式庫支援條件規則，你可以將相同的邏輯轉�
 
 **Q: 若要在 PDF 表格而非 Excel 工作表中 **color rows alternately**，該怎麼做？**  
 A: 大多數 PDF 表格產生器（例如 iTextSharp、PdfSharp）都允許為每列設定 `BackgroundColor`。只要套用相同的取模計算即可—
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

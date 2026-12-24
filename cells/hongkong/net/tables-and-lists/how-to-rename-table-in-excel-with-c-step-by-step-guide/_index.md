@@ -22,10 +22,6 @@ title: 使用 C# 在 Excel 中重新命名表格 – 逐步指南
 url: /zh-hant/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 重新命名 Excel 表格 – 步驟教學
 
 有沒有想過 **如何在 Excel 活頁簿中以程式方式重新命名表格**？也許你正在自動化每月報表，而預設的 “Table1” 已經不夠用了。好消息是，只要使用 C# 搭配 Aspose.Cells 套件，重新命名表格簡單得像切蛋糕。
@@ -249,8 +245,3 @@ A: Excel 限制表格名稱最多 255 個字元，且必須以字母或底線開
 不妨在自己的報表中試試看——例如把 “RawData” 表格改名為更貼近業務的名稱，或依當月自動產生名稱。此模式可擴展至單一工作表或整本活頁簿的批次處理。
 
 如果本指南對你有幫助，歡迎探索相關主題，例如 **如何新增表格**、**如何刪除表格**，或 **如何以程式方式設定表格樣式**。持續實驗，祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

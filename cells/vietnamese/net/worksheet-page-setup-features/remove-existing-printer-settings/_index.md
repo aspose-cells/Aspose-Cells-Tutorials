@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa cài đặt máy in hiện có khỏi trang tính
 
 ## Giới thiệu
@@ -114,11 +108,3 @@ Có! Như chúng tôi đã trình bày trong hướng dẫn, bạn có thể l�
 Không, việc xóa cài đặt máy in không ảnh hưởng đến dữ liệu thực tế trong bảng tính của bạn.
 ### Tôi có thể tìm trợ giúp về Aspose.Cells ở đâu?
 Bạn có thể tìm thấy sự hỗ trợ và nguồn lực của cộng đồng tại [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

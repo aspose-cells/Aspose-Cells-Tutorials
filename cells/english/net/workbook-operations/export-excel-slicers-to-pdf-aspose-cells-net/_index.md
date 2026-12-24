@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Export Excel Slicers to PDF Using Aspose.Cells for .NET
 ## Introduction
 Struggling to efficiently export Excel slicers into PDF format? This guide will help! With the Aspose.Cells library in .NET, exporting Excel slicers to PDF is straightforward. In this tutorial, we'll explore how to use Aspose.Cells for .NET to streamline your document conversion process.
@@ -105,11 +98,3 @@ Ready to start implementing? Try out the solution today and see how it can enhan
 - **Free Trial**: [Try Aspose.Cells for Free](https://releases.aspose.com/cells/net/)
 - **Temporary License**: [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تطبيق السمات على سلسلة المخططات في Excel باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -185,11 +178,3 @@ workbook.save(outDir + "/AThemes_out.xlsx");
 - **نسخة تجريبية مجانية:** [تجارب مجانية لـ Aspose](https://releases.aspose.com/cells/java/)
 - **رخصة مؤقتة:** [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

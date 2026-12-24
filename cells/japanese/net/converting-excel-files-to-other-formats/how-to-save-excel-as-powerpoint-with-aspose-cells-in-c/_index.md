@@ -37,10 +37,6 @@ title: C#でAspose.Cellsを使用してExcelをPowerPointとして保存する�
 url: /ja/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用した C# で Excel を PowerPoint に保存する方法
 
 プログラムで **Excel を PowerPoint に保存** する必要がある場合、このチュートリアルは完全な、すぐに実行できるソリューションを提供します。レポートエンジンや自動スライドジェネレータを構築しているかどうかにかかわらず、以下の手順で Excel ワークシートを編集可能な PPTX スライドに数行のコードで変換できます。
@@ -207,8 +203,3 @@ namespace ExcelToPowerPointDemo
 - [C# と Aspose.Cells を使用して Excel を PowerPoint に保存する方法](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
 - [Excel から PPTX を保存する方法 – Excel シートを PowerPoint にエクスポートする完全ガイド](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
 - [Excel を PowerPoint に変換する方法 – 完全ステップバイステップガイド](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

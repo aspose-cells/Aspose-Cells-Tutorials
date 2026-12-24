@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Label ke Lembar Kerja di Excel
 
 ## Bevezetés
@@ -104,11 +98,3 @@ Ya, meskipun Anda dapat mencoba Aspose.Cells secara gratis dengan batasan, lisen
 Ya, Anda dapat menyesuaikan font, ukuran, dan warna teks label, serta gaya latar belakang dan batasnya.
 ### Bagaimana cara menangani kesalahan saat menyimpan buku kerja?
 Pastikan direktori tempat Anda menyimpan ada dan Anda memiliki izin menulis. Anda juga dapat menangani pengecualian dalam kode untuk menemukan masalah apa pun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra arbetsboksdesign med SmartMarkers i Aspose.Cells .NET
 
 ## Introduktion
@@ -205,11 +198,3 @@ Med SmartMarkers kan du länka Excel-mallceller direkt till datakällfält, vilk
 
 **F3: Kan jag använda SmartMarkers för filformat som inte är Excel?**
 Aspose.Cells är främst utformat för Excel-filer; du kan dock konvertera andra filformat till Excel innan du använder SmartMarkers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

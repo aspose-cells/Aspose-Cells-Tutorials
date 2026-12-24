@@ -34,10 +34,6 @@ title: Wie man eine Arbeitsmappe in Java mit numerischer Präzision als PDF spei
 url: /de/java/excel-import-export/how-to-save-workbook-as-pdf-with-numeric-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Arbeitsmappe als PDF mit numerischer Präzision in Java speichert
 
 Wenn Sie die **Arbeitsmappe als PDF speichern** müssen, während Sie das genaue Zahlenformat beibehalten, zeigt Ihnen diese Anleitung genau, wie es geht. Sie lernen, **Excel nach PDF zu exportieren**, die Anzahl signifikanter Stellen zu steuern und sicherzustellen, dass das resultierende PDF die Präzision Ihrer Tabelle widerspiegelt.
@@ -159,8 +155,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man PDF aus Excel exportiert – Komplettanleitung zum Speichern der Arbeitsmappe als PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
 - [Wie man PDF‑Optionen in C# festlegt – Excel nach PDF mit voller Kontrolle exportieren](/cells/english/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
 - [Arbeitsmappe als PDF in C# speichern – Excel nach PDF/A‑3b exportieren](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

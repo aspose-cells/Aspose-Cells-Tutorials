@@ -57,10 +57,6 @@ title: Créer un nouveau classeur Aspose – ajouter une propriété personnalis
 url: /fr/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un nouveau classeur Aspose – ajouter une propriété personnalisée Excel et enregistrer au format XLSB
 
 Si vous devez **créer un nouveau classeur Aspose** dans une application Java, ce guide vous montre exactement comment le faire. Vous apprendrez à **ajouter une propriété personnalisée Excel**, récupérer la valeur, et **enregistrer le classeur au format XLSB** sans perdre aucune métadonnée.
@@ -231,8 +227,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer et enregistrer un classeur Excel Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Comment créer et enregistrer un classeur Excel au format SVG avec Aspose.Cells pour Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Créer un classeur Excel et ajouter des libellés avec Aspose.Cells pour Java](/cells/english/java/advanced-excel-charts/data-labeling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

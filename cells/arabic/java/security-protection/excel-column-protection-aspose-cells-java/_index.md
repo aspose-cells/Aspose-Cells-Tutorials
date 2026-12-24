@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان حماية أعمدة Excel باستخدام Aspose.Cells لـ Java
 
 أطلق العنان لإمكانات مصنفات Excel لديك بإتقان ميزات حماية الأعمدة باستخدام Aspose.Cells لجافا. سيرشدك هذا الدليل الشامل إلى كيفية فتح الأعمدة وتأمينها، بالإضافة إلى حماية أوراق العمل بأكملها.
@@ -223,11 +216,3 @@ wb.save(dataDir + "PColumnWorksheet_out.xls");
 - [تنزيل أحدث إصدار](https://releases.aspose.com/cells/java/)
 - [شراء ترخيص](https://purchase.aspose.com/buy)
 - [حزمة تجريبية مجانية](#)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

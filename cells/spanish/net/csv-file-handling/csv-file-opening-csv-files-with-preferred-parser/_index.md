@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abrir archivos CSV con el analizador preferido
 
 ## Introducción
@@ -134,11 +128,3 @@ Puedes configurar el `Encoding` propiedad de `TxtLoadOptions` a cualquier esquem
 Puede definir el formato de fecha específico utilizando un analizador personalizado, lo que garantiza el análisis correcto de los valores de fecha.
 ### ¿Puedo guardar el libro de trabajo en otros formatos?
 Sí, Aspose.Cells le permite guardar el libro de trabajo en varios formatos como XLSX, CSV, PDF y más.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Excel list do PNG – Kompletní průvodce C# pro ukládání Excelu jako
 url: /cs/net/conversion-and-rendering/excel-worksheet-to-png-complete-c-guide-for-saving-excel-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel list jako PNG – Kompletní průvodce v C# pro ukládání Excelu jako obrázku
 
 Už jste se někdy zamysleli, jak převést **excel worksheet to png** bez pořízení snímku obrazovky? Nejste v tom sami. Mnoho vývojářů potřebuje **save excel as image** pro zprávy, přílohy e‑mailů nebo odpovědi API a provádět to programově v C# je mnohem čistší než pohrávání si se schránkou.
@@ -232,8 +228,3 @@ Máte otázky nebo narazíte na okrajové případy? Zanechte komentář níže 
 - [Jak exportovat list Excelu do PNG pomocí Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Vykreslit obrázek listu Excelu – Aspose Cells .NET](/cells/german/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
 - [Vykreslit obrázek listu Excelu – Aspose Cells .NET](/cells/french/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

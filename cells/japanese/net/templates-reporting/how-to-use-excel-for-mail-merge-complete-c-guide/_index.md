@@ -28,10 +28,6 @@ title: Excelを使用したメールマージの方法 – 完全C#ガイド
 url: /ja/net/templates-reporting/how-to-use-excel-for-mail-merge-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel を使用したメールマージの方法 – 完全 C# ガイド
 
 Excel を手動で開かずに **Excel を使用したメールマージ** を行う方法を考えたことはありませんか？ あなただけではありません。多くの企業ダッシュボードでは、事前にフォーマットされたスプレッドシートにデータを散布し、結果をクライアントやレポートシステムに送信する必要があります。良いニュースは、数行の C# コードで空のブックをフル機能のメールマージテンプレートに変換し、エンジンに重い処理を任せられることです。
@@ -256,8 +252,3 @@ Excel でファイルを開くと、タグで記述した通りの内容が確�
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [How to Add Borders to Excel Cells Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
 - [How to Add Page Breaks in Excel Using Aspose.Cells for .NET - A Comprehensive Guide](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

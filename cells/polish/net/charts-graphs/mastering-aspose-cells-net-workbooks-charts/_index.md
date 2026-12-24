@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells .NET: Tworzenie i dostosowywanie skoroszytów i wykresów liniowych
 
 Czy chcesz poprawić swoje umiejętności automatyzacji programu Excel za pomocą języka C#? Niezależnie od tego, czy tworzysz aplikacje biznesowe, automatyzujesz raporty, czy też eksplorujesz możliwości wizualizacji danych, opanowanie Aspose.Cells dla .NET może znacznie usprawnić Twój przepływ pracy. Ten samouczek przeprowadzi Cię przez proces tworzenia skoroszytu i dodawania dostosowywalnych wykresów liniowych do arkuszy za pomocą Aspose.Cells dla .NET.
@@ -220,12 +213,3 @@ Następnym krokiem może być wypróbowanie bardziej zaawansowanych typów wykre
 
 5. **Gdzie mogę znaleźć dodatkowe materiały do nauki Aspose.Cells?**
    - Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

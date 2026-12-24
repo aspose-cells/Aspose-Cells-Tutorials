@@ -5,13 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel सूत्र और फ़ंक्शन
 
 ## परिचय
@@ -175,11 +168,3 @@ C# में Aspose.Cells का उपयोग करके Excel में �
 
 .NET के लिए Aspose.Cells के साथ इन सूत्र क्षमताओं में महारत हासिल करके, आप अपनी स्प्रेडशीट में परिष्कृत गणना इंजन बना सकते हैं जो Excel स्थापना की आवश्यकता के बिना सटीक, गतिशील परिणाम प्रदान करते हैं।
 ### [C# में WRAPCOLS का उपयोग कैसे करें – एरे को मैट्रिक्स में पुनः आकार दें](./how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

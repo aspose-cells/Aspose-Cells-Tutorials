@@ -26,10 +26,6 @@ title: Excel'de Sayı Formatı Uygulama – Sütunları Biçimlendirme İçin Ad
 url: /tr/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # apply number format excel – C#'ta Excel Sütunlarını Nasıl Stilize Edersiniz
 
 Hiç **apply number format excel**'i `DataTable` içinde dönerken nasıl yapacağınızı merak ettiniz mi? Tek başınıza değilsiniz. Çoğu geliştirici, aynı içe aktarma işleminde mavi‑yazı başlık *ve* para birimi‑stilinde bir sütun gerektiğinde bir engelle karşılaşır. İyi haber? Birkaç C# satırı ve doğru stil nesneleriyle, sayfayı sonradan işleme almadan bunu yapabilirsiniz.
@@ -268,8 +264,3 @@ Deseni genişletmekten çekinmeyin: koşullu stil ekleyin, başlıklar için hü
 - Tarih, yüzde veya özel bilimsel gösterim için **setting column number format**'ı deneyin.
 
 Denediğiniz bir değişiklik mi var? Yorumlarda paylaşın—devam edelim.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

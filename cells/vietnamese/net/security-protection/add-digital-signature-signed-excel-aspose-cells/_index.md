@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm chữ ký số vào tệp Excel đã ký bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -164,12 +157,3 @@ Sẵn sàng nâng cao kỹ năng của bạn hơn nữa? Hãy thử áp dụng g
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Với những tài nguyên này, bạn đã có đủ khả năng để bắt đầu tích hợp chữ ký số vào tệp Excel của mình bằng Aspose.Cells for .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pengaturan Ukuran Kertas Utama di Aspose.Cells Java: Konfigurasikan Header & Footer dengan Mudah
 
 ## Cara Mengatur Ukuran Kertas Menggunakan Aspose.Cells Java: Panduan Pengembang
@@ -222,11 +215,3 @@ Selanjutnya, jelajahi lebih banyak fitur Aspose.Cells atau pelajari konfigurasi 
 **Bacaan lebih lanjut:**
 - [Aspose.Cells dokumentáció](https://docs.aspose.com/cells/java/)
 - [Dasar-Dasar Pemrograman Java](https://docs.oracle.com/javase/tutorial/index.html)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용한 워크북 및 워크시트 페이지 구성 마스터하기
 
 ## 소개
@@ -176,12 +169,3 @@ A5: 포괄적인 내용을 탐색하세요 [선적 서류 비치](https://refere
 - **지원하다**: https://forum.aspose.com/c/cells/9
 
 이제 Aspose.Cells를 사용하여 Java 프로젝트에서 이 강력한 기능들을 직접 실험하고 구현해 볼 차례입니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

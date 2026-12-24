@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Безопасность рабочего листа
 
 ## Введение
@@ -77,11 +71,3 @@
 Узнайте, как заблокировать строку заголовка в Excel, используя Aspose.Cells для .NET и C#, чтобы предотвратить её изменение.
 ### [Укажите автора при записи защищенной книги с помощью Aspose.Cells](./specify-author-write-protect-workbook/)
 В этом пошаговом руководстве вы узнаете, как указать автора при защите от записи книги Excel с помощью Aspose.Cells для .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

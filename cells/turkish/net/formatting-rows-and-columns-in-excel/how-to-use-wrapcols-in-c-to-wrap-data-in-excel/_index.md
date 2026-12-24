@@ -35,10 +35,6 @@ title: C#'ta wrapcols kullanarak Excel'de verileri nasıl sarılır
 url: /tr/net/formatting-rows-and-columns-in-excel/how-to-use-wrapcols-in-c-to-wrap-data-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta wrapcols kullanarak Excel'de verileri sarmalama
 
 Eğer dikey bir listeyi birden fazla sütuna yeniden düzenlemek için **how to use wrapcols**'a ihtiyacınız varsa, bu rehber size tam adımları gösterir. Ayrıca **calculate Excel formulas**'ı nasıl yapacağınızı öğrenerek sonucun kaydettiğiniz dosyada saklanmasını sağlayacaksınız.
@@ -194,16 +190,9 @@ Farklı kaynak aralıkları, sütun sayıları ve çıktı biçimleriyle denemel
 
 *Image: ![Screenshot of wrapped data in Excel](/images/wrapcols-example.png){.align-center alt="Screenshot showing wrapped data in an Excel worksheet after applying WRAPCOLS"}*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to use WRAPCOLS in C# for Excel arrays and workbook saving](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
 - [How to create Excel workbook and split data with WRAPCOLS in C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

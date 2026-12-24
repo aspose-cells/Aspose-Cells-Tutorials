@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells .NET : Implémenter des marqueurs intelligents et des étiquettes personnalisées pour les rapports Excel dynamiques
 
 ## Introduction
@@ -188,12 +181,3 @@ Pour continuer à explorer les fonctionnalités d'Aspose.Cells, pensez à vous p
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Prêt à passer à l'étape suivante ? Découvrez Aspose.Cells pour .NET et commencez dès aujourd'hui à transformer la génération de vos rapports Excel !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

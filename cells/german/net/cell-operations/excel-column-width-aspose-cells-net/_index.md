@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Titel: Spaltenbreiten in Excel mit Aspose.Cells .NET meistern
 
 ## Einführung
@@ -184,11 +177,3 @@ Bereit, diese Änderungen umzusetzen? Versuchen Sie noch heute, Ihre Umgebung ei
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Erkunden Sie diese Ressourcen, um Ihr Verständnis zu vertiefen und das Beste aus Aspose.Cells für .NET herauszuholen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как редактировать цепочку комментариев Excel с помощью Aspose.Cells .NET
 
 В сегодняшней быстро меняющейся бизнес-среде эффективное сотрудничество является ключевым фактором. Часто члены команды оставляют комментарии в общих файлах Excel, чтобы прояснить точки данных или предложить изменения, что приводит к беспорядку цепочек комментариев в важных ячейках. Если вы ищете эффективный способ управления и редактирования этих цепочек комментариев программным способом, Aspose.Cells .NET предлагает мощное решение. Это руководство проведет вас через редактирование цепочек комментариев в Excel с помощью Aspose.Cells для .NET.
@@ -192,11 +185,3 @@ workbook.Save(OutputDir + "SavedWorkbook.xlsx");
 - **Поддерживать:** Взаимодействуйте с другими разработчиками и получайте поддержку [Форум Aspose](https://forum.aspose.com/c/cells/9).
 
 Следуя этому руководству, вы будете хорошо подготовлены к использованию Aspose.Cells .NET для улучшения ваших приложений на основе Excel. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formes et contrôles Excel
 
 ## Introduction
@@ -50,7 +44,6 @@ Imaginez votre feuille de calcul Excel classique. Elle est fonctionnelle, mais s
 Avec Aspose.Cells, vous pouvez faire bien plus que de la simple saisie de données. Vous souhaitez ajouter un [Boîte de groupe](./add-group-box-to-worksheet-excel/) pour garder les contrôles liés ensemble ou un [Case à cocher](./add-checkbox-to-worksheet-excel/) Pour marquer des tâches comme terminées ? Quelques lignes de code suffisent. Et si vous avez besoin de créer des formulaires interactifs, [Bouton radio](./add-radio-button-to-worksheet-excel/) Le didacticiel vous montrera comment ajouter des options à choix unique de manière transparente.
 
 ## Simplifier les interactions complexes entre données
-
 
 Le [Barre de défilement](./add-scroll-bar-to-worksheet-excel/) Cette fonctionnalité est idéale pour les grands ensembles de données, où les utilisateurs doivent naviguer rapidement sans perdre de vue leur position. Des tutoriels détaillés sont également disponibles pour chaque commande, des formes de base comme [Flèches](./add-arrow-head-to-shape-excel/) à des objets complexes comme [Contrôles rectangulaires](./add-rectangle-control-to-worksheet-excel/), vous apprendrez à améliorer chaque aspect de vos fichiers Excel.
 
@@ -97,11 +90,3 @@ Découvrez comment ajouter un contrôle rectangle à une feuille de calcul Excel
 Apprenez à ajouter et à personnaliser des contrôles de ligne dans des feuilles de calcul Excel à l'aide d'Aspose.Cells pour .NET dans ce didacticiel complet.
 ### [Ajouter un contrôle d'arc avec des points de connexion](./add-arc-control-with-connection-points/)
 Découvrez comment ajouter des contrôles d'arc avec des points de connexion à l'aide d'Aspose.Cells pour .NET dans ce guide détaillé.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

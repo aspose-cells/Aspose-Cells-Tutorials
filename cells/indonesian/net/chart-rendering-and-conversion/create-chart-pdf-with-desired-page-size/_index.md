@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Bagan PDF dengan Ukuran Halaman yang Diinginkan
 
 ## Bevezetés
@@ -147,11 +141,3 @@ Segítséget kérhetsz az Aspose közösségtől a következő címen: [támogat
 
 ### Hogyan vásárolhatom meg az Aspose.Cells-t?  
 Anda dapat membeli Aspose.Cells dari [vásárlási oldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

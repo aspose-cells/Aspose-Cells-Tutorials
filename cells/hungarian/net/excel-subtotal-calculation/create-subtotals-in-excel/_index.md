@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Részösszegek létrehozása Excelben
 
 ## Bevezetés
@@ -90,11 +84,3 @@ Abszolút! Az Aspose.Cells lehetővé teszi különféle Excel-műveletek végre
 Megteheted [próbáljon ki egy ingyenes próbaverziót](https://releases.aspose.com/) az Aspose.Cells-ről, hogy felfedezhesd a funkcióit, mielőtt vásárlásról döntesz.
 ### Milyen támogatási lehetőségek állnak rendelkezésre?
 Bármilyen probléma esetén felkeresheti a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) hogy segítséget kapjon és megossza tapasztalatait a felhasználók és fejlesztők közösségével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

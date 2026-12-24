@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingen met afbeeldingsmarkeringen invoegen in Aspose.Cells
 
 ## Invoering
@@ -120,12 +114,3 @@ Je kunt een duik nemen in de [Aspose.Cells-documentatie](https://reference.aspos
 Ja, voor productiegebruik heb je een licentie nodig. Je kunt een tijdelijke licentie aanvragen. [hier](https://purchase.aspose.com/temporary-license/).
 ### Hoe krijg ik technische ondersteuning voor Aspose.Cells?
 Voor technische vragen kunt u terecht op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

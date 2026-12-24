@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام خاصية HTML في العلامات الذكية Aspose.Cells .NET
 
 ## مقدمة
@@ -91,11 +85,3 @@ Aspose.Cells هي مكتبة .NET لإدارة ملفات Excel، مما يسم�
 يعمل بشكل أساسي مع تنسيقات Excel مثل XLS وXLSX وCSV.
 ### هل يتوفر دعم العملاء لـ Aspose.Cells؟
 نعم، يمكنك الوصول إلى الدعم من [منتدى Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

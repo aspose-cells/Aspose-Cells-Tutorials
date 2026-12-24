@@ -52,10 +52,6 @@ title: Πώς να δημιουργήσετε φύλλα εργασίας με S
 url: /el/java/templates-reporting/how-to-generate-worksheets-with-smart-markers-full-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε φύλλα εργασίας με Smart Markers – Πλήρης Οδηγός Java
 
 Έχετε αναρωτηθεί ποτέ **πώς να δημιουργήσετε φύλλα εργασίας** αυτόματα από ένα μόνο πρότυπο Excel; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν χρειάζονται ξεχωριστό φύλλο για κάθε στοιχείο μιας λίστας — σκεφτείτε αναφορές υπαλλήλων, μηνιαίες καταστάσεις ή καταλόγους προϊόντων. Τα καλά νέα; Τα Smart Markers σας επιτρέπουν να το κάνετε αυτό με λίγες μόνο γραμμές κώδικα.
@@ -220,17 +216,10 @@ for (Worksheet ws : workbook.getWorksheets()) {
 
 ---
 
-
 ## Τι θα πρέπει να μάθετε στη συνέχεια;
-
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
 - [Πώς να αυτοματοποιήσετε τα Excel Smart Markers με Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Πώς να προσθέσετε φύλλα εργασίας σε Excel χρησιμοποιώντας Aspose.Cells for Java: Ένας πλήρης οδηγός](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [Πώς να μετατρέψετε το Excel σε PDF σε Java χρησιμοποιώντας Aspose.Cells: Οδηγός βήμα‑βήμα](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

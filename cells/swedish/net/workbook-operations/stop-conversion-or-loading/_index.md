@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stoppa konvertering eller inläsning med hjälp av Interrupt Monitor
 
 ## Introduktion
@@ -126,11 +120,3 @@ Ja, ändra fördröjningen i `WaitForWhileAndThenInterrupt()` till en kortare ti
 ### Kommer avbrottsprocessen att påverka prestandan?  
 Påverkan är minimal och det är mycket fördelaktigt för att hantera långvariga processer.
 För mer information, se [Aspose.Cells för .NET-dokumentation](https://reference.aspose.com/cells/net/)Om du behöver hjälp, kolla in [Supportforum](https://forum.aspose.com/c/cells/9) eller få en [Gratis provperiod](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

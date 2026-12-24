@@ -24,10 +24,6 @@ title: Aplicar Fonte Negrito a uma Caixa de Texto – Guia C# Passo a Passo
 url: /pt/net/working-with-fonts-in-excel/apply-bold-font-to-a-textbox-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar Fonte Negrito a uma Caixa de Texto – Tutorial Completo em C#
 
 Já precisou **aplicar fonte em negrito** a uma caixa de texto, mas não sabia por onde começar? Você não está sozinho. Em muitas estruturas de UI a API parece um pouco dispersa, e a palavra “negrito” pode estar escondida atrás de propriedades como `Bold`, `Weight` ou até mesmo um enum separado `FontStyle`.
@@ -233,8 +229,3 @@ Pronto para o próximo desafio? Experimente combinar esta técnica com:
 Experimente, itere e deixe sua UI falar mais alto com texto em negrito onde realmente importa. Feliz codificação!  
 
 ![Captura de tela de uma janela exibindo uma caixa de texto em negrito “Note” – exemplo de aplicar fonte negrito](https://example.com/images/bold-font-textbox.png "exemplo de aplicar fonte negrito")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

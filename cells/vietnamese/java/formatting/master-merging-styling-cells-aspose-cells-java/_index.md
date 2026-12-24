@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách hợp nhất và định dạng ô trong Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -171,12 +164,3 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách hợp nhấ
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Tận dụng sức mạnh của Aspose.Cells for Java trong dự án Excel tiếp theo của bạn và dễ dàng thay đổi cách bạn xử lý dữ liệu!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

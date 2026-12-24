@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πλήρης οδηγός: Μετατροπή Excel σε PDF χρησιμοποιώντας το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -153,12 +146,3 @@ A5: Επισκεφθείτε το [Φόρουμ Υποστήριξης Aspose](h
 - **Προσωρινή Άδεια**: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Cells σήμερα και βελτιώστε τις δυνατότητες διαχείρισης δεδομένων σας χωρίς κόπο!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

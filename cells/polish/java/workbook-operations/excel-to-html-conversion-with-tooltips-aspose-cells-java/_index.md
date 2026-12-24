@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konwertuj Excela do HTML z podpowiedziami za pomocą Aspose.Cells Java
 
 ## Wstęp
@@ -159,12 +152,3 @@ A5: Zoptymalizuj ustawienia pamięci Java i przetwarzaj pliki sekwencyjnie, aby 
 - **Bezpłatna wersja próbna**:Rozpocznij bezpłatny okres próbny na [Bezpłatne wersje próbne Aspose](https://releases.aspose.com/cells/java/).
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję od [Licencje tymczasowe Aspose](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) po pomoc.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java ile Şifrelenmiş Excel Dosyalarının Kilidini Açın: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -169,11 +162,3 @@ Bugün öğrendiklerinizi uygulamanızı ve veri yönetimi iş akışlarınızı
 - **Satın almak:** Tam erişim için şu adresten bir lisans satın alın: [Aspose Satın Alma](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme:** Taahhütte bulunmadan özellikleri keşfetmek için ücretsiz denemeyle başlayın.
 - **Destek:** Yardım ve tartışmalar için Aspose topluluğunun destek forumlarına katılın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

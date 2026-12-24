@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här förbättrar du dina Excel-arbetsböcker med Aspose.Cells Java: Lägga till ett webbtillägg och en aktivitetsfönster
 
 ## Introduktion
@@ -206,12 +199,3 @@ Kolla Asposes [supportforum](https://forum.aspose.com/c/cells/9) för lösningar
 - **Gratis provperiod och tillfällig licens**Utvärdera och testa med tillgängliga licenser på [Aspose-nedladdningar](https://releases.aspose.com/cells/java/) och [Tillfällig licens](https://purchase.aspose.com/temporary-license/).
 
 Den här guiden ger dig möjlighet att integrera kraftfulla webbtillägg och åtgärdsfönster i dina Excel-arbetsböcker, vilket förbättrar funktionalitet och arbetsflödeseffektivitet med Aspose.Cells för Java.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

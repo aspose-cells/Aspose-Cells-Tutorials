@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ανανεώσετε αντικείμενα OLE στο Excel χρησιμοποιώντας το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -168,11 +161,3 @@ wb.Save(outputDir + "RefreshOLEObjects_out.xlsx", SaveFormat.Xlsx);
 - **Υποστήριξη**: [Φόρουμ Κοινότητας Aspose](https://forum.aspose.com/c/cells/9)
 
 Ακολουθώντας αυτόν τον οδηγό, θα είστε άρτια εξοπλισμένοι για να διαχειρίζεστε και να ανανεώνετε αντικείμενα OLE στα βιβλία εργασίας του Excel σας αποτελεσματικά. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

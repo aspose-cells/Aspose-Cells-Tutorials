@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj obszar walidacji do komórek w programie Excel
 
 ## Wstęp
@@ -134,11 +128,3 @@ Aspose oferuje biblioteki dla różnych języków programowania, w tym C#, Java,
 
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Cells?
 Możesz szukać pomocy u nich [forum wsparcia](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

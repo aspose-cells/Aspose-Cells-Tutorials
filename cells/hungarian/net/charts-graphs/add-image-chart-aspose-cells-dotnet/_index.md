@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan adhatunk hozzá képet egy diagramhoz az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -149,12 +142,3 @@ Készen állsz kipróbálni? Merülj el a [Aspose dokumentáció](https://refere
 - **Licenc vásárlása:** [Aspose vásárlás](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió és ideiglenes licenc:** [Ingyenes próbaverziók letöltése](https://releases.aspose.com/cells/net/) és [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose támogatás](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

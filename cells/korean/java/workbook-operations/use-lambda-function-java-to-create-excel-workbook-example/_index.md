@@ -35,10 +35,6 @@ title: Lambda 함수 Java를 이용한 Excel 워크북 생성 예제
 url: /ko/java/workbook-operations/use-lambda-function-java-to-create-excel-workbook-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lambda Function Java를 사용하여 Excel 워크북 만들기 예제
 
 Excel 워크북을 만들기 위해 **use lambda function java**를 사용하고 싶으신가요? 이 튜토리얼에서는 Aspose.Cells를 사용한 완전한 예제를 단계별로 살펴보며 파일을 생성할 뿐만 아니라 **use expand function excel**, **use reduce function excel**, **calculate array functions excel**을 하나의 쉬운 스크립트에서 보여줍니다.
@@ -182,8 +178,3 @@ Excel에서 워크북을 열면 `A1:A5` 영역에 다음과 같이 표시됩니�
 - [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/english/java/calculation-engine/)
 - [Custom SUM Function in Excel using Aspose.Cells Java&#58; Enhance Your Calculations](/cells/english/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
 - [How to Use Aspose.Cells for Excel Slicer Automation in Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

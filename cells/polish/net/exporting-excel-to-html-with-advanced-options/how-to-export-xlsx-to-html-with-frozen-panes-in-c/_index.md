@@ -54,10 +54,6 @@ title: Jak wyeksportować plik xlsx do html z zamrożonymi okienkami w C#
 url: /pl/net/exporting-excel-to-html-with-advanced-options/how-to-export-xlsx-to-html-with-frozen-panes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyeksportować xlsx do html z zamrożonymi panelami w C#
 
 Jeśli potrzebujesz **export xlsx to html** zachowując oryginalne zamrożone panele, ten przewodnik pokaże Ci kompletną, gotową do uruchomienia rozwiązanie. Zobaczysz, dlaczego zachowanie zamrożonych paneli ma znaczenie, jak skonfigurować opcje zapisu oraz jak wygląda wygenerowany HTML.
@@ -234,8 +230,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak wyeksportować Excel do HTML – zachować zamrożone panele w C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Jak wyeksportować Excel do HTML z liniami siatki przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Eksport Excel do HTML przy użyciu Aspose.Cells dla .NET: kompletny przewodnik](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Jak utworzyć skoroszyt z inteligentnymi znacznikami – przewodnik Aspos
 url: /pl/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć skoroszyt z inteligentnymi znacznikami – przewodnik Aspose.Cells
 
 Zastanawiałeś się kiedyś, **jak utworzyć skoroszyt**, który automatycznie wypełnia dane z źródła JSON? Nie jesteś jedyny – programiści ciągle pytają, jak dodać znaczniki pobierające wartości z tablic, szczególnie przy pracy z Aspose.Cells. Dobra wiadomość? To całkiem proste, gdy zrozumiesz koncepcję inteligentnych znaczników. W tym samouczku przejdziemy przez tworzenie skoroszytu, dodawanie znaczników, użycie tablicy JSON oraz konfigurowanie inteligentnych znaczników w Aspose.Cells, abyś mógł generować pliki Excel w locie.
@@ -202,8 +198,3 @@ Przeszliśmy przez **jak utworzyć skoroszyt** od podstaw, **jak dodać znacznik
 Wypróbuj kod, zmodyfikuj JSON i eksperymentuj z dodatkowymi znacznikami. Gdy opanujesz te elementy budulcowe, generowanie zaawansowanych raportów Excel stanie się bułką z masłem. Masz pytania lub chcesz podzielić się ciekawym przypadkiem użycia? zostaw komentarz poniżej – powodzenia w kodowaniu! 
 
 ![Diagram pokazujący, jak utworzyć skoroszyt z inteligentnymi znacznikami w Aspose.Cells](https://example.com/images/create-workbook-smart-markers.png "jak utworzyć skoroszyt z inteligentnymi znacznikami Aspose.Cells")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

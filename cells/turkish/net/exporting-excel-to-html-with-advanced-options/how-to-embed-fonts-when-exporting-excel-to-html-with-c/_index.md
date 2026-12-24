@@ -39,10 +39,6 @@ title: C# ile Excel'i HTML'ye dışa aktarırken fontları nasıl gömülür
 url: /tr/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Excel'i HTML'ye Dışa Aktarırken Yazı Tiplerini Nasıl Gömülür
 
 Eğer bir Excel çalışma kitabından oluşturulan bir HTML dosyasına **how to embed fonts** eklemeniz gerekiyorsa, bu öğretici tam adımları gösterir. Excel'i HTML'ye dışa aktarmak genellikle özel yazı tiplerini kaldırır ve bu da orijinal elektronik tablonun görsel bütünlüğünü bozar. Doğru seçenekleri yapılandırarak her bir yazı tipini doğrudan HTML çıktısında koruyabilirsiniz.
@@ -226,8 +222,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakın ko
 - [Excel'i HTML'ye Dışa Aktarma – Tam Programlama Rehberi](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
 - [Excel'i HTML'ye Dışa Aktarma – Adım Adım Kılavuz](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [Excel'i PDF'ye Dönüştürürken Yazı Tiplerini Gömme – Tam Rehber](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Wie man Tabellenblätter automatisch benennt – Mehrere Tabellenblätter
 url: /de/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Arbeitsblätter automatisch benennt – Mehrere Arbeitsblätter in C# generieren
 
 Haben Sie sich jemals gefragt, **wie man Arbeitsblätter** in einer Excel‑Arbeitsmappe benennt, ohne jedes Mal manuell auf „Umbenennen“ zu klicken? Sie sind nicht allein. In vielen Reporting‑Szenarien enden Sie mit Dutzenden von Detail‑Arbeitsblättern, die systematische Namen benötigen, und das manuell zu erledigen ist ein Albtraum.  
@@ -239,8 +235,3 @@ Sie wissen jetzt **wie man Arbeitsblätter** in einer C#‑Arbeitsmappe benennt,
 Was kommt als Nächstes? Tauschen Sie die Datenquelle gegen eine Datenbank‑Abfrage aus, experimentieren Sie mit benutzerdefinierten Suffix‑Formaten oder verketten Sie mehrere SmartMarker‑Gruppen für eine vollwertige Reporting‑Engine. Der Himmel ist die Grenze, wenn Sie die Bibliothek die repetitive Benennungsarbeit erledigen lassen.
 
 Wenn Ihnen dieser Leitfaden geholfen hat, geben Sie ihm einen Stern auf GitHub, teilen Sie ihn mit Kollegen oder hinterlassen Sie unten einen Kommentar mit Ihren eigenen Benennungstricks. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

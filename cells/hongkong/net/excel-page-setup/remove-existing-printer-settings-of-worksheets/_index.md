@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 刪除工作表的現有印表機設置
 
 ## 介紹
@@ -167,11 +161,3 @@ Aspose.Cells 是一個功能強大的程式庫，可讓開發人員在 .NET 應�
 
 ### 有臨時執照嗎？  
 絕對地！您可以申請 [臨時執照](https://purchase.aspose.com/temporary-license/) 在有限時間內無限制存取所有功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

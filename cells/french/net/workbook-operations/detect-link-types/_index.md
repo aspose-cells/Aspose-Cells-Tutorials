@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Détecter les types de liens dans le classeur
 
 ## Introduction
@@ -90,11 +84,3 @@ Oui, vous pouvez créer des plages qui englobent des feuilles de calcul entière
 Assurez-vous que votre fichier Excel contient des hyperliens et que vous pointez vers la bonne plage dans la feuille de calcul.
 ### Où puis-je trouver plus d'informations sur Aspose.Cells ?
 Le [documentation](https://reference.aspose.com/cells/net/) est une ressource fantastique pour en savoir plus sur ses fonctionnalités.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Aspose.Cells Java: Rotera text med former i Excel
 
 ## Introduktion
@@ -199,11 +192,3 @@ I den här handledningen har vi utforskat hur man manipulerar text i former i Ex
 - Tillfällig licens: [Aspose-licens](https://purchase.aspose.com/temporary-license/)
 
 Experimentera med dessa tekniker och ta dina Excel-dokumentmanipulationer till nästa nivå med Aspose.Cells för Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

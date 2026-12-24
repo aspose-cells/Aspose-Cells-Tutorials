@@ -7,12 +7,6 @@ weight: 13
 url: /net/workbook-operations/add-web-extension/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Web Extension to Workbook using Aspose.Cells
 
 ## Introduction
@@ -98,12 +92,3 @@ Absolutely! You can add multiple web extensions by repeating the steps for each 
 You can seek help from the Aspose community on their [support forum](https://forum.aspose.com/c/cells/9).
 ### Where can I find more documentation on Aspose.Cells?
 You can access the full documentation of Aspose.Cells [here](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

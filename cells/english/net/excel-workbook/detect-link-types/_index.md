@@ -7,12 +7,6 @@ weight: 80
 url: /net/excel-workbook/detect-link-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detect Link Types
 
 ## Introduction
@@ -153,11 +147,3 @@ You can work with internal, external, email, and even link types to other docume
 
 ### Where can I get support for Aspose.Cells?  
 For support, check out the Aspose forum [here](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

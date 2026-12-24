@@ -37,10 +37,6 @@ title: Πώς να δημιουργήσετε βιβλίο εργασίας Exce
 url: /el/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε ένα βιβλίο εργασίας Excel με ημερομηνίες ιαπωνικής εποχής σε Java
 
 Αν χρειάζεστε **create Excel workbook** που αποθηκεύει ημερομηνίες ιαπωνικής εποχής, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα δείτε πώς να μορφοποιήσετε το κελί ως General, να εφαρμόσετε στυλ στο κελί του Excel και τελικά **save workbook XLSX** ώστε η ημερομηνία να ερμηνεύεται σωστά.
@@ -201,8 +197,3 @@ Workbook saved successfully to JapaneseEra.xlsx
 - [Αρχικοποίηση βιβλίου εργασίας Excel & Στυλ κελιών με Aspose.Cells Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/formatting/excel-workbook-initialization-cell-styling-aspose-cells-java/)
 - [Πώς να δημιουργήσετε και να αποθηκεύσετε ένα βιβλίο εργασίας Excel ως SVG χρησιμοποιώντας Aspose.Cells για Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Πώς να δημιουργήσετε και να αποθηκεύσετε ένα βιβλίο εργασίας Excel ως ODS χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

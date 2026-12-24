@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके ODS पृष्ठभूमि छवि निकालें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -151,12 +144,3 @@ Aspose.Cells के साथ काम करते समय, इन प्र
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/cells/net/)
 
 अतिरिक्त सहायता के लिए, यहां जाएं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9). हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

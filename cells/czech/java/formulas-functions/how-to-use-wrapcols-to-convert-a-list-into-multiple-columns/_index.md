@@ -59,10 +59,6 @@ title: Jak použít wrapcols k převodu seznamu na více sloupců v Javě
 url: /cs/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít wrapcols k převodu seznamu do více sloupců v Javě
 
 Pokud potřebujete **how to use wrapcols** v Java projektu, tento průvodce vám ukáže přesné kroky. Naučíte se, jak nastavit vzorec, převést seznam do sloupců a vytvořit rozvržení s více sloupci bez ručního kopírování‑vkládání.
@@ -224,8 +220,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak použít WRAPCOLS v Javě – Kompletní průvodce Excelovými polemi](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
 - [Jak použít WRAPCOLS v Javě – Kompletní příklad Excel WRAPCOLS](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
 - [Jak použít Reduce v Excelu s Javou – Průvodce lambda vzorci](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

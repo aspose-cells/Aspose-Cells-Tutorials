@@ -24,10 +24,6 @@ title: Экспорт таблицы в CSV – полное руководст
 url: /ru/net/csv-file-handling/export-table-to-csv-complete-c-guide-with-custom-number-form/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт таблицы в CSV – Полное руководство по C# с пользовательскими числовыми форматами
 
 Когда‑нибудь вам нужно было **export table to CSV**, но вы не знали, как сохранить числа аккуратными? Вы не одиноки. Во многих сценариях экспорта данных вы хотите, чтобы числа были отформатированы красиво, CSV записывался на диск, а книга оставалась синхронной с формулами. Этот учебник покажет вам точно **how to export table to CSV**, как **set custom number format**, как **write CSV to file**, и как **enable automatic calculation**, чтобы всё оставалось.
@@ -253,8 +249,3 @@ class Program
 ## Итоги
 
 Мы рассмотрели, как **export table to csv**, сохраняя **custom number format**, как **write csv to file**, и как **enable automatic calculation**, чтобы ваша книга оставалась синхронной. Мы также быстро продемонстрировали разбор японской…
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

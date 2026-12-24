@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ottimizzare il caricamento della tabella pivot in Java con Aspose.Cells
 
 ## Introduzione
@@ -159,12 +152,3 @@ Si consiglia di esplorare altre funzionalità di Aspose.Cells, come la manipolaz
 - **Forum di supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Esplora queste risorse per approfondire la tua comprensione e migliorare le tue competenze nell'uso di Aspose.Cells per Java. Buon coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

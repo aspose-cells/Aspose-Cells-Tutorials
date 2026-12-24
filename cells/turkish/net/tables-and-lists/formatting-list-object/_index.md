@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells ile Excel'de Liste Nesnesini Biçimlendirin
 
 ## giriiş
@@ -113,11 +107,3 @@ Aspose.Cells çeşitli seçenekler sunar `TableStyleType` tabloları biçimlendi
 Kesinlikle! Özel formülleri kullanarak ayarlayabilirsiniz. `ListColumn.TotalsCalculation` Toplam, ortalama veya özel formüller gibi belirli hesaplamaları uygulamak için özellik.
 ### Excel yüklü olmadan Excel dosyalarının otomatikleştirilmesi mümkün müdür?
 Evet, Aspose.Cells, kodu çalıştıran sunucuya veya makineye Microsoft Excel'in kurulmasını gerektirmeyen bağımsız bir API'dir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

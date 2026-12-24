@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 사용자 지정 구분 기호가 있는 텍스트 파일 로드: 포괄적인 가이드
 
 ## 소개
@@ -173,12 +166,3 @@ Aspose.Cells for .NET에서 사용자 지정 구분 기호와 인코딩을 사�
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 지금 당장 Aspose.Cells for .NET으로 여정을 시작하고, 애플리케이션에서 효율적인 텍스트 파일 처리의 잠재력을 열어보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

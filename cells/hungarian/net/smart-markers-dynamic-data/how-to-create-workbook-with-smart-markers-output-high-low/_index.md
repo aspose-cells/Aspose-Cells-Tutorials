@@ -24,10 +24,6 @@ title: Munkafüzet készítése okos jelölőkkel – Kimenet magas alacsony
 url: /hu/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-output-high-low/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre munkafüzetet Smart Markers használatával – Kimenet magas/alacsony
 
 Valaha is elgondolkodtál már azon, **how to create workbook**, amely automatikusan eldönti, hogy egy érték “High” vagy “Low”? Lehet, hogy egy pénzügyi irányítópultot építesz, és szükséged van arra a logikára, amely közvetlenül az Excel fájlba van beágyazva. Ebben az útmutatóban lépésről lépésre megmutatjuk – az Aspose.Cells smart markers használatával **output high low** értékek előállítását, **create Excel programmatically**, és végül **save workbook xlsx** a terjesztéshez.
@@ -183,8 +179,3 @@ Most már van egy stabil, újrahasználható mintád a dinamikus Excel generál�
 - **Adj stílust** – használj `Style` objektumokat a “High” cellák piros, a “Low” cellák zöld színezéséhez.  
 
 Nyugodtan kísérletezz, törj el dolgokat, és térj vissza kérdésekkel. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

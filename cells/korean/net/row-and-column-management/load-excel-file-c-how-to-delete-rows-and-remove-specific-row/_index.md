@@ -22,10 +22,6 @@ title: Excel 파일 로드 C# – 행 삭제 및 특정 행 제거 방법
 url: /ko/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 파일 로드 C# – 행 삭제 및 특정 행 제거 방법
 
 필요 없는 행을 정리해야 할 때 **load Excel file C#**를 사용해 본 적이 있나요? 데이터 덤프를 정리하거나, 클라이언트에게 전달하기 전에 템플릿에서 특정 행을 없애야 할 수도 있습니다. 어느 경우든 문제는 동일합니다: 디스크에 `.xlsx` 파일이 있고, 이를 .NET에서 열어 **delete rows**를 수행하면서 숨겨진 테이블이나 리스트 객체를 손상시키지 않아야 합니다.
@@ -211,8 +207,3 @@ namespace ExcelRowDeletionDemo
 실제 데이터셋에 적용해 보세요—예를 들어 판매 보고서를 정리하거나 템플릿에서 테스트 행을 제거하는 식으로. 익숙해지면 조건부 삭제와 테이블 인식 작업을 실험해 보세요. API가 충분히 견고해 간단한 스크립트부터 엔터프라이즈 급 배치 프로세서까지 모두 대응합니다.
 
 행복한 코딩 되세요, 문제가 발생하면 언제든 댓글로 알려 주세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

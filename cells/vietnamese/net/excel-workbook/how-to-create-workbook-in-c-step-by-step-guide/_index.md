@@ -24,10 +24,6 @@ title: Cách tạo Workbook trong C# – Hướng dẫn từng bước
 url: /vi/net/excel-workbook/how-to-create-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Workbook trong C# – Hướng Dẫn Lập Trình Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách tạo workbook** trong C# mà không phải mất hàng giờ tìm kiếm ví dụ chưa? Bạn không phải là người duy nhất. Trong nhiều dự án—cho dù bạn đang xây dựng một công cụ báo cáo, một trình tạo hoá đơn, hay một công cụ xuất dữ liệu—việc có thể tạo nhanh một tệp Excel ngay lập tức là một công cụ tăng năng suất thực sự.
@@ -257,8 +253,3 @@ Vòng lặp thủ công yêu cầu bạn tự tạo sheet, sao chép kiểu, và
 * **Mẹo chuyên gia:** Sử dụng tên sheet có ý nghĩa (`Detail_${MasterId}`) để việc điều hướng dễ dàng hơn cho người dùng cuối.  
 * **Cảnh báo:** Tránh trùng tên sheet khi hai hàng master có cùng ID. Đảm bảo khóa master thực sự là duy nhất.  
 * **Mẹo hiệu năng:** Nếu bạn đang tạo hàng hàng nghìn, gọi `Workbook.BeginUpdate()` trước khi xử lý và `Workbook.EndUpdate
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

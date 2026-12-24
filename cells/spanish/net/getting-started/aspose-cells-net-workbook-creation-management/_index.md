@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar la creación y gestión de libros de Excel con Aspose.Cells .NET
 
 ## Introducción
@@ -191,11 +184,3 @@ Los próximos pasos podrían incluir explorar funciones avanzadas como aplicar e
 - **Prueba gratuita**:Pruebe las funciones con una prueba gratuita en [Descarga de prueba](https://releases.aspose.com/cells/net/).
 - **Licencia temporal**:Obtener una licencia temporal de [aquí](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**:Únase a las discusiones y busque ayuda en el [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

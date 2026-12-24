@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Analyse efficace des tableaux croisés dynamiques Excel dans .NET avec Aspose.Cells
 
 ## Introduction
@@ -163,12 +156,3 @@ A5 : Analysez votre code pour identifier les goulots d’étranglement. Utilise
 - **Essai gratuit :** [Commencez par un essai gratuit](https://releases.aspose.com/cells/net/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

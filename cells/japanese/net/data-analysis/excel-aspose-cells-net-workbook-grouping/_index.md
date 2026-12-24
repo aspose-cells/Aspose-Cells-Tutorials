@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用した Excel でのワークブックのグループ化と要約のマスター
 
 Excelはデータ分析に欠かせないツールですが、大規模なデータセットの管理は容易ではありません。Aspose.Cells for .NETを使えば、ワークブックの初期化、行や列のグループ化、集計列の設定、ファイルの効率的な保存など、簡単に作業を進めることができます。このガイドでは、これらの機能を使ってExcelファイルの管理を効率化する方法をご紹介します。
@@ -193,11 +186,3 @@ Excel スキルを次のレベルに引き上げる準備はできましたか? 
 ---
 
 このガイドに従うことで、Aspose.Cells for .NET を使った Excel ファイル操作をマスターできるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

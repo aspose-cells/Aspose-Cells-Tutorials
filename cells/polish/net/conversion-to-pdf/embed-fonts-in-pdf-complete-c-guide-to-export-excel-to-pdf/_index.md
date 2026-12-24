@@ -57,10 +57,6 @@ title: Osadzanie czcionek w PDF – Kompletny przewodnik C# po eksporcie Excela 
 url: /pl/net/conversion-to-pdf/embed-fonts-in-pdf-complete-c-guide-to-export-excel-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Osadzanie czcionek w PDF – Kompletny przewodnik C# do eksportu Excela do PDF
 
 Zastanawiałeś się kiedyś, jak **osadzić czcionki w PDF**, gdy konwertujesz arkusz Excel na PDF w C#? Nie jesteś sam. Wielu programistów napotyka problem, gdy wygenerowany PDF używa domyślnych czcionek, co psuje układ, nad którym tak ciężko pracowali.  
@@ -246,8 +242,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Zapisz skoroszyt Excel jako PDF z własnymi czcionkami przy użyciu Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Zapisz skoroszyt Excel Pdf własne czcionki Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Zapisz skoroszyt Excel Pdf własne czcionki Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

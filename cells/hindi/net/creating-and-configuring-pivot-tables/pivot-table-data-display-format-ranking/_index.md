@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में पिवट टेबल डेटा प्रदर्शन प्रारूप रैंकिंग
 
 ## परिचय
@@ -107,11 +101,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जो डेवल�
 आप व्यापक संदर्भ ले सकते हैं [Aspose.Cells दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/) विस्तृत मार्गदर्शन और API संदर्भ के लिए.
 ### यदि मुझे कोई समस्या आए तो क्या होगा?
 यदि आपको कोई समस्या आती है, तो बेझिझक समुदाय से संपर्क करें और समर्थन करें [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

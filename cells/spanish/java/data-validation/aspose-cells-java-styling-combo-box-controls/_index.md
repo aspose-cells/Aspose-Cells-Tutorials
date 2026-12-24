@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.Cells en Java: Cómo aplicar estilos a celdas y agregar controles ComboBox
 ## Introducción
 ¿Tiene dificultades para automatizar tareas de Excel o mejorar las funcionalidades de las hojas de cálculo con Java? **Aspose.Cells para Java** Te permite crear, aplicar estilos y administrar hojas de cálculo de Excel mediante programación. Este tutorial te guía a través de funciones esenciales como aplicar estilos a celdas y agregar controles de cuadro combinado en una hoja de cálculo de Excel con Aspose.Cells para Java.
@@ -136,11 +129,3 @@ Ahora cuenta con una base sólida para usar Aspose.Cells para Java y crear hojas
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Embárquese en su viaje con Aspose.Cells para Java y desbloquee todo el potencial de la automatización de Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

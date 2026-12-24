@@ -70,10 +70,6 @@ title: Utwórz skoroszyt Excela w Pythonie i ustaw tło komórki
 url: /pl/python/import-and-export/create-excel-workbook-in-python-and-set-cell-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel w Pythonie i ustaw tło komórki
 
 Utwórz skoroszyt Excel w Pythonie i zastosuj formatowanie warunkowe przy użyciu zaledwie kilku linii kodu. Ten samouczek pokazuje **jak tworzyć excel** programowo, ustawia kolor tła komórki, automatycznie dopasowuje szerokość kolumn w Excelu oraz wstawia daty w Excelu przy użyciu biblioteki Aspose.Cells.
@@ -235,8 +231,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz skoroszyt Excel w Pythonie – Pełny przewodnik](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
 - [Utwórz skoroszyt Excel w Pythonie – Kompletny przewodnik krok po kroku](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
 - [Utwórz skoroszyt Excel w Pythonie – Kompletny przewodnik z Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

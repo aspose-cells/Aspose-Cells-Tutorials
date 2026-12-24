@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tải tệp Excel hiệu quả mà không cần biểu đồ bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -155,12 +148,3 @@ Sẵn sàng bắt đầu chưa? Hãy thử triển khai giải pháp này vào d
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hãy tận dụng sức mạnh của Aspose.Cells for Java để đơn giản hóa các tác vụ xử lý tệp Excel của bạn ngay hôm nay!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

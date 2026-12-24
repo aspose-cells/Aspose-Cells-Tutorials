@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إنشاء مخططات Excel وتصديرها باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -223,12 +216,3 @@ chart.ToPdf(outputDir + "/outputChartRendering.pdf");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل، ستكتسب المعرفة اللازمة لإنشاء مخططات Excel جذابة باستخدام Aspose.Cells لـ .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

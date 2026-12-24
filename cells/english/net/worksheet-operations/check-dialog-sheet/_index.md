@@ -7,12 +7,6 @@ weight: 15
 url: /net/worksheet-operations/check-dialog-sheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Check if Worksheet is Dialog Sheet
 
 ## Introduction
@@ -133,12 +127,3 @@ Double-check the file path specified in your code and ensure that the file exist
 
 ### Where can I get support for Aspose.Cells?  
 You can get help on the [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

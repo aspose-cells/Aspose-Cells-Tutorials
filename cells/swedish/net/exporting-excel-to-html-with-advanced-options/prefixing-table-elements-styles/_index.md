@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prefixera tabellelementstilar med HTML-sparalternativ
 
 ## Introduktion
@@ -105,11 +99,3 @@ Ja! Du kan loopa igenom ett cellområde och tillämpa format på samma sätt som
 Absolut! Du kan ta en [gratis provperiod här](https://releases.aspose.com/) för att testa biblioteket.
 ### Kan jag ställa frågor om Aspose.Cells?  
 Ja, du kan få stöd från communityt genom att ställa dina frågor på [Aspose-forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

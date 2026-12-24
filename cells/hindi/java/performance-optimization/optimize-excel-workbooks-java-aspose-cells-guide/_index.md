@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells का उपयोग करके जावा में Excel कार्यपुस्तिकाओं को अनुकूलित करें: एक प्रदर्शन मार्गदर्शिका
 
 ## परिचय
@@ -199,12 +192,3 @@ wb.save(outDir + "/Demo_out.xlsx", opt);
 3. **क्या मैं Aspose.Cells का निःशुल्क उपयोग कर सकता हूँ?**
    - हां, आप मूल्यांकन प्रयोजनों के लिए एक अस्थायी लाइसेंस डाउनलोड कर सकते हैं या व्यावसायिक उपयोग के लिए पूर्ण लाइसेंस खरीद सकते हैं।
 4. **मुख्य लाभ क्या हैं?
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

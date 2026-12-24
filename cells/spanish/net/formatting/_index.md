@@ -5,13 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Formato de Excel con Aspose.Cells para .NET
 
 ## Introducción
@@ -38,23 +31,6 @@ Con estos tutoriales aprenderás a:
 - Optimizar el formato para un mejor rendimiento
 
 ## Tutoriales de formato populares
-
-{{< tutorial-card link="./adding-borders-to-range/" title="Cómo agregar bordes a un rango en Excel usando Aspose.Cells" imgSrc="./adding-borders-to-range/images/thumb.png" >}}
-
-{{< tutorial-card link="./colors-and-background/" title="Aplicar colores y fondos en Excel usando Aspose.Cells" imgSrc="./colors-and-background/images/thumb.png" >}}
-
-{{< tutorial-card link="./merging-cells/" title="Cómo combinar celdas en Excel con Aspose.Cells para .NET" imgSrc="./merging-cells/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-color/" title="Establecer el color de fuente en las celdas de Excel usando Aspose.Cells" imgSrc="./setting-font-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-name/" title="Configurar el nombre de la fuente en Excel usando Aspose.Cells" imgSrc="./setting-font-name/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-size/" title="Establecer el tamaño de fuente en Excel usando Aspose.Cells" imgSrc="./setting-font-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./text-alignment-horizontal/" title="Alineación horizontal de texto en Excel con Aspose.Cells" imgSrc="./text-alignment-horizontal/images/thumb.png" >}}
-
-{{< tutorial-card link="./wrapping-text/" title="Ajustar texto en celdas de Excel con Aspose.Cells" imgSrc="./wrapping-text/images/thumb.png" >}}
-
 
 ## Todos los tutoriales de formato
 
@@ -273,11 +249,3 @@ Aprenda a implementar y validar formatos numéricos personalizados utilizando As
 
 ### [Cómo ajustar texto en Excel con Aspose.Cells para .NET | Tutorial de formato](./wrap-text-excel-aspose-cells-net)
 Aprenda a ajustar texto en archivos de Excel usando Aspose.Cells para .NET, garantizando un formato profesional y una mejor legibilidad al mantener visible el contenido de la celda sin expandir el ancho de las columnas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

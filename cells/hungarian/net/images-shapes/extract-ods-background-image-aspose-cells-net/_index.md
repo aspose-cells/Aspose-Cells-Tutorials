@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ODS háttérkép kinyerése az Aspose.Cells for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -151,12 +144,3 @@ Készen állsz kipróbálni? Merülj el a dokumentációban, és kezdd el a megv
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/cells/net/)
 
 További támogatásért látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/cells/9)Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Master‑Detail‑Arbeitsmappe mit Aspose.Cells (Java) erstellen
 url: /de/java/templates-reporting/create-master-detail-workbook-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen einer Master‑Detail‑Arbeitsmappe mit Aspose.Cells (Java)
 
 Wenn Sie in Java **eine Master‑Detail‑Arbeitsmappe erstellen** müssen, sind Sie hier genau richtig. Egal, ob Sie ein Vertriebs‑Dashboard, einen Rechnungsgenerator oder ein beliebiges Reporting‑Tool bauen, das eine Master‑Detail‑Ansicht erfordert, führt Sie dieser Leitfaden durch den gesamten Prozess – ohne Umschweife, nur solider, ausführbarer Code.
@@ -205,8 +201,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Erstellen einer Excel‑Arbeitsmappe mit Aspose.Cells in Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Master‑Excel‑Dateimanipulation mit Aspose.Cells für Java \| Workbook‑Operations‑Leitfaden](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Wie man Excel nach HTML exportiert mit Aspose.Cells Java \| Workbook‑Operations‑Leitfaden](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

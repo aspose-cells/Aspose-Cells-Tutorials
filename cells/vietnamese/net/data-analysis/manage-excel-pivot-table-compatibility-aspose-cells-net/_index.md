@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách quản lý tính tương thích của bảng Pivot Excel với Aspose.Cells cho .NET
 ## Giới thiệu
 Làm việc với các tệp Excel thường liên quan đến việc giải quyết các vấn đề về khả năng tương thích khi xử lý các bảng trục trên nhiều phiên bản hoặc nền tảng Excel khác nhau. Sự khác biệt trong cách xử lý dữ liệu giữa các phiên bản cũ hơn như Excel 2003 và các phiên bản mới hơn có thể gây ra các biến chứng. Hướng dẫn này sẽ chỉ cho bạn cách quản lý các thách thức này bằng Aspose.Cells cho .NET.
@@ -163,12 +156,3 @@ A: Có, bạn có thể điều chỉnh các kiểu như cỡ chữ, màu sắc 
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bắt đầu làm chủ việc quản lý tệp Excel với Aspose.Cells cho .NET ngay hôm nay!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

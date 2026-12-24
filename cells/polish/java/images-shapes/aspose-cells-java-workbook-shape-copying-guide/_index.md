@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanuj manipulację skoroszytem i kopiowanie kształtów za pomocą Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -183,11 +176,3 @@ Aspose.Cells dla Java można używać w różnych scenariuszach:
 Podczas pracy z dużymi skoroszytami lub złożonymi kształtami:
 - Zoptymalizuj wykorzystanie pamięci, wykorzystując interfejsy API przesyłania strumieniowego Aspose.Cells, aby wydajnie obsługiwać duże pliki.
 - Zminimalizuj liczbę operacji kształtowania poprzez grupowanie ich razem, gdzie to możliwe, zmniejszając w ten sposób czas przetwarzania i zużycie zasobów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

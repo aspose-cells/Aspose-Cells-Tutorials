@@ -24,10 +24,6 @@ title: Hoe Excel-gegevens te exporteren – Stap‑voor‑stap C#‑gids
 url: /nl/net/excel-data-export-retrieval/how-to-export-excel-data-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Excel-gegevens exporteren – Complete C#‑gids
 
 Heb je je ooit afgevraagd **how to export Excel** gegevens zonder de spreadsheet handmatig te openen? Misschien moet je een tabel dumpen naar een simpel tekstbestand voor een legacy‑systeem, of wil je snel een CSV‑export voor data‑analyse‑pijplijnen. In deze tutorial lopen we een praktische, end‑to‑end‑oplossing door die **writes a string to file** en laat je precies zien hoe je **convert Excel table** gegevens omzet naar een gescheiden tekstformaat met C#.
@@ -245,8 +241,3 @@ Voel je vrij om te experimenteren—verander de delimiter, neem kopteksten op, o
 Heb je meer scenario’s die je wilt aanpakken? Misschien moet je **write string to file** asynchroon doen, of wil je de output on‑the‑fly zippen. Bekijk onze volgende tutorials over *asynchronous file I/O in C#* en *zipping files with .NET* om de voortgang vast te houden.
 
 Veel plezier met coderen! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

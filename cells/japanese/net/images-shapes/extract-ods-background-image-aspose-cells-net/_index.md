@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して ODS 背景画像を抽出する: ステップバイステップ ガイド
 
 ## 導入
@@ -151,12 +144,3 @@ Aspose.Cells を使用する場合は、次のパフォーマンスのヒント�
 - [無料トライアルと一時ライセンス](https://releases.aspose.com/cells/net/)
 
 追加のサポートについては、 [Asposeフォーラム](https://forum.aspose.com/c/cells/9)楽しいコーディングを！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

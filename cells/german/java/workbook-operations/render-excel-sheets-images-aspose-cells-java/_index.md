@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So rendern Sie Excel-Tabellen als Bilder mit Aspose.Cells für Java
 ## Einführung
 Haben Sie Schwierigkeiten, Excel-Daten in Ihren Java-Anwendungen zu visualisieren? Diese Anleitung zeigt Ihnen, wie Sie Excel-Tabellen mithilfe der leistungsstarken Bibliothek Aspose.Cells für Java in Bilder umwandeln. Egal, ob Sie als Entwickler Berichtsfunktionen verbessern oder Excel-Visualisierungen nahtlos integrieren möchten – dieses Tutorial führt Sie Schritt für Schritt durch die einzelnen Schritte.
@@ -145,11 +138,3 @@ Sie haben gelernt, wie Sie Excel-Tabellen mit Aspose.Cells in Java als Bilder re
 - **Kostenlose Testversion:** [Kostenlose Aspose-Testversionen](https://releases.aspose.com/cells/java/)
 - **Temporäre Lizenz:** [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 Mit diesen Tools und Tipps sind Sie auf dem besten Weg, das Rendern von Excel-Tabellen in Java mit Aspose.Cells zu meistern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

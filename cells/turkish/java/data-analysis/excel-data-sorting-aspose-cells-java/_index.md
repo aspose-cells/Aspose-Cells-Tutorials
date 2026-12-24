@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells ile Java'da Excel Veri Sıralamasını Otomatikleştirin: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -230,11 +223,3 @@ Bu işlevselliği daha büyük sistemlere entegre ederek veya koşullu biçimlen
 - [Ücretsiz Deneme Sürümü](https://releases.aspose.com/cells/java/)
 - [Geçici Lisans Başvurusu](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

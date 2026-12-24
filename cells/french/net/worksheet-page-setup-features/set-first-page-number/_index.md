@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir le numéro de la première page de la feuille de calcul
 
 ## Introduction
@@ -79,12 +73,3 @@ Oui, pour bénéficier de toutes les fonctionnalités en production, vous avez b
 Oui, Aspose.Cells vous permet de contrôler diverses propriétés de feuille de calcul telles que les en-têtes, les pieds de page et les marges.
 ### Où puis-je trouver plus de documentation sur Aspose.Cells ?  
 Pour des guides détaillés et des références API, visitez le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

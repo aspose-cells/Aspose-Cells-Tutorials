@@ -53,10 +53,6 @@ title: Jak vložit písma do PDF pomocí C# – Kompletní průvodce
 url: /cs/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit písma do PDF pomocí C# – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak vložit písma do PDF** při exportu sešitu Excelu z C#? Nejste v tom sami. Chybějící glyfy, nečekané náhradní písma a ty otrávené varování „písmo nenalezeno“ mohou proměnit pečlivě připravenou zprávu v nepořádek.  
@@ -281,8 +277,3 @@ Pokud narazíte na problémy, zanechte komentář níže nebo si projděte dokum
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

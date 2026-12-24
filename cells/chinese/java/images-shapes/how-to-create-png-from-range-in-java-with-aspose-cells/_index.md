@@ -60,10 +60,6 @@ title: 如何在 Java 中使用 Aspose.Cells 从范围创建 PNG
 url: /zh/java/images-shapes/how-to-create-png-from-range-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Cells 从范围创建 PNG
 
 如果您需要在 Excel 工作簿中 **create PNG from range**，本教程将一步步演示具体操作。完成本指南后，您将能够 **export data as PNG**，保存 Excel 范围图像，并在报告或网页中重复使用该文件。
@@ -274,8 +270,3 @@ public class PivotRangeToPng {
 - [如何使用 Aspose.Cells Java 将 Excel 工作表导出为 PNG](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 将 Excel 转换为 PNG 的分步指南](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
 - [使用 Aspose.Cells Java 创建联合范围的完整指南](/cells/english/java/range-management/create-union-range-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

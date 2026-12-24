@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opérations sur les images et les graphiques
 
 ## Introduction
@@ -48,11 +42,3 @@ Apprenez à exporter vos fichiers Excel au format PNG avec Aspose.Cells grâce �
 Apprenez à exporter une plage de cellules Excel en image avec C# et Aspose.Cells grâce à ce guide étape par étape.
 ### [Comment exporter des tableaux croisés dynamiques en images avec Aspose.Cells en C#](./how-to-export-pivot-tables-as-images-using-aspose-cells-in-c/)
 Apprenez à exporter des tableaux croisés dynamiques en images dans .NET avec Aspose.Cells grâce à ce guide étape par étape.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt programu Excel z czcionkami dalekowschodnimi i łacińskimi
 
 Ten przykład pokazuje, jak używać Aspose.Cells dla .NET do tworzenia skoroszytu programu Excel, dodawania pola tekstowego do arkusza i ustawiania nazw czcionek Far East i Latin dla tekstu w tym polu tekstowym. Kod pokazuje inicjalizację obszaru roboczego, manipulowanie elementami arkusza i zapisywanie skoroszytu ze specyficznym formatowaniem czcionek dostosowanym do różnych wymagań językowych.
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/specify-far-east-and-latin-name-of-font-in-text-options-of-shape" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji
 1. Zainstaluj Aspose.Cells dla .NET: 
    - Użyj Menedżera pakietów NuGet w projekcie Visual Studio:
@@ -40,11 +29,3 @@ Ten przykład pokazuje, jak używać Aspose.Cells dla .NET do tworzenia skoroszy
 Aby zakupić licencję przejdź do [Strona zakupu Aspose](https://purchase.aspose.com/buy).  
 Aby uzyskać pełną dokumentację, odwiedź stronę [Dokumentacja Aspose.Cells dla .NET](https://docs.aspose.com/cells/net/).  
 Aby zapoznać się z pełnym odniesieniem do interfejsu API, sprawdź [Aspose.Cells dla .NET API Reference](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

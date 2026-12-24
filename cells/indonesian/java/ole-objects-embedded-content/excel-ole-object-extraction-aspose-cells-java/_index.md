@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengekstrak Objek OLE dari Excel dengan Aspose.Cells di Java
 
 ### Bevezetés
@@ -214,12 +207,3 @@ A5: Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini, Anda akan siap memanfaatkan kekuatan Java Aspose.Cells untuk mengekstrak objek OLE dan menyempurnakan alur kerja pemrosesan data Anda. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

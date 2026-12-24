@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير حجم المخطط وتغيير موضعه في Excel باستخدام Aspose.Cells 
 يوفر Aspose.Cells لـ .NET واجهة برمجة تطبيقات فعّالة للعمل مع ملفات Excel برمجيًا. يوضح هذا المثال كيفية تغيير حجم مخطط وتغيير موضعه في مصنف Excel باستخدام Aspose.Cells. سواءً كنت بحاجة إلى تعديل أبعاد المخطط أو نقله إلى موضع محدد، سيرشدك هذا البرنامج التعليمي خلال العملية باستخدام شيفرة C# سهلة الاستخدام. باستخدام Aspose.Cells، يمكنك التعامل مع مخططات Excel بسلاسة، مما يضمن تنسيق تقاريرك وعروض البيانات المرئية بدقة.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/change-chart-size-and-position" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت:  
 
 لاستخدام Aspose.Cells لـ .NET، اتبع الخطوات التالية:  
@@ -55,11 +44,3 @@ license.SetLicense("Aspose.Cells.lic");
 لشراء الترخيص، انتقل إلى [صفحة شراء Aspose](https://purchase.aspose.com/buy).  
 للحصول على الوثائق الكاملة، قم بزيارة [توثيق Aspose.Cells لـ .NET](https://docs.aspose.com/cells/net/).  
 لاستكشاف مرجع واجهة برمجة التطبيقات الكامل، راجع [مرجع واجهة برمجة التطبيقات Aspose.Cells لـ .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

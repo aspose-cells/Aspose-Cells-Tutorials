@@ -37,10 +37,6 @@ title: Zkopírovat kontingenční tabulku a exportovat Excel do PPTX pomocí Asp
 url: /cs/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zkopírujte kontingenční tabulku a exportujte Excel do PPTX pomocí Aspose.Cells
 
 Pokud potřebujete zkopírovat kontingenční tabulku z jednoho listu do druhého a poté exportovat soubor Excel do prezentace PowerPoint, tento návod vám ukáže, jak na to. Pomocí Aspose.Cells můžete během několika řádků C# kódu vygenerovat editovatelný PPTX a uložit sešit jako PPTX.
@@ -189,17 +185,10 @@ Ovládnutím **copy pivot table**, **export excel to pptx** a **generate editabl
 
 ---
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

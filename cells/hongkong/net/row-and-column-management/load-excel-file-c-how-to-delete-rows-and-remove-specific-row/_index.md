@@ -21,10 +21,6 @@ title: 載入 Excel 檔案 C# – 如何刪除列與移除特定列
 url: /zh-hant/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 載入 Excel 檔案 C# – 如何刪除列與移除特定列
 
 是否曾需要 **load Excel file C#**，然後剔除不需要的列？也許你在清理資料傾印，或是有一個範本必須在交付給客戶前移除某些列。無論原因為何，問題都相同：手上有一個 `.xlsx` 檔案在磁碟上，你想在 .NET 中開啟它，且需要 **delete rows** 而不破壞任何隱藏的表格或清單物件。
@@ -198,8 +194,3 @@ namespace ExcelRowDeletionDemo
 不妨在真實資料集上試試——例如清理銷售報表或移除範本中的測試列。熟練後，可進一步嘗試條件刪除與表格感知的操作。此 API 足以支援簡易腳本，也能應付企業級批次處理。
 
 祝程式開發順利，如有任何問題，歡迎留下評論！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

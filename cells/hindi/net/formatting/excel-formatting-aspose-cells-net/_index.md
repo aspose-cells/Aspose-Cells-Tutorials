@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel सेल फ़ॉर्मेटिंग और कार्यपुस्तिका प्रबंधन में महारत हासिल करें
 
 ## परिचय
@@ -199,12 +192,3 @@ A5: आप एक व्यापक तक पहुँच सकते है�
 - **सहायता**: प्रश्नों और सामुदायिक सहायता के लिए, यहां जाएं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 इस गाइड का पालन करके, आप .NET के लिए Aspose.Cells का उपयोग करके Excel डेटा को अधिक कुशलता से संभालने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

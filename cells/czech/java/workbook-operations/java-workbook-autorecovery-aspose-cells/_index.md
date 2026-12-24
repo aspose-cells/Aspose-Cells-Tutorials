@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatické obnovení sešitu Java: Správa souborů aplikace Excel pomocí Aspose.Cells
 
 **Zavedení**
@@ -180,11 +173,3 @@ Jste připraveni převzít kontrolu nad svými excelovými soubory? Zkuste toto 
 - **Bezplatná zkušební verze**Začněte s 30denní zkušební verzí s plnými funkcemi prostřednictvím [Bezplatná zkušební verze Aspose](https://releases.aspose.com/cells/java/).
 - **Dočasná licence**Získejte jeden k vyhodnocení [zde](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Zapojte se do diskuse a vyhledejte pomoc v [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

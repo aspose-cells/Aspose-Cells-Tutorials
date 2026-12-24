@@ -7,12 +7,6 @@ weight: 10
 url: /net/setting-chart-appearance/apply-themes-in-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply Themes in Chart
 
 ## Introduction
@@ -170,11 +164,3 @@ Absolutely! You can loop through `worksheet.Charts` and apply themes as needed.
 
 ### Where can I get support for Aspose.Cells?
 You can get support and engage with a community of users [here](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

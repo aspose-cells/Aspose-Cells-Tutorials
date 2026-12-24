@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengatur Lebar Kolom dalam Piksel Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -173,11 +166,3 @@ Dalam panduan ini, Anda mempelajari cara mengatur lebar kolom dalam piksel mengg
 - **Támogatás**Bergabunglah dengan forum komunitas untuk dukungan dan diskusi.
 
 Dengan mengikuti panduan lengkap ini, Anda dapat dengan yakin mengatur lebar kolom dalam piksel di dalam file Excel Anda menggunakan Aspose.Cells .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

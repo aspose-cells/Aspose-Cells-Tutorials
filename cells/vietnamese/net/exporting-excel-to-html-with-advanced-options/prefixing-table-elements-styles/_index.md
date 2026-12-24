@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm tiền tố cho các kiểu phần tử bảng bằng tùy chọn lưu HTML
 
 ## Giới thiệu
@@ -105,11 +99,3 @@ Có! Bạn có thể lặp qua một loạt ô và áp dụng các kiểu tươn
 Chắc chắn rồi! Bạn có thể lấy một [dùng thử miễn phí tại đây](https://releases.aspose.com/) để thử nghiệm thư viện.
 ### Tôi có thể đăng câu hỏi về Aspose.Cells không?  
 Có, bạn có thể nhận được sự hỗ trợ của cộng đồng bằng cách đăng câu hỏi của bạn trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Como usar a função expand no processamento de Excel em Java
 url: /pt/java/range-management/how-to-use-expand-function-in-java-excel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como usar a função EXPAND no processamento de Excel com Java
 
 Se você precisa **saber como usar a função expand** ao trabalhar com arquivos Excel em Java, este guia mostra exatamente como fazer. Ao final do tutorial você será capaz de ler e gravar arquivos Excel em projetos Java que expandem dinamicamente intervalos de células com a fórmula `EXPAND`.
@@ -219,17 +215,10 @@ Sinta-se à vontade para adaptar o exemplo aos seus próprios projetos, e deixe 
 
 *Feliz codificação!*
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Como usar SEQUENCE em Java Excel Workbook – Guia passo a passo](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
 - [Como usar WRAPCOLS em Java – Exemplo completo de Excel WRAPCOLS](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
 - [Como usar Reduce no Excel com Java – Guia de Fórmula Lambda](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj kontrolkę prostokąta do arkusza kalkulacyjnego w programie Excel
 
 ## Wstęp
@@ -108,11 +102,3 @@ Tak, Aspose.Cells obsługuje platformę .NET Core, a także .NET Framework i inn
 Tak, możesz umieścić prostokąt w określonych wierszach i kolumnach lub użyć `PlacementType` aby kontrolować sposób zakotwiczenia.
 ### Czy jest dostępna bezpłatna wersja próbna Aspose.Cells?  
 Tak, możesz dostać [bezpłatny okres próbny](https://releases.aspose.com/) ze strony internetowej, aby przetestować funkcje biblioteki przed zakupem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

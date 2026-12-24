@@ -23,10 +23,6 @@ title: Criar Pasta de Trabalho do Excel em C# – Guia Passo a Passo
 url: /pt/net/excel-workbook/create-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel em C# – Guia Passo a Passo
 
 Já precisou **criar uma pasta de trabalho Excel** em C# para uma ferramenta de relatórios, mas não sabia por onde começar? Você não está sozinho — muitos desenvolvedores enfrentam o mesmo obstáculo na primeira vez que tentam automatizar planilhas. A boa notícia é que, com algumas linhas de código, você pode gerar uma pasta de trabalho, controlar como os números são exibidos, gravar um valor em uma célula e salvar o arquivo no disco.  
@@ -198,8 +194,3 @@ Agora você sabe como **criar uma pasta de trabalho Excel** em C#, controlar a p
 Pronto para o próximo passo? Experimente substituir a dependência Aspose.Cells pelo EPPlus e veja como a API difere, ou brinque com estilos (fontes, cores) para deixar as planilhas geradas com aparência pronta para produção. O mundo de **c# generate excel file** é vasto, e você acabou de dar o primeiro, mais importante passo.
 
 Happy coding, and may your spreadsheets always stay perfectly precise!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Védett Excel-tábla feloldása
 
 ## Bevezetés
@@ -134,11 +128,3 @@ Természetesen! A feloldás után a munkafüzetet különböző formátumokban m
 
 ### Hol találok további Aspose.Cells oktatóanyagokat?
 Ellenőrizheti a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és példákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

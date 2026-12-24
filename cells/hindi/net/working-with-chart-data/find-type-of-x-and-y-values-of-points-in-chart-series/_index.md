@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट श्रृंखला में बिंदुओं के X और Y मानों के प्रकार का पता लगाएं
 
 ## परिचय
@@ -143,11 +137,3 @@ Aspose.Cells विभिन्न प्रकार के चार्टो�
 
 ### क्या Aspose.Cells के लिए कोई अस्थायी लाइसेंस उपलब्ध है?
 हां, आप अनुरोध कर सकते हैं [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) उत्पाद का स्वतंत्र रूप से मूल्यांकन करने के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

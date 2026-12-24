@@ -23,10 +23,6 @@ title: C# में टेबल को CSV में निर्यात क�
 url: /hi/net/csv-file-handling/export-table-to-csv-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टेबल को CSV में एक्सपोर्ट करें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपको कभी **टेबल को CSV में एक्सपोर्ट** करने की ज़रूरत पड़ी है लेकिन सही फ़्लैग्स नहीं पता थे? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया के एप्लिकेशन में आपको संरचित टेबल से डेटा निकालकर किसी ऐसे सिस्टम को देना पड़ता है जो केवल प्लेन‑टेक्स्ट CSV फ़ाइलें समझता है।
@@ -208,8 +204,3 @@ csvWorkbook.Save(@"C:\Exports\converted.xlsx");
 | **फ़ाइल पाथ लिखने योग्य नहीं** | `UnauthorizedAccessException` फेंका जाता है। | लक्ष्य फ़ोल्डर मौजूद है और प्रोसेस के पास लिखने की अनुमति है, यह सुनिश्चित करें। |
 
 > **याद रखें:** **टेबल को CSV में एक्सपोर्ट** ऑपरेशन I/O‑बाउंड है, CPU‑बाउंड नहीं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

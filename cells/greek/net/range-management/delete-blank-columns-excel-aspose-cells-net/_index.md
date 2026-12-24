@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να διαγράψετε κενές στήλες στο Excel χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -168,12 +161,3 @@ Console.WriteLine("Successfully deleted blank columns.");
 - **Δωρεάν δοκιμή και προσωρινές άδειες χρήσης**: [Αποκτήστε μια δωρεάν δοκιμή ή μια προσωρινή άδεια χρήσης](https://releases.aspose.com/cells/net/)
 
 Εξερευνήστε αυτούς τους πόρους για να εμβαθύνετε την κατανόησή σας σχετικά με το Aspose.Cells για .NET και να αξιοποιήσετε πλήρως τις δυνατότητές του. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

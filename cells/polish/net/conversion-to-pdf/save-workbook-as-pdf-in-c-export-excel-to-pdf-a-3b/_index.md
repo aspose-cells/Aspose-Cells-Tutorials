@@ -24,10 +24,6 @@ title: Zapisz skoroszyt jako PDF w C# – Eksportuj Excel do PDF/A‑3b
 url: /pl/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz skoroszyt jako PDF w C# – Eksport Excel do PDF/A‑3b
 
 Potrzebujesz **zapisania skoroszytu jako PDF** z aplikacji C#? Jesteś we właściwym miejscu. Niezależnie od tego, czy tworzysz silnik raportowy, system fakturowania, czy po prostu potrzebujesz szybkiego sposobu na przekształcenie pliku `.xlsx` w elegancki PDF, ten samouczek przeprowadzi Cię przez cały proces.
@@ -240,8 +236,3 @@ class PdfAExportDemo
 ## Podsumowanie
 
 Pokazaliśmy, jak **zapisz skoroszyt jako PDF** przy użyciu C#, obejmując wszystko od podstawowego **convert xlsx to pdf** po bardziej zaawansowany scenariusz **embed XMP metadata pdf** dla zgodności z PDF/A‑3b.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

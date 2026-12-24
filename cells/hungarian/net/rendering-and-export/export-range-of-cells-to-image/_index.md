@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellatartomány exportálása képpé az Aspose.Cells segítségével
 
 ## Bevezetés
@@ -114,11 +108,3 @@ Bár az Aspose.Cells meglehetősen robusztus, a rendkívül nagy tartományok be
 Abszolút! Ezt a kódot nagyobb alkalmazásokba vagy szkriptekbe integrálhatod az Excel-feladatok automatizálása érdekében.
 ### Hol kaphatok további támogatást?
 További segítségért látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

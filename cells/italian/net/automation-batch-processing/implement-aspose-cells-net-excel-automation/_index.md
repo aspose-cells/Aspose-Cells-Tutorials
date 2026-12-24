@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come implementare Aspose.Cells .NET per la creazione e la gestione di cartelle di lavoro Excel
 
 Nell'attuale mondo basato sui dati, gestire i fogli di calcolo in modo efficiente è fondamentale sia per le aziende che per gli sviluppatori. Che si tratti di automatizzare report o integrare dati in applicazioni, creare e manipolare file Excel a livello di programmazione può far risparmiare tempo e ridurre gli errori. Questo tutorial vi guiderà nell'utilizzo di Aspose.Cells per .NET per creare cartelle di lavoro e aggiungere collegamenti ipertestuali alle celle. Al termine di questo articolo, avrete le conoscenze necessarie per semplificare le vostre attività in Excel in un ambiente .NET.
@@ -190,11 +183,3 @@ Questo tutorial ha illustrato le tecniche essenziali per la creazione e la gesti
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Utilizzando queste risorse, puoi esplorare ulteriormente le funzionalità di Aspose.Cells e migliorare le tue applicazioni .NET con potenti funzionalità di automazione di Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

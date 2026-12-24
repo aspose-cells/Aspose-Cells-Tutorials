@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ Excel रेंज मैनिपुलेशन में महारत हासिल करें
 ## परिचय
 Aspose.Cells for .NET का उपयोग करके अपने .NET अनुप्रयोगों में Microsoft Excel की शक्ति का उपयोग करें—जटिल Excel संचालन को सरल बनाने के लिए डिज़ाइन की गई एक मज़बूत लाइब्रेरी। चाहे आप डेटा प्रोसेसिंग कार्यों को स्वचालित कर रहे हों या एक गतिशील रिपोर्टिंग टूल बना रहे हों, Excel रेंज में हेरफेर करना समझना महत्वपूर्ण है।
@@ -149,11 +142,3 @@ Aspose.Cells के साथ फ़ॉर्मूला गणना या �
 - **खरीद और निःशुल्क परीक्षण**: [Aspose.Cells खरीदें और आज़माएँ](https://purchase.aspose.com/buy)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**: [Aspose समर्थन समुदाय](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Smart Marker를 사용하여 Excel로 데이터 내보내기 – 전체 C
 url: /ko/net/smart-markers-dynamic-data/export-data-to-excel-with-smart-marker-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smart Marker를 사용한 Excel 데이터 내보내기 – 전체 C# 가이드
 
 COM interop이나 끝없는 루프와 씨름하지 않고 **Excel로 데이터 내보내기**를 해본 적이 있나요? 당신만 그런 것이 아닙니다. 많은 비즈니스 앱에서 가장 큰 고민은 객체 컬렉션을 깔끔한 스프레드시트—예를 들어 청구서, 재고 목록, 판매 대시보드—로 변환하는 것입니다.  
@@ -207,8 +203,3 @@ return File(ms.ToArray(), "application/vnd.openxmlformats-officedocument.spreads
 - [Aspose.Cells Java를 사용하여 Excel 데이터를 HTML5로 내보내는 방법](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [Aspose.Cells Java를 사용하여 Excel에서 XML 데이터 내보내기: 단계별 가이드](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
 - [Aspose.Cells Java를 사용하여 Excel 셀에서 데이터 가져오기: 종합 가이드](/cells/english/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

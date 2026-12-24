@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak tworzyć zakładki PDF w programie Excel przy użyciu Aspose.Cells dla .NET
 
 ## Wstęp
@@ -215,11 +208,3 @@ Warto rozważyć pójście o krok dalej i zintegrowanie systemu z innymi systema
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Przeglądaj te zasoby, aby głębiej zanurzyć się w możliwościach Aspose.Cells dla .NET i ulepszyć swoje rozwiązania do zarządzania dokumentami. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

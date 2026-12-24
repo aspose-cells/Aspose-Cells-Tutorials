@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải và Lưu Tệp Excel Với Các Tùy Chọn
 
 ## Giới thiệu
@@ -36,11 +30,3 @@ Tìm hiểu cách tắt các chú thích được hiển thị ở cấp độ t
 Hướng dẫn tạo sổ làm việc mới trong C# và tải tệp Excel sử dụng lịch Nhật Bản bằng Aspose.Cells cho .NET.
 ### [Đọc tệp Excel C# – Cách tải sổ làm việc Excel C# một cách hiệu quả](./read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 Tìm hiểu cách đọc tệp Excel và tải sổ làm việc Excel trong C# một cách nhanh chóng và hiệu quả bằng Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

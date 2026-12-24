@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แยกและบันทึกวัตถุ OLE จาก Excel โดยใช้ Aspose.Cells Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -196,11 +189,3 @@ oleBook.save("YOUR_OUTPUT_DIRECTORY/object.xlsx");
 - [ดาวน์โหลดทดลองใช้งานฟรี](https://releases.aspose.com/cells/java/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มการสนับสนุนชุมชน](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

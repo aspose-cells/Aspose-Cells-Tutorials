@@ -23,10 +23,6 @@ title: Tạo sổ làm việc Excel – Hướng dẫn từng bước để thê
 url: /vi/net/excel-advanced-named-ranges/create-excel-workbook-step-by-step-guide-to-adding-tables-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Sổ Làm Việc Excel – Hướng Dẫn C# Đầy Đủ Về Bảng và Đặt Tên
 
 Bạn đã bao giờ **tạo sổ làm việc excel** một cách lập trình và thắc mắc tại sao tên bảng của bạn lại xung đột với một phạm vi đã đặt tên? Bạn không phải là người duy nhất. Trong nhiều dự án tự động hoá, ngay khi bạn cố gắng đặt một định danh thân thiện cho bảng, Excel sẽ ném ra *lỗi phạm vi đã đặt tên* khiến toàn bộ quá trình bị dừng lại.
@@ -186,8 +182,3 @@ Hãy thoải mái thử nghiệm—thay đổi phạm vi, thêm nhiều bảng, 
 ---
 
 *Chúc bạn lập trình vui vẻ, và mong sổ làm việc của bạn không bao giờ bị xung đột nữa!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

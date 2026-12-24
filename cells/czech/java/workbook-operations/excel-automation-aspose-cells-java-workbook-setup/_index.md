@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí konfigurace stránek sešitu a listu pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -176,12 +169,3 @@ A5: Prozkoumejte komplexní [dokumentace](https://reference.aspose.com/cells/jav
 - **Podpora**https://forum.aspose.com/c/cells/9
 
 Nyní je řada na vás, abyste experimentovali a implementovali tyto výkonné funkce ve svých projektech v Javě pomocí Aspose.Cells. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

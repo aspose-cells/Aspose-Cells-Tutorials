@@ -34,10 +34,6 @@ title: C#에서 워크북을 CSV로 저장하고 Excel을 사용자 지정 형�
 url: /ko/net/converting-excel-files-to-other-formats/how-to-save-workbook-as-csv-and-export-excel-to-txt-with-cus/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 워크북을 CSV로 저장하고 Excel을 TXT로 내보내며 사용자 지정 서식을 적용하는 방법
 
 워크북을 **CSV로 저장**하면서 워크시트를 일반 텍스트로 내보내고 사용자 지정 숫자 서식을 적용해야 하는 경우, 이 가이드는 완전하고 바로 실행할 수 있는 솔루션을 보여줍니다. 숫자 정밀도를 유지하고, 모든 셀 값을 대문자로 변환하며, 일본 연호 날짜를 처리하는 방법을 Aspose.Cells for .NET을 사용해 확인할 수 있습니다.
@@ -249,7 +245,6 @@ Japanese era date formatted: 4/1/2021
 
 ---
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 관련된 주제를 다룹니다. 각 리소스는 완전한 동작 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
@@ -257,8 +252,3 @@ Japanese era date formatted: 4/1/2021
 - [워크북을 텍스트 CSV 형식으로 저장](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [워크북을 텍스트 CSV 형식으로 저장](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [워크북을 텍스트 CSV 형식으로 저장](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

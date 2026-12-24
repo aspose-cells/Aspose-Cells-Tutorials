@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells Java: Menerapkan SmartMarkers dengan Kelas Person untuk Laporan Excel Dinamis
 
 ## Bevezetés
@@ -200,12 +193,3 @@ Siap untuk lebih banyak lagi? Jelajahi fitur-fitur canggih seperti pembuatan bag
 - [Támogatás](https://forum.aspose.com/c/cells/9)
 
 Ambil langkah selanjutnya dan mulai menerapkan Aspose.Cells dalam proyek Anda hari ini!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

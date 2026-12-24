@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # C# dilinde Aspose.Cells ile Excel Sayfalarının Kilidini Açın ve Koruyun: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -200,11 +193,3 @@ Sonraki adımlarda Aspose.Cells'in daha gelişmiş özelliklerini keşfedin veya
 - [Lisans Satın Alın](https://purchase.aspose.com/buy)
 - [Ücretsiz Deneme Teklifi](https://releases.aspose.com/cells/net/)
 - [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

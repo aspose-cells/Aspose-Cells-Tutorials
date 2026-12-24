@@ -24,10 +24,6 @@ title: How to Export Excel with Formatting – Preserve Number Format
 url: /net/number-and-display-formats-in-excel/how-to-export-excel-with-formatting-preserve-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Export Excel with Formatting – Preserve Number Format
 
 Ever wondered **how to export Excel** data while keeping every cell’s look exactly as you see it in the workbook? Maybe you need to ship a report to a client, feed a grid control, or just stash the values in a database. The pain point is usually the loss of number formatting or formulas turning into raw strings.  
@@ -247,8 +243,3 @@ From here you can:
 Feel free to experiment with different formats (currency, percentages) and larger blocks of data. If you run into any quirks, refer back to the **common pitfalls** table – it covers the most frequent hiccups when you **export excel with formatting**.
 
 Happy coding, and may your exported spreadsheets always look as polished as the originals!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lösenordsskydd för Excel
-
 
 ## Introduktion till lösenordsskydd i Excel
 
@@ -131,11 +124,3 @@ Ja, du kan ändra lösenordet för en redan skyddad Excel-fil genom att ladda fi
 ### Finns det några begränsningar för lösenordsskydd i Excel-filer?
 
 Lösenordsskydd i Excel-filer är en stark säkerhetsåtgärd, men det är viktigt att välja starka lösenord och hålla dem konfidentiella för att maximera säkerheten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

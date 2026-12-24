@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การนำ Freeze Panes ไปใช้งานในเวิร์กชีต
 
 ## การแนะนำ
@@ -102,11 +96,3 @@ Aspose.Cells จะส่งข้อยกเว้น ดังนั้นใ
 ใช่ แผงตรึงจะถูกเก็บรักษาไว้ในรูปแบบ Excel ส่วนใหญ่ (เช่น XLS, XLSX) ที่รองรับโดย Aspose.Cells
 ### ฉันสามารถยกเลิกการแช่แข็งกระจกได้ไหม
 หากต้องการลบแผงแช่แข็ง เพียงโทร `UnfreezePanes()` บนแผ่นงาน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Výukové programy pro komentáře a anotace v Excelu pro Aspose.Cells v Javě
 
 Naše tutoriály o komentářích a anotacích vám ukážou, jak implementovat funkce pro spolupráci v dokumentech Excelu pomocí Aspose.Cells pro Javu. Tyto podrobné návody pokrývají vytváření a formátování komentářů k buňkám, správu diskusí ve vláknech, řízení viditelnosti komentářů a programovou práci s nástroji pro kontrolu. Každý tutoriál obsahuje praktické příklady kódu v Javě, které demonstrují, jak vylepšit vaše tabulky pomocí vysvětlujících poznámek a mechanismů zpětné vazby pro podporu týmové spolupráce.
@@ -22,7 +15,6 @@ Naše tutoriály o komentářích a anotacích vám ukážou, jak implementovat 
 - Podrobná implementace s kompletními příklady kódu
 - Nejlepší postupy a optimalizační techniky
 - Řešení běžných problémů v komentářích a anotacích
-
 
 ## Dostupné tutoriály
 
@@ -67,12 +59,3 @@ Naučte se, jak pomocí Aspose.Cells pro Javu přidat komentář do sešitu Exce
 - [Stáhněte si Aspose.Cells pro Javu](https://releases.aspose.com/cells/java/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

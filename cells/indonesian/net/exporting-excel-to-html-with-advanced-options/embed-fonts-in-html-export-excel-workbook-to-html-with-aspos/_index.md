@@ -30,10 +30,6 @@ title: Sematkan Font di HTML – Ekspor Buku Kerja Excel ke HTML dengan Aspose.C
 url: /id/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyematkan Font dalam HTML – Mengekspor Workbook Excel ke HTML dengan Aspose.Cells
 
 Pernah bertanya-tanya bagaimana cara **menyematkan font dalam HTML** saat Anda mengekspor lembar Excel? Anda bukan satu-satunya. Banyak pengembang mengalami kebuntuan ketika HTML yang dihasilkan menampilkan font sans‑serif umum alih-alih gaya Excel asli. Kabar baiknya? Dengan beberapa baris kode Anda dapat **menyimpan workbook sebagai HTML** dan mempertahankan setiap font.
@@ -181,8 +177,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Membuat dan Mengekspor Excel ke HTML Menggunakan Aspose.Cells Java \| Panduan Operasi Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Atur Font Default dalam Konversi Excel-ke-HTML dengan Aspose.Cells untuk .NET \| Panduan Operasi Workbook](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [Cara Mengekspor Excel ke HTML dengan Garis Kisi Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

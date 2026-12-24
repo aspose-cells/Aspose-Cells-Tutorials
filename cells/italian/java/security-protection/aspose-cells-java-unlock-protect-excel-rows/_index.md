@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come sbloccare e proteggere le righe del foglio di lavoro in Excel con Aspose.Cells per Java
 
 ## Introduzione
@@ -180,11 +173,3 @@ A5: La prova gratuita consente l'accesso completo, ma aggiunge una filigrana. Ri
 - **Scaricamento**: Ultima versione da [Pagina di download di Aspose](https://releases.aspose.com/cells/java/).
 - **Acquistare**: Acquista una licenza direttamente tramite [Portale di acquisto di Aspose](https://purchase.aspose.com/buy) per un accesso ininterrotto.
 - **Supporto**: Visita il [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) per qualsiasi domanda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

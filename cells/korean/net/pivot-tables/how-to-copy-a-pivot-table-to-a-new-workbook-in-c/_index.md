@@ -73,10 +73,6 @@ title: C#에서 피벗 테이블을 새 워크북으로 복사하는 방법
 url: /ko/net/pivot-tables/how-to-copy-a-pivot-table-to-a-new-workbook-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 피벗 테이블을 새 워크북으로 복사하는 방법
 
 한 Excel 파일에서 새 워크북으로 **how to copy pivot table**을(를) 복사해야 할 경우, 이 가이드는 정확한 단계들을 보여줍니다. **load excel workbook c#** 방법을 배우고, 소스 범위를 정의하며, **copy range to new workbook**을 수행하면서 피벗을 그대로 유지하는 방법을 배울 수 있습니다.
@@ -282,8 +278,3 @@ class PivotCopyDemo
 - [C#에서 새 워크북 만들기 – 피벗 테이블 복사](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
 - [C#와 Aspose.Cells를 사용하여 Excel에서 피벗 테이블 복사하는 방법](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [피벗 테이블을 새 워크북으로 복사하고, 도형을 PowerPoint로 내보내기](/cells/english/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

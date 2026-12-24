@@ -31,10 +31,6 @@ title: 如何使用 C# 删除 Excel 中的行 – 保持表头不被删除
 url: /zh/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 删除 Excel 中的行 – 保护表头
 
 如果您需要了解 **how to delete rows** 在 Excel 工作表中使用 C#，本指南展示了一种安全的方法来保护表头。您还将看到如何 **read excel file c#** 而不将表头拉入数据集，从而在处理工作表时有效地 **skip header rows**。
@@ -176,8 +172,6 @@ class ExcelRowDeletion
 
 ## 完整、可运行的示例  
 
-
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖了与本指南演示的技术密切相关的主题。每个资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
@@ -185,8 +179,3 @@ class ExcelRowDeletion
 - [如何使用 Aspose.Cells for .NET 在 Excel 中插入和删除行：完整指南](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [如何使用 Aspose.Cells for .NET 保护 Excel 中的行：完整指南](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
 - [如何使用 Aspose.Cells .NET 删除 Excel 中的空行进行数据清理](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /th/java/advanced-features/master-excel-data-connections-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อัตโนมัติการรีเฟรชข้อมูล Excel ด้วย Aspose.Cells สำหรับ Java
 
 ## บทนำ
@@ -278,10 +274,3 @@ workbook.save(outDir + "MESQLDataConnection_out.xlsx");
 - [Aspose.Cells Java&#58; การเชื่อมต่อเวิร์กบุ๊ก Excel เพื่อการบูรณาการและการวิเคราะห์ข้อมูล](/cells/java/import-export/aspose-cells-java-excel-connections/)
 - [อัตโนมัติ Pivot Table ของ Excel ด้วย Aspose.Cells Java สำหรับการวิเคราะห์ข้อมูล](/cells/java/data-analysis/automate-excel-pivot-tables-aspose-cells-java/)
 - [วิธีอัปเดตแหล่งข้อมูล Pivot Table ของ Excel ด้วย Aspose.Cells for Java&#58; คู่มือฉบับสมบูรณ์](/cells/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

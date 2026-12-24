@@ -39,10 +39,6 @@ title: Hur man sparar Excel som PowerPoint med Aspose.Cells i C#
 url: /sv/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar Excel som PowerPoint med Aspose.Cells i C#
 
 Om du behöver **save Excel as PowerPoint** programatiskt, ger den här handledningen dig en komplett, färdig‑att‑köra lösning. Oavsett om du bygger en rapporteringsmotor eller en automatiserad bildgenerator, låter stegen nedan dig konvertera ett Excel‑arbetsblad till en redigerbar PPTX‑bild med bara några få kodrader.
@@ -209,8 +205,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man sparar Excel som PowerPoint med C# och Aspose.Cells](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
 - [Hur man sparar PPTX från Excel – Komplett guide för att exportera Excel‑blad till PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
 - [Konvertera Excel till PowerPoint – Fullständig steg‑för‑steg‑guide](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

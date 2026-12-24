@@ -38,10 +38,6 @@ title: Cómo eliminar el autofiltro de una tabla y manejar tareas avanzadas de l
 url: /es/net/advanced-features/how-to-remove-autofilter-from-table-and-handle-advanced-work/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo eliminar el autofiltro de una tabla y manejar tareas avanzadas de libros de trabajo en C#
 
 Si necesita **eliminar autofiltro de tabla** en un archivo de Excel, esta guía muestra los pasos exactos usando Aspose.Cells para .NET. También verá cómo **copiar rango a libro de trabajo**, **exportar gráficos a PowerPoint** y **guardar el libro de trabajo como pptx** manteniendo las formas editables. El código completo y ejecutable está incluido para que pueda insertarlo en su proyecto y ver los resultados de inmediato.
@@ -245,8 +241,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo eliminar autofiltro de tabla en Excel usando Java](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
 - [Cómo copiar rango de Excel y exportarlo a PowerPoint usando Java](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
 - [Cómo guardar PPTX desde Excel – Guía completa para exportar hoja de Excel a PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

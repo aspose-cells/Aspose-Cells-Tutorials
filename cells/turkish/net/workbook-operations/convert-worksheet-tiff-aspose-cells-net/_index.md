@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel Çalışma Sayfasını TIFF Görüntüsüne Dönüştürme
 ## giriiş
 Excel çalışma sayfalarını resimlere dönüştürmek, biçimlendirme tutarlılığını korurken verileri farklı platformlar arasında paylaşmak için önemlidir. Bu eğitim, bir Excel çalışma sayfasını yüksek kaliteli bir TIFF resmine dönüştürmek için Aspose.Cells for .NET'in nasıl kullanılacağını gösterir.
@@ -147,11 +140,3 @@ Veri paylaşımını ve sunumunu nasıl geliştirdiğini görmek için bu çöz�
 - [Ücretsiz Deneme Sürümü](https://releases.aspose.com/cells/net/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

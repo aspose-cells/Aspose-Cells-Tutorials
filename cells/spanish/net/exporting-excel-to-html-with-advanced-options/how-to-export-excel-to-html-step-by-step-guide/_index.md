@@ -24,10 +24,6 @@ title: Cómo exportar Excel a HTML – Guía paso a paso
 url: /es/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo exportar Excel a HTML – Tutorial completo en C#
 
 ¿Alguna vez te has preguntado **cómo exportar Excel** para que pueda verse en un navegador sin que esté instalado Excel? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando necesitan compartir una hoja de cálculo con partes interesadas no técnicas, y la opción habitual de “guardar como HTML” en Excel simplemente no sirve para libros de trabajo grandes o paneles congelados.
@@ -235,8 +231,3 @@ A continuación, podrías explorar:
 Pruébalo, rompe algunas cosas y luego vuelve para ajustar las opciones. Cuanto más experimentes, más apreciarás la flexibilidad que ofrece la API de Aspose.Cells.
 
 ¡Feliz codificación! 🎉
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

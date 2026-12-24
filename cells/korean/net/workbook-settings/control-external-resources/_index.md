@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 통합 문서 설정을 사용하여 외부 리소스 제어
 
 ## 소개
@@ -118,12 +112,3 @@ Aspose.Cells는 C# 및 .NET 개발자가 Microsoft Excel을 설치하지 않고�
 Aspose.Cells는 XLS, XLSX, CSV 등 다양한 Excel 형식을 지원합니다.
 ### Aspose.Cells에 대한 지원은 어디에서 찾을 수 있나요?
 Aspose 지원 포럼을 방문할 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9) 도움이 필요하면.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

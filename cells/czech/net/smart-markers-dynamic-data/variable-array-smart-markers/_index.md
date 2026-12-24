@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementace variabilního pole s inteligentními značkami Aspose.Cells
 
 ## Zavedení
@@ -94,12 +88,3 @@ Rozhodně! Inteligentní značky lze použít pro jakýkoli datový typ, který 
 Podporu můžete najít na [Fórum Aspose](https://forum.aspose.com/c/cells/9), kde vám komunita a zaměstnanci mohou pomoci s vaším dotazem.
 ### Je k dispozici bezplatná zkušební verze pro Aspose.Cells?  
 Ano, Aspose.Cells si můžete vyzkoušet zdarma stažením zkušební verze! [Stáhněte si to zde](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

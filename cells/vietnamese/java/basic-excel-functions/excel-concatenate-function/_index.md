@@ -85,12 +85,6 @@ url: /vi/java/basic-excel-functions/excel-concatenate-function/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết hợp chuỗi văn bản trong Excel với Aspose.Cells cho Java
 
 Trong hướng dẫn này, bạn sẽ học cách **kết hợp chuỗi văn bản trong Excel** bằng cách sử dụng thư viện mạnh mẽ **Aspose.Cells cho Java**. Chúng tôi sẽ hướng dẫn cách tạo một workbook Excel trong Java, viết công thức `CONCATENATE`, áp dụng hàm, tính lại các công thức và cuối cùng lưu tệp. Khi hoàn thành, bạn sẽ có một đoạn mã có thể tái sử dụng để chèn vào bất kỳ dự án Java nào cần thao tác với văn bản Excel.
@@ -211,11 +205,3 @@ worksheet.getCells().get("D1").putValue(concatenatedText);
 - [Hướng dẫn công thức và hàm Excel cho Aspose.Cells Java](/cells/java/formulas-functions/)
 - [Tính toán công thức Excel Java: Tối ưu với Aspose.Cells](/cells/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Tạo Workbook Excel bằng Aspose.Cells trong Java: Hướng dẫn từng bước](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

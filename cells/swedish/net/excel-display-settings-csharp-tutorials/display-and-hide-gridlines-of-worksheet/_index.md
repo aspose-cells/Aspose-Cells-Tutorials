@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visa och dölj rutnät i kalkylbladet
 
 ## Introduktion
@@ -142,11 +136,3 @@ Du skulle behöva använda ett Excel Interop-bibliotek, men Aspose.Cells tillhan
 
 ### Vilka filformat stöder Aspose.Cells?  
 Aspose.Cells stöder ett brett utbud av format, inklusive `.xls`, `.xlsx`, `.csv`, `.pdf`, och mer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

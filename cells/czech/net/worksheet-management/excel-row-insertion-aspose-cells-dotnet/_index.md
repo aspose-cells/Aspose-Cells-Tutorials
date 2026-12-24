@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vkládat a naplňovat řádky v Excelu pomocí Aspose.Cells .NET: Komplexní průvodce
 
 ## Zavedení
@@ -175,12 +168,3 @@ Dodržováním tohoto návodu jste se naučili, jak efektivně manipulovat s exc
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Ponořte se do Aspose.Cells pro .NET a odemkněte plný potenciál manipulace s excelovými soubory ve vašich projektech!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

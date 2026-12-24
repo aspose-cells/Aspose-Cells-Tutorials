@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc và thao tác biểu đồ Excel 2016
 
 ## Giới thiệu
@@ -150,11 +144,3 @@ Có, Aspose cung cấp bản dùng thử miễn phí mà bạn có thể truy c�
 
 ### Tôi có thể nhận hỗ trợ cho Aspose.Cells ở đâu?
 Bạn có thể tìm thấy sự hỗ trợ và thảo luận của cộng đồng trong diễn đàn Aspose [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

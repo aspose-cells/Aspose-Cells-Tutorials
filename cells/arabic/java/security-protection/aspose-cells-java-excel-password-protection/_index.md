@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحميل ملفات Excel المحمية بكلمة مرور والتحقق منها باستخدام Aspose.Cells في Java
 
 ## مقدمة
@@ -138,11 +131,3 @@ A5: تأكد من أن المسار إلى ملف الترخيص الخاص بك
 - **نسخة تجريبية مجانية**: [جرب Aspose.Cells مجانًا](https://releases.aspose.com/cells/java/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [دعم منتدى Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

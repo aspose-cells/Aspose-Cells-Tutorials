@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengatur Perataan Teks Horizontal di Excel Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -190,11 +183,3 @@ Siap untuk melangkah lebih jauh? Terapkan teknik ini pada proyek Anda berikutnya
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah menjelajahi sumber daya ini untuk meningkatkan kemampuan penanganan Excel Anda dalam aplikasi Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

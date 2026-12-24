@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering .NET dataintegration med Aspose.Cells: Smarta markörer och XML-laddningstekniker
 
 ## Introduktion
@@ -209,11 +202,3 @@ Se till att din XML-struktur matchar vad som förväntas av datasetet och kontro
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)
 - [Ladda ner Aspose.Cells för .NET](https://releases.aspose.com/cells/net/)
 - [Köplicensalternativ](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

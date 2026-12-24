@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thiết lập sổ làm việc ODS và thêm hình nền đồ họa trong Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -174,11 +167,3 @@ A5: Sử dụng `Workbook` phương thức lớp để thiết lập nhiều thu
 - **Dùng thử miễn phí**: [Aspose phát hành cho .NET](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: [Yêu cầu cấp phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Cộng đồng hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

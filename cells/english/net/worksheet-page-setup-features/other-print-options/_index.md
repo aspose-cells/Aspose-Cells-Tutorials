@@ -7,12 +7,6 @@ weight: 17
 url: /net/worksheet-page-setup-features/other-print-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Other Print Options in Worksheet
 
 ## Introduction
@@ -112,11 +106,3 @@ Yes, it supports a wide range of formats, including XLSX, CSV, and HTML.
 You can obtain a temporary license from the Aspose [Temporary License Page](https://purchase.aspose.com/temporary-license/).
 ### Where can I find support for Aspose.Cells?  
 You can get help from the Aspose community on their [Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

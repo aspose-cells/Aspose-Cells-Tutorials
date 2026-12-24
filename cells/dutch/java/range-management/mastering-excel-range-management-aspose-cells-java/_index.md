@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-bereikbeheer onder de knie krijgen met Aspose.Cells voor Java
 
 ## Invoering
@@ -164,12 +157,3 @@ Voor meer informatie en bronnen:
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 We hopen dat deze gids verhelderend is geweest en je aanmoedigt om je verder te verdiepen in de mogelijkheden van Aspose.Cells voor Java. Veel plezier met programmeren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

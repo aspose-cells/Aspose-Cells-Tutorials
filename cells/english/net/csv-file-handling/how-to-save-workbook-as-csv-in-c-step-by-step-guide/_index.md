@@ -30,10 +30,6 @@ title: How to save a workbook as CSV using Aspose.Cells in C# – step‑by‑st
 url: /net/csv-file-handling/how-to-save-workbook-as-csv-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save a workbook as CSV using Aspose.Cells in C# – step‑by‑step guide
 
 If you need to **save workbook as CSV** quickly, this tutorial shows you exactly how. You’ll see a complete, runnable example that converts an Excel file to a CSV file while limiting numeric precision.  
@@ -228,16 +224,10 @@ Next, consider exploring:
 
 Feel free to experiment with the options shown, and adapt the code to fit your project's specific requirements. Happy coding!
 
-
 ## What should you learn next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Save Workbook as CSV – Complete Guide to Export Excel to CSV in C#]({{< relref "save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i" >}})
-- [How to export Excel workbook to CSV with Aspose.Cells in C#]({{< relref "how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c" >}})
-- [How to save workbook as CSV with precise formatting using Aspose.Cells]({{< relref "how-to-save-workbook-as-csv-with-precise-formatting-using-as" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+- [Save Workbook as CSV – Complete Guide to Export Excel to CSV in C#](../save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
+- [How to export Excel workbook to CSV with Aspose.Cells in C#](../how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
+- [How to save workbook as CSV with precise formatting using Aspose.Cells](../how-to-save-workbook-as-csv-with-precise-formatting-using-as/)

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إعداد صفحة Excel
 
 ## مقدمة
@@ -60,7 +54,6 @@ Aspose.Cells for .NET أداة فعّالة للمطورين الذين يعمل
 
 مع توفر العديد من الدروس التعليمية، لن يكون إتقان Aspose.Cells لـ .NET مهمةً شاقة. صُمم كل دليل لتوفير حلول واضحة وعملية تُحسّن مهاراتك في إدارة جداول البيانات. من إعدادات الطباعة إلى أبعاد الصفحة، يُقرّبك كل درس تعليمي من أن تصبح محترفًا في Excel. فهل أنت مستعدٌّ إذًا لمنح جداول بياناتك التحديث الذي تستحقه؟ ابدأ باستكشاف دروسنا التعليمية اليوم واكتشف إمكانيات إدارة بياناتك! 
 
-
 ## دروس تعليمية 
 | العنوان | الوصف |
 | --- | --- |
@@ -82,11 +75,3 @@ Aspose.Cells for .NET أداة فعّالة للمطورين الذين يعمل
 | [ضبط جودة الطباعة في Excel](./set-excel-print-quality/) تعلّم كيفية ضبط جودة طباعة Excel باستخدام Aspose.Cells لـ .NET من خلال دليلنا المفصل. تقنيات برمجة بسيطة لنتائج طباعة أفضل. |  
 | [تعيين عنوان الطباعة في Excel](./set-excel-print-title/) | تعلم كيفية ضبط عناوين الطباعة في Excel بكفاءة باستخدام Aspose.Cells لـ .NET. بسّط عملية الطباعة لديك باتباع دليلنا المفصل. |  
 | [تعيين عامل مقياس Excel](./set-excel-scaling-factor/) |تعلم كيفية التعامل بسهولة مع ملفات Excel وتخصيص عامل القياس باستخدام Aspose.Cells لـ .NET. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

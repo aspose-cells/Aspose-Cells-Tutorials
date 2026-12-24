@@ -24,10 +24,6 @@ title: Új munkafüzet létrehozása – Excel exportálása TXT-be teljes ponto
 url: /hu/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új munkafüzet létrehozása – Excel exportálása TXT-be teljes pontossággal
 
 Volt már szükséged **create new workbook** C#‑ban, csak hogy néhány adatot egy egyszerű szövegfájlba írj? Lehet, hogy egy régi rendszerből húzol ki egy jelentést, és a downstream eszköz csak egy `.txt` adatfolyamot fogad el. A jó hír? Nem kell feláldoznod a numerikus pontosságot, és egyáltalán nem kell kézzel összeállítanod CSV karakterláncokat.
@@ -181,8 +177,3 @@ Ezek mind ugyanarra a `Workbook` → `Worksheet` → `TxtSaveOptions` mintára �
 Ha követted az útmutatót, most pontosan tudod, hogyan **create new workbook**, töltsd fel, és **save worksheet as txt**, miközben megőrzöd minden tizedesjegyet, ami fontos számodra. Ez egy kis kódrészlet, de megold egy meglepően gyakori fejfájást, amikor a régi csővezetékek egyszerű szöveges bemenetet igényelnek.
 
 Próbáld ki, finomítsd a beállításokat, és engedd, hogy az adatok pontosan úgy áramoljanak, ahogy szükséged van. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

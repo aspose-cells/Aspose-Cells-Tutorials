@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar en Excel-arbetsbok med Aspose.Cells och bilder i Java
 
 ## Introduktion
@@ -207,12 +200,3 @@ När du arbetar med Aspose.Cells och hanterar stora datamängder eller många bi
 ## Slutsats
 
 Genom att följa den här guiden har du lärt dig hur du integrerar bilder i Excel-arbetsböcker med hjälp av Java och Aspose.Cells. Den här tekniken är ovärderlig för att förbättra rapporter och presentationer med visuellt innehåll.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alinhando texto verticalmente em células do Excel
 
 ## Introdução
@@ -120,11 +114,3 @@ A documentação pode ser encontrada em [este link](https://reference.aspose.com
 Com certeza! Aspose.Cells pode ser usado em vários aplicativos .NET, incluindo aplicativos web, aplicativos desktop e serviços.
 ### Como obtenho suporte para o Aspose.Cells?  
 Se você tiver dúvidas ou precisar de ajuda, entre em contato com o fórum de suporte do Aspose [aqui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 在 Excel 中僅載入可見工作表
 ## 介紹
 當您不需要所有資料時，處理大型 Excel 工作簿可能會很麻煩。僅載入可見的工作表可顯著提高效能和效率。本教程將指導您使用 **Aspose.Cells for .NET** 為了實現這一點，一個強大的程式庫允許在.NET 環境中與 Excel 檔案無縫互動。
@@ -130,11 +123,3 @@ Aspose.Cells 與任何 .NET 支援的平台相容，包括 Windows、Linux 和 m
 - [免費試用](https://releases.aspose.com/cells/net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

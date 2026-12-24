@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать и проверить лицензию Java Aspose.Cells: подробное руководство
 
 ## Введение
@@ -196,11 +189,3 @@ Aspose.Cells для Java можно интегрировать в различн
 - **Покупка**Изучите варианты покупки и пути обновления на [Покупка Aspose](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия и временная лицензия**: Начните с бесплатной пробной версии или запросите временную лицензию по предоставленным ссылкам.
 - **Поддерживать**: Нужна помощь? [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9) ваш постоянный ресурс.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

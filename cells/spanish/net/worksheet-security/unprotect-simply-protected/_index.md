@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Desproteger una hoja de cálculo protegida simplemente usando Aspose.Cells
 
 ## Introducción
@@ -82,12 +76,3 @@ No, Aspose.Cells funciona independientemente de Microsoft Excel, por lo que no e
 Sí, puedes. Aspose.Cells admite varios formatos, incluidos `XLSX`. Simplemente cambie el formato de guardado correspondientemente en el `Save` método.
 ### ¿Aspose.Cells está disponible para plataformas distintas a .NET?
 Sí, Aspose.Cells tiene versiones para Java y otras plataformas, lo que permite una funcionalidad similar en diferentes entornos de programación.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

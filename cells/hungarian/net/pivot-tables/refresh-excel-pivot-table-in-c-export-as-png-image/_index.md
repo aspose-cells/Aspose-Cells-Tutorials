@@ -23,10 +23,6 @@ title: Excel pivot tábla frissítése C#‑ban – Exportálás PNG képként
 url: /hu/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Pivot tábla frissítése C#‑ban – Export PNG képként
 
 Volt már szükséged arra, hogy **frissíts egy Excel pivot táblát** egy C# alkalmazásból, majd képpé alakítsd? Nem vagy egyedül ezzel a problémával. Ebben az útmutatóban lépésről‑lépésre bemutatjuk, hogyan **frissítsd az Excel pivot táblát**, **tölts be egy Excel munkafüzetet C#‑ban**, és végül **exportáld a pivotot képként** – mindezt egy tiszta, futtatható kódrészletben.
@@ -227,8 +223,3 @@ A következő lépésként felfedezheted a **export pivot as image** más formá
 Kísérletezz, próbáld ki, és kérdezz a megjegyzésekben – jó kódolást!
 
 ![Excel pivot tábla frissítése képernyőkép](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

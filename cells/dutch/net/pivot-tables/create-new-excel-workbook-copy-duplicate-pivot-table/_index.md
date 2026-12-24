@@ -25,10 +25,6 @@ title: Nieuw Excel-werkboek maken – Kopiëren & dupliceren draaitabel
 url: /nl/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak nieuw Excel-werkboek – Kopiëren & dupliceren draaitabel
 
 Heb je ooit moeten **create new Excel workbook** die een complexe draaitabel van een bestaand bestand overneemt? Je bent niet de enige—veel ontwikkelaars lopen tegen dit obstakel aan bij het automatiseren van rapportage‑pijplijnen. Het goede nieuws is dat je met een paar regels C# en de Aspose.Cells‑bibliotheek snel **how to copy pivot** kunt uitvoeren, een **duplicate pivot table** kunt maken, en **save workbook as new** kunt opslaan zonder Excel handmatig te openen.
@@ -200,8 +196,3 @@ Vervolgens kun je onderzoeken:
 * Het exporteren van het werkboek naar PDF of CSV voor downstream‑systemen.
 
 Probeer het, pas het bereik aan, en laat de automatisering het zware werk uit je rapportage‑workflow halen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

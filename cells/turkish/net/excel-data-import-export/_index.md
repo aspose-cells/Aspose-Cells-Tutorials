@@ -7,12 +7,6 @@
 "weight": 39
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Veri İçe ve Dışa Aktarma
 
 ## giriiş
@@ -65,11 +59,3 @@ Aspose.Cells for .NET kullanarak bir çalışma sayfasını C# ile DataTable nes
 Aspose.Cells for .NET kullanarak JSON verilerini Excel dosyalarına nasıl aktaracağınızı adım adım öğrenin.
 ### [JSON'u C#'da XLSX'e Dönüştür – tam adım adım rehber](./convert-json-to-xlsx-in-c-complete-step-by-step-guide/)
 Aspose.Cells for .NET kullanarak JSON verilerini C# ile XLSX dosyasına dönüştürmeyi adım adım öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

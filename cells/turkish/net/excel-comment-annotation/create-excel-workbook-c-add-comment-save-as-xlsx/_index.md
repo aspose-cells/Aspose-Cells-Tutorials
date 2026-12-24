@@ -24,10 +24,6 @@ title: Excel Çalışma Kitabı Oluştur C# – Yorum Ekle ve XLSX Olarak Kaydet
 url: /tr/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Kitabı Oluşturma C# – Yorum Ekle ve XLSX Olarak Kaydet
 
 Hiç **Excel workbook C#** oluşturup bir hücreye not eklemeniz gerektiğinde, nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz—geliştiriciler sürekli olarak *how to add comment* sorusunu, Excel’i manuel olarak açmadan soruyor.  
@@ -175,8 +171,3 @@ Diğer bağlamlarda **add excel comment** programlamaya meraklıysanız—OpenXM
 C# ile bir Excel dosyasına yorum eklemek zahmetli olmak zorunda değil. Aspose.Cells’in Smart Marker motorunu kullanarak **add excel comment**, **generate excel comment** ve **save workbook as xlsx** işlemlerini minimal kodla, veri odaklı bir şekilde elde edersiniz.  
 
 Deneyin, JSON'u değiştirin ve ham veriyi hızlıca şık, yorum dolu bir elektronik tabloya nasıl dönüştürebileceğinizi görün. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel formázás az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -38,23 +31,6 @@ Ezekkel az oktatóanyagokkal megtanulhatod, hogyan:
 - Optimalizálja a formázást a jobb teljesítmény érdekében
 
 ## Népszerű formázási oktatóanyagok
-
-{{< tutorial-card link="./adding-borders-to-range/" title="Szegélyek hozzáadása egy tartományhoz Excelben az Aspose.Cells használatával" imgSrc="./adding-borders-to-range/images/thumb.png" >}}
-
-{{< tutorial-card link="./colors-and-background/" title="Színek és hátterek alkalmazása Excelben az Aspose.Cells használatával" imgSrc="./colors-and-background/images/thumb.png" >}}
-
-{{< tutorial-card link="./merging-cells/" title="Cellák egyesítése Excelben az Aspose.Cells for .NET használatával" imgSrc="./merging-cells/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-color/" title="Betűszín beállítása Excel cellákban az Aspose.Cells használatával" imgSrc="./setting-font-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-name/" title="Betűtípus nevének beállítása Excelben az Aspose.Cells használatával" imgSrc="./setting-font-name/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-size/" title="Betűméret beállítása Excelben az Aspose.Cells használatával" imgSrc="./setting-font-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./text-alignment-horizontal/" title="Vízszintes szövegigazítás Excelben az Aspose.Cells segítségével" imgSrc="./text-alignment-horizontal/images/thumb.png" >}}
-
-{{< tutorial-card link="./wrapping-text/" title="Szöveg tördelése Excel cellákban az Aspose.Cells használatával" imgSrc="./wrapping-text/images/thumb.png" >}}
-
 
 ## Minden formázási oktatóanyag
 
@@ -273,11 +249,3 @@ Ismerje meg, hogyan valósíthat meg és validálhat egyéni számformátumokat 
 
 ### [Szöveg tördelése Excelben az Aspose.Cells for .NET használatával | Formázási útmutató](./wrap-text-excel-aspose-cells-net)
 Ismerje meg, hogyan tördelheti a szöveget Excel fájlokban az Aspose.Cells for .NET segítségével, biztosítva a professzionális formázást és a jobb olvashatóságot azáltal, hogy a cellatartalom látható marad az oszlopszélesség növelése nélkül.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

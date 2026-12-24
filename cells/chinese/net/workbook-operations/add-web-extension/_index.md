@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 将 Web 扩展添加到工作簿
 
 ## 介绍
@@ -98,12 +92,3 @@ Aspose.Cells 是一个强大的 .NET 库，允许开发人员创建、操作、�
 您可以在 Aspose 社区上寻求帮助 [支持论坛](https://forum。aspose.com/c/cells/9).
 ### 在哪里可以找到有关 Aspose.Cells 的更多文档？
 您可以访问 Aspose.Cells 的完整文档 [这里](https://reference。aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

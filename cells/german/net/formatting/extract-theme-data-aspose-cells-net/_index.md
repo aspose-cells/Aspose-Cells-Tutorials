@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrahieren und Verwalten von Excel-Designdaten mit Aspose.Cells für .NET in C# | Schritt-für-Schritt-Anleitung
 
 In der heutigen datengetriebenen Welt ist ein einheitliches und professionelles Erscheinungsbild Ihrer Excel-Dateien entscheidend. Ob beim Erstellen von Berichten oder beim Teilen von Tabellen mit Kollegen – die richtige Gestaltung verbessert die Lesbarkeit und Ästhetik. Diese Anleitung zeigt, wie Sie mit Aspose.Cells für .NET in C# Designdaten aus Excel-Arbeitsmappen extrahieren. Am Ende dieses Tutorials integrieren Sie diese Techniken nahtlos in Ihre Projekte.
@@ -168,12 +161,3 @@ Versuchen Sie, diese Techniken in einem kleinen Projekt zu implementieren, um Ih
 - **Kostenlose Testversion:** [Testen Sie Aspose.Cells kostenlos](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz:** [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

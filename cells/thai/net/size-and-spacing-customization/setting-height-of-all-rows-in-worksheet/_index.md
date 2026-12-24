@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าความสูงของแถวในเวิร์กชีตด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -85,11 +79,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังส�
 แน่นอน! คุณสามารถคำนวณความสูงโดยอ้างอิงจากเนื้อหาในเซลล์ จากนั้นตั้งค่าโดยใช้ลูปเพื่อปรับแต่ละแถวตามต้องการ
 ### ฉันสามารถหาเอกสารเพิ่มเติมได้ที่ไหน
 คุณสามารถค้นหาเอกสารประกอบที่ครอบคลุมได้ [ที่นี่](https://reference.aspose.com/cells/net/) เพื่อช่วยคุณในการจัดการ Excel เพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # De papierbreedte en -hoogte van het werkblad verkrijgen
 
 ## Invoering
@@ -114,11 +108,3 @@ Basiskennis van programmeren is handig, maar voor een beter begrip kun je tutori
 
 ### Waar kan ik meer voorbeelden vinden?
 De [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) biedt een schat aan voorbeelden en tutorials.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

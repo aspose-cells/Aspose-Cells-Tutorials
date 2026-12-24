@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tentukan Kompatibilitas File Excel Secara Terprogram di .NET
 
 ## Bevezetés
@@ -248,11 +242,3 @@ Használhatod a `StringValue` egy tulajdona `Cell` objek untuk mendapatkan isi s
 
 ### Dapatkah saya menyesuaikan pemformatan sel melampaui tinggi dan lebar baris?  
 Tentu saja! Aspose.Cells memungkinkan pemformatan sel yang ekstensif. Anda dapat mengubah gaya font, warna, batas, format angka, dan banyak lagi melalui `Style` osztály.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

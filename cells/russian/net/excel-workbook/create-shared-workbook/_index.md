@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать общую рабочую книгу
 
 ## Введение
@@ -125,11 +119,3 @@ Console.WriteLine("CreateSharedWorkbook executed successfully.\r\n");
 
 ### Как начать использовать Aspose.Cells?
 Начните с загрузки библиотеки с сайта [Загрузки Aspose.Cells](https://releases.aspose.com/cells/net/) страницу и следуйте инструкциям по установке, указанным в этом руководстве.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

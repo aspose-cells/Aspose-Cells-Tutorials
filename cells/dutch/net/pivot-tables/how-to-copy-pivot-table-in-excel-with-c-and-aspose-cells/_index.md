@@ -37,10 +37,6 @@ title: Hoe een draaitabel in Excel te kopiëren met C# en Aspose.Cells
 url: /nl/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een draaitabel te kopiëren in Excel met C# en Aspose.Cells
 
 Als je een **copy pivot table** van het ene werkboek naar het andere moet kopiëren, laat deze tutorial je een volledige, uitvoerbare oplossing zien. Je ziet precies hoe je een bronbestand laadt, het bereik definieert dat de draaitabel bevat, de rijen (inclusief de draaitabeldefinitie) kopieert en het resultaat opslaat. Of je nu een rapportage‑pipeline automatiseert of een migratietool bouwt, de onderstaande stappen laten je een draaitabel dupliceren met slechts een paar regels C#.
@@ -248,17 +244,10 @@ Klaar voor de volgende stap? Probeer code toe te voegen die de gekopieerde draai
 
 ---
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Copy Pivot Table in C# – Complete Step‑by‑Step Guide](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [copy rows excel – Preserve Pivot Table While Duplicating Rows](/cells/english/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

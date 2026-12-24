@@ -32,10 +32,6 @@ title: Tạo bảng nhân trong Excel bằng Python – Hướng dẫn đầy đ
 url: /vi/python/import-and-export/create-multiplication-table-in-excel-with-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo bảng nhân trong Excel bằng Python – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tạo bảng nhân** trong Excel mà không cần nhập tay từng ô chưa? Bạn không phải là người duy nhất. Trong nhiều tình huống báo cáo, bạn cần một lưới 5×5 (hoặc lớn hơn) nhanh chóng của các sản phẩm, và việc làm thủ công tốn thời gian.  
@@ -206,8 +202,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo và cấu hình Workbook Excel với Aspose.Cells .NET: Hướng dẫn từng bước](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Hướng dẫn Aspose.Cells .NET: Cách tạo và chỉnh sửa Workbook Excel một cách dễ dàng](/cells/english/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
 - [Cách tạo và định dạng Named Ranges trong Excel bằng Aspose.Cells .NET | Hướng dẫn từng bước](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

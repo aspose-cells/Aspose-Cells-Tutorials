@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando la automatización de Excel con Aspose.Cells .NET: Creación y fusión de rangos
 
 ## Introducción
@@ -181,11 +174,3 @@ Al dominar la creación de libros de trabajo y la fusión de rangos con **Aspose
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 Siguiendo esta guía, estarás en el camino correcto para dominar la automatización de Excel con Aspose.Cells para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

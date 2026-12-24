@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스프레드시트의 컨트롤 탭 막대 너비
 
 ## 소개
@@ -115,11 +109,3 @@ workbook.Save(dataDir + "output.xls");
 
 ### Aspose.Cells는 탭에 대한 다른 사용자 정의 옵션을 지원합니까?
 네, Aspose.Cells for .NET을 사용하여 탭 색상, 가시성 및 기타 표시 옵션도 제어할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

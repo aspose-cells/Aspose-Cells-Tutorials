@@ -57,10 +57,6 @@ title: Betűk beágyazása PDF-be – Teljes C# útmutató az Excel PDF-be expor
 url: /hu/net/conversion-to-pdf/embed-fonts-in-pdf-complete-c-guide-to-export-excel-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűkészletek beágyazása PDF‑be – Teljes C# útmutató az Excel PDF‑be exportálásához
 
 Gondolkodtál már azon, hogyan **ágyazz be betűkészleteket PDF‑be**, amikor egy Excel‑lapot C#‑ból PDF‑vé alakítasz? Nem vagy egyedül. Sok fejlesztő szembesül azzal a problémával, hogy a generált PDF az alapértelmezett betűkészletekre vált, és ezzel tönkreteszi a gondosan kialakított elrendezést.  
@@ -246,8 +242,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

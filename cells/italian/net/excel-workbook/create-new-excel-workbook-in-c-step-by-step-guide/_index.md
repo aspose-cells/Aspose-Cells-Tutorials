@@ -24,10 +24,6 @@ title: Crea una nuova cartella di lavoro Excel in C# – Guida passo passo
 url: /it/net/excel-workbook/create-new-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un nuovo workbook Excel in C# – Guida completa alla programmazione
 
 Hai mai dovuto **creare un nuovo workbook Excel** dal codice e non sapevi da dove cominciare? Non sei solo; molti sviluppatori si trovano di fronte a questo ostacolo quando automatizzano report o costruiscono pipeline di dati. In questo tutorial ti mostreremo esattamente come creare un nuovo workbook Excel, scrivere un paio di formule interessanti e poi **salvare il workbook su file** per una successiva ispezione.  
@@ -200,8 +196,3 @@ Sentiti libero di sperimentare—cambia l'argomento di `SEQUENCE`, prova angoli 
 ---
 
 *Buona programmazione! Se hai incontrato difficoltà, lascia un commento qui sotto o contattami su Twitter @YourHandle. Sarò felice di aiutarti.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

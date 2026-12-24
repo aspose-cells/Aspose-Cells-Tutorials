@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adatta automaticamente colonne e righe durante il caricamento di HTML nella cartella di lavoro
 
 ## Introduzione
@@ -88,11 +82,3 @@ Dopo aver caricato l'HTML, è possibile applicare stili utilizzando le ampie opz
 Sì, Aspose.Cells per .NET supporta .NET Framework 4.0 e versioni successive.
 ### Posso caricare altri tipi di contenuto oltre all'HTML in Excel utilizzando Aspose.Cells?
 Sì, Aspose.Cells supporta il caricamento di vari formati come CSV, JSON e XML in Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

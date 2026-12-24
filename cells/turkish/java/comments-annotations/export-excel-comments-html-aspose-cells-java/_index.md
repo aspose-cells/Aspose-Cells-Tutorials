@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells Kullanarak Excel Yorumları HTML'ye Nasıl Aktarılır
 
 ## giriiş
@@ -202,11 +195,3 @@ Denemeye hazır mısınız? Bu çözümü bugün uygulayın!
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kapsamlı kılavuz, yorum dışa aktarma işlevini etkili bir şekilde uygulamanıza yardımcı olmak ve uygulamalarınızın gelişmiş kullanıcı deneyimleri sunmasını sağlamak için tasarlanmıştır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

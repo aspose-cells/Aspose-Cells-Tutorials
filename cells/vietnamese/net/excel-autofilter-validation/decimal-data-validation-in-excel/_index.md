@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác thực dữ liệu thập phân trong Excel
 
 ## Giới thiệu
@@ -78,7 +72,6 @@ Workbook workbook = new Workbook();
 Hãy nghĩ về một sổ làm việc như một trang giấy trắng cho dữ liệu của bạn. Lúc này, nó không có nội dung nhưng đã sẵn sàng để được tô màu.
 
 ## Bước 4: Tạo và truy cập bảng tính
-
 
 Bây giờ, chúng ta hãy tạo một bảng tính và truy cập vào trang tính đầu tiên trong sổ làm việc:
 
@@ -218,11 +211,3 @@ Với Aspose.Cells, bạn có thể xác thực nhiều kiểu dữ liệu khác
 
 ### Tôi có thể tìm thêm tài liệu về Aspose.Cells ở đâu?
 Bạn có thể khám phá tài liệu mở rộng [đây](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

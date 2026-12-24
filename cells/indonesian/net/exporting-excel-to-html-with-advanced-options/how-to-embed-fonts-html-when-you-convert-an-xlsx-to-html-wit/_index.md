@@ -57,10 +57,6 @@ title: Cara menyematkan font HTML saat mengonversi XLSX ke HTML dengan Aspose.Ce
 url: /id/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-html-when-you-convert-an-xlsx-to-html-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyematkan font html saat Anda mengonversi XLSX ke HTML dengan Aspose.Cells
 
 Jika Anda perlu **embed fonts html** selama **excel to html conversion**, panduan ini menunjukkan langkah‑langkah tepatnya. Anda akan melihat cara **convert xlsx to html** dan menjaga setiap jenis huruf khusus tetap terlihat di peramban tanpa trik CSS tambahan.
@@ -249,8 +245,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Menyematkan Font di HTML dari Excel – Panduan Lengkap](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
 - [Cara Menyematkan Font di HTML dari Excel – Panduan Lengkap](/cells/english/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
 - [Mengonversi Excel ke HTML Menggunakan Aspose.Cells Java: Panduan Langkah‑per‑Langkah](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

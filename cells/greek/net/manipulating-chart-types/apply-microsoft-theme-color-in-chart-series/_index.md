@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή χρώματος θέματος Microsoft σε σειρά γραφημάτων
 
 ## Εισαγωγή
@@ -176,11 +170,3 @@ Console.WriteLine("MicrosoftThemeColorInChartSeries executed successfully.");
 
 ### Υπάρχει διαθέσιμη υποστήριξη σε περίπτωση που αντιμετωπίσω προβλήματα;
 Ναι! Μπορείτε να επισκεφθείτε το φόρουμ Aspose [εδώ](https://forum.aspose.com/c/cells/9) για υποστήριξη από την κοινότητα και για να λάβετε βοήθεια με τις ερωτήσεις σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

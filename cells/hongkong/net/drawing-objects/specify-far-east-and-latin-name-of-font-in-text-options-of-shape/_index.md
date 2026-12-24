@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用遠東和拉丁字體建立 Excel 工作簿
 
 此範例示範如何使用 Aspose.Cells for .NET 建立 Excel 工作簿、為工作表新增文字方塊以及為該文字方塊中的文字設定遠東和拉丁字體名稱。該程式碼展示了初始化工作區、操作工作表元素以及使用針對不同語言要求自訂的特定字體格式儲存工作簿。
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/specify-far-east-and-latin-name-of-font-in-text-options-of-shape" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明
 1. 安裝 Aspose.Cells for .NET： 
    - 在 Visual Studio 專案中使用 NuGet 套件管理器：
@@ -40,11 +29,3 @@
 要購買許可證，請訪問 [Aspose 購買頁面](https://purchase。aspose.com/buy).  
 如需完整文檔，請訪問 [Aspose.Cells for .NET文檔](https://docs。aspose.com/cells/net/).  
 若要探索完整的 API 參考，請查看 [Aspose.Cells for .NET API參考](https://reference。aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

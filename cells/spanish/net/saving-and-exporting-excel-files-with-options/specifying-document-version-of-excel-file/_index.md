@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo especificar la versión del documento de un archivo de Excel mediante programación en .NET
 
 ## Introducción
@@ -81,11 +75,3 @@ Puedes explorar Aspose.Cells con un [prueba gratuita](https://releases.aspose.co
 Sí, Aspose.Cells se puede usar tanto en aplicaciones de escritorio como web. Es muy versátil y se integra perfectamente con los frameworks web .NET.
 ### ¿Dónde puedo obtener soporte para Aspose.Cells?  
 Puede acceder a la comunidad y al soporte a través de [Foro de soporte de Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

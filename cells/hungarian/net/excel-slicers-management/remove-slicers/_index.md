@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szeletelők eltávolítása az Aspose.Cells .NET-ben
 
 ## Bevezetés
@@ -101,11 +95,3 @@ Abszolút! Az Aspose.Cells lehetővé teszi a különféle Excel formátumok has
 Az Aspose.Cells egy [ingyenes próba](https://releases.aspose.com/) verzió, de a teljes funkcionalitáshoz fizetős licencre lesz szükséged.
 ### Használhatom az Aspose.Cells-t .NET Core alkalmazásokkal?
 Igen, az Aspose.Cells támogatja a .NET Core-t, így használhatod a .NET Core projektjeiddel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

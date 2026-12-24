@@ -13,12 +13,6 @@ url: /vi/java/charts-graphs/aspose-cells-java-excel-charts-creation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo và Định dạng Biểu đồ Excel với Aspose.Cells Java
 
 ## Giới thiệu
@@ -278,11 +272,3 @@ A: Có, Aspose.Cells ghi các đối tượng biểu đồ Excel gốc, vì vậ
 **Cập nhật lần cuối:** 2026-04-08  
 **Kiểm tra với:** Aspose.Cells 25.3 cho Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

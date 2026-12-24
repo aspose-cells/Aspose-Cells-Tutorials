@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเรียนรู้การจัดการข้อมูลด้วย Aspose.Cells .NET: การส่งออกสมุดงานและตารางข้อมูลพร้อมการจัดรูปแบบ
 
 ## การแนะนำ
@@ -248,11 +241,3 @@ DataTable dtWithoutStyle = worksheet.Cells.ExportDataTable(0, 0, 1, 1, opts);
 
 - **เอกสารประกอบ**- [เอกสารประกอบ Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **ดาวน์โหลด**- [การเปิดตัว Aspose.Cells](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

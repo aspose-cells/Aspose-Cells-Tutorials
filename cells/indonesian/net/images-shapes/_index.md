@@ -5,17 +5,9 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gambar & Bentuk di Excel
 Elemen visual mengubah dokumen Excel dari sekadar repositori data menjadi presentasi yang menarik dan informatif. Aspose.Cells untuk .NET menyediakan API yang kuat dan fleksibel bagi pengembang untuk membuat, memodifikasi, dan mengelola gambar, bagan, SmartArt, dan komponen grafis lainnya secara terprogram. Baik Anda membuat laporan, membuat dasbor interaktif, atau menyempurnakan visualisasi data, tutorial ini akan memandu Anda melalui teknik manipulasi gambar dan bentuk tingkat lanjut. Dari menambahkan ilustrasi khusus hingga menerapkan gaya dan efek rendering yang canggih, Anda akan mempelajari cara memanfaatkan Aspose.Cells untuk membuat spreadsheet yang profesional dan menarik secara visual dengan upaya pengodean yang minimal.
     
-
 ## Tutorial Gambar & Bentuk
 
 ### [Cara Menambahkan Bentuk Lengkung di Excel menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](./add-arc-shapes-excel-aspose-cells)
@@ -176,13 +168,3 @@ Pelajari cara menyempurnakan dokumen Excel Anda dengan menyusun gambar sebagai t
 
 ### [Cara Mengotomatiskan Pembaruan Teks SmartArt di Excel Menggunakan Aspose.Cells .NET](./update-smartart-text-aspose-cells-net)
 Pelajari cara mengotomatiskan pembaruan teks SmartArt di buku kerja Excel dengan Aspose.Cells untuk .NET, menghemat waktu dan mengurangi kesalahan.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

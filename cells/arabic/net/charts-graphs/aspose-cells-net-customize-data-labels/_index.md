@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تخصيص تسميات بيانات Excel باستخدام Aspose.Cells .NET
 
 أطلق العنان لإمكانات مخططات Excel لديك بإتقان تخصيص تسميات البيانات باستخدام Aspose.Cells لـ .NET. يرشدك هذا البرنامج التعليمي خلال تحميل المصنفات، والوصول إلى أوراق العمل والمخططات، وتحسين تسميات البيانات بنص منسق لتحسين عرض البيانات.
@@ -167,11 +160,3 @@ A1: استخدم وحدة التحكم NuGet Package Manager لتشغيل `Insta
 - **نسخة تجريبية مجانية**: [نسخة تجريبية مجانية من Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

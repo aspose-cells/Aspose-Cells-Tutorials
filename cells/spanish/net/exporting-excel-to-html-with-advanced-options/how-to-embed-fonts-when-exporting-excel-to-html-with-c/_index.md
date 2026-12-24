@@ -38,10 +38,6 @@ title: Cómo incrustar fuentes al exportar Excel a HTML con C#
 url: /es/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo incrustar fuentes al exportar Excel a HTML con C#
 
 Si necesitas **how to embed fonts** en un archivo HTML generado a partir de un libro de Excel, este tutorial muestra los pasos exactos. Exportar Excel a HTML a menudo elimina las fuentes personalizadas, lo que rompe la fidelidad visual de la hoja de cálculo original. Configurando las opciones correctas puedes preservar cada tipografía directamente en la salida HTML.
@@ -225,8 +221,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo exportar Excel a HTML – Guía completa de programación](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
 - [Cómo exportar Excel a HTML – Guía paso a paso](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [Cómo incrustar fuentes al convertir Excel a PDF – Guía completa](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

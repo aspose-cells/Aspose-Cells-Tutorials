@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 마스터하기: Excel에서 XML 맵 데이터 쿼리 및 조작
 
 ## 소개
@@ -149,11 +142,3 @@ Excel에서 XML 맵 데이터를 쿼리하는 Aspose.Cells 라이브러리를 �
 - **지원 포럼**: [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 튜토리얼을 따라 하면 Aspose.Cells for Java의 강력한 기능을 활용하여 Excel 파일에서 XML 맵 데이터를 쿼리하는 데 필요한 모든 기능을 갖추게 될 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

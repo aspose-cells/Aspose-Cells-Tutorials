@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validation des données décimales dans Excel
 
 ## Introduction
@@ -78,7 +72,6 @@ Workbook workbook = new Workbook();
 Considérez un classeur comme une toile vierge pour vos données. À ce stade, il est vide, mais prêt à être utilisé.
 
 ## Étape 4 : Créer et accéder à la feuille de calcul
-
 
 Maintenant, créons une feuille de calcul et accédons à la première feuille du classeur :
 
@@ -218,11 +211,3 @@ Avec Aspose.Cells, vous pouvez valider différents types de données, notamment 
 
 ### Où puis-je trouver plus de documentation sur Aspose.Cells ?
 Vous pouvez explorer la documentation complète [ici](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

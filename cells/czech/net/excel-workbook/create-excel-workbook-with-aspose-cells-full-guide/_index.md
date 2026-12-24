@@ -31,10 +31,6 @@ title: Vytvořte Excel sešit s Aspose.Cells – Kompletní průvodce
 url: /cs/net/excel-workbook/create-excel-workbook-with-aspose-cells-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu – Kompletní tutoriál Aspose.Cells
 
 Už jste někdy zkusili **create excel workbook** programově a narazili na problém, že výstup vypadal obyčejně nebo PDF ztratilo písma? Nejste v tom sami. V mnoha reálných projektech — například při měsíčních prodejních zprávách nebo automatizovaných finančních dashboardech — potřebujete vylepšený tabulkový list **a** PDF, které respektuje firemní branding.
@@ -236,8 +232,3 @@ Následující tutoriály se věnují úzce souvisejícím tématům, která sta
 - [Vytvořit a uložit Excel sešit jako PDF v ASP.NET pomocí Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

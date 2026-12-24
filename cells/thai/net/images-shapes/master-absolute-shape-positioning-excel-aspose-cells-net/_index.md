@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การวางตำแหน่งรูปทรงสัมบูรณ์ในเวิร์กบุ๊ก Excel ด้วย Aspose.Cells สำหรับ .NET
 
 **การแนะนำ**
@@ -134,12 +127,3 @@ Console.WriteLine("Absolute Position of this Shape is ({0}, {1})", shape.LeftToC
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/cells/net/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

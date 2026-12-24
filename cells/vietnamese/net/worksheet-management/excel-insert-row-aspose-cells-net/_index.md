@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chèn một hàng vào Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện cho các nhà phát triển C#
 ## Giới thiệu
 Bạn có muốn tự động hóa việc quản lý tệp Excel bằng C# không? Aspose.Cells for .NET là thư viện mạnh mẽ giúp đơn giản hóa các tác vụ này bằng cách cung cấp các tính năng toàn diện. Hướng dẫn này sẽ hướng dẫn bạn chèn hàng vào bảng tính Excel bằng Aspose.Cells for .NET.
@@ -119,11 +112,3 @@ Bây giờ bạn đã học cách chèn hàng hiệu quả vào bảng tính Exc
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình làm chủ khả năng thao tác trên Excel với Aspose.Cells cho .NET ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: تصدير إكسل إلى باوربوينت – دليل C# الكام�
 url: /ar/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير Excel إلى PowerPoint – دليل C# كامل
 
 هل تحتاج إلى **تصدير Excel إلى PowerPoint**؟ أنت في المكان الصحيح. سواء كنت تُعد عرض مبيعات أسبوعي أو تُؤتمت خط أنابيب تقارير، فإن تحويل ورقة عمل Excel إلى مجموعة شرائح PowerPoint يمكن أن يوفر لك ساعات من النسخ واللصق اليدوي.  
@@ -240,8 +236,3 @@ namespace ExcelToPowerPointDemo
 جرّب الكود، عدّل منطقة الطباعة، وشاهد بيانات Excel تتحول سحريًا إلى PowerPoint—دون الحاجة إلى نسخ‑لصق يدوي. إذا واجهت أي صعوبات، راجع وثائق Aspose.Cells أو اترك تعليقًا أدناه. برمجة سعيدة!  
 
 ![مخطط يوضح سير عمل تصدير excel إلى powerpoint](/images/export-excel-to-powerpoint.png "export excel to powerpoint workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

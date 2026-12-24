@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 두 통합 문서 간에 워크시트 복사
 
 ## 소개
@@ -92,11 +86,3 @@ destinationWorkbook.Save(dataDir + "CopyWorksheetsBetweenWorkbooks_out.xls");
 물론이죠! 복사한 후 사용하세요 `destinationWorkbook.Worksheets[0].Name = "NewSheetName";` 워크시트의 이름을 바꾸려면.
 ### Aspose.Cells를 사용하려면 라이선스가 필요합니까?  
 Aspose.Cells를 사용해 보세요. [무료 임시 면허](https://purchase.aspose.com/temporary-license/) 또는 제한 없는 액세스를 위해 전체 라이센스를 구매하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

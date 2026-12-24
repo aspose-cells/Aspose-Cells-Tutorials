@@ -54,10 +54,6 @@ title: Jak vytvořit soubor xlsb s vlastními vlastnostmi listu v C#
 url: /cs/net/saving-and-exporting-excel-files-with-options/how-to-create-xlsb-file-with-custom-worksheet-properties-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit soubor xlsb s vlastnostmi listu v C#
 
 Pokud potřebujete **vytvořit soubor xlsb** programově, tento průvodce poskytuje kompletní řešení. Uvidíte přesně **jak přidat vlastnosti** do listu Excelu a poté **uložit sešit jako xlsb** pomocí Aspose.Cells. Kroky fungují s .NET 6 a novějšími a nevyžadují ruční instalaci Excelu.
@@ -183,8 +179,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit Excel sešit C# – Přidat vlastní vlastnost a uložit XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
 - [Jak uložit XLSB a přidat vlastní vlastnosti dokumentu v C#](/cells/english/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/)
 - [Jak uložit XLSB s vlastními vlastnostmi v C# – krok za krokem](/cells/english/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

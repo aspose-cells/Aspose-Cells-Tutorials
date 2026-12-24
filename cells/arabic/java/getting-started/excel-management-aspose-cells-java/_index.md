@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إدارة المصنفات باستخدام Aspose.Cells لـ Java: إنشاء ملفات Excel وحفظها بسهولة
 
 ## مقدمة
@@ -201,11 +194,3 @@ System.out.println("Workbook saved successfully.");
 - **نسخة تجريبية مجانية:** [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/cells/java/)
 - **رخصة مؤقتة:** [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

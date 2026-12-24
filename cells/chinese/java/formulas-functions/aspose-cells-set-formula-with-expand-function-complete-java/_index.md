@@ -33,10 +33,6 @@ title: Aspose.Cells 使用 EXPAND 函数设置公式 – 完整 Java 指南
 url: /zh/java/formulas-functions/aspose-cells-set-formula-with-expand-function-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells 使用 EXPAND 函数设置公式 – 完整 Java 指南
 
 如果您需要以编程方式 **aspose cells set formula**，本教程将向您展示具体步骤。您将学习如何使用 EXPAND 函数创建一个从起始单元格向下向右各扩展五行五列的动态范围，全部使用 Java 代码实现。
@@ -222,7 +218,6 @@ public class ExpandFunctionDemo {
 
 欢迎尝试不同的起始单元格、可变大小或命名范围，以适配您的具体自动化场景。如果您觉得此 **expand function example** 有帮助，请与团队分享或在 GitHub 上提交改进。祝编码愉快！
 
-
 ## 接下来您可以学习什么？
 
 以下教程与本指南紧密相关，进一步深化所示技术。每篇资源均包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并探索项目中的替代实现方案。
@@ -230,8 +225,3 @@ public class ExpandFunctionDemo {
 - [精通 Aspose.Cells Java：如何在 Excel 中中断公式计算](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [使用 Aspose.Cells Java 将 Excel 表格转换为范围：一步步指南](/cells/english/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 设置 Excel 文档版本](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hiperhivatkozás-típusok észlelése és kezelése .NET Excel-munkafüzetekben az Aspose.Cells segítségével
 
 ## Bevezetés
@@ -164,12 +157,3 @@ A5: Használja a `LinkType` tulajdonság az egyes hiperhivatkozások megkülönb
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Indulj el az Aspose.Cells segítségével még ma, és alakítsd át az Excel fájlok kezelését .NET-ben!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

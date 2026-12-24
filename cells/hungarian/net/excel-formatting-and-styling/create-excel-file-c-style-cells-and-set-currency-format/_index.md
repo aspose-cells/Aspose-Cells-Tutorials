@@ -60,10 +60,6 @@ title: Excel fájl létrehozása C#-ban – cellák stílusozása és pénznem f
 url: /hu/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel fájl létrehozása C#‑ban – cellák formázása és pénznem formátum beállítása
 
 Ha professzionális kinézetű **create excel file c#**‑t kell készítenie, ez az útmutató pontosan megmutatja, hogyan formázzuk az excel cellákat és hogyan formázzuk a oszlopot pénznemként. Egy komplett, vég‑től‑végig példát fog látni, amely importál egy `DataTable`‑t, félkövér fejlécet alkalmaz, és `$#,##0.00` számformátumot állít be az ár oszlophoz.
@@ -292,8 +288,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Excel Automation with Aspose.Cells .NET&#58; Create, Format, and Save Workbooks Efficiently](/cells/english/net/formatting/excel-automation-aspose-cells-create-format-save/)
 - [Create & Save Workbooks in Excel 97-2003 Format Using Aspose.Cells](/cells/english/net/getting-started/create-save-excel-97-2003-aspose-cells-dotnet/)
 - [Create and Format 3D Charts in Excel Using Aspose.Cells for .NET](/cells/english/net/charts/applying-3d-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

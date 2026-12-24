@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल सभी पेज ब्रेक साफ़ करें
 
 ## परिचय
@@ -113,11 +107,3 @@ Aspose.Cells for .NET एक शक्तिशाली लाइब्रे�
 
 ### Aspose.Cells किन प्रारूपों का समर्थन करता है?
 Aspose.Cells विभिन्न स्प्रेडशीट प्रारूपों का समर्थन करता है, जिनमें XLS, XLSX, CSV, आदि शामिल हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells .NET: Tworzenie i stylizowanie skoroszytów programu Excel programowo
 
 W dzisiejszym środowisku biznesowym opartym na danych automatyzacja zadań programu Excel może znacznie zwiększyć wydajność i produktywność. Dzięki Aspose.Cells dla .NET możesz programowo tworzyć i stylizować pliki programu Excel, oszczędzając czas i zapewniając spójność w ramach przepływów pracy. Ten samouczek przeprowadzi Cię przez używanie Aspose.Cells do precyzyjnego zarządzania skoroszytami programu Excel.
@@ -190,11 +183,3 @@ Więcej informacji:
 - [Bezpłatna wersja próbna](https://releases.aspose.com/cells/net/)
 - [Uzyskanie licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

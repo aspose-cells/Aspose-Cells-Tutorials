@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie wklejania wierszy i kolumn w .NET z Aspose.Cells do zarządzania danymi w programie Excel
 
 Masz problemy z efektywnym zarządzaniem danymi Excela w aplikacjach .NET? Dowiedz się, jak bezproblemowo wklejać wiersze i kolumny za pomocą Aspose.Cells dla .NET. Ten samouczek obejmuje zaawansowane opcje, takie jak `PasteOptions` dla optymalnej obsługi danych.
@@ -169,11 +162,3 @@ Gotowy na kolejny krok? Zanurz się głębiej w oficjalnym [dokumentacja](https:
 - **Zakup**:Kup licencję przez [Zakup Aspose](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**:Pobierz i przetestuj funkcje na [Bezpłatna wersja próbna](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa**:Uzyskaj w celu rozszerzonego testowania od [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

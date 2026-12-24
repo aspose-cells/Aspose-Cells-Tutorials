@@ -22,10 +22,6 @@ title: كيفية حفظ ملف XLSB مع الخصائص المخصصة في C# 
 url: /ar/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ XLSB مع خصائص مخصصة في C# – دليل خطوة بخطوة
 
 هل تساءلت يومًا **كيف تحفظ XLSB** مع الحفاظ على بيانات تعريفية إضافية مرفقة بورقة العمل؟ لست وحدك. في العديد من سيناريوهات المؤسسات تحتاج إلى ملف Excel ثنائي يحتوي على أزواج المفتاح/القيمة الخاصة بك — مثل معرف العقد، علامة معالجة، أو وسم نسخة.
@@ -224,8 +220,3 @@ foreach (Worksheet ws in workbook.Worksheets)
 جرّب هذه الأفكار، وستصبح الشخص المرجعي لأتمتة Excel في فريقك. لديك أسئلة أو سيناريو صعب؟ اترك تعليقًا أدناه، وبرمجة سعيدة!
 
 ![كيفية حفظ XLSB مع خاصية مخصصة](/images/how-to-save-xlsb.png)   <!-- Image alt includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

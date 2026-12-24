@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้ XML Map Query ใน Excel ด้วย Aspose.Cells สำหรับ .NET
 
 ในภูมิทัศน์ที่ขับเคลื่อนด้วยข้อมูลในปัจจุบัน การจัดการและสอบถามข้อมูล XML ในสเปรดชีต Excel อย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับทั้งธุรกิจและนักพัฒนา ไลบรารี Aspose.Cells นำเสนอโซลูชันที่แข็งแกร่งเพื่อบูรณาการและสอบถามแผนที่ XML ในแอปพลิเคชัน .NET ของคุณโดยใช้ C# ได้อย่างราบรื่น คู่มือที่ครอบคลุมนี้จะแนะนำคุณตลอดกระบวนการนำการสอบถามแผนที่ XML ไปใช้กับ Aspose.Cells สำหรับ .NET ช่วยให้คุณปลดล็อกความสามารถอันทรงพลังในการจัดการข้อมูล
@@ -152,11 +145,3 @@ foreach (var item in results)
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 ด้วยคู่มือที่ครอบคลุมนี้ ตอนนี้คุณก็พร้อมที่จะใช้ประโยชน์จาก Aspose.Cells สำหรับ .NET ในโปรเจ็กต์ของคุณแล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

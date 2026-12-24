@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการนำลายเซ็นดิจิทัล XAdES ไปใช้ใน .NET ด้วย Aspose.Cells
 
 ## การแนะนำ
@@ -192,11 +185,3 @@ workbook.Save(outputDir + "XAdESSignatureSupport_out.xlsx");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 หากทำตามคำแนะนำนี้ คุณจะสามารถนำลายเซ็นดิจิทัล XAdES ไปใช้กับแอปพลิเคชัน .NET ของคุณโดยใช้ Aspose.Cells ได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

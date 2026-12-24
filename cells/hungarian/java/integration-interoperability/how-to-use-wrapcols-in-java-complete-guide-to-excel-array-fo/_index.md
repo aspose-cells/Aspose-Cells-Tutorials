@@ -45,10 +45,6 @@ title: Hogyan használjuk a WRAPCOLS-t Java-ban – Teljes útmutató az Excel t
 url: /hu/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a WRAPCOLS-t Java-ban – Teljes útmutató az Excel tömbképletekhez
 
 Gondolkodtál már azon, **hogyan használjuk a WRAPCOLS-t**, amikor Java-val automatizálod a táblázatokat? Nem vagy egyedül. Akár egy egyszerű értéklistát szeretnél egy rendezett 3‑oszlopos táblává alakítani, akár csak gyors módra van szükséged az adatok átalakításához, a WRAPCOLS függvény igazi mentőcsónak.  
@@ -227,8 +223,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Aspose.Cells for Java: Hogyan hozzunk létre és formázzunk Excel munkafüzeteket hatékonyan](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [Hogyan hozzunk létre Excel adatellenőrzési listát az Aspose.Cells for Java-val: Lépésről‑lépésre útmutató](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [Hogyan alkalmazzunk stílusokat Excel cellákra az Aspose.Cells for Java használatával – Teljes útmutató](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

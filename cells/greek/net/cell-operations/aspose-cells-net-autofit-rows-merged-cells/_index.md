@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Κύρια Αυτόματη Προσαρμογή Σειρών σε Συγχωνευμένα Κελιά Χρησιμοποιώντας Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -209,11 +202,3 @@ Console.WriteLine("AutofitRowsforMergedCells executed successfully.\r\n");
 - **Δωρεάν δοκιμή**Δοκιμάστε τις λειτουργίες με τη δωρεάν δοκιμαστική έκδοση.
 - **Προσωρινή Άδεια**: Υποβάλετε αίτηση για εκτεταμένες δυνατότητες δοκιμών.
 - **Υποστήριξη**: Συμμετέχετε σε συζητήσεις ή ζητήστε βοήθεια σχετικά με [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

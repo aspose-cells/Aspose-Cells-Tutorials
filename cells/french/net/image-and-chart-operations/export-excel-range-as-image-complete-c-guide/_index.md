@@ -56,10 +56,6 @@ title: Exporter une plage Excel en image – Guide complet C#
 url: /fr/net/image-and-chart-operations/export-excel-range-as-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporter une plage Excel en image – Guide complet C#
 
 Vous avez déjà eu besoin d'**exporter une plage Excel en image** mais vous ne saviez pas quelle appel d'API utiliser ? Vous n'êtes pas seul. Que vous construisiez un tableau de bord de reporting ou que vous ayez besoin d'une capture d'écran d'un tableau croisé dynamique pour une diapositive PowerPoint, transformer un bloc de cellules en PNG est une astuce pratique.
@@ -307,8 +303,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Export Excel Cells to Image Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Export Excel Workbook As Image Using Aspose Cells For Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

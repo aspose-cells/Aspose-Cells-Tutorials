@@ -46,10 +46,6 @@ title: Πώς να εισάγετε Unicode στο Excel και να το απο
 url: /el/net/conversion-to-pdf/how-to-insert-unicode-in-excel-and-save-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εισάγετε Unicode στο Excel και να Αποθηκεύσετε ως PDF
 
 Έχετε αναρωτηθεί ποτέ **πώς να εισάγετε unicode** σε ένα φύλλο εργασίας του Excel χωρίς να καταλήξετε σε ακατάληπτο κείμενο; Δεν είστε μόνοι—οι προγραμματιστές συχνά αντιμετωπίζουν πρόβλημα όταν πρέπει να αποθηκεύσουν σπάνιους χαρακτήρες όπως emojis ή ιστορικά σύμβολα. Τα καλά νέα; Με λίγες γραμμές C# μπορείτε τόσο να **πώς να εισάγετε unicode** όσο και να **αποθηκεύσετε excel ως pdf** σε μια ενιαία, καθαρή ροή εργασίας.
@@ -217,8 +213,3 @@ A: Χρησιμοποιήστε ξανά το `PdfSaveOptions` και ορίστ
 - [Δημιουργία και Αποθήκευση Βιβλίου Εργασίας Excel ως PDF σε ASP.NET Χρησιμοποιώντας Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Αποθήκευση Βιβλίου Εργασίας Excel ως PDF με Προσαρμοσμένες Γραμματοσειρές χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Πώς να Εξάγετε Διαγράμματα Excel σε PDF Χρησιμοποιώντας Aspose.Cells για .NET&#58; Οδηγός Βήμα‑Βήμα](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

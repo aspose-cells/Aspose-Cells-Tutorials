@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer des sous-totaux dans Excel
 
 ## Introduction
@@ -90,11 +84,3 @@ Absolument ! Aspose.Cells vous permet d'effectuer diverses opérations Excel, c
 Tu peux [essayez un essai gratuit](https://releases.aspose.com/) d'Aspose.Cells pour explorer ses fonctionnalités avant de décider d'acheter.
 ### Quelles sont les options de support disponibles ?
 Pour toute question, vous pouvez visiter le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide et partager des idées avec une communauté d'utilisateurs et de développeurs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

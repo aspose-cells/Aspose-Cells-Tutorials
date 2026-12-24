@@ -23,10 +23,6 @@ title: Excel में datetime लिखें – C# डेवलपर्स 
 url: /hi/net/excel-custom-number-date-formatting/write-datetime-to-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में datetime लिखें – C# डेवलपर्स के लिए पूर्ण गाइड
 
 क्या आपको **Excel में datetime लिखने** की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन‑सा API कॉल वास्तव में सही Excel तिथि को स्टोर करता है? आप अकेले नहीं हैं। कई कॉरपोरेट टूल्स में हमें C# `DateTime` को स्प्रेडशीट में डालना पड़ता है, और परिणाम को एक वास्तविक Excel तिथि की तरह व्यवहार करना चाहिए—सॉर्टेबल, फ़िल्टर करने योग्य, और पिवट टेबल के लिए तैयार।  
@@ -180,8 +176,3 @@ targetCell.Style.Custom = "yyyy\"年\"mm\"月\"dd\"日\"";
 बिना झिझक प्रयोग करें—जापानी युग को Gregorian कैलेंडर से बदलें, लक्ष्य सेल बदलें, या अलग फ़ाइल फ़ॉर्मेट (CSV, ODS) में आउटपुट करें। मूल विचार वही रहता है: पार्स करें, बदलें, और **Excel में datetime लिखें** भरोसे के साथ।
 
 Happy coding, and may your spreadsheets always sort correctly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

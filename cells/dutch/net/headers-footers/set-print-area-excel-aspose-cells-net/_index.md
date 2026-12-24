@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een afdrukbereik instellen in Excel met Aspose.Cells voor .NET
 
 ## Invoering
@@ -153,11 +146,3 @@ Klaar om er dieper in te duiken? Pas deze technieken toe in uw projecten en ontd
 - **Ondersteuningsforum:** [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9)
 
 Met Aspose.Cells voor .NET kunt u afdrukgebieden in Excel-werkmappen efficiënt beheren en uw documentverwerkingsworkflows verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

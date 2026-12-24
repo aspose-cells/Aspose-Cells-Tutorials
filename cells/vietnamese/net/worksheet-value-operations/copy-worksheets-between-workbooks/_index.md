@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép các trang tính giữa hai sổ làm việc bằng Aspose.Cells
 
 ## Giới thiệu
@@ -92,11 +86,3 @@ Có, bạn có thể sao chép một bảng tính vào một sổ làm việc hi
 Tất nhiên rồi! Sau khi sao chép, hãy sử dụng `destinationWorkbook.Worksheets[0].Name = "NewSheetName";` để đổi tên bảng tính.
 ### Tôi có cần giấy phép để sử dụng Aspose.Cells không?  
 Bạn có thể thử Aspose.Cells với [giấy phép tạm thời miễn phí](https://purchase.aspose.com/temporary-license/) hoặc mua giấy phép đầy đủ để truy cập không hạn chế.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

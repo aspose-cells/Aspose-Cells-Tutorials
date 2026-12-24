@@ -7,10 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 注释和注解
 
 ## 介绍
@@ -43,15 +39,9 @@
 ### [使用 C# 向 Excel 添加注释 – 完整分步指南](./add-comment-to-excel-with-c-complete-step-by-step-guide/)
 了解如何使用 Aspose.Cells for .NET 在 C# 中向 Excel 添加注释，提供完整的分步指南。
 
-
-
-
 ### [在 Excel 中插入注释（C#）– 步骤指南](./insert-comment-into-excel-with-c-step-by-step-guide/)
 ### [如何使用 Aspose.Cells 智能标记向 Excel 添加注释](./how-to-add-comment-to-excel-using-aspose-cells-smart-markers/)
 了解如何使用 Aspose.Cells 的智能标记在 Excel 中添加注释并填充内容。
-
-
-
 
 ### [创建 Excel 工作簿 C# – 添加注释并保存为 XLSX](./create-excel-workbook-c-add-comment-save-as-xlsx/)
 了解如何使用 Aspose.Cells for .NET 在 C# 中创建 Excel 工作簿，添加注释并保存为 XLSX 格式。
@@ -69,10 +59,3 @@
 ### [使用 Aspose.Cells 智能标记在 Excel 中插入注释](./how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
 了解如何使用 Aspose.Cells 智能标记在 Excel 中插入注释，提升工作表交互性。
 ### [在 Excel 中使用 Aspose.Cells 插入注释](./how-to-insert-comment-in-excel-using-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

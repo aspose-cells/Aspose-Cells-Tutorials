@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ustawić obszar wydruku w programie Excel za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -153,11 +146,3 @@ Gotowy na głębsze zanurzenie? Zastosuj te techniki w swoich projektach i zobac
 - **Forum wsparcia:** [Wsparcie Aspose](https://forum.aspose.com/c/cells/9)
 
 Wykorzystując Aspose.Cells for .NET, możesz efektywnie zarządzać obszarami wydruku w skoroszytach programu Excel i usprawnić przepływy pracy związane z przetwarzaniem dokumentów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

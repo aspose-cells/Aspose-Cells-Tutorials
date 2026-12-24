@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Effizientes Dual-Sortieren von Daten in Excel mit Aspose.Cells für Java: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -192,12 +185,3 @@ Um die Funktionen von Aspose.Cells weiter zu erkunden, können Sie in die umfang
 - [Kostenlose Testversionen zum Download](https://releases.aspose.com/cells/java/)
 - [Informationen zur temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

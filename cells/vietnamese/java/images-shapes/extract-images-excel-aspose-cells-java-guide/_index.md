@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách trích xuất hình ảnh từ Excel bằng Aspose.Cells Java: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -165,12 +158,3 @@ Bạn có thể thao tác thêm với hình ảnh bằng cách sử dụng các 
 - **Mua**: [Mua Aspose.Cells](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí & Giấy phép tạm thời**: [Tải xuống và cấp phép](https://releases.aspose.com/cells/java/) / [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Cộng đồng hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

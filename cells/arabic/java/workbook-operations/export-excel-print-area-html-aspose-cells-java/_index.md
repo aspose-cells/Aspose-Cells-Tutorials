@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells Java: تحميل وتصدير منطقة الطباعة في Excel إلى HTML
 
 ## مقدمة
@@ -228,11 +221,3 @@ wb.save(outDir + "/outputInlineCharts.html", options);
 - **نسخة تجريبية مجانية:** يمكنك الوصول إلى تراخيص التجارب لاختبار الميزات في [تجارب مجانية لـ Aspose](https://releases.aspose.com/cells/java/)
 - **رخصة مؤقتة:** طلب ترخيص مؤقت للتقييم الموسع في [صفحة الترخيص](https://purchase.aspose.com/temporary-license/).
 - **يدعم:** احصل على المساعدة من المجتمع أو فريق دعم Aspose بشأن [المنتدى](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

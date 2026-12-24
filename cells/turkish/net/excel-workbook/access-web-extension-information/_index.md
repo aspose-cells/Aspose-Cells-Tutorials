@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Web Uzantısı Bilgilerine Erişim
 
 ## giriiş
@@ -131,11 +125,3 @@ Aspose.Cells, C#, VB.NET ve ASP.NET dahil olmak üzere birden fazla dili destekl
 
 ### Aspose.Cells'i ücretsiz deneyebilir miyim?
 Kesinlikle! Ücretsiz denemeyi ziyaret ederek alabilirsiniz. [bu bağlantı](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

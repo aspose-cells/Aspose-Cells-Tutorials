@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان أتمتة Excel باستخدام Aspose.Cells Java: تحميل المصنفات واسترداد نتائج جدول الاستعلام
 
 ## مقدمة
@@ -186,12 +179,3 @@ system.out.println("Result Range Address: " + resultRangeAddress);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 استمتع بقوة الأتمتة مع Aspose.Cells Java، وغيّر طريقة تفاعلك مع ملفات Excel في تطبيقاتك. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

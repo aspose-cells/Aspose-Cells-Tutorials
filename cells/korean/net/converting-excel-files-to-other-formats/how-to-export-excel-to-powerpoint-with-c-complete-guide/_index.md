@@ -23,10 +23,6 @@ title: C#로 Excel을 PowerPoint로 내보내는 방법 – 완전 가이드
 url: /ko/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Excel을 PowerPoint로 내보내는 방법 – 완전 가이드
 
 **How to export Excel**를 PowerPoint 프레젠테이션으로 변환하는 것은 팀이 원시 스프레드시트 대신 시각적 대시보드가 필요할 때 자주 요청되는 작업입니다. 거대한 시트를 바라보며 “이걸 슬라이드 하나로 만들 수 있으면 좋겠어”라고 생각해 본 적 있나요? 당신만 그런 것이 아닙니다. 이 튜토리얼에서는 **convert Excel to PPTX**를 수행하고 **set print area Excel**을 설정하며 **create PowerPoint from Excel**을 IDE를 떠나지 않고 구현하는 깔끔한 C# 솔루션을 단계별로 안내합니다.
@@ -210,8 +206,3 @@ public class ExcelToPowerPoint
 ## 결론
 
 이제 C#를 사용하여 **how to export Excel** 데이터를 PowerPoint 슬라이드로 변환하는 신뢰할 수 있는 프로덕션 준비 패턴을 갖추었습니다. **convert excel to pptx** 워크플로, **set print area excel**, 그리고 **create powerpoint from excel**을 마스터함으로써
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

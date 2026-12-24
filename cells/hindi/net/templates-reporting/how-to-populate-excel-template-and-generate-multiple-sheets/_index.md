@@ -49,10 +49,6 @@ title: Aspose.Cells के साथ Excel टेम्पलेट को भ�
 url: /hi/net/templates-reporting/how-to-populate-excel-template-and-generate-multiple-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells के साथ Excel टेम्पलेट को भरें और कई शीट्स जेनरेट करें
 
 यदि आपको गतिशील डेटा के साथ **Excel टेम्पलेट को भरना** है, तो यह गाइड आपको एक पूर्ण, तुरंत चलाने योग्य समाधान दिखाता है। Aspose.Cells के Smart Marker इंजन का उपयोग करके आप **कई शीट्स जेनरेट** कर सकते हैं, **Aspose वर्कबुक** को सहेज सकते हैं, और बिना मैन्युअल कॉपी या VBA मैक्रोज़ के एक पूर्ण **मास्टर‑डिटेल रिपोर्ट** बना सकते हैं।
@@ -281,8 +277,3 @@ class SmartMarkerDetailSheetDemo
 - [C# में मास्टर‑डिटेल रिपोर्ट बनाएं – SmartMarker के साथ Excel टेम्पलेट भरें](/cells/english/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
 - [C# और Aspose.Cells के साथ टेम्पलेट से Excel जेनरेट कैसे करें](/cells/english/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
 - [Aspose Cells Smart Markers – Excel टेम्पलेट भरें](/cells/english/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

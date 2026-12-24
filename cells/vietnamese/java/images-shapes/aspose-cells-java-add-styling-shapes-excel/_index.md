@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách Thêm và Định dạng Hình dạng trong Excel Sử dụng Aspose.Cells Java
 
 ## Giới thiệu
@@ -176,11 +169,3 @@ Thử nghiệm với nhiều loại hình dạng và kiểu dáng khác nhau ho�
 - **Tải xuống:** Truy cập Aspose.Cells phát hành từ [đây](https://releases.aspose.com/cells/java/).
 - **Mua:** Để có đầy đủ tính năng, hãy cân nhắc mua giấy phép [đây](https://purchase.aspose.com/buy).
 - **Ủng hộ:** Tìm kiếm sự giúp đỡ trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

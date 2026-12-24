@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells के साथ रिक्त स्थान हटाएं और एक्सेल शीट को छवियों के रूप में प्रस्तुत करें
 
 ## परिचय
@@ -191,11 +184,3 @@ A2: प्रत्येक शीट डिफ़ॉल्ट रूप से
 
 **प्रश्न 3: Java के लिए Aspose.Cells में समर्थित छवि प्रारूप क्या हैं?**
 A3: समर्थित प्रारूपों में EMF, PNG, JPEG, BMP और GIF शामिल हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

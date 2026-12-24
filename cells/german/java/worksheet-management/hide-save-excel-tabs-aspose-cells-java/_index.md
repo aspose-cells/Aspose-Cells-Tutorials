@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java meistern: Excel-Tabs mühelos ausblenden und speichern
 
 ## Einführung
@@ -165,12 +158,3 @@ Bereit für den nächsten Schritt? Entdecken Sie weitere Funktionen von Aspose.C
 - [Unterstützung](https://forum.aspose.com/c/cells/9)
 
 Mit dieser Anleitung können Sie Ihre Excel-Dateien mit Aspose.Cells für Java effektiv verwalten und anpassen. Implementieren Sie diese Lösungen noch heute in Ihren Projekten!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

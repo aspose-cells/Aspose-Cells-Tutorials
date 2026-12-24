@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel のコメントを実装およびフォーマットする方法: ステップバイステップ ガイド
 
 Excelファイルをプログラムで管理するのは、特に機能的かつ視覚的に魅力的なコメントを追加するとなると、難しい場合があります。Aspose.Cells for .NETを使えば、ワークブックの作成、ワークシートの追加、そしてコメントの正確な管理が簡単に行えます。このチュートリアルでは、Aspose.Cells for .NETを使用してExcelコメントを実装し、書式設定する手順を解説します。
@@ -165,11 +158,3 @@ Aspose.Cells for .NETを使用してExcelコメントを作成、変更、保存
 - **ダウンロード**： [最新リリース](https://releases.aspose.com/cells/net/)
 - **購入と試用**オプションを見る [購入ページ](https://purchase.aspose.com/buy) そして [無料トライアルダウンロード](https://releases。aspose.com/cells/net/).
 - **ライセンス管理**臨時免許証を取得する [一時ライセンスページ](https://purchase.aspose.com/temporary-license/)..
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

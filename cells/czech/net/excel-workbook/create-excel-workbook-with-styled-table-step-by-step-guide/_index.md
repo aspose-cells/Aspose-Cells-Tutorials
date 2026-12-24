@@ -24,10 +24,6 @@ title: Vytvořte Excel sešit se stylovanou tabulkou – průvodce krok za kroke
 url: /cs/net/excel-workbook/create-excel-workbook-with-styled-table-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu – Kompletní programovací tutoriál
 
 Už jste někdy potřebovali **create excel workbook**, který vypadá profesionálně přímo z kódu? Možná taháte data z databáze a chcete, aby se data zobrazovala ve správném formátu, aniž byste museli později upravovat v Excelu. To je častý problém – zejména když výstup skončí v e‑mailu klienta a ten očekává, že vše bude připravené k použití.
@@ -267,8 +263,3 @@ workbook.CalculateFormula();
 Nyní máte kompletní, end‑to‑end návod, jak **create excel workbook**, **import datatable to excel**, **set column style**, **export data to excel** a **format excel cells date** – vše v méně než dvanácti řádcích C# kódu. Přístup je rychlý, spolehlivý a udržuje formátování uvnitř kódu, takže finální tabulka je připravena pro obchodní uživatele hned po otevření.
 
 Připraven na další výzvu? Zkuste přidat podmíněné formátování, vložit grafy nebo převést the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

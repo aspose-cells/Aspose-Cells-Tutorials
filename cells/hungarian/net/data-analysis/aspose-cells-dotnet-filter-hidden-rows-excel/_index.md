@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET elsajátítása: Rejtett sorindexek szűrése és lekérése
 
 A mai adatvezérelt világban az Excel-fájlokkal való hatékony munka kulcsfontosságú a vállalkozások és a fejlesztők számára egyaránt. Akár jelentéseket automatizál, akár adathalmazokat elemez, az Excel-táblázatok programozott kezelésének képessége számtalan órát takaríthat meg. Ez az oktatóanyag végigvezeti Önt az Aspose.Cells .NET használatán, amellyel szűrőket alkalmazhat és hatékonyan lekérheti a rejtett sorindexeket.
@@ -172,11 +165,3 @@ Készen állsz a továbblépésre? Fedezd fel az Aspose.Cells további funkciói
 - **Vásárlás és próba**Engedélyezésért látogasson el a következő oldalra: [Aspose vásárlás](https://purchase.aspose.com/buy) és próbáld ki egy [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 
 Kezdje el az Excel adatkezelés elsajátításának útját még ma az Aspose.Cells for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

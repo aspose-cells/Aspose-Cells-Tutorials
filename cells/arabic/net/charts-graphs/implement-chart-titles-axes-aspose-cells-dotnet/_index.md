@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ عناوين المخططات والمحاور في Excel باستخدام Aspose.Cells لـ .NET
 
 في عالمنا اليوم الذي يعتمد على البيانات، يُعدّ تصوّر المعلومات بفعالية أمرًا بالغ الأهمية في مختلف القطاعات. قد يكون إنشاء مخططات بيانية ديناميكية تعرض البيانات الأساسية وتُحسّن الفهم أمرًا شاقًا بدون الأدوات المناسبة. يُركّز هذا الدليل على استخدام Aspose.Cells لـ .NET لتبسيط هذه العملية من خلال إضافة وتخصيص عناوين المخططات والمحاور في مخططات Excel باستخدام لغة C#. باتباع هذا البرنامج التعليمي، ستتعلم كيفية إنشاء مخططات بيانية جذابة بصريًا تُعبّر عن رؤى البيانات بفعالية.
@@ -172,12 +165,3 @@ using Aspose.Cells;
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 بالاستفادة من إمكانيات Aspose.Cells لـ .NET، يمكنك الارتقاء بمشاريع تصور البيانات لديك وضمان أنها غنية بالمعلومات وجذابة بصريًا. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan szúrhatunk be linkelt képeket Excelbe az Aspose.Cells for Java segítségével
 
 ## Bevezetés
@@ -172,11 +165,3 @@ Készen áll a továbblépésre? Alkalmazza ezeket a megoldásokat projektjeiben
 - [Ingyenes próbaverzió igénylése](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

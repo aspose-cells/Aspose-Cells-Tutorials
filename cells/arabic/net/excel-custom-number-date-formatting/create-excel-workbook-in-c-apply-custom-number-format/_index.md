@@ -31,10 +31,6 @@ title: إنشاء مصنف Excel في C# – تطبيق تنسيق رقم مخص
 url: /ar/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel في C# – تطبيق تنسيق رقم مخصص
 
 إنشاء مصنف Excel في C# أسهل مما قد تتصور. في هذا الدليل سنرشدك إلى تطبيق تنسيق رقم مخصص، تنسيق خلية بصيغة علمية، ضبط نمط الخلية برمجياً، وأخيراً حفظ المصنف كملف xlsx.
@@ -230,8 +226,3 @@ class Program
 - [كيفية إنشاء وحفظ مصنف Excel كملف ODS باستخدام Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [إنشاء وحفظ مصنف Excel باستخدام Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [إنشاء وحفظ مصنف Excel كملف PDF باستخدام Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

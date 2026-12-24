@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validation des dates dans les feuilles de calcul
-
 
 ## Introduction
 
@@ -115,11 +108,3 @@ Oui, Aspose.Cells pour Java offre un large éventail de fonctionnalités pour tr
 ### Où puis-je trouver plus de ressources et d’exemples pour Aspose.Cells pour Java ?
 
 Vous pouvez vous référer à la [Référence de l'API Aspose.Cells pour Java](https://reference.aspose.com/cells/java/) pour une documentation complète et des exemples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

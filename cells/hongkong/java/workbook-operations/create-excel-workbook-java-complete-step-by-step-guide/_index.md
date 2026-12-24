@@ -30,10 +30,6 @@ title: 使用 Java 建立 Excel 工作簿 – 完整逐步指南
 url: /zh-hant/java/workbook-operations/create-excel-workbook-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Excel 工作簿 Java – 完整步驟指南
 
 有沒有想過如何在不與低階檔案串流搏鬥的情況下 **create Excel workbook Java** 應用程式？你並不孤單。許多開發者在需要即時產生試算表時會卡住，尤其是涉及像 `WRAPCOLS` 這樣的公式時。  
@@ -267,8 +263,3 @@ Workbook saved to: YOUR_DIRECTORY/wrapcols.xlsx
 - [如何使用 Aspose.Cells for Java 建立並儲存 Excel 工作簿為 SVG](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [建立並儲存 Excel 工作簿 Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [建立並儲存 Excel 工作簿 Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

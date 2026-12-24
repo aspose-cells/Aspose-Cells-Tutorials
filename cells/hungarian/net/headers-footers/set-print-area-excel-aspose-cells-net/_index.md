@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan állítsunk be nyomtatási területet Excelben az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -153,11 +146,3 @@ Készen állsz mélyebbre merülni? Alkalmazd ezeket a technikákat a projektjei
 - **Támogatási fórum:** [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Az Aspose.Cells for .NET használatával hatékonyan kezelheti a nyomtatási területeket az Excel-munkafüzetekben, és javíthatja a dokumentumfeldolgozási munkafolyamatokat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

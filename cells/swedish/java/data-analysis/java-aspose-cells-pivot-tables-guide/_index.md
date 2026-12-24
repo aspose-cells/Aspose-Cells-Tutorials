@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra pivottabeller i Java med Aspose.Cells
 
 ## Introduktion
@@ -218,11 +211,3 @@ A: Ladda endast nödvändiga kalkylblad eller använd strömmande API:er för at
 
 **F: Vilka är några vanliga fallgropar när man konfigurerar pivottabeller i Java med Aspose.Cells?
 A:** Se till att korrekta index och positioner är inställda för att undvika beräkningsfel. Testa alltid dina konfigurationer med exempeldata innan du tillämpar dem på produktionsarbetsböcker.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

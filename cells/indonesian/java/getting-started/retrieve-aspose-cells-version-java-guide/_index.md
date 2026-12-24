@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengambil Versi Aspose.Cells di Java: Panduan Langkah demi Langkah
 
 ## Bevezetés
@@ -148,12 +141,3 @@ Anda kini telah mempelajari cara memeriksa versi pustaka Aspose.Cells dalam apli
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Kami harap panduan ini bermanfaat. Untuk informasi dan bantuan lebih lanjut, jangan ragu untuk menghubungi kami melalui forum dukungan atau menjelajahi dokumentasi lebih lanjut yang tersedia di situs web Aspose. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuka Kunci dan Melindungi Lembar Kerja Excel Menggunakan Aspose.Cells untuk .NET
 Manfaatkan sepenuhnya potensi lembar kerja Excel Anda dengan menguasai cara membuka kolom, mengunci baris, dan melindungi lembar kerja menggunakan Aspose.Cells untuk .NET. Panduan komprehensif ini akan memandu Anda menerapkan fitur-fitur ini secara efektif, memastikan fleksibilitas dan keamanan dalam tugas-tugas manajemen data Anda.
 
@@ -191,11 +184,3 @@ Untuk bacaan dan sumber daya lebih lanjut:
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda untuk menguasai otomatisasi Excel dengan Aspose.Cells untuk .NET hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

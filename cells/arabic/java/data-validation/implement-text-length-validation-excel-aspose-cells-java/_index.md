@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ التحقق من طول النص في Excel باستخدام Aspose.Cells لـ Java: دليل خطوة بخطوة
 
 مرحبًا بكم في هذا البرنامج التعليمي الشامل حول استخدام مكتبة Aspose.Cells في جافا لتطبيق التحقق من طول النص في مصنف Excel. سيساعدك هذا الدليل على إدارة إدخال البيانات بفعالية من خلال ضمان توافق مدخلات المستخدم مع قيود طول النص المحددة، مما يعزز سلامة البيانات ويقلل الأخطاء.
@@ -193,11 +186,3 @@ workbook.save(outDir + "/TLDValidation_out.xls", SaveFormat.EXCEL_97_TO_2003);
 
 **س4: هل يمكنني تطبيق أنواع متعددة من التحقق في ورقة عمل واحدة؟**
 - نعم، يدعم Aspose.Cells أنواعًا مختلفة من التحقق من صحة البيانات، مما يسمح لك بفرض قواعد مختلفة عبر المصنف الخاص بك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

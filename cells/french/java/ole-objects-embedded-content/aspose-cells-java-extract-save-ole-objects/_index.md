@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extraire et enregistrer des objets OLE depuis Excel avec Aspose.Cells Java : guide complet
 
 ## Introduction
@@ -196,11 +189,3 @@ Envisagez d'explorer des fonctionnalités supplémentaires d'Aspose.Cells telles
 - [Téléchargements d'essai gratuits](https://releases.aspose.com/cells/java/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum de soutien communautaire](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

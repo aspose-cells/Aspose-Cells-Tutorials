@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Šifrování souborů ODS v .NET
 
 ## Zavedení
@@ -114,11 +108,3 @@ Rozhodně! Můžete si nastavit skript, který automaticky šifruje soubory na z
 Ano, komerční použití vyžaduje licenci, ale můžete prozkoumat dostupné možnosti bezplatné zkušební verze.
 ### Kde najdu více informací o funkcích Aspose.Cells?
 Můžete si prohlédnout rozsáhlý [dokumentace](https://reference.aspose.com/cells/net/) pro více informací o funkcích a vlastnostech.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

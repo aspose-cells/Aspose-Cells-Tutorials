@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Căn chỉnh văn bản theo chiều dọc trong ô Excel
 
 ## Giới thiệu
@@ -120,11 +114,3 @@ Tài liệu có thể được tìm thấy tại [liên kết này](https://refe
 Hoàn toàn có thể! Aspose.Cells có thể được sử dụng trong nhiều ứng dụng .NET khác nhau, bao gồm ứng dụng web, ứng dụng máy tính để bàn và dịch vụ.
 ### Làm thế nào để tôi nhận được hỗ trợ cho Aspose.Cells?  
 Nếu bạn có thắc mắc hoặc cần trợ giúp, bạn có thể liên hệ với diễn đàn hỗ trợ Aspose [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

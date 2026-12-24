@@ -65,12 +65,6 @@ url: /th/java/automation-batch-processing/automate-excel-tasks-aspose-cells-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีอัตโนมัติ Excel ด้วย Aspose.Cells สำหรับ Java
 
 ## บทนำ
@@ -232,17 +226,8 @@ A: ได้. เพิ่ม dependency ของ Maven/Gradle, ฉีดตร
 **ทดสอบกับ:** Aspose.Cells for Java 25.3  
 **ผู้เขียน:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [บทแนะนำการอัตโนมัติ Excel และการประมวลผลเป็นชุดสำหรับ Aspose.Cells Java](/cells/java/automation-batch-processing/)
 - [เชี่ยวชาญการอัตโนมัติ Excel ด้วย Aspose.Cells สำหรับ Java: สร้างและปกป้องเวิร์กบุ๊กอย่างง่าย](/cells/java/automation-batch-processing/master-excel-automation-aspose-cells-java/)
 - [การจัดการไฟล์ Excel ขนาดใหญ่อย่างมีประสิทธิภาพใน Java ด้วย Aspose.Cells](/cells/java/performance-optimization/aspose-cells-java-large-excel-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

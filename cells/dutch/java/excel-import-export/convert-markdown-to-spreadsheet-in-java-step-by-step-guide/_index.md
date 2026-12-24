@@ -34,10 +34,6 @@ title: Markdown omzetten naar spreadsheet in Java – stapsgewijze handleiding
 url: /nl/java/excel-import-export/convert-markdown-to-spreadsheet-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown naar spreadsheet converteren in Java – stapsgewijze handleiding
 
 Als je **markdown naar spreadsheet converteren** programmatically wilt uitvoeren, laat deze gids je precies zien hoe. Je ziet een volledig Java‑voorbeeld dat een Markdown‑bestand direct in een Excel‑werkmap importeert, en vervolgens het resultaat opslaat als een `.xlsx`‑bestand.
@@ -264,8 +260,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Load Markdown into Excel – Import Markdown File with Aspose.Cells](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
 - [How to Load and Save Excel as Markdown Using Aspose.Cells for Java](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

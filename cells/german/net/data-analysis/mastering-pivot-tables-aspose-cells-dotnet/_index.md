@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pivot-Tabellen in .NET mit Aspose.Cells meistern: Ein umfassender Leitfaden
 
 Die Verwaltung komplexer Datensätze und dynamischer Berichtsanforderungen in Excel kann eine Herausforderung darstellen, insbesondere bei der Arbeit mit Pivot-Tabellen. Aspose.Cells für .NET bietet jedoch robuste Funktionen zur Vereinfachung dieser Aufgaben. In dieser umfassenden Anleitung erfahren Sie, wie Sie eine Excel-Datei laden, auf Pivot-Tabelleneigenschaften zugreifen und diese konfigurieren, Berichtsfilterseiten nach Index und Name festlegen und Ihre Änderungen mit Aspose.Cells effizient speichern.
@@ -151,11 +144,3 @@ A: Ja, Aspose.Cells unterstützt mehrere Formate wie CSV, ODS und mehr.
 - [Kostenlose Testversionen zum Download](https://releases.aspose.com/cells/net/)
 - [Antrag auf eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

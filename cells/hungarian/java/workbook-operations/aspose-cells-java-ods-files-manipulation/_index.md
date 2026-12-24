@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java elsajátítása ODS fájlokhoz: Átfogó útmutató a munkafüzet-műveletekhez
 
 ## Bevezetés
@@ -234,11 +227,3 @@ Amikor az Aspose.Cells-szel dolgozol Java-ban, vedd figyelembe a következő tip
 ## Következtetés
 
 Most már elsajátítottad az ODS fájlok betöltését és kezelését az Aspose.Cells for Java segítségével. A munkalapok elérésétől a háttéradatok kinyeréséig felkészült vagy arra, hogy kifinomult táblázatkezelő képességekkel fejleszd alkalmazásaidat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java onder de knie krijgen: cellen vinden met behulp van reguliere expressies
 
 ### Invoering
@@ -159,11 +152,3 @@ Klaar voor de volgende stap? Probeer deze technieken eens in je projecten!
 - **Gratis proefperiode:** Start uw gratis proefperiode door te downloaden van [Aspose gratis proefversies](https://releases.aspose.com/cells/java/).
 - **Tijdelijke licentie:** Vraag een tijdelijke vergunning aan [hier](https://purchase.aspose.com/temporary-license/).
 - **Steun:** Sluit je aan bij het Aspose communityforum op [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

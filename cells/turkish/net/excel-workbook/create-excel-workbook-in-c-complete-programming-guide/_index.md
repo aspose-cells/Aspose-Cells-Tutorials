@@ -50,10 +50,6 @@ title: C#'ta Excel Çalışma Kitabı Oluşturma – Tam Programlama Rehberi
 url: /tr/net/excel-workbook/create-excel-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta Excel Workbook Oluşturma – Tam Programlama Rehberi
 
 C#’ta **create Excel workbook** yaparken COM interop ile uğraşmadan ya da dağınık CSV hileleriyle mücadele etmeden merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, .xlsx dosyası oluşturmak, bir hücreye sayı koymak ve ardından bu değeri güzel biçimlendirilmiş bir string olarak dışa aktarmak için temiz, .NET‑native bir yol istiyor.
@@ -274,8 +270,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells .NET&#58; Excel Dosyalarını Yükleyin ve Hücre Önceliklerini Etkili Şekilde İzleyin](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
 - [Aspose.Cells for .NET ile Excel Hücre Biçimlendirme ve Workbook Yönetimi](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Aspose.Cells for .NET&#58; Gelişmiş Excel Workbook ve Hücre Yönetimi](/cells/english/net/advanced-features/excel-aspose-cells-net-create-manage/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

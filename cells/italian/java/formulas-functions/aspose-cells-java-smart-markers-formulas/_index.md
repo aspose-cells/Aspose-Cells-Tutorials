@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells Java: implementare marcatori intelligenti e formule per l'automazione di Excel
 
 ## Introduzione
@@ -205,11 +198,3 @@ Implementando le funzionalità illustrate in questo tutorial, hai sbloccato le p
 - **Scaricamento:** Ottieni l'ultima versione da [Rilasci di Aspose](https://releases.aspose.com/cells/java/).
 - **Acquistare:** Accedi a diverse opzioni di licenza tramite [Acquisto Aspose](https://purchase.aspose.com/buy).
 - **Prova gratuita e licenza temporanea:** Inizia con una prova gratuita o ottieni una licenza temporanea su [Prova gratuita di Aspose](https://releases.aspose.com/cells/java/) E [Licenza temporanea](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

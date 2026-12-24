@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ trích xuất dữ liệu: Sử dụng Aspose.Cells cho .NET để lấy dữ liệu từ các ô Excel
 
 ## Giới thiệu
@@ -190,12 +183,3 @@ A: Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/net/) và 
 - **Dùng thử miễn phí**: [Bản dùng thử miễn phí Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

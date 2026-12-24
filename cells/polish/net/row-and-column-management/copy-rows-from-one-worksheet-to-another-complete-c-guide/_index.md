@@ -52,10 +52,6 @@ title: Kopiowanie wierszy z jednego arkusza do drugiego – Kompletny przewodnik
 url: /pl/net/row-and-column-management/copy-rows-from-one-worksheet-to-another-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiowanie wierszy z jednego arkusza do drugiego – Kompletny przewodnik C#
 
 Czy kiedykolwiek potrzebowałeś **kopiować wiersze z jednego arkusza do drugiego**, ale nie byłeś pewien, jak zachować formuły i tabele przestawne? Nie jesteś sam. W wielu pipeline'ach raportowania musimy wyciągnąć fragment danych z głównego arkusza i umieścić go w nowym skoroszycie do dalszego przetwarzania. Dobra wiadomość? Z Aspose.Cells możesz zrobić to programowo, a cała operacja zajmuje zaledwie kilka linii.
@@ -226,8 +222,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak kopiować wiersze w Excelu przy użyciu Aspose.Cells dla .NET: Przewodnik C#](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
 - [Kopiowanie arkusza z jednego skoroszytu do drugiego przy użyciu Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Jak eksportować widoczne wiersze Excel przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Cells Java: Διαχείριση συνδέσεων βιβλίου εργασίας Excel
 
 ## Εισαγωγή
@@ -205,11 +198,3 @@ public class PrintRelatedListObjects {
 - Βελτιστοποιήστε τη χρήση μνήμης κλείνοντας άμεσα τα αχρησιμοποίητα αντικείμενα.
 - Επεξεργαστείτε δεδομένα σε τμήματα εάν έχετε να κάνετε με τεράστια σύνολα δεδομένων.
 - Ενημερώνετε τακτικά το Aspose.Cells για Java για να επωφελείστε από βελτιώσεις στην απόδοση και διορθώσεις σφαλμάτων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 掌握 Excel 到 HTML 轉換中的預設字體設置
 
 ## 介紹
@@ -182,11 +175,3 @@ cell.SetStyle(st);
 - **購買**： [購買 Aspose.Cells](https://purchase.aspose.com/buy)
 - **免費試用**： [試用版下載](https://releases.aspose.com/cells/net/)
 - **臨時執照**： [許可證請求](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

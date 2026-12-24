@@ -5,13 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET용 Aspose.Cells를 사용한 범위 관리
 
 ## 소개
@@ -164,11 +157,3 @@ Excel에서 범위 작업을 할 때 셀 단위 조작 대신 Aspose.Cells의 �
 - **편집 범위 허용**: 보호된 워크시트에서 특정 편집 가능 영역 정의
 
 이러한 고급 범위 관리 기술을 익히면 개별 셀이 아닌 논리적 데이터 그룹을 처리하는 보다 효율적인 Excel 자동화 솔루션을 만들어 코드 복잡성을 줄이고 성능을 향상시킬 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

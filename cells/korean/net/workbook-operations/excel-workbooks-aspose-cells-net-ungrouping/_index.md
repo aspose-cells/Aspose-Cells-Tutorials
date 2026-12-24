@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET에서 Excel 통합 문서 마스터하기: Aspose.Cells를 사용하여 행과 열 열기 및 그룹 해제
 
 ## 소개
@@ -145,11 +138,3 @@ Aspose.Cells의 고급 기능을 살펴보고 Excel 자동화 기술을 더욱 �
 - [무료 체험판 다운로드](https://releases.aspose.com/cells/net/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

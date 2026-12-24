@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να περιστρέψετε κείμενο με σχήματα στο Excel χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -138,11 +131,3 @@ Console.WriteLine("Rotation executed successfully.");
 - **Υποστήριξη**Για τυχόν απορίες, επισκεφθείτε το φόρουμ υποστήριξης στη διεύθυνση [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
 
 Ξεκινήστε σήμερα τη βελτίωση των εγγράφων Excel σας αξιοποιώντας το Aspose.Cells για .NET και ανακαλύψτε νέες δυνατότητες στην παρουσίαση δεδομένων!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

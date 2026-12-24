@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo agregar marcas de agua de WordArt a gráficos de Excel con Aspose.Cells .NET: guía paso a paso
 
 ## Introducción
@@ -191,11 +184,3 @@ En este tutorial, exploramos cómo agregar marcas de agua de WordArt a gráficos
 - [Información sobre prueba gratuita y licencia temporal](https://releases.aspose.com/cells/net/)
 
 Siguiendo esta guía, comprenderá a fondo cómo usar Aspose.Cells para agregar marcas de agua de WordArt en gráficos de Excel con .NET. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

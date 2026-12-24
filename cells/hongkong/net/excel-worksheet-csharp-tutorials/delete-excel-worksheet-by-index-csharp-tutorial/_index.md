@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 透過索引刪除 Excel 工作表 C# 教學課程
 
 ## 介紹
@@ -135,11 +129,3 @@ Aspose.Cells 是一個 .NET 函式庫，為開發人員提供了操作 Excel 檔
 
 ### 在哪裡可以找到有關 Aspose.Cells 的更詳細文件？
 您可以查看文檔 [這裡](https://reference.aspose.com/cells/net/) 以獲得全面的指南和附加功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

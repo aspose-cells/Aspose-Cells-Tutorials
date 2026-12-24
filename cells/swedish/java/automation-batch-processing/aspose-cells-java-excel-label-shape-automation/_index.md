@@ -69,12 +69,6 @@ url: /sv/java/automation-batch-processing/aspose-cells-java-excel-label-shape-au
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar Excel-arbetsbok med Aspose.Cells för Java: Lägg till en etikettform
 
 ## Introduktion
@@ -277,12 +271,3 @@ Genom att följa den här guiden har du nu en solid grund för att **skapa Excel
 - [Aspose.Cells Java: Skapa och spara Excel‑arbetsböcker – En steg‑för‑steg‑guide](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Skapa en Excel‑arbetsbok med en knapp med Aspose.Cells för Java: En omfattande guide](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Skapa Excel‑arbetsbok med Aspose.Cells Java – Komplett guide](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

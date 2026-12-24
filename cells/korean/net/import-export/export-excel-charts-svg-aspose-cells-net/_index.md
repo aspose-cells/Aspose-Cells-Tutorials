@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 차트를 SVG로 내보내는 방법
 
 오늘날 데이터 중심 사회에서 정보를 시각적으로 표현하면 이해와 의사 결정 과정을 크게 향상시킬 수 있습니다. 하지만 Excel에서 SVG(Scalable Vector Graphics)와 같은 웹 친화적인 형식으로 이러한 시각적 자료를 내보내는 것은 호환성 문제와 다양한 크기의 품질 유지의 필요성으로 인해 종종 어려움을 겪습니다. 이 튜토리얼에서는 Aspose.Cells for .NET을 사용하여 Excel 차트를 SVG 파일로 원활하게 내보내는 방법을 안내합니다.
@@ -125,11 +118,3 @@ Aspose.Cells가 제공하는 기능에 대해 자세히 알아보려면 설명�
 - [라이센스 구매](https://purchase.aspose.com/buy)
 - [무료 체험판 및 임시 라이센스](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

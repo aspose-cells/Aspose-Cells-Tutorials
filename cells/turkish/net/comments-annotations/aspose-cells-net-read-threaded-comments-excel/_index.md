@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Çalışma Sayfalarındaki İş Parçacıklı Yorumları Okumak İçin Aspose.Cells .NET Nasıl Uygulanır
 
 ## giriiş
@@ -131,11 +124,3 @@ Sonraki adımlar arasında Aspose.Cells'in diğer özelliklerini keşfetmek veya
 - **Satın almak**: Lisanslama seçenekleri için şu adresi ziyaret edin: [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**Deneme sürümüyle başlayın [Aspose Ücretsiz Deneme](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans**: Geçici lisans için başvuruda bulunun [Lisans Sayfası](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

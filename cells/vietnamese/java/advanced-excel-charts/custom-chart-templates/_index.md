@@ -80,10 +80,6 @@ url: /vi/java/advanced-excel-charts/custom-chart-templates/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mẫu biểu đồ tùy chỉnh
 
 Trong các ứng dụng dựa trên dữ liệu ngày nay, **dynamic chart generation** là chìa khóa để biến các con số thô thành những câu chuyện hình ảnh hấp dẫn. **aspose.cells bar chart example** cho thấy chính xác cách bạn có thể tự động hoá quá trình này trong Java. Aspose.Cells for Java cung cấp cho bạn một API đầy đủ tính năng để xây dựng, tạo kiểu và tái sử dụng các mẫu biểu đồ tùy chỉnh trực tiếp từ mã của bạn, cho phép bạn **generate Excel chart from data** ngay lập tức cho bất kỳ kịch bản báo cáo nào.
@@ -223,11 +219,3 @@ Bằng cách nắm vững **dynamic chart generation** với Aspose.Cells cho Ja
 - [Làm chủ Excel với Aspose.Cells Java: Tạo Workbook và Tùy chỉnh Biểu đồ](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Tạo Biểu đồ Excel Động với Aspose.Cells Java: Hướng dẫn toàn diện cho nhà phát triển](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [aspose cells java – Tạo Biểu đồ Excel với Chú thích](/cells/java/advanced-excel-charts/chart-annotations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

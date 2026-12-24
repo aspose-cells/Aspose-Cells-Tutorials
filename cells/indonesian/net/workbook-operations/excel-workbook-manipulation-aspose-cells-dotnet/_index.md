@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Teljes útmutató az Excel munkafüzetek kezeléséhez az Aspose.Cells for .NET használatával
 ## Bevezetés
 A mai adatvezérelt világban az Excel-munkafüzetek hatékony kezelése és manipulálása kulcsfontosságú a vállalkozások és a fejlesztők számára. Az olyan feladatok automatizálása, mint a nagy adathalmazok feldolgozása vagy a jelentések generálása, időt takaríthat meg és csökkentheti a hibákat.
@@ -144,11 +137,3 @@ A4: Helyezze a licencfájlt a projektkönyvtárába, és állítsa be futásidő
 - **Ingyenes próbaverzió**: [Aspose.Cells ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

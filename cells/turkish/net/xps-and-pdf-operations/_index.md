@@ -7,12 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS ve PDF İşlemleri
 
 ## giriiş
@@ -54,11 +48,3 @@ Aspose.Cells for .NET kullanarak C# ile Excel dosyalarını XPS formatına nası
 Excel dosyalarını XPS'e dönüştürürken fontları etkinleştirmenin adımlarını ve ipuçlarını öğrenin.
 ### [C# ile Aspose.Cells kullanarak Excel'i XPS'e dönüştürme](./how-to-convert-excel-to-xps-in-c-using-aspose-cells/)
 Excel dosyalarını C# ve Aspose.Cells ile XPS formatına dönüştürmenin adım adım rehberi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

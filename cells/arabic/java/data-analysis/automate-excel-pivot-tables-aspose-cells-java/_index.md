@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة جداول البيانات المحورية في Excel باستخدام Aspose.Cells Java لتحليل البيانات
 
 ## مقدمة
@@ -176,12 +169,3 @@ workbook.save(outDir + "/GetCellObject_out.xlsx"); // حفظ المصنف الم
 - **شراء:** شراء ترخيص في [صفحة شراء Aspose](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية:** ميزات الاختبار مع [رخصة تجريبية مجانية](https://releases.aspose.com/cells/java/)
 - **رخصة مؤقتة:** التقدم بطلب للحصول على الوصول المؤقت عبر [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

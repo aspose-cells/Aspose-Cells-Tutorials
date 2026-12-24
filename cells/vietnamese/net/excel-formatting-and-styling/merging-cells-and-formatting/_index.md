@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gộp ô và định dạng trong Excel
 
 ## Giới thiệu
@@ -95,11 +89,3 @@ Có! Bạn có thể nhận được bản dùng thử miễn phí từ [đây](
 Bạn có thể tìm thấy sự hỗ trợ trên Aspose [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9).
 ### Có giấy phép tạm thời cho Aspose.Cells không?
 Có, bạn có thể xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

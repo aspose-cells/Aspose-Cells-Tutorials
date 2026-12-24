@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إدارة مصنفات وأوراق العمل في Excel باستخدام Aspose.Cells لـ Java
 ## مقدمة
 قد يكون إدارة مصنفات Excel المعقدة أمرًا صعبًا، خاصةً عند تطبيق تأثيرات بصرية معقدة مثل التوهج على الأشكال داخل جداول البيانات. **Aspose.Cells لـ Java** يُبسّط هذه المهام من خلال واجهة برمجة التطبيقات القوية. سواءً كنت ترغب في تحسين عرض ملفات Excel أو أتمتة عمليات معالجة المصنفات في تطبيقات Java، يُقدّم Aspose.Cells حلاًّ سلسًا.
@@ -127,11 +120,3 @@ A2: استخدم واجهات برمجة التطبيقات المتدفقة أ�
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك لإتقان التعامل مع ملفات Excel باستخدام Aspose.Cells for Java وقم بترقية تطبيقاتك المعتمدة على البيانات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

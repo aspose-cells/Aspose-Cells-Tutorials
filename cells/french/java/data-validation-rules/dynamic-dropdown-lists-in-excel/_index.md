@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Listes déroulantes dynamiques dans Excel
-
 
 ## Introduction aux listes déroulantes dynamiques dans Excel
 
@@ -113,11 +106,3 @@ Oui, vous pouvez protéger la feuille de calcul tout en permettant aux utilisate
 ### Existe-t-il des limites au nombre d’éléments dans la liste déroulante ?
 
 Le nombre d'éléments dans la liste déroulante est limité par la taille maximale des feuilles de calcul Excel. Cependant, il est recommandé de conserver une liste concise et pertinente au contexte afin d'améliorer l'expérience utilisateur.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: كيفية نسخ النطاق مع جداول Pivot في C# – دليل
 url: /ar/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية نسخ النطاق مع جداول Pivot في C# – دليل شامل
 
 هل تساءلت يومًا **كيفية نسخ النطاق** الذي يحتوي على جدول Pivot دون كسر الرابط إلى بيانات المصدر؟ لست وحدك. في العديد من المشاريع الواقعية صادفت هذه المشكلة بالضبط—تصل ملفات Excel بجداول Pivot متقدمة، والمتطلب هو إعادة وضعها أو تكرار البيانات في مكان آخر.  
@@ -177,8 +173,3 @@ sourceWorksheet.CopyRange("A1:G20", new WorksheetCopyOptions { CopyPivotTables =
 جرّبه مع ملفاتك الخاصة، عدّل عنوان الوجهة، وجرب تكوينات Pivot مختلفة. كلما لعبت أكثر، كلما زادت ثقتك في أتمتة مهام Excel باستخدام C#.
 
 ![مخطط يوضح نسخ النطاق المصدر A1:G20 إلى A25 في نفس ورقة العمل – كيفية نسخ النطاق مع جداول Pivot](/images/how-to-copy-range-diagram.png "كيفية نسخ النطاق مع جداول Pivot")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

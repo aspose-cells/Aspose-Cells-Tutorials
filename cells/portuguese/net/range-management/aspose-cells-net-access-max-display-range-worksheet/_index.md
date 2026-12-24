@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Acesse o intervalo máximo de exibição no Excel com Aspose.Cells para .NET
 
 ## Introdução
@@ -175,12 +168,3 @@ R5: Use a API abrangente do Aspose.Cells para exportar, importar e manipular dad
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Comece a explorar as possibilidades do Aspose.Cells para .NET hoje mesmo e leve sua automação do Excel para o próximo nível!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

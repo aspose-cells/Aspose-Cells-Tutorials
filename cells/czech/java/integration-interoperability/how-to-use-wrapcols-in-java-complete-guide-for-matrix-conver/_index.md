@@ -29,10 +29,6 @@ title: Jak používat WRAPCOLS v Javě – Kompletní průvodce konverzí matic
 url: /cs/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-for-matrix-conver/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat WRAPCOLS v Javě – Kompletní průvodce pro převod na matici
 
 Už jste se někdy zamýšleli **jak používat WRAPCOLS**, když potřebujete převést plochý seznam hodnot na přehlednou tabulku? Možná jste se pokusili napsat vzorec ručně a uvízli jste u strašlivé chyby “#VALUE!”. V tomto tutoriálu vás provedeme přesnými kroky, jak zapsat vzorec do buňky, vynutit výpočet vzorce a nakonec přečíst výsledek jako řetězec — vše pomocí Aspose.Cells pro Javu.
@@ -194,8 +190,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak převést názvy buněk Excelu na indexy pomocí Aspose.Cells pro Java: krok za krokem](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Jak vybrat rozsahy buněk v Excelu pomocí Aspose.Cells pro Java (průvodce 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 - [Jak nastavit aktivní buňku v Excelu pomocí Aspose.Cells pro Java: kompletní průvodce](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

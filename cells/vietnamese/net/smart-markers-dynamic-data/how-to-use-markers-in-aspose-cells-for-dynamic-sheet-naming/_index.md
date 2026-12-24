@@ -54,10 +54,6 @@ title: Cách sử dụng các marker trong Aspose.Cells để đặt tên sheet 
 url: /vi/net/smart-markers-dynamic-data/how-to-use-markers-in-aspose-cells-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng Markers trong Aspose.Cells để Đặt Tên Sheet Động trong Excel
 
 Bạn đã bao giờ tự hỏi **cách sử dụng markers** để biến một mẫu Excel tĩnh thành một workbook master‑detail hoàn chỉnh chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần khả năng *dynamic sheet naming excel*, đặc biệt khi tên sheet phải phản ánh các giá trị dữ liệu đến từ JSON hoặc cơ sở dữ liệu.  
@@ -282,8 +278,3 @@ Từ đây bạn có thể khám phá các kịch bản nâng cao hơn—thêm b
 - [Cách Triển Khai Aspose.Cells Smart Markers trong C# cho Báo Cáo Excel Động](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Tạo Báo Cáo Excel Động Sử Dụng Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Thành Thạo Aspose.Cells .NET: Triển Khai Smart Markers và Nhãn Tùy Chỉnh cho Báo Cáo Excel Động](/cells/english/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

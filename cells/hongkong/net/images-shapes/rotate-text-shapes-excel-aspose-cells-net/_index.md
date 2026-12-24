@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 在 Excel 中旋轉帶有形狀的文本
 
 ## 介紹
@@ -138,11 +131,3 @@ Console.WriteLine("Rotation executed successfully.");
 - **支援**：如有任何疑問，請造訪支援論壇 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
 
 立即利用 Aspose.Cells for .NET 增強您的 Excel 文件並發現資料呈現的新可能性！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

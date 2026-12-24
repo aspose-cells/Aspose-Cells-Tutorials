@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vízjelek hozzáadása Excelben az Aspose.Cells .NET használatával
 
 mai digitális világban a bizalmas adatok védelme kulcsfontosságú a táblázatokhoz hasonló dokumentumok megosztásakor. A vízjelek hozzáadása – egy finom, mégis erőteljes vizuális jelzés – jelezheti a titoktartást vagy a tulajdonjogot. Ez az átfogó útmutató végigvezeti Önt az Aspose.Cells for .NET használatán, amellyel vízjel-szövegeffektusokat adhat hozzá és testreszabhat az Excel-táblázatokban.
@@ -171,12 +164,3 @@ Fedezze fel a további testreszabási lehetőségeket a [Aspose.Cells dokumentá
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Most, hogy megvan a tudásod, itt az ideje, hogy ezeket a technikákat a gyakorlatba is átültesd, és hatékonyan védd meg az Excel-dokumentumaidat!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

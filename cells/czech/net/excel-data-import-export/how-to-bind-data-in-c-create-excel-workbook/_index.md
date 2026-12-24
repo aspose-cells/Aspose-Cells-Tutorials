@@ -22,10 +22,6 @@ title: Jak vázat data v C# – Vytvořit Excel sešit
 url: /cs/net/excel-data-import-export/how-to-bind-data-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak svázat data v C# – Vytvořit Excel sešit
 
 Už jste se někdy zamysleli **jak svázat data** s grafem v C# bez toho, abyste si trhali vlasy? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují programově generovat Excel soubory, které skutečně *vypadají* jako ty, jež by vytvořili ručně.  
@@ -188,8 +184,3 @@ Nyní máte kompletní, end‑to‑end příklad, který demonstruje **how to bi
 Jste připraveni na další krok? Zkuste přidat více sérií, experimentovat se stacked grafy nebo automatizovat generování měsíčních reportů, které se odešlou stakeholderům e‑mailem. Možnosti jsou neomezené, jakmile ovládnete základy automatizace Excelu s Aspose.Cells.
 
 Šťastné kódování a ať se vaše tabulky vždy vykreslují perfektně!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

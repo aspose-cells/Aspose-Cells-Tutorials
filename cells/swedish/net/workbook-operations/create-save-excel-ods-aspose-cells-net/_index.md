@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar och sparar en Excel-arbetsbok som ODS med hjälp av Aspose.Cells för .NET
 
 ## Introduktion
@@ -142,11 +135,3 @@ Redo att omsätta den här lösningen i praktiken? Experimentera med att skapa o
 - [Gratis provversion nedladdning](https://releases.aspose.com/cells/net/)
 - [Ansök om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

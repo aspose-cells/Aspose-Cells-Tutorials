@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Paginamarges instellen in Excel met Aspose.Cells voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -173,12 +166,3 @@ Probeer het eens! Begin vandaag nog met de implementatie van deze oplossingen in
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met Aspose.Cells voor .NET en verbeter de mogelijkheden voor uw Excel-documentverwerking.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

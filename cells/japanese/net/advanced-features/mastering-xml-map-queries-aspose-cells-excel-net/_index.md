@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用した Excel での XML マップ クエリの習得
 
 今日のデータドリブンな環境において、Excelスプレッドシート内でXMLデータを効率的に処理し、クエリを実行することは、企業にとっても開発者にとっても不可欠です。Aspose.Cellsライブラリは、C#を使用して.NETアプリケーションにXMLマップをシームレスに統合し、クエリを実行するための堅牢なソリューションを提供します。この包括的なガイドでは、Aspose.Cells for .NETを使用してXMLマップクエリを実装するプロセスを段階的に解説し、データ管理における強力な機能を最大限に活用できるようにします。
@@ -152,11 +145,3 @@ Aspose.Cells for .NET の設定と利用方法を学び、C# を使って Excel 
 - **一時ライセンス**： [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 
 この包括的なガイドを読めば、Aspose.Cells for .NET をプロジェクトで活用する準備が整います。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

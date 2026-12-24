@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีตั้งค่าขนาดกระดาษใน Excel .NET โดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -160,12 +153,3 @@ workbook.Save(dataDir + "ManagePaperSize_out.xls");
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 สำรวจแหล่งข้อมูลเหล่านี้เพื่อดูข้อมูลเชิงลึกและการสนับสนุนเพิ่มเติม ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

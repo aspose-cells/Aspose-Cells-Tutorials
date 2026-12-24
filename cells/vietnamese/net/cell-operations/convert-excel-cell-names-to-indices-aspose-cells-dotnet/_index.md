@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi tên ô Excel thành chỉ mục hàng và cột bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -158,12 +151,3 @@ A5: Phiên bản dùng thử bao gồm tất cả các tính năng nhưng thêm 
 - [Diễn đàn hỗ trợ cộng đồng](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình cùng Aspose.Cells và nâng cao ứng dụng .NET của bạn ngay hôm nay!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

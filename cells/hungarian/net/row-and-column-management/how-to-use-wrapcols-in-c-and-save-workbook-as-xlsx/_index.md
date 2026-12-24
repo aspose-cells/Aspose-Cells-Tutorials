@@ -60,10 +60,6 @@ title: Hogyan használjuk a WRAPCOLS-t C#-ban, és mentjük a munkafüzetet XLSX
 url: /hu/net/row-and-column-management/how-to-use-wrapcols-in-c-and-save-workbook-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a WRAPCOLS függvényt C#-ban és mentsük el a munkafüzetet XLSX formátumban
 
 Ha szükséged van a **WRAPCOLS használatára** az Excel-fájlban lévő adatok átrendezéséhez, ez az útmutató egy teljes, futtatható megoldást mutat be. Megtekintheted egy **excel wrapcols példát**, megtanulhatod, hogyan **oszd fel a tartományt sorokra** a WRAPROWS segítségével, és befejezheted a **munkafüzet XLSX formátumban mentésével** — mindezt **programozottan**.
@@ -229,8 +225,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [hogyan használjuk a wrapcols‑t C#‑ban – Teljes útmutató Excel WRAPROWS‑szal és képletek újraszámolásával](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [Hogyan használjuk a WRAPCOLS‑t C#‑ban – Tömb átalakítása mátrixszá Excelben](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
 - [Hogyan használjuk a WRAPCOLS‑t – Teljes útmutató C# Excel automatizáláshoz](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

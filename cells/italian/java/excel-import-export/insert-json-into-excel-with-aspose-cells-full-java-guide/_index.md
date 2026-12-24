@@ -35,10 +35,6 @@ title: Inserire JSON in Excel con Aspose Cells – Guida completa Java
 url: /it/java/excel-import-export/insert-json-into-excel-with-aspose-cells-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserire JSON in Excel – Tutorial Java Completo con Aspose.Cells
 
 Ti sei mai chiesto come **inserire JSON in Excel** senza scrivere un parser CSV o copiare manualmente le celle? Non sei l'unico. Molti sviluppatori si trovano in difficoltà quando devono prendere un payload JSON—ad esempio un elenco di utenti—e versarlo direttamente in un foglio di calcolo ben formattato. La buona notizia? Con Aspose.Cells per Java e una funzionalità intelligente chiamata *smart markers*, l'intero processo si riduce a poche righe di codice.
@@ -217,8 +213,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Import JSON Data into Excel Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Efficiently Import JSON to Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

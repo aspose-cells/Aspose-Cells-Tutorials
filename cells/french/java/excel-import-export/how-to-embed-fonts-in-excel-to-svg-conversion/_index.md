@@ -56,10 +56,6 @@ title: Comment intégrer des polices lors de la conversion d’Excel en SVG
 url: /fr/java/excel-import-export/how-to-embed-fonts-in-excel-to-svg-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment intégrer des polices lors de la conversion d'Excel en SVG
 
 Vous vous êtes déjà demandé **comment intégrer des polices** lors de la conversion d’un classeur Excel en image SVG ? Vous n’êtes pas le seul—les développeurs rencontrent souvent un problème lorsque le SVG résultant perd le style de police d’origine ou supprime les sélecteurs de variante. La bonne nouvelle, c’est qu’avec quelques lignes de code, vous pouvez préserver chaque glyphe exactement tel qu’il apparaît dans la feuille de calcul.
@@ -174,8 +170,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Convertir Excel en SVG avec Aspose.Cells pour .NET : guide étape par étape](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [Comment extraire les polices des fichiers Excel avec Aspose.Cells pour .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Comment définir les styles de police dans Excel avec Aspose.Cells pour .NET (guide étape par étape)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

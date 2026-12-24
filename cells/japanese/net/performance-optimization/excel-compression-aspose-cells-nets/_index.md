@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET 圧縮レベルで Excel ファイルサイズを最適化
 
 ## 導入
@@ -184,12 +177,3 @@ A5: もちろんです。スクリプトを使用したり、既存の自動化�
 - **サポート：** [Asposeフォーラム](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells .NET で Excel ファイル管理を次のレベルに引き上げ、シームレスで最適化されたパフォーマンスをお楽しみください。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

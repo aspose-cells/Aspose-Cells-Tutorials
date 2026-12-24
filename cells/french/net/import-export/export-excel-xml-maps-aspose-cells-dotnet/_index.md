@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exporter des cartes XML Excel avec Aspose.Cells pour .NET
 ## Comment exporter efficacement des cartes XML Excel avec Aspose.Cells pour .NET
 
@@ -124,12 +117,3 @@ R : Il n’y a pas de limite spécifique imposée par Aspose.Cells, mais les pe
 - **Forum d'assistance :** [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Nous espérons que ce tutoriel vous aidera à exploiter la puissance d'Aspose.Cells pour .NET dans vos projets. N'hésitez pas à nous contacter si vous avez des questions ou besoin d'aide !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

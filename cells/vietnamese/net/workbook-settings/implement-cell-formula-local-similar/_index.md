@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực hiện công thức ô cục bộ tương tự như công thức phạm vi cục bộ
 
 ## Giới thiệu
@@ -89,12 +83,3 @@ Có, bạn có thể đặt lại tên hàm bằng cách xóa tùy chỉnh `Glob
 Không, `GlobalizationSettings` lớp được thiết kế để ghi đè hành vi của các hàm Excel tích hợp, không phải để tạo các hàm tùy chỉnh. Nếu bạn cần tạo các hàm tùy chỉnh, bạn có thể sử dụng `UserDefinedFunction` lớp trong Aspose.Cells.
 ### Tính năng này có sẵn trong mọi phiên bản Aspose.Cells cho .NET không?
 Vâng, `GlobalizationSettings` lớp và khả năng tùy chỉnh tên hàm có sẵn trong mọi phiên bản Aspose.Cells cho .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

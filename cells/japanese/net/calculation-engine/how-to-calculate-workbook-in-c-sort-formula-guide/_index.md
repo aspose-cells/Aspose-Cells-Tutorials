@@ -20,10 +20,6 @@ title: C#でワークブックを計算する方法 – ソートと数式ガイ
 url: /ja/net/calculation-engine/how-to-calculate-workbook-in-c-sort-formula-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でブックを計算する方法 – SORT と数式ガイド
 
 Excel を開かずに **ブックを計算** する方法を考えたことはありませんか？ 多くの自動化シナリオでは、Excel ファイルを作成し、数値を投入してソートし、結果を .NET アプリにプログラムで取得する必要があります。
@@ -210,8 +206,3 @@ public class WorkbookSorter
 数値や範囲を変えてみたり、複数の数式をチェーンさせたりして自由に実験してください。自動化は素早い反復が鍵です。これでしっかりとした基盤が整いました。
 
 Happy coding、そしてワークブックが常に期待通りに計算されますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

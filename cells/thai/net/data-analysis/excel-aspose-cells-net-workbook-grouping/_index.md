@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การจัดกลุ่มและการสรุปเวิร์กบุ๊กอย่างมืออาชีพใน Excel ด้วย Aspose.Cells .NET
 
 Excel เป็นเครื่องมือที่ขาดไม่ได้สำหรับการวิเคราะห์ข้อมูล แต่การจัดการชุดข้อมูลขนาดใหญ่ถือเป็นเรื่องท้าทาย ด้วย Aspose.Cells สำหรับ .NET คุณสามารถเริ่มต้นเวิร์กบุ๊ก จัดกลุ่มแถวหรือคอลัมน์ ตั้งค่าคอลัมน์สรุป และบันทึกไฟล์ของคุณอย่างมีประสิทธิภาพได้อย่างง่ายดาย คู่มือนี้จะแนะนำคุณเกี่ยวกับฟีเจอร์เหล่านี้เพื่อปรับปรุงการจัดการไฟล์ Excel ของคุณ
@@ -193,11 +186,3 @@ workbook.Save(outputDir + "/output.xls");
 ---
 
 หากทำตามคำแนะนำนี้ คุณก็จะสามารถเรียนรู้การจัดการไฟล์ Excel โดยใช้ Aspose.Cells สำหรับ .NET ได้อย่างคล่องแคล่ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

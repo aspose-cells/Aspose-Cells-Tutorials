@@ -54,10 +54,6 @@ title: Cách tạo tệp xlsb với các thuộc tính bảng tính tùy chỉnh
 url: /vi/net/saving-and-exporting-excel-files-with-options/how-to-create-xlsb-file-with-custom-worksheet-properties-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo file xlsb với thuộc tính worksheet tùy chỉnh trong C#
 
 Nếu bạn cần **tạo file xlsb** một cách lập trình, hướng dẫn này cung cấp giải pháp hoàn chỉnh. Bạn sẽ thấy **cách thêm thuộc tính** vào một worksheet của Excel và sau đó **lưu workbook dưới dạng xlsb** bằng Aspose.Cells. Các bước hoạt động với .NET 6 trở lên và không yêu cầu cài đặt Excel thủ công.
@@ -176,17 +172,10 @@ Những mở rộng này cho phép bạn xây dựng các pipeline tự động 
 
 *Bạn đã học cách tạo một workbook *.xlsb* trong C#, thêm custom worksheet properties, và lưu file bằng Aspose.Cells. Áp dụng các mẫu trên vào các báo cáo, dashboard, hoặc dịch vụ trao đổi dữ liệu dựa trên dữ liệu của bạn.*
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Create Excel Workbook C# – Add Custom Property & Save XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
 - [How to Save XLSB and Add Custom Document Properties in C#](/cells/english/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/)
 - [How to Save XLSB with Custom Properties in C# – Step‑by‑Step Guide](/cells/english/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

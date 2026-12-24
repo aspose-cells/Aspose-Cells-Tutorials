@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertir des fichiers Excel en PNG, TIFF et PDF avec des polices personnalisées à l'aide d'Aspose.Cells pour .NET
 
 ## Introduction
@@ -190,12 +183,3 @@ Découvrez les fonctionnalités supplémentaires offertes par Aspose.Cells pour 
 - **Achat**: [Acheter Aspose.Cells](https://purchase.aspose.com/buy)
 - **Essai gratuit**: [Essayez Aspose.Cells gratuitement](https://releases.aspose.com/cells/net/)
 - **Permis temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET elsajátítása: Egyéni objektumok importálása egyesített cellákba
 
 ## Bevezetés
@@ -187,11 +180,3 @@ Az útmutató követésével megtanultad, hogyan importálhatsz hatékonyan egy�
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Jó kódolást, és fedezd fel az Aspose.Cells teljes potenciálját .NET alkalmazásaidhoz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

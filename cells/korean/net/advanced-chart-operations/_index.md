@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 고급 차트 작업
 
 ## 소개
@@ -75,11 +69,3 @@ Aspose.Cells for .NET을 사용하여 Excel 차트에 범주형 데이터를 설
 Aspose.Cells for .NET에서 차트 시리즈의 값 형식 코드를 설정하는 방법을 단계별로 자세히 알아보세요. 초보자에게 적합합니다.
 ### [스파크라인 사용하기](./using-sparklines/)
 Aspose.Cells for .NET을 사용하여 Excel에서 스파크라인을 효과적으로 사용하는 방법을 알아보세요. 원활한 사용을 위해 단계별 가이드가 포함되어 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργία δυναμικών αναφορών Excel χρησιμοποιώντας Aspose.Cells Java και Smart Markers
 
 ## Εισαγωγή
@@ -235,11 +228,3 @@ workbook.save(outDir + "/UsingGenericList_out.xlsx");
 
 **Ε: Ποιες είναι οι επιλογές αδειοδότησης για το Aspose.Cells;**
 Α: Οι επιλογές περιλαμβάνουν δωρεάν δοκιμή, προσωρινή άδεια χρήσης και πλήρη αγορά. Επισκεφθείτε την ιστοσελίδα [Ιστότοπος του Aspose](https://purchase.aspose.com/buy) για περισσότερες πληροφορίες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

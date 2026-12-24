@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java で Excel のコメントに画像を追加する方法: 完全ガイド
 
 ## 導入
@@ -173,11 +166,3 @@ JPEGやPNGなどの一般的な画像形式は通常サポートされていま�
 - [購入または試用ライセンス](https://purchase.aspose.com/buy)
 - [無料試用版](https://releases.aspose.com/cells/java/)
 - [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

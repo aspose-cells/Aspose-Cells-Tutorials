@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Congelar painéis da planilha
 
 ## Introdução
@@ -146,11 +140,3 @@ Você pode obter suporte através do [Fórum Aspose](https://forum.aspose.com/c/
 
 ### Posso usar o Aspose.Cells em diferentes plataformas?
 O Aspose.Cells para .NET foi projetado para funcionar com .NET Framework, .NET Core e .NET Standard, o que o torna versátil para diferentes aplicações.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

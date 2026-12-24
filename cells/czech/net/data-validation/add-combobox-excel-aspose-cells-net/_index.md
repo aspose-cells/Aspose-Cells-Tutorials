@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Komplexní průvodce přidáním ovládacího prvku ComboBox v .NET pomocí Aspose.Cells
 
 ### Zavedení
@@ -183,11 +176,3 @@ Jste připraveni implementovat tato řešení do svých vlastních projektů? Po
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Tato komplexní příručka by vám měla poskytnout znalosti a nástroje pro efektivní implementaci ovládacích prvků ComboBox ve vašich .NET aplikacích pomocí Aspose.Cells. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

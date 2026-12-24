@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod XLS do PDF pomocí Aspose.Cells pro .NET
 V dnešním světě plném dat je efektivní konverze a sdílení dokumentů nezbytné. Ať už jste obchodní profesionál, který potřebuje distribuovat reporty, nebo vývojář automatizující pracovní postupy s dokumenty, transformace souborů Excel do vysoce kvalitních PDF souborů může zefektivnit vaše procesy. Tato příručka vám pomůže používat... **Aspose.Cells pro .NET** pro snadný převod souborů XLS do PDF.
 
@@ -141,11 +134,3 @@ Aspose.Cells podporuje řadu formátů, včetně XLSX, CSV a HTML, mimo jiné.
 - **Bezplatná zkušební verze**: [Zkušební verze ke stažení](https://releases.aspose.com/cells/net/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

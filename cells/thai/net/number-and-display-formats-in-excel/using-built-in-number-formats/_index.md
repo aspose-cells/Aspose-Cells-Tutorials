@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้รูปแบบตัวเลขในตัวในโปรแกรม Excel
 
 ## การแนะนำ
@@ -124,12 +118,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Excel97To2003);
 คุณสามารถใช้ `Range` วัตถุในการเลือกเซลล์หลายเซลล์และนำสไตล์ไปใช้กับเซลล์ทั้งหมดในครั้งเดียว
 ### ฉันจำเป็นต้องติดตั้ง Microsoft Excel เพื่อใช้ Aspose.Cells หรือไม่
 ไม่ Aspose.Cells ทำงานอย่างเป็นอิสระจาก Microsoft Excel ดังนั้นคุณไม่จำเป็นต้องติดตั้ง Excel ไว้ในเครื่องของคุณ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

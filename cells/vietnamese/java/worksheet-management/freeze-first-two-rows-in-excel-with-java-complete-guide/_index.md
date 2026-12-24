@@ -36,10 +36,6 @@ title: Đóng băng hai hàng đầu tiên trong Excel bằng Java – Hướng 
 url: /vi/java/worksheet-management/freeze-first-two-rows-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đóng băng Hai hàng đầu trong Excel bằng Java – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **freeze first two rows** trong một bảng Excel khi bạn đang tạo báo cáo một cách lập trình? Bạn không phải là người duy nhất—không có gì gây bực bội hơn việc cuộn qua hàng tiêu đề và mất ngữ cảnh. Tin tốt là với Aspose.Cells for Java bạn có thể khóa những hàng trên cùng và thậm chí **save workbook as HTML** để trạng thái đóng băng vẫn tồn tại trong chế độ xem web.
@@ -207,8 +203,3 @@ Những hướng dẫn sau đây bao phủ các chủ đề liên quan chặt ch
 - [Cách Đóng băng Panes trong Excel bằng Java – Aspose.Cells](/cells/english/java/advanced-features/)
 - [Cách Tạo và Xuất Excel sang HTML bằng Aspose.Cells Java | Hướng dẫn Thao tác Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Chuyển đổi Excel sang HTML bằng Aspose.Cells Java: Hướng dẫn Từng bước](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

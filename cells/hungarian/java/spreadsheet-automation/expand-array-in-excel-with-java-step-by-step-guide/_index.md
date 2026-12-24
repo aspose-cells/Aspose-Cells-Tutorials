@@ -51,10 +51,6 @@ title: Tömb kibővítése Excelben Java-val – Lépésről lépésre útmutat�
 url: /hu/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tömb kibontása Excelben Java-val – Teljes programozási útmutató
 
 Gondolkodtál már azon, hogyan **tömb kibontása Excelben** anélkül, hogy manuálisan húznád a cellákat? Nem vagy egyedül. Sok fejlesztő akad el, amikor programozottan kell dinamikus tartományt generálni – különösen, mivel az új Excel `EXPAND` függvény még újdonság. Ebben az útmutatóban pontosan megmutatjuk, **hogyan kell használni az EXPAND-et**, hogyan illeszd be a képletet egy munkalapra, és hogyan terjedjen ki az eredmény a kívánt sorokra. A végére képes leszel **tömb kibontása sorokra** egyetlen Java sorban.
@@ -280,8 +276,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan szúrjunk be sorokat Excel munkafüzetekbe Aspose.Cells for Java használatával](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [Hogyan szúrjunk be oszlopot Excelben Aspose.Cells for Java használatával – Átfogó útmutató](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
 - [Hogyan válasszunk ki cellatartományokat Excelben Aspose.Cells for Java használatával (2023-as útmutató)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

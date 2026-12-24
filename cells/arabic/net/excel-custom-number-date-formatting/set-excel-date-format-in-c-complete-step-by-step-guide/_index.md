@@ -22,10 +22,6 @@ title: ضبط تنسيق التاريخ في إكسل باستخدام C# – د
 url: /ar/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين تنسيق تاريخ Excel – دليل C# الكامل
 
 هل واجهت صعوبة في **تعيين تنسيق تاريخ Excel** أثناء إنشاء جداول البيانات في الوقت الفعلي؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما تظهر الخلية كسلسلة نصية خام بدلاً من تاريخ صحيح، خاصةً مع تواريخ العصور اليابانية أو سلاسل اللغة المخصصة.  
@@ -177,8 +173,3 @@ static List<DateTime> ExtractAllDates(string filePath)
 - **تواريخ مع مراعاة المنطقة الزمنية:** اجمع بين `DateTimeOffset` وأرقام Excel التسلسلية للتطبيقات العالمية.
 
 لا تتردد في التجربة، إضافة تنسيق شرطي، أو دفع التواريخ إلى قاعدة بيانات. إذا واجهت أي صعوبات، اترك تعليقًا—برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

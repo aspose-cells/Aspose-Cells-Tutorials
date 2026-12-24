@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как вставлять объекты OLE с помощью Aspose.Cells .NET: подробное руководство
 
 ## Введение
@@ -198,11 +191,3 @@ workbook.Save(dataDir + "output.out.xls");
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Этот урок создан, чтобы провести вас через нюансы вставки объектов OLE с помощью Aspose.Cells для .NET, предоставляя как техническую глубину, так и практические идеи. Счастливого кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

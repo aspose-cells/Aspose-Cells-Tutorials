@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mettre à jour l'historique du journal de révision dans le classeur partagé
 
 ## Introduction
@@ -95,12 +89,3 @@ Oui ! Vous pouvez obtenir une version d'essai gratuite pour tester ses fonction
 Si vous avez besoin d'aide, visitez le [Forum Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### Comment acheter Aspose.Cells ?
 Vous pouvez l'acheter en toute sécurité [ici](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

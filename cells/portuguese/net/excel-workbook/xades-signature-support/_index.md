@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Suporte de assinatura Xades
 
 ## Introdução
@@ -131,11 +125,3 @@ Aspose.Cells oferece suporte a várias versões do framework .NET. Verifique o [
 
 ### Onde posso obter suporte se tiver problemas?
 Você pode visitar o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para apoio e assistência da comunidade.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

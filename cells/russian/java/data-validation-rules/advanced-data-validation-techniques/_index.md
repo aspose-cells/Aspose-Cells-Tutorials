@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Расширенные методы проверки данных
-
 
 ## Введение
 
@@ -111,11 +104,3 @@ dataValidation.setFormula2("12/31/2023");
 ### Где я могу найти дополнительную документацию по Aspose.Cells для Java?
 
 Подробную документацию и ссылки можно найти по адресу [Ссылки на API Aspose.Cells для Java](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

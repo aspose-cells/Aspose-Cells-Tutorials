@@ -64,10 +64,6 @@ title: Dátumformátum beállítása Excelben C#‑val – Teljes import formáz
 url: /hu/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Állítsa be a dátumformátumot Excelben C#‑val – Teljes import formázási útmutató
 
 Valaha szüksége volt **dátumformátum beállítására** egy C#‑kódból generált Excel munkalapon, de emellett egyedi háttér‑ vagy szövegszínre is vágyott az oszlopban? Ön nem egyedül van. Sok jelentéskészítési helyzetben egy `DataTable`‑t húzunk ki egy adatbázisból, betesszük egy munkalapra, majd kapkodva próbáljuk a dátumokat helyesen megjeleníteni és az oszlopokat a megfelelő színekkel kiemelni.  
@@ -261,8 +257,6 @@ Ezután módosítsa a stílust, hogy egy egyedi formátumot jelenítsen meg, ame
 
 Az alábbiakban a teljes, másolás‑beillesztésre kész program látható. Futtassa konzolalkalmazásként, és egy szépen formázott Excel fájlt kap.
 
-
-
 ## Mit érdemes még tanulni?
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási módokat felfedezni saját projektjeiben.
@@ -270,8 +264,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Betűszín beállítása Excel cellákban az Aspose.Cells for .NET használatával](/cells/english/net/formatting/setting-font-color/)
 - [Betűszín beállítása .NET Excelben az Aspose.Cells segítségével](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
 - [Excel oszlopszélességek beállítása pixelekben az Aspose.Cells for .NET használatával | Lépésről‑lépésre útmutató](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

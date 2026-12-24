@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何在.NET中使用Aspose.Cells修改Excel样式
 
 ## 介绍
@@ -177,12 +170,3 @@ cells["C8"].PutValue(43105); // Excel 序列号形式的日期值示例
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 欢迎随意探索这些资源，获取更深入的信息和支持。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel ファイルを印刷するときにジョブ名を指定する方法
 
 ## 導入
@@ -167,11 +160,3 @@ A5: 大規模なデータセットを処理するには、チャンク単位で�
 - **サポート**： [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 これらのテクニックを習得すれば、Aspose.Cells を使って .NET アプリケーション内で複雑な印刷タスクを処理できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

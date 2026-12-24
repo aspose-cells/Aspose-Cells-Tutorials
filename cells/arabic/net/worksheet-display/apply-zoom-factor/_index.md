@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق عامل التكبير على ورقة العمل
 
 ## مقدمة
@@ -137,13 +131,3 @@ Aspose.Cells هي مكتبة قوية تسمح للمطورين بإنشاء ج�
 
 ### أين يمكنني العثور على الدعم الإضافي؟  
 يمكنك العثور على الدعم في منتدى Aspose [هنا](https://forum.aspose.com/c/cells/9).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

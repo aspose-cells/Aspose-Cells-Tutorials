@@ -63,10 +63,6 @@ url: /th/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-ch
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มการพึ่งพา Maven ของ Aspose.Cells สำหรับสูตร Excel ใน Java
 
 การคำนวณสูตร Excel ใน Java อาจเป็นคอขวดด้านประสิทธิภาพ โดยเฉพาะกับสมุดงานขนาดใหญ่ที่มีเซลล์ที่ขึ้นอยู่กันเป็นพัน ๆ การเพิ่ม **aspose cells maven dependency** จะทำให้คุณเข้าถึงเครื่องคำนวณที่มีประสิทธิภาพของ Aspose.Cells ซึ่งช่วยให้คุณเปิดใช้งาน calculation chains, รันการประเมินสูตรด้วยการเรียกครั้งเดียว, และรีเฟรชเซลล์ที่ขึ้นอยู่โดยอัตโนมัติ บทแนะนำนี้จะพาคุณผ่านการตั้งค่าเต็มรูปแบบ, แสดงคุณลักษณะสำคัญสี่ประการ, และแสดงวิธีทำให้สมุดงานของคุณเร็วและแม่นยำมากขึ้น สำหรับรายละเอียดเพิ่มเติม ดูที่ [official documentation](https://reference.aspose.com/cells/java/).
@@ -267,10 +263,3 @@ A: เปิดใช้งาน calculation chains, ประมวลผล�
 - [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/java/calculation-engine/)
 - [Mastering Aspose.Cells Java: How to Interrupt Formula Calculation in Excel Workbooks](/cells/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Aspose.Cells Java: Custom Calculation Engine Guide](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

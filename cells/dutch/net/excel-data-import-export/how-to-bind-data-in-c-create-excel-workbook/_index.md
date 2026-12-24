@@ -23,10 +23,6 @@ title: Hoe gegevens te binden in C# – Maak een Excel-werkmap
 url: /nl/net/excel-data-import-export/how-to-bind-data-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe gegevens binden in C# – Een Excel-werkmap maken
 
 Heb je je ooit afgevraagd **hoe je gegevens** aan een diagram kunt binden in C# zonder je haar uit te trekken? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze programmatisch Excel‑bestanden moeten genereren die er *echt* uitzien zoals de handmatig gemaakte exemplaren.  
@@ -189,8 +185,3 @@ Je hebt nu een volledig end‑to‑end‑voorbeeld dat **hoe gegevens te binden*
 Klaar voor de volgende stap? Probeer meerdere series toe te voegen, experimenteer met gestapelde diagrammen, of automatiseer de generatie van maandelijkse rapporten die per e‑mail naar belanghebbenden worden gestuurd. De mogelijkheden zijn eindeloos zodra je de basis van Excel‑automatisering met Aspose.Cells onder de knie hebt.
 
 Happy coding, en moge je spreadsheets altijd perfect renderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

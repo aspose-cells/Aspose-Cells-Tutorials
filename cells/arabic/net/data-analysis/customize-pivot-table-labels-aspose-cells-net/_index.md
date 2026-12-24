@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تخصيص تسميات جدول المحور في .NET باستخدام Aspose.Cells
 
 ## مقدمة
@@ -207,11 +200,3 @@ A5: اتصل بدعم Aspose مع تفاصيل الترخيص الحالي لد�
 - **تحميل:** [تنزيلات Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **شراء:** [شراء Aspose.Cells](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية:** [ابدأ تجربة مجانية](https://www.aspose.com/purchase/pricing.aspx?k=aspose.cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

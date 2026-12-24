@@ -24,10 +24,6 @@ title: Hoe lettertypen in C# Excel-exporten inbedden – Complete gids
 url: /nl/net/working-with-fonts-in-excel/how-to-embed-fonts-in-c-excel-exports-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Lettertypen Inbedden in C# Excel‑Exporten – Complete Gids
 
 Heb je je ooit afgevraagd **hoe je lettertypen kunt inbedden** in een Excel‑export zodat de output er op elke machine exact hetzelfde uitziet? Je bent niet de enige. Wanneer je een werkblad naar een klant stuurt die niet dezelfde lettertypen geïnstalleerd heeft, kan het document er rommelig uitzien, vooral als het speciale Unicode‑symbolen bevat. In deze tutorial lopen we stap‑voor‑stap door een praktische oplossing die niet alleen **laat zien hoe je lettertypen inbedt**, maar ook **excel naar svg exporteert**, **hoe je unicode schrijft**, en **hoe je xps exporteert** met Aspose.Cells.  
@@ -173,8 +169,3 @@ We hebben behandeld **hoe je lettertypen inbedt** in zowel XPS‑ als SVG‑expo
 Klaar voor de volgende uitdaging? Probeer een aangepast TrueType‑lettertype in te bedden dat niet op de server geïnstalleerd is, of experimenteer met exporteren naar PDF terwijl je ingebedde lettertypen behoudt. Beide paden bouwen voort op dezelfde principes die we hier hebben onderzocht.
 
 Happy coding, en moge je geëxporteerde documenten altijd pixel‑perfect zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSB fájl külső kapcsolatának olvasása és írása
 
 ## Bevezetés
@@ -143,11 +137,3 @@ Abszolút! Az Aspose.Cells számos fájlformátumot támogat, beleértve az XLSX
 
 ### Hol kérhetek segítséget, ha problémáim vannak?  
 Támogatást kaphatsz az Aspose fórumokon [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

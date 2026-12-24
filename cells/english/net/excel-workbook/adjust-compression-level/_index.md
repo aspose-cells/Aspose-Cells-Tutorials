@@ -7,12 +7,6 @@ weight: 50
 url: /net/excel-workbook/adjust-compression-level/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adjust Compression Level
 
 ## Introduction
@@ -155,11 +149,3 @@ Aspose.Cells supports multiple compression levels ranging from Level 1 (least co
 
 ### Where can I find support for Aspose.Cells?
 You can get support and ask questions on the [Aspose forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ontgrendel versleutelde Excel-bestanden met Aspose.Cells voor Java: een uitgebreide handleiding
 
 ## Invoering
@@ -169,11 +162,3 @@ We moedigen u aan om wat u vandaag hebt geleerd in de praktijk te brengen en te 
 - **Aankoop:** Voor volledige toegang kunt u een licentie kopen op [Aspose Aankoop](https://purchase.aspose.com/buy).
 - **Gratis proefperiode:** Start met een gratis proefperiode om de functies zonder verplichtingen te ontdekken.
 - **Steun:** Sluit u aan bij de Aspose-community op hun supportforums voor hulp en discussies.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

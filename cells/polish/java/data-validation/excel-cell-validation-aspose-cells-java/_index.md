@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie walidacji komórek w programie Excel za pomocą Aspose.Cells Java
 
 ## Wstęp
@@ -211,11 +204,3 @@ Podczas pracy z dużymi plikami Excela lub złożonymi regułami walidacji wydaj
 - Zoptymalizuj ładowanie i przetwarzanie skoroszytu, ograniczając liczbę komórek przetwarzanych jednocześnie.
 - Użyj wydajnych struktur danych do zarządzania regułami walidacji.
 - Stwórz profil swojej aplikacji, aby zidentyfikować wąskie gardła i odpowiednio ją zoptymalizować.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

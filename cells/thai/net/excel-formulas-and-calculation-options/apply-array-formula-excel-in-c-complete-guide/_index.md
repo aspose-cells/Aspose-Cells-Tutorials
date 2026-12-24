@@ -50,10 +50,6 @@ title: นำสูตรอาเรย์ของ Excel ไปใช้ใน
 url: /th/net/excel-formulas-and-calculation-options/apply-array-formula-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้สูตรอาร์เรย์ใน Excel ด้วย C# – การสอนโปรแกรมเต็มรูปแบบ
 
 เคยต้องการ **apply array formula excel** แต่ไม่แน่ใจว่าจะทำจากโค้ด C# อย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อต้องสร้างสเปรดชีตที่มีสูตรอาร์เรย์แบบไดนามิกเช่น `EXPAND` หรือ `COT`  
@@ -251,17 +247,10 @@ for (int i = 0; i < values.Length; i++)
 
 Happy coding! 🚀
 
-
 ## สิ่งที่คุณควรเรียนต่อไป
-
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
 - [Create Save Excel File Aspose Cells Dotnet](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

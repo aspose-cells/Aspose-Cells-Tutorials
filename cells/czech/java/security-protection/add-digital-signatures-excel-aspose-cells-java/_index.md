@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat digitální podpisy do souborů aplikace Excel pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -189,11 +182,3 @@ Nyní jste se naučili, jak přidávat digitální podpisy do sešitů aplikace 
 **Další kroky:**
 - Experimentujte s různými typy certifikátů
 - Prozkoumejte další funkce, které nabízí Aspose.Cells pro pokročilejší manipulaci s tabulkami
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

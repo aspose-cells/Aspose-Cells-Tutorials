@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将数据导入 Excel 工作表时指定公式字段
 
 ## 介绍
@@ -186,12 +180,3 @@ Aspose.Cells 是一个 .NET 库，旨在以编程方式创建、操作和转换 
 
 ### 如果我在使用 Aspose 时遇到问题怎么办？
 您可以从 Aspose 支持论坛寻求帮助 [这里](https://forum。aspose.com/c/cells/9).
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

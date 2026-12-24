@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 释放 Aspose.Cells .NET 的强大功能：Excel 工作簿单元格锁定和解锁指南
 
 ## 介绍
@@ -229,11 +222,3 @@ wb.Save(outputDir + "/output_locked.xls", SaveFormat.Excel97To2003);
 - [免费试用版](https://releases.aspose.com/cells/net/)
 - [临时执照申请](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

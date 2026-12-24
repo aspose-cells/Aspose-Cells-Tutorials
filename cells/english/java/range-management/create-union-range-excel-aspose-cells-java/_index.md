@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create a Union Range in Excel Using Aspose.Cells Java
 
 ## Introduction
@@ -178,12 +171,3 @@ For more detailed information, explore these resources:
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 By following this guide, you're well-equipped to utilize Aspose.Cells Java for creating union ranges in Excel efficiently. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

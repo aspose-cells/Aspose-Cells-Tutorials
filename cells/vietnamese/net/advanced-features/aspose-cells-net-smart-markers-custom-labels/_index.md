@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells .NET: Triển khai Smart Marker và Nhãn tùy chỉnh cho Báo cáo Excel động
 
 ## Giới thiệu
@@ -188,12 +181,3 @@ Bây giờ bạn đã biết cách khai thác sức mạnh của Aspose.Cells .N
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Sẵn sàng thực hiện bước tiếp theo? Hãy khám phá Aspose.Cells dành cho .NET và bắt đầu chuyển đổi việc tạo báo cáo Excel của bạn ngay hôm nay!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

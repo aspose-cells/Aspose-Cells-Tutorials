@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostazioni di visualizzazione di Excel
 
 ## Introduzione
@@ -69,11 +63,3 @@ Trovare l'approccio più adatto a te è fondamentale. Immergiti nei tutorial, sc
 | [Anteprima interruzione di pagina del foglio di lavoro](./page-break-preview-of-worksheet/) | Impara a usare Aspose.Cells per .NET per abilitare le anteprime delle interruzioni di pagina nei fogli di lavoro di Excel tramite un semplice tutorial passo dopo passo.  
 | [Rimuovi riquadri del foglio di lavoro](./remove-panes-of-worksheet/) Scopri come rimuovere senza sforzo i riquadri da un foglio di lavoro Excel utilizzando Aspose.Cells per .NET con la nostra guida dettagliata. |  
 | [Riquadri divisi del foglio di lavoro](./split-panes-of-worksheet/) | Scopri come dividere i riquadri del foglio di lavoro in Aspose.Cells per .NET con la nostra guida passo passo. Migliora la navigazione nei file Excel con questo semplice tutorial. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

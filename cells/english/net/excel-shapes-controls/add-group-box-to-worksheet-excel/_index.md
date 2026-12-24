@@ -7,12 +7,6 @@ weight: 24
 url: /net/excel-shapes-controls/add-group-box-to-worksheet-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Group Box to Worksheet in Excel
 
 ## Introduction
@@ -151,11 +145,3 @@ Absolutely! Aspose.Cells provides extensive options to style shapes, including c
 Yes! You can try it for free by visiting [Aspose Free Trial](https://releases.aspose.com/).
 ### Where can I find more resources or support for Aspose.Cells?
 The [Aspose Support Forum](https://forum.aspose.com/c/cells/9) is an excellent place to seek help and share knowledge with the community.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

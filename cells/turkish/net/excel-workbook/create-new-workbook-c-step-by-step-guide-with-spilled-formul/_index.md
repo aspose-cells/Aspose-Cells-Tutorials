@@ -24,10 +24,6 @@ title: Yeni çalışma kitabı oluşturma C# – Yayılmış Formüllerle Adım 
 url: /tr/net/excel-workbook/create-new-workbook-c-step-by-step-guide-with-spilled-formul/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yeni bir çalışma kitabı oluşturma C# – Tam Programlama Rehberi
 
 COM interop ile uğraşmadan **create new workbook C#** nasıl yapılır hiç merak ettiniz mi? Yalnız değilsiniz. Birçok projede anlık bir Excel dosyası oluşturmanız, dinamik bir dizi formülü eklemeniz ve her şeyin otomatik olarak yenilenmesini sağlamanız gerekir.  
@@ -190,8 +186,3 @@ Bir sonraki adıma hazır mısınız? Statik `5` değerini bir hücre referansı
 ---  
 
 *Bu öğreticiyi faydalı bulduysanız, depoyu yıldızlamayı, ekip arkadaşlarınızla paylaşmayı veya aşağıya bir yorum bırakmayı düşünün. Geri bildiriminiz gelecekteki rehberleri besler!*  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

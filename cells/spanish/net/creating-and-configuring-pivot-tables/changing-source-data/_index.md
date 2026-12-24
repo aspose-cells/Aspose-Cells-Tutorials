@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambiar los datos de origen de una tabla dinámica mediante programación en .NET
 
 ## Introducción
@@ -113,11 +107,3 @@ Aspose.Cells es una potente biblioteca .NET para trabajar con archivos de Excel,
 Aspose.Cells ofrece una versión de prueba gratuita, pero para disfrutar de todas sus funciones, deberá adquirir una licencia. Puede encontrar más información. [aquí](https://purchase.aspose.com/buy).
 ### ¿Dónde puedo encontrar más ejemplos y apoyo?
 Para obtener más ejemplos y ayuda, consulte el [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/) y su foro comunitario [aquí](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

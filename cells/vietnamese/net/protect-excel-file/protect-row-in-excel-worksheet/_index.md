@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo vệ hàng trong bảng tính Excel
 
 ## Giới thiệu
@@ -142,11 +136,3 @@ Chắc chắn rồi! Aspose.Cells có thể chuyển đổi và lưu sổ làm v
 
 ### Tôi có thể nhận hỗ trợ cho Aspose.Cells ở đâu?
 Bạn có thể ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ và hướng dẫn cộng đồng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells Java: creazione di istanze e configurazione di cartelle di lavoro Excel per l'impostazione della pagina
 
 ## Introduzione
@@ -203,11 +196,3 @@ Per migliorare ulteriormente le tue competenze, valuta la possibilità di esplor
 - **Scaricamento:** Ottieni l'ultima versione da [Pagina di download di Aspose](https://releases.aspose.com/cells/java/).
 - **Acquistare:** Acquisisci le licenze direttamente tramite [Portale di acquisto di Aspose](https://purchase.aspose.com/buy).
 - **Prova gratuita:** Prova le funzionalità con una prova gratuita.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

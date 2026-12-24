@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Указание максимального количества строк общей формулы в Excel
 
 ## Введение
@@ -105,11 +99,3 @@ Aspose.Cells предлагает бесплатную пробную верси
 Aspose.Cells позволяет легко манипулировать файлами Excel, включая создание, изменение и преобразование файлов, без необходимости установки Microsoft Excel.
 ### Где я могу найти дополнительную документацию по Aspose.Cells?
 Вы можете изучить подробную документацию [здесь](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

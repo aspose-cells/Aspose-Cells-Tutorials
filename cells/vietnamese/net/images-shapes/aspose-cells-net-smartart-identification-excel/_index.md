@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách Nhận Dạng SmartArt Trong Excel Sử Dụng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -156,12 +149,3 @@ Chúng tôi khuyến khích bạn triển khai giải pháp này và xem nó có
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Chúng tôi hy vọng hướng dẫn này hữu ích. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

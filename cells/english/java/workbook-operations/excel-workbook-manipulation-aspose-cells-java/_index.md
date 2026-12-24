@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementing Aspose.Cells: Excel Workbook Manipulation in Java
 
 ## Introduction
@@ -176,12 +169,3 @@ Explore additional features of Aspose.Cells such as chart manipulation or formul
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 This comprehensive guide equips you with the knowledge needed to effectively manipulate Excel files using Aspose.Cells for Java. Start exploring its full potential today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

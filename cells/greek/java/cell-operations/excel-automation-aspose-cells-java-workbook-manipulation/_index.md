@@ -13,12 +13,6 @@ url: /el/java/cell-operations/excel-automation-aspose-cells-java-workbook-manipu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εύρεση κελιού με τιμή στο Excel με Aspose.Cells Java: Δημιουργία βιβλίου εργασίας και προχωρημένη διαχείριση κελιών
 
 ## Εισαγωγή
@@ -251,11 +245,3 @@ A: Ναι, απαιτείται εμπορική άδεια για παραγω�
 **Last Updated:** 2026-03-20  
 **Tested With:** Aspose.Cells 25.3 (Java)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

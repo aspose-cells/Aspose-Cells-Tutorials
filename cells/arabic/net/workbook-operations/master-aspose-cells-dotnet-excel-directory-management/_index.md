@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان استخدام Aspose.Cells .NET لإدارة المصنفات والدلائل في Excel
 
 ## مقدمة
@@ -194,12 +187,3 @@ A4: على الرغم من أن Aspose.Cells يسمح بإضافة تعليقا�
 لمزيد من المعلومات، راجع [موارد Aspose.Cells](https://reference.aspose.com/cells/net/). 
 
 برمجة سعيدة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

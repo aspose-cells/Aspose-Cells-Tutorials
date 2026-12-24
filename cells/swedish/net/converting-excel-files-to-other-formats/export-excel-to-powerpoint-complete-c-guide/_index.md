@@ -24,10 +24,6 @@ title: Exportera Excel till PowerPoint – Komplett C#‑guide
 url: /sv/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera Excel till PowerPoint – Komplett C#-guide
 
 Behöver du **exportera Excel till PowerPoint**? Du har hamnat på rätt ställe. Oavsett om du bygger en veckovis försäljningspresentation eller automatiserar en rapporteringspipeline, kan det spara timmar av copy‑and‑paste‑arbete att omvandla ett Excel‑ark till en PowerPoint‑presentation.
@@ -241,8 +237,3 @@ Härifrån kan du utforska:
 Kör koden, justera utskriftsområdet och se hur dina Excel‑data magiskt dyker upp i PowerPoint – utan manuellt copy‑pasting. Om du stöter på problem, kolla Aspose.Cells‑dokumentationen eller lämna en kommentar nedan. Lycka till med kodandet!  
 
 ![Diagram showing export excel to powerpoint workflow](/images/export-excel-to-powerpoint.png "export excel to powerpoint workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

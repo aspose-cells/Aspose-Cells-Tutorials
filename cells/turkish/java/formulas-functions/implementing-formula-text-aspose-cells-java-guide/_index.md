@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells'te FormulaText Nasıl Uygulanır: Adım Adım Kılavuz
 
 ## giriiş
@@ -186,11 +179,3 @@ E-tablo otomasyon becerilerinizi bir üst seviyeye taşımaya hazır mısınız?
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Java ile Aspose.Cells'i kullanarak, uygulamalarınızdaki Excel dosyalarını verimli bir şekilde yönetebilir ve düzenleyebilirsiniz. Projelerinizde potansiyelini en üst düzeye çıkarmak için daha fazla işlevselliği keşfedin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

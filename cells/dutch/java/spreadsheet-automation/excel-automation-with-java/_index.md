@@ -7,17 +7,9 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-automatisering met Java
 
-
 Excel-automatisering in Java wordt moeiteloos met Aspose.Cells, een veelzijdige bibliotheek waarmee u Excel-bestanden programmatisch kunt bewerken. In deze handleiding behandelen we verschillende Excel-automatiseringstaken met broncodevoorbeelden.
-
 
 ## 1. Inleiding
 
@@ -126,11 +118,3 @@ Met Aspose.Cells voor Java kunt u Excel-taken efficiënt automatiseren. Met deze
 ---
 
 Deze stapsgewijze handleiding met broncodevoorbeelden geeft je een solide basis voor Excel-automatisering in Java met Aspose.Cells. Veel plezier met het coderen en automatiseren van je Excel-taken!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

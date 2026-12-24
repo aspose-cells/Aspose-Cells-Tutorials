@@ -37,10 +37,6 @@ title: Установить область печати и экспортиро�
 url: /ru/net/rendering-and-export/set-print-area-and-export-excel-sheet-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить область печати и экспортировать лист Excel в PNG на C#
 
 Если вам нужно **установить область печати** перед экспортом листа Excel в PNG, это руководство покажет, как это сделать. Вы увидите полный пример на C#, который настраивает параметры экспорта изображения, корректирует область печати листа и сохраняет результат как изображение.
@@ -203,8 +199,3 @@ if (worksheet.Pictures.Count == 0)
 - [Как экспортировать Excel в PNG – полное пошаговое руководство](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
 - [Как экспортировать диапазон Excel как изображение с C# и Aspose.Cells](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
 - [Лист Excel в PNG – экспортировать сводную таблицу как PNG на C#](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 모양이 스마트 아트인지 확인
 
 ## 소개
@@ -96,11 +90,3 @@ Console.WriteLine("Is Smart Art Shape: " + sh.IsSmartArt);
 도움을 요청하려면 다음 연락처로 연락하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells에 대한 추가 문서는 어디에서 찾을 수 있나요?
 포괄적인 문서가 제공됩니다. [여기](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

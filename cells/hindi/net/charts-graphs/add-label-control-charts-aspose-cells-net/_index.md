@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके चार्ट में लेबल नियंत्रण जोड़ें
 
 ## परिचय
@@ -164,12 +157,3 @@ A5: बिल्कुल। डेटा मानों या मानदं
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells के साथ डेटा विज़ुअलाइज़ेशन में महारत हासिल करने के लिए अपनी यात्रा शुरू करें, और डेटा को प्रस्तुत करने और उसका विश्लेषण करने के तरीके को उन्नत करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie niestandardowego formatowania liczb dziesiętnych za pomocą Aspose.Cells w Javie
 Odblokuj moc formatowania liczb w stylu Excela w swoich aplikacjach Java za pomocą Aspose.Cells. Ten kompleksowy przewodnik przeprowadzi Cię przez implementację niestandardowego formatowania liczb dziesiętnych (DBNum), dzięki czemu Twoja prezentacja danych będzie precyzyjna i profesjonalna.
 
@@ -179,11 +172,3 @@ Gotowy na kolejny krok? Spróbuj wdrożyć te funkcje w swoich projektach i zoba
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę z Aspose.Cells już dziś i udoskonal sposób obsługi danych Excela w Javie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,13 +14,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Export Custom Properties from Excel to PDF Using Aspose.Cells .NET
 
 ## Introduction
@@ -215,11 +208,3 @@ Ready to take your skills to the next level? Try implementing these techniques i
 - **Download**: Access Aspose.Cells from [Releases Page](https://releases.aspose.com/cells/net/)
 - **Purchase & Trial**: Get a free trial or purchase licenses via [Purchase Link](https://purchase.aspose.com/buy)
 - **Support**: Need help? Visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

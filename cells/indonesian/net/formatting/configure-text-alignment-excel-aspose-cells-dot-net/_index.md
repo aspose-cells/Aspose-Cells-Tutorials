@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengatur Perataan Teks di Excel menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -165,11 +158,3 @@ A: Jelajahi [Aspose dokumentáció](https://reference.aspose.com/cells/net/) át
 - **Támogatási fórum:** [Forum Sel Aspose](https://forum.aspose.com/c/cells/9)
 
 Sekarang Anda telah dibekali dengan pengetahuan tentang perataan teks di Excel menggunakan Aspose.Cells untuk .NET, terapkan keterampilan ini pada proyek Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

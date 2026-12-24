@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Åtkomst till Excel-celler efter rad- och kolumnindex med Aspose.Cells för .NET
 
 ## Introduktion
@@ -150,11 +143,3 @@ A5: Den stöder ett brett utbud av format, inklusive XLS, XLSX, CSV med flera. B
 - **Gratis provperiod**Börja med testversionen från [Nedladdningssektion](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens**Ansök om det [här](https://purchase.aspose.com/temporary-license/)
 - **Stöd**Gå med i gemenskapen eller ställ frågor på [Aspose-forumet](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

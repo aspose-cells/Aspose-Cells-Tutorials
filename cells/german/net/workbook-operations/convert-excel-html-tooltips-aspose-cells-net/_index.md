@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertieren Sie Excel-Dateien mit Tooltips in interaktives HTML mit Aspose.Cells für .NET
 
 ## Einführung
@@ -149,11 +142,3 @@ Versuchen Sie, diese Lösung in Ihren Projekten zu implementieren, um zu sehen, 
 - **Kostenlose Testversion**: Testen Sie Funktionen mit eingeschränkten Möglichkeiten bei [Aspose-Studien](https://releases.aspose.com/cells/net/).
 - **Antrag auf eine vorübergehende Lizenz**: Beantragen Sie vorübergehenden Zugriff auf alle Funktionen.
 - **Support-Forum**: Nehmen Sie an Diskussionen teil und holen Sie sich Hilfe von der Community auf [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser le collage de lignes et de colonnes dans .NET avec Aspose.Cells pour la gestion des données Excel
 
 Vous avez du mal à gérer efficacement vos données Excel dans vos applications .NET ? Découvrez comment coller facilement des lignes et des colonnes avec Aspose.Cells pour .NET. Ce tutoriel aborde des options avancées, telles que `PasteOptions` pour une gestion optimale des données.
@@ -169,11 +162,3 @@ Prêt à franchir une nouvelle étape ? Découvrez les informations officielles
 - **Achat**: Achetez une licence via [Achat Aspose](https://purchase.aspose.com/buy)
 - **Essai gratuit**: Téléchargez et testez les fonctionnalités sur [Essai gratuit](https://releases.aspose.com/cells/net/)
 - **Permis temporaire**:Obtenir des tests prolongés auprès de [Page de licence temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Excel'de Satırları Otomatik Olarak Sığdırma: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -167,12 +160,3 @@ Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) yardım 
 - **Geçici Lisans:** [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 
 Bu kılavuz, Aspose.Cells for .NET kullanarak Excel belgelerinizi geliştirmeniz için gereken bilgiyle sizi donattı. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere fogli di lavoro a un file Excel esistente utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -150,11 +143,3 @@ In questa guida, hai imparato come utilizzare Aspose.Cells per .NET per aggiunge
 - [Download di prova gratuito](https://releases.aspose.com/cells/net/)
 - [Informazioni sulla licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

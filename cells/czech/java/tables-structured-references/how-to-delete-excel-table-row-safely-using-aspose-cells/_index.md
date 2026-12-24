@@ -48,10 +48,6 @@ title: Jak bezpečně smazat řádek tabulky v Excelu pomocí Aspose.Cells
 url: /cs/java/tables-structured-references/how-to-delete-excel-table-row-safely-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak bezpečně smazat řádek tabulky Excel pomocí Aspose.Cells
 
 Pokud potřebujete **how to delete Excel table row** bez poškození struktury tabulky, tento průvodce ukazuje spolehlivý přístup s Aspose.Cells pro Java. Uvidíte kompletní, spustitelný příklad, který zachytí výjimku bezpečnosti a uloží sešit po pokusu o smazání.
@@ -286,8 +282,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vkládat a mazat řádky v Excelu pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Jak smazat prázdné řádky v Excelu pomocí Aspose.Cells .NET pro čištění dat](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [Jak smazat sloupec v Excelu pomocí Aspose.Cells .NET v C# – Kompletní průvodce](/cells/english/net/worksheet-management/delete-column-aspose-cells-dotnet-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

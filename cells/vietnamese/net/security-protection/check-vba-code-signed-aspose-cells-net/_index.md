@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách kiểm tra xem mã VBA có được ký hay không bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -158,11 +151,3 @@ Hãy thử áp dụng các bước này vào ứng dụng .NET của bạn để
 - **Giấy phép tạm thời**: Đảm bảo giấy phép tạm thời thông qua [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Bắt đầu hành trình bảo mật và quản lý các dự án VBA trong tệp Excel hiệu quả với Aspose.Cells cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

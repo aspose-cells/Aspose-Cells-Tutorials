@@ -24,10 +24,6 @@ title: สร้าง PDF จาก Excel ด้วย C# – คู่มื�
 url: /th/net/conversion-to-pdf/create-pdf-from-excel-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF จาก Excel ด้วย C# – บทเรียนการเขียนโปรแกรมแบบครบถ้วน
 
 เคยต้อง **สร้าง PDF จาก Excel** แต่ไม่แน่ใจว่าจะเลือกไลบรารีหรือการตั้งค่าอย่างไรไหม? คุณไม่ได้อยู่คนเดียว ในหลายโครงการอัตโนมัติของสำนักงาน ผู้บังคับบัญชามักขอให้ส่งออกด้วยคลิกเดียว แล้วนักพัฒนาก็มักต้องค้นหาในเอกสารเพื่อหาวิธีที่เชื่อถือได้  
@@ -215,8 +211,3 @@ else
 * **การรวม PDF** – หลังการแปลง, ผสานหลาย PDF ด้วย **Aspose.Pdf** เพื่อสร้างรายงานเดียว
 
 ลองใช้ `PdfSaveOptions` ขั้นสูงที่เราได้กล่าวถึง หรือแสดงความคิดเห็นหากเจออุปสรรค ขอให้เขียนโค้ดอย่างสนุกและเพลิดเพลินกับการแปลงสเปรดชีตให้เป็น PDF ที่ดูเป็นมืออาชีพ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

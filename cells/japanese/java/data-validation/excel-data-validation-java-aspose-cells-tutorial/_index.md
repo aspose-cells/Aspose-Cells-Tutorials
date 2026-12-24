@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells を使用して Java で Excel データの検証をマスターする
 
 ## 導入
@@ -195,11 +188,3 @@ A5: 明確な `Validation` 特定のルールと範囲に合わせてカスタ�
 - **サポートフォーラム**： [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 ぜひこれらのリソースを探索し、今すぐ Aspose.Cells for Java を使い始めてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

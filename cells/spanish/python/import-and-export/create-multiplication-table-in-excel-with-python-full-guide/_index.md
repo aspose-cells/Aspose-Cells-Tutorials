@@ -32,10 +32,6 @@ title: Crear tabla de multiplicación en Excel con Python – Guía completa
 url: /es/python/import-and-export/create-multiplication-table-in-excel-with-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear tabla de multiplicación en Excel con Python – Guía completa
 
 ¿Alguna vez te has preguntado cómo **crear tabla de multiplicación** en Excel sin tener que escribir manualmente cada celda? No estás solo. En muchos escenarios de informes necesitas rápidamente una cuadrícula 5×5 (o mayor) de productos, y hacerlo a mano es una pérdida de tiempo.  
@@ -206,8 +202,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo crear y configurar libros de Excel con Aspose.Cells .NET: Guía paso a paso](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Tutorial de Aspose.Cells .NET: Cómo crear y modificar libros de Excel fácilmente](/cells/english/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
 - [Cómo crear y dar estilo a rangos nombrados en Excel usando Aspose.Cells .NET | Guía paso a paso](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

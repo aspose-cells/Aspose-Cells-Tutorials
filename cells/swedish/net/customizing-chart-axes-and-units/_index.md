@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassa diagramaxlar och enheter
 
 ## Introduktion
@@ -33,11 +27,3 @@ Nu när du bemästrar hanteringen av de automatiska enheterna är det dags att t
 Lär dig hur du hanterar automatiska enheter för diagramaxlar i Excel som ett proffs med Aspose.Cells för .NET! Steg-för-steg-handledning ingår.
 ### [Läs axeletiketter efter att ha beräknat diagrammet](./read-axis-labels-after-calculating-chart/)
 Frigör din potential med Aspose.Cells för .NET. Lär dig hur du enkelt läser diagramaxeletiketter i vår detaljerade steg-för-steg-guide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells Java: Memuat dan Mengakses Tabel Pivot secara Efisien di Excel
 
 ## Bevezetés
@@ -199,11 +192,3 @@ A1: Untuk file besar, pertimbangkan untuk mengoptimalkan penggunaan memori denga
 
 **Q2: Dapatkah saya menggunakan Aspose.Cells untuk Java dengan layanan cloud?**
 A2: Ya, Aspose.Cells dapat diintegrasikan ke dalam aplikasi yang dihosting di berbagai platform cloud.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

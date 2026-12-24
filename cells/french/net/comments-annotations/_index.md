@@ -5,13 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Commentaires et annotations Excel dans Aspose.Cells pour .NET
 
 Les commentaires et annotations sont essentiels au travail collaboratif sur des documents Excel, car ils fournissent du contexte, des commentaires et des explications dans les feuilles de calcul. Aspose.Cells pour .NET offre des fonctionnalités complètes pour ajouter, modifier et gérer les commentaires par programmation, permettant ainsi aux développeurs d'intégrer des fonctionnalités de révision et d'annotation de documents dans leurs applications. Ces tutoriels vous guident dans l'utilisation des commentaires et des discussions en fil de discussion dans les fichiers Excel.
@@ -19,7 +12,6 @@ Les commentaires et annotations sont essentiels au travail collaboratif sur des 
 Vous apprendrez à créer et formater des commentaires de cellule avec du texte personnalisé, des informations sur l'auteur et des paramètres de visibilité, à utiliser des fils de discussion modernes pour les discussions à plusieurs, à modifier les commentaires existants pour mettre à jour les commentaires et à extraire les informations des commentaires pour le suivi des révisions. Ces fonctionnalités d'annotation permettent aux applications de mettre en œuvre des workflows de révision de documents, de suivre les modifications, de fournir une aide contextuelle et de faciliter la collaboration en équipe au sein de fichiers Excel.
 
 Que vous créiez des systèmes de documents collaboratifs, mettiez en œuvre des processus de révision ou ajoutiez des conseils contextuels aux feuilles de calcul, ces didacticiels fournissent des exemples pratiques pour gérer efficacement les commentaires et annotations Excel dans vos applications .NET sans nécessiter Microsoft Excel.
-
 
 ## Tutoriels sur les commentaires et les annotations
 ### [Ajouter des commentaires aux tableaux Excel avec Aspose.Cells .NET : guide étape par étape](./aspose-cells-net-add-comments-excel-tables)
@@ -54,13 +46,3 @@ Apprenez à lire efficacement les commentaires threadés à partir de fichiers E
 
 ### [Supprimer les commentaires en fil de discussion des fichiers Excel à l'aide d'Aspose.Cells pour .NET](./remove-threaded-comments-aspose-cells-net)
 Découvrez comment supprimer efficacement les commentaires liés aux threads des classeurs Excel avec Aspose.Cells pour .NET. Ce guide présente des conseils de configuration, de mise en œuvre et de performance.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

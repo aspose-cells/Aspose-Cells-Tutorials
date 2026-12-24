@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo mô-đun VBA và nút trong Excel bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -193,11 +186,3 @@ Hãy cân nhắc khám phá các chức năng macro phức tạp hơn hoặc tí
 - **Dùng thử miễn phí:** [Dùng thử Aspose.Cells miễn phí](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

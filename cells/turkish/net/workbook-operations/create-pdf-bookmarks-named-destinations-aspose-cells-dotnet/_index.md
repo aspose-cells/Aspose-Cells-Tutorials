@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Adlandırılmış Hedeflerle PDF Yer İmleri Nasıl Oluşturulur: Adım Adım Kılavuz
 
 ## giriiş
@@ -183,11 +176,3 @@ C5: Kesinlikle! Burada ana hatları çizilen mantıkla benzer şekilde dizinler 
 - **Satın Al & Ücretsiz Deneme:** Ücretsiz denemeyle başlayın veya lisansları şu adresten satın alın: [Aspose Satın Alma](https://purchase.aspose.com/buy) Ve [Ücretsiz Denemeler](https://releases.aspose.com/cells/net/).
 - **Geçici Lisans Başvurusu:** Lisans başvurusunda bulunarak tam özelliklere geçici erişim elde edin [Burada](https://purchase.aspose.com/temporary-license/).
 - **Destek Forumu:** Toplulukla etkileşime geçin veya yardım isteyin [Aspose Forumları](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

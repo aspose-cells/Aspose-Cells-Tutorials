@@ -47,10 +47,6 @@ title: C# में WRAPCOLS का उपयोग कैसे करें �
 url: /hi/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-reshape-arrays-to-matrices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में WRAPCOLS का उपयोग कैसे करें – एरे को मैट्रिक्स में बदलें
 
 क्या आप कभी सोचते रहे हैं **how to use WRAPCOLS** जब आपको संख्याओं की एक सपाट सूची को एक व्यवस्थित तालिका में बदलना हो? आप अकेले नहीं हैं—कई डेवलपर्स को तब रुकावट आती है जब वे 1‑डायमेंशनल सूची को 2‑डायमेंशनल ग्रिड में बदलने की कोशिश करते हैं बिना बहुत सारे लूपिंग कोड लिखे। अच्छी खबर? WRAPCOLS फ़ंक्शन (जिसे कभी‑कभी wrap columns function कहा जाता है) एक ही लाइन में भारी काम कर देता है, और आप इसे सीधे C# से Excel वर्कबुक में डाल सकते हैं।
@@ -205,15 +201,8 @@ workbook.CalculateFormula();
 
 ## पूर्ण कार्यशील उदाहरण (कॉपी‑पेस्ट तैयार)
 
-
-
 ## संबंधित ट्यूटोरियल
 
 - [How to Use Aspose.Cells for .NET to Show Cell Ranges as Data Labels in Charts](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
 - [How to Use Aspose.Cells for .NET to Group Rows and Columns in Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
 - [How to Use Excel IF Function](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

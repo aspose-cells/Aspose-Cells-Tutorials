@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelの配列関数を使ったデータ処理
 
 ## 導入
@@ -120,11 +114,3 @@ Aspose.Cells は、.NET アプリケーションで Excel ファイルを作成�
 Asposeフォーラムからサポートを受けることができます [ここ](https://forum.aspose.com/c/cells/9) トラブルシューティングや特定の質問については、
 ### 詳細なドキュメントはどこで見つかりますか?
 詳細なドキュメントが利用可能です [ここ](https://reference.aspose.com/cells/net/) すべての機能と機能性について。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

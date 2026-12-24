@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Memberi Peringkat Data di PivotTable .NET Menggunakan Aspose.Cells
 
 ## Bevezetés
@@ -194,11 +187,3 @@ Ya, Aspose.Cells dapat diintegrasikan ke dalam aplikasi web yang ditulis dalam C
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Terapkan praktik ini untuk memanfaatkan Aspose.Cells sepenuhnya dalam aplikasi .NET Anda dan meningkatkan kemampuan manajemen data Excel Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

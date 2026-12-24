@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel में HTML-रिच टेक्स्ट कैसे जोड़ें
 
 ## परिचय
@@ -149,12 +142,3 @@ Aspose.Cells के साथ काम करते समय:
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 अपने एक्सेल डेटा हैंडलिंग और प्रेजेंटेशन को बदलने के लिए Aspose.Cells for Java की शक्ति को अपनाएँ। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

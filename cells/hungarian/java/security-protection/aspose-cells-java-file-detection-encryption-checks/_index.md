@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Fájlfelismerés és titkosítási ellenőrzések elsajátítása Aspose.Cells Java segítségével
 
 ## Bevezetés
@@ -187,11 +180,3 @@ Készen állsz arra, hogy ezeket a készségeket a gyakorlatban is alkalmazd? Pr
 - **Támogatási fórum:** [Aspose.Cells támogatás](https://forum.aspose.com/c/cells/9)
 
 Emeld a Java programozást a következő szintre az Aspose.Cells erejének kihasználásával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

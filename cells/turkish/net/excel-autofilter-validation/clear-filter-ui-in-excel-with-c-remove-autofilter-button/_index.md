@@ -25,10 +25,6 @@ title: C# ile Excel'de Filtre Arayüzünü Temizle – Otomatik Filtre Düğmesi
 url: /tr/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Excel'de Filtre Arayüzünü Temizleme – AutoFilter Düğmesini Kaldırma
 
 Excel sayfasında **clear filter UI**'yi temizlemeniz gerektiğinde, o küçük açılır oka hangi kod satırının aslında gizlediğinden emin olmadınız mı? Tek başınıza değilsiniz. Filtre düğmesi, raporu görünümü hiç değiştirmesi gerekmeyen son kullanıcılara gönderdiğinizde göz yorgunluğuna neden olabilir.  
@@ -228,8 +224,3 @@ namespace ExcelFilterCleaner
 ## Sonuç
 
 Excel çalışma kitabında C# kullanarak **AutoFilter'ı nasıl kaldıracağınızı** ve **filter UI'yi nasıl temizleyeceğinizi** gösterdik. Üç satırlık çekirdek (`AutoFilter = null;`, `ShowHeader = true;`) ağır işi yaparken, çevresindeki altyapı çözümü 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

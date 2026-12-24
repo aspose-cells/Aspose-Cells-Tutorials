@@ -7,12 +7,6 @@ weight: 21
 url: /net/excel-shapes-controls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Shapes and Controls
 
 ## Introduction
@@ -50,7 +44,6 @@ Imagine your typical Excel spreadsheet. It's functional but probably a bit bland
 With Aspose.Cells, you can do much more than basic data entry. Want to add a [Group Box](./add-group-box-to-worksheet-excel/) to keep related controls together or a [Check Box](./add-checkbox-to-worksheet-excel/) to mark tasks as done? It’s all just a few lines of code away. And if you need to create interactive forms, the [Radio Button](./add-radio-button-to-worksheet-excel/) tutorial will show you how to add single-choice options seamlessly.
 
 ## Simplifying Complex Data Interaction
-
 
 The [Scroll Bar](./add-scroll-bar-to-worksheet-excel/) feature is perfect for large datasets, where users need to quickly navigate without losing track of their position. And with detailed tutorials on every control, from basic shapes like [Arrows](./add-arrow-head-to-shape-excel/) to complex objects like [Rectangle Controls](./add-rectangle-control-to-worksheet-excel/), you’ll learn how to enhance every aspect of your Excel files.
 
@@ -97,11 +90,3 @@ Learn how to add a rectangle control to an Excel worksheet using Aspose.Cells fo
 Learn to add and customize line controls in Excel worksheets using Aspose.Cells for .NET in this comprehensive tutorial.
 ### [Add Arc Control with Connection Points](./add-arc-control-with-connection-points/)
 Discover how to add arc controls with connection points using Aspose.Cells for .NET in this detailed guide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

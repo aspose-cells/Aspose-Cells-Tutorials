@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καταχώρηση και κλήση συνάρτησης από πρόσθετο στο Excel
 
 ## Εισαγωγή
@@ -113,11 +107,3 @@ Console.WriteLine("RegisterAndCallFuncFromAddIn executed successfully.");
 Ναι! Μπορείτε να καταχωρήσετε πολλές συναρτήσεις από το ίδιο αρχείο πρόσθετου χρησιμοποιώντας το `RegisterAddInFunction` μέθοδος.
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση για το Aspose.Cells;  
 Μπορείτε να εξερευνήσετε την ολοκληρωμένη τεκμηρίωσή τους στον ιστότοπο [εδώ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

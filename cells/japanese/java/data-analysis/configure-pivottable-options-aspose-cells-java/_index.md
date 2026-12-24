@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java でピボットテーブル オプションを構成する: 包括的なガイド
 
 ## 導入
@@ -167,11 +160,3 @@ Aspose.Cells for Javaを使用してピボットテーブルのオプション�
 - **無料トライアル**機能をテストする [無料試用版](https://releases.aspose.com/cells/java/)
 
 このガイドを読めば、Aspose.Cells for Java のポテンシャルを最大限に活用し、ピボットテーブルを効果的に設定できるようになるはずです。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Classificazione del formato di visualizzazione dei dati della tabella pivot in .NET
 
 ## Introduzione
@@ -107,11 +101,3 @@ Sì, Aspose.Cells fornisce funzionalità avanzate per creare e gestire le tabell
 Puoi fare riferimento alla versione completa [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/) per una guida dettagliata e riferimenti API.
 ### Cosa succede se riscontro dei problemi?
 Se riscontri problemi, non esitare a contattare la comunità e a fornire supporto su [Forum di Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

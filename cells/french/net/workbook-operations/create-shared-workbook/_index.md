@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur partagé à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -89,11 +83,3 @@ Aspose.Cells propose un essai gratuit. Cependant, pour continuer à l'utiliser, 
 Absolument ! Aspose.Cells est conçu pour gérer efficacement de grands ensembles de données.
 ### Où puis-je obtenir de l'aide pour Aspose.Cells ?  
 Vous pouvez accéder au forum d'assistance [ici](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

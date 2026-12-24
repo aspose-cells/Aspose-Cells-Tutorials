@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Рендеринг последовательных страниц в Aspose.Cells
 
 ## Введение
@@ -105,11 +99,3 @@ Aspose.Cells поддерживает несколько форматов, вк�
 Да, `ImageOrPrintOptions` позволяет устанавливать DPI для пользовательского разрешения с помощью `HorizontalResolution` и `VerticalResolution`.
 ### Что делать, если мне нужно отобразить только часть страницы?  
 Вы можете использовать `PrintArea` недвижимость в `PageSetup` для определения конкретных областей на рабочем листе для визуализации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Jak převést JSON do Excelu v C# s jednou buňkou oddělenou čárkami
 url: /cs/net/conversion-and-rendering/how-to-convert-json-to-excel-in-c-with-a-single-comma-separa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést JSON do Excelu v C# s jednou buňkou oddělenou čárkami
 
 Pokud potřebujete **convert JSON to Excel** v C# projektu, tento průvodce vám ukáže kompletní, připravené řešení. Naučíte se, jak **load JSON file C#**, **deserialize JSON string array** a **save JSON as Excel**, kde se celý pole zobrazí jako **comma separated Excel cell**. Přístup využívá funkci Smart Marker z Aspose.Cells, která eliminuje ruční cykly a udržuje kód stručný.
@@ -252,8 +248,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [json data to excel – Kompletní průvodce převodem JSON pole do Excelu](/cells/english/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/)
 - [Převod JSON do Excelu s C# – Krok za krokem](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
 - [Vytvoření Excel sešitu v C# – Vložení JSON a uložení jako XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

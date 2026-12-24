@@ -25,10 +25,6 @@ title: Cálculo de Fórmula de Fuerza en C# – Guía Completa de Automatizació
 url: /es/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cálculo Forzado de Fórmulas en C# – Guía Completa de Automatización de Excel
 
 ¿Alguna vez necesitaste **forzar el cálculo de fórmulas** en un archivo Excel generado desde C# pero no sabías por dónde empezar? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando quieren *calcular fórmulas de Excel* al vuelo, especialmente con las nuevas funciones de Office‑365 como `REDUCE` o al convertir un documento Markdown en una hoja de cálculo.  
@@ -257,8 +253,3 @@ Pruébalo, ajusta las fórmulas, cambia la fuente Markdown y tendrás un motor d
 ![diagrama de cálculo forzado de fórmulas](force-formula-calculation.png "Diagrama que ilustra el proceso de cálculo forzado de fórmulas")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

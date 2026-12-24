@@ -49,12 +49,6 @@ url: /hi/java/basic-excel-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बेसिक एक्सेल फ़ंक्शन
 
 ## बेसिक एक्सेल फ़ंक्शन्स का परिचय
@@ -116,8 +110,6 @@ Aspose.Cells for Java के साथ Excel टेक्स्ट फ़ंक�
 ### [Excel Date Functions Tutorial](./excel-date-functions-tutorial/)
 Aspose.Cells for Java का उपयोग करके Excel डेट फ़ंक्शन्स सीखें। स्रोत कोड के साथ चरण‑दर‑चरण ट्यूटोरियल्स का अन्वेषण करें।
 
-{{< blocks/products/products-backtop-button >}}
-
 ## अक्सर पूछे जाने वाले प्रश्न
 
 **Q: किसी कॉलम में संख्याओं का कुल करने के लिए मुझे कौन सा बेसिक एक्सेल फ़ंक्शन उपयोग करना चाहिए?**  
@@ -146,10 +138,3 @@ A: नहीं, Aspose.Cells अपना स्वयं का फ़ॉर�
 - [Aspose.Cells का उपयोग करके जावा में कुशल Excel वर्कबुक हेरफेर](/cells/java/workbook-operations/excel-workbook-manipulation-java-aspose-cells/)
 - [Aspose.Cells जावा के लिए Excel डेटा हेरफेर ट्यूटोरियल्स](/cells/java/data-manipulation/)
 - [Aspose.Cells जावा के लिए Excel ऑटोमेशन और बैच प्रोसेसिंग ट्यूटोरियल्स](/cells/java/automation-batch-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Excel 內建函數處理數據
 
 ## 介紹
@@ -115,11 +109,3 @@ Aspose.Cells for .NET 是一個綜合函式庫，可讓開發人員在 .NET 應�
 不，Aspose.Cells 獨立於 Microsoft Excel 運作。
 ### 我如何支援有關 Aspose.Cells 的查詢？
 您可以在 [Aspose 支援論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

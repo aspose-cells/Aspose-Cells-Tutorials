@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan File Excel dalam Format 97-2003
 
 ## Bevezetés
@@ -81,11 +75,3 @@ Ya, Anda dapat mencobanya dengan uji coba gratis yang tersedia [itt](https://rel
 Anda dapat menyimpan file Excel dalam berbagai format seperti XLS, XLSX, CSV, PDF, dan banyak lagi.
 ### Hol kaphatok támogatást az Aspose.Cells-hez?
 Látogassa meg a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) untuk bantuan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

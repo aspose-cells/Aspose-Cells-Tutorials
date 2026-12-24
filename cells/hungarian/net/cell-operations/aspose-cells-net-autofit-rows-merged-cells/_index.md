@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sorok automatikus illesztésének mestere egyesített cellákban az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -209,11 +202,3 @@ Kövesd a beállítási útmutatónkat, és fedezd fel [Aspose dokumentáció](h
 - **Ingyenes próbaverzió**: Tesztelje a funkciókat az ingyenes próbaverzió letöltésével.
 - **Ideiglenes engedély**: Kibővített tesztelési lehetőségek igénylése.
 - **Támogatás**: Csatlakozz a beszélgetésekhez, vagy kérj segítséget a következő oldalon: [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

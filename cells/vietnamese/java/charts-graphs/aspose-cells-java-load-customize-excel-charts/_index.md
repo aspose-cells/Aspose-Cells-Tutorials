@@ -57,12 +57,6 @@ url: /vi/java/charts-graphs/aspose-cells-java-load-customize-excel-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất biểu đồ sang PNG bằng Aspose.Cells Java
 
 ## Giới thiệu
@@ -255,20 +249,11 @@ Bằng cách nắm vững các bước này, bạn có thể đáng tin cậy **
 **Đã kiểm tra với:** Aspose.Cells 25.3 for Java  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách xuất biểu đồ Excel dưới dạng SVG bằng Aspose.Cells Java cho Đồ họa Vector có thể mở rộng](/cells/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Xuất biểu đồ Excel sang PDF bằng Aspose.Cells cho Java: Hướng dẫn kích thước trang tùy chỉnh](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
 - [Cách tùy chỉnh biểu đồ Excel với màu chủ đề bằng Aspose.Cells Java](/cells/java/charts-graphs/customize-excel-charts-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```text
 // Direct answer (no code block needed here as per preservation rules)

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حساب الصيغ في Excel برمجيًا
 
 ## مقدمة
@@ -118,11 +112,3 @@ Aspose.Cells for .NET هي مكتبة تسمح للمطورين بمعالجة �
 نعم، يسمح لك Aspose.Cells بتحميل ملفات Excel الموجودة وتعديلها حسب الحاجة.
 ### أين يمكنني العثور على مزيد من الوثائق حول Aspose.Cells لـ .NET؟
 يمكنك العثور على وثائق شاملة [هنا](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

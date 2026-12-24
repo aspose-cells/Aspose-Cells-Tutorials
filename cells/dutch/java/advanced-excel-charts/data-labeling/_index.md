@@ -64,12 +64,6 @@ url: /nl/java/advanced-excel-charts/data-labeling/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF maken vanuit Excel-werkmap en labels toevoegen met Aspose.Cells voor Java
 
 In this tutorial you’ll learn **how to create PDF from Excel** files programmatically using Aspose.Cells for Java. We’ll walk through creating a new Excel workbook, adding a header row, labeling columns, inserting images, and finally exporting the sheet to a PDF document. Proper labeling turns raw numbers into meaningful information, making your spreadsheets easier to read, analyze, and share with stakeholders.
@@ -249,12 +243,3 @@ Je hebt nu een volledige, end‑to‑end gids voor **PDF maken vanuit Excel**‑
 - [Excel‑bladen maken & openen, PDF‑bladwijzers toevoegen met Aspose.Cells voor Java](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Hoe een Excel‑werkmap maken en opslaan als SVG met Aspose.Cells voor Java](/cells/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Excel‑bestand opslaan Java met Aspose.Cells – Werkboekautomatisering beheersen](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

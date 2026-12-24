@@ -34,10 +34,6 @@ title: Tutoriel gridjs pour débutants – Créez des feuilles de travail intera
 url: /fr/python/integration-and-interoperability/gridjs-tutorial-for-beginners-build-interactive-worksheets-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutoriel gridjs pour débutants – Créez des feuilles de calcul interactives en Python
 
 Vous êtes-vous déjà demandé comment transformer une simple feuille de calcul de type Excel en une grille web élégante sans écrire une seule ligne de JavaScript ? **gridjs tutorial for beginners** a la réponse. Dans ce guide, nous créerons une instance `GridJs`, y attacherons une feuille de calcul, activerons la fonction d’explication de formule, ajusterons le délai du tooltip, puis récupérerons le JSON de configuration côté client pour le débogage ou l’intégration.
@@ -240,17 +236,10 @@ Et après ? Essayez d’ajouter le tri des colonnes, la pagination côté serv
 
 Des questions ou un cas d’usage intéressant à partager ? Laissez un commentaire ci‑dessous, et continuons la discussion. Bon codage !
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui prolongent les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Afficher la formule – Tutoriel Aspose Cells Java](/cells/hindi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/)
 - [Comment supprimer des lignes dans Excel avec Aspose.Cells pour Java | Guide & Tutoriel](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Comment créer des cases à cocher dans Excel avec Aspose.Cells pour .NET | Tutoriel validation de données](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

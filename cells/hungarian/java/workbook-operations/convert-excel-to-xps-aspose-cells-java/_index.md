@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel konvertálása XPS formátumba az Aspose.Cells for Java használatával: lépésről lépésre útmutató
 
 Szeretné automatizálni Excel-dokumentumai XPS formátumba konvertálását? Akár archiválási célokat, akár platformfüggetlen kompatibilitást szeretne biztosítani, az Aspose.Cells for Java használata leegyszerűsítheti ezt a folyamatot. Ez az oktatóanyag végigvezeti Önt az Excel-fájlok XPS formátumba konvertálásának lépésein. A következő lépésekkel megtanulhatja:
@@ -171,11 +164,3 @@ Most már megtanultad, hogyan konvertálhatsz Excel fájlokat XPS formátumba az
 - **Támogatási fórum:** [Közösségi segítség](https://forum.aspose.com/c/cells/9)
 
 Böngészd át ezeket az anyagokat, hogy bővítsd az Aspose.Cells for Java ismereteidet és képességeidet. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

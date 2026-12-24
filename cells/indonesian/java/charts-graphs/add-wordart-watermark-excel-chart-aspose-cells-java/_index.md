@@ -12,12 +12,6 @@ url: /id/java/charts-graphs/add-wordart-watermark-excel-chart-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Watermark Rahasia pada Diagram Excel Menggunakan Aspose.Cells untuk Java
 
 ## Pendahuluan
@@ -190,11 +184,3 @@ A: Temukan bentuk tersebut berdasarkan nama atau indeksnya di `chart.getShapes()
 **Terakhir Diperbarui:** 2026-03-28  
 **Diuji Dengan:** Aspose.Cells 25.3 for Java  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

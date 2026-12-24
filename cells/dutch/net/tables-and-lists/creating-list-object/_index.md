@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lijstobject maken in Excel met Aspose.Cells
 
 ## Invoering
@@ -140,11 +134,3 @@ Nee, Aspose.Cells vereist niet dat Excel op de computer geïnstalleerd is om Exc
 
 ### Waar kan ik meer documentatie vinden?  
 Bezoek de site voor meer informatie en uitgebreide documentatie [hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

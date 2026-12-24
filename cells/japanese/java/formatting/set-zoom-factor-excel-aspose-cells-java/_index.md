@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用してワークシートのズーム率を設定する方法
 
 ## 導入
@@ -146,12 +139,3 @@ Aspose.Cells for Java を使用してワークシートのズーム率を設定�
 - **サポート：** [Asposeフォーラム](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java の強力な機能を活用して、今すぐ Excel ファイルの処理を強化しましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

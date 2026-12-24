@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 在 Excel 中建立和格式化 3D 圖表 
 
 Aspose.Cells for .NET 是一個功能強大的程式庫，可讓開發人員以程式設計方式建立、操作和格式化 Excel 檔案。此範例示範如何建立新的 Excel 工作簿、將資料插入工作表、新增圖表以及將 3D 格式套用至圖表系列。透過遵循本指南，您將學習如何使用 C# 設定類別資料、配置圖表屬性以及使用 3D 效果增強視覺化。  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/applying-3d-format" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明  
 若要使用 Aspose.Cells for .NET，請依照下列步驟操作：  
 
@@ -47,11 +36,3 @@ Aspose.Cells for .NET 是一個功能強大的程式庫，可讓開發人員以�
      using System;
      using System.Drawing;
      ```  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

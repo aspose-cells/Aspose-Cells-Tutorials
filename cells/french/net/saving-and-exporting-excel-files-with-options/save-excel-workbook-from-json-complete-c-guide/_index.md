@@ -32,10 +32,6 @@ title: Enregistrer le classeur Excel à partir de JSON – Guide complet C#
 url: /fr/net/saving-and-exporting-excel-files-with-options/save-excel-workbook-from-json-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer un classeur Excel à partir de JSON – Guide complet C#  
 
 Vous vous êtes déjà demandé comment **enregistrer un classeur Excel** après avoir fusionné des données JSON dedans ? Vous n'êtes pas le seul. Dans de nombreux scénarios de reporting ou d'exportation de données, vous avez une charge JSON, vous devez **convertir JSON en Excel**, et l'étape finale consiste à persister cette feuille sur le disque.  
@@ -202,8 +198,6 @@ workbook.Save("report.pdf", SaveFormat.Pdf);
 
 Voici une version peaufinée qui montre **convertir JSON en Excel**, ajoute un en-tête, gère les tableaux vides, et enregistre dans trois formats. Copiez‑collez ceci dans un nouveau projet console et exécutez-le.  
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.  
@@ -211,8 +205,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Importer des données JSON dans Excel avec Aspose.Cells Java : Guide complet](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)  
 - [Importer des données Json Excel Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)  
 - [Importer des données Json Excel Aspose Cells Java](/cells/french/java/import-export/import-json-data-excel-aspose-cells-java/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

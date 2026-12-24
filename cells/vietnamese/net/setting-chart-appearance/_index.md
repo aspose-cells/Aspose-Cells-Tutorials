@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập Biểu đồ Xuất hiện
 
 ## Giới thiệu
@@ -52,11 +46,3 @@ Tìm hiểu cách tùy chỉnh đường biểu đồ trong Excel bằng Aspose.
 Tìm hiểu cách đặt tiêu đề và trục trong biểu đồ bằng Aspose.Cells cho .NET với hướng dẫn từng bước này, kèm theo các ví dụ mã và mẹo.
 ### [Cách bảo tồn biểu đồ – bảo lưu định dạng biểu đồ trong PowerPoint C#](./how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/)
 Tìm hiểu cách bảo lưu định dạng biểu đồ khi xuất sang PowerPoint bằng C# với Aspose.Slides cho .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

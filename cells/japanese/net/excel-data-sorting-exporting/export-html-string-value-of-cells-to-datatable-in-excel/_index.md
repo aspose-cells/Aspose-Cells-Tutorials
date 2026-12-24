@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # セルの HTML 文字列値を Excel の DataTable にエクスポートする
 
 ## 導入
@@ -142,11 +136,3 @@ Console.WriteLine(dt.Rows[2][1].ToString());
 
 ### Aspose.Cells のより詳細なドキュメントはどこで入手できますか?  
 詳細なドキュメントが見つかります [ここ](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

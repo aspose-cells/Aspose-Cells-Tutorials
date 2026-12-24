@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 보고서 필터 페이지 옵션 표시
 
 ## 소개
@@ -110,11 +104,3 @@ Aspose.Cells는 Microsoft Excel을 설치하지 않고도 Excel 파일을 손쉽
 다음을 통해 지원을 받을 수 있습니다. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells는 어디에서 구매할 수 있나요?
 라이센스는 해당 사이트에서 직접 구매하실 수 있습니다. [웹사이트](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

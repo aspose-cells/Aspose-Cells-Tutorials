@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar um rótulo à planilha no Excel
 
 ## Introdução
@@ -104,11 +98,3 @@ Sim, embora você possa experimentar o Aspose.Cells gratuitamente com limitaçõ
 Sim, você pode personalizar a fonte, o tamanho e a cor do texto do rótulo, bem como os estilos de fundo e borda.
 ### Como lidar com erros ao salvar a pasta de trabalho?
 Certifique-se de que o diretório em que você está salvando existe e que você tem permissões de gravação. Você também pode tratar exceções no seu código para detectar quaisquer problemas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

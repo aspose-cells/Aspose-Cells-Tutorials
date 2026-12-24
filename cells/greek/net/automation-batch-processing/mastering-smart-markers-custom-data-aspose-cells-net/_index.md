@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αυτοματοποιήστε αναφορές Excel χρησιμοποιώντας έξυπνους δείκτες και Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -199,11 +192,3 @@ public class UseSmartMarkersWithCustomData
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Ακολουθώντας αυτόν τον οδηγό, είστε πλέον εξοπλισμένοι για να αξιοποιήσετε πλήρως τις δυνατότητες του Aspose.Cells για .NET στα έργα σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Egyéni számformátum Excelben C#-ban – Teljes útmutató
 url: /hu/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyedi számformátum Excel – Full‑Stack C# Bemutató
 
 Gondolkodtál már azon, hogyan lehet **custom number format excel** stílust alkalmazni közvetlenül C#‑ból? Lehet, hogy már megpróbáltad egy DataTable‑t egy táblázatba exportálni, csak egyszerű számokat láttál, színek nélkül és pénznem formázás nélkül. Ez egy gyakori fájdalompont – különösen, ha egy kifinomult jelentésre van szükséged a döntéshozók számára.
@@ -290,8 +286,3 @@ Az `ImportDataTable` tömeges műveletekre van optimalizálva, de előfordulhat 
 ## Összegzés
 
 Mindezt lefedtük, ami szükséges a **custom number format excel** fájlokhoz C#‑ból: adatlekérés `DataTable`‑ból, **import datatable to excel**, **set column background color** alkalmazása, **format column as currency** használata, és végül **save workbook as x
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

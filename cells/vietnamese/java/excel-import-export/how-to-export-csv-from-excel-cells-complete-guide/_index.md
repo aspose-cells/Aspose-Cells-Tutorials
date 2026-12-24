@@ -46,10 +46,6 @@ title: Cách xuất CSV từ các ô Excel – Hướng dẫn đầy đủ
 url: /vi/java/excel-import-export/how-to-export-csv-from-excel-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Xuất CSV Từ Các Ô Excel – Hướng Dẫn Đầy Đủ
 
 Cách xuất CSV từ một worksheet Excel là câu hỏi luôn xuất hiện mỗi khi một pipeline dữ liệu cần một file dạng phẳng. Trong hướng dẫn này, chúng tôi sẽ trình bày **cách xuất CSV** bằng Aspose.Cells cho Java, và cũng sẽ chỉ **cách đặt chữ số** để các số của bạn giữ độ chính xác cần thiết. Dù bạn đang muốn **export excel data csv**, **export excel cells csv**, hoặc **export selected cells csv**, các bước dưới đây sẽ đưa bạn tới mục tiêu một cách suôn sẻ.
@@ -196,8 +192,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

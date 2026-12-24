@@ -5,13 +5,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دروس تكامل Aspose.Cells لتطبيقات Java
 
 توضح لك دروسنا التعليمية حول التكامل كيفية دمج Aspose.Cells مع أنظمة أخرى لإنشاء حلول شاملة لمعالجة المستندات باستخدام Java. توضح هذه الأدلة خطوة بخطوة التكامل مع منتجات Aspose الأخرى، ومكتبات Java الخارجية، والخدمات الخارجية. يتضمن كل درس أمثلة عملية على أكواد Java لتنفيذ سير عمل متعدد التنسيقات وتبادل البيانات بين أنواع المستندات المختلفة، مما يساعدك على بناء تطبيقات متصلة تستفيد من كامل إمكانات نظام معالجة المستندات الخاص بـ Aspose.
@@ -22,7 +15,6 @@
 - التنفيذ خطوة بخطوة مع أمثلة التعليمات البرمجية الكاملة
 - أفضل الممارسات وتقنيات التحسين
 - حلول للتحديات المشتركة في التكامل والتشغيل البيني
-
 
 ## البرامج التعليمية المتاحة
 
@@ -113,12 +105,3 @@
 - [تنزيل Aspose.Cells لـ Java](https://releases.aspose.com/cells/java/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

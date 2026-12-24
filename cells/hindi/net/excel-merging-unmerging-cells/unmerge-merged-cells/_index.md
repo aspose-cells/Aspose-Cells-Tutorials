@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में मर्ज किए गए कक्षों को अलग करें
 
 ## परिचय
@@ -151,11 +145,3 @@ Aspose.Cells .NET अनुप्रयोगों में Excel दस्त
 
 ### मैं Aspose.Cells पर अधिक दस्तावेज़ कहां पा सकता हूं?  
 आप संपूर्ण दस्तावेज़ यहां देख सकते हैं [Aspose.Cells संदर्भ पृष्ठ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

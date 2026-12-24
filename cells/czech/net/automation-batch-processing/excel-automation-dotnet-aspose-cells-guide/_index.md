@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí automatizace Excelu v .NET s Aspose.Cells: Komplexní průvodce
 
 ## Zavedení
@@ -192,12 +185,3 @@ Pro další čtení a podporu:
 - „Dávkové zpracování v Excelu v .NET“
 - "Automatizace pracovních listů pomocí .NET"
 - "Zmrazování panelů v Aspose.Cells"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

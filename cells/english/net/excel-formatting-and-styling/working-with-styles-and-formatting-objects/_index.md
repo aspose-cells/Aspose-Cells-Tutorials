@@ -7,12 +7,6 @@ weight: 13
 url: /net/excel-formatting-and-styling/working-with-styles-and-formatting-objects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Working with Styles and Formatting Objects
 
 ## Introduction
@@ -233,11 +227,3 @@ You can apply various styles, including font settings, colors, borders, and alig
 
 ### Where can I find support for Aspose.Cells?  
 You can get support via the [Aspose forum](https://forum.aspose.com/c/cells/9) if you encounter any issues or have questions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

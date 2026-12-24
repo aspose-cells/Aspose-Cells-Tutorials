@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การกำหนดรูปแบบตามโปรแกรมใน Excel
 
 ## การแนะนำ
@@ -102,11 +96,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังส�
 แน่นอน! หากคุณประสบปัญหาใดๆ คุณสามารถขอความช่วยเหลือจากชุมชน Aspose ได้ [ที่นี่](https://forum-aspose.com/c/cells/9).
 ### ฉันจะนำรูปแบบที่แตกต่างกันไปใช้กับช่วงเซลล์ต่างๆ ได้อย่างไร
 คุณสามารถกำหนดได้หลาย `CellArea` วัตถุและใช้กฎการจัดรูปแบบตามเงื่อนไขและรูปแบบที่แตกต่างกันไปในแต่ละพื้นที่ตามความจำเป็น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

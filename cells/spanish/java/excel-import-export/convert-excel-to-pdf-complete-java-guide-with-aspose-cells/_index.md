@@ -61,10 +61,6 @@ title: Convertir Excel a PDF – Guía completa de Java con Aspose.Cells
 url: /es/java/excel-import-export/convert-excel-to-pdf-complete-java-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir Excel a PDF – Guía completa de Java con Aspose.Cells
 
 ¿Alguna vez necesitaste **convertir Excel a PDF** pero seguías encontrando advertencias de fuentes faltantes o caracteres corruptos? No eres el único. Ya sea que estés construyendo un motor de informes, un generador de facturas o una función de exportación de datos, convertir una hoja de cálculo en un PDF fiel es una necesidad diaria para muchos desarrolladores Java.
@@ -288,8 +284,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Convertir Excel a PDF optimizado usando Aspose.Cells Java: Guía paso a paso](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
 - [Convertir Excel a PDF conforme usando Aspose.Cells en Java: Guía completa](/cells/english/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
 - [Convertir Excel a PDF con ajuste de columnas en Java usando Aspose.Cells](/cells/english/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

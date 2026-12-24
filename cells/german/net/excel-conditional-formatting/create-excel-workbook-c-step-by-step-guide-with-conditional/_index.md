@@ -26,10 +26,6 @@ title: Excel-Arbeitsmappe mit C# erstellen – Schritt‑für‑Schritt-Anleitun
 url: /de/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe in C# erstellen – Vollständiges Programmier‑Tutorial
 
 Haben Sie jemals **create excel workbook c#** on the fly benötigt, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein – viele Entwickler stoßen an diese Grenze, wenn sie zum ersten Mal Berichte automatisieren. In diesem Leitfaden zeigen wir Ihnen genau, wie Sie **create excel workbook c#** mit Aspose.Cells erstellen, bedingte Formatierung anwenden, eine Datentabelle nach Excel importieren und schließlich die Arbeitsmappe als xlsx speichern.  
@@ -220,8 +216,3 @@ Experimentieren Sie gern mit verschiedenen Bedingungsregeln, Farben oder fügen 
 ---
 
 *Bereit, es selbst auszuprobieren? Holen Sie sich den Code, führen Sie ihn aus und öffnen Sie die erzeugte `SmartMarkersConditional.xlsx`. Wenn Sie Probleme haben, hinterlassen Sie unten einen Kommentar – happy coding!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

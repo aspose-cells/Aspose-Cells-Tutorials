@@ -21,10 +21,6 @@ title: 将表导出为 CSV – 完整的 C# 指南（自定义数字格式）
 url: /zh/net/csv-file-handling/export-table-to-csv-complete-c-guide-with-custom-number-form/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 导出表格为 CSV – 完整的 C# 指南，包含自定义数字格式
 
 是否曾需要 **导出表格为 CSV**，但不确定如何让数字保持整洁？你并不孤单。在许多数据导出场景中，你希望数字格式化得体，CSV 写入磁盘，并且工作簿能够与任何公式保持同步。本教程将精准展示 **如何导出表格为 CSV**、**如何设置自定义数字格式**、**如何将 CSV 写入文件**，以及 **如何启用自动计算**，让一切保持最新。
@@ -266,8 +262,3 @@ A: 没有。Aspose.Cells 23.9+ 面向 .NET Standard 2.0+，完全兼容 .NET
 ## 小结
 
 我们已经介绍了如何 **导出表格为 CSV** 并保留 **自定义数字格式**，以及 **将 CSV 写入文件** 和 **启用自动计算**，确保工作簿保持同步。还顺带演示了如何解析日本纪元日期的快速示例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

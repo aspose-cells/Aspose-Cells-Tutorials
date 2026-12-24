@@ -20,10 +20,6 @@ title: C#でピボットをリフレッシュする方法 – エクスポート
 url: /ja/net/pivot-tables/how-to-refresh-pivot-in-c-export-and-insert-as-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でピボットを更新する方法 – 画像としてエクスポートして挿入
 
 C# でピボットを更新することは、Excel レポートを自動化する際によくあるハードルです。このガイドでは、**ピボットを更新する方法**、PNG としてエクスポートする方法、そしてその画像をワークシートのプレースホルダーに挿入する方法を、単一の実行可能プログラムで実演します。
@@ -254,8 +250,3 @@ class Program
 次のステップに挑戦してみませんか？**ピボットをエクスポート** する処理を複数ファイルのバッチ処理に組み込んだり、データベースや CSV フィードなど動的データ ソース向けの **refresh pivot table code** を試したりしてください。同じパターンで、ロード → 更新 → エクスポート → 挿入 → 保存 が適用できます。
 
 Happy coding, and may your Excel automations stay fresh and picture‑perfect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET kullanarak Slicer'ı PDF'ye aktarın
 
 ## giriiş
@@ -73,11 +67,3 @@ Aspose.Cells, XLSX, XLS, CSV, PDF ve daha fazlası dahil olmak üzere çeşitli 
 Aspose.Cells .NET Standard ile uyumludur, bu da çeşitli .NET uygulamalarında çalıştığı anlamına gelir.
 ### Aspose.Cells için nasıl destek alabilirim?
 Mevcut Aspose forumları aracılığıyla destek alabilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

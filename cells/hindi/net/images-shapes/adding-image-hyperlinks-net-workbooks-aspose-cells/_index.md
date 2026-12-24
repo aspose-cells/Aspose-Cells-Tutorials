@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # बेहतर अन्तरक्रियाशीलता के लिए Aspose.Cells का उपयोग करके .NET कार्यपुस्तिकाओं में छवि हाइपरलिंक कैसे जोड़ें
 
 ## परिचय
@@ -216,12 +209,3 @@ public static void InitializeWorkbook()
 - **सहायता फ़ोरम:** [Aspose सामुदायिक मंच](https://forum.aspose.com/c/cells/9)
 
 यह व्यापक गाइड आपको अपने अनुप्रयोगों में .NET के लिए Aspose.Cells का प्रभावी ढंग से उपयोग करने के लिए आवश्यक उपकरण प्रदान करता है। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

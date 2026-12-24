@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ölçeklenebilir Sütunlarla Excel'i HTML'e Optimize Etmek İçin Aspose.Cells .NET Nasıl Uygulanır
 
 ## giriiş
@@ -178,11 +171,3 @@ Denemeye hazır mısınız? Bu adımları uygulamak, Excel verilerinizi web plat
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET ile yolculuğunuza bugün başlayın ve Excel dosya yönetiminde güçlü yeteneklerin kilidini açın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

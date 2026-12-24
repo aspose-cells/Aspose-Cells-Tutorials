@@ -46,10 +46,6 @@ title: Jak vložit písma při převodu Excelu do HTML – kompletní průvodce
 url: /cs/java/excel-import-export/how-to-embed-fonts-when-converting-excel-to-html-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit písma při konverzi Excelu do HTML – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak vložit písma**, aby váš HTML výstup z Excelu vypadal přesně jako původní tabulka? Nejste v tom sami. Při konverzi souboru Excel do HTML se výchozí chování často zbaví vlastních typů písma, takže stránka vypadá nevýrazně a neodpovídá původnímu vzhledu. Dobrá zpráva? Několika řádky Java kódu můžete tato písma zachovat a získat HTML výstup pixel‑dokonalý.
@@ -206,8 +202,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak načíst a extrahovat písma ze souborů Excel pomocí Aspose.Cells Java: Kompletní průvodce](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Konverze Excelu do HTML pomocí Aspose.Cells Java: Krok za krokem](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java: Jak nastavit preference obrázků pro HTML konverzi Excel souborů](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

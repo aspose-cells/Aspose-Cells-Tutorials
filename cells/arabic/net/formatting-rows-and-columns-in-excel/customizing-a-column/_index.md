@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تخصيص إعدادات تنسيق العمود
 
 ## مقدمة
@@ -127,11 +121,3 @@ Aspose.Cells for .NET هي مكتبة تسمح للمطورين بإنشاء م�
 نعم، يدعم Aspose.Cells لـ .NET كل من .NET Framework و.NET Core.
 ### هل يمكنني تجربة Aspose.Cells قبل الشراء؟  
 نعم يمكنك الحصول على [نسخة تجريبية مجانية](https://releases.aspose.com/) أو اطلب [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة تسميات مخصصة باستخدام علامات ذكية في Aspose.Cells
 
 ## مقدمة
@@ -91,11 +85,3 @@ Aspose.Cells for .NET هي مكتبة فعّالة تُقدّم مجموعة و�
 نعم، يوفر Aspose.Cells لـ .NET [نسخة تجريبية مجانية](https://releases.aspose.com/) الذي يسمح لك بتقييم ميزات المكتبة ووظائفها قبل إجراء عملية الشراء.
 ### أين يمكنني العثور على مزيد من المعلومات والدعم لـ Aspose.Cells لـ .NET؟
 يمكنك العثور على [التوثيق](https://reference.aspose.com/cells/net/) و [دعم المنتدى](https://forum.aspose.com/c/cells/9) لـ Aspose.Cells لـ .NET على موقع Aspose الإلكتروني. بالإضافة إلى ذلك، يمكنك شراء [رخصة](https://purchase.aspose.com/buy) أو [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/) إذا كنت بحاجة إلى استخدام المكتبة في مشروع تجاري.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Sematkan Font dalam HTML – Konversi Excel ke HTML & Simpan Buku Kerja
 url: /id/java/excel-import-export/embed-fonts-in-html-convert-excel-to-html-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyematkan Font dalam HTML – Mengonversi Excel ke HTML & Menyimpan Workbook
 
 Pernahkah Anda perlu **menyematkan font dalam HTML** ketika Anda *mengonversi Excel ke HTML*? Mungkin Anda sedang membangun portal pelaporan dan font web default tidak memadai. Kabar baiknya, Anda tidak perlu puas dengan tampilan yang hambar dan generik—Aspose.Cells memungkinkan Anda menyertakan jenis huruf yang tepat yang Anda gunakan di spreadsheet langsung ke dalam file HTML yang dihasilkan.
@@ -237,8 +233,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Mengonversi Excel ke HTML di Java Menggunakan Aspose.Cells: Panduan Langkah demi Langkah](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Mengekspor Excel ke HTML Menggunakan Aspose.Cells untuk Java: Panduan Lengkap](/cells/english/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
 - [Mengekspor Excel ke HTML menggunakan IStreamProvider & Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

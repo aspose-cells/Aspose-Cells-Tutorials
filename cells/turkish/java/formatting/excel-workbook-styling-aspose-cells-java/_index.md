@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java ile Excel'de Çalışma Kitabı Stilini Ustalaştırma
 
 ## giriiş
@@ -180,11 +173,3 @@ Bu eğitimde, etkili çalışma kitabı başlatma, biçimlendirme ve veri kopyal
 - **Ücretsiz Deneme**: [Aspose.Cells'i deneyin](https://releases.aspose.com/cells/java/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose Destek Topluluğu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

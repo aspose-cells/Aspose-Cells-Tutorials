@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 向 Excel 添加艺术字水印
 
 ## 介绍
@@ -235,11 +228,3 @@ workbook.save(outDir + "/AWArtWToWorksheet_out.xls");
 - **免费试用**：通过以下方式获取试用许可证 [Aspose 免费试用](https://releases。aspose.com/cells/java/).
 - **临时执照**：通过以下方式请求临时访问权限 [Aspose临时许可证](https://purchase。aspose.com/temporary-license/).
 - **支持论坛**与社区互动 [Aspose 支持论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

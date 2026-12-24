@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ustawić tekst legendy wykresu w Aspose.Cells Java
 ## Wykresy i grafy
 
@@ -150,11 +143,3 @@ Teraz powinieneś czuć się komfortowo, dostosowując legendy wykresów za pomo
 - **Zakup**:Kup licencję do użytku produkcyjnego na [Zakup Aspose](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna i licencja tymczasowa**:Oceń funkcje, korzystając z bezpłatnej wersji próbnej lub licencji tymczasowej.
 - **Wsparcie**:Aby uzyskać pomoc, odwiedź stronę [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

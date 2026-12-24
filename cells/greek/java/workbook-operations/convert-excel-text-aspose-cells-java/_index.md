@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Μετατροπή φύλλων Excel σε κείμενο με το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -240,12 +233,3 @@ A5: Ελέγξτε για συνηθισμένα προβλήματα, όπως 
 - **Δωρεάν δοκιμή**: [Αξιολόγηση χαρακτηριστικών](https://releases.aspose.com/cells/java/)
 - **Προσωρινή Άδεια**: [Αίτηση για Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ Υποστήριξης**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

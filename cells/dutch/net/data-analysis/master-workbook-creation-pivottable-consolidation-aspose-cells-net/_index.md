@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Werkboekcreatie en draaitabelconsolidatie onder de knie krijgen met Aspose.Cells .NET voor gegevensanalyse
 
 Benut de mogelijkheden van Aspose.Cells .NET door werkmappen te maken van bestaande Excel-bestanden en krachtige consolidatiefuncties zoals Average en DistinctCount toe te passen. Deze uitgebreide handleiding begeleidt u bij elke stap en verbetert uw vaardigheden in dataverwerking in een .NET-omgeving.
@@ -196,11 +189,3 @@ Klaar om je Excel-automatisering naar een hoger niveau te tillen? Probeer deze o
 - **Downloaden:** [Aspose.Cells-releases](https://releases.aspose.com/cells/net/)
 - **Koop een licentie:** [Koop Aspose.Cells](https://purchase.aspose.com/buy)
 - **Gratis proefversie en tijdelijke licentie:** [Aspose gratis proefperiode](https://releases.aspose.com/cells/net/), [Tijdelijke licentie](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

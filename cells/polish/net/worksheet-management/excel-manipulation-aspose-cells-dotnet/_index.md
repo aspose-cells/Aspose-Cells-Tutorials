@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie manipulacji arkuszami Excela za pomocą Aspose.Cells .NET: kopiowanie i przenoszenie arkuszy w obrębie skoroszytów i między nimi
 
 ## Wstęp
@@ -196,12 +189,3 @@ Poznaj inne funkcje pakietu Aspose.Cells, takie jak możliwości manipulowania d
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/cells/net/)
 - [Pobieranie](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

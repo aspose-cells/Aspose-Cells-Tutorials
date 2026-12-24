@@ -34,10 +34,6 @@ title: 将工作簿另存为 CSV – 完整指南：导出 Excel 为 CSV 并控�
 url: /zh/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将工作簿保存为 CSV – 完整指南：导出 Excel 为 CSV 并控制有效数字
 
 是否曾经想过 **如何限制 CSV** 输出在导出 Excel 工作簿时？也许你已经尝试过 **write number to cell**，但生成的 CSV 看起来很乱，出现了大量不需要的小数位。好消息是，使用 Aspose.Cells 你可以 **save workbook as CSV**，同时精确控制有效数字的位数。在本教程中，我们将逐步演示从创建工作簿到配置 `CsvSaveOptions`，让文件恰好包含你想要的数据。
@@ -201,8 +197,3 @@ else
 - [加载并保存 Excel Csv Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [加载并保存 Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [加载并保存 Excel Csv Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

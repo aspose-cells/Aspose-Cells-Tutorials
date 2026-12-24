@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка свойства «Ссылка на содержимое документа» в .NET
 
 ## Введение
@@ -152,11 +146,3 @@ workbook.Save(dataDir + "out_sample-document-properties.xlsx");
 
 ### Могу ли я использовать эту функцию с другими форматами документов, например CSV?
 Нет, эта функция предназначена специально для файлов Excel, поскольку файлы CSV не поддерживают пользовательские свойства документа.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中以程式設計方式啟動儲存格
 
 ## 介紹
@@ -115,12 +109,3 @@ Aspose.Cells for .NET 是一個功能強大的程式庫，用於以程式設計�
 不是，Aspose.Cells 獨立於 Microsoft Excel 運行，可讓您在任何伺服器或環境中建立和操作 Excel 檔案。
 ### 我如何獲得 Aspose.Cells 的支援？
 您可以透過以下方式取得 Aspose.Cells 的支持 [Aspose 論壇](https://forum.aspose.com/c/cells/9)，您可以在這裡提問並與其他用戶分享經驗。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

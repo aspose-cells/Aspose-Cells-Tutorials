@@ -39,10 +39,6 @@ title: Zapisz skoroszyt jako CSV – Kompletny przewodnik eksportu Excela do CSV
 url: /pl/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz skoroszyt jako CSV – Kompletny przewodnik po eksporcie Excel do CSV z kontrolowanymi cyframi
 
 Zastanawiałeś się kiedyś **jak ograniczyć CSV** przy eksporcie skoroszytu Excel? Być może próbowałeś **zapisać liczbę w komórce** i otrzymany plik CSV wyglądał nieczytelnie, z mnóstwem niepotrzebnych miejsc po przecinku. Dobra wiadomość jest taka, że dzięki Aspose.Cells możesz **zapisz skoroszyt jako CSV** z precyzyjną kontrolą liczby znaczących cyfr. W tym tutorialu przeprowadzimy Cię przez każdy krok, od tworzenia skoroszytu po skonfigurowanie `CsvSaveOptions`, tak aby plik zawierał dokładnie te dane, które chcesz.
@@ -202,8 +198,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Ładuj i zapisuj Excel CSV Aspose Cells .NET](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Ładuj i zapisuj Excel CSV Aspose Cells .NET](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Ładuj i zapisuj Excel CSV Aspose Cells .NET](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

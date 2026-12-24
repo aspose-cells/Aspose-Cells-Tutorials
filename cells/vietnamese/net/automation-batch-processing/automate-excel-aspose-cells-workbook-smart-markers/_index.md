@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tự động hóa sổ làm việc Excel với Aspose.Cells .NET: Sử dụng Smart Markers để xử lý dữ liệu hiệu quả
 ## Giới thiệu
 Bạn đã chán các tác vụ Excel thủ công, lặp đi lặp lại? Hãy hợp lý hóa quy trình làm việc của bạn với Aspose.Cells for .NET. Hướng dẫn này sẽ hướng dẫn bạn cách thiết lập và tự động hóa sổ làm việc bằng các điểm đánh dấu thông minh để tiết kiệm thời gian và giảm lỗi.
@@ -142,11 +135,3 @@ A5: Mặc dù đa năng, nhưng nó có thể có những hạn chế dựa trê
 - **Dùng thử miễn phí**: [Bắt đầu với phiên bản miễn phí](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

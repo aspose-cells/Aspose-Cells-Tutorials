@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การกรองอัตโนมัติเริ่มต้นด้วยใน Excel
 
 ## การแนะนำ
@@ -155,11 +149,3 @@ Console.WriteLine("AutofilterBeginsWith executed successfully.\r\n");
 
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Cells สำหรับ .NET ได้จากที่ใด  
 คุณสามารถตรวจสอบเอกสารได้ [ที่นี่](https://reference-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

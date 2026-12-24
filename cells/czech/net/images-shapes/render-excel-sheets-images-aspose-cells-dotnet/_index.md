@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod excelových tabulek na obrázky pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -173,12 +166,3 @@ Další kroky by mohly zahrnovat integraci těchto funkcí do větších aplikac
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Začněte vykreslovat data z Excelu jako obrázky ještě dnes a odemkněte si nové možnosti sdílení a prezentace svých poznatků!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přidání zalomení stránek v Excelu pomocí Aspose.Cells pro Javu: Komplexní průvodce
 
 V oblasti správy dat a reportingu je srozumitelná prezentace informací klíčová. Dlouhé tabulky se často mohou stát nepraktickými, pokud nejsou správně naformátovány. Tento tutoriál se s tímto problémem vypořádává demonstrací, jak pomocí Aspose.Cells pro Javu efektivně přidávat vodorovné i svislé zalomení stránek v souborech Excelu.
@@ -181,12 +174,3 @@ Zvládnutím funkcí zalomení stránek v Aspose.Cells pro Javu můžete výrazn
 - [Podpora](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto komplexního průvodce jste na dobré cestě k využití síly Aspose.Cells pro Javu ve vašich projektech souvisejících s Excelem. Přejeme vám hodně štěstí při programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

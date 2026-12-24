@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteger linhas na planilha usando Aspose.Cells
 
 ## Introdução
@@ -112,11 +106,3 @@ Sim! Em vez de desbloquear colunas, você pode desbloquear células individuais 
 Quando uma linha é protegida, o Excel impede que qualquer edição seja feita nas células bloqueadas, a menos que você desproteja a planilha.
 ### Posso proteger intervalos específicos em uma fileira?  
 Sim! Você pode bloquear intervalos individuais em uma linha definindo o `IsLocked` propriedade para células específicas dentro do intervalo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

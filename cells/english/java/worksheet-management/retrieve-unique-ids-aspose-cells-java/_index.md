@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Retrieve Worksheet Unique IDs Using Aspose.Cells for Java
 
 ## Introduction
@@ -190,12 +183,3 @@ For more detailed information:
 - **Support Forum**: [Aspose Cells Forum](https://forum.aspose.com/c/cells/9)
 
 Start leveraging Aspose.Cells for Java today to enhance your Excel data manipulation capabilities!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إيجاد نوع قيم X وY للنقاط في سلسلة المخططات
 
 ## مقدمة
@@ -143,11 +137,3 @@ Aspose.Cells هي مكتبة .NET تسمح للمطورين بإدارة ملف�
 
 ### هل هناك ترخيص مؤقت متاح لـ Aspose.Cells؟
 نعم يمكنك طلب [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) لتقييم المنتج بحرية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

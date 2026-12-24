@@ -28,10 +28,6 @@ title: تحويل ورقة العمل إلى جدول بيانات في C# – �
 url: /ar/net/excel-data-import-export/convert-worksheet-to-datatable-in-c-complete-programming-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل ورقة العمل إلى DataTable في C# – دليل برمجة شامل
 
 هل احتجت يوماً إلى **تحويل ورقة العمل إلى DataTable** لكن لم تكن متأكدًا أي API تستدعي؟ لست وحدك—العديد من المطورين يواجهون هذه العقبة عند أتمتة التقارير أو إدخال بيانات Excel في قاعدة بيانات. الخبر السار؟ ببضع أسطر من C# يمكنك قراءة ملف Excel إلى `DataTable` والاستعداد لتشغيل استعلامات LINQ، أو عمليات الإدخال الجماعي، أو أي شيء يأتي بعد ذلك.
@@ -232,8 +228,3 @@ foreach (Worksheet ws in workbook.Worksheets)
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Export Excel Data to DataTable Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
 - [Export HTML Strings from Excel to DataTable using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

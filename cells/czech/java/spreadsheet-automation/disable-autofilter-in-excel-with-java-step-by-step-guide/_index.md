@@ -46,10 +46,6 @@ title: Zakázání automatického filtru v Excelu pomocí Javy – krok za kroke
 url: /cs/java/spreadsheet-automation/disable-autofilter-in-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zakázání automatického filtru v Excelu pomocí Javy – krok za krokem průvodce
 
 Pokud potřebujete **disable autofilter in Excel** pomocí Javy, jste na správném místě. Ať už čistíte zprávu pro distribuci nebo jen chcete čistší UI pro koncové uživatele, vypnutí rozbalovacích nabídek filtru je malá úprava, která má velký dopad. V tomto tutoriálu vám také ukážeme, jak **load excel workbook java** a **remove autofilter from excel table** aniž byste něco jiného v souboru rozbili.
@@ -238,8 +234,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Automate Excel Filtering with Aspose.Cells in Java: A Comprehensive Guide to AutoFilter Implementation](/cells/english/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

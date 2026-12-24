@@ -24,10 +24,6 @@ title: Markdown को Excel में कैसे लोड करें – A
 url: /hi/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में Markdown लोड करने का तरीका – पूर्ण C# ट्यूटोरियल
 
 क्या आपने कभी सोचा है **how to load markdown** को सीधे एक Excel workbook में बिना थर्ड‑पार्टी कन्वर्टर्स के लोड करने के बारे में? आप अकेले नहीं हैं। कई डेवलपर्स को रिपोर्टिंग या डेटा एनालिसिस के लिए `.md` फ़ाइल को सीधे स्प्रेडशीट में लाने की ज़रूरत पड़ने पर रुकावट आती है। अच्छी खबर? Aspose.Cells के साथ आप **import markdown file** को एक ही कॉल में कर सकते हैं, फिर **convert markdown** को एक Excel शीट में बदल सकते हैं और सब कुछ व्यवस्थित रख सकते हैं।
@@ -296,8 +292,3 @@ A: वर्तमान में Aspose.Cells केवल इम्पोर�
 ## Conclusion
 
 हमने **how to load markdown** को Aspose.Cells का उपयोग करके Excel workbook में लोड करने का तरीका कवर किया, demonstrated **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

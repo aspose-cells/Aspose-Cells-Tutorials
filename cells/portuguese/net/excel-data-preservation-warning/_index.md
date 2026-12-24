@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preservação e aviso de dados do Excel
 
 ## Introdução
@@ -40,11 +34,3 @@ Este tutorial orienta você no processo de especificação de avisos de classifi
 Aprenda como preservar prefixos de aspas simples em células do Excel usando o Aspose.Cells para .NET com este tutorial passo a passo fácil.
 ### [Especificar aviso de classificação ao classificar dados no Excel](./specify-sort-warning-while-sorting-data-in-excel/)
 Classifique dados do Excel sem esforço usando o Aspose.Cells para .NET. Aprenda estratégias passo a passo para gerenciar dados do Excel com eficiência neste tutorial abrangente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

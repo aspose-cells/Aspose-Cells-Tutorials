@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear una segmentación de datos para una tabla dinámica en Aspose.Cells .NET
 
 ## Introducción
@@ -107,11 +101,3 @@ Aspose.Cells es una biblioteca paga, pero puedes probarla gratis durante el per�
 Puedes comprobarlo [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/) Para más detalles.
 ### ¿Hay alguna forma de obtener soporte para Aspose.Cells?
 ¡Por supuesto! Puedes contactarnos para obtener ayuda en [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

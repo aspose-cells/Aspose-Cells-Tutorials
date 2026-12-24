@@ -52,10 +52,6 @@ title: Come creare una cartella di lavoro Excel in Python e formattare le date
 url: /it/python/formatting/how-to-create-excel-workbook-in-python-and-format-dates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare una cartella di lavoro Excel in Python e formattare le date
 
 Se hai bisogno di **create Excel workbook Python** e applicare indicazioni visive basate sulle date, questa guida ti mostra i passaggi esatti. Vedrai come inserire date nelle celle di Excel, formattare quelle celle con `mm/dd/yyyy`, colorare le celle in base alla data e infine **save workbook as XLSX**.
@@ -230,8 +226,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Crea cartella di lavoro Excel Python con Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
 - [Crea cartella di lavoro Excel Python – Guida passo‑passo con Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
 - [Crea cartella di lavoro Excel Python – Guida completa con Aspose.Cells](/cells/english/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel チャートを SVG にエクスポートする方法
 
 今日のデータドリブンな世界では、情報を視覚的に提示することで、理解と意思決定プロセスを大幅に強化できます。しかし、これらのビジュアルデータをExcelからSVG（Scalable Vector Graphics）などのWeb対応フォーマットにエクスポートすることは、互換性の問題や、異なるスケールでの品質維持の必要性から、しばしば課題となります。このチュートリアルでは、Aspose.Cells for .NETを使用してExcelのグラフをSVGファイルにシームレスにエクスポートする方法を説明します。
@@ -125,11 +118,3 @@ Aspose.Cells の機能をさらに詳しく調べるには、ドキュメント�
 - [ライセンスを購入する](https://purchase.aspose.com/buy)
 - [無料トライアルと一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mester munkafüzet-manipuláció és alakzatmásolás Aspose.Cells segítségével Java-ban
 
 ## Bevezetés
@@ -183,11 +176,3 @@ Az Aspose.Cells Java-ban többféle helyzetben is használható:
 Nagy munkafüzetekkel vagy összetett alakzatokkal való munka során:
 - Optimalizálja a memóriahasználatot az Aspose.Cells streaming API-jainak kihasználásával a nagy fájlok hatékony kezeléséhez.
 - Csökkentse az alakzatműveletek számát azáltal, hogy lehetőség szerint csoportosítja őket, ezáltal csökkentve a feldolgozási időt és az erőforrás-felhasználást.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

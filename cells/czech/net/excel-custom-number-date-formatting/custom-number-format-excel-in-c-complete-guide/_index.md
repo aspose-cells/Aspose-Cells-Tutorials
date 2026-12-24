@@ -25,10 +25,6 @@ title: Vlastní formát čísel v Excelu v C# – Kompletní průvodce
 url: /cs/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vlastní formát čísel v Excelu – Full‑Stack C# tutoriál
 
 Už jste se někdy zamýšleli, jak aplikovat **custom number format excel** styl přímo z C#? Možná jste zkoušeli vypsat DataTable do tabulky a viděli jen prostá čísla, žádné barvy a žádné formátování měny. To je častý problém – zejména když potřebujete vylepšenou zprávu pro zainteresované strany.
@@ -290,8 +286,3 @@ Ano – zavolejte `worksheet.AutoFitColumns();` po importu. Provede rychlý výp
 ## Závěr
 
 Probrali jsme vše, co potřebujete k **custom number format excel** souborům z C#: načtení dat z `DataTable`, **import datatable to excel**, aplikaci **set column background color**, použití **format column as currency** a nakonec **save workbook as x
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

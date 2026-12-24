@@ -32,10 +32,6 @@ title: Managing spreadsheet tables with C# – step‑by‑step guide
 url: /net/tables-and-lists/how-to-delete-table-from-excel-using-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to delete table from Excel using C# – step‑by‑step guide
 
 If you need to **delete table from Excel** programmatically, this guide shows you exactly how to do it with C#. You’ll see a complete, runnable example that loads an Excel workbook, removes the first table, and saves the result. The same pattern also covers **read excel file c#** and **load excel workbook c#**, so you can adapt it to any automation scenario.
@@ -235,17 +231,10 @@ You have learned how to **delete table from Excel** using C#. The guide covered 
 
 Feel free to experiment with multiple tables, different worksheets, or alternative libraries such as EPPlus if you prefer an open‑source solution. Happy coding!
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Read Excel File C# – How to Load Excel Workbook C# Efficiently]({{< relref "../loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/_index.md" >}})
 - [How to delete rows from an Excel table and change its name in C#]({{< relref "../tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/_index.md" >}})
 - [How to Rename Table in Excel with C# – Step‑by‑Step Guide]({{< relref "../tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/_index.md" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

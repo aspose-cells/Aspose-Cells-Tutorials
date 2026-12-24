@@ -58,10 +58,6 @@ title: Word tablosundaki satırları sil – Tam C# Rehberi
 url: /tr/net/tables-and-lists/delete-rows-word-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Tablosundan Satır Silme – Tam C# Kılavuzu
 
 Hiç **delete rows word table** yapmak zorunda kaldınız ama nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz; birçok geliştirici, oluşturulan raporları temizlerken ya da veri‑tabanlı tabloları kırparken bu sorunu yaşıyor. İyi haber? Birkaç C# satırı ve Aspose.Words ile istenmeyen satırları kolayca kaldırabilirsiniz; ister tek bir satır, ister bir grup olsun. Bu kılavuzda *satırların nasıl silineceğini* adım adım gösterecek ve **delete multiple rows word** durumunu da tek seferde nasıl yapacağınızı ele alacağız.
@@ -237,8 +233,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayalı olarak 
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

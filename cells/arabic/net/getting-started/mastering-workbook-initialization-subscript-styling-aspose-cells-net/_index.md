@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تهيئة المصنف وتنسيق الفهرس باستخدام Aspose.Cells .NET
 
 في مجال معالجة البيانات، يُمكن لإنشاء ملفات Excel وتصميمها برمجيًا تبسيط سير العمل وتعزيز الإنتاجية. للمطورين الذين يعملون ضمن بيئة .NET، يُوفر Aspose.Cells حلاً فعالاً لأتمتة هذه المهام. سيرشدك هذا البرنامج التعليمي خلال تهيئة مصنف وتطبيق تصميم الفهرس السفلي باستخدام Aspose.Cells لـ .NET.
@@ -173,11 +166,3 @@ workbook.Save(outputDir + "outputSettingSubscriptEffect.xlsx");
 - **منتدى الدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 ابدأ بتنفيذ هذه التقنيات في تطبيقات .NET الخاصة بك وقم بتحسين قدرات التعامل مع ملفات Excel الخاصة بك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

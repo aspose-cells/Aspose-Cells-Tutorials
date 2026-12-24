@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operações de Imagem e Gráfico
 
 ## Introdução
@@ -52,11 +46,3 @@ Aprenda a exportar um intervalo de planilha do Excel como imagem usando C# e Asp
 
 ### [Como exportar tabelas dinâmicas como imagens usando Aspose.Cells em C#](./how-to-export-pivot-tables-as-images-using-aspose-cells-in-c/)
 Aprenda a exportar tabelas dinâmicas como imagens no .NET usando Aspose.Cells com este guia passo a passo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

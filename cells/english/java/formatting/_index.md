@@ -5,13 +5,6 @@ weight: 6
 url: "/java/formatting/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Formatting and Styling Tutorials for Aspose.Cells Java
 
 Learn how to create professionally styled Excel documents with our Aspose.Cells Java formatting tutorials. These detailed guides demonstrate how to apply and manage cell styles, implement conditional formatting rules, work with colors and themes, and control number formats for different data types. Each tutorial includes working Java code examples that show how to create visually appealing spreadsheets with consistent formatting that enhances data readability and presentation.
@@ -22,7 +15,6 @@ Learn how to create professionally styled Excel documents with our Aspose.Cells 
 - Step-by-step implementation with complete code examples
 - Best practices and optimization techniques
 - Solutions to common challenges in formatting
-
 
 ## Available Tutorials
 
@@ -278,12 +270,3 @@ Learn how to restrict the number of significant digits displayed in Excel cells 
 - [Download Aspose.Cells for Java](https://releases.aspose.com/cells/java/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

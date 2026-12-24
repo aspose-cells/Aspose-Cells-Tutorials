@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดรูปแบบความคิดเห็นใน Excel โดยใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -202,12 +195,3 @@ Aspose.Cells สำหรับ Java นำเสนอแอปพลิเค�
 
 **3. ฉันจะจัดการไฟล์ Excel ขนาดใหญ่ได้อย่างมีประสิทธิภาพได้อย่างไร**
 - เพิ่มประสิทธิภาพการใช้งานหน่วยความจำและโครงสร้างข้อมูลตามที่อธิบายไว้ในส่วนข้อควรพิจารณาด้านประสิทธิภาพ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

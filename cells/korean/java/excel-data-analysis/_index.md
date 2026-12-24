@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 엑셀 데이터 분석
-
 
 ## Java용 Aspose.Cells를 사용한 Excel 데이터 분석 소개
 
@@ -39,11 +32,3 @@ Java용 Aspose.Cells를 사용하여 Excel에서 데이터 분석을 배우세�
 Aspose.Cells for Java로 탁월한 데이터 분석 역량을 발휘하세요. 멋진 Excel 차트와 보고서를 만들어 보세요.
 ### [데이터 분석 Excel 수식](./data-analysis-excel-formulas/)
 Aspose.Cells for Java를 사용하여 Excel에서 데이터 분석의 힘을 최대한 활용하세요. 필수 수식과 기법을 배우세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

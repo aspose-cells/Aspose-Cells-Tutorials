@@ -35,10 +35,6 @@ title: जावा में संख्यात्मक सटीकता 
 url: /hi/java/excel-import-export/how-to-save-workbook-as-pdf-with-numeric-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में संख्यात्मक सटीकता के साथ वर्कबुक को PDF के रूप में सहेजें
 
 यदि आपको **save workbook as PDF** को सटीक संख्यात्मक फ़ॉर्मेट को बनाए रखते हुए सहेजना है, तो यह गाइड आपको ठीक-ठीक दिखाएगा। आप सीखेंगे **export Excel to PDF**, महत्वपूर्ण अंकों की संख्या को नियंत्रित करना, और सुनिश्चित करना कि परिणामी PDF आपके स्प्रेडशीट की सटीकता से मेल खाता है।
@@ -160,8 +156,3 @@ import com.aspose.cells.PdfSaveOptions;
 - [Excel से PDF निर्यात करने का तरीका – वर्कबुक को PDF के रूप में सहेजने की पूरी गाइड](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
 - [C# में PDF विकल्प सेट करने का तरीका – पूर्ण नियंत्रण के साथ Excel को PDF में निर्यात करें](/cells/english/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
 - [C# में वर्कबुक को PDF के रूप में सहेजें – Excel को PDF/A‑3b में निर्यात करें](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

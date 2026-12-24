@@ -51,10 +51,6 @@ title: Como exportar forma do Excel para o PowerPoint usando Java
 url: /pt/java/integration-interoperability/how-to-export-shape-from-excel-to-powerpoint-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como exportar shape do Excel para PowerPoint usando Java
 
 Se você precisa **how to export shape** de uma pasta de trabalho do Excel para um slide do PowerPoint, este guia mostra os passos exatos. Você verá como **convert Excel chart** objetos, transformá-los em um **shape to PowerPoint**, e finalmente **save shape PPTX** com as opções corretas de exportação.
@@ -226,8 +222,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Como exportar shape com ShapeExportOptions em Java](/cells/english/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
 - [Como exportar planilha Excel para PowerPoint com Aspose.Cells em Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
 - [Como exportar Gráficos do Excel para PowerPoint – Guia Java Completo](/cells/english/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

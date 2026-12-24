@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Удаляем лишние пробелы из HTML с помощью Aspose.Cells для .NET
 
 ## Как очистить импорт данных HTML в Excel с помощью Aspose.Cells для .NET
@@ -173,12 +166,3 @@ A: Конечно! Aspose.Cells поддерживает множество фо
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 С этими ресурсами вы хорошо подготовлены к освоению импорта данных и манипуляций с помощью Aspose.Cells для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

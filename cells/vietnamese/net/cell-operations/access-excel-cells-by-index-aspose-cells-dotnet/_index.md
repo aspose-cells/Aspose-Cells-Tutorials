@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Truy cập các ô Excel theo chỉ mục hàng và cột bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -150,11 +143,3 @@ A5: Nó hỗ trợ nhiều định dạng khác nhau bao gồm XLS, XLSX, CSV, v
 - **Dùng thử miễn phí**: Bắt đầu với phiên bản dùng thử từ [Phần tải xuống](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: Nộp đơn xin nó [đây](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: Tham gia cộng đồng hoặc đặt câu hỏi tại [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

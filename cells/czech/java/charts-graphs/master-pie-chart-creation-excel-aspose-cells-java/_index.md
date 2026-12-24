@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytvořte koláčové grafy v Excelu pomocí Aspose.Cells pro Javu
 ## Zavedení
 Vytváření poutavých a informativních koláčových grafů v Excelu dokáže proměnit nezpracovaná data v cenné poznatky, které vám umožní rychle činit informovaná obchodní rozhodnutí. Máte potíže s vestavěnými funkcemi aplikace Microsoft Excel nebo hledáte škálovatelné řešení, které se bezproblémově integruje s vašimi aplikacemi v Javě? Aspose.Cells pro Javu je tu, aby vám pomohl.
@@ -178,11 +171,3 @@ Pro další zkoumání zvažte ponoření se do jiných typů grafů nebo rozš�
    - Rozhodně! Sloupcové grafy, spojnicové grafy a další můžete vytvářet úpravou `ChartType`.
 3. **Jak zpracuji velké datové sady v Excelu s Javou?**
    - Používejte efektivní techniky načítání dat a u velmi velkých souborů zvažte streamování.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

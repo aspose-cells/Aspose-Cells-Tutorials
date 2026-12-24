@@ -5,13 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-formler och funktioner med Aspose.Cells för .NET
 
 ## Introduktion
@@ -175,11 +168,3 @@ Lär dig hur du skapar en Excel-arbetsbok i C# och använder de nya Lambda-, SEQ
 Lär dig hur du skapar en Excel-arbetsbok och använder EXPAND-formeln för dynamiska matrisutdata i en komplett guide.
 ### [Hur man använder SEQUENCE i C# – Skapa en Excel-arbetsbok](./how-to-use-sequence-in-c-create-excel-workbook/)
 Lär dig hur du använder SEQUENCE-funktionen i C# för att skapa en Excel-arbetsbok med Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

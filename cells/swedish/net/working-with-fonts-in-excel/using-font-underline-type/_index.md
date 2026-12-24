@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda teckensnittsunderstruken text i Excel
 
 ## Introduktion
@@ -124,11 +118,3 @@ Ja! Aspose erbjuder en gratis provperiod och en tillfällig licens för utvärde
 Aspose.Cells stöder olika format inklusive XLS, XLSX, CSV och många fler.
 ### Var kan jag hitta hjälp eller support för Aspose.Cells?
 Du kan få tillgång till communitysupport och forum på Asposes webbplats.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

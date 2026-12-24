@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 숫자 스프레드시트를 프로그래밍 방식으로 읽기
 
 ## 소개
@@ -89,11 +83,3 @@ Aspose.Cells는 무료 체험판을 제공하지만, 장기간 사용하려면 �
 올바른 로드 옵션을 사용하고 파일 경로가 정확한지 확인하세요. 추가 지원은 다음 링크를 참조하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells에 대한 임시 라이선스를 어떻게 받을 수 있나요?  
 임시면허를 신청할 수 있습니다 [여기](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

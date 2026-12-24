@@ -35,10 +35,6 @@ title: خيارات تصدير الجدول المخصصة عند ExportAsStrin 
 url: /ar/net/excel-data-export-retrieval/custom-exporttableoptions-when-exportasstrin-for-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تخصيص ExportTableOptions عند ExportAsStrin – تصدير Excel كسلسلة نصية في C#
 
 إذا كنت تحتاج إلى **Custom ExportTableOptions when ExportAsStrin** للحصول على قيمة كل خلية كنص عادي، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. سواءً كنت تبني خط أنابيب لاستيراد البيانات أو تحتاج إلى تفريغ جاهز لـ CSV، سترى لماذا يؤدي تكوين الخيارات بهذه الطريقة إلى تجنب مفاجآت تحويل الأنواع.
@@ -135,8 +131,6 @@ foreach (DataRow row in dataTable.Rows)
 
 إذا كان هدفك النهائي هو ملف نصي عادي، يمكنك بسهولة تسلسل `DataTable` إلى CSV:
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة قابلة للتنفيذ مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
@@ -144,8 +138,3 @@ foreach (DataRow row in dataTable.Rows)
 - [تصدير سلاسل HTML من Excel إلى DataTable باستخدام Aspose.Cells for .NET: دليل خطوة بخطوة](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
 - [تصدير الخصائص المخصصة Excel PDF Aspose Cells Net](/cells/hongkong/net/workbook-operations/export-custom-properties-excel-pdf-aspose-cells-net/)
 - [Aspose Cells Java فلاتر التحميل المخصصة تصدير Excel](/cells/hongkong/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

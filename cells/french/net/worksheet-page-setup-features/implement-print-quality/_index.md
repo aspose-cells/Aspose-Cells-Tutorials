@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mettre en œuvre la qualité d'impression de la feuille de calcul
 
 ## Introduction
@@ -78,12 +72,3 @@ Vous pouvez obtenir un essai gratuit d'Aspose.Cells [ici](https://releases.aspos
 Oui ! Pour toute question ou assistance, vous pouvez consulter le [Forum Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### Comment obtenir un permis temporaire ?
 Vous pouvez demander un permis temporaire [ici](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

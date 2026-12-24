@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Manage Excel Tabs Visibility with Aspose.Cells in Java
 
 ## Introduction
@@ -150,12 +143,3 @@ You've learned how to manipulate Excel tab visibility using Aspose.Cells for Jav
 - [Support](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey to mastering Excel tab manipulation with Aspose.Cells for Java, and take full control of how you manage and present your data!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validación de datos condicional
-
 
 ## Introducción a Aspose.Cells para Java
 
@@ -114,11 +107,3 @@ Sí, Aspose.Cells para Java admite varios formatos de Excel, incluidos XLS, XLSX
 ### ¿Existen limitaciones para la validación de datos condicional en Aspose.Cells para Java?
 
 Si bien Aspose.Cells para Java ofrece funciones sólidas de validación de datos, es esencial revisar la documentación para conocer las limitaciones o consideraciones específicas al implementar reglas de validación complejas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

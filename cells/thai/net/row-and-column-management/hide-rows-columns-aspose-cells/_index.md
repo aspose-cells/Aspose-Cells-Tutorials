@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ซ่อนแถวและคอลัมน์ใน Aspose.Cells .NET
 
 ## การแนะนำ
@@ -102,11 +96,3 @@ fstream.Close();
 ใช่ครับ โดยวนผ่าน `Worksheets` คอลเลกชันในเวิร์กบุ๊ก คุณสามารถนำการซ่อนและยกเลิกการซ่อนไปใช้กับแผ่นงานหลายแผ่นได้
 ### ฉันต้องมีใบอนุญาตเพื่อใช้ Aspose.Cells สำหรับ .NET หรือไม่?  
 Aspose เสนอตัวเลือกใบอนุญาตชั่วคราว [ที่นี่](https://purchase.aspose.com/temporary-license/) หากคุณต้องการทดลองใช้งาน สำหรับใบอนุญาตเต็มรูปแบบ โปรดตรวจสอบ [รายละเอียดราคา](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการ TextBox ใน Excel ด้วย Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -190,12 +183,3 @@ Aspose.Cells สามารถรวมเข้ากับระบบต่�
 
 ## ทรัพยากร
 - **เอกสารประกอบ**:สำรวจคำแนะนำโดยละเอียดและ 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

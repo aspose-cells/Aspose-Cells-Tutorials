@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 콘텐츠 유형 속성 작업
 
 ## 소개
@@ -129,11 +123,3 @@ Aspose.Cells for .NET은 .NET 애플리케이션에서 Excel 파일을 만들고
 
 ### 더 많은 문서는 어디에서 찾을 수 있나요?
 더 자세한 지침은 다음을 참조하세요. [Aspose.Cells 문서](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

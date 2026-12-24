@@ -32,10 +32,6 @@ title: Excel munkafüzet mentése és névvel ellátott tartomány hozzáadása 
 url: /hu/net/excel-advanced-named-ranges/save-excel-workbook-and-add-named-range-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet mentése és névvel ellátott tartomány hozzáadása – Teljes C# útmutató
 
 Szükséged volt már arra, hogy **mentse az Excel munkafüzetet** miután néhány egyedi nevet elhelyeztél a lapon? Nem vagy egyedül. Sok jelentéskészítő eszközben vagy adat‑vezérelt alkalmazásban létrehozunk egy névvel ellátott tartományt, azt képletekben hivatkozzuk, majd a változásokat visszaírjuk a lemezre.
@@ -211,8 +207,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

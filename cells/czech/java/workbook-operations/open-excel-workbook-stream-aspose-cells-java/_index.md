@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak otevřít sešit aplikace Excel ze streamu pomocí Aspose.Cells v Javě
 
 **Zavedení**
@@ -171,11 +164,3 @@ V této příručce jsme se zabývali tím, jak otevřít sešit aplikace Excel 
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto komplexního průvodce budete dobře vybaveni k využití Aspose.Cells pro Javu ve svých projektech, což zvýší jak funkčnost, tak efektivitu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

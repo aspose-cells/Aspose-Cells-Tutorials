@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dataanalys Excel-diagram
-
 
 ## Introduktion
 
@@ -121,11 +114,3 @@ Aspose.Cells för Java stöder en mängd olika diagramtyper, inklusive stapeldia
 ### Var kan jag hitta fler resurser och handledningar om Aspose.Cells för Java?
 
 För fler resurser och handledningar om Aspose.Cells för Java, besök dokumentationen på [här](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

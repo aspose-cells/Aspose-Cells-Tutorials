@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells का उपयोग करके Excel में एक पंक्ति डालें .NET: C# डेवलपर्स के लिए एक व्यापक गाइड
 ## परिचय
 क्या आप C# के साथ Excel फ़ाइल प्रबंधन को स्वचालित करना चाहते हैं? Aspose.Cells for .NET एक शक्तिशाली लाइब्रेरी है जो व्यापक सुविधाएँ प्रदान करके इन कार्यों को सरल बनाती है। यह गाइड आपको Aspose.Cells for .NET का उपयोग करके Excel वर्कशीट में पंक्तियाँ सम्मिलित करने के बारे में बताएगी।
@@ -119,11 +112,3 @@ fstream.Close();
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 आज ही Aspose.Cells for .NET के साथ एक्सेल में महारत हासिल करने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

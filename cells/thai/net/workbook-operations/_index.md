@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การดำเนินการสมุดงาน Aspose.Cells
 
 ## การแนะนำ
@@ -599,13 +593,3 @@ Aspose.Cells สำหรับ .NET มอบชุดเครื่องม�
 
 ### [สร้างสมุดงานใหม่ใน C# – คู่มือการเขียนโปรแกรมเต็มรูปแบบ](./create-new-workbook-in-c-complete-programming-guide/)
 เรียนรู้วิธีสร้างสมุดงาน Excel ใหม่ด้วย C# โดยใช้ Aspose.Cells พร้อมขั้นตอนละเอียดครบถ้วน
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

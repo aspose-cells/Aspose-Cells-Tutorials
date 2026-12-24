@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके वर्कबुक के भीतर वर्कशीट ले जाएँ
 
 ## परिचय
@@ -91,11 +85,3 @@ Aspose.Cells एक शक्तिशाली .NET लाइब्रेरी
 Aspose.Cells विभिन्न एक्सेल प्रारूपों का समर्थन करता है, जिसमें XLS, XLSX, CSV और कई अन्य शामिल हैं।
 ### क्या Aspose.Cells का कोई निःशुल्क संस्करण उपलब्ध है?  
 हां, Aspose.Cells एक निःशुल्क परीक्षण संस्करण प्रदान करता है जिसे आप खरीदने से पहले देख सकते हैं। [निःशुल्क परीक्षण लिंक](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

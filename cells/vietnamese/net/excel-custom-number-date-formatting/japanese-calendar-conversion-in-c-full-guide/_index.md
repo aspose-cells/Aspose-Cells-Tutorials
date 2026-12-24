@@ -46,10 +46,6 @@ title: Chuyển đổi Lịch Nhật trong C# – Hướng dẫn đầy đủ
 url: /vi/net/excel-custom-number-date-formatting/japanese-calendar-conversion-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi Lịch Nhật trong C# – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ cần **japanese calendar conversion** khi lấy dữ liệu từ một bảng Excel? Bạn không phải là người duy nhất bối rối về cách chuyển “Reiwa 3‑04‑01” thành một .NET `DateTime` hợp lệ. Trong hướng dẫn này, chúng tôi sẽ trình bày một giải pháp sạch sẽ, từ đầu đến cuối, không chỉ chuyển đổi ngày theo niên hiệu Nhật mà còn cho bạn thấy cách **extract datetime from excel** các ô bằng Aspose.Cells. Khi kết thúc, bạn sẽ có một ứng dụng console sẵn sàng chạy và hiểu rõ tại sao cài đặt văn hoá lại quan trọng.
@@ -268,8 +264,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Làm Chủ Hệ Thống Ngày 1904 trong Excel Sử Dụng Aspose.Cells Java cho Các Hoạt Động Ô Hiệu Quả](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
 - [Chuyển Đổi Tham Chiếu Ô Excel Sử Dụng Aspose.Cells .NET: Hướng Dẫn Toàn Diện](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
 - [Làm Chủ Chuyển Đổi HTML sang Excel Sử Dụng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/aspose-cells-net-html-layout-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

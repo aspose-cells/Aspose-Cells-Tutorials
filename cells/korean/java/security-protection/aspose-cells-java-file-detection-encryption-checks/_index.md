@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용한 파일 탐지 및 암호화 검사 마스터링
 
 ## 소개
@@ -187,11 +180,3 @@ JVM 옵션을 활용하여 애플리케이션의 요구 사항에 맞게 힙 크
 - **지원 포럼:** [Aspose.Cells 지원](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells의 강력한 기능을 활용하여 Java 프로그래밍 실력을 한 단계 높여 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

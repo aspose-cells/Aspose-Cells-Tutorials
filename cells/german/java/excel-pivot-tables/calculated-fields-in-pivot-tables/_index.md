@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Berechnete Felder in Pivot-Tabellen
 
 ## Einführung
@@ -85,11 +79,3 @@ Herzlichen Glückwunsch! Sie haben gelernt, wie Sie mit Aspose.Cells für Java b
 
 ### Wo finde ich weitere Ressourcen zu Aspose.Cells für Java?
    Sie können die API-Dokumentation unter folgender Adresse einsehen: [Aspose.Cells für Java-Dokumentation](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

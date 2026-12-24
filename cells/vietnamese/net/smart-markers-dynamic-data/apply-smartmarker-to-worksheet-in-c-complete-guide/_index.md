@@ -44,10 +44,6 @@ title: Áp dụng SmartMarker vào Bảng tính trong C# – Hướng dẫn chi 
 url: /vi/net/smart-markers-dynamic-data/apply-smartmarker-to-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng SmartMarker vào Worksheet trong C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **áp dụng SmartMarker vào worksheet** mà không phải vật lộn với các tham chiếu ô cấp thấp? Bạn không phải là người duy nhất. Trong nhiều kịch bản báo cáo, bạn có mô hình dữ liệu master‑detail và cần bảng tính tự động mở rộng — chính là lúc SmartMarker tỏa sáng.
@@ -243,8 +239,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ đến các kỹ thuật �
 - [Excel Automation in .NET: Using Aspose.Cells for FileStream Creation and Worksheet Protection](/cells/english/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
 - [How to Split Worksheet Panes in Excel Using Aspose.Cells .NET for Enhanced Data Analysis](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Generate Excel Worksheet Thumbnails Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

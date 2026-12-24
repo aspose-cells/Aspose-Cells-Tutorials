@@ -51,10 +51,6 @@ title: Hur man bevarar diagram – bevara diagramformat i PowerPoint C#
 url: /sv/net/setting-chart-appearance/how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # så här bevarar du diagram – bevara diagramformat i PowerPoint C#
 
 Har du någonsin undrat **hur man bevarar diagram** när du behöver exportera eller manipulera en PowerPoint‑fil programatiskt? Kanske har du provat en snabb‑sparning och diagrammet blev en statisk bild, vilket förstörde den redigerbarhet du räknade med.  
@@ -197,8 +193,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man exporterar Excel-diagram till PDF med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Hur man konverterar Excel-diagram till SVG med Aspose.Cells för .NET (Steg‑för‑steg‑guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Hur man skapar diagram i Excel med Aspose.Cells för .NET: En utvecklarguide](/cells/english/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

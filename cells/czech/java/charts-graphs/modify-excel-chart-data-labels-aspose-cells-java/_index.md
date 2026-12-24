@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak upravit popisky dat grafu v Excelu pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -202,11 +195,3 @@ Prozkoumejte další funkce, které Aspose.Cells nabízí, jako je vytváření 
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Využitím Aspose.Cells pro Javu můžete automatizovat a vylepšit své pracovní postupy související s Excelem s přesností a snadností. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

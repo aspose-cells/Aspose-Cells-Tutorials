@@ -59,10 +59,6 @@ title: Docker'da Konteyner Portunu Açığa Çıkarma – Tam Dockerfile Kılavu
 url: /tr/python/import-and-export/expose-container-port-in-docker-full-dockerfile-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docker’da Konteyner Portunu Açma – Tam Dockerfile Rehberi
 
 Python API'nizi konteynerleştirirken **expose container port** nasıl yapılır diye hiç merak ettiniz mi? Tek başınıza değilsiniz. Çoğu geliştirici aynı sorunu yaşıyor: uygulama yerel olarak çalışıyor, ancak Docker içinde dış dünyadan erişilemiyor. Bu öğreticide, sadece **expose container port** değil, aynı zamanda **set working directory docker**, **dockerfile copy app** ve **copy source into container** yapan tam bir Dockerfile üzerinden geçeceğiz—**dockerize python api** yapmanız için ihtiyacınız olan tüm parçalar, zahmetsizce.
@@ -293,8 +289,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step-by-Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Copy Data in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

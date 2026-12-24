@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Anpassa Excel-teman med Aspose.Cells .NET: En omfattande guide för programmerare
 
 ## Introduktion
@@ -156,11 +149,3 @@ Genom att följa den här handledningen har du lärt dig hur du anpassar Excel-t
 - **Gratis provperiod:** Börja med en testperiod för att utvärdera funktionerna på [Aspose Gratis Provperiod](https://releases.aspose.com/cells/net/)
 
 Att implementera anpassade teman i Excel med Aspose.Cells för .NET kan förvandla din datapresentation. Testa det och se skillnaden i dina projekt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

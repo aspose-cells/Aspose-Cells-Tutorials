@@ -50,10 +50,6 @@ title: Jak povolit písma při převodu Excelu do XPS – kompletní průvodce
 url: /cs/net/xps-and-pdf-operations/how-to-enable-fonts-when-converting-excel-to-xps-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak povolit písma při převodu Excelu na XPS – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak povolit písma**, aby váš převod Excel‑to‑XPS vypadal přesně jako originální sešit? Nejste v tom sami. Mnoho vývojářů narazí na problém, kdy výsledný soubor XPS ztrácí vlastní varianty písem, takže dokument vypadá nevýrazně.  
@@ -195,8 +191,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak nastavit styly písma v Excelu pomocí Aspose.Cells pro .NET (průvodce krok za krokem)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [Jak extrahovat písma z Excel souborů pomocí Aspose.Cells pro .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Jak převést listy Excelu na obrázky pomocí Aspose.Cells .NET (průvodce krok za krokem)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

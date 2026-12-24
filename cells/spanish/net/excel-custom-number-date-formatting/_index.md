@@ -7,10 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formato de fecha y número personalizado de Excel
 
 ## Introducción
@@ -95,10 +91,3 @@ Aprenda a convertir fechas del calendario japonés en C# usando Aspose.Cells par
 
 ### [Cómo usar CultureInfo del calendario japonés en C# para escribir fechas en Excel](./how-to-use-japanese-calendar-cultureinfo-in-c-to-write-dates/)
 Aprenda a utilizar CultureInfo del calendario japonés en C# para escribir fechas correctamente en archivos Excel con Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

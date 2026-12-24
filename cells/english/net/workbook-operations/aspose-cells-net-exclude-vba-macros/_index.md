@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Load Excel Files Without VBA Macros Using Aspose.Cells for .NET | Workbook Operations Guide
 
 ## Introduction
@@ -174,12 +167,3 @@ For further reading and tools, explore these links:
 - **Free Trial and Temporary License:** [Temporary License Page](https://purchase.aspose.com/temporary-license/)
 
 Engage with the community and support through the [Aspose Forum](https://forum.aspose.com/c/cells/9) for any questions or to share your experiences. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

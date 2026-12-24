@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo combinar celdas de Excel con Aspose.Cells .NET: Guía para desarrolladores
 
 Excel es una herramienta indispensable para la gestión y el análisis de datos. Combinar celdas puede mejorar la presentación de los datos, haciéndolos más legibles y organizados. Esta guía le guía a través del proceso de combinar celdas en una hoja de cálculo de Excel con Aspose.Cells para .NET, una potente biblioteca que simplifica el trabajo con hojas de cálculo mediante programación.
@@ -163,11 +156,3 @@ A: Aspose.Cells admite varios formatos, incluidos XLSX, CSV, HTML, PDF, etc. Con
 - **Foro de soporte**:Únase a las discusiones y obtenga ayuda sobre el [Foros de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¿Listo para probarlo? ¡Descarga Aspose.Cells hoy mismo y empieza a optimizar tus archivos de Excel mediante programación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

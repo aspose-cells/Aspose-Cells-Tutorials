@@ -61,12 +61,6 @@ url: /zh-hant/java/automation-batch-processing/excel-filtering-aspose-cells-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells for Java 篩選 Excel
 
 ## 介紹
@@ -258,12 +252,3 @@ A: Aspose.Cells 支援 JDK 8 至 JDK 21；請於發行說明中確認特定�
 - [精通 Aspose.Cells for Java：高效載入與修改 Excel 工作簿](/cells/java/workbook-operations/aspose-cells-java-load-modify-excel/)
 - [使用 Aspose.Cells Java 進行 Excel 自動化：工作簿操作完整指南](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-master-workbook-manipulation/)
 - [優化 Java Excel 載入：使用 Aspose.Cells 實作自訂工作表篩選提升效能](/cells/java/performance-optimization/java-excel-optimization-aspose-cells-filters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

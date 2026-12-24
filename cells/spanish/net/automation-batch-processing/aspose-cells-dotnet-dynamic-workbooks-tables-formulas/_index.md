@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Libros dinámicos de Excel con Aspose.Cells .NET
 
 ## Introducción
@@ -182,11 +175,3 @@ Este tutorial ofrece una guía completa sobre la creación de libros de trabajo 
    - Una potente biblioteca que permite a los desarrolladores trabajar con hojas de cálculo de Excel en un entorno .NET, ofreciendo funciones como creación de libros de trabajo, manipulación de datos y cálculos de fórmulas.
 2. **¿Cómo instalo Aspose.Cells para .NET?**
    - Utilice los comandos de la CLI .NET o de la consola del administrador de paquetes proporcionados anteriormente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

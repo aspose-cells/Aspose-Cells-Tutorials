@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 HTML 儲存選項為表格元素樣式新增前綴
 
 ## 介紹
@@ -105,11 +99,3 @@ Aspose.Cells for .NET 是一個功能強大的程式庫，用於在 .NET 應用�
 絕對地！你可以拿一個 [點此免費試用](https://releases.aspose.com/) 測試該庫。
 ### 我可以發布有關 Aspose.Cells 的問題嗎？  
 是的，您可以透過在 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

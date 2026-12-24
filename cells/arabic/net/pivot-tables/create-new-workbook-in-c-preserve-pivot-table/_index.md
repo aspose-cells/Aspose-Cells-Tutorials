@@ -22,10 +22,6 @@ title: إنشاء مصنف جديد في C# – الحفاظ على جدول ا�
 url: /ar/net/pivot-tables/create-new-workbook-in-c-preserve-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل جديد في C# – الحفاظ على جدول Pivot
 
 هل احتجت يومًا إلى **إنشاء دفتر عمل جديد** في C# يحتوي على نسخة مطابقة تمامًا من جدول Pivot من ملف آخر؟ لست وحدك. في العديد من خطوط تقارير البيانات يكون جدول Pivot هو قلب التحليل، وفقدان تعريفه عند نقل البيانات كابوس.
@@ -184,8 +180,3 @@ namespace PivotCopyDemo
 الخطوات التالية؟ جرّب تعديل النطاق المنسوخ ليشمل المخططات التي تشير إلى نفس جدول Pivot، أو جرب `PasteOptions` للحفاظ على التنسيق بدقة. النمط نفسه يعمل مع كائنات Aspose.Cells الأخرى مثل الجداول والنطاقات المسماة، لذا لا تتردد في توسيعه.
 
 هل تواجه تحديًا—ربما جدول Pivot يجلب بيانات من قاعدة بيانات خارجية، أو دفتر عمل موجود في السحابة؟ اترك تعليقًا أدناه، وسنواجهه معًا. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

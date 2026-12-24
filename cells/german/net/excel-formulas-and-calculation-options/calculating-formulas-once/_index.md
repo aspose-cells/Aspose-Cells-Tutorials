@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formeln einmalig programmgesteuert in Excel berechnen
 
 ## Einführung
@@ -97,11 +91,3 @@ Ja, Sie können bestimmte Formeln berechnen, indem Sie auf bestimmte Zellen oder
 Aspose.Cells unterstützt eine Vielzahl von Dateiformaten, darunter XLS, XLSX, CSV und viele mehr.
 ### Wie erhalte ich Support für Aspose.Cells?
 Unterstützung erhalten Sie durch die [Aspose-Forum](https://forum.aspose.com/c/cells/9) wo Sie Fragen stellen und Antworten von der Community erhalten können.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

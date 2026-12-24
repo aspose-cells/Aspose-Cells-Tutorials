@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sorok és oszlopok elrejtése Excelben az Aspose.Cells .NET használatával
 
 Üdvözlünk ebben az átfogó útmutatóban, amely bemutatja az Aspose.Cells for .NET használatát az Excel-munkalapok sorainak és oszlopainak láthatóságának kezelésére. Ha pontos irányításra van szüksége a táblázat megjelenítése felett, ez az oktatóanyag tökéletes az Ön számára. Bemutatjuk, hogyan manipulálhatja hatékonyan az Excel-fájlokat az Aspose.Cells segítségével.
@@ -172,11 +165,3 @@ Készen áll a következő lépésre? Alkalmazza ezeket a megoldásokat projektj
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

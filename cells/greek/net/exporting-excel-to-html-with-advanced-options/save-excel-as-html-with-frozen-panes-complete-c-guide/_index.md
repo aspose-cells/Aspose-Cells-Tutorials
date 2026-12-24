@@ -23,10 +23,6 @@ title: Αποθήκευση του Excel ως HTML με Παγωμένα Πλα�
 url: /el/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Excel ως HTML – Πλήρης Οδηγός C#
 
 Έχετε χρειαστεί ποτέ να **αποθηκεύσετε το Excel ως HTML** αλλά να ανησυχείτε ότι οι παγωμένες γραμμές ή στήλες θα εξαφανιστούν; Δεν είστε μόνοι. Σε αυτόν τον οδηγό θα δούμε **πώς να εξάγουμε το Excel σε HTML** διατηρώντας εκείνα τα χρήσιμα freeze panes, χρησιμοποιώντας τη δημοφιλή βιβλιοθήκη Aspose.Cells για .NET.
@@ -245,8 +241,3 @@ class FullExportDemo
 ```
 
 Εκτελέστε το πρόγραμμα (`dotnet run`) και θα καταλήξετε με
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: How to use WRAPCOLS in C# and save workbook as XLSX
 url: /net/row-and-column-management/how-to-use-wrapcols-in-c-and-save-workbook-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to use WRAPCOLS in C# and save workbook as XLSX
 
 If you need to **how to use WRAPCOLS** to reorganize data in an Excel file, this guide shows you a complete, runnable solution. You’ll see an **excel wrapcols example**, learn how to **split range into rows** with WRAPROWS, and finish by **save workbook as XLSX**—all done **programmatically**.
@@ -221,17 +217,10 @@ You now know **how to use WRAPCOLS** to split a vertical range into multiple col
 
 Happy coding, and enjoy automating your Excel workflows!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [how to use wrapcols in C# – Full Guide with Excel WRAPROWS & Recalculate Formulas](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [How to Use WRAPCOLS in C# – Reshape an Array to a Matrix in Excel](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
 - [How to Use WRAPCOLS – Complete Guide for C# Excel Automation](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

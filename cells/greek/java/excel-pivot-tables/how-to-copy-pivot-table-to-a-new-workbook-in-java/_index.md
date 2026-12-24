@@ -56,10 +56,6 @@ title: Πώς να αντιγράψετε έναν συγκεντρωτικό π
 url: /el/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αντιγράψετε έναν πίνακα Pivot σε νέο βιβλίο εργασίας σε Java
 
 Αν χρειάζεται να **αντιγράψετε έναν πίνακα pivot** από ένα αρχείο Excel σε άλλο, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, εκτελέσιμη λύση. Θα δείτε πώς να διατηρήσετε τον ορισμό του pivot, να κρατήσετε όλη τη μορφοποίηση και να αποφύγετε κοινά προβλήματα κατά την αντιγραφή μιας περιοχής Excel.
@@ -189,8 +185,3 @@ srcSheet.getCells().copyRange("A1:G15", destSheet.getCells(), "A1", copyOptions)
 - [Create New Workbook in Java – Full Guide to Copy Pivot Table](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
 - [Copy Pivot Table Between Workbooks – Step‑by‑Step Java Guide](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
 - [How to copy range and preserve a pivot table in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

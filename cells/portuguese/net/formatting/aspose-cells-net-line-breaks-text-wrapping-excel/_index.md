@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementar quebras de linha e quebra de texto no Excel usando Aspose.Cells para .NET
 
 ## Introdução
@@ -163,11 +156,3 @@ Para uma exploração mais aprofundada, experimente diferentes estilos e formato
 - **Licença de compra:** Explore as opções de licenciamento em seus [página de compra](https://purchase.aspose.com/buy).
 - **Teste gratuito e licença temporária:** Experimente os recursos sem compromisso em [Seção de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoiar:** Participe do fórum da comunidade para obter suporte e discussões relacionadas ao Aspose.Cells em seu [página do fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

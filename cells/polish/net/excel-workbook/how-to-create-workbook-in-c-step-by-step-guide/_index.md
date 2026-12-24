@@ -24,10 +24,6 @@ title: Jak stworzyć skoroszyt w C# – przewodnik krok po kroku
 url: /pl/net/excel-workbook/how-to-create-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć skoroszyt w C# – Kompletny samouczek programistyczny
 
 Zastanawiałeś się kiedyś **jak utworzyć skoroszyt** w C# bez spędzania godzin na poszukiwaniu przykładów? Nie jesteś sam. W wielu projektach — czy to tworzysz silnik raportowy, generator faktur, czy narzędzie do eksportu danych — możliwość szybkiego wygenerowania pliku Excel to prawdziwy przyspieszacz produktywności.
@@ -257,8 +253,3 @@ Ręczne iterowanie wymaga samodzielnego tworzenia arkuszy, kopiowania stylów i 
 * **Pro tip:** Używaj opisowych nazw arkuszy (`Detail_${MasterId}`), aby ułatwić nawigację użytkownikom końcowym.  
 * **Uwaga:** Unikaj duplikatów nazw arkuszy, gdy dwa wiersze master mają ten sam identyfikator. Upewnij się, że klucz master jest naprawdę unikalny.  
 * **Wskazówka wydajnościowa:** Jeśli generujesz tysiące wierszy, wywołaj `Workbook.BeginUpdate()` przed przetwarzaniem i `Workbook.EndUpdate` po zakończeniu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Obliczanie stron skoroszytu i arkusza kalkulacyjnego za pomocą Aspose.Cells Java
 
 W dzisiejszym szybko zmieniającym się cyfrowym świecie efektywne zarządzanie dokumentami jest kluczowe. Niezależnie od tego, czy jesteś programistą, czy analitykiem danych, wiedza o tym, ile stron będzie obejmował Twój skoroszyt lub arkusz roboczy, może być bezcenna. Dzięki mocy Aspose.Cells for Java obliczanie liczby stron staje się bezproblemowe, umożliwiając optymalizację obsługi i prezentacji dokumentów. Ten samouczek przeprowadzi Cię przez implementację funkcji, która oblicza i drukuje całkowitą liczbę stron w skoroszycie i jego arkuszach roboczych za pomocą Aspose.Cells Java.
@@ -195,11 +188,3 @@ A5: Tak, Aspose.Cells można łatwo zintegrować z projektami za pomocą Maven l
 - **Bezpłatna wersja próbna**: [Zacznij od bezpłatnego okresu próbnego](https://releases.aspose.com/cells/java/)
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum społeczności Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

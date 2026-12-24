@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel の列幅をピクセル単位で設定する
 
 ## 導入
@@ -185,12 +178,3 @@ Excel の自動化についてさらに詳しく知りたいですか? 次のプ
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 このチュートリアルが皆様のプロジェクトでAspose.Cells for .NETのパワーを活用できるよう、お役に立てれば幸いです。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

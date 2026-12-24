@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET 中的 Excel 到 PDF 转换
 
 ## 介绍
@@ -92,11 +86,3 @@ Aspose.Cells 支持 .NET Framework 4.0 及更高版本。
 除了 PDF，您还可以保存为 XLSX、CSV 等格式！
 ### 在哪里可以找到有关 Aspose.Cells 的更多文档？
 您可以参考 [文档在这里](https://reference.aspose.com/cells/net/) 了解更多深入信息。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

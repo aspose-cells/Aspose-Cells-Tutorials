@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizace Excelu v Javě: Načtení sešitů a použití sdílených vzorců pomocí Aspose.Cells
 
 ## Zavedení
@@ -171,12 +164,3 @@ Jste připraveni uvést tyto dovednosti do praxe? Implementujte toto řešení v
 - **Fórum podpory:** [Komunita podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu k zvládnutí automatizace Excelu s Aspose.Cells Java a transformujte způsob, jakým nakládáte s daty!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

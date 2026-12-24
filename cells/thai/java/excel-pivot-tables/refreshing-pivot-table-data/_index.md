@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การรีเฟรชข้อมูลตารางสรุปข้อมูล
-
 
 ตารางสรุปข้อมูลเป็นเครื่องมือที่มีประสิทธิภาพในการวิเคราะห์ข้อมูล ช่วยให้คุณสรุปและแสดงภาพชุดข้อมูลที่ซับซ้อนได้ อย่างไรก็ตาม หากต้องการใช้ประโยชน์สูงสุดจากข้อมูลเหล่านี้ สิ่งสำคัญคือต้องอัปเดตข้อมูลของคุณให้ทันสมัยอยู่เสมอ ในคู่มือทีละขั้นตอนนี้ เราจะแสดงวิธีการรีเฟรชข้อมูลในตารางสรุปข้อมูลโดยใช้ Aspose.Cells สำหรับ Java
 
@@ -92,11 +85,3 @@ workbook.save(outputFilePath);
    - ใช่ คุณสามารถกำหนดเวลาการรีเฟรชข้อมูลอัตโนมัติได้โดยใช้ไลบรารี Aspose.Cells และ Java scheduling วิธีนี้ช่วยให้คุณสามารถอัปเดต Pivot Table ของคุณได้โดยไม่ต้องดำเนินการด้วยตนเอง
 
 ตอนนี้คุณมีความรู้ในการรีเฟรชข้อมูล Pivot Table ใน Aspose.Cells สำหรับ Java แล้ว ทำให้การวิเคราะห์ของคุณแม่นยำและก้าวล้ำหน้าในการตัดสินใจตามข้อมูลของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

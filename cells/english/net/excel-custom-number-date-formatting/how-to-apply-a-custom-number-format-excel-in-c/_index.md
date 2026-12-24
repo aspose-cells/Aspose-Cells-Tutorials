@@ -49,10 +49,6 @@ title: How to apply a custom number format excel in C#
 url: /net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to apply a custom number format excel in C#
 
 If you need a **custom number format excel** that shows a specific number of significant digits, this guide shows you exactly how to do it in C#. You’ll see how to set significant digits, create an Excel workbook, and save the workbook as an XLSX file—all with a few lines of code.
@@ -199,17 +195,10 @@ These topics build on the same `Workbook` and `Worksheet` concepts demonstrated 
 
 You learned how to **custom number format excel** by configuring `NumberFormatOptions` to **set significant digits**, creating an Excel workbook in C#, writing values, and **saving the workbook as an XLSX** file. The complete, runnable code above shows every step, explains why each part is necessary, and provides tips for common variations. Feel free to adapt the snippets to your own projects and experiment with other formatting scenarios.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Custom Number Format Excel in C# – Complete Guide](/cells/english/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
 - [Create Excel Workbook C# – Limit Significant Digits Excel](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
 - [How to apply number format excel with Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

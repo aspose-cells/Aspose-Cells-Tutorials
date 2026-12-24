@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Utilizzo di caratteri personalizzati nelle caselle di testo di Excel con Aspose.Cells per .NET: una guida completa
 
 ## Introduzione
@@ -183,12 +176,3 @@ Per ulteriori approfondimenti e risoluzione dei problemi:
 - **Forum di supporto**: Interagisci con la comunità su [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Ci auguriamo che questo tutorial sia stato informativo e ti abbia aiutato a usare Aspose.Cells in modo efficace nei tuoi progetti. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells'i kullanarak İç İçe Pivot Tabloları Yenileme ve Hesaplama için Kapsamlı Kılavuz
 
 ## giriiş
@@ -201,11 +194,3 @@ Bu kılavuzda, Java için Aspose.Cells kullanarak iç içe geçmiş pivot tablol
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Bu kapsamlı kılavuzu takip ederek, Java için Aspose.Cells'i kullanarak karmaşık Excel veri yönetimi görevlerinin üstesinden gelmek için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

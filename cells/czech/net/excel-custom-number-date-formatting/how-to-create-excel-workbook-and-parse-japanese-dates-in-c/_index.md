@@ -35,10 +35,6 @@ title: Jak vytvořit sešit Excelu a parsovat japonské datumy v C#
 url: /cs/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit Excel sešit a parsovat japonské datumy v C#
 
 Pokud potřebujete **vytvořit Excel sešit** od nuly, tento návod vám ukáže přesně jak. Naučíte se **nastavit hodnotu buňky** pomocí řetězce s japonským era datem, **aplikovat vlastní formát**, který rozumí éře, a nakonec **přečíst buňku s datem** a získat .NET `DateTime`. Kompletní příklad funguje s nejnovější verzí Aspose.Cells pro .NET, takže můžete kód zkopírovat‑vložit do libovolného C# projektu.
@@ -195,8 +191,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create Excel Workbook in C# – Apply Custom Number Format](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
 - [Create Excel Workbook with Custom Format – C# Guide](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
 - [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

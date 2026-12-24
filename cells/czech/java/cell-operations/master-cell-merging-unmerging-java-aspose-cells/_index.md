@@ -12,12 +12,6 @@ url: /cs/java/cell-operations/master-cell-merging-unmerging-java-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit sloučený hlavičkový Excel s Aspose.Cells pro Java
 
 ## Úvod
@@ -239,11 +233,3 @@ A: Po sloučení získáte buňku v levém horním rohu a upravíte její vlastn
 **Poslední aktualizace:** 2026-03-28  
 **Testováno s:** Aspose.Cells 25.3 (Java)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

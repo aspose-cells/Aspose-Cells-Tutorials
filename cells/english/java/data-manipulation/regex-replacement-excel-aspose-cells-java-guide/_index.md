@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Perform Regex Replacement in Excel Using Aspose.Cells for Java: A Comprehensive Guide
 
 ## Introduction
@@ -176,11 +169,3 @@ Consider exploring other features of Aspose.Cells, such as data validation or ch
 - Free Trial: [Get Free Trial](https://releases.aspose.com/cells/java/)
 - Temporary License: [Obtain a Temporary License](https://purchase.aspose.com/temporary-license/)
 - Support: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

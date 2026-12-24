@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Tanda Tangan Digital ke File Excel Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -189,11 +182,3 @@ Anda kini telah mempelajari cara menambahkan tanda tangan digital ke buku kerja 
 **Következő lépések:**
 - Bereksperimen dengan berbagai jenis sertifikat
 - Jelajahi fitur tambahan yang disediakan oleh Aspose.Cells untuk manipulasi spreadsheet yang lebih canggih
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

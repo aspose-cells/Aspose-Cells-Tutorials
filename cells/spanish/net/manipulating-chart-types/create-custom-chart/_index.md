@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un gráfico personalizado
 
 ## Introducción
@@ -78,7 +72,6 @@ Worksheet worksheet = workbook.Worksheets[0];
 Esta línea accede a la primera hoja de cálculo (índice 0). Aspose.Cells permite tener varias hojas de cálculo para que puedas elegir según tus necesidades.
 
 ## Paso 4: Agregar datos de muestra a la hoja de trabajo
-
 
 Con la hoja de cálculo lista, es momento de agregar datos de muestra a las celdas. Un conjunto de datos simple nos ayudará a visualizar mediante gráficos de forma más eficaz.
 
@@ -173,11 +166,3 @@ Sí, puede obtener una licencia temporal de [este enlace](https://purchase.aspos
 
 ### ¿Dónde puedo encontrar más documentación sobre Aspose.Cells?
 Puedes explorar la documentación completa [aquí](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

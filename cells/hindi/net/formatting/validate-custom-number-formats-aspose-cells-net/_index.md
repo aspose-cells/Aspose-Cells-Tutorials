@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके कस्टम नंबर प्रारूपों को कैसे लागू और मान्य करें
 
 ## परिचय
@@ -184,12 +177,3 @@ Aspose.Cells के साथ काम करते समय, इन प्र
 - **सहयता मंच**: [Aspose सामुदायिक समर्थन](https://forum.aspose.com/c/cells/9) 
 
 .NET के लिए Aspose.Cells को लागू करने से न केवल आपकी एक्सेल फ़ाइल हैंडलिंग क्षमताएँ बढ़ती हैं, बल्कि कस्टम नंबर फ़ॉर्मेट की मज़बूत मान्यता भी सुनिश्चित होती है, जिससे ज़्यादा विश्वसनीय एप्लिकेशन बनते हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

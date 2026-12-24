@@ -17,10 +17,6 @@ title: ネストされたJSONを解析する C# – JSONペイロードを作成
 url: /ja/net/smart-markers-dynamic-data/parse-nested-json-c-create-json-payload-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ネストされた JSON の解析 C# – JSON ペイロードの作成 C#  
 
 **ネストされた JSON C# を解析**したいけど、どこから始めればいいか分からないことはありませんか？ あなたは一人ではありません。多くの開発者が、オブジェクト内に配列が含まれるデータに直面したときに壁にぶつかります。嬉しいことに、数行のコードで **JSON ペイロード C# の作成** ができ、SmartMarkers がネストされた構造を自動でたどってくれます。  
@@ -178,8 +174,3 @@ Order Id: 2
 自由に実験してください。`Orders` 配列を顧客、請求書、または任意の階層データに置き換えても **parse nested json c#** のパターンは変わりません。
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

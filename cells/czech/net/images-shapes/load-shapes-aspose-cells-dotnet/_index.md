@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektivní načítání tvarů pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -135,11 +128,3 @@ A: Využijte fórum Aspose nebo se obraťte na jejich zákaznický servis.
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Zvládnutím těchto technik můžete výrazně vylepšit své schopnosti práce se soubory Excel v aplikacích .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

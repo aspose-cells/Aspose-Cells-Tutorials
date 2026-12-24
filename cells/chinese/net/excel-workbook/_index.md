@@ -7,10 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 工作簿
 
 ## 介绍
@@ -63,7 +59,6 @@ Excel 工作表中的已定义名称可以方便地管理数据。它们使公�
 
 那么，何不抓住这个机会提升你的 Excel 技能呢？每个教程不仅提供指导，还能让你积极参与学习过程。有了这些触手可及的工具，你将能够更好地应对任何挑战。 
 
-
 ## 教程 
 标题 | 描述 |
 | --- | --- |
@@ -93,13 +88,6 @@ Excel 工作表中的已定义名称可以方便地管理数据。它们使公�
 | [使用 C# 创建 Excel 工作簿 – 完整指南与展开功能](./create-excel-workbook-c-full-guide-with-expand-function/) 通过本完整分步指南，学习使用 Aspose.Cells for .NET 在 C# 中创建 Excel 工作簿并实现展开功能。|  
 | [在 C# 中创建 Excel 工作簿并保存到文件](./create-excel-workbook-and-save-it-to-file-in-c/) 通过本分步指南了解如何使用 Aspose.Cells for .NET 在 C# 中创建 Excel 工作簿并将其保存为文件。|
 
-
-
-
-
-
-
-
 | [在 C# 中创建 Excel 工作簿](./create-excel-workbook-in-c-step-by-step-guide/) 通过本分步教程学习如何使用 Aspose.Cells for .NET 在 C# 中创建 Excel 工作簿。|  
 | [在 C# 中创建新工作簿 – 添加公式并保存 Excel 文件](./create-new-workbook-in-c-add-formula-and-save-excel-file/) 通过本分步指南了解如何使用 Aspose.Cells for .NET 在 C# 中创建新工作簿、添加公式并保存为 Excel 文件。|  
 | [使用 C# 创建 Excel 工作簿 – 从 JSON 生成 XLSX](./create-excel-workbook-c-generate-xlsx-from-json/) 通过本分步教程，学习如何使用 Aspose.Cells for .NET 在 C# 中将 JSON 数据转换为 XLSX 工作簿。|  
@@ -112,10 +100,3 @@ Excel 工作表中的已定义名称可以方便地管理数据。它们使公�
 | [使用 Aspose.Cells 创建 Excel 工作簿 – 完整指南](./create-excel-workbook-with-aspose-cells-full-guide/) 通过本完整指南，使用 Aspose.Cells for .NET 创建 Excel 工作簿的每一步骤。|  
 | [使用 C# 创建 Excel 工作簿并写入数据 – 完整分步指南](./create-excel-workbook-and-write-data-in-c-full-step-by-step/) 通过本详细的分步教程了解如何使用 Aspose.Cells for .NET 在 C# 中创建 Excel 工作簿并写入数据。|  
 | [在 C# 中创建 Excel 工作簿并向工作表添加日期](./create-excel-workbook-and-add-date-to-worksheet-in-c/) 通过本分步指南了解如何使用 Aspose.Cells for .NET 在 C# 中创建 Excel 工作簿并向工作表写入日期。|  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

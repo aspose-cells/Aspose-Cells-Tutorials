@@ -39,10 +39,6 @@ title: Tạo sổ làm việc Excel với các thuộc tính tùy chỉnh trong 
 url: /vi/java/workbook-operations/create-excel-workbook-with-custom-properties-in-java-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo workbook Excel với các thuộc tính tùy chỉnh trong Java – hướng dẫn từng bước
 
 Nếu bạn cần **tạo workbook Excel** một cách lập trình, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ thấy cách thêm một thuộc tính tùy chỉnh như tác giả, lưu tệp dưới dạng workbook XLSB, và xác minh rằng thuộc tính vẫn tồn tại.  
@@ -243,8 +239,3 @@ Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ
 - [Tạo Excel Workbook và Thêm Nhãn với Aspose.Cells cho Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [Cách Tạo và Xuất Excel sang HTML bằng Aspose.Cells Java \| Hướng dẫn Thao tác Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Cách Thêm Worksheet trong Excel bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

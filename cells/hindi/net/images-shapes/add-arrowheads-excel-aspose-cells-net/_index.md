@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel में एरोहेड्स कैसे जोड़ें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -192,11 +185,3 @@ workbook.Save(dataDir + "EnhancedReport.xlsx");
 - **खरीद लाइसेंस**: व्यावसायिक उपयोग के लिए अपना पूर्ण लाइसेंस प्राप्त करें [यहाँ](https://purchase.aspose.com/buy).
 - **मुफ्त परीक्षण**: सुविधाओं का परीक्षण करने के लिए एक अस्थायी संस्करण डाउनलोड करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/cells/net/).
 - **सहायता**: प्रश्नों के लिए, Aspose समुदाय फोरम में शामिल हों [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

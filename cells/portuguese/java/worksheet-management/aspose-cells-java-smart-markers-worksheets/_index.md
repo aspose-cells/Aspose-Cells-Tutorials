@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells Java: Utilize Marcadores Inteligentes para Dados Dinâmicos em Planilhas
 
 Bem-vindo ao guia definitivo sobre como aproveitar o poder do Aspose.Cells para Java para implementar marcadores inteligentes e acessar planilhas perfeitamente. Neste tutorial, exploraremos como você pode automatizar a geração de arquivos do Excel com dados dinâmicos usando os recursos robustos do Aspose.Cells.
@@ -204,11 +197,3 @@ A5: Visite o [Documentação Aspose](https://reference.aspose.com/cells/java/) p
 - **Teste grátis**: [Downloads de teste](https://releases.aspose.com/cells/java/)
 - **Licença Temporária**: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: [Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

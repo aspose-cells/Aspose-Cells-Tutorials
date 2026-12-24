@@ -22,10 +22,6 @@ title: Excel에서 PPT 만들기 – 완전한 C# 자동화 가이드
 url: /ko/net/converting-excel-files-to-other-formats/create-ppt-from-excel-full-c-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 PPT 만들기 – 전체 C# 자동화 가이드
 
 PowerPoint를 수동으로 열지 않고 **Excel에서 PPT 만들기**가 궁금했나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 주간 보고서, 영업 대시보드, 자동 이메일 뉴스레터 등에서 스프레드시트를 즉시 슬라이드 덱으로 변환해야 합니다. 좋은 소식은? 몇 줄의 C# 코드만으로 **Excel을 PPT로 변환**하고, 더 큰 워크플로우의 일부로 **Excel을 PPT로 자동화**할 수 있다는 것입니다.
@@ -267,8 +263,3 @@ A: Aspose.Cells는 보이는 데이터와 차트를 읽지만 VBA 매크로는 �
 
 **Q: `.pptx` 대신 PowerPoint 97‑2003 (`.ppt`)를 대상으로 할 수 있나요?**  
 A: 예—`SaveFormat` 열거형을 변경하면 됩니다: `presentation.Save(output
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

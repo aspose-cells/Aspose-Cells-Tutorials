@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 掌握 Excel 工作簿和工作表管理
 ## 介绍
 管理复杂的 Excel 工作簿可能具有挑战性，尤其是在电子表格中应用形状上的光晕等复杂的视觉效果时。 **Aspose.Cells for Java** 通过其强大的API简化这些任务。无论是增强Excel文件的显示效果，还是在Java应用程序中自动化工作簿操作，Aspose.Cells都能提供无缝的解决方案。
@@ -127,11 +120,3 @@ A3：是的，Aspose.Cells 通过其多功能 API 支持各种格式，如 CSV�
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 踏上使用 Aspose.Cells for Java 掌握 Excel 文件操作的旅程，并提升您的数据驱动应用程序。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

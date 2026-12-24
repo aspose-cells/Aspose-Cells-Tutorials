@@ -20,10 +20,6 @@ title: 如何刷新樞紐分析表並在 Excel 中插入圖片 – 完整指南
 url: /zh-hant/net/pivot-tables/how-to-refresh-pivot-and-insert-image-into-excel-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何重新整理樞紐分析表並將圖像插入 Excel – 完整指南
 
 有沒有想過在來源資料變更時**如何重新整理樞紐分析表**，然後直接在同一工作表中插入最新的圖表或表格圖片？你並不是唯一有此疑問的人。在許多報告流程中，資料存放於資料庫，樞紐分析表會抓取它，而最終的 Excel 檔案需要以圖片形式顯示最新數字，讓下游使用者不會不小心編輯來源。
@@ -216,8 +212,3 @@ A: 完全可以。使用 `sheet.Pictures.Add(row, column, pivotImg)`，其中 `r
 歡迎自行實驗——將 PNG 換成 JPEG、調整 DPI，或加入多張圖片。核心概念不變：保持資料新鮮、將其捕捉為圖像，並嵌入所需位置。
 
 開發愉快！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Cách xóa toàn bộ hàng trong tệp Excel bằng C#
 url: /vi/net/row-and-column-management/how-to-delete-entire-row-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa toàn bộ hàng trong tệp Excel bằng C#
 
 Nếu bạn cần **xóa toàn bộ hàng** trong một workbook Excel, hướng dẫn này sẽ chỉ cho bạn cách thực hiện bằng C#. Dù bạn đang dọn dẹp dữ liệu nhập vào hay xây dựng công cụ báo cáo, các bước dưới đây cho phép bạn xóa một hàng theo chỉ mục và lưu kết quả mà không mất dữ liệu khác.
@@ -217,8 +213,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to Delete an Excel Row Using Aspose.Cells .NET&#58; A Comprehensive Guide](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [Aspose Cells Delete Rows – Protect Header Row in Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [Efficient Row Management in Excel using Aspose.Cells for Java&#58; Insert and Delete Rows](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

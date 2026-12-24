@@ -7,12 +7,6 @@ weight: 25
 url: /net/excel-file-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel File Handling
 
 ## Introduction
@@ -40,11 +34,3 @@ Learn how to keep separators for blank rows in Excel using Aspose.Cells for .NET
 Learn how to load only visible sheets from Excel files using Aspose.Cells for .NET in this step-by-step guide.
 ### [Create excel file programmatically in C# – tutorial](./create-excel-file-programmatically-in-c-tutorial/)
 Learn how to programmatically create Excel files in C# using Aspose.Cells for .NET with step-by-step code examples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

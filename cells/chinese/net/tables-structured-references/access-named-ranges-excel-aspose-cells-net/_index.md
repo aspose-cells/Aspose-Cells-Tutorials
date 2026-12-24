@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 访问 Excel 中的命名范围
 ## 介绍
 处理复杂的电子表格时，高效访问特定数据范围至关重要。无论您是自动化报告还是提取洞察，精确定位命名范围都至关重要。本指南将指导您使用 Aspose.Cells for .NET 访问和操作 Excel 文件中的特定命名范围（使用 C#）。完成本教程后，您将能够轻松简化电子表格任务。
@@ -133,11 +126,3 @@ Workbook workbook = new Workbook("your-excel-file.xlsx");
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 通过 Aspose.Cells 深入 Excel 自动化世界，开启新的生产力水平！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

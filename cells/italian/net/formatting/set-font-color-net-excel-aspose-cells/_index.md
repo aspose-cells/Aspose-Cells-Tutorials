@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come impostare il colore del carattere nei file Excel .NET utilizzando Aspose.Cells
 
 ## Introduzione
@@ -182,11 +175,3 @@ Per informazioni e risorse più dettagliate su Aspose.Cells per .NET:
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Sfruttando Aspose.Cells per .NET, puoi migliorare significativamente la funzionalità e l'aspetto dei tuoi file Excel. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

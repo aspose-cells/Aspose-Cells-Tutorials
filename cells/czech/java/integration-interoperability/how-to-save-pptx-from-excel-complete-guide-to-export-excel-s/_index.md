@@ -45,10 +45,6 @@ title: Jak uložit PPTX z Excelu – Kompletní průvodce exportem listu Excel d
 url: /cs/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit PPTX z Excelu – Kompletní průvodce exportem listu Excel do PowerPointu
 
 Už jste se někdy zamysleli **jak uložit pptx** přímo z sešitu Excelu, aniž byste se zabývali gymnastikou kopírování a vkládání? Nejste v tom sami. Mnoho vývojářů narazí na překážku, když potřebují převést datově bohatý tabulkový list na prezentaci připravenou na představení, a ruční cesta se rychle stane časovou pastí.
@@ -275,8 +271,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak převést Excel do PowerPointu pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Jak uložit soubory Excel v různých formátech pomocí Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [Jak převést Excel do PDF v Javě pomocí Aspose.Cells: Krok za krokem](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

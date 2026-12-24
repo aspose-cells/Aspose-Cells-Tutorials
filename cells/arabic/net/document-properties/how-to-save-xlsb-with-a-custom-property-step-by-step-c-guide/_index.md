@@ -22,10 +22,6 @@ title: كيفية حفظ ملف XLSB مع خاصية مخصصة – دليل C# 
 url: /ar/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ XLSB مع خاصية مخصصة – دليل C# كامل
 
 هل تساءلت يومًا **كيف تحفظ ملف XLSB** بعد إرفاق قطعة من البيانات الوصفية بالورقة؟ ربما تقوم بإنشاء لوحة تحكم مالية وتحتاج إلى وضع علامة على كل ورقة عمل بقسمها، أو ربما تريد ببساطة تضمين معلومات إضافية ليست جزءًا من بيانات الخلايا. باختصار، تحتاج إلى **فتح ملف XLSB**، **إنشاء خاصية مخصصة**، ثم **حفظ المصنف** دون كسر التنسيق الثنائي.
@@ -238,8 +234,3 @@ namespace XlsbCustomPropertyDemo
 إذا وجدت هذا الدرس مفيدًا، اضغط إعجاب، شاركه مع زملائك، أو اترك تعليقًا أدناه بحالتك الخاصة. برمجة سعيدة، ولتظل جداول البيانات لديك دائمًا موثقة جيدًا!  
 
 ![Diagram showing the flow of opening an XLSB file, adding a custom property, and saving the workbook – how to save xlsb](https://example.com/images/save-xlsb-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

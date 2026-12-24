@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwersja pliku Excel do DOCX programowo w .NET
 
 ## Wstęp
@@ -125,11 +119,3 @@ Tak, możesz zapisać dane wyjściowe do strumienia zamiast zapisywać je jako p
 
 ### Czy układ pliku Excel ma wpływ na konwersję DOCX?
 Układ pliku Excel jest zachowywany w miarę możliwości podczas konwersji. Jednak złożone formatowanie może wymagać pewnych ręcznych korekt po konwersji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

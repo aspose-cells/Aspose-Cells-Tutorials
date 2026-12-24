@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So lesen Sie die Leuchteffektfarbe in Excel mit Aspose.Cells für Java
 
 ## Einführung
@@ -158,11 +151,3 @@ Erwägen Sie zur weiteren Erkundung die Integration dieser Funktionalität in gr
 - **Temporäre Lizenz**: [Hier anfordern](https://purchase.aspose.com/temporary-license/)
 
 Begeben Sie sich noch heute auf Ihre Reise zur Meisterung der Excel-Automatisierung mit Aspose.Cells Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

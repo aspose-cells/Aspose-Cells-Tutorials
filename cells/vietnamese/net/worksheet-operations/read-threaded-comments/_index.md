@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc các bình luận có chủ đề trong bảng tính
 
 ## Giới thiệu
@@ -92,12 +86,3 @@ Có! Bạn có thể dùng thử Aspose.Cells miễn phí. Tìm bản dùng th�
 Chắc chắn rồi! Bạn có thể đặt câu hỏi và tìm kiếm sự trợ giúp trong [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
 ### Tôi có thể mua Aspose.Cells ở đâu?
 Nếu bạn quyết định mua Aspose.Cells, bạn có thể làm như vậy [đây](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

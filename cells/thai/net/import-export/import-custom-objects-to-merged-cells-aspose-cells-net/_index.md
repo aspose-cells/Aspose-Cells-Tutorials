@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้ Aspose.Cells .NET: นำเข้าวัตถุที่กำหนดเองไปยังเซลล์ที่ผสานกัน
 
 ## การแนะนำ
@@ -187,11 +180,3 @@ workbook.Save("outputDirectory/sampleMergedTemplate_out.xlsx", SaveFormat.Xlsx);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 มีความสุขกับการเขียนโค้ด และสำรวจศักยภาพทั้งหมดของ Aspose.Cells สำหรับแอปพลิเคชัน .NET ของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

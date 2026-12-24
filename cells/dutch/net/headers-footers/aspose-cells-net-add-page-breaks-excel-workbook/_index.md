@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pagina-einden toevoegen in Excel met Aspose.Cells voor .NET
 
 In de moderne datagedreven wereld is het efficiënt beheren van grote spreadsheets cruciaal. Rapporten en documenten worden vaak complex, waardoor pagina-einden essentieel zijn voor een betere leesbaarheid en organisatie. Deze handleiding laat u zien hoe u Aspose.Cells voor .NET kunt gebruiken om horizontale en verticale pagina-einden in uw Excel-werkmappen in te voegen, waardoor uw workflow wordt gestroomlijnd en de presentatie van uw gegevens wordt verbeterd.
@@ -177,11 +170,3 @@ Experimenteer nog verder met andere functies van Aspose.Cells, zoals diagrammani
 - [Gratis proefperiode](https://releases.aspose.com/cells/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

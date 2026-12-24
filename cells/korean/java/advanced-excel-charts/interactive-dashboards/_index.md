@@ -48,12 +48,6 @@ url: /ko/java/advanced-excel-charts/interactive-dashboards/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 버튼으로 인터랙티브 대시보드 만들기
 
 데이터 기반 의사결정이 빠르게 진행되는 오늘날, **인터랙티브 대시보드 Excel**을 만들면 정적인 워크시트를 셀프 서비스 보고 허브로 변환할 수 있습니다. 시트에 버튼을 추가하면 사용자는 차트를 즉시 새로 고치거나 맞춤 Java 로직을 실행할 수 있는 친숙한 클릭‑투‑런 컨트롤을 얻게 되며, Excel을 떠날 필요가 없습니다. 이 단계별 튜토리얼에서는 빈 워크북을 설정하고, 데이터를 가져오고, 열 차트를 만들고, 차트 새로 고침 버튼을 연결한 뒤, Aspose.Cells for Java를 사용해 대시보드를 PDF로 내보내는 방법을 보여줍니다.
@@ -204,11 +198,3 @@ workbook.save("InteractiveDashboard.pdf", SaveFormat.PDF);
 - [Aspose.Cells for Java를 사용해 버튼이 포함된 Excel 워크북 만들기: 종합 가이드](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용해 체크박스로 인터랙티브 차트 만들기](/cells/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/)
 - [Aspose.Cells Java를 사용해 동적 Excel 차트 만들기: 개발자를 위한 종합 가이드](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

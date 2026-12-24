@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 在 Excel 中对行和列进行分组
 
 ## 介绍
@@ -106,12 +100,3 @@ fstream.Close();
 是的，虽然有试用版，但您需要许可证才能解锁全部功能。您可以获取临时许可证 [这里](https://purchase。aspose.com/temporary-license/).
 ### 我可以使用条件逻辑对行和列进行分组吗？  
 是的！您可以根据每行或每列的数据，在分组之前将逻辑合并到代码中，从而创建条件分组。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

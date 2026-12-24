@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversion d'un fichier Excel en HTML avec info-bulle dans .NET
 
 ## Introduction
@@ -111,7 +105,6 @@ Oui, vous pouvez définir manuellement des infobulles personnalisées pour chaqu
 ### Est-il possible de convertir un fichier Excel avec plusieurs feuilles en un seul fichier HTML ?
 Oui ! Aspose.Cells vous permet de contrôler la gestion de plusieurs feuilles lors de la conversion. Vous pouvez exporter toutes les feuilles sous forme de pages HTML distinctes ou les combiner en un seul fichier.
 
-
 ### Puis-je personnaliser l'apparence des info-bulles en HTML ?
 Bien qu'Aspose.Cells ajoute des info-bulles de base, vous pouvez les styliser davantage à l'aide de CSS et de JavaScript dans votre fichier HTML après la conversion.
 
@@ -120,11 +113,3 @@ Aspose.Cells prend en charge une large gamme de formats Excel, notamment `.xlsx`
 
 ### Puis-je essayer Aspose.Cells gratuitement ?
 Oui, Aspose propose un [Essai gratuit](https://releases.aspose.com/) pour tous leurs produits, afin que vous puissiez explorer toutes les fonctionnalités avant de vous engager dans un achat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

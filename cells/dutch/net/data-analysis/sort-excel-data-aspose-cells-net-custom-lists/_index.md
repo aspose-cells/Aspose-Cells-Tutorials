@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Titel: Excel-gegevens sorteren met aangepaste lijsten met Aspose.Cells .NET
 
 ## Invoering
@@ -193,11 +186,3 @@ Ontdek de verdere functies van Aspose.Cells om uw gegevensverwerkingsmogelijkhed
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met de implementatie van deze oplossingen en stroomlijn uw Excel-gegevensbeheertaken met Aspose.Cells voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

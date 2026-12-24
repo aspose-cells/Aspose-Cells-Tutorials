@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Απενεργοποίηση ελέγχου σφάλματος 'Κείμενο ως αριθμοί' στο Excel χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -175,12 +168,3 @@ A5: Επισκεφθείτε το [Φόρουμ Υποστήριξης Aspose](h
 - **Δωρεάν δοκιμή**: Δοκιμάστε το με ένα [Άδεια Δωρεάν Δοκιμής](https://releases.aspose.com/cells/net/)
 
 Ξεκινήστε την εφαρμογή του Aspose.Cells για .NET σήμερα για να βελτιστοποιήσετε τις εργασίες αυτοματοποίησης του Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Wie man WRAPCOLS in C# für Excel-Arrays und das Speichern von Arbeitsmap
 url: /de/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man WRAPCOLS in C# verwendet – Formeln hinzufügen, Berechnung erzwingen und Excel speichern
 
 Wenn Sie **how to use WRAPCOLS** in einem C#‑Projekt benötigen, zeigt Ihnen dieser Leitfaden genau das und warum es wichtig ist. Sie lernen außerdem, wie man **force formula calculation**, **write Excel file C#** und **save workbook to file** mit der Aspose.Cells‑Bibliothek durchführt.
@@ -243,8 +239,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Neues Arbeitsbuch in C# erstellen – Formel hinzufügen und Excel‑Datei speichern](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Wie man den Kotangens in Excel mit C# berechnet – Arbeitsbuch erstellen, EXPAND verwenden](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [Wie man bestimmte Seiten einer Excel‑Datei als PDF mit Aspose.Cells für .NET speichert](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

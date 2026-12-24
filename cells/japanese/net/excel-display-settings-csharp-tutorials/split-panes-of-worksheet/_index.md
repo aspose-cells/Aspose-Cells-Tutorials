@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシートの分割ペイン
 
 ## 導入
@@ -114,11 +108,3 @@ book.Save(dataDir + "output.xls");
 
 ### ライセンスなしで Aspose.Cells を使用できますか?  
 はい、ただし制限があります。完全な体験をするには、 [一時的](https://purchase.aspose.com/tempまたはary-license/) or [有料ライセンス](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

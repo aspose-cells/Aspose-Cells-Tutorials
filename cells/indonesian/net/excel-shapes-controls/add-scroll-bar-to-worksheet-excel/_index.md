@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Bilah Gulir ke Lembar Kerja di Excel
 
 ## Bevezetés
@@ -147,11 +141,3 @@ Anda dapat menggunakan metode serupa seperti yang ditunjukkan untuk bilah gulir.
 Az Aspose.Cells elsősorban a .NET nyelveket támogatja, beleértve a C#-t és a VB.NET-et.
 ### Di mana saya dapat menemukan bantuan jika saya menghadapi masalah?
 Segítséget kérhetsz a [Aspose Fórum](https://forum.aspose.com/c/cells/9) untuk pertanyaan atau masalah apa pun yang Anda miliki.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

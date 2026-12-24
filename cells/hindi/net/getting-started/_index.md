@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ आरंभ करना
 
 ## परिचय
@@ -65,12 +58,3 @@ Aspose.Cells for .NET व्यापक Excel दस्तावेज़ प�
 
 ### [Aspose.Cells .NET के साथ निर्देशिकाएँ सेट करें और कार्यपुस्तिकाएँ बनाएँ](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 जानें कि कैसे अपनी प्रोजेक्ट निर्देशिकाओं को ठीक से संरचित करें और .NET के लिए Aspose.Cells का उपयोग करके प्रोग्रामेटिक रूप से Excel कार्यपुस्तिकाएँ बनाएँ। यह ट्यूटोरियल .NET अनुप्रयोगों में फ़ाइल संगठन और कार्यपुस्तिका प्रबंधन के लिए सर्वोत्तम अभ्यासों को प्रदर्शित करता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

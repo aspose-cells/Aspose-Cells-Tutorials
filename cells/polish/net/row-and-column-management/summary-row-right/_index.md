@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz wiersz podsumowania po prawej stronie za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -94,11 +88,3 @@ Aspose.Cells może obsługiwać różne formaty plików Excel, w tym XLS, XLSX, 
 Możesz uzyskać pomoc odwiedzając stronę [Forum wsparcia Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### Czy mogę tworzyć wykresy za pomocą Aspose.Cells?
 Oczywiście! Aspose.Cells obsługuje tworzenie szerokiej gamy wykresów, umożliwiając skuteczną wizualizację danych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

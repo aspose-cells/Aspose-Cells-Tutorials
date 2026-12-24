@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF रेंडरिंग के लिए Aspose.Cells .NET में कस्टम पेपर आकार कैसे सेट करें
 ## परिचय
 क्या आप .NET लाइब्रेरी का उपयोग करके पीडीएफ में वर्कशीट रेंडर करते समय डिफ़ॉल्ट पेपर साइज़ से जूझ रहे हैं? .NET के लिए Aspose.Cells के साथ, आप विशिष्ट व्यवसाय या प्रिंटिंग आवश्यकताओं को पूरा करने के लिए पेपर आयामों को कस्टमाइज़ कर सकते हैं। यह ट्यूटोरियल आपको वर्कशीट रेंडरिंग के लिए कस्टम पेपर साइज़ सेट करने के बारे में बताता है।
@@ -144,11 +137,3 @@ Aspose.Cells के साथ कस्टम पेपर साइज़ स�
 - **अस्थायी लाइसेंस**: [यहां अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 Aspose.Cells के साथ अपने दस्तावेज़ रेंडरिंग पर नियंत्रण रखें और आज ही अपने वर्कफ़्लो को अनुकूलित करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

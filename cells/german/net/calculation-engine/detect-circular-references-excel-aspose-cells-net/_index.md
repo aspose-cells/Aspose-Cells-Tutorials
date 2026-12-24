@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erkennen von Zirkelbezügen in Excel mit Aspose.Cells für .NET
 
 ## Einführung
@@ -196,11 +189,3 @@ Der `CircularMonitor` Die Klasse kann zirkuläre Referenzen über verschiedene A
 
 **F4: Was sind iterative Berechnungen in Aspose.Cells?**
 Iterative Berechnungen ermöglichen die wiederholte Auswertung von Formeln, die von anderen berechneten Zellen abhängen, bis ein stabiles Ergebnis vorliegt oder eine maximale Anzahl von Iterationen erreicht ist.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

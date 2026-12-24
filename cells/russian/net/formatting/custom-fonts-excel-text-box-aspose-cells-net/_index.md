@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Использование пользовательских шрифтов в текстовых полях Excel с помощью Aspose.Cells для .NET: подробное руководство
 
 ## Введение
@@ -183,12 +176,3 @@ wb.Save("outputSpecifyFarEastAndLatinNameOfFontInTextOptionsOfShape.xlsx", SaveF
 - **Форум поддержки**: Взаимодействуйте с сообществом на [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Мы надеемся, что этот урок был информативным и поможет вам эффективно использовать Aspose.Cells в ваших проектах. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

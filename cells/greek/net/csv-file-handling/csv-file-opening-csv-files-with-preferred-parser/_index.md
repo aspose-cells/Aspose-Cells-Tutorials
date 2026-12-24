@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Άνοιγμα αρχείων CSV με τον προτιμώμενο αναλυτή
 
 ## Εισαγωγή
@@ -134,11 +128,3 @@ oExcelWorkBook.Save(outputDir + "outputsamplePreferredParser.xlsx");
 Μπορείτε να ορίσετε τη συγκεκριμένη μορφή ημερομηνίας χρησιμοποιώντας έναν προσαρμοσμένο αναλυτή, διασφαλίζοντας τη σωστή ανάλυση των τιμών ημερομηνίας.
 ### Μπορώ να αποθηκεύσω το βιβλίο εργασίας σε άλλες μορφές;
 Ναι, το Aspose.Cells σάς επιτρέπει να αποθηκεύσετε το βιβλίο εργασίας σε διάφορες μορφές όπως XLSX, CSV, PDF και άλλες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

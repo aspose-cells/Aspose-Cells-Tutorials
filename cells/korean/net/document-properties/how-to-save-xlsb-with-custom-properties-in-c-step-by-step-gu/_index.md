@@ -22,10 +22,6 @@ title: C#에서 사용자 정의 속성을 포함한 XLSB 저장 방법 – 단�
 url: /ko/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 XLSB를 사용자 정의 속성과 함께 저장하는 방법 – 단계별 가이드
 
 워크시트에 추가 메타데이터를 붙인 채 **XLSB를 저장하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 기업 환경에서 자체 키/값 쌍을 포함한 바이너리 Excel 파일이 필요합니다—예를 들어 계약 ID, 처리 플래그, 버전 태그 등을 생각해 보세요.
@@ -229,8 +225,3 @@ foreach (Worksheet ws in workbook.Worksheets)
 위 아이디어들을 시도해 보면 팀 내에서 Excel 자동화 담당자로 빠르게 자리매김할 수 있습니다. 질문이나 어려운 상황이 있으면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
 
 ![사용자 정의 속성과 함께 XLSB 저장 방법](/images/how-to-save-xlsb.png)   <!-- Image alt includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

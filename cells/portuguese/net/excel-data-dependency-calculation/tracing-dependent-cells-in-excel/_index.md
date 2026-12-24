@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rastreando células dependentes no Excel
 
 ## Introdução
@@ -148,11 +142,3 @@ Com certeza! O Aspose.Cells foi projetado para funcionar eficientemente com arqu
 
 ### Posso comprar o Aspose.Cells?
 Sim! Você pode comprar Aspose.Cells através de seu [página de compra](https://purchase.aspose.com/buy) para opções de licenciamento flexíveis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

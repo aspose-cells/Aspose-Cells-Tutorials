@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man ställer in ett enda arkfliknamn i HTML med hjälp av Aspose.Cells Java
 
 ## Introduktion
@@ -176,11 +169,3 @@ Den här handledningen gav en detaljerad guide till hur du använder Aspose.Cell
 - **Köplicens:** Skaffa en fullständig licens från [Aspose-köp](https://purchase.aspose.com/buy)
 - **Gratis provperiod och tillfällig licens:** Börja med en gratis provperiod eller begär en tillfällig licens på [Aspose-licenser](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** Delta i diskussioner och få hjälp med [Aspose-forumet](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Умные маркеры в Aspose.Cells для динамических данных
 
 ## Введение
@@ -225,10 +221,3 @@ Aspose.Cells Smart Markers также поддерживает анонимны�
 ### [Расширение листов с помощью смарт‑маркеров в C# для шаблонов Excel](./expand-worksheet-smart-markers-in-c-for-excel-templates/)
 
 Узнайте, как расширять листы Excel с помощью смарт‑маркеров в C# при работе с шаблонами.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

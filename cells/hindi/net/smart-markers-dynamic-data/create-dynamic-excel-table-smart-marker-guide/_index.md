@@ -32,10 +32,6 @@ title: डायनामिक एक्सेल टेबल बनाएं 
 url: /hi/net/smart-markers-dynamic-data/create-dynamic-excel-table-smart-marker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डायनेमिक एक्सेल टेबल बनाएं – स्मार्ट मार्कर गाइड
 
 क्या आपको कभी **डायनेमिक एक्सेल टेबल** बनाने की ज़रूरत पड़ी है जो आपके डेटा सेट के प्रत्येक रिकॉर्ड के लिए स्वचालित रूप से विस्तारित हो? आप अकेले नहीं हैं। चाहे आप मासिक बिक्री डैशबोर्ड बना रहे हों या ग्राहक‑वार इनवॉइस पैक, **JSON से एक्सेल को पॉपुलेट** करने की क्षमता, बिना अनंत लूप लिखे, कई घंटे बचा सकती है।
@@ -226,8 +222,3 @@ namespace DynamicExcelDemo
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Create Dynamic Line Charts in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
 - [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเรียนรู้การจัดการ Excel อย่างเชี่ยวชาญ: คัดลอกความสูงของแถวด้วย Aspose.Cells สำหรับ .NET
 
 Excel เป็นเครื่องมืออันทรงพลังที่ผู้เชี่ยวชาญทั่วโลกใช้ในการจัดการข้อมูลอย่างมีประสิทธิภาพ อย่างไรก็ตาม การรักษารูปแบบที่สม่ำเสมอในหลายแผ่นงานอาจเป็นเรื่องท้าทาย บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ **Aspose.Cells สำหรับ .NET** เพื่อคัดลอกความสูงของแถวจากช่วงหนึ่งไปยังอีกช่วงหนึ่งใน Excel ได้อย่างราบรื่น ช่วยให้เกิดความสม่ำเสมอและปรับปรุงเวิร์กโฟลว์ของคุณ
@@ -198,11 +191,3 @@ workbook.Save(dataDir + "output_out.xlsx", SaveFormat.Xlsx);
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**:ประเมินผลิตภัณฑ์ด้วยการทดลองใช้ฟรีหรือใบอนุญาตชั่วคราว [ที่นี่](https://releases-aspose.com/cells/net/).
 
 เริ่มต้นการเดินทางสู่ความเชี่ยวชาญ Excel วันนี้โดยใช้พลังของ Aspose.Cells สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντιγραφή φύλλων εργασίας Excel μεταξύ βιβλίων εργασίας
 
 ## Εισαγωγή
@@ -39,7 +33,6 @@ using Aspose.Cells;
 ```
 
 Αυτή η απλή γραμμή κώδικα εισάγει τη βιβλιοθήκη Aspose.Cells, η οποία είναι η πύλη σας σε όλη τη μαγεία του Excel στην οποία πρόκειται να εργαστούμε.
-
 
 Τώρα που έχετε ρυθμίσει τα πάντα, ας δούμε τη διαδικασία αντιγραφής φύλλων εργασίας μεταξύ βιβλίων εργασίας του Excel. Κάθε βήμα αναλύεται για εύκολη κατανόηση. Έτσι, ακόμα κι αν είστε νέοι στο Aspose.Cells, θα μπορείτε να παρακολουθήσετε.
 
@@ -127,11 +120,3 @@ excelWorkbook1.Save(dataDir + "CopyWorksheetsBetweenWorkbooks_out.xls");
 ### Πώς μπορώ να αντιγράψω ένα φύλλο εργασίας σε μια συγκεκριμένη θέση στο νέο βιβλίο εργασίας;
 
 Μπορείτε να καθορίσετε τον δείκτη όπου θα τοποθετηθεί το αντιγραμμένο φύλλο εργασίας χρησιμοποιώντας το `Worksheets.AddCopy` μέθοδος, επιτρέποντας μεγαλύτερο έλεγχο του πού τοποθετείται το φύλλο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

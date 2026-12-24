@@ -49,10 +49,6 @@ title: Cara Menulis Lambda di Excel dengan Python – Panduan Langkah demi Langk
 url: /id/python/import-and-export/how-to-write-lambda-in-excel-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menulis Lambda di Excel dengan Python – Panduan Langkah‑ demi‑Langkah
 
 Pernah bertanya‑tanya **how to write lambda** dalam rumus Excel saat Anda mengotomatiskan spreadsheet dari Python? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mencoba menggabungkan kekuatan fungsi array dinamis baru Excel dengan alur kerja berbasis Python. Dalam tutorial ini kami akan membahas contoh lengkap yang dapat dijalankan yang menunjukkan hal itu — plus kami akan menyentuh **create excel workbook python**, **how to read cells**, dan pola praktis **how to use byrow**.
@@ -215,8 +211,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Membuat dan Menyimpan Workbook Excel sebagai ODS Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Cara Memuat Workbook Excel Tanpa Nama yang Didefinisikan Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Cara Membuat Named Ranges yang Berskala Workbook di Excel Menggunakan Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

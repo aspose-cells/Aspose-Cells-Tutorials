@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel munkalap fül színének beállítása az Aspose.Cells használatával Java-ban: Teljes útmutató
 
 ## Bevezetés
@@ -164,12 +157,3 @@ A következő lépések közé tartozik az Aspose.Cells által kínált egyéb f
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/cells/java/)
 
 Böngészd át ezeket az anyagokat, hogy elmélyítsd az Aspose.Cells for Java segítségével végzett Excel-fájlmanipulációd képességeit és bővítsd azokat. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

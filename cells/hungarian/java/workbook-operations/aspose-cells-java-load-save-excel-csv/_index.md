@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan töltsünk be és mentsünk el Excelt CSV formátumban az Aspose.Cells for Java használatával
 ## Bevezetés
 Az Excel-adatkészletek szöveges formátumba, például CSV-be konvertálása az olyan részletek megőrzése mellett, mint az elválasztók, kihívást jelenthet. Ez az átfogó útmutató bemutatja, hogyan használható az Aspose.Cells for Java az Excel-munkafüzetek CSV-fájlként történő hatékony betöltéséhez, konfigurálásához és mentéséhez. A bemutató végére elsajátítod ezeket a folyamatokat a Java-alkalmazásaidban.
@@ -124,11 +117,3 @@ Fedezze fel az Aspose.Cells további funkcióit, például az adatkezelést és 
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

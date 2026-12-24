@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμογή θεμάτων Excel μέσω προγραμματισμού
 
 ## Εισαγωγή
@@ -96,11 +90,3 @@ workbook.Save(dataDir + "output.out.xlsx");
 Μπορείτε να το αποθηκεύσετε σε διάφορες μορφές όπως XLSX, XLS, CSV και πολλά άλλα!
 ### Πού μπορώ να βρω τεκμηρίωση για το Aspose.Cells;  
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση [εδώ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

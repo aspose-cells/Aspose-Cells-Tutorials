@@ -36,10 +36,6 @@ title: Πώς να εφαρμόσετε προσαρμοσμένη μορφή α
 url: /el/java/formatting/how-to-apply-a-custom-number-format-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εφαρμόσετε προσαρμοσμένη μορφή αριθμού στο Excel με Java
 
 Αν χρειάζεται να **προσαρμόσετε τη μορφή αριθμού** μιας στήλης σε ένα φύλλο εργασίας του Excel, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε χρησιμοποιώντας Java. Είτε δημιουργείτε οικονομικές αναφορές είτε εξάγετε λογιστικά δεδομένα, η μορφοποίηση της πρώτης στήλης ως νόμισμα κάνει το αποτέλεσμα άμεσα αναγνώσιμο.
@@ -273,8 +269,3 @@ public class CustomNumberFormatDemo {
 - [Set Number Format Excel in Java – Complete Guide](/cells/english/java/formatting/set-number-format-excel-in-java-complete-guide/)
 - [Apply Number Format Excel in Java – Complete Aspose.Cells Guide](/cells/english/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
 - [How to create excel workbook with currency format and bold font in Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

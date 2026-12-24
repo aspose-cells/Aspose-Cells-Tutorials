@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elenchi a discesa dinamici in Excel
-
 
 ## Introduzione agli elenchi a discesa dinamici in Excel
 
@@ -113,11 +106,3 @@ Sì, puoi proteggere il foglio di lavoro consentendo comunque agli utenti di int
 ### Ci sono limitazioni al numero di elementi nell'elenco a discesa?
 
 Il numero di elementi nell'elenco a discesa è limitato dalle dimensioni massime del foglio di lavoro di Excel. Tuttavia, è buona norma mantenere l'elenco conciso e pertinente al contesto per migliorare l'esperienza utente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

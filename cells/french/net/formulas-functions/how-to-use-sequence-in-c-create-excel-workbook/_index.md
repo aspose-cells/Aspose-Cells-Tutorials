@@ -62,10 +62,6 @@ title: Comment utiliser SEQUENCE en C# – Créer un classeur Excel
 url: /fr/net/formulas-functions/how-to-use-sequence-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser SEQUENCE en C# – Créer un classeur Excel
 
 Vous vous êtes déjà demandé **comment utiliser SEQUENCE** pour générer une liste de nombres dans une feuille Excel depuis C# ? Vous n'êtes pas le seul. Que vous construisiez un tableau de bord de reporting, alimentiez une grille de données, ou que vous ayez simplement besoin d'une façon rapide de générer des ID, maîtriser cette astuce vous évite de bricoler avec des boucles.
@@ -254,8 +250,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [How to Create and Save Excel Files with Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [How to Create and Style Excel Workbooks Using Aspose.Cells for .NET (2023 Guide)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

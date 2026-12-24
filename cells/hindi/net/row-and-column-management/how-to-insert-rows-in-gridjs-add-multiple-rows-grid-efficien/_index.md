@@ -25,10 +25,6 @@ title: GridJs में पंक्तियों को कैसे डा�
 url: /hi/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-grid-efficien/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GridJs में पंक्तियों को कैसे डालें – ग्रिड में कई पंक्तियों को कुशलतापूर्वक जोड़ें
 
 क्या आपने कभी सोचा है कि **how to insert rows** को एक बड़े GridJs टेबल में UI को फ्रीज़ किए बिना कैसे डालें? शायद आप **add rows** को एक‑एक करके जोड़ने की कोशिश में अटक गए हैं और प्रदर्शन बिगड़ जाता है। अच्छी खबर यह है कि GridJs एक बैच API प्रदान करता है जो आपको **add multiple rows grid** को एक ही कॉल में जोड़ने देता है, जिससे लाखों एंट्रीज़ के साथ भी सब कुछ तेज़ रहता है।
@@ -253,8 +249,3 @@ namespace GridJsDemo
 अगला, आप **how to delete rows** को एक्सप्लोर कर सकते हैं, बैच एडिट्स के लिए **undo/redo** लागू कर सकते हैं, या GridJs को बैक‑एंड सर्विस के साथ इंटीग्रेट कर सकते हैं जो ऑन‑डिमांड डेटा स्ट्रीम करता है। ये सभी विषय सीधे उन अवधारणाओं पर आधारित हैं जो आपने अभी सीखी हैं।
 
 बिना झिझक प्रयोग करें—बैच साइज बदलें, ग्रिड की शुरुआत में इन्सर्ट करने की कोशिश करें, या एक ही ट्रांज़ैक्शन में कई बैच को मिलाएँ। जितना अधिक आप खेलेंगे, उतना ही आप बड़े ग्रिड्स के साथ सहज हो जाएंगे।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

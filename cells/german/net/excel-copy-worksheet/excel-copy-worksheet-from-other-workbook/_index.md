@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel: Arbeitsblatt aus anderer Arbeitsmappe kopieren
 
 ## Einführung
@@ -149,11 +143,3 @@ Eine ausführliche Dokumentation finden Sie [Hier](https://reference.aspose.com/
 
 ### Gibt es Support für Aspose.Cells-Benutzer?  
 Absolut! Sie erhalten Unterstützung durch die [Aspose-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

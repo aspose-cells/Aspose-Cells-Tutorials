@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementación de Aspose.Cells para Java: gestión de libros de trabajo y estilos
 
 ## Introducción
@@ -270,11 +263,3 @@ A5: El objeto HtmlSaveOptions configura cómo se guardan los archivos de Excel c
 - **Apoyo:** [Foro de Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Siguiendo este tutorial, estarás bien preparado para aprovechar Aspose.Cells para Java en tus proyectos, mejorando así la productividad y la eficiencia. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

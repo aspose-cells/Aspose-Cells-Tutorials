@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abrufen und Festlegen von Designfarben in Excel
 
 ## Einführung
@@ -103,11 +97,3 @@ Ja, Sie können die Designfarben einzelner Blätter innerhalb der Arbeitsmappe b
 Ja, wenn Sie zu den Standarddesignfarben zurückkehren möchten, können Sie diese mit denselben Methoden GetThemeColor und SetThemeColor abrufen und zurücksetzen.
 ### Kann ich diesen Vorgang für mehrere Arbeitsmappen automatisieren?
 Absolut! Mit Aspose.Cells können Sie Designänderungen programmgesteuert in einem Stapelprozess auf mehrere Arbeitsmappen anwenden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

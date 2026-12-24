@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 Excel 导入数据
-
 
 在本指南中，我们将引导您使用强大的 Aspose.Cells for Java 库从 Excel 文件导入数据。无论您是进行数据分析、报表，还是任何需要 Excel 数据集成的 Java 应用程序，Aspose.Cells 都能简化您的工作。让我们开始吧！
 
@@ -79,7 +72,6 @@ public class ExcelDataImport {
 
 现在您已经学习了如何使用 Aspose.Cells for Java 从 Excel 导入数据。该库提供了丰富的功能，可在 Java 应用程序中处理 Excel 文件，让数据集成变得轻而易举。
 
-
 ## 常见问题解答
 
 ### 1. 我可以从特定的 Excel 表导入数据吗？
@@ -98,11 +90,3 @@ public class ExcelDataImport {
    访问 Aspose.Cells 文档 [这里](https://reference.aspose.com/cells/java/) 以获得深入的资源和示例。
 
 欢迎进一步探索并调整此代码以满足您特定的数据导入需求。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

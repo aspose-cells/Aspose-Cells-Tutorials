@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML सेव विकल्पों के साथ तालिका तत्वों की शैलियों को उपसर्गित करना
 
 ## परिचय
@@ -105,11 +99,3 @@ Aspose.Cells for .NET .NET अनुप्रयोगों के भीतर
 बिलकुल! आप इसे ले सकते हैं [निःशुल्क परीक्षण यहाँ](https://releases.aspose.com/) पुस्तकालय का परीक्षण करने के लिए.
 ### क्या मैं Aspose.Cells के बारे में प्रश्न पोस्ट कर सकता हूँ?  
 हां, आप अपने प्रश्न पोस्ट करके समुदाय का समर्थन प्राप्त कर सकते हैं [Aspose फ़ोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

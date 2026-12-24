@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u tabelstijlen in HTML vooraf kunt voegen met Aspose.Cells voor Java
 
 ## Invoering
@@ -180,12 +173,3 @@ Deze tutorial demonstreerde hoe je Aspose.Cells voor Java kunt gebruiken om werk
 - **Gratis proefperiode:** [Begin met een gratis proefperiode](https://releases.aspose.com/cells/java/)
 - **Tijdelijke licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Sluit je aan bij het Aspose-forum voor hulp](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

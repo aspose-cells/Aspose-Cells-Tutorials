@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gegevens exporteren uit Excel met Aspose.Cells voor .NET: een complete handleiding
 
 ## Invoering
@@ -160,12 +153,3 @@ Deze handleiding laat zien hoe u gegevens uit Excel kunt exporteren met Aspose.C
 - **Gratis proefperiode**: [Aan de slag met Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie**: [Hier aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Aspose-gemeenschap](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

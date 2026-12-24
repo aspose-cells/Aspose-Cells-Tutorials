@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ανοίξετε αρχεία TSV σε .NET με το Aspose.Cells: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -142,12 +135,3 @@ string cellValue = cell.StringValue;
 - **Προσωρινή Άδεια**: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/) 
 
 Βυθιστείτε στον κόσμο της αποτελεσματικής διαχείρισης δεδομένων με το Aspose.Cells για .NET και ξεκλειδώστε νέες δυνατότητες στα έργα σας!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

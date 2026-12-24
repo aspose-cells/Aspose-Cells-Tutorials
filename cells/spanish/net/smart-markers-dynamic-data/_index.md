@@ -7,10 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Marcadores inteligentes en Aspose.Cells para datos dinámicos
 
 ## Introducción
@@ -225,10 +221,3 @@ Aprenda a generar múltiples copias de una hoja de cálculo usando SmartMarkerPr
 
 ### [Cómo crear Excel a partir de datos JSON con Aspose.Cells y Smart Marker](./how-to-create-excel-from-json-data-with-aspose-cells-and-sma/)
 Aprenda a generar archivos Excel a partir de datos JSON usando Aspose.Cells y Smart Marker en .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

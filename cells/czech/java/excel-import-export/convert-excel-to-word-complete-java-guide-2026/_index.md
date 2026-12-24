@@ -63,10 +63,6 @@ title: Převod Excelu do Wordu – Kompletní Java průvodce (2026)
 url: /cs/java/excel-import-export/convert-excel-to-word-complete-java-guide-2026/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod Excelu do Wordu – Kompletní průvodce v Javě (2026)
 
 Už jste se někdy zamysleli, jak **convert Excel to Word** provést, aniž byste museli ručně otevírat obě aplikace? Nejste v tom sami — vývojáři neustále potřebují převádět tabulky do upravených Wordových reportů, zejména při automatizaci obchodních pracovních postupů.
@@ -307,8 +303,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak převést Excel do PDF v Javě pomocí Aspose.Cells: Průvodce krok za krokem](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Převod listu Excel do JPEG v Javě pomocí Aspose.Cells: Průvodce krok za krokem](/cells/english/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)
 - [Převod Excelu do HTML pomocí Aspose.Cells Java: Průvodce krok za krokem](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 마스터하기: Excel 통합 문서에 이미지와 수식 추가
 
 ## 소개
@@ -301,11 +294,3 @@ workbook.save(outDir + "IPCellReference_out.xlsx");
 
 - 유지관리가 편리하도록 코드가 깔끔하고 모듈화되어 있는지 확인하세요.
 - 최신 기능과 성능 개선 사항을 활용하려면 Aspose.Cells를 정기적으로 업데이트하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

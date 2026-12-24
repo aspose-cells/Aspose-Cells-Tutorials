@@ -36,12 +36,6 @@ url: /pt/java/automation-batch-processing/create-excel-workbook-button-aspose-ce
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Usar Aspose.Cells para Java – Adicionar um Botão ao Excel
 
 ## Introdução
@@ -217,17 +211,8 @@ String dataDir = "YOUR_DATA_DIRECTORY"; // Replace with actual directory path.
 workbook.save(dataDir + "/AddingButtonControl_out.xls", SaveFormat.AUTO);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Como criar pasta de trabalho excel com Aspose.Cells para Java - Adicionando uma Forma de Rótulo](/cells/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
 - [Criar uma Pasta de Trabalho Excel usando Aspose.Cells em Java: Um Guia Passo a Passo](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Como Adicionar uma Caixa de Seleção no Excel Usando Aspose.Cells para Java: Guia Passo a Passo](/cells/java/data-validation/add-checkbox-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

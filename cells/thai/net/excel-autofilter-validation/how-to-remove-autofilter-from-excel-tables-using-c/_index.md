@@ -34,10 +34,6 @@ title: วิธีลบ autofilter จากตาราง Excel ด้วย
 url: /th/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีลบ autofilter จากตาราง Excel ด้วย C#
 
 หากคุณต้องการ **remove autofilter from Excel** คู่มือนี้จะแสดงวิธีทำโดยใช้ C# อย่างโปรแกรมเมติก คุณจะได้เรียนรู้วิธีซ่อนลูกศรตัวกรองใน Excel และปิดการทำงานของตัวกรองตารางเพื่อให้แผ่นงานดูเรียบง่าย
@@ -219,8 +215,3 @@ namespace ExcelFilterRemoval
 - [ซ่อนลูกศรตัวกรองใน Excel ด้วย C# – คู่มือเต็ม](/cells/english/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/)
 - [ลบ UI ตัวกรองใน Excel ด้วย C# – ลบปุ่ม AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [วิธีใช้ AutoFilter ในการทำอัตโนมัติ Excel ด้วย C# – คู่มือเต็มขั้นตอน](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

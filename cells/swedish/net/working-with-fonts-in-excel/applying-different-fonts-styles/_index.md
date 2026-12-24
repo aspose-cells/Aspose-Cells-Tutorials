@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda olika teckensnitt i Excel
 
 ## Introduktion
@@ -123,11 +117,3 @@ Aspose.Cells erbjuder en gratis provperiod. För längre tids användning måste
 Aspose.Cells stöder olika format, inklusive XLSX, XLS, CSV och mer.
 ### Var kan jag hitta support för Aspose.Cells?  
 Du kan söka hjälp på [Aspose-forumet](https://forum.aspose.com/c/cells/9) för alla frågor som rör biblioteket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

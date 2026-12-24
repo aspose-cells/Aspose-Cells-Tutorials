@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 병합된 셀을 사용한 Excel 시트 최적화 마스터하기
 
 ## 소개
@@ -210,12 +203,3 @@ Aspose.Cells의 광범위한 문서를 살펴보고 다양한 기능을 실험�
 - **무료 체험**: Aspose.Cells를 무료 체험판으로 사용해 보세요. [이 링크](https://releases.aspose.com/cells/java/)
 - **임시 면허**고급 기능을 탐색하기 위한 임시 라이센스 신청 [여기](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: 문의사항은 다음 웹사이트를 방문하세요. [Aspose 포럼](https://forum.aspose.com/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

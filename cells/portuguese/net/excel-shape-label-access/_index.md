@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Acesso a Formas e Rótulos do Excel
 
 ## Introdução
@@ -36,11 +30,3 @@ O mecanismo é simples. Com os trechos de código corretos, você aprenderá a f
 Aprenda a acessar e modificar rótulos de objetos OLE no Excel usando o Aspose.Cells para .NET. Guia simples com exemplos de código incluídos.
 ### [Determinar se Forma é Smart Art no Excel](./determine-smart-art-shape-excel/)
 Aprenda facilmente a verificar se uma forma no Excel é Smart Art usando o Aspose.Cells para .NET com este guia passo a passo. Perfeito para automatizar tarefas do Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

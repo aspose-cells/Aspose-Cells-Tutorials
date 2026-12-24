@@ -24,10 +24,6 @@ title: cara mengekspor excel – Panduan Teks Berpemisah Tab
 url: /id/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara mengekspor excel – Tutorial C# Lengkap
 
 Pernah bertanya-tanya **bagaimana cara mengekspor excel** ke file teks biasa tanpa kehilangan format? Mungkin Anda membutuhkan TSV (tab‑separated values) cepat untuk pipeline data, atau Anda memberi data ke sistem lama yang hanya membaca `.txt`. Bagaimanapun, Anda tidak sendirian—para pengembang sering menemui kendala ini saat memindahkan data keluar dari spreadsheet.
@@ -223,8 +219,3 @@ Cobalah, ubah delimiter sesuai kebutuhan, dan biarkan data mengalir ke mana pun 
 <img src="export-excel.png" alt="how to export excel example" style="max-width:100%; height:auto;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

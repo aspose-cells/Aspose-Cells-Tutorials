@@ -49,10 +49,6 @@ title: حفظ المصنف كملف XLSX باستخدام Smart Marker – تص�
 url: /ar/java/excel-import-export/save-workbook-as-xlsx-with-smart-marker-export-orders-to-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ المصنف كملف XLSX باستخدام Smart Marker – تصدير الطلبات إلى Excel
 
 هل احتجت يومًا إلى **save workbook as xlsx** لكن لم تكن متأكدًا من كيفية تحويل مجموعة من الطلبات إلى أوراق Excel مرتبة؟ أنت لست وحدك. في العديد من سيناريوهات التقارير، تكون البيانات موجودة في كائنات، وتريد جدول بيانات مصقول دون الحاجة إلى إنشاء الصفوف والأعمدة يدويًا.  
@@ -322,8 +318,3 @@ public class ExportOrders {
 - [إنشاء مصنف Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [حفظ مصنف Excel باستخدام Aspose.Cells for Java – دليل شامل](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [كيفية تحميل وحفظ Excel كملف CSV باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Tworzenie dynamicznych arkuszy kalkulacyjnych przy użyciu inteligentnych
 url: /pl/net/smart-markers-dynamic-data/create-dynamic-worksheets-with-smart-markers-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie dynamicznych arkuszy przy użyciu Smart Markers w Aspose.Cells
 
 Zastanawiałeś się kiedyś, jak **tworzyć dynamiczne arkusze**, które automatycznie rozszerzają się w zależności od twoich danych? Być może patrzyłeś na statyczny szablon Excela i pomyślałeś: „Musi istnieć sprytniejszy sposób”. Dobra wiadomość jest taka, że możesz **tworzyć dynamiczne arkusze** w mgnieniu oka, wykorzystując **smart markers aspose.cells**.  
@@ -244,8 +240,3 @@ Uruchomienie tego programu wygeneruje plik `Output\DynamicReport.xlsx` z osobnym
 Masz teraz solidny, kompleksowy przepis na **tworzenie dynamicznych arkuszy** z użyciem smart markers w Aspose.Cells. Przygotowując źródło danych, ładując szablon bogaty w znaczniki, dostosowując `SmartMarkerOptions` i wywołując procesor, pozwalasz bibliotece wykonać całą ciężką pracę.  
 
 Od tego momentu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

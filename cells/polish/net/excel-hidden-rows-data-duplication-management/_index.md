@@ -7,12 +7,6 @@
 "weight": 42
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukryte wiersze programu Excel i zarządzanie duplikacją danych
 
 ## Wstęp
@@ -36,11 +30,3 @@ Następnie porozmawiajmy o duplikacji danych, powszechnym, ale często pomijanym
 Dowiedz się, jak odzyskać ukryte indeksy wierszy po odświeżeniu Auto Filter w programie Excel przy użyciu Aspose.Cells dla .NET. Uprość zarządzanie danymi.
 ### [Automatyczna zmiana nazw duplikatów kolumn podczas eksportowania danych programu Excel](./rename-duplicate-columns-automatically-while-exporting-worksheet-data-in-excel/)
 Automatycznie zmieniaj nazwy zduplikowanych kolumn w programie Excel za pomocą Aspose.Cells dla .NET! Postępuj zgodnie z naszym przewodnikiem krok po kroku, aby bez wysiłku usprawnić eksportowanie danych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

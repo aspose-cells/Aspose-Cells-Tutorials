@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimieren Sie Excel mit manueller Formelberechnung mit Aspose.Cells für .NET
 
 ## Einführung
@@ -155,11 +148,3 @@ Indem Sie den Formelberechnungsmodus Ihrer Excel-Arbeitsmappe mit Aspose.Cells f
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Dieses Lernprogramm soll eine solide Grundlage für die Optimierung von Excel-Arbeitsmappen mit Aspose.Cells bieten und Sie in die Lage versetzen, die Leistung und Funktionalität Ihrer Anwendungen zu verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

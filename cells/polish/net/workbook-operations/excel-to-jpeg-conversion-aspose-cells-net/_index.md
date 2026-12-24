@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konwertuj arkusze Excela na obrazy JPEG za pomocą Aspose.Cells dla .NET
 
 dzisiejszym szybkim świecie, wydajna konwersja arkuszy Excela na obrazy może usprawnić przepływy pracy i ulepszyć prezentacje. Ten samouczek przeprowadzi Cię przez proces przekształcania arkuszy Excela na obrazy JPEG przy użyciu Aspose.Cells dla .NET — potężnej biblioteki, która upraszcza zadania związane z manipulacją plikami.
@@ -148,11 +141,3 @@ Następne kroki obejmują eksperymentowanie z różnymi opcjami renderowania i e
 - [Bezpłatna wersja próbna](https://releases.aspose.com/cells/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

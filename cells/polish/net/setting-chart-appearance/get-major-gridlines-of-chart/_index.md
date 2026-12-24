@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uzyskaj główne linie siatki wykresu
 
 ## Wstęp
@@ -173,11 +167,3 @@ Można znaleźć obszerną dokumentację na temat [Strona referencyjna Aspose'a]
 
 ### Czy jest dostępna bezpłatna wersja próbna Aspose.Cells?
 Tak! Możesz wypróbować, pobierając go z [Tutaj](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

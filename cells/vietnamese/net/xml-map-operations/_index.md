@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoạt động bản đồ Xml
 
 ## Giới thiệu
@@ -38,11 +32,3 @@ Dễ dàng tìm và hiển thị tên phần tử gốc của bản đồ XML tr
 Tìm hiểu cách lấy đường dẫn XML từ Bảng đối tượng danh sách trong Excel bằng Aspose.Cells cho .NET. Hướng dẫn từng bước dành cho nhà phát triển .NET.
 ### [Truy vấn vùng ô được ánh xạ tới đường dẫn bản đồ Xml bằng Aspose.Cells](./query-cell-areas-mapped-to-xml-map-path/)
 Tìm hiểu cách truy vấn vùng ô được ánh xạ XML trong Excel bằng Aspose.Cells cho .NET. Hướng dẫn từng bước này giúp bạn trích xuất dữ liệu XML có cấu trúc một cách liền mạch.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

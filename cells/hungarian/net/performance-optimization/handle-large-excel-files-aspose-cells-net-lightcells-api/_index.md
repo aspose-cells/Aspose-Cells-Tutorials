@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Nagyméretű Excel-fájlok egyszerű kezelése az Aspose.Cells .NET és a LightCells API használatával
 
 ## Bevezetés
@@ -218,11 +211,3 @@ A5: Nézd meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/)
 - **Ingyenes próbaverzió**: [Kezdés](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

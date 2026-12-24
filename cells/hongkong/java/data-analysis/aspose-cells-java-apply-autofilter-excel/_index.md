@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Java 中的 Aspose.Cells 自動執行 Excel 篩選：綜合指南
 
 ## 介紹
@@ -154,11 +147,3 @@ try {
 - **下載**：從取得最新版本 [Aspose 版本](https://releases。aspose.com/cells/java/).
 - **購買和試用**： 訪問 [Aspose 購買](https://purchase.aspose.com/buy) 許可證和 [免費試用](https://releases.aspose.com/cells/java/) 開始吧。
 - **支援**：加入社群論壇 [Aspose 支援](https://forum.aspose.com/c/cells/9) 尋求幫助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

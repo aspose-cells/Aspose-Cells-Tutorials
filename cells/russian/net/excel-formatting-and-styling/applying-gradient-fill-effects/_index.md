@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение эффектов градиентной заливки в Excel
 
 ## Введение
@@ -137,11 +131,3 @@ Aspose.Cells — это надежная библиотека для .NET, ко�
 Бесплатная пробная версия имеет определенные ограничения, включая водяной знак на выходных файлах. Рассмотрите возможность приобретения лицензии для полной функциональности.
 ### Где я могу найти документацию по Aspose.Cells?
 Вы можете найти полную документацию [здесь](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

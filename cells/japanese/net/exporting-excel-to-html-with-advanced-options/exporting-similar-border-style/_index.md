@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelで同様の境界線スタイルをプログラム的にエクスポートする
 
 ## 導入
@@ -90,11 +84,3 @@ Aspose.Cells は、Excel ファイルを管理するための強力な .NET ラ�
 サポートは以下からご利用いただけます。 [Asposeフォーラム](https://forum.aspose.com/c/cells/9) コミュニティ支援のため。
 ### Aspose.Cells をダウンロードするにはどうすればいいですか?
 直接ダウンロードできます [Aspose.Cells リリースページ](https://releases。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

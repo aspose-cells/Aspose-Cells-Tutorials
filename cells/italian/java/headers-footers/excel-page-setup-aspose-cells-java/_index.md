@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare l'impostazione della pagina di Excel con Aspose.Cells per Java
 
 ## Introduzione
@@ -233,12 +226,3 @@ Pronti a implementare questa soluzione? Provate a configurare un file Excel oggi
 - Licenza temporanea: [Richiedi qui](https://purchase.aspose.com/temporary-license/)
 
 Esplora queste risorse per approfondire la tua conoscenza ed espandere le tue capacità con Aspose.Cells per Java. Buon coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

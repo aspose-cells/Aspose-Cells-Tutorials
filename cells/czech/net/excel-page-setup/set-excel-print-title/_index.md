@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení titulku pro tisk v Excelu
 
 ## Zavedení
@@ -141,11 +135,3 @@ Podporuje řadu formátů, včetně XLS, XLSX, CSV a dalších.
 
 ### Kde najdu více informací?
 Můžete si prohlédnout dokumentaci [zde](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

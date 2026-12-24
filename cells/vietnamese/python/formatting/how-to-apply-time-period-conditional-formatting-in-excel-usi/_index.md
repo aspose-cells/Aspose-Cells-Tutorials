@@ -79,10 +79,6 @@ title: Cách áp dụng định dạng có điều kiện theo khoảng thời g
 url: /vi/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách áp dụng định dạng có điều kiện theo khoảng thời gian trong Excel bằng Python
 
 Nếu bạn cần **định dạng có điều kiện theo khoảng thời gian** trong một tệp Excel, hướng dẫn này sẽ chỉ cho bạn cách thực hiện bằng Python. Bạn sẽ thấy một ví dụ hoàn chỉnh, có thể chạy được, tạo một workbook, làm nổi bật các ngày của hôm qua, và **lưu workbook dưới dạng XLSX** chỉ trong vài dòng mã.
@@ -255,8 +251,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Thành thạo Định dạng có điều kiện trong Excel bằng Aspose.Cells .NET : Hướng dẫn toàn diện](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [Thành thạo Aspose.Cells .NET : Áp dụng Định dạng có điều kiện cho các hàng xen kẽ trong Excel](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
 - [Thành thạo Định dạng có điều kiện với Phông chữ tùy chỉnh trong Excel bằng Aspose.Cells cho .NET và C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

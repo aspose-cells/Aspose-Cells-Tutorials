@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-Eigenschaft in Smart Markers verwenden Aspose.Cells .NET
 
 ## Einführung
@@ -91,11 +85,3 @@ Ja, solange Sie die Smartmarker richtig formatieren, können Sie in jeder Zelle 
 Es funktioniert hauptsächlich mit Excel-Formaten wie XLS, XLSX und CSV.
 ### Gibt es Kundensupport für Aspose.Cells?
 Ja, Sie können Support erhalten über die [Aspose-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

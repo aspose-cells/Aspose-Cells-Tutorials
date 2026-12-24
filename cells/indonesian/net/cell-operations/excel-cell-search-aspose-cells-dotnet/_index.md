@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Pencarian Sel Excel dengan Aspose.Cells untuk .NET: Panduan Lengkap
 
 ## Bevezetés
@@ -160,11 +153,3 @@ Setelah Anda mempelajari cara menemukan sel yang berisi angka dan string secara 
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan panduan ini, Anda kini siap memanfaatkan kekuatan Aspose.Cells untuk .NET dalam menemukan dan mengelola data dalam file Excel. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

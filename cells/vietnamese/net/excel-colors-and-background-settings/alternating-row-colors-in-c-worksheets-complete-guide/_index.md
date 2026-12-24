@@ -53,10 +53,6 @@ title: Màu nền xen kẽ cho các hàng trong bảng tính C# – Hướng d�
 url: /vi/net/excel-colors-and-background-settings/alternating-row-colors-in-c-worksheets-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Màu Hàng Xen Kẽ trong Bảng Tính C# – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi làm thế nào để làm cho file Excel xuất ra trông chuyên nghiệp hơn bằng cách sử dụng **màu hàng xen kẽ** chưa? Bạn không phải là người duy nhất—các nhà phát triển luôn hỏi cách *thêm màu nền* cho các hàng mà không phải viết hàng triệu dòng mã.  
@@ -224,8 +220,3 @@ Hãy thử áp dụng trong quy trình xuất dữ liệu tiếp theo—người
 - [Set Row Height in Worksheet with Aspose.Cells for .NET](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
 - [Convert Excel Cell Names to Row and Column Indices Using Aspose.Cells for .NET](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
 - [Set Worksheet Tab Colors in Excel Using Aspose.Cells .NET - A Comprehensive Guide](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

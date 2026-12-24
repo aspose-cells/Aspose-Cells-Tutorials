@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إدراج صف في Excel باستخدام Aspose.Cells .NET: دليل شامل لمطوري C#
 ## مقدمة
 هل ترغب في أتمتة إدارة ملفات Excel باستخدام C#؟ Aspose.Cells for .NET هي المكتبة القوية التي تُبسّط هذه المهام من خلال توفير ميزات شاملة. سيرشدك هذا الدليل إلى كيفية إدراج الصفوف في ورقة عمل Excel باستخدام Aspose.Cells for .NET.
@@ -119,11 +112,3 @@ fstream.Close();
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك لإتقان التعامل مع Excel باستخدام Aspose.Cells لـ .NET اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

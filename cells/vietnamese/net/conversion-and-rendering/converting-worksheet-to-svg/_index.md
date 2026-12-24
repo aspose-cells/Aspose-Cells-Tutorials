@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Worksheet sang SVG trong .NET
 
 ## Giới thiệu
@@ -133,11 +127,3 @@ Có, Aspose.Cells yêu cầu giấy phép để sử dụng sản xuất. Bạn 
 
 ### Tôi có thể tùy chỉnh đầu ra SVG không?
 Vâng, bạn có thể điều chỉnh `ImageOrPrintOptions` để tùy chỉnh nhiều khía cạnh khác nhau của đầu ra SVG, chẳng hạn như độ phân giải và tỷ lệ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

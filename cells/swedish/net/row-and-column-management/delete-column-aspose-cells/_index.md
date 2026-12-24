@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort en kolumn i Aspose.Cells .NET
 
 ## Introduktion
@@ -91,11 +85,3 @@ Det finns ingen inbyggd ångra-funktion, men du kan skapa en säkerhetskopia av 
 Om du tar bort en kolumn flyttas de återstående kolumnerna åt vänster, vilket kan påverka referenser eller formler.
 ### Är det möjligt att ta bort rader istället för kolumner?  
 Absolut! Använd `DeleteRow()` för att ta bort rader på ett liknande sätt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

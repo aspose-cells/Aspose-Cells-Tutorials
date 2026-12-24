@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Upravit spojnicový graf
 
 ## Zavedení
@@ -166,11 +160,3 @@ Prohlédněte si dokumentaci [zde](https://reference.aspose.com/cells/net/).
 
 ### Co když narazím na problém při používání Aspose.Cells?
 Nezapomeňte vyhledat pomoc na fóru podpory Aspose. [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

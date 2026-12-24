@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как обнаружить фигуры SmartArt в Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -179,11 +172,3 @@ System.out.println("Is Smart Art Shape: " + sh.isSmartArt());
 - [Бесплатная пробная версия](https://releases.aspose.com/cells/java/)
 - [Информация о временной лицензии](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

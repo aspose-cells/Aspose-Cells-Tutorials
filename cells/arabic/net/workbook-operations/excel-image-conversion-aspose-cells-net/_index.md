@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تحويل Excel إلى صورة باستخدام Aspose.Cells .NET
 
 هل تبحث عن طريقة فعّالة لتحويل صفحات مُحددة من جدول بيانات Excel إلى صور؟ اكتشف كيف **Aspose.Cells .NET** يُمكنك تحويل سير عمل تصور البيانات لديك بسلاسة! سيرشدك هذا الدليل إلى كيفية تطبيق حل فعّال لعرض جداول بيانات Excel كصور بدقة.
@@ -153,12 +146,3 @@ Workbook book = new Workbook("path_to_your_excel_file.xlsx");
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 استكشف هذه الموارد لتعميق فهمك والاستفادة القصوى من إمكانات Aspose.Cells في تطبيقات .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

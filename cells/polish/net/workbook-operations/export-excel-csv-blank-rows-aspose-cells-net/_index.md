@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak eksportować pliki Excela jako CSV z pustymi separatorami wierszy przy użyciu Aspose.Cells dla .NET
 
 ## Wstęp
@@ -133,12 +126,3 @@ Aby jeszcze bardziej rozwinąć swoje umiejętności, poznaj inne funkcje oferow
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Zapraszamy do głębszego zapoznania się z udostępnionymi zasobami i eksploracji rozległych możliwości Aspose.Cells dla .NET. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

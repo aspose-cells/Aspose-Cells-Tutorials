@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een kolom invoegen in Aspose.Cells .NET
 
 ## Invoering
@@ -99,11 +93,3 @@ Ja, u kunt kolommen opmaken door opmaakprofielen toe te passen op cellen in die 
 De gegevens in de kolommen aan de rechterkant worden één kolom opgeschoven, zodat alle bestaande gegevens behouden blijven.
 ### Is Aspose.Cells compatibel met .NET Core?  
 Ja, Aspose.Cells ondersteunt .NET Core, waardoor het veelzijdig is voor verschillende .NET-toepassingen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Границы Excel и параметры форматирования
 
 ## Введение
@@ -38,11 +32,3 @@
 Узнайте, как программно установить шрифт в Excel с помощью Aspose.Cells для .NET. Улучшите свои электронные таблицы стильными шрифтами.
 ### [Программная установка шаблона в Excel](./setting-pattern/)
 Узнайте, как программно задавать шаблоны в Excel с помощью Aspose.Cells для .NET, следуя этому пошаговому руководству.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

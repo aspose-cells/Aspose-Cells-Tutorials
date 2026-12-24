@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان خيارات طباعة تعليقات Excel في Java باستخدام Aspose.Cells: دليل كامل
 
 ## مقدمة
@@ -199,11 +192,3 @@ A5: يدعم مجموعة واسعة من التنسيقات بما في ذلك 
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 ابدأ في إتقان طباعة التعليقات في Excel باستخدام Aspose.Cells Java اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

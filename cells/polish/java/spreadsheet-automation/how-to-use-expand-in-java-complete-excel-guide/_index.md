@@ -47,10 +47,6 @@ title: Jak używać Expand w Javie – Kompletny przewodnik po Excelu
 url: /pl/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać funkcji Expand w Javie – Kompletny przewodnik po Excelu
 
 Zastanawiałeś się kiedyś **jak używać funkcji expand**, gdy automatyzujesz Excel w Javie? Nie jesteś sam — programiści ciągle pytają, jak rozciągnąć tablicę na wiersze bez pisania nieskończonych pętli. Dobrą wiadomością jest to, że możesz to zrobić jedną formułą, a kod Javy, który wstawia tę formułę do skoroszytu, jest zaskakująco krótki.
@@ -268,8 +264,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [How to Save Excel Files in Various Formats Using Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

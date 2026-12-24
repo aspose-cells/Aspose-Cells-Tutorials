@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Läs trådade kommentarer i Excel med Aspose.Cells .NET
 
 ## Introduktion
@@ -141,12 +134,3 @@ Vid det här laget bör du ha en tydlig förståelse för hur man läser trådad
 - **Stöd:** Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) för samhällsstöd.
 
 Med den här omfattande guiden är du nu rustad att förbättra dina Excel-hanteringsmöjligheter med Aspose.Cells för .NET. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

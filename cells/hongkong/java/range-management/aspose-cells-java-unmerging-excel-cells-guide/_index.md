@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 取消 Excel 中的儲存格合併：逐步指南
 
 ## 介紹
@@ -151,11 +144,3 @@ Aspose.Cells Java 可用於各種實際場景：
 - **臨時執照**：從以下機構取得延長測試的臨時許可證 [Aspose臨時許可證](https://purchase.aspose.com/temporary-license/)
 
 透過本指南，您可以使用 Aspose.Cells 處理 Java 中的 Excel 操作。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υλοποίηση ρυθμίσεων προστασίας για προχωρημένους στο φύλλο εργασίας χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -105,12 +99,3 @@ fstream.Close();
 Ναι, το Aspose.Cells σάς επιτρέπει να κλειδώνετε και να ξεκλειδώνετε επιλεκτικά κελιά ανάλογα με τις ανάγκες.
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Cells;
 Μπορείτε να επισκεφθείτε το [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) για υποστήριξη και ερωτήσεις από την κοινότητα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

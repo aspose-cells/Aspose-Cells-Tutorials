@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thiết lập và tùy chỉnh kích thước giấy trong Excel bằng Aspose.Cells .NET
 
 Trong bối cảnh kỹ thuật số ngày nay, việc tùy chỉnh bố cục in là điều cần thiết cho các tài liệu chuyên nghiệp như báo cáo, hóa đơn hoặc bản trình bày có nhiều dữ liệu. Hướng dẫn này sẽ chỉ cho bạn cách thiết lập và tùy chỉnh kích thước giấy trong Excel bằng Aspose.Cells for .NET—một thư viện mạnh mẽ để quản lý bảng tính.
@@ -202,11 +195,3 @@ Trong hướng dẫn này, bạn đã học cách thiết lập và hiển thị
 - **Dùng thử miễn phí**: [Hãy thử Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

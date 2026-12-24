@@ -69,10 +69,6 @@ url: /ar/java/charts-graphs/create-sparklines-excel-aspose-cells-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مخططات صغيرة في Excel باستخدام Aspose.Cells للغة Java
 
 ## مقدمة
@@ -286,10 +282,3 @@ workbook.save(outDir + "/UsingSparklines_out.xls");
 - [إنشاء مصنفات Excel ومخططات باستخدام Aspose.Cells للغة Java: دليل شامل](/cells/java/charts-graphs/aspose-cells-java-excel-workbook-charts/)
 - [إتقان Aspose.Cells Java لتخصيص مخططات Excel: دليل كامل](/cells/java/charts-graphs/aspose-cells-java-excel-charts-customization/)
 - [إنشاء مخططات Excel ديناميكية باستخدام Aspose.Cells Java: دليل شامل للمطورين](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiorna e calcola gli elementi nella tabella pivot in .NET
 
 ## Introduzione
@@ -86,11 +80,3 @@ Puoi trovare una documentazione completa su [Sito di riferimento Aspose](https:/
 Aspose.Cells supporta vari formati, tra cui XLSX, XLS, CSV, PDF e altri.
 ### Come posso ottenere supporto per Aspose.Cells?
 Puoi cercare aiuto nei forum della community disponibili per Aspose.Cells [Qui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

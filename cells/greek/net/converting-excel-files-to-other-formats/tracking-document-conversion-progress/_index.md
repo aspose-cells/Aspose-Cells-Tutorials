@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Παρακολούθηση της προόδου μετατροπής εγγράφων μέσω προγραμματισμού σε .NET
 
 ## Εισαγωγή
@@ -112,11 +106,3 @@ public class TestPageSavingCallback : IPageSavingCallback
 Απολύτως! Μπορείτε να καθορίσετε οποιοδήποτε όνομα για το αρχείο εξόδου σας κατά την αποθήκευση του βιβλίου εργασίας.
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Cells;
 Μπορείτε να λάβετε υποστήριξη επισκεπτόμενοι την [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Aspose.Cells में मार्कर्स का उपयोग �
 url: /hi/net/smart-markers-dynamic-data/how-to-use-markers-in-aspose-cells-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells में मार्कर्स का उपयोग करके Excel में डायनेमिक शीट नामकरण कैसे करें
 
 क्या आपने कभी सोचा है **मार्कर्स का उपयोग कैसे करें** एक स्थिर Excel टेम्पलेट को पूरी‑फ्लेज़्ड मास्टर‑डिटेल वर्कबुक में बदलने के लिए? आप अकेले नहीं हैं। कई डेवलपर्स को *डायनेमिक शीट नामकरण excel* क्षमताओं की आवश्यकता होने पर रुकावट आती है, विशेषकर जब शीट नामों को JSON या डेटाबेस से आने वाले डेटा मानों को दर्शाना हो।  
@@ -285,8 +281,3 @@ namespace DynamicSheetNamingDemo
 - [डायनेमिक Excel रिपोर्टिंग के लिए C# में Aspose.Cells स्मार्ट मार्कर्स को कैसे लागू करें](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Aspose.Cells .NET स्मार्ट मार्कर्स का उपयोग करके डायनेमिक Excel रिपोर्ट बनाएं](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Aspose.Cells .NET में महारत: डायनेमिक Excel रिपोर्टों के लिए स्मार्ट मार्कर्स और कस्टम लेबल लागू करें](/cells/english/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarovnání textu vodorovně v buňkách aplikace Excel
 
 ## Zavedení
@@ -96,11 +90,3 @@ Rozhodně! Aspose.Cells nabízí rozsáhlé možnosti formátování buněk, vč
 Aspose.Cells podporuje širokou škálu formátů aplikace Excel, včetně XLS, XLSX a dalších.
 ### Kde mohu získat podporu pro Aspose.Cells?
 Pomoc můžete najít na [Fórum podpory Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak upravit okraje tvarů v Excelu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -209,12 +202,3 @@ Jako další kroky zvažte prozkoumání pokročilejších funkcí Aspose.Cells 
 - **Dokumentace**Prozkoumejte podrobné průvodce na [Dokumentace k Aspose.Cells v Javě](https://reference.aspose.com/cells/java/)
 - **Stáhnout**Získejte nejnovější verze z [Aspose Releases](https://releases.aspose.com/cells/java/)
 - **Nákup**Chcete-li si zakoupit licenci, navštivte oficiální webové stránky společnosti Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar Excel-arbetsböcker med RadioButtons med hjälp av Aspose.Cells .NET
 
 ## Introduktion
@@ -199,11 +192,3 @@ A: Ja, överväg att använda rullgardinsmenyer eller kryssrutor beroende på di
 För mer information och resurser, besök följande länkar:
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net)
 - [Aspose.Cells .NET API-referens](https://apireference.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

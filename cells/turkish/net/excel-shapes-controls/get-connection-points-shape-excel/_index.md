@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Şekillerin Bağlantı Noktalarını Alın
 
 ## giriiş
@@ -107,11 +101,3 @@ Mevcut bir dosyayı yüklemek için dosya yolunu şuraya iletin: `Workbook` yap�
 ```csharp
 Workbook workbook = new Workbook("path_to_file.xlsx");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Получить первую таблицу из Excel‑книги в C
 url: /ru/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить первую таблицу из книги Excel в C# – Полное руководство
 
 Когда‑то вам нужно **получить первую таблицу** из книги Excel в C#, но вы не знаете, как избавиться от назойливой строки AutoFilter? Вы не одиноки. Многие разработчики сталкиваются с тем же препятствием, импортируя таблицы для отчётности или миграции данных.  
@@ -298,8 +294,3 @@ package.SaveAs(new FileInfo(outputPath));
 - [How to Implement AutoFilter in Excel using Aspose.Cells for .NET (Data Analysis Guide)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [How to Implement Excel Autofilter 'EndsWith' Using Aspose.Cells for .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
 - [How to Use Autofilter Not Contains in Aspose.Cells .NET for Excel Data Analysis](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

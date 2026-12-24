@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้ Aspose.Cells ใน Java: เพิ่มรูปภาพและสูตรในสมุดงาน Excel
 
 ## การแนะนำ
@@ -301,11 +294,3 @@ workbook.save(outDir + "IPCellReference_out.xlsx");
 
 - ตรวจสอบให้แน่ใจว่าโค้ดสะอาดและเป็นแบบโมดูลาร์เพื่อความสะดวกในการบำรุงรักษา
 - อัปเดต Aspose.Cells เป็นประจำเพื่อใช้ประโยชน์จากคุณลักษณะล่าสุดและการปรับปรุงประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

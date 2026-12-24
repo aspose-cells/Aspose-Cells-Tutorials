@@ -24,10 +24,6 @@ title: Export Workbook to PDF – Complete C# Guide
 url: /net/conversion-to-pdf/export-workbook-to-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Workbook to PDF – Complete C# Guide
 
 Export workbook to PDF is a common requirement when you need to share reports with stakeholders who may not have Excel installed. In this tutorial we’ll also show you how to **export charts to PowerPoint**, copy a **pivot table worksheet**, and embed fonts so the PDF looks exactly like your on‑screen design.  
@@ -224,8 +220,3 @@ The copy operation includes the cache, not the external connection. The pivot wi
 
 - **Dynamic Data Sources** – Learn how to feed JSON or a DataTable into Smart Markers for real‑time reporting.  
 - **Advanced PDF Styling** – Explore `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

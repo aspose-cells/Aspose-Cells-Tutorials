@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Agregar comentarios a tablas de Excel con Aspose.Cells .NET: guía paso a paso
 
 Mejorar la claridad en las hojas de cálculo de Excel es crucial para la gestión eficaz de datos y la generación de informes. Este tutorial le guía para agregar comentarios a tablas u objetos de lista en archivos de Excel mediante Aspose.Cells .NET, garantizando una presentación de datos clara e informativa.
@@ -135,11 +128,3 @@ Experimente con estos conceptos para ver cómo encajan en sus proyectos.
 - [Versión de prueba gratuita](https://releases.aspose.com/cells/net/)
 - [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

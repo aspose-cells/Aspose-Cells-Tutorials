@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 통합 문서에 웹 확장 기능 추가
 
 ## 소개
@@ -98,12 +92,3 @@ Aspose.Cells는 개발자가 Microsoft Excel을 설치하지 않고도 Excel 파
 Aspose 커뮤니티에서 도움을 요청할 수 있습니다. [지원 포럼](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells에 대한 추가 문서는 어디에서 찾을 수 있나요?
 Aspose.Cells의 전체 문서에 액세스할 수 있습니다. [여기](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में वर्कशीट में ओवल जोड़ें
 
 ## परिचय
@@ -118,11 +112,3 @@ Aspose.Cells XLSX, CSV, और PDF जैसे कई प्रारूपो�
 हां, आप इसका उपयोग करके अंडाकार रेखा का रंग बदल सकते हैं `Line.Color` संपत्ति।
 ### क्या Aspose.Cells के लिए लाइसेंस होना आवश्यक है?
 जबकि आप एक नि: शुल्क परीक्षण के साथ Aspose.Cells की कोशिश कर सकते हैं, आपको एक की आवश्यकता होगी [लाइसेंस](https://purchase.aspose.com/buy) दीर्घकालिक उपयोग के लिए या उन्नत सुविधाओं तक पहुँचने के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Çalışma Kitabı İşlemleri
 
 ## giriiş
@@ -602,13 +596,3 @@ Aspose.Cells Net için bir kod eğitimi
 
 ### [C# ile yeni çalışma kitabı oluşturma – Tam Programlama Kılavuzu](./create-new-workbook-in-c-complete-programming-guide/)
 Aspose.Cells for .NET kullanarak C# dilinde yeni bir Excel çalışma kitabı oluşturmayı adım adım öğrenin.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

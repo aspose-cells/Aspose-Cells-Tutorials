@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells .NET: создание книги Excel с диаграммами и данными
 
 ## Введение
@@ -214,11 +207,3 @@ A4: Он поддерживает несколько версий .NET Framework
 ## Ресурсы
 - **Документация**: [Справочник Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Скачать**: [Получите последнюю версию](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

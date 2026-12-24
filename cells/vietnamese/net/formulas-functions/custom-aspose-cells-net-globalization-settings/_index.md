@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tùy chỉnh công thức ô với Aspose.Cells .NET
 Trong thế giới dữ liệu ngày nay, việc tùy chỉnh và bản địa hóa các công thức bảng tính là rất quan trọng đối với các doanh nghiệp hoạt động trên nhiều khu vực khác nhau. Hướng dẫn này khám phá cách sử dụng Aspose.Cells .NET để tùy chỉnh cài đặt toàn cầu hóa của các công thức ô, một tính năng mạnh mẽ dành cho các nhà phát triển làm việc trên các ứng dụng đa ngôn ngữ.
 
@@ -149,11 +142,3 @@ A5: Kiểm tra tài liệu chính thức và diễn đàn cộng đồng để b
 - **Diễn đàn hỗ trợ:** [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/cells/9)
 
 Bây giờ, bạn hẳn đã hiểu rõ cách triển khai và tận dụng các thiết lập toàn cầu hóa tùy chỉnh trong Aspose.Cells .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

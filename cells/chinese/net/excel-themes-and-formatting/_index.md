@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 主题和格式
 
 ## 介绍
@@ -38,11 +32,3 @@
 通过本教程，学习如何使用 Aspose.Cells for .NET 在 Excel 中获取和设置主题颜色。教程包含完整的分步指南和代码示例。
 ### [以编程方式利用 Excel 中的主题颜色](./utilizing-theme-colors/)
 了解如何使用 Aspose.Cells for .NET 以编程方式在 Excel 中应用主题颜色。请遵循我们包含代码示例和分步说明的详细指南。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

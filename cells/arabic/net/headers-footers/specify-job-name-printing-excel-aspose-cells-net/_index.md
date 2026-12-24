@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحديد اسم المهمة عند طباعة ملفات Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -167,11 +160,3 @@ A3: الوصول إلى أوراق عمل محددة باستخدام `Workbook.
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 بإتقان هذه التقنيات، ستكون مؤهلاً للتعامل مع مهام الطباعة المعقدة في تطبيقات .NET باستخدام Aspose.Cells. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

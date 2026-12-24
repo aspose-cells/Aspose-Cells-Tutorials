@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo agregar propiedades de tipo de contenido personalizadas a libros de Excel mediante Aspose.Cells para Java
 
 ## Introducción
@@ -192,11 +185,3 @@ Visita sus [documentación](https://reference.aspose.com/cells/java/) Para obten
 - **Prueba gratuita**: https://releases.aspose.com/cells/java/
 - **Licencia temporal**: https://purchase.aspose.com/licencia-temporal/
 - **Apoyo**: https://forum.aspose.com/c/cells/9
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

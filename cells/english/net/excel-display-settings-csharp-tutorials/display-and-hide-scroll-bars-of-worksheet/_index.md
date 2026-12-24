@@ -7,12 +7,6 @@ weight: 50
 url: /net/excel-display-settings-csharp-tutorials/display-and-hide-scroll-bars-of-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Display And Hide Scroll Bars Of Worksheet
 
 ## Introduction
@@ -48,7 +42,6 @@ Now, let’s break down the task into digestible steps.
 
 This is where you specify the path to the Excel file you want to work with.
 
-
 ```csharp
 string dataDir = "YOUR DOCUMENT DIRECTORY";
 ```
@@ -58,7 +51,6 @@ Replace `YOUR DOCUMENT DIRECTORY` with the actual path where your Excel file is 
 ## Step 2: Create a File Stream
 
 Here, you create a file stream to read the Excel file.
-
 
 ```csharp
 FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
@@ -70,7 +62,6 @@ The `FileStream` class enables you to read from and write to files. In this case
 
 Next, you need to create a `Workbook` object which represents your Excel file in the code.
 
-
 ```csharp
 Workbook workbook = new Workbook(fstream);
 ```
@@ -80,7 +71,6 @@ This `Workbook` object now holds all the data and settings of your Excel file, a
 ## Step 4: Hide the Vertical Scroll Bar
 
 Now comes the fun part! You can hide the vertical scroll bar to create a cleaner interface.
-
 
 ```csharp
 workbook.Settings.IsVScrollBarVisible = false;
@@ -92,7 +82,6 @@ By setting `IsVScrollBarVisible` to `false`, the vertical scroll bar is hidden f
 
 Just like with the vertical scroll, you can also hide the horizontal scroll bar.
 
-
 ```csharp
 workbook.Settings.IsHScrollBarVisible = false;
 ```
@@ -103,7 +92,6 @@ Here, we make the horizontal scroll bar invisible as well. This gives you greate
 
 After altering the visibility settings, you need to save your changes. 
 
-
 ```csharp
 workbook.Save(dataDir + "output.xls");
 ```
@@ -113,7 +101,6 @@ This code saves the modified workbook under a new name (`output.xls`). It preven
 ## Step 7: Close the File Stream
 
 Lastly, always remember to close your file streams to free up system resources.
-
 
 ```csharp
 fstream.Close();
@@ -141,11 +128,3 @@ Check the [Aspose.Cells documentation](https://reference.aspose.com/cells/net/) 
 
 ### What if I encounter issues while using Aspose.Cells?  
 You can seek help or report issues in the Aspose support forum [here](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

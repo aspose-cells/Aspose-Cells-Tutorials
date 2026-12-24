@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Автоматизируйте порядок печати Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -179,12 +172,3 @@ workbook.save(testFile);
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 С этими ресурсами вы хорошо подготовлены к внедрению Aspose.Cells в ваши проекты Java. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

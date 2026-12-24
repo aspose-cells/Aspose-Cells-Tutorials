@@ -49,10 +49,6 @@ title: Aspose.Cells 스마트 마커를 사용하여 Excel에 주석 추가하�
 url: /ko/net/excel-comment-annotation/how-to-add-comment-to-excel-using-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells 스마트 마커를 사용하여 Excel에 주석 추가하는 방법
 
 프로그램matically **Excel에 주석을 추가**해야 할 때, 이 가이드는 Aspose.Cells 스마트 마커를 활용한 간결하고 실무에 바로 적용 가능한 방법을 보여줍니다. 보고서를 생성하거나 데이터를 주석 처리하거나 감사 추적을 구축할 때, 수동 편집 없이 셀에 주석을 삽입하는 정확한 방법을 확인할 수 있습니다.
@@ -221,8 +217,3 @@ Comment in A1: Reviewed on 9/27/2026
 - [Excel에 주석 추가 – 스마트 마커로 Excel 템플릿 채우기](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Aspose.Cells for Java를 사용한 Excel 주석에 이미지 추가: 완전 가이드](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Aspose.Cells for Java로 Excel 스마트 마커 자동화](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

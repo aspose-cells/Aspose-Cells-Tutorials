@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sorok automatikus illesztésének elsajátítása Excelben az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -168,12 +161,3 @@ A5: Igen, elég sokoldalú ahhoz, hogy különféle alkalmazásokba integrálhat
 - **Támogatás:** [Aspose Fórum Támogatás](https://forum.aspose.com/c/cells/9)
 
 Ezt az átfogó útmutatót követve most már hatékonyan kezelheti a sormagasságokat az Excelben az Aspose.Cells for .NET segítségével, biztosítva, hogy adatai mindig a lehető legjobban nézzenek ki. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

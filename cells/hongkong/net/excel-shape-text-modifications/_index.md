@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 形狀和文字修改
 
 ## 介紹
@@ -72,11 +66,3 @@
 學習使用 Aspose.Cells for .NET 存取 Excel 中的非原始形狀。在本綜合指南中探索逐步方法。
 ### [在 Excel 中刷新 OLE 對象](./refresh-ole-object-excel/)
 透過逐步指南學習如何使用 Aspose.Cells for .NET 刷新 Excel 中的 OLE 對象，無縫增強您的 Excel 自動化技能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

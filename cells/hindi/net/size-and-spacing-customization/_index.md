@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # आकार और अंतर अनुकूलन
 
 ## परिचय
@@ -62,11 +56,3 @@
 जानें कि Aspose.Cells for .NET लाइब्रेरी का उपयोग करके Excel फ़ाइल में कॉलम की चौड़ाई कैसे सेट करें। अपने अनुप्रयोगों में इस कार्यक्षमता को आसानी से शामिल करने के लिए हमारे चरण-दर-चरण मार्गदर्शिका का पालन करें।
 ### [.NET के लिए Aspose.Cells के साथ सभी कॉलम की चौड़ाई सेट करें](./setting-width-of-all-columns/)
 हमारे चरण-दर-चरण ट्यूटोरियल के साथ .NET के लिए Aspose.Cells का उपयोग करके Excel शीट में सभी कॉलम की चौड़ाई सेट करना सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

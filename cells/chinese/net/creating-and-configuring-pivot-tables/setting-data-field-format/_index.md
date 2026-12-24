@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中以编程方式设置数据字段格式
 
 ## 介绍
@@ -119,11 +113,3 @@ workbook.Save(dataDir + "output.xls");
 您有几个选择！您可以在 [购买页面](https://purchase.aspose.com/buy)。或者， [临时执照](https://purchase.aspose.com/temporary-license/) 也可用。
 ### 如果我遇到问题，可以在哪里找到支持？
 您可以在他们的 [支持论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

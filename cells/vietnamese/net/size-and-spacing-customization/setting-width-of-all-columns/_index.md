@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập chiều rộng của tất cả các cột với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -89,11 +83,3 @@ Có! Aspose.Cells hỗ trợ nhiều định dạng tệp Excel, bao gồm .xlsx
 Chắc chắn rồi! Bạn có thể kiểm tra phiên bản dùng thử miễn phí từ [liên kết này](https://releases.aspose.com/).
 ### Làm thế nào để tôi nhận được hỗ trợ cho Aspose.Cells?
 Bạn có thể liên hệ để được hỗ trợ trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9), nơi có một cộng đồng và đội ngũ luôn sẵn sàng hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

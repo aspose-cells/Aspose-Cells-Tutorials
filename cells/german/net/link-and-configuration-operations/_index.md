@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verbindungs- und Konfigurationsvorgänge
 
 ## Einführung
@@ -31,11 +25,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells für .NET Dokumenteigenschaften mit Inhal
 
 ### [GridJsOptions-Instanz erstellen – Grid-Optionen in JavaScript konfigurieren](./create-gridjsoptions-instance-configure-grid-options-javascr/)
 Erfahren Sie, wie Sie eine GridJsOptions-Instanz erstellen und Grid-Optionen in JavaScript konfigurieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertieren Sie Excel mit Tooltips in HTML mithilfe von Aspose.Cells Java
 
 ## Einführung
@@ -159,12 +152,3 @@ A5: Optimieren Sie die Java-Speichereinstellungen und verarbeiten Sie Dateien se
 - **Kostenlose Testversion**: Starten Sie mit einer kostenlosen Testversion unter [Kostenlose Aspose-Testversionen](https://releases.aspose.com/cells/java/).
 - **Temporäre Lizenz**: Erhalten Sie eine temporäre Lizenz von [Aspose Temporäre Lizenzen](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/cells/9) um Hilfe.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst horizontaal uitlijnen in Excel-cellen
 
 ## Invoering
@@ -96,11 +90,3 @@ Absoluut! Aspose.Cells biedt uitgebreide opties voor celopmaak, waaronder letter
 Aspose.Cells ondersteunt een breed scala aan Excel-indelingen, waaronder XLS, XLSX en meer.
 ### Waar kan ik ondersteuning krijgen voor Aspose.Cells?
 kunt hulp vinden op de [Aspose.Cells ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

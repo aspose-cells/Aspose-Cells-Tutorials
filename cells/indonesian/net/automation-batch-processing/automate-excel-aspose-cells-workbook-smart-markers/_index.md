@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Otomatiskan Buku Kerja Excel dengan Aspose.Cells .NET: Manfaatkan Penanda Cerdas untuk Pemrosesan Data yang Efisien
 ## Bevezetés
 Bosan dengan tugas Excel yang manual dan berulang? Sederhanakan alur kerja Anda dengan Aspose.Cells untuk .NET. Panduan ini akan memandu Anda dalam menyiapkan dan mengotomatiskan buku kerja menggunakan penanda cerdas untuk menghemat waktu dan mengurangi kesalahan.
@@ -142,11 +135,3 @@ A5: Meskipun serbaguna, mungkin ada batasan berdasarkan kompatibilitas versi Exc
 - **Ingyenes próbaverzió**: [Memulai dengan Versi Gratis](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

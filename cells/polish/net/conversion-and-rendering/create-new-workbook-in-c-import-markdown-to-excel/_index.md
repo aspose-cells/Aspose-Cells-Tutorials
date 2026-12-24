@@ -24,10 +24,6 @@ title: Utwórz nowy skoroszyt w C# – importuj Markdown do Excela
 url: /pl/net/conversion-and-rendering/create-new-workbook-in-c-import-markdown-to-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz nowy skoroszyt w C# – Importuj Markdown do Excela
 
 Zastanawiałeś się kiedyś, jak **utworzyć nowy skoroszyt** z źródła Markdown bez tracenia włosów? Nie jesteś sam. Wielu programistów napotyka problem, gdy muszą zamienić zwykłą dokumentację tekstową na ładnie sformatowany arkusz Excela, zwłaszcza gdy dane znajdują się w pliku `.md`.  
@@ -279,8 +275,3 @@ Następne kroki, które możesz rozważyć:
 Spróbuj, dopasuj formatowanie i pozwól automatyzacji arkuszy wykonać ciężką pracę za Ciebie. Masz pytania lub nietypowy plik Markdown, który odmawia importu? zostaw komentarz poniżej — powodzenia w kodowaniu!  
 
 ![Diagram illustrating the flow from Markdown file to Excel workbook
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

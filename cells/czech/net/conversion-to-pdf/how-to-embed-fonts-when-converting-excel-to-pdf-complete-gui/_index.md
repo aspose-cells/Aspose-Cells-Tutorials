@@ -23,10 +23,6 @@ title: Jak vložit písma při převodu Excelu do PDF – Kompletní průvodce
 url: /cs/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit písma při převodu Excelu na PDF – Kompletní průvodce
 
 Už jste se někdy zamysleli **nad tím, jak vložit písma**, aby váš převod Excel‑to‑PDF vypadal naprosto stejně na každém počítači? Nejste v tom sami. Chybějící písma jsou tichými viníky, které dokážou dokonale naformátovaný tabulkový list proměnit v nečitelný chaos, jakmile se otevře v PDF prohlížeči.  
@@ -211,8 +207,3 @@ Vyzkoušejte to: zkuste vložit vlastní firemní písmo, experimentujte s podmn
 - Podívejte se na **kompatibilitu PDF/A**, pokud potřebujete archivní PDF.  
 
 Máte další otázky nebo složitý okrajový případ? Zanechte komentář níže a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

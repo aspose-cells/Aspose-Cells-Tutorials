@@ -24,10 +24,6 @@ title: Excel-datumformaat instellen in C# – Complete stap‑voor‑stap gids
 url: /nl/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel datumformaat instellen – Complete C# Gids
 
 Heb je ooit moeite gehad met het **instellen van het excel datumformaat** wanneer je spreadsheets on‑the‑fly genereert? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer de cel een ruwe tekenreeks weergeeft in plaats van een juiste datum, vooral bij Japanse era‑datums of aangepaste locale‑strings.  
@@ -179,8 +175,3 @@ We hebben alles behandeld wat je nodig hebt om **excel datumformaat in te stelle
 - **Tijdzone‑bewuste datums:** Combineer `DateTimeOffset` met Excel‑serienummers voor wereldwijde toepassingen.
 
 Voel je vrij om te experimenteren, conditionele opmaak toe te voegen, of de datums in een database te plaatsen. Als je ergens tegenaan loopt, laat een reactie achter — happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

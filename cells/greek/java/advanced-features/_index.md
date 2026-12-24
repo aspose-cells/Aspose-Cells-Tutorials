@@ -8,12 +8,6 @@ url: /el/java/advanced-features/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πάγωμα Πλαισίων Excel Java – Προχωρημένα Μαθήματα Aspose.Cells
 
 Αν δημιουργείτε σύνθετες λύσεις λογιστικών φύλλων με **Aspose.Cells for Java**, η εξοικείωση με λειτουργίες όπως **freeze panes**—και η γνώση του **πώς να παγώσετε τα πλαίσια**—μπορεί να βελτιώσει δραστικά την εμπειρία του τελικού χρήστη. Αυτό το κέντρο συγκεντρώνει όλα τα προχωρημένα μαθήματα Excel που χρειάζεστε για να δημιουργήσετε διαδραστικά, δεδομένα‑οδηγούμενα βιβλία εργασίας—από slicers και υπερσυνδέσμους μέχρι εξωτερικές συνδέσεις δεδομένων και, φυσικά, το πάγωμα πλαισίων σε Excel χρησιμοποιώντας Java.
@@ -143,11 +137,3 @@ weight: 18
 **Τελευταία Ενημέρωση:** 2026-02-14  
 **Δοκιμάστηκε Με:** Aspose.Cells for Java (latest)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

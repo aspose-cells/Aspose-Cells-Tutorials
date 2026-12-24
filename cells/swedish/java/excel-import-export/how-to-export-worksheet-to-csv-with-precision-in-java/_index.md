@@ -56,10 +56,6 @@ title: Hur man exporterar kalkylblad till CSV med precision i Java
 url: /sv/java/excel-import-export/how-to-export-worksheet-to-csv-with-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera kalkylblad till CSV med precision i Java
 
 Om du behöver **exportera kalkylblad till CSV** samtidigt som du kontrollerar antalet signifikanta siffror, visar den här guiden exakt hur du gör det med Aspose.Cells för Java. Du kommer att lära dig hur du laddar en Excel‑fil, anger önskad precision och **sparar arbetsbok som CSV** i några enkla steg.
@@ -223,8 +219,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [How to Export CSV with Java – Set Significant Digits & Export Range to CSV](/cells/english/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
 - [Trim & Save Excel Files as CSV Using Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

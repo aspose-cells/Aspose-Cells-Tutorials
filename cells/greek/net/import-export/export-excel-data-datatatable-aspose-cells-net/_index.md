@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξαγωγή δεδομένων Excel σε DataTable με Aspose.Cells για .NET
 
 Διαχειριστείτε αποτελεσματικά τα δεδομένα του Excel εξάγοντάς τα σε μια πιο ευέλικτη μορφή DataTable χρησιμοποιώντας το Aspose.Cells για .NET. Είτε εργάζεστε σε οικονομικές αναφορές, λίστες αποθεμάτων είτε σε οποιοδήποτε σύνολο δεδομένων που είναι αποθηκευμένο σε ένα αρχείο Excel, αυτός ο οδηγός θα σας δείξει πώς να μετατρέψετε απρόσκοπτα τα δεδομένα του Excel για περαιτέρω ανάλυση και ενσωμάτωση.
@@ -169,11 +162,3 @@ foreach (DataRow r in dataTable.Rows)
 - **Δωρεάν δοκιμή**: [Δοκιμάστε το Aspose Cells δωρεάν](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια**: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ Υποστήριξης**: [Κάντε ερωτήσεις στο φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

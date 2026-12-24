@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan adhatunk hozzá ív alakzatokat Excelben az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -193,12 +186,3 @@ További kutatás céljából érdemes lehet ezt a funkciót nagyobb alkalmazás
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Emeld a következő szintre az Excel automatizálását ezekkel a hatékony funkciókkal kísérletezve `Aspose.Cells for .NET`!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

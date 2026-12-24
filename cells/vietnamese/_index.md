@@ -11,11 +11,6 @@ url: /vi/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng Dẫn Thị Giác Aspose.Cells – Tạo Bảng Pivot
 
 Khám phá các Hướng Dẫn Thị Giác Aspose.Cells được thiết kế cho các nhà phát triển và những người đam mê muốn làm chủ việc thao tác bảng tính. Trong trung tâm này, bạn sẽ khám phá cách **tạo bảng pivot**, **thay đổi kích thước biểu đồ Excel**, **gộp các ô Excel**, **thêm hình ảnh Excel**, **xoay văn bản hình dạng**, và **đóng gói văn bản trong ô**—tất cả đều được trình bày qua các hướng dẫn ngắn gọn, trực quan, từng bước. Dù bạn đang xây dựng một báo cáo nhanh hay một bảng điều khiển phức tạp dựa trên dữ liệu, những hướng dẫn này cung cấp kiến thức thực tiễn để hoàn thành công việc một cách hiệu quả.
@@ -58,87 +53,21 @@ Các bước này được minh họa trong các trang hướng dẫn riêng l�
 
 Hướng Dẫn Thị Giác Aspose.Cells cho .NET cung cấp trải nghiệm học tập toàn diện, từng bước, dành cho các nhà phát triển muốn tự động hoá việc xử lý tệp Excel trong các ứng dụng .NET. Những hướng dẫn này bao phủ một loạt các nhiệm vụ, từ tạo bảng tính cơ bản và thao tác dữ liệu đến các tính năng nâng cao như biểu đồ, bảng pivot và tính toán công thức. Mỗi hướng dẫn được thiết kế sinh động, dễ theo dõi, giúp các tác vụ tự động hoá Excel phức tạp trở nên tiếp cận ngay cả với những nhà phát triển ít kinh nghiệm.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Làm Chủ Biểu Đồ với Aspose.Cells trong .NET – Thay Đổi Kích Thước Biểu Đồ Excel](./net/charts/)
 
 Tìm hiểu cách tạo, tùy chỉnh và quản lý biểu đồ trong các ứng dụng .NET bằng Aspose.Cells. Khám phá các loại biểu đồ khác nhau với các ví dụ dễ hiểu và hiệu quả.
 
-{{< tutorial-card link="./net/charts/applying-3d-format/" title="Create and Format 3D Charts in Excel" imgSrc="./net/charts/applying-3d-format/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/charts/change-chart-size-and-position/" title="Resize and Reposition Chart in Excel" imgSrc="./net/charts/change-chart-size-and-position/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/charts/change-tick-label-direction/" title="Change Chart Tick Label Direction in Excel" imgSrc="./net/charts/change-tick-label-direction/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/charts/create-chart-pdf-with-desired-page-size/" title="Create PDF from Excel Chart with Specified Page Size" imgSrc="./net/charts/create-chart-pdf-with-desired-page-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/charts/create-line-with-data-marker-chart/" title="Create a Line Chart with Data Markers in Aspose.Cells" imgSrc="./net/charts/create-line-with-data-marker-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/charts/find-type-of-x-and-y-values-of-points-in-chart-series/" title="Find Type of X and Y Values in Chart Points" imgSrc="./net/charts/find-type-of-x-and-y-values-of-points-in-chart-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/charts/get-chart-sub-title-for-ods-file/" title="Get Chart Subtitle from ODS File using Aspose.Cells" imgSrc="./net/charts/get-chart-sub-title-for-ods-file/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/charts/set-shape-type-of-data-labels-of-chart/" title="Modify Chart Data Label Shape in Excel" imgSrc="./net/charts/set-shape-type-of-data-labels-of-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/charts/setting-category-data/" title="Create Excel Chart with Aspose.Cells for .NET" imgSrc="./net/charts/setting-category-data/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Vẽ Đối Tượng với Aspose.Cells cho .NET – Thêm Hình Ảnh Excel & Xoay Văn Bản Hình Dạng](./net/drawing-objects/)
 
 Tìm hiểu cách tạo, tùy chỉnh và quản lý các đối tượng vẽ trong các ứng dụng .NET bằng Aspose.Cells. Khám phá việc chèn hình ảnh, xoay văn bản hình dạng và nhiều hơn nữa.
 
-{{< tutorial-card link="./net/drawing-objects/access-and-modify-label-of-ole-object/" title="Modify Ole Object Labels in Excel Using Aspose.Cells" imgSrc="./net/drawing-objects/access-and-modify-label-of-ole-object/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/drawing-objects/adding-pictures/" title="Create and Save Excel Files with Aspose.Cells" imgSrc="./net/drawing-objects/adding-pictures/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/drawing-objects/rotate-text-with-shape-inside-worksheet/" title="Modify Shape Text Alignment in Excel Using Aspose.Cells" imgSrc="./net/drawing-objects/rotate-text-with-shape-inside-worksheet/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/drawing-objects/send-shape-front-or-back-in-worksheet/" title="Manipulating Z-Order of Shapes in Excel using Aspose.Cells" imgSrc="./net/drawing-objects/send-shape-front-or-back-in-worksheet/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/drawing-objects/specify-far-east-and-latin-name-of-font-in-text-options-of-shape/" title="Create Excel Workbook with Far East & Latin Fonts" imgSrc="./net/drawing-objects/specify-far-east-and-latin-name-of-font-in-text-options-of-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/drawing-objects/tile-picture-as-texture-inside-shape/" title="Tiling Texture Fill in Excel with Aspose.Cells" imgSrc="./net/drawing-objects/tile-picture-as-texture-inside-shape/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Định Dạng trong Aspose.Cells cho .NET – Gộp Các Ô Excel & Đóng Gói Văn Bản Ô](./net/formatting/)
 
 Tìm hiểu cách áp dụng định dạng trong Aspose.Cells cho .NET, bao gồm kiểu, màu, phông chữ, viền và nhiều hơn nữa để tạo các báo cáo Excel chuyên nghiệp.
 
-{{< tutorial-card link="./net/formatting/adding-borders-to-range/" title="Adding Borders to a Range in Excel using Aspose.Cells" imgSrc="./net/formatting/adding-borders-to-range/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/formatting/colors-and-background/" title="Apply Colors & Backgrounds in Excel using Aspose.Cells" imgSrc="./net/formatting/colors-and-background/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/formatting/merging-cells/" title="Merging Cells in Excel using Aspose.Cells for .NET" imgSrc="./net/formatting/merging-cells/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/formatting/setting-font-color/" title="Set Font Color in Excel Cells using Aspose.Cells" imgSrc="./net/formatting/setting-font-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/formatting/setting-font-name/" title="Setting Font Name in Excel using Aspose.Cells" imgSrc="./net/formatting/setting-font-name/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/formatting/setting-font-size/" title="Set Font Size in Excel Using Aspose.Cells" imgSrc="./net/formatting/setting-font-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/formatting/text-alignment-horizontal/" title="Horizontal Text Alignment in Excel with Aspose.Cells" imgSrc="./net/formatting/text-alignment-horizontal/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/formatting/wrapping-text/" title="Wrap Text in Excel Cells Using Aspose.Cells" imgSrc="./net/formatting/wrapping-text/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Bảng Pivot trong Aspose.Cells cho .NET – Tạo Bảng Pivot](./net/pivot-tables/)
 
 Tìm hiểu cách tạo, định dạng và quản lý bảng pivot trong Aspose.Cells cho .NET. Tạo các báo cáo động và phân tích dữ liệu một cách dễ dàng trong C#.
-
-{{< tutorial-card link="./net/pivot-tables/create-pivot-table/" title="Create a Pivot Table in Excel Using Aspose.Cells" imgSrc="./net/pivot-tables/create-pivot-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/pivot-tables/pivot-table-save-in-ods/" title="Save Pivot Table as ODS in Aspose.Cells" imgSrc="./net/pivot-tables/pivot-table-save-in-ods/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 Đây là các liên kết tới một số tài nguyên hữu ích:
 
@@ -255,9 +184,8 @@ Tìm hiểu cách tạo, định dạng và quản lý bảng pivot trong Aspose
 
 ## Hướng Dẫn Aspose.Cells cho Java
 
-{{% alert color="primary" %}}
-Khám phá các hướng dẫn Aspose.Cells cho Java. Thành thạo việc thao tác tệp Excel với các ví dụ mã nguồn. Nâng cao kỹ năng Java của bạn ngay hôm nay!
-{{% /alert %}}
+> [!NOTE]
+> Khám phá các hướng dẫn Aspose.Cells cho Java. Thành thạo việc thao tác tệp Excel với các ví dụ mã nguồn. Nâng cao kỹ năng Java của bạn ngay hôm nay!
 
 Đây là các liên kết tới một số tài nguyên hữu ích:
 - [Bắt đầu](./java/getting-started/)
@@ -310,11 +238,3 @@ A: Aspose.Cells có thể xử lý hàng triệu dòng, giới hạn chủ yếu
 **Cập nhật lần cuối:** 2026-02-22  
 **Đã kiểm tra với:** Aspose.Cells latest stable release  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

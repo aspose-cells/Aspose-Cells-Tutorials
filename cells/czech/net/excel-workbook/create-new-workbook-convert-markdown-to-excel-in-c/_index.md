@@ -24,10 +24,6 @@ title: Vytvořit nový sešit – Převést Markdown do Excelu v C#
 url: /cs/net/excel-workbook/create-new-workbook-convert-markdown-to-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit nový sešit – Převést Markdown do Excelu v C#
 
 Už jste někdy potřebovali **create new workbook** z prostého textového zdroje a přemýšleli, jak dostat ta data do Excelu bez kopírování a vkládání? Nejste v tom sami. V mnoha projektech — generátorech reportů, skriptech pro migraci dat nebo jednoduchých nástrojích pro psaní poznámek — máme Markdown soubor ležící někde a chceme mít jako finální výstup úhledný soubor `.xlsx`.  
@@ -197,8 +193,3 @@ Jste připraveni na další krok? Zkuste propojit tuto rutinu s file‑watcherem
 Máte nějaký tip, který byste chtěli sdílet, nebo jste narazili na problém? Zanechte komentář níže a pojďme konverzaci udržet. Šťastné programování!  
 
 ![Create new workbook example screenshot](https://example.com/assets/create-new-workbook.png "Create new workbook example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

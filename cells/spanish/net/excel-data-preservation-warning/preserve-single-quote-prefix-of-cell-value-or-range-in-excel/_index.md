@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conservar el prefijo de comillas simples del valor de celda o rango en Excel
 
 ## Introducción
@@ -205,11 +199,3 @@ Puedes visitar el [foro de soporte](https://forum.aspose.com/c/cells/9) para rec
 
 ### ¿Puedo probar Aspose.Cells sin comprarlo?  
 ¡Por supuesto! Puedes acceder a una prueba gratuita. [aquí](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

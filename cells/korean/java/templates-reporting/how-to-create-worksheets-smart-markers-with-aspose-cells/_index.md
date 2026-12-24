@@ -69,10 +69,6 @@ title: Aspose.Cells를 사용하여 워크시트 스마트 마커 만드는 방�
 url: /ko/java/templates-reporting/how-to-create-worksheets-smart-markers-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 워크시트 스마트 마커 만들기
 
 Java 워크북에서 **워크시트 스마트 마커**를 만들어야 하는 경우, 이 가이드는 Aspose.Cells를 사용해 정확한 단계별 방법을 보여줍니다. `SmartMarkerOptions`를 설정하여 각 상세 시트에 고유하고 예측 가능한 이름을 부여하는 방법을 확인할 수 있습니다.
@@ -250,17 +246,10 @@ public class DuplicateDetailSheetNames {
 
 * `MasterDetailDuplicatedNames.xlsx`에 다음이 포함됩니다:
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [Mastering Aspose.Cells Java: Utilize Smart Markers for Dynamic Data in Worksheets](/cells/english/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
 - [Create Dynamic Charts with Smart Markers in Aspose.Cells for Java | Step-by-Step Guide](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Aspose Cells Java Smart Markers Worksheets](/cells/german/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

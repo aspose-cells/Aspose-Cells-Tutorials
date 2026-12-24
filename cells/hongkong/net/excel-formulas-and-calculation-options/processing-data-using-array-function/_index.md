@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用數組函數處理數據
 
 ## 介紹
@@ -120,11 +114,3 @@ Aspose.Cells 是一個功能強大的程式庫，用於在 .NET 應用程式中�
 您可以從 Aspose 論壇獲得支持 [這裡](https://forum.aspose.com/c/cells/9) 對於任何故障排除或具體疑問。
 ### 在哪裡可以找到詳細的文件？
 提供詳細文檔 [這裡](https://reference.aspose.com/cells/net/) 適用於所有特性和功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

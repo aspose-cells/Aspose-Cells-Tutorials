@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเก็บรักษาและเตือนข้อมูล Excel
 
 ## การแนะนำ
@@ -40,11 +34,3 @@ Aspose.Cells สำหรับ .NET เป็นเครื่องมือ�
 เรียนรู้วิธีการรักษาคำนำหน้าเครื่องหมายคำพูดเดี่ยวในเซลล์ Excel โดยใช้ Aspose.Cells สำหรับ .NET ด้วยบทช่วยสอนทีละขั้นตอนง่ายๆ นี้
 ### [ระบุคำเตือนการเรียงลำดับขณะเรียงลำดับข้อมูลใน Excel](./specify-sort-warning-while-sorting-data-in-excel/)
 จัดเรียงข้อมูล Excel ได้อย่างง่ายดายโดยใช้ Aspose.Cells สำหรับ .NET เรียนรู้กลยุทธ์ทีละขั้นตอนในการจัดการข้อมูล Excel อย่างมีประสิทธิภาพในบทช่วยสอนที่ครอบคลุมนี้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

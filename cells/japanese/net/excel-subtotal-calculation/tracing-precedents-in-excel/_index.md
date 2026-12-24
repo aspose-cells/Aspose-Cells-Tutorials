@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelで前例をトレースする
 
 ## 導入
@@ -94,12 +88,3 @@ Aspose.Cells は、Microsoft Excel を使用せずに Excel スプレッドシ�
 はい、Aspose.Cells は .NET Core をサポートしているため、さまざまな .NET フレームワークで使用できます。
 ### Aspose.Cells のサポートはどこで見つかりますか?  
 ヘルプが必要な場合は、 [Aspose サポートフォーラム](https://forum。aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

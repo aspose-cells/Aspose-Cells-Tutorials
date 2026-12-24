@@ -52,10 +52,6 @@ title: Как использовать WRAPCOLS в Excel – Полный при
 url: /ru/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-excel-complete-c-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать WRAPCOLS в Excel – Полный пример на C#
 
 Когда‑нибудь задумывались **как использовать WRAPCOLS**, чтобы разместить одномерный массив по сетке ячеек? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно **генерировать строки из массива** без написания цикла для каждой ячейки.  
@@ -186,8 +182,3 @@ C2 = 6
 - [Освоение Aspose.Cells Java: Как прервать вычисление формул в Excel‑книгах](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Как экспортировать видимые строки Excel с помощью Aspose.Cells для .NET: Пошаговое руководство](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [Как создавать и использовать объединённые диапазоны в Excel с Aspose.Cells .NET (руководство C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

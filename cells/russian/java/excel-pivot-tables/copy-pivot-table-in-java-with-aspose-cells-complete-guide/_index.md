@@ -78,10 +78,6 @@ title: Копирование сводной таблицы в Java с Aspose.Ce
 url: /ru/java/excel-pivot-tables/copy-pivot-table-in-java-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Копирование сводной таблицы в Java с Aspose.Cells – Полное руководство
 
 Когда‑нибудь вам нужно было **скопировать сводную таблицу** из одного файла Excel в другой, но вы не знали, с чего начать? Вы не одиноки. Во многих конвейерах отчетности нам приходится перемещать сводную‑таблицу из основного рабочего листа в легковесный файл для распространения, а делать это вручную — настоящая головная боль.  
@@ -283,17 +279,10 @@ A: По умолчанию исходная книга открывается в
 
 ![Диаграмма копирования сводной таблицы, показывающая исходную и целевую книги](https://example.com/images/copy-pivot-table-diagram.png)
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гиде. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Optimize Pivot Table Loading in Java using Aspose.Cells: A Comprehensive Guide](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
 - [Excel Pivot Table Manipulation with Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

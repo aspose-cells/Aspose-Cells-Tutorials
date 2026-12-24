@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontroluj zasoby zewnętrzne za pomocą ustawień skoroszytu
 
 ## Wstęp
@@ -118,12 +112,3 @@ Tak! Możesz uzyskać dostęp do bezpłatnej wersji próbnej Aspose.Cells z ich 
 Aspose.Cells obsługuje różne formaty plików Excel, w tym XLS, XLSX, CSV i inne.
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.Cells?
 Możesz odwiedzić forum wsparcia Aspose pod adresem [Forum Aspose](https://forum.aspose.com/c/cells/9) po pomoc.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

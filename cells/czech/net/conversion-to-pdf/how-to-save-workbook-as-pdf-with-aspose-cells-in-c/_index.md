@@ -37,10 +37,6 @@ title: Jak uložit sešit jako PDF pomocí Aspose.Cells v C#
 url: /cs/net/conversion-to-pdf/how-to-save-workbook-as-pdf-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit sešit jako PDF pomocí Aspose.Cells v C#
 
 Pokud potřebujete **uložit sešit jako PDF** rychle, tento tutoriál vám ukáže přesný kód a zdůvodnění každého kroku. Ať už vytváříte reportingovou službu, exportní funkci pro webovou aplikaci nebo automatizovaný dávkový úkol, naučíte se spolehlivě převádět Excel do PDF pomocí Aspose.Cells.
@@ -232,8 +228,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit a uložit Excel sešit jako PDF v ASP.NET pomocí Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Uložit Excel sešit jako PDF s vlastními fonty pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Uložit sešit jako PDF v C# – Export Excelu do PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

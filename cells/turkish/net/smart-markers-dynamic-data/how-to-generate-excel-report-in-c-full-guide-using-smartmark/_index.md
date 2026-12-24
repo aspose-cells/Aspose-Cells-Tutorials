@@ -25,10 +25,6 @@ title: C# ile Excel Raporu Nasıl Oluşturulur – SmartMarker Kullanarak Tam K�
 url: /tr/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Excel Raporu Nasıl Oluşturulur – SmartMarker Kullanarak Tam Kılavuz
 
 Hiç **C# ile Excel raporu oluşturmanın** hücre‑hücre kod yazmadan nasıl yapılacağını merak ettiniz mi? Tek başınıza değilsiniz. Çoğu geliştirici, siparişler ve satır öğeleri gibi master‑detail ilişkilerini yansıtan şık, çok‑sayfalı bir rapora ihtiyaç duyduğunda bir duvara çarpar—ama her seferinde tekerleği yeniden icat etmek istemezler.
@@ -277,8 +273,3 @@ Sonraki adımlarda şunları keşfedebilirsiniz:
 - **c# excel automation** süreçlerini API'lerden veya veri tabanlarından veri çekerek otomatikleştirme.
 
 Deneyin, şablonu özelleştirin ve ham veriyi şık bir Excel raporuna nasıl hızlıca dönüştürebileceğinizi görün. Sorularınız veya ilginç bir kullanım senaryonuz varsa aşağıya yorum bırakın—mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

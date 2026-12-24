@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange författare vid skrivskydd i Excel-arbetsbok
 
 ## Introduktion
@@ -119,11 +113,3 @@ Absolut! Aspose.Cells fungerar smidigt i både skrivbords- och webbapplikationer
 
 ### Vad ska jag göra om jag behöver stöd?  
 För frågor och felsökning är Aspose-communityn mycket hjälpsam. Du kan besöka deras [supportforum](https://forum.aspose.com/c/cells/9) för hjälp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

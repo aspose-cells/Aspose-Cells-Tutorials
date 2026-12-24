@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Analisis Buku Kerja dan Lembar Kerja di Java dengan Aspose.Cells
 
 ## Bevezetés
@@ -207,11 +200,3 @@ Ya, Anda dapat mengintegrasikannya dengan layanan cloud seperti AWS S3 atau Azur
 
 **Q2: Bagaimana cara menangani buku kerja besar secara efisien?**
 Pertimbangkan untuk menggunakan API streaming dan memecah pemrosesan menjadi tugas-tugas yang lebih kecil untuk mengelola penggunaan memori secara efektif.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

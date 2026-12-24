@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-werkmap maken en opmaken met Aspose.Cells .NET
 
 ## Invoering
@@ -171,11 +164,3 @@ In deze tutorial heb je geleerd hoe je Excel-werkmappen kunt instantiëren en st
 - [Licentie kopen](https://purchase.aspose.com/buy)
 - [Gratis proefversie downloaden](https://releases.aspose.com/cells/net/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

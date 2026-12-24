@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel automatizálás elsajátítása Aspose.Cells for Java segítségével
 
 ## Bevezetés
@@ -228,11 +221,3 @@ Ebben az útmutatóban megtanultad, hogyan hozhatsz létre és konfigurálhatsz 
    - Igen, a stílusokat tartományokra is alkalmazhatja a `StyleFlag` osztály.
 3. **Milyen fájlformátumokat támogat az Aspose.Cells Java-ban?**
    - Különböző Excel formátumokat támogat, beleértve az XLSX-et és a CSV-t.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

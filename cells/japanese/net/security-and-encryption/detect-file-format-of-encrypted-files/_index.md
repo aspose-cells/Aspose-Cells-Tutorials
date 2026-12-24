@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET で暗号化されたファイルのファイル形式を検出する
 
 ## 導入
@@ -84,11 +78,3 @@ Aspose.Cellsを使えば、暗号化されたExcelファイルのファイル形
 はい、無料試用版をダウンロードできます [ここ](https://releases。aspose.com/).
 ### より詳細なドキュメントはどこで見つかりますか?
 Aspose.Cellsに関する包括的なドキュメントを参照できます [ここ](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

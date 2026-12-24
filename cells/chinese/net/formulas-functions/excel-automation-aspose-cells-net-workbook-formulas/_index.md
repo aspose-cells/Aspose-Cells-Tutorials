@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 实现 Excel 自动化：掌握工作簿和公式计算
 
 在当今数据驱动的世界中，在 Excel 中自动执行重复性任务可以节省您的时间并减少错误，从而提高整个组织的生产力。无论您是希望将 Excel 功能集成到应用程序中的开发人员，还是旨在简化工作流程的分析师，掌握 Excel 自动化都是关键。本指南将指导您使用 Aspose.Cells for .NET 创建工作簿和计算公式，使您掌握有效自动化 Excel 任务所需的技能。
@@ -178,11 +171,3 @@ A4：当然。它可以与任何 .NET 项目无缝集成，让您可以使用 Ex
 A5：访问 [官方文档](https://reference.aspose.com/cells/net/) 并探索社区论坛以获取提示和支持。
 
 准备好使用 Aspose.Cells 自动化您的 Excel 任务了吗？深入研究，亲身体验，看看它能为您的数据管理流程带来多少效率！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

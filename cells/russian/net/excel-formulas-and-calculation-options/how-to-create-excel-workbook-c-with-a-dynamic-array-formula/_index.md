@@ -49,10 +49,6 @@ title: Как создать книгу Excel в C# с динамической 
 url: /ru/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать книгу Excel на C# с динамической формулой массива
 
 Если вам нужно **создать книгу Excel на C#** программно, это руководство покажет, как сделать это с помощью Aspose.Cells. Вы также получите **пример динамической формулы массива**, демонстрирующий лучший способ **записать формулу Excel на C#** для современных функций Excel, таких как `SORT`.
@@ -278,8 +274,3 @@ workbook.Calculate(); // call once when ready
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Excel Automation with Aspose.Cells .NET: Mastering Workbook & Formula Calculations](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Create Excel Workbook C# – Complete Guide with Aspose.Cells](/cells/english/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

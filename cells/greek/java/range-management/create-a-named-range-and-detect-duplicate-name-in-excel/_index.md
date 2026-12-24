@@ -35,10 +35,6 @@ title: Δημιουργία ονομασμένης περιοχής και αν�
 url: /el/java/range-management/create-a-named-range-and-detect-duplicate-name-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία περιοχής με όνομα και ανίχνευση διπλότυπου ονόματος στο Excel
 
 Αν χρειάζεστε **create a named range** σε ένα βιβλίο εργασίας Excel και θέλετε να αποφύγετε συγκρούσεις ονομάτων, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε με το Aspose.Cells for Java. Θα μάθετε να **add named range**, **create Excel table**, **set table name**, και **detect duplicate name** σφάλματα σε ένα ενιαίο, αυτόνομο παράδειγμα.
@@ -220,8 +216,3 @@ Table renamed to: MyRange_1
 - [Create Style Named Range Excel Aspose Cells Java](/cells/hindi/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Create Style Named Range Excel Aspose Cells Java](/cells/german/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Create Style Named Range Excel Aspose Cells Java](/cells/french/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

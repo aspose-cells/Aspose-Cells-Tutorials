@@ -22,10 +22,6 @@ title: كيفية تضمين الخطوط – دليل شامل لتصدير HTM
 url: /ar/java/ole-objects-embedded-content/how-to-embed-fonts-complete-guide-for-html-xps-and-ole-expor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الخطوط – دليل كامل لتصدير HTML و XPS و OLE
 
 هل تساءلت يومًا **how to embed fonts** عندما تحول مصنف Excel إلى صفحة ويب أو مستند قابل للطباعة؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما يبدو الناتج جيدًا على جهازهم ولكنه يتعطل على جهاز آخر بسبب عدم وجود الخطوط المطلوبة.  
@@ -225,8 +221,3 @@ public class EmbedFontsDemo {
 1. افتح `embeddedFonts.html` في Chrome/Firefox. يجب أن يعرض الجدول الخط المضمّن (مثل Arial) حتى وإن لم يكن هذا الخط مثبتًا على الجهاز.  
 2. افتح `withVariations.xps` في عارض Windows XPS. يجب أن تُظهر الرموز التعبيرية مثل 👍 بشكل صحيح.  
 3. افتح `oleEditable.pptx` في PowerPoint. انقر مزدوجًا على شكل OLE؛  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

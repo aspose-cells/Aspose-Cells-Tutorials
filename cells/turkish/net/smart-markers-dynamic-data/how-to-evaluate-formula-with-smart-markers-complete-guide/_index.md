@@ -44,10 +44,6 @@ title: Akıllı İşaretçilerle Formülü Değerlendirme – Tam Kılavuz
 url: /tr/net/smart-markers-dynamic-data/how-to-evaluate-formula-with-smart-markers-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formülü Akıllı İşaretçilerle Değerlendirme – Tam Kılavuz
 
 Excel şablonu içinde dosyayı manuel olarak açmadan **formülü nasıl değerlendireceğinizi** hiç merak ettiniz mi? Yalnız değilsiniz. Birçok raporlama senaryosunda, elektronik tabloyu anında sayıları işleyebilecek şekilde ihtiyacımız var ve en kolay yol, Aspose.Cells'in hesaplamayı akıllı işaretçiler aracılığıyla yapmasına izin vermektir.  
@@ -202,8 +198,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [C#'ta Dinamik Excel Raporlaması için Aspose.Cells Akıllı İşaretçilerini Nasıl Uygularsınız](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Akıllı İşaretçileri Aspose.Cells'te Dinamik Formüller Kullanma](/cells/english/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
 - [Aspose.Cells'te Akıllı İşaretçileri Kullanarak IsBlank Değerlendirme](/cells/english/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

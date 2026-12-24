@@ -13,13 +13,6 @@ keywords:
 - Spreadsheet generation
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Set Up Directories and Create Workbooks Using Aspose.Cells .NET
 
 In modern software development, efficiently managing file directories and automating Excel workbook creation are essential skills for data processing tasks. This tutorial guides you through creating directories programmatically and using Aspose.Cells for .NET to create and manipulate Excel workbooks without requiring Microsoft Office installation.
@@ -251,11 +244,3 @@ Explore these resources to deepen your knowledge:
 - **Free Trial**: [Aspose.Cells Free Trial](https://releases.aspose.com/cells/net/)
 - **Temporary License**: [Apply for a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: [Aspose Support](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

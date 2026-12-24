@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använd formelparameter i smartmarkörfält Aspose.Cells
 
 ## Introduktion
@@ -114,12 +108,3 @@ Ja, du kan använda Aspose.Cells gratis genom att använda en testversion. [här
 Du kan skapa, manipulera och spara olika Excel-filformat, inklusive XLSX, XLS, CSV med flera.
 ### Var kan jag få support för Aspose.Cells?  
 För support, besök [supportforum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

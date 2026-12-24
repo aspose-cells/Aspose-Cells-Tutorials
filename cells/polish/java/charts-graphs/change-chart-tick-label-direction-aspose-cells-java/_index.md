@@ -76,10 +76,6 @@ url: /pl/java/charts-graphs/change-chart-tick-label-direction-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zmienić kierunek znaczników wykresu w Javie przy użyciu Aspose.Cells
 
 ## Wprowadzenie
@@ -217,8 +213,6 @@ O: Nie. Operacja modyfikuje jedynie renderowanie etykiet osi; wartości danych p
 
 Zapraszamy do zapoznania się z tymi linkami, aby uzyskać bardziej szczegółowe informacje o formatowaniu wykresów, optymalizacji skoroszytów i szczegółach licencjonowania.
 
-
-
 ---
 
 **Last Updated:** 2026-09-17  
@@ -287,10 +281,3 @@ workbook.save(outputDir + "outputChangeTickLabelDirection.xlsx");
 - [Dostosuj etykiety danych wykresu Excel przy użyciu Aspose.Cells dla Javy: Przewodnik krok po kroku](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [Opanuj Aspose.Cells Java do personalizacji wykresów Excel: Kompletny przewodnik](/cells/java/charts-graphs/aspose-cells-java-excel-charts-customization/)
 - [Tworzenie i stylizacja wykresów Excel przy użyciu Aspose.Cells Java: Kompleksowy przewodnik](/cells/java/charts-graphs/aspose-cells-java-excel-charts-creation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET에서 슬라이서 제거
 
 ## 소개
@@ -101,11 +95,3 @@ Aspose.Cells for .NET을 사용하여 Excel 파일에서 슬라이서를 제거�
 Aspose.Cells는 다음을 제공합니다. [무료 체험](https://releases.aspose.com/) 버전에서는 사용할 수 있지만, 모든 기능을 사용하려면 유료 라이선스가 필요합니다.
 ### .NET Core 애플리케이션에서 Aspose.Cells를 사용할 수 있나요?
 네, Aspose.Cells는 .NET Core를 지원하므로 .NET Core 프로젝트에서 사용할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

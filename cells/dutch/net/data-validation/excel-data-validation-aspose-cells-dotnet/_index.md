@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gegevensvalidatie in Excel met Aspose.Cells voor .NET
 
 ## Invoering
@@ -239,11 +232,3 @@ Wij moedigen u aan om deze technieken in uw projecten uit te proberen!
 
 2. **Kunnen validaties dynamisch worden toegepast op basis van gegevenswijzigingen?**
    Ja, gebruik gebeurtenis-handlers voor dynamische verwerking van gegevenswijzigingen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

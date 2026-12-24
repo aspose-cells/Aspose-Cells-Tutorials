@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excelből PDF-be konvertálás elsajátítása: Aspose.Cells .NET a tökéletes oszlopillesztéshez
 
 ## Bevezetés
@@ -143,11 +136,3 @@ Próbáljon ki különböző konfigurációkat a `PdfSaveOptions` hogy a kimenet
 - **Ingyenes próbaverzió**: Kezdje egy próbaverzióval a funkciók felfedezését [itt](https://releases.aspose.com/cells/net/).
 - **Ideiglenes engedély**: Ideiglenes engedély igénylése [itt](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Csatlakozz az Aspose közösségi fórumaihoz segítségért és beszélgetésekért a következő címen: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

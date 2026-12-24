@@ -31,10 +31,6 @@ title: C# में Excel में तिथि लिखने का तर�
 url: /hi/net/cell-operations/how-to-write-date-excel-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Write Date Excel in C# – Complete Programming Guide
 
 क्या आपने कभी सोचा है **कैसे लिखें डेट Excel** सेल्स को C# से बिना स्ट्रिंग फॉर्मेट्स के झंझट के? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब जापानी सम्राट कैलेंडर या अन्य लोकेल‑स्पेसिफिक डेट्स उनके स्प्रेडशीट में छिप जाते हैं। अच्छी खबर? कुछ लाइनों के कोड से आप **सेल वैल्यू डेट सेट** कर सकते हैं सही तरीके से, और पूरा वर्कबुक आपके .NET प्रोजेक्ट के भीतर बनाया, लोड और सेव किया जा सकता है।
@@ -272,8 +268,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Master Workbook Operations in Aspose.Cells .NET: Load Excel Files and Trace Cell Precedents Effectively](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

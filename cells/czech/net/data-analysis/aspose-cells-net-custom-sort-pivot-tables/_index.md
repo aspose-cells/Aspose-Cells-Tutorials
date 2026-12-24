@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vlastní řazení v kontingenčních tabulkách s Aspose.Cells pro .NET
 
 ## Zavedení
@@ -165,11 +158,3 @@ Podrobnější informace a dokumentaci k souboru Aspose.Cells naleznete na adres
 - **Dočasná licence**Získejte dočasnou licenci k odemčení všech funkcí pro vyzkoušení od [Stránka s dočasnou licencí Aspose](https://purchase.aspose.com/temporary-license/)
 
 Ponořte se do Aspose.Cells .NET a zrevolucionizujte své dovednosti v manipulaci s daty v Excelu ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

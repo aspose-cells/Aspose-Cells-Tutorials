@@ -43,10 +43,6 @@ title: Jak přidat metadata do Excelu – Kompletní průvodce sešitem v C#
 url: /cs/net/document-properties/how-to-add-excel-metadata-complete-c-workbook-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat metadata do Excelu – Kompletní průvodce C# sešitů
 
 Už jste se někdy zamýšleli **jak přidat metadata do Excelu** do souboru, aniž byste museli ručně otevírat tabulku? Nejste jediní, kdo nad tím přemýšlí. V mnoha podnikových aplikacích potřebujete označit sešit např. ID projektu, jméno vlastníka nebo číslo verze a udělat to programově šetří hodiny opakované práce.
@@ -221,7 +217,6 @@ Klidně upravte názvy vlastností, přidejte další hodnoty nebo integrujte te
 
 ![Screenshot ukazující vlastnosti souboru Excel s vlastními metadaty – jak přidat metadata do Excelu](/images/excel-metadata-screenshot.png "jak přidat metadata do Excelu")
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, abyste si mohli osvojit další funkce API a prozkoumat alternativní implementační přístupy ve svých projektech.
@@ -229,8 +224,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Add Excel Worksheet To Existing Workbook C# Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

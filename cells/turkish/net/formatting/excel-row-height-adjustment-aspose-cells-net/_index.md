@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells ile Excel Satır Yüksekliklerini Ayarlama
 
 Excel'de bilgileri net bir şekilde sunmak, etkili veri yönetimi için olmazsa olmazdır. .NET ile çalışan geliştiriciler için, Excel satır yüksekliklerini programatik olarak ayarlamak hem okunabilirliği hem de biçimlendirme tutarlılığını iyileştirebilir. Bu kılavuz, Excel satır yüksekliğini etkili bir şekilde ayarlamak için Aspose.Cells for .NET'i kullanma konusunda adım adım bir eğitim sağlar.
@@ -162,12 +155,3 @@ C5: Evet, ASP.NET uygulamalarıyla tam uyumludur ve sunucu taraflı Excel işlem
 - **Ücretsiz Deneme**: [Aspose.Cells ile Başlayın](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans**: [Burada Talep Edin](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # اكتشاف تنسيق الملف للملفات المشفرة في .NET
 
 ## مقدمة
@@ -84,11 +78,3 @@ Console.WriteLine("File Format: " + fileFormatInfo.FileFormatType);
 نعم، يمكنك تنزيل نسخة تجريبية مجانية [هنا](https://releases.aspose.com/).
 ### أين يمكنني العثور على المزيد من الوثائق التفصيلية؟
 يمكنك استكشاف الوثائق الشاملة حول Aspose.Cells [هنا](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

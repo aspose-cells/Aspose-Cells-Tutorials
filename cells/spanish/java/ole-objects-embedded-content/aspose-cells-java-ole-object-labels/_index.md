@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Modificar y verificar etiquetas de objetos OLE en Excel con Aspose.Cells Java
 
 ## Introducción
@@ -239,11 +232,3 @@ Para garantizar un rendimiento óptimo al utilizar Aspose.Cells para Java, tenga
 ## Conclusión
 
 Siguiendo esta guía, ha aprendido a modificar y verificar etiquetas de objetos OLE con Aspose.Cells para Java. Estas habilidades le ayudarán a gestionar archivos de Excel de forma más eficiente en diversos entornos profesionales. Para profundizar en el tema, considere explorar otras funciones de Aspose.Cells para aprovechar aún más el potencial de sus tareas de gestión de datos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

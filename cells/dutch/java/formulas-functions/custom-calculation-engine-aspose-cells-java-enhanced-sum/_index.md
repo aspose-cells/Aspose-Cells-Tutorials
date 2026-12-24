@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Titel: Implementatie van een aangepaste rekenmachine in Aspose.Cells Java: verbeter uw SUM-functionaliteit
 
 ## Invoering
@@ -219,11 +212,3 @@ Als volgende stap kunt u overwegen om meer geavanceerde functies van Aspose.Cell
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Nu u de implementatie van een aangepaste berekeningsengine in Aspose.Cells Java onder de knie hebt, kunt u uw vaardigheden op de proef stellen en uw spreadsheets optimaliseren zoals u dat nog nooit eerder hebt gedaan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

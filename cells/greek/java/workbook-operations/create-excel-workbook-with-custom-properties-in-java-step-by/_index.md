@@ -39,10 +39,6 @@ title: Δημιουργία βιβλίου εργασίας Excel με προσ�
 url: /el/java/workbook-operations/create-excel-workbook-with-custom-properties-in-java-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία βιβλίου εργασίας Excel με προσαρμοσμένες ιδιότητες σε Java – βήμα‑βήμα οδηγός
 
 Αν χρειάζεστε να **create Excel workbook** προγραμματιστικά, αυτό το tutorial σας δείχνει ακριβώς πώς. Θα δείτε πώς να προσθέσετε μια προσαρμοσμένη ιδιότητα όπως ένας συγγραφέας, να αποθηκεύσετε το αρχείο ως βιβλίο εργασίας XLSB και να επαληθεύσετε ότι η ιδιότητα παραμένει.  
@@ -243,8 +239,3 @@ Loaded Author: Alice
 - [Δημιουργία Excel Workbook και Προσθήκη Ετικετών με Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [Πώς να Δημιουργήσετε και Εξάγετε Excel σε HTML Χρησιμοποιώντας Aspose.Cells Java | Οδηγός Λειτουργιών Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Πώς να Προσθέσετε Φύλλα Εργασίας στο Excel Χρησιμοποιώντας Aspose.Cells for Java&#58; Ένας Πλήρης Οδηγός](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

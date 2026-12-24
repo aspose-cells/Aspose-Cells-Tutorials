@@ -78,10 +78,6 @@ title: Munkalapok ismétlése – Teljes útmutató az Excel automatizáláshoz
 url: /hu/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ismételjünk munkalapokat – Teljes útmutató az Excel automatizáláshoz
 
 Gondolkodtál már azon, **hogyan ismételjünk munkalapokat** egy Excel‑fájlban anélkül, hogy kézzel másolnád őket egy‑esével? Nem vagy egyedül. Sok jelentéskészítési helyzetben van egy sablonlap, amelyet minden hónapra, részlegre vagy bármely más adatdarabra duplikálnod kell. A jó hír? Néhány C# sorral **dinamikus Excel‑lapokat generálhatsz** automatikusan, így a munkafüzet a dataiddal együtt növekszik.
@@ -249,8 +245,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Merge Worksheets in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

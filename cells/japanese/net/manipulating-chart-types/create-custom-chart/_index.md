@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カスタムチャートを作成する
 
 ## 導入
@@ -78,7 +72,6 @@ Worksheet worksheet = workbook.Worksheets[0];
 この行は最初のワークシート（インデックス0）にアクセスします。Aspose.Cellsでは複数のワークシートを作成できるため、必要に応じて選択できます。
 
 ## ステップ4: ワークシートにサンプルデータを追加する
-
 
 ワークシートの準備ができたら、セルにサンプルデータを追加しましょう。シンプルなデータセットを使うと、グラフを通してより効果的に視覚化できます。
 
@@ -173,11 +166,3 @@ Visual StudioのNuGet経由でインストールするか、ライブラリを�
 
 ### Aspose.Cells に関する詳細なドキュメントはどこで入手できますか?
 完全なドキュメントを参照できます [ここ](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

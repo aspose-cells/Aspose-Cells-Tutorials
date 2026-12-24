@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java के लिए Aspose.Cells के साथ PivotTable विकल्प कॉन्फ़िगर करें: एक व्यापक गाइड
 
 ## परिचय
@@ -167,11 +160,3 @@ wb.save("SettingPivotTableOption_out.xlsx");
 - **मुफ्त परीक्षण**: सुविधाओं का परीक्षण करें [निःशुल्क परीक्षण संस्करण](https://releases.aspose.com/cells/java/)
 
 यह मार्गदर्शिका आपको PivotTables को प्रभावी ढंग से कॉन्फ़िगर करने में Aspose.Cells for Java की पूरी क्षमता का उपयोग करने में सक्षम बनाएगी। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

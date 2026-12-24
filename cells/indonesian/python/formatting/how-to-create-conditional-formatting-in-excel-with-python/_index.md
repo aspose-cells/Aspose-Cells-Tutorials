@@ -38,10 +38,6 @@ title: Cara membuat pemformatan bersyarat di Excel dengan Python
 url: /id/python/formatting/how-to-create-conditional-formatting-in-excel-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat conditional formatting di Excel dengan Python
 
 Jika Anda perlu **membuat conditional formatting** dalam file Excel saat bekerja dengan Python, panduan ini menunjukkan langkah‑langkahnya secara tepat. Anda akan belajar **membuat excel workbook python**‑style, menentukan rentang pemformatan, dan menyorot tanggal tanpa meninggalkan IDE.
@@ -210,8 +206,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Create Excel workbook Python date conditional formatting](/cells/english/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
 - [How to apply time period conditional formatting in Excel using Python](/cells/english/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
 - [Create Excel Workbook Python – Full Guide to Styling & Conditional Formatting](/cells/english/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إلغاء حماية ورقة الحماية باستخدام Aspose.Cells
 
 ## مقدمة
@@ -96,12 +90,3 @@ workbook.Save(dataDir + "output.out.xls");
 إذا كانت كلمة المرور غير صحيحة، فسيتم طرح استثناء يمنع الوصول غير المصرح به. تأكد من تطابق كلمة المرور المُدخلة مع تلك المستخدمة لحماية الصفحة.
 ### هل Aspose.Cells متوافق مع تنسيقات ملفات Excel المختلفة؟  
 نعم، يدعم Aspose.Cells تنسيقات Excel المختلفة، بما في ذلك XLSX، وXLS، وXLSM، مما يمنحك المرونة في العمل مع أنواع الملفات المختلفة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

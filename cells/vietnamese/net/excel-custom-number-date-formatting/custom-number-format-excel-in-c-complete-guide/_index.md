@@ -25,10 +25,6 @@ title: Định dạng số tùy chỉnh trong Excel bằng C# – Hướng dẫn
 url: /vi/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng số tùy chỉnh trong Excel – Hướng dẫn Full‑Stack C# 
 
 Bạn đã bao giờ tự hỏi làm thế nào để áp dụng **custom number format excel** trực tiếp từ C# chưa? Có thể bạn đã thử xuất một DataTable ra bảng tính nhưng chỉ thấy các số thuần, không có màu sắc và không có định dạng tiền tệ. Đó là một vấn đề phổ biến—đặc biệt khi bạn cần một báo cáo chuyên nghiệp cho các bên liên quan.
@@ -290,8 +286,3 @@ Có—gọi `worksheet.AutoFitColumns();` sau khi import. Nó sẽ tính nhanh �
 ## Kết luận
 
 Chúng ta đã bao quát mọi thứ bạn cần để **custom number format excel** từ C#: lấy dữ liệu từ `DataTable`, **import datatable to excel**, áp dụng **set column background color**, sử dụng **format column as currency**, và cuối cùng **save workbook as x
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

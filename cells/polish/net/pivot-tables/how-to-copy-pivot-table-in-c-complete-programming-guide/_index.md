@@ -68,10 +68,6 @@ title: Jak skopiować tabelę przestawną w C# – kompletny przewodnik programi
 url: /pl/net/pivot-tables/how-to-copy-pivot-table-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak skopiować tabelę przestawną w C# – Kompletny przewodnik programistyczny
 
 Zastanawiałeś się kiedyś **jak skopiować tabelę przestawną** z jednego pliku Excel do drugiego, nie tracąc podstawowego modelu danych? Nie jesteś jedyny. W wielu procesach raportowania musisz zduplikować tabelę przestawną, wysłać ją do klienta lub przechować w archiwum — w zasadzie w każdej sytuacji, gdy ta sama analiza znajduje się w innym skoroszycie.  
@@ -258,8 +254,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak zmienić źródło danych tabeli przestawnej przy użyciu Aspose.Cells dla .NET | Przewodnik analizy danych](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Jak zarządzać kompatybilnością tabeli przestawnej Excel przy użyciu Aspose.Cells dla .NET | Przewodnik analizy danych](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
 - [Utwórz tabelę przestawną w Excelu przy użyciu Aspose.Cells dla .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دمج الخلايا في Excel باستخدام Aspose.Cells لـ .NET
   
 Aspose.Cells for .NET هي مكتبة فعّالة للتعامل مع ملفات Excel برمجيًا. في هذا البرنامج التعليمي، ستتعلم كيفية دمج الخلايا في ورقة عمل Excel باستخدام C#. نبدأ بإنشاء مصنف جديد، والوصول إلى ورقة العمل، ودمج خلايا محددة لتنسيق المستند بكفاءة. سيساعدك هذا الدليل التفصيلي على تبسيط معالجة جداول البيانات باستخدام Aspose.Cells for .NET.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/merging-cells" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت  
 لاستخدام Aspose.Cells لـ .NET في مشروعك، اتبع الخطوات التالية:  
 
@@ -49,11 +38,3 @@ Aspose.Cells for .NET هي مكتبة فعّالة للتعامل مع ملفا�
 لشراء الترخيص، انتقل إلى [صفحة شراء Aspose](https://purchase.aspose.com/buy).  
 للحصول على الوثائق الكاملة، قم بزيارة [توثيق Aspose.Cells لـ .NET](https://docs.aspose.com/cells/net/).  
 لاستكشاف مرجع واجهة برمجة التطبيقات الكامل، راجع [مرجع واجهة برمجة التطبيقات Aspose.Cells لـ .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

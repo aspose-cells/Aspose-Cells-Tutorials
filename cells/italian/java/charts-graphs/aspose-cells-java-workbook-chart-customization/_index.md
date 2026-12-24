@@ -58,12 +58,6 @@ url: /it/java/charts-graphs/aspose-cells-java-workbook-chart-customization/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Padronanza della Creazione di Cartelle di Lavoro e della Personalizzazione dei Grafici con Aspose.Cells Java
 
 ## Introduzione
@@ -237,17 +231,8 @@ A: Assolutamente—gli oggetti grafico espongono proprietà per tipo, stile, pal
 **Testato con:** Aspose.Cells 25.3 per Java  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Correlati
 
 - [Crea una Cartella di Lavoro Excel con un Pulsante usando Aspose.Cells per Java: Guida Completa](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Salva File Excel Java con Aspose.Cells – Padronanza dell'Automazione delle Cartelle di Lavoro](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Crea Cartelle di Lavoro e Grafici Excel con Aspose.Cells per Java: Guida Completa](/cells/java/charts-graphs/aspose-cells-java-excel-workbook-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

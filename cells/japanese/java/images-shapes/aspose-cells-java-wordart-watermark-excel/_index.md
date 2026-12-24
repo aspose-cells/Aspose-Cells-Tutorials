@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して Excel に WordArt の透かしを追加する方法
 
 ## 導入
@@ -235,11 +228,3 @@ Aspose.Cells を他のシステムと統合したり、アプリケーション�
 - **無料トライアル**試用ライセンスを取得するには [Aspose 無料トライアル](https://releases。aspose.com/cells/java/).
 - **一時ライセンス**一時アクセスをリクエストするには [Aspose 一時ライセンス](https://purchase。aspose.com/temporary-license/).
 - **サポートフォーラム**コミュニティに参加して [Aspose サポートフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Đặt Định Dạng Tùy Chỉnh cho Ô trong C# – Hướng Dẫn To�
 url: /vi/net/excel-custom-number-date-formatting/set-cell-custom-format-in-c-complete-guide-to-writing-readin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Định Dạng Tùy Chỉnh cho Ô – Ghi & Đọc Ngày trong Excel bằng C#
 
 ## Bạn sẽ học gì
@@ -197,8 +193,3 @@ Chúng tôi đã trình bày cách **đặt định dạng tùy chỉnh cho ô**
 - Thử **đọc các tệp CSV lớn** và chuyển chúng sang Excel với cùng logic xử lý ngày.  
 
 Bạn có thể tự do thử nghiệm với các locale khác nhau, mẫu tùy chỉnh, hoặc thậm chí múi giờ. Nếu gặp bất kỳ vấn đề nào, hãy để lại bình luận bên dưới — chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

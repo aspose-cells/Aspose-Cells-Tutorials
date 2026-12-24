@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET をマスターする: 交互行に条件付き書式を適用する
 
 ## 導入
@@ -191,12 +184,3 @@ book.Save(outputDir + "/output_out.xlsx");
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 このガイドを読めば、Aspose.Cells を使った条件付き書式設定をマスターできます。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

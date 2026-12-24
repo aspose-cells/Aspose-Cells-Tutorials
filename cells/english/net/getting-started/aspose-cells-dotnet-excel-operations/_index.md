@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells for .NET: Excel Operations Made Easy
 
 ## Getting Started with Aspose.Cells for .NET
@@ -205,12 +198,3 @@ You've now learned how to leverage Aspose.Cells for .NET to find specific cells 
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 
 Try implementing these solutions today and see how they can streamline your Excel-related tasks in .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

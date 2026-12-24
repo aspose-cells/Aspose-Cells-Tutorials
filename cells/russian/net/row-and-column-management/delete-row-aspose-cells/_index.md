@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить строку в Aspose.Cells .NET
 
 ## Введение
@@ -87,12 +81,3 @@ fstream.Close();
 Конечно. Вы можете использовать условные операторы для идентификации и удаления строк на основе данных или значений в определенных ячейках.
 ### Как я могу получить Aspose.Cells бесплатно?  
 Вы можете попробовать Aspose.Cells бесплатно, получив [временная лицензия](https://purchase.aspose.com/temporary-license/) или загрузив [бесплатная пробная версия](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

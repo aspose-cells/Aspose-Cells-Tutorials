@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Název: Zvládnutí odstraňování listů pomocí Aspose.Cells v Javě: Komplexní průvodce
 
 ## Zavedení
@@ -195,11 +188,3 @@ Nyní jste se naučili, jak odstranit list podle jeho názvu pomocí Aspose.Cell
 - **Fórum podpory:** [Podpora Aspose](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto návodu budete dobře vybaveni k efektivní správě excelových tabulek pomocí Aspose.Cells v Javě. Začněte s implementací ještě dnes a uvidíte, jak to může vylepšit vaše projekty!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

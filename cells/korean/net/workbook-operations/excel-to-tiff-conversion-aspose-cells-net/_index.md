@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용한 효율적인 Excel-TIFF 변환
 오늘날의 디지털 환경에서 Excel 워크시트를 이미지로 변환하면 데이터 공유와 프레젠테이션의 일관성을 크게 향상시킬 수 있습니다. 이 튜토리얼에서는 Excel 시트를 고품질 TIFF 이미지로 변환하는 과정을 안내합니다. **.NET용 Aspose.Cells**.
 
@@ -136,11 +129,3 @@ Aspose.Cells를 사용하는 동안 최적의 성능을 보장하려면:
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 
 이제 기본을 익혔으니, 이 변환을 프로젝트에 직접 구현해 보는 건 어떨까요? 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

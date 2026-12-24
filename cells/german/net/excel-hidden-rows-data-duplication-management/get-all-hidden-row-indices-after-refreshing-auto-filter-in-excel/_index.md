@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Holen Sie sich versteckte Zeilenindizes nach dem Aktualisieren des Autofilters in Excel
 
 ## Einführung
@@ -138,11 +132,3 @@ Sie können Unterstützung von der Aspose-Community über das [Aspose-Forum](htt
 
 ### Wo finde ich die Dokumentation für Aspose.Cells?
 Die komplette Dokumentation ist verfügbar [Hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

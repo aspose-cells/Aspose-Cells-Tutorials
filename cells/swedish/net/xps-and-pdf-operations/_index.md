@@ -7,12 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS- och PDF-operationer
 
 ## Introduktion
@@ -54,11 +48,3 @@ Lär dig hur du konverterar Excel-filer till XPS med C# och Aspose.Cells genom e
 Lär dig steg‑för‑steg hur du konverterar Excel‑filer till XPS med C# och Aspose.Cells.
 ### [Hur du aktiverar teckensnitt vid konvertering av Excel till XPS – Komplett guide](./how-to-enable-fonts-when-converting-excel-to-xps-complete-gu/)
 Lär dig hur du aktiverar teckensnitt vid konvertering av Excel-filer till XPS med Aspose.Cells i en steg-för-steg-guide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập bảo vệ nâng cao cho bảng tính Excel
 
 ## Giới thiệu
@@ -166,11 +160,3 @@ Bạn sẽ cần sử dụng phương pháp thích hợp để xóa hoặc sửa
 
 ### Có diễn đàn hỗ trợ nào cho Aspose.Cells không?
 Chắc chắn rồi! Bạn có thể tìm thấy sự hỗ trợ và tài nguyên của cộng đồng trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

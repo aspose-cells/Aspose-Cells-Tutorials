@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ορισμός γραφικών φόντων σε αρχεία ODS χρησιμοποιώντας το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -192,11 +185,3 @@ A5: Η δωρεάν δοκιμαστική έκδοση περιλαμβάνει
 - **Φόρουμ υποστήριξης:** [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε να δημιουργείτε οπτικά εκπληκτικά αρχεία ODS με το Aspose.Cells σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

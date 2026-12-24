@@ -24,10 +24,6 @@ title: PowerPoint maken vanuit Excel – Stapsgewijze handleiding
 url: /nl/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint maken vanuit Excel – Complete Programmeergids
 
 Heb je ooit **PowerPoint maken vanuit Excel** moeten doen, maar wist je niet welke API je moest aanroepen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze spreadsheets willen omzetten naar presentaties zonder handmatig te kopiëren‑plakken.  
@@ -201,8 +197,3 @@ Vanaf hier kun je het volgende verkennen:
 - De code integreren in een ASP.NET Core API zodat gebruikers een Excel‑bestand kunnen uploaden en direct een PPTX ontvangen.
 
 Probeer het uit, pas de dia‑grootte aan, voeg een aangepaste titel toe—er is genoeg ruimte om de output echt van jou te maken. Heb je vragen of loop je tegen een probleem aan? Laat een reactie achter hieronder, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

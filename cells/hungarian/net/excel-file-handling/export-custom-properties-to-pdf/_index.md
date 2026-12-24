@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni tulajdonságok exportálása PDF-be Excelből
 
 ## Bevezetés
@@ -100,11 +94,3 @@ Kereskedelmi célú felhasználáshoz licenc szükséges, de a terméket kezdetb
 Közösségi támogatást találhatsz és kérdéseket is feltehetsz az Aspose fórumon. [itt](https://forum.aspose.com/c/cells/9).
 ### Testreszabhatom a mentett PDF kimenetet?
 Abszolút! A `PdfSaveOptions` Az osztály különféle tulajdonságokat biztosít, amelyek lehetővé teszik a PDF kimenet részletes testreszabását.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

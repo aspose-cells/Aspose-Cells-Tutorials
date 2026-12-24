@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.Cells Java: Consultar y manipular datos de mapas XML en Excel
 
 ## Introducción
@@ -149,11 +142,3 @@ Al dominar la biblioteca Aspose.Cells para consultar datos de mapas XML en Excel
 - **Foro de soporte**: [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Siguiendo este tutorial, estarás bien preparado para aprovechar al máximo el potencial de Aspose.Cells para Java al consultar datos de mapas XML en archivos de Excel. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar e estilizar tabelas do Excel usando Aspose.Cells para .NET
 
 ## Introdução
@@ -202,12 +195,3 @@ Pronto para experimentar? Comece a implementar essas soluções em seus projetos
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Ao seguir este guia, você deu um passo significativo rumo ao domínio do Aspose.Cells para .NET. Explore mais para liberar todo o seu potencial!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

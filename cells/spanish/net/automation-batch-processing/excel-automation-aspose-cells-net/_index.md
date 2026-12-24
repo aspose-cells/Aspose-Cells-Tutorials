@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatización de Excel con Aspose.Cells .NET: Creación de un libro y configuración de enlaces externos
 
 ## Introducción
@@ -232,12 +225,3 @@ Asegúrese de que todas las rutas y los nombres de las hojas sean correctos y vu
 Explora estos recursos para profundizar tu comprensión de las capacidades de Aspose.Cells. Para obtener más ayuda, únete a [Foro de Aspose](https://forum.aspose.com/c/cells/9) y conectarse con otros usuarios y expertos.
 
 ¡Con esta guía completa, estará bien equipado para aprovechar Aspose.Cells para .NET en sus proyectos de automatización de Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

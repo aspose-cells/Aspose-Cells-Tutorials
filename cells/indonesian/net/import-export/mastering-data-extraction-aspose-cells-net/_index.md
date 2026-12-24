@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Ekstraksi Data: Menggunakan Aspose.Cells untuk .NET untuk Mengambil Data dari Sel Excel
 
 ## Bevezetés
@@ -190,12 +183,3 @@ V: Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) 
 - **Ingyenes próbaverzió**: [Aspose.Cells ingyenes próbaverziók](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Jak używać SmartMarkerProcessor – Zmień nazwę istniejącego arkusza
 url: /pl/net/worksheet-management/how-to-use-smartmarkerprocessor-rename-existing-sheet-in-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać SmartMarkerProcessor – Zmiana nazwy istniejącego arkusza w Excelu
 
 Zastanawiałeś się kiedyś **jak używać SmartMarkerProcessor**, aby zmienić nazwę istniejącego arkusza podczas wypełniania danych? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy ich szablon już zawiera arkusz „Detail”, a silnik SmartMarker próbuje utworzyć kolejny o tej samej nazwie. Dobra wiadomość? Kilkoma liniami kodu możesz **zautomatyzować zmianę nazwy arkusza w Excelu** bez zakłócania przepływu pracy.
@@ -287,8 +283,3 @@ Miłego kodowania i niech Twoje pliki Excel zawsze pozostają uporządkowane!
 - [Jak scalać i zmieniać nazwy arkuszy Excel przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Jak zmienić identyfikatory arkuszy Excel w .NET przy użyciu Aspose.Cells: Kompletny przewodnik](/cells/english/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
 - [Jak używać Aspose.Cells dla .NET do grupowania wierszy i kolumn w Excelu](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

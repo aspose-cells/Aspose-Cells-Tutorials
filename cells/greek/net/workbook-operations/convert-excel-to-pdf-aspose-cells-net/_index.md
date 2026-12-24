@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Μετατροπή βιβλίων εργασίας Excel σε PDF με στυλ χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -180,12 +173,3 @@ workbook.Save(outputDir + "/SampleOutput2_out.pdf", opts);
 
 ## Πόροι
 - **Απόδειξη με έγγραφα**Εξερευνήστε λεπτομερείς οδηγούς χρήσης στη διεύθυνση [Τεκμηρίωση Aspose](https://docs.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

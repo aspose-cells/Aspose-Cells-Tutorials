@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Afbeeldingen toevoegen en positioneren in Excel met Aspose.Cells .NET: een uitgebreide handleiding
 
 **Invoering**
@@ -148,11 +141,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Aspose.Cells kunt gebruike
    - Controleer of het pad naar de uitvoermap correct is en of de map schrijfrechten heeft.
 5. **Kan ik de grootte van een afbeelding programmatisch wijzigen?**
    - Ja, gebruik eigenschappen zoals `picture.WidthScale` En `picture.HeightScale`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Créer un nouveau classeur en C# – Guide complet pour exporter Excel en
 url: /fr/net/csv-file-handling/create-new-workbook-in-c-full-guide-to-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un nouveau classeur en C# – Guide complet pour exporter Excel en CSV
 
 Vous avez déjà eu besoin de **create new workbook** en C# mais vous ne saviez pas comment mettre un petit nombre dans une cellule puis l’exporter en CSV propre ? Vous n’êtes pas seul — de nombreux développeurs rencontrent ce problème lorsqu’ils manipulent pour la première fois l’automatisation d’Excel et les formats d’échange de données.
@@ -188,8 +184,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un classeur Excel avec des graphiques en utilisant Aspose.Cells .NET | Guide étape par étape](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Comment créer et enregistrer un classeur Excel au format ODS en utilisant Aspose.Cells pour .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Créer et enregistrer un classeur Excel avec Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

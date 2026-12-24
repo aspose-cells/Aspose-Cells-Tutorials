@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Entfernen Sie mit Aspose.Cells einen bestimmten Seitenumbruch aus dem Arbeitsblatt
 
 ## Einführung
@@ -81,11 +75,3 @@ Derzeit ist Aspose.Cells für .NET, Java und mehrere andere Sprachen verfügbar,
 Ja! Sie können eine kostenlose Testversion herunterladen von [Aspose.Cells-Releaseseite](https://releases.aspose.com/cells/net/).
 ### Wie erhalte ich Unterstützung, wenn ich auf ein Problem stoße?
 Sie erreichen die [Aspose Support Forum](https://forum.aspose.com/c/cells/9) für Hilfe bei Fragen oder Problemen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

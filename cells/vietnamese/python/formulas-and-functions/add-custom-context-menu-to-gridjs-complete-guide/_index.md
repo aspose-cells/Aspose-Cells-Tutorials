@@ -31,10 +31,6 @@ title: Thêm Menu Ngữ Cảnh Tùy Chỉnh vào GridJs – Hướng Dẫn Toàn
 url: /vi/python/formulas-and-functions/add-custom-context-menu-to-gridjs-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Menu Ngữ Cảnh Tùy Chỉnh vào GridJs – Hướng Dẫn Toàn Diện
 
 Bạn muốn **thêm menu ngữ cảnh tùy chỉnh** vào một thành phần GridJs? Trong hướng dẫn này chúng tôi sẽ chỉ cho bạn cách thực hiện điều đó, và cho bạn biết cách **xuất grid ra CSV** bằng cách sử dụng **download CSV file blob**. Dù bạn đang xây dựng một bảng điều khiển admin nhanh chóng hay một dashboard báo cáo đầy đủ, một menu chuột phải cho phép người dùng trích xuất dữ liệu dưới dạng CSV có thể tăng đáng kể năng suất làm việc.
@@ -275,7 +271,6 @@ def index():
     <head>
 ```
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -283,8 +278,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Tải Các Tập Tin Csv Với Trình Phân Tích Tùy Chỉnh Aspose Cells Java](/cells/hindi/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
 - [Mã Xuất Csv Java](/cells/hindi/java/excel-import-export/csv-export-java-code/)
 - [Xuất Excel Csv Các Dòng Trống Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

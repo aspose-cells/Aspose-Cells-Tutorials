@@ -23,10 +23,6 @@ title: Új munkafüzet létrehozása – Hogyan másoljunk egy munkalapot pivot 
 url: /hu/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új munkafüzet létrehozása – Munkalap és pivot tábla másolása C#-ban
 
 Szükséged volt már arra, hogy **új munkafüzet létrehozása** egy kész pivot táblát tartalmazzon anélkül, hogy a semmiből újra felépítenéd? Nem vagy egyedül. Sok jelentéskészítési helyzetben van egy mesterfájl (`src.xlsx`) egy összetett pivot táblával, és egy tiszta másolatot (`dest.xlsx`) szeretnél küldeni egy ügyfélnek vagy egy másik rendszernek. A jó hír? Ezt csak két sor C#-ban megteheted – és ez az útmutató pontosan megmutatja, hogyan.
@@ -252,8 +248,3 @@ Most már tudod, hogyan **create new workbook** egy pivot táblát tartalmazó m
 - Merülj el az Aspose.Cells `WorkbookDesigner`-ben sablon‑alapú jelentéskészítéshez.
 
 Próbáld ki, módosítsd az útvonalakat, és lásd, milyen egyszerű tiszta, pivot‑kész munkafüzeteket szállítani. Van kérdésed a szélhelyzetekkel vagy a licenceléssel kapcsolatban? Hagyj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

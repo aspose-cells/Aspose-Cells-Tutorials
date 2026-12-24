@@ -73,10 +73,6 @@ title: Excel'i Düzenlenebilir Şekillerle PPTX'e Nasıl Dışa Aktarılır
 url: /tr/java/excel-import-export/how-to-export-excel-to-pptx-with-editable-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i Düzenlenebilir Şekillerle PPTX'e Nasıl Dışa Aktarılır
 
 PowerPoint'e **how to export Excel** dosyalarını, düzenlenebilir metin kutuları ve şekilleri koruyarak aktarmanız gerekiyorsa, bu kılavuz size sürecin tamamını adım adım gösterir. Ayrıca odaklanmış bir slayt için **set print area** nasıl ayarlanır ve **convert Excel chart** nesnelerinin dışa aktarıldıktan sonra tamamen düzenlenebilir kalmasını nasıl yapacağınızı öğreneceksiniz.
@@ -237,8 +233,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Excel'de Yazdırma Alanı Ayarlama ve PowerPoint'e Dışa Aktarma](/cells/english/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
 - [Excel'i PowerPoint'e Dönüştürme ve Yazdırma Alanı Ayarlama](/cells/english/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
 - [Excel'de Yazdırma Alanı Ayarlama ve PowerPoint'e Dışa Aktarma – Adım Adım Kılavuz](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

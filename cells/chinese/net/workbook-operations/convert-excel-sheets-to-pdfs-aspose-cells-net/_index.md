@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 将 Excel 表格转换为 PDF：分步指南
 
 ## 介绍
@@ -200,11 +193,3 @@ for (int j = 0; j < workbook.Worksheets.Count; j++) {
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 现在您已经掌握了使用 Aspose.Cells for .NET 将 Excel 表转换为 PDF 的知识，请立即开始自动化您的工作流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 偵測國際巨集表
 
 ## 介紹
@@ -184,12 +177,3 @@ Console.WriteLine("Sheet Type: " + sheetType);
 - [支援和社區論壇](https://forum.aspose.com/c/cells/9)
 
 透過遵循這份綜合指南，您就可以使用 Aspose.Cells 在 .NET 應用程式中實現國際巨集表檢測。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

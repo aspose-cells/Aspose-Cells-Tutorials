@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mettre à jour les slicers dans Aspose.Cells .NET
 
 ## Introduction
@@ -111,11 +105,3 @@ Absolument ! Vous pouvez parcourir les `Slicers` collectez et appliquez des modi
 Oui, vous pouvez trouver du soutien et vous connecter avec la communauté via le [Forum Aspose](https://forum.aspose.com/c/cells/9).
 ### Dans quels formats puis-je enregistrer mon classeur ?
 Aspose.Cells prend en charge divers formats, notamment XLS, XLSX, CSV et bien plus encore !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

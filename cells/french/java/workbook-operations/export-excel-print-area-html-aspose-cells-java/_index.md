@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells Java : chargement et exportation de la zone d'impression d'Excel au format HTML
 
 ## Introduction
@@ -228,11 +221,3 @@ Prêt à mettre en œuvre ces solutions ? Consultez la documentation fournie pa
 - **Essai gratuit :** Accédez aux licences d'essai pour tester les fonctionnalités sur [Essais gratuits d'Aspose](https://releases.aspose.com/cells/java/)
 - **Licence temporaire :** Demandez une licence temporaire pour une évaluation prolongée à [Page de licence](https://purchase.aspose.com/temporary-license/).
 - **Soutien:** Obtenez de l'aide auprès de la communauté ou de l'équipe d'assistance Aspose sur leur [Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

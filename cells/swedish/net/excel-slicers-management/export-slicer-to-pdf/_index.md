@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera utskärningsverktyg till PDF med Aspose.Cells .NET
 
 ## Introduktion
@@ -73,11 +67,3 @@ Aspose.Cells stöder olika format, inklusive XLSX, XLS, CSV, PDF och mer.
 Aspose.Cells är kompatibel med .NET Standard, vilket innebär att det fungerar på olika .NET-implementeringar.
 ### Hur kan jag få support för Aspose.Cells?
 Du kan få support via Aspose-forumen [här](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

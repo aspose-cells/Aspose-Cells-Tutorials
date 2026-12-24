@@ -24,10 +24,6 @@ title: Excel-Arbeitsmappe erstellen – Spalten umbrechen und als XLSX speichern
 url: /de/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe erstellen – Spalten umbrechen und als XLSX speichern
 
 Haben Sie jemals **Excel-Arbeitsmappe erstellen** programmgesteuert benötigen und sich gefragt, wie Sie die Daten schön in ein mehrspaltiges Layout einpassen? Sie sind nicht allein. In diesem Tutorial führen wir Sie durch das Erstellen der Arbeitsmappe, das Anwenden der `WRAPCOLS`‑Formel zum **Spalten in Excel umbrechen**, das Erzwingen der Berechnung des Ergebnisses und schließlich das **Arbeitsmappe als XLSX speichern**, sodass Sie sie in jedem Tabellenkalkulationsprogramm öffnen können.
@@ -207,8 +203,3 @@ Sie wissen jetzt, **wie man Excel-Arbeitsmappe**‑Objekte in C# erstellt, die l
 - Integrieren Sie diese Logik in einen ASP.NET Core‑Endpoint, sodass Nutzer mit einem Klick einen individuell angepassten Bericht herunterladen können.
 
 Passen Sie die Spaltenanzahl, den Quellbereich oder den Ausgabepfad gerne an Ihre Projektanforderungen an. Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar – happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

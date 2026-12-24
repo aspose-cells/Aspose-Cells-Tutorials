@@ -70,10 +70,6 @@ title: Hogyan exportáljunk Excel-t TXT-be korlátozott számjegyekkel Java hasz
 url: /hu/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel to TXT with limited significant digits using Java
 
 Ha **Excel‑t TXT‑be szeretnél exportálni** úgy, hogy a jelentős számjegyek számát szabályozod, ez az útmutató egy azonnal futtatható megoldást nyújt. Megmutatjuk, hogyan állítsd be a számjegyeket, konvertáld az Excelt szöveggé, és tartsd tisztán a kimenetet egyetlen konfigurációs módosítással.
@@ -274,17 +270,10 @@ Nyugodtan kísérletezz különböző számjegy‑korlátozásokkal és locale�
 
 Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [How to Convert Text to Numbers in Excel Using Aspose.Cells for Java](/cells/english/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

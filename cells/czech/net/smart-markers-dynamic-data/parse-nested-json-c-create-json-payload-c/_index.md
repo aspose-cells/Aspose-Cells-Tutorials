@@ -20,10 +20,6 @@ title: Zpracovat vnořený JSON v C# – Vytvořit JSON payload v C#
 url: /cs/net/smart-markers-dynamic-data/parse-nested-json-c-create-json-payload-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parse Nested JSON C# – Create JSON Payload C#  
 
 Už jste někdy potřebovali **parse nested JSON C#**, ale nevedeli jste, kde začít? Nejste v tom sami — mnoho vývojářů narazí na problém, když jejich data obsahují pole uvnitř objektů. Dobrou zprávou je, že s několika řádky kódu můžete jak **create JSON payload C#**, tak nechat SmartMarkers projít vnořenou strukturou za vás.  
@@ -181,8 +177,3 @@ Prošli jsme kompletním příkladem **parse nested json c#**, od **create json 
 Neváhejte experimentovat — vyměňte pole `Orders` za zákazníky, faktury nebo jakákoli hierarchická data, která potřebujete **parse nested json c#**. Vzor zůstává stejný.
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

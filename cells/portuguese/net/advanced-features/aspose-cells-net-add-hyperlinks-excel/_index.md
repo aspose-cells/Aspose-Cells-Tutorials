@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells .NET para adicionar hiperlinks em pastas de trabalho do Excel
 
 ## Introdução
@@ -158,11 +151,3 @@ Experimente implementar essas soluções em seus projetos para ver o poder do As
 - **Teste gratuito:** [Obtenha um teste gratuito](https://releases.aspose.com/cells/net/)
 - **Licença temporária:** [Solicitar uma Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** [Fórum Aspose - Células](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

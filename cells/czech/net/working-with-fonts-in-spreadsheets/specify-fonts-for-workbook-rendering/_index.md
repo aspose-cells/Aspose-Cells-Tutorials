@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Určení písem pro vykreslování sešitu
 
 ## Zavedení
@@ -99,11 +93,3 @@ Obecně ano! Můžete použít jakékoli písmo nainstalované ve vašem systém
 Pokud nezadáte složku s písmy nebo pokud je složka nesprávná, výstupní PDF nemusí správně vykreslit požadovaná písma.
 ### Jak mohu získat podporu pro Aspose.Cells?  
 Můžete se obrátit na podporu nebo se zeptat na [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

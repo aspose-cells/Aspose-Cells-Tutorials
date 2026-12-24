@@ -23,10 +23,6 @@ title: How to Calculate Workbook in C# – Sort & Formula Guide
 url: /net/calculation-engine/how-to-calculate-workbook-in-c-sort-formula-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Calculate Workbook in C# – Sort & Formula Guide
 
 Ever wondered **how to calculate workbook** values on the fly without opening Excel? You're not alone. In many automation scenarios you need to spin up an Excel file, drop some numbers in, sort them, and pull the results back into your .NET app—all programmatically.  
@@ -213,8 +209,3 @@ What’s next? Try combining this with other functions like `FILTER`, `UNIQUE`, 
 Feel free to experiment—swap out the numbers, change the range, or chain multiple formulas together. Automation is all about iterating quickly, and now you have a solid foundation to build on.
 
 Happy coding, and may your workbooks always calculate exactly as you expect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

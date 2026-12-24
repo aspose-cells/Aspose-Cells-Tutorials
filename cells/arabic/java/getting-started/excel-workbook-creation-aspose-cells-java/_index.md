@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إنشاء مصنفات Excel وتنسيقها باستخدام Aspose.Cells لـ Java
 في عالمنا اليوم الذي يعتمد على البيانات، تُعدّ إدارة جداول البيانات بكفاءة أمرًا بالغ الأهمية. إذا كنت ترغب في أتمتة مهام Excel أو تحسينها باستخدام Java، فإن برنامج "Aspose.Cells for Java" يوفر لك مجموعة أدوات فعّالة. سيرشدك هذا البرنامج التعليمي إلى كيفية إنشاء مصنفات Excel وتصميمها عن طريق إضافة مربعات نصية وتكوينها باستخدام أنماط WordArt مُعدّة مسبقًا.
 
@@ -168,11 +161,3 @@ tb.getFont().setSize(44);
 - **نسخة تجريبية مجانية**: [جرب Aspose.Cells مجانًا](https://releases.aspose.com/cells/java/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปกป้องเซลล์เฉพาะในเวิร์กชีตโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -106,11 +100,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 หากต้องการยกเลิกการป้องกันเวิร์กชีต ให้ใช้ `Unprotect()` วิธีการโดยให้รหัสผ่านเป็นทางเลือกหากมีการตั้งไว้ระหว่างการป้องกัน
 ### ฉันสามารถใช้ Aspose.Cells สำหรับการจัดการ Excel อื่นๆ เช่น การเพิ่มสูตรหรือแผนภูมิได้หรือไม่
 แน่นอน! Aspose.Cells เป็นไลบรารีที่มีประสิทธิภาพที่ช่วยให้คุณสามารถดำเนินการ Excel ได้หลากหลาย รวมถึงการเพิ่มสูตร การสร้างแผนภูมิ และอื่นๆ อีกมากมาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

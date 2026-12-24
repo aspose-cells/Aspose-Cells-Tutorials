@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 向图表添加标签控件
 
 ## 介绍
@@ -164,12 +157,3 @@ A5：当然可以。在 C# 代码中使用条件逻辑，根据数据值或条�
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/cells/9)
 
 使用 Aspose.Cells 踏上掌握数据可视化的旅程，提升您呈现和分析数据的方式！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

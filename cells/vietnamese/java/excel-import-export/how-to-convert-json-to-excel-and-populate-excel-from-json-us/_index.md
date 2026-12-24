@@ -61,10 +61,6 @@ title: Cách chuyển đổi JSON sang Excel và điền dữ liệu vào Excel 
 url: /vi/java/excel-import-export/how-to-convert-json-to-excel-and-populate-excel-from-json-us/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi JSON sang Excel và điền dữ liệu Excel từ JSON bằng Aspose.Cells
 
 Nếu bạn cần **convert JSON to Excel**, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Sau hai câu đầu tiên, bạn sẽ hiểu cách **populate Excel from JSON** bằng một biểu thức smart‑marker duy nhất và tại sao lời gọi `SmartMarkerOptions.setArrayAsSingle(true)` lại quan trọng cho bố cục mong muốn.
@@ -197,8 +193,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Nhập JSON vào Excel hiệu quả bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [Nhập dữ liệu JSON vào Excel bằng Aspose.Cells Java: Hướng dẫn toàn diện](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Nhập Json vào Excel Aspose Cells Java](/cells/spanish/java/import-export/import-json-to-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

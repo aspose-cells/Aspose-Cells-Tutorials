@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Kullanarak Java'da Excel Çalışma Sayfasını JPEG'e Dönüştürme: Adım Adım Kılavuz
 
 ## giriiş
@@ -171,12 +164,3 @@ A4: Evet, JPEG sıkıştırma seviyesini şu şekilde ayarlayın: `imgOptions.se
 A5: Bunu şu adreste bulabilirsiniz: [Aspose İndirme Sayfası](https://releases.aspose.com/cells/java/)Geçerli bir lisansınız veya deneme sürümünüz olduğundan emin olun.
 
 Bu kılavuzla artık Excel verilerinizi Aspose.Cells for Java kullanarak sorunsuz bir şekilde görsellere dönüştürebilecek donanıma sahipsiniz. Bu teknikleri keşfetmeye ve projelerinize entegre etmeye başlayın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: Mengurai JSON Bersarang C# – Membuat Payload JSON C#
 url: /id/net/smart-markers-dynamic-data/parse-nested-json-c-create-json-payload-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengurai JSON Bersarang C# – Membuat Payload JSON C#  
 
 Pernah perlu **mengurai JSON bersarang C#** tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—banyak pengembang menemui kebuntuan ketika data mereka berisi array di dalam objek. Kabar baiknya, dengan beberapa baris kode Anda dapat **membuat payload JSON C#** dan membiarkan SmartMarkers menelusuri struktur bersarang untuk Anda.  
@@ -181,8 +177,3 @@ Kami telah menelusuri contoh lengkap **parse nested json c#**, mulai dari **crea
 Silakan bereksperimen—ganti array `Orders` dengan pelanggan, faktur, atau data hierarkis apa pun yang perlu Anda **parse nested json c#**. Polanya tetap sama.
 
 Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

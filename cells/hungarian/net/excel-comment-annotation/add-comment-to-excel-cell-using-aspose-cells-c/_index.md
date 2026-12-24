@@ -53,10 +53,6 @@ title: Megjegyzés hozzáadása Excel cellához az Aspose.Cells C# használatáv
 url: /hu/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Megjegyzés hozzáadása Excel cellához Aspose.Cells C#-val
 
 Gondolkodtál már azon, hogyan **adhatsz megjegyzést egy Excel cellához** anélkül, hogy manuálisan megnyitnád a fájlt? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába jelentésgenerálás vagy minőség‑ellenőrző táblázatok automatizálása során. A jó hír? Az Aspose.Cells Smart Marker motorjával egyetlen C# sorral elhelyezhetsz egy megjegyzést bármely cellában.
@@ -219,8 +215,3 @@ Van még olyan szituáció, amely érdekel – például képek hozzáadása a m
 - [Kép hozzáadása Excel megjegyzéshez Aspose.Cells for Java-val: Teljes útmutató](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Kép hozzáadása Excel megjegyzéshez Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Kép hozzáadása Excel megjegyzéshez Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

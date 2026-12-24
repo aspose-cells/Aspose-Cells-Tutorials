@@ -33,10 +33,6 @@ title: Come aggiungere una proprietà personalizzata in Excel (Java) – Recuper
 url: /it/java/workbook-operations/how-to-add-custom-property-in-excel-java-retrieve-value-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere una proprietà personalizzata in Excel (Java) – Recuperare il valore e salvare come XLSB
 
 Come aggiungere una proprietà personalizzata in Excel usando Java è una necessità comune quando si vuole etichettare i fogli di lavoro con metadati. In questo tutorial recupereremo anche il valore della proprietà personalizzata e **salveremo la cartella di lavoro come XLSB**, così otterrai una soluzione completa, end‑to‑end, da inserire in qualsiasi progetto.
@@ -223,8 +219,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

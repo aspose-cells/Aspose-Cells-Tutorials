@@ -46,10 +46,6 @@ title: Δημιουργία αρχείου FlatOPC από βιβλίο εργα�
 url: /el/java/excel-import-export/create-flatopc-file-from-excel-workbook-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία FlatOPC αρχείου από βιβλίο εργασίας Excel – Πλήρης Εκπαιδευτική Οδηγία
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε FlatOPC αρχείο** απευθείας από ένα βιβλίο εργασίας Excel χωρίς να παίζετε με XML με το χέρι; Δεν είστε οι μόνοι. Σε πολλές επιχειρησιακές περιπτώσεις χρειάζεστε μια επίπεδη αναπαράσταση OPC για έλεγχο εκδόσεων ή αυτοματοποιημένη σύγκριση, και η χειροκίνητη διαδικασία είναι επίπονη.
@@ -306,8 +302,3 @@ File size: 1,254,876 bytes
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

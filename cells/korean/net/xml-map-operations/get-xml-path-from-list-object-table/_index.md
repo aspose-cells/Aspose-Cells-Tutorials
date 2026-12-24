@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 목록 개체 테이블에서 XML 경로 가져오기
 
 ## 소개
@@ -84,11 +78,3 @@ XML 경로를 검색하는 기능은 XML 데이터를 Excel 파일과 통합하�
 네, Aspose.Cells는 .NET Core, .NET Framework 및 기타 다양한 플랫폼과 완벽하게 호환되므로 다양한 프로젝트에 다양하게 활용할 수 있습니다.
 ### Aspose.Cells for .NET을 사용하려면 라이선스가 필요합니까?
 네, Aspose.Cells는 프로덕션 용도로 라이선스가 필요합니다. 라이선스를 획득할 수 있습니다. [임시 면허](https://purchase.aspose.com/temporary-license/) 또는 다음에서 전체 라이센스를 구매하세요. [Aspose 구매 페이지](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

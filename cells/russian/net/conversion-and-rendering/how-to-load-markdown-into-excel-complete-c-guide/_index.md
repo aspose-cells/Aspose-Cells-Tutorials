@@ -25,10 +25,6 @@ title: Как загрузить Markdown в Excel – Полное руков�
 url: /ru/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как загрузить Markdown в Excel – Полное руководство на C#
 
 Когда‑нибудь задавались вопросом **как загрузить markdown** и мгновенно превратить его в лист Excel? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно преобразовать таблицы markdown в стиле документации в электронную таблицу для отчетов или задач анализа данных.  
@@ -247,8 +243,3 @@ class MarkdownToExcel
 - **Export to other formats** (CSV, PDF) с помощью тех же перегрузок `Workbook.Save`.
 
 Экспериментируйте, и если возникнут трудности, оставляйте комментарий ниже. Приятного кодинга и удачной трансформации простых текстовых таблиц в стильные дашборды Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Manipulation in .NET mit Aspose.Cells: Entsperren der bedingten Formatierung
 
 ## Einführung
@@ -204,11 +197,3 @@ Sie verfügen nun über die Werkzeuge zur Automatisierung der Excel-Bearbeitung 
 - **Support-Forum**: [Aspose-Unterstützung](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich mit Aspose.Cells auf Ihre Reise zur Beherrschung der .NET-Excel-Manipulation und verändern Sie die Art und Weise, wie Sie Datenvisualisierungsaufgaben bewältigen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

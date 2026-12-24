@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí externích odkazů Excelu v C#: Komplexní průvodce používáním Aspose.Cells pro .NET
 
 ## Zavedení
@@ -146,11 +139,3 @@ Jste připraveni posunout své dovednosti dále? Implementujte tyto techniky ve 
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

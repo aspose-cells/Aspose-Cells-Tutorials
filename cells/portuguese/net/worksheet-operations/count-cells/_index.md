@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Contar o número de células na planilha
 
 ## Introdução
@@ -83,12 +77,3 @@ Você pode utilizar o `CountLarge` propriedade para pastas de trabalho com conta
 Você pode explorar mais em [Página de documentação do Aspose](https://reference.aspose.com/cells/net/).
 ### Como obtenho suporte para o Aspose.Cells?
 Você pode encontrar assistência no [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

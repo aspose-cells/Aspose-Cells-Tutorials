@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Доступ к ячейкам Excel по индексу с помощью Aspose.Cells для .NET
 
 Добро пожаловать в это всеобъемлющее руководство по доступу к ячейкам Excel по индексам строк и столбцов с использованием Aspose.Cells для .NET. Если вы хотите программно манипулировать или извлекать данные из файлов Excel, это руководство предоставит вам необходимые инструменты и методы.
@@ -131,11 +124,3 @@ A: Рассмотрите возможность использования по
 - **Форум поддержки:** По любым вопросам посетите [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9).
 
 Начните свое путешествие с Aspose.Cells для .NET уже сегодня и измените подход к обработке файлов Excel в своих приложениях!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel में लाइन ब्रेक और टेक्स्ट रैपिंग को लागू करें
 
 ## परिचय
@@ -163,11 +156,3 @@ Aspose.Cells के साथ लाइन ब्रेक और टेक्�
 - **क्रय लाइसेंस:** उनके लाइसेंसिंग विकल्पों का अन्वेषण करें [खरीद पृष्ठ](https://purchase.aspose.com/buy).
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस:** बिना किसी प्रतिबद्धता के सुविधाओं को आज़माएं [Aspose का अस्थायी लाइसेंस अनुभाग](https://purchase.aspose.com/temporary-license/).
 - **सहायता:** Aspose.Cells से संबंधित समर्थन और चर्चा के लिए सामुदायिक मंच में शामिल हों [मंच पृष्ठ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

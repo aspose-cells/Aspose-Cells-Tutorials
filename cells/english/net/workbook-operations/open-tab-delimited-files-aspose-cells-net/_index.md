@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Open Tab-Delimited Files Using Aspose.Cells for .NET
 
 Efficiently opening tab-delimited files can be challenging, especially when dealing with large datasets or specific configurations. This comprehensive guide will walk you through using Aspose.Cells for .NET to seamlessly open these files in your C# applications.
@@ -152,12 +145,3 @@ For more in-depth information, check out the following resources:
 - **Free Trial & Temporary License**: [Try Aspose for Free](https://releases.aspose.com/cells/net/) | [Temporary License](https://purchase.aspose.com/temporary-license/)
 
 We hope this tutorial was helpful in getting you started with Aspose.Cells for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

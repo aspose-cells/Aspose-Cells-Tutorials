@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengekspor Excel ke HTML dengan Kolom yang Dapat Diskalakan Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -209,11 +202,3 @@ Untuk eksplorasi dan dokumentasi lebih lanjut, kunjungi [Dokumentasi Aspose.Cell
 - **Támogatás**: https://forum.aspose.com/c/sel/9
 
 Mulailah perjalanan Anda untuk menguasai manipulasi file Excel dengan Aspose.Cells untuk Java dan tingkatkan presentasi data Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

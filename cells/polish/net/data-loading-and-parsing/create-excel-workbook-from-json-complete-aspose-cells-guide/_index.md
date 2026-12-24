@@ -24,10 +24,6 @@ title: Utwórz skoroszyt Excel z JSON – Kompletny przewodnik Aspose.Cells
 url: /pl/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie skoroszytu Excel z JSON – Kompletny przewodnik Aspose.Cells
 
 Czy kiedykolwiek potrzebowałeś **utworzyć skoroszyt Excel** z fragmentu JSON, ale nie wiedziałeś od czego zacząć? Nie jesteś sam. Wielu programistów napotyka ten sam problem, gdy mają ładunek JSON i potrzebują uporządkowanego arkusza kalkulacyjnego do raportowania lub wymiany danych.  
@@ -252,8 +248,3 @@ Gotowy na kolejny krok? Spróbuj przetworzyć zagnieżdżoną tablicę obiektów
 Jeśli masz pytania lub napotkasz problem, zostaw komentarz poniżej. Szczęśliwego kodowania i przyjemności z zamieniania JSON w piękne arkusze kalkulacyjne! 
 
 ![Create Excel workbook with JSON data](/images/create-excel-workbook-json.png "Illustration of a JSON array being transformed into an Excel sheet")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Πώς να ενσωματώσετε γραμματοσειρές σε SV
 url: /el/java/excel-import-export/how-to-embed-fonts-in-svg-from-excel-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενσωματώσετε γραμματοσειρές σε SVG από το Excel – Πλήρης Οδηγός Java
 
 Το πώς να ενσωματώσετε γραμματοσειρές σε SVG από ένα βιβλίο εργασίας Excel είναι συχνή ερώτηση μεταξύ των προγραμματιστών που χρειάζονται καθαρά, κλιμακώσιμα γραφικά για το web. Είτε μετατρέπετε έναν πίνακα ελέγχου πωλήσεων σε εικονογράφηση διανύσματος είτε απλώς θέλετε τα διαγράμματα που προέρχονται από το Excel να φαίνονται ακριβώς το ίδιο σε έναν περιηγητή, η σωστή διαχείριση των γραμματοσειρών είναι κρίσιμη. Σε αυτό το tutorial θα περάσουμε από **export Excel to SVG** διασφαλίζοντας ότι κάθε γλύφη παραμένει ενσωματωμένη, ώστε το τελικό αρχείο να είναι πραγματικά αυτόνομο.
@@ -236,8 +232,3 @@ public class ExcelToSvg {
 - [Convert Excel to SVG Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [Convert Excel Sheets to SVG using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

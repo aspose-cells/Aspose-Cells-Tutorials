@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 變更資料透視表來源數據
 
 在當今數據驅動的世界中，以程式設計方式管理和更新 Excel 檔案可以為您節省大量原本需要花在手動更新上的時間。本教學將引導您使用適用於 .NET 的 Aspose.Cells 函式庫（一種用於自動執行 Excel 任務的強大工具）來變更資料透視表中的來源資料。
@@ -191,12 +184,3 @@ fstream.Close();
 - **免費試用**： [開始免費試用](https://releases.aspose.com/cells/net/)
 - **臨時執照**： [申請臨時執照](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

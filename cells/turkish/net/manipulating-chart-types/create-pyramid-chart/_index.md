@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Piramit Grafiği Oluştur
 
 ## giriiş
@@ -178,11 +172,3 @@ Aspose.Cells ile sorunsuz bir şekilde çalışmak için makinenizde Visual Stud
 
 ### Aspose.Cells için nasıl destek alabilirim?
 Destek için şu adresi ziyaret edebilirsiniz: [Aspose.Cells Destek forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

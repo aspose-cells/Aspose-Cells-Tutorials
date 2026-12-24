@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中使用自定义排序和隐藏功能保存数据透视表
 
 ## 介绍
@@ -116,11 +110,3 @@ Aspose.Cells for .NET 是一个 .NET 库，允许开发人员创建、操作和�
 如有任何疑问或问题，您可以访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9)，在这里您可以获得来自社区和 Aspose 团队的支持。
 ### Aspose.Cells 有免费试用版吗？
 是的！您可以下载 Aspose.Cells 的免费试用版，在购买前测试其功能。访问 [免费试用页面](https://releases.aspose.com/) 开始吧。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

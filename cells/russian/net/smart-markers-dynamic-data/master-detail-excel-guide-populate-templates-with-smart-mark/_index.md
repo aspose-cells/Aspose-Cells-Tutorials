@@ -73,10 +73,6 @@ title: Руководство по Excel Master‑Detail – заполнени�
 url: /ru/net/smart-markers-dynamic-data/master-detail-excel-guide-populate-templates-with-smart-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # master detail excel – Заполнение шаблона Excel с помощью Smart Markers
 
 Ever wondered how to **master detail excel** reporting without drowning in manual copy‑paste? You're not the only one. In many businesses the need to churn out a master‑detail report—think invoices with line items or a product catalog with specifications—is a daily grind. The good news? With a few lines of C# you can **populate excel template** files automatically, letting Smart Markers do the heavy lifting.
@@ -249,8 +245,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Создание динамических Excel‑отчётов с помощью Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Мастер динамической Excel‑отчётности: Smart Markers и диаграммы с Aspose.Cells для .NET](/cells/english/net/templates-reporting/dynamic-excel-reports-aspose-cells-net/)
 - [Освоение Aspose.Cells .NET Smart Markers для интеграции данных в Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

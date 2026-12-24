@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Определите, является ли размер бумаги рабочего листа автоматическим
 
 ## Введение
@@ -119,11 +113,3 @@ Aspose.Cells — это библиотека .NET, предназначенна�
 
 ### Где я могу найти более подробную информацию об Aspose.Cells?
 Вы можете найти подробную документацию и учебные пособия [здесь](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

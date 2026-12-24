@@ -63,10 +63,6 @@ title: Create Excel Workbook with Smart Markers – Java Guide
 url: /java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook with Smart Markers – Java Guide
 
 Ever needed to **create Excel workbook** from scratch but weren’t sure how to inject dynamic data without writing endless cell‑by‑cell code? You're not alone. In many enterprise projects the same pattern repeats: a template lives on a shared drive, a list of objects comes from a service, and the final Excel file must be ready for download in seconds.  
@@ -262,17 +258,10 @@ By mastering these patterns you’ll be able to generate invoicing sheets, HR re
 
 If you hit a snag, drop a comment below or check Aspose’s official docs for deeper API details. Remember, the power of **use smart markers** lies in keeping your Excel layout separate from your Java logic—so you can hand the template to a designer and the data to a developer, all while the code stays clean and maintainable.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

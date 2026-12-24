@@ -49,10 +49,6 @@ title: วิธีเชื่อมโยงแผ่นงานใน Excel 
 url: /th/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเชื่อมโยงชีตใน Excel ด้วย SmartMarker – คู่มือขั้นตอนโดยละเอียด
 
 เคยสงสัย **วิธีเชื่อมโยงชีต** ใน Excel โดยไม่ต้องคัดลอกแถวด้วยตนเองหรือเขียนลูป VBA ที่ไม่มีที่สิ้นสุดหรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาส่วนใหญ่มักเจออุปสรรคเมื่อจำเป็นต้องสร้างรายงาน master‑detail ที่สะอาดและคงความสอดคล้องเมื่อข้อมูลเปลี่ยนแปลง ข่าวดีคือ SmartMarkerProcessor จะทำงานหนักให้คุณโดยเปลี่ยนไม่กี่บรรทัดของ C# ให้กลายเป็นเวิร์กบุ๊ก master‑detail ที่สมบูรณ์แบบ
@@ -216,8 +212,6 @@ processor.Map("MasterId", "Id"); // tells the engine that MasterId maps to Id
 
 รวมทุกอย่างเข้าด้วยกัน นี่คือโปรแกรมที่พร้อมคัดลอก‑วางและรันได้ทันที
 
-
-
 ## What Should You Learn Next?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณเอง
@@ -225,8 +219,3 @@ processor.Map("MasterId", "Id"); // tells the engine that MasterId maps to Id
 - [สูตรลิงก์ภายนอกใน Excel ด้วย Aspose.Cells สำหรับ Java](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
 - [ชีต Excel แบบไดนามิกใน Java ด้วย Aspose.Cells: คู่มือฉบับสมบูรณ์](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [รายงาน Excel แบบไดนามิกด้วย Aspose.Cells Java: ช่วงชื่อและสูตรซับซ้อน](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

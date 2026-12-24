@@ -53,10 +53,6 @@ title: تعيين الخط عريض في تصدير إكسل بجافا – دل
 url: /ar/java/formatting/set-font-bold-in-java-excel-export-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين الخط غامق في تصدير Excel باستخدام Java – دليل شامل
 
 هل تساءلت يومًا **كيف تُعيّن الخط غامقًا** لأعمدة معينة أثناء **استيراد ملفات Excel من جدول البيانات**؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى جدول بيانات مُنسق بشكل جميل دون تعديل كل خلية يدويًا. الخبر السار؟ ببضع أسطر من Java يمكنك استيراد `DataTable`، تطبيق الخط الغامق، وحتى إضافة **كود تنسيق شرطي**—كل ذلك برمجيًا.
@@ -329,8 +325,3 @@ public class ExcelExportDemo {
 - [Automate Excel Conditional Formatting Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
 - [How to Implement Custom Font Settings in Aspose.Cells Java for Excel Formatting](/cells/english/java/formatting/aspose-cells-java-custom-fonts/)
 - [Set Font Size in Excel Using Aspose.Cells Java - Comprehensive Guide](/cells/english/java/formatting/aspose-cells-java-set-font-size-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

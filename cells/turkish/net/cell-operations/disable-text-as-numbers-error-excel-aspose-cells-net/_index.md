@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells'i Kullanarak Excel'de 'Sayı Olarak Metin' Hata Denetimini Devre Dışı Bırakma
 
 ## giriiş
@@ -175,12 +168,3 @@ A5: Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Hem 
 - **Ücretsiz Deneme**: Bunu bir deneyin [Ücretsiz Deneme Lisansı](https://releases.aspose.com/cells/net/)
 
 Excel otomasyon görevlerinizi kolaylaştırmak için bugün Aspose.Cells for .NET'i uygulamaya başlayın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

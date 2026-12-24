@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells .NET: manipolazione di cartelle di lavoro e segnalibri PDF
 
 Nell'attuale panorama digitale, la gestione dei dati è fondamentale per le aziende che mirano a semplificare le proprie operazioni e migliorare l'efficienza. Che si tratti di gestire grandi set di dati o di organizzare le informazioni nei documenti in modo sistematico, gestire le cartelle di lavoro di Excel e configurare efficacemente i segnalibri PDF può far risparmiare tempo e aumentare la produttività. Questo tutorial vi guiderà attraverso l'utilizzo di Aspose.Cells .NET per manipolare le celle delle cartelle di lavoro e creare segnalibri strutturati all'interno dei PDF.
@@ -243,11 +236,3 @@ A5: Utilizzare tecniche di streaming e di elaborazione batch per gestire efficac
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Intraprendi oggi stesso il tuo viaggio con Aspose.Cells .NET e sfrutta appieno il potenziale della manipolazione di Excel e PDF nelle tue applicazioni!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

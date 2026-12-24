@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Określanie zewnętrznego źródła danych połączenia w .NET
 
 ## Wstęp
@@ -90,11 +84,3 @@ Oczywiście! Możesz uzyskać pomoc od społeczności Aspose za pośrednictwem i
 Tak! Aspose.Cells oferuje funkcjonalności do odczytu, modyfikacji i tworzenia tabel przestawnych, a także interakcji z zewnętrznymi źródłami danych.
 ### Jak mogę uzyskać tymczasową licencję na Aspose.Cells?  
 Możesz złożyć wniosek o [tymczasowa licencja tutaj](https://purchase.aspose.com/temporary-license/) celach ewaluacyjnych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

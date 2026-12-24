@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 Java에서 Excel 파일 작업 마스터하기
 
 ## 소개
@@ -188,11 +181,3 @@ Aspose.Cells의 추가 기능을 탐색하려면 다음을 살펴보세요. [선
 - **선적 서류 비치:** 자세한 API 참조를 살펴보세요. [Aspose.Cells Java 문서](https://reference.aspose.com/cells/java/).
 - **다운로드:** Java용 Aspose.Cells의 최신 버전을 받으세요. [출시 페이지](https://releases.aspose.com/cells/java/).
 - **구매 및 라이센스:** 구매 또는 라이센스 문의는 다음을 방문하세요. [구매 페이지](https://purchase.aspose.com/buy) 그리고 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

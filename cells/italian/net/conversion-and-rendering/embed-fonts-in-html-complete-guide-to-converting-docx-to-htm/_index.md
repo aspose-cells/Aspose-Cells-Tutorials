@@ -70,10 +70,6 @@ title: Incorpora i font in HTML – Guida completa alla conversione da DOCX a HT
 url: /it/net/conversion-and-rendering/embed-fonts-in-html-complete-guide-to-converting-docx-to-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incorporare i Font in HTML – Guida Completa alla Conversione di DOCX in HTML con Supporto Completo dei Font
 
 Ti sei mai chiesto come incorporare i font in HTML quando converti un documento Word? Non sei solo. Molti sviluppatori si trovano in difficoltà quando l'HTML esportato sembra a posto sulla loro macchina ma si rompe su un altro computer perché i font mancano. La buona notizia? Incorporare i font in HTML è un gioco da ragazzi una volta che conosci le opzioni giuste.
@@ -304,8 +300,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [How to Configure HTML Cross-Type Settings in Aspose.Cells .NET for Excel-to-HTML Conversion](/cells/english/net/workbook-operations/configure-html-cross-type-aspose-cells-net/)
 - [How to Control Comments in .NET HTML Export Using Aspose.Cells](/cells/english/net/comments-annotations/net-html-export-comment-control-aspose-cells/)
 - [How to Implement a Custom Stream Provider for HTML Export in Aspose.Cells .NET](/cells/english/net/import-export/custom-stream-provider-html-export-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

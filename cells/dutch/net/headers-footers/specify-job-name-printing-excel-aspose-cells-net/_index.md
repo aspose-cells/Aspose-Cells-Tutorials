@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een taaknaam opgeven bij het afdrukken van Excel-bestanden met Aspose.Cells voor .NET
 
 ## Invoering
@@ -167,11 +160,3 @@ A5: Overweeg om in delen te lezen en af te drukken of om geheugenefficiënte dat
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door deze technieken onder de knie te krijgen, bent u goed toegerust om complexe afdruktaken binnen uw .NET-applicaties uit te voeren met Aspose.Cells. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

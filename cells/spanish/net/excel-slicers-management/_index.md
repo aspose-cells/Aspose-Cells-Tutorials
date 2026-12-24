@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Administración de segmentaciones de datos de Excel
 
 ## Introducción
@@ -51,11 +45,3 @@ Aprenda cómo eliminar fácilmente segmentaciones de datos de archivos Excel usa
 Domine las segmentaciones de renderizado con Aspose.Cells para .NET. Siga nuestra guía detallada y cree presentaciones de Excel visualmente atractivas sin esfuerzo.
 ### [Actualizar segmentaciones de datos en Aspose.Cells .NET](./update-slicers/)
 Aprenda a actualizar segmentaciones de datos en Excel usando Aspose.Cells para .NET con esta guía paso a paso y mejore sus habilidades de análisis de datos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: 在 GridJs 中获取选中单元格地址 – 完整 JavaScript 指南
 url: /zh/python/integration-and-interoperability/get-selected-cell-address-in-gridjs-full-javascript-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取选中单元格地址 – 完整 GridJs JavaScript 教程
 
 是否曾经需要 **获取选中单元格地址** 来自 GridJs 表格，却不确定该使用哪个 API 调用？你并不是唯一遇到这种情况的人。在许多后台管理面板中，用户点击单元格，在弹窗中编辑数值，并期望网格能够立即反映更改。本文将手把手教你如何获取该地址，从输入框读取新价格，并 **更新网格单元格值** 而无需页面刷新。
@@ -287,7 +283,6 @@ document.getElementById('cancelBtn').addEventListener('click', () => {
         document.getElementById('editModal').classList
 ```
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方案。每篇资源都提供完整的可运行代码示例和逐步解释。
@@ -295,8 +290,3 @@ document.getElementById('cancelBtn').addEventListener('click', () => {
 - [获取整个 Excel 范围的地址、单元格计数和偏移量](/cells/english/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [获取整个 Excel 范围的地址、单元格计数和偏移量](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [获取整个 Excel 范围的地址、单元格计数和偏移量](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konwertuj nazwy komórek programu Excel na indeksy wierszy i kolumn za pomocą Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -158,12 +151,3 @@ A5: Wersja próbna zawiera wszystkie funkcje, ale dodaje znaki wodne do wyników
 - [Forum wsparcia społeczności](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę z Aspose.Cells i udoskonalaj swoje aplikacje .NET już dziś!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

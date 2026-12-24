@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχωρισμός παραθύρων σε φύλλο εργασίας χρησιμοποιώντας Aspose.Cells
 
 ## Εισαγωγή
@@ -81,12 +75,3 @@ workbook.Save(dataDir + "output.xls");
 Ναι, χρησιμοποιήστε το `RemoveSplit()` μέθοδος για την αφαίρεση των διαιρεμένων παραθύρων από το φύλλο εργασίας σας.
 ### Χρειάζομαι άδεια χρήσης για να χρησιμοποιήσω το Aspose.Cells;  
 Ναι, ενώ μπορείτε να δοκιμάσετε το Aspose.Cells με δωρεάν δοκιμαστική περίοδο, απαιτείται άδεια χρήσης για απεριόριστη πρόσβαση. Μπορείτε να αποκτήσετε μια προσωρινή άδεια χρήσης. [εδώ](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

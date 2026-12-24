@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 实现 Excel 自动化：创建工作簿并设置外部链接
 
 ## 介绍
@@ -232,12 +225,3 @@ class Program
 探索这些资源，加深您对 Aspose.Cells 功能的理解。如需进一步帮助，请加入 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 并与其他用户和专家联系。
 
 通过这份全面的指南，您可以在 Excel 自动化项目中充分利用 Aspose.Cells for .NET！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

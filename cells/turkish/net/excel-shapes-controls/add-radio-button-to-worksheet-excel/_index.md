@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Çalışma Sayfasına Radyo Düğmesi Ekleme
 
 ## giriiş
@@ -141,11 +135,3 @@ Bağlantılı hücre (örneğin, A1) seçili radyo düğmesinin dizinini göster
 Hayır, ekleyebileceğiniz radyo düğmesi sayısında kesin bir sınır yoktur. Ancak arayüzü kullanıcı dostu tutmak iyidir.
 ### Aspose.Cells'i diğer programlama dilleriyle birlikte kullanabilir miyim?  
 Evet, Aspose.Cells Java dahil olmak üzere birden fazla programlama dilini destekler. Ancak bu eğitim özellikle .NET'e odaklanmaktadır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

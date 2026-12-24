@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立自訂圖表
 
 ## 介紹
@@ -78,7 +72,6 @@ Worksheet worksheet = workbook.Worksheets[0];
 此行存取第一個工作表（索引 0）。 Aspose.Cells 允許您擁有多個工作表，因此您可以相應地進行選擇。
 
 ## 步驟 4：向工作表新增範例數據
-
 
 工作表準備好後，現在是時候在儲存格上添加一些範例資料了。一個簡單的數據集將幫助我們更有效地透過圖表進行視覺化。
 
@@ -173,11 +166,3 @@ Aspose.Cells 是一個功能強大的程式庫，用於在 .NET 應用程式中�
 
 ### 在哪裡可以找到有關 Aspose.Cells 的更多文件？
 您可以瀏覽完整文檔 [這裡](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

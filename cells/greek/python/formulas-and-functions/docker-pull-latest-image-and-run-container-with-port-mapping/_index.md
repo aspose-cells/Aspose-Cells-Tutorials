@@ -33,10 +33,6 @@ title: Λήψη της τελευταίας εικόνας Docker και εκτ�
 url: /el/python/formulas-and-functions/docker-pull-latest-image-and-run-container-with-port-mapping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη Τελευταίας Εικόνας Docker και Εκτέλεση Κοντέινερ με Χαρτογράφηση Θύρας
 
 Έχετε αναρωτηθεί ποτέ πώς να **docker pull latest image** και άμεσα να έχετε μια υπηρεσία που ακούει στο μηχάνημά σας; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν εκκινούν για πρώτη φορά ένα κοντέινερ. Το καλό νέο; Είναι παιχνιδάκι μόλις γνωρίζετε τις ακριβείς εντολές.
@@ -192,8 +188,3 @@ fi
 - [Πώς να Προσθέσετε μια Εικόνα σε Διάγραμμα με Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [Μετατροπή Excel σε Εικόνα σε Java: Οδηγός Βήμα‑Βήμα Χρησιμοποιώντας Aspose.Cells](/cells/english/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
 - [Εξαγωγή Βιβλίου Εργασίας Excel ως Εικόνα Χρησιμοποιώντας Aspose.Cells για Java: Οδηγός Βήμα‑Βήμα](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

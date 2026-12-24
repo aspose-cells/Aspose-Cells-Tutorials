@@ -48,10 +48,6 @@ url: /hi/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इंटरैक्टिव एक्सेल चार्ट को चेकबॉक्स के साथ कैसे बनाएं
 
 ## परिचय
@@ -345,12 +341,3 @@ A: व्यावहारिक रूप से, आप दर्जनों
 - [Aspose.Cells for Java का उपयोग करके एक्सेल में चेकबॉक्स कैसे जोड़ें: चरण‑दर‑चरण गाइड](/cells/java/data-validation/add-checkbox-excel-aspose-cells-java/)
 - [Aspose.Cells Java के साथ डायनामिक एक्सेल चार्ट बनाएं: डेवलपर्स के लिए व्यापक गाइड](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Aspose.Cells Java के साथ एक्सेल चार्ट में डेटा लेबल जोड़ें](/cells/java/advanced-excel-charts/chart-interactivity/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

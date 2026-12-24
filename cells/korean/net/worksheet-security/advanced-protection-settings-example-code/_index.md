@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 예제 코드로 고급 보호 설정 구현
 
 ## 소개
@@ -137,12 +131,3 @@ Visual Studio의 NuGet을 통해 또는 다음에서 Aspose.Cells를 설치할 �
 Aspose.Cells는 XLS, XLSX, CSV 등 다양한 형식을 지원합니다.
 ### Aspose.Cells에 대한 지원은 어디에서 찾을 수 있나요?
 커뮤니티 지원을 통해 액세스할 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

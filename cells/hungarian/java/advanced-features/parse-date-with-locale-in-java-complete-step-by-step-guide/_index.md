@@ -60,10 +60,6 @@ title: Dátum feldolgozása helyi beállítással Java-ban – Teljes lépésrő
 url: /hu/java/advanced-features/parse-date-with-locale-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dátum elemzése helyi beállítással Java‑ban – Teljes lépésről‑lépésre útmutató
 
 Valaha szükséged volt már **parse date with locale** Java‑ban, de nem tudtad, mely osztályokat kellene használnod? Nem vagy egyedül – a nem‑görög naptárakkal vagy regionális formátumokkal való munka olyan, mintha egy titkos nyelvet kellene megfejteni. Ebben az útmutatóban egy valós példán keresztül mutatjuk be: hogyan alakítsunk át egy japán era karakterláncot, például `R5/04/01`-t egy szabványos gregorián `2023‑04‑01` `Date` objektummá. A végére egy újrahasználható mintát kapsz bármely helyi beállításhoz specifikus dátumformátumhoz.
@@ -241,8 +237,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Mastering Data Presentation in Excel: Number and Custom Date Formatting with Aspose.Cells for Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Efficiently Convert Excel to PDF with Custom Date Formats Using Aspose.Cells for Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
 - [Master the 1904 Date System in Excel Using Aspose.Cells Java for Effective Cell Operations](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

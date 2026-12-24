@@ -53,10 +53,6 @@ title: Comment convertir une date de l’ère japonaise en calendrier grégorien
 url: /fr/net/excel-custom-number-date-formatting/how-to-convert-japanese-era-date-to-gregorian-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment convertir une date d'ère japonaise en calendrier grégorien en C#
 
 Si vous devez **convertir des dates d'ère japonaise** en dates grégoriennes en C#, ce guide vous montre exactement comment faire. Que vous traitiez des données héritées, lisiez des entrées utilisateur ou génériez des rapports, la bibliothèque Aspose.Cells rend la conversion simple. De plus, vous découvrirez la meilleure façon de **convertir le calendrier japonais** lors du travail avec des feuilles de calcul.
@@ -229,8 +225,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Analyser les dates d'ère japonaise en C# avec Aspose.Cells – Guide complet](/cells/english/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/)
 - [Activer l'analyse d'ère japonaise en C# avec Aspose.Cells](/cells/english/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/)
 - [Comment créer un classeur et convertir une chaîne en date en C#](/cells/english/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

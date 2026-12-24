@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การดำเนินการ Excel อย่างมีประสิทธิภาพใน Java: การโหลดเวิร์กบุ๊กและการนับเซลล์ด้วย Aspose.Cells
 
 ## การแนะนำ
@@ -153,12 +146,3 @@ long largeCellCount = worksheet.getCells().getCountLarge();
 - **การจัดซื้อและการออกใบอนุญาต**:สำรวจตัวเลือกการออกใบอนุญาตผ่านทาง [หน้าการซื้อ](https://purchase-aspose.com/buy).
 
 เริ่มต้นการเดินทางของคุณเพื่อเชี่ยวชาญการจัดการสเปรดชีตด้วย Aspose.Cells และปรับปรุงแอปพลิเคชัน Java ของคุณวันนี้!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

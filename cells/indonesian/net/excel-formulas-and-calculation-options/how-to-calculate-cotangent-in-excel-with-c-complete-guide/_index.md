@@ -33,10 +33,6 @@ title: Cara Menghitung Kotangen di Excel dengan C# – Panduan Lengkap
 url: /id/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menghitung Cotangent di Excel dengan C# – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara menghitung cotangent** di dalam lembar Excel dari kode C#? Anda bukan satu-satunya—para pengembang yang membuat alat pelaporan atau kalkulator ilmiah sering menemui hambatan ini. Dalam tutorial ini kami akan membimbing Anda melalui contoh praktis yang tidak hanya menunjukkan perhitungan cotangent tetapi juga mendemonstrasikan cara **membuat Excel workbook**, **menetapkan formula sel**, **menulis formula array**, dan akhirnya **mengambil nilai sel**—semua dengan Aspose.Cells.
@@ -186,8 +182,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Mengakses Sel Excel berdasarkan Nama Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [Cara Menyesuaikan Ukuran Sel Excel dalam Piksel Menggunakan Aspose.Cells untuk .NET](/cells/english/net/cell-operations/adjust-cell-size-pixels-aspose-cells-dotnet/)
 - [Cara Membuat Named Ranges yang Terbatas pada Workbook di Excel Menggunakan Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

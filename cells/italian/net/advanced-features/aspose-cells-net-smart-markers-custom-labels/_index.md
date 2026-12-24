@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells .NET: implementare marcatori intelligenti ed etichette personalizzate per report Excel dinamici
 
 ## Introduzione
@@ -188,12 +181,3 @@ Per continuare a esplorare le funzionalità di Aspose.Cells, ti consigliamo di c
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Pronti a fare il passo successivo? Scoprite Aspose.Cells per .NET e iniziate a trasformare la generazione dei vostri report Excel oggi stesso!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Wie man den Auto‑Filter in Excel mit Java deaktiviert – Vollständige
 url: /de/java/spreadsheet-automation/how-to-turn-off-auto-filter-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man den Auto‑Filter in Excel mit Java deaktiviert – Vollständige Anleitung
 
 Haben Sie sich schon einmal gefragt, **wie man den Auto‑Filter** in einer Excel‑Arbeitsmappe ausschaltet, ohne die Datei manuell zu öffnen? Sie sind nicht allein. In vielen Automatisierungspipelines müssen wir *Auto‑Filter‑Zeilen entfernen*, Dropdown‑Pfeile bereinigen oder einfach eine saubere Kopie eines Berichts bereitstellen. Die gute Nachricht? Mit ein paar Zeilen Java können Sie den Filter in jeder Tabelle deaktivieren, und das Ergebnis ist eine aufgeräumte Tabelle, bereit für die Verteilung.
@@ -239,17 +235,10 @@ Das war’s! Sie wissen jetzt, **wie man den Auto‑Filter** in Excel deaktivier
 
 Viel Spaß beim Coden!
 
-
 ## Was Sie als Nächstes lernen sollten
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
 - [How to Filter Blank Cells in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [Get Hidden Row Indices After Refreshing Auto Filter in Excel](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 将 Excel 中的 Office 插件渲染为 PDF
 
 ## 介绍
@@ -80,11 +74,3 @@ Office 插件允许开发人员创建可与电子表格交互的自定义应用�
 检查是否可以导入 Aspose.Cells 命名空间而不会出现错误。您还可以参考 [文档](https://reference.aspose.com/cells/net/) 了解更多详情。
 ### 在哪里可以找到对 Aspose.Cells 的支持？
 您可以从 Aspose 社区和支持论坛获得帮助 [这里](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

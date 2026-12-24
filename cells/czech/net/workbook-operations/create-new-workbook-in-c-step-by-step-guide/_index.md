@@ -22,10 +22,6 @@ title: Vytvořte nový sešit v C# – průvodce krok za krokem
 url: /cs/net/workbook-operations/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření nového sešitu v C# – krok za krokem
 
 Chcete **vytvořit nový sešit v C#** bez toho, abyste si trhali vlasy? V tomto tutoriálu projdeme celý proces, od **přidání řádku záhlaví** po **zaznamenání chybové zprávy**, když se něco pokazí. Ať už automatizujete reportingovou pipeline nebo jen potřebujete rychlý tabulkový soubor pro jednorázový úkol, níže uvedené kroky vás rychle dovedou k cíli.
@@ -174,8 +170,3 @@ Právě jsme vám ukázali, jak **vytvořit nový sešit** v C#, **přidat řád
 Vyzkoušejte kód, upravte názvy záhlaví nebo přidejte další listy – co vám vyhovuje. Dále můžete zkoumat formátování buněk, vkládání vzorců nebo export do CSV. Tyto témata přirozeně navazují na to, co jsme zde probírali, takže se nebojte ponořit hlouběji.
 
 Máte otázky ohledně konkrétní knihovny nebo potřebujete pomoc s přizpůsobením pro .NET 6? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

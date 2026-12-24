@@ -48,12 +48,6 @@ url: /th/java/advanced-excel-charts/interactive-dashboards/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างแดชบอร์ดเชิงโต้ตอบใน Excel พร้อมปุ่ม
 
 ## คำตอบอย่างรวดเร็ว
@@ -192,11 +186,3 @@ workbook.save("InteractiveDashboard.pdf", SaveFormat.PDF);
 - [สร้าง Excel Workbook พร้อมปุ่มโดยใช้ Aspose.Cells for Java: คู่มือเชิงลึก](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [สร้างแผนภูมิเชิงโต้ตอบใน Excel ด้วย Checkbox โดยใช้ Aspose.Cells for Java](/cells/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/)
 - [สร้างแผนภูมิ Excel แบบไดนามิกด้วย Aspose.Cells Java: คู่มือเชิงลึกสำหรับนักพัฒนา](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

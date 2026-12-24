@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells Java 在 HTML 中设置单个工作表选项卡名称
 
 ## 介绍
@@ -176,11 +169,3 @@ wb.save(outDir + "outputSampleSingleSheet.htm", options);
 - **购买许可证：** 获取完整许可证 [Aspose 购买](https://purchase.aspose.com/buy)
 - **免费试用和临时许可证：** 开始免费试用或申请临时许可证 [Aspose 许可证](https://purchase.aspose.com/temporary-license/)
 - **支持论坛：** 加入讨论并获得帮助 [Aspose 论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

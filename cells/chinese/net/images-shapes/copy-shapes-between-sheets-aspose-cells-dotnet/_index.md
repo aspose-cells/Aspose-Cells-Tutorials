@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 在 Excel 工作表之间复制形状：完整指南
 
 ## 介绍
@@ -146,11 +139,3 @@ workbook.Save(outputDir + "outputCopyControls.xlsx");
 - **临时执照**： [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 
 探索这些资源以获得更高级的功能和支持！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här ställer du in kommentarer på Excel-listobjekt med hjälp av Aspose.Cells för Java
 
 Inom datahantering är det viktigt att effektivt kommentera kalkylblad för tydlighet och samarbete. Om du har haft problem med att lägga till kommentarer direkt till specifika objekt i en Excel-arbetsbok med Java, kommer den här guiden att hjälpa dig. Vi utforskar hur du ställer in kommentarer för tabell- eller listobjekt i ett Excel-arbetsblad med Aspose.Cells för Java – din omfattande lösning för avancerade Excel-manipulationer.
@@ -171,11 +164,3 @@ Grattis! Du har lärt dig hur du anger kommentarer på Excel-listobjekt med Aspo
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Utforska dessa resurser när du fortsätter din resa med Aspose.Cells för Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

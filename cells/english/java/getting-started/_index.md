@@ -5,13 +5,6 @@ weight: 1
 url: "/java/getting-started/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Getting Started Tutorials for Java Developers
 
 Begin your journey with these essential Aspose.Cells tutorials that walk you through installation, licensing configuration, and creating your first Excel documents in Java. Our beginner-friendly guides demonstrate how to set up your development environment, initialize the Aspose.Cells library, and perform fundamental spreadsheet operations. Follow these tutorials to quickly master the basics and prepare for more advanced Excel automation tasks in your Java applications.
@@ -22,7 +15,6 @@ Begin your journey with these essential Aspose.Cells tutorials that walk you thr
 - Step-by-step implementation with complete code examples
 - Best practices and optimization techniques
 - Solutions to common challenges in getting started
-
 
 ## Available Tutorials
 
@@ -74,8 +66,6 @@ Learn how to efficiently open and process SpreadsheetML files in Java with Aspos
 ### [How to Retrieve Aspose.Cells Version in Java&#58; A Step-by-Step Guide](./retrieve-aspose-cells-version-java-guide/)
 Learn how to check the version of Aspose.Cells in your Java projects with this comprehensive guide. Ensure compatibility and leverage new features efficiently.
 
-
-
 ## Additional Resources
 
 - [Aspose.Cells for Java Documentation](https://docs.aspose.com/cells/java/)
@@ -83,12 +73,3 @@ Learn how to check the version of Aspose.Cells in your Java projects with this c
 - [Download Aspose.Cells for Java](https://releases.aspose.com/cells/java/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

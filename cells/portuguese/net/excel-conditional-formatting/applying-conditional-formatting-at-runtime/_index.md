@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicando formatação condicional em tempo de execução no Excel
 
 ## Introdução
@@ -159,12 +153,3 @@ Você pode obter suporte visitando o [Fórum de suporte Aspose](https://forum.as
 
 ### Preciso de uma licença para usar o Aspose.Cells?
 Sim, é necessária uma licença para uso comercial, mas você pode solicitar uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

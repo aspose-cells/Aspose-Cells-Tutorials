@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Şekille Metni Döndürme
 
 ## giriiş
@@ -116,11 +110,3 @@ Evet, bu işlevsellik Aspose.Cells tarafından desteklenen eski formatlara uygul
 Kapsamlı içeriği keşfedebilirsiniz [belgeleme](https://reference.aspose.com/cells/net/) Daha fazla bilgi için.
 ### Aspose.Cells için desteği nasıl alabilirim?
 Destek almak için şu adresi ziyaret edebilirsiniz: [Aspose forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

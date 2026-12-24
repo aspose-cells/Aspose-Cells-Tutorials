@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Sayfasını İndeksle Sil C# Eğitimi
 
 ## giriiş
@@ -135,11 +129,3 @@ Sildikten sonra çalışma kitabını kaydetmediyseniz, orijinal dosyayı yenide
 
 ### Aspose.Cells hakkında daha detaylı dokümantasyonu nerede bulabilirim?
 Belgeleri kontrol edebilirsiniz [Burada](https://reference.aspose.com/cells/net/) kapsamlı kılavuzlar ve ek özellikler için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

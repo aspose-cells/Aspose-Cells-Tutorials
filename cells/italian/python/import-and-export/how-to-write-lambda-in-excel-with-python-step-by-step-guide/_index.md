@@ -48,10 +48,6 @@ title: Come scrivere Lambda in Excel con Python – Guida passo passo
 url: /it/python/import-and-export/how-to-write-lambda-in-excel-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come scrivere Lambda in Excel con Python – Guida passo‑passo
 
 Ti sei mai chiesto **how to write lambda** in una formula di Excel quando automatizzi i fogli di calcolo da Python? Non sei solo. Molti sviluppatori si trovano in difficoltà nel combinare la potenza delle nuove funzioni di array dinamici di Excel con un flusso di lavoro guidato da Python. In questo tutorial percorreremo un esempio completo e eseguibile che mostra esattamente questo — e parleremo anche di **create excel workbook python**, **how to read cells** e del pratico pattern **how to use byrow**.
@@ -211,14 +207,8 @@ Hai domande o vuoi condividere i tuoi trucchi con le lambda? Lascia un commento 
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

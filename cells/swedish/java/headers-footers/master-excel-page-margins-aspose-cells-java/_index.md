@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man ställer in sidmarginaler i Excel med hjälp av Aspose.Cells i Java
 
 ## Introduktion
@@ -173,11 +166,3 @@ Den här guiden har utrustat dig med kunskapen för att ställa in sidmarginaler
    - Den erbjuder omfattande funktionalitet med hög prestanda och stöd för olika Excel-format, vilket gör den mångsidig för olika behov.
 5. **Hur åtgärdar jag fel relaterade till saknade beroenden i mitt projekt?**
    - Se till att din byggkonfiguration (Maven eller Gradle) inkluderar rätt beroendepost för Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

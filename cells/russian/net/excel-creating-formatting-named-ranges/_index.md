@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание и форматирование именованных диапазонов в Excel
 
 ## Введение
@@ -44,11 +38,3 @@
 Узнайте, как легко создать именованный диапазон ячеек в Excel с помощью Aspose.Cells для .NET с помощью этого пошагового руководства. Оптимизируйте управление данными.
 ### [Форматирование диапазонов в Excel](./format-ranges/)
 Освойте искусство форматирования диапазонов в Excel с помощью Aspose.Cells для .NET с нашим комплексным пошаговым руководством. Поднимите представление данных на новый уровень.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

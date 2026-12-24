@@ -23,10 +23,6 @@ title: إنشاء مصنف إكسل جديد – نسخ وتكرار الجدو�
 url: /ar/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel جديد – نسخ وتكرار جدول Pivot
 
 هل احتجت يوماً إلى **إنشاء مصنف Excel جديد** يحمل جدول Pivot معقد من ملف موجود؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عند أتمتة خطوط تقاريرهم. الخبر السار هو أنه ببضع أسطر من C# ومكتبة Aspose.Cells يمكنك **كيفية نسخ Pivot** بسرعة، **تكرار جدول Pivot**، و**حفظ المصنف كجديد** دون فتح Excel يدوياً.
@@ -198,8 +194,3 @@ class Program
 * تصدير المصنف إلى PDF أو CSV للأنظمة المت downstream.
 
 جرّبه، عدّل النطاق، ودع الأتمتة تتولى العمل الشاق في سير تقاريرك. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

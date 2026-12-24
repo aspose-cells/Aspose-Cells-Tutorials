@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल प्रिंट शीर्षक सेट करें
 
 ## परिचय
@@ -141,11 +135,3 @@ Aspose.Cells सीमाओं के साथ एक निःशुल्क
 
 ### मुझे अधिक जानकारी कहां से मिल सकती है?
 आप दस्तावेज़ देख सकते हैं [यहाँ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

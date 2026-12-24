@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm hình mờ WordArt vào Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -235,11 +228,3 @@ Khám phá thêm các tính năng của Aspose.Cells bằng cách tích hợp n�
 - **Dùng thử miễn phí**: Nhận giấy phép dùng thử qua [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/cells/java/).
 - **Giấy phép tạm thời**: Yêu cầu truy cập tạm thời thông qua [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/).
 - **Diễn đàn hỗ trợ**:Tham gia cộng đồng trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

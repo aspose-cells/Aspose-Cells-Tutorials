@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Speichern Sie die Excel-Datei im 97-2003-Format
 
 ## Einführung
@@ -81,11 +75,3 @@ Ja, Sie können es mit einer kostenlosen Testversion ausprobieren. [Hier](https:
 Sie können Excel-Dateien in verschiedenen Formaten wie XLS, XLSX, CSV, PDF und mehr speichern.
 ### Wo erhalte ich Support für Aspose.Cells?
 Besuchen Sie die [Aspose-Supportforum](https://forum.aspose.com/c/cells/9) um Hilfe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

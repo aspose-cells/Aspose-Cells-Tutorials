@@ -32,10 +32,6 @@ title: Excel konvertálása PDF/A formátumba Java‑val – Teljes lépésről�
 url: /hu/java/excel-import-export/convert-excel-to-pdf-a-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel konvertálása PDF/A formátumba Java‑ban – Teljes lépésről‑lépésre útmutató
 
 Valaha is szükséged volt **Excel PDF/A‑ra konvertálásra**, és azon tűnődtél, miért bukik meg néha az ellenőrzés? Nem vagy egyedül. Sok vállalati projektben a követelmény nem csak a „PDF”, hanem az archiválási szintű PDF/A formátum, és Java‑ban a helyes megoldás megtalálása olyan, mintha egy mozgó célt próbálnál elkapni.
@@ -201,8 +197,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan konvertáljunk Excel-t PDF-re Java-ban az Aspose.Cells használatával: Lépésről‑lépésre útmutató](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Excel konvertálása megfelelõ PDF-re az Aspose.Cells Java használatával: Átfogó útmutató](/cells/english/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
 - [Aspose.Cells Java: Átfogó útmutató Excel munkafüzetek PDF-re konvertálásához](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ป้อนข้อความในการตรวจสอบข้อมูล
-
 
 ## บทนำสู่การตรวจสอบข้อมูล
 
@@ -151,11 +144,3 @@ Aspose.Cells สำหรับ Java นำเสนอเทคนิคขั�
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Cells สำหรับ Java ได้ที่ไหน
 
 สำหรับข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Cells สำหรับ Java และคุณลักษณะต่างๆ คุณสามารถอ่านเอกสารได้ที่ [ที่นี่](https://reference-aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

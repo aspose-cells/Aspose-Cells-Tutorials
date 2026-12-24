@@ -32,10 +32,6 @@ title: Cómo dar estilo a Excel – Importar DataTable con formato personalizado
 url: /es/java/excel-import-export/how-to-style-excel-import-datatable-with-custom-formatting-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo dar estilo a Excel – Importar DataTable con formato personalizado en Java
 
 ¿Alguna vez te has preguntado **cómo dar estilo a Excel** de forma programática sin abrir el archivo manualmente? No estás solo. Muchos desarrolladores necesitan generar informes donde la primera columna está en negrita, la segunda muestra fechas y el resto sigue un diseño limpio. En esta guía recorreremos un ejemplo completo y ejecutable que **importa un DataTable a Excel**, aplica un encabezado en negrita, formatea una columna de fechas y, finalmente, **exporta DataTable a XLSX**.  
@@ -221,8 +217,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo crear y formatear celdas de Excel usando Aspose.Cells para Java: una guía paso a paso](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Cómo dar estilo a celdas de Excel y agregar hipervínculos usando Aspose.Cells para Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
 - [Aspose.Cells para Java: cómo crear y formatear libros de trabajo de Excel de manera eficiente](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

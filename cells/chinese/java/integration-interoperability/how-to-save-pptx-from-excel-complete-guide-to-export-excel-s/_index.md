@@ -44,10 +44,6 @@ title: 如何从 Excel 保存 PPTX – 完整的 Excel 工作表导出为 PowerP
 url: /zh/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何从 Excel 保存 PPTX – 完整指南：将 Excel 工作表导出为 PowerPoint
 
 是否曾想过 **how to save pptx** 能直接从 Excel 工作簿中保存，而不必费力进行复制‑粘贴的繁琐操作？你并不孤单。许多开发者在需要将数据丰富的电子表格转换为可直接演示的幻灯片时会遇到瓶颈，手动方式很快就会变成时间黑洞。
@@ -276,8 +272,3 @@ public class ExcelToPptxDemo {
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Save Excel Files in Various Formats Using Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

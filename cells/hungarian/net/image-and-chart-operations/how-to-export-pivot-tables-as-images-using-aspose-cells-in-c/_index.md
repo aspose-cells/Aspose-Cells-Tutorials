@@ -62,10 +62,6 @@ title: Hogyan exportálhatunk pivot táblákat képekként az Aspose.Cells haszn
 url: /hu/net/image-and-chart-operations/how-to-export-pivot-tables-as-images-using-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk pivot táblákat képként az Aspose.Cells használatával C#-ban
 
 Ha **hogyan exportáljunk pivot** adatokat szeretnél hordozható képpé exportálni, az Aspose.Cells egyszerűvé teszi a folyamatot. Ez az útmutató pontosan megmutatja, hogyan exportálhatod a pivot táblákat PNG fájlokként, így beágyazhatod őket jelentésekbe, e‑mail-ekbe vagy dokumentációba anélkül, hogy a célgépen szükség lenne az Excelre.
@@ -214,8 +210,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [hogyan exportáljunk pivotot png‑be C#‑ban – Lépésről‑lépésre útmutató](/cells/english/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
 - [Pivot tábla exportálása képként C#‑val – Teljes útmutató](/cells/english/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
 - [Excel pivot tábla frissítése C#‑ban – Exportálás PNG képként](/cells/english/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

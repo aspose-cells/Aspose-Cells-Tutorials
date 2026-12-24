@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل جداول بيانات Excel إلى صور TIFF باستخدام Aspose.Cells في Java
 ## عمليات المصنف
 ### كيفية تحميل وعرض جداول بيانات Excel كصور TIFF باستخدام Aspose.Cells لـ Java
@@ -161,11 +154,3 @@ sr.toImage(0, outDir + "WorksheetToImage_out.tiff");
 - **نسخة تجريبية مجانية**: [ابدأ بالتجربة المجانية](https://releases.aspose.com/cells/java/)
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [مجتمع دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية التوقيع رقميًا على مشاريع Excel VBA باستخدام Aspose.Cells لـ .NET: دليل شامل
 
 ## مقدمة
@@ -184,12 +177,3 @@ namespace YourNamespace
 ## موارد
 - [توثيق Aspose.Cells](https://docs.aspose.com/cells/net/)
 - [نظرة عامة على التوقيع الرقمي](https://learn.microsoft.com/en-us/dotnet/api/system.security.cryptography.x509certificates.x509certificate2?view=net-7.0)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

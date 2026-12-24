@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فتح ورقة Excel المحمية
 
 ## مقدمة
@@ -134,11 +128,3 @@ catch(Exception ex)
 
 ### أين يمكنني العثور على المزيد من دروس Aspose.Cells؟
 يمكنك التحقق من [وثائق Aspose](https://reference.aspose.com/cells/net/) للحصول على إرشادات وأمثلة مفصلة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

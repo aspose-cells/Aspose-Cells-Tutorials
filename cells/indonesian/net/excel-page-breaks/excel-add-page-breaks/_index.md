@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Menambahkan Hentian Halaman
 
 ## Bevezetés
@@ -127,11 +121,3 @@ Anda dapat menyimpan file dalam format seperti .xls, .xlsx, .csv, dan beberapa l
 ### Apakah ada komunitas untuk dukungan Aspose?
 
 Tentu saja! Anda dapat mengakses forum komunitas Aspose untuk mendapatkan dukungan dan diskusi [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

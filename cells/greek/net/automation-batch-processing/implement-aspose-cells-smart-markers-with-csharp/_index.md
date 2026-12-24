@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εφαρμόσετε έξυπνους δείκτες Aspose.Cells με C# για δυναμικές αναφορές Excel
 
 ## Εισαγωγή
@@ -160,11 +153,3 @@ A5: Απολύτως. Μπορείτε να χρησιμοποιήσετε δι�
 - **Υποστήριξη**: [Φόρουμ Aspose - Ενότητα Κυττάρων](https://forum.aspose.com/c/cells/9)
 
 Βουτήξτε στο Aspose.Cells .NET και ξεκινήστε να μεταμορφώνετε τον τρόπο που χειρίζεστε τα έγγραφα του Excel σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Excel'de PivotTable'ları Otomatik Biçimlendirme
 
 ## giriiş
@@ -130,11 +123,3 @@ Aspose.Cells for .NET ile PivotTable'ların otomatik biçimlendirme özellikleri
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET kullanarak Excel dosyalarını programlı olarak kullanma konusundaki anlayışınızı ve becerilerinizi derinleştirmek için bu kaynakları deneyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D-grafieken maken en opmaken in Excel met Aspose.Cells 
 
 Aspose.Cells voor .NET is een krachtige bibliotheek waarmee ontwikkelaars programmatisch Excel-bestanden kunnen maken, bewerken en opmaken. Dit voorbeeld laat zien hoe u een nieuwe Excel-werkmap maakt, gegevens in een werkblad invoegt, een grafiek toevoegt en 3D-opmaak toepast op de grafiekreeks. Door deze handleiding te volgen, leert u hoe u categoriegegevens instelt, grafiekeigenschappen configureert en visualisatie verbetert met 3D-effecten in C#.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/applying-3d-format" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies  
 Volg deze stappen om Aspose.Cells voor .NET te gebruiken:  
 
@@ -47,11 +36,3 @@ Volg deze stappen om Aspose.Cells voor .NET te gebruiken:
      using System;
      using System.Drawing;
      ```  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

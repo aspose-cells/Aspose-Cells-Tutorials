@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa pojmenovaných oblastí v Excelu
 
 ## Zavedení
@@ -32,11 +26,3 @@ Někdy se stane, že pojmenované oblasti se stanou zastaralými nebo jednoduše
 Naučte se, jak kopírovat pojmenované oblasti v Excelu pomocí Aspose.Cells pro .NET s naším podrobným návodem krok za krokem. Ideální pro začátečníky.
 ### [Odebrat pojmenovaný rozsah v Excelu](./remove-named-range/)
 Naučte se, jak odstranit pojmenované oblasti v Excelu pomocí Aspose.Cells pro .NET s podrobnými pokyny krok za krokem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

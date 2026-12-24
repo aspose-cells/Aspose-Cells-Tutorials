@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать формулы именованных диапазонов в .NET с помощью Aspose.Cells
 
 ## Введение
@@ -174,12 +167,3 @@ Console.WriteLine("SupportNamedRangeFormulasInGermanLocale executed successfully
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Выведите автоматизацию Excel на новый уровень, реализовав формулы именованных диапазонов с помощью Aspose.Cells для .NET уже сегодня!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

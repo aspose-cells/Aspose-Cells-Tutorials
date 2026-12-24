@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como implementar configurações de proteção de planilha no .NET usando Aspose.Cells
 ## Introdução
 Gerenciar dados confidenciais em planilhas é crucial para evitar modificações ou exclusões indesejadas. Este guia completo mostrará como usar **Aspose.Cells para .NET** para proteger suas planilhas do Excel de forma eficaz, garantindo que somente usuários autorizados possam fazer alterações e, ao mesmo tempo, permitindo ações específicas.
@@ -137,11 +130,3 @@ A5: Implemente blocos try-catch em torno de operações de arquivo para gerencia
 - [Acesso de teste gratuito](https://releases.aspose.com/cells/net/)
 - [Solicitar Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

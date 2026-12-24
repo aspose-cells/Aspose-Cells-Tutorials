@@ -66,10 +66,6 @@ title: How to Sum Row with Aspose.Cells GridJs in Python
 url: /python/workbook-operations/how-to-sum-row-with-aspose-cells-gridjs-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Sum Row with Aspose.Cells GridJs in Python
 
 Ever wondered **how to sum row** in a massive Excel sheet without choking the browser? You’re not alone—big data grids can turn sluggish in a heartbeat. The good news? With Aspose.Cells GridJs you can lazily load rows, add a custom GridJs context menu, and instantly calculate a row total right in the browser.  
@@ -275,17 +271,10 @@ Armed with this pattern you can extend the grid with other row‑level calculati
 
 Got a twist you’d like to try? Maybe summing only visible rows after a filter, or grouping rows before summing? Drop a comment below, and let’s keep the conversation going. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Delete an Excel Row Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [How to Hide Row and Column Headers in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
 - [How to Ungroup Rows & Columns in Excel using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

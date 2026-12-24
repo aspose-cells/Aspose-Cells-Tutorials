@@ -34,10 +34,6 @@ title: Aspose.Cells와 Smart Marker를 사용해 JSON 데이터에서 Excel 만�
 url: /ko/net/smart-markers-dynamic-data/how-to-create-excel-from-json-data-with-aspose-cells-and-sma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells와 Smart Marker를 사용하여 JSON 데이터에서 Excel 만들기
 
 .NET 애플리케이션에서 **JSON 데이터에서 Excel 만들기**가 필요하다면, 이 튜토리얼은 완전하고 프로덕션 수준의 솔루션을 보여줍니다. JSON 배열을 단일 셀에 삽입하고, **Aspose.Cells**의 **Smart Marker** 기능을 사용하며, 수동으로 셀별 코딩 없이 최종 워크북을 생성하는 방법을 확인할 수 있습니다.
@@ -209,8 +205,3 @@ class SmartMarkerJsonDemo
 - [Aspose.Cells Java를 사용하여 JSON 데이터를 Excel로 가져오기: 종합 가이드](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Aspose Cells GridJs 튜토리얼 – 지연 로딩으로 Excel 데이터를 JSON으로 내보내기](/cells/english/python/import-and-export/aspose-cells-gridjs-tutorial-export-excel-data-to-json-with/)
 - [Aspose.Cells Smart Marker로 JSON에서 Excel 만들기](/cells/spanish/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

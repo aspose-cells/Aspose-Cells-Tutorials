@@ -54,10 +54,6 @@ title: تصدير البيانات إلى إكسل باستخدام Smart Marker
 url: /ar/net/smart-markers-dynamic-data/export-data-to-excel-with-smart-marker-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير البيانات إلى Excel باستخدام Smart Marker – دليل C# كامل
 
 هل تساءلت يومًا كيف **تصدير البيانات إلى Excel** دون التعامل مع COM interop أو الحلقات اللانهائية؟ لست وحدك. في العديد من تطبيقات الأعمال، النقطة الأكثر إزعاجًا هي تحويل مجموعة من الكائنات إلى جدول بيانات مصقول—مثل الفواتير، قوائم الجرد، أو لوحات مبيعات.
@@ -207,8 +203,3 @@ return File(ms.ToArray(), "application/vnd.openxmlformats-officedocument.spreads
 - [كيفية تصدير بيانات Excel إلى HTML5 باستخدام Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [تصدير بيانات XML من Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
 - [كيفية استرجاع البيانات من خلايا Excel باستخدام Aspose.Cells Java: دليل شامل](/cells/english/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Başlıkları Programatik Olarak Yazdırma
 
 ## giriiş
@@ -79,11 +73,3 @@ Aspose.Cells'i ücretsiz denemeyle kullanabilirsiniz ancak uzun süreli kullanı
 Destek forumuna erişebilirsiniz [Burada](https://forum.aspose.com/c/cells/9) Tüm sorularınız ve sorun giderme ihtiyaçlarınız için.
 ### Aspose.Cells diğer programlama dilleriyle birlikte kullanılabilir mi?  
 Evet, Aspose.Cells'in Java, Python ve diğer diller için sürümleri mevcut olup, platformlar arasında çok yönlü geliştirme yapılmasına olanak sağlıyor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

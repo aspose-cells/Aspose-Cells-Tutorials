@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách sao chép một cột đơn trong Excel bằng C# với Aspose.Cells .NET
 
 ## Giới thiệu
@@ -152,12 +145,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách sử dụng **Aspos
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hãy thoải mái khám phá những tài nguyên này khi bạn mở rộng kỹ năng của mình với Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

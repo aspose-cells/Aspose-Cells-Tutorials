@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel कार्यपुस्तिका प्रबंधन में महारत हासिल करें
 
 ## परिचय
@@ -153,12 +146,3 @@ workbook.Save(Path.Combine(outputDirectory, "book1.out.xls"), SaveFormat.Excel97
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 .NET के लिए Aspose.Cells की अपनी समझ को गहरा करने के लिए इन संसाधनों का पता लगाने के लिए स्वतंत्र महसूस करें, और खुश कोडिंग करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

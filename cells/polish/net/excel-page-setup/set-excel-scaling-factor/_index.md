@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw współczynnik skalowania programu Excel
 
 ## Wstęp
@@ -134,11 +128,3 @@ Dokumentację można znaleźć [Tutaj](https://reference.aspose.com/cells/net/).
 
 ### Jak mogę uzyskać pomoc techniczną dotyczącą Aspose.Cells?  
 Możesz uzyskać pomoc za pośrednictwem [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Изменение положения диаграмм Excel с помощью Aspose.Cells Java
 
 ## Введение
@@ -174,11 +167,3 @@ workbook.save(outDir + "/CCPosition_out.xls");
 - **Документация**: Изучите подробные руководства на [Документация Aspose](https://reference.aspose.com/cells/java/).
 - **Скачать**: Доступ к последним версиям с [Релизы Aspose](https://releases.aspose.com/cells/java/).
 - **Покупка и бесплатная пробная версия**: Начните с пробной версии или купите через [Сайт Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

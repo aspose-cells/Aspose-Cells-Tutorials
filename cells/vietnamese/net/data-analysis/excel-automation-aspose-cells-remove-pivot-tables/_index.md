@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ tự động hóa Excel: Xóa bảng Pivot bằng Aspose.Cells .NET
 
 Trong môi trường kinh doanh phát triển nhanh như hiện nay, quản lý dữ liệu hiệu quả là rất quan trọng. Excel vẫn là công cụ hữu ích đối với nhiều chuyên gia, đặc biệt là khi tóm tắt và phân tích các tập dữ liệu lớn bằng bảng trục. Tuy nhiên, việc quản lý các bảng trục này—cho dù là cập nhật hay xóa các bảng đã lỗi thời—có thể rất phức tạp. Hướng dẫn này sẽ chỉ cho bạn cách tự động hóa quy trình truy cập và xóa các bảng trục trong tệp Excel bằng Aspose.Cells cho .NET theo cả tham chiếu đối tượng và chỉ mục vị trí.
@@ -164,11 +157,3 @@ A: Hoàn toàn đúng! Aspose.Cells cung cấp chức năng mở rộng để s�
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách thực hiện các bước này, bạn có thể quản lý hiệu quả các bảng trục trong Excel bằng Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

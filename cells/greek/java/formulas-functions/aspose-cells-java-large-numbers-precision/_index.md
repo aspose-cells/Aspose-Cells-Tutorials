@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Διατήρηση ακρίβειας για μεγάλους αριθμούς χρησιμοποιώντας Aspose.Cells σε Java
 
 ## Εισαγωγή
@@ -151,11 +144,3 @@ workbook.save(outputPath, SaveFormat.XLSX);
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε το ταξίδι σας με την Aspose.Cells σήμερα και εξασφαλίστε αριθμητική ακρίβεια σε όλα τα έργα σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

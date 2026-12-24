@@ -23,10 +23,6 @@ title: Cómo crear una matriz en Excel con C# – Guía paso a paso
 url: /es/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear una matriz en Excel con C# – Guía paso a paso
 
 ¿Alguna vez te has preguntado **cómo crear una matriz** en Excel usando C# sin pasar horas revisando la documentación? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando necesitan un rango dinámico de desbordamiento, un valor trigonométrico rápido o simplemente un archivo XLSX limpio guardado en disco. En este tutorial resolveremos ese problema de inmediato—creando un pequeño libro de trabajo que escribe una fórmula de matriz expandible, inserta un cálculo de cotangente y guarda todo como un archivo XLSX.  
@@ -209,8 +205,3 @@ Ahí lo tienes—**cómo crear una matriz** en Excel con C# desde cero, generar 
 4. Persiste el resultado con `SaveFormat.Xlsx` para obtener un archivo universalmente legible.
 
 ¿Listo para el siguiente paso? Prueba cambiando `COT(PI()/4)`
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

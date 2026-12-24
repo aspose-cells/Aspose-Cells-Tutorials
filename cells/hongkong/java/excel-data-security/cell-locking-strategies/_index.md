@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 單元鎖定策略
-
 
 ## 介紹
 
@@ -140,11 +133,3 @@ worksheet.protect(ProtectionType.ALL);
 ### 我如何測試我的儲存格鎖定策略？
 
 為了確保您的儲存格鎖定策略的有效性，請使用各種場景和使用者角色對其進行徹底測試。驗證您的鎖定規則是否符合您的資料安全目標。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

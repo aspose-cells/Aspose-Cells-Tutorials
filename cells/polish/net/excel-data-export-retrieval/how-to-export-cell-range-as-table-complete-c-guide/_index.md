@@ -36,10 +36,6 @@ title: Jak wyeksportować zakres komórek jako tabelę – Kompletny przewodnik 
 url: /pl/net/excel-data-export-retrieval/how-to-export-cell-range-as-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyeksportować zakres komórek jako tabelę – Kompletny przewodnik C#
 
 Zastanawiałeś się kiedyś **jak wyeksportować zakres komórek jako tabelę** bez wyrywania sobie włosów z powodu dziwactw formatowania? Nie jesteś jedyny. Niezależnie od tego, czy przekazujesz dane do potoku raportowego, czy po prostu potrzebujesz szybkiego zrzutu w stylu CSV, opanowanie procesu eksportu może zaoszczędzić Ci godziny ręcznego kopiowania‑wklejania.
@@ -210,8 +206,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak wyeksportować widoczne wiersze Excela przy użyciu Aspose.Cells dla .NET: przewodnik krok po kroku](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [Jak wyeksportować pliki Excel w .NET przy użyciu Aspose.Cells: kompleksowy przewodnik](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [Jak uzyskać dostęp do komórki Excela po nazwie przy użyciu Aspose.Cells dla .NET: przewodnik krok po kroku](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ title: Como salvar PDF de uma pasta de trabalho Excel com Aspose.Cells
 url: /pt/net/conversion-to-pdf/how-to-save-pdf-from-an-excel-workbook-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como salvar PDF a partir de uma pasta de trabalho Excel com Aspose.Cells
 
 Se você precisa **como salvar PDF** a partir de uma pasta de trabalho Excel, este guia mostra um fluxo de trabalho pronto para produção usando Aspose.Cells para .NET. Você aprenderá a expandir dinamicamente um intervalo, preservar seletores de variação de fonte Unicode ao salvar, importar um documento Markdown diretamente para uma planilha e aplicar lógica de Smart Marker com expressões condicionais.
@@ -270,17 +266,10 @@ class Program
 2. O conteúdo de `doc.md` aparece como uma planilha regular, com imagens renderizadas nas células corretas.  
 3. A coluna **C** na planilha final contém **Pass** para Alice e Charlie
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [How to Export PDF from Excel – Complete Guide to Save Workbook as PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

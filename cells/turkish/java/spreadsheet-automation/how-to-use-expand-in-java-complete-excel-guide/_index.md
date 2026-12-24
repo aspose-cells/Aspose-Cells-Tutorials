@@ -47,10 +47,6 @@ title: Java'da Expand Nasıl Kullanılır – Tam Excel Rehberi
 url: /tr/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Expand Nasıl Kullanılır – Tam Excel Rehberi
 
 Java ile Excel otomasyonu yaparken **expand nasıl kullanılır** diye hiç merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler sürekli olarak diziyi satırlara nasıl genişletebileceklerini, sonsuz döngüler yazmadan soruyorlar. İyi haber şu ki, bunu tek bir formülle yapabilirsiniz ve o formülü bir çalışma kitabına itmek için gereken Java kodu şaşırtıcı derecede kısa.
@@ -266,8 +262,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells for Java Kullanarak Excel Çalışma Kitaplarına Satır Ekleme](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [Aspose.Cells for Java Kullanarak Excel'de Satır Silme | Kılavuz ve Öğretici](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Aspose.Cells Java Kullanarak Excel Dosyalarını Çeşitli Formatlarda Kaydetme](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

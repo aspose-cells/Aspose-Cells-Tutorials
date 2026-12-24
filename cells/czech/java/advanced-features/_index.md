@@ -8,12 +8,6 @@ url: /cs/java/advanced-features/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmrazení panelů v Excelu Java – Pokročilé tutoriály Aspose.Cells
 
 Pokud vytváříte sofistikovaná řešení tabulek s **Aspose.Cells for Java**, zvládnutí funkcí jako **freeze panes**—a vědění **how to freeze panes**—může výrazně zlepšit uživatelský zážitek. Tento hub shromažďuje všechny pokročilé tutoriály Excelu, které potřebujete k vytvoření interaktivních, datově řízených sešitů—od slicerů a hypertextových odkazů po externí datové připojení a samozřejmě zmrazení panelů v Excelu pomocí Javy.
@@ -105,11 +99,3 @@ A: Zavolejte `worksheet.freezePanes(0, 0)` pro vymazání jakékoli existující
 **Poslední aktualizace:** 2026-02-14  
 **Testováno s:** Aspose.Cells for Java (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

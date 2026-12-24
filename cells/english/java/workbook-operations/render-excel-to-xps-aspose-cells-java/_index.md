@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Convert Excel Sheets to XPS Format Using Aspose.Cells Java
 
 ## Introduction
@@ -195,11 +188,3 @@ A5: Visit [Aspose's Temporary License Page](https://purchase.aspose.com/temporar
 - **Purchase:** Buy a license directly through [Aspose Purchase Page](https://purchase.aspose.com/buy) if needed.
 - **Free Trial:** Start with a free trial to evaluate the software’s capabilities at [Aspose Free Trials](https://releases.aspose.com/cells/java/).
 - **Support:** Join discussions and seek help on the [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gerenciar e nomear caixas de texto no Excel usando Aspose.Cells para Java
 
 Gerenciar caixas de texto de forma eficaz em suas pastas de trabalho do Excel pode otimizar a apresentação de dados e aprimorar a interação do usuário. Este tutorial guiará você pelo uso do Aspose.Cells para Java para gerenciar e nomear caixas de texto, uma ferramenta poderosa para automatizar a manipulação de arquivos do Excel.
@@ -193,11 +186,3 @@ Como próximos passos, considere explorar outros recursos do Aspose.Cells ou int
 
 **5. Como resolvo erros de tempo de execução relacionados a dependências ausentes?**
    - Verifique novamente a configuração de compilação do seu projeto (Maven/Gradle) para garantir que todas as dependências necessárias do Aspose.Cells estejam incluídas corretamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: 將工作簿另存為 CSV – 完整指南：將 Excel 匯出為 CSV 並�
 url: /zh-hant/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Workbook as CSV – 完整指南：以受控位數匯出 Excel 為 CSV
 
 有沒有想過 **如何限制 CSV** 輸出時的位數？也許你曾嘗試 **write number to cell**，結果產生的 CSV 充斥著不需要的長小數位。好消息是，使用 Aspose.Cells 你可以 **save workbook as CSV**，同時精確控制有效位數。本文將一步步說明，從建立工作簿到設定 `CsvSaveOptions`，讓檔案只保留你想要的資料。
@@ -201,8 +197,3 @@ else
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

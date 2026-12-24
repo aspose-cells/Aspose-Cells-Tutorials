@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy siêu liên kết trong một phạm vi trong .NET
 
 ## Giới thiệu
@@ -113,11 +107,3 @@ Bản dùng thử có thể có một số hạn chế về chức năng, chẳn
 Nên có kiến thức lập trình cơ bản về C# hoặc .NET để sử dụng thư viện hiệu quả.
 ### Tôi có thể nhận được hỗ trợ như thế nào nếu gặp sự cố với Aspose.Cells?
 Bạn có thể truy cập diễn đàn hỗ trợ [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

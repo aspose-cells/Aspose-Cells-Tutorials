@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Название: Реализация локализации пользовательских диаграмм в Java с помощью Aspose.Cells
 
 ## Введение
@@ -196,11 +189,3 @@ public void localizeChart(Chart chart) {
 - **Поддерживать:** [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните свой путь к эффективной локализации диаграмм с помощью Aspose.Cells, расширяя охват и влияние ваших Java-приложений.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

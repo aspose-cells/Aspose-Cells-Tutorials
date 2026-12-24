@@ -67,10 +67,6 @@ title: Wie man Pivot-Tabellen in Java kopiert – vollständiger Aspose.Cells-Le
 url: /de/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Pivot-Tabellen in Java kopiert – Vollständiger Aspose.Cells‑Leitfaden
 
 Haben Sie sich schon einmal gefragt, **wie man Pivot‑Tabellen** von einer Excel‑Arbeitsmappe in eine andere mit Java kopiert? Die gute Nachricht: Aspose.Cells macht das Kopieren von **Bereichen zwischen Arbeitsmappen** zum Kinderspiel, wobei jedes Detail der Pivot‑Tabelle erhalten bleibt.  
@@ -291,8 +287,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man die Datenquelle einer Excel‑Pivot‑Tabelle mit Aspose.Cells für Java aktualisiert : Ein umfassender Leitfaden](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Wie man Pivot‑Tabellen in Excel mit Aspose.Cells für Java erstellt : Ein umfassender Leitfaden](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Wie man Slicer in Pivot‑Tabellen mit Aspose.Cells für Java implementiert : Ein umfassender Leitfaden](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

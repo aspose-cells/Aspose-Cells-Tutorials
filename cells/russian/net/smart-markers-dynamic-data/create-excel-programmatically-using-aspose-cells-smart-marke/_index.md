@@ -32,10 +32,6 @@ title: Создание Excel программно с использование
 url: /ru/net/smart-markers-dynamic-data/create-excel-programmatically-using-aspose-cells-smart-marke/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel программно с использованием Aspose.Cells Smart Markers
 
 Когда‑нибудь задавались вопросом, как **create Excel programmatically** без утопления в утомительном коде ячейка за ячейкой? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда пытаются *write Excel file* содержимое, которое должно адаптироваться к меняющимся наборам данных. Хорошая новость? **smart markers** Aspose.Cells позволяют определить формулу один раз и позволяют библиотеке подставить числа за вас.  
@@ -221,8 +217,3 @@ namespace ExcelSmartMarkerDemo
 - [Заполнить Excel данными с использованием Aspose.Cells и Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Как реализовать Aspose.Cells Smart Markers в C# для динамической отчетности Excel](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Создание динамических отчетов Excel с использованием Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

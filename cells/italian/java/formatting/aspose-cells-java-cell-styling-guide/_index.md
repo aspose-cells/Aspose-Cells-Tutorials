@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare lo stile delle celle di Excel con Aspose.Cells per Java
 ## Introduzione
 Hai difficoltà a formattare le celle di Excel in Java? Definire con precisione lo stile delle celle è fondamentale quando si generano report o si elaborano dati a livello di codice. Questo tutorial ti guiderà nella formattazione delle celle nei file Excel utilizzando Aspose.Cells per Java, una potente libreria progettata per questo tipo di attività.
@@ -142,11 +135,3 @@ Pronti a iniziare a personalizzare i vostri fogli Excel? Provatelo ed esplorate 
 - [Acquista licenza](https://purchase.aspose.com/buy)
 - [Prova gratuita e licenza temporanea](https://releases.aspose.com/cells/java/)
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

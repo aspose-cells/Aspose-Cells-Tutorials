@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # صيغ Excel وخيارات الحساب
 
 ## مقدمة
@@ -110,11 +104,3 @@
 تعلم خطوة بخطوة إنشاء مصنف Excel في C# وتعيين الصيغ باستخدام Aspose.Cells.
 ### [تقييم صيغة Excel بنطاق جمع ديناميكي باستخدام المتغيرات](./evaluate-excel-formula-with-a-dynamic-sum-range-using-variab/)
 تعلم كيفية تقييم صيغة Excel باستخدام نطاق جمع متغيّر يتم تحديده عبر المتغيرات في Aspose.Cells لـ .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

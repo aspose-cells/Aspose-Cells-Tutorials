@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hitta max antal rader och kolumner som stöds av XLS- och XLSX-format
 
 ## Introduktion
@@ -86,12 +80,3 @@ Det maximala antalet rader som stöds av XLSX-formatet (Excel 2007 och senare) �
 Det maximala antalet kolumner som stöds av XLSX-formatet (Excel 2007 och senare) är 16 384.
 ### Kan jag använda Aspose.Cells för .NET-biblioteket för att arbeta med andra Excel-filformat?
 Ja, Aspose.Cells för .NET-biblioteket stöder ett brett utbud av Excel-filformat, inklusive XLS, XLSX, ODS och fler. Du kan utforska [dokumentation](https://reference.aspose.com/cells/net/) för att lära dig om tillgängliga funktioner och funktionaliteter.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

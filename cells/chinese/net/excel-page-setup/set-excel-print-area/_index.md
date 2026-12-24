@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 设置 Excel 打印区域
 
 ## 介绍
@@ -123,11 +117,3 @@ Aspose.Cells 是一个 .NET 库，用于创建、操作和转换 Excel 电子表
 
 ### 我如何获得 Aspose.Cells 的支持？
 如有任何疑问或问题，您可以联系 [Aspose 支持论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

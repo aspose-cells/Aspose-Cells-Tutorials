@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spécifier les polices pour le rendu du classeur
 
 ## Introduction
@@ -99,11 +93,3 @@ En général, oui ! Vous pouvez utiliser n'importe quelle police installée sur
 Si vous ne spécifiez pas le dossier de polices ou si le dossier est incorrect, le PDF de sortie risque de ne pas restituer correctement les polices souhaitées.
 ### Comment puis-je obtenir de l'aide pour Aspose.Cells ?  
 Vous pouvez accéder au support ou poser des questions sur le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

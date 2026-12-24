@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้ตัวจัดการเหตุการณ์ DrawObject แบบกำหนดเองใน Aspose.Cells .NET
 
 ปรับปรุงการแสดงผลเอกสาร Excel ของคุณโดยนำ Custom DrawObject Event Handler ไปใช้ใน Aspose.Cells สำหรับ .NET บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการสร้างตัวจัดการแบบกำหนดเองเพื่อประมวลผลและปรับแต่งการดำเนินการวาดภาพ โดยเน้นที่เซลล์และรูปภาพ
@@ -170,11 +163,3 @@ A: ใช่ รวมเข้าไว้ในกระบวนการล�
 - [รับทดลองใช้งานฟรี](https://releases.aspose.com/cells/net/)
 - [ใบสมัครใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 Excel 파일을 마크다운으로 프로그래밍 방식으로 변환
 
 ## 소개
@@ -96,11 +90,3 @@ Aspose.Cells는 무료 체험판을 제공하지만, 모든 기능을 사용하�
 물론입니다. 디렉토리에 있는 여러 Excel 파일을 순환하여 마크다운이나 다른 형식으로 변환할 수 있습니다.
 ### 도서관에서 이전 Excel 형식을 지원하나요?  
 예, 다음과 같은 이전 형식을 지원합니다. `.xls` 새로운 것과 마찬가지로 `.xlsx`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

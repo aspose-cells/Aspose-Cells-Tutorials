@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manejo de archivos CSV
 
 ## Introducción
@@ -75,10 +69,3 @@ Aprenda a guardar un libro de Excel como archivo CSV en C# paso a paso con Aspos
 
 ### [Cómo guardar un libro de trabajo como CSV y formatear celdas](./how-to-save-workbook-as-csv-and-format-cells/)
 Aprenda a guardar un libro de trabajo como CSV y aplicar formato a las celdas usando Aspose.Cells para .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

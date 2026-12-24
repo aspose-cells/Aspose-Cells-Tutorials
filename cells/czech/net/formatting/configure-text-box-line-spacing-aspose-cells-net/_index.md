@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konfigurace řádkování textového pole pomocí Aspose.Cells .NET: Podrobný návod
 
 ## Zavedení
@@ -157,11 +150,3 @@ Dalšími kroky by mohla být integrace těchto technik do rozsáhlejších prac
 
 5. **Jak formátuji text v obrazci?**
    - Přístup k `TextBody` vlastnost tvaru pro úpravu vlastností textu, jako je řádkování, jak je ukázáno v tomto tutoriálu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

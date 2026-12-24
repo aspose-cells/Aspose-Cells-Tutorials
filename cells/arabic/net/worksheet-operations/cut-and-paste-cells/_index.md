@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قص ولصق الخلايا داخل ورقة العمل
 
 ## مقدمة
@@ -94,11 +88,3 @@ Aspose.Cells for .NET هي مكتبة قوية تستخدم لمعالجة مل�
 يمكنك العثور على وثائق موسعة [هنا](https://reference.aspose.com/cells/net/) لمزيد من الميزات والأمثلة.
 ### كيف يمكنني الحصول على الدعم إذا واجهت مشاكل؟  
 إذا كنت بحاجة إلى مساعدة، يمكنك دائمًا التواصل معنا عبر [منتدى Aspose](https://forum.aspose.com/c/cells/9) للحصول على مساعدة المجتمع والخبراء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

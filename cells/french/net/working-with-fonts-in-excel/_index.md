@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Travailler avec les polices dans Excel
 
 ## Introduction
@@ -74,11 +68,3 @@ Apprenez à incorporer des polices dans les fichiers Excel exportés en C# avec 
 Apprenez à copier la police d'une cellule Excel vers une zone de texte en C# avec Aspose.Cells, étape par étape.
 ### [Appliquer une police en gras à une zone de texte – Guide C# étape par étape](./apply-bold-font-to-a-textbox-step-by-step-c-guide/)
 Apprenez à appliquer du texte en gras à une zone de texte dans Excel avec Aspose.Cells pour .NET grâce à ce guide détaillé.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

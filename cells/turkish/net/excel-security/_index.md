@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Güvenliği
 
 ## giriiş
@@ -35,18 +29,9 @@ Bazen kullanıcıların verilerinizi görmelerine izin vermek ancak bunları de�
 
 Sonuç olarak, sevgili Excel meraklıları, Aspose.Cells for .NET dünyası, kilidini açmayı bekleyen potansiyellerle doludur. Dikkatle hazırlanmış eğitimlerimiz, bu araçlarda ustalaşmanız için anahtar niteliğindedir. İyi öğrenmeler ve daha ayrıntılı talimatlar için bağlantıları kontrol etmeyi unutmayın!
 
-
 ## Eğitimler 
 | Başlık | Açıklama |
 | --- | --- |
 | [Excel Çalışma Sayfası İçin Gelişmiş Koruma Ayarları](./advanced-protection-settings-for-excel-worksheet/) Aspose.Cells for .NET kullanarak Excel verilerinizi gelişmiş koruma ayarlarıyla güvence altına alın! Bu kapsamlı eğitimde adım adım denetimleri nasıl uygulayacağınızı öğrenin.  
 | [Excel Çalışma Sayfasında Hücreyi Kilitle](./lock-cell-in-excel-worksheet/) | Aspose.Cells for .NET kullanarak Excel çalışma sayfalarındaki hücreleri kilitlemeyi öğrenin. Güvenli veri yönetimi için kolay adım adım eğitim. |  
 | [Excel Çalışma Kitabını Yazma Sırasında Yazarı Belirleme](./specify-author-while-write-protecting-excel-workbook/) | Bu adım adım kılavuzda, Aspose.Cells for .NET kullanarak bir yazar belirlerken Excel çalışma kitabınızı nasıl yazacağınızı ve koruyacağınızı öğrenin. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ยกเลิกการซ่อนแถวและคอลัมน์ใน Aspose.Cells .NET
 
 ## การแนะนำ
@@ -108,11 +102,3 @@ Aspose.Cells รองรับรูปแบบต่างๆ เช่น XL
 คุณสามารถยกเลิกการซ่อนแถวหลายแถวในลูปได้ โดยระบุความสูงที่แตกต่างกันตามต้องการ เพียงจำไว้ว่าต้องปรับดัชนีแถวในลูปของคุณ
 ### ฉันควรทำอย่างไรหากพบข้อผิดพลาดขณะทำงานกับไฟล์ Excel?  
 หากคุณประสบปัญหา โปรดตรวจสอบข้อความแสดงข้อผิดพลาดเพื่อหาเบาะแส นอกจากนี้ คุณยังสามารถขอความช่วยเหลือจากฟอรัมสนับสนุน Aspose เพื่อแก้ไขปัญหาได้อีกด้วย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

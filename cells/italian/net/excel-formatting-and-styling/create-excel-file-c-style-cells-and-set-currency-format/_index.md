@@ -60,10 +60,6 @@ title: Creare un file Excel c# – formattare le celle e impostare il formato va
 url: /it/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare un file Excel con C# – formattare le celle e impostare il formato valuta
 
 Se hai bisogno di **creare un file Excel con C#** dall’aspetto professionale, questa guida ti mostra esattamente come formattare le celle di Excel e impostare una colonna come valuta. Vedrai un esempio completo, end‑to‑end, che importa un `DataTable`, applica un’intestazione in grassetto e imposta il formato numerico `$#,##0.00` per la colonna prezzo.
@@ -292,8 +288,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Excel Automation with Aspose.Cells .NET&#58; Create, Format, and Save Workbooks Efficiently](/cells/english/net/formatting/excel-automation-aspose-cells-create-format-save/)
 - [Create & Save Workbooks in Excel 97-2003 Format Using Aspose.Cells](/cells/english/net/getting-started/create-save-excel-97-2003-aspose-cells-dotnet/)
 - [Create and Format 3D Charts in Excel Using Aspose.Cells for .NET](/cells/english/net/charts/applying-3d-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

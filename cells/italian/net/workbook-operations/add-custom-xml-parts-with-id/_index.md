@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi parti XML personalizzate con ID alla cartella di lavoro
 
 ## Introduzione
@@ -113,12 +107,3 @@ Assolutamente sì! Puoi aggiungere tutti i componenti XML personalizzati di cui 
 Se non conosci gli ID, puoi scorrere il `CustomXmlParts` raccolta per visualizzare le parti disponibili e i relativi ID, rendendone più semplice l'identificazione e l'accesso.
 ### Dove posso trovare ulteriori risorse o supporto per Aspose.Cells?  
 Puoi controllare il [documentazione](https://reference.aspose.com/cells/net/) per una guida dettagliata o visita il [forum di supporto](https://forum.aspose.com/c/cells/9) per ottenere aiuto dalla comunità.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية الوصول إلى خصائص المستندات المخصصة في Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -177,12 +170,3 @@ Console.WriteLine($"Name: {customProperty2.Name}, Value: {customProperty2.Value}
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 استكشف هذه الموارد لتعميق فهمك وتطوير مهاراتك في Aspose.Cells لـ .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

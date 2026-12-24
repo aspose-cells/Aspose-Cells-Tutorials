@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Memasukkan Gambar ke Excel Menggunakan Java dan Aspose.Cells
 
 ## Bevezetés
@@ -235,11 +228,3 @@ A4: Pastikan jalur direktori ada dan memiliki izin menulis yang sesuai.
 
 **Q5: Dapatkah Aspose.Cells menangani format gambar yang berbeda?**
 A5: Ya, ini mendukung berbagai format termasuk JPEG, PNG, BMP, GIF, dan lainnya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

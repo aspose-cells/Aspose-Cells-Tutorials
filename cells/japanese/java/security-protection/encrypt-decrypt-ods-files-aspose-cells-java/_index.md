@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して ODS ファイルを暗号化および復号化する
 
 今日のデータドリブンな世界では、機密情報の保護は極めて重要です。財務報告書を扱う場合でも、個人データを扱う場合でも、ファイルの保護を確実にすることは不可欠です。この包括的なガイドでは、これらのタスクを簡素化する強力なライブラリであるAspose.Cells for Javaを使用して、ODSファイルを暗号化および復号化するプロセスを詳しく説明します。
@@ -172,11 +165,3 @@ Aspose.Cells for Javaを使用してODSファイルを暗号化および復号�
 - **サポートフォーラム**： [Aspose サポート](https://forum.aspose.com/c/cells/9)
 
 このガイドに従うことで、Aspose.Cells を使用して Java アプリケーションにファイルの暗号化と復号化を実装できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

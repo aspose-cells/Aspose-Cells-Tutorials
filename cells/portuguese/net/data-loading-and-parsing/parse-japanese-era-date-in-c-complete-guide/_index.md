@@ -46,10 +46,6 @@ title: Analisar data de era japonesa em C# – Guia completo
 url: /pt/net/data-loading-and-parsing/parse-japanese-era-date-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analisar data da era japonesa em C# – Guia Completo
 
 Já precisou **analisar data da era japonesa** em um aplicativo .NET e se perguntou por que o resultado parece errado? Você não está sozinho. Em muitos sistemas legados, as datas chegam no estilo “R3‑04‑01”, e você precisa convertê‑las para uma string **format datetime yyyy-mm-dd** limpa para APIs ou bancos de dados.  
@@ -238,8 +234,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to Implement Date Validation in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
 - [Change Excel Date System to 1904 using Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
 - [How to Implement and Format Excel Comments Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Connessioni alla cartella di lavoro principale con Aspose.Cells per .NET: gestione avanzata dei dati in Excel
 
 ## Introduzione
@@ -230,11 +223,3 @@ Ora hai imparato a caricare cartelle di lavoro di Excel e a ispezionarne le conn
 - **Prova gratuita**: [Funzionalità di prova](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea**: [Richiedi qui](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

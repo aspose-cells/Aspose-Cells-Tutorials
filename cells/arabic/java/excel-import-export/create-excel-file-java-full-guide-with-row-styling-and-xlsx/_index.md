@@ -48,10 +48,6 @@ title: إنشاء ملف إكسل بجافا – دليل كامل مع تنسي
 url: /ar/java/excel-import-export/create-excel-file-java-full-guide-with-row-styling-and-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف Excel Java – دليل كامل مع تنسيق الصفوف وتصدير XLSX
 
 هل تساءلت يومًا كيف يمكنك **create excel file java** يبدو مصقولًا مباشرةً من الصندوق؟ لست وحدك—غالبًا ما يحتاج المطورون إلى طريقة سريعة لتحويل البيانات الجدولية إلى جدول بيانات منسق دون فتح Excel يدويًا. في هذا الدليل سنستعرض حلًا كاملاً: سحب البيانات من `DataTable`، تطبيق **alternating row shading excel**، وأخيرًا **save workbook as xlsx**. في النهاية ستحصل على مقتطف قابل لإعادة الاستخدام يمكنك إدراجه في أي مشروع Java.
@@ -250,8 +246,3 @@ fc.setStyle(conditionStyle);
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Set Excel Row Heights Using Aspose.Cells for Java - A Complete Guide](/cells/english/java/formatting/mastering-excel-row-heights-aspose-cells-java/)
 - [How to Create Excel File Java and Style It with Aspose.Cells](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

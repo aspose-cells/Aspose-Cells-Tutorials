@@ -25,10 +25,6 @@ title: Terapkan Warna Baris Bergantian di C# – Panduan Langkah demi Langkah
 url: /id/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terapkan Warna Baris Bergantian di C# – Tutorial Lengkap
 
 Pernahkah Anda perlu **apply alternating row colors** ke lembar kerja berbasis data tetapi tidak yakin harus mulai dari mana? Anda bukan satu‑satunya — banyak pengembang mengalami kendala ini saat pertama kali mencoba membuat tabel terlihat lebih ramah. Kabar baik? Dalam beberapa baris C# saja Anda dapat **set row background color**, menambahkan **add light yellow background**, dan menghasilkan grid yang dipoles yang langsung meningkatkan keterbacaan.
@@ -244,8 +240,3 @@ A: Ya. Jika pustaka Anda mendukung aturan bersyarat, Anda dapat menerjemahkan lo
 
 **Q: Bagaimana jika saya perlu **color rows alternately** dalam tabel PDF alih-alih lembar Excel?**  
 A: Sebagian besar generator tabel PDF (mis., iTextSharp, PdfSharp) memungkinkan Anda mengatur `BackgroundColor` per baris. Perhitungan modulo yang sama berlaku—
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

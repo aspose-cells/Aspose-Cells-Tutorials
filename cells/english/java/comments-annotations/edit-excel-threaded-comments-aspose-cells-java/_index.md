@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Edit Excel Threaded Comments Using Aspose.Cells in Java
 
 Excel is essential for collaboration and data management, but editing threaded comments programmatically can be challenging. This tutorial guides you through using the Aspose.Cells library to edit threaded comments efficiently in an Excel file with Java.
@@ -166,12 +159,3 @@ If you found this tutorial helpful, try implementing these techniques in your pr
 - **Free Trial**: [Try Aspose.Cells for Free](https://releases.aspose.com/cells/java/)
 - **Temporary License**: [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

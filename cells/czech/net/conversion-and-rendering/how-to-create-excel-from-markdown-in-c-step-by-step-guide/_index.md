@@ -53,10 +53,6 @@ title: Jak vytvořit Excel z Markdownu v C# – krok za krokem průvodce
 url: /cs/net/conversion-and-rendering/how-to-create-excel-from-markdown-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit Excel z Markdown v C# – krok za krokem průvodce
 
 Pokud potřebujete **vytvořit Excel z markdown**, tento průvodce vám ukáže kompletní, připravené řešení. Naučíte se **číst markdown soubor**, **převést markdown do Excelu** a nakonec **uložit jako Excel soubor** pomocí knihovny Aspose.Cells pro .NET.  
@@ -292,8 +288,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod markdown do Excel – Kompletní C# průvodce](/cells/english/net/conversion-and-rendering/convert-markdown-to-excel-complete-c-guide/)
 - [Jak načíst markdown do Excel – Kompletní C# průvodce](/cells/english/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/)
 - [Jak načíst markdown do Excel – Import markdown souboru s Aspose.Cells](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: C# में वर्कशीट पर SmartMarker लागू कर
 url: /hi/net/smart-markers-dynamic-data/apply-smartmarker-to-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Worksheet पर SmartMarker लागू करना – पूर्ण गाइड
 
 क्या आप कभी सोचते थे कि **SmartMarker को worksheet पर कैसे लागू करें** बिना लो‑लेवल सेल रेफ़रेंसेज़ से जूझे? आप अकेले नहीं हैं। कई रिपोर्टिंग परिदृश्यों में, आपके पास एक master‑detail डेटा मॉडल होता है और आपको स्प्रेडशीट को स्वचालित रूप से विस्तारित करने की आवश्यकता होती है—बिल्कुल वही जहाँ SmartMarker चमकता है।
@@ -237,8 +233,3 @@ smartMarkerOptions.PostProcess = (processor, sheet) =>
 - [Excel Automation in .NET: Using Aspose.Cells for FileStream Creation and Worksheet Protection](/cells/english/net/security-protection/excel-automation-aspose-cells-filestream-protection/) → **.NET में Excel ऑटोमेशन: Aspose.Cells का उपयोग करके FileStream निर्माण और Worksheet सुरक्षा**  
 - [How to Split Worksheet Panes in Excel Using Aspose.Cells .NET for Enhanced Data Analysis](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/) → **Excel में Worksheet Panes को विभाजित करने की विधि Aspose.Cells .NET के साथ बेहतर डेटा विश्लेषण के लिए**  
 - [Generate Excel Worksheet Thumbnails Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/) → **Aspose.Cells for .NET का उपयोग करके Excel Worksheet थंबनेल बनाना | चरण‑दर‑चरण गाइड**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

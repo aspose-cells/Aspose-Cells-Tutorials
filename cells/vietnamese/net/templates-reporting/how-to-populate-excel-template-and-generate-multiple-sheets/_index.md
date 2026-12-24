@@ -50,10 +50,6 @@ title: Cách điền mẫu Excel và tạo nhiều sheet bằng Aspose.Cells
 url: /vi/net/templates-reporting/how-to-populate-excel-template-and-generate-multiple-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách điền dữ liệu vào mẫu Excel và tạo nhiều sheet với Aspose.Cells
 
 Nếu bạn cần **populate Excel template** với dữ liệu động, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Sử dụng engine Smart Marker của Aspose.Cells, bạn có thể **generate multiple sheets**, lưu **Aspose workbook**, và tạo một **master‑detail report** đầy đủ mà không cần sao chép thủ công hay macro VBA.
@@ -274,8 +270,3 @@ Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ
 - [Tạo báo cáo master detail trong C# – Populate Excel template với SmartMarker](/cells/english/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
 - [Cách tạo Excel từ mẫu với C# và Aspose.Cells](/cells/english/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
 - [Aspose Cells Smart Markers – Populate Excel Template](/cells/english/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

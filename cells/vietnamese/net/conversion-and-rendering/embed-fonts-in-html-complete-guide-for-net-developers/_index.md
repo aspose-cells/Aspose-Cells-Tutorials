@@ -55,10 +55,6 @@ title: Nhúng phông chữ trong HTML – Hướng dẫn toàn diện cho các n
 url: /vi/net/conversion-and-rendering/embed-fonts-in-html-complete-guide-for-net-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhúng phông chữ trong html – Hướng dẫn toàn diện cho nhà phát triển .NET
 
 Bạn có bao giờ tự hỏi làm thế nào để **embed fonts in html** để các trang web của bạn trông giống hệt tài liệu Word gốc không? Bạn không phải là người duy nhất. Khi bạn cần **convert docx to html** cho cổng thông tin khách hàng hoặc nền tảng e‑learning, việc thiếu phông chữ là kẻ giết chết âm thầm độ chính xác của thiết kế.  
@@ -236,8 +232,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Hiệu quả chuyển đổi Excel sang HTML bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
 - [Chuyển đổi Excel sang HTML với trình bày nâng cao bằng Aspose.Cells trong .NET](/cells/english/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
 - [Chuyển đổi Excel sang HTML bằng Aspose.Cells Java: Hướng dẫn từng bước](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

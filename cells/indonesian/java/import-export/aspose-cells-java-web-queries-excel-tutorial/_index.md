@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Java Aspose.Cells untuk Query Web di Excel
 
 ## Bevezetés
@@ -177,11 +170,3 @@ Siap untuk menyelami lebih dalam? Terapkan solusi ini pada proyek Anda berikutny
 - **Ingyenes próbaverzió:** [Próbáld ki](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély:** [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Bergabunglah dengan Komunitas](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

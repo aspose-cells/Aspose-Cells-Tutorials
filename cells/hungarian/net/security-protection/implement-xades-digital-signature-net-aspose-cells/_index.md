@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # XAdES digitális aláírások implementálása .NET-ben az Aspose.Cells segítségével
 
 ## Bevezetés
@@ -192,11 +185,3 @@ További információkért és forrásokért:
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Ezt az útmutatót követve hatékonyan implementálhatja az XAdES digitális aláírásokat .NET alkalmazásaiban az Aspose.Cells használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

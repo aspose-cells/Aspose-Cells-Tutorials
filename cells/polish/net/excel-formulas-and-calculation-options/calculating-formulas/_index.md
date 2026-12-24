@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obliczanie formuł w programie Excel programowo
 
 ## Wstęp
@@ -118,11 +112,3 @@ Oczywiście! Możesz otrzymać bezpłatną wersję próbną [Tutaj](https://rele
 Tak, Aspose.Cells pozwala na załadowanie istniejących plików Excel i modyfikowanie ich według potrzeb.
 ### Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Cells dla .NET?
 Można znaleźć kompleksową dokumentację [Tutaj](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

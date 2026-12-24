@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmgesteuertes Festlegen des Datenfeldformats in .NET
 
 ## Einführung
@@ -119,11 +113,3 @@ Es unterstützt verschiedene Formate, darunter XLS, XLSX, CSV und mehr.
 Sie haben mehrere Möglichkeiten! Sie können eine Lizenz erwerben auf der [Seite kaufen](https://purchase.aspose.com/buy)Alternativ kann ein [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/) ist ebenfalls verfügbar.
 ### Wo finde ich Unterstützung, wenn ich Probleme habe?
 Unterstützung finden Sie auf deren [Support-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

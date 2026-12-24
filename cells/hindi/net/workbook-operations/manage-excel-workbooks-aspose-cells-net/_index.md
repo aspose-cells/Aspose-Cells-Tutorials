@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel कार्यपुस्तिका प्रबंधन में महारत हासिल करें
 ## चरण-दर-चरण मार्गदर्शिका
 ### परिचय
@@ -153,11 +146,3 @@ workBook.Save(outputDir + "Demo.svg");
 - **क्रय लाइसेंस:** [लाइसेंस खरीदें](https://purchase.aspose.com/buy)
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस:** [Aspose.Cells के साथ आरंभ करें](https://releases.aspose.com/cells/net/)
 Aspose.Cells for .NET की अपनी समझ को गहरा करने और अपने Excel कार्यपुस्तिका प्रबंधन कौशल को बढ़ाने के लिए इन संसाधनों का अन्वेषण करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

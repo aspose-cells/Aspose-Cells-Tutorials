@@ -19,10 +19,6 @@ title: Excelから日付を抽出し、yyyy‑mm‑dd形式で出力する – �
 url: /ja/net/data-loading-and-parsing/extract-date-from-excel-and-output-date-yyyy-mm-dd-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel から日付を抽出 – yyyy‑mm‑dd 形式で ISO 日付を出力する方法
 
 Excel から日付を抽出する必要があったが、日本の元号日付の扱い方やクリーンな `yyyy‑mm‑dd` 文字列の取得方法が分からなかったことはありませんか？ あなただけではありません。多くのデータ移行プロジェクトでは、元のブックが日本の元号カレンダーで日付を保存しており、下流システムは `2024-04-01` のような ISO 準拠の日付を期待しています。  
@@ -221,8 +217,3 @@ loadOptions.Calendar = new HebrewCalendar();         // for Hebrew dates
 本稿では、**Excel から日付を抽出**し日本の元号を正しく処理、さらに **yyyy‑mm‑dd 形式で ISO 日付を出力**するために必要なすべてを網羅しました。ソリューションは自己完結型で、Aspose.Cells をサポートする任意の .NET バージョンで動作し、カレンダーを一行変更するだけで他の暦にも拡張可能です。
 
 別のカレンダーを扱う必要がありますか？ あるいは複数列から日付を取得したいですか？ `ExtractIsoDate` ヘルパーを調整したり、コメントでご質問ください。コーディングを楽しんで、日付が常に完璧な ISO 同期を保てますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

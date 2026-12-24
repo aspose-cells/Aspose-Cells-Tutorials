@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells Java для оптимизации сводных таблиц
 
 В современном ландшафте, управляемом данными, эффективное управление данными имеет важное значение. Независимо от того, являетесь ли вы аналитиком данных или разработчиком программного обеспечения, освоение сводных таблиц может быстро преобразовать необработанные данные в действенные идеи. Это руководство проведет вас через оптимизацию сводных таблиц с использованием библиотеки Aspose.Cells в Java, уделив особое внимание функциям обновления и сортировки.
@@ -194,11 +187,3 @@ workbook.save(outDir + "/PivotTableHideAndSort_out.xlsx");
 - **Покупка:** Для полного доступа приобретите лицензию на сайте [Страница покупки Aspose](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия:** Протестируйте функции с помощью бесплатной пробной версии, доступной по адресу [Испытания Аспоуза](https://releases.aspose.com/cells/java/).
 - **Временная лицензия:** Изучите все возможности, получив временную лицензию от [Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

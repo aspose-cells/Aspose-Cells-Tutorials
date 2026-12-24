@@ -51,12 +51,6 @@ url: /el/java/charts-graphs/automate-excel-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε γράφημα στο Excel με το Aspose.Cells για Java: Ένας ολοκληρωμένος οδηγός
 
 ## Εισαγωγή
@@ -225,17 +219,8 @@ System.out.println("Workbook with chart is created successfully.");
 **Δοκιμασμένο Με:** Aspose.Cells for Java 25.3  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Δημιουργία Βιβλίου Εργασίας & Προσθήκη Γραφημάτων με το Aspose.Cells για Java: Ένας ολοκληρωμένος οδηγός](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Κατακτήστε το Excel με το Aspose.Cells Java: Δημιουργία Βιβλίου Εργασίας και Προσαρμογή Γραφήματος](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Πώς να Προσθέσετε Ετικέτες σε Γραφήματα Excel Χρησιμοποιώντας το Aspose.Cells για Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

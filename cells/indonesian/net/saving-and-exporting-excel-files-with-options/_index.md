@@ -7,10 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyimpan dan Mengekspor File Excel dengan Opsi
 
 ## Bevezetés
@@ -47,13 +43,6 @@ Pelajari cara menyimpan workbook menggunakan C# dengan Aspose.Cells, langkah dem
 ### [Cara Menggunakan FlatOpcSaveOptions di C# – Panduan Lengkap](./how-to-use-flatopcsaveoptions-in-c-complete-guide/)
 Pelajari cara menggunakan FlatOpcSaveOptions di C# untuk menyimpan file Excel dengan opsi khusus menggunakan Aspose.Cells untuk .NET.
 
-
-
-
-
-
-
-
 ### [Cara Menyimpan Workbook di C# – Panduan Lengkap Menghapus Filter dan Mengekspor Excel](./how-to-save-workbook-in-c-complete-guide-to-clearing-filters/)
 ### [Simpan Buku Kerja Excel dari JSON – Panduan Lengkap C#](./save-excel-workbook-from-json-complete-c-guide/)
 Pelajari cara mengonversi data JSON menjadi buku kerja Excel menggunakan Aspose.Cells untuk .NET dengan contoh kode C# lengkap.
@@ -67,10 +56,3 @@ Pelajari cara menyimpan workbook menggunakan C# dengan panduan pemrograman lengk
 Pelajari cara membuat file xlsb dengan properti lembar kerja khusus menggunakan Aspose.Cells untuk .NET dalam C#.
 ### [Buat Workbook Excel C# dan Simpan sebagai XLSB](./create-excel-workbook-c-and-save-as-xlsb/)
 Pelajari cara membuat workbook Excel menggunakan C# dan menyimpannya dalam format XLSB dengan Aspose.Cells untuk .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

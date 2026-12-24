@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # SmartArt-ábrák konvertálása csoportos alakzatokká Excelben az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -154,11 +147,3 @@ Próbáld ki ezeket a technikákat a projektjeidben, és figyeld meg, hogyan egy
 - Vásárlás: [Vásároljon Aspose.Cells-t](https://purchase.aspose.com/buy)
 - Ingyenes próbaverzió: [Próbaverzió letöltése](https://releases.aspose.com/cells/net/)
 - Ideiglenes engedély: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

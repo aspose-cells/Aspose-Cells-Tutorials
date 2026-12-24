@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-bladen naar SVG converteren met Aspose.Cells voor .NET
 
 ## Invoering
@@ -183,11 +176,3 @@ Je beheerst nu het converteren van Excel-sheets naar SVG-formaat met Aspose.Cell
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door deze handleiding te volgen, bent u goed toegerust om SVG-conversies te integreren in uw .NET-projecten met behulp van Aspose.Cells. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

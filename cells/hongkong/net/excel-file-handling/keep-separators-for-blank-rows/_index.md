@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中保留空白行的分隔符
 
 ## 介紹
@@ -83,11 +77,3 @@ Aspose.Cells 支援各種格式，包括 CSV、XLSX、PDF 等。
 您可以參考 [文件](https://reference.aspose.com/cells/net/) 和社群支援論壇 [這裡](https://forum。aspose.com/c/cells/9).
 ### 如何取得 Aspose.Cells 的臨時授權？
 您可以獲得臨時許可證以用於評估目的 [這裡](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

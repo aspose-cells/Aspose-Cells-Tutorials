@@ -35,10 +35,6 @@ title: Python में कंडीशनल फ़ॉर्मेटिंग 
 url: /hi/python/formatting/create-excel-workbook-in-python-using-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में कंडीशनल फॉर्मेटिंग का उपयोग करके Excel वर्कबुक बनाएं
 
 यदि आपको **create Excel workbook python** स्क्रिप्ट्स चाहिए जो तिथियों को स्वचालित रूप से हाइलाइट करें, तो यह गाइड आपको बिल्कुल बताता है कि कैसे। आप देखेंगे कि कैसे **set cell background color** सेट करें, “Yesterday” नियम जोड़ें, और फ़ाइल सहेजें—सब Aspose.Cells for Python के साथ।
@@ -252,8 +248,3 @@ print(f"Workbook saved to: {output_path}")
 - [Aspose.Cells for .NET के साथ Excel सेल फॉर्मेटिंग और वर्कबुक प्रबंधन में महारत हासिल करें](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Aspose.Cells .NET के साथ Excel ऑटोमेशन&#58; वर्कबुक बनाएं और एक्सटर्नल लिंक सेट करें](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Aspose.Cells .NET का उपयोग करके Excel में वर्कबुक-स्कोप्ड नेम्ड रेंजेज कैसे बनाएं](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

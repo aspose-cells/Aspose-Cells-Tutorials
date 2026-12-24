@@ -22,10 +22,6 @@ title: วิธีบันทึกไฟล์ XLSB ใน C# – คู่�
 url: /th/net/saving-files-in-different-formats/how-to-save-xlsb-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก XLSB ใน C# – การสอนโปรแกรมเต็มรูปแบบ
 
 เคยสงสัย **วิธีบันทึก XLSB ใน C#** โดยไม่ต้องจัดการกับสตรีมไฟล์ระดับต่ำหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายแอปพลิเคชันองค์กรเราต้องการเวิร์กบุ๊กไบนารีที่กะทัดรัด และวิธีที่เร็วที่สุดคือให้ไลบรารีทำงานหนักให้
@@ -158,8 +154,3 @@ namespace XlsbDemo
 ขั้นตอนต่อไป? ลองเพิ่ม worksheet เพิ่มเติม, เติมข้อมูลลงในเซลล์, หรือทดลองกับประเภท property อื่น ๆ (วันที่, ตัวเลข, Boolean) คุณอาจอยากสำรวจเทคนิค **write Excel C#** สำหรับแผนภูมิ, สูตร, หรือการป้องกันด้วยรหัสผ่าน – ทั้งหมดสร้างบนอ็อบเจ็กต์ `Workbook` ที่เราใช้ในบทนี้
 
 มีคำถามเพิ่มเติมเกี่ยวกับการอัตโนมัติ Excel หรืออยากดูวิธีฝังรูปภาพใน XLSB? แสดงความคิดเห็นได้เลย, แล้วขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

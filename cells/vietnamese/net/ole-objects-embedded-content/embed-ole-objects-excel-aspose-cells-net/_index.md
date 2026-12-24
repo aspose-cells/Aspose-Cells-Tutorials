@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chèn đối tượng OLE bằng Aspose.Cells .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -198,11 +191,3 @@ Sẵn sàng thử chưa? Triển khai giải pháp này vào dự án tiếp the
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hướng dẫn này được thiết kế để hướng dẫn bạn qua các sắc thái của việc chèn các đối tượng OLE bằng Aspose.Cells cho .NET, cung cấp cả chiều sâu kỹ thuật và hiểu biết thực tế. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

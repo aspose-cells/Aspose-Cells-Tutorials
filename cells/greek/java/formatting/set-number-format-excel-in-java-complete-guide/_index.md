@@ -53,10 +53,6 @@ title: Ορισμός μορφής αριθμού στο Excel με Java – Π�
 url: /el/java/formatting/set-number-format-excel-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Μορφής Αριθμού Excel σε Java – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **set number format Excel** από ένα πρόγραμμα Java χωρίς να τσακίζετε τα μαλλιά σας; Δεν είστε οι μόνοι. Είτε δημιουργείτε οικονομικές αναφορές είτε αποθηκεύετε αρχεία καταγραφής αισθητήρων, η εμφάνιση αυτών των μεγάλων αριθμών με ωραίο τρόπο σε ένα αρχείο *.xlsx* είναι απαραίτητη δεξιότητα.
@@ -271,8 +267,3 @@ public class ExcelNumberFormatDemo {
 - [Πώς να Ορίσετε ένα Ενεργό Κελί στο Excel Χρησιμοποιώντας Aspose.Cells για Java: Πλήρης Οδηγός](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java Ορισμός Ενεργού Κελιού Excel](/cells/german/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java Ορισμός Ενεργού Κελιού Excel](/cells/french/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

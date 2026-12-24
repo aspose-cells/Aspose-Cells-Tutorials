@@ -58,10 +58,6 @@ title: How to get custom property java using Aspose.Cells
 url: /java/workbook-operations/how-to-get-custom-property-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to get custom property java using Aspose.Cells
 
 If you need to **get custom property java** for an XLSB workbook, this tutorial shows you a complete solution. We’ll walk through how to **retrieve custom property value** from a worksheet using Aspose.Cells for Java.
@@ -224,17 +220,10 @@ You now know how to **get custom property java** using Aspose.Cells and how to *
 
 *Next steps*: try adding, updating, or deleting custom properties with `add`, `set`, and `remove` methods. Explore other Aspose.Cells features such as formula evaluation, chart generation, or converting XLSB to PDF for a full‑featured document automation solution.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [How to Create a Custom Static Value Function in Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

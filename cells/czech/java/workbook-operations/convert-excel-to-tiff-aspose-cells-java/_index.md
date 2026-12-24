@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Komplexní průvodce: Převod Excelu do TIFF pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -181,11 +174,3 @@ A5: Rozhodně! Je kompatibilní s většinou systémů založených na Javě a l
 - **Bezplatná zkušební verze**: [Začněte svou bezplatnou zkušební verzi](https://releases.aspose.com/cells/java/)
 - **Žádost o dočasnou licenci**: [Žádost zde](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Komunita podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

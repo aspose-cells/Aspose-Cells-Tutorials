@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extract and Manage Excel Theme Data Using Aspose.Cells for .NET in C# | Step-by-Step Guide
 
 In today's data-driven world, maintaining a consistent and professional appearance for your Excel files is crucial. Whether generating reports or sharing spreadsheets with colleagues, managing styling enhances readability and aesthetics. This guide demonstrates how to extract theme data from Excel workbooks using Aspose.Cells for .NET in C#. By the end of this tutorial, you'll seamlessly integrate these techniques into your projects.
@@ -173,12 +166,3 @@ Try implementing these techniques in a small project to solidify your understand
 - **Free Trial:** [Try Aspose.Cells for Free](https://releases.aspose.com/cells/net/)
 - **Temporary License:** [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Evaluasi rumus Excel dengan rentang penjumlahan dinamis menggunakan varia
 url: /id/net/excel-formulas-and-calculation-options/evaluate-excel-formula-with-a-dynamic-sum-range-using-variab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Evaluasi Rumus Excel dengan Rentang Jumlah Dinamis menggunakan Variabel
 
 Jika Anda perlu **evaluate Excel formula** yang beradaptasi dengan data yang berubah, panduan ini menunjukkan cara melakukannya dengan **dynamic sum range**. Dengan menggunakan **variables in the formula** Anda dapat **automate sum formula** tanpa menuliskan alamat sel secara hard‑coding, membuat spreadsheet Anda lebih mudah dipelihara dan kode Anda lebih dapat digunakan kembali.
@@ -236,8 +232,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Generate Excel File Java – Excel SUM Formula Guide](/cells/english/java/basic-excel-functions/excel-sum-formula-guide/)
 - [How to create Excel workbook C# with a dynamic array formula](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 - [Create Excel Workbook with EXPAND Formula – Complete Guide](/cells/english/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare l'automazione di Excel: aggiungere un modulo VBA alle cartelle di lavoro di Excel utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -156,11 +149,3 @@ Sebbene siano potenti, è essenziale assicurarsi che gli script VBA complessi ve
 - **Forum di supporto:** [Supporto per le celle Aspose](https://forum.aspose.com/c/cells/9)
 
 Con questa guida completa, sarai pronto a implementare moduli VBA in Excel utilizzando Aspose.Cells per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel のセル名を行と列のインデックスに変換する
 
 ## 導入
@@ -158,12 +151,3 @@ A5: 試用版にはすべての機能が含まれていますが、出力には�
 - [コミュニティサポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells を使いこなして、今すぐ .NET アプリケーションを強化しましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

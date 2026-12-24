@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 检测加密 Excel 文件的文件格式
 ## 介绍
 在当今数据驱动的世界中，安全地处理加密文件是开发人员和IT专业人员面临的共同挑战。无论是确保敏感信息的机密性，还是验证加密文档的格式是否与其他软件兼容，这些任务都可能非常复杂。Aspose.Cells for .NET 简化了这些流程。
@@ -146,11 +139,3 @@ public static void Run()
 - [免费试用](https://releases.aspose.com/cells/net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

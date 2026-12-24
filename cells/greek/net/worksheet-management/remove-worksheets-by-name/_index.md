@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση φύλλων εργασίας κατά όνομα χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -85,11 +79,3 @@ workbook.Save(dataDir + "output.out.xls");
 ### Πώς μπορώ να λάβω μια προσωρινή άδεια χρήσης για το Aspose.Cells;
 Μπορείτε να λάβετε προσωρινή άδεια από το [Σελίδα αγοράς Aspose](https://purchase.aspose.com/temporary-license/).
 Με το Aspose.Cells για .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

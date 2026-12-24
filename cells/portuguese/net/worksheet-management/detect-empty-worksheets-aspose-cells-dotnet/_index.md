@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como detectar planilhas vazias no .NET usando Aspose.Cells
 
 Bem-vindo ao nosso guia completo sobre como detectar planilhas vazias usando o Aspose.Cells para .NET. Essa funcionalidade é essencial ao lidar com pastas de trabalho grandes, pois identificar planilhas não preenchidas pode economizar tempo e recursos. Neste tutorial, você aprenderá a identificar planilhas vazias em uma pasta de trabalho com eficiência usando C#.
@@ -173,11 +166,3 @@ Pronto para assumir mais? Experimente implementar essas técnicas no seu próxim
 - [Teste grátis](https://releases.aspose.com/cells/net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

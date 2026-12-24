@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Penyortiran Data di Excel dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -177,11 +170,3 @@ Setelah mengurutkan, gunakan Aspose.Cells `FormatCondition` objek untuk menerapk
 - **Támogatási fórum:** [Aspose közösségi támogatás](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini, Anda akan siap memanfaatkan potensi penuh Aspose.Cells for .NET dalam proyek-proyek terkait Excel Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: Как экспортировать фигуру с помощью ShapeE
 url: /ru/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать фигуру с помощью ShapeExportOptions в Java
 
 Если вам нужно **export shape with ShapeExportOptions** из рабочей книги Excel, это руководство покажет вам точные шаги. Вы увидите, как сохранить фигуру редактируемой при конвертации в файл PPTX, что важно для последующего редактирования в PowerPoint.
@@ -254,8 +250,3 @@ public class ExportShapeExample {
 - [Как настроить отступы фигур в Excel с помощью Aspose.Cells for Java](/cells/english/java/images-shapes/excel-aspose-cells-java-shape-margins/)
 - [Как применить 3D‑форматирование фигур в Excel с помощью Aspose.Cells for Java](/cells/english/java/images-shapes/aspose-cells-java-3d-shape-formatting/)
 - [Руководство по копированию фигур в рабочей книге Aspose Cells Java](/cells/hindi/java/images-shapes/aspose-cells-java-workbook-shape-copying-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

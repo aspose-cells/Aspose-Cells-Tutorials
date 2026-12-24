@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Personalizar las etiquetas de la tabla dinámica en .NET mediante Aspose.Cells
 
 ## Introducción
@@ -207,11 +200,3 @@ A5: Comuníquese con el soporte de Aspose con los detalles de su licencia actual
 - **Descargar:** [Descargas de Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Compra:** [Comprar Aspose.Cells](https://purchase.aspose.com/buy)
 - **Prueba gratuita:** [Comience una prueba gratuita](https://www.aspose.com/purchase/pricing.aspx?k=aspose.cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

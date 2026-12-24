@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Accéder à une plage nommée spécifique dans Excel
 
 ## Introduction
@@ -67,11 +61,3 @@ Oui, vous pouvez accéder à plusieurs plages nommées en appelant `GetRangeByNa
 Oui, Aspose.Cells prend en charge différents formats, notamment .xls, .xlsx, etc.
 ### Où puis-je obtenir de l'aide pour Aspose.Cells ?  
 Vous pouvez trouver de l'aide pour Aspose.Cells dans le [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

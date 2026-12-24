@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java के लिए Aspose.Cells का उपयोग करके XLSB को XLSM में बदलें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -171,12 +164,3 @@ XLSB को XLSM में परिवर्तित करना कई व�
 - **सहयता मंच:** [Aspose समर्थन](https://forum.aspose.com/c/cells/9)
 
 आज ही इस समाधान को लागू करना शुरू करें और जावा के साथ अपनी एक्सेल फ़ाइल हैंडलिंग को बेहतर बनाएं!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

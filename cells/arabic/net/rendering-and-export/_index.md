@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # العرض والتصدير
 
 ## مقدمة
@@ -72,11 +66,3 @@ Aspose.Cells for .NET أداة فعّالة تُبسّط طريقة تعاملك
 تعرف على كيفية تحديد منطقة الطباعة في Excel وتصديرها كصورة PNG باستخدام Aspose.Cells لـ .NET.
 ### [تحديد منطقة الطباعة وتصدير ورقة Excel إلى PNG في C#](./set-print-area-and-export-excel-sheet-to-png-in-c/)
 تعلم كيفية تعيين منطقة الطباعة وتصدير ورقة Excel كصورة PNG باستخدام Aspose.Cells في C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

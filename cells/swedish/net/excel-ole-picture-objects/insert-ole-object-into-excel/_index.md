@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga OLE-objekt i Excel
 
 ## Introduktion
@@ -132,11 +126,3 @@ Du kan använda olika format, inklusive bilder (JPEG, PNG), Word-dokument, PDF-f
 Aspose.Cells för .NET är främst utformat för .NET-plattformen. Funktionaliteten kan dock variera mellan olika Windows-, Mac- eller molnmiljöer.
 ### Hur kan jag få hjälp om jag stöter på problem?
 Du kan få tillgång till support via [Aspose-forumet](https://forum.aspose.com/c/cells/9) där utvecklare delar insikter och lösningar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

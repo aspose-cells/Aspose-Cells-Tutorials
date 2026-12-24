@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como detectar planilhas de macro internacionais usando Aspose.Cells para .NET
 
 ## Introdução
@@ -184,12 +177,3 @@ Para mais informações e recursos, confira:
 - [Fórum de Suporte e Comunidade](https://forum.aspose.com/c/cells/9)
 
 Seguindo este guia completo, você estará bem equipado para implementar a detecção internacional de planilhas de macros em seus aplicativos .NET usando Aspose.Cells. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

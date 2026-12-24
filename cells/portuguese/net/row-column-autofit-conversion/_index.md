@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajuste automático de linha e coluna
 
 ## Introdução
@@ -50,11 +44,3 @@ Aprenda a ajustar automaticamente linhas e colunas no Excel com o Aspose.Cells p
 Aprenda como ajustar automaticamente linhas para células mescladas usando o Aspose.Cells para .NET de forma eficaz e aprimore suas habilidades de automação do Excel.
 ### [Converter texto em colunas no Aspose.Cells .NET](./convert-text-to-columns/)
 Aprenda a converter texto em colunas sem esforço usando o Aspose.Cells para .NET neste tutorial passo a passo detalhado.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

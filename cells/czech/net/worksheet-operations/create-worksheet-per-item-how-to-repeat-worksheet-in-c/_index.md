@@ -57,10 +57,6 @@ title: Vytvořit pracovní list pro každou položku – Jak opakovat pracovní 
 url: /cs/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit list pro každý prvek – Jak opakovat list v C#
 
 Už jste se někdy zamýšleli, jak **vytvořit list pro každý prvek**, když exportujete seznam měsíců do Excelu? Nejste v tom sami. Většina vývojářů narazí na problém, když se snaží duplikovat šablonový list pro každou položku ve sbírce, a typické smyčky copy‑paste se rychle promění v noční můru údržby.
@@ -243,8 +239,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Split Worksheet Panes in Excel Using Aspose.Cells .NET for Enhanced Data Analysis](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [How to Create and Style Excel Workbooks Using Aspose.Cells for .NET (2023 Guide)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
 - [Generate Excel Worksheet Thumbnails Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

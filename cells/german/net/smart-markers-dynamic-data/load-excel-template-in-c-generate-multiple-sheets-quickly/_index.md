@@ -53,10 +53,6 @@ title: Excel‑Vorlage in C# laden – Mehrere Arbeitsblätter schnell erzeugen
 url: /de/net/smart-markers-dynamic-data/load-excel-template-in-c-generate-multiple-sheets-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Vorlage in C# laden – Mehrere Arbeitsblätter schnell erzeugen
 
 Haben Sie sich jemals gefragt, wie man **load excel template** in C# lädt und sofort eine Arbeitsmappe mit einem Blatt für jeden Mitarbeiter, Kunden oder jede Transaktion erzeugt? Sie sind nicht allein. In vielen Reporting‑Szenarien beginnt man mit einer schön formatierten Vorlage und muss dann **fill excel with data** und **generate multiple sheets** ausführen, ohne eine Schleife zu schreiben, die Arbeitsblätter manuell dupliziert.  
@@ -241,7 +237,6 @@ namespace ExcelSmartMarkerDemo
         public string Department { get; set
 ```
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -249,8 +244,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Excel‑Blätter mit Aspose.Cells für .NET zusammenführt und umbenennt : Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Wie man Excel‑Blätter mit Aspose.Cells .NET in Bilder konvertiert (Schritt‑für‑Schritt‑Anleitung)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
 - [Wie man XML‑Daten mit Aspose.Cells für .NET in Excel importiert : Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

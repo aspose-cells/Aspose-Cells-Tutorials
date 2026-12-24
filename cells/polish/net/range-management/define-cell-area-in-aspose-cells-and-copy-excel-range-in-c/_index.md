@@ -49,10 +49,6 @@ title: Zdefiniuj obszar komórek w Aspose.Cells i skopiuj zakres Excela w C#
 url: /pl/net/range-management/define-cell-area-in-aspose-cells-and-copy-excel-range-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zdefiniuj obszar komórek w Aspose.Cells i skopiuj zakres Excel w C#
 
 Jeśli potrzebujesz **zdefiniować obszar komórek** dla zakresu i następnie skopiować ten zakres na tym samym arkuszu, ten przewodnik pokaże Ci dokładnie, jak to zrobić przy użyciu Aspose.Cells dla .NET. Niezależnie od tego, czy przenosisz raport oparty na tabeli przestawnej, czy duplikujesz blok danych, poznasz kompletny proces w kilku prostych krokach.
@@ -215,8 +211,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Excel Aspose Cells Dotnet Kopiowanie Danych Zakresu](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Kopiowanie Danych Zakresu](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Kopiowanie Danych Zakresu](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

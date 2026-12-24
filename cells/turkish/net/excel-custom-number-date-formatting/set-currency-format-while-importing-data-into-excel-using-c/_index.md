@@ -52,10 +52,6 @@ title: C# kullanarak verileri Excel'e aktarırken para birimi formatını ayarla
 url: /tr/net/excel-custom-number-date-formatting/set-currency-format-while-importing-data-into-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'e veri aktarırken C# ile para birimi biçimini ayarlama
 
 Bir Excel çalışma sayfasında **para birimi biçimini ayarlamanız** gerektiğinde, bu kılavuz **sayı biçimini ayarlama** ve sütunları stilize etme adımlarını gösterir. `DataTable`'ın her sütununa doğru sayı biçimini atayan ve verileri istenen stil ile içe aktaran tam, çalıştırılabilir bir örnek göreceksiniz.
@@ -216,8 +212,6 @@ columnStyles[1].HorizontalAlignment = TextAlignmentType.Center;
 
 ## Tam, çalıştırılabilir örnek
 
-
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
@@ -225,8 +219,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ilgili 
 - [Create excel file c# – style cells and set currency format](/cells/english/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
 - [How to Format Excel Columns in C# – Complete Guide](/cells/english/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
 - [Create Excel Workbook C# – Apply Currency Format and Import DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Unieke ID's van werkbladen ophalen met Aspose.Cells voor Java
 
 ## Invoering
@@ -185,12 +178,3 @@ Voor meer gedetailleerde informatie:
 - **Ondersteuningsforum**: [Aspose Cells Forum](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met het gebruik van Aspose.Cells voor Java om uw mogelijkheden voor Excel-gegevensmanipulatie te verbeteren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

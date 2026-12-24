@@ -24,10 +24,6 @@ title: C#'ta Yeni Çalışma Kitabı Oluştur – Formül Ekle ve Excel Dosyası
 url: /tr/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Yeni Çalışma Kitabı Oluştur – Formül Ekle ve Excel Dosyasını Kaydet
 
 Hiç Excel'i açmadan koddan **create new workbook** nesneleri oluşturmayı merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, bir rapor, bir dışa aktarım ya da hızlı bir veri dökümü için anlık bir elektronik tablo üretmeleri gerektiğinde bir duvara çarpar.  
@@ -228,8 +224,3 @@ Artık C# kullanarak **create new workbook**, **add formula to cell** ve **save 
 Sırada ne var? Sabit diziyi bir aralık referansı ile değiştirin, farklı `EXPAND` boyutlarıyla deney yapın veya birden fazla formülü sayfalar arasında zincirleyin. Aynı desen grafikler, stil verme ve hatta pivot tablolar için de çalışır—keşfetmeye devam edin.
 
 Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın. Kodlamanın tadını çıkarın ve programlı Excel'in gücünün keyfini sürün!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

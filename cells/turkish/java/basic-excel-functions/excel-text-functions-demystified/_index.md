@@ -72,12 +72,6 @@ url: /tr/java/basic-excel-functions/excel-text-functions-demystified/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel metin işlevlerini Java'da kullanarak hücreleri birleştirme
 
 Bu öğreticide **hücreleri nasıl birleştireceğinizi** keşfedecek ve Aspose.Cells for Java API'sini kullanarak diğer temel Excel metin işlevleriyle çalışacaksınız. İsimleri birleştirmek, dinamik URL'ler oluşturmak veya içe aktarılan verileri temizlemek ister misiniz, bu işlevleri ustalaşmak elektronik tablolarınızı çok daha güçlü kılar ve Java kodunuzu daha temiz hâle getirir.
@@ -273,12 +267,3 @@ cell.setFormula("=FIND(\"for\", A5)");
 - [Metni Sayılara Dönüştürme: Excel'de Aspose.Cells for Java Kullanarak](/cells/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
 - [Aspose.Cells ile Java'da Çalışma Kitabı Hücre Manipülasyonu: Excel Otomasyonuna Tam Kılavuz](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Aspose.Cells for Java ile Excel Eklenti İşlevlerini Öğrenin](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

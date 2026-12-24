@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Pencarian Sel Excel di .NET dengan Aspose.Cells
 
 ## Bevezetés
@@ -221,11 +214,3 @@ Siap untuk memulai? Jelajahi sumber daya kami dan mulailah menerapkan solusi ini
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini, Anda akan diperlengkapi dengan baik untuk mengimplementasikan fungsi pencarian Excel yang tangguh dalam aplikasi .NET Anda menggunakan Aspose.Cells. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

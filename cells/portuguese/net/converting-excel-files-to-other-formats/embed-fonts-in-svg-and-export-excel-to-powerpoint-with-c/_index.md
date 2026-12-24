@@ -48,10 +48,6 @@ title: Incorporar fontes em SVG e exportar Excel para PowerPoint com C#
 url: /pt/net/converting-excel-files-to-other-formats/embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incorporar fontes em SVG e exportar Excel para PowerPoint com C#
 
 Se você precisa **incorporar fontes em SVG** ao trabalhar com arquivos Excel em C#, este guia mostra uma solução completa, de ponta a ponta. Você também aprenderá como **exportar Excel para PowerPoint**, **salvar a pasta de trabalho como SVG**, e **preencher Excel a partir de JSON** usando Aspose.Cells para .NET.
@@ -229,8 +225,6 @@ Smart Marker varre o modelo em busca de marcadores cercados por `${}`. Quando `R
 
 Abaixo está um aplicativo console mínimo que demonstra todos os quatro cenários em um único executável. Você pode executá‑lo após ajustar os caminhos de arquivo.
 
-
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
@@ -238,8 +232,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como incorporar fontes em SVG ao converter arquivos Excel para SVG e PowerPoint](/cells/english/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
 - [Salvar pasta de trabalho Excel como PDF com fontes personalizadas usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Incorporar fontes em HTML – Exportar pasta de trabalho Excel para HTML com Aspose.Cells](/cells/english/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

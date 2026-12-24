@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mendeteksi dan Mengelola Jenis Hyperlink di Buku Kerja Excel .NET dengan Aspose.Cells
 
 ## Bevezetés
@@ -164,12 +157,3 @@ A5: Gunakan `LinkType` properti untuk membedakan dan memproses setiap hyperlink 
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda dengan Aspose.Cells hari ini dan ubah cara Anda menangani file Excel di .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

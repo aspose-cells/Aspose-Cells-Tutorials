@@ -33,10 +33,6 @@ title: 'Динамические массивные формулы в Java: со
 url: /ru/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Динамические массивные формулы в Java: создание книги Excel и вычисление всех формул
 
 Когда‑то задумывались, как работают **динамические массивные формулы**, если вы автоматизируете Excel из Java? Вы не одиноки — многие разработчики сталкиваются с проблемой, когда нужно добавить сложные формулы вроде `EXPAND` или `REDUCE` в книгу без открытия самого Excel.  
@@ -233,8 +229,3 @@ public class DynamicArrayDemo {
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Calculate Excel Formulas Java: Optimize with Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Master Excel Array Formulas with Aspose.Cells Java: Streamline Calculations and Formatting](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

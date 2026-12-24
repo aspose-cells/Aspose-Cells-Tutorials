@@ -61,10 +61,6 @@ title: 使用 Java 在 Excel 中添加自定义属性 – 完整指南
 url: /zh/java/workbook-operations/how-to-add-custom-property-in-excel-using-java-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中使用 Java 添加自定义属性 – 完整指南
 
 是否曾想过 **how to add custom property** 从 Java 添加到 Excel 工作簿？也许您正在构建报告引擎，需要为每个文件标记项目标识符、版本号或任何下游流程稍后可以读取的元数据。好消息是？只要拥有合适的库，这其实相当简单。
@@ -236,7 +232,6 @@ ProjectId = 12345
 
 ![展示如何在 Excel 工作簿中使用 Java 添加自定义属性的示意图](/images/add-custom-property-diagram.png "如何添加自定义属性示例图")
 
-
 ## 接下来应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方案。每篇资源都提供完整的可运行代码示例和逐步解释。
@@ -244,8 +239,3 @@ ProjectId = 12345
 - [如何使用 Aspose.Cells for Java 将自定义 Excel 属性导出为 PDF](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [使用 Aspose.Cells Java 为 Excel 工作簿添加自定义内容类型属性](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [使用 Aspose.Cells for Java 高效将 Excel 转换为 PDF 并自定义日期格式](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

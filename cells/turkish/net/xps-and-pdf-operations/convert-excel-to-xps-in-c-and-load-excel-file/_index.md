@@ -46,10 +46,6 @@ title: C#'ta Excel'i XPS'ye dönüştür ve Excel dosyasını yükle
 url: /tr/net/xps-and-pdf-operations/convert-excel-to-xps-in-c-and-load-excel-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i C# ile XPS'e Dönüştürme ve Excel Dosyasını Yükleme
 
 Bir .NET ortamında çalışırken **Excel'i XPS'e dönüştürmeniz** gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. C# içinde bir Excel çalışma kitabını yükleyen ve XPS belgesi olarak kaydeden eksiksiz, çalıştırılabilir bir örnek göreceksiniz; böylece dönüşümü herhangi bir otomasyon hattına entegre edebilirsiniz.
@@ -252,8 +248,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [C# ile excel'i xps'e dönüştürme - Tam Kılavuz](/cells/english/net/xps-and-pdf-operations/convert-excel-to-xps-with-c-complete-guide/)
 - [Aspose.Cells Java Kullanarak Excel Sayfalarını XPS Formatına Dönüştürme](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
 - [Aspose.Cells for Java ile Excel'i XPS'e Dönüştürme: Adım Adım Kılavuz](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

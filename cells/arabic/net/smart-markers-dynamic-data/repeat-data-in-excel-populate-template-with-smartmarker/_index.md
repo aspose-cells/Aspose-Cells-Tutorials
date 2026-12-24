@@ -23,10 +23,6 @@ title: تكرار البيانات في إكسل – تعبئة القالب ب�
 url: /ar/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكرار البيانات في Excel – تعبئة القالب باستخدام SmartMarker
 
 هل احتجت يومًا إلى **repeat data in Excel** لكنك لم تكن متأكدًا من كيفية تجنّب النسخ واللصق اليدوي؟ لست وحدك. في العديد من سيناريوهات التقارير لديك قائمة من العناصر التي يجب أن تتوسع إلى صفوف تلقائيًا، والقيام بذلك يدويًا هو وصفة للأخطاء.
@@ -209,8 +205,3 @@ class Program
 ## الخلاصة
 
 أنت الآن تعرف كيف **repeat data in excel** بفعالية باستخدام SmartMarkerProcessor. من خلال تعريف كائن بيانات بسيط، تحميل قالب ملف العمل، واستدعاء `Process`، يمكنك **populate excel template**، **repeat rows in excel**، وعامةً **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

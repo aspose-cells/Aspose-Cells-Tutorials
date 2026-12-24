@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar pastas de trabalho do Excel com botões de opção usando Aspose.Cells .NET
 
 ## Introdução
@@ -199,11 +192,3 @@ R: Sim, considere usar listas suspensas ou caixas de seleção, dependendo das s
 Para mais informações e recursos, visite os seguintes links:
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net)
 - [Referência da API Aspose.Cells .NET](https://apireference.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

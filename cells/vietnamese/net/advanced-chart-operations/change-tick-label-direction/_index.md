@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi hướng nhãn đánh dấu
 
 ## Giới thiệu
@@ -148,11 +142,3 @@ Hãy thoải mái tìm kiếm sự giúp đỡ trên [Diễn đàn Aspose](https
 
 ### Tôi có thể xin giấy phép tạm thời không?  
 Có, bạn có thể yêu cầu giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

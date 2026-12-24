@@ -24,10 +24,6 @@ title: Formátování DateTime na ISO v C# – Kompletní průvodce
 url: /cs/net/number-and-display-formats-in-excel/format-datetime-to-iso-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # formátování datetime na iso v C# – Kompletní průvodce
 
 Už jste někdy potřebovali **formátovat datetime na iso**, ale zdroj se nachází v sešitu Excel? Možná buňka obsahuje japonskou éru jako “令和3年5月1日” a přemýšlíte, jak ji převést na čistý řetězec `2021‑05‑01`. Nejste v tom sami. V tomto tutoriálu **extrahujeme datum z excelu**, rozparsujeme japonskou éru a pak **zobrazíme iso datum** na konzoli – vše pomocí několika řádků C# a Aspose.Cells.
@@ -220,8 +216,3 @@ Dále můžete:
 Neváhejte experimentovat s různými formáty dat, časovými zónami nebo dokonce vlastními kalendáři. Flexibilita Aspose.Cells znamená, že zřídkakdy narazíte na neřešitelný problém.
 
 Šťastné kódování a ať jsou všechny vaše datumy perfektně ISO‑kompatibilní!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

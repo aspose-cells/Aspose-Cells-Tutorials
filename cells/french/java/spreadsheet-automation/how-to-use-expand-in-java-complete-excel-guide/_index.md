@@ -48,10 +48,6 @@ title: Comment utiliser Expand en Java – Guide complet d'Excel
 url: /fr/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser Expand en Java – Guide complet Excel
 
 Vous vous êtes déjà demandé **comment utiliser expand** lorsque vous automatisez Excel avec Java ? Vous n'êtes pas le seul – les développeurs demandent constamment comment étendre un tableau en lignes sans écrire des boucles infinies. La bonne nouvelle, c’est que vous pouvez le faire avec une seule formule, et le code Java pour injecter cette formule dans un classeur est étonnamment court.
@@ -267,8 +263,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment insérer des lignes dans des classeurs Excel avec Aspose.Cells pour Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [Comment supprimer des lignes dans Excel avec Aspose.Cells pour Java | Guide & Tutoriel](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Comment enregistrer des fichiers Excel dans différents formats avec Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

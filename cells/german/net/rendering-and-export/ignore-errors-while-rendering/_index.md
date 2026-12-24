@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ignorieren Sie Fehler beim Rendern von Excel in PDF mit Aspose.Cells
 
 ## Einführung
@@ -83,11 +77,3 @@ Wenn Sie Fehler ignorieren, kann die Konvertierung fortgesetzt werden. Bedenken 
 Sie können eine vorübergehende Lizenz erhalten [Hier](https://purchase.aspose.com/temporary-license/).
 ### Wo finde ich weitere Beispiele zur Verwendung von Aspose.Cells?
 Schauen Sie sich die [Dokumentation](https://reference.aspose.com/cells/net/) für weitere Tutorials und Beispiele.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

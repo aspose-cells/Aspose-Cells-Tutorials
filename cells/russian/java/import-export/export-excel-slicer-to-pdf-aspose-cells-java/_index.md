@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Экспорт среза Excel в PDF с помощью Aspose.Cells для Java
 
 ### Введение
@@ -136,12 +129,3 @@ public class ExportSlicerToPDF {
 - **Поддерживать**: Для получения дополнительной помощи посетите [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Следуя этим рекомендациям и используя Aspose.Cells для Java, вы хорошо подготовлены к эффективному преобразованию срезов Excel в PDF-файлы. Начните внедрять это решение в свои проекты уже сегодня!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

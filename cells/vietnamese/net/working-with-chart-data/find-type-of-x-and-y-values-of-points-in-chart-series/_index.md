@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tìm Loại Giá Trị X và Y của Điểm trong Biểu Đồ Chuỗi
 
 ## Giới thiệu
@@ -143,11 +137,3 @@ Bạn có thể truy cập hỗ trợ thông qua [Diễn đàn Aspose](https://f
 
 ### Có giấy phép tạm thời nào cho Aspose.Cells không?
 Có, bạn có thể yêu cầu một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để đánh giá sản phẩm một cách tự do.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat filtrování dat v Excelu s Contains pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -197,11 +190,3 @@ A5: Navštivte [Stránka s dočasnou licencí Aspose](https://purchase.aspose.co
 - **Podpora**Získejte pomoc s [Fórum Aspose](https://forum.aspose.com/c/cells/9).
 
 S tímto komplexním průvodcem budete připraveni efektivně implementovat Aspose.Cells pro Javu ve svých projektech. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

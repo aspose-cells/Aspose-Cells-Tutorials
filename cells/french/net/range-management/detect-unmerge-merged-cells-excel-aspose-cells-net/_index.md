@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Détecter et dissocier les cellules fusionnées dans Excel avec Aspose.Cells pour .NET
 ## Guide de gestion des pâturages
 
@@ -149,11 +142,3 @@ Avant l'exportation, utilisez la logique ci-dessus pour vous assurer que toutes 
 - **Forum d'assistance**: [Communauté de soutien Aspose](https://forum.aspose.com/c/cells/9)
 
 Améliorez la gestion de vos fichiers Excel avec Aspose.Cells pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

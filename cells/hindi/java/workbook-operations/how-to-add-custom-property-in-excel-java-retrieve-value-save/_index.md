@@ -32,10 +32,6 @@ title: Excel (Java) में कस्टम प्रॉपर्टी कै
 url: /hi/java/workbook-operations/how-to-add-custom-property-in-excel-java-retrieve-value-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel (Java) में कस्टम प्रॉपर्टी कैसे जोड़ें – मान प्राप्त करें और XLSB के रूप में सहेजें
 
 Java का उपयोग करके Excel में कस्टम प्रॉपर्टी जोड़ना एक सामान्य आवश्यकता है जब आप वर्कशीट्स को मेटाडेटा के साथ टैग करना चाहते हैं। इस ट्यूटोरियल में हम कस्टम प्रॉपर्टी का मान भी प्राप्त करेंगे और **वर्कबुक को XLSB के रूप में सहेजेंगे**, ताकि आपको एक पूर्ण, एंड‑टू‑एंड समाधान मिल सके जिसे आप किसी भी प्रोजेक्ट में उपयोग कर सकें।
@@ -215,7 +211,6 @@ Workbook saved as XLSB at YOUR_DIRECTORY/customOut.xlsb
 |---------|----------------|-----|
 | `workbook.save(...)` को कॉल करना भूल जाना |
 
-
 ## अगला आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं ताकि आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर कर सकें।
@@ -223,8 +218,3 @@ Workbook saved as XLSB at YOUR_DIRECTORY/customOut.xlsb
 - [Aspose.Cells .NET का उपयोग करके Excel वर्कबुक कस्टम प्रॉपर्टी प्रबंधन](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [Aspose.Cells for Java का उपयोग करके कस्टम Excel प्रॉपर्टी को PDF में निर्यात कैसे करें](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Aspose.Cells for .NET का उपयोग करके Excel में कस्टम डॉक्यूमेंट प्रॉपर्टी तक कैसे पहुँचें](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

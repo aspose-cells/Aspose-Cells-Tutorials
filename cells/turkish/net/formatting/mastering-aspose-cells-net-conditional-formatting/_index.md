@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel'de Koşullu Biçimlendirmeyi Öğrenin
 ## giriiş
 Excel elektronik tablolarınızdaki kritik veri noktalarını C# kullanarak görsel olarak vurgulamak mı istiyorsunuz? Bu kapsamlı kılavuz, Aspose.Cells for .NET ile dinamik koşullu biçimlendirmeyi zahmetsizce nasıl uygulayacağınızı gösterecektir. Güçlü yeteneklerinden yararlanarak, hem veri analizini hem de sunumunu geliştiren özelleştirilebilir biçimleri uygulayabilirsiniz.
@@ -156,11 +149,3 @@ Ziyaret edin [Aspose.Cells GitHub deposu](https://github.com/aspose-cells) Kapsa
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 Bu kılavuzu takip ederek, Excel projelerinizde Aspose.Cells for .NET'in tüm potansiyelinden yararlanmak için iyi bir donanıma sahip olursunuz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

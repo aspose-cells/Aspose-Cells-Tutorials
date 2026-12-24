@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 자동 필터 "EndsWith"를 구현하는 방법
 
 오늘날의 데이터 중심 세계에서 대규모 데이터 세트를 효율적으로 필터링하고 관리하는 것은 기업과 개발자 모두에게 매우 중요합니다. 재무 보고서든 영업 분석이든, 적절한 도구를 사용하면 워크플로를 크게 간소화할 수 있습니다. 이 분야의 강력한 기능 중 하나는 사용자가 특정 기준에 따라 데이터를 원활하게 필터링할 수 있는 Excel 자동 필터 기능입니다. 이 튜토리얼에서는 Excel 파일 작업을 프로그래밍 방식으로 간소화하는 강력한 라이브러리인 Aspose.Cells for .NET을 사용하여 "EndsWith" 필터를 구현하는 방법을 자세히 살펴보겠습니다.
@@ -156,11 +149,3 @@ Autofilter "EndsWith"를 구현하는 것이 유익할 수 있는 실제 시나�
 - **무료 체험**: 무료 버전으로 시작하세요 [Aspose 릴리스](https://releases.aspose.com/cells/net/)
 - **임시 면허**: 임시 라이선스를 통해 전체 기능 액세스를 신청하세요. [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: 커뮤니티에 가입하여 질문을 올려보세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Converti il set di dati in Excel e popola un modello Excel
 url: /it/net/templates-reporting/convert-dataset-to-excel-and-populate-an-excel-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti dataset in Excel e popola un modello Excel
 
 Se hai bisogno di **convertire un dataset in Excel** e compilare automaticamente una cartella di lavoro esistente, questa guida ti mostra come farlo con Aspose.Cells per .NET. Imparerai come **caricare un modello Excel**, sostituire i marker intelligenti con i dati e **generare Excel dal modello** in poche righe di codice.
@@ -213,8 +209,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Aggiungi commento Excel – Come popolare un modello Excel con Smart Markers](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Come caricare il modello e creare un report Excel con SmartMarker](/cells/hindi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
 - [Tutorial su modelli Excel e reporting per Aspose.Cells Java](/cells/english/java/templates-reporting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

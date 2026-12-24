@@ -49,10 +49,6 @@ title: Expandir marcadores inteligentes de la hoja de cálculo en C# para planti
 url: /es/net/smart-markers-dynamic-data/expand-worksheet-smart-markers-in-c-for-excel-templates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Expand worksheet smart markers in C# for Excel templates
 
 Si necesitas **expandir marcadores inteligentes de hoja de cálculo** en una aplicación C#, esta guía te muestra exactamente cómo hacerlo. Aprenderás a **recorrer colecciones de hojas Excel** y **llenar plantillas Excel C#** sin escribir bucles manuales ni código celda por celda.
@@ -250,8 +246,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Automate Excel Workbooks with Aspose.Cells .NET&#58; Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Create Excel Template with Smart Markers in C# – Complete Guide](/cells/english/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
 - [How to create smart marker data and fill Excel template data](/cells/english/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

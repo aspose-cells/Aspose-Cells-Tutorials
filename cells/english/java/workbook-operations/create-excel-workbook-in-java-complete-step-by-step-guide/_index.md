@@ -42,10 +42,6 @@ title: Create Excel Workbook in Java – Complete Step‑by‑Step Guide
 url: /java/workbook-operations/create-excel-workbook-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook in Java – Complete Step‑by‑Step Guide
 
 Ever needed to **create Excel workbook** from scratch in Java but weren’t sure where to begin? You’re not alone. Many developers hit a wall when the first requirement is “output cell value” after applying a complex formula. In this tutorial we’ll walk through a real‑world example that shows you exactly how to **set Excel formula**, turn an **array to range Excel**, and finally **output cell value** using the powerful `WRAPROWS` function.
@@ -223,17 +219,10 @@ Give it a spin, tweak the array, and watch the cells update instantly. When you�
 
 Happy coding, and feel free to drop a comment if anything feels fuzzy—you’ve just mastered a core piece of Excel automation in Java!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Excel Workbook with Aspose.Cells Java - Complete Guide](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

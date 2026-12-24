@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 Java에서 Excel 소계 자동화
 ## 소개
 대용량 데이터 세트를 관리하려면 데이터를 효율적으로 요약해야 하는 경우가 많습니다. 특히 Java를 사용하여 스프레드시트를 작업할 때 프로그래밍 방식으로 소계를 적용하는 것은 이를 달성하는 강력한 방법입니다. 이 튜토리얼에서는 Excel 파일에 소계를 추가하는 프로세스를 자동화하는 방법을 안내합니다. **자바용 Aspose.Cells**Aspose.Cells의 강력한 API를 활용하면 Java 애플리케이션에서 직접 데이터 분석 작업을 간소화할 수 있습니다.
@@ -150,11 +143,3 @@ Aspose.Cells에는 JDK 8 이상이 필요합니다.
 - **무료 체험**: [Aspose.Cells 무료 체험판](https://releases.aspose.com/cells/java/)
 - **임시 면허**: [임시 면허증을 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

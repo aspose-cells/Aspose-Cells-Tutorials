@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Kullanarak Yazdırma İçin .NET Çalışma Kitabını Yapılandırma ve Kaydetme: FitToPages Kılavuzu
 
 ## giriiş
@@ -179,11 +172,3 @@ A5: Aspose destek forumu şu adreste mevcuttur: [Aspose Forum](https://forum.asp
 - **Satın almak**: Tam erişim için ziyaret edin [Aspose Satın Alma](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme ve Geçici Lisans**: Denemeyle başlayın veya geçici bir lisans talep edin [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Yardıma mı ihtiyacınız var? Topluluk tartışmasına katılın [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

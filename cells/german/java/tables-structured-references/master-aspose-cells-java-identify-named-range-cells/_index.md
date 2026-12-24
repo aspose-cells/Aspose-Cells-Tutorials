@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutorial: Aspose.Cells Java beherrschen, um Zellen in einem benannten Bereich zu identifizieren
 
 ## Einführung
@@ -198,11 +191,3 @@ Um die Funktionen von Aspose.Cells noch weiter zu erforschen, können Sie sich m
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich mit Aspose.Cells auf Ihre Reise und bringen Sie Ihre Java-Anwendungen auf ein neues Niveau!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

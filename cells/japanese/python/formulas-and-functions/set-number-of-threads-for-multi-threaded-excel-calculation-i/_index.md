@@ -28,10 +28,6 @@ title: PythonでマルチスレッドExcel計算のスレッド数を設定す�
 url: /ja/python/formulas-and-functions/set-number-of-threads-for-multi-threaded-excel-calculation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Number of Threads for Multi‑Threaded Excel Calculation in Python
 
 Excel の数式計算を **スレッド数を設定** して高速化したいと思ったことはありませんか？ あなただけではありません—多くのデータエンジニアが大規模ブックで CPU が止まる壁にぶつかります。 良いニュースは、数行の Python だけで **マルチスレッド計算を有効化** し、 **Excel の計算速度を劇的に向上** させられることです。
@@ -241,8 +237,3 @@ Python で駆動する Excel ワークフローに **スレッド数を設定** 
 - [Optimize Excel Calculations Using Aspose.Cells Java: Mastering Calculation Chains for Efficient Workbook Processing](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Set Excel First Page Number](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

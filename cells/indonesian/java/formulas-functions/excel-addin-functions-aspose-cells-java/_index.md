@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Registrasi Fungsi Add-In Excel dengan Aspose.Cells Java
 
 ## Bevezetés
@@ -210,11 +203,3 @@ Jelajahi lebih banyak fitur yang ditawarkan oleh Aspose.Cells atau integrasikan 
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda untuk memanfaatkan sepenuhnya fungsi Excel di Java dengan Aspose.Cells. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

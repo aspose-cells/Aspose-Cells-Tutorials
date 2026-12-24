@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells Java: Memutar Teks dengan Bentuk di Excel
 
 ## Bevezetés
@@ -199,11 +192,3 @@ Dalam tutorial ini, kami telah mempelajari cara memanipulasi teks dalam bentuk d
 - Lisensi sementara: [Lisensi Aspose](https://purchase.aspose.com/temporary-license/)
 
 Bereksperimenlah dengan teknik ini, dan tingkatkan manipulasi dokumen Excel Anda ke tingkat berikutnya menggunakan Aspose.Cells untuk Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a detecção de formato de arquivo com Aspose.Cells .NET
 
 ## Introdução
@@ -189,11 +182,3 @@ Pronto para aprimorar seus aplicativos .NET? Experimente implementar essas técn
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)
 - [Baixe Aspose.Cells para .NET](https://releases.aspose.com/cells/net/)
 - [Licença de compra](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

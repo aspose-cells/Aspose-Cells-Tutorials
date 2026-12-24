@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Funktionen zur Einrichtung von Arbeitsblattseiten
 
 ## Einführung
@@ -82,11 +76,3 @@ Erfahren Sie, wie Sie den Druckbereich in einem Excel-Arbeitsblatt mit Aspose.Ce
 Erfahren Sie in dieser leicht verständlichen Anleitung, wie Sie die Druckqualität für Arbeitsblätter in Aspose.Cells für .NET implementieren. Perfekt für die effiziente Verwaltung von Excel-Dokumenten.
 ### [Implementieren des Drucktitels im Arbeitsblatt](./implement-print-title/)
 Erfahren Sie in diesem einfachen Schritt-für-Schritt-Tutorial, wie Sie mit Aspose.Cells für .NET Drucktitel in Excel-Arbeitsblättern implementieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

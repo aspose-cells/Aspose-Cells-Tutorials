@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إرسال الشكل للأمام أو للخلف في Excel
 
 ## مقدمة
@@ -117,11 +111,3 @@ Console.WriteLine("SendShapeFrontOrBackInWorksheet executed successfully.\r\n");
 يمكنك زيارة منتدى مجتمعهم للحصول على أي دعم أو استفسارات [هنا](https://forum.aspose.com/c/cells/9).
 ### هل هناك ترخيص مؤقت متاح لـ Aspose.Cells؟  
 نعم يمكنك طلب ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange utskriftsalternativ för Excel
 
 ## Introduktion
@@ -164,11 +158,3 @@ Besök Aspose-forumet för support [här](https://forum.aspose.com/c/cells/9).
 
 ### Är Aspose.Cells lämpligt för stora Excel-filer?  
 Absolut! Aspose.Cells är utformat för att hantera stora Excel-filer effektivt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

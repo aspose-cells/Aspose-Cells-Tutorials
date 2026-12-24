@@ -54,10 +54,6 @@ title: Jak osadzić czcionki przy zapisywaniu Excela jako HTML – kompletny prz
 url: /pl/java/excel-import-export/how-to-embed-fonts-when-saving-excel-as-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzić czcionki przy zapisywaniu Excela jako HTML – kompletny przewodnik
 
 Jeśli potrzebujesz **jak osadzić czcionki** podczas eksportowania skoroszytu Excel do HTML, ten przewodnik pokaże Ci dokładne kroki. Osadzanie czcionek zapewnia, że wygenerowany plik HTML wyświetla taką samą typografię jak oryginalny skoroszyt, nawet na systemach, które nie mają wymaganych krojów pisma. Dowiesz się także, jak **włączyć osadzanie czcionek** przy użyciu Aspose.Cells for Java, niezawodnego sposobu na **zapisanie Excela jako HTML** z pełną wiernością wizualną.
@@ -211,8 +207,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak osadzić czcionki przy zapisywaniu Excela do HTML z Aspose.Cells dla C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
 - [Jak używać wrapcols i osadzać czcionki przy zapisywaniu Excela do HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
 - [Jak osadzić czcionki w HTML przy zapisywaniu skoroszytu](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

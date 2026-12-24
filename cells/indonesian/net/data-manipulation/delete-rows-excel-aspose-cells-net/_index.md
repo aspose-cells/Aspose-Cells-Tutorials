@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hapus Beberapa Baris di Excel dengan Aspose.Cells .NET
 
 ## Bevezetés
@@ -139,11 +132,3 @@ Untuk bacaan dan eksplorasi lebih lanjut:
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Terapkan solusi ini hari ini dan lihat bagaimana Aspose.Cells untuk .NET dapat meningkatkan kemampuan penanganan data Excel Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Jak zapisać skoroszyt jako CSV z niestandardowym formatowaniem w C#
 url: /pl/net/csv-file-handling/how-to-save-workbook-as-csv-with-custom-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać skoroszyt jako CSV z niestandardowym formatowaniem w C#
 
 Jeśli potrzebujesz **zapisać skoroszyt jako CSV** kontrolując precyzję dziesiętną, cytowanie wartości i obsługę dat w erze japońskiej, ten samouczek pokaże Ci, jak to zrobić przy użyciu Aspose.Cells dla .NET. Nauczysz się **eksportować Excel do CSV**, **ustawiać format liczbowy w Excelu** i **cytować wartości CSV**, aby wynik odpowiadał typowym wymaganiom wymiany danych.
@@ -194,8 +190,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Zapisz skoroszyt jako CSV – Kompletny przewodnik po eksporcie Excel do CSV z kontrolą](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
 - [Zapisz skoroszyt jako CSV w C# – Eksport Excel do CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
 - [Utwórz i zapisz skoroszyt Excel jako PDF w ASP.NET przy użyciu Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

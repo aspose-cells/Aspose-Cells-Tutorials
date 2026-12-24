@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo abrir archivos cifrados de Excel con Aspose.Cells para .NET: una guía segura
 
 Abrir archivos de Excel cifrados es crucial para los desarrolladores que manejan datos confidenciales. Con Aspose.Cells para .NET, puede gestionar esta tarea de forma segura y eficiente. Esta guía le muestra cómo usar Aspose.Cells para abrir archivos de Excel cifrados.
@@ -126,11 +119,3 @@ Explora más en [Documentación de Aspose](https://reference.aspose.com/cells/ne
 - **Prueba gratuita**:Comience con una prueba gratuita para probar sus funciones [aquí](https://releases.aspose.com/cells/net/).
 - **Licencia temporal**:Solicitar una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**Únase a la discusión y obtenga ayuda de la comunidad en [Foros de soporte de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

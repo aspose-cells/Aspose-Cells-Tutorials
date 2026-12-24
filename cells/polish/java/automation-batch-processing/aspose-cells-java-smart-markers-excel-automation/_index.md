@@ -62,12 +62,6 @@ url: /pl/java/automation-batch-processing/aspose-cells-java-smart-markers-excel-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Smart Markers: Automatyzacja Excela w Javie
 
 ## Wprowadzenie
@@ -279,12 +273,3 @@ O: Upewnij się, że nazwa znacznika dokładnie odpowiada nazwie źródła danyc
 - [Mistrzostwo Aspose.Cells Java: Implementacja inteligentnych znaczników i formuł dla automatyzacji Excela](/cells/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)  
 - [Mistrz Aspose.Cells Java: Tworzenie skoroszytów i wykorzystanie inteligentnych znaczników do manipulacji danymi](/cells/java/data-manipulation/master-aspose-cells-java-workbook-smart-markers/)  
 - [Tworzenie dynamicznych raportów Excel przy użyciu Aspose.Cells Java i inteligentnych znaczników](/cells/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

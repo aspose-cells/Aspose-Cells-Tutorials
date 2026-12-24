@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αυτοματοποίηση περιοχών εκτύπωσης Excel με Aspose.Cells για Java: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -186,11 +179,3 @@ System.out.println("Workbook saved with updated print area.");
 - **Φόρουμ Υποστήριξης**: [Κοινότητα Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε το ταξίδι σας για να αυτοματοποιήσετε την επεξεργασία του Excel με το Aspose.Cells και να μεταμορφώσετε τον τρόπο που χειρίζεστε τα δεδομένα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

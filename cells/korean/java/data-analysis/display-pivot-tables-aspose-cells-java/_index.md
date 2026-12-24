@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 피벗 테이블 표시: 컴팩트, 개요 및 표 형식
 
 ## 소개
@@ -185,12 +178,3 @@ Aspose.Cells의 포괄적인 기능을 살펴보고 더욱 고급 기능을 탐�
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license/) 
 
 여러분의 프로젝트에 이러한 솔루션을 구현하고 Aspose.Cells Java의 강력한 기능을 살펴보세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

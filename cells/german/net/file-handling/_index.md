@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dateiverwaltung
 
 ## Einführung
@@ -36,11 +30,3 @@ Nutzen Sie die Möglichkeiten der Dateispeicherung in .NET mit Aspose.Cells. Ler
 Erfahren Sie in dieser Schritt-für-Schritt-Anleitung mit vielen Beispielen, wie Sie mit Aspose.Cells für .NET eine Excel-Datei in einem Stream speichern.
 ### [Textdatei mit benutzerdefiniertem Trennzeichen speichern](./file-saving-text-file-with-custom-separator/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET eine Textdatei mit einem benutzerdefinierten Trennzeichen speichern. Schritt-für-Schritt-Anleitung und Tipps inklusive.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

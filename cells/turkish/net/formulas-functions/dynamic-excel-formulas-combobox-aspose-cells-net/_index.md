@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Dinamik Excel Formülleri ve ComboBox'ları Uygulama
 
 ## giriiş
@@ -173,12 +166,3 @@ Adlandırılmış aralıklar oluşturmayı, bu aralıklara bağlı ComboBox'lar 
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuz, dinamik ve etkileşimli Excel raporlarını kolaylıkla oluşturmanızı sağlar. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

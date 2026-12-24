@@ -50,10 +50,6 @@ title: Étendre les marqueurs intelligents de feuille de calcul en C# pour les m
 url: /fr/net/smart-markers-dynamic-data/expand-worksheet-smart-markers-in-c-for-excel-templates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Étendre les marqueurs intelligents de feuille de calcul en C# pour les modèles Excel
 
 Si vous devez **étendre les marqueurs intelligents de feuille de calcul** dans une application C#, ce guide vous montre exactement comment le faire. Vous apprendrez à **boucler les collections de feuilles Excel** et à **remplir les modèles Excel C#** sans écrire de boucles manuelles ou de code cellule par cellule.
@@ -261,8 +257,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Automatiser les classeurs Excel avec Aspose.Cells .NET : Utiliser les Smart Markers pour un traitement de données efficace](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Créer un modèle Excel avec des Smart Markers en C# – Guide complet](/cells/english/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
 - [Comment créer des données de smart marker et remplir un modèle Excel](/cells/english/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

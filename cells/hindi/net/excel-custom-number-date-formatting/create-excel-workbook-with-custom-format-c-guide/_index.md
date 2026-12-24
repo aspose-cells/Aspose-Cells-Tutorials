@@ -77,10 +77,6 @@ title: कस्टम फ़ॉर्मेट के साथ एक्से
 url: /hi/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कस्टम फ़ॉर्मेट के साथ Excel वर्कबुक बनाएं – C# गाइड
 
 क्या आपको कभी **Excel वर्कबुक** को शून्य से बनाना पड़ा, किसी सेल में संख्या डालनी पड़ी, और फिर उस फ़ाइल को CSV के रूप में भेजना पड़ा? आप अकेले नहीं हैं। कई रिपोर्टिंग पाइपलाइन में Excel फ़ाइल बनाने का मुख्य उद्देश्य इसे किसी ऐसे सिस्टम को देना होता है जो केवल CSV समझता है, और फ़ॉर्मेटिंग सही करना अक्सर मुश्किल होता है।  
@@ -224,8 +220,3 @@ workbook.Save(outputPath, options);
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/hindi/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/hindi/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

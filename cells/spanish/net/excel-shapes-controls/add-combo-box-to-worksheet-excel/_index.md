@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar cuadro combinado a una hoja de cálculo en Excel
 
 ## Introducción
@@ -146,11 +140,3 @@ Aspose.Cells admite guardar archivos en múltiples formatos como XLSX, XLS, CSV,
 No, no hay un límite estricto; puedes agregar tantos cuadros combinados como requiera tu proyecto.
 ### ¿Cómo puedo obtener soporte para Aspose.Cells?
 Puede obtener ayuda de la [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

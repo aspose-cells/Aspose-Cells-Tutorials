@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 워크시트의 특정 셀 보호
 
 ## 소개
@@ -106,11 +100,3 @@ Aspose.Cells for .NET을 사용하여 Excel 워크시트의 특정 셀을 보호
 워크시트 보호를 해제하려면 다음을 사용하세요. `Unprotect()` 이 방법은 보호 중에 비밀번호가 설정된 경우 선택적으로 비밀번호를 제공합니다.
 ### Aspose.Cells를 사용해 수식이나 차트를 추가하는 등 다른 Excel 조작을 할 수 있나요?
 물론입니다! Aspose.Cells는 수식 추가, 차트 생성 등 다양한 Excel 작업을 수행할 수 있는 강력한 라이브러리입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

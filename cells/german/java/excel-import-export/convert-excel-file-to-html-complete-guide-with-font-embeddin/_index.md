@@ -58,10 +58,6 @@ title: Excel-Datei in HTML konvertieren – Vollständiger Leitfaden mit Schrift
 url: /de/java/excel-import-export/convert-excel-file-to-html-complete-guide-with-font-embeddin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Datei in HTML konvertieren – Vollständiger Leitfaden mit Schriftart‑Einbettung
 
 Haben Sie jemals **Excel-Datei in HTML konvertieren** müssen, waren sich aber Sorgen, dass die Schriftarten im Browser falsch dargestellt werden? Sie sind nicht allein. In vielen Reporting‑Szenarien ist das Layout in Excel perfekt, doch die HTML‑Ausgabe verwendet generische Schriftarten, was das Design zerstört.  
@@ -252,8 +248,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel nach HTML konvertieren mit Aspose.Cells Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Excel nach HTML mit Tooltips konvertieren mit Aspose.Cells für .NET: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Kommentare beim Speichern einer Excel‑Datei als HTML exportieren](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Hoe een Excel‑sjabloon vullen met gegevens met behulp van Aspose.Cells
 url: /nl/java/templates-reporting/how-to-populate-excel-template-with-data-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Excel‑sjabloon vullen met gegevens met Aspose.Cells
 
 Als je **een Excel‑sjabloon wilt vullen met gegevens**, laat deze gids je precies zien hoe je dat doet. Je ziet ook hoe je **een Excel‑rapport uit een sjabloon genereert** zodra de markers zijn verwerkt, zodat je een voltooid werkboek kunt leveren aan gebruikers of downstream‑systemen.
@@ -266,8 +262,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Sjabloongegevensbinding in Excel: Sjablonen vullen met C#](/cells/english/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
 - [Gegevens exporteren naar Excel: Een sjabloon vullen vanuit een array in C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [Data herhalen in Excel – Sjabloon vullen met SmartMarker](/cells/english/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

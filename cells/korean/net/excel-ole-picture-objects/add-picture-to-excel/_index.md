@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크시트에 그림 추가
 
 ## 소개
@@ -94,11 +88,3 @@ Aspose.Cells for .NET을 사용하여 Excel 워크시트에 그림을 추가하�
 이미지 경로가 올바른지, 이미지 파일이 지정된 디렉토리에 있는지 확인하세요.
 ### 여러 셀에 이미지를 배치할 수 있나요?
 네! 원하는 행과 열 인덱스를 지정하여 여러 셀을 덮도록 이미지를 배치할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

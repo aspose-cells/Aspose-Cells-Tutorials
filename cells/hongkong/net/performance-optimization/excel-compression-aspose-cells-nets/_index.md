@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 壓縮等級優化 Excel 檔案大小
 
 ## 介紹
@@ -184,12 +177,3 @@ A5：當然可以，使用腳本或輕鬆整合到您現有的自動化工作流
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 
 使用 Aspose.Cells .NET 將您的 Excel 檔案管理提升到新的水平，並享受無縫、最佳化的效能。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ title: Hoe Excel opslaan als PowerPoint met Aspose.Cells in C#
 url: /nl/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Excel opslaan als PowerPoint met Aspose.Cells in C#
 
 Als je programmatically **Excel als PowerPoint wilt opslaan**, biedt deze tutorial een complete, kant‑klaar oplossing. Of je nu een rapportage‑engine bouwt of een geautomatiseerde slide‑generator, de onderstaande stappen laten je een Excel-werkblad omzetten naar een bewerkbare PPTX‑slide in slechts een paar regels code.
@@ -209,8 +205,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Excel opslaan als PowerPoint met C# en Aspose.Cells](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
 - [Hoe PPTX opslaan vanuit Excel – Complete gids om Excel‑blad naar PowerPoint te exporteren](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
 - [Excel naar PowerPoint converteren – Volledige stap‑voor‑stap gids](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

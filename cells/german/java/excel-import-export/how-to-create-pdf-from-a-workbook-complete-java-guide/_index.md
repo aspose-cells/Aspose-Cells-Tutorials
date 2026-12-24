@@ -23,10 +23,6 @@ title: Wie man ein PDF aus einer Arbeitsmappe erstellt – Vollständiger Java-L
 url: /de/java/excel-import-export/how-to-create-pdf-from-a-workbook-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man PDF aus einer Arbeitsmappe erstellt – Vollständiger Java‑Leitfaden
 
 Haben Sie sich jemals gefragt, **wie man PDF** direkt aus einer Excel‑Arbeitsmappe erstellt, ohne Drittanbieter‑Konverter zu jonglieren? Sie sind nicht allein. Viele Entwickler stoßen an Grenzen, wenn sie einen schnellen PDF‑Export, eine HTML‑Vorschau oder ausgefallene Array‑Formeln benötigen – alles in einem Schritt.  
@@ -294,8 +290,3 @@ GridJs ist ein leichtgewichtiges JavaScript‑Raster, das Aspose in HTML rendern
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

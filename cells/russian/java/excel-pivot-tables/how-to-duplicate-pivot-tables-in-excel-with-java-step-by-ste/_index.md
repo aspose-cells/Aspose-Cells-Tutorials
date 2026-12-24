@@ -63,10 +63,6 @@ title: Как дублировать сводные таблицы в Excel с �
 url: /ru/java/excel-pivot-tables/how-to-duplicate-pivot-tables-in-excel-with-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как дублировать сводные таблицы в Excel с помощью Java – пошаговое руководство
 
 Если вам нужно **how to duplicate pivot** таблицы в рабочей книге Excel, этот учебник покажет вам полное готовое решение. С помощью Aspose.Cells for Java вы можете скопировать сводную таблицу вместе с её исходными данными, скопировав базовый диапазон, а затем сохранив результат как новую рабочую книгу.
@@ -270,7 +266,6 @@ public class DuplicatePivot {
             destSheet
 ```
 
-
 ## Что вам стоит изучить дальше?
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
@@ -278,8 +273,3 @@ public class DuplicatePivot {
 - [Как скопировать сводную таблицу в Java – Полное руководство Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [Как создавать сводные таблицы в Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Как обновить источник сводной таблицы Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

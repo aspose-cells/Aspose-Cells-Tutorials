@@ -70,10 +70,6 @@ title: Pivot tábla másolása új munkafüzetbe, alakzat exportálása PowerPoi
 url: /hu/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot tábla másolása új munkafüzetbe, alakzat exportálása PowerPointba
 
 Ha **copy pivot table to new workbook**-t kell végrehajtani a funkcionalitás megőrzése mellett, ez az útmutató pontosan megmutatja, hogyan teheted ezt meg az Aspose.Cells segítségével. Emellett megtekintheted a leggyorsabb módot a **export an editable shape to PowerPoint**-ra, így a szövegdoboz a konverzió után is szerkeszthető marad.
@@ -236,8 +232,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Új munkafüzet létrehozása – Hogyan másolj egy munkalapot pivot táblával](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Pivot tábla másolása és Excel exportálása PPTX-be az Aspose.Cells segítségével](/cells/english/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
 - [Új munkafüzet létrehozása C#‑ban – Pivot tábla másolása](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

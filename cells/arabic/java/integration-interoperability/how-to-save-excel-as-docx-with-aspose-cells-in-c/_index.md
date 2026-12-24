@@ -36,10 +36,6 @@ title: كيفية حفظ ملف Excel كـ DOCX باستخدام Aspose.Cells ف
 url: /ar/java/integration-interoperability/how-to-save-excel-as-docx-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ Excel كملف DOCX باستخدام Aspose.Cells في C#
 
 إذا كنت بحاجة إلى **حفظ Excel كملف DOCX**، فإن هذا الدليل يشرح لك الخطوات الدقيقة المطلوبة في C#. سواء كنت تريد **تحويل Excel إلى Word** للتحرير اللاحق أو تضمين مخطط Excel داخل تقرير Word، فإن الحل أدناه يتعامل مع كلا السيناريوهين بأقل قدر من الشيفرة.
@@ -241,8 +237,6 @@ class Program
 
 ### ناتج وحدة التحكم المتوقع
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك الخاصة.
@@ -250,8 +244,3 @@ class Program
 - [كيفية تحويل ملفات Excel إلى DOCX باستخدام Aspose.Cells for .NET في C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
 - [إنشاء وحفظ مصنف Excel كملف PDF في ASP.NET باستخدام Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [كيفية إنشاء وحفظ مصنف Excel كملف ODS باستخدام Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

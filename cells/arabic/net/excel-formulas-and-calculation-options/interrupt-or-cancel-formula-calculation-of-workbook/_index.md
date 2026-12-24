@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مقاطعة أو إلغاء حساب صيغة المصنف
 
 ## مقدمة
@@ -89,12 +83,3 @@ wb.CalculateFormula(opts);
 نعم! يمكنك تطبيق منطق وحسابات متنوعة بناءً على احتياجات تطبيقك، بما في ذلك شروط مقاطعة الحسابات كما هو موضح في هذا البرنامج التعليمي.
 ### أين يمكنني العثور على الدعم لـ Aspose.Cells؟
 يمكنك الحصول على الدعم من خلال منتدى Aspose [هنا](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

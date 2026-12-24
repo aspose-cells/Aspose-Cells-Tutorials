@@ -48,10 +48,6 @@ title: Создание рабочей книги Excel на C# – Полное
 url: /ru/net/data-loading-and-parsing/create-excel-workbook-c-full-guide-to-read-dates-from-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel Workbook C# – Полное руководство по чтению дат из ячеек
 
 Когда‑то вам нужно **create Excel workbook C#**, но вы не знаете, как извлечь дату из ячейки? Вы не одиноки. Будь то импорт устаревших данных, построение инструмента отчётности или простая автоматизация таблицы, правильная работа с датами может стать настоящей головной болью — особенно когда источник использует не‑григорианский календарь.
@@ -275,8 +271,3 @@ namespace ExcelDateDemo
 - [Master Excel Manipulation with Aspose.Cells for Java: Workbook Operations and Cell Styling Tutorial](/cells/english/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [Excel Operations Aspose Cells Java Workbook Cell Iteration](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
 - [Excel Operations Aspose Cells Java Workbook Loading Cell Counting](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

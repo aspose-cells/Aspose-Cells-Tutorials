@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシートからスレッドコメントを削除する
 
 ## 導入
@@ -92,12 +86,3 @@ Aspose.Cells は、Excel のスレッド コメントと通常のコメントを
 はい、Aspose.Cells は、XLS や新しい XLSX などの古い形式を含む、Excel のすべてのバージョンと互換性があります。
 ### ライブラリはマルチスレッドをサポートしていますか?
 Aspose.Cells は主にシングルスレッドでの使用向けに設計されていますが、必要に応じてアプリケーション ロジックにスレッドを実装できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

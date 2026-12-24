@@ -30,10 +30,6 @@ title: Jak exportovat kontingenční tabulku jako PNG – kompletní průvodce v
 url: /cs/java/excel-pivot-tables/how-to-export-pivot-table-as-png-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat kontingenční tabulku jako PNG – Kompletní průvodce pro Java
 
 Už jste se někdy zamýšleli **jak exportovat pivot** data z Excel sešitu, aniž byste ztratili jeho stylování? Možná potřebujete ten pivot graf pro zprávu, přílohu e‑mailu nebo rychlý náhled na dashboardu. V tomto tutoriálu projdeme přesně kroky k **uložení rozsahu jako PNG** pomocí Aspose.Cells pro Java a vysvětlíme, proč je každý řádek důležitý. Žádné zbytečnosti, jen funkční řešení, které můžete dnes zkopírovat‑vložit.
@@ -202,8 +198,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak exportovat list Excelu do PNG pomocí Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Export Excel sešitu jako obrázek pomocí Aspose.Cells pro Java: krok za krokem](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Jak vytvořit kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: komplexní průvodce](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

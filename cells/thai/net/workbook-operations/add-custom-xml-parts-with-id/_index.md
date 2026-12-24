@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มส่วน XML ที่กำหนดเองพร้อม ID ลงในเวิร์กบุ๊ก
 
 ## การแนะนำ
@@ -113,12 +107,3 @@ Aspose.Cells เป็นไลบรารี .NET ที่แข็งแก�
 หากคุณไม่ทราบ ID คุณสามารถวนซ้ำผ่าน `CustomXmlParts` การรวบรวมเพื่อดูชิ้นส่วนที่มีอยู่และ ID ของชิ้นส่วนเหล่านั้น ทำให้ระบุและเข้าถึงได้ง่าย
 ### ฉันสามารถหาทรัพยากรเพิ่มเติมหรือการสนับสนุนสำหรับ Aspose.Cells ได้จากที่ใด  
 คุณสามารถตรวจสอบได้ [เอกสารประกอบ](https://reference.aspose.com/cells/net/) เพื่อรับคำแนะนำโดยละเอียดหรือเยี่ยมชม [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9) เพื่อช่วยเหลือชุมชน
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

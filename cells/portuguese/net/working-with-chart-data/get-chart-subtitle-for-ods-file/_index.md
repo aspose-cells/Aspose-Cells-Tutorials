@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter legenda do gráfico para arquivo ODS
 
 ## Introdução
@@ -143,11 +137,3 @@ Você pode solicitar uma licença temporária para fins de avaliação na plataf
 
 ### Onde posso encontrar suporte para o Aspose.Cells?
 O suporte está disponível no fórum Aspose, onde você pode fazer perguntas e encontrar soluções existentes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Copie de plusieurs colonnes dans Excel à l'aide d'Aspose.Cells .NET
 
 ## Introduction
@@ -166,12 +159,3 @@ Envisagez d’explorer les fonctionnalités supplémentaires offertes par Aspose
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Explorez ces ressources pour approfondir votre compréhension et améliorer vos applications avec Aspose.Cells pour .NET. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

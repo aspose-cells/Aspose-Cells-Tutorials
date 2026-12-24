@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer une image dans l'en-tête et le pied de page
 
 ## Introduction
@@ -157,11 +151,3 @@ Assurez-vous que le chemin d'accès à l'image est correct et que le fichier exi
 
 ### Où puis-je trouver de la documentation supplémentaire pour Aspose.Cells ?
 Vous pouvez trouver une documentation détaillée [ici](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

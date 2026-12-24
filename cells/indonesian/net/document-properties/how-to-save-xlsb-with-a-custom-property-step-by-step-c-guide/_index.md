@@ -24,10 +24,6 @@ title: Cara Menyimpan XLSB dengan Properti Kustom – Panduan C# Langkah demi La
 url: /id/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan XLSB dengan Properti Kustom – Tutorial C# Lengkap
 
 Pernah bertanya‑tanya **cara menyimpan XLSB** setelah Anda menambahkan sepotong metadata ke lembar? Mungkin Anda sedang membangun dasbor keuangan dan perlu menandai setiap worksheet dengan departemennya, atau Anda sekadar ingin menyematkan informasi tambahan yang tidak termasuk dalam data sel. Singkatnya, Anda perlu **membuka file XLSB**, **membuat properti kustom**, dan kemudian **menyimpan workbook** tanpa merusak format biner.
@@ -240,8 +236,3 @@ Siap untuk tantangan berikutnya? Coba enumerasi semua properti kustom yang ada, 
 Jika tutorial ini membantu, beri jempol, bagikan kepada rekan, atau tinggalkan komentar di bawah dengan kasus penggunaan Anda. Selamat coding, semoga spreadsheet Anda selalu ter‑annotasi dengan baik!
 
 ![Diagram showing the flow of opening an XLSB file, adding a custom property, and saving the workbook – how to save xlsb](https://example.com/images/save-xlsb-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

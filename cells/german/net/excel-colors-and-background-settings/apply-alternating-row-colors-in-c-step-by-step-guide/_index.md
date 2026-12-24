@@ -25,10 +25,6 @@ title: Wechselnde Zeilenfarben in C# anwenden – Schritt‑für‑Schritt‑Anl
 url: /de/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alternierende Zeilenfarben in C# anwenden – Komplettes Tutorial
 
 Haben Sie schon einmal **alternierende Zeilenfarben** in einem datengetriebenen Arbeitsblatt anwenden wollen, wussten aber nicht, wo Sie anfangen sollten? Sie sind nicht allein — die meisten Entwickler stoßen darauf, wenn sie zum ersten Mal Tabellen etwas freundlicher gestalten wollen. Die gute Nachricht? Mit nur wenigen Zeilen C# können Sie **die Zeilenhintergrundfarbe setzen**, ein **leichtes Gelb als Hintergrund hinzufügen** und erhalten ein poliertes Raster, das die Lesbarkeit sofort verbessert.
@@ -246,8 +242,3 @@ A: Ja. Unterstützt Ihre Bibliothek bedingte Regeln, können Sie dieselbe Logik 
 
 **F: Was, wenn ich **Zeilen abwechselnd färben** in einer PDF‑Tabelle statt in einem Excel‑Sheet brauche?**  
 A: Die meisten PDF‑Tabellengeneratoren (z. B. iTextSharp, PdfSharp) erlauben das Setzen eines `BackgroundColor` pro Zeile. Die gleiche Modulo‑Berechnung gilt—
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

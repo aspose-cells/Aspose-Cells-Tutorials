@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak formátovat hodnoty řady grafů v Excelu pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -183,11 +176,3 @@ A5: Prozkoumejte podrobné návody a ukázky kódu na [Dokumentace Aspose](https
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 S těmito zdroji jste dobře vybaveni k tomu, abyste mohli začít využívat Aspose.Cells pro .NET ve svých projektech. Přejeme vám šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man konfigurerar en ODS-arbetsbok och lägger till grafiska bakgrunder i Aspose.Cells för .NET
 
 ## Introduktion
@@ -174,11 +167,3 @@ A5: Använd `Workbook` klassmetoder för att ange olika egenskaper som författa
 - **Gratis provperiod**: [Aspose-utgåvor för .NET](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens**: [Ansökan om tillfällig licens från Aspose](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose Support Community](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

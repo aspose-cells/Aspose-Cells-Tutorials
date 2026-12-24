@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelの色と背景設定
 
 ## 導入
@@ -47,11 +41,3 @@ Aspose.Cells for .NET を使用して、C# で交互に行の色を設定し、�
 Aspose.Cells for .NET を使用して、C# で交互行に背景色を設定し、スプレッドシートの可読性と視覚的魅力を向上させる方法を学びます。
 ### [C# で Excel の交互行の色を適用する – 完全ガイド](./apply-alternating-row-colors-in-excel-with-c-complete-guide/)
 C# を使用して Excel の行に交互の背景色を適用し、データの可読性と視覚的な魅力を向上させる完全ガイドです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

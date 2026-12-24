@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells Java : Recherche de cellules à l'aide d'expressions régulières
 
 ### Introduction
@@ -159,11 +152,3 @@ Prêt à passer à l'étape suivante ? Essayez d'appliquer ces techniques à vo
 - **Essai gratuit :** Commencez votre essai gratuit en téléchargeant depuis [Essais gratuits d'Aspose](https://releases.aspose.com/cells/java/).
 - **Licence temporaire :** Demander un permis temporaire [ici](https://purchase.aspose.com/temporary-license/).
 - **Soutien:** Rejoignez le forum communautaire Aspose à [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

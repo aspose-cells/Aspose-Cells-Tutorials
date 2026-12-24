@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj rozszerzenie sieciowe
 
 ## Wstęp
@@ -152,11 +146,3 @@ Aspose.Cells jest przeznaczony głównie do aplikacji .NET, ale ma również wer
 
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.Cells?
 Jeśli napotkasz jakiekolwiek problemy lub będziesz mieć pytania, odwiedź stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) po pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

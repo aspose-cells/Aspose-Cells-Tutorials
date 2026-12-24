@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحكم في الموارد الخارجية باستخدام إعدادات المصنف
 
 ## مقدمة
@@ -118,12 +112,3 @@ Aspose.Cells هي مكتبة قوية مصممة لمطوري C# و.NET لإنش
 يدعم Aspose.Cells تنسيقات Excel المختلفة، بما في ذلك XLS، وXLSX، وCSV، والمزيد.
 ### أين يمكنني العثور على الدعم لـ Aspose.Cells؟
 يمكنك زيارة منتدى دعم Aspose على [منتدى أسبوزي](https://forum.aspose.com/c/cells/9) للحصول على المساعدة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

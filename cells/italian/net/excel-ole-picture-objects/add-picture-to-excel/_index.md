@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi immagine al foglio di lavoro Excel
 
 ## Introduzione
@@ -94,11 +88,3 @@ Sì! Puoi provare Aspose.Cells gratuitamente prima di acquistarlo. Basta control
 Assicurarsi che il percorso dell'immagine sia corretto e che il file immagine si trovi nella directory specificata.
 ### Posso posizionare le immagini su più celle?
 Sì! È possibile posizionare le immagini in modo che coprano più celle specificando gli indici di riga e colonna desiderati.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

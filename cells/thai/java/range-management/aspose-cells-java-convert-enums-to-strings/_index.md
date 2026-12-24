@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแปลงค่า Enum เป็นสตริงใน Excel โดยใช้ Aspose.Cells สำหรับ Java
 ## การแนะนำ
 การจัดการไฟล์ Excel ด้วยโปรแกรมอาจมีความซับซ้อน โดยเฉพาะอย่างยิ่งเมื่อคุณจำเป็นต้องควบคุมการแสดงข้อมูลอย่างแม่นยำ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells สำหรับ Java เพื่อแสดงเวอร์ชันไลบรารีและแปลงค่า enum แบบข้ามประเภท HTML เป็นสตริง ฟังก์ชันการทำงานเหล่านี้ช่วยเพิ่มความแม่นยำและความยืดหยุ่นในการจัดการไฟล์ Excel
@@ -151,11 +144,3 @@ Aspose.Cells สำหรับ Java สามารถใช้ได้ใน�
 - [ดาวน์โหลดทดลองใช้งานฟรี](https://releases.aspose.com/cells/java/)
 - [ข้อมูลใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

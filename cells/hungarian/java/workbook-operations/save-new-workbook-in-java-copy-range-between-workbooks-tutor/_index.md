@@ -37,10 +37,6 @@ title: Új munkafüzet mentése Java-ban – Tartomány másolása munkafüzetek
 url: /hu/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új munkafüzet mentése Java‑ban – Tartomány másolása munkafüzetek között – Bemutató
 
 Valaha szükséged volt **új munkafüzet mentésére** miután adatokat mozgattál egyik Excel‑fájlból a másikba, de nem tudtad, hogyan tartsd meg az eredeti formázást? Nem vagy egyedül. Sok vállalati alkalmazásban **Excel‑tartományt kell átmásolni** egy sablonból egy felhasználó által generált fájlba, és a trükk az, hogy a formázás megmaradjon az átvitel során.
@@ -212,8 +208,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan valósítsunk meg egy névvel ellátott tartományt munkafüzet‑szinttel az Aspose.Cells Java‑ban a fejlett Excel‑adatkezeléshez](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Excel munkafüzet mentése Aspose.Cells for Java‑val – Teljes útmutató](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [Excel fájl mentése Java‑ban az Aspose.Cells‑szel – A munkafüzet‑automatizálás mestersége](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

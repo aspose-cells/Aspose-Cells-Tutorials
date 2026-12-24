@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java के साथ CSV फ़ाइल हैंडलिंग में महारत हासिल करें
 
 ## परिचय
@@ -166,11 +159,3 @@ Aspose.Cells for Java का उपयोग विभिन्न परिद�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 इस गाइड का पालन करके, आप Aspose.Cells for Java का उपयोग करके CSV फ़ाइलों को आत्मविश्वास के साथ संभालने में सक्षम हो जाएँगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التعامل مع ملفات Excel في .NET باستخدام Aspose.Cells: دليل خطوة بخطوة
 
 ## مقدمة
@@ -175,11 +168,3 @@ A4: يتعامل Aspose.Cells مع الملفات الكبيرة بكفاءة. �
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 سيزودك هذا الدليل بالمعرفة اللازمة لاستخدام Aspose.Cells for .NET بفعالية في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

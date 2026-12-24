@@ -51,10 +51,6 @@ title: Zellen in Excel mit C# nach oben verschieben – Komplettanleitung
 url: /de/net/row-and-column-management/shift-cells-up-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zellen in Excel mit C# nach oben verschieben – Komplettanleitung
 
 Haben Sie sich jemals gefragt, wie man **Zellen nach oben verschiebt**, nachdem man Zeilen in einer Excel‑Datei gelöscht hat? Sie sind nicht allein. Egal, ob Sie importierte Daten aufräumen oder einen riesigen Bericht kürzen, die Fähigkeit, die ersten Zeilen zu entfernen, ohne eine Tabelle zu zerstören, ist eine unverzichtbare Fertigkeit für jeden C#‑Entwickler.
@@ -239,14 +235,8 @@ Haben Sie Fragen oder ein cooles Anwendungsbeispiel, das Sie teilen möchten? Hi
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Delete Multiple Rows in Excel with Aspose.Cells .NET&#58; A Comprehensive Guide for Data Manipulation](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

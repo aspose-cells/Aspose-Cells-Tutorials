@@ -7,12 +7,6 @@
 "weight": 38
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 数据排序和导出
 
 ## 介绍
@@ -36,11 +30,3 @@
 在本综合教程中学习如何使用 Aspose.Cells for .NET 的自定义排序列表对 Excel 中的数据进行排序。
 ### [将单元格的 HTML 字符串值导出到 Excel 中的数据表](./export-html-string-value-of-cells-to-datatable-in-excel/)
 通过简单的分步教程了解如何使用 Aspose.Cells for .NET 将 HTML 字符串值从 Excel 单元格导出到 DataTable。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: إنشاء مصنف XLSB برمجيًا – دليل جافا الكام�
 url: /ar/java/workbook-operations/create-xlsb-workbook-programmatically-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف XLSB برمجيًا – دليل Java كامل
 
 هل تساءلت يومًا كيف **create XLSB workbook programmatically** دون فتح Excel أولاً؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى ملف Excel ثنائي يحمل بيانات تعريفية إضافية — مثل معرفات المشاريع، الملاك، أو أي علامة مخصصة — مع البقاء بالكامل على البرمجة.  
@@ -189,8 +185,3 @@ public class XlsbCreator {
 - [إنشاء مصنف وتعيين حجم ورق مخصص باستخدام Aspose.Cells for Java](/cells/english/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
 - [إضافة خصائص نوع محتوى مخصصة إلى مصنفات Excel باستخدام Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات المصنف](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

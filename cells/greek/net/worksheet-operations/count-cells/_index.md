@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καταμέτρηση αριθμού κελιών στο φύλλο εργασίας
 
 ## Εισαγωγή
@@ -83,12 +77,3 @@ Console.WriteLine("Number of Cells (CountLarge): " + worksheet.Cells.CountLarge)
 Μπορείτε να εξερευνήσετε περισσότερα στο [Σελίδα τεκμηρίωσης Aspose](https://reference.aspose.com/cells/net/).
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Μπορείτε να βρείτε βοήθεια στο [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

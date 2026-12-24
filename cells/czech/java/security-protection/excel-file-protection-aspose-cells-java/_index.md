@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zabezpečte své soubory Excelu v Javě pomocí Aspose.Cells
 
 ## Zavedení
@@ -183,11 +176,3 @@ Prozkoumejte pokročilejší funkce, jako je manipulace s grafy nebo dynamické 
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Prozkoumejte dále a odemkněte nové možnosti ve vašich Java aplikacích s Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

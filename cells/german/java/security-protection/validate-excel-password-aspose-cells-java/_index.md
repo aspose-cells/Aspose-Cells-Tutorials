@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So validieren Sie Excel-Passwörter mit Aspose.Cells in Java
 
 **Entfesseln Sie die Leistungsfähigkeit der Excel-Sicherheit: Beherrschen Sie Aspose.Cells Java**
@@ -183,11 +176,3 @@ A5: Besuchen Sie die [Aspose.Cells-Dokumentation](https://reference.aspose.com/c
 - **Unterstützung**: https://forum.aspose.com/c/cells/9
 
 Entdecken Sie diese Ressourcen, um Ihr Verständnis zu vertiefen und Ihre Implementierung von Aspose.Cells in Java-Projekten zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí možností tisku v Excelu s Aspose.Cells .NET: Komplexní průvodce
 
 ## Zavedení
@@ -215,11 +208,3 @@ A: Ano, jednoduše přejděte na požadovaný list a použijte nastavení tisku,
 
 **Otázka: Jak mohu pomocí Aspose.Cells zpracovat velké soubory aplikace Excel?**
 A: Rozdělte úlohy zpracování nebo zvyšte systémové prostředky pro efektivní správu větších souborů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

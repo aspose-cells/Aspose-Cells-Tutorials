@@ -69,10 +69,6 @@ title: Aspose.Cells के साथ वर्कशीट्स स्मार
 url: /hi/java/templates-reporting/how-to-create-worksheets-smart-markers-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells के साथ वर्कशीट्स स्मार्ट मार्कर्स कैसे बनाएं
 
 यदि आपको Java वर्कबुक में **वर्कशीट्स स्मार्ट मार्कर्स** बनाने की आवश्यकता है, तो यह गाइड Aspose.Cells के साथ इसे करने के सटीक चरण दिखाता है। आप देखेंगे कि `SmartMarkerOptions` को कैसे कॉन्फ़िगर किया जाए ताकि प्रत्येक डिटेल शीट को एक अनोखा, पूर्वानुमेय नाम मिले।
@@ -255,8 +251,3 @@ public class DuplicateDetailSheetNames {
 - [Aspose.Cells Java में महारत: वर्कशीट्स में डायनामिक डेटा के लिए स्मार्ट मार्कर्स का उपयोग](/cells/english/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
 - [Aspose.Cells for Java में स्मार्ट मार्कर्स के साथ डायनामिक चार्ट बनाएं | चरण‑दर‑चरण गाइड](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Aspose Cells Java Smart Markers Worksheets](/cells/german/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

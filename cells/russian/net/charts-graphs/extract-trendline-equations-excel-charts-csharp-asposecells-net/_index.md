@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как извлечь уравнения линии тренда диаграммы с помощью Aspose.Cells .NET
 
 ## Введение
@@ -187,11 +180,3 @@ Console.WriteLine("Workbook loaded successfully.");
 - **Поддерживать**: Если у вас есть вопросы, посетите [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Следуя этому руководству, вы будете хорошо подготовлены к расширению возможностей автоматизации Excel с помощью Aspose.Cells для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

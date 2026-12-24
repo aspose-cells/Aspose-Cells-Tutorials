@@ -5,17 +5,10 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafy a tabulky v Excelu
 
 Grafy a tabulky jsou výkonné vizuální nástroje, které transformují komplexní data do snadno srozumitelných poznatků. Aspose.Cells pro .NET poskytuje vývojářům komplexní sadu nástrojů pro programově vytvářet, manipulovat a vylepšovat grafy v Excelu s bezkonkurenční flexibilitou. Tyto tutoriály vás provedou pokročilými technikami tvorby grafů, od základní tvorby grafů až po sofistikované přizpůsobení a automatizaci. Naučte se, jak generovat dynamické grafy, používat vlastní styly, interagovat s prvky grafu a exportovat vizualizace v různých formátech. Ať už vytváříte obchodní dashboardy, vědecké zprávy nebo interaktivní datové prezentace, zjistíte, jak využít Aspose.Cells k oživení vašich dat pomocí vizuálních reprezentací profesionální úrovně.
     
-
 ## Návody na tvorbu grafů a diagramů
 
 ### [Jak přidat vlastní popisky k datovým bodům grafu pomocí Aspose.Cells pro .NET](./add-custom-labels-chart-data-points-aspose-cells-net)
@@ -200,13 +193,3 @@ Naučte se, jak automatizovat převod excelových grafů do vysoce kvalitních P
 
 ### [Změna zdroje dat v grafu Excelu pomocí Aspose.Cells .NET: Komplexní průvodce](./update-excel-chart-data-source-aspose-cells-net)
 Naučte se v tomto podrobném návodu, jak aktualizovat zdroj dat grafů v Excelu pomocí Aspose.Cells pro .NET. Ideální pro automatizaci dynamických datových sad.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

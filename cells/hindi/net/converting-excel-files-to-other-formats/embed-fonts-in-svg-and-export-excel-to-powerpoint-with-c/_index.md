@@ -49,10 +49,6 @@ title: SVG में फ़ॉन्ट एम्बेड करें और C
 url: /hi/net/converting-excel-files-to-other-formats/embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG में फ़ॉन्ट एम्बेड करें और C# के साथ Excel को PowerPoint में एक्सपोर्ट करें
 
 यदि आपको C# में Excel फ़ाइलों के साथ काम करते समय **SVG में फ़ॉन्ट एम्बेड** करने की आवश्यकता है, तो यह गाइड आपको एक पूर्ण, अंत‑से‑अंत समाधान दिखाता है। आप यह भी सीखेंगे कि **Excel को PowerPoint में एक्सपोर्ट** कैसे करें, **वर्कबुक को SVG के रूप में सहेजें**, और **Aspose.Cells for .NET** का उपयोग करके **JSON से Excel को पॉपुलेट** कैसे करें।
@@ -230,8 +226,6 @@ Smart Marker टेम्पलेट में `${}` से घिरे प्
 
 नीचे एक न्यूनतम कंसोल एप्लिकेशन दिया गया है जो चारों परिदृश्यों को एक ही एक्सीक्यूटेबल में प्रदर्शित करता है। फ़ाइल पाथ को समायोजित करने के बाद आप इसे चला सकते हैं।
 
-
-
 ## आगे क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकें।
@@ -239,8 +233,3 @@ Smart Marker टेम्पलेट में `${}` से घिरे प्
 - [Excel फ़ाइलों को SVG और PowerPoint में कन्वर्ट करते समय SVG में फ़ॉन्ट एम्बेड करने का तरीका](/cells/english/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
 - [Aspose.Cells for .NET का उपयोग करके कस्टम फ़ॉन्ट्स के साथ Excel वर्कबुक को PDF के रूप में सहेजें](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [HTML में फ़ॉन्ट एम्बेड करें – Aspose.Cells के साथ Excel वर्कबुक को HTML में एक्सपोर्ट करें](/cells/english/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

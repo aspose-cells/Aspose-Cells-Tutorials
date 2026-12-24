@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Υλοποίηση του Aspose.Cells για Java: Βιβλίο εργασίας και διαχείριση στυλ
 
 ## Εισαγωγή
@@ -270,11 +263,3 @@ A5: Το αντικείμενο HtmlSaveOptions ρυθμίζει τον τρόπ
 - **Υποστήριξη:** [Φόρουμ Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Ακολουθώντας αυτό το σεμινάριο, είστε πλήρως εξοπλισμένοι για να αξιοποιήσετε το Aspose.Cells για Java στα έργα σας, ενισχύοντας την παραγωγικότητα και την αποδοτικότητα. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

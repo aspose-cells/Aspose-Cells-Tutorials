@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kelompokkan Baris dan Kolom di Excel dengan Aspose.Cells
 
 ## Bevezetés
@@ -106,12 +100,3 @@ Tentu saja. Hubungi `GroupRows` vagy `GroupColumns` metode pada setiap rentang y
 Ya, meskipun versi uji coba tersedia, Anda memerlukan lisensi untuk membuka fungsionalitas penuh. Anda bisa mendapatkan lisensi sementara [itt](https://purchase.aspose.com/temporary-license/).
 ### Bisakah saya mengelompokkan baris dan kolom dengan logika kondisional?  
 Ya! Anda dapat membuat pengelompokan bersyarat dengan memasukkan logika ke dalam kode Anda sebelum pengelompokan, tergantung pada data di setiap baris atau kolom.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إعداد صفحات Excel باستخدام Aspose.Cells .NET
 
 في عالمنا اليوم الذي يعتمد على البيانات، يُعدّ عرض المعلومات بفعالية أمرًا بالغ الأهمية. سواء كنت تُنشئ تقارير أو تُحضّر مستندات للطباعة، فإن ضبط إعدادات الصفحة الصحيحة يُحسّن بشكل كبير من سهولة القراءة والاحترافية. مع Aspose.Cells لـ .NET، ستحصل على إمكانيات فعّالة لضبط اتجاه صفحات ورقة العمل، وملاءمة المحتوى عبر صفحات متعددة، وتعيين أحجام ورق مخصصة، والمزيد. في هذا البرنامج التعليمي، سنستكشف كيفية استخدام هذه الميزات لتحسين مستندات Excel باستخدام Aspose.Cells في بيئة .NET.
@@ -175,11 +168,3 @@ workbook.Save("outputSetFirstPageNumber.xlsx");
 - [معلومات عن النسخة التجريبية المجانية والترخيص المؤقت](https://releases.aspose.com/cells/net/)
 
 باتباع هذا الدليل، يمكنك تحسين مستندات Excel الخاصة بك باستخدام ميزات إعداد الصفحات الفعّالة في Aspose.Cells لـ .NET. استكشف هذه الخيارات لتبسيط عملية إعداد مستنداتك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

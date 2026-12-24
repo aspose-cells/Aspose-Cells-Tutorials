@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 调整 Excel 单元格大小（以像素为单位）
 
 欢迎阅读这份关于使用 Aspose.Cells for .NET 调整单元格大小（以像素为单位）的全面指南。掌握动态调整大小技巧，打造更完美的电子表格布局，用于演示文稿或报告。
@@ -147,11 +140,3 @@ workbook.Save(OutputDir + "output_out.xlsx");
 - [免费试用](https://releases.aspose.com/cells/net/)
 - [临时许可证申请](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

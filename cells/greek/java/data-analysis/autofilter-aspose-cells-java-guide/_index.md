@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εφαρμόσετε το Αυτόματο φίλτρο στο Aspose.Cells για Java: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -200,12 +193,3 @@ for(int i=0; i<rowIndices.length; i++) {
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
 
 Με αυτούς τους πόρους, είστε άρτια εξοπλισμένοι για να συνεχίσετε το ταξίδι σας με το Aspose.Cells για Java και να αξιοποιήσετε πλήρως τις δυνατότητές του. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

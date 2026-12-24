@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中创建小计
 
 ## 介绍
@@ -90,11 +84,3 @@ Aspose.Cells for .NET 是一个功能强大的库，允许开发人员以编程�
 你可以 [试用免费试用版](https://releases.aspose.com/) 在决定购买之前，请先了解 Aspose.Cells 的功能。
 ### 有哪些支持选项？
 如有任何问题，您可以访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 获取帮助并与用户和开发人员社区分享见解。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

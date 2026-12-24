@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här rangordnar du data i .NET-pivottabeller med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -194,11 +187,3 @@ Ja, Aspose.Cells kan integreras i webbapplikationer skrivna i C# eller andra kom
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Implementera dessa metoder för att fullt ut utnyttja Aspose.Cells i dina .NET-applikationer och förbättra dina Excel-datahanteringsfunktioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

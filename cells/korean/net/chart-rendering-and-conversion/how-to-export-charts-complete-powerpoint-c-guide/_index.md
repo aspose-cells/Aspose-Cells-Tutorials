@@ -54,10 +54,6 @@ title: 차트 내보내는 방법 – 완전한 PowerPoint C# 가이드
 url: /ko/net/chart-rendering-and-conversion/how-to-export-charts-complete-powerpoint-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트 내보내기 – 완전한 PowerPoint C# 가이드
 
 PowerPoint 프레젠테이션에서 차트를 **내보내면서** 나중에 편집할 수 있는 기능을 유지하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 보고 파이프라인에서 차트 데이터는 PPTX 파일 안에 저장되고, 파일을 전달받은 사람은 종종 값 하나를 수정하거나 레이블을 바꿔야 합니다. 좋은 소식은 몇 줄의 C# 코드만으로 편집 가능성을 유지할 수 있으며, 동시에 삽입된 OLE 객체도 내보낼 수 있다는 것입니다.
@@ -230,8 +226,3 @@ OOXML 표준을 지원하는 모든 버전(PowerPoint 2007 이후)에서 열 �
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [How to Apply Themes to Excel Charts Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

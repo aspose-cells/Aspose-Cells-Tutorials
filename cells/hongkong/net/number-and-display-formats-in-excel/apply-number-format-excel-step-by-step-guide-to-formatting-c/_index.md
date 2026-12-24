@@ -22,10 +22,6 @@ title: 在 Excel 中套用數字格式 – 格式化欄位的逐步指南
 url: /zh-hant/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # apply number format excel – 如何在 C# 中設定 Excel 欄位樣式
 
 有沒有想過在 **apply number format excel** 的同時，還要在迴圈處理 `DataTable` 時同時設定藍色字體的標題 *以及* 貨幣格式的欄位？你並不是唯一遇到這個問題的人。大多數開發者在需要同時完成藍字標題與貨幣欄位的匯入作業時，都會卡住。好消息是，只要寫幾行 C# 程式碼並使用正確的樣式物件，就能在匯入時一次完成，無需事後再處理工作表。
@@ -268,8 +264,3 @@ class ExcelStyler
 - 嘗試為日期、百分比或自訂科學記號 **set column number format**。
 
 有什麼新想法或實作心得嗎？歡迎在留言區分享，一起持續進步。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

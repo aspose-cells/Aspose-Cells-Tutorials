@@ -23,10 +23,6 @@ title: 워크북을 PDF로 내보내기 – 완전한 C# 가이드
 url: /ko/net/conversion-to-pdf/export-workbook-to-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Workbook to PDF – Complete C# Guide
 
 Export workbook to PDF는 Excel이 설치되지 않은 이해관계자와 보고서를 공유해야 할 때 흔히 필요한 기능입니다. 이 튜토리얼에서는 **차트를 PowerPoint로 내보내는 방법**, **피벗 테이블 워크시트를 복사하는 방법**, 그리고 PDF가 화면 디자인과 정확히 동일하게 보이도록 폰트를 포함시키는 방법도 함께 보여드립니다.  
@@ -223,8 +219,3 @@ The copy operation includes the cache, not the external connection. The pivot wi
 
 - **Dynamic Data Sources** – Learn how to feed JSON or a DataTable into Smart Markers for real‑time reporting.  
 - **Advanced PDF Styling** – Explore `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

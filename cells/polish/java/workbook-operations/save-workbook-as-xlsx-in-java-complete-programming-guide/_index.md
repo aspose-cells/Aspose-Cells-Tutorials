@@ -45,10 +45,6 @@ title: Zapisz skoroszyt jako XLSX w Javie – Kompletny przewodnik programistycz
 url: /pl/java/workbook-operations/save-workbook-as-xlsx-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz skoroszyt jako XLSX w Javie – Kompletny przewodnik programistyczny
 
 Kiedykolwiek potrzebowałeś **save workbook as XLSX** z aplikacji Java, ale nie wiedziałeś od czego zacząć? Nie jesteś sam — wielu programistów napotyka ten sam problem, gdy po raz pierwszy próbują automatyzować raporty Excel.  
@@ -257,8 +253,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak zapisać skoroszyt Excel w Javie przy użyciu Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [Jak utworzyć i zapisać skoroszyt Excel jako SVG przy użyciu Aspose.Cells dla Javy](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Utwórz i zapisz skoroszyt Excel Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

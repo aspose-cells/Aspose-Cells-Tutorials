@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimalizace vykreslování v Excelu s Aspose.Cells .NET: Zvládnutí zarovnání a přesnosti textu
 
 ## Zavedení
@@ -206,11 +199,3 @@ Navštivte [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net/)
 - **Bezplatná zkušební verze**Prozkoumejte Aspose.Cells zdarma s [zkušební verze](https://releases.aspose.com/cells/net/).
 - **Dočasná licence**Získejte dočasnou licenci od [Dočasné licence Aspose](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Zapojte se do komunity a získejte pomoc na [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

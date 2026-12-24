@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imprimer la feuille avec des paramètres supplémentaires
 
 ## Introduction
@@ -97,11 +91,3 @@ Aspose.Cells propose un essai gratuit, mais pour accéder à toutes les fonction
 Vous pouvez ajuster les paramètres et les options d'impression via le `ImageOrPrintOptions` et `PrinterSettings` cours selon vos besoins.
 ### Où puis-je trouver du support pour Aspose.Cells ?  
 Vous pouvez demander de l'aide à la communauté Aspose en visitant leur [forum d'assistance](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

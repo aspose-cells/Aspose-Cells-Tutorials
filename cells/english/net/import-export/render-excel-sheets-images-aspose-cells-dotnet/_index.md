@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Render Excel Sheets as Images Using Aspose.Cells .NET for Seamless Data Visualization
 
 In today's data-driven world, effectively communicating insights from complex datasets is crucial. Visual representations of data, such as charts and images, make it easier to convey findings. If you're working with Excel files in .NET applications and need a seamless way to convert worksheets into images, this tutorial is for you. Here, we'll explore how to utilize Aspose.Cells for .NET to render Excel sheets as images with customizable options.
@@ -221,11 +214,3 @@ A: Yes, by setting the `OnlyArea` option in your image rendering configuration, 
 - **Free Trial:** [Aspose Free Trials](https://releases.aspose.com/cells/net/)
 - **Temporary License:** [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support:** [Aspose Forum for .Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

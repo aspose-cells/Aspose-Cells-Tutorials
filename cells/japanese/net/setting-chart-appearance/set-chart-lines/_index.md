@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # チャートの線を設定する
 
 ## 導入
@@ -203,11 +197,3 @@ Aspose.Cells for .NET は、.NET アプリケーションで Excel スプレッ�
 
 ### Aspose.Cells の一時ライセンスを取得するにはどうすればよいですか?  
 申請することができます [一時ライセンス](https://purchase.aspose.com/temporary-license/) Aspose Web サイトを通じて。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

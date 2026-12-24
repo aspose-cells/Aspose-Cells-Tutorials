@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Create Excel List Objects with Aspose.Cells .NET
 
 Creating dynamic and interactive Excel worksheets is essential for effective data analysis, reporting, and automation tasks. With Aspose.Cells for .NET, you can programmatically add list objects like tables with totals and filters to your Excel files efficiently. This step-by-step guide will show you how to use Aspose.Cells to create and manipulate List Objects in Excel.
@@ -172,12 +165,3 @@ In this tutorial, you've learned how to create and configure Excel List Objects 
 - [Free Trial and Temporary License](https://releases.aspose.com/cells/net/)
 
 Explore these resources to further enhance your understanding and capabilities with Aspose.Cells. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

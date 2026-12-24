@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση πρόσθετων του Office στο Excel σε PDF με το Aspose.Cells
 
 ## Εισαγωγή
@@ -80,11 +74,3 @@ Console.WriteLine("RenderOfficeAdd_InsWhileConvertingExcelToPdf executed success
 Ελέγξτε αν μπορείτε να εισαγάγετε τον χώρο ονομάτων Aspose.Cells χωρίς σφάλματα. Μπορείτε επίσης να ανατρέξετε στο [απόδειξη με έγγραφα](https://reference.aspose.com/cells/net/) για περισσότερες λεπτομέρειες.
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Cells;
 Μπορείτε να λάβετε βοήθεια από την κοινότητα Aspose και το φόρουμ υποστήριξης που βρίσκονται [εδώ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 在 Java 中创建和设置 Excel 工作簿的样式
 
 ## 介绍
@@ -254,12 +247,3 @@ Aspose.Cells for Java 为以编程方式处理 Excel 文件开辟了无限可能
 - 主要关键字：“Aspose.Cells Java”
 - 次要关键字 1：“Excel 工作簿创建”
 - 次要关键字 2：“使用 Java 来设置 Excel 单元格的样式”
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके इंडेक्स द्वारा Excel कक्षों तक पहुँचना
 
 .NET के लिए Aspose.Cells का उपयोग करके Excel सेल को उनके रो और कॉलम इंडेक्स द्वारा एक्सेस करने के बारे में इस व्यापक गाइड में आपका स्वागत है। यदि आप प्रोग्रामेटिक रूप से Excel फ़ाइलों से डेटा को हेरफेर या निकालना चाहते हैं, तो यह ट्यूटोरियल आपको आवश्यक उपकरण और तकनीक प्रदान करेगा।
@@ -131,11 +124,3 @@ Console.WriteLine("Cell Name: " + cell.Name + " Value: " + cell.StringValue);
 - **सहयता मंच:** किसी भी प्रश्न के लिए, पर जाएँ [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
 
 आज ही .NET के लिए Aspose.Cells के साथ अपनी यात्रा शुरू करें और अपने अनुप्रयोगों में Excel फ़ाइलों को संभालने के तरीके में क्रांतिकारी बदलाव लाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

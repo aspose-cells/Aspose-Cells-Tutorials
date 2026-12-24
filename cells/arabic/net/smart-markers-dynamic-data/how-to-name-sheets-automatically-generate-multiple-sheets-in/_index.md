@@ -22,10 +22,6 @@ title: كيفية تسمية الأوراق تلقائيًا – إنشاء عد
 url: /ar/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تسمية الأوراق تلقائيًا – إنشاء أوراق متعددة في C#
 
 هل تساءلت يومًا **كيف تسمية الأوراق** في مصنف Excel دون النقر يدويًا على “Rename” في كل مرة؟ لست وحدك. في العديد من سيناريوهات التقارير تنتهي بك الأمور إلى الحصول على العشرات من أوراق التفاصيل التي تحتاج إلى أسماء منهجية، والقيام بذلك يدويًا كابوس.  
@@ -236,8 +232,3 @@ class Program
 ما التالي؟ جرّب استبدال مصدر البيانات باستعلام قاعدة بيانات، جرب صيغ اللاحقة المخصصة، أو ربط مجموعات SmartMarker متعددة لإنشاء محرك تقارير كامل. السماء هي الحد عندما تدع المكتبة تتولى عمل التسمية المتكررة.
 
 إذا وجدت هذا الدليل مفيدًا، أعطه نجمة على GitHub، شاركه مع زملائك، أو اترك تعليقًا أدناه بأفكارك الخاصة لتسمية الأوراق. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

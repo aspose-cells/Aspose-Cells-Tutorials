@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して Excel グラフを PDF にエクスポートする: カスタム ページ サイズ ガイド
 
 Aspose.Cells for Javaを使えば、Excelのグラフをカスタムページサイズを維持しながら高品質なPDFとしてエクスポートできます。このチュートリアルでは、そのプロセスを解説し、見た目も美しく、プロフェッショナルなフォーマットで作成されたドキュメントの作成方法を説明します。
@@ -176,12 +169,3 @@ A: 最適な結果を得るには、Aspose.Cells 設定内で解像度やスケ�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 今すぐ Aspose.Cells for Java を使い始め、専門的または学術的なプロジェクトで Excel データを処理する方法を変革しましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Αντιγραφή γραμμών από ένα φύλλο εργασία
 url: /el/net/row-and-column-management/copy-rows-from-one-worksheet-to-another-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντιγραφή γραμμών από ένα φύλλο εργασίας σε άλλο – Πλήρης Οδηγός C# 
 
 Έχετε χρειαστεί ποτέ να **αντιγράψετε γραμμές από ένα φύλλο εργασίας σε άλλο** αλλά δεν ήσασταν σίγουροι πώς να διατηρήσετε τους τύπους και τους πίνακες Pivot ανέπαφους; Δεν είστε μόνοι. Σε πολλές αλυσίδες αναφοράς πρέπει να εξάγουμε ένα τμήμα δεδομένων από ένα κύριο φύλλο και να το τοποθετήσουμε σε ένα νέο βιβλίο εργασίας για επεξεργασία downstream. Τα καλά νέα; Με το Aspose.Cells μπορείτε να το κάνετε προγραμματιστικά, και ολόκληρη η διαδικασία απαιτεί μόνο μερικές γραμμές.
@@ -227,8 +223,3 @@ Rows successfully copied! Check C:\Data\Destination.xlsx
 - [Πώς να Αντιγράψετε Γραμμές στο Excel Χρησιμοποιώντας το Aspose.Cells για .NET: Ένας Οδηγός C#](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
 - [Αντιγραφή Φύλλου Εργασίας από Ένα Βιβλίο Εργασίας σε Άλλο χρησιμοποιώντας το Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Πώς να Εξάγετε Ορατές Γραμμές Excel Χρησιμοποιώντας το Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

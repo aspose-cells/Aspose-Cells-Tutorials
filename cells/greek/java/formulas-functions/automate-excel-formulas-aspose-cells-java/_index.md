@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αυτοματοποιήστε τους τύπους του Excel με πολλαπλασιαστικούς τύπους στο Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -208,11 +201,3 @@ public class ExcelCreator {
 ## Ενότητα Συχνών Ερωτήσεων
 1. **Τι είναι ένας τύπος διάδοσης στο Excel;**
    Ένας τύπος διάδοσης ενημερώνεται αυτόματα καθώς προστίθενται νέες γραμμές δεδομένων, εξασφαλίζοντας συνεχή ακρίβεια χωρίς χειροκίνητη παρέμβαση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

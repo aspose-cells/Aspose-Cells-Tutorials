@@ -52,10 +52,6 @@ title: Comment charger paresseusement des données Excel en Python – Guide com
 url: /fr/python/integration-and-interoperability/how-to-lazy-load-excel-data-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment charger paresseusement des données Excel en Python – Guide complet
 
 Comment charger paresseusement de grands classeurs Excel en Python est un défi commun pour quiconque manipule des gigaoctets de lignes. Vous avez déjà ouvert une feuille de calcul et vu votre script s’arrêter net ? Dans ce tutoriel, vous découvrirez **how to lazy load** des données efficacement, **how to bind worksheet** des objets, **how to limit columns**, et **how to get config** pour le composant GridJs côté client — le tout en utilisant le flux de travail simple `load excel workbook python`.
@@ -238,8 +234,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment charger efficacement des fichiers Excel en utilisant Aspose.Cells en .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
 - [Comment charger des fichiers Excel sans graphiques en utilisant Aspose.Cells pour Java : Guide complet](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [Comment charger et modifier des fichiers Excel en utilisant Aspose.Cells pour .NET : Guide complet](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

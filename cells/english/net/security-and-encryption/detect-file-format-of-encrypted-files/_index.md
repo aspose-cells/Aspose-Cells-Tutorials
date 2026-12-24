@@ -7,12 +7,6 @@ weight: 10
 url: /net/security-and-encryption/detect-file-format-of-encrypted-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detect File Format of Encrypted Files in .NET
 
 ## Introduction
@@ -84,11 +78,3 @@ Unfortunately, you won’t be able to access the file format without the passwor
 Yes, you can download a free trial version [here](https://releases.aspose.com/).
 ### Where can I find more detailed documentation?
 You can explore comprehensive documentation on Aspose.Cells [here](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

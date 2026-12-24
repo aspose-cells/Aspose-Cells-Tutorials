@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Excel Çalışma Kitaplarını Nasıl Güvence Altına Alırsınız: Kapsamlı Bir Kılavuz
 Aspose.Cells for .NET kullanarak paylaşılan Excel çalışma kitaplarını zahmetsizce güvence altına almanın gücünü açığa çıkarın. Bu kılavuzda, çalışma kitaplarını nasıl koruyacağınızı ve korumasını nasıl kaldıracağınızı, özellikleri nasıl yöneteceğinizi ve performansı nasıl optimize edeceğinizi öğreneceksiniz.
 
@@ -148,11 +141,3 @@ Uzmanlığınızı daha da geliştirmek için:
 - **İndirmek:** Aspose.Cells for .NET'in en son sürümlerine erişin [Burada](https://releases.aspose.com/cells/net/).
 - **Lisans Satın Al:** Tüm özelliklerin kısıtlama olmaksızın kilidini açmak için tam lisansı satın alın.
 - **Ücretsiz Deneme:** Aspose.Cells'in yeteneklerini değerlendirmek için ücretsiz denemeye başlayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

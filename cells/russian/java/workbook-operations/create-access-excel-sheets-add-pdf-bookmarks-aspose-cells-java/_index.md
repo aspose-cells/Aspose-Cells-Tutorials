@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создавать и получать доступ к таблицам Excel и добавлять закладки в PDF с помощью Aspose.Cells для Java
 
 ## Введение
@@ -198,11 +191,3 @@ workbook.save(outDir + "/outputCreatePdfBookmarkEntryForChartSheet.pdf", save_op
 - Временная лицензия: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/) 
 
 Начните свое путешествие с Aspose.Cells сегодня и измените свой способ взаимодействия с данными Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

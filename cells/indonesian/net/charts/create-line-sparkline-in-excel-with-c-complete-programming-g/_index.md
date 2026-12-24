@@ -31,10 +31,6 @@ title: Buat sparkline garis di Excel dengan C# – Panduan Pemrograman Lengkap
 url: /id/net/charts/create-line-sparkline-in-excel-with-c-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat line sparkline di Excel dengan C# – Panduan Pemrograman Lengkap
 
 Pernah bertanya-tanya bagaimana cara **membuat line sparkline** dalam file Excel menggunakan C#? Anda tidak sendirian—para pengembang terus bertanya, “bagaimana cara menambahkan sparkline ke laporan tanpa membuka Excel secara manual?” Kabar baiknya, dengan beberapa baris kode Anda dapat menghasilkan line sparkline yang ramping langsung di dalam workbook, tanpa UI.
@@ -244,8 +240,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik
 - [Automasi Excel: Buat Workbook dan Tambahkan ListBox Menggunakan Aspose.Cells untuk .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Automasi Excel: Buat Workbook Tambahkan ListBox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Automasi Excel: Buat Workbook Tambahkan ListBox Aspose Cells](/cells/french/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

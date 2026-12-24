@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احصل على عرض وارتفاع الورقة لطباعة ورقة العمل
 
 ## مقدمة
@@ -91,12 +85,3 @@ Aspose.Cells هي مكتبة .NET توفر مجموعة من الميزات لل
 يدعم Aspose.Cells أحجام ورق مختلفة بما في ذلك A2 وA3 وA4 وLetter وغيرها الكثير.
 ### أين يمكنني العثور على المزيد من الموارد أو الدعم لـ Aspose.Cells؟
 يمكنك التحقق من [منتدى Aspose](https://forum.aspose.com/c/cells/9) للمساعدة المجتمعية و [التوثيق](https://reference.aspose.com/cells/net/) للحصول على دروس تعليمية ومواد مرجعية.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

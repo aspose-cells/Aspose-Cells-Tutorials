@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells .NET : création et stylisation de classeurs Excel par programmation
 
 Dans l'environnement commercial actuel, axé sur les données, l'automatisation des tâches Excel peut considérablement améliorer l'efficacité et la productivité. Avec Aspose.Cells pour .NET, vous pouvez créer et styliser des fichiers Excel par programmation, ce qui vous permet de gagner du temps et de garantir la cohérence de vos flux de travail. Ce tutoriel vous guidera dans l'utilisation d'Aspose.Cells pour gérer vos classeurs Excel avec précision.
@@ -190,11 +183,3 @@ Pour plus d'informations :
 - [Version d'essai gratuite](https://releases.aspose.com/cells/net/)
 - [Acquisition de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: 'Samouczek Flat OPC Aspose: Ładowanie skoroszytu Excel w Javie'
 url: /pl/java/excel-import-export/flat-opc-tutorial-aspose-load-excel-workbook-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek Flat OPC Aspose – Ładowanie skoroszytu Excel w Javie
 
 Zastanawiałeś się kiedyś, jak **flat opc tutorial aspose** swoje pliki Excel bez walki z archiwami zip? Nie jesteś jedyny. Wielu programistów Javy potrzebuje czystej, wyłącznie XML‑owej reprezentacji arkusza kalkulacyjnego do kontroli wersji lub automatycznego porównywania, a Aspose Cells ułatwia to zadanie.
@@ -188,8 +184,3 @@ Przeszliśmy przez **flat opc tutorial aspose**, który pokazuje, jak **load exc
 - [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Javie: Przewodnik krok po kroku](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Jak ładować i zapisywać Excel jako CSV przy użyciu Aspose.Cells dla Java: Kompletny przewodnik](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Jak tworzyć i eksportować Excel do HTML przy użyciu Aspose.Cells Java | Przewodnik po operacjach skoroszytu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

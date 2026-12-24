@@ -24,10 +24,6 @@ title: 'Vazba dat šablony v Excelu: Naplňte šablony pomocí C#'
 url: /cs/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vazba dat šablony v Excelu – Vyplňování šablon pomocí C#
 
 Už jste se někdy zamýšleli, jak provést **vazbu dat šablony** v Excelu, aniž byste museli psát nekonečné VBA smyčky? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují naplnit Excel report z kódu, zvláště když je rozvržení už předem navrženo. Dobrá zpráva? Několika řádky C# můžete naplnit Excel šablonu, automatizovat Excel reporting a během několika sekund vygenerovat report ze šablony.
@@ -252,8 +248,3 @@ Experimentujte, porušujte věci a pak je opravujte — tak se skutečně na
 Máte otázky nebo složitý scénář? Zanechte komentář níže a šťastné kódování! 
 
 ![template data binding example in Excel](https://example.com/images/template-data-binding.png "template data binding example in Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

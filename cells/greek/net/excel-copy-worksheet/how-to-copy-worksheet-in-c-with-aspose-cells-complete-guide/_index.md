@@ -26,10 +26,6 @@ title: Πώς να αντιγράψετε φύλλο εργασίας σε C# μ
 url: /el/net/excel-copy-worksheet/how-to-copy-worksheet-in-c-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αντιγράψετε Φύλλο Εργασίας σε C# με Aspose.Cells – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να αντιγράψετε φύλλο εργασίας** σε C# χωρίς να χάσετε ούτε έναν πίνακα pivot ή τύπο; Δεν είστε μόνοι—πολλοί προγραμματιστές συναντούν πρόβλημα όταν πρέπει να διπλασιάσουν ένα φύλλο διατηρώντας όλα τα στοιχεία ανέπαφα. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα μια πρακτική, ολοκληρωμένη λύση που όχι μόνο αντιγράφει τα δεδομένα αλλά επίσης διατηρεί το **copy worksheet pivot table**, διαχειρίζεται το **copy cell range**, και δείχνει τον **add new worksheet code** που χρειάζεστε.
@@ -267,8 +263,3 @@ class Program
 
 **Q: Λειτουργεί αυτό με αρχεία .xlsx που δημιουργήθηκαν από το Excel 2019;**  
 A: Απόλυτα. Το Aspose.Cells υποστηρίζει όλες τις σύγχρονες μορφές Excel, οπότε ο ίδιος κώδικας λειτουργεί για `.xlsx`, `.xlsm` και ακόμη και παλαιότερα αρχεία `.xls`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

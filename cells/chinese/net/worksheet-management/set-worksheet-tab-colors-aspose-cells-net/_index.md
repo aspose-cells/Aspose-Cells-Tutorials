@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握 Excel 操作：设置工作表选项卡颜色
 
 ## 介绍
@@ -165,12 +158,3 @@ workbook.Save(outputDir + "outputSetWorksheetTabColor.xlsx");
 - **支持论坛：** [参与讨论](https://forum.aspose.com/c/cells/9)
 
 快乐编码，让您的 Excel 文件清晰、有序地闪耀光芒！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

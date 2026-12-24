@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατάργηση προστασίας του φύλλου εργασίας Simply Protected χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -82,12 +76,3 @@ workbook.Save(dataDir + "output.xls", SaveFormat.Excel97To2003);
 Ναι, μπορείτε. Το Aspose.Cells υποστηρίζει πολλαπλές μορφές, συμπεριλαμβανομένων `XLSX`Απλώς αλλάξτε τη μορφή αποθήκευσης ανάλογα στο `Save` μέθοδος.
 ### Είναι το Aspose.Cells διαθέσιμο για πλατφόρμες εκτός του .NET;
 Ναι, το Aspose.Cells διαθέτει εκδόσεις για Java και άλλες πλατφόρμες, επιτρέποντας παρόμοια λειτουργικότητα σε διαφορετικά περιβάλλοντα προγραμματισμού.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

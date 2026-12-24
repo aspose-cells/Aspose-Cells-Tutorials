@@ -64,10 +64,6 @@ title: Ορισμός μορφής ημερομηνίας στο Excel με C# �
 url: /el/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός μορφής ημερομηνίας στο Excel με C# – Οδηγός πλήρους μορφοποίησης εισαγωγής
 
 Έχετε ποτέ χρειαστεί να **ορίσετε μορφή ημερομηνίας** σε ένα φύλλο Excel που δημιουργείται από κώδικα C#, αλλά επίσης θέλετε η στήλη να έχει προσαρμοσμένο φόντο ή χρώμα κειμένου; Δεν είστε μόνοι. Σε πολλές περιπτώσεις αναφοράς παίρνετε ένα `DataTable` από μια βάση δεδομένων, το τοποθετείτε σε ένα φύλλο εργασίας και μετά τρέχετε να κάνετε τις ημερομηνίες να φαίνονται σωστά και τις στήλες να ξεχωρίζουν με τα σωστά χρώματα.
@@ -261,8 +257,6 @@ foreach (DataRow row in dataTable.Rows)
 
 Παρακάτω είναι το πλήρες πρόγραμμα, έτοιμο για αντιγραφή‑επικόλληση. Εκτελέστε το ως εφαρμογή κονσόλας και θα λάβετε ένα ωραία μορφοποιημένο αρχείο Excel.
 
-
-
 ## Τι Θα Πρέπει Να Μάθετε Στη Σύντομη Μελλοντική;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -270,8 +264,3 @@ foreach (DataRow row in dataTable.Rows)
 - [Ορισμός Χρώματος Γραμματοσειράς σε Κελιά Excel χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/formatting/setting-font-color/)
 - [Ορισμός Χρώματος Γραμματοσειράς σε .NET Excel με Aspose.Cells](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
 - [Ορισμός Πλάτους Στήλης Excel σε Pixels Χρησιμοποιώντας Aspose.Cells για .NET | Οδηγός Βήμα‑βήμα](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

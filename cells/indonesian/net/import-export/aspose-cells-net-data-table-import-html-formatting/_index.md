@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengimpor DataTable Berformat HTML ke Excel dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -187,11 +180,3 @@ Untuk bacaan dan sumber daya lebih lanjut, kunjungi:
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/cells/net/)
 - [Akuisisi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

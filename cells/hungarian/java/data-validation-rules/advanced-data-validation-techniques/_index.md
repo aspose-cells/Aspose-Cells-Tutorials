@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Speciális adatérvényesítési technikák
-
 
 ## Bevezetés
 
@@ -111,11 +104,3 @@ Igen, definiálhat legördülő listákat előre definiált beállításokkal a 
 ### Hol találok további dokumentációt az Aspose.Cells for Java-ról?
 
 Részletes dokumentációt és hivatkozásokat találhat a következő címen: [Aspose.Cells Java API-hivatkozásokhoz](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

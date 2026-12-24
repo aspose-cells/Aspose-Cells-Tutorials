@@ -35,10 +35,6 @@ title: C# ile Aspose.Cells kullanarak Excel'i CSV'ye nasıl dışa aktarılır
 url: /tr/net/csv-file-handling/how-to-export-excel-to-csv-in-c-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i CSV'ye C# ile Dışa Aktarma – tam programlama rehberi
 
 C#'ta **export Excel to CSV** yapmanız gerekiyorsa, bu rehber hazır‑çalıştır çözümünü gösterir. XLSX çalışma kitabını nasıl yükleyeceğinizi, belirli bir aralığı nasıl seçeceğinizi ve ortaya çıkan CSV dizesini diske nasıl yazacağınızı—tümünü Aspose.Cells ile—göreceksiniz. Aynı adımlar ayrıca “write CSV file C#” ve “convert XLSX to CSV C#” sorularınıza da yanıt verir.
@@ -253,8 +249,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Boş Satırlarla Excel'i CSV'ye Dışa Aktarma Aspose.Cells for .NET Kullanarak](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Excel'i CSV Olarak Kaydetme C# – Xlsx'i CSV'ye Dışa Aktarma İçin Tam Kılavuz](/cells/english/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
 - [Aspose.Cells .NET ile Excel'i CSV'ye Dönüştürme: Tam Kılavuz](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

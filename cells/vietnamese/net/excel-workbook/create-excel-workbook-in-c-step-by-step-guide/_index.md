@@ -22,10 +22,6 @@ title: Tạo Sổ làm việc Excel trong C# – Hướng dẫn từng bước
 url: /vi/net/excel-workbook/create-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Workbook Excel trong C# – Hướng Dẫn Từng Bước
 
 Bạn đã bao giờ cần **tạo workbook Excel** trong C# cho một công cụ báo cáo, nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp cùng một khó khăn khi họ lần đầu tiên thử tự động hoá bảng tính. Tin tốt là chỉ với vài dòng code, bạn có thể tạo một workbook, kiểm soát cách hiển thị số, ghi một giá trị vào ô, và lưu file ra đĩa.  
@@ -197,8 +193,3 @@ Bây giờ bạn đã biết cách **create Excel workbook** trong C#, kiểm so
 Sẵn sàng cho bước tiếp theo? Hãy thử thay thế phụ thuộc Aspose.Cells bằng EPPlus và xem API có khác gì, hoặc thử nghiệm với việc định dạng (phông chữ, màu sắc) để làm cho các bảng tính được tạo trông sẵn sàng cho sản xuất. Thế giới của **c# generate excel file** rất rộng, và bạn vừa thực hiện bước đầu tiên, quan trọng nhất.
 
 Chúc lập trình vui vẻ, và mong các bảng tính của bạn luôn giữ độ chính xác hoàn hảo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

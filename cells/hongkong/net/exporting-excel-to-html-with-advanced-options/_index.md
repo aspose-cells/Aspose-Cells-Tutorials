@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用進階選項將 Excel 匯出為 HTML
 
 ## 介紹
@@ -53,9 +47,7 @@ HTML 匯出中一個經常被忽略的方面是自閉合標籤的管理。 Excel
 
 ### [How to embed fonts when saving Excel to HTML with C#](./how-to-embed-fonts-when-saving-excel-to-html-with-c/)
 
-
 ### [How to use wrapcols and embed fonts saving Excel to HTML](./how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
-
 
 ### [如何在 C# 中匯出 Excel 為 HTML – 保留凍結窗格](./how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 了解如何使用 Aspose.Cells for .NET 在匯出 Excel 為 HTML 時保留凍結窗格。
@@ -69,7 +61,6 @@ HTML 匯出中一個經常被忽略的方面是自閉合標籤的管理。 Excel
 ## 設定單頁選項卡名稱
 
 最後，讓我們來談談那些影響重大的小細節。能夠在 HTML 匯出期間設定單一工作表標籤名稱可以為與 HTML 報告互動的使用者提供清晰度。這個微小的調整可以實現更好的導航，特別是在處理包含多張表的複雜報告時。畢竟，誰不喜歡一點組織呢？ [了解如何簡化標籤頁](./setting-single-sheet-tab-name/).
-
 
 ## 使用進階選項教學將 Excel 匯出為 HTML
 ### [將 Excel 匯出為 HTML 時排除未使用的樣式](./excluding-unused-styles/)
@@ -150,11 +141,3 @@ HTML 匯出中一個經常被忽略的方面是自閉合標籤的管理。 Excel
 ### [將 XLSX 轉換為 HTML 時嵌入字型](./how-to-embed-fonts-html-when-you-convert-an-xlsx-to-html-wit/)
 
 ### [如何使用 C# 完整格式將 Excel 轉換為 HTML](./how-to-convert-excel-to-html-with-full-formatting-in-c/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

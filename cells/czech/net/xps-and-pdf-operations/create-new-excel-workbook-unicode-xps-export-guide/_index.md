@@ -62,10 +62,6 @@ title: Vytvořit nový sešit Excel – Průvodce exportem Unicode a XPS
 url: /cs/net/xps-and-pdf-operations/create-new-excel-workbook-unicode-xps-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření nového sešitu Excel – průvodce Unicode a exportem do XPS
 
 Už jste se někdy zamysleli, jak **create new excel workbook**, který zvládne složité znaky a zároveň jej lze vytisknout jako XPS soubor? Nejste jediní. Mnoho vývojářů narazí na problém, když potřebují uložit Unicode glyph—například japonské kanji s variation selector—do buňky Excelu a poté jej odeslat jako vysoce věrný XPS dokument.  
@@ -240,14 +236,8 @@ Máte otázku nebo zajímavý případ použití? Zanechte komentář níže a �
 
 ![Snímek obrazovky výstupu XPS zobrazující speciální Unicode znak – create new excel workbook](/images/xps-unicode-output.png)
 
-
 ## Co byste se měli naučit dál?
 
 - [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java \| Průvodce operacemi sešitu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Vytvořit a uložit Excel sešit jako PDF v ASP.NET pomocí Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Exportovat Excel sešit jako obrázek pomocí Aspose.Cells pro Java: krok za krokem](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

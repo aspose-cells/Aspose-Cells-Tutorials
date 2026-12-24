@@ -68,10 +68,6 @@ title: Fusión de datos de Excel en C# – Guía completa de Smart Marker
 url: /es/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # fusión de datos de Excel en C# – Guía completa de Smart Marker
 
 ¿Alguna vez necesitaste realizar **fusión de datos de Excel** en C# sin escribir bucles tediosos? No eres el único—los desarrolladores preguntan constantemente, *“¿Cómo fusiono colecciones anidadas en un solo libro de trabajo y mantengo una hoja de detalle ordenada?”* La buena noticia es que el motor **Smart Marker** de Aspose.Cells maneja todo eso por ti, y esta guía te mostrará los pasos exactos.
@@ -270,17 +266,10 @@ Acabamos de cubrir todo lo que necesitas saber sobre **fusión de datos de Excel
 
 ---
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Populate Excel with Nested Data Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Aspose.Cells Java: Mastering Excel Workbook Connections for Data Integration and Analysis](/cells/english/java/import-export/aspose-cells-java-excel-connections/)
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

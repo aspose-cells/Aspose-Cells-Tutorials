@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將帶有 ID 的自訂 XML 部件新增至工作簿
 
 ## 介紹
@@ -113,12 +107,3 @@ Aspose.Cells 是一個強大的 .NET 程式庫，可讓開發人員建立、操�
 如果你不知道 ID，你可以循環遍歷 `CustomXmlParts` 集合來查看可用的部件及其 ID，從而更容易識別和存取它們。
 ### 在哪裡可以找到有關 Aspose.Cells 的更多資源或支援？  
 您可以查看 [文件](https://reference.aspose.com/cells/net/) 詳細指導，或訪問 [支援論壇](https://forum.aspose.com/c/cells/9) 尋求社區幫助。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

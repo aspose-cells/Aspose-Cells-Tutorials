@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir a largura de todas as colunas na planilha com Aspose.Cells
 
 ## Introdução
@@ -90,12 +84,3 @@ Sim, a Aspose oferece uma [teste gratuito](https://releases.aspose.com/) para As
 Você pode comprar Aspose.Cells para .NET diretamente do [Site Aspose](https://purchase.aspose.com/buy).
 ### Onde posso encontrar mais informações e suporte para o Aspose.Cells para .NET?
 Você pode encontrar o [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/) no site da Aspose e, se precisar de mais ajuda, entre em contato com o [Equipe de suporte do Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

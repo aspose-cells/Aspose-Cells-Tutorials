@@ -24,10 +24,6 @@ title: C# में फोर्स फ़ॉर्मूला गणना –
 url: /hi/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में फ़ॉर्मूला कैलकुलेशन को मजबूर करना – Excel ऑटोमेशन के लिए पूर्ण गाइड
 
 क्या आपको कभी C# से जेनरेट किए गए Excel फ़ाइल में **force formula calculation** करने की ज़रूरत पड़ी, लेकिन शुरू करने का तरीका नहीं पता चला? आप अकेले नहीं हैं। कई डेवलपर्स को तब रुकावट आती है जब वे तुरंत *calculate Excel formulas* करना चाहते हैं, विशेषकर नए Office‑365 फ़ंक्शन्स जैसे `REDUCE` या जब Markdown दस्तावेज़ को स्प्रेडशीट में बदलते हैं।  
@@ -226,8 +222,3 @@ Excel में इनमें से कोई भी फ़ाइल खो�
 इसे चलाएँ, फ़ॉर्मूले बदलें, Markdown स्रोत को बदलें, और आपके पास एक बहुमुखी ऑटोमेशन इंजन होगा जो प्रोडक्शन के लिए तैयार है। कोडिंग का आनंद लें!  
 
 ![फ़ॉर्मूला कैलकुलेशन डायग्राम](force-formula-calculation.png "फ़ॉर्मूला कैलकुलेशन प्रक्रिया को दर्शाने वाला डायग्राम")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

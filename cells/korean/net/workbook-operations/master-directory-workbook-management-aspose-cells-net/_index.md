@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 .NET에서 Excel 자동화를 위한 마스터 디렉터리 및 통합 문서 관리
 
 ## 소개
@@ -196,11 +189,3 @@ Aspose.Cells는 XLS, XLSX, CSV를 포함한 다양한 Excel 형식을 지원합�
 - **지원 포럼:** [Aspose 지원 커뮤니티](https://forum.aspose.com/c/cells/9)
 
 이 가이드를 통해 이제 .NET에서 Aspose.Cells를 사용하여 디렉터리를 만들고 관리하며 Excel 통합 문서를 사용자 지정하는 방법을 익힐 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

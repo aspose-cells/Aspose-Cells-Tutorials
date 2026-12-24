@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تعيين لون علامات تبويب ورقة عمل Excel باستخدام Aspose.Cells لـ Java: دليل كامل
 
 ## مقدمة
@@ -164,12 +157,3 @@ workbook.save(outDir + "worksheettabcolor.xls");
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/cells/java/)
 
 استكشف هذه الموارد لتعميق فهمك وتوسيع إمكانيات معالجة ملفات Excel باستخدام Aspose.Cells لجافا. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

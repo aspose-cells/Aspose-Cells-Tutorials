@@ -31,10 +31,6 @@ title: 'Excel exportálása: Lépésről lépésre útmutató a CSV konverzióho
 url: /hu/java/excel-import-export/how-to-export-excel-step-by-step-guide-to-csv-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk Excel-t: Teljes CSV átalakítási útmutató
 
 Valaha is elgondolkodtál **hogyan exportáljunk Excel** adatokat anélkül, hogy manuálisan megnyitnád a táblázatot? Nem vagy egyedül – sok fejlesztőnek gyors, programozott módra van szüksége, hogy egy *.xlsx* munkafüzetet egyszerű szöveges CSV fájlra alakítson. Ebben az útmutatóban végigvezetünk egy Excel munkafüzet CSV-re konvertálásán, egy adott tartomány exportálásán, és végül a CSV karakterlánc fájlba írásán. A végére egy önálló Java kódrészletet kapsz, amely pontosan ezt teszi.
@@ -193,8 +189,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, és a jelen
 - [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/french/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

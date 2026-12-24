@@ -33,10 +33,6 @@ title: 在 C# 中以程式方式建立 Excel 檔案 – 教學
 url: /zh-hant/net/excel-file-handling/create-excel-file-programmatically-in-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中以程式方式建立 Excel 檔案 – 教學
 
 如果您需要 **以程式方式建立 Excel 檔案**，只需幾行 C# 程式碼即可完成。本指南將示範如何使用 Aspose.Cells 產生 Excel 活頁簿、使用 **DateTime.ParseExact 自訂格式** 解析日本元號日期、將該日期寫入工作表儲存格，最後以 **C# 方式儲存 Excel 檔案**。完成後，您將得到一個可直接使用的 *.xlsx* 檔案，內含正確轉換的公曆日期。
@@ -182,8 +178,3 @@ class Program
 - [如何使用 Aspose.Cells for .NET 建立並儲存 Excel 活頁簿為 ODS](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 將 Excel 檔案的特定頁面儲存為 PDF](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [如何使用 Aspose.Cells for Java 建立並儲存 Excel 活頁簿為 SVG](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

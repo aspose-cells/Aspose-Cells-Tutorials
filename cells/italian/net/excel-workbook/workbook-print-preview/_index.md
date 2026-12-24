@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anteprima di stampa della cartella di lavoro
 
 ## Introduzione
@@ -149,11 +143,3 @@ Puoi esplorare un'ampia documentazione su [Documentazione di Aspose.Cells](https
 
 ### Cosa succede se riscontro problemi durante l'utilizzo di Aspose.Cells?
 In caso di problemi o domande, è possibile richiedere supporto tramite il forum di Aspose: [Supporto Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

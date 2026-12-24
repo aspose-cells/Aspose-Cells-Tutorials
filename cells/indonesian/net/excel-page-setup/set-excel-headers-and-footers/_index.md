@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Header dan Footer Excel
 
 ## Bevezetés
@@ -167,11 +161,3 @@ Anda dapat memeriksa dokumentasi terperinci di [Aspose.Cells dokumentáció](htt
 
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Támogatásért látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 將 Excel 圖表轉換為 PDF：綜合指南
 
 ## 介紹
@@ -190,12 +183,3 @@ chart.ToPdf(ms);
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過利用 Aspose.Cells for .NET，您可以將 Excel 資料無縫整合到您的應用程式中，並以 PDF 等通用可存取的格式共用它。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

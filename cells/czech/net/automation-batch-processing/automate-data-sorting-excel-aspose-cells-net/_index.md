@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí třídění dat v Excelu s Aspose.Cells pro .NET
 
 ## Zavedení
@@ -177,11 +170,3 @@ Po třídění použijte Aspose.Cells `FormatCondition` objekty pro použití st
 - **Fórum podpory:** [Podpora komunity Aspose](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto návodu budete dobře vybaveni k tomu, abyste ve svých projektech souvisejících s Excelem využili plný potenciál Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

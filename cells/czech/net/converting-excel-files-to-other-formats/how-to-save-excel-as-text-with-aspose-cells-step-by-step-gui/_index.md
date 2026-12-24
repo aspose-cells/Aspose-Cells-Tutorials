@@ -62,10 +62,6 @@ title: Jak uložit Excel jako text pomocí Aspose.Cells – krok za krokem
 url: /cs/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit Excel jako text pomocí Aspose.Cells – krok za krokem průvodce
 
 Pokud potřebujete **uložit Excel jako text** rychle, tento tutoriál vám přesně ukáže, jak to provést v C# s Aspose.Cells. Uvidíte, jak **převést Excel na txt**, řídit číselnou přesnost a řešit běžné okrajové případy — vše v jednom spustitelném příkladu.
@@ -269,8 +265,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Uložit Excel jako textový soubor s vlastním oddělovačem pomocí Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Uložit Excel jako txt – Kompletní C# průvodce exportem čísel s významnými číslicemi](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
 - [Jak uložit Excel soubory v několika formátech pomocí Aspose.Cells .NET (průvodce 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

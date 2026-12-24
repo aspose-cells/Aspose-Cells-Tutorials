@@ -36,12 +36,6 @@ url: /ja/java/advanced-features/excel-slicer-modifications-java-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ExcelでAspose.Cells for Javaを使用してピボットにスライサーを追加する
 
 ## はじめに
@@ -213,17 +207,8 @@ A: Aspose.Cells のドキュメントと公式 GitHub リポジトリに、ス�
 **テスト環境:** Aspose.Cells 25.3 for Java  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Cells for Java のマスター: Excel でピボットテーブルを効率的にロードおよびアクセス](/cells/java/data-analysis/aspose-cells-java-load-pivot-tables/)
 - [Excel ファイルを Java で保存 & Aspose.Cells でスライサーを更新](/cells/java/advanced-features/update-slicers-java-excel-aspose-cells/)
 - [Excel スライサーを更新し Aspose.Cells for Java でカスタマイズ](/cells/java/advanced-features/customize-slicers-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hướng dẫn về tiêu đề và chân trang Excel cho Aspose.Cells Java
 
 Bố cục trang chính và cài đặt in với hướng dẫn chi tiết về Aspose.Cells của chúng tôi dành cho tiêu đề và chân trang trong Java. Những hướng dẫn thực tế này trình bày cách tạo tài liệu Excel chuyên nghiệp có thể in bằng cách định cấu hình hướng trang, lề, tùy chọn tỷ lệ và tiêu đề và chân trang tùy chỉnh. Mỗi hướng dẫn bao gồm các ví dụ mã Java đang hoạt động cho thấy cách triển khai phân trang và bố cục nhất quán trên nhiều trang tính, đảm bảo bảng tính của bạn trông hoàn hảo cả trên màn hình và khi in.
@@ -22,7 +15,6 @@ Bố cục trang chính và cài đặt in với hướng dẫn chi tiết về 
 - Triển khai từng bước với các ví dụ mã hoàn chỉnh
 - Thực hành tốt nhất và kỹ thuật tối ưu hóa
 - Giải pháp cho những thách thức thường gặp ở phần đầu trang và chân trang
-
 
 ## Hướng dẫn có sẵn
 
@@ -92,8 +84,6 @@ Tìm hiểu cách cấu hình tệp Excel của bạn cho khổ giấy A4 bằng
 ### [Thiết lập kích thước giấy chính trong Aspose.Cells Java: Cấu hình tiêu đề và chân trang dễ dàng](./set-paper-size-aspose-cells-java-guide/)
 Tìm hiểu cách thiết lập và lấy các kích thước giấy như A4, A3, A2 và Letter bằng Aspose.Cells for Java. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến cấu hình nâng cao.
 
-
-
 ## Tài nguyên bổ sung
 
 - [Tài liệu Aspose.Cells cho Java](https://docs.aspose.com/cells/java/)
@@ -101,12 +91,3 @@ Tìm hiểu cách thiết lập và lấy các kích thước giấy như A4, A3
 - [Tải xuống Aspose.Cells cho Java](https://releases.aspose.com/cells/java/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

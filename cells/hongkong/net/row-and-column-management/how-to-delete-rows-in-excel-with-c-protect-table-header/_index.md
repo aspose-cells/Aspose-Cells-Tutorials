@@ -31,10 +31,6 @@ title: 如何使用 C# 刪除 Excel 中的列 – 保護表頭
 url: /zh-hant/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 刪除 Excel 中的行 – 保護表格標題
 
 如果您需要了解 **如何刪除行** 在 Excel 工作表中使用 C#，本指南會向您展示一種保護表格標題的安全方法。您還會看到如何 **讀取 Excel 檔案 C#** 而不將標題拉入資料集，從而在處理工作表時 **跳過標題列**。
@@ -171,15 +167,8 @@ class ExcelRowDeletion
 
 ## 完整、可執行範例
 
-
-
 ## 接下來您應該學習什麼？
 
 - [如何使用 Aspose.Cells for .NET 在 Excel 中插入與刪除列：完整指南](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [如何使用 Aspose.Cells for .NET 在 Excel 中保護列：完整指南](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
 - [如何使用 Aspose.Cells .NET 在 Excel 中刪除空白列以進行資料清理](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

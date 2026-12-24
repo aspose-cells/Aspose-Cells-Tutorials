@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 查找图表点中 X 和 Y 值的类型  
 
 在本教程中，您将学习如何使用 Aspose.Cells for .NET 确定 Excel 文件中图表点的 X 和 Y 值的类型。这在 .NET 应用程序中动态分析图表数据时非常有用。我们将首先加载包含图表的 Excel 文件，访问工作表和图表，计算图表数据，并从特定数据点中提取值类型。最后，我们将这些值打印到控制台进行验证。  
@@ -19,11 +13,6 @@ Aspose.Cells for .NET 可以轻松地以编程方式处理 Excel 图表，使开
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/find-type-of-x-and-y-values-of-points-in-chart-series" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安装说明  
 
 要在您的项目中使用 Aspose.Cells for .NET，请按照以下步骤操作：  
@@ -58,11 +47,3 @@ using Aspose.Cells.Charts;
 要购买许可证，请访问 [Aspose 购买页面](https://purchase。aspose.com/buy).  
 如需完整文档，请访问 [Aspose.Cells for .NET文档](https://docs。aspose.com/cells/net/).  
 要探索完整的 API 参考，请查看 [Aspose.Cells for .NET API参考](https://reference。aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

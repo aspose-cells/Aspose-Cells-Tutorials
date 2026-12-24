@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportación de estilos de borde similares mediante programación en Excel
 
 ## Introducción
@@ -90,11 +84,3 @@ Necesitará una licencia para el uso en producción. Considere obtener una [lice
 El soporte está disponible a través de [Foro de Aspose](https://forum.aspose.com/c/cells/9) para asistencia comunitaria.
 ### ¿Cómo descargo Aspose.Cells?
 Puedes descargarlo directamente desde el [Página de lanzamientos de Aspose.Cells](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

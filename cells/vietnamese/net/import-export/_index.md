@@ -5,13 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Nhập & Xuất Dữ Liệu Excel Với Aspose.Cells Cho .NET
 
 Trao đổi dữ liệu liền mạch giữa Excel và các hệ thống khác là rất quan trọng đối với các ứng dụng kinh doanh hiện đại. Aspose.Cells for .NET cung cấp các khả năng toàn diện để nhập dữ liệu vào Excel từ nhiều nguồn khác nhau và xuất nội dung Excel sang các định dạng khác nhau. Các hướng dẫn này hướng dẫn bạn triển khai các giải pháp trao đổi dữ liệu mạnh mẽ kết nối bảng tính của bạn với cơ sở dữ liệu, dịch vụ web và các kho lưu trữ dữ liệu khác.
@@ -19,7 +12,6 @@ Trao đổi dữ liệu liền mạch giữa Excel và các hệ thống khác l
 Bạn sẽ khám phá các kỹ thuật nhập dữ liệu từ cơ sở dữ liệu, XML, JSON, mảng, DataTables và các đối tượng tùy chỉnh vào sổ làm việc Excel trong khi vẫn giữ nguyên định dạng và áp dụng các quy tắc kinh doanh. Về phía xuất, hãy học cách trích xuất dữ liệu Excel sang DataTables, HTML, hình ảnh, CSV và các định dạng khác với khả năng kiểm soát chính xác quá trình chuyển đổi. Các hoạt động nhập/xuất này có thể được tùy chỉnh để duy trì tính toàn vẹn của dữ liệu, áp dụng các phép biến đổi và xử lý các trường hợp đặc biệt như ô được hợp nhất hoặc nội dung được định dạng.
 
 Cho dù bạn đang xây dựng đường ống tích hợp dữ liệu, hệ thống báo cáo hay tiện ích chuyển đổi dữ liệu, các hướng dẫn này đều cung cấp các giải pháp thực tế cho các tình huống trao đổi dữ liệu Excel phổ biến, giúp bạn tạo các ứng dụng .NET linh hoạt hơn, kết nối liền mạch với hệ sinh thái dữ liệu rộng lớn hơn của bạn.
-
 
 ## Hướng dẫn nhập và xuất
 
@@ -145,13 +137,3 @@ Tìm hiểu cách chuyển đổi bảng tính Excel thành hình ảnh chất l
 
 ### [Truy xuất dữ liệu web trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn từng bước](./retrieve-web-data-excel-aspose-cells-net)
 Tìm hiểu cách tích hợp dữ liệu web vào bảng tính Excel của bạn bằng Aspose.Cells cho .NET với hướng dẫn toàn diện này. Hợp lý hóa quy trình làm việc của bạn bằng cách tự động nhập dữ liệu.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

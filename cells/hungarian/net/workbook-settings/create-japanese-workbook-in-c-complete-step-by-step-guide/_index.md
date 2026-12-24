@@ -20,10 +20,6 @@ title: Japán munkafüzet létrehozása C#‑ban – Teljes lépésről‑lépé
 url: /hu/net/workbook-settings/create-japanese-workbook-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Japán munkafüzet létrehozása C#‑ban – Teljes lépésről‑lépésre útmutató
 
 Valaha szükséged volt **create Japanese workbook** C#‑ban, de nem tudtad, mely beállításokat kell módosítani? Nem vagy egyedül; az éra‑alapú dátumok kezelése olyan, mintha egy labirintusban bolyonganál, különösen, ha az alapértelmezett gregorián naptár nem elegendő.  
@@ -230,8 +226,3 @@ Ha nem tudsz kereskedelmi könyvtárat használni, akkor is létrehozhatsz **cre
 - **Pro tip:** Állítsd be a `workbook.Settings.CultureInfo`-t **mielőtt** bármilyen dátumkarakterláncot írnál. Későbbi módosítás nem fogja visszamenőleg újraértelmezni a meglévő cellákat.  
 - **Watch out:** A `Console.WriteLine` alapértelmezett `DateTime` formátuma a jelenlegi szál kultúráját veszi figyelembe. Ha stabil ISO formátumra van szükséged, használd a `date:yyyy-MM-dd`‑et.  
 - **Performance note:** Ha több ezer sort dolgozol fel, egyszer állítsd be a kultúra‑ és naptárbeállításokat a workbook szintjén – ne váltogasd őket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 加载和修改 Excel 文件
 
 ## 介绍
@@ -170,12 +163,3 @@ wb.Save(outputDir + "/RefreshAndCalculatePivotTable_out.pdf", SaveFormat.Pdf);
 - **支持论坛：** [Aspose 支持](https://forum.aspose.com/c/cells/9)
 
 现在您已经掌握了知识和工具，请继续尝试在您的项目中实施这些解决方案！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

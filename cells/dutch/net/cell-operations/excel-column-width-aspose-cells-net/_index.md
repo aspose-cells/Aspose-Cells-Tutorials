@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Titel: Kolombreedtes in Excel beheersen met Aspose.Cells .NET
 
 ## Invoering
@@ -184,11 +177,3 @@ Klaar om deze veranderingen door te voeren? Probeer vandaag nog uw omgeving in t
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Verken deze bronnen om uw begrip te verdiepen en het maximale uit Aspose.Cells voor .NET te halen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

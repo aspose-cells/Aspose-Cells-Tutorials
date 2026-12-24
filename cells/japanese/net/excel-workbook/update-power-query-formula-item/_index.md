@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Power Query の数式項目を更新する
 
 ## 導入
@@ -131,11 +125,3 @@ Aspose.Cells を使用すると、.xlsx、.xls、.xlsm、およびその他の�
 
 ### Aspose.Cells のサポートを受けるにはどうすればよいですか?
 サポートは以下からアクセスできます。 [Asposeフォーラム](https://forum.aspose.com/c/cells/9)ここでは、コミュニティや Aspose チームに質問して回答を得ることができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

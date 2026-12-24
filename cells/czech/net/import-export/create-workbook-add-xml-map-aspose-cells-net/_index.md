@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvořit sešit a přidat do něj mapu XML pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -185,11 +178,3 @@ Díky tomuto tutoriálu jste se naučili, jak vytvořit nový sešit aplikace Ex
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Využitím těchto zdrojů můžete dále prozkoumat funkce Aspose.Cells a vylepšit své možnosti správy dat v aplikacích .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

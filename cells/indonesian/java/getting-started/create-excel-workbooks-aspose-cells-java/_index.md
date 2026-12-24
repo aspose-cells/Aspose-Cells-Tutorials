@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat dan Menata Buku Kerja Excel Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -199,12 +192,3 @@ Jelajahi lebih banyak fitur Aspose.Cells dengan menyelami [dokumentáció](https
 - **Támogatási fórum:** [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Dengan panduan lengkap ini, Anda kini siap memanfaatkan potensi penuh Aspose.Cells untuk Java dalam proyek Anda. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

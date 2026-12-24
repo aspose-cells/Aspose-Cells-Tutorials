@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az Excel görgetősávjainak vezérlése az Aspose.Cells .NET segítségével
 
 ## Bevezetés
@@ -173,11 +166,3 @@ Most már elsajátítottad a görgetősáv láthatóságának szabályozását E
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje el optimalizálni Excel munkafolyamatait még ma az Aspose.Cells segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

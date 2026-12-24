@@ -36,10 +36,6 @@ title: Wie man in Excel mit Java ein benutzerdefiniertes Zahlenformat anwendet
 url: /de/java/formatting/how-to-apply-a-custom-number-format-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein benutzerdefiniertes Zahlenformat in Excel mit Java anwendet
 
 Wenn Sie eine Spalte in einem Excel‑Arbeitsblatt **benutzerdefiniert formatieren** müssen, zeigt Ihnen diese Anleitung genau, wie Sie dies mit Java erledigen. Egal, ob Sie Finanzberichte erstellen oder Buchhaltungsdaten exportieren, die Formatierung der ersten Spalte als Währung macht die Ausgabe sofort lesbar.
@@ -273,8 +269,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Set Number Format Excel in Java – Complete Guide](/cells/english/java/formatting/set-number-format-excel-in-java-complete-guide/)
 - [Apply Number Format Excel in Java – Complete Aspose.Cells Guide](/cells/english/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
 - [How to create excel workbook with currency format and bold font in Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Excel‑Arbeitsmappe aus JSON speichern – vollständige Anleitung
 url: /de/net/templates-reporting/save-excel-workbook-from-json-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe aus JSON speichern – Vollständige Anleitung
 
 Haben Sie jemals eine **Excel-Arbeitsmappe** speichern müssen, die von dynamischen JSON-Daten gesteuert wird? Sie sind nicht der Einzige. In vielen Reporting‑Szenarien liegen die Daten in einem Web‑Service, doch die Business‑User möchten dennoch eine gepflegte Excel‑Datei – komplett mit einem Vorlagenlayout und einem separaten Detail‑Blatt für jeden Datensatz.
@@ -229,8 +225,3 @@ Haben Sie Fragen oder möchten Sie Ihre eigenen Varianten teilen? Hinterlassen S
 ![Diagram of the SmartMarker workflow showing JSON → Processor → Numbered Sheets (save excel workbook)](image-placeholder.png){alt="save excel workbook example"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

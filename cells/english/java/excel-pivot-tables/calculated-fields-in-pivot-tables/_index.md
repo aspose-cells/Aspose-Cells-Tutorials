@@ -7,12 +7,6 @@ weight: 15
 url: /java/excel-pivot-tables/calculated-fields-in-pivot-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Calculated Fields in Pivot Tables
 
 ## Introduction
@@ -85,11 +79,3 @@ Congratulations! You've learned how to create calculated fields in Pivot Tables 
 
 ### Where can I find more resources on Aspose.Cells for Java?
    You can explore the API documentation at [Aspose.Cells for Java Documentation](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

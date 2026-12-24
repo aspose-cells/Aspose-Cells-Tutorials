@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Printing Features with Aspose.Cells .NET
 
 ## Introduction
@@ -241,11 +234,3 @@ These printing features are especially useful in scenarios such as:
 4. **Educational Material**: Producing clear printed materials for educational use.
 
 By mastering these features, you can significantly improve the quality and effectiveness of your Excel document presentations.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

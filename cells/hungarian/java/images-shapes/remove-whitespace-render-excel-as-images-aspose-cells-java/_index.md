@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Térközök eltávolítása és Excel-táblázatok renderelése képként az Aspose.Cells segítségével Java-ban
 
 ## Bevezetés
@@ -191,11 +184,3 @@ A2: Alapértelmezés szerint minden egyes munkalap különálló képként jelen
 
 **3. kérdés: Milyen képformátumokat támogat az Aspose.Cells for Java?**
 A3: A támogatott formátumok közé tartozik az EMF, PNG, JPEG, BMP és GIF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comprehensive Guide: Convert Excel to TIFF using Aspose.Cells Java
 
 ## Introduction
@@ -186,11 +179,3 @@ A5: Absolutely! It's compatible with most Java-based systems and can be integrat
 - **Free Trial**: [Start Your Free Trial](https://releases.aspose.com/cells/java/)
 - **Temporary License Request**: [Request Here](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: [Aspose Support Community](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

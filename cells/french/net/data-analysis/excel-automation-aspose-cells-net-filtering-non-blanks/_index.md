@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatiser le filtrage Excel avec Aspose.Cells .NET : implémentation du filtrage automatique des cellules non vides
 
 **Automatisation de l'analyse des données de référence**: Filtrez efficacement les entrées non vides dans Excel à l’aide de la puissante bibliothèque Aspose.Cells pour .NET.
@@ -133,11 +126,3 @@ Vous maîtrisez les bases de l'utilisation d'Aspose.Cells pour .NET afin d'autom
 - [Essai gratuit d'Aspose.Cells](https://releases.aspose.com/cells/net/)
 - [Informations sur les licences temporaires](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

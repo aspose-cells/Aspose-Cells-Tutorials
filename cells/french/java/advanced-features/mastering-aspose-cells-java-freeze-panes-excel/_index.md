@@ -34,12 +34,6 @@ url: /fr/java/advanced-features/mastering-aspose-cells-java-freeze-panes-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser Aspose.Cells pour figer les volets dans Excel (Java)
 
 ## Introduction
@@ -189,12 +183,3 @@ Pour une exploration plus approfondie — comme la création de graphiques, la v
 - [Maîtriser les opérations de classeur en Java : charger des fichiers Excel et gérer les plages nommées avec Aspose.Cells](/cells/java/workbook-operations/aspose-cells-java-load-workbook-manage-named-ranges/)
 - [Enregistrer un fichier Excel Java avec Aspose.Cells – Maîtriser l’automatisation de classeur](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Extraire l’URL d’Excel avec Aspose.Cells pour Java – Charger les connexions de données](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

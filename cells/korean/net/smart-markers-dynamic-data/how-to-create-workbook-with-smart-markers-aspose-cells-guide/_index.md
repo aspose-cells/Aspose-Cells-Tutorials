@@ -21,10 +21,6 @@ title: 스마트 마커를 사용하여 워크북 만들기 – Aspose.Cells 가
 url: /ko/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스마트 마커로 워크북 만들기 – Aspose.Cells 가이드
 
 JSON 소스에서 데이터를 자동으로 채우는 **워크북을 만드는 방법**이 궁금하셨나요? 여러분만 그런 것이 아닙니다—개발자들은 특히 Aspose.Cells를 사용할 때 배열에서 값을 가져오는 마커를 어떻게 추가하느냐에 대해 자주 질문합니다. 좋은 소식은 스마트‑마커 개념을 이해하면 꽤 간단하다는 것입니다. 이 튜토리얼에서는 워크북을 생성하고, 마커를 추가하고, JSON 배열을 사용하며, Aspose.Cells에서 스마트 마커를 구성하는 과정을 단계별로 살펴보겠습니다. 이를 통해 실시간으로 Excel 파일을 생성할 수 있습니다.
@@ -201,8 +197,3 @@ class SmartMarkerDemo
 코드를 직접 실행해 보고, JSON을 변형하고, 추가 마커를 실험해 보세요. 이 빌딩 블록을 마스터하면 복잡한 Excel 보고서를 손쉽게 생성할 수 있습니다. 질문이 있거나 멋진 사용 사례를 공유하고 싶다면 아래에 댓글을 남겨 주세요—행복한 코딩 되세요! 
 
 ![스마트 마커로 워크북을 만드는 방법을 보여주는 다이어그램](https://example.com/images/create-workbook-smart-markers.png "스마트 마커로 Aspose.Cells 워크북 만들기")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

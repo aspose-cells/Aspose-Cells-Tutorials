@@ -23,10 +23,6 @@ title: Excel में डेटा दोहराएँ – SmartMarker के
 url: /hi/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में डेटा दोहराएँ – SmartMarker के साथ टेम्पलेट भरें
 
 क्या आपको कभी **repeat data in Excel** करने की ज़रूरत पड़ी, लेकिन मैन्युअल कॉपी‑पेस्ट से बचना नहीं जानते थे? आप अकेले नहीं हैं। कई रिपोर्टिंग परिदृश्यों में आपके पास आइटमों की एक सूची होती है जिसे स्वचालित रूप से पंक्तियों में विस्तारित करना पड़ता है, और इसे हाथ से करना त्रुटियों का कारण बनता है।
@@ -209,8 +205,3 @@ class Program
 ## निष्कर्ष
 
 अब आप SmartMarkerProcessor का उपयोग करके **repeat data in excel** को कुशलता से कर सकते हैं। एक सरल डेटा ऑब्जेक्ट परिभाषित करके, टेम्पलेट वर्कबुक लोड करके, और `Process` कॉल करके आप **populate excel template**, **repeat rows in excel**, और सामान्यतः **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

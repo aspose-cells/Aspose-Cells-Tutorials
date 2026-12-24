@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc triển khai lớp học Java Teacher với tích hợp Aspose.Cells
 
 ## Giới thiệu
@@ -148,12 +141,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách triển khai 
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách nắm vững các khái niệm này và sử dụng Aspose.Cells, bạn sẽ được trang bị đầy đủ để giải quyết các tác vụ quản lý dữ liệu phức tạp trong các ứng dụng Java. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

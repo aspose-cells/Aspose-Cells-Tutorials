@@ -56,10 +56,6 @@ title: Jak exportovat list do CSV s přesností v Javě
 url: /cs/java/excel-import-export/how-to-export-worksheet-to-csv-with-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export listu do CSV s přesností v Javě
 
 Pokud potřebujete **export worksheet to CSV** a zároveň řídit počet významných číslic, tento průvodce vám přesně ukáže, jak to provést pomocí Aspose.Cells for Java. Naučíte se, jak načíst soubor Excel, nastavit požadovanou přesnost a **save workbook as CSV** během několika jednoduchých kroků.
@@ -223,8 +219,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak načíst a uložit Excel jako CSV pomocí Aspose.Cells pro Java&#58; Komplexní průvodce](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Jak exportovat CSV v Javě – Nastavit významné číslice a exportovat rozsah do CSV](/cells/english/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
 - [Oříznout a uložit soubory Excel jako CSV pomocí Aspose.Cells v Javě](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

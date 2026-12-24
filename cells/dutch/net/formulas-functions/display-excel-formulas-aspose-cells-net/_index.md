@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Formules weergeven in Excel met Aspose.Cells .NET
 ## Invoering
 Heb je moeite met het handmatig controleren van formules in Excel? Of je nu data-analist, financieel manager of ontwikkelaar bent, nauwkeurige spreadsheetberekeningen zijn cruciaal. Schakelen tussen het bekijken van celwaarden en de bijbehorende formules is essentieel voor nauwkeurigheid en transparantie.
@@ -175,12 +168,3 @@ Klaar om je Excel-managementvaardigheden naar een hoger niveau te tillen? Probee
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Ontdek deze bronnen om je begrip te verdiepen en je vaardigheden in het werken met Excel-bestanden met Aspose.Cells .NET te verbeteren. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

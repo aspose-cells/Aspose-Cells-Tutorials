@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells voor .NET: Excel-bewerkingen eenvoudig gemaakt
 
 ## Aan de slag met Aspose.Cells voor .NET
@@ -200,12 +193,3 @@ Je hebt nu geleerd hoe je Aspose.Cells voor .NET kunt gebruiken om specifieke ce
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 
 Probeer deze oplossingen vandaag nog uit en ontdek hoe ze uw Excel-gerelateerde taken in .NET kunnen stroomlijnen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

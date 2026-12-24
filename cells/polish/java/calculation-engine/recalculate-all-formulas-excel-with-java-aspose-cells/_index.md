@@ -59,10 +59,6 @@ title: Ponowne przeliczenie wszystkich formuł w Excelu przy użyciu Java Aspose
 url: /pl/java/calculation-engine/recalculate-all-formulas-excel-with-java-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przelicz wszystkie formuły w Excelu przy użyciu Java Aspose.Cells
 
 Jeśli potrzebujesz **recalculate all formulas excel** po zmianie danych w skoroszycie, ten przewodnik pokazuje dokładnie, jak to zrobić w Javie. Ładując plik Excel za pomocą Aspose.Cells, wywołując jedną metodę i zapisując wynik, możesz odświeżyć dynamiczne tablice i wszystkie zależne obliczenia w kilka sekund.
@@ -261,8 +257,3 @@ Następujące tutoriale obejmują ściśle powiązane tematy, które rozwijają 
 - [Obliczanie formuł Excel w Javie: optymalizacja z Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Automatyzacja Excela w Javie: ładowanie skoroszytów i stosowanie współdzielonych formuł z Aspose.Cells](/cells/english/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/)
 - [Wykrywanie i znajdowanie formuł w Excelu przy użyciu Aspose.Cells dla Java](/cells/english/java/formulas-functions/detect-formulas-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

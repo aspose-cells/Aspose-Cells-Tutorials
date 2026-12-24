@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zobrazení a skrytí posuvníků v pracovním listu
 
 ## Zavedení
@@ -48,7 +42,6 @@ Nyní si úkol rozdělme na stravitelné kroky.
 
 Zde zadáte cestu k souboru aplikace Excel, se kterým chcete pracovat.
 
-
 ```csharp
 string dataDir = "YOUR DOCUMENT DIRECTORY";
 ```
@@ -58,7 +51,6 @@ Nahradit `YOUR DOCUMENT DIRECTORY` se skutečnou cestou, kam je uložen váš so
 ## Krok 2: Vytvoření souborového streamu
 
 Zde vytvoříte souborový proud pro čtení souboru aplikace Excel.
-
 
 ```csharp
 FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
@@ -70,7 +62,6 @@ Ten/Ta/To `FileStream` třída umožňuje číst ze souborů a zapisovat do nich
 
 Dále je třeba vytvořit `Workbook` objekt, který v kódu představuje váš soubor aplikace Excel.
 
-
 ```csharp
 Workbook workbook = new Workbook(fstream);
 ```
@@ -80,7 +71,6 @@ Tento `Workbook` Objekt nyní obsahuje všechna data a nastavení vašeho soubor
 ## Krok 4: Skrytí svislého posuvníku
 
 A teď přichází ta zábavná část! Svislý posuvník můžete skrýt a vytvořit tak přehlednější rozhraní.
-
 
 ```csharp
 workbook.Settings.IsVScrollBarVisible = false;
@@ -92,7 +82,6 @@ Nastavením `IsVScrollBarVisible` na `false`, svislý posuvník je skrytý. To m
 
 Stejně jako u svislého posouvání můžete skrýt i vodorovný posuvník.
 
-
 ```csharp
 workbook.Settings.IsHScrollBarVisible = false;
 ```
@@ -103,7 +92,6 @@ Zde také skryjeme vodorovný posuvník. To vám dává větší kontrolu nad vz
 
 Po změně nastavení viditelnosti je nutné změny uložit. 
 
-
 ```csharp
 workbook.Save(dataDir + "output.xls");
 ```
@@ -113,7 +101,6 @@ Tento kód uloží upravený sešit pod novým názvem (`output.xls`). Zabraňuj
 ## Krok 7: Zavřete souborový stream
 
 A konečně, nezapomeňte vždy zavřít souborové streamy, abyste uvolnili systémové prostředky.
-
 
 ```csharp
 fstream.Close();
@@ -141,11 +128,3 @@ Zkontrolujte [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net
 
 ### Co když narazím na problémy při používání Aspose.Cells?  
 Pomoc nebo problémy můžete nahlásit na fóru podpory Aspose. [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

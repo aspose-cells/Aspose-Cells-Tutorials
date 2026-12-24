@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 向图表添加文本框控件
 
 ## 介绍
@@ -166,11 +160,3 @@ Aspose.Cells 是一个付费库，但您可以从 [这里](https://releases。as
 
 ### 如果遇到问题，如何获得支持？
 您可以通过 Aspose 支持论坛寻求帮助 [这里](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

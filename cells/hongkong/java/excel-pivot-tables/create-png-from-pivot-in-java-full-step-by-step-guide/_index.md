@@ -42,10 +42,6 @@ title: 在 Java 中從 Pivot 建立 PNG – 完整逐步指南
 url: /zh-hant/java/excel-pivot-tables/create-png-from-pivot-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中從樞紐分析表建立 PNG – 完整步驟指南
 
 有沒有想過如何在不手動開啟 Excel 的情況下 **create PNG from pivot**？也許你需要在報告中嵌入樞紐圖表，或是正在建立一個從 .xlsx 檔案即時抓取資料的儀表板。好消息是，你不必與 COM 物件或螢幕擷取鬥爭——Java 可以乾淨利落地完成。
@@ -209,8 +205,3 @@ Aspose 讓你對輸出影像進行精細控制：DPI、縮放、邊框，當然�
 - [使用 Aspose.Cells for Java 匯出 Excel 工作簿為影像：逐步指南](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [在 Java 中使用 Aspose.Cells 自訂樞紐分析表全球化與 PDF 匯出](/cells/english/java/data-analysis/customize-pivot-table-globalization-pdf-export-java/)
 - [使用 Aspose.Cells for .NET 管理 Excel 樞紐分析表相容性 | 資料分析指南](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

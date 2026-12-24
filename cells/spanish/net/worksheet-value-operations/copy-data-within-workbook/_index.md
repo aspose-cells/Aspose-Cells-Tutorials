@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar datos dentro del libro de trabajo usando Aspose.Cells
 
 ## Introducción
@@ -80,11 +74,3 @@ Sí, después de copiar la hoja, puedes cambiarle el nombre usando `sheets[sheet
 El `AddCopy` Este método conserva todo el contenido y el formato, por lo que la hoja copiada se verá exactamente igual que la original.
 ### ¿Qué pasa si quiero copiar una hoja a un libro diferente?
 Puedes utilizar el `Copy` método con una referencia a otro libro de trabajo, como `sheets.Add().Copy(wb.Worksheets["Sheet1"]);`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

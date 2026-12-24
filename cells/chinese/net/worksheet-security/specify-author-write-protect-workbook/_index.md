@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 写入保护工作簿时指定作者
 
 ## 介绍
@@ -85,12 +79,3 @@ Aspose.Cells 是一个功能强大的 .NET 库，允许开发人员以编程方�
 是的，Aspose.Cells 与各种 .NET 应用程序兼容，包括桌面、Web 和面向服务的项目。
 ### 在哪里可以找到有关 Aspose.Cells 的更多文档？
 完整的文档可在 [Aspose.Cells参考指南](https://reference。aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dubbele kolommen automatisch hernoemen bij het exporteren van Excel-gegevens
 
 ## Invoering
@@ -105,11 +99,3 @@ U kunt de `RenameStrategy` om beter aan uw behoeften te voldoen, bijvoorbeeld do
 Het Aspose communityforum is een geweldige bron voor probleemoplossing en advies: [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9).
 ### Is er een tijdelijke licentie beschikbaar voor Aspose.Cells?
 Ja! U kunt een tijdelijke vergunning aanvragen [hier](https://purchase.aspose.com/temporary-license/) om alle functies zonder beperkingen uit te proberen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

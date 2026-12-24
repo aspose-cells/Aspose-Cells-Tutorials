@@ -21,10 +21,6 @@ title: Jak vytvořit PDF ze sešitu – kompletní průvodce Java
 url: /cs/java/excel-import-export/how-to-create-pdf-from-a-workbook-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit PDF z sešitu – Kompletní průvodce pro Javu
 
 Už jste se někdy zamýšleli **jak vytvořit PDF** přímo z Excel sešitu bez používání třetích stran konvertorů? Nejste sami. Mnoho vývojářů narazí na problém, když potřebují rychlý export do PDF, HTML náhled nebo pokročilé pole‑formule – a to vše najednou.  
@@ -296,8 +292,3 @@ Správné zarovnání a okraje způsobí, že vygenerované HTML vypadá jako vy
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

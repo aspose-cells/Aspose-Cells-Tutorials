@@ -10,10 +10,6 @@ keywords:
 - text to numeric conversion in Excel
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Text to Numbers in Excel with Java
 
 Converting **text to numbers** in Excel is a common data‑cleaning step that prevents calculation errors and keeps reports reliable. In this tutorial you’ll see exactly how to use **Aspose.Cells for Java** to batch convert Excel text values into true numeric types, saving the workbook with the corrected data.
@@ -161,11 +157,3 @@ A: Aspose.Cells provides richer format support, faster bulk operations, and buil
 **Last Updated:** 2026-03-20  
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

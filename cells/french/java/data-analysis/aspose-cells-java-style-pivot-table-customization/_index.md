@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells pour Java : Personnalisation du style et du tableau croisé dynamique
 ## Introduction
 Lorsque vous travaillez avec des données dans des feuilles de calcul Excel avec Java, la personnalisation et le style des tableaux croisés dynamiques peuvent transformer vos rapports, d'ordinaires, en des rapports visuellement attrayants. Ce guide vous explique comment utiliser Aspose.Cells pour Java pour créer des styles personnalisés et les appliquer aux tableaux croisés dynamiques, améliorant ainsi leur lisibilité et leur aspect professionnel.
@@ -177,11 +170,3 @@ En suivant ce guide, vous avez appris à améliorer vos rapports Excel avec Aspo
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Télécharger Aspose.Cells pour Java](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

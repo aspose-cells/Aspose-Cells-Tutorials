@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells ile Java'da Excel Veri Doğrulamada Uzmanlaşma
 ## giriiş
 Excel'de karmaşık veri kümelerini yönetirken veri bütünlüğünün sağlanması çok önemlidir. Geçersiz veya tutarsız girdiler analiz ve karar almada hatalara yol açabilir. Java için Aspose.Cells, Excel görevlerini doğrudan Java uygulamalarınızdan otomatikleştirmenize olanak tanıyan güçlü bir kütüphanedir. Bu eğitim, çalışma kitaplarını yüklemek, çalışma sayfalarına erişmek, doğrulama kurallarını yönetmek, doğrulamalar için hücre alanları tanımlamak ve değişiklikleri kaydetmek için Aspose.Cells'i kullanma konusunda size rehberlik eder; hepsi de kolayca.
@@ -147,12 +140,3 @@ Excel çalışma kitaplarını yüklemeyi, çalışma sayfalarına erişmeyi, do
 - **Geçici Lisans:** [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek:** [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 Bu kılavuz, Java uygulamalarında Aspose.Cells kullanarak Excel doğrulamalarını uygulamanıza yardımcı olur. Daha fazla soru için SSS'yi inceleyin veya Aspose'un destek topluluğuna ulaşın.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

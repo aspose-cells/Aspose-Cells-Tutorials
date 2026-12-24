@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Excel 資料擷取：Aspose.Cells for .NET 綜合指南
 
 ## 介紹
@@ -189,11 +182,3 @@ Aspose.Cells for .NET 可用於各種場景：
 
 **2. 我可以使用 Aspose.Cells 匯出非數字資料嗎？**
 是的，使用適當的資料類型或將其轉換為字串以實現相容性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

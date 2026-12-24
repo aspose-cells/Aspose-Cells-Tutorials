@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel पंक्ति ऊंचाई समायोजन को स्वचालित करें
 
 ## परिचय
@@ -189,11 +182,3 @@ workbook.save(outDir + "SettingHeightOfRow_out.xls");
 - **खरीद विकल्प**: लाइसेंसिंग विवरण यहां पाएं [Aspose खरीद](https://purchase.aspose.com/buy).
 - **मुफ्त परीक्षण**: Aspose.Cells का निःशुल्क परीक्षण उपलब्ध है, उसका परीक्षण करें [यहाँ](https://releases.aspose.com/cells/java/).
 - **सहायता फ़ोरम**: चर्चा में शामिल हों और प्रश्न पूछें [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

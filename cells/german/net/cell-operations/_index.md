@@ -5,13 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zelloperationen mit Aspose.Cells für .NET
 
 ## Einführung
@@ -106,11 +99,3 @@ Erfahren Sie, wie Sie die Revisionsverlaufsprotokolle in freigegebenen Excel-Arb
 Erfahren Sie, wie Sie mit C# Excel-Dateien vollständig lesen und schreiben, inklusive Zellwerte, Formeln und Formatierungen.
 ### [Wie man ein Datum in Excel mit C# schreibt – Vollständiger Programmierleitfaden](./how-to-write-date-excel-in-c-complete-programming-guide/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET Datumswerte korrekt in Excel schreiben, inklusive Formatierung und Zeitzonenhandling.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Защитить определенную строку на листе Excel
 
 ## Введение
@@ -158,11 +152,3 @@ Aspose.Cells — коммерческий продукт, но вы можете
 
 ### Где я могу получить поддержку по Aspose.Cells?  
 По любым вопросам или для получения поддержки вы можете посетить [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

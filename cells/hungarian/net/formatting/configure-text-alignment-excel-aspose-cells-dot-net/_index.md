@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan állítsuk be a szöveg igazítását Excelben az Aspose.Cells for .NET használatával?
 
 ## Bevezetés
@@ -165,11 +158,3 @@ A: Fedezze fel a [Aspose dokumentáció](https://reference.aspose.com/cells/net/
 - **Támogatási fórum:** [Aspose Cells Fórum](https://forum.aspose.com/c/cells/9)
 
 Most, hogy elsajátítottad a szövegigazítás ismereteit az Excelben az Aspose.Cells for .NET használatával, alkalmazd ezeket a készségeket a projektjeidben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

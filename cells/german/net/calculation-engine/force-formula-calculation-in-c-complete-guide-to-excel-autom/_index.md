@@ -24,10 +24,6 @@ title: Kraftformelberechnung in C# – Vollständiger Leitfaden zur Excel‑Auto
 url: /de/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formelberechnung erzwingen in C# – Vollständiger Leitfaden zur Excel‑Automatisierung
 
 Haben Sie jemals **Formelberechnung erzwingen** in einer aus C# erzeugten Excel‑Datei benötigt, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein. Viele Entwickler stoßen auf ein Problem, wenn sie *Excel‑Formeln* on the fly berechnen wollen, besonders mit neueren Office‑365‑Funktionen wie `REDUCE` oder beim Umwandeln eines Markdown‑Dokuments in eine Tabelle.  
@@ -232,8 +228,3 @@ Probieren Sie es aus, passen Sie die Formeln an, tauschen Sie die Markdown‑Que
 ![Diagramm zur Formelberechnung erzwingen](force-formula-calculation.png "Diagramm, das den Prozess der Formelberechnung erzwingen veranschaulicht")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

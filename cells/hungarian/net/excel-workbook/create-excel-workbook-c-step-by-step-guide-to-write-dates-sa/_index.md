@@ -25,10 +25,6 @@ title: Excel munkafüzet létrehozása C#‑ban – Lépésről lépésre útmut
 url: /hu/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása C# – Dátumok írása és mentés XLSX formátumban
 
 Volt már szükséged **create Excel workbook C#**-ra a nulláról, és nem tudtad, hogyan helyezz be megfelelő dátumértéket egy cellába? Nem vagy egyedül. Sok üzleti alkalmazásban az első lépés egy táblázat kiírása, és amint japán era dátumot próbálsz beilleszteni, az API hibát dob.
@@ -236,8 +232,3 @@ class Program
 Készen állsz a következő lépésre? Próbáld ki egy teljes adat tábla exportálását, adj hozzá képleteket, vagy generálj diagramokat – mindezt ugyanazzal az Aspose.Cells API‑val. Ha elakadsz, az Aspose közösség aktív, és a hivatalos dokumentáció mélyebb betekintést nyújt a stílusokba, pivot táblákba és még sok másba.
 
 Boldog kódolást, és legyenek a táblázataid mindig hiba‑mentesek! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

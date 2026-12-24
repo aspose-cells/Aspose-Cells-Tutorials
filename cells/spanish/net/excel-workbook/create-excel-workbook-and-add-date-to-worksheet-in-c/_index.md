@@ -35,10 +35,6 @@ title: Crear libro de Excel y agregar fecha a la hoja de cálculo en C#
 url: /es/net/excel-workbook/create-excel-workbook-and-add-date-to-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear libro de Excel y agregar fecha a la hoja de cálculo en C#
 
 Si necesitas **crear libro de Excel** programáticamente, esta guía te muestra cómo **escribir fecha en Excel** y **guardar archivo de Excel** como un libro *.xlsx*. Verás un ejemplo completo y ejecutable que analiza una cadena de era imperial japonesa y almacena el `DateTime` resultante en la celda A1.
@@ -239,8 +235,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Crear libro de Excel C# – Agregar comentario y guardar como XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [Crear nuevo libro de Excel en C# – Agregar fórmula y guardar archivo de Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Crear libro de Excel – Ajustar columnas y guardar como XLSX](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

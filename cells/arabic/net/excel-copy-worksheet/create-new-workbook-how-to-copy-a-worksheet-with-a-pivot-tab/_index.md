@@ -22,10 +22,6 @@ title: إنشاء مصنف جديد – كيفية نسخ ورقة عمل تحت
 url: /ar/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل جديد – نسخ ورقة العمل وجدول محوري في C#
 
 هل احتجت يومًا إلى **create new workbook** يحتوي على جدول محوري جاهز دون الحاجة لإعادة بنائه من الصفر؟ لست وحدك. في العديد من سيناريوهات التقارير لديك ملف رئيسي (`src.xlsx`) يحتوي على جدول محوري معقد، وتريد إرسال نسخة نظيفة (`dest.xlsx`) إلى عميل أو نظام آخر. الخبر السار؟ يمكنك القيام بذلك في سطرين فقط من C#—وهذا الدليل سيظهر لك بالضبط كيف.
@@ -253,8 +249,3 @@ namespace CopyPivotDemo
 - الاطلاع على `WorkbookDesigner` في Aspose.Cells لإنشاء تقارير مبنية على القوالب.
 
 جرّبها، عدّل المسارات، وسترى مدى سهولة شحن دفاتر عمل نظيفة وجاهزة للجدول المحوري. هل لديك أسئلة حول الحالات الخاصة أو الترخيص؟ اترك تعليقًا أدناه، وتمنياتنا لك بالبرمجة السعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

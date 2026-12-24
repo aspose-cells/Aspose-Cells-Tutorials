@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中合并单元格和格式化
 
 ## 介绍
@@ -95,11 +89,3 @@ Aspose.Cells 是一个用于轻松管理和操作 Excel 文件的 .NET 库。
 您可以在 Aspose 上找到支持 [支持论坛](https://forum。aspose.com/c/cells/9).
 ### Aspose.Cells 有临时许可证吗？
 是的，您可以获得临时驾照 [这里](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

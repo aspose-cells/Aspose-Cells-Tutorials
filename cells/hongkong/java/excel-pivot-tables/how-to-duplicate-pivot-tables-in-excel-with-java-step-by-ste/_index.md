@@ -60,10 +60,6 @@ title: 如何在 Excel 中使用 Java 複製樞紐分析表 – 步驟指南
 url: /zh-hant/java/excel-pivot-tables/how-to-duplicate-pivot-tables-in-excel-with-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中使用 Java 複製樞紐分析表 – 步驟指南
 
 如果您需要 **how to duplicate pivot** 表格於 Excel 活頁簿中，本教學將示範完整、可直接執行的解決方案。使用 Aspose.Cells for Java，您可以透過複製底層範圍的方式，同時複製樞紐分析表及其來源資料，最後將結果儲存為新活頁簿。
@@ -224,8 +220,6 @@ destSheet.getCells().copyRange(srcRange, "A1", options);
 
 ## 完整原始碼（可直接編譯）
 
-
-
 ## 接下來您可以學習什麼？
 
 以下教學與本指南緊密相關，能進一步深化您對 API 功能的掌握，並探索在實務專案中的其他實作方式。每篇資源皆提供完整可執行的程式碼範例與逐步說明。
@@ -233,8 +227,3 @@ destSheet.getCells().copyRange(srcRange, "A1", options);
 - [How to Copy Pivot Table in Java – Complete Aspose.Cells Guide](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [How to Create Pivot Tables in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

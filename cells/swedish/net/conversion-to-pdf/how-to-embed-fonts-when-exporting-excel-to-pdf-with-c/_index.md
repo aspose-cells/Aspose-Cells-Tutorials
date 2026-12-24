@@ -61,10 +61,6 @@ title: Hur man bäddar in teckensnitt när man exporterar Excel till PDF med C#
 url: /sv/net/conversion-to-pdf/how-to-embed-fonts-when-exporting-excel-to-pdf-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här bäddar du in typsnitt när du exporterar Excel till PDF med C#
 
 Om du behöver **bädda in typsnitt** när du exporterar en Excel-arbetsbok till PDF, visar den här guiden hela processen. Du kommer att lära dig att **exportera Excel till PDF** med inbäddade typsnitt så att den resulterande filen visas korrekt på alla enheter.
@@ -189,8 +185,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man bäddar in typsnitt när man konverterar Excel till PDF – Komplett guide](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
 - [Hur man bäddar in typsnitt när man konverterar Excel till PDF – Steg‑för‑steg‑guide](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
 - [Hur man exporterar PDF från Excel – Komplett guide för att spara arbetsbok som PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

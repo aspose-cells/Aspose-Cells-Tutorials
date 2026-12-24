@@ -61,12 +61,6 @@ url: /zh-hant/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 讀取 Excel 檔案 Java – 使用 Aspose.Cells 精通工作簿儲存格操作
 
 ## 簡介
@@ -263,17 +257,8 @@ A: 可以——呼叫 `workbook.save("report.pdf", SaveFormat.Pdf)`，Aspose.Cel
 **測試環境：** Aspose.Cells for Java 25.3  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [精通 Aspose.Cells Java 的 Excel 工作簿操作：開發人員完整指南](/cells/java/workbook-operations/aspose-cells-java-excel-workbook-creation/)
 - [精通 Aspose.Cells Java 的 Excel 工作簿管理：完整指南](/cells/java/workbook-operations/aspose-cells-java-excel-workbook-manipulation/)
 - [精通 Aspose.Cells for Java 的 Excel 儲存格樣式設定：完整指南](/cells/java/formatting/aspose-cells-java-cell-styling-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

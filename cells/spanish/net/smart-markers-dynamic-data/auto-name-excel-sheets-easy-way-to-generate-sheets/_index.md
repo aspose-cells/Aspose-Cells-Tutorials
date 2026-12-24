@@ -23,10 +23,6 @@ title: Nombrar automáticamente hojas de Excel – Forma fácil de generar hojas
 url: /es/net/smart-markers-dynamic-data/auto-name-excel-sheets-easy-way-to-generate-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nombrar automáticamente hojas de Excel – Tutorial completo de C#
 
 ¿Alguna vez te has preguntado cómo **nombrar automáticamente hojas de Excel** sin escribir un bucle que renombre manualmente cada pestaña? No eres el único. En muchos proyectos de informes la cantidad de hojas crece en tiempo de ejecución, y mantener los nombres ordenados se vuelve un punto crítico. ¿La buena noticia? Con los **SmartMarkers** de Aspose.Cells puedes dejar que la biblioteca se encargue del nombrado por ti, e incluso te permite **cómo generar hojas** sobre la marcha.
@@ -255,8 +251,3 @@ Ejecuta el programa, abre el *AutoNamedSheets.xlsx* resultante y verás la funci
 Ahora sabes **cómo nombrar automáticamente hojas de Excel** usando SmartMarkers de Aspose.Cells, y también has visto un patrón sólido para **cómo generar hojas** dinámicamente en C#. La idea central es simple: configura `SmartMarkerOptions.DetailSheetNewName`, proporciona una colección y deja que la biblioteca haga el resto. Este enfoque elimina bucles repetitivos, garantiza nombres únicos y escala sin problemas.
 
 ¿Listo para el siguiente paso? Prueba a cambiar la fuente de datos por un `Data
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

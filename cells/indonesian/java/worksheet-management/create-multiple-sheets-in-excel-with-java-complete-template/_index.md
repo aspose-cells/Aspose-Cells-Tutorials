@@ -32,10 +32,6 @@ title: Buat Beberapa Lembar di Excel dengan Java – Panduan Lengkap Berbasis Te
 url: /id/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Beberapa Sheet di Excel dengan Java – Panduan Berbasis Template Lengkap
 
 Pernah membutuhkan untuk **create multiple sheets** dalam sebuah workbook Excel dari aplikasi Java tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Baik Anda sedang membangun mesin pelaporan, utilitas data‑export, atau hanya mencoba mengotomatisasi tugas spreadsheet yang membosankan, menguasai cara *export data to sheets* dapat menghemat Anda berjam‑jam kerja manual.
@@ -280,8 +276,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Create & Access Excel Sheets, Add PDF Bookmarks Using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Export Excel Sheets to Images Using Aspose.Cells for Java - A Comprehensive Guide](/cells/english/java/workbook-operations/export-excel-sheets-images-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

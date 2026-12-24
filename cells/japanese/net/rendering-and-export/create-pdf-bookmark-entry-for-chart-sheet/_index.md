@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells でチャートシートの PDF ブックマークを作成する
 
 ## 導入
@@ -126,11 +120,3 @@ Aspose.Cells は無料試用版を提供していますが、本番環境での�
 もちろんです！コード内の同様の構造に従うことで、必要な数のシートにブックマークを作成できます。
 ### さらに詳しいサポートはどこで受けられますか?
 ぜひチェックしてみてください [Aspose コミュニティ サポート フォーラム](https://forum.aspose.com/c/cells/9) 問題や質問がある場合は、お問い合わせください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

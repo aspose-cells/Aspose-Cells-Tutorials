@@ -30,10 +30,6 @@ title: تضمين الخطوط في XPS باستخدام C# – دليل برم�
 url: /ar/net/xps-and-pdf-operations/embed-fonts-in-xps-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج الخطوط في XPS باستخدام C# – دليل برمجة كامل
 
 هل احتجت يومًا إلى **إدراج الخطوط في XPS** لكن لم تكن متأكدًا من أي علامات API يجب تفعيلها؟ لست وحدك—العديد من المطورين يواجهون هذا التحدي عند تصدير ملفات PDF أو مستندات أخرى إلى صيغة XPS. الخبر السار؟ ببضع أسطر من C# والخيارات الصحيحة، يمكنك حزم تلك الخطوط داخل ملف XPS وضمان عرض متسق في أي مكان.
@@ -218,8 +214,3 @@ class EmbedFontsInXpsDemo
 - [Export Excel to XPS with Aspose.Cells .NET](/cells/english/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Render Excel to PNG, TIFF, PDF with Custom Fonts in .NET Using Aspose.Cells](/cells/english/net/workbook-operations/render-excel-custom-fonts-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

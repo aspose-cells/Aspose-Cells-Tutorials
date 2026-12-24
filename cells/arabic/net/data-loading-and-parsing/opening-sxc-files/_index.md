@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فتح ملفات SXC
 
 ## مقدمة
@@ -95,11 +89,3 @@ Aspose.Cells منتج مميز، ورغم توفر نسخ تجريبية مجا�
 نعم! بمجرد تحميل ملف SXC إلى كائن مصنف، يمكنك بسهولة معالجة البيانات داخل خلاياه.
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.Cells؟
 لمزيد من التفاصيل والوظائف المتقدمة، راجع [التوثيق](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

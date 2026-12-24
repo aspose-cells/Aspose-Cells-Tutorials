@@ -39,10 +39,6 @@ title: Enregistrer le classeur au format CSV – Guide complet pour exporter Exc
 url: /fr/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer le classeur au format CSV – Guide complet pour exporter Excel en CSV avec des chiffres contrôlés
 
 Vous êtes-vous déjà demandé **comment limiter la sortie CSV** lors de l’exportation d’un classeur Excel ? Peut‑être avez‑vous essayé de **write number to cell** et le CSV résultant ressemble à un mur de décimales inutiles. La bonne nouvelle, c’est qu’avec Aspose.Cells vous pouvez **save workbook as CSV** tout en contrôlant précisément le nombre de chiffres significatifs. Dans ce tutoriel, nous passerons en revue chaque étape, de la création du classeur à la configuration de `CsvSaveOptions` afin que le fichier contienne exactement les données souhaitées.
@@ -206,8 +202,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Charger et enregistrer Excel CSV avec Aspose Cells .NET](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Charger et enregistrer Excel CSV avec Aspose Cells .NET](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Charger et enregistrer Excel CSV avec Aspose Cells .NET](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

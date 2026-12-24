@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как избежать пустых страниц в PDF-файлах с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -165,11 +158,3 @@ Console.WriteLine("AvoidBlankPageInOutputPdfWhenThereIsNothingToPrint executed s
 - **Поддерживать**: [Форумы Aspose](https://forum.aspose.com/c/cells/9)
 
 Попробуйте внедрить решение сегодня и посмотрите, как Aspose.Cells может расширить ваши возможности обработки документов!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak odblokować arkusz kalkulacyjny programu Excel za pomocą Aspose.Cells dla języka Java
 
 Masz dość radzenia sobie z chronionymi plikami Excela, które blokują modyfikacje? Niezależnie od tego, czy aktualizujesz udostępniony plik, czy musisz zmodyfikować dane, zarządzanie ustawieniami ochrony może być uciążliwe. **Aspose.Cells dla Javy** oferuje bezproblemowe rozwiązanie umożliwiające usunięcie zabezpieczeń arkuszy kalkulacyjnych programu Excel, skutecznie integrując się z aplikacjami.
@@ -186,11 +179,3 @@ O: Chociaż Aspose.Cells jest zoptymalizowany pod kątem wydajności, warto rozw
 - **Wsparcie:** [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Zacznij wdrażać to rozwiązanie już dziś, aby usprawnić zarządzanie plikami Excela dzięki Aspose.Cells for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

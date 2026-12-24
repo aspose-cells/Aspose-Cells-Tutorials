@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Korunan Excel Sayfasını Kilidini Aç
 
 ## giriiş
@@ -134,11 +128,3 @@ Kesinlikle! Kilidi açtıktan sonra, dosya adını ve uzantısını değiştirer
 
 ### Daha fazla Aspose.Cells eğitimini nerede bulabilirim?
 Kontrol edebilirsiniz [Aspose belgeleri](https://reference.aspose.com/cells/net/) Ayrıntılı kılavuzlar ve örnekler için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

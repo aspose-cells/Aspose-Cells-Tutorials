@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel में XAdES डिजिटल हस्ताक्षरों को क्रियान्वित करना
 
 आज के डिजिटल युग में, दस्तावेजों की प्रामाणिकता और अखंडता सुनिश्चित करना महत्वपूर्ण है। चाहे आप डेवलपर हों या संवेदनशील डेटा को संभालने वाला संगठन, डिजिटल हस्ताक्षर जोड़ना सुरक्षा की अतिरिक्त परत प्रदान कर सकता है। यह व्यापक मार्गदर्शिका आपको जावा के लिए Aspose.Cells का उपयोग करके Excel फ़ाइलों में XAdES (XML उन्नत इलेक्ट्रॉनिक हस्ताक्षर) डिजिटल हस्ताक्षर लागू करने के बारे में बताएगी।
@@ -179,12 +172,3 @@ XAdES हस्ताक्षर जोड़ना विभिन्न प�
 - अस्थायी लाइसेंस: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 
 इस व्यापक गाइड का पालन करके, आपने एक्सेल फ़ाइलों में डिजिटल हस्ताक्षरों का उपयोग करके अपने जावा अनुप्रयोगों की सुरक्षा और विश्वसनीयता को बढ़ाने के लिए खुद को ज्ञान से लैस किया है। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

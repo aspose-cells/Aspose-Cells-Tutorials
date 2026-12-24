@@ -25,10 +25,6 @@ title: Inbädda teckensnitt i HTML vid export av Excel – Komplett C#-guide
 url: /sv/net/exporting-excel-to-html-with-advanced-options/embed-fonts-html-when-exporting-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # embed fonts html när du exporterar Excel – Komplett C#-guide
 
 Har du någonsin behövt **embed fonts html** när du konverterar en Excel-arbetsbok till en webbklar sida? Du är inte ensam—många utvecklare stöter på problem när den genererade HTML:n ser bra ut på deras maskin men förlorar den exakta typografin i en annan webbläsare. Den goda nyheten? Med några rader C# och Aspose.Cells kan du **export excel html** som bär med de ursprungliga teckensnitten direkt i filen.
@@ -192,8 +188,3 @@ Du har nu en komplett, end‑to‑end‑lösning för **embed fonts html** medan
 Vad blir nästa steg? Prova att exportera flera kalkylblad till en HTML‑sida, experimentera med olika bildhanteringsalternativ (`HtmlSaveOptions.ImageFormat`), eller kombinera detta med en PDF‑konvertering för att erbjuda både webb‑ och utskriftsformat. Himlen är gränsen, och nu har du kärntekniken under bältet.
 
 Lycka till med kodandet, och känn dig fri att lämna en kommentar om du stöter på problem!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

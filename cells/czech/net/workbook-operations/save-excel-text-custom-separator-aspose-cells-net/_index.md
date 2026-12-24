@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak uložit soubor Excel jako textový soubor s vlastním oddělovačem pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -181,11 +174,3 @@ Jste připraveni implementovat toto řešení do svých projektů? Začněte je�
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Využitím Aspose.Cells pro .NET můžete efektivně spravovat data z Excelu a bezproblémově je integrovat do svých aplikací. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

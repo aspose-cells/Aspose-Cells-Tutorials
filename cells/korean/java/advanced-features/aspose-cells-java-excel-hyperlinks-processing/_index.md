@@ -49,10 +49,6 @@ url: /ko/java/advanced-features/aspose-cells-java-excel-hyperlinks-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 하이퍼링크 추출 방법 – 고급 관리
 
 오늘날 데이터 중심의 세상에서 **Excel에서 하이퍼링크 추출 방법**을 빠르고 신뢰성 있게 수행하는 것은 Excel 보고서를 자동화하는 모든 사람에게 핵심 요구 사항입니다. 재무 대시보드, 데이터 마이그레이션 도구, 문서 생성 서비스를 구축하든, 하이퍼링크가 가득한 워크북을 처리하는 것은 흔한 과제일 수 있습니다. 이 튜토리얼에서는 Aspose.Cells for Java를 사용하여 Excel 워크북을 로드하고, 워크시트를 액세스하며, **Excel에서 하이퍼링크를 검색**하는 방법을 배웁니다. 최종적으로 여러분은 자체 애플리케이션에 하이퍼링크 처리를 통합하고, 대규모 시나리오를 위해 **Excel 파일을 일괄 처리**할 준비가 될 것입니다.
@@ -265,11 +261,3 @@ A: 가능한 경우 단일 `Workbook` 인스턴스를 재사용하고, 입력 �
 - [Aspose.Cells for Java를 사용한 Excel 하이퍼링크 추가 방법 – 단계별 가이드](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [대용량 Excel 파일 처리: Aspose.Cells를 통한 하이퍼링크 관리](/cells/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용하여 Excel 워크북에서 숨겨진 외부 링크 찾는 방법](/cells/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

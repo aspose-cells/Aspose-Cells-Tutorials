@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้างระบบอัตโนมัติให้กับ Excel ด้วย Aspose.Cells: การจัดแต่งรูปแบบเวิร์กบุ๊กและการแทรกภาพ
 
 ## เรียนรู้ Aspose.Cells .NET อย่างเชี่ยวชาญ: คู่มือครอบคลุมสำหรับการจัดรูปแบบเวิร์กบุ๊กและการแทรกรูปภาพ
@@ -198,11 +191,3 @@ workbook.Save(outputDir + "/AddPictureToCell.xlsx");
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ตอนนี้ ดำเนินการต่อไปและนำโซลูชันของคุณไปใช้โดยใช้ Aspose.Cells สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

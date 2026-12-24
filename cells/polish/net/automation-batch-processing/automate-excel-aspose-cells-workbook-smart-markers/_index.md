@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatyzacja skoroszytów programu Excel za pomocą Aspose.Cells .NET: wykorzystanie inteligentnych znaczników w celu wydajnego przetwarzania danych
 ## Wstęp
 Masz dość ręcznych, powtarzalnych zadań w programie Excel? Usprawnij swój przepływ pracy dzięki Aspose.Cells dla .NET. Ten przewodnik przeprowadzi Cię przez proces konfigurowania i automatyzowania skoroszytów za pomocą inteligentnych znaczników, aby zaoszczędzić czas i zmniejszyć liczbę błędów.
@@ -142,11 +135,3 @@ A5: Choć jest wszechstronny, może mieć ograniczenia w zależności od zgodno�
 - **Bezpłatna wersja próbna**: [Zacznij od wersji bezpłatnej](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

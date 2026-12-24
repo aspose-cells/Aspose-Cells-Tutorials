@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 在 Excel 中取消行和列的分组
 
 ## 介绍
@@ -102,11 +96,3 @@ Aspose.Cells 是一个功能强大的库，用于在 .NET 应用程序中处理 
 您可以通过访问以下方式获得支持 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)，您可以在这里提出问题并找到解决方案。
 ### 我可以在没有许可证的情况下使用 Aspose.Cells 吗？
 是的，您可以免费使用 Aspose.Cells，但有一定的限制，您可以从 [临时执照](https://purchase.aspose.com/temporary-license/) 以实现全部功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

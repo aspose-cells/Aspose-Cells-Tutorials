@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiorna oggetto OLE in Excel
 
 ## Introduzione
@@ -76,11 +70,3 @@ Sì, qualsiasi IDE che supporti i framework C# e .NET funzionerà bene, ma Visua
 Aspose.Cells non è gratuito, ma è disponibile una versione di prova gratuita. Puoi scaricarlo. [Qui](https://releases.aspose.com/).
 ### Dove posso ottenere supporto per Aspose.Cells?
 Il forum di supporto di Aspose è un'eccellente risorsa per qualsiasi domanda o risoluzione dei problemi per cui potresti aver bisogno di assistenza ([Forum di supporto](https://forum.aspose.com/c/cells/9)).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

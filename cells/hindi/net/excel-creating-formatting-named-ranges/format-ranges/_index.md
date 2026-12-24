@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में रेंज को प्रारूपित करें
 
 ## परिचय
@@ -200,11 +194,3 @@ Aspose.Cells .NET Framework 4.0 और उच्चतर, जिसमें .N
 
 ### यदि मुझे Aspose.Cells का उपयोग करते समय कोई समस्या आती है तो मुझे क्या करना चाहिए?
 यदि आपको किसी भी चुनौती का सामना करना पड़े, तो कृपया हमसे संपर्क करें [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9) समुदाय और Aspose विशेषज्ञों से सहायता के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

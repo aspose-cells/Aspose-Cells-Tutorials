@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Encontre o máximo de linhas e colunas suportadas pelos formatos XLS e XLSX
 
 ## Introdução
@@ -86,12 +80,3 @@ O número máximo de linhas suportadas pelo formato XLSX (Excel 2007 e posterior
 O número máximo de colunas suportadas pelo formato XLSX (Excel 2007 e posterior) é 16.384.
 ### Posso usar a biblioteca Aspose.Cells for .NET para trabalhar com outros formatos de arquivo do Excel?
 Sim, a biblioteca Aspose.Cells para .NET suporta uma ampla variedade de formatos de arquivo do Excel, incluindo XLS, XLSX, ODS e outros. Você pode explorar o [documentação](https://reference.aspose.com/cells/net/) para saber mais sobre os recursos e funcionalidades disponíveis.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

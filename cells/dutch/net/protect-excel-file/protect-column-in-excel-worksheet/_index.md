@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kolom beveiligen in Excel-werkblad
 
 ## Invoering
@@ -181,11 +175,3 @@ Als u uw beveiligingswachtwoord vergeet, hebt u mogelijk geen toegang meer tot d
 
 ### Waar kan ik meer documentatie over Aspose.Cells vinden?
 Uitgebreide documentatie vindt u op Aspose.Cells voor .NET [hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

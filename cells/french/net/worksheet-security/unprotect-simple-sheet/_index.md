@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Déprotéger une feuille simple à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -75,12 +69,3 @@ Aspose.Cells propose un essai gratuit, mais vous aurez besoin d'une licence pour
 Oui, Aspose.Cells prend en charge une large gamme de formats Excel, notamment XLS, XLSX et bien d'autres. 
 ### Où puis-je obtenir de l'aide pour Aspose.Cells ?
 Vous pouvez trouver du soutien sur le [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

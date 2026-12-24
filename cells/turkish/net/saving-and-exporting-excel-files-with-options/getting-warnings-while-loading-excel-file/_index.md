@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Excel Dosyası Yüklenirken Uyarılar Alıyorum
 
 ## giriiş
@@ -92,11 +86,3 @@ Aspose.Cells'i doğrudan şu adresten satın alabilirsiniz: [satın alma sayfas�
 Yinelenen tanımlanmış adlar, formül uyarıları ve stil uyarıları gibi çeşitli uyarıları kullanarak işleyebilirsiniz. `WarningCallback`.
 ### Aspose.Cells ile ilgili dokümanları nerede bulabilirim?
 Kapsamlı bir şekilde inceleyebilirsiniz [belgeler burada](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Repetir datos en Excel – Rellenar plantilla con SmartMarker
 url: /es/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # repetir datos en excel – Poblar plantilla con SmartMarker
 
 ¿Alguna vez necesitaste **repetir datos en Excel** pero no sabías cómo evitar el copiar‑pegar manual? No estás solo. En muchos escenarios de informes tienes una lista de elementos que debe expandirse en filas automáticamente, y hacerlo a mano es una receta para errores.
@@ -209,8 +205,3 @@ class Program
 ## Conclusión
 
 Ahora sabes cómo **repetir datos en excel** de manera eficiente aprovechando el SmartMarkerProcessor. Definiendo un objeto de datos sencillo, cargando una plantilla de libro y llamando a `Process`, puedes **poblar la plantilla de excel**, **repetir filas en excel**, y en general **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

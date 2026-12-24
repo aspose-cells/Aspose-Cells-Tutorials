@@ -54,10 +54,6 @@ title: Eksportuj wykres jako obraz – Kompletny przewodnik konwersji Excela do 
 url: /pl/java/excel-import-export/export-chart-as-image-complete-guide-to-convert-excel-to-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksport wykresu jako obrazu – Kompletny przewodnik konwersji Excel do Word
 
 Zastanawiałeś się kiedyś, jak wyeksportować wykres jako obraz z skoroszytu Excel i od razu wkleić go do dokumentu Word? Nie jesteś jedyny — programiści ciągle pytają: „Jak wyeksportować wykres z XLSX i osadzić go w DOCX bez utraty jakości?”
@@ -243,8 +239,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Convert Excel Chart to Image with Aspose.Cells .NET](/cells/english/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Convert Excel Pie Chart to Image Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

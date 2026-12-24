@@ -12,12 +12,6 @@ url: /th/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีค้นหาลิงก์ภายนอกที่ซ่อนอยู่ในเวิร์กบุ๊ก Excel ด้วย Aspose.Cells สำหรับ Java
 
 ## บทนำ
@@ -201,11 +195,3 @@ A: โหลดเวิร์กบุ๊กพร้อมรหัสผ่�
 **อัปเดตล่าสุด:** 2026-05-03  
 **ทดสอบด้วย:** Aspose.Cells for Java 25.3  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Zapisz Excel jako CSV w C# – Kompletny przewodnik po eksporcie Xlsx do 
 url: /pl/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz Excel jako CSV – Kompletny przewodnik C#
 
 Kiedykolwiek potrzebowałeś **zapisz Excel jako CSV**, ale nie byłeś pewien, które wywołanie API to umożliwia? Nie jesteś jedyny. Niezależnie od tego, czy budujesz pipeline danych, zasilasz starszy system, czy po prostu potrzebujesz szybkiego zrzutu tekstowego, konwersja pliku `.xlsx` na plik `.csv` jest powszechną przeszkodą dla wielu programistów.
@@ -227,8 +223,3 @@ Przenieśliśmy Cię od pustego projektu C# do w pełni funkcjonalnej procedury,
 Wypróbuj, zmień `SignificantDigits` lub separator i szybko zobaczysz, jak elastyczne jest API Aspose.Cells w codziennych zadaniach eksportu danych. Potrzebujesz **export xlsx to csv** w innym języku lub platformie? Te same koncepcje mają zastosowanie — wystarczy zamienić bibliotekę .NET na jej odpowiednik w Javie lub Pythonie.
 
 Miłego kodowania i niech Twoje CSV będą zawsze czyste, poprawnie sformatowane i gotowe na kolejny etap Twojego pipeline’u danych!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

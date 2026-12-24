@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET で複数の行を削除する
 
 ## 導入
@@ -98,11 +92,3 @@ fstream.Close();
 はい、商用利用には有効なライセンスが必要です。ライセンスを購入するか、 [一時ライセンス](https://purchase.aspose.com/temporary-license/) ライブラリを評価する場合。
 ### 誤って間違った行を削除した場合、削除を元に戻すにはどうすればよいでしょうか?  
 Aspose.Cellsには元に戻す機能が組み込まれていません。変更を加える前に、元のファイルのバックアップを保存しておくことをお勧めします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

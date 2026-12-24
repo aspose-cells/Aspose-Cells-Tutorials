@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak odemknout a chránit řádky pracovního listu v Excelu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -180,11 +173,3 @@ A5: Bezplatná zkušební verze umožňuje plný přístup, ale přidává vodoz
 - **Stáhnout**Nejnovější verze z [Stránka pro stahování od Aspose](https://releases.aspose.com/cells/java/).
 - **Nákup**Kupte si licenci přímo přes [Nákupní portál Aspose](https://purchase.aspose.com/buy) pro nerušený přístup.
 - **Podpora**Navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) pro jakékoli dotazy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifiche di testo e forme in Excel
 
 ## Introduzione
@@ -72,11 +66,3 @@ Scopri come aggiornare gli oggetti OLE in Excel utilizzando Aspose.Cells per .NE
 Scopri come impostare il testo in grassetto nelle caselle di testo di Excel usando Aspose.Cells per .NET con C#. Guida passo passo.
 ### [Modifica la dimensione del carattere della casella di testo in Excel con C# – Guida completa](./change-textbox-font-size-in-excel-with-c-complete-guide/)
 Impara a modificare la dimensione del font nelle caselle di testo di Excel usando Aspose.Cells per .NET con esempi di codice passo passo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

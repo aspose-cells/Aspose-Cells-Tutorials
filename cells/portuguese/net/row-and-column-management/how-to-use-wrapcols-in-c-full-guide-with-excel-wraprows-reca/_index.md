@@ -58,10 +58,6 @@ title: Como usar wrapcols em C# – Guia completo com Excel WRAPROWS e Recalcula
 url: /pt/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # como usar wrapcols em C# – Guia Completo com Excel WRAPROWS & Recalcular Fórmulas
 
 Já se perguntou **como usar wrapcols** quando precisa transformar uma lista longa em uma grade organizada? Talvez você já tenha tentado o truque manual de copiar‑colar, mas ele é lento, propenso a erros e, francamente, um incômodo. A boa notícia? O `WRAPCOLS` do Excel (e seu irmão `WRAPROWS`) podem fazer o trabalho pesado por você — *e* você pode acioná‑los a partir de código C#.
@@ -277,17 +273,10 @@ Sinta‑se à vontade para ajustar o exemplo, adicionar estilos ou integrá‑lo
 
 ![Diagrama mostrando como wrapcols e wraprows transformam uma única coluna em uma grade – exemplo de como usar wrapcols](wrapcols-wraprows-diagram.png "exemplo de como usar wrapcols")
 
-
 ## O que Você Deve Aprender a Seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [How to Use Aspose.Cells for .NET to Group Rows and Columns in Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
 - [How to Hide Rows and Columns in Excel Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

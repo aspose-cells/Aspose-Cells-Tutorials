@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सेल लॉकिंग रणनीतियाँ
-
 
 ## परिचय
 
@@ -140,11 +133,3 @@ worksheet.protect(ProtectionType.ALL);
 ### मैं अपनी सेल लॉकिंग रणनीतियों का परीक्षण कैसे कर सकता हूं?
 
 अपनी सेल लॉकिंग रणनीतियों की प्रभावशीलता सुनिश्चित करने के लिए, उन्हें विभिन्न परिदृश्यों और उपयोगकर्ता भूमिकाओं के साथ अच्छी तरह से परखें। सत्यापित करें कि आपके लॉकिंग नियम आपके डेटा सुरक्षा लक्ष्यों के साथ संरेखित हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

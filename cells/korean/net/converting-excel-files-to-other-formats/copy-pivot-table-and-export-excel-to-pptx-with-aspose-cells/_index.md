@@ -35,10 +35,6 @@ title: Aspose.Cells를 사용하여 피벗 테이블 복사 및 Excel을 PPTX로
 url: /ko/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 피벗 테이블 복사 및 Aspose.Cells를 사용한 Excel을 PPTX로 내보내기
 
 하나의 워크시트에서 다른 워크시트로 피벗 테이블을 복사한 다음 Excel 파일을 PowerPoint 프레젠테이션으로 내보내야 한다면, 이 가이드가 방법을 보여줍니다. Aspose.Cells를 사용하면 몇 줄의 C# 코드만으로 편집 가능한 PPTX를 생성하고 워크북을 PPTX로 저장할 수 있습니다.
@@ -194,8 +190,3 @@ Pivot table copied and workbook exported to PPTX successfully.
 - [C#에서 피벗 테이블 복사 – Excel을 PPTX로 변환, 범위 복사 및 텍스트 상자 만들기](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [새 Excel 워크북 만들기 – 피벗 테이블 복사 및 복제](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Aspose.Cells for .NET을 사용하여 Excel에서 피벗 테이블 만들기](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

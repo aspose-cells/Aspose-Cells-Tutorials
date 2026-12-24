@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells'de Hata İşleme ve Özelleştirme
 
 ## giriiş
@@ -36,11 +30,3 @@ Excel'den PDF'e dönüştürmedeki hataları nasıl görmezden geleceğinizi ö�
 Aspose.Cells for .NET kullanarak Excel'deki Office eklentilerini PDF'e nasıl dönüştüreceğinizi öğrenin. Verimli belge dönüşümü için adım adım öğreticimizi izleyin.
 ### [Aspose.Cells ile Excel'den PDF'e İşlemede Hataları Göz Ardı Edin](./ignore-errors-while-rendering/)
 Aspose.Cells'i kullanarak Excel'i C# ile zahmetsizce PDF'ye dönüştürün, dönüştürme hatalarını göz ardı edin ve iş akışınızı hızlandırın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

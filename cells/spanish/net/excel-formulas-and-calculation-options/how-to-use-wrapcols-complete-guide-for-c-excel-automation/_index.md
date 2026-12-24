@@ -53,10 +53,6 @@ title: Cómo usar WRAPCOLS – Guía completa para la automatización de Excel c
 url: /es/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar WRAPCOLS – Guía completa para la automatización de Excel con C#
 
 ¿Alguna vez te has preguntado **cómo usar WRAPCOLS** cuando necesitas convertir una lista plana en una tabla ordenada dentro de un archivo Excel generado desde C#? No eres el único. Ya sea que estés construyendo un motor de informes, exportando resultados de encuestas o simplemente jugando con datos, la función WRAPCOLS puede remodelar instantáneamente una matriz al número de columnas que especifiques.  
@@ -326,8 +322,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Aspose.Cells .NET: Cómo crear y dar estilo a libros de Excel programáticamente](/cells/english/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
 - [Cómo crear y guardar un libro de Excel como ODS usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Cómo crear rangos con nombre de alcance de libro en Excel usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

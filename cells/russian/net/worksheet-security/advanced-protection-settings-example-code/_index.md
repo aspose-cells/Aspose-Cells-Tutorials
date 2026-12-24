@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Реализуйте расширенные параметры защиты с примером кода с использованием Aspose.Cells
 
 ## Введение
@@ -137,12 +131,3 @@ Aspose.Cells — мощный компонент .NET для управлени�
 Aspose.Cells поддерживает множество форматов, включая XLS, XLSX, CSV и другие.
 ### Где я могу найти поддержку Aspose.Cells?
 Вы можете получить доступ к поддержке сообщества через [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

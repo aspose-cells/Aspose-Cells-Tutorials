@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Kitabında Bağlantı Türlerini Algıla
 
 ## giriiş
@@ -90,11 +84,3 @@ Evet, tüm çalışma sayfalarını, belirli satırları veya belirli sütunlar�
 Excel dosyanızda köprü metinleri bulunduğundan ve çalışma sayfanızda doğru aralığı işaret ettiğinizden emin olun.
 ### Aspose.Cells hakkında daha fazla bilgiyi nerede bulabilirim?
 The [belgeleme](https://reference.aspose.com/cells/net/) Özellikleri hakkında daha fazla bilgi edinmek için harika bir kaynaktır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

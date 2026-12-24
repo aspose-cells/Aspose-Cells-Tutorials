@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # VBA-projekt védettségének és megtekintésre zároltságának ellenőrzése
 
 ## Bevezetés
@@ -72,12 +66,3 @@ Az Aspose.Cells több programozási nyelvet támogat, beleértve a C#-ot, a VB.N
 Az Aspose.Cells megvásárolható a következő címen: [vásárlási oldal](https://purchase.aspose.com/buy).
 ### Hol találok támogatást az Aspose.Cells-hez?
 Bármilyen kérdés vagy probléma esetén látogassa meg a [Aspose fórumok](https://forum.aspose.com/c/cells/9) hogy szakmai segítséget kapjon.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

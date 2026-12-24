@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Egyéni dokumentumtulajdonságok elérése Excelben az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -177,12 +170,3 @@ Próbáld ki ezeket a megoldásokat, hogy lásd, hogyan tudják egyszerűsíteni
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Böngészd át ezeket az anyagokat, hogy elmélyítsd az Aspose.Cells for .NET ismereteidet és fejleszd a vele kapcsolatos készségeidet. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

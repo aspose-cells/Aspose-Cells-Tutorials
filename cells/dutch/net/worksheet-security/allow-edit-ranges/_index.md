@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gebruikers toestaan bereiken in werkbladen te bewerken met Aspose.Cells
 
 ## Invoering
@@ -106,11 +100,3 @@ Absoluut. Elk `ProtectedRange` kan een eigen uniek wachtwoord hebben, waardoor u
 Als u geen bewerkbare bereiken definieert, is het hele werkblad niet bewerkbaar nadat het is beveiligd.
 ### Is het beschermde bereik zichtbaar voor andere gebruikers?
 Nee, de beveiliging is intern. Gebruikers worden alleen om een wachtwoord gevraagd als ze het beveiligde gebied proberen te bewerken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

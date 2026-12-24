@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ chuyển đổi HTML sang Excel với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -172,11 +165,3 @@ A: Đảm bảo rằng `AutoFitRows` Và `AutoFitColumns` được sử dụng �
 Để được hỗ trợ thêm, hãy cân nhắc đến việc truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9). 
 
 Hãy thử áp dụng các kỹ thuật này vào dự án tiếp theo của bạn để trải nghiệm toàn bộ khả năng của Aspose.Cells dành cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

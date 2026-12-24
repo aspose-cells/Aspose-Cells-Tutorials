@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel में OLE ऑब्जेक्ट्स को रिफ्रेश कैसे करें
 
 ## परिचय
@@ -168,11 +161,3 @@ Aspose.Cells के साथ काम करते समय, प्रदर�
 - **सहायता**: [Aspose सामुदायिक मंच](https://forum.aspose.com/c/cells/9)
 
 इस गाइड का पालन करके, आप अपनी Excel कार्यपुस्तिकाओं में OLE ऑब्जेक्ट्स को कुशलतापूर्वक प्रबंधित और रीफ़्रेश करने में सक्षम होंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

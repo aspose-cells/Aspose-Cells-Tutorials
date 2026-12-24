@@ -7,12 +7,6 @@ weight: 11
 url: /net/setting-chart-appearance/change-major-gridlines-in-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Change Major Gridlines in Chart
 
 ## Introduction
@@ -199,11 +193,3 @@ Aspose.Cells supports multiple file formats, including XLSX, XLS, CSV, and other
 
 ### Where can I find documentation for Aspose.Cells?  
 You can refer to the detailed documentation at [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

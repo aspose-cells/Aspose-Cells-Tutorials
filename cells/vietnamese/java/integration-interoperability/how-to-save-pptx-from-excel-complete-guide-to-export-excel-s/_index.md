@@ -46,10 +46,6 @@ title: Cách Lưu PPTX Từ Excel – Hướng Dẫn Đầy Đủ Để Xuất B
 url: /vi/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu PPTX từ Excel – Hướng Dẫn Đầy Đủ để Xuất Bảng Excel thành PowerPoint
 
 Bạn đã bao giờ tự hỏi **cách lưu pptx** trực tiếp từ một workbook Excel mà không phải loay hoay với các thao tác sao chép‑dán? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cần chuyển một bảng tính đầy dữ liệu thành một bộ trình chiếu sẵn sàng, và cách làm thủ công nhanh chóng trở thành một cỗ máy hút thời gian.
@@ -271,7 +267,6 @@ Nếu hướng dẫn này đã giúp bạn nắm vững quy trình **cách lưu 
 
 ---
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -279,8 +274,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách Chuyển Đổi Excel sang PowerPoint Sử Dụng Aspose.Cells cho .NET: Hướng Dẫn Đầy Đủ](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Cách Lưu Tệp Excel ở Nhiều Định Dạng Sử Dụng Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [Cách Chuyển Đổi Excel sang PDF trong Java Sử Dụng Aspose.Cells: Hướng Dẫn Từng Bước](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

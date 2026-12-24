@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo insertar imágenes en Excel usando Aspose.Cells para .NET
 
 En el mundo actual, impulsado por los datos, mejorar informes y presentaciones con imágenes es una necesidad común. Ya sea que cree informes de ventas o planes de proyecto en Excel, incrustar imágenes puede mejorar significativamente la calidad de sus documentos. Este tutorial le guía para descargar una imagen desde una URL con Java e insertarla en un libro de Excel con Aspose.Cells para .NET. Siguiendo esta guía, aprenderá a automatizar la personalización de documentos de forma eficiente.
@@ -164,11 +157,3 @@ A3: Absolutamente, Aspose.Cells permite opciones de ubicación detalladas que in
 
 **P4: ¿Qué debo hacer si una imagen no se puede descargar o insertar?**
 A4: Implemente mecanismos de gestión de errores en su código. Compruebe la conectividad de red para detectar problemas de descarga y valide la compatibilidad del formato de imagen antes de insertarla.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

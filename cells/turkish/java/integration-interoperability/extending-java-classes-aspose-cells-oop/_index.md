@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells ile Java Sınıf Uzantısına Hakim Olma
 ## giriiş
 Karmaşık verilerle uğraşırken, yapıları etkili bir şekilde organize etmek çok önemlidir. Bu eğitim, Java'da Nesne Yönelimli Programlama (OOP) kullanarak sınıfları genişletmeyi gösterir ve şu konulara odaklanır: `Person` uygulamalar içinde sınıf kullanarak **Java için Aspose.Cells**OOP prensiplerini Aspose.Cells ile birleştirerek verilerinizi etkili bir şekilde yönetebilir ve işleyebilirsiniz.
@@ -143,11 +136,3 @@ C5: Ücretsiz denemeyle başlayabilirsiniz ancak ticari kullanım için uygun bi
 - **Ücretsiz Deneme**: [Ücretsiz Deneme ile Başlayın](https://releases.aspose.com/cells/java/)
 - **Geçici Lisans**: [Geçici Lisans Başvurusu Yapın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

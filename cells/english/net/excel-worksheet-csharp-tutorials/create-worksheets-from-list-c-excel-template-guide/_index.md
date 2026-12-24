@@ -43,10 +43,6 @@ title: Create worksheets from list – C# Excel template guide
 url: /net/excel-worksheet-csharp-tutorials/create-worksheets-from-list-c-excel-template-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create worksheets from list – C# Excel template guide
 
 Ever needed to **create worksheets from list** but weren’t sure how to turn a simple collection into a fully‑fledged Excel file? You’re not alone. In many reporting or HR scenarios you start with a single template, feed it a list of departments, and expect a fresh worksheet for each entry—all without manually copying sheets.
@@ -271,17 +267,10 @@ Give it a try—swap out the `Dept` property for your own data, tweak the templa
 
 ![Diagram illustrating the flow from loading a workbook template, processing a list, and
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Excel List Objects Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [How to Merge Worksheets in Excel Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
 - [How to Unlock and Protect Excel Worksheets Using Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

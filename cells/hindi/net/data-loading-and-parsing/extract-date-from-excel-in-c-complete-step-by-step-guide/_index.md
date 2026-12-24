@@ -23,10 +23,6 @@ title: C# में Excel से तिथि निकालें – पू�
 url: /hi/net/data-loading-and-parsing/extract-date-from-excel-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel से तारीख निकालें – पूर्ण प्रोग्रामिंग walkthrough
 
 क्या आपको कभी **Excel से तारीख निकालने** की ज़रूरत पड़ी, लेकिन संस्कृति‑विशिष्ट फ़ॉर्मेट को कैसे संभालें, इस बारे में अनिश्चित रहे? आप अकेले नहीं हैं। चाहे आप जापानी स्प्रेडशीट से वित्तीय अवधि निकाल रहे हों या रिपोर्टिंग पाइपलाइन के लिए तारीखों को सामान्य बना रहे हों, मुख्य बात है वर्कबुक को सही ढंग से लोड करना, सही सेल पढ़ना, और .NET को बताना कि कौन सी संस्कृति उपयोग करनी है।
@@ -213,8 +209,3 @@ class ExcelDateExtractor
 ---  
 
 ![Extract date from Excel example](image.png "Excel से तारीख निकालने का उदाहरण"){: alt="excel से तारीख निकालने का उदाहरण"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

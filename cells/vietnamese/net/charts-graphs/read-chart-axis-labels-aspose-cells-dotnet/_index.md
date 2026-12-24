@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách đọc nhãn trục biểu đồ bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -164,11 +157,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách đọc nhãn 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình cùng Aspose.Cells ngay hôm nay và khám phá tiềm năng thao tác tệp Excel trong .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

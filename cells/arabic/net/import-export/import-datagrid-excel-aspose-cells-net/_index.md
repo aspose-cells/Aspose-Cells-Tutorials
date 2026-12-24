@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استيراد DataGrid إلى مصنف Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -185,11 +178,3 @@ workbook.save(outputDir + "/output.xlsx");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 باستخدام Aspose.Cells لـ .NET، يمكنك تحسين قدرة تطبيقك على التفاعل مع ملفات Excel بشكل ملحوظ، مما يوفر حلاً فعالاً لتصدير البيانات وإعداد التقارير. جرّب تطبيق هذا الدليل في مشروعك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

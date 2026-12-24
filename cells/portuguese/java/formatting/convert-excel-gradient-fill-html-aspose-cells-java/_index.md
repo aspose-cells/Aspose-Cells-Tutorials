@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como converter preenchimento de gradiente do Excel para HTML usando Aspose.Cells Java
 
 ## Introdução
@@ -143,11 +136,3 @@ R5: Sim, faça um loop em um diretório de arquivos do Excel e aplique a lógica
 - **Apoiar**: [Fóruns Aspose](https://forum.aspose.com/c/cells/9)
 
 Dê o próximo passo para dominar o Aspose.Cells para Java e aproveite todo o seu potencial para aprimorar seus projetos de apresentação de dados!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

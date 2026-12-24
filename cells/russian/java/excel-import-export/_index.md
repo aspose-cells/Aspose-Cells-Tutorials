@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Импорт Экспорт
-
 
 ## Введение в импорт и экспорт Excel с помощью Aspose.Cells для Java:
 
@@ -30,7 +23,6 @@
 
 ## Учебники по импорту и экспорту Excel
 ### [How to export Excel to PPTX with editable shapes](./how-to-export-excel-to-pptx-with-editable-shapes/)
-
 
 ### [Массовый импорт данных Excel](./bulk-data-import-excel/)
 Узнайте, как выполнить массовый импорт данных из Excel с помощью API Aspose.Cells для Java. Оптимизируйте обработку данных с помощью этого пошагового руководства.
@@ -219,11 +211,3 @@
 
 ### [Как сохранить рабочую книгу в PDF с точностью чисел в Java](./how-to-save-workbook-as-pdf-with-numeric-precision-in-java/)
 Узнайте, как сохранить рабочую книгу в PDF с заданной точностью чисел, используя Aspose.Cells для Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

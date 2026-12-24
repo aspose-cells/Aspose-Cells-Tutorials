@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Wyświetlanie formuł w programie Excel za pomocą Aspose.Cells .NET
 ## Wstęp
 Masz problemy z ręcznym sprawdzaniem formuł w programie Excel? Niezależnie od tego, czy jesteś analitykiem danych, kierownikiem finansowym czy programistą, dokładne obliczenia w arkuszu kalkulacyjnym są kluczowe. Przełączanie między wyświetlaniem wartości komórek a ich podstawowymi formułami jest niezbędne dla dokładności i przejrzystości.
@@ -175,12 +168,3 @@ Gotowy, aby przenieść swoje umiejętności zarządzania Excelem na wyższy poz
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Przeglądaj te zasoby, aby pogłębić swoje zrozumienie i zwiększyć swoje umiejętności w zakresie obsługi plików Excel za pomocą Aspose.Cells .NET. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

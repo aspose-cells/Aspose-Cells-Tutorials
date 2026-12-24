@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie podziałów stron w arkuszu kalkulacyjnym za pomocą Aspose.Cells
 
 ## Wstęp
@@ -80,12 +74,3 @@ Możesz usunąć podział strony za pomocą `HLubizontalPageBreaks.RemoveAt()` o
 Aspose.Cells nie oferuje funkcji automatycznego dodawania podziałów stron na podstawie rozmiaru zawartości, ale można programowo obliczyć, gdzie powinny nastąpić podziały, na podstawie liczby wierszy/kolumn.
 ### Czy mogę ustawić podziały stron na podstawie określonego zakresu komórek?
 Tak, możesz określić podział strony dla dowolnej komórki lub zakresu, podając odpowiednie odwołanie do komórki, np. „A1” lub „B15”.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

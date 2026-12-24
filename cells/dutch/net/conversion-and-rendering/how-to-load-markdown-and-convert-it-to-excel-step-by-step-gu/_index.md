@@ -24,10 +24,6 @@ title: Hoe Markdown te laden en om te zetten naar Excel – Stapsgewijze handlei
 url: /nl/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Markdown te Laden en om te Zetten naar Excel – Stapsgewijze Gids
 
 Heb je je ooit afgevraagd **hoe je markdown kunt laden** en direct een Excel‑bestand eruit kunt krijgen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze documentatie, rapporten of zelfs eenvoudige notities geschreven in Markdown moeten omzetten naar een spreadsheet die zakelijke gebruikers kunnen bewerken.  
@@ -240,8 +236,3 @@ Wat nu? Probeer het script uit te breiden om:
 Voel je vrij om te experimenteren, je bevindingen te delen, of vragen te stellen in de reacties. Veel programmeerplezier, en geniet van het omzetten van je markdown naar krachtige spreadsheets!  
 
 ![Diagram showing how a markdown file flows through MarkdownLoadOptions into a Workbook and finally an Excel file – illustrating how to load markdown and convert it to Excel]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

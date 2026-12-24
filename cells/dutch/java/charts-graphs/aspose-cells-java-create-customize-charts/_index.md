@@ -15,12 +15,6 @@ url: /nl/java/charts-graphs/aspose-cells-java-create-customize-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kolomdiagram genereren met Aspose.Cells Java
 
 In de hedendaagse data‑gedreven applicaties kan **het genereren van een kolomdiagram** snel en programmatisch ruwe cijfers omzetten in duidelijke visuele inzichten. Of je nu een rapportagedashboard, een analysetool of een eenvoudige exportfunctie bouwt, Aspose.Cells for Java biedt je een vloeiende API om **chart java** projecten te maken zonder met de Excel UI te werken. In deze tutorial leer je hoe je de bibliotheek instelt, **Excel‑cellen vult**, een **chart‑blad** toevoegt, de **chart‑titel** aanpast, en uiteindelijk **workbook excel exporteert** naar een bestand.
@@ -244,11 +238,3 @@ A: Vul cellen in met `cells.importArray()` en minimaliseer diagramhertekeningen 
 - [Gratis proefversie](https://releases.aspose.com/cells/java/)
 - [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

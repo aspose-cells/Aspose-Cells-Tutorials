@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Remova espaços em branco e renderize planilhas do Excel como imagens com Aspose.Cells para Java
 
 ## Introdução
@@ -191,11 +184,3 @@ A2: Cada folha é renderizada como uma imagem individual por padrão. Combine as
 
 **T3: Quais são os formatos de imagem suportados no Aspose.Cells para Java?**
 R3: Os formatos suportados incluem EMF, PNG, JPEG, BMP e GIF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

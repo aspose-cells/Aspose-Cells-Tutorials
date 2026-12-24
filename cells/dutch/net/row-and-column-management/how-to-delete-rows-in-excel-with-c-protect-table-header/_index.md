@@ -34,10 +34,6 @@ title: hoe rijen in Excel te verwijderen met C# – tabelkop beschermen
 url: /nl/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe rijen te verwijderen in Excel met C# – tabelkop beschermen
 
 Als je wilt weten **hoe je rijen kunt verwijderen** in een Excel-werkblad met C#, laat deze gids je een veilige aanpak zien die de tabelkop beschermt. Je ziet ook hoe je **read excel file c#** kunt uitvoeren zonder de kop in je dataset te halen, waardoor je effectief **header rows overslaan** bij het verwerken van het blad.
@@ -179,8 +175,6 @@ Na het verwijderen wil je misschien de resterende gegevens exporteren naar een `
 
 ## Volledig, uitvoerbaar voorbeeld  
 
-
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -188,8 +182,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe rijen in Excel in te voegen en te verwijderen met Aspose.Cells voor .NET: Een uitgebreide gids](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Hoe rijen in Excel te beschermen met Aspose.Cells voor .NET: Een volledige gids](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
 - [Hoe lege rijen in Excel te verwijderen met Aspose.Cells .NET voor gegevensopschoning](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

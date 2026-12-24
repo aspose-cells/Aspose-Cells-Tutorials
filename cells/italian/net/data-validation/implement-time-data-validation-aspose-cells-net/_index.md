@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come implementare la convalida dei dati temporali utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -181,11 +174,3 @@ A5: Assolutamente. Ripeti su ogni foglio di lavoro `Validations` raccolta per st
 - **Supporto**: [Forum della comunità](https://forum.aspose.com/c/cells/9)
 
 Questa guida completa fornisce le conoscenze e gli strumenti per implementare la convalida dei dati temporali in Excel utilizzando Aspose.Cells per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

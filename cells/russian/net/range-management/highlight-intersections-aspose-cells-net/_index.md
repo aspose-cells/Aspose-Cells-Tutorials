@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Выделение пересекающихся диапазонов в Excel с помощью Aspose.Cells .NET
 
 ## Введение
@@ -166,11 +159,3 @@ workbook.Save("outputIntersectionOfRanges.xlsx");
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Теперь ваша очередь внедрить это решение и вывести управление электронными таблицами Excel на новый уровень с помощью Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

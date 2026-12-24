@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna velikosti písma v Excelu
 
 ## Zavedení
@@ -123,11 +117,3 @@ Rozhodně! Pomoc a podporu najdete na [Fórum Aspose](https://forum.aspose.com/c
 Můžete ukládat v různých formátech, včetně XLS, XLSX, CSV a dalších.
 ### Kde mohu zakoupit Aspose.Cells?
 Licenci si můžete zakoupit od [stránka nákupu](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

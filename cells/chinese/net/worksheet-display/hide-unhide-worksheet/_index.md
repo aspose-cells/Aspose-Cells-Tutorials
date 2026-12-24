@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 隐藏、取消隐藏工作表
 
 ## 介绍
@@ -93,11 +87,3 @@ Aspose.Cells for .NET 是一个库，旨在方便在 .NET 应用程序中操作�
 您可以简单地检查 `IsVisible` 工作表的属性。如果它返回 `false`，工作表被隐藏。
 ### 我可以在哪里获得有关 Aspose.Cells 问题的支持？
 如有任何问题或疑问，您可以访问 [Aspose.Cells 支持论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

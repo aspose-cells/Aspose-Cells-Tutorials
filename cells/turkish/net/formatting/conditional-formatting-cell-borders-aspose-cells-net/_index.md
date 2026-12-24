@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET'te Aspose.Cells Kullanarak Koşullu Hücre Kenarlıkları Ayarlama
 
 Veri yönetimi alanında, bilgileri net bir şekilde sunmak hayati önem taşır. Koşullu biçimlendirme, Aspose.Cells for .NET kullanarak belirli verileri zahmetsizce görsel olarak ayırt etmenizi sağlar. İster raporlar hazırlayın ister elektronik tabloları analiz edin, hücre sınırlarını koşullu olarak ayarlamak verimliliği ve görsel çekiciliği artırır.
@@ -152,11 +145,3 @@ Aspose.Cells for .NET kullanarak Excel'de kesikli kenarlıklarla koşullu biçim
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzu takip ederek, Aspose.Cells'i etkin bir şekilde kullanarak Excel dosyalarınızı koşullu biçimlendirmeyle geliştirebilir, hem veri görünürlüğünüzü hem de karar alma süreçlerinizi iyileştirebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

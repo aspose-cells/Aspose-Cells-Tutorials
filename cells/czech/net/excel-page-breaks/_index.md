@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konce stránek v Excelu
 
 ## Zavedení
@@ -35,11 +29,3 @@ Co když chcete odstranit pouze určité zalomení stránek? K tomu slouží ná
 | [Přidání zalomení stránek v Excelu](./excel-add-page-breaks/) | V tomto podrobném návodu se naučte, jak snadno přidat zalomení stránek v Excelu pomocí Aspose.Cells pro .NET. Zjednodušte si své tabulky. |  
 | [Excel Vymazat všechny konce stránek](./excel-clear-all-page-breaks/) | Objevte jednoduchý návod, jak v Excelu odstranit všechny zalomení stránek pomocí Aspose.Cells pro .NET. Postupujte podle našeho podrobného návodu pro rychlé výsledky. |  
 | [Excel Odebrat konkrétní zalomení stránky](./excel-remove-specific-page-break/) | V tomto komplexním návodu krok za krokem se snadno naučíte, jak odstranit konkrétní zalomení stránek ze souborů aplikace Excel pomocí nástroje Aspose.Cells pro .NET. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extracción de objetos OLE de Excel con Aspose.Cells en Java
 
 ### Introducción
@@ -214,12 +207,3 @@ A5: Visita el [Documentación de Aspose.Cells](https://reference.aspose.com/cell
 - **Apoyo**: [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Siguiendo esta guía, estará bien preparado para aprovechar al máximo el potencial de Aspose.Cells Java para extraer objetos OLE y optimizar sus flujos de trabajo de procesamiento de datos. ¡Que disfrute programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

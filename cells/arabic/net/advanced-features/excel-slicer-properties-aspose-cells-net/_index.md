@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحسين خصائص Excel Slicer باستخدام Aspose.Cells .NET لتصفية البيانات الديناميكية
 
 ## مقدمة
@@ -205,12 +198,3 @@ workbook.Save("outputChangeSlicerProperties.xlsx", SaveFormat.Xlsx);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 لا تتردد في استكشاف هذه الموارد والتواصل مع مجتمع Aspose إذا واجهت أي تحديات. نتمنى لك برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

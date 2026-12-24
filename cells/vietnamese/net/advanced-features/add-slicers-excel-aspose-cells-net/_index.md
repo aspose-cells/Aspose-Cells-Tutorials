@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm Slicer vào bảng Excel bằng Aspose.Cells cho .NET
 ## Giới thiệu
 Cải thiện báo cáo Excel của bạn bằng cách thêm bộ lọc dữ liệu động bằng cách sử dụng slicer. Hướng dẫn toàn diện này sẽ chỉ cho bạn cách thêm slicer vào bảng Excel theo chương trình với **Aspose.Cells cho .NET**, biến các trang tính tĩnh thành bảng thông tin tương tác.
@@ -140,11 +133,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tải tệp E
 - [Dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Đơn xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

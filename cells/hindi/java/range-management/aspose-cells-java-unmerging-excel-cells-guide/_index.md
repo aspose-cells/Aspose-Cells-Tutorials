@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel में सेल्स को अनमर्ज कैसे करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -151,11 +144,3 @@ Aspose.Cells के साथ काम करते समय प्रदर�
 - **अस्थायी लाइसेंस**: विस्तारित परीक्षण के लिए अस्थायी लाइसेंस प्राप्त करें [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 
 इस गाइड के साथ, आप Aspose.Cells का उपयोग करके जावा में एक्सेल संचालन को संभालने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

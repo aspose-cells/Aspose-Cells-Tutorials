@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ทำให้การค้นหาข้อมูลและสูตร Excel เป็นแบบอัตโนมัติโดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -168,11 +161,3 @@ else
 - **ทดลองใช้งานฟรี:** ทดลองใช้ Aspose.Cells พร้อมทดลองใช้งานฟรีได้ที่ [การเปิดตัว Aspose](https://releases-aspose.com/cells/net/).
 - **ใบอนุญาตชั่วคราว:** ขอการเข้าถึงชั่วคราวเพื่อการประเมินผ่าน [ใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน:** เข้าร่วมการอภิปรายเกี่ยวกับปัญหาทั่วไปและวิธีแก้ไขใน [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

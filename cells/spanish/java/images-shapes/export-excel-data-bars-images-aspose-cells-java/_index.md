@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo exportar barras de datos de Excel como imágenes usando Aspose.Cells Java
 
 ## Introducción
@@ -211,11 +204,3 @@ En este tutorial, aprendió a usar Aspose.Cells para Java para exportar barras d
 - [Prueba gratuita](https://releases.aspose.com/cells/java/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Apoyo comunitario](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

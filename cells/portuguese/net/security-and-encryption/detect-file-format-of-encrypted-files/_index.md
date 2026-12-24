@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detectar formato de arquivo de arquivos criptografados no .NET
 
 ## Introdução
@@ -84,11 +78,3 @@ Infelizmente, você não poderá acessar o formato do arquivo sem a senha.
 Sim, você pode baixar uma versão de teste gratuita [aqui](https://releases.aspose.com/).
 ### Onde posso encontrar documentação mais detalhada?
 Você pode explorar a documentação abrangente em Aspose.Cells [aqui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

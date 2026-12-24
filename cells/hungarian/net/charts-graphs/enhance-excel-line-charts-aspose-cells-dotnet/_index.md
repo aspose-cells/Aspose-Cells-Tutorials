@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel vonaldiagramok fejlesztése az Aspose.Cells for .NET használatával
 
 Az Excel robusztus adatvizualizációs képességeiről ismert, különösen a szakemberek által naponta használt diagramkészítő eszközök révén. Azok számára, akik programozottan szeretnék kezelni és testreszabni ezeket a diagramokat a .NET alkalmazásokon belül, az Aspose.Cells for .NET páratlan rugalmasságot és kontrollt kínál. Ez az átfogó útmutató bemutatja, hogyan javíthatók a vonaldiagramok az Excel fájlokban az Aspose.Cells for .NET segítségével.
@@ -141,11 +134,3 @@ Mostanra már alaposan ismernie kell az adatsorok Excel vonaldiagramokban való 
 - **Aspose.Cells letöltése**: Szerezd meg a legújabb verziót innen: [Kiadások oldala](https://releases.aspose.com/cells/net/).
 - **Licenc vásárlása**A funkciók teljes eléréséhez vásároljon licencet a következő címen: [Aspose vásárlás](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc**: Tesztelje a funkciókat ingyenes próbaverzióval, vagy szerezzen be ideiglenes licencet a következőtől: [Aspose próbák](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

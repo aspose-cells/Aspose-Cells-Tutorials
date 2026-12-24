@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen Sie die Druckoptionen für Excel-Kommentare in Java mit Aspose.Cells: Eine vollständige Anleitung
 
 ## Einführung
@@ -199,11 +192,3 @@ A5: Es unterstützt eine breite Palette von Formaten, einschließlich XLS und XL
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Beginnen Sie noch heute damit, den Excel-Kommentardruck mit Aspose.Cells Java zu meistern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

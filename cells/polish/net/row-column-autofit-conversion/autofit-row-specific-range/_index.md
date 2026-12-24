@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatyczne dopasowanie wiersza do określonego zakresu Aspose.Cells .NET
 
 ## Wstęp
@@ -95,12 +89,3 @@ Możesz sprawdzić [Dokumentacja Aspose.Cells](https://reference.aspose.com/cell
 Oczywiście! Możesz uzyskać [licencja tymczasowa](https://purchase.aspose.com/temporary-license/) aby w pełni wykorzystać możliwości biblioteki bez ograniczeń.
 ### Gdzie mogę uzyskać pomoc techniczną dotyczącą Aspose.Cells?  
 Aby uzyskać pomoc, możesz odwiedzić stronę [Fora Aspose](https://forum.aspose.com/c/cells/9) gdzie możesz zadawać pytania i dzielić się swoimi spostrzeżeniami z innymi użytkownikami.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

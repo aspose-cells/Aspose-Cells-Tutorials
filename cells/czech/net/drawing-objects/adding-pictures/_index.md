@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytváření a ukládání souborů aplikace Excel pomocí Aspose.Cells
 Tento tutoriál ukazuje, jak pomocí Aspose.Cells pro .NET programově vytvořit nový soubor Excelu. Naučíte se kontrolovat existenci adresáře, vytvářet instanci objektu Workbook, přidávat pracovní list, vkládat obrázek do určité buňky a ukládat soubor na požadované místo. Postupujte podle jednoduchého úryvku kódu, který vám pomůže vylepšit automatizované úlohy v Excelu.
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/adding-pictures" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci
 1. Instalace Aspose.Cells: Ujistěte se, že máte nainstalovanou knihovnu Aspose.Cells. Můžete to provést pomocí Správce balíčků NuGet spuštěním:
    ```
@@ -35,11 +24,3 @@ Pro bezplatnou zkušební verzi navštivte [Bezplatná zkušební verze Aspose](
 Chcete-li zakoupit licenci, přejděte na [Nákupní stránka Aspose](https://purchase.aspose.com/buy).  
 Úplnou dokumentaci naleznete na [Dokumentace k Aspose.Cells pro .NET](https://docs.aspose.com/cells/net/).  
 Chcete-li si prohlédnout kompletní referenci API, podívejte se na [Referenční příručka k Aspose.Cells pro .NET API](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

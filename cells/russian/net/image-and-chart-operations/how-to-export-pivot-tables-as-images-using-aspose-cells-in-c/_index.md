@@ -62,10 +62,6 @@ title: Как экспортировать сводные таблицы в ви
 url: /ru/net/image-and-chart-operations/how-to-export-pivot-tables-as-images-using-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать сводные таблицы в виде изображений с помощью Aspose.Cells в C#
 
 Если вам нужно **how to export pivot** данные в переносимый рисунок, Aspose.Cells делает процесс простым. Этот учебник показывает, как экспортировать сводные таблицы в файлы PNG, чтобы вы могли вставлять их в отчёты, электронные письма или документацию без необходимости наличия Excel на целевой машине.
@@ -214,8 +210,3 @@ class PivotExportDemo
 - [how to export pivot to png in C# – Step‑by‑Step Guide](/cells/english/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
 - [Export Pivot Table as Image with C# – Complete Guide](/cells/english/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
 - [Refresh Excel Pivot Table in C# – Export as PNG Image](/cells/english/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

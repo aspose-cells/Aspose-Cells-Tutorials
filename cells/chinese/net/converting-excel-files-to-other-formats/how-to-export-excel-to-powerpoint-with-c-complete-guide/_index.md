@@ -23,10 +23,6 @@ title: 如何使用 C# 将 Excel 导出到 PowerPoint – 完整指南
 url: /zh/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 将 Excel 导出为 PowerPoint – 完整指南
 
 **如何将 Excel 导出** 为 PowerPoint 演示文稿是团队在需要可视化仪表盘而不是原始电子表格时的常见需求。是否曾盯着一张巨大的工作表想：“要是能直接变成幻灯片就好了？”你并不孤单。在本教程中，我们将逐步演示一个简洁的 C# 解决方案，**将 Excel 转换为 PPTX**，让你 **设置 Excel 打印区域**，并展示如何 **从 Excel 创建 PowerPoint**，整个过程无需离开 IDE。
@@ -210,8 +206,3 @@ public class ExcelToPowerPoint
 ## 结论
 
 现在，你已经掌握了一套可靠、可投入生产的模式，能够使用 C# 将 **how to export Excel** 数据导入 PowerPoint 幻灯片。通过熟练运用 **convert excel to pptx** 工作流、**set print area excel** 以及 **create powerpoint from excel**，你可以轻松实现 Excel 与 PPT 的无缝衔接。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

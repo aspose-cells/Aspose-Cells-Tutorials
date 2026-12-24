@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تغيير حجم مخططات Excel وإعادة وضعها باستخدام Aspose.Cells لـ Java
 ## كيفية تحميل مخططات Excel وتغيير حجمها وموضعها باستخدام Aspose.Cells لـ Java
 ### مقدمة
@@ -148,11 +141,3 @@ Aspose.Cells لجافا متعدد الاستخدامات. إليك بعض ال�
 - **شراء**:لشراء ترخيص، قم بزيارة [صفحة الشراء](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية وترخيص مؤقت**:قم بتجربة Aspose.Cells عن طريق تنزيل نسخة تجريبية مجانية أو الحصول على ترخيص مؤقت من الروابط الخاصة بكل منها.
 انغمس في هذه الموارد لإتقان التعامل مع المخططات البيانية في ملفات Excel باستخدام Aspose.Cells لجافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

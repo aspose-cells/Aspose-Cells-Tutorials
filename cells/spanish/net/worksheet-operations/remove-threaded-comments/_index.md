@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar comentarios enhebrados de la hoja de trabajo
 
 ## Introducción
@@ -92,12 +86,3 @@ Aspose.Cells admite comentarios en cadena y comentarios regulares en Excel.
 Sí, Aspose.Cells es compatible con todas las versiones de Excel, incluidos formatos más antiguos como XLS y los más nuevos XLSX.
 ### ¿La biblioteca admite subprocesos múltiples?
 Aspose.Cells está diseñado en gran medida para uso de un solo subproceso; sin embargo, puede implementar subprocesos en la lógica de su aplicación si es necesario.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

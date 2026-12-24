@@ -30,10 +30,6 @@ title: Vytvořte vertikální pole v Excelu pomocí Javy – Kompletní krok‑z
 url: /cs/java/spreadsheet-automation/create-vertical-array-excel-with-java-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte vertikální pole v Excelu pomocí Javy – Kompletní průvodce krok za krokem
 
 Už jste se někdy zamýšleli, jak **create vertical array Excel** přímo z Java kódu? Nejste jediní — mnoho vývojářů narazí na problém, když potřebují dynamický seznam čísel bez ručního zadávání do buněk. Dobrá zpráva? S několika řádky Javy a správným vzorcem můžete toto pole vygenerovat během okamžiku.
@@ -234,8 +230,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořte Excel sešit pomocí Aspose.Cells v Javě: Průvodce krok za krokem](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java \| Průvodce operacemi sešitu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Jak vytvořit a uložit Excel sešit jako SVG pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

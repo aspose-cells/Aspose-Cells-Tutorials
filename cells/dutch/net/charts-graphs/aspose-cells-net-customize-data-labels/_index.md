@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pas Excel-gegevenslabels aan met Aspose.Cells .NET
 
 Haal het maximale uit uw Excel-grafieken door de aanpassing van gegevenslabels onder de knie te krijgen met Aspose.Cells voor .NET. Deze tutorial begeleidt u bij het laden van werkmappen, het openen van werkbladen en grafieken, en het verbeteren van gegevenslabels met RTF om de gegevenspresentatie te verbeteren.
@@ -167,11 +160,3 @@ A5: De officiële documentatie op [Aspose.Cells .NET-documentatie](https://refer
 - **Gratis proefperiode**: [Aspose.Cells gratis proefperiode](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

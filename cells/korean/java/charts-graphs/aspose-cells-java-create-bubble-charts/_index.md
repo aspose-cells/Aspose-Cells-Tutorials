@@ -11,12 +11,6 @@ url: /ko/java/charts-graphs/aspose-cells-java-create-bubble-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트 만들기: Aspose.Cells Java를 사용한 Excel 버블 차트
 
 Aspose.Cells for Java를 사용하여 동적 버블 차트로 Excel 보고서를 향상시키세요. 이 튜토리얼에서는 데이터를 버블 차트로 시각화하는 **차트 만들기** 객체를 배우게 되며, 프레젠테이션을 보다 통찰력 있고 인터랙티브하게 만들 수 있습니다. 개발 환경 설정부터 차트 데이터 구성, 최종적으로 워크북 저장까지 모든 단계를 안내합니다.
@@ -202,11 +196,3 @@ A: [Aspose의 임시 라이선스 페이지](https://purchase.aspose.com/tempora
 **마지막 업데이트:** 2026-04-02  
 **테스트 환경:** Aspose.Cells 25.3 for Java  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

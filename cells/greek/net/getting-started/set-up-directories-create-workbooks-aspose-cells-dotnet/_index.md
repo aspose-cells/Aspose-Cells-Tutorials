@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ρυθμίσετε καταλόγους και να δημιουργήσετε βιβλία εργασίας χρησιμοποιώντας το Aspose.Cells .NET
 
 Στη σύγχρονη ανάπτυξη λογισμικού, η αποτελεσματική διαχείριση καταλόγων αρχείων και η αυτοματοποίηση της δημιουργίας βιβλίων εργασίας του Excel αποτελούν απαραίτητες δεξιότητες για εργασίες επεξεργασίας δεδομένων. Αυτό το σεμινάριο σας καθοδηγεί στη δημιουργία καταλόγων μέσω προγραμματισμού και στη χρήση του Aspose.Cells για .NET για τη δημιουργία και τον χειρισμό βιβλίων εργασίας του Excel χωρίς να απαιτείται εγκατάσταση του Microsoft Office.
@@ -244,11 +237,3 @@ license.SetLicense("path_to_your_license_file");
 - **Δωρεάν δοκιμή**: [Δωρεάν δοκιμή Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια**: [Αίτηση για προσωρινή άδεια](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

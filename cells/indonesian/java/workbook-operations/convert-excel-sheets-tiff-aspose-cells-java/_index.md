@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konversi Lembar Excel ke Gambar TIFF dengan Aspose.Cells di Java
 ## Operasi Buku Kerja
 ### Cara Memuat dan Merender Lembar Excel sebagai Gambar TIFF Menggunakan Aspose.Cells untuk Java
@@ -161,11 +154,3 @@ Untuk eksplorasi lebih lanjut, periksa tautan berikut:
 - **Ingyenes próbaverzió**: [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose támogató közösség](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un contrôle d'étiquette au graphique
 
 ## Introduction
@@ -167,11 +161,3 @@ Si vous définissez le type de placement sur « fixe », il se déplacera avec
 
 ### Où puis-je trouver une documentation Aspose.Cells plus détaillée ?
 Découvrez le [documentation](https://reference.aspose.com/cells/net/) pour des guides complets et des références API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके स्रोत से गंतव्य वर्कशीट तक पेज सेटअप सेटिंग्स की प्रतिलिपि कैसे बनाएं
 
 ## परिचय
@@ -201,12 +194,3 @@ Console.WriteLine($"After Paper Size: {TestSheet2.PageSetup.PaperSize}");
 - **लाइसेंस खरीदें:** [अभी खरीदें](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण:** [शुरू हो जाओ](https://releases.aspose.com/cells/net/)
 - **अस्थायी लाइसेंस:** [यहां आवेदन करें](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

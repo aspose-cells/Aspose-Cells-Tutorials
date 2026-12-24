@@ -49,10 +49,6 @@ title: Java에서 워크시트를 복제하고 피벗 테이블을 보존하는 
 url: /ko/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 워크시트를 복제하고 피벗 테이블을 보존하는 방법
 
 Excel 보고서를 자동화할 때 피벗 테이블을 그대로 유지하면서 워크시트를 복제해야 하는 경우가 자주 발생합니다. 이 가이드에서는 Aspose.Cells for Java를 사용하여 피벗을 새 워크북으로 복사하는 방법과 워크시트에서 워크북을 생성할 때 피벗을 보존하는 방법을 다룹니다.
@@ -179,8 +175,6 @@ newWorkbook.save("YOUR_DIRECTORY/created_from_sheet.xlsx");
 
 아래는 논의된 모든 단계를 포함한 전체 프로그램입니다. `CopyPivotTable.java`로 저장하고 파일 경로를 조정한 뒤, 선호하는 IDE 또는 `javac`/`java` 명령으로 실행하세요.
 
-
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공하므로 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
@@ -188,8 +182,3 @@ newWorkbook.save("YOUR_DIRECTORY/created_from_sheet.xlsx");
 - [Java용 Aspose.Cells를 사용한 Excel 피벗 테이블 만들기: 종합 가이드](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Java용 Aspose.Cells를 사용한 Excel 피벗 테이블 소스 업데이트: 종합 가이드](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Java용 Aspose.Cells를 사용한 피벗 테이블 슬라이서 구현: 종합 가이드](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

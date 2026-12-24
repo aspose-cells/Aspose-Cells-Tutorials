@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man ändrar Excel-diagramdataetiketter med hjälp av Aspose.Cells Java
 
 ## Introduktion
@@ -202,11 +195,3 @@ Utforska ytterligare funktioner som tillhandahålls av Aspose.Cells, till exempe
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att använda Aspose.Cells för Java kan du automatisera och förbättra dina Excel-relaterade arbetsflöden med precision och enkelhet. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

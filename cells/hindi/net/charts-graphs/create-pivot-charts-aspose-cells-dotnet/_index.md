@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel में पिवट चार्ट कैसे बनाएं और कॉन्फ़िगर करें
 
 ## परिचय
@@ -188,11 +181,3 @@ workbook.Save(outputDir + "outputCreatePivotChart.xlsx");
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 .NET के लिए Aspose.Cells के साथ अपनी यात्रा पर अधिक विस्तृत जानकारी और समर्थन के लिए इन संसाधनों का पता लगाने के लिए स्वतंत्र महसूस करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Zapisz obraz PNG z tabeli przestawnej Excel w C# – kompletny przewodnik
 url: /pl/net/conversion-and-rendering/save-image-png-from-excel-pivot-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz obraz PNG z tabeli przestawnej Excel w C# – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, jak **zapisz obraz PNG** bezpośrednio z tabeli przestawnej Excel przy użyciu C#? Nie jesteś jedyny — programiści ciągle pytają *jak wyeksportować pivot* dane do przenośnego formatu obrazu. W tym samouczku przeprowadzimy Cię przez odczyt pliku XLSX, znalezienie pierwszej tabeli przestawnej, jej renderowanie i w końcu **zapisz obraz PNG** na dysku. Bez zbędnych wstępów, po prostu jasne, działające rozwiązanie.
@@ -247,8 +243,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak zarządzać kompatybilnością tabel przestawnych Excel przy użyciu Aspose.Cells dla .NET | Przewodnik analizy danych](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
 - [Jak zapisać wybrane strony pliku Excel jako PDF przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Konwersja Excel do PNG przy użyciu Aspose.Cells dla Java: Przewodnik krok po kroku](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

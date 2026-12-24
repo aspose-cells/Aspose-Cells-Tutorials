@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Converteer Excel-werkmappen naar opgemaakte PDF's met Aspose.Cells voor .NET
 
 ## Invoering
@@ -180,12 +173,3 @@ Deze tutorial heeft je geholpen bij het maken en stylen van Excel-werkmappen met
 
 ## Bronnen
 - **Documentatie**: Bekijk gedetailleerde gebruiksaanwijzingen op [Aspose-documentatie](https://docs.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

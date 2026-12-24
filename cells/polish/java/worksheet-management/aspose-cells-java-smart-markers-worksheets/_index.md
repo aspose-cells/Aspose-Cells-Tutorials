@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells Java: wykorzystanie inteligentnych znaczników dla dynamicznych danych w arkuszach kalkulacyjnych
 
 Witamy w ostatecznym przewodniku na temat wykorzystania mocy Aspose.Cells dla Javy do implementacji inteligentnych znaczników i bezproblemowego dostępu do arkuszy kalkulacyjnych. W tym samouczku przyjrzymy się, jak można zautomatyzować generowanie plików Excel z dynamicznymi danymi, korzystając z solidnych funkcji Aspose.Cells.
@@ -204,11 +197,3 @@ A5: Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) aby
 - **Bezpłatna wersja próbna**: [Pobieranie wersji próbnych](https://releases.aspose.com/cells/java/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

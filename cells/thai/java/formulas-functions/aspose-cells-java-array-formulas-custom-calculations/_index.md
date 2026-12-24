@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้สูตรอาร์เรย์และการคำนวณแบบกำหนดเองด้วย Aspose.Cells Java
 
 ## การแนะนำ
@@ -233,11 +226,3 @@ workbook.save(outDir + "output.pdf");
 - [เอกสารประกอบ Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [ดาวน์โหลด Aspose.Cells สำหรับ Java](https://releases.aspose.com/cells/java/)
 - [ซื้อใบอนุญาต](https://purchase.aspose.com/pricing/aspose.cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

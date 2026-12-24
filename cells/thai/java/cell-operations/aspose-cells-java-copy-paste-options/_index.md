@@ -49,10 +49,6 @@ url: /th/java/cell-operations/aspose-cells-java-copy-paste-options/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีวางค่าโดยใช้ตัวเลือกคัดลอกและวางของ Aspose.Cells
 
 การทำงานอัตโนมัติของการรายงาน Excel ด้วย Java หมายความว่าคุณสามารถสร้าง รวม และจัดรูปแบบเวิร์กบุ๊กได้โดยไม่ต้องเปิด Excel ด้วยตนเอง ด้วย **Aspose.Cells** คุณจะได้การควบคุมเต็มรูปแบบเหนือสูตร แถวที่ซ่อนอยู่ และค่าของเซลล์ ทำให้รายงานของคุณแม่นยำและเบา ในบทแนะนำนี้คุณจะได้เรียนรู้วิธีใช้ **CopyOptions.ReferToDestinationSheet** เพื่อให้สูตรถูกต้องและ **PasteOptions** เพื่อวางเฉพาะค่าที่มองเห็นได้ที่คุณต้องการ
@@ -221,11 +217,3 @@ A: ได้, คุณสามารถทำตามลำดับโดย
 - [Read Excel File Java – Master Workbook Cell Manipulation with Aspose.Cells](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Add Data to Cell in Excel Using Aspose.Cells for Java](/cells/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Convert Excel Cell Row Column Indices with Aspose.Cells Java](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

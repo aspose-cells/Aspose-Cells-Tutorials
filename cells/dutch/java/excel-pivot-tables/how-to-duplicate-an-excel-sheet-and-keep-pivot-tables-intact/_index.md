@@ -59,10 +59,6 @@ title: Hoe een Excel-werkblad te dupliceren en draaitabellen intact te houden in
 url: /nl/java/excel-pivot-tables/how-to-duplicate-an-excel-sheet-and-keep-pivot-tables-intact/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Excel-werkblad te dupliceren en draaitabellen intact te houden in Java
 
 Als je **duplicate Excel sheet** moet dupliceren terwijl je elke draaitabel intact houdt, laat deze gids je precies zien hoe. Je ziet een beknopte oplossing die een werkblad kopieert, een specifiek bereik kopieert, en zelfs een draaitabel naar een andere werkmap kopieert—alles in pure Java met Aspose.Cells.
@@ -213,8 +209,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een werkblad te dupliceren en draaitabellen te behouden in Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
 - [Hoe een draaitabel te kopiëren in Java – Complete Aspose.Cells‑gids](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [Hoe een bereik te kopiëren en een draaitabel te behouden in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

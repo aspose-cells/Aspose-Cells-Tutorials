@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exibir e ocultar cabeçalhos de linhas e colunas da planilha
 
 ## Introdução
@@ -133,11 +127,3 @@ Sim, a Aspose oferece suporte por meio de seus fóruns, que você pode acessar [
 
 ### Como posso obter uma licença temporária para o Aspose.Cells?  
 Você pode solicitar uma licença temporária para fins de avaliação em [este link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

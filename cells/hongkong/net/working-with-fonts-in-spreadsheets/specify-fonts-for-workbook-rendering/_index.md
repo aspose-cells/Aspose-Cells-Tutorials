@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 指定工作簿渲染的字體
 
 ## 介紹
@@ -99,11 +93,3 @@ Aspose.Cells for .NET 是一個功能強大的程式庫，使開發人員能夠�
 如果您沒有指定字型資料夾或資料夾不正確，則輸出 PDF 可能無法正確呈現所需的字型。
 ### 我如何獲得 Aspose.Cells 的支援？  
 您可以訪問支援或詢問問題 [Aspose 支援論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

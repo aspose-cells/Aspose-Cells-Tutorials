@@ -24,10 +24,6 @@ title: c# membuat file excel – Panduan Langkah demi Langkah dengan Logika Kond
 url: /id/net/excel-formulas-and-calculation-options/c-create-excel-file-step-by-step-guide-with-conditional-logi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# create excel file – Tutorial Lengkap dengan Logika Kondisional
 
 Pernahkah Anda membutuhkan **c# create excel file** yang secara otomatis menandai harga sebagai “High” atau “Low” tanpa menulis macro? Anda bukan satu-satunya. Dalam banyak skenario pelaporan Anda memiliki daftar angka, tetapi aturan bisnis—price > 100 → “High”, selainnya “Low”—harus disematkan langsung di dalam spreadsheet.  
@@ -197,8 +193,3 @@ Langkah selanjutnya dapat meliputi:
 - Menggabungkan Smart Markers dengan diagram untuk dasbor yang lebih kaya.
 
 Cobalah, sesuaikan kondisinya, dan lihat betapa cepatnya Anda dapat mengubah angka mentah menjadi laporan Excel yang rapi. Jika Anda mengalami kendala, tinggalkan komentar di bawah—selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

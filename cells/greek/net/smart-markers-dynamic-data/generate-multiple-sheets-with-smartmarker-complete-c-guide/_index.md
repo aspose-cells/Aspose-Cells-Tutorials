@@ -46,10 +46,6 @@ title: Δημιουργία Πολλαπλών Φύλλων με το SmartMarke
 url: /el/net/smart-markers-dynamic-data/generate-multiple-sheets-with-smartmarker-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Πολλαπλών Φύλλων με SmartMarker – Πλήρης Οδηγός C#
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε πολλαπλά φύλλα** από ένα μόνο πρότυπο αλλά δεν ήσασταν σίγουροι πώς να κάνετε τη διαδικασία πραγματικά δυναμική; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν εργάζονται με αυτοματοποίηση Excel. Ευτυχώς, η μηχανή **SmartMarker** του Aspose.Cells κάνει εύκολη τη **δημιουργία δυναμικών φύλλων** άμεσα, χωρίς να γράφετε κώδικα χαμηλού επιπέδου βρόχου.
@@ -250,7 +246,6 @@ Generated sheets:
 
 ![Diagram showing the flow from data array → SmartMarker processing → multiple worksheets](/images/generate-multiple-sheets-diagram.png "generate multiple sheets using SmartMarker")
 
-
 ## Τι Θα Μάθετε Στη Σύντομη Μελλοντική
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -258,8 +253,3 @@ Generated sheets:
 - [Πώς να Συγχωνεύσετε και Μετονομάσετε Φύλλα Excel Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Πώς να Συνδυάσετε Φύλλα Excel σε Ένα Αρχείο Κειμένου Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
 - [Μετατροπή Φύλλων Excel σε PDF Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

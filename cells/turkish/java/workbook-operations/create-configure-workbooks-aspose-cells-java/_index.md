@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak Çalışma Kitapları Oluşturun ve Yapılandırın
 
 ## giriiş
@@ -251,11 +244,3 @@ Becerilerinizi daha da geliştirmek için Aspose.Cells tarafından sunulan ek i�
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Artık tüm araçlara ve bilgiye sahip olduğunuza göre, Java uygulamalarında Excel ile ilgili görevlerinizi kolaylaştırmak için Aspose.Cells for Java ile denemeler yapmaya başlayın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

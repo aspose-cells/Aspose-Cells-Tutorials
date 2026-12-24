@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके फ़ॉन्ट प्रतिस्थापन चेतावनियाँ कैसे लागू करें
 
 ## परिचय
@@ -159,12 +152,3 @@ public static class ConvertWorkbookToPdfWithWarnings
 - **मुफ्त परीक्षण:** सुविधाओं का अन्वेषण करें [मुफ्त परीक्षण](https://releases.aspose.com/cells/net/)
 - **अस्थायी लाइसेंस:** प्राप्त करें [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच:** सहायता प्राप्त करें [एस्पोज फोरम](https://forum.aspose.com/c/cells/) अतिरिक्त सहायता और चर्चा के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เน้นช่วงที่ตัดกันใน Excel โดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -166,11 +159,3 @@ workbook.Save("outputIntersectionOfRanges.xlsx");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 ตอนนี้ถึงคราวของคุณแล้วที่จะนำโซลูชันนี้ไปใช้และยกระดับการจัดการสเปรดชีต Excel ของคุณด้วย Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มบุ๊กมาร์ก PDF พร้อมปลายทางที่มีชื่อใน Aspose.Cells
 
 ## การแนะนำ
@@ -117,11 +111,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังส�
 สามารถทำงานกับรูปแบบต่างๆ รวมถึง XLSX, XLS, CSV, PDF และอื่นๆ อีกมากมาย
 ### ฉันจะได้รับความช่วยเหลือได้ที่ไหนหากประสบปัญหา?
 คุณสามารถหาการสนับสนุนได้ใน [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

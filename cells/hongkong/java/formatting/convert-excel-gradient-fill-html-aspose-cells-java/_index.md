@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells Java 將 Excel 漸層填色轉換為 HTML
 
 ## 介紹
@@ -143,11 +136,3 @@ A5：是的，循環遍歷 Excel 檔案目錄並迭代應用轉換邏輯。
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 
 進一步掌握 Aspose.Cells for Java 並充分利用其潛力來增強您的數據演示專案！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

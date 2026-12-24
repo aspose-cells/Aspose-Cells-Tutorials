@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xóa các cột trống trong Excel bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -168,12 +161,3 @@ Sẵn sàng áp dụng những kỹ năng này vào thực tế? Hãy thử tri�
 - **Bản dùng thử miễn phí và giấy phép tạm thời**: [Nhận bản dùng thử miễn phí hoặc giấy phép tạm thời](https://releases.aspose.com/cells/net/)
 
 Khám phá các tài nguyên này để hiểu sâu hơn về Aspose.Cells cho .NET và tận dụng tối đa các khả năng của nó. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

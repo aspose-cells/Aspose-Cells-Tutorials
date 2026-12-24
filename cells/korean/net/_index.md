@@ -5,93 +5,22 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET용 Aspose.Cells 시각적 튜토리얼  
 Aspose.Cells for .NET Visual Tutorials는 .NET 애플리케이션에서 Excel 파일 처리를 자동화하려는 개발자에게 포괄적인 단계별 학습 경험을 제공합니다. 이 튜토리얼은 기본적인 스프레드시트 생성 및 데이터 조작부터 차트, 피벗 테이블, 수식 계산과 같은 고급 기능까지 다양한 작업을 다룹니다. 각 튜토리얼은 시각적으로 매력적이고 따라 하기 쉽도록 설계되어 있어, 경험이 부족한 개발자도 복잡한 Excel 자동화 작업에 쉽게 접근할 수 있습니다.  
 
 튜토리얼은 중첩된 페이지로 구성되어 있으며, 각 페이지는 학습 과정을 간소화하는 데 도움이 되는 특정 기능에 중점을 둡니다. 데이터 가져오기/내보내기, 셀 서식 지정, 전문적인 보고서 생성 등 어떤 용도로든 이 가이드를 통해 필요한 코드와 기법을 안내해 드립니다. 이 튜토리얼을 따라 하면 Aspose.Cells for .NET의 기능을 최대한 활용하고 효율적이고 기능이 풍부한 스프레드시트 솔루션을 쉽게 구축하는 데 필요한 실질적인 통찰력을 얻을 수 있습니다.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [.NET에서 Aspose.Cells를 활용한 차트 마스터하기](./charts/)
 Aspose.Cells를 사용하여 .NET 애플리케이션에서 차트를 만들고, 사용자 지정하고, 관리하는 방법을 알아보세요. 쉽고 효율적인 예제를 통해 다양한 차트 유형을 살펴보세요.
 
-{{< tutorial-card link="./charts/applying-3d-format/" title="Excel에서 3D 차트 만들기 및 서식 지정" imgSrc="./charts/applying-3d-format/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/change-chart-size-and-position/" title="Excel에서 차트 크기 조정 및 위치 변경" imgSrc="./charts/change-chart-size-and-position/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/change-tick-label-direction/" title="Excel에서 차트 눈금 레이블 방향 변경" imgSrc="./charts/change-tick-label-direction/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/create-chart-pdf-with-desired-page-size/" title="지정된 페이지 크기로 Excel 차트에서 PDF 만들기" imgSrc="./charts/create-chart-pdf-with-desired-page-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/create-line-with-data-marker-chart/" title="Aspose.Cells에서 데이터 마커가 있는 선형 차트 만들기" imgSrc="./charts/create-line-with-data-marker-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/find-type-of-x-and-y-values-of-points-in-chart-series/" title="차트 포인트에서 X 및 Y 값 유형 찾기" imgSrc="./charts/find-type-of-x-and-y-values-of-points-in-chart-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/get-chart-sub-title-for-ods-file/" title="Aspose.Cells를 사용하여 ODS 파일에서 차트 자막 가져오기" imgSrc="./charts/get-chart-sub-title-for-ods-file/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/set-shape-type-of-data-labels-of-chart/" title="Excel에서 차트 데이터 레이블 모양 수정" imgSrc="./charts/set-shape-type-of-data-labels-of-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/setting-category-data/" title="Aspose.Cells for .NET을 사용하여 Excel 차트 만들기" imgSrc="./charts/setting-category-data/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Cells for .NET을 사용하여 객체 그리기](./drawing-objects/)
 Aspose.Cells를 사용하여 .NET 애플리케이션에서 차트를 만들고, 사용자 지정하고, 관리하는 방법을 알아보세요. 쉽고 효율적인 예제를 통해 다양한 차트 유형을 살펴보세요.
 
-{{< tutorial-card link="./drawing-objects/access-and-modify-label-of-ole-object/" title="Aspose.Cells를 사용하여 Excel에서 Ole 개체 레이블 수정" imgSrc="./drawing-objects/access-and-modify-label-of-ole-object/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/adding-pictures/" title="Aspose.Cells를 사용하여 Excel 파일 만들기 및 저장" imgSrc="./drawing-objects/adding-pictures/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/rotate-text-with-shape-inside-worksheet/" title="Aspose.Cells를 사용하여 Excel에서 도형 텍스트 정렬 수정" imgSrc="./drawing-objects/rotate-text-with-shape-inside-worksheet/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/send-shape-front-or-back-in-worksheet/" title="Aspose.Cells를 사용하여 Excel에서 도형의 Z 순서 조작" imgSrc="./drawing-objects/send-shape-front-or-back-in-worksheet/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/specify-far-east-and-latin-name-of-font-in-text-options-of-shape/" title="극동 및 라틴 글꼴을 사용하여 Excel 통합 문서 만들기" imgSrc="./drawing-objects/specify-far-east-and-latin-name-of-font-in-text-options-of-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/tile-picture-as-texture-inside-shape/" title="Aspose.Cells를 사용하여 Excel에서 타일링 텍스처 채우기" imgSrc="./drawing-objects/tile-picture-as-texture-inside-shape/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [.NET용 Aspose.Cells의 서식 지정 – 스타일, 색상 등](./formatting/)
 전문적인 Excel 보고서를 위해 스타일, 색상, 글꼴, 테두리 등 Aspose.Cells for .NET에서 서식을 적용하는 방법을 알아보세요.
 
-{{< tutorial-card link="./formatting/adding-borders-to-range/" title="Aspose.Cells를 사용하여 Excel 범위에 테두리 추가" imgSrc="./formatting/adding-borders-to-range/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/colors-and-background/" title="Aspose.Cells를 사용하여 Excel에 색상 및 배경 적용" imgSrc="./formatting/colors-and-background/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/merging-cells/" title="Aspose.Cells for .NET을 사용하여 Excel에서 셀 병합" imgSrc="./formatting/merging-cells/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/setting-font-color/" title="Aspose.Cells를 사용하여 Excel 셀의 글꼴 색상 설정" imgSrc="./formatting/setting-font-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/setting-font-name/" title="Aspose.Cells를 사용하여 Excel에서 글꼴 이름 설정" imgSrc="./formatting/setting-font-name/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/setting-font-size/" title="Aspose.Cells를 사용하여 Excel에서 글꼴 크기 설정" imgSrc="./formatting/setting-font-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/text-alignment-horizontal/" title="Aspose.Cells를 사용한 Excel의 가로 텍스트 정렬" imgSrc="./formatting/text-alignment-horizontal/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/wrapping-text/" title="Aspose.Cells를 사용하여 Excel 셀의 텍스트 줄바꿈" imgSrc="./formatting/wrapping-text/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [.NET용 Aspose.Cells의 피벗 테이블](./pivot-tables/)
 Aspose.Cells for .NET에서 피벗 테이블을 만들고, 서식을 지정하고, 관리하는 방법을 알아보세요. C#에서 동적 보고서를 생성하고 데이터를 손쉽게 분석해 보세요.
-
-{{< tutorial-card link="./pivot-tables/create-pivot-table/" title="Aspose.Cells를 사용하여 Excel에서 피벗 테이블 만들기" imgSrc="./pivot-tables/create-pivot-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./pivot-tables/pivot-table-save-in-ods/" title="Aspose.Cells에서 피벗 테이블을 ODS로 저장" imgSrc="./pivot-tables/pivot-table-save-in-ods/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## 튜토리얼
 
@@ -335,11 +264,3 @@ Excel 프로젝트를 향상시키는 워크시트 값 연산을 다루는 Aspos
 데이터 액세스, XML 사용자 지정, 서명, 웹 확장 기능 등을 다루는 Aspose.Cells for .NET 통합 문서 자습서를 살펴보세요. Excel 자동화 기술을 쉽게 향상시켜 보세요.
 ### [XML 맵 작업](./xml-map-operations/)
 Excel 기술을 손쉽게 향상시킬 수 있는 XML 맵 작업을 다루는 포괄적인 Aspose.Cells for .NET 튜토리얼을 살펴보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Načtení šablony Excel v C# – Rychlé generování více listů
 url: /cs/net/smart-markers-dynamic-data/load-excel-template-in-c-generate-multiple-sheets-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení šablony Excel v C# – Rychlé generování více listů
 
 Už jste se někdy zamysleli, jak **načíst šablonu Excel** v C# a okamžitě vytvořit sešit s listem pro každého zaměstnance, zákazníka nebo transakci? Nejste v tom sami. V mnoha reportovacích scénářích začínáte s pěkně naformátovanou šablonou, pak potřebujete **naplnit Excel daty** a **vytvořit více listů** bez psaní smyčky, která ručně klonuje listy.
@@ -225,8 +221,6 @@ Pokud se některý list zobrazí prázdný, dvakrát zkontrolujte, že značky S
 
 ## Kompletní funkční příklad (připravený ke zkopírování)
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -234,8 +228,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak sloučit a přejmenovat listy Excel pomocí Aspose.Cells pro .NET : Průvodce krok za krokem](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Jak převést listy Excel na obrázky pomocí Aspose.Cells .NET (průvodce krok za krokem)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
 - [Jak importovat XML data do Excelu pomocí Aspose.Cells pro .NET : Průvodce krok za krokem](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

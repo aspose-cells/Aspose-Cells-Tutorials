@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 크기 및 간격 사용자 정의
 
 ## 소개
@@ -62,11 +56,3 @@ Aspose.Cells for .NET을 사용하여 Excel 워크시트에서 행 높이를 쉽
 Aspose.Cells for .NET 라이브러리를 사용하여 Excel 파일의 열 너비를 설정하는 방법을 알아보세요. 단계별 가이드를 따라 이 기능을 애플리케이션에 쉽게 통합해 보세요.
 ### [Aspose.Cells를 사용하여 .NET용 모든 열의 너비 설정](./setting-width-of-all-columns/)
 Aspose.Cells for .NET을 사용하여 Excel 시트의 모든 열 너비를 설정하는 방법을 단계별 튜토리얼을 통해 알아보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

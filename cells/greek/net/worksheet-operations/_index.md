@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λειτουργίες Φύλλου Εργασίας
 
 ## Εισαγωγή
@@ -78,11 +72,3 @@
 Μάθετε πώς να μετονομάσετε ένα φύλλο εργασίας στο Excel χρησιμοποιώντας το Aspose.Cells για .NET με αυτόν τον πλήρη οδηγό.
 ### [Δημιουργία Φύλλου Εργασίας ανά Στοιχείο – Πώς να Επαναλάβετε Φύλλο Εργασίας σε C#](./create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 Μάθετε πώς να δημιουργείτε αυτόματα φύλλα εργασίας για κάθε στοιχείο και να επαναλαμβάνετε φύλλα σε C# με Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

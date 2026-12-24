@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Watermerken toevoegen in Excel met Aspose.Cells .NET
 
 In de digitale wereld van vandaag is het beschermen van uw gevoelige gegevens cruciaal bij het delen van documenten zoals spreadsheets. Het toevoegen van watermerken – een subtiele maar krachtige visuele aanwijzing – kan vertrouwelijkheid of eigendom aangeven. Deze uitgebreide handleiding begeleidt u bij het gebruik van Aspose.Cells voor .NET om watermerkteksteffecten toe te voegen en aan te passen in Excel-sheets.
@@ -171,12 +164,3 @@ Ontdek verdere aanpassingsopties in de [Aspose.Cells-documentatie](https://refer
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Nu u over de kennis beschikt, is het tijd om deze technieken in de praktijk te brengen en uw Excel-documenten effectief te beveiligen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

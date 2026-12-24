@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odemknout jednoduše chráněný pracovní list pomocí Aspose.Cells
 
 ## Zavedení
@@ -82,12 +76,3 @@ Ne, Aspose.Cells funguje nezávisle na Microsoft Excelu, takže jej nemusíte m�
 Ano, můžete. Aspose.Cells podporuje více formátů, včetně `XLSX`Stačí odpovídajícím způsobem změnit formát ukládání v `Save` metoda.
 ### Je Aspose.Cells dostupný pro jiné platformy než .NET?
 Ano, Aspose.Cells má verze pro Javu a další platformy, což umožňuje podobné funkce v různých programovacích prostředích.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

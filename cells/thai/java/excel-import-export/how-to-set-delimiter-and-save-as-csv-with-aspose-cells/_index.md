@@ -59,10 +59,6 @@ title: วิธีตั้งค่าตัวคั่นและบัน�
 url: /th/java/excel-import-export/how-to-set-delimiter-and-save-as-csv-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งตัวคั่นและบันทึกเป็น CSV ด้วย Aspose.Cells
 
 หากคุณต้องการ **how to set delimiter** ขณะส่งออกข้อมูลจากเวิร์กบุ๊ก Excel คำแนะนำนี้จะแสดงวิธีแก้ไขแบบครบวงจรโดยใช้ Aspose.Cells for Java คุณจะได้เรียนรู้วิธีกำหนดตัวคั่น CSV, จำกัดจำนวนหลักที่สำคัญ, ส่งออกสตริง CSV, และรีเฟรชสูตร dynamic‑array หลังจากโหลดเวิร์กบุ๊ก
@@ -305,8 +301,3 @@ public class AsposeCsvFullDemo {
 - [วิธีโหลดและบันทึก Excel เป็น CSV ด้วย Aspose.Cells for Java: คู่มือครบถ้วน](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [วิธีโหลดไฟล์ CSV ด้วย Aspose.Cells for Java: คู่มือครบถ้วน](/cells/english/java/workbook-operations/load-csv-aspose-cells-java-tutorial/)
 - [วิธีโหลดไฟล์ CSV ด้วยตัวแยกแบบกำหนดเองใน Java ด้วย Aspose.Cells](/cells/english/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

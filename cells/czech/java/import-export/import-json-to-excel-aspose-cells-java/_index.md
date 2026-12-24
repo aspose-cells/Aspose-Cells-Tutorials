@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektivní import JSON do Excelu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -171,12 +164,3 @@ A: Rozhodně! Aspose.Cells nabízí obousměrné konverze mezi různými formát
 
 **Otázka: Kde najdu další příklady a podporu komunity?**
 A: Navštivte [Fórum Aspose](https://forum.aspose.com/c/cells/9) pro diskuze a podporu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

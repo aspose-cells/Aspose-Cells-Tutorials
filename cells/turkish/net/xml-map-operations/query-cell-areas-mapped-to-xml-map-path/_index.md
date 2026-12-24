@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanılarak Xml Harita Yoluna Eşlenen Hücre Alanlarını Sorgulama
 
 ## giriiş
@@ -104,11 +98,3 @@ Evet, tam işlevsellik için bir lisans gereklidir. Bir tane deneyebilirsiniz [�
 Kesinlikle! Sorgulanan verileri çıkarıp başka bir Excel dosyasına veya Aspose.Cells tarafından desteklenen herhangi bir biçime yazabilirsiniz.
 ### Excel (.xlsx) dışındaki formatlardaki XML haritalarını sorgulamak mümkün müdür?  
 XML eşlemesi .xlsx dosyalarında desteklenir. Diğer biçimler için işlevsellik sınırlı olabilir veya desteklenmeyebilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

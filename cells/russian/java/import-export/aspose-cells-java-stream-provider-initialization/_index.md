@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: как инициализировать пользовательский поставщик потоков для эффективного управления файлами
 
 ## Введение
@@ -180,12 +173,3 @@ public class ExportStreamProvider implements IStreamProvider {
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Следуя этому руководству, вы на пути к освоению Aspose.Cells для Java и расширению возможностей управления файлами вашего приложения. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

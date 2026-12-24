@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi sang XPS trong .NET
 
 ## Giới thiệu
@@ -91,11 +85,3 @@ Có, bạn có thể điều chỉnh mã để lặp qua nhiều tệp trong th�
 Bạn có thể chỉ định chỉ mục của trang tính bạn muốn trong `SheetRender` đối tượng như được hiển thị trong các bước của chúng tôi.
 ### Tôi có thể tìm thêm thông tin về Aspose.Cells ở đâu?
 Bạn có thể khám phá [tài liệu](https://reference.aspose.com/cells/net/) để biết thêm các tính năng và tùy chọn nâng cao có trong thư viện.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Extrahujte datum z Excelu a výstup ve formátu yyyy‑mm‑dd – Komple
 url: /cs/net/data-loading-and-parsing/extract-date-from-excel-and-output-date-yyyy-mm-dd-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování data z Excelu – Jak získat datum ve formátu yyyy‑mm‑dd v ISO
 
 Už jste někdy potřebovali **extrahovat datum z Excelu**, ale nebyli jste si jisti, jak zacházet s japonskými érami nebo získat čistý řetězec `yyyy‑mm‑dd`? Nejste v tom sami. V mnoha projektech migrace dat zdrojová sešit ukládá data pomocí japonského kalendáře císaře a následný systém očekává datum ve formátu ISO, například `2024-04-01`.  
@@ -222,8 +218,3 @@ Níže je rychlý diagram ilustrující tok dat – od buňky v Excelu po ISO ř
 Probrali jsme vše, co potřebujete k **extrahování data z Excelu**, zpracování japonských hodnot éry a **výstupu data yyyy‑mm‑dd**, aby odpovídalo **zobrazovanému datu v iso formátu**, který moderní API milují. Řešení je samostatné, funguje s libovolnou verzí .NET podporující Aspose.Cells a lze jej rozšířit na další kalendáře jedinou změnou řádku.
 
 Máte na mysli jiný kalendář? Nebo možná získáváte data z více sloupců? Klidně upravte pomocnou funkci `ExtractIsoDate` nebo zanechte komentář níže. Šťastné programování a ať jsou vaše data vždy v dokonalé ISO synchronizaci!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

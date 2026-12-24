@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dostosowywanie wykresów programu Excel w języku Java przy użyciu Aspose.Cells
 Wykresy Excela są niezbędne do efektywnej wizualizacji danych. Ten samouczek przeprowadzi Cię przez proces dostosowywania wykresów Excela za pomocą **Aspose.Cells dla Javy**, skupiając się na wyłączeniu zawijania tekstu w celu zwiększenia przejrzystości etykiet danych.
 
@@ -152,11 +145,3 @@ Bezpłatna wersja próbna obejmuje znaki wodne na plikach wyjściowych i limit l
 - **Fora wsparcia**: [Wsparcie Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij swoją podróż do opanowania dostosowywania wykresów Excela z Aspose.Cells dla Java i podnieś poziom sposobu prezentacji danych. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

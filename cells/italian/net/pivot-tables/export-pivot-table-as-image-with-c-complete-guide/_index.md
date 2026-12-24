@@ -59,10 +59,6 @@ title: Esporta tabella pivot come immagine con C# – Guida completa
 url: /it/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esporta Tabella Pivot come Immagine con C# – Guida Completa
 
 Ti sei mai chiesto come **esportare una tabella pivot come immagine** direttamente da una cartella di lavoro Excel senza fare uno screenshot? Non sei l'unico. In molti scenari di reporting—pensa a dashboard automatizzate o allegati email—avere un'immagine nitida di una tabella pivot è molto più comodo di un file `.xlsx` grezzo.  
@@ -261,8 +257,3 @@ Hai altre domande o uno scenario complicato? Lascia un commento qui sotto, e buo
 - [Crea una Tabella Pivot in Excel Usando Aspose.Cells per .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Come Modificare i Dati di Origine di una Tabella Pivot Usando Aspose.Cells per .NET | Guida all'Analisi dei Dati](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Padroneggia la Formattazione delle Tabelle Pivot in .NET Usando Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

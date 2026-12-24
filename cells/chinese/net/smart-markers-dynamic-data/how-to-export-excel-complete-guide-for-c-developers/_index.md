@@ -20,10 +20,6 @@ title: 如何导出Excel – C# 开发者完整指南
 url: /zh/net/smart-markers-dynamic-data/how-to-export-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何导出 Excel – C# 开发者完整指南
 
 是否曾经想过 **如何从 C# 应用程序导出 Excel**，却不想与 COM interop 纠缠或使用杂乱的 CSV 方案？你并不孤单。很多开发者在需要即时生成精美电子表格，尤其是输出必须匹配预先设计好的模板时，都会卡住。
@@ -258,8 +254,3 @@ using (var ms = new MemoryStream())
 --- 
 
 ![how to export excel example](excel-export.png){alt="导出 Excel 示例"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

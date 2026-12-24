@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells Java: Instanciando e Configurando Pastas de Trabalho do Excel para Configuração de Página
 
 ## Introdução
@@ -203,11 +196,3 @@ Para aprimorar ainda mais suas habilidades, considere explorar recursos adiciona
 - **Download:** Obtenha a versão mais recente em [Página de download do Aspose](https://releases.aspose.com/cells/java/).
 - **Comprar:** Adquira licenças diretamente através de [Portal de compras da Aspose](https://purchase.aspose.com/buy).
 - **Teste gratuito:** Teste os recursos com uma avaliação gratuita.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

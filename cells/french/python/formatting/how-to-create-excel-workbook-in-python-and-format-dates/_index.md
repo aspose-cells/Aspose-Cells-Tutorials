@@ -52,10 +52,6 @@ title: Comment créer un classeur Excel en Python et formater les dates
 url: /fr/python/formatting/how-to-create-excel-workbook-in-python-and-format-dates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un classeur Excel en Python et formater les dates
 
 Si vous devez **create Excel workbook Python** et appliquer des repères visuels basés sur les dates, ce guide vous montre les étapes exactes. Vous verrez comment insérer des dates dans des cellules Excel, formater ces cellules avec `mm/dd/yyyy`, colorer les cellules en fonction de la date, et enfin **save workbook as XLSX**.
@@ -230,8 +226,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un classeur Excel Python avec Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
 - [Créer un classeur Excel Python – Guide étape par étape avec Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
 - [Créer un classeur Excel Python – Guide complet avec Aspose.Cells](/cells/english/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

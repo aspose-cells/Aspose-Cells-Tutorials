@@ -7,12 +7,6 @@ weight: 16
 url: /net/worksheet-display/get-paper-width-height/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Paper Width and Height for Worksheet Printing
 
 ## Introduction
@@ -91,12 +85,3 @@ Aspose.Cells offers a trial version, which you can use to explore its features. 
 Aspose.Cells supports various paper sizes including A2, A3, A4, Letter, and many others.
 ### Where can I find more resources or support for Aspose.Cells?
 You can check the [Aspose forum](https://forum.aspose.com/c/cells/9) for community help and the [documentation](https://reference.aspose.com/cells/net/) for tutorials and reference materials.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

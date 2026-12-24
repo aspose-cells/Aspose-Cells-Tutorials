@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-  
 # Színek és hátterek alkalmazása Excelben az Aspose.Cells használatával
   
 Az Aspose.Cells for .NET lehetővé teszi a fejlesztők számára, hogy programozottan formázzák az Excel-munkalapokat a cellákra alkalmazott színek és háttérstílusok segítségével. Ez a példa bemutatja, hogyan hozhat létre Excel-munkafüzetet, hogyan adhat hozzá munkalapot, hogyan szabhatja testre a cellastílusokat különböző előtér- és háttérszínekkel, és hogyan mentheti a fájlt Excel 97-2003 formátumban. Az Aspose.Cells kihasználásával a fejlesztők könnyedén javíthatják a táblázatok esztétikáját és az adatok olvashatóságát.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/colors-and-background" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások  
 Az Aspose.Cells for .NET használatának megkezdéséhez kövesse az alábbi lépéseket:  
 
@@ -48,11 +37,3 @@ Az Aspose.Cells for .NET használatának megkezdéséhez kövesse az alábbi lé
 Licenc vásárlásához látogasson el a következő oldalra: [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).  
 A teljes dokumentációért látogasson el a következő oldalra: [Aspose.Cells .NET dokumentációhoz](https://docs.aspose.com/cells/net/).  
 A teljes API-referencia megtekintéséhez tekintse meg a következőt: [Aspose.Cells .NET API-referencia](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

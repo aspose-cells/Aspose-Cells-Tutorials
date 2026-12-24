@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Converta planilhas do Excel em texto com Aspose.Cells para Java
 
 ## Introdução
@@ -240,12 +233,3 @@ R5: Verifique se há problemas comuns, como erros de caminho de arquivo, permiss
 - **Teste grátis**: [Avaliar recursos](https://releases.aspose.com/cells/java/)
 - **Licença Temporária**: [Solicitar licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

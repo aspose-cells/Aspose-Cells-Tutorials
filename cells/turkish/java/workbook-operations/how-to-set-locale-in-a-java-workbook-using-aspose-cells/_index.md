@@ -46,10 +46,6 @@ title: Aspose.Cells kullanarak Java çalışma kitabında yerel ayarı nasıl ay
 url: /tr/java/workbook-operations/how-to-set-locale-in-a-java-workbook-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java çalışma kitabında bölge ayarını (locale) Aspose.Cells kullanarak nasıl ayarlarsınız
 
 Java çalışma kitabında bölge ayarını (locale) ayarlamak, elektronik tablonuzu farklı bölgelere uyarlamanız gerektiğinde yaygın bir gereksinimdir. Bu rehberde, bölge ayarını nasıl belirleyeceğinizi, çalışma kitabı dilini nasıl değiştireceğinizi ve takvimi Japonca'ya nasıl ayarlayacağınızı Aspose.Cells API'si kullanarak öğreneceksiniz.
@@ -248,8 +244,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose Cells Tarih Formatı: Java'da Özel Tarih Formatı Nasıl Ayarlanır](/cells/english/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/)
 - [Excel Dosyalarında Dil Nasıl Ayarlanır Aspose.Cells .NET ile Çok Dilli Destek İçin](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [Aspose.Cells kullanarak C#'ta hücre sayı formatı nasıl ayarlanır ve Japon tarihleri nasıl dönüştürülür](/cells/english/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

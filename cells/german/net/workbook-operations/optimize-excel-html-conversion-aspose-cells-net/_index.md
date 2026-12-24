@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So implementieren Sie Aspose.Cells .NET zur Optimierung von Excel in HTML mit skalierbaren Spalten
 
 ## Einführung
@@ -178,11 +171,3 @@ Bereit zum Ausprobieren? Die Umsetzung dieser Schritte kann die Präsentation Ih
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Cells für .NET und schalten Sie leistungsstarke Funktionen für die Excel-Dateiverwaltung frei!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

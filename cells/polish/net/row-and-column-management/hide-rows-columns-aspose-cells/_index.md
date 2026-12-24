@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukryj wiersze i kolumny w Aspose.Cells .NET
 
 ## Wstęp
@@ -102,11 +96,3 @@ Nie, ukrywanie wierszy lub kolumn sprawia, że stają się one niewidoczne. Dane
 Tak, poprzez pętlę `Worksheets` w skoroszycie możesz stosować akcje ukrywania i pokazywania do wielu arkuszy.
 ### Czy potrzebuję licencji, aby używać Aspose.Cells dla .NET?  
 Aspose oferuje tymczasową opcję licencji [Tutaj](https://purchase.aspose.com/temporary-license/) jeśli chcesz wypróbować. Aby uzyskać pełną licencję, sprawdź [szczegóły cenowe](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

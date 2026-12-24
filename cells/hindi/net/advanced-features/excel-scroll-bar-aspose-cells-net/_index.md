@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ Excel स्क्रॉल बार को नियंत्रित करें
 
 ## परिचय
@@ -173,11 +166,3 @@ using (FileStream fstream = new FileStream(SourceDir + "/book1.xls", FileMode.Op
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells के साथ आज ही अपने Excel वर्कफ़्लोज़ को अनुकूलित करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

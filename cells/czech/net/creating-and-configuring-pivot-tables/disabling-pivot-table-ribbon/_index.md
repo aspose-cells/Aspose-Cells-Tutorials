@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programové zakázání pásu karet kontingenční tabulky v .NET
 
 ## Zavedení
@@ -93,11 +87,3 @@ Rozhodně! Můžete se ptát a získávat rady ohledně Aspose. [forum](https://
 Aspose.Cells podporuje nepřeberné množství formátů včetně XLS, XLSX, ODS a mnoha dalších.
 ### Jak mohu získat dočasnou licenci pro Aspose.Cells?
 Dočasné povolení můžete získat na adrese [stránka s dočasnou licencí](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

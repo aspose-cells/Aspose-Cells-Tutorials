@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ρύθμιση παραμέτρων απόστασης γραμμών πλαισίου κειμένου με το Aspose.Cells .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -157,11 +150,3 @@ wb.Save(outputDir + "/outputSetTextboxOrShapeParagraphLineSpacing.xlsx", SaveFor
 
 5. **Πώς μπορώ να μορφοποιήσω κείμενο μέσα σε ένα σχήμα;**
    - Πρόσβαση στο `TextBody` ιδιότητα του σχήματος για να τροποποιήσετε ιδιότητες κειμένου όπως η απόσταση μεταξύ γραμμών, όπως παρουσιάζεται σε αυτό το σεμινάριο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

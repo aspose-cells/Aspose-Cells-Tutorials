@@ -22,10 +22,6 @@ title: C#で日時をISO形式にフォーマットする – 完全ガイド
 url: /ja/net/number-and-display-formats-in-excel/format-datetime-to-iso-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でdatetimeをISO形式にフォーマットする – 完全ガイド
 
 Excelブック内にデータがある状態で **format datetime to iso** が必要になったことはありませんか？セルに「令和3年5月1日」のような和暦が入っていて、これをきれいな `2021‑05‑01` 文字列に変換する方法に頭を抱えているかもしれません。あなたは一人ではありません。このチュートリアルでは **extract date from excel** を行い、和暦をパースし、そしてコンソールに **display iso date** を表示します—すべて数行の C# と Aspose.Cells で実現します。
@@ -218,8 +214,3 @@ string isoDateTime = parsedValue.DateTimeValue.ToString("yyyy-MM-ddTHH:mm:ss");
 さまざまな日付形式、タイムゾーン、あるいは独自カレンダーで実験してみてください。Aspose.Cells の柔軟性のおかげで壁にぶつかることはほとんどありません。
 
 Happy coding, and may all your dates be perfectly ISO‑compliant!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

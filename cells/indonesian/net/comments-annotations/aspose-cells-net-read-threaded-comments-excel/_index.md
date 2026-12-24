@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Aspose.Cells .NET untuk Membaca Komentar Berulir di Lembar Kerja Excel
 
 ## Bevezetés
@@ -131,11 +124,3 @@ Langkah selanjutnya dapat mencakup penjelajahan fitur-fitur Aspose.Cells lainnya
 - **Vásárlás**:Untuk pilihan lisensi, kunjungi [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**Mulailah dengan versi uji coba di [Aspose ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**Ideiglenes engedélyt kell kérnie a következő címen: [Halaman Lisensi](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Batas Objek Gambar dengan Aspose.Cells
-
 
 ## Bevezetés
 
@@ -162,11 +155,3 @@ Anda dapat menjelajahi lebih banyak contoh dan dokumentasi terperinci di situs m
 
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Támogatásért látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/cells/9) tempat Anda dapat mengajukan pertanyaan dan mendapatkan bantuan dari komunitas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

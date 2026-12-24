@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rimuovi fogli di lavoro per indice utilizzando Aspose.Cells
 
 ## Introduzione
@@ -87,12 +81,3 @@ No, una volta rimosso un foglio di lavoro, viene eliminato definitivamente da qu
 Sì, Aspose.Cells può gestire più formati di file, tra cui XLSX, CSV e PDF.
 ### Come posso ottenere una licenza temporanea per Aspose.Cells?  
 Puoi ottenere un [licenza temporanea](https://purchase.aspose.com/temporary-license/) per la valutazione, che fornisce la piena funzionalità per un periodo di tempo limitato.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chèn hàng có định dạng bằng Aspose.Cells Java
 
 ## Giới thiệu
@@ -158,11 +151,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách chèn một hàng c
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Bạn đã sẵn sàng triển khai giải pháp này trong ứng dụng Java của mình chưa? Hãy thử và xem Aspose.Cells có thể sắp xếp hợp lý các thao tác trên tệp Excel của bạn như thế nào!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

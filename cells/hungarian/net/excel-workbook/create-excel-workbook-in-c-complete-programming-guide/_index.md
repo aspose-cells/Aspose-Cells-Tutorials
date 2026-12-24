@@ -50,10 +50,6 @@ title: Excel munkafüzet létrehozása C#‑ban – Teljes programozási útmuta
 url: /hu/net/excel-workbook/create-excel-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása C#‑ban – Teljes programozási útmutató
 
 Gondoltad már, hogyan **create Excel workbook**‑t készíthetsz C#‑ban anélkül, hogy a COM interop vagy a kusza CSV trükkök között vergődne? Nem vagy egyedül. Sok fejlesztőnek szüksége van egy tiszta, .NET‑natív módra, amellyel .xlsx fájlt hozhat létre, egy számot helyezhet el egy cellában, majd azt szépen formázott karakterláncként exportálhatja.  
@@ -278,8 +274,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Master Workbook Operations in Aspose.Cells .NET&#58; Load Excel Files and Trace Cell Precedents Effectively](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
 - [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Master Aspose.Cells for .NET&#58; Advanced Excel Workbook and Cell Management](/cells/english/net/advanced-features/excel-aspose-cells-net-create-manage/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء مصنف Excel باستخدام Aspose.Cells في Java
 ## دليل خطوة بخطوة
 
@@ -197,12 +190,3 @@ saver.saveWorkbook(wb);
 - "Aspose.Cells لـ Java"
 - "أتمتة مصنفات Excel"
 - "تكامل Java Excel"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

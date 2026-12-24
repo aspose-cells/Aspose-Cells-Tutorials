@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καθορισμός εξωτερικής πηγής δεδομένων σύνδεσης στο .NET
 
 ## Εισαγωγή
@@ -90,11 +84,3 @@ Console.WriteLine("PivotTableGetExternalConnectionDataSource executed successful
 Ναι! Το Aspose.Cells προσφέρει λειτουργίες για ανάγνωση, τροποποίηση και δημιουργία συγκεντρωτικών πινάκων, καθώς και για αλληλεπίδραση με εξωτερικές πηγές δεδομένων.
 ### Πώς μπορώ να λάβω μια προσωρινή άδεια χρήσης για το Aspose.Cells;  
 Μπορείτε να υποβάλετε αίτηση για ένα [προσωρινή άδεια εδώ](https://purchase.aspose.com/temporary-license/) για σκοπούς αξιολόγησης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

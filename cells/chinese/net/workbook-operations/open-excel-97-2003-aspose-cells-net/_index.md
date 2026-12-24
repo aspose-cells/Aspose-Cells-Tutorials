@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 打开 Microsoft Excel 97-2003 文件
 
 ## 介绍
@@ -182,11 +175,3 @@ Aspose.Cells for .NET 可用于涉及旧版 Excel 数据的各种场景：
 - **免费试用**：使用免费试用版测试功能，网址为 [Aspose.Cells for .NET 下载](https://releases。aspose.com/cells/net/).
 - **临时执照**：通过以下方式申请临时许可证 [Aspose 的临时许可证页面](https://purchase。aspose.com/temporary-license/).
 - **支持**：如有任何疑问，请访问 [Aspose 支持论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

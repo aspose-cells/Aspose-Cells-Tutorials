@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 Excel 데이터를 HTML5로 내보내는 방법
 
 ## 소개
@@ -173,11 +166,3 @@ A: 가입하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 커뮤니
 - **선적 서류 비치:** 자세한 사용 가이드를 살펴보세요. [Aspose.Cells 문서](https://reference.aspose.com/cells/java/).
 - **다운로드:** 최신 버전을 받으세요 [Aspose 릴리스](https://releases.aspose.com/cells/java/).
 - **구매 및 라이센스:** 라이센스 및 구매에 대해 자세히 알아보세요. [Aspose 구매 페이지](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

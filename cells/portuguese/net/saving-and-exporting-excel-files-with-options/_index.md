@@ -7,10 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvando e exportando arquivos do Excel com opções
 
 ## Introdução
@@ -50,7 +46,6 @@ Aprenda a especificar propriedades de documento como versão, autor e título em
 Simplifique suas exportações de CSV removendo linhas e colunas em branco iniciais com o Aspose.Cells para .NET. Dados limpos estão a apenas alguns passos de distância.
 ### [Como salvar a pasta de trabalho em C# – Guia completo de automação do Excel](./how-to-save-workbook-in-c-complete-excel-automation-guide/)
 
-
 ### [Como salvar a pasta de trabalho em C# – Guia completo para limpar filtros e exportar Excel](./how-to-save-workbook-in-c-complete-guide-to-clearing-filters/)
 Aprenda a salvar a pasta de trabalho em C#, removendo filtros e exportando para Excel com o Aspose.Cells para .NET em um guia passo a passo.
 ### [Salvar pasta de trabalho do Excel a partir de JSON – Guia completo em C#](./save-excel-workbook-from-json-complete-c-guide/)
@@ -60,10 +55,3 @@ Aprenda a gerar um arquivo OPC plano usando C# com o Aspose.Cells, passo a passo
 ### [Salvar pasta de trabalho como XLSX – Guia completo para gerar Excel com dados](./save-workbook-as-xlsx-complete-guide-to-generate-excel-with/)
 ### [Como salvar uma pasta de trabalho em C# – Guia de programação completo](./how-to-save-workbook-in-c-complete-programming-guide/)
 Aprenda a salvar uma pasta de trabalho usando C# com este guia completo passo a passo usando Aspose.Cells para .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

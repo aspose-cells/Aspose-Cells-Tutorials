@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 종합 가이드: Aspose.Cells .NET을 사용하여 Excel을 PDF로 변환
 
 ## 소개
@@ -153,12 +146,3 @@ A5: 방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) �
 - **임시 면허**: [임시 면허증을 받으세요](https://purchase.aspose.com/temporary-license/)
 
 지금 Aspose.Cells로 여정을 시작하고 손쉽게 데이터 관리 역량을 향상시켜 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

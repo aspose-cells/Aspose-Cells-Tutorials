@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Dosyasını .NET'te Tooltip ile HTML'ye Dönüştürme
 
 ## giriiş
@@ -111,7 +105,6 @@ Evet, Aspose.Cells'i kullanarak tek tek hücreler için özel araç ipuçların�
 ### Birden fazla sayfadan oluşan bir Excel dosyasını tek bir HTML dosyasına dönüştürmek mümkün müdür?
 Evet! Aspose.Cells, dönüştürme sırasında birden fazla sayfanın nasıl işleneceğini kontrol etmenizi sağlar. Tüm sayfaları ayrı HTML sayfaları olarak dışa aktarabilir veya tek bir dosyada birleştirebilirsiniz.
 
-
 ### HTML'deki araç ipuçlarının görünümünü özelleştirebilir miyim?
 Aspose.Cells temel araç ipuçları eklerken, dönüştürme işleminden sonra HTML dosyanızda CSS ve JavaScript kullanarak bunları daha da biçimlendirebilirsiniz.
 
@@ -120,11 +113,3 @@ Aspose.Cells, Excel formatlarının geniş bir yelpazesini destekler: `.xlsx`, `
 
 ### Aspose.Cells'i ücretsiz deneyebilir miyim?
 Evet, Aspose bir [Ücretsiz Deneme](https://releases.aspose.com/) Tüm ürünleri için geçerlidir, böylece satın alma işlemine karar vermeden önce tüm özelliklerini keşfedebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

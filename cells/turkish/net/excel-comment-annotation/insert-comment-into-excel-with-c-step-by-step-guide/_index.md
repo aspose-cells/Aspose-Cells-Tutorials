@@ -75,10 +75,6 @@ title: C# ile Excel'e Yorum Ekle – Adım Adım Rehber
 url: /tr/net/excel-comment-annotation/insert-comment-into-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'e Yorum Ekleme C# – adım adım rehber
 
 C# uygulamasından **Excel'e yorum eklemeniz** gerektiğinde, bu rehber size tam, çalıştırmaya hazır bir çözüm gösterir. Yeniden kullanılabilir bir çalışma kitabı şablonu kullanarak **Excel şablonunu doldurabilir**, akıllı bir işaretçi ile yorum ekleyebilir ve sonunda **Excel dosyasını C#** tarzında manuel düzenleme yapmadan **kaydedebilirsiniz**.
@@ -290,8 +286,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Excel'e Yorum Ekle – Akıllı İşaretçilerle Excel Şablonunu Doldurma](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Aspose.Cells for .NET kullanarak Excel'e Resim Ekleme: Adım Adım Rehber](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Aspose.Cells .NET kullanarak Excel'e Bağlantılı Resim Ekleme](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

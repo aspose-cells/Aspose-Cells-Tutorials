@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET में एक कॉलम हटाएँ
 
 ## परिचय
@@ -91,11 +85,3 @@ fstream.Close();
 किसी कॉलम को हटाने से शेष कॉलम बाईं ओर चले जाते हैं, जिससे संदर्भ या सूत्र प्रभावित हो सकते हैं।
 ### क्या स्तंभों के बजाय पंक्तियों को हटाना संभव है?  
 बिलकुल! उपयोग करें `DeleteRow()` इसी तरह से पंक्तियों को हटाने के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

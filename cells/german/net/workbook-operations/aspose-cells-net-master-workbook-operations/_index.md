@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master-Arbeitsmappenoperationen in Aspose.Cells .NET: Ein umfassender Leitfaden zum Laden von Arbeitsmappen und zum Verfolgen von Zellpräzedenzfällen
 
 ## Einführung
@@ -148,11 +141,3 @@ In diesem Handbuch haben wir untersucht, wie Aspose.Cells für .NET Excel-Operat
 - [Kostenlose Testlizenz](https://releases.aspose.com/cells/net/)
 - [Informationen zur temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

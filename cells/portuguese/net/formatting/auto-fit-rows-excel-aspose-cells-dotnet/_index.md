@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o ajuste automático de linhas no Excel usando Aspose.Cells para .NET
 
 ## Introdução
@@ -168,12 +161,3 @@ R5: Sim, ele é versátil o suficiente para ser integrado a vários aplicativos,
 - **Apoiar:** [Suporte do Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguindo este guia completo, você agora está preparado para gerenciar com eficiência as alturas das linhas no Excel com o Aspose.Cells para .NET, garantindo que seus dados estejam sempre com a melhor aparência possível. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

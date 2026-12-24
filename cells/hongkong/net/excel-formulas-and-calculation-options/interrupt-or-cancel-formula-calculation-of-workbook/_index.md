@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 中斷或取消工作簿的公式計算
 
 ## 介紹
@@ -89,12 +83,3 @@ wb.CalculateFormula(opts);
 是的！您可以根據應用程式的需要應用各種邏輯和計算，包括本教程中所示的中斷計算的條件。
 ### 在哪裡可以找到對 Aspose.Cells 的支援？
 您可以透過 Aspose 論壇獲得支持 [這裡](https://forum。aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

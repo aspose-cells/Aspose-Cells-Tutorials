@@ -34,10 +34,6 @@ title: 'Docker : extraire la dernière image et exécuter le conteneur avec ma
 url: /fr/python/formulas-and-functions/docker-pull-latest-image-and-run-container-with-port-mapping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docker Pull Latest Image et Exécuter le Conteneur avec le Mappage de Port
 
 Vous vous êtes déjà demandé comment **docker pull latest image** et obtenir instantanément un service à l'écoute sur votre machine ? Vous n'êtes pas seul—de nombreux développeurs rencontrent ce problème lorsqu'ils démarrent un conteneur pour la première fois. Bonne nouvelle ? C’est du gâteau une fois que vous connaissez les commandes exactes.
@@ -193,8 +189,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment Ajouter une Image à un Graphique avec Aspose.Cells pour .NET : Guide Étape par Étape](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [Conversion d’Excel en Image en Java : Guide Étape par Étape Utilisant Aspose.Cells](/cells/english/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
 - [Exporter un Classeur Excel en Image avec Aspose.Cells pour Java : Guide Étape par Étape](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

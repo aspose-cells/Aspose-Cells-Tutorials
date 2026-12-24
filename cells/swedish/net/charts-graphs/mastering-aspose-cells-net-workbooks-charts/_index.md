@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET: Skapa och anpassa arbetsböcker och linjediagram
 
 Vill du förbättra dina kunskaper inom Excel-automation med hjälp av C#? Oavsett om du utvecklar affärsapplikationer, automatiserar rapporter eller utforskar datavisualiseringsmöjligheter, kan Aspose.Cells för .NET avsevärt effektivisera ditt arbetsflöde. Den här handledningen guidar dig genom att skapa en arbetsbok och lägga till anpassningsbara linjediagram i dina kalkylblad med Aspose.Cells för .NET.
@@ -220,12 +213,3 @@ Som nästa steg kan du överväga att utforska mer avancerade diagramtyper, arbe
 
 5. **Var kan jag hitta ytterligare resurser för att lära mig Aspose.Cells?**
    - Besök [officiell dokumentation](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

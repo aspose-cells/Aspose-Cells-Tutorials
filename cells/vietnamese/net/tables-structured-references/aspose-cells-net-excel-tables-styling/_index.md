@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo và định dạng bảng Excel bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -202,12 +195,3 @@ Bạn đã sẵn sàng thử chưa? Hãy bắt đầu triển khai các giải p
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, bạn đã thực hiện một bước quan trọng để thành thạo Aspose.Cells cho .NET. Khám phá thêm để khai thác hết tiềm năng của nó!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

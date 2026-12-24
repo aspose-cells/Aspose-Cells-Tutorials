@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 掌握 Excel 中的命名範圍
 
 使用 Aspose.Cells for Java 釋放 Excel 中命名範圍的強大功能，以簡化資料管理任務。
@@ -192,11 +185,3 @@ book.save(outDir + "/SetSimpleFormulaNamedRange_out.xlsx");
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過遵循本指南，您可以在專案中充分發揮 Aspose.Cells for Java 的命名範圍的強大功能。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: Excelを書式付きでエクスポートする方法 – 数値書式を
 url: /ja/net/number-and-display-formats-in-excel/how-to-export-excel-with-formatting-preserve-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelを書式付きでエクスポートする方法 – 数値書式を保持する
 
 Excelデータをエクスポートする際に、ワークブックで見える通りにすべてのセルの見た目をそのまま保ちたいと思ったことはありませんか？ クライアントにレポートを送付したり、グリッドコントロールにデータを供給したり、単にデータベースに値を保存したりする必要があるかもしれません。 主な問題は、数値の書式が失われたり、数式が生の文字列に変換されてしまうことです。
@@ -243,8 +239,3 @@ Press any key to exit...
 さまざまな書式（通貨、パーセンテージなど）や大きなデータブロックで試してみてください。問題が発生した場合は、**よくある落とし穴** の表を参照してください – **書式付きで Excel をエクスポート** する際に最も頻繁に起こるトラブルがまとめられています。
 
 コーディングを楽しんで、エクスポートしたスプレッドシートが常にオリジナルと同じく美しく整っていることを願っています！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Πώς να επεκτείνετε έναν πίνακα στο Excel μ�
 url: /el/net/calculation-engine/how-to-expand-array-in-excel-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να επεκτείνετε έναν πίνακα στο Excel με το Aspose.Cells
 
 Αν χρειάζεστε **πώς να επεκτείνετε έναν πίνακα** σε ένα φύλλο εργασίας Excel από C#, αυτό το tutorial δείχνει τα ακριβή βήματα. Θα δημιουργήσετε ένα βιβλίο εργασίας Excel, θα χρησιμοποιήσετε δυναμικές συναρτήσεις πίνακα όπως `EXPAND` και `REDUCE`, θα εφαρμόσετε έναν **lambda** συσσωρευτή και τελικά θα **γράψετε το αρχείο Excel** στον δίσκο. Η προσέγγιση λειτουργεί με Aspose.Cells 23.10 ή νεότερη έκδοση και δεν απαιτεί καμία χειροκίνητη εγκατάσταση του Excel.
@@ -191,14 +187,8 @@ class ExpandReduceDemo
 
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
-
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση στα δικά σας έργα.
 
 - [How to create Excel workbook C# with a dynamic array formula](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 - [How to expand array in Excel and populate a template](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
 - [How to Expand Array in C# with Aspose.Cells – Step‑by‑Step Guide](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

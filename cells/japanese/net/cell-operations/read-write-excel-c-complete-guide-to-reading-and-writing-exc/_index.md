@@ -20,10 +20,6 @@ title: C#でExcelを読み書き – Excelセルの読み取りと書き込み�
 url: /ja/net/cell-operations/read-write-excel-c-complete-guide-to-reading-and-writing-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read Write Excel C# – Excelセルの読み取りと書き込みの完全ガイド
 
 Ever tried to **read write Excel C#** and ended up with a cryptic exception or a mismatched date? You're not alone. Many developers stumble when they need to pull a Japanese era date out of a worksheet and then store a proper `DateTime` back into the same cell.  
@@ -235,8 +231,3 @@ Conversion complete – saved as EraDates_Converted.xlsx
 次は何をしますか？スクリプトを拡張して和暦日付の列全体を処理したり、Aspose.Cells の豊富な書式設定オプションで出力セルを装飾したりしてみてください。また、EPPlus や ClosedXML といった他のライブラリでも試してみると良いでしょう。ロジックの大部分は同じで、API 呼び出しが異なるだけです。
 
 質問や難しい Excel のシナリオがありますか？下にコメントを残してください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

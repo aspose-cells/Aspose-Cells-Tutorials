@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange Excels första sidnummer
 
 ## Introduktion
@@ -125,11 +119,3 @@ För supportrelaterade frågor kan du besöka [Aspose-forumet](https://forum.asp
 
 ### Kan jag använda Aspose.Cells i en molnmiljö?
 Ja, Aspose.Cells kan integreras i alla .NET-applikationer, inklusive molnbaserade konfigurationer, så länge .NET-körning stöds.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

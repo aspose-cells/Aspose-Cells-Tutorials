@@ -28,10 +28,6 @@ title: ワークブックで日本のカレンダーを作成 – 完全Javaチ�
 url: /ja/java/workbook-operations/create-workbook-japanese-calendar-complete-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Workbook 日本カレンダーの作成 – 完全な Java チュートリアル
 
 ロケールの問題に悩まされずに **create workbook japanese calendar** エントリを作成する方法を考えたことはありませんか？ あなただけではありません。Excel ファイル内に *Reiwa 3/05/01* のような日付を保存する必要があるとき、通常のグレゴリオ暦の解析では対応できません。  
@@ -184,8 +180,3 @@ Happy coding!
 - [Java で Aspose.Cells を使用して Excel ワークブックを作成する：ステップバイステップガイド](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose Cells Java Display Version – Create Shared Workbook](/cells/english/java/workbook-operations/aspose-cells-java-display-version-create-shared-workbook/)
 - [Java 用 Aspose.Cells でボタン付き Excel ワークブックを作成する：包括的ガイド](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rijen in werkbladen beveiligen met Aspose.Cells
 
 ## Invoering
@@ -112,11 +106,3 @@ Ja! In plaats van kolommen te ontgrendelen, kunt u individuele cellen ontgrendel
 Wanneer een rij is beveiligd, kan Excel geen bewerkingen meer uitvoeren in de vergrendelde cellen, tenzij u de beveiliging van het werkblad opheft.
 ### Kan ik specifieke bereiken achter elkaar beschermen?  
 Ja! U kunt individuele bereiken in een rij vergrendelen door de `IsLocked` eigenschap voor specifieke cellen binnen het bereik.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

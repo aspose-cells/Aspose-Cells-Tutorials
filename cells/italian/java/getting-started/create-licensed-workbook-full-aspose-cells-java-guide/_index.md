@@ -23,10 +23,6 @@ title: Crea cartella di lavoro con licenza – Guida completa ad Aspose.Cells Ja
 url: /it/java/getting-started/create-licensed-workbook-full-aspose-cells-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Cartella di Lavoro con Licenza – Guida Completa a Aspose.Cells per Java
 
 Ti sei mai chiesto come **creare una cartella di lavoro con licenza** senza incorrere in errori di licenza? Non sei l'unico: molti sviluppatori si imbattono in questo ostacolo al loro primo contatto con Aspose.Cells. La buona notizia? La soluzione è semplice, e questa guida ti accompagnerà passo per passo.
@@ -215,8 +211,3 @@ Prossimi passi consigliati:
 - Lavorare con dataset di grandi dimensioni – usa `WorkbookDesigner` per il templating.
 
 Sperimenta pure, e se incontri difficoltà lascia un commento qui sotto. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Expose Container Port in Docker – Full Dockerfile Guide
 url: /python/import-and-export/expose-container-port-in-docker-full-dockerfile-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Expose Container Port in Docker – Full Dockerfile Guide
 
 Ever wondered how to **expose container port** when you’re containerizing a Python API? You’re not alone. Most developers hit the same snag: the app runs locally, but once it’s inside Docker, the outside world can’t reach it. In this tutorial we’ll walk through a complete Dockerfile that not only **expose container port** but also **set working directory docker**, **dockerfile copy app**, and **copy source into container**—all the pieces you need to **dockerize python api** without breaking a sweat.
@@ -287,17 +283,10 @@ We started with a simple Flask app, chose a robust base image, **dockerfile copy
 - **Implement logging** to stdout so Docker can capture it.
 - **Secure the API** with HTTPS
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step-by-Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Copy Data in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

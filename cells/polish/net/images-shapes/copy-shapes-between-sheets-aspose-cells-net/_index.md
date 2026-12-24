@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wdrożyć kopiowanie kształtów między arkuszami kalkulacyjnymi przy użyciu Aspose.Cells dla .NET
 
 ## Wstęp
@@ -226,11 +219,3 @@ Aby uzyskać dalsze informacje, zapoznaj się z dokumentacją na ich temat [ofic
 4. **Czy Aspose.Cells obsługuje złożone kształty, takie jak obrazy i wykresy?**
    
    Tak, obsługuje kopiowanie szerokiej gamy kształtów, w tym obrazów, wykresów i pól tekstowych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

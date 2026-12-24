@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatize pastas de trabalho do Excel com Aspose.Cells .NET: utilize marcadores inteligentes para processamento eficiente de dados
 ## Introdução
 Cansado de tarefas manuais e repetitivas do Excel? Simplifique seu fluxo de trabalho com o Aspose.Cells para .NET. Este guia mostrará como configurar e automatizar pastas de trabalho usando marcadores inteligentes para economizar tempo e reduzir erros.
@@ -142,11 +135,3 @@ R5: Embora versátil, pode haver restrições com base na compatibilidade da ver
 - **Teste grátis**: [Comece com a versão gratuita](https://releases.aspose.com/cells/net/)
 - **Licença Temporária**: [Solicitar uma Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξαγωγή γραφημάτων Excel σε PDF χρησιμοποιώντας το Aspose.Cells για Java: Οδηγός προσαρμοσμένων μεγεθών σελίδας
 
 Κατακτήστε την τέχνη της εξαγωγής γραφημάτων Excel ως PDF υψηλής ποιότητας, διατηρώντας παράλληλα προσαρμοσμένα μεγέθη σελίδων με το Aspose.Cells για Java. Αυτό το σεμινάριο θα σας καθοδηγήσει στη διαδικασία, διασφαλίζοντας ότι τα έγγραφά σας είναι οπτικά ελκυστικά και επαγγελματικά μορφοποιημένα.
@@ -176,12 +169,3 @@ A: Προσαρμόστε τις επιλογές απόδοσης, όπως η 
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Cells για Java σήμερα και μεταμορφώστε τον τρόπο που χειρίζεστε δεδομένα Excel στα επαγγελματικά ή ακαδημαϊκά σας έργα!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

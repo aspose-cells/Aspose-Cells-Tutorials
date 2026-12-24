@@ -10,10 +10,6 @@ keywords:
 - Aspose.Cells workbook creation
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create Workbook with Aspose.Cells for Java: Embedding HTML in Cells
 
 ## Introduction
@@ -208,23 +204,8 @@ A: Absolutely. The library is pure Java and works in any environment where the J
 - [Acquire Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Community Support Forum](https://forum.aspose.com/c/cells/9)
 
-
-
-
-
-
-
-
-
 ---
 
 **Last Updated:** 2026-03-17  
 **Tested With:** Aspose.Cells for Java 25.3  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

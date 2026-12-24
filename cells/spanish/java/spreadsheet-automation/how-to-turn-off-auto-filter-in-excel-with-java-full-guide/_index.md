@@ -57,10 +57,6 @@ title: Cómo desactivar el filtro automático en Excel con Java – Guía comple
 url: /es/java/spreadsheet-automation/how-to-turn-off-auto-filter-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo desactivar el filtro automático en Excel con Java – Guía completa
 
 ¿Alguna vez te has preguntado **cómo desactivar el filtro automático** en un libro de Excel sin abrir el archivo manualmente? No eres el único. En muchos flujos de automatización necesitamos *eliminar filas con filtro automático en Excel*, limpiar las flechas de los menús desplegables, o simplemente enviar una copia limpia de un informe. ¿La buena noticia? Con unas pocas líneas de Java puedes desactivar el filtro en cualquier tabla, y el resultado es una hoja de cálculo ordenada lista para distribuir.
@@ -242,8 +238,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo filtrar celdas en blanco en Excel usando Aspose.Cells for Java: Guía completa](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
 - [Cómo filtrar datos de manera eficiente al cargar libros de Excel usando Aspose.Cells en Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [Obtener índices de filas ocultas después de actualizar el filtro automático en Excel](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hitung Faktor Skala Penataan Halaman dengan Aspose.Cells .NET
 
 ## Bevezetés
@@ -163,11 +156,3 @@ Cobalah terapkan sendiri solusinya dan lihat bagaimana solusi tersebut meningkat
 - **Ingyenes próbaverzió**Kezdje egy ingyenes próbaverzióval a következő címen: [Aspose kiadások](https://releases.aspose.com/cells/net/).
 - **Ideiglenes engedély**: Dapatkan lisensi sementara untuk pengujian yang diperpanjang dari [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**: Bergabunglah dengan komunitas dan dapatkan dukungan di [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

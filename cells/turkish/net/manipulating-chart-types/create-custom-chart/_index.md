@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Özel Grafik Oluştur
 
 ## giriiş
@@ -78,7 +72,6 @@ Worksheet worksheet = workbook.Worksheets[0];
 Bu satır ilk çalışma sayfasına (indeks 0) erişir. Aspose.Cells birden fazla çalışma sayfasına sahip olmanıza olanak tanır, böylece buna göre seçim yapabilirsiniz.
 
 ## Adım 4: Çalışma Sayfasına Örnek Veri Ekleme
-
 
 Çalışma kağıdı hazır olduğuna göre, şimdi hücrelerinize bazı örnek veriler ekleme zamanı. Basit bir veri seti, grafikleri daha etkili bir şekilde görselleştirmemize yardımcı olacaktır.
 
@@ -173,11 +166,3 @@ Evet, geçici bir lisans alabilirsiniz. [bu bağlantı](https://purchase.aspose.
 
 ### Aspose.Cells hakkında daha fazla dokümanı nerede bulabilirim?
 Tam dokümantasyonu inceleyebilirsiniz [Burada](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Effiziente Excel-Operationen in Java: Arbeitsmappen laden und Zellen zählen mit Aspose.Cells
 
 ## Einführung
@@ -153,12 +146,3 @@ Um die Funktionen weiter zu vertiefen, können Sie sich mit erweiterten Funktion
 - **Kauf & Lizenzierung**: Erkunden Sie Lizenzierungsoptionen über die [Kaufseite](https://purchase.aspose.com/buy).
 
 Begeben Sie sich noch heute auf die Reise, um die Tabellenkalkulationsbearbeitung mit Aspose.Cells zu meistern und verbessern Sie Ihre Java-Anwendungen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

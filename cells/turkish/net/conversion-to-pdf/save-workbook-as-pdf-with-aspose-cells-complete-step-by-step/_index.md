@@ -24,10 +24,6 @@ title: Aspose.Cells ile Çalışma Kitabını PDF Olarak Kaydet – Tam Adım Ad
 url: /tr/net/conversion-to-pdf/save-workbook-as-pdf-with-aspose-cells-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma kitabını pdf olarak kaydet – Tam Adım‑Adım Kılavuz
 
 Ever needed to **save workbook as pdf** but weren't sure which library would keep your numbers intact? You're not alone. In many projects we have to turn Excel data into a polished PDF, and doing it the right way saves hours of debugging.  
@@ -237,8 +233,3 @@ Got a twist you’d like to try? Maybe you need to password‑protect the PDF or
 ![save workbook as pdf screenshot](/images/save-workbook-as-pdf.png){alt="pdf olarak çalışma kitabını kaydet örneği, oluşturulan PDF dosyasını gösteriyor"}
 
 *Happy coding! If you ran into any snags, drop a comment below and we’ll troubleshoot together.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

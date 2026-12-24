@@ -43,10 +43,6 @@ title: Excel 메타데이터 추가 방법 – 완전한 C# 워크북 가이드
 url: /ko/net/document-properties/how-to-add-excel-metadata-complete-c-workbook-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 메타데이터 추가 방법 – 완전한 C# 워크북 가이드
 
 스프레드시트를 직접 열지 않고 파일에 **Excel 메타데이터를 추가하는 방법**을 궁금해 본 적 있나요? 당신만이 이 문제에 머리를 싸매는 것이 아닙니다. 많은 비즈니스 앱에서 프로젝트 ID, 소유자 이름, 버전 번호와 같은 정보를 워크북에 태그해야 하는데, 이를 프로그래밍 방식으로 수행하면 반복 작업을 몇 시간씩 절약할 수 있습니다.
@@ -216,8 +212,3 @@ namespace ExcelMetadataDemo
 - [기존 워크북에 Excel 워크시트 추가 C# 튜토리얼](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [Aspose.Cells for .NET을 사용하여 Excel 워크북을 ODS로 생성 및 저장하는 방법](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose.Cells for Java를 사용하여 Excel 워크북을 SVG로 생성 및 저장하는 방법](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

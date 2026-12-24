@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládněte formátování vlastních vzorů v Aspose.Cells pro .NET: Vylepšete excelovské sestavy
 
 ## Zavedení
@@ -172,12 +165,3 @@ Zvažte experimentování s jinými formáty, prozkoumání možností integrace
 - [Bezplatná zkušební verze a dočasné licence](https://releases.aspose.com/cells/net/)
 
 Doufáme, že vám tento průvodce pomůže efektivně používat Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

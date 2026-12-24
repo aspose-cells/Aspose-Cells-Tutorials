@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ Excel में डुप्लिकेट कॉलम प्रबंधित करना
 ## परिचय
 स्प्रेडशीट में डेटा को कुशलतापूर्वक प्रबंधित करना आवश्यक है, खासकर जब एक्सेल फ़ाइलों में डुप्लिकेट कॉलम से निपटना हो। डुप्लिकेट को संभालते समय वर्कबुक बनाने, कॉलम नाम लिखने, डेटा डालने और निर्यात करने की प्रक्रिया को स्वचालित करना चुनौतीपूर्ण हो सकता है। सौभाग्य से, .NET के लिए Aspose.Cells इन कार्यों को सुव्यवस्थित करने के लिए एक शक्तिशाली समाधान प्रदान करता है। इस ट्यूटोरियल में, हम वर्कबुक बनाने, डेटा को सहजता से प्रबंधित करने और डुप्लिकेट कॉलम को प्रभावी ढंग से संभालने के लिए Aspose.Cells का उपयोग करने का तरीका जानेंगे।
@@ -137,11 +130,3 @@ DataTable dataTable = ws.Cells.ExportDataTable(0, 0, 4, 3, opts);
 - [मुफ्त परीक्षण](https://releases.aspose.com/cells/net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java ile Çalışma Kitabı ve Çalışma Sayfası Sayfalarını Hesaplayın
 
 Günümüzün hızlı dijital dünyasında, belgeleri etkin bir şekilde yönetmek hayati önem taşır. İster geliştirici ister veri analisti olun, çalışma kitabınızın veya çalışma sayfanızın kaç sayfadan oluşacağını bilmek paha biçilmez olabilir. Java için Aspose.Cells'in gücüyle, sayfa sayılarını hesaplamak sorunsuz hale gelir ve belge işleme ve sunumunu optimize etmenizi sağlar. Bu eğitim, Aspose.Cells Java kullanarak bir çalışma kitabındaki ve çalışma sayfalarındaki toplam sayfa sayısını hesaplayan ve yazdıran bir özelliği uygulama konusunda size rehberlik eder.
@@ -195,11 +188,3 @@ C5: Evet, Aspose.Cells Maven veya Gradle kullanılarak projelere kolayca entegre
 - **Ücretsiz Deneme**: [Ücretsiz Deneme ile Başlayın](https://releases.aspose.com/cells/java/)
 - **Geçici Lisans**: [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Topluluk Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

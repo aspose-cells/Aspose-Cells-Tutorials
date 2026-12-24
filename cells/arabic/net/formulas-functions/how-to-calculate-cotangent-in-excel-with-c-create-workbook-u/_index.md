@@ -23,10 +23,6 @@ title: كيفية حساب قاطع الزاوية في Excel باستخدام C
 url: /ar/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حساب الظل المقلوب في Excel باستخدام C# – دليل كامل
 
 هل تساءلت يومًا **كيفية حساب الظل المقلوب** مباشرة داخل ملف Excel تم إنشاؤه بواسطة C#؟ ربما تقوم ببناء نموذج مالي، أو تقرير علمي، أو مجرد أتمتة مهمة مملة في جدول البيانات. الخبر السار؟ يمكنك القيام بذلك ببضع أسطر من الشيفرة—دون صيغ يدوية، دون تمارين النسخ‑اللصق.
@@ -194,8 +190,3 @@ workbook.Save(outputPath);
 الخطوات التالية؟ جرّب استبدال الزاوية في صيغة `COT` بخلية مرجعية (`=COT(PI()*A1/180)`) لتسمح للمستخدمين بإدخال درجات. أو استكشف دوال رياضية أخرى مثل `SIN`، `COS`، و `ATAN2`—جميعها تعمل بنفس الطريقة داخل مصنف مُولد.
 
 برمجة سعيدة، ولتظل جداول بياناتك خالية من الأخطاء! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

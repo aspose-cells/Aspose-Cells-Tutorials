@@ -61,10 +61,6 @@ title: 如何使用 C# 删除 Excel 表格中的行
 url: /zh/net/row-and-column-management/how-to-delete-rows-from-excel-table-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中删除 Excel 表格行 – 完整编程指南
 
 如果您需要在 .xlsx 文件中**删除 Excel 表格行**，本教程将向您展示如何使用 C# 完成此操作。您将看到一个简洁、可运行的示例，加载 Excel 工作簿，删除第一个表格中的特定行，并保存结果。该方法适用于流行的 Aspose.Cells 库，也可以适配其他 .NET Excel API。
@@ -267,8 +263,3 @@ foreach (int rowIdx in rowsToRemove)
 - [加载 Excel 文件 C# – 如何删除行并移除特定行](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
 - [使用 Aspose.Cells for .NET 在 Excel 中插入和删除行：全面指南](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [使用 Aspose.Cells .NET 删除 Excel 空白行进行数据清理](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel-arkmanipulation med Aspose.Cells .NET: Kopiera och flytta kalkylblad inom och mellan arbetsböcker
 
 ## Introduktion
@@ -196,12 +189,3 @@ Utforska ytterligare funktioner i Aspose.Cells, såsom databehandling och format
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/cells/net/)
 - [Nedladdningar](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

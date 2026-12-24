@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanılarak Excel Sayfaları TIFF Görüntülerine Nasıl Dönüştürülür
 
 ## giriiş
@@ -187,11 +180,3 @@ Daha derine dalmaya hazır mısınız? Çözümü bugün projelerinizde uygulama
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı kılavuzları keşfedin [Aspose.Cells Belgeleri](https://docs.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

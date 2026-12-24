@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Integrasi Data .NET dengan Aspose.Cells: Penanda Cerdas dan Teknik Pemuatan XML
 
 ## Bevezetés
@@ -209,11 +202,3 @@ Pertimbangkan pemrosesan data secara batch, optimalkan penggunaan memori, dan hi
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/)
 - [Aspose.Cells letöltése .NET-hez](https://releases.aspose.com/cells/net/)
 - [Opsi Pembelian Lisensi](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

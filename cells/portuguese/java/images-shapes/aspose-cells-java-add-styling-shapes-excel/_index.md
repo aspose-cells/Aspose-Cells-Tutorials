@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como adicionar e estilizar formas no Excel usando Aspose.Cells Java
 
 ## Introdução
@@ -176,11 +169,3 @@ Experimente diferentes tipos e estilos de formas ou integre a biblioteca em apli
 - **Download:** Acesse as versões do Aspose.Cells de [aqui](https://releases.aspose.com/cells/java/).
 - **Comprar:** Para obter todos os recursos, considere adquirir uma licença [aqui](https://purchase.aspose.com/buy).
 - **Apoiar:** Procure ajuda no [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

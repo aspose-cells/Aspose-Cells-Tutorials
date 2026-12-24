@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java API를 사용하여 Excel에서 스레드된 주석을 효율적으로 관리하기
 
 ## 소개
@@ -165,11 +158,3 @@ A1: 개발자가 Java 애플리케이션에서 Excel 파일을 프로그래밍 �
 A2: 앞서 보여준 것처럼 Maven이나 Gradle 종속성을 사용하고 적절한 JDK가 설정되어 있는지 확인하세요.
 **질문 3: 댓글에 여러 작성자를 추가할 수 있나요?**
 A3: 네, Excel 통합 문서에서 다양한 의견 작성자를 처리하기 위해 여러 작성자를 추가할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

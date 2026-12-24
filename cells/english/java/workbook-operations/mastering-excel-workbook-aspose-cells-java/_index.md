@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creating and Styling Excel Workbooks in Java with Aspose.Cells
 
 ## Introduction
@@ -259,12 +252,3 @@ For further exploration, consider diving into more advanced features like chart 
 - Primary keyword: "Aspose.Cells Java"
 - Secondary keyword 1: "Excel workbook creation"
 - Secondary keyword 2: "styling Excel cells with Java"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

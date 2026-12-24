@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 활용한 파일 형식 감지 마스터링
 
 ## 소개
@@ -189,11 +182,3 @@ Aspose.Cells for .NET을 사용하여 파일 형식을 감지하는 것은 다�
 - [Aspose.Cells 문서](https://reference.aspose.com/cells/net/)
 - [Aspose.Cells for .NET 다운로드](https://releases.aspose.com/cells/net/)
 - [라이센스 구매](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

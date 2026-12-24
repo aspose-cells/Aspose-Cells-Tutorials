@@ -21,10 +21,6 @@ title: Créer un classeur japonais en C# – Guide complet étape par étape
 url: /fr/net/workbook-settings/create-japanese-workbook-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur japonais en C# – Guide complet étape par étape
 
 Vous avez déjà eu besoin de **créer un classeur japonais** en C# mais vous n'étiez pas sûr des paramètres à ajuster ? Vous n'êtes pas seul ; gérer des dates basées sur les ères peut ressembler à naviguer dans un labyrinthe, surtout lorsque le calendrier grégorien par défaut ne suffit pas.  
@@ -231,8 +227,3 @@ Si vous ne pouvez pas utiliser une bibliothèque commerciale, vous pouvez toujou
 - **Pro tip :** Définissez `workbook.Settings.CultureInfo` **avant** d’écrire toute chaîne de date. Le modifier plus tard ne réinterprétera pas rétroactivement les cellules existantes.  
 - **Attention :** Le format `DateTime` par défaut dans `Console.WriteLine` respecte la culture du thread actuel. Si vous avez besoin d’un format ISO stable, utilisez `date:yyyy-MM-dd`.  
 - **Note de performance :** Si vous traitez des milliers de lignes, regroupez les paramètres de culture et de calendrier une fois au niveau du classeur — ne les basculez pas à chaque fois.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

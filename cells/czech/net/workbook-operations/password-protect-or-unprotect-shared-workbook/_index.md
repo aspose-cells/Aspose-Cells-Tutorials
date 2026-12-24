@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ochrana sdíleného sešitu heslem nebo odemčení heslem
 
 ## Zavedení
@@ -87,11 +81,3 @@ I když se tento tutoriál zaměřuje na .NET, Aspose.Cells je k dispozici také
 Další příklady a podrobnou dokumentaci naleznete na [Stránka s dokumentací k Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### Co mám dělat, když narazím na problémy s podporou?
 Pokud narazíte na nějaké problémy, neváhejte navštívit [Fórum Aspose](https://forum.aspose.com/c/cells/9) pro podporu komunity.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

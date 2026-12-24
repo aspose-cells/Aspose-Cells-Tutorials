@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แผนภูมิการแสดงผล
 
 ## การแนะนำ
@@ -40,7 +34,6 @@ using Aspose.Cells.Rendering;
 ```
 
 เนมสเปซเหล่านี้จะช่วยให้คุณสามารถเข้าถึงฟังก์ชันต่างๆ ที่นำเสนอโดยไลบรารี Aspose.Cells ทำให้คุณสามารถสร้างและจัดการแผนภูมิของคุณได้อย่างราบรื่น
-
 
 ตอนนี้เราได้ครอบคลุมข้อกำหนดเบื้องต้นและการนำเข้าแล้ว มาเจาะลึกรายละเอียดในการเรนเดอร์แผนภูมิกัน! เราจะแบ่งขั้นตอนต่างๆ ออกเป็นขั้นตอนที่ชัดเจนและจัดการได้
 
@@ -187,11 +180,3 @@ chart.ToPdf(outputDir + "outputChartRendering.pdf");
 
 ### ฉันต้องมีใบอนุญาตเพื่อใช้ Aspose.Cells หรือไม่?
 ใช่ ต้องมีใบอนุญาตจึงจะใช้งานต่อได้หลังจากช่วงทดลองใช้ แต่คุณสามารถสมัครใบอนุญาตชั่วคราวได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: Como exportar tabelas dinâmicas como imagens usando Aspose.Cells em C#
 url: /pt/net/image-and-chart-operations/how-to-export-pivot-tables-as-images-using-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como exportar tabelas dinâmicas como imagens usando Aspose.Cells em C#
 
 Se você precisa **como exportar pivô** dados para uma imagem portátil, o Aspose.Cells torna o processo simples. Este tutorial mostra exatamente como exportar tabelas dinâmicas como arquivos PNG, para que você possa incorporá‑las em relatórios, e‑mails ou documentação sem precisar do Excel na máquina de destino.
@@ -211,8 +207,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [como exportar pivô para png em C# – Guia passo a passo](/cells/english/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
 - [Exportar Tabela Dinâmica como Imagem com C# – Guia Completo](/cells/english/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
 - [Atualizar Tabela Dinâmica do Excel em C# – Exportar como Imagem PNG](/cells/english/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

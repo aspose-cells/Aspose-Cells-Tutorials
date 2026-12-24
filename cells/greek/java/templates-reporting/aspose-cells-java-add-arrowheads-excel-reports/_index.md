@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τις αναφορές του Excel: Προσθήκη αιχμών βελών στο Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -218,11 +211,3 @@ workbook.save(outDir + "/AddinganArrowHead_out.xlsx");
 
 **Ε: Υπάρχουν ζητήματα απόδοσης κατά την επεξεργασία μεγάλων βιβλίων εργασίας;**
 Α: Ναι, βελτιστοποιήστε τον κώδικα ελαχιστοποιώντας τη δημιουργία αντικειμένων εντός βρόχων και παρακολουθήστε τη χρήση μνήμης για την αποφυγή διαρροών. Χρησιμοποιήστε αποτελεσματικές δομές δεδομένων που παρέχονται από το Aspose.Cells για καλύτερη απόδοση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

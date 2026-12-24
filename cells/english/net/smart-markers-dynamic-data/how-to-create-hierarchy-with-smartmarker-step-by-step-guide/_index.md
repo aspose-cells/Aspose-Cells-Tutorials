@@ -22,10 +22,6 @@ title: How to Create Hierarchy with SmartMarker – Step‑by‑Step Guide
 url: /net/smart-markers-dynamic-data/how-to-create-hierarchy-with-smartmarker-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create Hierarchy with SmartMarker – Complete Guide
 
 Ever wondered **how to create hierarchy** inside a SmartMarker template without pulling your hair out? You're not the only one. In many reporting scenarios you need a parent‑child relationship—think departments and the people that work in them. The good news is that SmartMarker makes it a piece of cake once you know the right steps.
@@ -229,8 +225,3 @@ Ready for the next challenge? Try swapping the anonymous types for strongly‑ty
 ![How to create hierarchy diagram](image.png){alt="How to create hierarchy diagram showing department‑employee relationship"}
 
 *Happy coding! If you hit any snags, drop a comment below—I'm happy to help.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

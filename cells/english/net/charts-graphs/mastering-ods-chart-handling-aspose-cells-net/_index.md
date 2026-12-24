@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering ODS Chart Handling with Aspose.Cells for .NET
 
 Struggling with ODS files and their charts in .NET? This comprehensive guide will walk you through loading an ODS file, accessing its charts, and retrieving chart subtitles using Aspose.Cells for .NET. By the end, you'll be proficient in managing ODS charts to enhance your data visualization projects.
@@ -182,11 +175,3 @@ You’ve now mastered the basics of handling ODS files with Aspose.Cells for .NE
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Explore these resources to further enhance your understanding and capabilities with Aspose.Cells for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,12 +47,6 @@ url: /tr/java/calculation-engine/custom-globalization-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Aspose.Cells'te globalleşme nasıl eklenir
 
 ## Giriş
@@ -271,12 +265,3 @@ A: İhmal edilebilir. Kütüphane dizeyi yalnızca hücre değerleri render edil
 - [Aspose.Cells Java: Özel Hesaplama Motoru Kılavuzu](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
 - [Aspose Cells Kullanımı – Java için Excel Motoru Eğitimleri](/cells/java/calculation-engine/)
 - [Aspose Cells Maven Bağımlılığı – Java'da Aspose.Cells ile Excel Veri Bağlantılarını Yönetme](/cells/java/advanced-features/aspose-cells-java-excel-external-data-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

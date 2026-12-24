@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-  
 # ใช้สีและพื้นหลังใน Excel โดยใช้ Aspose.Cells
   
 Aspose.Cells สำหรับ .NET ช่วยให้นักพัฒนาสามารถจัดรูปแบบเวิร์กชีต Excel ได้ด้วยการใช้สีและรูปแบบพื้นหลังกับเซลล์ ตัวอย่างนี้แสดงวิธีการสร้างเวิร์กบุ๊ก Excel เพิ่มเวิร์กชีต ปรับแต่งรูปแบบเซลล์ด้วยสีพื้นหน้าและพื้นหลังที่แตกต่างกัน และบันทึกไฟล์ในรูปแบบ Excel 97-2003 ด้วยการใช้ประโยชน์จาก Aspose.Cells นักพัฒนาสามารถปรับปรุงความสวยงามของสเปรดชีตและปรับปรุงการอ่านข้อมูลได้อย่างง่ายดาย  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/colors-and-background" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง  
 หากต้องการเริ่มต้นใช้งาน Aspose.Cells สำหรับ .NET ให้ทำตามขั้นตอนเหล่านี้:  
 
@@ -48,11 +37,3 @@ Aspose.Cells สำหรับ .NET ช่วยให้นักพัฒน�
 หากต้องการซื้อใบอนุญาต ให้ไปที่ [หน้าสั่งซื้อ Aspose](https://purchase-aspose.com/buy).  
 สำหรับเอกสารประกอบทั้งหมด กรุณาเยี่ยมชม [เอกสาร Aspose.Cells สำหรับ .NET](https://docs-aspose.com/cells/net/).  
 หากต้องการสำรวจข้อมูลอ้างอิง API แบบเต็ม โปรดดู [เอกสารอ้างอิง API Aspose.Cells สำหรับ .NET](https://reference-aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

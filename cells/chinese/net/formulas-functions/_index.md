@@ -5,13 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 的 Excel 公式和函数
 
 ## 介绍
@@ -173,11 +166,3 @@ Excel 公式有多种形式，每种形式都具有 Aspose.Cells 可以管理的
 4. **文档**：维护复杂公式结构的清晰文档
 
 通过掌握 Aspose.Cells for .NET 的这些公式功能，您可以在电子表格中创建复杂的计算引擎，无需安装 Excel 即可提供准确、动态的结果。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

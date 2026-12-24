@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 도형 및 컨트롤
 
 ## 소개
@@ -50,7 +44,6 @@ Excel에서 복잡한 데이터나 양식을 다룰 때 도형과 컨트롤은 �
 Aspose.Cells를 사용하면 기본적인 데이터 입력 외에도 훨씬 더 많은 작업을 수행할 수 있습니다. [그룹 상자](./add-group-box-to-worksheet-excel/) 관련 컨트롤을 함께 유지하거나 [체크박스](./add-checkbox-to-worksheet-excel/) 작업을 완료로 표시하려면 어떻게 해야 하나요? 몇 줄의 코드만 추가하면 됩니다. 그리고 대화형 양식을 만들어야 하는 경우 [라디오 버튼](./add-radio-button-to-worksheet-excel/) 이 튜토리얼에서는 단일 선택 옵션을 원활하게 추가하는 방법을 보여줍니다.
 
 ## 복잡한 데이터 상호 작용 단순화
-
 
 그만큼 [스크롤 바](./add-scroll-bar-to-worksheet-excel/) 이 기능은 사용자가 위치를 놓치지 않고 빠르게 탐색해야 하는 대규모 데이터 세트에 적합합니다. 또한 기본 도형부터 [화살표](./add-arrow-head-to-shape-excel/) 복잡한 객체와 같은 [사각형 컨트롤](./add-rectangle-control-to-worksheet-excel/), Excel 파일의 모든 측면을 향상시키는 방법을 배우게 될 것입니다.
 
@@ -97,11 +90,3 @@ Aspose.Cells for .NET을 사용하여 Excel 워크시트에 사각형 컨트롤�
 이 포괄적인 튜토리얼에서는 Aspose.Cells for .NET을 사용하여 Excel 워크시트에 줄 컨트롤을 추가하고 사용자 지정하는 방법을 알아봅니다.
 ### [연결 지점을 사용하여 아크 제어 추가](./add-arc-control-with-connection-points/)
 이 자세한 가이드에서는 Aspose.Cells for .NET을 사용하여 연결 지점이 있는 아크 컨트롤을 추가하는 방법을 알아봅니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

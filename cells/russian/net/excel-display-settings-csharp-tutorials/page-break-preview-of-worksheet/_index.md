@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Предварительный просмотр рабочего листа с разрывом страницы
 
 ## Введение
@@ -47,7 +41,6 @@ using Aspose.Cells;
 ### Создать новый файл C#
 
 Откройте Visual Studio или IDE и создайте новый файл C#, если вы этого еще не сделали. Здесь мы напишем наш код реализации.
-
 
 Теперь давайте шаг за шагом разберем код, позволяющий включить предварительный просмотр разрыва страницы в файлах Excel.
 
@@ -135,11 +128,3 @@ Aspose.Cells — это API .NET, который позволяет разраб
 
 ### Можно ли применить предварительный просмотр разрывов страниц к нескольким рабочим листам?
 Да, вы можете просмотреть все листы вашей рабочей книги и применить одно и то же свойство к каждому из них по отдельности.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

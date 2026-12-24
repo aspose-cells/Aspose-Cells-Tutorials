@@ -48,10 +48,6 @@ title: Jak v Excelu napsat lambda pomocí Pythonu – krok za krokem průvodce
 url: /cs/python/import-and-export/how-to-write-lambda-in-excel-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak napsat lambda v Excelu s Pythonem – krok za krokem průvodce
 
 Už jste se někdy zamýšleli **jak napsat lambda** ve vzorci Excelu, když automatizujete tabulky pomocí Pythonu? Nejste sami. Mnoho vývojářů narazilo na problém při kombinování síly nových dynamických polí Excelu s workflow řízeným Pythonem. V tomto tutoriálu projdeme kompletním, spustitelným příkladem, který vám přesně ukáže, jak na to — a také se dotkneme **create excel workbook python**, **how to read cells** a praktického vzoru **how to use byrow**.
@@ -214,8 +210,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit a uložit Excel sešit jako ODS pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Jak načíst Excel sešit bez definovaných názvů pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Jak vytvořit pojmenované oblasti omezené na sešit v Excelu pomocí Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

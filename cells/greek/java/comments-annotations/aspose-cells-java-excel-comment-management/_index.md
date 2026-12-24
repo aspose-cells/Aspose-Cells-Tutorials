@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Cells Java: Αποτελεσματική διαχείριση σχολίων Excel
 
 ## Εισαγωγή
@@ -172,11 +165,3 @@ workbook.save(outDir + "/ThreadedCommentsSample_Out.xlsx");
    - Ναι, χρησιμοποιώντας μεθόδους όπως `addThreadedComment(String cellName, String text)` στο `CommentCollection`.
 5. **Πώς μπορώ να χειριστώ αποτελεσματικά μεγάλα βιβλία εργασίας;**
    - Τοποθετήστε μόνο τα απαραίτητα φύλλα και βελτιστοποιήστε τη χρήση μνήμης επεξεργάζοντας δεδομένα σε τμήματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

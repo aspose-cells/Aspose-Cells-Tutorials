@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การสร้างและกำหนดรูปแบบเซลล์ตารางสรุปข้อมูลด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -186,11 +179,3 @@ workbook.save(outputDir + "/outputFormatPivotTableCells.xlsx");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 หากทำตามคำแนะนำนี้ คุณจะสามารถใช้ Aspose.Cells สำหรับ .NET ได้อย่างมีประสิทธิภาพเพื่อปรับปรุงการนำเสนอและการทำงานของตารางสรุปข้อมูล ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

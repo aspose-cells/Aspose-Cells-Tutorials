@@ -53,10 +53,6 @@ title: Come usare WRAPCOLS per dividere una riga in colonne in C#
 url: /it/net/row-and-column-management/how-to-use-wrapcols-to-split-a-row-into-columns-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come usare WRAPCOLS per suddividere una riga in colonne in C#
 
 Se hai bisogno di **come usare WRAPCOLS** in un progetto C#, questa guida ti mostra una soluzione completa e funzionante. Vedrai come suddividere una riga in colonne, automatizzare una cartella di lavoro Excel, attivare il calcolo delle formule Excel e, infine, salvare il file Excel in stile C#.
@@ -246,8 +242,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [how to use wrapcols in C# – Full Guide with Excel WRAPROWS & Recalculate Formulas](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [How to Use WRAPCOLS – Complete Guide for C# Excel Automation](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
 - [How to Use WRAPCOLS in C# – Reshape an Array to a Matrix in Excel](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

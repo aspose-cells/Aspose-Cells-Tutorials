@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET için Aspose.Cells ile Sütun Genişliğini Piksel Olarak Ayarlama
 
 ## giriiş
@@ -90,12 +84,3 @@ Hayır, sütun genişliğini değiştirmek yalnızca üzerinde çalıştığın�
 Aspose.Cells öncelikle .NET dilleri için tasarlanmıştır, ancak Java, Android ve diğer platformlar için de sürümleri vardır.
 ### Yaptığım değişiklikleri geri almanın bir yolu var mı?
 Değişiklikleri yeni bir dosyaya kaydederseniz, orijinal değişmeden kalır. Değişiklikler yaparken her zaman yedekleri saklayın.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握使用 Aspose.Cells .NET 创建和管理 Excel 工作簿
 
 ## 介绍
@@ -191,11 +184,3 @@ workbook.Save(outputDir + "/ScalingFactor_out.xls");
 - **免费试用**：免费试用测试功能 [试用版下载](https://releases。aspose.com/cells/net/).
 - **临时执照**：从 [这里](https://purchase。aspose.com/temporary-license/).
 - **支持**：加入讨论并寻求帮助 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells für .NET: Excel-Operationen leicht gemacht
 
 ## Erste Schritte mit Aspose.Cells für .NET
@@ -200,12 +193,3 @@ Sie haben nun gelernt, wie Sie Aspose.Cells für .NET nutzen, um bestimmte Zelle
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 
 Versuchen Sie noch heute, diese Lösungen zu implementieren, und sehen Sie, wie sie Ihre Excel-bezogenen Aufgaben in .NET rationalisieren können!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

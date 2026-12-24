@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Quản lý thư mục chính và tệp Excel trong .NET với Aspose.Cells
 
 ## Giới thiệu
@@ -215,12 +208,3 @@ Sử dụng các khối try-catch để quản lý tiềm năng `IOException` ho
 - **Dùng thử miễn phí**: [Nhận bản dùng thử miễn phí Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

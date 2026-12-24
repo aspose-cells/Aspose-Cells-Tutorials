@@ -46,10 +46,6 @@ title: Generowanie wielu arkuszy za pomocą SmartMarker – Kompletny przewodnik
 url: /pl/net/smart-markers-dynamic-data/generate-multiple-sheets-with-smartmarker-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generowanie wielu arkuszy przy użyciu SmartMarker – Kompletny przewodnik C#
 
 Czy kiedykolwiek potrzebowałeś **generować wiele arkuszy** z jednego szablonu, ale nie byłeś pewien, jak uczynić ten proces naprawdę dynamicznym? Nie jesteś sam — wielu programistów napotyka ten problem przy automatyzacji Excela. Na szczęście silnik **SmartMarker** firmy Aspose.Cells sprawia, że **tworzenie dynamicznych arkuszy** w locie jest dziecinnie proste, bez konieczności pisania niskopoziomowego kodu pętli.
@@ -257,8 +253,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak scalić i zmienić nazwę arkuszy Excel przy użyciu Aspose.Cells dla .NET: przewodnik krok po kroku](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Jak połączyć arkusze Excel w pojedynczy plik tekstowy przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
 - [Jak konwertować arkusze Excel do PDF przy użyciu Aspose.Cells dla .NET: przewodnik krok po kroku](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

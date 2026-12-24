@@ -22,10 +22,6 @@ title: حذف صفوف جدول إكسل باستخدام C# – دليل خطو
 url: /ar/net/row-and-column-management/delete-rows-excel-table-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حذف صفوف جدول Excel باستخدام C# – دليل برمجة كامل
 
 هل احتجت يومًا إلى **delete rows excel table** من مصنف ولكنك لم تكن متأكدًا من أي استدعاء API تستخدم؟ لست وحدك—معظم المطورين يواجهون نفس المشكلة عندما يحاولون أول مرة تقليل حجم جدول برمجيًا.  
@@ -224,8 +220,3 @@ class Program
 * قم بأتمتة التحديثات الجماعية عبر العشرات من المصنفات باستخدام حلقة `foreach (var file in Directory.GetFiles(...))` بسيطة.
 
 هل لديك المزيد من الأسئلة حول أتمتة Excel في C#؟ اترك تعليقًا، ولنستمر في النقاش. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

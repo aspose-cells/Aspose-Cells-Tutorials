@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αυτόματη προσαρμογή γραμμών και στηλών
 
 ## Εισαγωγή
@@ -50,11 +44,3 @@
 Μάθετε πώς να προσαρμόζετε αυτόματα γραμμές για συγχωνευμένα κελιά χρησιμοποιώντας αποτελεσματικά το Aspose.Cells για .NET και βελτιώστε τις δεξιότητές σας στον αυτοματισμό του Excel.
 ### [Μετατροπή κειμένου σε στήλες στο Aspose.Cells .NET](./convert-text-to-columns/)
 Μάθετε πώς να μετατρέπετε κείμενο σε στήλες χωρίς κόπο χρησιμοποιώντας το Aspose.Cells για .NET σε αυτό το λεπτομερές βήμα προς βήμα σεμινάριο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

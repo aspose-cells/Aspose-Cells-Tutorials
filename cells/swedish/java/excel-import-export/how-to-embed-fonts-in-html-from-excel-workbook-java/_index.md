@@ -54,10 +54,6 @@ title: Hur man bäddar in teckensnitt i HTML från Excel‑arbetsbok – Java
 url: /sv/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-workbook-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man bäddar in teckensnitt i HTML från Excel-arbetsbok – Java
 
 Har du någonsin undrat **hur man bäddar in teckensnitt** i HTML när du konverterar en Excel-arbetsbok med Java? Du är inte ensam—många utvecklare stöter på problem när den genererade HTML:n faller tillbaka på generiska teckensnitt, vilket förstör den design de noggrant skapat i Excel.  
@@ -194,14 +190,8 @@ Nu fungerar **load excel workbook java**‑steget också som ett sätt att säke
 
 ## Vad bör du lära dig härnäst?
 
-
 Följande handledningar täcker närliggande ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Hur man laddar och extraherar teckensnitt från Excel-filer med Aspose.Cells Java: En komplett guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Konvertera Excel till HTML med Aspose.Cells Java: En steg‑för‑steg‑guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Hur man exporterar Excel-data till HTML5 med Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

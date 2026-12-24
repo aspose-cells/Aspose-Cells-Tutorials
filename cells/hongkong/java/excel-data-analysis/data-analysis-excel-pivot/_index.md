@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 資料透視表資料分析
-
 
 ## Aspose.Cells for Java簡介
 
@@ -118,11 +111,3 @@ pivotTable.getField(1).setDisplayAutomaticSubtotals(false); // 停用自動小�
 ### Aspose.Cells for Java 有任何授權要求嗎？
 
 是的，Aspose.Cells for Java 是一個商業庫，您需要有效的許可證才能在您的專案中使用它。請造訪 Aspose 網站以取得許可詳細資訊和定價資訊。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

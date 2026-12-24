@@ -46,10 +46,6 @@ title: Πώς να εξάγετε PDF από το Excel – Πλήρης οδη�
 url: /el/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε PDF από το Excel – Πλήρης Οδηγός για την Αποθήκευση Βιβλίου Εργασίας ως PDF
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε PDF** απευθείας από ένα βιβλίο εργασίας του Excel χωρίς να χρησιμοποιήσετε τρίτα διαδικτυακά εργαλεία; Δεν είστε μόνοι. Σε πολλές εταιρικές εφαρμογές χρειάζεται να μετατρέψετε ένα υπολογιστικό φύλλο σε ένα επαγγελματικό PDF άμεσα, και η προγραμματιστική υλοποίηση εξοικονομεί πολύ χρόνο.
@@ -234,8 +230,3 @@ PDF successfully created at output/compatible.pdf
 - [Πώς να Μετατρέψετε το Excel σε PDF/A Χρησιμοποιώντας το Aspose.Cells για .NET (Πλήρης Οδηγός)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [Πώς να Αποθηκεύσετε Συγκεκριμένες Σελίδες ενός Αρχείου Excel ως PDF Χρησιμοποιώντας το Aspose.Cells για .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Πώς να Βελτιστοποιήσετε το Μέγεθος Αρχείου Excel σε PDF Χρησιμοποιώντας το Aspose.Cells για .NET](/cells/english/net/workbook-operations/optimize-excel-pdf-size-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

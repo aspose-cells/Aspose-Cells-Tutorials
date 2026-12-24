@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells का उपयोग करके .NET में नामित श्रेणी सूत्रों को कैसे लागू करें
 
 ## परिचय
@@ -174,12 +167,3 @@ Aspose.Cells के साथ अपने Excel स्वचालन को �
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 आज ही .NET के लिए Aspose.Cells के साथ नामित श्रेणी सूत्रों को लागू करके अपने एक्सेल स्वचालन को अगले स्तर तक ले जाएं!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

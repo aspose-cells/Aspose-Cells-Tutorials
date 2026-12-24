@@ -30,10 +30,6 @@ title: Incrustar fuentes en HTML – Exportar libro de Excel a HTML con Aspose.C
 url: /es/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incrustar fuentes en HTML – Exportar libro de Excel a HTML con Aspose.Cells
 
 ¿Alguna vez te has preguntado cómo **incrustar fuentes en HTML** al exportar una hoja de Excel? No eres el único. Muchos desarrolladores se topan con un problema cuando el HTML generado muestra una fuente genérica sans‑serif en lugar del estilo original de Excel. ¿La buena noticia? Con un par de líneas de código puedes **guardar el libro como HTML** y mantener todas las fuentes intactas.
@@ -181,8 +177,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Set Default Font in Excel-to-HTML Conversion with Aspose.Cells for .NET | Workbook Operations Guide](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้ Aspose.Cells .NET: ใช้การจัดรูปแบบตามเงื่อนไขเพื่อสลับแถว
 
 ## การแนะนำ
@@ -191,12 +184,3 @@ book.Save(outputDir + "/output_out.xlsx");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ด้วยคู่มือนี้ คุณก็พร้อมที่จะเรียนรู้การจัดรูปแบบตามเงื่อนไขด้วย Aspose.Cells แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel फ़ाइलों को XLSB प्रारूप में सहेजें
 
 ## परिचय
@@ -144,12 +137,3 @@ Aspose.Cells का उपयोग करते समय प्रदर्श
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 इन संसाधनों के साथ, आप Aspose.Cells की क्षमताओं में गहराई से गोता लगा सकते हैं और अपने Excel प्रसंस्करण कार्यों को सुव्यवस्थित कर सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

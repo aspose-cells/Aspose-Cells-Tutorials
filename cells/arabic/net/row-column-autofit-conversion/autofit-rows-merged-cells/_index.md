@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ملاءمة الصفوف تلقائيًا للخلايا المدمجة Aspose.Cells .NET
 
 ## مقدمة
@@ -146,11 +140,3 @@ Aspose.Cells هي مكتبة .NET قوية تسمح لك بإنشاء ملفات
 تم تصميم Aspose.Cells بشكل أساسي لـ .NET، ويمكن استخدامه أيضًا مع لغات أخرى متوافقة مع .NET مثل C# وVB.NET.
 ### أين يمكنني العثور على الدعم لـ Aspose.Cells؟
 يمكنك العثور على المساعدة والموارد على منتدى Aspose [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

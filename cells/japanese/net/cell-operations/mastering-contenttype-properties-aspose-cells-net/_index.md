@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET で Excel の ContentType プロパティをマスターする
 
 ## 導入
@@ -168,11 +161,3 @@ Excel ソリューションを強化する準備はできましたか? 次のプ
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET を実装して ContentType プロパティを管理すると、Excel ブックの機能強化だけでなく、アプリケーションの柔軟性とパワーも向上します。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

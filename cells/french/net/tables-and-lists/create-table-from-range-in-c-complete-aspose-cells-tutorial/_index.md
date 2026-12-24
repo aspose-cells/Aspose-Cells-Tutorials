@@ -24,10 +24,6 @@ title: Créer un tableau à partir d’une plage en C# – Tutoriel complet Aspo
 url: /fr/net/tables-and-lists/create-table-from-range-in-c-complete-aspose-cells-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un tableau à partir d’une plage en C# – Tutoriel complet Aspose.Cells
 
 Vous avez déjà eu besoin de **créer un tableau à partir d’une plage** en C# mais vous ne saviez pas comment transformer un bloc de données brut en un tableau Excel complet ? Vous n’êtes pas seul. Que vous automatisiez des rapports, génériez des tableaux de bord ou simplement nettoyiez des données pour une analyse ultérieure, maîtriser cette petite astuce peut vous faire économiser beaucoup de travail manuel.
@@ -225,8 +221,3 @@ Ensuite, vous pourriez explorer :
 N’hésitez pas à expérimenter avec différents jeux de données, styles de tableau ou même plusieurs feuilles de calcul. L’API est suffisamment flexible pour gérer tout, d’un petit tableau de scores à un vaste registre financier.
 
 Des questions ou un problème ? Laissez un commentaire ci‑dessous ou contactez‑moi sur GitHub. Bon codage, et profitez de la transformation de plages brutes en tableaux Excel raffinés !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

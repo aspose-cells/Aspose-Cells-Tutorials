@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 在 Excel 中設定行高
 
 ## 介紹
@@ -95,11 +89,3 @@ Aspose.Cells 支援多種格式，如 XLSX、XLS、CSV 等。
 絕對地！ Aspose.Cells 旨在處理各種應用程序，包括伺服器端處理。
 ### 在哪裡可以找到更多文件？
 您可以查看 Aspose.Cells 的詳細文檔 [這裡](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

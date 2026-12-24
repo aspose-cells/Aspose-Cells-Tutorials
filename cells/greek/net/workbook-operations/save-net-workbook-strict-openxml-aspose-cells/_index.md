@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να αποθηκεύσετε ένα βιβλίο εργασίας .NET σε μορφή Strict Open XML χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -174,11 +167,3 @@ wb.Save(outputPath, SaveFormat.Xlsx);
 - **Δωρεάν δοκιμή**: [Δοκιμάστε τη δωρεάν έκδοση](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια**: [Απόκτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # التحقق من صحة البيانات باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -136,11 +129,3 @@
 4. **قواعد التحقق من صحة المستندات**:احتفظ بوثائق واضحة للتحققات التي تم تنفيذها
 
 من خلال إتقان تقنيات التحقق من صحة البيانات هذه باستخدام Aspose.Cells لـ .NET، يمكنك إنشاء جداول بيانات Excel التي توجه المستخدمين نحو إدخال البيانات بدقة، وتمنع الأخطاء، وتحافظ على جودة البيانات العالية - كل ذلك برمجيًا دون الحاجة إلى تثبيت Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

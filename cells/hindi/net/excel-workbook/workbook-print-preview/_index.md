@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कार्यपुस्तिका प्रिंट पूर्वावलोकन
 
 ## परिचय
@@ -149,11 +143,3 @@ Aspose.Cells एक्सेल फ़ाइल प्रारूपों क�
 
 ### यदि मुझे Aspose.Cells का उपयोग करते समय समस्याओं का सामना करना पड़े तो क्या होगा?
 यदि आपको कोई समस्या आती है या आपके कोई प्रश्न हैं, तो आप Aspose फ़ोरम के माध्यम से सहायता प्राप्त कर सकते हैं: [Aspose समर्थन](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java をマスターする: 効率的な Excel コメント管理
 
 ## 導入
@@ -172,11 +165,3 @@ Aspose.Cells for Java を使用する場合は、次のヒントを考慮して�
    - はい、次のような方法を使って `addThreadedComment(String cellName, String text)` 上の `CommentCollection`。
 5. **大きなワークブックを効率的に処理するにはどうすればよいですか?**
    - 必要なシートのみをロードし、データをチャンクで処理することでメモリ使用量を最適化します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

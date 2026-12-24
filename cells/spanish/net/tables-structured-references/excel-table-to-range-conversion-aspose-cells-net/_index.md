@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertir tablas de Excel en rangos con Aspose.Cells para .NET: una guía completa
 
 **Descubra el poder de la manipulación de datos: Domine la conversión de tablas de Excel con Aspose.Cells para .NET**
@@ -192,12 +185,3 @@ Explore características adicionales de Aspose.Cells profundizando en la documen
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 Esta guía completa te brindará los conocimientos necesarios para implementar conversiones de tablas de Excel de forma eficaz. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

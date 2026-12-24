@@ -25,10 +25,6 @@ title: Zellstil in C# erstellen – Wie man einen Stil auf eine Zelle anwendet u
 url: /de/net/excel-formatting-and-styling/create-cell-style-in-c-how-to-apply-style-to-a-cell-and-cent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zellstil in C# erstellen – Vollständiger Leitfaden zum Anwenden von Stilen und Zentrieren von Text
 
 Haben Sie schon einmal **einen Zellstil** in einem Excel‑Arbeitsblatt erstellen müssen, wussten aber nicht, wo Sie anfangen sollten? Sie sind nicht allein. In vielen Automatisierungsprojekten ist die Fähigkeit, **Stil auf Zelle**‑Objekte **anzuwenden**, der Unterschied zwischen einer langweiligen Tabelle und einem professionellen Bericht.
@@ -247,8 +243,3 @@ Wenn Sie neugierig auf die nächsten Schritte sind, probieren Sie:
 Denken Sie daran: Styling ist genauso wichtig für die Lesbarkeit wie für die Ästhetik. Experimentieren, iterieren und bald sehen Ihre Tabellen genauso professionell aus wie Ihr Code.
 
 *Viel Spaß beim Coden!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

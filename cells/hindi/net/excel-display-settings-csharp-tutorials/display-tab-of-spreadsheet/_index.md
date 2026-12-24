@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्प्रेडशीट का टैब प्रदर्शित करें
 
 ## परिचय
@@ -101,11 +95,3 @@ workbook.Save(dataDir + "output.xls");
 
 ### क्या Aspose.Cells के लिए कोई निःशुल्क परीक्षण उपलब्ध है?
 हां, आप डाउनलोड कर सकते हैं [निःशुल्क परीक्षण यहाँ](https://releases.aspose.com/) खरीदने से पहले Aspose.Cells की पूरी सुविधाओं का पता लगाने के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: 如何在 Excel 中使用 Java 的 Reduce – Lambda 公式指南
 url: /zh-hant/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中使用 Reduce 與 Java – Lambda 公式指南
 
 是否曾經好奇在編寫 Java 程式碼時，**如何在 Excel 中使用 reduce**？你並不孤單。許多開發者在嘗試將 Excel 的新動態陣列函數與基於 Java 的自動化結合時卡住了，而答案並不像最初看起來那麼神祕。
@@ -249,8 +245,3 @@ reduceCell.setFormula("=REDUCE(1, A1:A5, LAMBDA(acc, x, acc * x))");
 - [精通 Aspose.Cells Java：如何在 Excel 活頁簿中中斷公式計算](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [如何使用 Aspose.Cells for Java 將 Excel 儲存格名稱轉換為索引：步驟說明](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 建立與格式化 Excel 儲存格：步驟說明](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

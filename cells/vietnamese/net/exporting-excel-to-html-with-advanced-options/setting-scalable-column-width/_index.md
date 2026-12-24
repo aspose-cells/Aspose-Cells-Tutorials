@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập chiều rộng cột có thể mở rộng theo chương trình trong Excel
 
 ## Giới thiệu
@@ -103,11 +97,3 @@ Bạn có thể mua giấy phép trực tiếp từ Aspose trên [trang mua hàn
 Bên cạnh HTML, bạn có thể chuyển đổi các tệp Excel sang các định dạng như XLSX, CSV, PDF, v.v.!
 ### Tôi có thể nhận được hỗ trợ cho Aspose.Cells như thế nào?
 Bạn có thể nhận được hỗ trợ bằng cách truy cập Aspose [diễn đàn](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

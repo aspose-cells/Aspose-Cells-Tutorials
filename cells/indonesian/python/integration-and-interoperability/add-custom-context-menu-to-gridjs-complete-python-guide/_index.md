@@ -31,10 +31,6 @@ title: Tambahkan Menu Konteks Kustom ke GridJs – Panduan Python Lengkap
 url: /id/python/integration-and-interoperability/add-custom-context-menu-to-gridjs-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Menu Konteks Kustom ke GridJs – Panduan Python Lengkap
 
 Pernah bertanya-tanya bagaimana cara **menambahkan item menu konteks kustom** ke tabel GridJs yang didukung oleh workbook Excel? Anda tidak sendirian. Dalam banyak aplikasi dengan data berat, Anda memerlukan menu klik kanan itu untuk memungkinkan pengguna menandai baris, menandai item sebagai telah ditinjau, atau memicu aksi sisi server—tanpa meninggalkan grid.  
@@ -289,7 +285,6 @@ def index():
 def command(name):
 ```
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
@@ -297,8 +292,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Tambahkan Properti Tipe Konten Kustom ke Workbook Excel Menggunakan Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Tambahkan Bagian XML Kustom dengan ID ke Workbook](/cells/english/net/workbook-operations/add-custom-xml-parts-with-id/)
 - [Aspose Cells Java Custom Load Filters Excel Export](/cells/hindi/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

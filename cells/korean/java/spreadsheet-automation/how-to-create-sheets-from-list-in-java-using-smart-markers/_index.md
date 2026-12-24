@@ -55,10 +55,6 @@ title: Java에서 스마트 마커를 사용하여 리스트로부터 시트를 
 url: /ko/java/spreadsheet-automation/how-to-create-sheets-from-list-in-java-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Smart Markers를 사용하여 목록에서 시트 만들기
 
 Java 애플리케이션에서 **목록에서 시트 만들기**가 필요하다면, 이 가이드는 완전하고 바로 실행 가능한 솔루션을 보여줍니다. Aspose.Cells Smart Markers를 사용하면 컬렉션의 각 객체에 대해 **시트 반복** 템플릿을 적용하고, **시트 생성을 자동화**하며, **Excel 워크북을 채우기**를 수동 루프 없이 수행할 수 있습니다.
@@ -285,8 +281,3 @@ Smart Markers는 중첩 repeat를 지원합니다. 각 `Employee` 가 `Project` 
 - [Aspose.Cells 스마트 마커를 사용한 Java 상세 시트 생성](/cells/english/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
 - [Java로 Excel에서 다중 시트 생성 – 완전 템플릿 기반 가이드](/cells/english/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
 - [Smart Markers로 Excel 워크북 생성 – Java 가이드](/cells/english/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

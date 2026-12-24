@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用した Excel ファイルの作成と保存ガイド
 
 ## 導入
@@ -165,11 +158,3 @@ A: データベースまたは API からデータを取得し、Aspose.Cells �
 - **購入：** フルライセンスに興味がありますか？ [Aspose 購入ページ](https://purchase.aspose.com/buy)
 - **無料トライアル:** まずは無料トライアルから [Aspose 無料トライアル](https://releases.aspose.com/cells/net/)
 - **一時ライセンス:** 延長評価のための一時ライセンスを申請するには、 [Aspose 一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

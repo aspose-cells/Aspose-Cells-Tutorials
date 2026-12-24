@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การกรองข้อมูล Excel แบบอัตโนมัติด้วย Aspose.Cells ใน Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -154,11 +147,3 @@ try {
 - **ดาวน์โหลด**:รับข่าวสารล่าสุดจาก [การเปิดตัว Aspose](https://releases-aspose.com/cells/java/).
 - **การซื้อและทดลองใช้**: เยี่ยม [การซื้อ Aspose](https://purchase.aspose.com/buy) สำหรับใบอนุญาตและ [ทดลองใช้งานฟรี](https://releases.aspose.com/cells/java/) เพื่อเริ่มต้น
 - **สนับสนุน**:เข้าร่วมฟอรั่มชุมชนได้ที่ [การสนับสนุน Aspose](https://forum.aspose.com/c/cells/9) เพื่อขอความช่วยเหลือ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

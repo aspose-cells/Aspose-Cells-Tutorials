@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε περιγράμματα σε κελιά του Excel χρησιμοποιώντας το Aspose.Cells για .NET
 Στον σημερινό κόσμο που βασίζεται στα δεδομένα, η σαφής και αποτελεσματική παρουσίαση πληροφοριών είναι ζωτικής σημασίας. Είτε δημιουργείτε πίνακες ελέγχου, οικονομικές καταστάσεις είτε σχέδια έργων, η προσθήκη περιγραμμάτων μπορεί να βελτιώσει σημαντικά την οπτική ελκυστικότητα των εγγράφων σας. Αυτό το σεμινάριο σας καθοδηγεί στη χρήση του Aspose.Cells για .NET για να προσθέσετε κομψά περιγράμματα σε κελιά του Excel με C#.
 
@@ -148,11 +141,3 @@ workbook.Save(dataDir + "StyledWorkbook.xls");
 - **Δωρεάν δοκιμή**Δοκιμάστε τη βιβλιοθήκη με μια δωρεάν δοκιμαστική περίοδο διαθέσιμη [εδώ](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια**: Αίτημα προσωρινής άδειας χρήσης για πλήρη πρόσβαση σε όλες τις λειτουργίες [εδώ](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**Συμμετέχετε σε συζητήσεις ή υποβάλετε ερωτήσεις σχετικά με [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

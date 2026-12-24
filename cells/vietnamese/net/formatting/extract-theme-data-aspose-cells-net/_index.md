@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Trích xuất và quản lý dữ liệu chủ đề Excel bằng Aspose.Cells cho .NET trong C# | Hướng dẫn từng bước
 
 Trong thế giới dữ liệu ngày nay, việc duy trì giao diện nhất quán và chuyên nghiệp cho các tệp Excel của bạn là rất quan trọng. Cho dù tạo báo cáo hay chia sẻ bảng tính với đồng nghiệp, việc quản lý kiểu dáng sẽ tăng cường khả năng đọc và tính thẩm mỹ. Hướng dẫn này trình bày cách trích xuất dữ liệu chủ đề từ sổ làm việc Excel bằng Aspose.Cells cho .NET trong C#. Đến cuối hướng dẫn này, bạn sẽ tích hợp liền mạch các kỹ thuật này vào các dự án của mình.
@@ -168,12 +161,3 @@ Hãy thử triển khai các kỹ thuật này trong một dự án nhỏ để 
 - **Dùng thử miễn phí:** [Dùng thử Aspose.Cells miễn phí](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

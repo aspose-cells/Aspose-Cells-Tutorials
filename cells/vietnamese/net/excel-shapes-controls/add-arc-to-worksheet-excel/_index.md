@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Arc vào trang tính trong Excel
 
 ## Giới thiệu
@@ -121,11 +115,3 @@ Có, bạn có thể dùng thử Aspose.Cells bằng cách sử dụng [Dùng th
 Aspose.Cells hỗ trợ nhiều ngôn ngữ, bao gồm C#, VB.NET, v.v.
 ### Tôi có thể nhận hỗ trợ cho Aspose.Cells ở đâu?
 Bạn có thể nhận được hỗ trợ thông qua [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

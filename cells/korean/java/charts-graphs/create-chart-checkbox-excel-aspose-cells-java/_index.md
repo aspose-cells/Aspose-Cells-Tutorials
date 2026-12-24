@@ -46,10 +46,6 @@ url: /ko/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 차트에 체크박스를 사용한 인터랙티브 차트 만들기
 
 ## 소개
@@ -345,11 +341,3 @@ A: 실질적으로 수십 개는 추가할 수 있으며, 일반적인 서버 �
 - [Aspose.Cells for Java를 사용하여 Excel에 체크박스 추가 방법: 단계별 가이드](/cells/java/data-validation/add-checkbox-excel-aspose-cells-java/)
 - [Aspose.Cells Java로 동적 Excel 차트 만들기: 개발자를 위한 종합 가이드](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Aspose.Cells Java로 Excel 차트에 데이터 레이블 추가](/cells/java/advanced-excel-charts/chart-interactivity/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

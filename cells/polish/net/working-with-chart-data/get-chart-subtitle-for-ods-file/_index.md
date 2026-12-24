@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz podtytuł wykresu dla pliku ODS
 
 ## Wstęp
@@ -143,11 +137,3 @@ Możesz poprosić o tymczasową licencję do celów ewaluacyjnych na platformie 
 
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.Cells?
 Pomoc jest dostępna na forum Aspose, gdzie można zadać pytania i znaleźć istniejące rozwiązania.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

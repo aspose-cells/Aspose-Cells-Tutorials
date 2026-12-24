@@ -50,10 +50,6 @@ title: Как заполнить шаблон Excel данными с помощ
 url: /ru/java/templates-reporting/how-to-populate-excel-template-with-data-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как заполнить шаблон Excel данными с помощью Aspose.Cells
 
 Если вам нужно **populate Excel template with data**, это руководство покажет, как это сделать. Вы также увидите, как **generate Excel report from template**, когда маркеры будут разрешены, чтобы вы могли предоставить готовую книгу пользователям или downstream системам.
@@ -262,8 +258,3 @@ for (int i = 0; i < customerGroups.size(); i++) {
 - [Привязка данных к шаблону в Excel: Заполнение шаблонов с C#](/cells/english/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
 - [Экспорт данных в Excel: Заполнение шаблона из массива в C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [повтор данных в excel – Заполнение шаблона с помощью SmartMarker](/cells/english/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

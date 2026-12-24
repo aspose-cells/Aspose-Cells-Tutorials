@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การขยายคลาส Java ด้วย Aspose.Cells
 ## การแนะนำ
 เมื่อต้องจัดการกับข้อมูลที่ซับซ้อน การจัดระเบียบโครงสร้างอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญ บทช่วยสอนนี้สาธิตการขยายคลาสโดยใช้การเขียนโปรแกรมเชิงวัตถุ (OOP) ใน Java โดยเน้นที่ `Person` คลาสภายในแอปพลิเคชันที่ใช้ **Aspose.Cells สำหรับ Java**ด้วยการรวมหลักการ OOP เข้ากับ Aspose.Cells คุณสามารถจัดการและปรับเปลี่ยนข้อมูลได้อย่างมีประสิทธิภาพ
@@ -143,11 +136,3 @@ A5: คุณสามารถเริ่มต้นด้วยการท�
 - **ทดลองใช้งานฟรี**- [เริ่มต้นด้วยการทดลองใช้ฟรี](https://releases.aspose.com/cells/java/)
 - **ใบอนุญาตชั่วคราว**- [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tải và lưu Excel dưới dạng Markdown với Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -136,11 +129,3 @@ A: Có, nó hỗ trợ nhiều định dạng như PDF, CSV và HTML. Kiểm tra
 - **Tài liệu:** Khám phá hướng dẫn toàn diện tại [Tài liệu về Aspose Cells](https://reference.aspose.com/cells/java/).
 - **Tải xuống:** Nhận phiên bản mới nhất từ [Aspose phát hành](https://releases.aspose.com/cells/java/).
 - **Mua hàng và hỗ trợ:** Để mua hàng và hỗ trợ, hãy truy cập [Mua Aspose](https://purchase.aspose.com/buy) Và [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

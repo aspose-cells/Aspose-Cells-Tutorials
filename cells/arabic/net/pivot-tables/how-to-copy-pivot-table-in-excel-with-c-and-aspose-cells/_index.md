@@ -35,10 +35,6 @@ title: كيفية نسخ جدول محوري في Excel باستخدام C# و A
 url: /ar/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية نسخ جدول محوري في Excel باستخدام C# و Aspose.Cells
 
 إذا كنت بحاجة إلى **نسخ جدول محوري** من مصنف إلى آخر، يوضح لك هذا الدرس حلاً كاملاً قابلاً للتنفيذ. ستشاهد بالضبط كيفية تحميل ملف المصدر، تعريف النطاق الذي يحتوي على الجدول المحوري، نسخ الصفوف (بما في ذلك تعريف الجدول المحوري)، وحفظ النتيجة. سواءً كنت تقوم بأتمتة خط أنابيب تقارير أو بناء أداة ترحيل، فإن الخطوات أدناه تتيح لك تكرار جدول محوري ببضع أسطر من C# فقط.
@@ -246,7 +242,6 @@ class Program
 
 ---
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
@@ -254,8 +249,3 @@ class Program
 - [Copy Pivot Table in C# – Complete Step‑by‑Step Guide](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [copy rows excel – Preserve Pivot Table While Duplicating Rows](/cells/english/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

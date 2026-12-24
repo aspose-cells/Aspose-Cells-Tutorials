@@ -36,10 +36,6 @@ title: Πώς να εξαναγκάσετε τον υπολογισμό των �
 url: /el/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξαναγκάσετε τον υπολογισμό τύπων σε Java με το Aspose.Cells
 
 Αν χρειάζεστε να **εξαναγκάσετε τον υπολογισμό τύπων** σε ένα βιβλίο εργασίας Java, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα μάθετε να **ορίζετε τύπο κελιού**, να καλείτε τη λειτουργία **EXPAND** και να **γράφετε αρχείο Excel σε Java** χρησιμοποιώντας το Aspose.Cells σε λίγα μόνο βήματα.
@@ -181,8 +177,3 @@ public class ExpandDemo {
 - [Κατακτήστε το Aspose Cells Java Διακοπή Υπολογισμού Τύπων Βιβλίου Εργασίας](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Εξαναγκασμός Υπολογισμού Τύπων σε C# – Πλήρης Οδηγός για Αυτοματοποίηση Excel](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
 - [Υλοποίηση Προσαρμοσμένου Μηχανισμού Υπολογισμού με Aspose.Cells για .NET | Βελτίωση Τύπων Excel](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

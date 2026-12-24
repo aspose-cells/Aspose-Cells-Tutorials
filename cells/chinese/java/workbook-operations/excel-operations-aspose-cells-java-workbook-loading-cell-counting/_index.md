@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java 中的高效 Excel 操作：使用 Aspose.Cells 进行工作簿加载和单元格计数
 
 ## 介绍
@@ -153,12 +146,3 @@ long largeCellCount = worksheet.getCells().getCountLarge();
 - **购买和许可**：通过以下方式探索许可选项 [购买页面](https://purchase。aspose.com/buy).
 
 立即踏上使用 Aspose.Cells 掌握电子表格操作的旅程，并增强您的 Java 应用程序！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

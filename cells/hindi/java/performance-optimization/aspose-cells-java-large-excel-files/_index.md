@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा में Aspose.Cells के साथ बड़ी Excel फ़ाइलों को कुशलतापूर्वक प्रबंधित करना
 
 ## परिचय
@@ -152,11 +145,3 @@ Aspose.Cells के साथ अपनी यात्रा को आगे �
 - सहायता: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 इस व्यापक गाइड के साथ, अब आप Java के लिए Aspose.Cells का उपयोग करके बड़ी Excel फ़ाइलों को एक प्रो की तरह संभालने के लिए सुसज्जित हैं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

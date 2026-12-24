@@ -5,13 +5,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Avancerade Excel-funktioner i Aspose.Cells för .NET
 
 När grundläggande kalkylbladshantering inte räcker till erbjuder Aspose.Cells för .NET omfattande stöd för Excels mest sofistikerade funktioner. Dessa handledningar utforskar avancerad funktionalitet som förvandlar vanliga arbetsböcker till kraftfulla affärsverktyg med förbättrad interaktivitet, dataanslutning och automatiseringsfunktioner. Lär dig hur du implementerar professionella Excel-lösningar som utnyttjar den fulla potentialen hos Microsofts kalkylbladsplattform.
@@ -19,7 +12,6 @@ När grundläggande kalkylbladshantering inte räcker till erbjuder Aspose.Cells
 Du kommer att upptäcka tekniker för att arbeta med utslicers för att skapa interaktiva dataöversikter, hantera hyperlänkar för förbättrad navigering, hantera externa kopplingar för att underhålla live-dataflöden, manipulera VBA-makron för automatisering och implementera anpassade funktioner för att utöka beräkningsmöjligheterna. Dessa avancerade funktioner gör att du kan skapa mer sofistikerade Excel-lösningar som bättre uppfyller komplexa affärskrav och användarförväntningar.
 
 Oavsett om du behöver förbättra datafiltrering med utskärare, underhålla dokumentrelationer med hyperlänkar, automatisera uppgifter med VBA-kod eller utöka Excels funktionalitet med anpassade implementeringar, ger dessa handledningar den vägledning som behövs för att bemästra dessa avancerade funktioner programmatiskt med Aspose.Cells för .NET.
-
 
 ## Handledningar för avancerade funktioner
 
@@ -112,13 +104,3 @@ Lär dig hur du tar bort autofilter från en tabell och utför avancerade arbets
 
 ### [Så här uppdaterar du Excel Slicer-objekt med Aspose.Cells för .NET](./update-excel-slicers-aspose-cells-net)
 Lär dig hur du programmatiskt uppdaterar Excel-slicerobjekt med Aspose.Cells för .NET, med en steg-för-steg-guide om installation, implementering och sparande av ändringar.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

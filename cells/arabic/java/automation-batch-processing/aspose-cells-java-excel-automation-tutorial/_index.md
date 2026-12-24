@@ -58,12 +58,6 @@ url: /ar/java/automation-batch-processing/aspose-cells-java-excel-automation-tut
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل Excel Java – كيفية أتمتة Excel باستخدام Aspose.Cells for Java
 
 **مقدمة**
@@ -286,17 +280,8 @@ Aspose.Cells for Java متعدد الاستخدامات. إليك بعض الس�
 **تم الاختبار مع:** Aspose.Cells 25.3 for Java  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

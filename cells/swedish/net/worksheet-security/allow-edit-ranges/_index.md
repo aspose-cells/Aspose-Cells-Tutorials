@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tillåt användare att redigera områden i kalkylblad med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -106,11 +100,3 @@ Absolut. Varje `ProtectedRange` kan ha sitt eget unika lösenord, vilket ger dig
 Om du inte definierar redigerbara områden kommer hela kalkylbladet att vara oredigerbart när det väl är skyddat.
 ### Är det skyddade området synligt för andra användare?
 Nej, skyddet är internt. Användare kommer bara att bli ombedda att ange ett lösenord om de försöker redigera det skyddade området.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-säkerhet
 
 ## Introduktion
@@ -35,18 +29,9 @@ Din arbetsbok kan innehålla känslig information, och det är helt rimligt att 
 
 Sammanfattningsvis, mina Excel-kollegor, Aspose.Cells värld för .NET är fylld med potentialer som väntar på att låsas upp. Våra noggrant utformade handledningar är din nyckel till att bemästra dessa verktyg. Lycka till med lärandet, och glöm inte att kolla in länkarna för mer detaljerade instruktioner!
 
-
 ## Handledningar 
 | Titel | Beskrivning |
 | --- | --- |
 | [Avancerade skyddsinställningar för Excel-kalkylblad](./advanced-protection-settings-for-excel-worksheet/) Skydda dina Excel-data med avancerade skyddsinställningar med Aspose.Cells för .NET! Lär dig implementera kontroller steg för steg i den här omfattande handledningen. |  
 | [Lås cell i Excel-arbetsblad](./lock-cell-in-excel-worksheet/) | Lär dig att låsa celler i Excel-kalkylblad med Aspose.Cells för .NET. Enkel steg-för-steg-handledning för säker datahantering. |  
 | [Ange författare vid skrivskydd i Excel-arbetsbok](./specify-author-while-write-protecting-excel-workbook/) | Lär dig hur du skrivskyddar din Excel-arbetsbok medan du anger en författare med Aspose.Cells för .NET i den här steg-för-steg-guiden. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

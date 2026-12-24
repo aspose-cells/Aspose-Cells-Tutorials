@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ضبط حجم الخط في Excel باستخدام Aspose.Cells Java: دليل شامل
 
 ## مقدمة
@@ -189,12 +182,3 @@ public class SetFontSize {
 - **تحميل:** قم بالوصول إلى أحدث إصدار من Aspose.Cells لـ Java من [صفحة الإصدار](https://releases.aspose.com/cells/java/).
 - **شراء:** شراء الترخيص مباشرة من [صفحة الشراء](https://purchase.aspose.com/buy) إذا كنت بحاجة إلى الوصول الكامل.
 - **نسخة تجريبية مجانية:** ابدأ بإصدار تجريبي مجاني عن طريق التنزيل
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

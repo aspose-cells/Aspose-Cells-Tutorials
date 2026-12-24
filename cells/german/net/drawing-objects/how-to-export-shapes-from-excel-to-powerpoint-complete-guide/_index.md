@@ -65,10 +65,6 @@ title: Wie man Formen von Excel nach PowerPoint exportiert – Komplettanleitung
 url: /de/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Formen von Excel nach PowerPoint exportiert – Vollständige Anleitung
 
 Haben Sie sich jemals gefragt, **wie man Formen** aus einer Excel-Datei exportiert und sie in einer PowerPoint‑Präsentation editierbar hält? Sie sind nicht allein. Egal, ob Sie eine Reporting‑Pipeline aufbauen oder einfach nur schnell ein Tabellenblatt in eine Präsentation verwandeln möchten, die Möglichkeit, **ein Arbeitsblatt nach PowerPoint zu konvertieren** ohne die Editierbarkeit der Formen zu verlieren, kann Ihnen Stunden manueller Arbeit ersparen.
@@ -274,8 +270,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [How to Export Excel Cells as Images Using Aspose.Cells for Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

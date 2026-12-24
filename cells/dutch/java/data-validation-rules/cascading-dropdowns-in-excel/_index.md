@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trapsgewijze vervolgkeuzelijsten in Excel
-
 
 ## Inleiding tot trapsgewijze vervolgkeuzemenu's in Excel
 
@@ -128,11 +121,3 @@ Hoewel een basiskennis van Java nuttig is, biedt Aspose.Cells voor Java uitgebre
 ### Waar kan ik meer bronnen en documentatie vinden voor Aspose.Cells voor Java?
 
 U kunt uitgebreide documentatie en bronnen voor Aspose.Cells voor Java raadplegen op [hier](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

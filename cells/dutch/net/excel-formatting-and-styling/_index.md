@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-opmaak en -styling
 
 ## Invoering
@@ -82,11 +76,3 @@ Leer hoe je lange tekst in Excel-cellen kunt omzetten met Aspose.Cells voor .NET
 Leer hoe u met Aspose.Cells voor .NET een Excel-werkmap in C# maakt, aangepaste opmaak toepast en opslaat als XLSX-bestand.
 ### [Excel-bestand maken in C# – cellen opmaken en valuta-indeling instellen](./create-excel-file-c-style-cells-and-set-currency-format/)
 Leer hoe u met Aspose.Cells voor .NET een Excel-bestand maakt in C#, cellen opmaakt en een valuta-opmaak toepast.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

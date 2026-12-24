@@ -37,10 +37,6 @@ title: Wie man Excel aus einer Vorlage erstellt und wiederholte Arbeitsblätter 
 url: /de/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Excel aus einer Vorlage erstellt und wiederholte Arbeitsblätter generiert
 
 Wenn Sie **Excel aus einer Vorlage erstellen** und automatisch ein Arbeitsblatt für jede Zeile in einem `DataSet` duplizieren möchten, zeigt Ihnen dieses Tutorial genau, wie das geht. Mit den Smart Markern von Aspose.Cells können Sie **Dataset in Arbeitsblätter exportieren**, das Arbeitsblatt wiederholen und erhalten eine Arbeitsmappe, die **mehrere Arbeitsblätter** enthält, ohne selbst Schleifen‑Code schreiben zu müssen.
@@ -231,8 +227,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Erstellen einer Excel‑Arbeitsmappe mit Aspose.Cells in Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells Java: Excel‑Arbeitsmappen erstellen und speichern – Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Excel‑Arbeitsmappen mit Aspose.Cells Java erstellen und anpassen – Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Hur man expanderar en matris i Excel och fyller i en mall
 url: /sv/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här expanderar du en array i Excel och fyller i en mall
 
 Om du behöver **expanda en array** i Excel medan du fyller i en fördesignad mall, visar den här guiden en komplett, end‑to‑end‑lösning. Genom att använda `EXPAND`‑funktionen tillsammans med Aspose.Cells Smart Markers kan du förvandla en enda cellreferens till ett 5 × 5‑område och automatiskt ersätta markörer som `{IsActive}` med levande data.
@@ -194,8 +190,3 @@ De följande tutorialerna täcker närliggande ämnen som bygger vidare på tekn
 - [Export Data to Excel: Populate a Template from an Array in C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [How to create array in Excel with C# – Step-by-Step Guide](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
 - [Processing Data Using Array Function in Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

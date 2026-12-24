@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 在 Excel 中创建和导入 XML 数据
 
 ## 介绍
@@ -171,12 +164,3 @@ workbook.save(dataDir + "/ImportedXMLData.xlsx");
 - 访问 [Aspose 文档](https://reference.aspose.com/cells/java/) 以获得全面的指南和 API 参考。
 
 深入研究如何创建强大的 Excel 应用程序 **Aspose.Cells for Java** 今天！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

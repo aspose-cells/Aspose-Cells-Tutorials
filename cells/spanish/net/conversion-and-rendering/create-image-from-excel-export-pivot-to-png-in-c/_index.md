@@ -24,10 +24,6 @@ title: Crear imagen desde Excel – Exportar tabla dinámica a PNG en C#
 url: /es/net/conversion-and-rendering/create-image-from-excel-export-pivot-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear imagen desde Excel – Exportar tabla dinámica a PNG en C#
 
 ¿Alguna vez necesitaste **crear imagen desde Excel** pero no estabas seguro de qué API usar? No estás solo—muchos desarrolladores se encuentran con ese obstáculo cuando intentan convertir una tabla dinámica en vivo en un PNG compartible.  
@@ -249,8 +245,3 @@ Ahora tienes una receta sólida, de extremo a extremo, para **crear imagen desde
 ¿Próximos pasos? Prueba encadenar este exportador con un servicio de correo electrónico para enviar el PNG automáticamente, o experimenta con `ImageOrPrintOptions` para generar PDFs en lugar de PNGs. El mismo patrón funciona para tareas de **convertir excel a imagen** en muchos formatos.
 
 ¿Tienes más preguntas? Deja un comentario, ¡y feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

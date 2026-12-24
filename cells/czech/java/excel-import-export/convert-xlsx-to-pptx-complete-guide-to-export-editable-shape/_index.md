@@ -60,10 +60,6 @@ title: Převod XLSX na PPTX – Kompletní průvodce exportem editovatelných tv
 url: /cs/java/excel-import-export/convert-xlsx-to-pptx-complete-guide-to-export-editable-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod XLSX na PPTX – Kompletní průvodce exportem editovatelných tvarů
 
 Už jste se někdy zamysleli, jak **convert XLSX to PPTX** provést, aniž by se vaše krásné grafy a diagramy proměnily na ploché obrázky? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují prezentaci PowerPoint, která příjemci stále umožní upravovat tvary, měnit velikost textových polí nebo upravovat spojnice. Dobrá zpráva? Aspose to dělá snadno a v tomto tutoriálu vám ukážeme přesně **jak exportovat tvary** a **jak zachovat tvary** editovatelné během převodu.
@@ -255,8 +251,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Convert SmartArt to Group Shapes in Java using Aspose.Cells&#58; A Comprehensive Guide](/cells/english/java/images-shapes/convert-smartart-group-shapes-java/)
 - [How to Add and Style Shapes in Excel Using Aspose.Cells Java](/cells/english/java/images-shapes/aspose-cells-java-add-styling-shapes-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

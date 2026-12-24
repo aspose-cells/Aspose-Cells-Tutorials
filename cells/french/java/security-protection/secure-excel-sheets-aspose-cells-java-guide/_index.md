@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment sécuriser des feuilles Excel avec Aspose.Cells pour Java
 
 ## Introduction
@@ -173,12 +166,3 @@ Prêt à protéger vos feuilles Excel ? Commencez par tester les extraits de co
 Pour un soutien supplémentaire, rejoignez le [Forum communautaire Aspose](https://forum.aspose.com/c/cells/9) pour se connecter avec d'autres utilisateurs et experts.
 
 Lancez-vous dès aujourd’hui dans votre voyage pour sécuriser vos classeurs Excel !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

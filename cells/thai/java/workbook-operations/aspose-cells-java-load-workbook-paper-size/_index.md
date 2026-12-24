@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการเวิร์กบุ๊กใน Java: การโหลดและการตรวจสอบการตั้งค่าขนาดกระดาษด้วย Aspose.Cells
 
 ## การแนะนำ
@@ -165,11 +158,3 @@ Aspose.Cells สำหรับ Java สามารถรวมเข้าก�
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/cells/java/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/categories/cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

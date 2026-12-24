@@ -53,10 +53,6 @@ title: Чередующиеся цвета строк в листах C# – П
 url: /ru/net/excel-colors-and-background-settings/alternating-row-colors-in-c-worksheets-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Чередование цветов строк в листах C# – Полное руководство
 
 Когда‑нибудь задумывались, как сделать экспорт в Excel более эстетичным, используя **чередующиеся цвета строк**? Вы не одиноки — разработчики постоянно спрашивают, как *добавить цвет фона* строкам без написания миллионов строк кода.  
@@ -224,8 +220,3 @@ for (int row = 0; row < dataTable.Rows.Count + 1; row++) // +1 for header
 - [Установка высоты строк в листе с Aspose.Cells для .NET](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
 - [Преобразование имен ячеек Excel в индексы строк и столбцов с помощью Aspose.Cells для .NET](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
 - [Установка цветов вкладок листа в Excel с помощью Aspose.Cells .NET — Полное руководство](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

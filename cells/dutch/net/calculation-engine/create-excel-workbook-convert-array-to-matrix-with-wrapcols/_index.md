@@ -24,10 +24,6 @@ title: Maak Excel-werkmap – Converteer array naar matrix met WRAPCOLS
 url: /nl/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Excel-werkmap – Converteer array naar matrix met WRAPCOLS
 
 Heb je ooit **een Excel-werkmap** vanaf nul moeten maken en plotseling tegen een muur aangelopen bij het proberen om gegevens opnieuw vorm te geven? Je bent niet de enige. Veel ontwikkelaars grijpen naar een eenvoudige array, alleen om te ontdekken dat Excel een juiste 2‑D bereik verwacht.
@@ -192,8 +188,3 @@ Deze uitbreidingen behouden het kernidee—**maak Excel-werkmap**, **converteer 
 ---
 
 **Conclusie:** Je hebt nu een beknopte, volledig functionele manier om een Excel‑bestand te maken, platte gegevens te herschikken met `WRAPCOLS`, ervoor te zorgen dat de waarden worden berekend, en het resultaat naar schijf te schrijven. Pak de code, pas de array aan, en laat je volgende data‑exporttaak een eitje zijn. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

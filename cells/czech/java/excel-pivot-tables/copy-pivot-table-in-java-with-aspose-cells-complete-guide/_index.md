@@ -78,10 +78,6 @@ title: Kopírování kontingenční tabulky v Javě s Aspose.Cells – Kompletn�
 url: /cs/java/excel-pivot-tables/copy-pivot-table-in-java-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopírování kontingenční tabulky v Javě s Aspose.Cells – Kompletní průvodce
 
 Potřebovali jste někdy **kopírovat kontingenční tabulku** z jednoho souboru Excel do druhého, ale nebyli jste si jisti, kde začít? Nejste sami. V mnoha reportovacích řetězcích musíme přesunout souhrn založený na kontingenční tabulce z hlavního sešitu do lehkého souboru pro distribuci a ruční provedení je obtížné.  
@@ -281,7 +277,6 @@ Vyzkoušejte to se svými soubory, upravte rozsah a sledujte, jak se kontingenč
 
 ![Diagram kopírování kontingenční tabulky zobrazující zdrojové a cílové sešity](https://example.com/images/copy-pivot-table-diagram.png)
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -289,8 +284,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak aktualizovat zdroj kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Optimalizace načítání kontingenčních tabulek v Javě pomocí Aspose.Cells: Kompletní průvodce](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
 - [Manipulace s kontingenčními tabulkami v Excelu pomocí Aspose.Cells Java: Kompletní průvodce](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

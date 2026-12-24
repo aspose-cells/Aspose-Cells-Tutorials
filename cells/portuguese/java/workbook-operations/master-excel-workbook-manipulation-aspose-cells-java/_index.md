@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine a manipulação de planilhas do Excel em Java com Aspose.Cells
 
 ## Introdução
@@ -237,11 +230,3 @@ Neste guia, exploramos os fundamentos do uso do Aspose.Cells para Java para mani
 
 1. **Como instalo o Aspose.Cells para Java?**
    - Use Maven ou Gradle para incluí-lo em seu projeto diretamente do repositório.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ title: 如何在 Java 中使用 WRAPCOLS – Excel 陣列公式完整指南
 url: /zh-hant/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 WRAPCOLS – 完整的 Excel 陣列公式指南
 
 有沒有想過在使用 Java 自動化試算表時 **如何使用 WRAPCOLS**？你並不孤單。無論是要把平面值清單轉成整齊的 3 欄表格，或只是需要快速重塑資料，WRAPCOLS 函數都是救星。
@@ -223,8 +219,3 @@ A: POI 目前無法直接評估陣列公式，需自行實作評估器或改用 
 - [Aspose.Cells for Java：如何高效建立與格式化 Excel 活頁簿](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [如何使用 Aspose.Cells for Java 建立 Excel 資料驗證清單：逐步指南](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 為 Excel 儲存格套用樣式 - 完整指南](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

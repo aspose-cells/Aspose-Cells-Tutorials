@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ صيغ النطاقات المسماة في .NET باستخدام Aspose.Cells
 
 ## مقدمة
@@ -174,12 +167,3 @@ Console.WriteLine("SupportNamedRangeFormulasInGermanLocale executed successfully
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 قم بأخذ أتمتة Excel الخاصة بك إلى المستوى التالي من خلال تنفيذ صيغ النطاق المسماة مع Aspose.Cells لـ .NET اليوم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

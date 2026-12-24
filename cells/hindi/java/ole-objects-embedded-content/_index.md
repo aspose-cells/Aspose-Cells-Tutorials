@@ -5,13 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java के लिए Excel OLE ऑब्जेक्ट्स और एम्बेडेड सामग्री ट्यूटोरियल
 
 OLE ऑब्जेक्ट्स और Java में एम्बेडेड कंटेंट के लिए हमारे Aspose.Cells ट्यूटोरियल के साथ जटिल दस्तावेज़ घटकों को मास्टर करें। ये विस्तृत गाइड प्रदर्शित करते हैं कि एम्बेडेड ऑब्जेक्ट्स को कैसे सम्मिलित, निकालें और हेरफेर करें, लिंक की गई फ़ाइलों को प्रबंधित करें और प्रोग्रामेटिक रूप से मिश्रित दस्तावेज़ों के साथ काम करें। प्रत्येक ट्यूटोरियल में कार्यशील Java कोड उदाहरण शामिल हैं जो दिखाते हैं कि विभिन्न स्रोतों से एम्बेडेड सामग्री वाले समृद्ध Excel दस्तावेज़ों को कैसे लागू किया जाए, मल्टीमीडिया और इंटरैक्टिव तत्वों के साथ अपनी स्प्रेडशीट को कैसे बढ़ाया जाए।
@@ -22,7 +15,6 @@ OLE ऑब्जेक्ट्स और Java में एम्बेडे�
 - संपूर्ण कोड उदाहरणों के साथ चरण-दर-चरण कार्यान्वयन
 - सर्वोत्तम अभ्यास और अनुकूलन तकनीकें
 - ओएलई ऑब्जेक्ट्स और एम्बेडेड सामग्री में आम चुनौतियों का समाधान
-
 
 ## उपलब्ध ट्यूटोरियल
 
@@ -57,12 +49,3 @@ Aspose.Cells for Java का उपयोग करके HTML, XPS और OLE �
 - [Java के लिए Aspose.Cells डाउनलोड करें](https://releases.aspose.com/cells/java/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

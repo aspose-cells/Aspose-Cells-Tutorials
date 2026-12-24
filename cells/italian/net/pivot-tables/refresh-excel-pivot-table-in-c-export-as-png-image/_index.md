@@ -23,10 +23,6 @@ title: Aggiorna tabella pivot di Excel in C# – Esporta come immagine PNG
 url: /it/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiorna la tabella pivot di Excel in C# – Esporta come immagine PNG
 
 Hai mai dovuto **aggiornare una tabella pivot di Excel** da un'applicazione C# e poi trasformarla in un'immagine? Non sei l'unico a grattarsi la testa per questo. In questo tutorial vedremo passo passo come **aggiornare una tabella pivot di Excel**, **caricare una cartella di lavoro Excel in C#**, e infine **esportare la pivot come immagine** — il tutto in un frammento di codice pulito e eseguibile.
@@ -227,8 +223,3 @@ Successivamente, potresti esplorare **esportare la pivot come immagine** in altr
 Sentiti libero di sperimentare, rompere le cose e fare domande nei commenti — buona programmazione!
 
 ![Screenshot della tabella pivot di Excel](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

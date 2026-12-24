@@ -31,10 +31,6 @@ title: Cách xuất Excel sang SVG – Hướng dẫn Java từng bước
 url: /vi/java/excel-import-export/how-to-export-excel-to-svg-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Xuất Excel ra SVG – Hướng Dẫn Java Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách xuất Excel ra SVG** mà không mất đi các biến thể phông chữ tinh tế chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi SVG được tạo ra trông nhợt nhạt vì phông chữ không được nhúng.  
@@ -236,14 +232,8 @@ Có câu hỏi hay trường hợp sử dụng độc đáo? Hãy để lại b�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Export Excel Charts Svg Aspose Cells Java](/cells/german/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Export Excel Charts Svg Aspose Cells Java](/cells/french/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

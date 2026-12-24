@@ -24,10 +24,6 @@ title: إنشاء إكسل من JSON في C# – دليل خطوة بخطوة
 url: /ar/net/excel-data-import-export/generate-excel-from-json-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف Excel من JSON في C# – دليل خطوة بخطوة
 
 هل احتجت يوماً إلى **إنشاء Excel من JSON** لكن لم تكن متأكدًا من المكتبة التي يمكنها إنجاز المهمة؟ لست وحدك. في العديد من تطبيقات المؤسسات نستقبل البيانات على شكل JSON ويجب نقلها إلى جداول إكسل منسقة—مثل تقارير المبيعات، تصدير المخزون، أو سجلات التدقيق. الخبر السار؟ باستخدام محرك SmartMarker في Aspose.Cells يمكنك تحويل سلسلة JSON إلى ملف Excel كامل في بضع أسطر فقط.
@@ -264,8 +260,3 @@ return File(ms, "application/vnd.openxmlformats-officedocument.spreadsheetml.she
 أصبح لديك الآن وصفة كاملة من البداية إلى النهاية **لإنشاء Excel من JSON** في C#. من خلال تكوين `SmartMarkerOptions` أظهرنا كيفية **السماح بأسماء أوراق مكررة**، والتحكم في تسمية **ورقة التفاصيل**، وأخيرًا **حفظ المصنف بأسلوب C#**. النهج مكتمل ذاتيًا—لا خدمات خارجية، مجرد حزمة NuGet واحدة.
 
 ما الخطوة التالية؟ جرّب استبدال مصدر JSON بواجهة برمجة تطبيقات حقيقية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Como criar PDF a partir de uma pasta de trabalho – Guia completo de Jav
 url: /pt/java/excel-import-export/how-to-create-pdf-from-a-workbook-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Criar PDF a partir de uma Pasta de Trabalho – Guia Completo em Java
 
 Já se perguntou **como criar PDF** diretamente de uma pasta de trabalho do Excel sem lidar com conversores de terceiros? Você não está sozinho. Muitos desenvolvedores se deparam com um obstáculo quando precisam de uma exportação rápida para PDF, uma pré‑visualização em HTML ou fórmulas de matriz avançadas — tudo de uma vez.  
@@ -293,8 +289,3 @@ GridJs é uma grade JavaScript leve que o Aspose pode renderizar em HTML. Alinha
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

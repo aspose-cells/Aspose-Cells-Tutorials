@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق وتصميم Excel
 
 ## مقدمة
@@ -81,11 +75,3 @@
 ### [تطبيق أنماط الخلايا باستخدام Aspose.Cells – استيراد DataTable مع التنسيق](./apply-cell-styles-with-aspose-cells-import-datatable-with-fo/)
 تعلم كيفية تطبيق أنماط الخلايا عند استيراد DataTable مع الحفاظ على التنسيق باستخدام Aspose.Cells لـ .NET.
 ### [كيفية إنشاء مصنف Excel باستخدام C# وتنسيق مخصص وحفظه كملف XLSX](./how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

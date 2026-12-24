@@ -5,13 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel स्वरूपण
 
 ## परिचय
@@ -38,23 +31,6 @@
 - बेहतर प्रदर्शन के लिए फ़ॉर्मेटिंग अनुकूलित करें
 
 ## लोकप्रिय फ़ॉर्मेटिंग ट्यूटोरियल
-
-{{< tutorial-card link="./adding-borders-to-range/" title="Aspose.Cells का उपयोग करके Excel में किसी रेंज में बॉर्डर जोड़ना" imgSrc="./adding-borders-to-range/images/thumb.png" >}}
-
-{{< tutorial-card link="./colors-and-background/" title="Aspose.Cells का उपयोग करके Excel में रंग और पृष्ठभूमि लागू करें" imgSrc="./colors-and-background/images/thumb.png" >}}
-
-{{< tutorial-card link="./merging-cells/" title=".NET के लिए Aspose.Cells का उपयोग करके Excel में कक्षों को मर्ज करना" imgSrc="./merging-cells/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-color/" title="Aspose.Cells का उपयोग करके Excel कक्षों में फ़ॉन्ट रंग सेट करें" imgSrc="./setting-font-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-name/" title="Aspose.Cells का उपयोग करके Excel में फ़ॉन्ट नाम सेट करना" imgSrc="./setting-font-name/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-size/" title="Aspose.Cells का उपयोग करके Excel में फ़ॉन्ट आकार सेट करें" imgSrc="./setting-font-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./text-alignment-horizontal/" title="Aspose.Cells के साथ Excel में क्षैतिज पाठ संरेखण" imgSrc="./text-alignment-horizontal/images/thumb.png" >}}
-
-{{< tutorial-card link="./wrapping-text/" title="Aspose.Cells का उपयोग करके Excel कक्षों में टेक्स्ट लपेटें" imgSrc="./wrapping-text/images/thumb.png" >}}
-
 
 ## सभी फ़ॉर्मेटिंग ट्यूटोरियल
 
@@ -273,11 +249,3 @@ Aspose.Cells .NET के साथ कस्टम फ़ॉन्ट्स क�
 
 ### [.NET के लिए Aspose.Cells का उपयोग करके Excel में टेक्स्ट को कैसे रैप करें | फ़ॉर्मेटिंग ट्यूटोरियल](./wrap-text-excel-aspose-cells-net)
 .NET के लिए Aspose.Cells का उपयोग करके Excel फ़ाइलों में पाठ को लपेटना सीखें, स्तंभ की चौड़ाई का विस्तार किए बिना सेल सामग्री को दृश्यमान रखकर पेशेवर स्वरूपण और बढ़ी हुई पठनीयता सुनिश्चित करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

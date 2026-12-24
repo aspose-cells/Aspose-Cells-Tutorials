@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल फ़ाइलों को अन्य प्रारूपों में परिवर्तित करना
 
 ## परिचय
@@ -94,7 +88,6 @@ Aspose.Cells for .NET का उपयोग करके Excel डेटा क
 ### [.NET में प्रोग्रामेटिक रूप से Excel को Word में बदलें – C# के साथ पूर्ण गाइड](./convert-excel-to-word-complete-guide-with-c/)
 Aspose.Cells for .NET का उपयोग करके C# में Excel फ़ाइल को Word दस्तावेज़ में बदलने की पूरी प्रक्रिया सीखें।
 
-
 ### [.NET में प्रोग्रामेटिक रूप से Excel को PowerPoint में बदलना](./convert-excel-to-powerpoint-step-by-step-c-guide/)
 Aspose.Cells का उपयोग करके .NET में Excel फ़ाइलों को PowerPoint (PPTX) में बदलने के लिए चरण‑दर‑स्टेप मार्गदर्शिका।
 
@@ -147,11 +140,3 @@ Aspose.Cells for .NET का उपयोग करके Excel डेटा स
 Aspose.Cells for .NET का उपयोग करके Excel शीट को PPT में बदलें और टेक्स्ट बॉक्स को संपादन योग्य बनाएं।
 ### [.NET में प्रोग्रामेटिक रूप से Excel फ़ाइलों को SVG और PowerPoint में परिवर्तित करते समय SVG में फ़ॉन्ट एम्बेड करना](./how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
 ### [C# के साथ SVG में फ़ॉन्ट एम्बेड करें और Excel को PowerPoint में निर्यात करें](./embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

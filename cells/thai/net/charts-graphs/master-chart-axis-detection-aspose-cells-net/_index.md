@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การตรวจจับแกนแผนภูมิอย่างเชี่ยวชาญด้วย Aspose.Cells .NET
 
 ## การแนะนำ
@@ -152,11 +145,3 @@ A: ใช่ ทำซ้ำอีกครั้ง `worksheet.Charts` กา�
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 สนุกกับการเขียนโค้ดและจัดการแผนภูมิด้วย Aspose.Cells สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

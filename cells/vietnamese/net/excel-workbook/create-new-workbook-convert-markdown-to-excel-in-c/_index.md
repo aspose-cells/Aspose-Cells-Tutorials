@@ -23,10 +23,6 @@ title: Tạo Sổ làm việc mới – Chuyển đổi Markdown sang Excel tron
 url: /vi/net/excel-workbook/create-new-workbook-convert-markdown-to-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Sổ Làm Việc Mới – Chuyển Markdown sang Excel trong C#
 
 Bạn đã bao giờ cần **tạo sổ làm việc mới** từ một nguồn văn bản thuần và tự hỏi làm sao đưa dữ liệu đó vào Excel mà không cần sao chép‑dán? Bạn không phải là người duy nhất. Trong nhiều dự án—trình tạo báo cáo, script di chuyển dữ liệu, hoặc công cụ ghi chú đơn giản—chúng ta có một tệp Markdown và muốn có một tệp `.xlsx` gọn gàng làm sản phẩm cuối cùng.  
@@ -198,8 +194,3 @@ Sẵn sàng cho bước tiếp theo? Hãy thử nối chuỗi quy trình này v�
 Có một cách tiếp cận bạn muốn chia sẻ, hoặc gặp khó khăn? Hãy để lại bình luận bên dưới, và chúng ta sẽ tiếp tục trao đổi. Chúc lập trình vui vẻ!  
 
 ![Create new workbook example screenshot](https://example.com/assets/create-new-workbook.png "Create new workbook example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uaktywnianie komórki programowo w programie Excel
 
 ## Wstęp
@@ -115,12 +109,3 @@ Oczywiście! Aspose.Cells jest zaprojektowany do wydajnego obsługiwania dużych
 Nie, Aspose.Cells działa niezależnie od programu Microsoft Excel, umożliwiając tworzenie i modyfikowanie plików Excel na dowolnym serwerze lub w dowolnym środowisku.
 ### Gdzie mogę uzyskać pomoc techniczną dotyczącą Aspose.Cells?
 Dostęp do pomocy technicznej dla Aspose.Cells można uzyskać za pośrednictwem [Forum Aspose](https://forum.aspose.com/c/cells/9), gdzie możesz zadawać pytania i dzielić się doświadczeniami z innymi użytkownikami.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

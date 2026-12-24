@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spinner-Steuerelement zum Arbeitsblatt in Excel hinzufügen
 
 ## Einführung
@@ -128,11 +122,3 @@ Aspose.Cells bietet eine kostenlose Testversion an, für den produktiven Einsatz
 Für Unterstützung besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9) wo Sie Fragen stellen und Antworten finden können.
 ### Ist es möglich, demselben Arbeitsblatt mehrere Spinner hinzuzufügen?
 Absolut! Sie können beliebig viele Spinner hinzufügen, indem Sie für jedes Steuerelement die gleichen Schritte ausführen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

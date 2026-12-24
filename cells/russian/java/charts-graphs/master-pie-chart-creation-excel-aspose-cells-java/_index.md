@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание круговых диаграмм в Excel с помощью Aspose.Cells для Java
 ## Введение
 Создание интересных и информативных круговых диаграмм в Excel может преобразовать необработанные данные в мощные идеи, позволяя вам быстро принимать обоснованные бизнес-решения. Испытываете трудности со встроенными функциями Microsoft Excel или ищете масштабируемое решение, которое легко интегрируется с вашими приложениями Java? Aspose.Cells для Java здесь, чтобы помочь.
@@ -178,11 +171,3 @@ workbook.save(outDir + "/HTCPChart_out.xls", SaveFormat.EXCEL_97_TO_2003);
    - Конечно! Вы можете создавать столбчатые диаграммы, линейные графики и многое другое, настраивая `ChartType`.
 3. **Как обрабатывать большие наборы данных в Excel с помощью Java?**
    - Используйте эффективные методы загрузки данных и рассмотрите возможность потоковой передачи очень больших файлов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

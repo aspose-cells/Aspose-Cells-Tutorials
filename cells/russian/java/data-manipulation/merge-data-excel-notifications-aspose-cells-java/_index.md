@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать Aspose.Cells Java для объединения данных с уведомлениями
 
 ## Введение
@@ -221,12 +214,3 @@ public class GetNotificationsWhileMergingData {
 ## Заключение
 
 Следуя этому руководству, вы узнали, как эффективно использовать Aspose.Cells для Java для объединения данных в шаблоны Excel, получая уведомления в реальном времени. Эта функциональность бесценна в сценариях, требующих динамического обновления контента с контролем на каждом шаге.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells 在 .NET 中实现自定义 MemoryStream 工厂
 
 ## 介绍
@@ -199,11 +192,3 @@ public class UseCustomFactoryExample
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 通过遵循本指南，您将能够顺利掌握定制 `MemoryStream` 使用 Aspose.Cells 在 .NET 应用程序中实现。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

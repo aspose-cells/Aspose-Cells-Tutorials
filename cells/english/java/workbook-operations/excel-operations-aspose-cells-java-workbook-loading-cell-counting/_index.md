@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficient Excel Operations in Java: Workbook Loading & Cell Counting with Aspose.Cells
 
 ## Introduction
@@ -158,12 +151,3 @@ To further explore, consider diving into advanced features like data manipulatio
 - **Purchase & Licensing**: Explore licensing options via the [purchase page](https://purchase.aspose.com/buy).
 
 Embark on your journey to master spreadsheet manipulation with Aspose.Cells and enhance your Java applications today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية التحقق من كلمة المرور لملف Excel المشفر باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -201,11 +194,3 @@ finally
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل، ستكون الآن جاهزًا تمامًا للتعامل مع ملفات Excel المشفرة ضمن تطبيقات .NET باستخدام Aspose.Cells. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

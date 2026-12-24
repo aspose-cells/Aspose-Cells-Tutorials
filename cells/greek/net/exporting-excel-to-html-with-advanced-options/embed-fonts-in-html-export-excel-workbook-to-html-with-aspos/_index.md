@@ -31,10 +31,6 @@ title: Ενσωμάτωση γραμματοσειρών σε HTML – Εξαγ�
 url: /el/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενσωμάτωση Γραμματοσειρών σε HTML – Εξαγωγή Βιβλίου Εργασίας Excel σε HTML με Aspose.Cells
 
 Έχετε αναρωτηθεί ποτέ πώς να **ενσωματώσετε γραμματοσειρές σε HTML** όταν εξάγετε ένα φύλλο Excel; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν το παραγόμενο HTML εμφανίζει μια γενική sans‑serif αντί για το αρχικό στυλ του Excel. Τα καλά νέα; Με μερικές γραμμές κώδικα μπορείτε να **αποθηκεύσετε το βιβλίο εργασίας ως HTML** και να διατηρήσετε κάθε γραμματοσειρά αμετάβλητη.
@@ -182,8 +178,3 @@ saveOptions.CssClassPrefix = "myExcel_";
 - [Πώς να Δημιουργήσετε και να Εξάγετε Excel σε HTML Χρησιμοποιώντας Aspose.Cells Java | Οδηγός Λειτουργιών Βιβλίου Εργασίας](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Ορισμός Προεπιλεγμένης Γραμματοσειράς στη Μετατροπή Excel σε HTML με Aspose.Cells για .NET | Οδηγός Λειτουργιών Βιβλίου Εργασίας](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [Πώς να Εξάγετε Excel σε HTML με Γραμμές Πλέγματος Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

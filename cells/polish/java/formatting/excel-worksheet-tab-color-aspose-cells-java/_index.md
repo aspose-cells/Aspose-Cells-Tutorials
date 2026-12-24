@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ustawianie koloru karty arkusza kalkulacyjnego programu Excel za pomocą Aspose.Cells dla języka Java: kompletny przewodnik
 
 ## Wstęp
@@ -164,12 +157,3 @@ Następne kroki obejmują eksperymentowanie z innymi funkcjami oferowanymi przez
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://releases.aspose.com/cells/java/)
 
 Przeglądaj te zasoby, aby pogłębić swoje zrozumienie i rozszerzyć możliwości manipulacji plikami Excel za pomocą Aspose.Cells dla Java. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

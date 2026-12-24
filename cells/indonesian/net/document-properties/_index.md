@@ -7,10 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Properti Dokumen
 
 ## Bevezetés
@@ -39,22 +35,8 @@ Pelajari cara menyimpan file XLSB dengan properti khusus menggunakan Aspose.Cell
 ### [Cara menambahkan properti kustom ke workbook Excel](./how-to-add-custom-properties-to-an-excel-workbook/)
 Pelajari cara menambahkan properti kustom ke workbook Excel menggunakan Aspose.Cells for .NET dengan contoh kode langkah demi langkah.
 
-
-
-
-
-
-
-
 ### [Cara Menyimpan XLSB – Menambahkan Properti Kustom di C#](./how-to-save-xlsb-add-custom-property-in-c/)
 Pelajari cara menyimpan file XLSB dan menambahkan properti kustom menggunakan Aspose.Cells for .NET dengan contoh kode C# yang mudah diikuti.
-
-
-
-
-
-
-
 
 ### [Cara Menyimpan XLSB dengan Properti Kustom – Panduan Langkah demi Langkah C#](./how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
 Pelajari cara menyimpan file XLSB dengan properti kustom menggunakan Aspose.Cells untuk .NET dalam panduan langkah demi langkah C#.
@@ -70,10 +52,3 @@ Pelajari cara membuat properti kustom di Excel menggunakan Aspose.Cells untuk .N
 Pelajari cara menyimpan file XLSB dan menambahkan properti dokumen kustom menggunakan Aspose.Cells untuk .NET dengan contoh kode C#.
 ### [Cara mengelola properti kustom Excel di C# – tutorial langkah demi langkah](./how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/)
 Pelajari cara mengelola properti kustom Excel menggunakan C# dengan panduan langkah demi langkah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

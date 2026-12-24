@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Работа с гиперссылками в Excel
 
 ## Введение
@@ -35,11 +29,3 @@
 Научитесь добавлять внутренние ссылки в ячейки в таблицах Excel с помощью Aspose.Cells для .NET. Улучшайте навигацию в своих таблицах без усилий.
 ### [Добавить ссылку на URL в Excel](./add-link-to-url/)
 Узнайте, как легко добавить гиперссылку URL в Excel с помощью Aspose.Cells для .NET с помощью этого подробного руководства. Оптимизируйте свои электронные таблицы.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

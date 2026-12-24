@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel-kommentartextriktning med Aspose.Cells för Java
 
 Inom datahantering är presentation nyckeln. Att ändra textriktningen i Excel-kommentarer kan förbättra läsbarheten och säkerställa tydlighet över olika språkliga bakgrunder. Den här handledningen guidar dig genom att använda Aspose.Cells för Java för att justera kommentartextriktningen, med stöd för höger-till-vänster-språk som arabiska eller hebreiska.
@@ -154,12 +147,3 @@ För mer detaljerad information, besök den officiella Aspose-dokumentationen oc
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Börja experimentera med Aspose.Cells för Java idag och förändra hur du hanterar Excel-dokument i dina applikationer!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

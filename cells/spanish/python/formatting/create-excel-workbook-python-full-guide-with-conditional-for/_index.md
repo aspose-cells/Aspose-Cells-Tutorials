@@ -37,10 +37,6 @@ title: Crear libro de Excel con Python – Guía completa con formato condiciona
 url: /es/python/formatting/create-excel-workbook-python-full-guide-with-conditional-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear libro de Excel con Python – Guía completa con formato condicional
 
 ¿Alguna vez te has preguntado cómo **create excel workbook python** scripts que se vean pulidos sin abrir Excel manualmente? No estás solo. En muchos proyectos basados en datos necesitamos generar hojas de cálculo, colorear celdas y hasta marcar fechas que caen dentro de un rango específico, todo desde código Python puro.
@@ -212,8 +208,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Automatización de Excel con Aspose.Cells .NET: Crear libro de trabajo y establecer enlaces externos](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Crear y guardar libro de Excel Aspose Cells Java](/cells/hongkong/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Crear y guardar libro de Excel Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

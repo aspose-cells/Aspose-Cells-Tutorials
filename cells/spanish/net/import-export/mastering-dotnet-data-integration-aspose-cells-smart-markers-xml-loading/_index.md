@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominio de la integración de datos .NET con Aspose.Cells: marcadores inteligentes y técnicas de carga XML
 
 ## Introducción
@@ -209,11 +202,3 @@ Considere procesar datos en lotes, optimizar el uso de la memoria y evitar la ap
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/)
 - [Descargar Aspose.Cells para .NET](https://releases.aspose.com/cells/net/)
 - [Opciones de compra de licencias](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

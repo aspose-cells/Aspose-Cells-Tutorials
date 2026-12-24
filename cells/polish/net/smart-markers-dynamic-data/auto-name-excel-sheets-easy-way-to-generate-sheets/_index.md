@@ -23,10 +23,6 @@ title: Automatyczne nadawanie nazw arkuszom Excel – łatwy sposób na generowa
 url: /pl/net/smart-markers-dynamic-data/auto-name-excel-sheets-easy-way-to-generate-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatyczne nadawanie nazw arkuszom Excel – Pełny samouczek C#
 
 Zastanawiałeś się kiedyś, jak **automatycznie nadawać nazwy arkuszom Excel** bez pisania pętli, która ręcznie zmienia nazwy każdej zakładki? Nie jesteś jedyny. W wielu projektach raportowych liczba arkuszy rośnie w czasie wykonywania, a utrzymanie nazw w porządku staje się problemem. Dobra wiadomość? Dzięki **SmartMarkers** z Aspose.Cells możesz pozwolić bibliotece zająć się nadawaniem nazw, a także umożliwia **jak generować arkusze** w locie.
@@ -255,8 +251,3 @@ Uruchom program, otwórz powstały plik *AutoNamedSheets.xlsx* i zobacz, jak dzi
 Teraz wiesz, **jak automatycznie nadawać nazwy arkuszom Excel** przy użyciu Aspose.Cells SmartMarkers, a także zobaczyłeś solidny wzorzec **jak generować arkusze** dynamicznie w C#. Główna idea jest prosta: skonfiguruj `SmartMarkerOptions.DetailSheetNewName`, podaj kolekcję i pozwól bibliotece zrobić resztę. To podejście eliminuje zbędne pętle, zapewnia unikalne nazwy i skaluje się płynnie.
 
 Gotowy na kolejny krok? Spróbuj zamienić źródło danych na `Data
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

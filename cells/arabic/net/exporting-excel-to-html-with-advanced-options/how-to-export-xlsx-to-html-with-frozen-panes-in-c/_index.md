@@ -54,10 +54,6 @@ title: كيفية تصدير ملف xlsx إلى html مع الأقسام الم�
 url: /ar/net/exporting-excel-to-html-with-advanced-options/how-to-export-xlsx-to-html-with-frozen-panes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير xlsx إلى html مع تجميد الألواح في C#
 
 إذا كنت بحاجة إلى **تصدير xlsx إلى html** مع الحفاظ على الألواح المجمدة الأصلية، فإن هذا الدليل يوضح لك حلًا كاملًا وجاهزًا للتنفيذ. ستتعرف على سبب أهمية الحفاظ على الألواح المجمدة، وكيفية تكوين خيارات الحفظ، وما سيظهر في ملف HTML الناتج.
@@ -234,8 +230,3 @@ Export finished. HTML saved to: C:\Exports\frozen.html
 - [كيفية تصدير Excel إلى HTML – الحفاظ على الألواح المجمدة في C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [كيفية تصدير Excel إلى HTML مع خطوط الشبكة باستخدام Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [تصدير Excel إلى HTML باستخدام Aspose.Cells for .NET: دليل كامل](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

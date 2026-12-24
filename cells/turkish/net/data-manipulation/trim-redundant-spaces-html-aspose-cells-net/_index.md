@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile HTML'den Gereksiz Boşlukları Kesin
 
 ## .NET için Aspose.Cells Kullanarak Excel'e HTML Veri Aktarımı Nasıl Temizlenir
@@ -173,12 +166,3 @@ C: Kesinlikle! Aspose.Cells CSV, PDF ve daha fazlası dahil olmak üzere çeşit
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kaynaklarla, Aspose.Cells for .NET kullanarak veri aktarımı ve düzenleme konusunda ustalaşmak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

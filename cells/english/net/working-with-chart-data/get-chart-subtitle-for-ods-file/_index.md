@@ -7,12 +7,6 @@ weight: 12
 url: /net/working-with-chart-data/get-chart-subtitle-for-ods-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Chart Subtitle for ODS File
 
 ## Introduction
@@ -143,11 +137,3 @@ You can request a temporary license for evaluation purposes from the Aspose purc
 
 ### Where can I find support for Aspose.Cells?
 Support is available through the Aspose forum, where you can ask questions and find existing solutions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

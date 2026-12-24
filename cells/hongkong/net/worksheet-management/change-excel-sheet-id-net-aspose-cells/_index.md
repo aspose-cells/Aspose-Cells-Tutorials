@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells 在 .NET 中變更 Excel 工作表 ID
 
 在當今以資料為中心的環境中，以程式設計方式管理 Excel 檔案至關重要。更改 Excel 工作表 ID 可以增強跨系統的一致性，因此本教學對於將 Excel 功能整合到應用程式或自動產生報表的開發人員來說至關重要。在這裡，我們將探討如何使用 Aspose.Cells for .NET 有效地變更 Excel 工作表 ID。
@@ -138,12 +131,3 @@ workbook.Save(outputDir + "outputSheetId.xlsx");
 - [免費試用和臨時許可證](https://releases.aspose.com/cells/net/)
 
 透過這份全面的指南，您現在可以使用 Aspose.Cells for .NET 自信地管理 Excel 工作表 ID。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

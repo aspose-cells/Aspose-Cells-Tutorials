@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metodi di crittografia della cartella di lavoro
-
 
 ## Introduzione ai metodi di crittografia delle cartelle di lavoro
 
@@ -104,11 +97,3 @@ No, la decifratura di una cartella di lavoro crittografata senza la password cor
 ### Aspose.Cells per Java supporta la crittografia per altri formati di file?
 
 Aspose.Cells per Java si concentra principalmente sulle cartelle di lavoro di Excel, ma potrebbe offrire supporto crittografico anche per altri formati di file. Consulta la documentazione per maggiori dettagli.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

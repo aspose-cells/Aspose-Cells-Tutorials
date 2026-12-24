@@ -22,10 +22,6 @@ title: Tạo tệp Excel bằng lập trình – Thêm bình luận và lưu dư
 url: /vi/net/excel-comment-annotation/create-excel-file-programmatically-add-comments-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tệp Excel bằng lập trình – Hướng dẫn toàn diện
 
 Bạn đã bao giờ cần **create Excel file programmatically** nhưng không biết bắt đầu từ đâu? Có thể bạn đã nhìn chằm chằm vào một bảng tính trống và nghĩ, *“Làm sao tôi có thể chèn một bình luận vào B2 mà không mở Excel?”* Bạn không phải là người duy nhất. Trong hướng dẫn này, chúng tôi sẽ đi qua các bước chính xác để tạo một tệp `.xlsx`, rải một bình luận lên một ô bằng Smart Markers, và cuối cùng lưu kết quả vào đĩa.
@@ -189,8 +185,3 @@ Tất cả những điều này dựa trên cùng các khái niệm chúng tôi 
 Chúng tôi vừa đi qua toàn bộ vòng đời của **creating an Excel file programmatically**, từ tải mẫu, **adding a comment to a cell**, sử dụng **Smart Markers**, và cuối cùng **saving the workbook as XLSX**. Mã ngắn gọn, các khái niệm rõ ràng, và bạn có thể áp dụng nó cho bất kỳ kịch bản tự động nào—dù là báo cáo QA, tóm tắt tài chính, hay bảng điều khiển hàng ngày.
 
 Hãy thử nghiệm, điều chỉnh nội dung bình luận, thử một collection các marker, và xem bạn có thể nhanh chóng tạo ra các tệp Excel chuyên nghiệp mà không cần mở giao diện UI. Nếu gặp khó khăn, hãy để lại bình luận bên dưới; chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: जावा के साथ एक्सेल को पीडीए�
 url: /hi/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को PDF में बदलते समय फ़ॉन्ट एम्बेड कैसे करें (Java)
 
 क्या आपने कभी सोचा है **फ़ॉन्ट एम्बेड** कैसे करें ताकि आपका PDF मूल Excel शीट जैसा ही दिखे, चाहे वह किसी भी कंप्यूटर पर खुले? आप अकेले नहीं हैं—कई डेवलपर्स को यह समस्या आती है कि जेनरेटेड PDF डिफ़ॉल्ट फ़ॉन्ट्स पर वापस आ जाता है, जिससे लेआउट बिगड़ जाता है। अच्छी खबर यह है कि कुछ ही लाइनों के Aspose.Cells Java कोड से आप **Excel को PDF में बदल** सकते हैं और सभी टाइपफ़ेस को बरकरार रख सकते हैं।
@@ -222,17 +218,10 @@ PDF खोलें और **File → Properties → Fonts** देखें –
 
 ![Diagram showing the flow of how to embed fonts while converting Excel to PDF using Java](https://example.com/images/how-to-embed-fonts-flow.png "how to embed fonts flow diagram")
 
-
 ## आगे आप क्या सीख सकते हैं?
-
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
 - [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java&#58; A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Convert Excel to Optimized PDF using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

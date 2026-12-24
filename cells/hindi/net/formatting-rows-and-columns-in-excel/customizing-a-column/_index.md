@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कॉलम की प्रारूप सेटिंग को अनुकूलित करना
 
 ## परिचय
@@ -127,11 +121,3 @@ Aspose.Cells for .NET एक लाइब्रेरी है जो डेव
 हां, Aspose.Cells for .NET .NET फ्रेमवर्क और .NET कोर दोनों का समर्थन करता है।
 ### क्या मैं खरीदने से पहले Aspose.Cells आज़मा सकता हूँ?  
 हाँ, आप प्राप्त कर सकते हैं [मुफ्त परीक्षण](https://releases.aspose.com/) या अनुरोध करें [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

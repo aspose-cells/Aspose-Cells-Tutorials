@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Suivi des cellules dépendantes dans Excel
 
 ## Introduction
@@ -148,11 +142,3 @@ Absolument ! Aspose.Cells est conçu pour fonctionner efficacement avec des fic
 
 ### Puis-je acheter Aspose.Cells ?
 Oui ! Vous pouvez acheter Aspose.Cells via leur [page d'achat](https://purchase.aspose.com/buy) pour des options de licence flexibles.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

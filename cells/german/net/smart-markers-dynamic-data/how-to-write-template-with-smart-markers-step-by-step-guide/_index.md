@@ -22,10 +22,6 @@ title: Wie man eine Vorlage mit Smart‑Markern schreibt – Schritt‑für‑Sc
 url: /de/net/smart-markers-dynamic-data/how-to-write-template-with-smart-markers-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Vorlagen mit Smart Markern schreibt – Vollständiges Tutorial  
 
 Haben Sie sich jemals gefragt, **wie man Vorlagen schreibt**, die sich automatisch anhand Ihrer Daten erweitern? Sie sind nicht allein – viele Entwickler stoßen an Grenzen, wenn sie einen dynamischen Excel‑Report benötigen, aber nicht wissen, welches API‑Feature sie nutzen sollen. Die gute Nachricht? Mit Aspose.Cells Smart Markers können Sie eine einzelne Zellvorlage erstellen, hierarchische Daten binden und die Bibliothek die Zeilen für Sie wiederholen lassen. In diesem Leitfaden behandeln wir außerdem **wie man Zeilen wiederholt**, **wie man Daten bindet** und sogar **wie man Berichte erstellt**, ohne manuell durch Arbeitsblätter zu iterieren.
@@ -290,8 +286,3 @@ Experimentieren Sie gern – tauschen Sie die Datenquelle aus, fügen Sie weiter
 ---
 
 *Viel Spaß beim Coden! Wenn Sie auf Probleme stoßen, hinterlassen Sie einen Kommentar unten oder melden Sie sich auf Stack Overflow mit dem Tag `aspose-cells`. Lassen Sie uns im Austausch bleiben.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Jak přidat vlastní vlastnosti do sešitu Excel
 url: /cs/net/document-properties/how-to-add-custom-properties-to-an-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat vlastní vlastnosti do sešitu Excel
 
 Pokud potřebujete **přidat vlastní vlastnosti** do sešitu Excel, tento průvodce vám přesně ukáže, jak to provést pomocí Aspose.Cells pro .NET. Také se naučíte, jak přidat ID projektu, nastavit jméno recenzenta a později **číst vlastní vlastnosti** ze souboru.
@@ -272,8 +268,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit Excel sešit – Přidat vlastní vlastnosti a uložit jako XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [Jak získat vlastní vlastnosti dokumentu v Excelu pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Mistrovství v Excel vlastních vlastnostech pomocí Aspose.Cells .NET pro pokročilou správu dat](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

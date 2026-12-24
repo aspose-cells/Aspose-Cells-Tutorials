@@ -12,12 +12,6 @@ url: /id/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menangani File Excel Besar – Mengekstrak Label Sumbu dengan Aspose
 
 ## Pendahuluan
@@ -181,11 +175,3 @@ J: Dokumentasi resmi dan proyek contoh berisi banyak skenario tambahan.
 **Terakhir Diperbarui:** 2026-04-08  
 **Diuji Dengan:** Aspose.Cells 25.3 untuk Java  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

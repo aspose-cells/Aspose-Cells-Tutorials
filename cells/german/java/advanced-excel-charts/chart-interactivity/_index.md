@@ -50,12 +50,6 @@ url: /de/java/advanced-excel-charts/chart-interactivity/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Datenbeschriftungen zu Excel-Diagramm hinzufügen und Diagrammtyp ändern – Aspose.Cells Java
 
 Interaktive Diagramme verleihen Ihren Excel‑Berichten ein neues Maß an Erkenntnis, und **wie man Tooltips hinzufügt** macht die Informationen sofort lesbar. In diesem Tutorial lernen Sie, wie Sie **Datenbeschriftungen zu Excel‑Diagramm hinzufügen**, **den Diagrammtyp ändern** und interaktive Java‑Lösungen mit Aspose.Cells erstellen. Wir zeigen Ihnen außerdem, wie Sie Tooltips und einen einfachen Drill‑Down‑Hyperlink hinzufügen, damit Ihr Publikum die Daten tiefgehend erkunden kann.
@@ -212,12 +206,3 @@ Sie wissen jetzt, wie Sie **Datenbeschriftungen zu Excel‑Diagramm hinzufügen*
 - [Wie man Excel‑Diagramme und Datenbeschriftungen mit Aspose.Cells für Java ändert](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Excel‑Diagramm‑Achsenbeschriftungen mit Aspose.Cells Java extrahieren: Ein umfassender Leitfaden](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
 - [Blasendiagramme in Excel mit Aspose.Cells für Java erstellen: Schritt‑für‑Schritt‑Anleitung](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Формат комментариев — шрифт, цвет, выравнивание
 
 ## Введение
@@ -137,11 +131,3 @@ Aspose.Cells — это мощная библиотека для .NET, кото�
 Да, вы можете выполнить цикл по диапазону ячеек и добавлять комментарии программно, используя аналогичный подход, описанный в этом руководстве.
 ### Где я могу получить поддержку по Aspose.Cells?
 Для получения поддержки вы можете посетить форум Aspose. [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

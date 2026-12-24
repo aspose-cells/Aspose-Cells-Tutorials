@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 更改数据透视表源数据
 
 在当今数据驱动的世界中，以编程方式管理和更新 Excel 文件可以为您节省大量手动更新的时间。本教程将指导您使用 Aspose.Cells .NET 库（一个强大的 Excel 任务自动化工具）更改数据透视表中的源数据。
@@ -191,12 +184,3 @@ fstream.Close();
 - **免费试用**： [开始免费试用](https://releases.aspose.com/cells/net/)
 - **临时执照**： [申请临时执照](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

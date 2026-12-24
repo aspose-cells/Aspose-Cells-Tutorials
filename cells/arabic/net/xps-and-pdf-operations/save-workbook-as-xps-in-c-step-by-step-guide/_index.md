@@ -45,10 +45,6 @@ title: حفظ المصنف كملف XPS في C# – دليل خطوة بخطوة
 url: /ar/net/xps-and-pdf-operations/save-workbook-as-xps-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ دفتر العمل كـ XPS في C# – دليل برمجي كامل
 
 هل حاولت **save workbook as XPS** وصادفت صعوبة لأن الوثائق غير واضحة؟ لست وحدك. سواء كنت تحتاج نسخة XPS قابلة للطباعة من تقرير مالي أو كنت تجرب صيغًا قائمة على المتجهات، فإن تحويل دفتر Excel إلى مستند XPS أمر بسيط إلى حد ما—بمجرد معرفة استدعاءات API الصحيحة.
@@ -256,8 +252,3 @@ class Program
 - [Export Excel to XPS with Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-xps/)
 - [Export Excel Xps Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [Export Excel Xps Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-xps-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

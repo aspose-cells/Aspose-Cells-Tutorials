@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Clasificación del formato de visualización de datos de tablas dinámicas en .NET
 
 ## Introducción
@@ -107,11 +101,3 @@ Sí, Aspose.Cells proporciona funciones sólidas para crear y administrar tablas
 Puede consultar la información completa [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/) para obtener orientación detallada y referencias API.
 ### ¿Qué pasa si encuentro problemas?
 Si enfrenta algún problema, no dude en comunicarse con la comunidad y obtener soporte en el [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Başlık: Aspose.Cells .NET Kullanarak Özel Listelerle Excel Verilerini Sıralamada Ustalaşın
 
 ## giriiş
@@ -193,11 +186,3 @@ Veri işleme yeteneklerinizi geliştirmek için Aspose.Cells'in diğer özellikl
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Bu çözümleri bugün uygulamaya başlayın ve Excel veri yönetimi görevlerinizi Aspose.Cells for .NET ile kolaylaştırın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

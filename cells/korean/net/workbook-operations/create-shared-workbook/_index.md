@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 공유 통합 문서 만들기
 
 ## 소개
@@ -89,11 +83,3 @@ Aspose.Cells는 무료 체험판을 제공합니다. 하지만 계속 사용하�
 물론입니다! Aspose.Cells는 대용량 데이터 세트를 효율적으로 처리하도록 설계되었습니다.
 ### Aspose.Cells에 대한 지원은 어디에서 받을 수 있나요?  
 지원 포럼에 접속할 수 있습니다 [여기](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

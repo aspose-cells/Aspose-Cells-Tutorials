@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # الوصول إلى أقصى نطاق عرض في مصنفات Excel باستخدام Aspose.Cells Java
 ## مقدمة
 قد يكون التنقل بين مصنفات Excel الكبيرة أمرًا شاقًا، خاصةً عند الحاجة إلى تحديد أقصى نطاق عرض لورقة العمل. يستخدم هذا البرنامج التعليمي Aspose.Cells for Java للوصول إلى هذا الجانب المهم وفهمه بكفاءة.
@@ -118,11 +111,3 @@ System.out.println("Maximum Display Range: " + range.getRefersTo());
 - **نسخة تجريبية مجانية:** [تنزيلات النسخة التجريبية المجانية من Aspose](https://releases.aspose.com/cells/java/)
 - **رخصة مؤقتة:** [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم:** [مجتمع دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

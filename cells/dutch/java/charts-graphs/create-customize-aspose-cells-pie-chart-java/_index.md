@@ -44,10 +44,6 @@ url: /nl/java/charts-graphs/create-customize-aspose-cells-pie-chart-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een taartdiagram in Java met Aspose.Cells
 
 ## Inleiding
@@ -272,12 +268,3 @@ Je hebt nu een volledige, end‑to‑end handleiding voor **create pie chart jav
 - [Excel-diagramgegevenslabels aanpassen met Aspose.Cells voor Java&#58; Een stapsgewijze handleiding](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [Dynamische Excel-diagrammen maken met Aspose.Cells Java&#58; Een uitgebreide gids voor ontwikkelaars](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Excel-werkboeken maken en aanpassen met Aspose.Cells Java&#58; Een stapsgewijze handleiding](/cells/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

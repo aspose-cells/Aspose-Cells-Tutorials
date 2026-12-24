@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้างและจัดการเวิร์กบุ๊ก Excel ด้วย Aspose.Cells สำหรับ Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -156,12 +149,3 @@ workbook.save(dataDir + "OUT_NamedRanges_out.xls");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 สำรวจแหล่งข้อมูลเหล่านี้เพื่อทำความเข้าใจและใช้งาน Aspose.Cells ใน Java ได้อย่างลึกซึ้งยิ่งขึ้น ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

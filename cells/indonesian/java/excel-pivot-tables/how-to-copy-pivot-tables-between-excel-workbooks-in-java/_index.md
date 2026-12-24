@@ -63,10 +63,6 @@ title: Cara menyalin tabel pivot antar workbook Excel di Java
 url: /id/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyalin tabel pivot antara workbook Excel di Java
 
 Jika Anda perlu **how to copy pivot** tabel dari satu file Excel ke file lainnya, panduan ini memberikan solusi siap‑jalankan. Pada akhir dua kalimat pertama Anda akan tahu persis panggilan API mana yang mempertahankan definisi pivot saat menyalin rentang data.
@@ -261,8 +257,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik
 - [Cara Membuat Tabel Pivot di Excel Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Cara Menyalin Beberapa Kolom di Excel Menggunakan Aspose.Cells Java: Panduan Lengkap](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Menyalin Gambar Antara Lembar di Excel Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

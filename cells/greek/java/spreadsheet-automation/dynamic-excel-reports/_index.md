@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δυναμικές αναφορές Excel
-
 
 Οι δυναμικές αναφορές Excel είναι ένας ισχυρός τρόπος για να παρουσιάζετε δεδομένα που μπορούν να προσαρμόζονται και να ενημερώνονται καθώς αλλάζουν τα δεδομένα σας. Σε αυτόν τον οδηγό, θα εξερευνήσουμε πώς να δημιουργείτε δυναμικές αναφορές Excel χρησιμοποιώντας το Aspose.Cells για Java API. 
 
@@ -88,7 +81,6 @@ worksheet.calculateFormula(true);
 
 Τώρα, έχετε τη βάση για να δημιουργήσετε δυναμικές αναφορές προσαρμοσμένες στις συγκεκριμένες ανάγκες σας. Πειραματιστείτε με διαφορετικές λειτουργίες και θα είστε στο σωστό δρόμο για τη δημιουργία ισχυρών αναφορών Excel που βασίζονται σε δεδομένα.
 
-
 ## Συχνές ερωτήσεις
 
 ### 1. Ποιο είναι το πλεονέκτημα της χρήσης του Aspose.Cells για Java;
@@ -110,12 +102,3 @@ worksheet.calculateFormula(true);
 ### 5. Μπορώ να εξάγω δυναμικές αναφορές σε άλλες μορφές;
 
 Ναι, το Aspose.Cells για Java σάς επιτρέπει να εξάγετε τις δυναμικές αναφορές Excel σε διάφορες μορφές, όπως PDF, HTML και άλλες, για εύκολη κοινή χρήση και διανομή.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

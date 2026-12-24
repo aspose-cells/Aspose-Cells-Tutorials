@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить групповое поле на рабочий лист в Excel
 
 ## Введение
@@ -151,11 +145,3 @@ Aspose.Cells — это библиотека .NET для управления ф
 Да! Вы можете попробовать бесплатно, посетив [Бесплатная пробная версия Aspose](https://releases.aspose.com/).
 ### Где я могу найти дополнительные ресурсы или поддержку для Aspose.Cells?
 The [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9) — это отличное место, где можно обратиться за помощью и поделиться знаниями с сообществом.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

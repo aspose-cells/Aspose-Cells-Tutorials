@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java onder de knie krijgen: afbeeldingvoorkeuren instellen voor HTML-conversie
 
 ## Invoering
@@ -162,12 +155,3 @@ Voor verdere verkenning kunt u de andere conversieopties bekijken die Aspose.Cel
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met Aspose.Cells voor Java en transformeer de manier waarop u Excel-gegevens verwerkt in het digitale tijdperk!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

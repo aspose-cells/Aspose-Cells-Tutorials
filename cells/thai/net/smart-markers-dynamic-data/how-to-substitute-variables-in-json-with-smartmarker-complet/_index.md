@@ -22,10 +22,6 @@ title: วิธีแทนที่ตัวแปรใน JSON ด้วย 
 url: /th/net/smart-markers-dynamic-data/how-to-substitute-variables-in-json-with-smartmarker-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแทนที่ตัวแปรใน JSON ด้วย SmartMarker – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีแทนที่ตัวแปร** ภายใน payload ของ JSON โดยไม่ต้องเขียน parser เองหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์การบูรณาการ—เช่น ใบแจ้งหนี้, ระบบกำหนดราคา, หรือไฟล์การกำหนดค่าที่เปลี่ยนแปลงได้—คุณต้องแทรกค่าที่รันไทม์, ใช้เงื่อนไขง่าย ๆ, และอาจทำการคูณอย่างรวดเร็วด้วย บทแนะนำนี้จะแสดงให้คุณเห็น **วิธีแทนที่ตัวแปร** โดยใช้ไลบรารี SmartMarker ทั้งหมดนี้โดยยังคงทำให้ JSON สะอาดและอ่านง่าย
@@ -227,8 +223,3 @@ Generated JSON:
 - สำรวจไลบรารีเทมเพลตอื่น ๆ (เช่น Handlebars.NET) เพื่อเปรียบเทียบ, โดยเฉพาะหากคุณต้องการไวยากรณ์ที่หลากหลายกว่า.
 
 มีคำถามหรือกรณีการใช้งานเฉพาะที่คุณกำลังเผชิญอยู่? แสดงความคิดเห็นด้านล่าง, แล้วเรามาแก้ไขปัญหาร่วมกัน. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

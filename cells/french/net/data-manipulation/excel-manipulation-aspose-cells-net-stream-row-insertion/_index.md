@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la manipulation de fichiers Excel avec Aspose.Cells .NET : création de flux et insertion de lignes
 
 Dans un monde où les données sont omniprésentes, la gestion programmatique des fichiers Excel est une tâche courante pour de nombreux développeurs. Qu'il s'agisse d'automatiser des rapports ou d'intégrer des systèmes, gérer efficacement des documents Excel peut s'avérer complexe sans les outils appropriés. Ce tutoriel vous guidera dans l'utilisation de la puissante bibliothèque Aspose.Cells pour .NET pour créer des flux de fichiers et insérer des lignes avec des options de formatage dans des fichiers Excel.
@@ -208,12 +201,3 @@ Essayez d’implémenter ces solutions dans vos projets et voyez la différence 
 - **Achat et essai**:Accédez à différentes options de licence via [Achat Aspose](https://purchase.aspose.com/buy) et [Essais gratuits](https://releases.aspose.com/cells/net/).
 
 Pour plus d'assistance, visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9)Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

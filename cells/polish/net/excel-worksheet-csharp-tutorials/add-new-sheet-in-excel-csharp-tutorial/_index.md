@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj nowy arkusz w samouczku Excel C#
 
 ## Wstęp
@@ -134,11 +128,3 @@ Oczywiście! Możesz stosować style, formaty, a nawet formuły do swoich arkusz
 
 ### Gdzie mogę znaleźć więcej informacji i pomoc?  
 Możesz zbadać [dokumentacja](https://reference.aspose.com/cells/net/) aby uzyskać szczegółowe przewodniki i dołączyć do społeczności wsparcia [forum](https://forum.aspose.com/c/cells/9). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

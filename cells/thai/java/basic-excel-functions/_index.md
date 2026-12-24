@@ -47,12 +47,6 @@ url: /th/java/basic-excel-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ฟังก์ชัน Excel พื้นฐาน
 
 ## แนะนำฟังก์ชัน Excel พื้นฐาน
@@ -105,8 +99,6 @@ Aspose.Cells รองรับ **50+** รูปแบบการนำเข�
 ### [บทแนะนำฟังก์ชันวันที่ Excel](./excel-date-functions-tutorial/)
 เรียนรู้ฟังก์ชันวันที่ Excel ด้วย Aspose.Cells for Java สำรวจบทแนะนำขั้นตอนพร้อมซอร์สโค้ด
 
-{{< blocks/products/products-backtop-button >}}
-
 ## คำถามที่พบบ่อย
 
 **Q: ฟังก์ชัน Excel พื้นฐานใดที่ควรใช้เพื่อรวมค่าตัวเลขในคอลัมน์?**  
@@ -134,9 +126,3 @@ A: ไม่, Aspose.Cells มีเอนจินสูตรของตน�
 - [การจัดการเวิร์กบุ๊ก Excel อย่างมีประสิทธิภาพใน Java ด้วย Aspose.Cells](/cells/java/workbook-operations/excel-workbook-manipulation-java-aspose-cells/)
 - [บทแนะนำการจัดการข้อมูล Excel สำหรับ Aspose.Cells Java](/cells/java/data-manipulation/)
 - [บทแนะนำการทำงานอัตโนมัติและการประมวลผลเป็นชุดของ Excel สำหรับ Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

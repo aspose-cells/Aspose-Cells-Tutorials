@@ -29,10 +29,6 @@ title: สร้าง Excel จากเทมเพลต – เพิ่ม�
 url: /th/net/templates-reporting/create-excel-from-template-add-data-image-save-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel จากเทมเพลต – คู่มือ C# ฉบับสมบูรณ์
 
 ต้อง **สร้าง Excel จากเทมเพลต** ด้วย C# หรือไม่? คุณไม่ได้อยู่คนเดียว—หลาย ๆ นักพัฒนาต้องเผชิญกับอุปสรรคนี้เมื่อต้องทำอัตโนมัติรายงาน ใบแจ้งหนี้ หรือแดชบอร์ด ในบทเรียนนี้เราจะพาคุณผ่านโซลูชันแบบครบวงจรที่แสดงให้เห็นวิธีโหลดเทมเพลต, **เพิ่มข้อมูลลงใน Excel**, แทรก **รูปภาพลงใน Excel**, และสุดท้าย **บันทึกเวิร์กบุ๊กเป็น XLSX** เพื่อให้คุณสามารถส่งไฟล์ให้ผู้ใช้หรือระบบ downstream ได้
@@ -98,15 +94,8 @@ Worksheet sheet = workbook.Worksheets[0];
 
 เมื่อเวิร์กบุ๊กอยู่ในหน่วยความจำแล้ว ขั้นตอนต่อไปคือ **เพิ่มข้อมูลลงใน Excel**. สมมติว่าคุณมีรายการตัวเลขยอดขายที่ต้องใส่ลงในตารางที่เริ่มที่เซลล์ `A2`. นี่คือตัวอย่างโค้ดสั้น ๆ ที่ทำเช่นนั้น:
 
-
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [How to Insert Images into Excel using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

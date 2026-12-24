@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So steuern Sie Kommentare im .NET-HTML-Export mit Aspose.Cells
 
 ## Einführung
@@ -174,11 +167,3 @@ Entdecken Sie weitere Funktionen von Aspose.Cells, um Ihre Anwendungen weiter zu
 - **Kostenlose Testversion:** [Erste Schritte](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz:** [Hier anfordern](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** [Aspose-Unterstützung](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

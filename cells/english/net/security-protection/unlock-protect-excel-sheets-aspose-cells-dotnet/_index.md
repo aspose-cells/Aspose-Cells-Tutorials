@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Unlock & Protect Excel Sheets with Aspose.Cells in C#: A Complete Guide
 
 ## Introduction
@@ -205,11 +198,3 @@ As next steps, explore more advanced features of Aspose.Cells or integrate these
 - [Purchase a License](https://purchase.aspose.com/buy)
 - [Free Trial Offer](https://releases.aspose.com/cells/net/)
 - [Request a Temporary License](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

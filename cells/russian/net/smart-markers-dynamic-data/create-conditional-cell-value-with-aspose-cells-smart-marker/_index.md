@@ -56,10 +56,6 @@ title: Создание условного значения ячейки с по
 url: /ru/net/smart-markers-dynamic-data/create-conditional-cell-value-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание условного значения ячейки с помощью Aspose.Cells Smart Marker
 
 Задумывались ли вы когда‑нибудь, как **создать условное значение ячейки** в файле Excel без написания миллионов строк VBA? Вы не одиноки. Многие разработчики должны заполнять шаблоны в соответствии с бизнес‑правилами — например, цены «Premium» vs. «Standard» — при этом сохраняя книгу Excel чистой и поддерживаемой.
@@ -256,8 +252,3 @@ namespace ConditionalCellDemo
 - [Создание динамических отчетов Excel с помощью Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Заполнение Excel данными с помощью Aspose.Cells и Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Как получить доступ к ячейке Excel по имени с помощью Aspose.Cells для .NET&#58; пошаговое руководство](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

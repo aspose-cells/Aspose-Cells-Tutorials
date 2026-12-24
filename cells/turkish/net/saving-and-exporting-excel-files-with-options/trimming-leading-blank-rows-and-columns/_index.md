@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dışa Aktarma Sırasında Önde Gelen Boş Satır ve Sütunları Kesme
 
 ## giriiş
@@ -89,11 +83,3 @@ CSV, XLSX, PDF ve daha fazlası dahil olmak üzere çeşitli formatlara aktarabi
 Çeşitli öğreticileri ve belgeleri inceleyebilirsiniz [Aspose.Cells Belgeler sitesi](https://reference.aspose.com/cells/net/).
 ### Aspose.Cells ile ilgili sorunlarla karşılaşırsam ne yapmalıyım?
 Destek ve tavsiye almak için şuraya başvurabilirsiniz: [Aspose Forum](https://forum.aspose.com/c/cells/9) Topluluktan yardım almak.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

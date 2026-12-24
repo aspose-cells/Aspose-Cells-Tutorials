@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel Sayfasında Arka Plan Resmi Nasıl Ayarlanır
 
 ## giriiş
@@ -196,11 +189,3 @@ Aspose.Cells for .NET hakkında daha fazla bilgi ve kaynak için:
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kapsamlı kılavuz, Aspose.Cells for .NET kullanarak bir Excel sayfasında arka plan resmi ayarlama özelliğini başarıyla uygulamanıza yardımcı olacaktır. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

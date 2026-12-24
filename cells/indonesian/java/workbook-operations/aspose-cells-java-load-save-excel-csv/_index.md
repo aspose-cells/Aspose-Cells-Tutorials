@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Memuat dan Menyimpan Excel sebagai CSV Menggunakan Aspose.Cells untuk Java
 ## Bevezetés
 Mengonversi kumpulan data Excel ke format teks seperti CSV sambil mempertahankan detail tertentu seperti pemisah bisa jadi sulit. Panduan lengkap ini menunjukkan cara menggunakan Aspose.Cells untuk Java untuk memuat, mengonfigurasi, dan menyimpan buku kerja Excel sebagai file CSV secara efisien. Di akhir tutorial ini, Anda akan menguasai proses ini dalam aplikasi Java Anda.
@@ -124,11 +117,3 @@ Jelajahi lebih lanjut fitur Aspose.Cells seperti manipulasi data dan pemformatan
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

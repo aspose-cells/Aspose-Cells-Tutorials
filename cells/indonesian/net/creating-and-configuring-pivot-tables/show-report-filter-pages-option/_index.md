@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tampilkan Opsi Halaman Filter Laporan di .NET
 
 ## Bevezetés
@@ -110,11 +104,3 @@ Ya, Anda dapat mencoba Aspose.Cells dengan uji coba gratis. Temukan [itt](https:
 Anda bisa mendapatkan dukungan melalui [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9).
 ### Hol vásárolhatok Aspose.Cells-t?
 Anda dapat membeli lisensi langsung di [weboldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

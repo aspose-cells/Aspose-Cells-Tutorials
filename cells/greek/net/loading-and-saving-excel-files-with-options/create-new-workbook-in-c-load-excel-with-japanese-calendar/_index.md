@@ -24,10 +24,6 @@ title: Δημιουργία Νέου Φύλλου Εργασίας σε C# – �
 url: /el/net/loading-and-saving-excel-files-with-options/create-new-workbook-in-c-load-excel-with-japanese-calendar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Νέου Φύλλου Εργασίας σε C# – Φόρτωση Excel με Ιαπωνικό Ημερολόγιο
 
 Ποτέ χρειάστηκε να **δημιουργήσετε νέο βιβλίο εργασίας** σε C# αλλά δεν ήσασταν σίγουροι πώς να κάνετε το Excel να σέβεται το Ιαπωνικό ημερολόγιο; Δεν είστε μόνοι. Σε πολλές επιχειρηματικές περιπτώσεις λαμβάνετε υπολογιστικά φύλλα που αποθηκεύουν ημερομηνίες στο σύστημα των Ιαπωνικών εποχών, και η εξαγωγή αυτών των ημερομηνιών σωστά μπορεί να μοιάζει με αποκρυπτογράφηση μυστικού κώδικα.
@@ -231,8 +227,3 @@ Japanese date in A1 → 2021-05-12
 Πειραματιστείτε—αντικαταστήστε το `CalendarType.Japanese` με `CalendarType.Hijri` ή `CalendarType.Gregorian` και παρακολουθήστε τον ίδιο κώδικα να προσαρμόζεται αυτόματα. Αν αντιμετωπίσετε προβλήματα, αφήστε ένα σχόλιο παρακάτω ή ελέγξτε την τεκμηρίωση του Aspose.Cells για πιο βαθιές πληροφορίες API.
 
 Καλό κώδικα, και απολαύστε τη μετατροπή των μυστηριωδών Ιαπωνικών ημερομηνιών εποχής σε καθαρές τιμές .NET `DateTime`!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

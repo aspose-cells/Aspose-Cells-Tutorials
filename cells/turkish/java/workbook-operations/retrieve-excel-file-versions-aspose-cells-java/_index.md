@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells Kullanarak Excel Dosya Sürümlerini Nasıl Alırsınız: Geliştiricinin Kılavuzu
 
 ## giriiş
@@ -225,11 +218,3 @@ Bu çözümü projelerinizde uygulamaya başlamaya hazır mısınız? Bugün den
    - Evet, kullanabilirsiniz `Workbook` bir ile `LoadOptions` şifreleri belirtmek için nesne.
 3. **Farklı Excel sürümleriyle çalışırken karşılaşılan yaygın tuzaklar nelerdir?**
    - VBA projeleri veya makroların işlenmesi gibi sürümler arasındaki dosya formatı özelliklerindeki farklılıkların farkında olun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

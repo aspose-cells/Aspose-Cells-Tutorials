@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Βελτίωση οπτικών στοιχείων Excel: Εφαρμογή εφέ αντανάκλασης σε σχήματα χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -189,12 +182,3 @@ A5: Επισκεφθείτε το φόρουμ του Aspose και τους σ�
 - **Δωρεάν δοκιμή:** [Δοκιμάστε το Aspose δωρεάν.](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια:** [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ υποστήριξης:** [Υποστήριξη Κοινότητας Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

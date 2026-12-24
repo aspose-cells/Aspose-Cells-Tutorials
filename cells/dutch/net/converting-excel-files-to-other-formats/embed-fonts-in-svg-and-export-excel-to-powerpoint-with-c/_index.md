@@ -48,10 +48,6 @@ title: Lettertypen insluiten in SVG en Excel exporteren naar PowerPoint met C#
 url: /nl/net/converting-excel-files-to-other-formats/embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertypen insluiten in SVG en Excel exporteren naar PowerPoint met C#
 
 Als je **lettertypen in SVG moet insluiten** tijdens het werken met Excel‑bestanden in C#, laat deze gids je een volledige end‑to‑end‑oplossing zien. Je leert ook hoe je **Excel naar PowerPoint exporteert**, **werkmap opslaat als SVG**, en **Excel vult vanuit JSON** met Aspose.Cells voor .NET.
@@ -229,8 +225,6 @@ Smart Marker scant het sjabloon op plaatsaanduidingen omgeven door `${}`. Wannee
 
 Hieronder vind je een minimale console‑applicatie die alle vier scenario’s in één uitvoerbaar bestand demonstreert. Je kunt het uitvoeren nadat je de bestandspaden hebt aangepast.
 
-
-
 ## Wat kun je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -238,8 +232,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe lettertypen in SVG insluiten bij het converteren van Excel‑bestanden naar SVG en PowerPoint](/cells/english/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
 - [Werkmap opslaan als PDF met aangepaste lettertypen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Lettertypen insluiten in HTML – Werkmap exporteren naar HTML met Aspose.Cells](/cells/english/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

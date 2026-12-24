@@ -5,13 +5,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optymalizacja wydajności programu Excel z Aspose.Cells dla platformy .NET
 
 Efektywne przetwarzanie dużych plików Excel wymaga specjalistycznych technik zarządzania zużyciem pamięci i optymalizacji szybkości wykonywania. Aspose.Cells for .NET oferuje wiele podejść do zwiększania wydajności podczas pracy z rozległymi arkuszami kalkulacyjnymi. Te samouczki przeprowadzą Cię przez praktyczne strategie optymalizacji, które mogą znacznie poprawić responsywność Twojej aplikacji i wykorzystanie zasobów.
@@ -19,7 +12,6 @@ Efektywne przetwarzanie dużych plików Excel wymaga specjalistycznych technik z
 Dowiesz się, jak wdrażać opcje ładowania pamięciowo wydajne, optymalizować obliczenia formuł, wykorzystywać możliwości wielowątkowości, kompresować skoroszyty i obsługiwać duże zestawy danych za pomocą interfejsu API LightCells. Te techniki wydajności są niezbędne dla aplikacji klasy korporacyjnej, które przetwarzają znaczne ilości danych lub muszą być skalowalne wydajnie. Stosując te metody optymalizacji, możesz skrócić czas przetwarzania, zminimalizować wykorzystanie pamięci i tworzyć bardziej responsywne rozwiązania automatyzacji programu Excel.
 
 Niezależnie od tego, czy chcesz zmniejszyć rozmiar pliku, poradzić sobie z wyjątkami OutOfMemoryExceptions czy poprawić wydajność obliczeń, te samouczki dostarczają praktycznych, opartych na kodzie rozwiązań typowych problemów z wydajnością podczas pracy z plikami programu Excel w aplikacjach .NET.
-
 
 ## Samouczki optymalizacji wydajności
 
@@ -82,13 +74,3 @@ Dowiedz się, jak optymalizować prefiksy cudzysłowów w arkuszach kalkulacyjny
 
 ### [Jak rozwiązać OutOfMemoryException w Aspose.Cells dla .NET: obsługa dużych plików Excela](./resolve-outofmemoryexception-aspose-cells-large-excel-files)
 Dowiedz się, jak obsługiwać duże pliki programu Excel bez napotykania wyjątku OutOfMemoryException, korzystając z Aspose.Cells dla platformy .NET. Zoptymalizuj wykorzystanie pamięci i zapewnij płynne przetwarzanie danych dzięki naszemu przewodnikowi krok po kroku.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

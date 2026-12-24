@@ -49,10 +49,6 @@ title: Aspose.Cells ile Java’da Pivot Tablosu Nasıl Kopyalanır – Adım Ad�
 url: /tr/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose.Cells ile pivot tablo nasıl kopyalanır – adım adım rehber
 
 Java uygulamasında **pivot tablo nasıl kopyalanır** ihtiyacınız varsa, bu rehber size tam adımları gösterir. Rapor motoru oluşturuyor ya da veri aktarımını otomatikleştiriyor olsanız da, pivot tablonun tanımını ve verilerini koruyarak aralığı yeni sayfaya nasıl kopyalayacağınızı göreceksiniz.
@@ -234,8 +230,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Java'da aralığı kopyala ve pivot tabloyu koru](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
 - [Java'da Yeni Çalışma Kitabı Oluştur – Pivot Tablo Kopyalama Tam Rehberi](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
 - [Çalışma Kitapları Arasında Pivot Tablo Kopyala – Adım Adım Java Rehberi](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

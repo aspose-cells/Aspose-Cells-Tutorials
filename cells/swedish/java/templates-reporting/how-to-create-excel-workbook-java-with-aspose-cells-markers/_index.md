@@ -69,10 +69,6 @@ title: Hur man skapar en Excel‑arbetsbok i Java med Aspose.Cells‑markörer
 url: /sv/java/templates-reporting/how-to-create-excel-workbook-java-with-aspose-cells-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du en Excel-arbetsbok i Java med Aspose.Cells-markörer
 
 Om du behöver **create Excel workbook Java** kod som skriver en JSON-array i en enda cell, visar den här handledningen exakt hur du gör. Med Aspose.Cells smart markers kan du behandla en hel array som ett värde, vilket undviker manuella loopar och cell‑för‑cell‑skrivningar.
@@ -232,8 +228,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Exportera Excel-arbetsbok som bild med Aspose.Cells för Java: En steg‑för‑steg‑guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Hur man skapar och sparar en Excel‑arbetsbok som SVG med Aspose.Cells för Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

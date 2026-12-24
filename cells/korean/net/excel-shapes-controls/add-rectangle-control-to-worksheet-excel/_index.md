@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크시트에 사각형 컨트롤 추가
 
 ## 소개
@@ -108,11 +102,3 @@ excelbook.Save(dataDir + "book1.out.xls");
 예, 특정 행과 열에 사각형을 배치하거나 다음을 사용할 수 있습니다. `PlacementType` 고정 방법을 제어합니다.
 ### Aspose.Cells에 대한 무료 체험판이 있나요?  
 네, 당신은 얻을 수 있습니다 [무료 체험](https://releases.aspose.com/) 구매하기 전에 웹사이트에서 도서관의 기능을 테스트해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

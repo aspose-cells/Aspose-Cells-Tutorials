@@ -37,10 +37,6 @@ title: Vytvořte Excel list z DataTable v C# – krok za krokem průvodce
 url: /cs/net/excel-data-export-retrieval/create-excel-sheet-from-a-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření listu Excel z DataTable v C# – krok za krokem průvodce
 
 Pokud potřebujete **vytvořit list Excel** z `DataTable` v C#, tento průvodce vám ukáže přesně, jak na to. Uvidíte, jak **exportovat datatable do Excelu**, přidávat řádky, řešit duplicitní názvy listů a nakonec **uložit sešit jako xlsx**.
@@ -246,8 +242,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit a uložit sešit Excel jako ODS pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Jak vytvořit a uložit sešit Excel jako SVG pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java | Průvodce operacemi sešitu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

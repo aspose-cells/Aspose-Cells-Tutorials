@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak Excel'de Yazı Tipi Boyutunu Ayarlama: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -189,12 +182,3 @@ Becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu çözümleri b
 - **İndirmek:** Java için Aspose.Cells'in en son sürümüne şuradan erişin: [yayın sayfası](https://releases.aspose.com/cells/java/).
 - **Satın almak:** Lisansı doğrudan şu adresten satın alın: [satın alma sayfası](https://purchase.aspose.com/buy) eğer tam erişime ihtiyacınız varsa.
 - **Ücretsiz Deneme:** İndirerek ücretsiz denemeye başlayın
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

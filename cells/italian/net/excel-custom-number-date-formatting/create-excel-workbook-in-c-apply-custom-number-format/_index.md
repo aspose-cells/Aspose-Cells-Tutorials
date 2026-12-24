@@ -34,10 +34,6 @@ title: Crea cartella di lavoro Excel in C# – Applica formato numerico personal
 url: /it/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea una cartella di lavoro Excel in C# – Applica un formato numerico personalizzato
 
 Creare una cartella di lavoro Excel in C# è più semplice di quanto pensi. In questa guida ti accompagneremo nell'applicare un formato numerico personalizzato, formattare una cella in notazione scientifica, impostare lo stile della cella programmaticamente e, infine, salvare la cartella di lavoro in un file xlsx.
@@ -233,8 +229,3 @@ Abbiamo appena **create excel workbook** da zero, **apply custom number format**
 - [Come creare e salvare una cartella di lavoro Excel come ODS usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Crea e salva una cartella di lavoro Excel Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Crea e salva una cartella di lavoro Excel PDF Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

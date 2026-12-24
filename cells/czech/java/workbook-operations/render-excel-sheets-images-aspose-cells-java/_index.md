@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vykreslit excelovské listy jako obrázky pomocí Aspose.Cells pro Javu
 ## Zavedení
 Máte potíže s vizualizací dat z Excelu ve vašich aplikacích v Javě? Tato příručka vás naučí, jak vykreslit excelové listy do obrázků pomocí výkonné knihovny Aspose.Cells pro Javu. Ať už jste vývojář, který vylepšuje funkce pro tvorbu sestav, nebo chcete bezproblémově integrovat vizuály z Excelu, tento tutoriál vás provede každým krokem.
@@ -145,11 +138,3 @@ Naučili jste se, jak vykreslovat excelové listy jako obrázky pomocí Aspose.C
 - **Bezplatná zkušební verze:** [Bezplatné zkušební verze Aspose](https://releases.aspose.com/cells/java/)
 - **Dočasná licence:** [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 S těmito nástroji a tipy jste na dobré cestě k zvládnutí vykreslování excelových tabulek v Javě s Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

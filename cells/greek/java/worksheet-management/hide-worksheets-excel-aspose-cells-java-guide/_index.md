@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Απόκρυψη φύλλων εργασίας Excel χρησιμοποιώντας το Aspose.Cells Java: Οδηγός βήμα προς βήμα
 
 Η διαχείριση υπολογιστικών φύλλων είναι απαραίτητη στο σημερινό περιβάλλον που βασίζεται σε δεδομένα, είτε είστε διευθυντής γραφείου είτε προγραμματιστής λογισμικού. Υπάρχουν φορές που ορισμένες πληροφορίες μέσα σε ένα αρχείο Excel πρέπει να αποκρυφθούν για λόγους ασφαλείας ή απλότητας. Αυτός ο οδηγός θα σας καθοδηγήσει στην απόκρυψη φύλλων εργασίας σε αρχεία Excel χρησιμοποιώντας το Aspose.Cells Java, εξοπλίζοντάς σας με ισχυρά εργαλεία και τεχνικές.
@@ -145,11 +138,3 @@ workbook.save(outDir + "/HideUnhideWorksheet_out.xls");
 - [Δωρεάν δοκιμή](https://releases.aspose.com/cells/java/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

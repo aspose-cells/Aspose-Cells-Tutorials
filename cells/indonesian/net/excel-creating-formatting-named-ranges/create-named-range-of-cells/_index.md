@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Rentang Sel Bernama di Excel
 
 ## Bevezetés
@@ -153,11 +147,3 @@ Aspose.Cells terutama mendukung bahasa .NET seperti C#, VB.NET, dan banyak lagi.
 
 ### Di mana saya dapat menemukan dokumentasi tambahan untuk Aspose.Cells?
 Anda dapat menemukan dokumentasi dan contoh yang luas di [Aspose.Cells dokumentációs oldal](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

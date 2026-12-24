@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir fonte padrão para opções de salvamento de PDF
 
 ## Introdução
@@ -110,11 +104,3 @@ Com certeza! O Aspose.Cells permite converter arquivos do Excel para vários for
 O Aspose.Cells é um produto comercial, mas você pode experimentá-lo gratuitamente com uma versão de teste limitada. Para obter a funcionalidade completa, você precisará adquirir uma licença.
 ### Onde posso encontrar suporte para o Aspose.Cells?
 Você pode encontrar suporte para Aspose.Cells visitando o [Fórum Aspose](https://forum.aspose.com/c/cells/9), onde você pode fazer perguntas e compartilhar ideias com outros usuários e desenvolvedores.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

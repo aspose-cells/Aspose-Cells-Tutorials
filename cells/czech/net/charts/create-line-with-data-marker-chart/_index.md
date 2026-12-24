@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte spojnicový graf s datovými značkami v Aspose.Cells
 
 Tento tutoriál ukazuje, jak vytvořit spojnicový graf s datovými značkami v sešitu aplikace Excel pomocí Aspose.Cells pro .NET. Naučíte se, jak generovat náhodná data, vkládat je do listu a konfigurovat vizuálně atraktivní graf s přizpůsobitelnými styly. Průvodce zahrnuje vše od nastavení sešitu až po uložení finálního souboru. Ať už automatizujete sestavy aplikace Excel nebo vylepšujete vizualizaci dat, tento podrobný příklad vám pomůže bez námahy implementovat spojnicové grafy pomocí jazyka C#.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/create-line-with-data-marker-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci:  
 
 Chcete-li ve svém projektu použít Aspose.Cells pro .NET, postupujte takto:  
@@ -54,11 +43,3 @@ Pro bezplatnou zkušební verzi navštivte [Bezplatná zkušební verze Aspose](
 Chcete-li zakoupit licenci, přejděte na [Nákupní stránka Aspose](https://purchase.aspose.com/buy).  
 Úplnou dokumentaci naleznete na [Dokumentace k Aspose.Cells pro .NET](https://docs.aspose.com/cells/net/).  
 Chcete-li si prohlédnout kompletní referenci API, podívejte se na [Referenční příručka k Aspose.Cells pro .NET API](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

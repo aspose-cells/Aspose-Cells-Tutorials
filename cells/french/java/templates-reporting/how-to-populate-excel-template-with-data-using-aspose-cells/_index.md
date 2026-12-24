@@ -50,10 +50,6 @@ title: Comment remplir un modèle Excel avec des données en utilisant Aspose.Ce
 url: /fr/java/templates-reporting/how-to-populate-excel-template-with-data-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment remplir un modèle Excel avec des données en utilisant Aspose.Cells
 
 Si vous devez **remplir un modèle Excel avec des données**, ce guide vous montre exactement comment le faire. Vous verrez également comment **générer un rapport Excel à partir d'un modèle** une fois les marqueurs résolus, afin de pouvoir livrer un classeur final aux utilisateurs ou aux systèmes en aval.
@@ -266,8 +262,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Liaison de données de modèle dans Excel : remplir les modèles avec C#](/cells/english/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
 - [Exporter des données vers Excel : remplir un modèle à partir d'un tableau en C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [répéter des données dans Excel – Remplir le modèle avec SmartMarker](/cells/english/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

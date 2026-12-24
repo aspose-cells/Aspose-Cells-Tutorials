@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impor Data Massal Excel
-
 
 Dalam panduan lengkap ini, kami akan memandu Anda melalui proses melakukan impor data massal dari Excel menggunakan Aspose.Cells for Java API yang canggih. Baik Anda menangani kumpulan data besar atau hanya ingin menyederhanakan pemrosesan data, tutorial langkah demi langkah dengan contoh kode sumber ini akan membantu Anda mencapai tujuan secara efisien.
 
@@ -101,11 +94,3 @@ Tentu saja! Aspose.Cells untuk Java mendukung impor dan ekspor data ke dan dari 
 Ya, silakan tinjau informasi lisensi di situs web Aspose untuk detail tentang lisensi dan harga.
 
 Jangan ragu untuk mengeksplorasi lebih jauh dan mengadaptasi contoh kode untuk memenuhi kebutuhan spesifik Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen Sie die Verzeichniserstellung und Formgestaltung in Excel mit Aspose.Cells für .NET
 
 ## Einführung
@@ -222,11 +215,3 @@ In diesem Tutorial haben wir untersucht, wie Java effektiv in Aspose.Cells für 
 
 3. **Kann ich den Strichstil über die vordefinierten Optionen in Aspose.Cells hinaus anpassen?**
    - Obwohl es Standardstile wie „durchgezogen“ oder „gestrichelt“ gibt, erfordern Anpassungen möglicherweise zusätzliche Logik außerhalb der integrierten Methoden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

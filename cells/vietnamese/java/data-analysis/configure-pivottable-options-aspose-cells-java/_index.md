@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cấu hình tùy chọn PivotTable với Aspose.Cells cho Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -167,11 +160,3 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng khác n
 - **Dùng thử miễn phí**: Kiểm tra các tính năng với một [phiên bản dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 
 Hướng dẫn này sẽ giúp bạn khai thác toàn bộ tiềm năng của Aspose.Cells for Java trong việc cấu hình PivotTable hiệu quả. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

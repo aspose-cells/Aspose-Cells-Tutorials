@@ -22,10 +22,6 @@ title: C#でピボットテーブルをコピーする – 完全ステップバ
 url: /ja/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でピボットテーブルをコピーする – 完全ステップバイステップガイド
 
 Ever needed to **copy pivot table** from one workbook to another and wondered whether the pivot logic survives the move? You're not the only one. In many reporting pipelines we generate a master workbook, then ship a lightweight copy that still lets end‑users slice the data. The good news? With a few lines of C# and Aspose.Cells you can do exactly that—no manual fiddling required.
@@ -241,8 +237,3 @@ C# と Aspose.Cells を使用して **copy pivot table** を行うために必�
 これで *how to copy pivot* がプログラムで分かったので、レポート配布の自動化、テンプレートジェネレータの構築、あるいは Excel 分析を大規模な .NET サービスに統合することができます。次のステップとして、**export pivot table file** を他の形式（PDF、CSV）にエクスポートしたり、ワークブックを Web API に組み込んでオンザフライの分析を提供したりすることが考えられます。
 
 ピボットのコピーを異なる Excel バージョン間で行う方法や PowerPivot モデルの取り扱いなど、共有したい工夫がありますか？ コメントで教えてください。会話を続けましょう。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

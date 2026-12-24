@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertera Excel till optimerad PDF med Aspose.Cells Java: En steg-för-steg-guide
 
 ## Introduktion
@@ -154,11 +147,3 @@ Genom att följa den här guiden har du lärt dig hur du laddar en Excel-fil til
 - [Stöd](https://forum.aspose.com/c/cells/9)
 
 Ta nästa steg i din utvecklingsresa genom att experimentera med Aspose.Cells för Java och höj dina Excel- till PDF-konverteringsprocesser idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

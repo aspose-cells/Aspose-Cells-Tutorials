@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe Aspose.Cells .NET te implementeren voor numerieke gegevenssortering in Excel
 
 Het efficiënt sorteren van numerieke gegevens is cruciaal voor betere inzichten en een hogere productiviteit. Deze handleiding laat zien hoe u Aspose.Cells voor .NET kunt gebruiken om gegevens in Excel-bestanden numeriek te sorteren met behulp van C#. Of u nu financiële gegevens of andere datasets verwerkt, het beheersen van deze vaardigheid kan tijd besparen en de nauwkeurigheid verbeteren.
@@ -170,12 +163,3 @@ Klaar om deze oplossing te implementeren? Probeer het vandaag nog!
 - [Gratis proefperiode](https://releases.aspose.com/cells/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

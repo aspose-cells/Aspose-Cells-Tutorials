@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Procesamiento de datos mediante la función de complemento en Excel
 
 ## Introducción
@@ -115,11 +109,3 @@ Aspose.Cells es una biblioteca .NET que permite a los desarrolladores crear, man
 Puede encontrar soporte para Aspose.Cells a través de su [foro de soporte](https://forum.aspose.com/c/cells/9).
 ### ¿Dónde puedo comprar Aspose.Cells?
 Puedes comprar Aspose.Cells directamente desde el sitio web [aquí](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

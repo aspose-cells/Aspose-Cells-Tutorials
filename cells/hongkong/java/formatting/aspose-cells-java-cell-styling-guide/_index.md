@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 掌握 Excel 儲存格樣式
 ## 介紹
 使用 Java 格式化 Excel 儲存格時遇到困難？在產生報表或以程式設計方式處理資料時，精確的儲存格樣式至關重要。本教學將指導您使用 Aspose.Cells for Java（專為此類任務而設計的強大函式庫）來設定 Excel 檔案中的儲存格樣式。
@@ -142,11 +135,3 @@ Worksheet worksheet = workbook.getWorksheets().get(0);
 - [購買許可證](https://purchase.aspose.com/buy)
 - [免費試用和臨時許可證](https://releases.aspose.com/cells/java/)
 - [支援論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

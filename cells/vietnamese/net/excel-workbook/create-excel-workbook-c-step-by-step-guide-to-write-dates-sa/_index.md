@@ -23,10 +23,6 @@ title: Tạo Workbook Excel bằng C# – Hướng dẫn từng bước để gh
 url: /vi/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Workbook Excel C# – Ghi Ngày & Lưu dưới dạng XLSX
 
 Bạn đã bao giờ cần **create Excel workbook C#** từ đầu và không chắc cách đưa giá trị ngày hợp lệ vào ô? Bạn không phải là người duy nhất. Trong nhiều ứng dụng kinh doanh, việc đầu tiên bạn làm là xuất ra một bảng tính, và ngay khi bạn cố gắng chèn ngày theo niên đại Nhật Bản, API sẽ gây lỗi.  
@@ -234,8 +230,3 @@ Chúng tôi đã đi qua một kịch bản **create Excel workbook C#** hoàn c
 Bạn đã sẵn sàng cho bước tiếp theo? Hãy thử xuất toàn bộ bảng dữ liệu, thêm công thức, hoặc tạo biểu đồ—tất cả đều bằng cùng một API Aspose.Cells. Nếu gặp khó khăn, cộng đồng xung quanh Aspose rất năng động, và tài liệu chính thức cung cấp các hướng dẫn chi tiết hơn về styling, pivot tables và nhiều hơn nữa.
 
 Lập trình vui vẻ, và hy vọng các bảng tính của bạn luôn mở mà không gặp cảnh báo “We found a problem” nào! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

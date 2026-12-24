@@ -22,10 +22,6 @@ title: C#에서 워크북 만들기 – 단계별 가이드
 url: /ko/net/excel-workbook/how-to-create-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 워크북 만들기 – 완전 프로그래밍 튜토리얼
 
 예시를 찾느라 몇 시간을 허비하지 않고 **C#에서 워크북을 만드는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 보고서 엔진, 청구서 생성기, 데이터‑내보내기 도구 등 다양한 프로젝트에서 즉시 Excel 파일을 생성할 수 있다는 것은 생산성을 크게 높여줍니다.
@@ -255,8 +251,3 @@ foreach (Worksheet sheet in wb.Worksheets)
 * **Pro tip:** 시트 이름을 `Detail_${MasterId}`처럼 의미 있게 지정하면 최종 사용자가 탐색하기 쉬워집니다.  
 * **Watch out for:** 두 마스터 행이 동일한 ID를 가질 경우 시트 이름이 중복됩니다. 마스터 키가 실제로 고유한지 확인하세요.  
 * **Performance tip:** 수천 개의 행을 생성할 경우 `Workbook.BeginUpdate()`를 호출해 처리 전 업데이트를 일시 중지하고, 작업이 끝난 뒤 `Workbook.EndUpdate`를 호출하면 성능이 크게 향상됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

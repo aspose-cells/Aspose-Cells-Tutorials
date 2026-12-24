@@ -49,10 +49,6 @@ title: Come incorporare i font in HTML quando si salva una cartella di lavoro
 url: /it/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come incorporare i font in HTML durante il salvataggio di una cartella di lavoro
 
 Se hai bisogno di **come incorporare i font in HTML** durante l'esportazione di un foglio di calcolo, questo tutorial ti mostra una soluzione completa, pronta all'uso. Che tu stia costruendo un portale di reporting o una vista analitica lato client, incorporare i font garantisce che l'HTML renderizzato abbia esattamente lo stesso aspetto della cartella di lavoro originale, indipendentemente dai font installati sul dispositivo dell'utente.
@@ -290,14 +286,8 @@ Ora sai **come incorporare i font in HTML** quando **salvi la cartella di lavoro
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche illustrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [How to Embed Fonts in HTML – Complete C# Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [How to Export Excel to HTML – Step‑by‑Step Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [How to Embed Fonts in PDF – Save Workbook as PDF in C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

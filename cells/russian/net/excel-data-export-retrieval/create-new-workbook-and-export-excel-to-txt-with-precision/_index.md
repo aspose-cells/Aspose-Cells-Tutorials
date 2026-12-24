@@ -22,10 +22,6 @@ title: Создать новую книгу и экспортировать Exce
 url: /ru/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание новой книги – Экспорт Excel в TXT с точным числовым форматированием
 
 Ever wondered how to **create new workbook** objects in C# and instantly dump them to a plain‑text file? You're not the only one. In many data‑pipeline scenarios we need to **export Excel to TXT** while keeping numbers readable, which means limiting the number of digits that appear after the decimal point.  
@@ -216,8 +212,3 @@ Feel free to experiment—change the `SignificantDigits` value, add more sheets,
 ---
 
 ![Пример создания новой книги](/images/create-new-workbook.png "Скриншот, показывающий IDE C# с кодом создания новой книги")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

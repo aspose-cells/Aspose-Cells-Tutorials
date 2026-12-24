@@ -7,12 +7,6 @@ weight: 11
 url: /net/excel-hidden-rows-data-duplication-management/rename-duplicate-columns-automatically-while-exporting-worksheet-data-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatically Rename Duplicate Columns When Exporting Excel Data
 
 ## Introduction
@@ -105,11 +99,3 @@ You can customize the `RenameStrategy` to better fit your needs, such as appendi
 The Aspose community forum is a great resource for troubleshooting and advice: [Aspose Support](https://forum.aspose.com/c/cells/9).
 ### Is there a temporary license available for Aspose.Cells?
 Yes! You can apply for a temporary license [here](https://purchase.aspose.com/temporary-license/) to try out all features without restrictions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

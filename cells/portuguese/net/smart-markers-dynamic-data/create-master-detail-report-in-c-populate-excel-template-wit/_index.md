@@ -25,10 +25,6 @@ title: Criar relatório mestre‑detalhe em C# – Preencher modelo Excel com Sm
 url: /pt/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar relatório mestre‑detalhe em C# – Preencher modelo Excel com SmartMarker
 
 Já precisou **criar relatório mestre‑detalhe** em C# mas não sabia como colocar os dados em um arquivo Excel? Você não está sozinho. Neste guia, percorreremos os passos exatos para **preencher modelo Excel**, **mesclar dados no Excel**, e **carregar pasta de trabalho Excel em C#**‑style para que você obtenha um relatório mestre‑detalhe polido pronto para distribuição.
@@ -271,8 +267,3 @@ Execute o programa, abra `output.xlsx` e você verá os dados mestre‑detalhe b
 ## Conclusão
 
 Agora você sabe **como criar relatório mestre‑detalhe** em C# usando Aspose.Cells SmartMarker, desde a construção da fonte de dados até **carregar pasta de trabalho Excel C#**, **preencher modelo Excel**, e finalmente
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

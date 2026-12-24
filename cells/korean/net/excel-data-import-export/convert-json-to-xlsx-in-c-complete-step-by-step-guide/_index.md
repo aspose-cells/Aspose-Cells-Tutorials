@@ -68,10 +68,6 @@ title: C#에서 JSON을 XLSX로 변환 – 완전한 단계별 가이드
 url: /ko/net/excel-data-import-export/convert-json-to-xlsx-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 JSON을 XLSX로 변환 – 단계별 완전 가이드
 
 .NET 애플리케이션에서 **JSON을 XLSX로 변환**해야 한다면, 이 가이드는 정확한 단계를 보여줍니다. Aspose.Cells를 사용하여 **JSON을 Excel로 내보내는** 방법, JSON 데이터 소스를 구성하는 방법, 그리고 몇 줄의 코드만으로 **JSON에서 워크북 만들기**를 확인할 수 있습니다.
@@ -225,8 +221,3 @@ Console.WriteLine(cellContent == json ? "Conversion verified" : "Mismatch detect
 - [워크북 만들기 및 JSON을 Excel에 삽입하는 방법](/cells/english/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/)
 - [Aspose.Cells Java를 사용한 JSON 데이터 Excel 가져오기: 종합 가이드](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Import Json Data Excel Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

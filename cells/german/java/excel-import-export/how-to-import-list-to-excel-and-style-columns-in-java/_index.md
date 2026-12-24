@@ -56,10 +56,6 @@ title: Wie man eine Liste nach Excel importiert und Spalten in Java formatiert
 url: /de/java/excel-import-export/how-to-import-list-to-excel-and-style-columns-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man eine Liste nach Excel importiert und Spalten in Java formatiert
 
 Wenn Sie eine **Liste nach Excel** aus einer Java‑Anwendung importieren müssen, zeigt Ihnen diese Anleitung eine vollständige, sofort einsatzbereite Lösung. Sie sehen, wie man eine Excel‑Arbeitsmappe erstellt, eine Liste von Maps als Datentabelle importiert, einem bestimmten Spaltenkopf ein fettes Format zuweist und das Ergebnis als **xlsx**‑Datei speichert.
@@ -237,8 +233,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man eine Excel‑Datenvalidierungsliste mit Aspose.Cells für Java erstellt: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [XML‑Daten erstellen & importieren in Excel mit Aspose.Cells für Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
 - [Excel‑Datenimport‑ und -export‑Tutorials für Aspose.Cells Java](/cells/english/java/import-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

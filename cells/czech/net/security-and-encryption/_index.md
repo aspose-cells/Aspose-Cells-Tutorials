@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zabezpečení a šifrování
 
 ## Zavedení
@@ -38,11 +32,3 @@ Naučte se, jak efektivně detekovat formát šifrovaných souborů v .NET pomoc
 Zabezpečte své soubory Excelu heslem pomocí Aspose.Cells pro .NET. Tato příručka vás krok za krokem provede šifrováním.
 ### [Šifrování souborů ODS v .NET](./encrypting-ods-files/)
 Naučte se, jak šifrovat a dešifrovat soubory ODS pomocí Aspose.Cells pro .NET. Podrobný návod k zabezpečení vašich dat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके वर्कशीट में विशिष्ट पंक्तियों को सुरक्षित करें
 
 ## परिचय
@@ -119,11 +113,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 हां, आप सभी कक्षों पर सुरक्षा लागू करके तथा किसी भी कक्ष को अनलॉक न छोड़कर संपूर्ण वर्कशीट की सुरक्षा कर सकते हैं।
 ### मैं किसी वर्कशीट की सुरक्षा कैसे हटा सकता हूँ?  
 आप कॉल करके सुरक्षा हटा सकते हैं `Unprotect` कार्यपत्रक पर विधि का उपयोग करना तथा सुरक्षा पासवर्ड प्रदान करना (यदि कोई सेट किया गया था)।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

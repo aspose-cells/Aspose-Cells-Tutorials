@@ -56,10 +56,6 @@ title: 在 Java 中使用区域设置解析日期——完整分步指南
 url: /zh/java/advanced-features/parse-date-with-locale-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用区域设置解析日期 – 完整分步指南
 
 是否曾需要在 Java 中 **parse date with locale**，却不确定该使用哪些类？你并不孤单——处理非公历日历或地区格式常常像在破解密码。在本教程中，我们将通过一个真实案例：将日本时代字符串 `R5/04/01` 转换为标准的公历 `2023‑04‑01` `Date` 对象。完成后，你将拥有一个可复用的模式，适用于任何特定地区的日期格式。
@@ -247,8 +243,3 @@ DateTimeFormatter thaiFormatter = new DateTimeFormatterBuilder()
 - [精通 Excel 数据呈现：使用 Aspose.Cells for Java 进行数字和自定义日期格式化](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [使用 Aspose.Cells for Java 高效将 Excel 转换为 PDF 并使用自定义日期格式](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
 - [使用 Aspose.Cells Java 掌握 Excel 中的 1904 日期系统，实现高效单元格操作](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

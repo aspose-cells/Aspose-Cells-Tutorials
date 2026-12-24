@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera tabell till område med alternativ
 
 ## Introduktion
@@ -86,11 +80,3 @@ Ja! Med Aspose.Cells kan du manipulera tabeller på olika sätt, inklusive att t
 Absolut! Med omfattande dokumentation och många exempel kan nybörjare snabbt vänja sig vid att använda biblioteket.
 ### Var kan jag hitta support för Aspose.Cells?
 Du kan hitta en mängd kunskap, ställa frågor och interagera med samhället i [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

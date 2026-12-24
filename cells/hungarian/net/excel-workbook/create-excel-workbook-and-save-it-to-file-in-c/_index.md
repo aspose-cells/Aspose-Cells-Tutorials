@@ -55,10 +55,6 @@ title: Excel munkafüzet létrehozása és mentése fájlba C#‑ban
 url: /hu/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása és fájlba mentése C#-ban
 
 Ha **excel munkafüzetet** kell létrehoznod a semmiből, ez a bemutató megmutatja, hogyan teheted ezt C#-ban az Aspose.Cells használatával. Egy tömör, vég‑től‑végig példát láthatsz, amely nem csak létrehozza a munkafüzetet, hanem **munkafüzetet fájlba menti** és bemutatja, hogyan **excel fájlt hozhatsz létre programozottan**.
@@ -223,8 +219,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a b
 - [Hogyan hozzunk létre és mentsünk Excel munkafüzetet ODS formátumban az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Excel munkafüzet létrehozása és PDF-be mentése ASP.NET-ben az Aspose.Cells használatával](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Hogyan hozzunk létre és mentsünk Excel munkafüzetet SVG formátumban az Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

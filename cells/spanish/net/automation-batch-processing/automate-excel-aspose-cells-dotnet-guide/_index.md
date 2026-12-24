@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo crear y personalizar libros de Excel con Aspose.Cells .NET
 
 ## Introducción
@@ -199,11 +192,3 @@ A5: Aspose.Cells para .NET es multiplataforma, por lo que puede ejecutarlo en cu
 - **Foro de soporte:** [Soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Siguiendo esta guía completa, podrá implementar eficazmente las funciones de gestión de libros de Excel en sus aplicaciones .NET mediante Aspose.Cells. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

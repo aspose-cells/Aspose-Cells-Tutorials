@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak uzyskać dostęp i sprawdzić poprawność właściwości komórek w programie Excel za pomocą Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -168,11 +161,3 @@ A: Tak, możesz tworzyć i stosować nowe `Validation` obiektów do komórek w r
 - [Forum wsparcia społeczności](https://forum.aspose.com/c/cells/9)
 
 Jeśli potrzebujesz dalszej pomocy, możesz zanurzyć się w dokumentacji lub forach społeczności. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använd anonyma typer med smarta markörer Aspose.Cells
 
 ## Introduktion
@@ -120,12 +114,3 @@ Aspose.Cells är en betalprodukt, men du kan börja med en gratis provperiod fö
 Den stöder ett brett utbud av filformat, inklusive XLS, XLSX, CSV och mer.
 ### Var kan jag hitta mer information om Aspose.Cells?
 För mer information, kolla in [dokumentation](https://reference.aspose.com/cells/net/) eller besök [supportforum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lege rijen uit Excel-bestanden verwijderen met Aspose.Cells voor Java
 
 ## Invoering
@@ -172,11 +165,3 @@ Experimenteer met andere mogelijkheden, zoals het opmaken van cellen of het same
 - [Gratis proefversie downloaden](https://releases.aspose.com/cells/java/)
 - [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

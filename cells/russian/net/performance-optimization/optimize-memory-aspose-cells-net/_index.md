@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Оптимизируйте использование памяти в книгах Excel .NET с помощью Aspose.Cells
 
 ## Введение
@@ -160,11 +153,3 @@ Workbook wb = new Workbook();
 - **Бесплатная пробная версия:** Загрузите бесплатную пробную версию с сайта [Релизы Aspose](https://releases.aspose.com/cells/net/).
 - **Временная лицензия:** Подайте заявку на временную лицензию через [Покупка Aspose](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать:** Присоединяйтесь к сообществу и обращайтесь за помощью по адресу [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

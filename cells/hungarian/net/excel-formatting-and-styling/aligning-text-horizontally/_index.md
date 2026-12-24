@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg vízszintes igazítása Excel cellákban
 
 ## Bevezetés
@@ -96,11 +90,3 @@ Abszolút! Az Aspose.Cells kiterjedt cellaformázási lehetőségeket kínál, b
 Az Aspose.Cells számos Excel formátumot támogat, beleértve az XLS-t, az XLSX-et és egyebeket.
 ### Hol kaphatok támogatást az Aspose.Cells-hez?
 Segítséget találhatsz a [Aspose.Cells támogatói fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

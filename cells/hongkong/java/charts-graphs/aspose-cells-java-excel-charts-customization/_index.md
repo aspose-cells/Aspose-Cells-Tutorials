@@ -75,12 +75,6 @@ url: /zh-hant/java/charts-graphs/aspose-cells-java-excel-charts-customization/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 精通 Aspose.Cells Java：建立與自訂 Excel 圖表
 
 ## 介紹
@@ -299,16 +293,8 @@ A: 可以，該函式庫完全相容於 Java 8 至 Java 17，且支援 Mav
 **測試環境：** Aspose.Cells 24.10 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.Cells 在 Java 中建立 Excel 活頁簿：逐步指南](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [使用 Aspose.Cells Java 建立動態 Excel 圖表：開發者完整指南](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [使用 Aspose.Cells for Java 在 Excel 中建立氣泡圖：逐步指南](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

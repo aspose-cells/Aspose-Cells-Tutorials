@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hatékony CSV fájlkezelés Java nyelven az Aspose.Cells segítségével: Fejlesztői útmutató
 
 ## Bevezetés
@@ -183,12 +176,3 @@ A3: Használat `TxtLoadOptions` karakterkódolás megadásához, ha szükséges.
 
 **5. kérdés: Automatizálhatom a CSV-importálásokat ütemterv szerint?**
 V5: Teljes mértékben. Integrálja ezt a folyamatot egy ütemezett feladatba vagy szolgáltatásba az adatfrissítések automatizálása érdekében.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

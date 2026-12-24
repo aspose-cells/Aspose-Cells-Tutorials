@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come convertire gli enum in stringhe in Excel utilizzando Aspose.Cells per Java
 ## Introduzione
 Gestire i file Excel a livello di codice può essere complesso, soprattutto quando è necessario un controllo preciso sulla rappresentazione dei dati. Questo tutorial illustra l'utilizzo di Aspose.Cells per Java per visualizzare la versione della libreria e convertire i valori enum HTML cross-type in stringhe. Queste funzionalità migliorano la precisione e la flessibilità nella gestione dei file Excel.
@@ -151,11 +144,3 @@ Ora hai imparato come visualizzare la versione di Aspose.Cells per Java e conver
 - [Download di prova gratuito](https://releases.aspose.com/cells/java/)
 - [Informazioni sulla licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

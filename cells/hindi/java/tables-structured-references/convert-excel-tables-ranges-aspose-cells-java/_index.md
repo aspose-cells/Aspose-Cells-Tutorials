@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके Excel तालिकाओं को रेंज में बदलें: एक व्यापक गाइड
 
 ## परिचय
@@ -174,12 +167,3 @@ Aspose.Cells का उपयोग करते समय इष्टतम �
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 अपने जावा प्रोजेक्ट्स के लिए Aspose.Cells का लाभ उठाएं और आज ही Excel फ़ाइलों के प्रबंधन को सुव्यवस्थित करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

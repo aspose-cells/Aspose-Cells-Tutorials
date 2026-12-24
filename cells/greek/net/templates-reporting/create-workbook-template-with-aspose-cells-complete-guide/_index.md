@@ -31,10 +31,6 @@ title: Δημιουργία προτύπου βιβλίου εργασίας μ�
 url: /el/net/templates-reporting/create-workbook-template-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Προτύπου Βιβλίου Εργασίας με Aspose.Cells – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **create workbook template** που μπορεί να επεκτείνεται μαγικά για κάθε τμήμα, περιοχή ή γραμμή προϊόντος; Δεν είστε ο μόνος. Σε πολλές περιπτώσεις αναφοράς χρειάζεστε ένα μόνο αρχείο Excel που επαναλαμβάνει ένα φύλλο εργασίας για κάθε γραμμή δεδομένων — σκεφτείτε μηνιαίες φύλλα πωλήσεων ή λίστες προσωπικού HR.  
@@ -241,8 +237,3 @@ Department: Finance    Employees: 12
 - [Πώς να φορτώσετε ένα βιβλίο εργασίας Excel χωρίς ορισμένα ονόματα χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Πώς να φορτώσετε ένα βιβλίο εργασίας Excel & να ορίσετε μεγέθη εκτυπωτή χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Δημιουργία βιβλίου εργασίας Excel χρησιμοποιώντας Aspose.Cells σε Java: Οδηγός βήμα‑βήμα](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

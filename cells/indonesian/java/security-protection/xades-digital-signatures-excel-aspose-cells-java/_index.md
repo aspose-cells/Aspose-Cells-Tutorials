@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menerapkan Tanda Tangan Digital XAdES di Excel menggunakan Aspose.Cells untuk Java
 
 Di era digital saat ini, memastikan keaslian dan integritas dokumen sangatlah penting. Baik Anda seorang pengembang atau organisasi yang menangani data sensitif, menambahkan tanda tangan digital dapat memberikan lapisan keamanan ekstra. Panduan lengkap ini akan memandu Anda menerapkan tanda tangan digital XAdES (XML Advanced Electronic Signatures) dalam file Excel menggunakan Aspose.Cells untuk Java.
@@ -179,12 +172,3 @@ Siap untuk meningkatkan keamanan dokumen Anda? Mulailah menerapkannya hari ini!
 - Ideiglenes engedély: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 
 Dengan mengikuti panduan lengkap ini, Anda telah membekali diri dengan pengetahuan untuk meningkatkan keamanan dan keandalan aplikasi Java Anda menggunakan tanda tangan digital dalam file Excel. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

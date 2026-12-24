@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přizpůsobit název karty jednoho listu v HTML pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -149,12 +142,3 @@ A: Zkontrolujte výstup konzole a protokoly, zda se v nich neobjevují chybové 
 - **Podpora:** [Podpora fóra Aspose](https://forum.aspose.com/c/cells/9)
 
 Doufáme, že vám tento návod pomohl. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

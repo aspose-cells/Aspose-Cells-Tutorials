@@ -54,10 +54,6 @@ title: Hur man kopierar en pivottabell mellan kalkylblad i Java
 url: /sv/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man kopierar en pivottabell mellan kalkylblad i Java
 
 Om du behöver **how to copy pivot table** från ett blad till ett annat i samma arbetsbok, ger den här guiden en komplett, färdig‑att‑köra lösning. Du kommer att se hur du kopierar källintervallet som innehåller pivottabellen, bevarar dess funktionalitet och verifierar resultatet — allt med Aspose.Cells för Java.
@@ -239,8 +235,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man kopierar intervall i Java – Kopiera pivottabell med Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
 - [Hur man kopierar pivottabell i Java – Komplett Aspose.Cells‑guide](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [Kopiera pivottabell Excel – Steg‑för‑steg‑guide med Java](/cells/english/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

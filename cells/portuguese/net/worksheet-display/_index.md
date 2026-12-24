@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exibição de planilha
 
 ## Introdução
@@ -80,11 +74,3 @@ Aprenda como remover painéis de planilhas usando o Aspose.Cells para .NET neste
 Aprenda a dividir painéis de planilhas usando o Aspose.Cells para .NET em um guia passo a passo. Perfeito para aprimorar a análise de dados e personalizar a visualização.
 ### [Aplicar fator de zoom à planilha](./apply-zoom-factor/)
 Aprenda a ajustar o fator de zoom de planilhas do Excel usando o Aspose.Cells para .NET. Guia passo a passo para melhorar a legibilidade e a apresentação dos dados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

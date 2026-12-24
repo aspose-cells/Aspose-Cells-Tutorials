@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Aspose.Cells .NET för att skapa diagram: En omfattande guide till att skapa Excel-diagram i C#
 
 ## Introduktion
@@ -198,12 +191,3 @@ Den här handledningen gav en steg-för-steg-guide om hur du skapar och hanterar
 
 ## Resurser
 - **Dokumentation:** Utforska mer på [Asposes officiella dokumentation](https://docs.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

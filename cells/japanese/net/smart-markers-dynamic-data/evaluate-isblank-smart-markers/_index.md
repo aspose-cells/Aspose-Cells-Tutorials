@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells でスマート マーカーを使用して IsBlank を評価する
 
 ## 導入
@@ -118,11 +112,3 @@ workbook.Save(outputDir + @"outputSampleIsBlank.xlsx");
 無料トライアルはご利用いただけますが、継続してご利用いただくにはライセンスの購入が必要です。詳細は以下をご覧ください。 [ここ](https://purchase。aspose.com/buy).
 ### Aspose.Cells のサポートはどこで受けられますか?
 サポートは [Asposeフォーラム](https://forum.aspose.com/c/cells/9) コミュニティと技術サポートが活発に行われている場所です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

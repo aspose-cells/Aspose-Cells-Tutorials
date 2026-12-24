@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporter un segment au format PDF à l'aide d'Aspose.Cells .NET
 
 ## Introduction
@@ -73,11 +67,3 @@ Aspose.Cells prend en charge divers formats, notamment XLSX, XLS, CSV, PDF, etc.
 Aspose.Cells est compatible avec .NET Standard, ce qui signifie qu'il fonctionne sur diverses implémentations .NET.
 ### Comment puis-je obtenir de l'aide pour Aspose.Cells ?
 Vous pouvez obtenir de l'aide via les forums Aspose disponibles [ici](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

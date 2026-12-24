@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till och formaterar former i Excel med hjälp av Aspose.Cells Java
 
 ## Introduktion
@@ -176,11 +169,3 @@ Experimentera med olika formtyper och stilar eller integrera biblioteket i stör
 - **Ladda ner:** Åtkomst till Aspose.Cells-utgåvor från [här](https://releases.aspose.com/cells/java/).
 - **Köpa:** För alla funktioner, överväg att köpa en licens [här](https://purchase.aspose.com/buy).
 - **Stöd:** Sök hjälp på [Aspose Supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

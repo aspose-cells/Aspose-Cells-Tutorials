@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kördiagram létrehozása .NET-ben az Aspose.Cells használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -264,11 +257,3 @@ Készen állsz arra, hogy adatvizualizációs készségeidet a következő szint
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével most már képes leszel vizuálisan vonzó kördiagramokat készíteni .NET alkalmazásokban az Aspose.Cells használatával. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

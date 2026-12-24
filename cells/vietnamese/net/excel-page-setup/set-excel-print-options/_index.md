@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập tùy chọn in Excel
 
 ## Giới thiệu
@@ -164,11 +158,3 @@ Truy cập diễn đàn Aspose để được hỗ trợ [đây](https://forum.a
 
 ### Aspose.Cells có phù hợp với các tệp Excel lớn không?  
 Chắc chắn rồi! Aspose.Cells được thiết kế để xử lý các tệp Excel lớn một cách hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

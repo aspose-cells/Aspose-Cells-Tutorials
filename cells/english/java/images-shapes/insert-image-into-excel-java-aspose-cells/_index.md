@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Insert Images into Excel Using Java and Aspose.Cells
 
 ## Introduction
@@ -240,11 +233,3 @@ A4: Ensure directory paths exist and have appropriate write permissions.
 
 **Q5: Can Aspose.Cells handle different image formats?**
 A5: Yes, it supports various formats including JPEG, PNG, BMP, GIF, and others.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

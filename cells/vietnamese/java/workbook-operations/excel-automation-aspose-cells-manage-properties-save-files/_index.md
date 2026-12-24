@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ tự động hóa Excel với Aspose.Cells cho Java: Quản lý thuộc tính và lưu tệp
 
 ## Giới thiệu
@@ -206,12 +199,3 @@ A5: Ghé thăm [Tài liệu của Aspose](https://reference.aspose.com/cells/jav
 - **Diễn đàn hỗ trợ**: [Tham gia cộng đồng](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình của bạn với Aspose.Cells for Java và mở khóa những khả năng mới trong tự động hóa Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

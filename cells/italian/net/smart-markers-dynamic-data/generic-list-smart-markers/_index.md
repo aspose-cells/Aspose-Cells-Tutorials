@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilizzare l'elenco generico in Smart Markers Aspose.Cells
 
 ## Introduzione
@@ -170,12 +164,3 @@ Puoi iniziare con una prova gratuita da [Qui](https://releases.aspose.com/), ma 
 Gli Smart Marker sono segnaposto nei modelli di Excel che vengono sostituiti con dati effettivi quando vengono elaborati da Aspose.Cells.
 ### Aspose.Cells è adatto a set di dati di grandi dimensioni?
 Assolutamente sì! Aspose.Cells è ottimizzato per le prestazioni, il che lo rende in grado di gestire in modo efficiente grandi set di dati.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

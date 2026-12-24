@@ -25,10 +25,6 @@ title: C# में वैकल्पिक पंक्तियों के 
 url: /hi/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में वैकल्पिक पंक्ति रंग लागू करें – पूर्ण ट्यूटोरियल
 
 क्या आपको कभी **वैकल्पिक पंक्ति रंग** डेटा‑ड्रिवन वर्कशीट पर लागू करने की ज़रूरत पड़ी, लेकिन शुरुआत कहाँ से करें, यह नहीं पता चला? आप अकेले नहीं हैं — ज्यादातर डेवलपर्स को पहली बार टेबल को थोड़ा अधिक दोस्ताना बनाने की कोशिश में यही समस्या आती है। अच्छी खबर? सिर्फ कुछ ही C# लाइनों में आप **पंक्ति पृष्ठभूमि रंग सेट** कर सकते हैं, **हल्का पीला पृष्ठभूमि जोड़** सकते हैं, और एक ऐसा पॉलिश्ड ग्रिड बना सकते हैं जो तुरंत पठनीयता को बेहतर बनाता है।
@@ -244,8 +240,3 @@ A: हाँ। यदि आपकी लाइब्रेरी कंडी�
 
 **Q: यदि मुझे Excel शीट की बजाय PDF टेबल में **पंक्तियों को वैकल्पिक रूप से रंग**ना हो तो क्या करें?**  
 A: अधिकांश PDF टेबल जेनरेटर (जैसे iTextSharp, PdfSharp) आपको प्रत्येक पंक्ति के लिए `BackgroundColor` सेट करने की अनुमति देते हैं। वही मॉड्यूलो कैलकुलेशन लागू होता है—
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

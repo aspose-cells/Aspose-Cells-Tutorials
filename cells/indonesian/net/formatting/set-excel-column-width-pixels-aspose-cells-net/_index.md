@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengatur Lebar Kolom Excel dalam Piksel Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -185,12 +178,3 @@ Siap untuk mendalami otomatisasi Excel lebih dalam? Coba terapkan langkah-langka
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Kami harap tutorial ini informatif dan membantu Anda memanfaatkan kekuatan Aspose.Cells for .NET dalam proyek Anda. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

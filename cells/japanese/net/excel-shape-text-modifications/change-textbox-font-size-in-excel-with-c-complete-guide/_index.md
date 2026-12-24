@@ -45,10 +45,6 @@ title: C#でExcelのテキストボックスのフォントサイズを変更す
 url: /ja/net/excel-shape-text-modifications/change-textbox-font-size-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel のテキストボックスのフォントサイズを変更する – 完全ガイド
 
 C# で Excel のワークシート内の **テキストボックスのフォントサイズを変更** したいですか？ここが正解です。レポートを生成したり、ダッシュボードを作成したり、テンプレートを微調整したりする際に、テキストボックスの外観を調整するだけで、スプレッドシートが格段にプロフェッショナルに見えます。
@@ -246,15 +242,8 @@ namedBox.TextFrame2.TextRange.Font.Size = newSize;
 
 すべてをまとめると、以下の単一ファイルをコンソールプロジェクトにコピー＆ペーストしてすぐに実行できます（ファイルパスとシート名を更新するだけです）。
 
-
-
 ## 次に学ぶべきこと
 
 - [Excel のフォントサイズを変更する](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
 - [Aspose.Cells .NET を使用して Excel のセルのフォントサイズをカスタマイズする方法 | 完全ガイド](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET を使用して Excel のフォントスタイルを設定する方法（ステップバイステップガイド）](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

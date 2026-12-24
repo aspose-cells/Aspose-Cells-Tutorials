@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells .NET: Tạo và tùy chỉnh sổ làm việc và biểu đồ đường
 
 Bạn có muốn nâng cao kỹ năng tự động hóa Excel của mình bằng C# không? Cho dù bạn đang phát triển các ứng dụng kinh doanh, tự động hóa báo cáo hay khám phá khả năng trực quan hóa dữ liệu, việc thành thạo Aspose.Cells cho .NET có thể hợp lý hóa đáng kể quy trình làm việc của bạn. Hướng dẫn này sẽ hướng dẫn bạn cách tạo sổ làm việc và thêm biểu đồ đường có thể tùy chỉnh vào bảng tính của bạn bằng Aspose.Cells cho .NET.
@@ -220,12 +213,3 @@ Bước tiếp theo, hãy cân nhắc khám phá các loại biểu đồ nâng 
 
 5. **Tôi có thể tìm thêm tài nguyên để học Aspose.Cells ở đâu?**
    - Ghé thăm [tài liệu chính thức](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

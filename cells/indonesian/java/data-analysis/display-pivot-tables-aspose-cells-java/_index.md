@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menampilkan Tabel Pivot dengan Aspose.Cells Java: Formulir Kompak, Kerangka, dan Tabular
 
 ## Bevezetés
@@ -185,12 +178,3 @@ Jelajahi fitur Aspose.Cells yang lebih canggih dengan menyelami fitur-fiturnya y
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/) 
 
 Cobalah menerapkan solusi ini dalam proyek Anda dan jelajahi kemampuan hebat dari Aspose.Cells Java. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

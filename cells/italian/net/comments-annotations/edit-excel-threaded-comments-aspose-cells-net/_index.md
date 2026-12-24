@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come modificare i commenti concatenati di Excel utilizzando Aspose.Cells .NET
 
 Nell'attuale contesto aziendale frenetico, una collaborazione efficace è fondamentale. Spesso, i membri del team lasciano commenti all'interno di file Excel condivisi per chiarire punti dati o suggerire modifiche, creando così un accumulo di commenti concatenati in celle cruciali. Se cercate un modo efficiente per gestire e modificare questi commenti concatenati a livello di codice, Aspose.Cells .NET offre una soluzione potente. Questo tutorial vi guiderà nella modifica dei commenti concatenati in Excel utilizzando Aspose.Cells per .NET.
@@ -192,11 +185,3 @@ La modifica dei commenti in thread in Excel con Aspose.Cells semplifica la colla
 - **Supporto:** Interagisci con altri sviluppatori e ottieni supporto su [Forum di Aspose](https://forum.aspose.com/c/cells/9).
 
 Seguendo questa guida, sarai pronto a sfruttare Aspose.Cells .NET per migliorare le tue applicazioni basate su Excel. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

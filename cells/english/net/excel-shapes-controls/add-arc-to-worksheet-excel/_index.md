@@ -7,12 +7,6 @@ weight: 16
 url: /net/excel-shapes-controls/add-arc-to-worksheet-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Arc to Worksheet in Excel
 
 ## Introduction
@@ -121,11 +115,3 @@ Yes, you can try out Aspose.Cells using their [Free Trial](https://releases.aspo
 Aspose.Cells supports multiple languages, including C#, VB.NET, and more.
 ### Where can I get support for Aspose.Cells?
 You can get support through the [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

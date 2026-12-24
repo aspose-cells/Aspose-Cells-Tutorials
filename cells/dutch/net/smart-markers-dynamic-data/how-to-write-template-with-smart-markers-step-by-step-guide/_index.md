@@ -24,10 +24,6 @@ title: Hoe een sjabloon met slimme markers te schrijven – Stapsgewijze gids
 url: /nl/net/smart-markers-dynamic-data/how-to-write-template-with-smart-markers-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een sjabloon te schrijven met Smart Markers – Volledige tutorial  
 
 Heb je je ooit afgevraagd **how to write template** die automatisch wordt uitgebreid op basis van je gegevens? Je bent niet de enige—veel ontwikkelaars komen vast te zitten wanneer ze een dynamisch Excel‑rapport nodig hebben maar niet weten welke API‑functie ze moeten gebruiken. Het goede nieuws? Met Aspose.Cells Smart Markers kun je een sjabloon in één cel maken, hiërarchische gegevens binden, en de bibliotheek rijen voor je laten herhalen. In deze gids behandelen we ook **how to repeat rows**, **how to bind data**, en zelfs **how to generate report** bestanden zonder handmatig door werkbladen te loopen.
@@ -292,8 +288,3 @@ Voel je vrij om te experimenteren—verwissel de gegevensbron, voeg meer geneste
 ---
 
 *Veel plezier met coderen! Als je tegen problemen aanloopt, laat dan een reactie achter of ping me op Stack Overflow met de tag `aspose-cells`. Laten we het gesprek gaande houden.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

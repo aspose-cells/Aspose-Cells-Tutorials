@@ -55,10 +55,6 @@ title: Comment effacer le filtre automatique dans Excel avec Java – Guide comp
 url: /fr/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment supprimer le filtre automatique dans Excel avec Java – Guide complet
 
 Vous vous êtes déjà demandé **comment supprimer le filtre automatique** d’une feuille de calcul lorsque vous la traitez de façon programmatique ? Peut‑être avez‑vous mis en place une routine d’importation de données, mais le filtre persistant masque des lignes et fausse vos calculs. Dans ce tutoriel, nous parcourrons une solution concise, prête pour la production, qui **supprime le filtre automatique** d’un fichier Excel en Java.  
@@ -280,17 +276,10 @@ Vous vous sentez prêt ? Essayez de remplacer l’appel `clearAutoFilter()` pa
 
 Des questions ou un cas d’utilisation différent ? Laissez un commentaire, et bon codage !
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Implement Autofilter in Aspose.Cells for Java: A Complete Guide](/cells/english/java/data-analysis/autofilter-aspose-cells-java-guide/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [How to Filter Blank Cells in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

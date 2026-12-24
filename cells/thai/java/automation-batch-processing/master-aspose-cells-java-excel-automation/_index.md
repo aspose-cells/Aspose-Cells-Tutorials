@@ -73,10 +73,6 @@ url: /th/java/automation-batch-processing/master-aspose-cells-java-excel-automat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีประมวลผลไฟล์ Excel เป็นชุดด้วย Aspose.Cells และ Java
 
 ในสายงานข้อมูลสมัยใหม่, **batch process excel files** เป็นความต้องการทั่วไป—ไม่ว่าคุณจะต้องสร้างรายงานประจำเดือน, ย้ายเวิร์กบุ๊กเก่า, หรือใช้แมโคร VBA เดียวกันในหลายพันสเปรดชีต Aspose.Cells for Java ช่วยให้คุณอัตโนมัติทุกขั้นตอนโดยไม่ต้องติดตั้ง Microsoft Office, ให้คุณควบคุมเต็มที่ตั้งแต่แอปคอนโซลง่าย ๆ จนถึงไมโครเซอร์วิสคลาวด์‑เนทีฟ ในบทเรียนนี้คุณจะได้เห็นวิธีแสดงเวอร์ชันของไลบรารี, สร้างเวิร์กบุ๊กจากศูนย์, โหลดไฟล์ที่มีแมโคร VBA และฟอร์มผู้ใช้, คัดลอกแผ่นงาน, คัดลอกองค์ประกอบโครงการ VBA, ย้ายโมดูล VBA, และสุดท้ายบันทึกไฟล์ที่อัปเดต ทั้งหมดนี้ทำงานบนระบบปฏิบัติการใดก็ได้ที่รองรับ Java 8+
@@ -321,10 +317,3 @@ public class SaveWorkbook {
 - [ประมวลผลไฟล์ Excel หลายไฟล์ – แก้ไขไฮเปอร์ลิงก์ด้วย Aspose.Cells Java](/cells/java/advanced-features/edit-excel-hyperlinks-aspose-cells-java/)
 - [เชี่ยวชาญการอัตโนมัติ Excel ด้วย Aspose.Cells for Java: คู่มือครบวงจร](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-tutorial/)
 - [เชี่ยวชาญการปรับแต่งเวิร์กบุ๊ก Excel ด้วย Aspose.Cells Java: ประสิทธิภาพและการเพิ่มประสิทธิภาพ VBA](/cells/java/performance-optimization/excel-workbook-optimization-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

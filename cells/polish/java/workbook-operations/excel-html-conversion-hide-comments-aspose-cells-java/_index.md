@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konwertuj Excela do HTML i ukryj komentarze za pomocą Aspose.Cells Java
 
 ## Wstęp
@@ -159,12 +152,3 @@ Aby jeszcze lepiej wykorzystać potencjał biblioteki, rozważ eksperymentowanie
 - **Pobierać**:Pobierz najnowszą wersję z [Strona wydań](https://releases.aspose.com/cells/java/)
 - **Zakup i wersja próbna**:Sprawdź ceny i uzyskaj licencję próbną na [Strona zakupów Aspose](https://purchase.aspose.com/buy) Lub [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:Dołącz do dyskusji w [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用智慧標記和 Aspose.Cells for .NET 自動產生 Excel 報告
 
 ## 介紹
@@ -199,11 +192,3 @@ public class UseSmartMarkersWithCustomData
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過遵循本指南，您現在可以在專案中充分利用 Aspose.Cells for .NET 的全部潛力。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

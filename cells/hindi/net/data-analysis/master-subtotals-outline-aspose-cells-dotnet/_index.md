@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ सबटोटल एप्लीकेशन और आउटलाइन नियंत्रण में महारत हासिल करना
 
 ## परिचय
@@ -171,12 +164,3 @@ workbook.Save(outputDir + "outputApplyingSubtotalChangeSummaryDirection.xlsx");
 - **सहयता मंच**: [Aspose समर्थन](https://forum.aspose.com/c/cells/9)
 
 आज ही अपने .NET प्रोजेक्ट में Aspose.Cells को लागू करना शुरू करें और स्वचालित Excel डेटा प्रबंधन के लाभों का अनुभव करें। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Hoe Excel naar HTML te converteren met volledige opmaak in C#
 url: /nl/net/exporting-excel-to-html-with-advanced-options/how-to-convert-excel-to-html-with-full-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Excel naar HTML te converteren met volledige opmaak in C#
 
 Als je **Excel naar HTML** moet **converteren** terwijl je celstijlen, bevroren rijen/kolommen en formules intact houdt, laat deze gids je een volledige oplossing zien. Je leert hoe je **een werkmap opslaat als HTML** met Aspose.Cells, een betrouwbare bibliotheek voor Excel‑automatisering.
@@ -201,8 +197,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Excel naar HTML te exporteren – Bevroren rijen behouden in C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Excel opslaan als HTML – Complete gids voor export met opmaak](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
 - [Export Excel‑werkmap en blad‑eigenschappen naar HTML met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

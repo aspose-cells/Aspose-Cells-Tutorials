@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como implementar a classificação por cor de célula usando Aspose.Cells para .NET
 
 ## Introdução
@@ -165,11 +158,3 @@ Pronto para experimentar? Implemente esta solução em seus projetos hoje mesmo!
 - **Licença temporária:** Garanta uma licença temporária para testes e desenvolvimento prolongados.
 
 Ao utilizar esses recursos, você terá tudo o que precisa para começar a usar o Aspose.Cells para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

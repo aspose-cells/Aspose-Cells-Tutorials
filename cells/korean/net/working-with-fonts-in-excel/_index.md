@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 글꼴 작업
 
 ## 소개
@@ -74,11 +68,3 @@ Aspose.Cells for .NET을 사용하여 C#에서 Excel 파일에 글꼴을 포함�
 Aspose.Cells for .NET을 사용해 Excel 셀의 글꼴 속성을 텍스트 상자에 적용하는 방법을 단계별로 안내합니다.
 ### [텍스트 상자에 굵은 글꼴 적용 – 단계별 C# 가이드](./apply-bold-font-to-a-textbox-step-by-step-c-guide/)
 Aspose.Cells for .NET을 사용하여 C#에서 텍스트 상자에 굵은 글꼴을 적용하는 방법을 단계별로 안내합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

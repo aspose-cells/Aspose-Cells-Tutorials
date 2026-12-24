@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Actualizar segmentaciones de datos en Aspose.Cells .NET
 
 ## Introducción
@@ -111,11 +105,3 @@ Sí, Aspose.Cells es una biblioteca de pago, pero puedes empezar con una prueba 
 Sí, puedes encontrar apoyo y conectarte con la comunidad a través de [Foro de Aspose](https://forum.aspose.com/c/cells/9).
 ### ¿En qué formatos puedo guardar mi libro de trabajo?
 Aspose.Cells admite varios formatos, incluidos XLS, XLSX, CSV y más.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

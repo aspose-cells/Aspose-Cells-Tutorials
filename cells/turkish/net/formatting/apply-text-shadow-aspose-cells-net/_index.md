@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel'de Metin Gölgesi Nasıl Uygulanır
 
 ## giriiş
@@ -142,11 +135,3 @@ A: Ziyaret [Aspose Belgeleri](https://reference.aspose.com/cells/net/) kapsamlı
 - **Ücretsiz Deneme**: Aspose.Cells'i değerlendirmek için ücretsiz denemeye başlayın.
 - **Geçici Lisans**: Genişletilmiş erişime ihtiyacınız varsa talep edin.
 - **Destek**: Bize ulaşın [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

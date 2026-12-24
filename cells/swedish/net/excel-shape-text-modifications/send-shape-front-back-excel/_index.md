@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skicka form fram eller bak i Excel
 
 ## Introduktion
@@ -117,11 +111,3 @@ Du kan manipulera olika former som rektanglar, cirklar, linjer och bilder.
 Du kan besöka deras communityforum för support eller frågor [här](https://forum.aspose.com/c/cells/9).
 ### Finns det en tillfällig licens tillgänglig för Aspose.Cells?  
 Ja, du kan ansöka om en tillfällig licens [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: How to Export Charts – Complete PowerPoint C# Guide
 url: /net/chart-rendering-and-conversion/how-to-export-charts-complete-powerpoint-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Export Charts – Complete PowerPoint C# Guide
 
 Ever wondered **how to export charts** from a PowerPoint deck without losing the ability to edit them later? You're not the only one. In many reporting pipelines the chart data lives inside the PPTX, and once you hand the file off, the recipient often needs to tweak a value or change a label. The good news is that with a few lines of C# you can preserve editability, and you can even export embedded OLE objects at the same time.
@@ -223,17 +219,10 @@ We started with a clear question: **how to export charts** from a PowerPoint fil
 
 Feel free to experiment, and let us know which edge cases you encounter. Happy coding, and may all your charts stay editable!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [How to Apply Themes to Excel Charts Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

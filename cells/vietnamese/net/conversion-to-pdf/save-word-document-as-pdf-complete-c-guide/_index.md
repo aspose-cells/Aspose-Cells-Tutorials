@@ -58,10 +58,6 @@ title: Lưu tài liệu Word thành PDF – Hướng dẫn C# toàn diện
 url: /vi/net/conversion-to-pdf/save-word-document-as-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Tài liệu Word dưới dạng PDF – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **lưu tài liệu Word dưới dạng PDF** mà không mở Microsoft Word chưa? Bạn không phải là người duy nhất. Trong nhiều quy trình tự động, bạn cần một cách đáng tin cậy, không giao diện để chuyển một tệp `.docx` thành PDF, và việc thực hiện điều này trong C# lại bất ngờ đơn giản khi bạn có thư viện phù hợp.
@@ -323,8 +319,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Cells Java: Έλεγχος εκδόσεων και φόρτωση χαρτών XML
 
 ## Εισαγωγή
@@ -215,11 +208,3 @@ A2: Βεβαιωθείτε ότι η διαδρομή αρχείου είναι 
 
 **Ε3: Μπορώ να χρησιμοποιήσω το Aspose.Cells χωρίς άδεια χρήσης για περιβάλλοντα παραγωγής;**
 A3: Μια προσωρινή ή αγορασμένη άδεια χρήσης είναι απαραίτητη για την άρση των περιορισμών αξιολόγησης σε περιβάλλοντα παραγωγής.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

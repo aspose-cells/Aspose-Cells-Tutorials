@@ -62,10 +62,6 @@ title: Java에서 수식 포함 내보내기 – Excel 셀을 텍스트로 변�
 url: /ko/java/excel-import-export/include-formulas-export-in-java-convert-excel-cells-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 수식 내보내기 포함 – Excel 셀을 텍스트로 변환
 
 Excel 워크북에서 데이터를 추출할 때 **수식 내보내기 포함**이 필요했던 적이 있나요? 원본 수식을 보존하면서 깔끔한 텍스트 블롭을 제공해야 하는 보고 서비스를 구축하고 있을지도 모릅니다. 그런 경우라면, 여기서 맞는 곳입니다. 이 가이드는 Aspose.Cells for Java를 사용하여 Excel 셀을 일반 텍스트로 변환하는 방법을 단계별로 안내합니다—*포함된* 모든 수식도 함께 변환합니다.
@@ -274,8 +270,3 @@ eto.setSeparator(',');
 - [Aspose.Cells Java를 사용하여 Excel을 HTML로 생성 및 내보내는 방법 | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Aspose.Cells를 사용하여 Java에서 Excel을 PDF로 변환하는 방법: 단계별 가이드](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용하여 Excel 워크북을 이미지로 내보내는 방법: 단계별 가이드](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

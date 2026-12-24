@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать объединенный диапазон ячеек в Excel
 
 ## Введение
@@ -88,11 +82,3 @@ Console.WriteLine("CreateUnionRange executed successfully.");
 Да! Aspose.Cells доступен для нескольких языков, включая Java, Python и другие. Вы можете найти поддержку для выбранного вами языка в документации Aspose.
 ### Есть ли способ получить временную лицензию для Aspose.Cells?
 Да, вы можете получить [временная лицензия](https://purchase.aspose.com/temporary-license/) для целей оценки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

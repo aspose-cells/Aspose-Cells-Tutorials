@@ -51,10 +51,6 @@ title: Excel exportálása txt formátumba C#-ban – teljes programozási útmu
 url: /hu/net/converting-excel-files-to-other-formats/export-excel-to-txt-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel exportálása txt‑be C#‑ban – teljes programozási útmutató
 
 Ha **excel‑t txt‑be kell exportálni**, néhány C#‑sorral elérheted a kívánt eredményt. Ez az útmutató bemutatja, hogyan konvertálj egy `.xlsx` munkafüzetet egyszerű szövegfájlba, miközben a megadott adatformátumot megőrzöd.
@@ -237,17 +233,10 @@ Fordítsd le és futtasd a programot; az `Exported.txt` fájl a forrás munkafü
 * **Integráció adatbázisokkal** – a generált szöveget közvetlenül betáplálhatod egy bulk‑insert műveletbe SQL Server vagy PostgreSQL számára.
 * **
 
-
 ## Mit érdemes legközelebb megtanulni?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket is felfedezhess saját projektjeidben.
 
 - [How to Export Excel Files in .NET Using Aspose.Cells&#58; A Comprehensive Guide](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

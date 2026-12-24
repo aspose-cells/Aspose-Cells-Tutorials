@@ -36,10 +36,6 @@ title: วิธีบันทึกเวิร์กบุ๊กเป็น 
 url: /th/net/conversion-to-pdf/how-to-save-workbook-as-pdf-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก workbook เป็น PDF ด้วย Aspose.Cells ใน C#
 
 หากคุณต้องการ **save workbook as PDF** อย่างรวดเร็ว บทแนะนำนี้จะแสดงโค้ดที่แม่นยำและเหตุผลเบื้องหลังแต่ละขั้นตอน ไม่ว่าคุณจะกำลังสร้างบริการรายงาน, ฟีเจอร์การส่งออกสำหรับเว็บแอป, หรืองานแบตช์อัตโนมัติ คุณจะได้เรียนรู้วิธีแปลง Excel เป็น PDF อย่างเชื่อถือได้ด้วย Aspose.Cells.
@@ -233,8 +229,3 @@ namespace ExcelToPdfDemo
 - [สร้างและบันทึก Excel Workbook เป็น PDF ใน ASP.NET ด้วย Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [บันทึก Excel Workbook เป็น PDF พร้อมฟอนต์แบบกำหนดเองโดยใช้ Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [บันทึก Workbook เป็น PDF ใน C# – ส่งออก Excel เป็น PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

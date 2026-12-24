@@ -28,10 +28,6 @@ title: Aspose Cells 智能标记：加载 Excel 模板并从模板生成 Excel
 url: /zh/java/templates-reporting/aspose-cells-smart-markers-load-excel-template-generate-exce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Smart Markers：加载 Excel 模板并从模板生成 Excel
 
 Ever wondered how to **load excel template** and instantly fill it with data without writing messy loops? You’re not the only one. With **Aspose Cells Smart Markers**, you can take a static workbook, bind it to a data source, and let the library expand rows, recalculate formulas, and spit out a brand‑new file—all in a handful of lines.
@@ -209,8 +205,3 @@ class DataFactory {
 - [精通 Aspose.Cells Java：实现 Smart Markers 与公式进行 Excel 自动化](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [如何使用 Aspose.Cells for Java 自动化 Excel Smart Markers](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [使用 Aspose.Cells Java 和 Smart Markers 创建动态 Excel 报表](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Aktifkan Pemeriksaan Ejaan di GridJs – Panduan Pemrograman Lengkap
 url: /id/python/integration-and-interoperability/enable-spell-check-in-gridjs-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktifkan Pemeriksaan Ejaan di GridJs – Panduan Pemrograman Lengkap
 
 Pernah bertanya-tanya **how to enable spell check** untuk lembar kerja GridJs tanpa harus menyelami dokumentasi yang tak berujung? Anda tidak sendirian. Dalam tutorial ini kami akan memandu langkah demi langkah untuk mengaktifkan spell‑check, mengaktifkan pemeriksaan sintaks, mengatur bahasa untuk spell‑checking, dan akhirnya mengambil konfigurasi klien dalam format JSON sehingga Anda dapat memeriksa atau menyimpan pengaturannya.
@@ -272,8 +268,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara Mengatur Bahasa dalam File Excel Menggunakan Aspose.Cells .NET untuk Dukungan Multibahasa](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [Cara Memeriksa Perlindungan Kata Sandi Worksheet di Excel menggunakan Aspose.Cells untuk .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
 - [Cara Memeriksa Kunci Proyek VBA dalam File Excel Menggunakan Aspose.Cells untuk .NET](/cells/english/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

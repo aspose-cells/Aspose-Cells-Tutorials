@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc tạo biểu đồ Excel với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -219,11 +212,3 @@ lớp WorkbookSaving {
 3. **Nghiên cứu học thuật**: Trình bày kết quả nghiên cứu một cách hiệu quả bằng cách sử dụng biểu đồ tùy chỉnh trong các bài báo hoặc bài thuyết trình học thuật.
 
 4. **Dự báo tài chính**: Phát triển các mô hình tài chính với biểu đồ động để dự đoán xu hướng và kết quả trong tương lai nhằm lập kế hoạch chiến lược tốt hơn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

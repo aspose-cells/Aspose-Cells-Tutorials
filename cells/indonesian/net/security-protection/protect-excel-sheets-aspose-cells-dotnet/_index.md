@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Pengaturan Proteksi Lembar Kerja di .NET Menggunakan Aspose.Cells
 ## Bevezetés
 Mengelola data sensitif dalam spreadsheet sangat penting untuk mencegah modifikasi atau penghapusan yang tidak diinginkan. Panduan lengkap ini akan menunjukkan kepada Anda cara menggunakannya **Aspose.Cells .NET-hez** untuk mengamankan lembar Excel Anda secara efektif, memastikan hanya pengguna yang berwenang yang dapat membuat perubahan sekaligus mengizinkan tindakan tertentu.
@@ -137,11 +130,3 @@ V5: Implementáljon try-catch blokkokat a fájlműveletek köré a kivételek sz
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

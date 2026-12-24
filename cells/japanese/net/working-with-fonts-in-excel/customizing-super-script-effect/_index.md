@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel でテキストの上付き文字効果をカスタマイズする
 
 ## 導入
@@ -112,12 +106,3 @@ Aspose.Cells は、開発者がプログラムによって Excel ファイルを
 コミュニティフォーラムに参加して支援を受けることができます [ここ](https://forum。aspose.com/c/cells/9).
 ### Aspose.Cells はどこからダウンロードできますか?
 ウェブサイトから簡単にダウンロードできます [ここ](https://releases。aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

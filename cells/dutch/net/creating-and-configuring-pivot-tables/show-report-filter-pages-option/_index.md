@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optie Rapportfilterpagina's weergeven in .NET
 
 ## Invoering
@@ -110,11 +104,3 @@ Ja, u kunt Aspose.Cells gratis uitproberen. Vind het [hier](https://releases.asp
 U kunt ondersteuning krijgen via de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/cells/9).
 ### Waar kan ik Aspose.Cells kopen?
 U kunt rechtstreeks op hun website een licentie kopen [website](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

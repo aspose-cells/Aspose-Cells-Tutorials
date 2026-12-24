@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用してワークシートにタブを表示する
 
 ## 導入
@@ -80,11 +74,3 @@ Aspose.Cells は、Microsoft Excel をインストールしなくても Excel �
 いいえ、Aspose.Cells は Microsoft Excel とは独立して動作するように設計されています。
 ### Aspose.Cells の追加サポートはどこで入手できますか?
 サポートを受けたり質問したりすることができます [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

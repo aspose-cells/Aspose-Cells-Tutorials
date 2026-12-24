@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells kullanarak Excel Çalışma Sayfası Yakınlaştırma Ayarlamasını Ustalaştırın
 
 Excel dosya sunumlarınızı çalışma sayfası yakınlaştırmasını ayarlayarak geliştirmek mi istiyorsunuz? Bu kılavuz, .NET ortamında güçlü Aspose.Cells kütüphanesini kullanarak çalışma sayfalarının yakınlaştırma faktörünü zahmetsizce nasıl değiştireceğinizi gösterecek ve verilerinizi daha erişilebilir ve görsel olarak çekici hale getirecektir.
@@ -159,11 +152,3 @@ A5: Yakınlaştırma seviyeleri genellikle %10 ile %400 arasında değişir. Uyg
 - [Ücretsiz Deneme Sürümü](https://releases.aspose.com/cells/net/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

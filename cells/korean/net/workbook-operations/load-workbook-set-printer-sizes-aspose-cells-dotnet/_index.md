@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 통합 문서를 로드하고 프린터 크기를 설정하는 방법
 ## 소개
 Excel 데이터로 보고서를 생성하고 .NET 애플리케이션 내에서 특정 인쇄 요구 사항에 맞게 직접 맞춤 설정하고 싶으신가요? 이 종합 가이드는 강력한 **.NET용 Aspose.Cells** 라이브러리. 메모리 스트림에서 통합 문서를 로드하고, A3 또는 A5와 같은 사용자 지정 프린터 크기를 설정하고, PDF 형식으로 내보내는 방법을 개발 환경에서 바로 익힐 수 있습니다.
@@ -141,11 +134,3 @@ Aspose.Cells의 기능을 더 자세히 알아보려면 광범위한 설명서�
 - **지원 포럼:** [Aspose 커뮤니티 지원](https://forum.aspose.com/c/cells/9)
 
 이 가이드를 따라 하면 Aspose.Cells의 강력한 기능을 활용하여 .NET 애플리케이션에서 사용자 지정 설정을 통해 Excel 데이터를 효율적으로 관리하고 인쇄할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

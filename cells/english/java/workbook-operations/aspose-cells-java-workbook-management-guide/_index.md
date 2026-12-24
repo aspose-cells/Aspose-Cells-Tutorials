@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Workbook Management in Aspose.Cells for Java
 ## Introduction
 Are you looking to efficiently manage Excel workbook versions and formats in your Java applications? This guide will empower you to retrieve version information, configure strict Open XML compliance, and add data seamlessly using the powerful Aspose.Cells library. Whether you're a seasoned developer or new to Java-based Excel manipulations, this tutorial will equip you with essential skills for effective document management.
@@ -177,12 +170,3 @@ A5: Visit the official documentation at [Aspose Documentation](https://reference
 ## Resources
 - **Documentation**: Explore comprehensive guides and API references at [Aspose Documentation](https://reference.aspose.com/cells/java/).
 - **Download**: Access the latest version of Aspose.Cells for Java from [Downloads Page](https://releases.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

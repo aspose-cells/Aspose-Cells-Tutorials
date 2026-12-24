@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kompleksowy przewodnik po tworzeniu i formatowaniu skoroszytów za pomocą Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -188,11 +181,3 @@ Aby pogłębić swoją wiedzę na temat Aspose.Cells, zapoznaj się z [oficjalna
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/) 
 
 Rozpocznij przygodę z Aspose.Cells for Java i odkryj pełny potencjał automatyzacji programu Excel w swoich aplikacjach!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

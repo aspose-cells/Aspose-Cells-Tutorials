@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till bild i diagrammet
 
 ## Introduktion
@@ -166,11 +160,3 @@ Aspose.Cells erbjuder en gratis provperiod, men för alla funktioner krävs en l
 
 ### Var kan jag hitta fler exempel?
 Kolla in [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) för mer detaljerade exempel och funktioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

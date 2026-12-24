@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Benchmarking del caricamento di file Excel di grandi dimensioni tramite Aspose.Cells .NET
 
 ## Introduzione
@@ -192,12 +185,3 @@ Esplora le funzionalità aggiuntive di Aspose.Cells per migliorare ulteriormente
 - **Forum di supporto:** [Visita il supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Ora che hai le conoscenze necessarie per eseguire il benchmark di file Excel di grandi dimensioni utilizzando Aspose.Cells per .NET, provalo e scopri come può semplificare le tue attività di elaborazione dati!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

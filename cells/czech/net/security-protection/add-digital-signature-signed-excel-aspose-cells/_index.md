@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat digitální podpis do již podepsaného souboru aplikace Excel pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -164,12 +157,3 @@ Jste připraveni posunout své dovednosti dále? Zkuste toto řešení implement
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 S těmito dostupnými zdroji jste dobře vybaveni k tomu, abyste mohli začít integrovat digitální podpisy do souborů aplikace Excel pomocí Aspose.Cells pro .NET. Přejeme vám šťastné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

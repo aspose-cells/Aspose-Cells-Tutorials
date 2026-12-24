@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 数据分析Excel图表
-
 
 ## 介绍
 
@@ -121,11 +114,3 @@ Aspose.Cells for Java 支持多种图表类型，包括条形图、折线图、�
 ### 在哪里可以找到有关 Aspose.Cells for Java 的更多资源和教程？
 
 有关 Aspose.Cells for Java 的更多资源和教程，请访问以下文档 [这里](https://reference。aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حماية الخلايا في ورقة عمل Excel
 
 ## مقدمة
@@ -165,11 +159,3 @@ Aspose.Cells هي مكتبة قوية للتعامل مع ملفات Excel بت�
 
 ### ما هي تنسيقات الملفات التي يمكنني حفظ ملفات Excel بها؟
 يدعم Aspose.Cells تنسيقات متعددة بما في ذلك XLSX وXLS وCSV والمزيد.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

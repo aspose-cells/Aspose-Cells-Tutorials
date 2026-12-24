@@ -7,12 +7,6 @@
 "weight": 42
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 숨겨진 행 및 데이터 중복 관리
 
 ## 소개
@@ -36,11 +30,3 @@
 Aspose.Cells for .NET을 사용하여 Excel에서 자동 필터를 새로 고친 후 숨겨진 행 인덱스를 가져오는 방법을 알아보세요. 데이터 관리를 간소화하세요.
 ### [Excel 데이터를 내보낼 때 중복 열의 이름을 자동으로 바꾸기](./rename-duplicate-columns-automatically-while-exporting-worksheet-data-in-excel/)
 Aspose.Cells for .NET을 사용하여 Excel에서 중복된 열의 이름을 자동으로 바꾸세요! 단계별 가이드를 따라 데이터 내보내기를 간편하게 진행하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

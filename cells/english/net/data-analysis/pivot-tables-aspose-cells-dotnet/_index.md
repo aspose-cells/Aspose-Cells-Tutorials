@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create and Format PivotTables Using Aspose.Cells for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -219,12 +212,3 @@ You've successfully learned how to create and format PivotTables using Aspose.Ce
 - "Create PivotTables with Aspose.Cells"
 - "Format Excel Data using Aspose.Cells"
 - "Analyze data in .NET applications with Aspose.Cells"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

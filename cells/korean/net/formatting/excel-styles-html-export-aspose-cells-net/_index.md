@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel 통합 문서 최적화: 스타일 및 HTML 내보내기 관리
 
 ## 소개
@@ -206,11 +199,3 @@ A: 물론입니다. 다양한 자동 보고 및 데이터 분석 워크플로에
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 지금 당장 Aspose.Cells for .NET으로 Excel 파일을 최적화하고 데이터 관리 역량을 향상시켜 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

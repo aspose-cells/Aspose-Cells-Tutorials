@@ -34,10 +34,6 @@ title: Jak rozšířit oblast v Excelu pomocí Javy
 url: /cs/java/range-management/how-to-expand-range-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak rozšířit oblast v Excelu pomocí Javy
 
 Pokud potřebujete **rozšířit oblast** v listu Excelu z Javy, tento průvodce vám poskytne kompletní, spustitelné řešení. Uvidíte, jak **automatizovat výpočty v Excelu**, **číst soubor Excel v Javě** a použít funkci `EXPAND` bez opuštění IDE.
@@ -179,8 +175,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak použít funkci expand v Java Excel zpracování](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
 - [Jak použít Expand v Javě – Kompletní průvodce Excel](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: C#'ta Excel'den Tarih Çıkarma – Tam Adım Adım Rehber
 url: /tr/net/data-loading-and-parsing/extract-date-from-excel-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'den Tarih Çıkarma – Tam Programlama Rehberi
 
 Hiç **extract date from Excel** yapmanız gerekti ama kültüre‑özel formatları nasıl ele alacağınızdan emin değildiniz mi? Yalnız değilsiniz. Japon bir elektronik tablo üzerinden mali bir dönemi çekiyor olun ya da raporlama hattı için tarihleri basitleştiriyor olun, püf noktası çalışma kitabını doğru şekilde yüklemek, doğru hücreyi okumak ve .NET'e hangi kültürü kullanacağını söylemektir.
@@ -215,8 +211,3 @@ Kodlamaktan keyif alın ve karşılaştığınız her elektronik tablo temiz, do
 ---  
 
 ![Excel'den Tarih Çıkarma örneği](image.png "Excel'den Tarih Çıkarma"){: alt="excel'den tarih çıkarma"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo deshabilitar el ajuste de texto en las etiquetas de datos de gráficos de Excel usando Aspose.Cells para .NET
 
 ## Introducción
@@ -141,11 +134,3 @@ Explora más con [Documentación de Aspose.Cells](https://reference.aspose.com/c
 - **Prueba gratuita:** [Descargas gratuitas de Aspose Cells](https://releases.aspose.com/cells/net/)
 - **Licencia temporal:** [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo:** [Foro de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-celstyling onder de knie krijgen met Aspose.Cells voor Java
 ## Invoering
 Heb je moeite met het opmaken van Excel-cellen in Java? Nauwkeurige celopmaak is cruciaal bij het genereren van rapporten of het programmatisch verwerken van gegevens. Deze tutorial begeleidt je bij het opmaken van cellen in Excel-bestanden met Aspose.Cells voor Java, een krachtige bibliotheek die speciaal voor dit soort taken is ontworpen.
@@ -142,11 +135,3 @@ Klaar om je Excel-sheets te stylen? Probeer het eens en ontdek de mogelijkheden!
 - [Licentie kopen](https://purchase.aspose.com/buy)
 - [Gratis proefversie en tijdelijke licentie](https://releases.aspose.com/cells/java/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

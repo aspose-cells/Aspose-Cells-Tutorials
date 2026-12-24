@@ -60,10 +60,6 @@ title: Добавить ячейку комментария в Excel с помо
 url: /ru/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление ячейки комментария в Excel с помощью Aspose.Cells Smart Marker
 
 Когда‑то вам нужно было **добавить содержимое ячейки комментария** программно и возник вопрос, как сделать текст комментария гибким? Вы не одиноки — многие разработчики сталкиваются с этой проблемой при генерации отчётов, где требуются заметки рецензентов или аудиторские следы. Хорошая новость в том, что функция **Smart Marker** в Aspose.Cells упрощает **заполнение полей комментариев Excel** «на лету».
@@ -228,8 +224,3 @@ workbook.Save("dynamicComment.xlsx");
 - [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

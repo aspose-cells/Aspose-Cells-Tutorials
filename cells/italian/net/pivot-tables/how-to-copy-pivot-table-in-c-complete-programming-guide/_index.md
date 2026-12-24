@@ -68,10 +68,6 @@ title: Come copiare una tabella pivot in C# – Guida completa alla programmazio
 url: /it/net/pivot-tables/how-to-copy-pivot-table-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come Copiare una Tabella Pivot in C# – Guida Completa alla Programmazione
 
 Ti sei mai chiesto **come copiare una tabella pivot** da un file Excel a un altro senza perdere il modello di dati sottostante? Non sei l'unico. In molte pipeline di reporting è necessario duplicare una tabella pivot, inviarla a un cliente o archiviarla—praticamente qualsiasi scenario in cui la stessa analisi vive in una cartella di lavoro diversa.  
@@ -262,8 +258,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come Modificare i Dati di Origine di una Tabella Pivot Usando Aspose.Cells per .NET | Guida all'Analisi dei Dati](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Come Gestire la Compatibilità delle Tabelle Pivot di Excel con Aspose.Cells per .NET | Guida all'Analisi dei Dati](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
 - [Creare una Tabella Pivot in Excel Usando Aspose.Cells per .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

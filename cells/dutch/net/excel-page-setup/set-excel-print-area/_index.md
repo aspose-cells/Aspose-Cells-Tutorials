@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-afdrukgebied instellen
 
 ## Invoering
@@ -123,11 +117,3 @@ Uitgebreide documentatie is beschikbaar op de [Aspose.Cells documentatiesite](ht
 
 ### Hoe kan ik ondersteuning krijgen voor Aspose.Cells?
 Voor vragen of problemen kunt u contact opnemen met de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

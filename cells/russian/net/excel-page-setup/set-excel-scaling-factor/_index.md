@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить коэффициент масштабирования Excel
 
 ## Введение
@@ -134,11 +128,3 @@ Aspose.Cells для .NET — это мощная библиотека, испо�
 
 ### Как я могу получить техническую поддержку по Aspose.Cells?  
 Вы можете обратиться за помощью через [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

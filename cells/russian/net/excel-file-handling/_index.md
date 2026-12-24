@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка файлов Excel
 
 ## Введение
@@ -40,11 +34,3 @@
 Узнайте, как загружать только видимые листы из файлов Excel с помощью Aspose.Cells для .NET, в этом пошаговом руководстве.
 ### [Создание файла Excel программно на C# – руководство](./create-excel-file-programmatically-in-c-tutorial/)
 Узнайте, как программно создать файл Excel на C# с помощью Aspose.Cells для .NET в этом пошаговом руководстве.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # セキュリティのためのデータ検証
-
 
 ## 導入
 
@@ -154,11 +147,3 @@ Aspose.Cells for Java をセットアップするには、ライブラリをダ�
 ### 高度なデータ検証テクニックにはどのようなものがありますか?
 
 高度な手法としては、ドロップダウン リストをカスケードしたり、検証に数式を使用したりすることが挙げられます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

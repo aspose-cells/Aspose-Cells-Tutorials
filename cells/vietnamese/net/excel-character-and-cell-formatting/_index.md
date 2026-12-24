@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng ký tự và ô trong Excel
 
 ## Giới thiệu
@@ -36,11 +30,3 @@ Hãy tưởng tượng bạn đang làm báo cáo bán hàng và bạn muốn t�
 Tìm hiểu cách định dạng các ký tự đã chọn trong Excel bằng Aspose.Cells cho .NET với hướng dẫn từng bước của chúng tôi.
 ### [Làm cho một ô hoạt động theo chương trình trong Excel](./making-a-cell-active/)
 Tìm hiểu cách lập trình để thiết lập ô đang hoạt động trong Excel bằng Aspose.Cells cho .NET với hướng dẫn toàn diện này.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

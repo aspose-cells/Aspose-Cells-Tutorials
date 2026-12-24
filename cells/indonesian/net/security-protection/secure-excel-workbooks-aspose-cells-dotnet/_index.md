@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-munkafüzetek biztonságossá tétele az Aspose.Cells for .NET segítségével: Átfogó útmutató
 Az Aspose.Cells for .NET segítségével könnyedén biztosíthatja a megosztott Excel-munkafüzeteket. Ebben az útmutatóban megtudhatja, hogyan védheti és szüntetheti meg a munkafüzetek védelmét, hogyan kezelheti a tulajdonságokat és hogyan optimalizálhatja a teljesítményt.
 
@@ -148,11 +141,3 @@ Szakértelmed további fejlesztése érdekében:
 - **Letöltés:** Hozzáférés az Aspose.Cells for .NET legújabb kiadásaihoz [itt](https://releases.aspose.com/cells/net/).
 - **Licenc vásárlása:** Vásároljon teljes licencet az összes funkció korlátozás nélküli feloldásához.
 - **Ingyenes próbaverzió:** Kezdje az ingyenes próbaverzióval az Aspose.Cells képességeinek kiértékeléséhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Actualizar tabla dinámica de Excel en C# – Exportar como imagen PNG
 url: /es/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Actualizar tabla dinámica de Excel en C# – Exportar como imagen PNG
 
 ¿Alguna vez necesitaste **refresh an Excel pivot table** desde una aplicación C# y luego convertirla en una imagen? No eres el único que se ha quedado perplejo. En este tutorial veremos paso a paso cómo **refresh Excel pivot table**, **load Excel workbook C#**, y finalmente **export pivot as image**, todo en un fragmento de código limpio y ejecutable.
@@ -227,8 +223,3 @@ A continuación, podrías explorar **export pivot as image** en otros formatos (
 ¡Siéntete libre de experimentar, romper cosas y hacer preguntas en los comentarios—feliz codificación!
 
 ![Refresh Excel pivot table screenshot](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

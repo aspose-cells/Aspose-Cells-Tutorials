@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalap paneljeinek felosztása az Aspose.Cells használatával
 
 ## Bevezetés
@@ -81,12 +75,3 @@ Természetesen! Különböző aktív cellák beállításával függőleges, ví
 Igen, használd a `RemoveSplit()` módszer a felosztott panelek eltávolítására a munkalapról.
 ### Szükségem van licencre az Aspose.Cells használatához?  
 Igen, bár az Aspose.Cells ingyenes próbaverzióval kipróbálható, a korlátlan hozzáféréshez licenc szükséges. Ideiglenes licencet is szerezhet. [itt](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

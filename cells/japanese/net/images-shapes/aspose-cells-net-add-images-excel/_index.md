@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用して Excel に画像を追加および配置する: 包括的なガイド
 
 **導入**
@@ -148,11 +141,3 @@ Aspose.Cells を使用する場合は、最適なパフォーマンスを得る�
    - 出力ディレクトリのパスが正しく、書き込み権限があることを確認します。
 5. **プログラムで画像のサイズを変更できますか?**
    - はい、次のようなプロパティを使用します `picture.WidthScale` そして `picture。HeightScale`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

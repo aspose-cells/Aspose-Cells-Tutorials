@@ -50,10 +50,6 @@ title: Hoe maak je een Excel‑werkmap in C# met een dynamische arrayformule
 url: /nl/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Excel-werkmap C# te maken met een dynamische arrayformule
 
 Als je **create Excel workbook C#** programmatically moet maken, laat deze gids je precies zien hoe je dat doet met Aspose.Cells. Je krijgt ook een **dynamic array formula example** die laat zien hoe je **write Excel formula C#** voor moderne Excel-functies zoals `SORT` het beste kunt schrijven.
@@ -277,8 +273,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Excel Automation with Aspose.Cells .NET: Mastering Workbook & Formula Calculations](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Create Excel Workbook C# – Complete Guide with Aspose.Cells](/cells/english/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

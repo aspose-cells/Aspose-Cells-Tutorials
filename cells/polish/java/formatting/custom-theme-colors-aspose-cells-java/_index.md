@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie niestandardowych kolorów motywu w Aspose.Cells Java: kompleksowy samouczek
 ## Wstęp
 Czy chcesz podnieść atrakcyjność wizualną swoich raportów Excela, wdrażając niestandardowe kolory motywu? Dzięki Aspose.Cells for Java tworzenie spersonalizowanego schematu kolorów jest zarówno proste, jak i skuteczne. Ten samouczek przeprowadzi Cię przez proces konfigurowania i stosowania niestandardowych kolorów motywu programowo przy użyciu Java. Postępując zgodnie z tym procesem krok po kroku, nauczysz się, jak bez wysiłku poprawić jakość estetyczną swoich arkuszy kalkulacyjnych.
@@ -133,11 +126,3 @@ W tym samouczku nauczyłeś się, jak zaimplementować niestandardowe kolory mot
 - Kup licencję: [Strona zakupu](https://purchase.aspose.com/buy)
 - Bezpłatna wersja próbna: [Wypróbuj Aspose za darmo](https://releases.aspose.com/cells/java/)
 - Licencja tymczasowa: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

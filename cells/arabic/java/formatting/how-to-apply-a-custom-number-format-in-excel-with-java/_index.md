@@ -34,10 +34,6 @@ title: كيفية تطبيق تنسيق رقم مخصص في إكسل باستخ
 url: /ar/java/formatting/how-to-apply-a-custom-number-format-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تطبيق تنسيق رقم مخصص في Excel باستخدام Java
 
 إذا كنت بحاجة إلى **تنسيق رقم مخصص** لعمود في ورقة عمل Excel، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك باستخدام Java. سواءً كنت تُنشئ تقارير مالية أو تُصدّر بيانات محاسبية، فإن تنسيق العمود الأول كعملة يجعل المخرجات قابلة للقراءة فورًا.
@@ -271,8 +267,3 @@ public class CustomNumberFormatDemo {
 - [Set Number Format Excel in Java – Complete Guide](/cells/english/java/formatting/set-number-format-excel-in-java-complete-guide/)
 - [Apply Number Format Excel in Java – Complete Aspose.Cells Guide](/cells/english/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
 - [How to create excel workbook with currency format and bold font in Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thay đổi màu phông chữ trong Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -184,12 +177,3 @@ Bạn có thể sử dụng nhiều loại màu sắc được cung cấp bởi 
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy thử kết hợp các kỹ thuật này vào ứng dụng Java của bạn ngay hôm nay và xem Aspose.Cells có thể nâng cao khả năng xử lý dữ liệu Excel của bạn như thế nào!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

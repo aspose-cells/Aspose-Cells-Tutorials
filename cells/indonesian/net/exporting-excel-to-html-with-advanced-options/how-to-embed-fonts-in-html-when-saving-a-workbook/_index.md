@@ -48,10 +48,6 @@ title: Cara menyematkan font dalam HTML saat menyimpan workbook
 url: /id/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyematkan font dalam HTML saat menyimpan workbook
 
 Jika Anda perlu **cara menyematkan font dalam HTML** saat mengekspor spreadsheet, tutorial ini menunjukkan solusi lengkap yang siap dijalankan. Baik Anda sedang membangun portal pelaporan atau tampilan analitik sisi‑klien, menyematkan font menjamin bahwa HTML yang dihasilkan tampak persis seperti workbook asli, terlepas dari font yang terpasang pada perangkat penampil.
@@ -289,14 +285,8 @@ Anda kini mengetahui **cara menyematkan font dalam HTML** ketika **menyimpan wor
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [How to Embed Fonts in HTML – Complete C# Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [How to Export Excel to HTML – Step‑by‑Step Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [How to Embed Fonts in PDF – Save Workbook as PDF in C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawianie wyglądu wykresu
 
 ## Wstęp
@@ -52,11 +46,3 @@ Dowiedz się, jak dostosować linie wykresu w programie Excel za pomocą Aspose.
 Dowiedz się, jak ustawiać tytuły i osie na wykresach za pomocą Aspose.Cells dla .NET, korzystając z tego przewodnika krok po kroku, który zawiera przykłady kodu i wskazówki.
 ### [Jak zachować wykresy – zachowanie formatowania wykresu w PowerPoint (C#)](./how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/)
 Dowiedz się, jak zachować formatowanie wykresów w prezentacjach PowerPoint przy użyciu Aspose.Slides dla .NET w języku C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

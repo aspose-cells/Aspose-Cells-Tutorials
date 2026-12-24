@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกคุณสมบัติที่กำหนดเองไปยัง PDF จาก Excel
 
 ## การแนะนำ
@@ -100,11 +94,3 @@ Console.WriteLine("ExportCustomPropertiesToPDF executed successfully.");
 คุณสามารถค้นหาการสนับสนุนชุมชนและถามคำถามได้ในฟอรัม Aspose [ที่นี่](https://forum-aspose.com/c/cells/9).
 ### ฉันสามารถปรับแต่งเอาท์พุต PDF ที่บันทึกไว้ได้หรือไม่
 แน่นอน! `PdfSaveOptions` คลาสนี้มีคุณสมบัติหลากหลายที่ช่วยให้สามารถปรับแต่งเอาท์พุต PDF ได้อย่างละเอียด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET में महारत हासिल करना: वैकल्पिक पंक्तियों पर सशर्त स्वरूपण लागू करें
 
 ## परिचय
@@ -191,12 +184,3 @@ book.Save(outputDir + "/output_out.xlsx");
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 इस गाइड के साथ, आप Aspose.Cells के साथ सशर्त स्वरूपण में महारत हासिल करने के लिए अच्छी तरह से तैयार हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

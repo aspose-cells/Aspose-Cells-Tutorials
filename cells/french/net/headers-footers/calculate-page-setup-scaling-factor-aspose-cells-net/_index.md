@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Calculer le facteur d'échelle de mise en page avec Aspose.Cells .NET
 
 ## Introduction
@@ -163,11 +156,3 @@ Essayez de mettre en œuvre la solution vous-même et voyez comment elle amélio
 - **Essai gratuit**: Commencez par un essai gratuit sur [Sorties d'Aspose](https://releases.aspose.com/cells/net/).
 - **Permis temporaire**:Obtenez une licence temporaire pour des tests prolongés auprès de [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/).
 - **Soutien**:Rejoignez la communauté et obtenez de l'aide sur [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

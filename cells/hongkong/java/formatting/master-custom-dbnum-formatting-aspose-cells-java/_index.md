@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Java 中的 Aspose.Cells 掌握自訂十進位數字格式
 使用 Aspose.Cells 在您的 Java 應用程式中釋放 Excel 樣式數字格式的強大功能。本綜合指南將指導您實現自訂十進制數 (DBNum) 格式，使您的資料呈現精確且專業。
 
@@ -179,11 +172,3 @@ Aspose.Cells 支援各種實際應用：
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 立即踏上 Aspose.Cells 之旅，增強您在 Java 中處理 Excel 資料的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

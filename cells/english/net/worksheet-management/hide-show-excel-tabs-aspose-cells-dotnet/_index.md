@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hide or Show Tabs in Excel Using Aspose.Cells for .NET
 
 ## Introduction
@@ -181,11 +174,3 @@ A5: Check the [official documentation](https://reference.aspose.com/cells/net/) 
 - **Free Trial**: [Get a Free Trial](https://releases.aspose.com/cells/net/)
 - **Temporary License**: [Request Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: [Aspose.Cells Support](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

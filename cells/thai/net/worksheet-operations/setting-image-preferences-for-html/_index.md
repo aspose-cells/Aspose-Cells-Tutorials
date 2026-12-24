@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตั้งค่าการกำหนดลักษณะภาพสำหรับ HTML ใน .NET
 
 ## การแนะนำ
@@ -159,11 +153,3 @@ Aspose.Cells รองรับรูปแบบภาพหลายรูป�
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้อย่างไร
 
 หากต้องการความช่วยเหลือ สามารถเข้าไปเยี่ยมชมได้ที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) โดยชุมชนและทีมสนับสนุนสามารถช่วยเหลือคุณได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

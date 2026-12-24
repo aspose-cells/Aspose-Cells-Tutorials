@@ -14,12 +14,6 @@ url: /pt/java/charts-graphs/add-textbox-excel-chart-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Adicionar TextBox a um Gráfico do Excel Usando Aspose.Cells Java
 
 ## Introdução
@@ -245,10 +239,3 @@ Seguindo este guia, você pode integrar eficientemente o Aspose.Cells em seus pr
 **Última Atualização:** 2026-04-05  
 **Testado Com:** Aspose.Cells Java 25.3  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

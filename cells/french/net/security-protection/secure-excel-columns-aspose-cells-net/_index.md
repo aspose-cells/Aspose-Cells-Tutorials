@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment sécuriser des colonnes spécifiques dans une feuille de calcul Excel avec Aspose.Cells .NET
 
 Exploitez toute la puissance de la gestion sécurisée des données dans vos fichiers Excel en apprenant à protéger des colonnes spécifiques de vos feuilles de calcul avec Aspose.Cells pour .NET. Cette bibliothèque robuste est idéale pour la manipulation de feuilles de calcul.
@@ -156,11 +149,3 @@ Visitez le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net
 - **Essai gratuit**: [Essayez gratuitement](https://releases.aspose.com/cells/net/)
 - **Permis temporaire**: [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

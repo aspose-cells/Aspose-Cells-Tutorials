@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer el ancho de todas las columnas en una hoja de cálculo con Aspose.Cells
 
 ## Introducción
@@ -90,12 +84,3 @@ Sí, Aspose ofrece una [prueba gratuita](https://releases.aspose.com/) para Aspo
 Puede comprar Aspose.Cells para .NET directamente desde [Sitio web de Aspose](https://purchase.aspose.com/buy).
 ### ¿Dónde puedo encontrar más información y soporte para Aspose.Cells para .NET?
 Puedes encontrar el [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/) en el sitio web de Aspose, y si necesita más ayuda, puede comunicarse con el [Equipo de soporte de Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

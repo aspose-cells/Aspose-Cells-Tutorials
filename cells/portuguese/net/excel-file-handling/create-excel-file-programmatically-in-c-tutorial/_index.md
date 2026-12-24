@@ -35,10 +35,6 @@ title: Criar arquivo Excel programaticamente em C# – tutorial
 url: /pt/net/excel-file-handling/create-excel-file-programmatically-in-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar arquivo Excel programaticamente em C# – tutorial
 
 Se você precisa **criar arquivo Excel programaticamente**, pode fazê‑lo em algumas linhas de código C#. Este guia mostra como gerar uma pasta de trabalho Excel com Aspose.Cells, analisar uma data de era japonesa usando um **DateTime.ParseExact com formato personalizado**, gravar essa data em uma célula da planilha e, finalmente, **salvar o arquivo Excel em estilo C#**. Ao final, você terá um arquivo *.xlsx* pronto para uso que contém uma data gregoriana convertida corretamente.
@@ -197,17 +193,10 @@ Sinta‑se à vontade para experimentar diferentes símbolos de era, formatos nu
 
 ---
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Como criar e salvar uma pasta de trabalho Excel como ODS usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Como salvar páginas específicas de um arquivo Excel como PDF usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Como criar e salvar uma pasta de trabalho Excel como SVG usando Aspose.Cells para Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

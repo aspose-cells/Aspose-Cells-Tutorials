@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen der Excel-Druckfunktionen mit Aspose.Cells .NET
 
 ## Einführung
@@ -236,11 +229,3 @@ Diese Druckfunktionen sind insbesondere in folgenden Szenarien nützlich:
 4. **Lehrmaterial**: Herstellung übersichtlicher Druckmaterialien für den Unterricht.
 
 Durch die Beherrschung dieser Funktionen können Sie die Qualität und Effektivität Ihrer Excel-Dokumentpräsentationen erheblich verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Menambahkan Lembar Kerja Excel ke Buku Kerja yang Ada di C#
 
 ## Bevezetés
@@ -152,11 +146,3 @@ Anda dapat menemukan dukungan dan mengajukan pertanyaan di [támogató fórum](h
 
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?
 Anda dapat meminta lisensi sementara dari situs web Aspose [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

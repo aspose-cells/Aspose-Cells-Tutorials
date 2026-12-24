@@ -7,12 +7,6 @@ weight: 20
 url: /net/unprotect-excel-sheet/unlock-protected-excel-sheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unlock Protected Excel Sheet
 
 ## Introduction
@@ -134,11 +128,3 @@ Absolutely! After unlocking, you can save the workbook in different formats by c
 
 ### Where can I find more Aspose.Cells tutorials?
 You can check the [Aspose documentation](https://reference.aspose.com/cells/net/) for detailed guides and examples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

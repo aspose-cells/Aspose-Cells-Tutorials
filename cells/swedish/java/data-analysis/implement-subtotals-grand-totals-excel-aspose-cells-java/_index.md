@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man implementerar delsummor och totalsummor i Excel med hjälp av Aspose.Cells för Java
 
 ## Introduktion
@@ -203,11 +196,3 @@ För att utforska Aspose.Cells funktioner ytterligare, kolla in [Aspose-dokument
 - [Supportforum](https://forum.aspose.com/c/cells/9) 
 
 Omfamna kraften i Aspose.Cells för Java och ta din Excel-automation till nästa nivå!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # उपयोगकर्ता-परिभाषित संख्याओं के साथ प्रदर्शन प्रारूप को अनुकूलित करना
 
 ## परिचय
@@ -126,12 +120,3 @@ Aspose.Cells XLSX, CSV और PDF सहित कई प्रारूपो�
 बिल्कुल! आप ऋणात्मक संख्याओं को अलग-अलग रंगों या प्रतीकों के साथ प्रदर्शित करने के लिए कस्टम संख्या प्रारूपों का उपयोग कर सकते हैं।
 ### क्या .NET के लिए Aspose.Cells निःशुल्क है?
 Aspose.Cells एक निःशुल्क परीक्षण प्रदान करता है, लेकिन पूर्ण कार्यक्षमता के लिए, आपको एक वैध लाइसेंस की आवश्यकता होगी। आप एक प्राप्त कर सकते हैं [अस्थायी लाइसेंस यहाँ](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

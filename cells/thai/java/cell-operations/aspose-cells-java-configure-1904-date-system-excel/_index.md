@@ -63,10 +63,6 @@ url: /th/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปลี่ยนระบบวันที่ของ Excel เป็น 1904 ด้วย Aspose.Cells Java
 
 ในบทแนะนำนี้คุณจะได้เรียนรู้วิธี **เปลี่ยนระบบวันที่ของ Excel** เป็นรูปแบบ 1904 ด้วย Aspose.Cells for Java ระบบ 1904 มีความสำคัญเมื่อคุณต้องการรักษาข้อมูลวันที่แบบเก่าที่มาจาก Mac หรือสอดคล้องกับโมเดลการเงินที่ต้องการ epoch นี้ เราจะอธิบายขั้นตอนการติดตั้งไลบรารี, โหลด workbook, สลับระบบวันที่, และบันทึกผลลัพธ์—ทั้งหมดโดยไม่ต้องใช้ Microsoft Excel บนเซิร์ฟเวอร์
@@ -221,10 +217,3 @@ A: เปิดไฟล์ที่บันทึกใน Excel, ไปที
 - [แปลง Excel เป็น PDF อย่างมีประสิทธิภาพด้วยรูปแบบวันที่กำหนดเองโดยใช้ Aspose.Cells for Java](/cells/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
 - [Aspose.Cells for Java: วิธีสร้างและจัดรูปแบบ Workbook ของ Excel อย่างมีประสิทธิภาพ](/cells/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [เชี่ยวชาญการจัดการ Excel ด้วย Aspose.Cells for Java: การดำเนินการ Workbook และการจัดรูปแบบเซลล์](/cells/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

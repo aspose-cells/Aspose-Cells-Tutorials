@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αυτοματοποιήστε αποτελεσματικά τα βιβλία εργασίας του Excel με το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -200,11 +193,3 @@ A5: Εξερεύνηση [Τεκμηρίωση του Aspose](https://reference.
 - **Φόρουμ Υποστήριξης**: [Γίνετε μέλος του Φόρουμ της Κοινότητας Aspose](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Cells για .NET και βελτιώστε τις δυνατότητες αυτοματοποίησης του Excel σήμερα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

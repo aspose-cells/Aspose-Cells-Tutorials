@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج ملف Mol المضمن من المصنف
 
 ## مقدمة
@@ -99,11 +93,3 @@ Aspose.Cells هي مكتبة تجارية، ولكن يمكنك [جربه مجا
 بالتأكيد! يمكنك أتمتة هذه العملية بوضع الكود في مهمة مجدولة أو نص برمجي.
 ### أين يمكنني العثور على مزيد من الوثائق حول Aspose.Cells؟
 يمكنك التحقق من [توثيق Aspose.Cells](https://reference.aspose.com/cells/net/) لمزيد من التفاصيل والأمثلة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

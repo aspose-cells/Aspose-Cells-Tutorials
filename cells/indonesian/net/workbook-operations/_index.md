@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells munkafüzet-műveletek
 
 ## Bevezetés
@@ -599,13 +593,3 @@ Pelajari cara membuat workbook baru di C# dengan panduan langkah demi langkah me
 
 ### [Membuat workbook baru di C# – Panduan Pemrograman Lengkap](./create-new-workbook-in-c-complete-programming-guide/)
 Pelajari cara membuat workbook Excel baru menggunakan Aspose.Cells di C# dengan panduan langkah demi langkah lengkap.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

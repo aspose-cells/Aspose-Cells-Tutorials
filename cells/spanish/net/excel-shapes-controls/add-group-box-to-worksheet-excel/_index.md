@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar cuadro de grupo a una hoja de cálculo en Excel
 
 ## Introducción
@@ -151,11 +145,3 @@ Si bien algunos conocimientos de codificación son útiles, este tutorial lo gu�
 ¡Sí! Puedes probarlo gratis visitando [Prueba gratuita de Aspose](https://releases.aspose.com/).
 ### ¿Dónde puedo encontrar más recursos o soporte para Aspose.Cells?
 El [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) Es un excelente lugar para buscar ayuda y compartir conocimientos con la comunidad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

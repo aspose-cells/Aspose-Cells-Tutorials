@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение пользовательских таблиц данных в Excel с помощью Aspose.Cells для .NET: подробное руководство
 
 В современном мире, управляемом данными, эффективное управление и представление табличных данных в приложениях имеет решающее значение. Независимо от того, являетесь ли вы разработчиком, работающим над инструментами бизнес-аналитики или создающим финансовые модели, освоение того, как программно манипулировать файлами Excel, может значительно повысить производительность. Это руководство проведет вас через реализацию пользовательских таблиц данных с помощью Aspose.Cells для .NET, что позволит вам легко интегрировать эту функциональность в ваши проекты.
@@ -229,12 +222,3 @@ wb.Save(OutputDir + "/outputImportTableOptionsShiftFirstRowDown-False.xlsx");
 Для дальнейшего изучения и поддержки:
 
 - [Документация Aspose.Cells](https://reference.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

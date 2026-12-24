@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 C# 和 Aspose.Cells .NET 复制 Excel 中的单列
 
 ## 介绍
@@ -152,12 +145,3 @@ workbook.Save(outputDir + "outputCopyingSingleColumn.xlsx");
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 欢迎随意探索这些资源，拓展您的 Aspose.Cells for .NET 技能。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Jak przekonwertować JSON na Excel w C# z jedną komórką zawierającą 
 url: /pl/net/conversion-and-rendering/how-to-convert-json-to-excel-in-c-with-a-single-comma-separa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przekonwertować JSON do Excela w C# przy użyciu jednej komórki z wartościami oddzielonymi przecinkami
 
 Jeśli potrzebujesz **konwertować JSON do Excela** w projekcie C#, ten przewodnik pokaże Ci kompletne, gotowe‑do‑uruchomienia rozwiązanie. Nauczysz się, jak **wczytać plik JSON w C#**, **zdeserializować tablicę łańcuchów JSON**, oraz **zapisać JSON jako Excel**, gdzie cała tablica pojawia się jako **komórka Excela z wartościami oddzielonymi przecinkami**. Podejście wykorzystuje funkcję Smart Marker w Aspose.Cells, która eliminuje ręczne pętle i utrzymuje kod zwięzły.
@@ -258,8 +254,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [dane JSON do Excela – Pełny przewodnik konwersji tablicy JSON do Excela](/cells/english/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/)
 - [Konwertuj JSON do Excela w C# – Przewodnik krok po kroku](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
 - [Utwórz skoroszyt Excel w C# – Wstaw JSON i zapisz jako XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

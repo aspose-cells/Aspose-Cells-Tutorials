@@ -53,10 +53,6 @@ title: Cómo renombrar de forma segura una tabla de Excel con Aspose.Cells Java
 url: /es/java/tables-structured-references/how-to-safely-rename-excel-table-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo renombrar de forma segura una tabla de Excel con Aspose.Cells Java
 
 Si necesitas **renombrar una tabla de Excel** sin provocar conflictos de nombres a nivel de libro, esta guía te muestra exactamente cómo hacerlo en Java. Aspose.Cells puede detectar una colisión de nombres y lanzar una excepción, por lo que debes manejar la situación para mantener el libro estable.
@@ -237,8 +233,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Master Excel Query Table Management Using Aspose.Cells in Java: A Comprehensive Guide](/cells/english/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Excel Query Table Management Aspose Cells Java](/cells/hongkong/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

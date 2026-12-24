@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells'i Kullanarak Excel'de Sayfa Sonlarını Temizleme
 
 ## giriiş
@@ -194,11 +187,3 @@ Bu kılavuz boyunca, Aspose.Cells for Java kullanarak Excel dosyalarındaki yata
 **Sonraki Adımlar:**
 - Bu teknikleri uygulamak için farklı çalışma kağıtları ve kitapçıkları deneyin.
 - Excel belge işleme yeteneklerinizi daha da geliştirmek için Aspose.Cells for Java'nın ek özelliklerini keşfedin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

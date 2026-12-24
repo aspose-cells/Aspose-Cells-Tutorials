@@ -33,10 +33,6 @@ title: Python में कस्टम कॉन्टेक्स्ट मे
 url: /hi/python/integration-and-interoperability/add-custom-context-menu-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में कस्टम कॉन्टेक्स्ट मेनू जोड़ें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि Python से सर्व की जा रही स्प्रेडशीट ग्रिड में **कस्टम कॉन्टेक्स्ट मेनू** आइटम कैसे जोड़ें? शायद आपको एक तेज़ “Mark as Reviewed” बटन चाहिए जो उपयोगकर्ता जब किसी सेल पर राइट‑क्लिक करे तो पॉप अप हो, Excel सेल में एक मान लिखे, और फिर अपडेटेड वर्कबुक को सहेज दे—बिना वेब UI छोड़े।  
@@ -273,8 +269,3 @@ if __name__ == "__main__":
 - [Preserve Single Quote Prefix of Cell Value or Range in Excel](/cells/english/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Preserve Single Quote Prefix Of Cell Value Or Range In Excel](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Preserve Single Quote Prefix Of Cell Value Or Range In Excel](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

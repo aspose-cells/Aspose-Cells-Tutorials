@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αυτοματοποίηση μετατροπής Excel σε PDF με το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -165,11 +158,3 @@ public class WorkbookExample {
 - **Φόρουμ υποστήριξης:** [Κοινότητα Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Πάρτε τον έλεγχο των δεδομένων του Excel σας σήμερα με το Aspose.Cells Java και απολαύστε τη δύναμη του αυτοματισμού!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

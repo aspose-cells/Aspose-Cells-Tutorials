@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να δημιουργήσετε και να ρυθμίσετε τις παραμέτρους των συγκεντρωτικών γραφημάτων στο Excel χρησιμοποιώντας το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -188,11 +181,3 @@ workbook.Save(outputDir + "outputCreatePivotChart.xlsx");
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Μη διστάσετε να εξερευνήσετε αυτούς τους πόρους για πιο λεπτομερείς πληροφορίες και υποστήριξη στο ταξίδι σας με το Aspose.Cells για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

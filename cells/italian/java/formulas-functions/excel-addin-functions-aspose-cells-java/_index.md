@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la registrazione delle funzioni del componente aggiuntivo di Excel con Aspose.Cells Java
 
 ## Introduzione
@@ -210,11 +203,3 @@ Esplora altre funzionalità offerte da Aspose.Cells o integralo con altri sistem
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Intraprendi il tuo viaggio per sfruttare appieno la potenza delle funzioni di Excel in Java con Aspose.Cells. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

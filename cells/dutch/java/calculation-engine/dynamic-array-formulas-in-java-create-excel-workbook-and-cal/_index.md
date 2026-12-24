@@ -31,10 +31,6 @@ title: 'Dynamische arrayformules in Java: Maak een Excel-werkmap en bereken alle
 url: /nl/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dynamische Arrayformules in Java: Maak Excel-werkmap en Bereken alle Formules
 
 Heb je je ooit afgevraagd hoe **dynamische arrayformules** werken wanneer je Excel automatiseert vanuit Java? Je bent niet de enige—veel ontwikkelaars lopen tegen een muur aan wanneer ze geavanceerde formules zoals `EXPAND` of `REDUCE` in een werkmap moeten plaatsen zonder Excel zelf te openen.  
@@ -231,8 +227,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak een Excel-werkmap met Aspose.Cells in Java: Een stapsgewijze gids](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Excel-formules berekenen Java: Optimaliseren met Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Beheers Excel-arrayformules met Aspose.Cells Java: Versnel berekeningen en opmaak](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

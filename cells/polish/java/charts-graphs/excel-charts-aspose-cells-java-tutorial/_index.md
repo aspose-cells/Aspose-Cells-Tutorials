@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie i dostosowywanie wykresów programu Excel za pomocą Aspose.Cells dla języka Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -225,11 +218,3 @@ A4: Użyj wstępnie zdefiniowanych identyfikatorów stylów lub utwórz style ni
 
 **P5: Jakie są najlepsze praktyki zarządzania dużymi plikami programu Excel przy użyciu Aspose.Cells w języku Java?**
 A5: Optymalizacja zakresów danych, minimalizacja złożoności wykresów i efektywne zarządzanie pamięcią poprzez usuwanie obiektów, gdy nie są potrzebne.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

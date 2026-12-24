@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 將 Excel 餅圖轉換為映像：逐步指南
 
 ## 介紹
@@ -134,12 +127,3 @@
 - **支援論壇**： [Aspose 支援](https://forum.aspose.com/c/cells/9)
 
 立即踏上 Aspose.Cells 之旅，提升您在 .NET 應用程式中處理資料視覺化的方式！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

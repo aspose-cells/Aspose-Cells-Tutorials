@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Dinamik Excel Çalışma Kitapları
 
 ## giriiş
@@ -182,11 +175,3 @@ Bu eğitim, Aspose.Cells .NET ile dinamik çalışma kitapları oluşturma konus
    - Geliştiricilerin .NET ortamında Excel elektronik tablolarıyla çalışmasına olanak tanıyan, çalışma kitabı oluşturma, veri işleme ve formül hesaplamaları gibi özellikler sunan güçlü bir kütüphane.
 2. **Aspose.Cells for .NET'i nasıl kurarım?**
    - Yukarıda verilen .NET CLI veya Paket Yöneticisi Konsolu komutlarını kullanın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

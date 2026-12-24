@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเปิดไฟล์ CSV ด้วยโปรแกรมแยกวิเคราะห์ที่ต้องการ
 
 ## การแนะนำ
@@ -134,11 +128,3 @@ oExcelWorkBook.Save(outputDir + "outputsamplePreferredParser.xlsx");
 คุณสามารถกำหนดรูปแบบวันที่ที่เฉพาะเจาะจงได้โดยใช้ตัวแยกวิเคราะห์แบบกำหนดเอง เพื่อให้แน่ใจว่าการแยกวิเคราะห์ค่าวันที่ถูกต้อง
 ### ฉันสามารถบันทึกสมุดงานในรูปแบบอื่นได้หรือไม่
 ใช่ Aspose.Cells ช่วยให้คุณบันทึกเวิร์กบุ๊กในรูปแบบต่างๆ เช่น XLSX, CSV, PDF และอื่นๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Créer un nouveau classeur Excel en C# – Guide étape par étape
 url: /fr/net/excel-workbook/create-new-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un nouveau classeur Excel en C# – Guide complet de programmation
 
 Vous avez déjà eu besoin de **créer un nouveau classeur Excel** depuis le code et vous ne saviez pas par où commencer ? Vous n'êtes pas seul ; de nombreux développeurs rencontrent ce problème lorsqu'ils automatisent des rapports ou construisent des pipelines de données. Dans ce tutoriel, nous vous montrerons exactement comment créer un nouveau classeur Excel, écrire quelques formules intéressantes, puis **enregistrer le classeur dans un fichier** pour une inspection ultérieure.  
@@ -200,8 +196,3 @@ N'hésitez pas à expérimenter—remplacez l'argument `SEQUENCE`, essayez diff�
 ---
 
 *Bon codage ! Si vous rencontrez des problèmes, laissez un commentaire ci‑dessous ou contactez‑moi sur Twitter @YourHandle. Je serai ravi d'aider.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

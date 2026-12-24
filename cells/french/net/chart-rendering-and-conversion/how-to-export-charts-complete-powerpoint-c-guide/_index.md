@@ -56,10 +56,6 @@ title: Comment exporter des graphiques – Guide complet PowerPoint C#
 url: /fr/net/chart-rendering-and-conversion/how-to-export-charts-complete-powerpoint-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exporter des graphiques – Guide complet PowerPoint C#
 
 Vous vous êtes déjà demandé **comment exporter des graphiques** d’une présentation PowerPoint sans perdre la possibilité de les modifier plus tard ? Vous n’êtes pas le seul. Dans de nombreux pipelines de reporting, les données du graphique vivent à l’intérieur du PPTX, et une fois le fichier remis, le destinataire doit souvent ajuster une valeur ou changer une étiquette. La bonne nouvelle, c’est qu’avec quelques lignes de C# vous pouvez préserver l’éditabilité, et même exporter les objets OLE intégrés en même temps.
@@ -232,8 +228,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment exporter des graphiques Excel en PDF avec Aspose.Cells pour .NET : Guide étape par étape](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Comment convertir des graphiques Excel en SVG avec Aspose.Cells pour .NET (Guide étape par étape)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Comment appliquer des thèmes aux graphiques Excel avec Aspose.Cells .NET : Guide étape par étape](/cells/english/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

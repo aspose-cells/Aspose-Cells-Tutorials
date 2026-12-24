@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αποτελεσματική φόρτωση αρχείων Excel χωρίς γραφήματα με το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -179,11 +172,3 @@ workbook.Save(outputDir + "outputLoadExcelFileWithoutChart.pdf", SaveFormat.Pdf)
 - **Απόδειξη με έγγραφα**: Εξερευνήστε αναλυτικούς οδηγούς στο [Τεκμηρίωση για το Aspose.Cells .NET](https://reference.aspose.com/cells/net/).
 - **Λήψη Aspose.Cells**: Αποκτήστε την τελευταία έκδοση από [Σελίδα κυκλοφοριών](https://releases.aspose.com/cells/net/).
 - **Αγορά Άδειας Χρήσης**Αγοράστε μια άδεια χρήσης για πλήρη πρόσβαση στο [Σελίδα Αγοράς της Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

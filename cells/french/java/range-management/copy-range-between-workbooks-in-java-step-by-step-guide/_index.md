@@ -37,10 +37,6 @@ title: Copier une plage entre classeurs en Java – guide étape par étape
 url: /fr/java/range-management/copy-range-between-workbooks-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copier une plage entre classeurs en Java – guide étape par étape
 
 Si vous devez **copier une plage entre classeurs** en Java, Aspose.Cells fournit une API claire qui gère des objets complexes tels que les tableaux croisés dynamiques et les images. Ce tutoriel montre comment **copier le classeur d’un tableau croisé dynamique**, **exporter une image vers PowerPoint**, et **supprimer l’AutoFilter d’un tableau Excel** tout en gardant le code facile à lire et à maintenir.
@@ -222,8 +218,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Copier des images entre feuilles dans Excel avec Aspose.Cells pour Java : guide complet](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Copier les paramètres de mise en page entre feuilles de calcul dans Excel avec Aspose.Cells Java](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
 - [Copier des feuilles de calcul Excel entre classeurs](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

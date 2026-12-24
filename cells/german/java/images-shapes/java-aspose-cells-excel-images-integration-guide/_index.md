@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen Sie eine Excel-Arbeitsmappe mit Aspose.Cells und Bildern in Java
 
 ## Einführung
@@ -207,12 +200,3 @@ Beachten Sie beim Arbeiten mit Aspose.Cells und der Verarbeitung großer Datens�
 ## Abschluss
 
 In dieser Anleitung haben Sie gelernt, wie Sie Bilder mit Java und Aspose.Cells in Excel-Arbeitsmappen integrieren. Diese Technik ist von unschätzbarem Wert, um Berichte und Präsentationen mit visuellen Inhalten zu verbessern.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells .NET: Vytvoření excelového sešitu s grafy a daty
 
 ## Zavedení
@@ -214,11 +207,3 @@ A5: Použití `PlotArea.Area.FillFormat.ImageData` vlastnost, čímž zajistíte
 ## Zdroje
 - **Dokumentace**: [Referenční příručka k Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Stáhnout**: [Získejte nejnovější verzi](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

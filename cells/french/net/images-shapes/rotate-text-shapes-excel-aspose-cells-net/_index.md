@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment faire pivoter du texte avec des formes dans Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -138,11 +131,3 @@ A : Visite [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net
 - **Soutien**: Pour toute question, visitez le forum d'assistance à l'adresse [Forum Aspose](https://forum.aspose.com/c/cells/9).
 
 Lancez-vous dès aujourd'hui dans l'amélioration de vos documents Excel en exploitant Aspose.Cells pour .NET et découvrez de nouvelles possibilités en matière de présentation des données !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

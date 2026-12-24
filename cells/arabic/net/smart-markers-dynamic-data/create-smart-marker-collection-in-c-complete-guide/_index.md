@@ -22,10 +22,6 @@ title: إنشاء مجموعة علامات ذكية في C# – دليل كام
 url: /ar/net/smart-markers-dynamic-data/create-smart-marker-collection-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مجموعة علامات ذكية – دليل C# الكامل
 
 هل احتجت يومًا إلى **إنشاء مجموعة علامات ذكية** في جدول بيانات لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون نفس العقبة عندما يحاولون إدخال المتغيرات والصيغ في ورقة Excel برمجيًا.  
@@ -249,8 +245,3 @@ ws.SmartMarkers.Apply();
 هل أنت مستعد للخطوة التالية؟ جرّب إضافة تنسيق شرطي يعتمد على السعر بعد الخصم، أو اسحب معدلات الخصم من ملف تكوين JSON. استكشاف هذه المتغيّرات سيعزز إتقانك لعلامات Aspose.Cells الذكية ويجعل أتمتة Excel أكثر مرونة.
 
 برمجة سعيدة، ولا تتردد في التجربة—ليس هناك حد لما يمكنك أتمتته باستخدام العلامات الذكية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

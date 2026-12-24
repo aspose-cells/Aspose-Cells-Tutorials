@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benutzern das Bearbeiten von Bereichen im Excel-Arbeitsblatt ermöglichen
 
 ## Einführung
@@ -150,11 +144,3 @@ Ja, Aspose bietet eine kostenlose Testversion an, mit der Sie die Funktionen vor
 
 ### Wo finde ich weitere Informationen zu Aspose.Cells?
 Sie können die [Dokumentation](https://reference.aspose.com/cells/net/) für ausführliche Anleitungen und Referenzen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

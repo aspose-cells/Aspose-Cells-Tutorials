@@ -45,10 +45,6 @@ title: C#で新しいワークブックを作成 – MarkdownをExcelに高速�
 url: /ja/net/excel-data-import-export/create-new-workbook-in-c-convert-markdown-to-excel-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で新しいワークブックを作成 – Markdown を Excel に高速変換
 
 Ever wondered how to **create new workbook** from a Markdown source without pulling your hair out? You're not the only one. Turning a simple `.md` file into a fully‑fledged Excel sheet is a surprisingly common need—think weekly reports, data‑driven newsletters, or even a quick budget tracker.  
@@ -290,15 +286,8 @@ class MarkdownToExcel
 
 **Expected output** (コンソール):
 
-
-
 ## 関連チュートリアル
 
 - [Aspose.Cells .NET を使用した Excel ワークブックの作成と構成方法：ステップバイステップガイド](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Aspose.Cells .NET で Excel を Markdown に変換する：包括的ガイド](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
 - [Aspose.Cells for .NET を使用して配列を Excel にインポートする方法：ステップバイステップガイド](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

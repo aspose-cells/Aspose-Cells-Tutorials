@@ -36,10 +36,6 @@ title: Użycie funkcji lambda w Javie do tworzenia przykładu skoroszytu Excel
 url: /pl/java/workbook-operations/use-lambda-function-java-to-create-excel-workbook-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Użyj funkcji lambda w Javie do stworzenia przykładu skoroszytu Excel
 
 Chcesz **use lambda function java** do stworzenia skoroszytu Excel? W tym samouczku przeprowadzimy Cię przez kompletny przykład z użyciem Aspose.Cells, który nie tylko buduje plik, ale także pokazuje, jak **use expand function excel**, **use reduce function excel** oraz **calculate array functions excel** w jednym, łatwym do śledzenia skrypcie.
@@ -183,8 +179,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/english/java/calculation-engine/)
 - [Custom SUM Function in Excel using Aspose.Cells Java&#58; Enhance Your Calculations](/cells/english/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
 - [How to Use Aspose.Cells for Excel Slicer Automation in Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

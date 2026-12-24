@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉ định các trường công thức khi nhập dữ liệu vào bảng tính Excel
 
 ## Giới thiệu
@@ -186,12 +180,3 @@ Các ví dụ và tài liệu bổ sung có thể được tìm thấy tại [Tr
 
 ### Tôi phải làm sao nếu gặp sự cố khi sử dụng Aspose?
 Bạn có thể tìm kiếm sự trợ giúp từ diễn đàn hỗ trợ Aspose [đây](https://forum.aspose.com/c/cells/9).
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Insertar una fila en Excel con Aspose.Cells .NET: una guía completa para desarrolladores de C#
 ## Introducción
 ¿Quieres automatizar la gestión de archivos de Excel con C#? Aspose.Cells para .NET es la potente biblioteca que simplifica estas tareas con funciones completas. Esta guía te guiará en la inserción de filas en una hoja de cálculo de Excel con Aspose.Cells para .NET.
@@ -119,11 +112,3 @@ Ya aprendió a insertar filas eficientemente en una hoja de cálculo de Excel co
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 ¡Embárquese hoy mismo en su viaje para dominar la manipulación de Excel con Aspose.Cells para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

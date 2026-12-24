@@ -51,10 +51,6 @@ title: C# में जापानी युग की तिथि को ग�
 url: /hi/net/excel-custom-number-date-formatting/how-to-convert-japanese-era-date-to-gregorian-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में जापानी युग तिथि को ग्रेगोरियन में कैसे बदलें
 
 यदि आपको C# में **जापानी युग तिथि** स्ट्रिंग्स को ग्रेगोरियन तिथियों में बदलने की आवश्यकता है, तो यह गाइड आपको बिल्कुल सही तरीका दिखाता है। चाहे आप लेगेसी डेटा प्रोसेस कर रहे हों, उपयोगकर्ता इनपुट पढ़ रहे हों, या रिपोर्ट बना रहे हों, Aspose.Cells लाइब्रेरी परिवर्तन को सरल बनाती है। इसके अतिरिक्त, आप स्प्रेडशीट्स के साथ काम करते समय **जापानी कैलेंडर को कैसे बदलें** के सर्वोत्तम तरीके की खोज करेंगे।
@@ -227,8 +223,3 @@ InvalidEra 1/01/01 → conversion failed
 - [C# में Aspose.Cells के साथ जापानी युग तिथि को पार्स करें – पूर्ण गाइड](/cells/english/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/)
 - [C# में Aspose.Cells के साथ जापानी युग पार्सिंग सक्षम करें](/cells/english/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/)
 - [C# में वर्कबुक बनाना और स्ट्रिंग को तिथि में बदलना](/cells/english/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

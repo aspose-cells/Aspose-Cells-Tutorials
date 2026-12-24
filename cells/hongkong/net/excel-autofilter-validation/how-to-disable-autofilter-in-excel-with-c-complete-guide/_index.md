@@ -44,10 +44,6 @@ title: 如何在 Excel 中使用 C# 停用自動篩選 – 完整指南
 url: /zh-hant/net/excel-autofilter-validation/how-to-disable-autofilter-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中使用 C# 停用自動篩選 – 完整指南
 
 如果您需要 **在 Excel 中停用自動篩選**，本指南將一步步示範如何在 C# 中完成。無論是要在發佈前清理報表，或是自動化資料匯出流程，移除篩選後工作表會顯示所有列。您也會學會如何在單一次可靠的呼叫中 **從 Excel 表格中移除自動篩選**。
@@ -228,8 +224,3 @@ foreach (var tbl in worksheet.Tables)
 - [How to remove autofilter from Excel tables using C#](/cells/english/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/)
 - [Clear filter UI in Excel with C# – Remove AutoFilter Button](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [How to Use AutoFilter in C# Excel Automation – Full Step‑by‑Step Guide](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

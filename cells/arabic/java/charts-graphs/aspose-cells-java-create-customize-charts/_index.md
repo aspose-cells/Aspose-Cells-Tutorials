@@ -14,12 +14,6 @@ url: /ar/java/charts-graphs/aspose-cells-java-create-customize-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مخطط عمودي باستخدام Aspose.Cells Java
 
 في تطبيقات اليوم المعتمدة على البيانات، **generating a column chart** بسرعة وبرمجياً يمكن أن يحول الأرقام الخام إلى رؤى بصرية واضحة. سواءً كنت تبني لوحة تقارير، أداة تحليل، أو ميزة تصدير بسيطة، توفر لك Aspose.Cells for Java واجهة برمجة تطبيقات سلسة **create chart java** للمشاريع دون الحاجة للتعامل مع واجهة Excel. في هذا البرنامج التعليمي ستتعلم كيفية إعداد المكتبة، **populate Excel cells**، إضافة **chart sheet**، تخصيص **chart title**، وأخيراً **export workbook excel** إلى ملف.
@@ -241,11 +235,3 @@ A: Populate cells using `cells.importArray()` and minimize chart redraws by crea
 - [نسخة تجريبية](https://releases.aspose.com/cells/java/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

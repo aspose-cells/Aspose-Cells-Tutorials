@@ -57,10 +57,6 @@ title: Modifica il carattere della casella di testo in una griglia – Guida com
 url: /it/net/working-with-fonts-in-spreadsheets/change-textbox-font-in-a-grid-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambia il Font della Textbox in una Griglia – Guida Completa Passo‑per‑Passo
 
 Ti è mai capitato di dover **cambiare il font della textbox** all’interno di una griglia dati senza sapere quale proprietà modificare? Non sei l’unico: la maggior parte degli sviluppatori incappa in questo ostacolo quando costruisce tabelle editabili o dashboard. In questo tutorial vedremo passo passo come cambiare il font della textbox, impostarne il colore programmaticamente e persino regolare la dimensione del font cella‑per‑cella.
@@ -294,8 +290,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che approfondiscon
 - [Come Cambiare il Colore del Font in Excel Usando Aspose.Cells per Java: Guida Completa](/cells/english/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Tutorial per Cambiare il Colore del Font in Aspose Cells Java](/cells/german/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Tutorial per Cambiare il Colore del Font in Aspose Cells Java](/cells/french/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

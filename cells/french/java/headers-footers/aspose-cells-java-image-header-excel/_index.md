@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter un en-tête d'image dans Excel avec Aspose.Cells pour Java (en-têtes et pieds de page)
 
 ## Introduction
@@ -163,11 +156,3 @@ Pour plus de lecture et d'assistance, visitez [Documentation d'Aspose](https://r
 - Essai gratuit : [Téléchargements gratuits](https://releases.aspose.com/cells/java/)
 - Licence temporaire : [Acquisition de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - Forum d'assistance : [Communauté des cellules Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

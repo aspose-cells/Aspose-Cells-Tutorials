@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 Excel 시트를 XPS 형식으로 변환하는 방법
 
 ## 소개
@@ -190,11 +183,3 @@ A5: 방문 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com
 - **구입:** 라이센스를 직접 구매하세요 [Aspose 구매 페이지](https://purchase.aspose.com/buy) 필요한 경우.
 - **무료 체험:** 무료 평가판을 통해 소프트웨어 기능을 평가해보세요. [Aspose 무료 체험판](https://releases.aspose.com/cells/java/).
 - **지원하다:** 토론에 참여하고 도움을 요청하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

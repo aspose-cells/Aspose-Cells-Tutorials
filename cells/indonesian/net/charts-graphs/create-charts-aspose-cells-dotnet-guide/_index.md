@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kuasai Aspose.Cells .NET untuk Pembuatan Bagan: Panduan Lengkap untuk Membuat Bagan Excel di C#
 
 ## Bevezetés
@@ -198,12 +191,3 @@ Tutorial ini menyediakan panduan langkah demi langkah tentang cara membuat dan m
 
 ## Erőforrás
 - **Dokumentáció:** Jelajahi lebih lanjut di [Az Aspose hivatalos dokumentációja](https://docs.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java 工作簿自動恢復：使用 Aspose.Cells 管理 Excel 文件
 
 **介紹**
@@ -180,11 +173,3 @@ license.setLicense("path_to_your_license.lic");
 - **免費試用**：透過以下方式開始 30 天全功能試用 [Aspose 免費試用](https://releases。aspose.com/cells/java/).
 - **臨時執照**：取得一個用於評估 [這裡](https://purchase。aspose.com/temporary-license/).
 - **支援**：加入討論並尋求協助 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

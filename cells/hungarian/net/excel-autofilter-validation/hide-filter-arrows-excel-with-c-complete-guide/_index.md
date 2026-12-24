@@ -24,10 +24,6 @@ title: Szűrőnyilak elrejtése Excelben C#-val – Teljes útmutató
 url: /hu/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hide filter arrows excel – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **hide filter arrows excel**-t lehet elrejteni anélkül, hogy manuálisan kattintanál minden oszlopra? Nem vagy egyedül – ezek a kis legördülő nyilak zavaróak lehetnek, ha egy munkalapot beágyazol egy jelentésbe, vagy megosztasz egy fájlt nem‑technikai felhasználókkal. A jó hír, hogy néhány C#-os sorral programozottan kikapcsolhatod őket.
@@ -241,8 +237,3 @@ Innen tovább felfedezheted a kapcsolódó témákat, mint a **load excel file c
 Boldog kódolást, és legyenek a táblázataid rendezettek! 
 
 ![hide filter arrows excel example](https://example.com/images/hide-filter-arrows-excel.png "hide filter arrows excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้สีธีม Aspose.Cells .NET: คู่มือที่ครอบคลุมสำหรับการจัดรูปแบบ Excel
 
 ## การแนะนำ
@@ -158,12 +151,3 @@ workbook.Save(dataDir + "output.out.xlsx");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 ลองนำเทคนิคเหล่านี้ไปใช้ในโครงการถัดไปของคุณแล้วดูความแตกต่างที่เกิดขึ้นได้!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

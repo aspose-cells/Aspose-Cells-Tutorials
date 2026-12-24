@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc hình nền ODS
 
 ## Giới thiệu
@@ -98,11 +92,3 @@ Có, bạn có thể lặp qua nhiều trang tính và hình nền tương ứng
 Chắc chắn rồi! Aspose.Cells hỗ trợ nhiều định dạng như XLS, XLSX, CSV, v.v.
 ### Tôi có thể tìm sự trợ giúp ở đâu nếu gặp khó khăn?
 Bạn có thể ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng và các nhà phát triển giúp đỡ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

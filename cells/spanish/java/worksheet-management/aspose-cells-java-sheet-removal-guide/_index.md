@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Título: Dominando la eliminación de hojas con Aspose.Cells Java: Una guía completa
 
 ## Introducción
@@ -195,11 +188,3 @@ Ya aprendió a eliminar una hoja de cálculo por su nombre con Aspose.Cells para
 - **Foro de soporte:** [Soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Siguiendo esta guía, estará bien preparado para administrar hojas de Excel con Aspose.Cells en Java de forma eficiente. ¡Empiece a implementarlo hoy mismo y descubra cómo puede optimizar sus proyectos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

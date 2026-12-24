@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells ile Excel'de TextBox Manipülasyonunda Ustalaşma
 
 ## giriiş
@@ -190,12 +183,3 @@ Excel otomasyon projelerinizi geliştirmek için grafik düzenleme veya pivot ta
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin ve 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

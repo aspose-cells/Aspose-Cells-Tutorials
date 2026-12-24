@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-munkafüzetek optimalizálása az Aspose.Cells .NET segítségével: Stílusok és HTML-exportálás kezelése
 
 ## Bevezetés
@@ -206,11 +199,3 @@ V: Teljesen. Sokoldalúságának köszönhetően integrálható különféle aut
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje el optimalizálni Excel fájljait még ma az Aspose.Cells for .NET segítségével, és emelje adatkezelési képességeit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

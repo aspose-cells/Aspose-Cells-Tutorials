@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Satır ve Sütun Otomatik Uyumu
 
 ## giriiş
@@ -50,11 +44,3 @@ Aspose.Cells for .NET ile Excel'de satır ve sütunları otomatik olarak nasıl 
 Aspose.Cells for .NET'i kullanarak birleştirilmiş hücreler için satırları otomatik olarak nasıl sığdıracağınızı öğrenin ve Excel otomasyon becerilerinizi geliştirin.
 ### [Aspose.Cells .NET'te Metni Sütunlara Dönüştürme](./convert-text-to-columns/)
 Bu detaylı adım adım eğitimde Aspose.Cells for .NET kullanarak metni sütunlara nasıl zahmetsizce dönüştüreceğinizi öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

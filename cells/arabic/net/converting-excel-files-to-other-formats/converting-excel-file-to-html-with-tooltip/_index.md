@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل ملف Excel إلى HTML باستخدام Tooltip في .NET
 
 ## مقدمة
@@ -111,7 +105,6 @@ workbook.Save(outputDir + "AddTooltipToHtmlSample_out.html", options);
 ### هل من الممكن تحويل ملف Excel يحتوي على أوراق متعددة إلى ملف HTML واحد؟
 نعم! يتيح لك Aspose.Cells التحكم في كيفية التعامل مع أوراق متعددة أثناء التحويل. يمكنك تصدير جميع الأوراق كصفحات HTML منفصلة أو دمجها في ملف واحد.
 
-
 ### هل يمكنني تخصيص مظهر أدوات التلميح في HTML؟
 على الرغم من أن Aspose.Cells يضيف تلميحات أدوات أساسية، إلا أنه يمكنك تصميمها بشكل أكبر باستخدام CSS وJavaScript في ملف HTML الخاص بك بعد التحويل.
 
@@ -120,11 +113,3 @@ workbook.Save(outputDir + "AddTooltipToHtmlSample_out.html", options);
 
 ### هل يمكنني تجربة Aspose.Cells مجانًا؟
 نعم، تقدم Aspose [نسخة تجريبية مجانية](https://releases.aspose.com/) لجميع منتجاتها، حتى تتمكن من استكشاف الإمكانيات الكاملة قبل الالتزام بالشراء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

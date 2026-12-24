@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo biểu đồ thác nước trong .NET bằng Aspose.Cells: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -174,11 +167,3 @@ A: Sử dụng `chart.NSeries[0].UpBars.Area.ForegroundColor` Và `chart.NSeries
 
 **H: Tôi có thể sử dụng Aspose.Cells cho .NET trong ứng dụng web không?**
 A: Có, Aspose.Cells for .NET có thể được tích hợp vào nhiều loại ứng dụng khác nhau, bao gồm cả ứng dụng web. Đảm bảo bạn đã thiết lập các quyền và cấu hình cần thiết.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

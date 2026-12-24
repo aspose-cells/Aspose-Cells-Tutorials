@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 在 Excel 中设置打印区域
 
 ## 介绍
@@ -153,11 +146,3 @@ Aspose.Cells .NET 提供适用于各种场景的多功能功能：
 - **支持论坛：** [Aspose 支持](https://forum.aspose.com/c/cells/9)
 
 通过利用 Aspose.Cells for .NET，您可以有效地管理 Excel 工作簿中的打印区域并增强文档处理工作流程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

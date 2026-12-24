@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 工作表中編輯範圍
 
 ## 介紹
@@ -158,11 +152,3 @@ Aspose.Cells 是一個功能強大的 .NET 程式庫，可讓開發人員以程�
 
 ### 在哪裡可以找到有關 Aspose.Cells 的更多資訊？  
 您可以瀏覽完整文檔 [這裡](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

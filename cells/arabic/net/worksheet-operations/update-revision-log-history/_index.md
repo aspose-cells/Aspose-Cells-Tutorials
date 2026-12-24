@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديث سجل المراجعة في المصنف المشترك
 
 ## مقدمة
@@ -95,12 +89,3 @@ Aspose.Cells for .NET هي مكتبة قوية مصممة لإنشاء ملفا�
 إذا كنت بحاجة إلى مساعدة، قم بزيارة [منتدى Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### كيف يمكنني شراء Aspose.Cells؟
 يمكنك شراءه بأمان [هنا](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

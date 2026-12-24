@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak nastavit a ověřit licenci Aspose.Cells v .NET
 
 ## Zavedení
@@ -180,11 +173,3 @@ A: Navštivte [Fórum Aspose](https://forum.aspose.com/c/cells/9) pro pomoc komu
 - **Dočasná licence:** [Žádost zde](https://purchase.aspose.com/temporary-license/)
 
 Neváhejte a prozkoumejte tyto zdroje a začněte implementovat Aspose.Cells ve svých projektech ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

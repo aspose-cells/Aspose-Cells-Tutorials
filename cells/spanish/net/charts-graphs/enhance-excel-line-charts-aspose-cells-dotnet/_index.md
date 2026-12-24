@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo mejorar los gráficos de líneas de Excel con Aspose.Cells para .NET
 
 Excel es reconocido por sus robustas capacidades de visualización de datos, especialmente a través de las herramientas de gráficos que los profesionales utilizan a diario. Para quienes buscan gestionar y personalizar estos gráficos mediante programación en aplicaciones .NET, Aspose.Cells para .NET ofrece una flexibilidad y un control inigualables. Esta guía completa explora cómo mejorar los gráficos de líneas en archivos de Excel con Aspose.Cells para .NET.
@@ -141,11 +134,3 @@ A estas alturas, ya deberías tener una sólida comprensión de cómo agregar y 
 - **Descargar Aspose.Cells**: Obtenga la última versión de [Página de lanzamientos](https://releases.aspose.com/cells/net/).
 - **Licencia de compra**:Para acceder a todas las funciones, compre una licencia a través de [Compra de Aspose](https://purchase.aspose.com/buy).
 - **Prueba gratuita y licencia temporal**Pruebe las funciones con una prueba gratuita u obtenga una licencia temporal de [Ensayos de Aspose](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

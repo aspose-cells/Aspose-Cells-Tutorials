@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tegeltextuurvulling in Excel met Aspose.Cells voor .NET
   
 Dit voorbeeld laat zien hoe u Aspose.Cells voor .NET effectief kunt gebruiken om een Excel-bestand te laden, een specifiek werkblad te openen en de opvulling van een vorm aan te passen met een tegeltextuur. Door deze stapsgewijze handleiding te volgen, kunnen ontwikkelaars snel leren hoe ze Excel-inhoud programmatisch kunnen bewerken en hun applicaties kunnen uitbreiden met geavanceerde functies. De uiteindelijke uitvoer wordt opgeslagen in een map naar keuze, wat de kracht van Aspose.Cells bij het verwerken van Excel-bestanden demonstreert.
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/tile-picture-as-texture-inside-shape" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies
 1. Zorg ervoor dat de .NET-omgeving op uw computer is ingesteld.
 2. Download en installeer de Aspose.Cells-bibliotheek vanaf de officiële Aspose-website of via NuGet Package Manager:
@@ -37,11 +26,3 @@ Dit voorbeeld laat zien hoe u Aspose.Cells voor .NET effectief kunt gebruiken om
 Om een licentie te kopen, ga naar [Aspose Aankooppagina](https://purchase.aspose.com/buy).  
 Voor volledige documentatie, bezoek [Aspose.Cells voor .NET-documentatie](https://docs.aspose.com/cells/net/).  
 Voor de volledige API-referentie kunt u terecht op [Aspose.Cells voor .NET API-referentie](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

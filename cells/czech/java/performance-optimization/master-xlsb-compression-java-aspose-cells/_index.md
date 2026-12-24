@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimalizace komprese souborů XLSB v Javě pomocí Aspose.Cells
 
 dnešním prostředí založeném na datech je efektivní správa velkých souborů aplikace Excel klíčová jak pro firmy, tak pro vývojáře. Ať už pracujete s finančními reporty nebo rozsáhlými datovými sadami, optimalizace velikosti souborů bez kompromisů v oblasti výkonu může být zásadní. Tato komplexní příručka vás provede používáním... **Aspose.Cells pro Javu** upravit úroveň komprese souborů XLSB (binární sešit aplikace Excel), což zajistí rychlejší zpracování a snížené nároky na úložiště.
@@ -193,11 +186,3 @@ Připraveni to vyzkoušet? Přejděte na [Oficiální dokumentace Aspose](https:
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/java/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

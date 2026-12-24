@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otwieranie plików CSV za pomocą preferowanego parsera
 
 ## Wstęp
@@ -134,11 +128,3 @@ Możesz ustawić `Encoding` własność `TxtLoadOptions` do dowolnego schematu k
 Możesz zdefiniować konkretny format daty za pomocą niestandardowego parsera, co zapewni poprawną analizę wartości dat.
 ### Czy mogę zapisać skoroszyt w innych formatach?
 Tak, Aspose.Cells pozwala na zapisanie skoroszytu w różnych formatach, takich jak XLSX, CSV, PDF i inne.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

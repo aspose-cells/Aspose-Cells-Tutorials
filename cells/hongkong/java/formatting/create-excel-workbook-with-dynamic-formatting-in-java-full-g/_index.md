@@ -29,10 +29,6 @@ title: 使用 Java 建立具動態格式化的 Excel 活頁簿 – 完整指南
 url: /zh-hant/java/formatting/create-excel-workbook-with-dynamic-formatting-in-java-full-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中建立具動態格式化的 Excel 工作簿 – 完整指南
 
 有沒有想過如何以程式方式 **create excel workbook** 同時套用 *conditional* 數字格式？也許你正在建立一個報表引擎，需要將超過特定門檻的價格突顯出來，或只是想產生不需手動調整的發票。好消息是，只要幾行 Java 以及 Aspose.Cells，就能做到——不需要 Excel 介面。
@@ -221,8 +217,3 @@ public class Main {
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

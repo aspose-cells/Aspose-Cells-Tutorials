@@ -7,12 +7,6 @@ weight: 15
 url: /net/excel-ole-picture-objects/reference-picture-cell-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reference Picture Cell in Excel
 
 ## Introduction
@@ -112,11 +106,3 @@ Absolutely! You can obtain a free trial from the [Aspose Free Trial Page](https:
 Aspose.Cells supports various formats, including XLSX, XLS, CSV, PDF, and more.
 ### How can I seek support if I encounter issues?
 You can get support through the [Aspose Support Forum](https://forum.aspose.com/c/cells/9), where the community and Aspose staff can assist you with your queries.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

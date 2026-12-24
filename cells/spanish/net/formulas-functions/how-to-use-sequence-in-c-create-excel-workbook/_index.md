@@ -62,10 +62,6 @@ title: Cómo usar SEQUENCE en C# – Crear libro de Excel
 url: /es/net/formulas-functions/how-to-use-sequence-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar SEQUENCE en C# – Crear un libro de Excel
 
 ¿Alguna vez te has preguntado **cómo usar SEQUENCE** para generar una lista de números en una hoja de Excel desde C#? No eres el único. Ya sea que estés construyendo un panel de informes, alimentando una cuadrícula de datos, o simplemente necesites una forma rápida de generar IDs, dominar este truco te ahorra tener que lidiar con bucles.
@@ -256,8 +252,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [How to Create and Save Excel Files with Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [How to Create and Style Excel Workbooks Using Aspose.Cells for .NET (2023 Guide)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

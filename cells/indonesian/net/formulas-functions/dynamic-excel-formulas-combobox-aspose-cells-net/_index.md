@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menerapkan Rumus Excel Dinamis & Kotak Kombo dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -173,12 +166,3 @@ Anda telah mempelajari cara membuat rentang bernama, menambahkan ComboBox yang d
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Panduan ini membantu Anda membuat laporan Excel yang dinamis dan interaktif dengan mudah. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

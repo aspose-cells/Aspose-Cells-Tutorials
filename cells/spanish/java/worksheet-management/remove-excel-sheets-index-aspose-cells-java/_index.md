@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Eliminación eficiente de hojas de Excel por índice con Aspose.Cells para Java
 ## Introducción
 Administrar libros de Excel mediante programación puede ser un desafío, especialmente cuando se necesita eliminar hojas innecesarias de forma eficiente. Este tutorial muestra cómo usar... **Aspose.Cells para Java** para eliminar hojas de trabajo por su índice de forma rápida y eficaz.
@@ -135,11 +128,3 @@ Para obtener guías y documentación más completas:
 - **Licencia temporal**: [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte**: [Soporte comunitario de Aspose](https://forum.aspose.com/c/cells/9)
 Esperamos que este tutorial te ayude a aprovechar al máximo el potencial de Aspose.Cells para Java en tus tareas de gestión de datos. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

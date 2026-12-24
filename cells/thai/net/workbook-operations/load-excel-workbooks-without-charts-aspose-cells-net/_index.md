@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้ Aspose.Cells .NET: โหลดเวิร์กบุ๊กโดยไม่ต้องใช้ข้อมูลแผนภูมิ
 
 ในโลกปัจจุบันที่ขับเคลื่อนด้วยข้อมูล การจัดการเวิร์กบุ๊ก Excel อย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับธุรกิจที่ต้องการปรับปรุงเวิร์กโฟลว์การประมวลผลข้อมูล อย่างไรก็ตาม การโหลดไฟล์ Excel ขนาดใหญ่บางครั้งอาจต้องใช้ทรัพยากรมากและไม่จำเป็น โดยเฉพาะอย่างยิ่งเมื่อคุณไม่จำเป็นต้องใช้ทุกองค์ประกอบของเวิร์กบุ๊ก เช่น แผนภูมิ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ประโยชน์จาก Aspose.Cells สำหรับ .NET เพื่อโหลดเวิร์กบุ๊ก Excel โดยไม่รวมข้อมูลแผนภูมิ ซึ่งเป็นฟีเจอร์ที่ช่วยเพิ่มประสิทธิภาพและประสิทธิผลได้อย่างมาก
@@ -165,11 +158,3 @@ workbook.Save(OutputDir + "outputLoadTemplateWithoutCharts.pdf", SaveFormat.Pdf)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 นำขั้นตอนเหล่านี้ไปใช้เพื่อปรับปรุงความสามารถในการจัดการข้อมูลแอปพลิเคชันของคุณโดยใช้ Aspose.Cells สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

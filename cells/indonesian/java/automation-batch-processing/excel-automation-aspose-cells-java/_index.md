@@ -84,12 +84,6 @@ url: /id/java/automation-batch-processing/excel-automation-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Otomatisasi Excel: Membuat Workbook Excel dan Menambahkan Grafik Menggunakan Aspose.Cells Java
 
 ## Pendahuluan
@@ -338,11 +332,3 @@ A: Beli lisensi perpetual, langganan, atau minta lisensi sementara yang diperpan
 - [Buat Workbook & Tambahkan Grafik dengan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Aspose.Cells Java: Membuat dan Menyimpan Workbook Excel - Panduan Langkah‑per‑Langkah](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Tutorial Otomatisasi Excel dan Pemrosesan Batch untuk Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

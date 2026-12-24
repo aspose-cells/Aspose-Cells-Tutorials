@@ -24,10 +24,6 @@ title: Uložit sešit jako CSV v C# – Exportovat Excel do CSV
 url: /cs/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení sešitu jako CSV v C# – Export Excel do CSV
 
 Už jste někdy potřebovali **save workbook as CSV**, ale nebyli jste si jisti, jak udržet čísla úhledná? Nejste v tom sami. V mnoha scénářích datových pipeline musíme **export Excel to CSV**, přičemž zachováváme konkrétní počet významných číslic, a knihovna Aspose.Cells to dělá hračkou.
@@ -249,8 +245,3 @@ Nyní máte solidní, produkčně připravený recept na **saving a workbook as 
 - Prozkoumejte `CsvLoadOptions` od Aspose.Cells, pokud budete někdy potřebovat načíst CSV zpět do sešitu.
 
 Neváhejte upravit přesnost, přidat vlastní hlavičky nebo napojit exportér
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

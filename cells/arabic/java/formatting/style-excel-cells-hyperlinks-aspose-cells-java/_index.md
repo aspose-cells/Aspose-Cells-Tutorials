@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تصميم خلايا Excel وإضافة ارتباطات تشعبية باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -192,11 +185,3 @@ workbook.save(outDir + "/StyledWorkbook.xls");
 - **منتدى الدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 الآن بعد أن أصبحت لديك كل المعلومات والموارد، يمكنك المضي قدمًا والبدء في إنشاء ملفات Excel ديناميكية باستخدام Aspose.Cells في Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

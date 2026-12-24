@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells.NET 工作簿中的自訂屬性
 
 在當今數據驅動的世界中，客製化和高效管理 Excel 工作簿的能力對於企業和開發人員都至關重要。無論您是想增強資料組織還是在電子表格中新增特定元數據，使用 Aspose.Cells 掌握 .NET 工作簿中的自訂屬性都可以改變遊戲規則。在本教學中，我們將指導您使用 Aspose.Cells for .NET 在 Excel 工作簿中新增簡單和 DateTime 自訂屬性。
@@ -186,11 +179,3 @@ workbook.Save(outputPath);
 - **支援**： [加入 Aspose 論壇](https://forum.aspose.com/c/cells/9)
 
 請隨意探索這些資源以獲取更多高級主題和社區支援。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

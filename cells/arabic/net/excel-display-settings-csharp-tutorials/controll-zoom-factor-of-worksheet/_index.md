@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عامل التحكم في التكبير في ورقة العمل
 
 ## مقدمة
@@ -160,11 +154,3 @@ fstream.Close();
 
 ### كيف أحصل على الدعم لـ Aspose.Cells؟
 الدعم متاح من منتدى المجتمع [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

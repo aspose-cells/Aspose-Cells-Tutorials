@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java meistern: Excel-Arbeitsmappen automatisieren
 
 ## Einführung
@@ -214,11 +207,3 @@ Sie beherrschen nun die Erstellung und Verwaltung von Excel-Arbeitsmappen mit As
 
 3. **Gibt es Unterstützung für andere Excel-Dateiformate außer XLSX?**
    - Absolut! Aspose.Cells unterstützt verschiedene Formate, darunter XLS und CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

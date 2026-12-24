@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteggi righe specifiche nel foglio di lavoro utilizzando Aspose.Cells
 
 ## Introduzione
@@ -119,11 +113,3 @@ Se non sblocchi le colonne, queste rimarranno bloccate quando il foglio è prote
 Sì, puoi proteggere l'intero foglio di lavoro applicando la protezione a tutte le celle e non lasciandone alcuna sbloccata.
 ### Come posso rimuovere la protezione da un foglio di lavoro?  
 È possibile rimuovere la protezione chiamando il `Unprotect` metodo sul foglio di lavoro e fornendo la password di protezione (se ne è stata impostata una).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

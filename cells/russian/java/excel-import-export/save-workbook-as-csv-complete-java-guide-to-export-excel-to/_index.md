@@ -54,10 +54,6 @@ title: Сохранить рабочую книгу в CSV – Полное р�
 url: /ru/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить книгу как CSV – Полное руководство Java по экспорту Excel в CSV
 
 Когда‑то вам нужно было **save workbook as csv**, но постоянно возникали проблемы с округлением? Вы не одиноки. При экспорте Excel в CSV эти назойливые лишние десятичные знаки могут превратить чистый отчёт в хаос цифр.  
@@ -274,8 +270,3 @@ public class CsvExportDemo {
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Trim Save Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [Save Workbook To Text Csv Format](/cells/hongkong/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

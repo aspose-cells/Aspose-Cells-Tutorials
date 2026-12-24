@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells के साथ एक्सेल पिवट टेबल स्रोत को कैसे अपडेट करें: एक व्यापक गाइड
 
 ## परिचय
@@ -201,11 +194,3 @@ Aspose.Cells के साथ पिवट टेबल स्रोत डे�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 इन संसाधनों और इस व्यापक गाइड के साथ, अब आप जावा में Aspose.Cells का उपयोग करके पिवट टेबल स्रोत डेटा परिवर्तनों को प्रभावी ढंग से संभालने के लिए सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

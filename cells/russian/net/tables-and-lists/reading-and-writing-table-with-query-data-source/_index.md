@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Чтение и запись таблицы с запросом источника данных
 
 ## Введение
@@ -97,11 +91,3 @@ Aspose.Cells — это мощная библиотека .NET, предназн
 Полную документацию вы можете найти [здесь](https://reference.aspose.com/cells/net/).
 ### Как мне обратиться за поддержкой по Aspose.Cells?  
 Если у вас есть вопросы или проблемы, вы можете посетить форум поддержки Aspose. [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

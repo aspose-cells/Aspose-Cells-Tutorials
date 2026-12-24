@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Bir DataGrid'i Excel Çalışma Kitabına Nasıl Aktarabilirsiniz
 
 ## giriiş
@@ -185,11 +178,3 @@ Aspose.Cells'in neler sunabileceğini daha fazla keşfetmek için kapsamlı dok�
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET'i kullanarak, uygulamanızın Excel dosyalarıyla etkileşim kurma yeteneğini önemli ölçüde artırabilir, veri aktarımı ve raporlama ihtiyaçları için sağlam bir çözüm sağlayabilirsiniz. Bu kılavuzu bugün projenizde uygulamaya çalışın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

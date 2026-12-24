@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange första sidnummer för arbetsbladet
 
 ## Introduktion
@@ -79,12 +73,3 @@ Ja, för full funktionalitet i en produktionsmiljö behöver du en licens. Du ka
 Ja, Aspose.Cells låter dig styra olika kalkylbladsegenskaper som sidhuvuden, sidfot och marginaler.
 ### Var kan jag hitta mer dokumentation om Aspose.Cells?  
 För detaljerade guider och API-referenser, besök [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

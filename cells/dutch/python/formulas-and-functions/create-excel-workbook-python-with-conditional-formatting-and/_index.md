@@ -56,10 +56,6 @@ title: Maak een Excel-werkboek in Python met voorwaardelijke opmaak en celachter
 url: /nl/python/formulas-and-functions/create-excel-workbook-python-with-conditional-formatting-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Excel workbook python met voorwaardelijke opmaak en celachtergrondkleur
 
 Als je snel een **Excel workbook python** wilt maken, laat deze gids je precies zien hoe. Je ziet een compleet, uitvoerbaar voorbeeld dat **excel conditional formatting python** toevoegt, de **cell background color python** wijzigt, en **format cells date python** voor een “Yesterday” markering.
@@ -285,8 +281,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Create Excel Workbook Python – Complete Guide with Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

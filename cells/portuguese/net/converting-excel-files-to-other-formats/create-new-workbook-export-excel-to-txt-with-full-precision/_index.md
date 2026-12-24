@@ -24,10 +24,6 @@ title: Criar nova pasta de trabalho – Exportar Excel para TXT com precisão to
 url: /pt/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar nova pasta de trabalho – Exportar Excel para TXT com Precisão Total
 
 Já precisou **criar nova pasta de trabalho** em C# apenas para despejar alguns dados em um arquivo de texto simples? Talvez você esteja extraindo um relatório de um sistema legado e a ferramenta downstream aceite apenas um feed `.txt`. A boa notícia? Você não precisa sacrificar a precisão numérica e, certamente, não precisa criar manualmente strings CSV.
@@ -201,8 +197,3 @@ Cada um desses se baseia no mesmo padrão `Workbook` → `Worksheet` → `TxtSav
 Se você acompanhou, agora sabe exatamente como **criar nova pasta de trabalho**, preenchê‑la e **salvar a planilha como txt** mantendo cada dígito decimal que importa. É um pequeno trecho de código, mas resolve um problema surpreendentemente comum quando pipelines legados exigem entradas em texto simples.
 
 Experimente, ajuste as opções e deixe os dados fluírem exatamente como você precisa. Feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

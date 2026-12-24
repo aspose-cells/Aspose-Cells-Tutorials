@@ -61,10 +61,6 @@ title: Hur man sparar arbetsbok som CSV och formaterar celler
 url: /sv/net/csv-file-handling/how-to-save-workbook-as-csv-and-format-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så sparar du arbetsbok som CSV och formaterar celler
 
 Om du behöver **spara arbetsbok som CSV** samtidigt som du bevarar numerisk precision, visar den här guiden exakt hur du gör. Vi kommer också att demonstrera hur du **lägger till ett apostrof till cell**‑värden och **sätter CultureInfo ja-JP** för japanska era‑datum, allt med Aspose.Cells .NET.
@@ -267,8 +263,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [Hur man sparar arbetsbok som CSV med exakt formatering med Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
 - [Hur man exporterar Excel‑arbetsbok till CSV med Aspose.Cells i C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

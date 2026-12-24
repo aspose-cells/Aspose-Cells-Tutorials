@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een label toevoegen aan een werkblad in Excel
 
 ## Invoering
@@ -104,11 +98,3 @@ Ja, hoewel u Aspose.Cells gratis kunt uitproberen met beperkingen, is een licent
 Ja, u kunt het lettertype, de grootte en de kleur van de labeltekst aanpassen, evenals de achtergrond- en randstijlen.
 ### Hoe ga ik om met fouten bij het opslaan van de werkmap?
 Zorg ervoor dat de map waarin je opslaat bestaat en dat je schrijfrechten hebt. Je kunt ook uitzonderingen in je code verwerken om eventuele problemen op te sporen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

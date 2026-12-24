@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा और Aspose.Cells का उपयोग करके Excel में छवियाँ कैसे डालें
 
 ## परिचय
@@ -235,11 +228,3 @@ A4: सुनिश्चित करें कि निर्देशिक�
 
 **प्रश्न 5: क्या Aspose.Cells विभिन्न छवि प्रारूपों को संभाल सकता है?**
 A5: हां, यह JPEG, PNG, BMP, GIF और अन्य सहित विभिन्न प्रारूपों का समर्थन करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

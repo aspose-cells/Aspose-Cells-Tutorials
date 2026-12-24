@@ -34,10 +34,6 @@ title: Python 建立 Excel 活頁簿 – 完整指南與條件格式化
 url: /zh-hant/python/formatting/create-excel-workbook-python-full-guide-with-conditional-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook Python – 完整指南與條件格式化
 
 有沒有想過如何在不手動開啟 Excel 的情況下，編寫看起來精緻的 **create excel workbook python** 腳本？你並不孤單。在許多資料驅動的專案中，我們需要產生試算表、為儲存格上色，甚至標記落在特定範圍內的日期——全部僅使用純 Python 程式碼。
@@ -209,8 +205,3 @@ print(f"Workbook saved to: {output_path}")
 - [使用 Aspose.Cells .NET 進行 Excel 自動化：建立工作簿與設定外部連結](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [建立與儲存 Excel 工作簿（Aspose Cells Java）](/cells/hongkong/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [建立與儲存 Excel 工作簿（Aspose Cells .NET）](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

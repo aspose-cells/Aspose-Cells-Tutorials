@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Kullanarak Excel'i Tek Sayfalık PDF'ye Dönüştürme: Adım Adım Kılavuz
 
 ## giriiş
@@ -160,11 +153,3 @@ Sonraki adımlar arasında Aspose.Cells'in diğer özelliklerini keşfetmek veya
 - **Ücretsiz Deneme**Ücretsiz denemeyle özellikleri test edin [Aspose İndirmeleri](https://releases.aspose.com/cells/net/).
 - **Geçici Lisans**: Tam erişim için bir tane edinin [Aspose Geçici Lisanslar](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Topluluğa katılın [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

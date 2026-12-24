@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 선형 차트 향상
 
 Excel은 강력한 데이터 시각화 기능으로 유명하며, 특히 전문가들이 매일 사용하는 차트 도구를 통해 더욱 빛을 발합니다. .NET 애플리케이션 내에서 이러한 차트를 프로그래밍 방식으로 관리하고 사용자 지정하려는 사용자에게 Aspose.Cells for .NET은 탁월한 유연성과 제어 기능을 제공합니다. 이 종합 가이드에서는 Aspose.Cells for .NET을 사용하여 Excel 파일의 선형 차트를 개선하는 방법을 살펴봅니다.
@@ -141,11 +134,3 @@ Aspose.Cells를 데이터베이스나 보고 도구 등 다른 시스템과 통�
 - **Aspose.Cells 다운로드**: 최신 버전을 받으세요 [출시 페이지](https://releases.aspose.com/cells/net/).
 - **라이센스 구매**: 모든 기능에 액세스하려면 다음을 통해 라이센스를 구매하세요. [Aspose 구매](https://purchase.aspose.com/buy).
 - **무료 체험판 및 임시 라이센스**: 무료 평가판으로 기능을 테스트하거나 임시 라이센스를 얻으세요. [Aspose 시험](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použít faktor přiblížení na pracovní list
 
 ## Zavedení
@@ -137,13 +131,3 @@ když můžete využít bezplatnou zkušební verzi, pro nepřetržité profesio
 
 ### Kde mohu najít další podporu?  
 Podporu najdete na fóru Aspose [zde](https://forum.aspose.com/c/cells/9).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

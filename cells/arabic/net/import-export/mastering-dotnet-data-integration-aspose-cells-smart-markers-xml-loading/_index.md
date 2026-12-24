@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تكامل بيانات .NET مع Aspose.Cells: العلامات الذكية وتقنيات تحميل XML
 
 ## مقدمة
@@ -209,11 +202,3 @@ Aspose.Cells for .NET عبارة عن مكتبة قوية تسمح للمطور�
 - [توثيق Aspose.Cells](https://reference.aspose.com/cells/net/)
 - [تنزيل Aspose.Cells لـ .NET](https://releases.aspose.com/cells/net/)
 - [خيارات ترخيص الشراء](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

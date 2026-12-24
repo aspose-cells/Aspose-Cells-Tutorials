@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'yı Kullanarak Excel Çalışma Kitaplarında Maksimum Görüntüleme Aralığına Erişim
 ## giriiş
 Büyük Excel çalışma kitaplarında gezinmek, özellikle bir çalışma sayfasının maksimum görüntüleme aralığını belirlemek gerektiğinde göz korkutucu olabilir. Bu eğitim, bu önemli yönü verimli bir şekilde erişmek ve anlamak için Java için Aspose.Cells'i kullanır.
@@ -118,11 +111,3 @@ Bunu uygulamaya koymaya hazır mısınız? Çözümü bir sonraki projenizde uyg
 - **Ücretsiz Deneme:** [Aspose Ücretsiz Deneme İndirmeleri](https://releases.aspose.com/cells/java/)
 - **Geçici Lisans:** [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu:** [Aspose Destek Topluluğu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

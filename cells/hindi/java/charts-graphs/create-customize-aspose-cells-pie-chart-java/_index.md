@@ -44,10 +44,6 @@ url: /hi/java/charts-graphs/create-customize-aspose-cells-pie-chart-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells के साथ जावा में पाई चार्ट कैसे बनाएं
 
 ## परिचय
@@ -272,11 +268,3 @@ A: हाँ, एक वैध लाइसेंस मूल्यांकन
 - [Aspose.Cells for Java का उपयोग करके Excel चार्ट डेटा लेबल कस्टमाइज़ करें&#58; एक चरण-दर-चरण गाइड](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [Aspose.Cells Java के साथ डायनामिक Excel चार्ट बनाएं&#58; डेवलपर्स के लिए एक व्यापक गाइड](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Aspose.Cells Java का उपयोग करके Excel वर्कबुक बनाएं और कस्टमाइज़ करें&#58; एक चरण-दर-चरण गाइड](/cells/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

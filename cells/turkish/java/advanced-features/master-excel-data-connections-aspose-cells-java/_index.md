@@ -68,10 +68,6 @@ url: /tr/java/advanced-features/master-excel-data-connections-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java ile Excel veri yenilemeyi otomatikleştir
 
 ## Giriş
@@ -283,11 +279,3 @@ C: Değerlendirme sürümü oluşturulan dosyalara filigran ekler ve işleme boy
 - [Aspose.Cells Java: Excel Çalışma Kitabı Bağlantılarını Veri Entegrasyonu ve Analizi için Ustalık](/cells/java/import-export/aspose-cells-java-excel-connections/)
 - [Aspose.Cells Java Kullanarak Excel Pivot Tablolarını Otomatikleştirme – Veri Analizi](/cells/java/data-analysis/automate-excel-pivot-tables-aspose-cells-java/)
 - [Aspose.Cells for Java ile Excel Pivot Tablo Kaynağını Güncelleme: Kapsamlı Rehber](/cells/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

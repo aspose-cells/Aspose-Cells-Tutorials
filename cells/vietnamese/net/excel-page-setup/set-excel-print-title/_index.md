@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Tiêu đề In Excel
 
 ## Giới thiệu
@@ -141,11 +135,3 @@ Nó hỗ trợ nhiều định dạng khác nhau, bao gồm XLS, XLSX, CSV, v.v.
 
 ### Tôi có thể tìm thêm thông tin ở đâu?
 Bạn có thể khám phá tài liệu [đây](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

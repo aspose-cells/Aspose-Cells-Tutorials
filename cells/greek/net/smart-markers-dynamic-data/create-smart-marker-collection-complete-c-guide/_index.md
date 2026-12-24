@@ -24,10 +24,6 @@ title: Δημιουργία συλλογής έξυπνων δεικτών – �
 url: /el/net/smart-markers-dynamic-data/create-smart-marker-collection-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία συλλογής έξυπνων σημειωτών – Πλήρης οδηγός C#
 
 Κάποτε χρειάστηκε να **δημιουργήσετε συλλογή έξυπνων σημειωτών** σε ένα φύλλο εργασίας αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είσαι μόνος· πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν χρησιμοποιούν για πρώτη φορά τη λειτουργία SmartMarkers του Aspose.Cells. Τα καλά νέα; Είναι αρκετά απλό μόλις καταλάβεις το μοτίβο, και θα σε καθοδηγήσω βήμα‑βήμα.
@@ -236,8 +232,3 @@ Workbook saved as Result.xlsx
 ---
 
 ![Diagram showing how to create smart marker collection in Aspose.Cells](https://example.com/images/smart-marker-collection-diagram.png "Create smart marker collection diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

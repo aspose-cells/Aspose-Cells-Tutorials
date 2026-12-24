@@ -50,10 +50,6 @@ title: Копирование книги в C# – экспорт таблиц�
 url: /ru/net/excel-copy-worksheet/copy-workbook-in-c-export-table-to-another-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Копирование рабочей книги в C# – Экспорт таблицы в другой лист
 
 Когда‑нибудь задумывались, как **copy workbook in C#** и одновременно переместить определённый диапазон данных на новый лист? Вы не одиноки. Многие разработчики сталкиваются с этой проблемой при автоматизации отчётов, счетов или миграций данных. Хорошая новость? С несколькими строками кода Aspose.Cells вы можете одновременно дублировать рабочую книгу и **export table to another worksheet** в одном аккуратном процессе.
@@ -200,8 +196,3 @@ static void ExportRangeToWorkbook(Workbook src, string range, Workbook dest, str
 - [Копировать лист из одной рабочей книги в другую с помощью Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Копировать листы внутри рабочей книги с помощью Aspose.Cells для .NET — пошаговое руководство](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Копировать данные внутри рабочей книги с помощью Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paginaveldopmaak programmatisch instellen in .NET
 
 ## Invoering
@@ -116,11 +110,3 @@ Ja, Aspose.Cells is een zelfstandige bibliotheek waarvoor geen Microsoft Excel g
 U kunt toegang krijgen tot gedetailleerde ondersteuning en forums op [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9).
 ### Hoe kan ik een tijdelijk rijbewijs krijgen?
 U kunt een tijdelijke licentie verkrijgen bij [hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

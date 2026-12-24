@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET onder de knie krijgen: Excel-werkmappen programmatisch maken en stylen
 
 In de huidige datagedreven bedrijfsomgeving kan het automatiseren van Excel-taken de efficiëntie en productiviteit aanzienlijk verbeteren. Met Aspose.Cells voor .NET kunt u programmatisch Excel-bestanden maken en vormgeven, wat tijd bespaart en zorgt voor consistentie in uw workflows. Deze tutorial begeleidt u bij het gebruik van Aspose.Cells om Excel-werkmappen nauwkeurig te beheren.
@@ -190,11 +183,3 @@ Voor meer informatie:
 - [Gratis proefversie](https://releases.aspose.com/cells/net/)
 - [Tijdelijke licentieverwerving](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إعدادات الألوان والخلفية في Excel
 
 ## مقدمة
@@ -43,11 +37,3 @@
 ### [تطبيق ألوان الصفوف المتناوبة في Excel باستخدام C# – دليل شامل](./apply-alternating-row-colors-in-excel-with-c-complete-guide/)
 تعلم كيفية تطبيق ألوان الصفوف المتناوبة في جداول Excel باستخدام Aspose.Cells لـ .NET لتحسين وضوح البيانات وجاذبيتها.
 ### [كيفية إضافة ألوان أعمدة متناوبة في Excel باستخدام C#](./how-to-add-alternating-column-colors-in-excel-using-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

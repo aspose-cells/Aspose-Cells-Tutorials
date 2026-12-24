@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel에서 ScaleCrop 및 LinksUpToDate 마스터하기
 
 ## 소개
@@ -161,12 +154,3 @@ Aspose.Cells 성능을 최적화하는 방법:
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 지금 당장 Aspose.Cells .NET을 마스터하는 여정을 시작하고 Excel 파일을 프로그래밍 방식으로 처리하는 방식을 혁신해 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

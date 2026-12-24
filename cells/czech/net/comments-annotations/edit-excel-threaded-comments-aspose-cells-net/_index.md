@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak upravit komentáře ve vláknech v Excelu pomocí Aspose.Cells .NET
 
 dnešním rychle se měnícím obchodním prostředí je efektivní spolupráce klíčová. Členové týmu často zanechávají komentáře ve sdílených souborech Excelu, aby si vyjasnili datové body nebo navrhli změny, což vede k hromadění vláknových komentářů v klíčových buňkách. Pokud hledáte efektivní způsob, jak programově spravovat a upravovat tyto vláknové komentáře, Aspose.Cells .NET nabízí výkonné řešení. Tento tutoriál vás provede úpravou vláknových komentářů v Excelu pomocí Aspose.Cells for .NET.
@@ -192,11 +185,3 @@ Optimalizace výkonu při používání Aspose.Cells:
 - **Podpora:** Spolupracujte s ostatními vývojáři a získejte podporu na [Fórum Aspose](https://forum.aspose.com/c/cells/9).
 
 Dodržováním tohoto návodu budete dobře vybaveni k využití Aspose.Cells .NET pro vylepšení vašich aplikací založených na Excelu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

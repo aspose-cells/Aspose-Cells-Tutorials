@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak usunąć komentarze wątkowe z skoroszytów programu Excel za pomocą Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -181,11 +174,3 @@ Gotowy, aby to wypróbować? Wdróż rozwiązanie w swoich projektach i zobacz, 
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę ze sztuką manipulowania plikami Excela dzięki Aspose.Cells for .NET i zwiększ swoją produktywność już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

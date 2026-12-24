@@ -51,10 +51,6 @@ title: วิธีสร้างไฟล์ Excel จาก Markdown ด้�
 url: /th/net/conversion-and-rendering/how-to-create-excel-from-markdown-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง Excel จาก Markdown ใน C# – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **สร้าง Excel จาก markdown** คู่มือนี้จะแสดงวิธีแก้ไขที่สมบูรณ์พร้อมใช้งาน คุณจะได้เรียนรู้วิธี **อ่านไฟล์ markdown**, **แปลง markdown เป็น Excel**, และสุดท้าย **บันทึกเป็นไฟล์ Excel** โดยใช้ไลบรารี Aspose.Cells สำหรับ .NET  
@@ -285,8 +281,3 @@ Success! Excel file created at 'C:\Path\To\Project\output.xlsx'.
 - [Convert markdown to Excel – Complete C# Guide](/cells/english/net/conversion-and-rendering/convert-markdown-to-excel-complete-c-guide/)
 - [How to Load Markdown into Excel – Complete C# Guide](/cells/english/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/)
 - [How to Load Markdown into Excel – Import Markdown File with Aspose.Cells](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

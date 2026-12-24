@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 掌握工作簿和形状增强功能
 
 您是否希望通过编程方式增强您的 Excel 工作簿？无论您是要自动生成报告还是创建交互式电子表格，掌握 Excel 自动化技术都是关键。本指南将指导您使用 Aspose.Cells for .NET 创建和配置工作簿、添加文本框等形状以及应用艺术字等样式。
@@ -193,11 +186,3 @@ workbook.Save(outputDir + "outputSetPresetWordArtStyle.xlsx");
 - **支持论坛**： [提出问题](https://forum.aspose.com/c/cells/9)
 
 既然您已经掌握了创建复杂Excel工作簿的知识和工具，何不尝试一下？探索Aspose.Cells for .NET的功能，看看它如何简化您的工作流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

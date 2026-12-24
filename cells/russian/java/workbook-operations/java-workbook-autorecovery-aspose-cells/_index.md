@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Автовосстановление книги Java: управление файлами Excel с помощью Aspose.Cells
 
 **Введение**
@@ -180,11 +173,3 @@ license.setLicense("path_to_your_license.lic");
 - **Бесплатная пробная версия**: Начните с 30-дневной полнофункциональной пробной версии через [Бесплатная пробная версия Aspose](https://releases.aspose.com/cells/java/).
 - **Временная лицензия**: Получите один для оценки [здесь](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Присоединяйтесь к обсуждению и ищите помощь в [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

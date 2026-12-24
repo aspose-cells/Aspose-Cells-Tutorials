@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε αλλαγές σελίδας στο Excel χρησιμοποιώντας το Aspose.Cells για .NET
 
 Στον σύγχρονο κόσμο που βασίζεται σε δεδομένα, η αποτελεσματική διαχείριση μεγάλων υπολογιστικών φύλλων είναι ζωτικής σημασίας. Οι αναφορές και τα έγγραφα συχνά γίνονται περίπλοκα, καθιστώντας τις αλλαγές σελίδας απαραίτητες για τη βελτίωση της αναγνωσιμότητας και της οργάνωσης. Αυτός ο οδηγός θα σας δείξει πώς να χρησιμοποιήσετε το Aspose.Cells για .NET για να εισαγάγετε οριζόντιες και κάθετες αλλαγές σελίδας στα βιβλία εργασίας του Excel, βελτιστοποιώντας τη ροή εργασίας σας και βελτιώνοντας την παρουσίαση δεδομένων.
@@ -177,11 +170,3 @@ workbook.Save(outputFilePath);
 - [Δωρεάν δοκιμή](https://releases.aspose.com/cells/net/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

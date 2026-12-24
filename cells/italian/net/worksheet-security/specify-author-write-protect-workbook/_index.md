@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specificare l'autore durante la protezione in scrittura della cartella di lavoro tramite Aspose.Cells
 
 ## Introduzione
@@ -85,12 +79,3 @@ Puoi iniziare con una prova gratuita, ma per un utilizzo prolungato dovrai acqui
 Sì, Aspose.Cells è compatibile con varie applicazioni .NET, tra cui progetti desktop, web e orientati ai servizi.
 ### Dove posso trovare ulteriore documentazione su Aspose.Cells?
 Una documentazione completa è disponibile presso [Guida di riferimento di Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

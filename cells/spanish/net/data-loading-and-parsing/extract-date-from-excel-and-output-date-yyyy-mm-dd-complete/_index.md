@@ -21,10 +21,6 @@ title: Extraer fecha de Excel y mostrar fecha yyyy‑mm‑dd – Guía completa 
 url: /es/net/data-loading-and-parsing/extract-date-from-excel-and-output-date-yyyy-mm-dd-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer fecha de Excel – Cómo generar la fecha yyyy‑mm‑dd en formato ISO
 
 ¿Alguna vez necesitaste **extraer fecha de Excel** pero no estabas seguro de cómo manejar fechas de era japonesa o obtener una cadena limpia `yyyy‑mm‑dd`? No estás solo. En muchos proyectos de migración de datos el libro de origen almacena fechas usando el calendario del Emperador japonés, y el sistema downstream espera una fecha compatible con ISO como `2024-04-01`.  
@@ -223,8 +219,3 @@ Below is a quick diagram illustrating the data flow—from Excel cell to ISO str
 Hemos cubierto todo lo que necesitas para **extraer fecha de Excel**, manejar valores de era japonesa y **generar fecha yyyy‑mm‑dd** para que cumpla con el **formato de fecha ISO** que las APIs modernas adoran. La solución es autónoma, funciona con cualquier versión de .NET que soporte Aspose.Cells y puede extenderse a otros calendarios con un solo cambio de línea.
 
 ¿Tienes otro calendario en mente? ¿O quizás estás obteniendo fechas de varias columnas? Siéntete libre de ajustar el helper `ExtractIsoDate` o dejar un comentario abajo. ¡Feliz codificación, y que tus fechas siempre estén en perfecta sincronía ISO!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

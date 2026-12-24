@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak utworzyć skoroszyt i dodać do niego mapę XML za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -185,11 +178,3 @@ Dzięki temu samouczkowi nauczyłeś się, jak utworzyć nowy skoroszyt programu
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Korzystając z tych zasobów, możesz lepiej poznać funkcjonalności Aspose.Cells i zwiększyć możliwości zarządzania danymi w aplikacjach .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

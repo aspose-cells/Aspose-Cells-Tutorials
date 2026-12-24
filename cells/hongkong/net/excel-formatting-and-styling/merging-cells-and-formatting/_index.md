@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中合併儲存格和格式化
 
 ## 介紹
@@ -95,11 +89,3 @@ Aspose.Cells 是一個用於輕鬆管理和操作 Excel 檔案的 .NET 程式庫
 您可以在 Aspose 上找到支持 [支援論壇](https://forum。aspose.com/c/cells/9).
 ### Aspose.Cells 有臨時許可證嗎？
 是的，您可以獲得臨時駕照 [這裡](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

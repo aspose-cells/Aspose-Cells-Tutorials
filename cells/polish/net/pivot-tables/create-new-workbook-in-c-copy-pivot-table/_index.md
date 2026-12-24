@@ -47,10 +47,6 @@ title: Utwórz nowy skoroszyt w C# – kopiowanie tabeli przestawnej
 url: /pl/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz nowy skoroszyt w C# – kopiowanie tabeli przestawnej
 
 Czy kiedykolwiek potrzebowałeś **create new workbook** w C#, aby przenieść fragment danych zawierający tabelę przestawną? Nie jesteś jedyny. W wielu procesach raportowania pobierasz kilka wierszy, może kilka kolumn i oczekujesz, że tabela przestawna pozostanie dokładnie taka sama — bez zerwanych odwołań, bez brakujących obliczeń.  
@@ -247,8 +243,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz nową tabelę przestawną programowo w .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
 - [Jak zmienić źródło danych tabeli przestawnej przy użyciu Aspose.Cells dla .NET \| Przewodnik analizy danych](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Jak zarządzać kompatybilnością tabeli przestawnej Excel z Aspose.Cells dla .NET \| Przewodnik analizy danych](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

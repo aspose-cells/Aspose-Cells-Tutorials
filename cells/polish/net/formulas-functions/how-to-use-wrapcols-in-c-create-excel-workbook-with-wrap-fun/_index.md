@@ -22,10 +22,6 @@ title: Jak używać WRAPCOLS w C# – Tworzenie skoroszytu Excel z funkcjami Wra
 url: /pl/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać WRAPCOLS w C# – Tworzenie skoroszytu Excel z funkcjami Wrap
 
 Zastanawiałeś się kiedyś **jak używać WRAPCOLS**, gdy automatyzujesz Excel w C#? Nie jesteś sam — wielu programistów napotyka problem, gdy muszą przekształcić poziomy zakres w pionową tablicę bez pisania mnóstwa kodu. Dobrą wiadomością jest to, że Aspose.Cells czyni to dziecinnie proste.
@@ -205,8 +201,3 @@ Przewidując te warianty, możesz dostosować podstawowy wzorzec do prawie każd
 * **Pro tip:** Umieść tworzenie skoroszytu w bloku `using`, jeśli celujesz w .NET Core 3.1+, aby zapewnić szybkie zwolnienie wszystkich zasobów.
 * **Watch out for:** Ustawianie tej samej formuły w dużym zakresie bez wywoływania `CalculateFormula()` może powodować wąskie gardła wydajności. Przetwarzaj formuły partiami, gdy to możliwe.
 * **Tip:** If you need to read back the calculated values in code, call `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

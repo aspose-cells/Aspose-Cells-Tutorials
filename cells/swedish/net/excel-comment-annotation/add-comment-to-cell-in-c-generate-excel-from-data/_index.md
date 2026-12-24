@@ -31,10 +31,6 @@ title: Lägg till kommentar i cell i C# – Generera Excel från data
 url: /sv/net/excel-comment-annotation/add-comment-to-cell-in-c-generate-excel-from-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add comment to cell in C# – Generate Excel from data
 
 Har du någonsin behövt **add comment to cell** medan du automatiskt bygger en Excel‑fil i C#? Du är inte den enda som jonglerar datadrivna rapporter och vill att de där små noterna ska dyka upp precis där de hör hemma. Den goda nyheten är att med några rader kod kan du både **generate Excel from data** och **save workbook as xlsx** utan att svettas.
@@ -181,8 +177,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Lägg till Excel‑kalkylblad i befintlig arbetsbok Csharp‑handledning](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [Skapa Excel‑arbetsbok med diagram med Aspose.Cells .NET \| Steg‑för‑steg‑guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Skapa och spara Excel‑arbetsbok som PDF i ASP.NET med Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

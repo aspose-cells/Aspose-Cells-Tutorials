@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So legen Sie mit Aspose.Cells für .NET einen Druckbereich in Excel fest
 
 ## Einführung
@@ -153,11 +146,3 @@ Bereit, tiefer einzutauchen? Wenden Sie diese Techniken in Ihren Projekten an un
 - **Support-Forum:** [Aspose-Unterstützung](https://forum.aspose.com/c/cells/9)
 
 Durch die Nutzung von Aspose.Cells für .NET können Sie Druckbereiche in Excel-Arbeitsmappen effizient verwalten und Ihre Dokumentverarbeitungs-Workflows verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

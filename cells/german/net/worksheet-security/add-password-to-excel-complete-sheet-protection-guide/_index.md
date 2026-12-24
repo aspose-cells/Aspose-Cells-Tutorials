@@ -24,10 +24,6 @@ title: Passwort zu Excel hinzufügen – Vollständiger Leitfaden zum Blattschut
 url: /de/net/worksheet-security/add-password-to-excel-complete-sheet-protection-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Passwort zu Excel hinzufügen – Komplett‑Leitfaden zum Blattschutz
 
 Haben Sie sich schon einmal gefragt, wie man **Passwort zu Excel**‑Dateien hinzufügt, ohne sich die Haare zu raufen? Sie sind nicht allein – viele Entwickler stoßen an ihre Grenzen, wenn sie sensible Daten in Tabellen schützen müssen. Die gute Nachricht: Mit ein paar Zeilen C# und Aspose.Cells können Sie den Blattschutz aktivieren, genau die Excel‑Blattschutz‑Optionen auswählen, die Sie benötigen, und sogar ausgewählte, nicht gesperrte Zellen zulassen, um ein reibungsloseres Benutzererlebnis zu schaffen.
@@ -214,8 +210,3 @@ Experimentieren Sie gern – vielleicht sperren Sie eine komplette Reporting‑S
 ---
 
 *Viel Spaß beim Coden! Wenn Ihnen dieser Leitfaden geholfen hat, Passwort zu Excel hinzuzufügen, lassen Sie es uns in den Kommentaren wissen oder teilen Sie Ihre eigenen Anpassungen. Je mehr wir gemeinsam lernen, desto sicherer werden unsere Tabellenkalkulationen.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

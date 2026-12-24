@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excluir uma linha no Aspose.Cells .NET
 
 ## Introdução
@@ -87,12 +81,3 @@ Usar `worksheet.Cells.DeleteColumn(columnIndex)` onde `columnIndex` é o índice
 Com certeza. Você pode usar instruções condicionais para identificar e excluir linhas com base em dados ou valores em células específicas.
 ### Como posso obter o Aspose.Cells gratuitamente?  
 Você pode experimentar o Aspose.Cells gratuitamente obtendo um [licença temporária](https://purchase.aspose.com/temporary-license/) ou baixando o [versão de teste gratuita](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

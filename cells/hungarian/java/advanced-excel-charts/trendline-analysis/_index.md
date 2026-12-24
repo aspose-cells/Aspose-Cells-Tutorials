@@ -77,10 +77,6 @@ url: /hu/java/advanced-excel-charts/trendline-analysis/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trendvonal hozzáadása a diagramhoz és exportálása képként
 
 Ebben az útmutatóban megtanulja, hogyan **trendvonal hozzáadása a diagramhoz**, megjeleníti az R‑squared értéket, és exportálja a vizuális elemet PNG vagy JPEG fájlba az Aspose.Cells for Java használatával. Megtudja, miért fontosak a trendvonalak, hogyan kell előkészíteni a munkafüzetet, és a pontos lépéseket egy nagy felbontású kép előállításához, amely beágyazható jelentésekbe, e‑mail üzenetekbe vagy weboldalakra.
@@ -203,10 +199,3 @@ V: Igen. A DPI-t megadhatja a `chart.toImage()` meghívásakor, majd a mentés e
 - [Adatcímkék hozzáadása Excel diagramhoz Aspose.Cells Java-val](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Hogyan exportáljunk Excel diagramokat SVG formátumba az Aspose.Cells Java-val a méretezhető vektorgrafikához](/cells/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Excel diagramok exportálása PDF-be Aspose.Cells for Java&#58; egyedi oldalméretek útmutatója](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

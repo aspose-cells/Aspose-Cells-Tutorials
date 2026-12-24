@@ -22,10 +22,6 @@ title: วิธีจัดรูปแบบสกุลเงินในค�
 url: /th/net/number-and-display-formats-in-excel/how-to-format-currency-in-a-grid-column-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจัดรูปแบบสกุลเงินในคอลัมน์ของ Grid – บทเรียนโปรแกรมเต็มรูปแบบ
 
 เคยสงสัย **วิธีจัดรูปแบบสกุลเงิน** ในคอลัมน์ของกริดโดยไม่ต้องบิดหัวไหม? คุณไม่ได้เป็นคนเดียว เมื่อคุณมองตัวเลขธรรมดาอย่าง `1234.5` แล้วอยากให้มันแสดงเป็น `$1,234.50` อย่างมหัศจรรย์ คำตอบมักจะเป็นเพียงไม่กี่บรรทัดของการตั้งค่า  
@@ -226,8 +222,3 @@ Formatted Currency Grid:
 
 - **โลคัลแบบไดนามิก** – สลับสตริงรูปแบบตามโลคัลของผู้ใช้  
 - **Conditional
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

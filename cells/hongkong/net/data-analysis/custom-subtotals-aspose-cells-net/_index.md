@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 在 Excel 中實作自訂小計
 
 ## 介紹
@@ -166,12 +159,3 @@ book.Save("outputCustomLabelsSubtotals.xlsx");
 - [社群支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過遵循本指南，您現在可以利用 Aspose.Cells for .NET 的強大功能來建立自訂小計及其他功能。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

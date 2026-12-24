@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт области печати в HTML в Excel программным способом
 
 ## Введение
@@ -104,11 +98,3 @@ Aspose.Cells — мощная библиотека, которая позвол�
 Конечно! Aspose.Cells обеспечивает надежные возможности автоматизации для различных операций Excel.
 ### Где я могу найти дополнительную помощь или документацию?
 Проверьте [Документация Aspose.Cells](https://reference.aspose.com/cells/net/) или посетите [форум поддержки](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้สีธีม Microsoft ในชุดแผนภูมิ
 
 ## การแนะนำ
@@ -176,11 +170,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังท�
 
 ### มีการสนับสนุนหรือไม่หากฉันประสบปัญหา?
 ใช่! คุณสามารถเยี่ยมชมฟอรั่ม Aspose ได้ [ที่นี่](https://forum.aspose.com/c/cells/9) สำหรับการสนับสนุนชุมชนและเพื่อรับความช่วยเหลือเกี่ยวกับคำถามของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

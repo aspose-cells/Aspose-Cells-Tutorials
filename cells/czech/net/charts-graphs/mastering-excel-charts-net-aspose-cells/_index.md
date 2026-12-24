@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládněte grafy v Excelu v .NET: Komplexní průvodce s Aspose.Cells
 
 ## Zavedení
@@ -187,12 +180,3 @@ Další informace a nástroje naleznete v těchto zdrojích:
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu k zvládnutí manipulace s excelovými soubory s Aspose.Cells pro .NET a vylepšete datové schopnosti vaší aplikace ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remover segmentadores em Aspose.Cells .NET
 
 ## Introdução
@@ -101,11 +95,3 @@ Com certeza! O Aspose.Cells permite que você trabalhe com vários formatos do E
 Aspose.Cells oferece uma [teste gratuito](https://releases.aspose.com/) versão, mas você precisará de uma licença paga para obter a funcionalidade completa.
 ### Posso usar o Aspose.Cells com aplicativos .NET Core?
 Sim, o Aspose.Cells suporta .NET Core, então você pode usá-lo com seus projetos .NET Core.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

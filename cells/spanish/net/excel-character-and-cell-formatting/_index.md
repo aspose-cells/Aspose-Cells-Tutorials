@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formato de caracteres y celdas de Excel
 
 ## Introducción
@@ -36,11 +30,3 @@ Imagina que estás trabajando en un informe de ventas y quieres que el foco est�
 Aprenda a formatear caracteres seleccionados en Excel usando Aspose.Cells para .NET con nuestro tutorial paso a paso.
 ### [Activar una celda mediante programación en Excel](./making-a-cell-active/)
 Aprenda a establecer mediante programación una celda activa en Excel usando Aspose.Cells para .NET con esta guía completa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

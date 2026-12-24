@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So kacheln Sie ein Bild als Textur innerhalb von Formen mit Aspose.Cells .NET
 
 ## Einführung
@@ -150,11 +143,3 @@ In diesem Tutorial haben wir untersucht, wie Sie mit Aspose.Cells für .NET ein 
 - **Kauflizenz:** [Aspose.Cells kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion und temporäre Lizenz:** [Kostenlos testen oder eine temporäre Lizenz erwerben](https://releases.aspose.com/cells/net/)
 - **Support-Forum:** [Aspose.Cells Community-Unterstützung](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

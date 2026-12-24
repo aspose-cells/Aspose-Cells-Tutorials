@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen und Verwalten von Excel-Arbeitsmappen mit Aspose.Cells .NET meistern
 
 ## Einführung
@@ -191,11 +184,3 @@ Zu den nächsten Schritten könnte das Erkunden erweiterter Funktionen wie das F
 - **Kostenlose Testversion**: Testen Sie die Funktionen mit einer kostenlosen Testversion auf der [Testversion herunterladen](https://releases.aspose.com/cells/net/).
 - **Temporäre Lizenz**: Erhalten Sie eine temporäre Lizenz von [Hier](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Nehmen Sie an Diskussionen teil und suchen Sie Hilfe auf der [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

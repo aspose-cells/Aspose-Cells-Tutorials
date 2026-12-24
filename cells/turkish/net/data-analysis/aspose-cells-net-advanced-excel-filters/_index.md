@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gelişmiş Excel Filtrelerini Uygulamak İçin Aspose.Cells .NET Nasıl Uygulanır
 
 ## giriiş
@@ -173,11 +166,3 @@ Aspose.Cells performans için optimize edilmiştir, ancak çok büyük dosyalar�
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 .NET projelerinizde Aspose.Cells'i anlamanızı ve uygulamanızı geliştirmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

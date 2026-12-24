@@ -45,10 +45,6 @@ title: 在 C# 中展开 Excel 模板的工作表智能标记
 url: /zh/net/smart-markers-dynamic-data/expand-worksheet-smart-markers-in-c-for-excel-templates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中展开工作表智能标记用于 Excel 模板
 
 如果您需要在 C# 应用程序中 **展开工作表智能标记**，本指南将准确展示如何操作。您将学习如何 **循环 Excel 工作表** 集合以及 **填充 Excel 模板 C#** 项目，而无需编写手动循环或逐单元格代码。
@@ -244,8 +240,3 @@ public class SheetInfo
 - [使用 Aspose.Cells .NET 自动化 Excel 工作簿：利用智能标记实现高效数据处理](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [在 C# 中使用智能标记创建 Excel 模板 – 完整指南](/cells/english/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
 - [如何创建智能标记数据并填充 Excel 模板数据](/cells/english/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

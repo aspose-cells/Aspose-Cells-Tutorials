@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Pivot Table Management with Aspose.Cells Java
 
 ## Introduction
@@ -217,11 +210,3 @@ By following this guide, you now have the tools needed to effectively manage Exc
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Start exploring the capabilities of Aspose.Cells for Java today and elevate your data management processes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sledování precedentů v Excelu
 
 ## Zavedení
@@ -94,12 +88,3 @@ Ano, můžete; stačí projít `ReferredAreaCollection` pro přístup k listům.
 Ano, Aspose.Cells podporuje .NET Core, takže jej můžete používat v různých .NET frameworkech.
 ### Kde najdu podporu pro Aspose.Cells?  
 Pomoc můžete získat na [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

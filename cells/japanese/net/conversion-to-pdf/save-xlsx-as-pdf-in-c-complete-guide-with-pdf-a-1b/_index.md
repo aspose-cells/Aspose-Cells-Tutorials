@@ -47,10 +47,6 @@ title: C#でXLSXをPDFとして保存 – PDF/A‑1b 完全ガイド
 url: /ja/net/conversion-to-pdf/save-xlsx-as-pdf-in-c-complete-guide-with-pdf-a-1b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で XLSX を PDF に保存 – PDF/A‑1b 完全ガイド
 
 XLSX を PDF に **保存**したいが、どの API を選べばよいか分からないことはありませんか？ あなたは一人ではありません。レポートエンジンや SaaS アプリのエクスポート機能を構築している場合でも、**Excel を PDF に変換**できることは、C# 開発者にとって必須のスキルです。
@@ -262,8 +258,3 @@ PDF を生成した後、PDF/A‑1b に準拠していることを証明する�
 - [Aspose.Cells を使用した ASP.NET で Excel ワークブックを作成し PDF として保存](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Aspose.Cells を使用した ASP.NET（ドイツ語）で Excel ワークブックを PDF として保存](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Aspose.Cells を使用した ASP.NET（フランス語）で Excel ワークブックを PDF として保存](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

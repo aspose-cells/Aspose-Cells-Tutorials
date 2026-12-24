@@ -68,10 +68,6 @@ url: /vi/java/advanced-features/master-excel-data-connections-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tự động làm mới dữ liệu Excel với Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -283,11 +279,3 @@ A: Phiên bản đánh giá sẽ thêm watermark vào các tệp được tạo 
 - [Aspose.Cells Java: Nắm vững kết nối Workbook Excel cho Tích hợp và Phân tích Dữ liệu](/cells/java/import-export/aspose-cells-java-excel-connections/)
 - [Tự động Bảng Pivot Excel bằng Aspose.Cells Java cho Phân tích Dữ liệu](/cells/java/data-analysis/automate-excel-pivot-tables-aspose-cells-java/)
 - [Cách Cập nhật Nguồn Bảng Pivot Excel với Aspose.Cells cho Java: Hướng dẫn Toàn diện](/cells/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

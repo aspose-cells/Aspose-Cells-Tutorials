@@ -24,10 +24,6 @@ title: Insérer des lignes dans Excel avec C# – Guide étape par étape
 url: /fr/net/row-and-column-management/insert-rows-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer des lignes dans Excel avec C# – Guide étape par étape
 
 Vous avez déjà eu besoin d'**insérer des lignes dans Excel** mais vous ne saviez pas par où commencer ? Vous n'êtes pas le seul – la plupart des développeurs rencontrent ce problème lorsqu'ils automatisent leurs feuilles de calcul pour la première fois. La bonne nouvelle, c'est qu'avec quelques lignes de C# vous pouvez insérer des lignes à n'importe quelle position, insérer des lignes en masse, et même ajouter 500 lignes en une seule fois sans impact sur les performances.
@@ -199,8 +195,3 @@ Essayez‑le — modifiez les variables `startRow` et `rowsToInsert`, expérim
 Si vous êtes curieux des sujets connexes, consultez les tutoriels sur **comment insérer des colonnes**, **appliquer un format conditionnel via le code**, ou **exporter des données Excel vers JSON**. Chacun s'appuie sur les mêmes principes que vous venez de maîtriser.
 
 Bon codage, et que vos feuilles de calcul restent bien ordonnées !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como adicionar formas ovais a planilhas do Excel usando Aspose.Cells para .NET
 
 ## Introdução
@@ -236,12 +229,3 @@ Neste tutorial, exploramos como adicionar e configurar formas ovais em planilhas
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/)
 - [Baixe Aspose.Cells para .NET](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

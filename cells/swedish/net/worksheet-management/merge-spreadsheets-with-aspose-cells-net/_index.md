@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man sammanfogar kalkylblad i Excel med hjälp av Aspose.Cells för .NET: En omfattande guide
 
 ## Introduktion
@@ -169,12 +162,3 @@ Redo att ta dina automatiseringskunskaper vidare? Testa att implementera den hä
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa med Aspose.Cells för .NET idag och frigör den fulla potentialen hos Excel-automation!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

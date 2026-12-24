@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer et enregistrer un tableau croisé dynamique avec Aspose.Cells Java au format ODS
 ## Outils d'analyse de données
 Dans le monde en constante évolution de l'analyse de données, disposer d'outils performants pour gérer et interpréter de vastes ensembles de données est crucial. Que vous travailliez sur des rapports financiers ou que vous analysiez des tendances marketing, la création de tableaux croisés dynamiques percutants peut transformer des données brutes en informations exploitables. Ce tutoriel vous guidera dans l'utilisation d'Aspose.Cells pour Java, une puissante bibliothèque qui simplifie l'automatisation d'Excel dans les applications Java, pour créer et enregistrer un tableau croisé dynamique au format ODS.
@@ -155,11 +148,3 @@ Vous maîtrisez désormais la création et l'enregistrement d'un tableau croisé
 - [Accès d'essai gratuit](https://releases.aspose.com/cells/java/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

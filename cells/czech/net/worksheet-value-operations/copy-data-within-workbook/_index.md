@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopírování dat v sešitu pomocí Aspose.Cells
 
 ## Zavedení
@@ -80,11 +74,3 @@ Rozhodně! Aspose.Cells podporuje prostředí .NET Framework i .NET Core.
 Ten/Ta/To `AddCopy` Metoda zachovává veškerý obsah a formátování, takže zkopírovaný list bude vypadat stejně jako originál.
 ### Co když chci zkopírovat list do jiného sešitu?
 Můžete použít `Copy` metoda s odkazem na jiný sešit, například `sheets.Add().Copy(wb.Worksheets["Sheet1"]);`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 在 Aspose.Cells 中移除表格標題 – 完整指南
 url: /zh-hant/net/tables-and-lists/remove-table-header-in-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 移除 Aspose.Cells 中的表格標題 – 完整指南
 
 需要在使用 Aspose.Cells 的 Excel 工作表中 **移除表格標題** 嗎？你並不孤單。許多開發人員在嘗試從 ListObject **刪除列** 時會卡住，最終遇到 `InvalidOperationException`。  
@@ -184,8 +180,3 @@ wb.Save("sample_cleared.xlsx");
 接下來要做什麼？試著將這些技巧結合 **delete rows excel table** 自動化腳本，以處理多個工作表，或探索 `ListObject.Clear()` 進行單行清除。你也可以研究基於條件的 **how to delete rows**（例如刪除某欄位值為 null 的列）——相同原則同樣適用。  
 
 遇到其他變化嗎？留下評論，我們一起討論。祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

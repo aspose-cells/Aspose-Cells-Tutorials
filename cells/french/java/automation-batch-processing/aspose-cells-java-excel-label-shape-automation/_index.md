@@ -69,12 +69,6 @@ url: /fr/java/automation-batch-processing/aspose-cells-java-excel-label-shape-au
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un classeur Excel avec Aspose.Cells pour Java : ajout d’une forme d’étiquette
 
 ## Introduction
@@ -283,11 +277,3 @@ En suivant ce guide, vous disposez désormais d’une base solide pour **create 
 - [Aspose.Cells Java : créer et enregistrer des classeurs Excel – guide étape par étape](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)  
 - [Créer un classeur Excel avec un bouton en utilisant Aspose.Cells pour Java : guide complet](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)  
 - [Créer un classeur Excel avec Aspose.Cells Java – guide complet](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

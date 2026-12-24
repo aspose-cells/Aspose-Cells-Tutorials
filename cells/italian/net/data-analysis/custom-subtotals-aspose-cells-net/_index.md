@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come implementare subtotali personalizzati in Excel con Aspose.Cells per .NET
 
 ## Introduzione
@@ -166,12 +159,3 @@ Questo tutorial ha illustrato come implementare subtotali personalizzati con Asp
 - [Forum di supporto della comunità](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida, sarai ora in grado di sfruttare la potenza di Aspose.Cells per .NET per creare subtotali personalizzati e altro ancora. Buon divertimento!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

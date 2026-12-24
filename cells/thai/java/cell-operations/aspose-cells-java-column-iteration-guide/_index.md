@@ -68,10 +68,6 @@ url: /th/java/cell-operations/aspose-cells-java-column-iteration-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จัดการไฟล์ Excel ขนาดใหญ่ด้วยการวนลูป Aspose.Cells Java
 
 ปลดล็อกพลังของการจัดการข้อมูลในสเปรดชีต Excel ด้วย Aspose.Cells for Java! คู่มือฉบับครบถ้วนนี้จะพาคุณผ่านการวนลูปคอลัมน์ในไฟล์ Excel โดยแสดงวิธีใช้ฟังก์ชันนี้อย่างมีประสิทธิภาพ—โดยเฉพาะเมื่อคุณต้อง **จัดการไฟล์ Excel ขนาดใหญ่**.
@@ -255,11 +251,3 @@ while (colsIterator.hasNext()) {
 - [วิธีโหลดไฟล์ Excel โดยไม่มีแผนภูมิด้วย Aspose.Cells for Java: คู่มือฉบับครบถ้วน](/cells/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [โหลดและวนลูปแถว Excel ด้วย Aspose.Cells ใน Java: คู่มือฉบับครบถ้วน](/cells/java/workbook-operations/excel-manipulation-aspose-cells-java/)
 - [เชี่ยวชาญการดำเนินการเวิร์กบุ๊กใน Java: โหลดไฟล์ Excel และจัดการ Named Ranges ด้วย Aspose.Cells](/cells/java/workbook-operations/aspose-cells-java-load-workbook-manage-named-ranges/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

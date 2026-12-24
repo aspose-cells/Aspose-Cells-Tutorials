@@ -50,12 +50,6 @@ url: /sv/java/advanced-excel-charts/interactive-dashboards/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar interaktivt dashboard excel med en knapp
 
 I den snabbrörliga världen av datadrivet beslutsfattande låter **creating an interactive dashboard excel** dig förvandla ett statiskt kalkylblad till en självbetjänings‑rapporthub. Genom att lägga till en knapp i bladet ger du slutanvändarna en bekant klick‑till‑kör‑kontroll som omedelbart uppdaterar diagram eller kör anpassad Java‑logik – allt utan att lämna Excel. Denna steg‑för‑steg‑handledning visar hur du skapar en tom arbetsbok, importerar data, bygger ett stapeldiagram, bifogar en uppdateringsknapp för diagram och slutligen exporterar dashboarden till PDF med Aspose.Cells for Java.
@@ -206,11 +200,3 @@ Du har nu lärt dig hur du **add button to Excel**, bygger ett dynamiskt stapeld
 - [Skapa en Excel-arbetsbok med en knapp med Aspose.Cells för Java&#58; En omfattande guide](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Skapa interaktiva diagram i Excel med kryssrutor med Aspose.Cells för Java](/cells/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/)
 - [Skapa dynamiska Excel-diagram med Aspose.Cells Java&#58; En omfattande guide för utvecklare](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

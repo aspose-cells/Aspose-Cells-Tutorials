@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geser Baris Pertama ke Bawah Saat Memasukkan Baris DataTable di Excel
 
 ## Bevezetés
@@ -182,11 +176,3 @@ Anda dapat membuat berbagai format file Excel, termasuk XLSX, XLS, CSV, dan bany
 
 ### Hol kaphatok támogatást az Aspose.Cells-hez?
 Anda dapat mengajukan pertanyaan atau mencari bantuan di [Aspose fórumok](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

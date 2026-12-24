@@ -50,10 +50,6 @@ title: إزالة الفلتر التلقائي من إكسل في C# – دلي
 url: /ar/net/excel-autofilter-validation/remove-autofilter-from-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة الفلتر التلقائي من Excel باستخدام C# – دليل شامل
 
 إذا كنت بحاجة إلى **إزالة الفلتر التلقائي من Excel** أثناء معالجة الملفات برمجياً، يوضح لك هذا الدليل الطريقة بالضبط. ستتعلم أسرع طريقة لإيقاف فلتر Excel، حذف فلتر جدول Excel، ومسح الفلتر التلقائي لجدول Excel باستخدام مكتبة Aspose.Cells.
@@ -245,8 +241,3 @@ namespace RemoveExcelAutoFilter
 - [Clear filter UI in Excel with C# – Remove AutoFilter Button](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [How to Implement AutoFilter in Excel using Aspose.Cells for .NET (Data Analysis Guide)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [How to Implement Excel Autofilter 'EndsWith' Using Aspose.Cells for .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

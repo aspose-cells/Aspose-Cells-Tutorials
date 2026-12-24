@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiera rader med Aspose.Cells för .NET
 
 ## Introduktion
@@ -81,11 +75,3 @@ Absolut! Den `CopyRow` Metoden kopierar data, formatering, bilder och till och m
 Ja, Aspose.Cells stöder .NET Framework, .NET Core och .NET Standard, vilket ger flexibilitet i olika .NET-miljöer.
 ### Behöver jag en licens för att använda Aspose.Cells för .NET?  
 Även om det finns en gratis provperiod tillgänglig, en [tillfällig eller fullständig licens](https://purchase.aspose.com/buy) rekommenderas för full funktionalitet och för att undanröja eventuella begränsningar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Шаблоны Excel и создание отчетов
 
 ## Введение
@@ -87,11 +81,3 @@ Aspose.Cells for .NET предоставляет мощные инструмен
 
 ### [Как заполнить шаблон Excel и создать несколько листов с Aspose.Cells](./how-to-populate-excel-template-and-generate-multiple-sheets)
 Узнайте, как программно заполнять шаблон Excel и генерировать несколько листов с помощью Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

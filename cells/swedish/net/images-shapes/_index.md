@@ -5,17 +5,9 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bilder och former i Excel
 Visuella element förvandlar Excel-dokument från rena datalager till övertygande och informativa presentationer. Aspose.Cells för .NET ger utvecklare kraftfulla och flexibla API:er för att programmatiskt skapa, modifiera och hantera bilder, diagram, SmartArt och andra grafiska komponenter. Oavsett om du genererar rapporter, skapar interaktiva instrumentpaneler eller förbättrar datavisualisering, kommer dessa handledningar att guida dig genom avancerade tekniker för bild- och formmanipulation. Från att lägga till anpassade illustrationer till att tillämpa sofistikerade styling- och renderingseffekter, lär du dig hur du använder Aspose.Cells för att skapa professionella, visuellt engagerande kalkylblad med minimal kodningsansträngning.
     
-
 ## Handledningar för bilder och former
 
 ### [Hur man lägger till bågformer i Excel med Aspose.Cells för .NET: En steg-för-steg-guide](./add-arc-shapes-excel-aspose-cells)
@@ -176,13 +168,3 @@ Lär dig hur du förbättrar dina Excel-dokument genom att lägga till bilder so
 
 ### [Så här automatiserar du uppdatering av SmartArt-text i Excel med hjälp av Aspose.Cells .NET](./update-smartart-text-aspose-cells-net)
 Lär dig hur du automatiserar uppdatering av SmartArt-text i Excel-arbetsböcker med Aspose.Cells för .NET, vilket sparar tid och minskar fel.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Wie man Wrapcols verwendet und Schriftarten einbettet, wenn man Excel nac
 url: /de/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man wrapcols verwendet und Schriftarten beim Speichern von Excel als HTML einbettet
 
 Wenn Sie **how to use wrapcols** in einer Aspose.Cells‑Formel benötigen, zeigt Ihnen dieser Leitfaden die genauen Schritte. Sie lernen außerdem, wie man **Schriftarten in HTML einbettet** und **Excel als HTML speichert**, sodass die Ausgabe in allen Browsern identisch aussieht.  
@@ -145,8 +141,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man WRAPCOLS in C# verwendet – Excel‑Arbeitsmappe mit Wrap‑Funktionen erstellen](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Wie man Schriftarten in HTML einbettet – Excel nach HTML mit C# konvertieren](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
 - [Wie man Excel‑Dateien mit Aspose.Cells für .NET in HTML konvertiert: Überlagerte Inhalte ausblenden](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

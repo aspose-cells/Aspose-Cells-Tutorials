@@ -18,10 +18,6 @@ title: C#でExcelファイルをプログラム的に作成する – ステッ�
 url: /ja/net/excel-workbook/create-excel-file-programmatically-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でExcelファイルをプログラムで作成 – 完全チュートリアル
 
 プログラムで **Excelファイルをプログラムで作成** したいと思ったことはありませんか？最初が分からないと感じるのはあなただけではありません。レポートエンジンを構築したり、Web API からデータをエクスポートしたり、日々のスプレッドシートを自動化したりする場合でも、この作業をマスターすれば手作業の時間を何時間も節約できます。
@@ -207,8 +203,3 @@ sheet.Cells["C3"].PutValue(12345);
 自由に試してみてください。文字列を入れ替えたり、セルアドレスを変更したり、別の保存形式（CSV、PDF など）を試したりできます。基本パターンは変わらず、Aspose.Cells があれば強力なツールボックスが手元にあります。
 
 コーディングを楽しんで、スプレッドシートが常に整然と保たれますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

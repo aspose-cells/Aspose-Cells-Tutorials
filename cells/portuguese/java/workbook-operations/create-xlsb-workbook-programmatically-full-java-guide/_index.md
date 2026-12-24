@@ -31,10 +31,6 @@ title: Criar Pasta de Trabalho XLSB Programaticamente – Guia Completo em Java
 url: /pt/java/workbook-operations/create-xlsb-workbook-programmatically-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie uma Pasta de Trabalho XLSB Programaticamente – Guia Completo em Java
 
 Já se perguntou como **criar uma pasta de trabalho XLSB programaticamente** sem abrir o Excel primeiro? Você não está sozinho. Muitos desenvolvedores se deparam com um obstáculo quando precisam de um arquivo Excel binário que carregue metadados extras — pense em IDs de projeto, proprietários ou qualquer sinalizador personalizado — tudo totalmente code‑first.  
@@ -186,7 +182,6 @@ Pronto para o próximo desafio? Tente adicionar uma segunda planilha com seu pr�
 
 Feliz codificação!
 
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais abaixo abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
@@ -194,8 +189,3 @@ Os tutoriais abaixo abordam tópicos intimamente relacionados que ampliam as té
 - [Create Workbook and Set Custom Paper Size Using Aspose.Cells for Java](/cells/english/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

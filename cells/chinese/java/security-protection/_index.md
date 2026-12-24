@@ -5,13 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 的 Excel 安全和保护教程
 
 通过我们面向 Java 开发人员的 Aspose.Cells 安全教程，学习如何保护 Excel 文档的安全。这些详细的指南演示了如何实施密码保护、应用数字签名、管理文档加密以及如何以编程方式控制用户权限。每个教程都提供了常见安全场景的 Java 代码示例，帮助您构建既能维护数据机密性和完整性，又能支持电子表格内容进行适当协作的应用程序。
@@ -22,7 +15,6 @@
 - 完整的代码示例逐步实现
 - 最佳实践和优化技术
 - 安全与保护领域常见挑战的解决方案
-
 
 ## 可用教程
 
@@ -116,8 +108,6 @@ Aspose.Words Java 代码教程
 ### [使用 Aspose.Cells for Java 在 Excel 中实现 XAdES 数字签名：综合指南](./xades-digital-signatures-excel-aspose-cells-java/)
 学习如何使用 Aspose.Cells for Java 通过 XAdES 数字签名保护您的 Excel 文档。本指南涵盖设置、代码示例和实际应用。
 
-
-
 ## 其他资源
 
 - [Aspose.Cells for Java文档](https://docs.aspose.com/cells/java/)
@@ -125,12 +115,3 @@ Aspose.Words Java 代码教程
 - [下载 Aspose.Cells for Java](https://releases.aspose.com/cells/java/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

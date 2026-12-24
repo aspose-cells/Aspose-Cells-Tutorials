@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Agrupando e delineando linhas e colunas do Excel com Aspose.Cells para Java
 
 ## Introdução
@@ -195,11 +188,3 @@ Agora você tem as habilidades para agrupar linhas e colunas, bem como configura
 
 ## Recursos
 - **Documentação**: [Documentação Java do Aspose.Cells](https://reference.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

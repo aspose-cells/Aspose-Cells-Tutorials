@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 워크시트에 호 추가
 
 ## 소개
@@ -121,11 +115,3 @@ Aspose.Cells는 개발자가 Microsoft Excel이 없어도 Excel 파일을 프로
 Aspose.Cells는 C#, VB.NET 등 여러 언어를 지원합니다.
 ### Aspose.Cells에 대한 지원은 어디에서 받을 수 있나요?
 다음을 통해 지원을 받을 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET
 ## Introduction
 Working with Excel files often involves dealing with compatibility issues when handling pivot tables across various Excel versions or platforms. Differences in data handling between older versions like Excel 2003 and newer ones can cause complications. This guide will show you how to manage these challenges using Aspose.Cells for .NET.
@@ -168,12 +161,3 @@ A: Yes, you can adjust styles like font size, color, and apply text wrapping to 
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Start mastering Excel file management with Aspose.Cells for .NET today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,12 +50,6 @@ url: /ru/java/charts-graphs/automate-excel-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить диаграмму в Excel с помощью Aspose.Cells для Java: Полное руководство
 
 ## Введение
@@ -224,16 +218,8 @@ System.out.println("Workbook with chart is created successfully.");
 **Тестировано с:** Aspose.Cells for Java 25.3  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Создать книгу и добавить диаграммы с Aspose.Cells для Java: Полное руководство](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Освоить Excel с Aspose.Cells Java: Создание книги и настройка диаграмм](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Как добавить подписи к диаграммам Excel с помощью Aspose.Cells для Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

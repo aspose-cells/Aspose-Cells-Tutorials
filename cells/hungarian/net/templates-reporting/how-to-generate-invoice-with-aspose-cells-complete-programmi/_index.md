@@ -46,10 +46,6 @@ title: Hogyan generáljunk számlát az Aspose.Cells használatával – Teljes 
 url: /hu/net/templates-reporting/how-to-generate-invoice-with-aspose-cells-complete-programmi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk számlát az Aspose.Cells segítségével – Teljes programozási útmutató
 
 Gondolkodtál már azon, **hogyan generáljunk számlát** fájlokat anélkül, hogy kézzel írnád be a számokat az Excelbe? Nem vagy egyedül. Sok kisvállalkozási alkalmazásban a fájdalom pontja egy kész számlasablon használata, az ügyféladatok beillesztése, és egy rendezett XLSX fájl előállítása, amely készen áll az e‑mail küldésre.  
@@ -291,8 +287,3 @@ A következő útmutatók olyan szorosan kapcsolódó témákat fednek le, amely
 - [Hogyan hozzunk létre és mentsünk Excel fájlokat az Aspose.Cells for .NET‑vel: Teljes útmutató](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Hogyan töltsünk be egy Excel munkafüzetet definiált nevek nélkül az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Hogyan töltsünk be egy Excel munkafüzetet és állítsuk be a nyomtató méreteket az Aspose.Cells for .NET‑vel](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

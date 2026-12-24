@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Efficient Excel Comment Management
 
 ## Introduction
@@ -177,11 +170,3 @@ This tutorial explored using Aspose.Cells for Java to manage Excel comments effe
    - Yes, using methods like `addThreadedComment(String cellName, String text)` on the `CommentCollection`.
 5. **How do I handle large workbooks efficiently?**
    - Load only necessary sheets and optimize memory usage by processing data in chunks.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: डायनेमिक एक्सेल रिपोर्ट के 
 url: /hi/net/smart-markers-dynamic-data/how-to-create-excel-workbook-with-smart-markers-for-a-dynami/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डायनेमिक एक्सेल रिपोर्ट के लिए स्मार्ट मार्कर्स के साथ एक्सेल वर्कबुक कैसे बनाएं
 
 यदि आपको प्रोग्रामेटिकली **excel workbook** बनाना है, तो यह गाइड आपको बिल्कुल बताता है कि कैसे। स्मार्ट मार्कर्स का उपयोग करके आप **excel में डेटा डाल सकते हैं** बिना सेल‑दर‑सेल कोड लिखे, जिससे **डायनेमिक excel रिपोर्ट** बनाना तेज़ और रखरखाव योग्य हो जाता है।
@@ -210,8 +206,3 @@ namespace ExcelSmartMarkerDemo
 - [स्मार्ट मार्कर्स का उपयोग करके प्रोग्रामेटिकली Excel वर्कबुक बनाएं](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [Excel Workbook C# – एरेज़ को सेल्स में डालने के लिए पूर्ण गाइड](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
 - [C# में Excel वर्कबुक बनाएं और डेटा लिखें – पूर्ण चरण‑दर‑चरण गाइड](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

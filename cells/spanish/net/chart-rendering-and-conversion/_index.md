@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Representación y conversión de gráficos
 
 ## Introducción
@@ -54,11 +48,3 @@ Aprenda a insertar gráficos de Excel en documentos Word usando Aspose.Cells par
 Aprenda a exportar gráficos de Excel a presentaciones PowerPoint usando C# y Aspose.Cells en esta guía paso a paso.
 ### [Exportar gráfico de Excel como imagen PNG con C#](./how-to-export-excel-chart-as-a-png-image-with-c/)
 Aprenda a exportar gráficos de Excel a imágenes PNG usando C# y Aspose.Cells paso a paso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

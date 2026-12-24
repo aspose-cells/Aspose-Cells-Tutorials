@@ -38,10 +38,6 @@ title: Copier le tableau croisé dynamique et exporter Excel vers PPTX avec Aspo
 url: /fr/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copier un tableau croisé dynamique et exporter Excel vers PPTX avec Aspose.Cells
 
 Si vous devez copier un tableau croisé dynamique d’une feuille de calcul à une autre, puis exporter le fichier Excel vers une présentation PowerPoint, ce guide vous montre comment faire. En utilisant Aspose.Cells, vous pouvez générer un PPTX modifiable et enregistrer le classeur au format PPTX en quelques lignes de code C#.
@@ -190,17 +186,10 @@ En maîtrisant **copy pivot table**, **export excel to pptx** et **generate edit
 
 ---
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

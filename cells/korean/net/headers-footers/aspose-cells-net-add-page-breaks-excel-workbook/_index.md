@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel에 페이지 나누기를 추가하는 방법
 
 데이터 중심의 현대 사회에서 대용량 스프레드시트를 효율적으로 관리하는 것은 매우 중요합니다. 보고서와 문서는 복잡해지는 경우가 많기 때문에 가독성과 정리를 위해 페이지 나누기가 필수적입니다. 이 가이드에서는 Aspose.Cells for .NET을 사용하여 Excel 통합 문서에 가로 및 세로 페이지 나누기를 삽입하여 워크플로를 간소화하고 데이터 표현을 개선하는 방법을 보여줍니다.
@@ -177,11 +170,3 @@ Aspose.Cells가 제공하는 차트 조작이나 복잡한 수식 계산 등 다
 - [무료 체험](https://releases.aspose.com/cells/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

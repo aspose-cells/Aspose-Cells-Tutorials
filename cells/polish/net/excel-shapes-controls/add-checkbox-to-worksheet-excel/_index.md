@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj pole wyboru do arkusza kalkulacyjnego w programie Excel
 
 ## Wstęp
@@ -109,11 +103,3 @@ Chociaż możesz korzystać z wersji próbnej za darmo, do ciągłego użytkowan
 Pełna dokumentacja jest dostępna [Tutaj](https://reference.aspose.com/cells/net/).
 ### Gdzie mogę uzyskać pomoc techniczną dotyczącą Aspose.Cells?
 Jeśli masz jakieś pytania lub potrzebujesz pomocy, możesz odwiedzić forum pomocy technicznej Aspose [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

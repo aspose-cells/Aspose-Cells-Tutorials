@@ -46,10 +46,6 @@ title: 如何使用 C# 在 Excel 中建立陣列 – 步驟指南
 url: /zh-hant/net/excel-formulas-and-calculation-options/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中使用 C# 建立陣列 – 完整指南
 
 有沒有想過在不開啟使用者介面的情況下，在 Excel 工作表中 **how to create array**？你並不是唯一的——開發人員經常在需要大量資料、範本報告或動態儀表板時，詢問 *how to create array* 的程式寫法。好消息是，只要幾行 C# 程式碼，就能建立工作簿、放入會展開成陣列的公式、重新計算，然後儲存檔案——全程不需要手動操作 Excel。
@@ -226,8 +222,3 @@ class Program
 - [如何在 Excel 中使用 Aspose.Cells .NET 建立工作簿範圍限定的命名範圍](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [如何在 Excel 中使用 Aspose.Cells .NET 建立與樣式化命名範圍 | 步驟指南](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
 - [如何在 Excel 中使用 Aspose.Cells .NET（C# 指南）建立與使用聯集範圍](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

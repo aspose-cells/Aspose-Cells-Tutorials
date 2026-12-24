@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προηγμένη μετατροπή σε PDF σε .NET
 
 ## Εισαγωγή
@@ -138,11 +132,3 @@ workbook.Save(dataDir + "output.pdf", pdfSaveOptions);
 
 ### Υπάρχει δωρεάν έκδοση του Aspose.Cells;
 Ναι, μπορείτε να ξεκινήσετε με μια δωρεάν δοκιμαστική έκδοση για να εξερευνήσετε τις δυνατότητες [εδώ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

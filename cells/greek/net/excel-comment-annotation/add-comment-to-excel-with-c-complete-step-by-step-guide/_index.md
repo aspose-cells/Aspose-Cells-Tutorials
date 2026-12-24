@@ -63,10 +63,6 @@ title: Προσθήκη σχολίου στο Excel με C# – Πλήρης ο�
 url: /el/net/excel-comment-annotation/add-comment-to-excel-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη σχολίου σε Excel με C# – Ολοκληρωμένος οδηγός βήμα‑βήμα
 
 Αναρωτηθήκατε ποτέ πώς να **add comment to Excel** από μια εφαρμογή C# χωρίς να ανοίξετε το αρχείο χειροκίνητα; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται να **write comment to cell** προγραμματιστικά—είτε για ίχνη ελέγχου, σημειώσεις ελεγκτών ή δυναμικές αναφορές. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα μια καθαρή, ολοκληρωμένη λύση που χρησιμοποιεί τη λειτουργία Smart Marker του Aspose.Cells, και θα καλύψουμε επίσης το «γιατί» πίσω από κάθε βήμα ώστε να μπορείτε να προσαρμόσετε το μοτίβο στα δικά σας έργα.
@@ -310,8 +306,3 @@ A: Στην πράξη, το Excel υποστηρίζει σχόλια έως 32
 - [Προσθήκη σχολίου με εικόνα στο Excel](/cells/english/net/excel-comment-annotation/add-comment-with-image-excel/)
 - [Προσθήκη εικόνας σε σχόλιο Excel με Aspose.Cells για Java: Ολοκληρωμένος οδηγός](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Προσθήκη σχολίου με εικόνα Excel](/cells/german/net/excel-comment-annotation/add-comment-with-image-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

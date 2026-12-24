@@ -75,10 +75,6 @@ url: /ar/java/charts-graphs/change-chart-tick-label-direction-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تغيير اتجاه علامات المحور في المخطط باستخدام Java و Aspose.Cells
 
 ## مقدمة
@@ -284,11 +280,3 @@ workbook.save(outputDir + "outputChangeTickLabelDirection.xlsx");
 - [تخصيص تسميات بيانات مخطط Excel باستخدام Aspose.Cells للغة Java: دليل خطوة بخطوة](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [إتقان Aspose.Cells Java لتخصيص مخططات Excel: دليل شامل](/cells/java/charts-graphs/aspose-cells-java-excel-charts-customization/)
 - [إنشاء وتنسيق مخططات Excel باستخدام Aspose.Cells Java: دليل شامل](/cells/java/charts-graphs/aspose-cells-java-excel-charts-creation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

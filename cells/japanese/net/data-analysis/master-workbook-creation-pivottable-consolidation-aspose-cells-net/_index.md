@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # データ分析のための Aspose.Cells .NET を使用したワークブックの作成とピボットテーブルの統合をマスターする
 
 既存のExcelファイルからワークブックを作成し、AverageやDistinctCountといった強力な集計関数を適用することで、Aspose.Cells .NETの可能性を最大限に引き出しましょう。この包括的なガイドでは、各ステップを丁寧に解説し、.NET環境でのデータ操作スキルを向上させます。
@@ -196,11 +189,3 @@ Excel の自動化を次のレベルに引き上げる準備はできていま�
 - **ダウンロード：** [Aspose.Cells リリース](https://releases.aspose.com/cells/net/)
 - **ライセンスを購入:** [Aspose.Cellsを購入する](https://purchase.aspose.com/buy)
 - **無料トライアルと一時ライセンス:** [Aspose 無料トライアル](https://releases.aspose.com/cells/net/)、 [一時ライセンス](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Egyéni decimális számformázás elsajátítása Aspose.Cells segítségével Java-ban
 Engedd szabadjára az Excel-stílusú számformázás erejét Java-alkalmazásaidban az Aspose.Cells segítségével. Ez az átfogó útmutató végigvezet az egyéni decimális szám (DBNum) formázás megvalósításán, így az adatmegjelenítésed pontos és professzionális lesz.
 
@@ -179,11 +172,3 @@ Készen állsz a következő lépésre? Próbáld ki ezeket a funkciókat a proj
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje el utazását még ma az Aspose.Cells segítségével, és fejlessze Excel-adatainak Java-ban való kezelését!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

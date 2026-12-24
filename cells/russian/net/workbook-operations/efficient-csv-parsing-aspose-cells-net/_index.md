@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастер пользовательского синтаксического анализа в .NET: эффективная загрузка CSV-файлов с помощью Aspose.Cells
 
 ## Введение
@@ -238,11 +231,3 @@ namespace CsvLoadingExample
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 С этим всеобъемлющим руководством вы теперь готовы решать проблемы парсинга CSV с помощью Aspose.Cells для .NET с пользовательскими парсерами. Погрузитесь и начните преобразовывать свои рабочие процессы обработки данных!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

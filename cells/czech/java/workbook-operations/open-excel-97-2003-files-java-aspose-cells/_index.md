@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak otevřít soubory Microsoft Excel 97/2003 v Javě pomocí Aspose.Cells
 
 ## Zavedení
@@ -146,11 +139,3 @@ A: Navštivte úředníka [Dokumentace Aspose](https://reference.aspose.com/cell
 - **Dočasná licence:** [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 
 Začněte spravovat soubory Excelu v Javě s Aspose.Cells ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

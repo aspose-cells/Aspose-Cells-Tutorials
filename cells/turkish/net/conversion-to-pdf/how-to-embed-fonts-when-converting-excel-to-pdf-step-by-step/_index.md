@@ -68,10 +68,6 @@ title: Excel'i PDF'ye dönüştürürken yazı tiplerini nasıl gömeriz – Ad�
 url: /tr/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i PDF'ye Dönüştürürken Yazı Tiplerini Nasıl Gömülür – Tam Kılavuz
 
 **Excel'i PDF'ye dönüştürürken yazı tiplerini nasıl gömeceğinizi** merak ettiniz mi, böylece çıktı orijinal tablo gibi tam aynı görünsün? Tek başınıza değilsiniz—eksik veya yerine konulan yazı tipleri sık karşılaşılan bir sorun, özellikle aynı tipografileri yüklü olmayan meslektaşlarla PDF paylaşırken. Bu rehberde, sadece **Excel'i PDF'ye dönüştürmek** değil, aynı zamanda yazı tiplerinin dosyayla birlikte gitmesini sağlayan kısa ve tamamen çalışan bir çözümü adım adım göstereceğiz.  
@@ -256,8 +252,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak ilgili 
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

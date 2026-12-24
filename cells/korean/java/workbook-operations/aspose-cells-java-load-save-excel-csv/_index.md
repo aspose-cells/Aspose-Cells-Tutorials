@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells를 사용하여 Excel을 CSV로 로드하고 저장하는 방법
 ## 소개
 구분 기호와 같은 특정 세부 정보를 유지하면서 Excel 데이터 세트를 CSV와 같은 텍스트 형식으로 변환하는 것은 어려울 수 있습니다. 이 종합 가이드는 Aspose.Cells for Java를 사용하여 Excel 통합 문서를 CSV 파일로 효율적으로 로드, 구성 및 저장하는 방법을 보여줍니다. 이 튜토리얼을 마치면 Java 애플리케이션에서 이러한 프로세스를 완벽하게 익힐 수 있습니다.
@@ -124,11 +117,3 @@ Aspose.Cells에 Excel 파일을 로드하는 것은 간단하고 후속 작업�
 - [무료 체험](https://releases.aspose.com/cells/java/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

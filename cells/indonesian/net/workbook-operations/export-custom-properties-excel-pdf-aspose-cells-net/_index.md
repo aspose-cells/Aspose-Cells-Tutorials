@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Egyéni tulajdonságok exportálása Excelből PDF-be az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -207,11 +200,3 @@ Készen állsz arra, hogy a következő szintre emeld a képességeidet? Próbá
 - **Letöltés**Az Aspose.Cells elérése innen: [Kiadások oldala](https://releases.aspose.com/cells/net/)
 - **Vásárlás és próba**: Ingyenes próbaverzió beszerzése vagy licencek vásárlása a következőn keresztül: [Vásárlási link](https://purchase.aspose.com/buy)
 - **Támogatás**Segítségre van szüksége? Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

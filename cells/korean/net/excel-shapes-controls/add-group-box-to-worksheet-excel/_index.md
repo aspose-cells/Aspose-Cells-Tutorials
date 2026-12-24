@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크시트에 그룹 상자 추가
 
 ## 소개
@@ -151,11 +145,3 @@ Aspose.Cells는 Excel 파일을 관리하기 위한 .NET 라이브러리로, 스
 네! 방문하여 무료로 체험해 보실 수 있습니다. [Aspose 무료 체험판](https://releases.aspose.com/).
 ### Aspose.Cells에 대한 추가 리소스나 지원은 어디에서 찾을 수 있나요?
 그만큼 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 지역 사회에 도움을 요청하고 지식을 공유할 수 있는 좋은 곳입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

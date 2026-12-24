@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ Excel फ़ाइल संचालन में महारत हासिल करना: खोलें, एक्सेस करें, सॉर्ट करें और सहेजें
 
 ## परिचय
@@ -243,11 +236,3 @@ The `DataSorter` ऑब्जेक्ट आपको निर्दिष्�
 - **सहयता मंच:** [Aspose.Cells समर्थन](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells को अपने .NET प्रोजेक्ट में एकीकृत करके, आप Excel फ़ाइल प्रबंधन के लिए एक मजबूत टूलसेट प्राप्त करते हैं जो उत्पादकता और डेटा हैंडलिंग क्षमताओं में काफी सुधार कर सकता है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

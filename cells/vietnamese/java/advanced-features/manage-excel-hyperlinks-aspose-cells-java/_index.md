@@ -62,10 +62,6 @@ url: /vi/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách quản lý siêu liên kết Excel với aspose cells java
 
 ## Giới thiệu
@@ -264,12 +260,3 @@ Những ví dụ này minh họa **cách sử dụng aspose cells java** để t
 - [Cách Thêm Siêu liên kết Excel Sử dụng Aspose.Cells cho Java – Hướng Dẫn Từng Bước](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [Cách Tìm Liên kết Ngoại Ẩn trong Workbook Excel Sử dụng Aspose.Cells cho Java](/cells/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-java/)
 - [Xử lý Các Tệp Excel Lớn Hiệu Quả trong Java với Aspose.Cells](/cells/java/performance-optimization/aspose-cells-java-large-excel-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

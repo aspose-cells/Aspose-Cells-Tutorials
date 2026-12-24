@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET में Aspose.Cells का उपयोग करके Excel फ़ाइलों को कुशलतापूर्वक कैसे लोड करें
 
 एक्सेल फ़ाइलें बहुत बड़ी हो सकती हैं, जिनमें डेटा प्रकारों और फ़ॉर्मेटिंग विकल्पों की एक विस्तृत श्रृंखला होती है जो लोडिंग समय को धीमा कर देती है। **.NET के लिए Aspose.Cells**, आप अपनी फ़ाइल के केवल आवश्यक भागों, जैसे कि विशिष्ट शीट या सेल डेटा को चुनिंदा रूप से लोड करके इस पर काबू पा सकते हैं। यह ट्यूटोरियल आपको .NET अनुप्रयोगों में अपनी एक्सेल फ़ाइल हैंडलिंग को अनुकूलित करने के लिए लोडफ़िल्टर विकल्पों का उपयोग करने के बारे में मार्गदर्शन करता है।
@@ -153,11 +146,3 @@ Aspose.Cells एक लाइब्रेरी है जो आपको .NET 
 - **खरीद लाइसेंस**: पर खरीद विकल्प तलाशें [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy).
 - **मुफ्त परीक्षण**: Aspose.Cells सुविधाओं को उनके निःशुल्क परीक्षण का उपयोग करके आज़माएँ [एस्पोज रिलीज](https://releases.aspose.com/cells/net/).
 - **सहायता**किसी भी प्रश्न के लिए, यहां जाएं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

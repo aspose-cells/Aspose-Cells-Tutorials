@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Конвертируйте Excel в PDF/A-1a с помощью Aspose.Cells .NET
 
 ## Введение
@@ -168,11 +161,3 @@ A5: Да, Aspose.Cells предлагает обширные возможнос�
 - **Бесплатная пробная версия**: Начните с [бесплатная пробная лицензия](https://releases.aspose.com/cells/net/) для тестирования функций.
 - **Временная лицензия**: Подайте заявку на большее время с [временная лицензия](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Присоединяйтесь к сообществу и задавайте вопросы на [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

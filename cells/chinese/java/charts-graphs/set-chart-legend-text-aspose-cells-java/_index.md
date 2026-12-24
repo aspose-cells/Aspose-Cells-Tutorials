@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何在 Aspose.Cells Java 中设置图表图例文本
 ## 图表和图形
 
@@ -150,11 +143,3 @@ public class Feature_SetTextOfChartLegend {
 - **购买**：购买生产使用许可证 [Aspose 购买](https://purchase。aspose.com/buy).
 - **免费试用和临时许可证**：使用免费试用版或临时许可证评估功能。
 - **支持**：如需帮助，请访问 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

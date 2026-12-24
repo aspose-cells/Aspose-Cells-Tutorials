@@ -26,10 +26,6 @@ title: Wie man Währung in einer Grid‑Spalte formatiert – Schritt‑für‑S
 url: /de/net/number-and-display-formats-in-excel/how-to-format-currency-in-a-grid-column-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Währung in einer Grid Column formatiert – Komplettes Programmier‑Tutorial
 
 Haben Sie sich jemals gefragt, **wie man Währung** in einer Grid‑Spalte formatiert, ohne sich die Haare zu raufen? Sie sind nicht der Einzige. Wenn Sie auf eine schlichte Zahl wie `1234.5` starren und wünschen, dass sie magisch als `$1,234.50` erscheint, ist die Antwort meist nur ein paar Zeilen Konfiguration.  
@@ -228,8 +224,3 @@ Wenn Sie bereit sind, weiterzugehen, probieren Sie:
 
 - **Dynamische Kulturen** – die Formatzeichenfolge basierend auf dem Locale des Benutzers wechseln.  
 - **Conditional**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

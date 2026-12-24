@@ -59,10 +59,6 @@ title: Cách đặt dấu phân cách và lưu dưới dạng CSV với Aspose.C
 url: /vi/java/excel-import-export/how-to-set-delimiter-and-save-as-csv-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đặt dấu phân cách và lưu dưới dạng CSV với Aspose.Cells
 
 Nếu bạn cần **cách đặt dấu phân cách** khi xuất dữ liệu từ một workbook Excel, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, từ đầu đến cuối sử dụng Aspose.Cells cho Java. Bạn sẽ học cách cấu hình dấu phân cách CSV, giới hạn số chữ số có nghĩa, xuất một chuỗi CSV, và làm mới các công thức mảng động sau khi tải workbook.
@@ -305,8 +301,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách tải và lưu Excel dưới dạng CSV bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Cách tải tệp CSV bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/english/java/workbook-operations/load-csv-aspose-cells-java-tutorial/)
 - [Cách tải các tệp CSV bằng bộ phân tích tùy chỉnh trong Java với Aspose.Cells](/cells/english/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

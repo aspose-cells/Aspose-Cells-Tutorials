@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Извлечение точек соединения фигур с помощью Aspose.Cells для .NET
 ## Введение
 В мире автоматизации Excel извлечение точек соединения фигур является важнейшей задачей для разработчиков, работающих над сложными диаграммами и блок-схемами. В этом руководстве используется мощная библиотека Aspose.Cells for .NET для эффективного извлечения этих точек с помощью C#. Независимо от того, автоматизируете ли вы отчеты или создаете инструменты визуализации данных, понимание того, как получить доступ к точкам соединения фигур, может значительно улучшить функциональность вашего приложения.
@@ -118,11 +111,3 @@ foreach (var pt in connectionPoints)
 - [Бесплатная пробная версия](https://releases.aspose.com/cells/net/)
 - [Запрос на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

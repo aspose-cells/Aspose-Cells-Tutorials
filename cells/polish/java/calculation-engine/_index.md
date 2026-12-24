@@ -8,12 +8,6 @@ url: /pl/java/calculation-engine/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać Aspose Cells – samouczki silnika Excel dla Javy
 
 Jeśli tworzysz aplikacje Java, które muszą odczytywać, zapisywać lub przetwarzać skoroszyty Excel, **jak używać Aspose Cells** to pytanie, które napotkasz na początku. Aspose.Cells for Java zapewnia potężny silnik kalkulacji, który może oceniać złożone formuły, obsługiwać własne funkcje i dawać precyzyjną kontrolę nad zachowaniem przeliczania. W tym przewodniku przejdziemy przez najpopularniejsze scenariusze, pokażemy, gdzie znaleźć gotowe przykłady, i wyjaśnimy, dlaczego silnik kalkulacji jest fundamentem niezawodnej automatyzacji Excel.
@@ -107,11 +101,3 @@ A: Domyślnie używa ustawień regionalnych skoroszytu; możesz je nadpisać prz
 **Ostatnia aktualizacja:** 2026-01-27  
 **Testowano z:** Aspose.Cells for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

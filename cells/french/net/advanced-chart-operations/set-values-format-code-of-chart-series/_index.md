@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir le code de format des valeurs de la série de graphiques
 
 ## Introduction
@@ -157,11 +151,3 @@ Vous pouvez accéder au [Documentation d'Aspose.Cells](https://reference.aspose.
 
 ### Quels formats sont pris en charge lors de l’enregistrement de fichiers Excel ?
 Aspose.Cells prend en charge une large gamme de formats, notamment XLSX, XLS, CSV, PDF, etc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells ile Excel'de Bir Sütunun Genişliğini Ayarlama
 
 ## giriiş
@@ -77,12 +71,3 @@ Sütun genişliğini herhangi bir değere ayarlayabilirsiniz ve birim karakter c
 Bir satırın genişliğini ayarlamak için şunu kullanabilirsiniz: `SetRowHeight` yöntem yerine `SetColumnWidth` yöntem.
 ### Aspose.Cells kullanarak Excel dosyasındaki bir sütunu gizlemenin bir yolu var mı?
 Evet, genişliğini 0 olarak ayarlayarak bir sütunu gizleyebilirsiniz. `SetColumnWidth` yöntem.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

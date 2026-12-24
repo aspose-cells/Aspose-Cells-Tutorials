@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yalnızca Verilerle Dosya Açma
 
 ## giriiş
@@ -83,11 +77,3 @@ Aspose.Cells ticari bir üründür, ancak ücretsiz deneme sürümüyle deneyebi
 Ek örnekleri ve öğreticileri Aspose.Cells belgelerinde bulabilirsiniz.
 ### Aspose.Cells için desteği nasıl alabilirim?
 Destek için şu adresi ziyaret edebilirsiniz: [Aspose Forum](https://forum.aspose.com/c/cells/9) Topluluktan veya destek kanallarından yardım almak.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

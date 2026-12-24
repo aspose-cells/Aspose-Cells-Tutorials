@@ -62,10 +62,6 @@ title: Hoe Excel opslaan als tekst met Aspose.Cells – stapsgewijze handleiding
 url: /nl/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Excel als tekst op te slaan met Aspose.Cells – stapsgewijze handleiding
 
 Als je snel **Excel als tekst wilt opslaan**, laat deze tutorial je precies zien hoe je dat doet in C# met Aspose.Cells. Je ziet hoe je **Excel naar txt kunt converteren**, numerieke precisie kunt regelen en veelvoorkomende randgevallen kunt afhandelen — alles in één uitvoerbaar voorbeeld.
@@ -271,8 +267,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Excel opslaan als tekstbestand met aangepaste scheidingsteken met Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Excel opslaan als txt – Complete C# gids om getallen met significante cijfers te exporteren](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
 - [Hoe Excel‑bestanden op te slaan in meerdere formaten met Aspose.Cells .NET (2023 gids)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-forms/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

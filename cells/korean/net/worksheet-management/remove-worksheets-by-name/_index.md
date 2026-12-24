@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 이름으로 워크시트 제거
 
 ## 소개
@@ -85,11 +79,3 @@ workbook.Save(dataDir + "output.out.xls");
 ### Aspose.Cells에 대한 임시 라이선스를 받으려면 어떻게 해야 하나요?
 임시면허를 취득할 수 있습니다. [Aspose 구매 페이지](https://purchase.aspose.com/temporary-license/).
 .NET용 Aspose.Cells를 사용합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

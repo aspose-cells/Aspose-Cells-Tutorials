@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET'te Satırları ve Sütunları Otomatik Olarak Sığdırma
 
 ## giriiş
@@ -87,11 +81,3 @@ Kesinlikle! Aspose.Cells'in ücretsiz denemesine şu adresi ziyaret ederek başl
 Aspose.Cells'in tüm işlevlerini ayrıntılı olarak şu adreste inceleyebilirsiniz: [dokümantasyon sayfası](https://reference.aspose.com/cells/net/).
 ### Aspose.Cells'i kullanırken herhangi bir sorunla karşılaşırsam ne olur?
 Herhangi bir sorunuz veya sorununuz varsa Aspose forumundan destek alabilirsiniz. [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

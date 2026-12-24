@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells Java pour les fichiers ODS : un guide complet des opérations du classeur
 
 ## Introduction
@@ -234,11 +227,3 @@ Lorsque vous travaillez avec Aspose.Cells en Java, tenez compte des conseils sui
 ## Conclusion
 
 Vous maîtrisez désormais le chargement et la manipulation de fichiers ODS avec Aspose.Cells pour Java. De l'accès aux feuilles de calcul à l'extraction des détails d'arrière-plan, vous êtes équipé pour améliorer vos applications grâce à des capacités de traitement de feuilles de calcul sophistiquées.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

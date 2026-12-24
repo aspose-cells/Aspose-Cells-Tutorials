@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java के लिए Aspose.Cells के साथ मर्ज किए गए Excel कक्षों में कस्टम ऑब्जेक्ट्स आयात करना
 ## परिचय
 क्या आपने कभी एक्सेल फ़ाइलों में डेटा को कुशलतापूर्वक आयात करने की चुनौती का सामना किया है, खासकर जब मर्ज किए गए सेल से निपटते समय? सही टूल के बिना यह कार्य कठिन हो सकता है। सौभाग्य से, जावा के लिए Aspose.Cells के साथ, आप इस प्रक्रिया को आसानी से सुव्यवस्थित कर सकते हैं। यह व्यापक गाइड आपको Aspose.Cells का उपयोग करके एक्सेल शीट के भीतर मर्ज किए गए क्षेत्रों में कस्टम ऑब्जेक्ट आयात करने के बारे में बताता है। इस कार्यक्षमता में महारत हासिल करके, आप जावा अनुप्रयोगों में अपनी डेटा हैंडलिंग क्षमताओं को बढ़ाएँगे।
@@ -164,12 +157,3 @@ workbook.save(outDir + "sampleMergedTemplate_out.xlsx", SaveFormat.XLSX);
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 अब जब आप ज्ञान और उपकरणों से सुसज्जित हैं, तो अपनी परियोजनाओं में गोता लगाएँ और देखें कि Aspose.Cells आपकी डेटा हैंडलिंग क्षमताओं को कैसे बदल सकता है!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

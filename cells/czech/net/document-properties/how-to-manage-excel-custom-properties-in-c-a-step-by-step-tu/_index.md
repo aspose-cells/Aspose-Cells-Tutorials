@@ -56,10 +56,6 @@ title: Jak spravovat vlastní vlastnosti Excelu v C# – krok za krokem průvodc
 url: /cs/net/document-properties/how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel custom properties tutorial – kompletní průvodce pro vývojáře C#
 
 Pokud potřebujete uložit metadata, jako jsou jména recenzentů, čísla verzí nebo identifikátory projektů, přímo v sešitu Excel, tento **excel custom properties tutorial** vám přesně ukáže, jak to provést v C#. Na konci průvodce budete schopni přidávat, načítat a uchovávat vlastní vlastnosti v souboru *.xlsb* pomocí knihovny Aspose.Cells.
@@ -256,8 +252,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit Excel sešit – Přidat vlastní vlastnosti a uložit jako XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [Jak přistupovat k vlastním vlastnostem dokumentu v Excelu pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Mistrovství v Excel vlastních vlastnostech pomocí Aspose.Cells .NET pro pokročilou správu dat](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

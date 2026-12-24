@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells Java para arquivos delimitados por tabulação
 
 ## Introdução
@@ -134,11 +127,3 @@ Os próximos passos incluem explorar recursos mais avançados do Aspose.Cells ou
 - **Teste gratuito:** Experimente os recursos com um teste gratuito disponível em [página de lançamento](https://releases.aspose.com/cells/java/).
 - **Licença temporária:** Solicite uma licença temporária através de [Licença Temporária Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoiar:** Para dúvidas, visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

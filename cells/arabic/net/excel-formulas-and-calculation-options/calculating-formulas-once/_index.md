@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حساب الصيغ مرة واحدة برمجيًا في Excel
 
 ## مقدمة
@@ -97,11 +91,3 @@ Aspose.Cells for .NET هي مكتبة تسمح للمطورين بإنشاء م�
 يدعم Aspose.Cells مجموعة واسعة من تنسيقات الملفات، بما في ذلك XLS، وXLSX، وCSV، وغيرها الكثير.
 ### كيف يمكنني الحصول على الدعم لـ Aspose.Cells؟
 يمكنك الحصول على الدعم من خلال [منتدى Aspose](https://forum.aspose.com/c/cells/9) حيث يمكنك طرح الأسئلة والعثور على إجابات من المجتمع.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

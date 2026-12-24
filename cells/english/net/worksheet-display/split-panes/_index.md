@@ -7,12 +7,6 @@ weight: 21
 url: /net/worksheet-display/split-panes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Split Panes in Worksheet using Aspose.Cells
 
 ## Introduction
@@ -81,12 +75,3 @@ Absolutely! By setting different active cells, you can create vertical, horizont
 Yes, use the `RemoveSplit()` method to remove the split panes from your worksheet.
 ### Do I need a license to use Aspose.Cells?  
 Yes, while you can try Aspose.Cells with a free trial, a license is required for unrestricted access. You can obtain a temporary license [here](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

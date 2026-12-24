@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác thực dữ liệu danh sách trong Excel
-
 
 ## Giới thiệu về List Data Validation trong Excel
 
@@ -136,11 +129,3 @@ Có, Aspose.Cells for Java rất linh hoạt và có thể xử lý cả các t�
 ### Tôi có thể tùy chỉnh giao diện của thông báo lỗi trong Excel không?
 
 Có, bạn có thể tùy chỉnh thông báo lỗi hiển thị khi người dùng nhập dữ liệu không hợp lệ. Aspose.Cells for Java cho phép bạn thiết lập thông báo lỗi tùy chỉnh để cung cấp hướng dẫn rõ ràng cho người dùng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

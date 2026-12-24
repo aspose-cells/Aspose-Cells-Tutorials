@@ -23,10 +23,6 @@ title: Excel वर्कबुक बनाएं C# – स्मार्ट 
 url: /hi/net/excel-comment-annotation/create-excel-workbook-c-add-and-fill-comments-with-smart-mar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel वर्कबुक C# बनाना – स्मार्ट मार्कर्स के साथ टिप्पणी जोड़ें और भरें
 
 क्या आपको कभी **create Excel workbook C#** करने की ज़रूरत पड़ी है और सोच रहे हैं कि कैसे एक टिप्पणी एम्बेड करें जो अपने‑आप अपडेट हो? आप अकेले नहीं हैं। कई रिपोर्टिंग परिदृश्यों में आप चाहते हैं कि सेल टिप्पणी में *“Created by Alice on 2024‑07‑15”* लिखा हो, बिना हर बार नाम या तारीख हार्ड‑कोड किए।  
@@ -237,8 +233,3 @@ A: लक्ष्य worksheet प्राप्त करें (`workbook.Wo
 हमने अभी-अभी **create excel workbook c#**, **add comment to excel**, और **fill excel comment** को Smart Markers का उपयोग करके पूरा किया। समाधान छोटा, पुन: उपयोग योग्य, और प्रोडक्शन के लिए तैयार है।  
 
 इसे आज़माएँ, प्लेसहोल्डर्स को बदलें, और लाइब्रेरी को भारी काम करने दें। यदि आपको कोई समस्या आती है, तो नीचे टिप्पणी छोड़ें—हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

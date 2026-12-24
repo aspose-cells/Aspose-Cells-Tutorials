@@ -5,13 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 的 Excel 表格和结构化引用教程
 
 通过我们为 Java 开发人员提供的详细 Aspose.Cells 教程，掌握 Excel 表格和结构化数据。这些分步指南演示了如何创建和自定义 Excel 表格、实现命名范围、使用结构化引用以及高效管理表格数据。每个教程都提供了实用的 Java 代码示例，展示如何利用 Excel 的表格功能，创建更易于维护、功能更强大、数据结构更清晰的电子表格应用程序。
@@ -22,7 +15,6 @@
 - 完整的代码示例逐步实现
 - 最佳实践和优化技术
 - 表格和结构化引用中常见问题的解决方案
-
 
 ## 可用教程
 
@@ -75,12 +67,3 @@
 - [下载 Aspose.Cells for Java](https://releases.aspose.com/cells/java/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

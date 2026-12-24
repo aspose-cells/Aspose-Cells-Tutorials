@@ -72,10 +72,6 @@ title: Crea una cartella di lavoro Excel con Python – Guida completa
 url: /it/python/import-and-export/create-excel-workbook-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un Workbook Excel con Python – Guida Completa
 
 Ti sei mai chiesto come **creare un workbook Excel in python** senza aprire Excel manualmente? Forse devi trasformare un elenco di temperature in Celsius in valori Fahrenheit al volo, e preferisci non copiare‑incollare formule a mano. In questo tutorial risolveremo esattamente questo: vedrai come generare un file Excel, inserire una colonna di dati Celsius e poi **convertire celsius in fahrenheit** con un’unica formula elegante che utilizza la **funzione MAP** e una **lambda**.
@@ -213,8 +209,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

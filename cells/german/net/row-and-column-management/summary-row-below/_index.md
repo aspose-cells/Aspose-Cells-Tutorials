@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie unten eine Zusammenfassungszeile mit Aspose.Cells für .NET
 
 ## Einführung
@@ -80,12 +74,3 @@ Absolut! Sie können so viele Zeilen gruppieren, wie Sie benötigen. Passen Sie 
 Es unterstützt verschiedene Formate, darunter XLSX, XLS, CSV und mehr.
 ### Wo finde ich weitere Informationen zu Aspose.Cells?  
 Besuchen Sie die [Dokumentation](https://reference.aspose.com/cells/net/) für ausführliche Anleitungen und API-Referenzen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

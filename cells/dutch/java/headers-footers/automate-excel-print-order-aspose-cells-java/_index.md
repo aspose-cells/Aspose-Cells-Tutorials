@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatiseer Excel-afdrukvolgorde met Aspose.Cells voor Java
 
 ## Invoering
@@ -179,12 +172,3 @@ Je hebt geleerd hoe je de configuratie van afdrukopdrachten in Excel-werkmappen 
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Met deze hulpmiddelen bent u goed toegerust om Aspose.Cells in uw Java-projecten te implementeren. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

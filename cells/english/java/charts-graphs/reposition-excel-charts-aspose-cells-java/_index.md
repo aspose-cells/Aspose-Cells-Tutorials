@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Repositioning Excel Charts with Aspose.Cells Java
 
 ## Introduction
@@ -179,11 +172,3 @@ In this tutorial, we've walked through how to reposition charts within an Excel 
 - **Documentation**: Explore in-depth guides at [Aspose Documentation](https://reference.aspose.com/cells/java/).
 - **Download**: Access the latest versions from [Aspose Releases](https://releases.aspose.com/cells/java/).
 - **Purchase & Free Trial**: Get started with a trial or purchase through [Aspose's website](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

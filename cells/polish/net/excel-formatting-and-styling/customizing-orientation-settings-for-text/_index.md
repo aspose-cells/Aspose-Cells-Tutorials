@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostosowywanie ustawień orientacji tekstu w programie Excel
 
 ## Wstęp
@@ -159,11 +153,3 @@ Oczywiście! Możesz uzyskać wsparcie na forum Aspose, które jest poświęcone
 
 ### Jak uzyskać tymczasową licencję na Aspose.Cells?
 Możesz poprosić o tymczasową licencję na stronie zakupu Aspose [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

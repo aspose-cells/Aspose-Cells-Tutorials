@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้ Excel Sparklines ใน Java ด้วย Aspose.Cells
 ปลดล็อกศักยภาพทั้งหมดของข้อมูล Excel ของคุณโดยการสร้างและจัดการสปาร์กไลน์อย่างง่ายดายโดยใช้ Aspose.Cells สำหรับ Java คำแนะนำที่ครอบคลุมนี้จะแนะนำคุณตลอดขั้นตอนการอ่าน แก้ไข และบันทึกเวิร์กบุ๊ก ขณะเดียวกันก็เพิ่มการแสดงภาพแบบไดนามิกเพื่อปรับปรุงข้อมูลเชิงลึก
 
@@ -164,11 +157,3 @@ workbook.save(outDir + "/CopySparkline_out.xlsx");
 - ทดลองใช้งานฟรี: [ลองใช้ Aspose Cells](https://releases.aspose.com/cells/java/)
 - ใบอนุญาตชั่วคราว: [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - สนับสนุน: [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

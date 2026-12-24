@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Création et formatage de plages nommées dans Excel
 
 ## Introduction
@@ -44,11 +38,3 @@ En résumé, Aspose.Cells pour .NET offre des outils puissants pour créer et fo
 Apprenez à créer facilement une plage de cellules nommée dans Excel avec Aspose.Cells pour .NET grâce à ce guide étape par étape. Simplifiez la gestion de vos données.
 ### [Formater les plages dans Excel](./format-ranges/)
 Maîtrisez l'art de la mise en forme des plages dans Excel avec Aspose.Cells pour .NET grâce à notre guide complet étape par étape. Améliorez la présentation de vos données.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

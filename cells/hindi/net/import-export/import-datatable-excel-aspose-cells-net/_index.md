@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel वर्कशीट में डेटाटेबल कैसे आयात करें
 
 ## परिचय
@@ -184,12 +177,3 @@ workbook.Save(outputDir + "output.xls");
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 
 यदि आपके कोई प्रश्न हों तो कृपया संपर्क करें [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9). हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

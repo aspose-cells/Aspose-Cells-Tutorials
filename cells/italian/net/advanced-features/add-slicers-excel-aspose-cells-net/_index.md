@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere filtri dati alle tabelle di Excel utilizzando Aspose.Cells per .NET
 ## Introduzione
 Migliora i tuoi report Excel aggiungendo filtri dinamici ai dati tramite gli slicer. Questa guida completa ti mostrerà come aggiungere slicer alle tabelle Excel in modo programmatico con **Aspose.Cells per .NET**, trasformando i fogli statici in dashboard interattive.
@@ -140,11 +133,3 @@ Seguendo questa guida, hai imparato come caricare un file Excel, accedere a elem
 - [Prova gratuita](https://releases.aspose.com/cells/net/)
 - [Domanda di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto di Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

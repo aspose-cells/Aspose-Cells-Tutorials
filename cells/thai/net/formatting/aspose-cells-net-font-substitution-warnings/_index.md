@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้คำเตือนการแทนที่แบบอักษรโดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -159,12 +152,3 @@ public static class ConvertWorkbookToPdfWithWarnings
 - **ทดลองใช้งานฟรี:** สำรวจคุณสมบัติด้วย [ทดลองใช้งานฟรี](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว:** รับ [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มการสนับสนุน:** รับความช่วยเหลือเกี่ยวกับ [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/) สำหรับความช่วยเหลือและการหารือเพิ่มเติม
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

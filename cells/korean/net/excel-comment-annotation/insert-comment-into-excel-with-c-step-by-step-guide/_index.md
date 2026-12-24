@@ -75,10 +75,6 @@ title: C#로 Excel에 주석 삽입 – 단계별 가이드
 url: /ko/net/excel-comment-annotation/insert-comment-into-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Excel에 주석 삽입 – 단계별 가이드
 
 C# 애플리케이션에서 **Excel에 주석을 삽입**해야 할 때, 이 가이드는 완전하고 바로 실행 가능한 솔루션을 보여줍니다. 재사용 가능한 워크북 템플릿을 사용하면 **Excel 템플릿에 데이터 채우기**, 스마트 마커와 함께 주석을 추가하고, 마지막으로 **C# 방식으로 Excel 파일 저장**을 수동 편집 없이 수행할 수 있습니다.
@@ -300,8 +296,3 @@ using (var stream = new FileStream(outputPath, FileMode.Create, FileAccess.Write
 - [Add Comment Excel – How to Populate an Excel Template with Smart Markers in](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [How to Insert Images into Excel using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [How to Insert a Linked Picture in Excel Using Aspose.Cells .NET](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

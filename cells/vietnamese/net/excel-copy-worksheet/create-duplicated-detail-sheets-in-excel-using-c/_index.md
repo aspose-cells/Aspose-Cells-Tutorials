@@ -54,10 +54,6 @@ title: Tạo các sheet chi tiết sao chép trong Excel bằng C#
 url: /vi/net/excel-copy-worksheet/create-duplicated-detail-sheets-in-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo các sheet chi tiết sao chép trong Excel bằng C#
 
 Nếu bạn cần **tạo các sheet chi tiết sao chép** trong một workbook Excel, hướng dẫn này sẽ dẫn bạn qua toàn bộ quá trình. Bạn sẽ thấy cách **tạo nhiều worksheet** từ một bộ dữ liệu master‑detail và tạo ra một báo cáo Excel hoàn chỉnh trực tiếp từ các bảng.
@@ -251,8 +247,6 @@ Mở file `DuplicatedDetailSheets.xlsx` sẽ hiển thị đúng cấu trúc nà
 
 ## Mã nguồn đầy đủ (sẵn sàng sao chép)
 
-
-
 ## Bạn nên học gì tiếp theo?
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -260,8 +254,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Name Sheets Automatically – Generate Multiple Sheets in C#](/cells/english/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
 - [How to Create Worksheets – Step‑by‑Step Guide for Dynamic Excel Generation](/cells/english/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
 - [How to Generate Excel Report in C# – Full Guide Using SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jelölőnégyzet hozzáadása a munkalaphoz az Excelben
 
 ## Bevezetés
@@ -109,11 +103,3 @@ Bár a próbaverzió ingyenesen használható, a folyamatos használathoz és a 
 A teljes dokumentáció elérhető [itt](https://reference.aspose.com/cells/net/).
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Ha bármilyen kérdése van, vagy segítségre van szüksége, látogasson el az Aspose támogatási fórumára [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

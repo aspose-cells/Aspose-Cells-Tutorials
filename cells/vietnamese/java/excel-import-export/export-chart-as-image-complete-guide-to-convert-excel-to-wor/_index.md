@@ -55,10 +55,6 @@ title: Xuất biểu đồ dưới dạng hình ảnh – Hướng dẫn đầy 
 url: /vi/java/excel-import-export/export-chart-as-image-complete-guide-to-convert-excel-to-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Biểu Đồ dưới Dạng Hình Ảnh – Hướng Dẫn Toàn Diện Chuyển Đổi Excel sang Word
 
 Bạn đã bao giờ tự hỏi làm sao để xuất biểu đồ dưới dạng hình ảnh từ một workbook Excel và chèn ngay vào tài liệu Word chưa? Bạn không phải là người duy nhất—các nhà phát triển thường hỏi, “Làm sao tôi có thể export chart from XLSX và embed it in DOCX mà không mất chất lượng?”  
@@ -239,14 +235,8 @@ Có câu hỏi nào thêm về chuyển đổi tệp Excel, nhúng hình ảnh, 
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial dưới đây liên quan chặt chẽ tới các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ và giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Convert Excel Chart to Image with Aspose.Cells .NET](/cells/english/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Convert Excel Pie Chart to Image Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة تأثير توهج الشكل في برنامج Excel
 
 ## مقدمة
@@ -91,11 +85,3 @@ Aspose.Cells for .NET هي مكتبة قوية تتيح للمطورين إنش�
 يمكنك طلب المساعدة في منتدى دعم Aspose [هنا](https://forum.aspose.com/c/cells/9).
 ### هل هناك طريقة للحصول على ترخيص مؤقت لـ Aspose.Cells؟  
 نعم! يمكنك الحصول على رخصة مؤقتة [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

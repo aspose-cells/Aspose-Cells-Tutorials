@@ -67,10 +67,6 @@ title: Jak skopiować tabelę przestawną w Javie – Kompletny przewodnik Aspos
 url: /pl/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak skopiować tabelę przestawną w Javie – Kompletny przewodnik Aspose.Cells
 
 Zastanawiałeś się kiedyś **jak skopiować tabelę przestawną** z jednego skoroszytu Excel do drugiego przy użyciu Javy? Dobra wiadomość jest taka, że Aspose.Cells umożliwia **skopiowanie zakresu między skoroszytami** w mgnieniu oka, zachowując każdy szczegół tabeli przestawnej.  
@@ -284,17 +280,10 @@ O: Nie bezpośrednio. Pamięć podręczna tabeli przestawnej znajduje się w sko
 
 Masz już kompletną, krok po kroku odpowiedź na **jak skopiować tabelę przestawną** w Javie przy użyciu Aspose.Cells. Ładując źródłowy skoroszyt, definiując zakres tabeli przestawnej i wykorzystując `copyRange`, możesz bez trudu **skopiować zakres między skoroszytami**, zapewniając, że tabela przestawna pozostanie nienaruszona.
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe tutoriale dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz wyjaśnienia krok po kroku, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [How to Create Pivot Tables in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [How to Implement Slicers in Pivot Tables Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

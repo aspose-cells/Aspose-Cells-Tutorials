@@ -22,10 +22,6 @@ title: إنشاء نمط خلية في C# – كيفية تطبيق النمط �
 url: /ar/net/excel-formatting-and-styling/create-cell-style-in-c-how-to-apply-style-to-a-cell-and-cent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء نمط خلية في C# – دليل شامل لتطبيق الأنماط وتوسيط النص
 
 هل احتجت يومًا إلى **إنشاء نمط خلية** في ورقة Excel ولكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك. في العديد من مشاريع الأتمتة، القدرة على **تطبيق نمط على خلية** هي الفارق بين جدول بيانات بسيط وتقرير مصقول.  
@@ -244,8 +240,3 @@ class Program
 تذكر، التنسيق يتعلق بوضوح القراءة بقدر ما يتعلق بالجماليات. جرب، عدّل، وسرعان ما ستصبح جداولك تبدو احترافية كما هو كودك.
 
 *برمجة سعيدة!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manejar unidades automáticas de ejes de gráficos como Microsoft Excel
 
 ## Introducción
@@ -160,11 +154,3 @@ Solo la biblioteca Aspose.Cells y un .NET Framework instalado en su máquina.
 
 ### ¿Dónde puedo encontrar ayuda si tengo problemas?
 Puedes buscar ayuda en la comunidad Aspose [aquí](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

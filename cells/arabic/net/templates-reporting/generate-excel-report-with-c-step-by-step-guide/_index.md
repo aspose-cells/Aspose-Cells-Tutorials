@@ -52,10 +52,6 @@ title: إنشاء تقرير إكسل باستخدام C# – دليل خطوة 
 url: /ar/net/templates-reporting/generate-excel-report-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء تقرير إكسل – دليل C# الكامل
 
 هل احتجت يومًا إلى **generate Excel report** من قائمة طلبات ولكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك. في العديد من تطبيقات الأعمال، النقطة الأكثر إزعاجًا هي تحويل الكائنات الخام إلى جدول بيانات منسق بشكل جميل يمكن للمستخدمين غير التقنيين فتحه بنقرة واحدة.  
@@ -326,8 +322,3 @@ detail.Cells["A1"].PutValue("Order Summary");
 - [كيفية إنشاء مربعات اختيار في إكسل باستخدام Aspose.Cells لـ .NET | دليل التحقق من البيانات](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose Cells .NET ملء بيانات إكسل](/cells/hongkong/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
 - [كيفية إنشاء وتصدير إكسل إلى HTML باستخدام Aspose.Cells Java | دليل عمليات دفتر العمل](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

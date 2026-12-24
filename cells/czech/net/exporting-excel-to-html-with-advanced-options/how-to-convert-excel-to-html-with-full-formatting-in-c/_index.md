@@ -33,10 +33,6 @@ title: Jak převést Excel do HTML s plným formátováním v C#
 url: /cs/net/exporting-excel-to-html-with-advanced-options/how-to-convert-excel-to-html-with-full-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést Excel do HTML s úplným formátováním v C#
 
 Pokud potřebujete **převést Excel do HTML** a zachovat styly buněk, zmrazené panely a vzorce beze změny, tento průvodce vám ukáže kompletní řešení. Naučíte se, jak **uložit sešit jako HTML** pomocí Aspose.Cells, spolehlivé knihovny pro automatizaci Excelu.
@@ -197,8 +193,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Export Excel to HTML – Preserve Frozen Panes in C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Save Excel as HTML – Complete Guide to Export Excel with Formatting](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
 - [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

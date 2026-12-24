@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على مسار XML من جدول كائن القائمة باستخدام Aspose.Cells
 
 ## مقدمة
@@ -84,11 +78,3 @@ Console.WriteLine(url);
 نعم، Aspose.Cells متوافق تمامًا مع .NET Core و.NET Framework والعديد من المنصات الأخرى، مما يجعله متعدد الاستخدامات لمشاريع مختلفة.
 ### هل أحتاج إلى ترخيص لاستخدام Aspose.Cells لـ .NET؟
 نعم، يتطلب Aspose.Cells ترخيصًا للاستخدام الإنتاجي. يمكنك الحصول على ترخيص [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) أو شراء ترخيص كامل من [صفحة شراء Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel menetes megjegyzések szerkesztése Aspose.Cells használatával Java-ban
 
 Az Excel elengedhetetlen az együttműködéshez és az adatkezeléshez, de a hozzászólásláncok programozott szerkesztése kihívást jelenthet. Ez az oktatóanyag bemutatja, hogyan használhatod az Aspose.Cells könyvtárat, hogy hatékonyan szerkeszthesd a hozzászólásláncokat egy Excel-fájlban Java segítségével.
@@ -161,12 +154,3 @@ Ha hasznosnak találta ezt az oktatóanyagot, próbálja ki ezeket a technikáka
 - **Ingyenes próbaverzió**: [Próbálja ki az Aspose.Cells-t ingyen](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

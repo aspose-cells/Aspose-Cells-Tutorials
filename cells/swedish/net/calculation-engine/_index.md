@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Excel-beräkningsmotor för .NET-applikationer
 
 ## Översikt
@@ -77,13 +72,3 @@ Lär dig hur du utökar en array i Excel med Aspose.Cells för att hantera dynam
 - Business Intelligence-lösningar som kräver anpassade formler
 
 Utforska våra handledningar för att bemästra beräkningsmotorns funktioner i Aspose.Cells för .NET och ta din Excel-automation till nästa nivå.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

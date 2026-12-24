@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creare e salvare file ODS utilizzando Aspose.Cells in .NET (ODF 1.1 e 1.2)
 
 ## Introduzione
@@ -198,12 +191,3 @@ Prova a implementare la soluzione in un progetto di prova per vedere come si ada
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Esplora queste risorse per approfondire la tua conoscenza ed espandere le tue capacità con Aspose.Cells per .NET. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

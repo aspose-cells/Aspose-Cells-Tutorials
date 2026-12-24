@@ -26,10 +26,6 @@ title: Cách thiết lập các tùy chọn PDF trong C# – Xuất Excel sang P
 url: /vi/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thiết Lập Tùy Chọn PDF trong C# – Xuất Excel sang PDF
 
 Bạn đã bao giờ tự hỏi **cách thiết lập PDF** khi cần xuất một workbook Excel từ C# chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi đầu ra PDF mặc định trông ổn nhưng không đạt yêu cầu kiểm tra tuân thủ hoặc thiếu các chi tiết định dạng.  
@@ -279,8 +275,3 @@ Tiếp theo, bạn có thể khám phá:
 - Tự động hoá chuyển đổi hàng loạt cho toàn bộ thư mục chứa file Excel
 
 Hãy thoải mái thử nghiệm các tùy chọn, và cho chúng tôi biết trong phần bình luận biến thể nào đã giúp bạn tiết kiệm thời gian nhất. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

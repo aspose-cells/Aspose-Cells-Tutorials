@@ -22,10 +22,6 @@ title: Create cell style in C# – How to apply style to a cell and center text
 url: /net/excel-formatting-and-styling/create-cell-style-in-c-how-to-apply-style-to-a-cell-and-cent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create cell style in C# – Complete Guide to Applying Styles and Centering Text
 
 Ever needed to **create cell style** in an Excel worksheet but weren’t sure where to start? You’re not alone. In many automation projects, the ability to **apply style to cell** objects is the difference between a bland spreadsheet and a polished report.  
@@ -244,8 +240,3 @@ If you’re curious about the next steps, try:
 Remember, styling is just as much about readability as it is about aesthetics. Experiment, iterate, and soon your spreadsheets will look as professional as your code.
 
 *Happy coding!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

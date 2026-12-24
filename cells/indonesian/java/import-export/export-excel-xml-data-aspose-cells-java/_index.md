@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengekspor Data XML dari Excel dengan Aspose.Cells di Java
 
 ## Bevezetés
@@ -153,11 +146,3 @@ Pertimbangkan untuk menjelajahi fungsionalitas tambahan seperti membaca, memodif
 - **Vásárlás**Kereskedelmi licenc beszerzése a következőn keresztül: [Aspose vásárlás](https://purchase.aspose.com/buy) untuk akses produk penuh.
 - **Ingyenes próbaverzió**: Mulailah dengan uji coba gratis untuk mengevaluasi fitur-fitur di [Aspose ingyenes próbaverziók](https://releases.aspose.com/cells/java/).
 - **Ideiglenes engedély**: Dapatkan lisensi sementara dari [Aspose ideiglenes engedélyek](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

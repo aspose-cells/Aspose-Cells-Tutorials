@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός πλάτους στήλης στο Excel με το Aspose.Cells
 
 ## Εισαγωγή
@@ -77,12 +71,3 @@ fstream.Close();
 Για να ορίσετε το πλάτος μιας γραμμής, μπορείτε να χρησιμοποιήσετε το `SetRowHeight` μέθοδος αντί για το `SetColumnWidth` μέθοδος.
 ### Υπάρχει τρόπος να αποκρύψω μια στήλη σε ένα αρχείο Excel χρησιμοποιώντας το Aspose.Cells;
 Ναι, μπορείτε να αποκρύψετε μια στήλη ορίζοντας το πλάτος της σε 0 χρησιμοποιώντας το `SetColumnWidth` μέθοδος.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

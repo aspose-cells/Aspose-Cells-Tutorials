@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Správa viditelnosti záložek v Excelu pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -145,12 +138,3 @@ Naučili jste se, jak manipulovat s viditelností záložek v Excelu pomocí kni
 - [Podpora](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu k zvládnutí manipulace s tabulacemi v Excelu s Aspose.Cells pro Javu a převezměte plnou kontrolu nad tím, jak spravujete a prezentujete svá data!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

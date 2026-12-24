@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание промежуточных итогов в Excel
 
 ## Введение
@@ -90,11 +84,3 @@ Aspose.Cells для .NET — это мощная библиотека, кото�
 Ты можешь [попробуйте бесплатную пробную версию](https://releases.aspose.com/) Aspose.Cells, чтобы изучить его возможности перед принятием решения о покупке.
 ### Какие варианты поддержки доступны?
 По любым вопросам вы можете посетить [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9) получить помощь и поделиться идеями с сообществом пользователей и разработчиков.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

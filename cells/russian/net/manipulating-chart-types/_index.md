@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Манипулирование типами диаграмм
 
 ## Введение
@@ -55,11 +49,3 @@
 Узнайте, как изменять линейные диаграммы в Excel с помощью Aspose.Cells для .NET, с помощью этого подробного пошагового руководства.
 ### [Изменить круговую диаграмму](./modify-pie-chart/)
 Откройте для себя мощь Aspose.Cells для .NET, чтобы без труда изменять круговые диаграммы Excel. Следуйте этому руководству для пошагового руководства.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

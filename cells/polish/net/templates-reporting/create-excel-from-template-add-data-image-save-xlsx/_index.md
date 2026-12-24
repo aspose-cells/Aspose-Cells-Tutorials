@@ -31,10 +31,6 @@ title: Utwórz Excel z szablonu – dodaj dane, obraz, zapisz jako XLSX
 url: /pl/net/templates-reporting/create-excel-from-template-add-data-image-save-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz Excel z szablonu – Kompletny przewodnik C#
 
 Potrzebujesz **utworzyć Excel z szablonu** w C#? Nie jesteś sam — wielu programistów napotyka ten sam problem przy automatyzacji raportów, faktur czy pulpitów nawigacyjnych. W tym tutorialu przeprowadzimy Cię krok po kroku przez praktyczne, kompleksowe rozwiązanie, które pokaże, jak wczytać szablon, **dodać dane do Excela**, wstawić **obraz do Excela**, a na koniec **zapisać skoroszyt jako XLSX**, aby móc udostępnić plik użytkownikom lub systemom downstream.
@@ -100,15 +96,8 @@ Szablon pozwala projektantom pracować w interfejsie Excela, stosować style, ch
 
 Mając skoroszyt w pamięci, następnym logicznym krokiem jest **dodanie danych do Excela**. Wyobraź sobie, że masz listę wyników sprzedaży, którą chcesz umieścić w tabeli zaczynającej się od komórki `A2`. Oto zwięzły sposób, aby to zrobić:
 
-
-
 ## Powiązane tutoriale
 
 - [How to Insert Images into Excel using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

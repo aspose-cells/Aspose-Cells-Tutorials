@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # VBA integrálása Excelben az Aspose.Cells for Java segítségével: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -180,12 +173,3 @@ Most már rendelkezik azzal a tudással, hogy VBA modulokat adjon Excel fájlokh
 - **Dokumentáció**Merüljön el az átfogó útmutatókban a következő címen: [Aspose.Cells Java referencia](https://reference.aspose.com/cells/java/).
 - **Letöltés**Az Aspose.Cells legújabb Java verzióját itt érheti el: [Letöltések](https://releases.aspose.com/cells/java/).
 - **Vásárlás**: Vásároljon licencet a folyamatos használathoz és a teljes funkcióhozzáféréshez.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

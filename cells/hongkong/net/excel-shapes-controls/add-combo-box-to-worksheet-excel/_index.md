@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中將組合方塊新增至工作表
 
 ## 介紹
@@ -146,11 +140,3 @@ Aspose.Cells 支援以多種格式儲存文件，如 XLSX、XLS、CSV、PDF 等�
 不，沒有嚴格的限制；您可以根據項目需求添加任意數量的組合框。
 ### 如何獲得 Aspose.Cells 的支援？
 您可以從 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

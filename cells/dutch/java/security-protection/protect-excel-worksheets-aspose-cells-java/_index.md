@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-werkbladen beveiligen met Aspose.Cells voor Java: een uitgebreide handleiding
 
 ## Invoering
@@ -198,11 +191,3 @@ In deze tutorial hebben we onderzocht hoe Aspose.Cells voor Java gebruikt kan wo
 ## Bronnen
 - **Documentatie**: [Aspose.Cells Java-documentatie](https://reference.aspose.com/cells/java/)
 - **Download**: Download de nieuwste versie van [Aspose-releases](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hướng dẫn toàn diện về cách tạo và định dạng sổ làm việc với Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -188,11 +181,3 @@ Trong suốt hướng dẫn này, chúng tôi đã khám phá cách tạo, truy 
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) 
 
 Hãy bắt đầu hành trình cùng Aspose.Cells for Java và khai thác toàn bộ tiềm năng tự động hóa Excel trong các ứng dụng của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

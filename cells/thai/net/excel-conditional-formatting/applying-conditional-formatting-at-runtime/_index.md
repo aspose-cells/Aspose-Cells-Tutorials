@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้การจัดรูปแบบตามเงื่อนไขในระหว่างการทำงานจริงใน Excel
 
 ## การแนะนำ
@@ -159,12 +153,3 @@ Aspose.Cells คือไลบรารี .NET ที่ช่วยให้�
 
 ### ฉันต้องมีใบอนุญาตเพื่อใช้ Aspose.Cells หรือไม่?
 ใช่ ต้องมีใบอนุญาตสำหรับการใช้งานเชิงพาณิชย์ แต่คุณสามารถขอใบอนุญาตชั่วคราวได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thêm điều khiển nhãn vào biểu đồ bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -164,12 +157,3 @@ A5: Hoàn toàn đúng. Sử dụng logic có điều kiện trong mã C# của 
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Bắt đầu hành trình làm chủ khả năng trực quan hóa dữ liệu với Aspose.Cells và nâng cao cách bạn trình bày và phân tích dữ liệu!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

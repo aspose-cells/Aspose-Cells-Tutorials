@@ -23,10 +23,6 @@ title: Cách lưu XLSB – Thêm thuộc tính tùy chỉnh trong C#
 url: /vi/net/document-properties/how-to-save-xlsb-add-custom-property-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu XLSB – Thêm Thuộc Tính Tùy Chỉnh trong C#
 
 Bạn đã bao giờ tự hỏi **cách lưu xlsb** file đồng thời chèn một phần siêu dữ liệu bên trong chưa? Có thể bạn đang xây dựng một engine báo cáo cần một ProjectId ẩn, hoặc bạn chỉ muốn gắn thẻ các worksheet để xử lý sau. **Cách lưu xlsb** không phải là khoa học tên lửa, nhưng khi kết hợp với thuộc tính tùy chỉnh sẽ có một chút khúc mắc mà nhiều nhà phát triển bỏ qua.
@@ -268,8 +264,3 @@ Tiếp theo, bạn có thể khám phá:
 Hãy thoải mái thử nghiệm, thay đổi tên thuộc tính, hoặc chuyển sang định dạng nhị phân khác như XLSX nếu cần tính tương thích rộng hơn. Gặp tình huống khó? Để lại bình luận, chúng tôi sẽ cùng bạn giải quyết. Chúc lập trình vui vẻ!  
 
 ![how to save xlsb example](
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

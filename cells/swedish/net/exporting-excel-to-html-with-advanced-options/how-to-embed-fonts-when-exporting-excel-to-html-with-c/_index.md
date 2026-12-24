@@ -39,10 +39,6 @@ title: Hur man bäddar in typsnitt när man exporterar Excel till HTML med C#
 url: /sv/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man bäddar in teckensnitt när man exporterar Excel till HTML med C#
 
 Om du behöver **how to embed fonts** i en HTML‑fil som genereras från en Excel‑arbetsbok visar den här handledningen de exakta stegen. Att exportera Excel till HTML tar ofta bort anpassade teckensnitt, vilket förstör den visuella integriteten i det ursprungliga kalkylbladet. Genom att konfigurera rätt alternativ kan du bevara varje teckensnitt direkt i HTML‑utdata.
@@ -226,8 +222,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Hur man exporterar Excel till HTML – Komplett programmeringsguide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
 - [Hur man exporterar Excel till HTML – Steg‑för‑steg‑guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [Hur man bäddar in teckensnitt vid konvertering av Excel till PDF – Komplett guide](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

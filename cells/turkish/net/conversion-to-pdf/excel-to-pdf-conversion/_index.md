@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Excel'den PDF'e Dönüştürme
 
 ## giriiş
@@ -92,11 +86,3 @@ Evet, mevcut ücretsiz deneme sürümünü kullanabilirsiniz [Burada](https://re
 PDF'in yanı sıra XLSX, CSV ve daha birçok formatta da kaydedebilirsiniz!
 ### Aspose.Cells hakkında daha fazla dokümanı nerede bulabilirim?
 Şuna başvurabilirsiniz: [belgeler burada](https://reference.aspose.com/cells/net/) Daha detaylı bilgi için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

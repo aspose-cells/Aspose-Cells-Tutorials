@@ -26,10 +26,6 @@ title: Hogyan értelmezzük a japán dátumokat C#‑ban – Teljes útmutató
 url: /hu/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kell értelmezni a japán dátumokat C#-ban – Teljes útmutató
 
 Gondoltad már, **hogyan kell értelmezni a japán** dátumkarakterláncokat egy .NET alkalmazásban? Lehet, hogy egy pénzügyi rendszeren dolgozol, amely a japán ügyféltől olyan dátumokat kap, mint a „令和3年5月12日”, és ezeket egy szabványos `DateTime`-ra kell átalakítani. Nem vagy egyedül – a lokalizációs fejfájások állandóan felbukkannak.  
@@ -310,8 +306,3 @@ class Program
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

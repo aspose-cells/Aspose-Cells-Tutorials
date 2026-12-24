@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # OLE objektumok beszúrása Aspose.Cells .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -198,11 +191,3 @@ Készen állsz kipróbálni? Implementáld ezt a megoldást a következő projek
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Ez az oktatóanyag végigvezet az OLE objektumok Aspose.Cells for .NET használatával történő beszúrásának árnyalatain, technikai mélységeket és gyakorlati betekintést nyújtva. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementare la convalida dei dati di numeri interi in Excel con Aspose.Cells per Java
 
 ## Introduzione
@@ -187,11 +180,3 @@ I prossimi passi potrebbero includere l'esplorazione di altri tipi di convalida 
 - **Prova gratuita:** https://releases.aspose.com/cells/java/
 - **Licenza temporanea:** https://purchase.aspose.com/licenza-temporanea/
 - **Supporto:** https://forum.aspose.com/c/cells/9
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

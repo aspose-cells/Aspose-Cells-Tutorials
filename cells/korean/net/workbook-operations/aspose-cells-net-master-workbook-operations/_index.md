@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET에서 통합 문서 작업 마스터하기: 통합 문서 로드 및 셀 선행 추적에 대한 포괄적인 가이드
 
 ## 소개
@@ -148,11 +141,3 @@ ReferredArea area = precedents[0];
 - [무료 체험판 라이센스](https://releases.aspose.com/cells/net/)
 - [임시 면허 정보](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تعطيل نصوص الإطارات وخصائص المستندات أثناء تصدير HTML باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -156,11 +149,3 @@ w.save(dataDir + "ModifiedSample_out.xlsx");
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك مع Aspose.Cells اليوم وقم بتحسين تطبيقات Java الخاصة بك من خلال التعامل بسلاسة مع بيانات Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Så sparar du Excel som text med Aspose.Cells – steg‑för‑steg‑gu
 url: /sv/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så sparar du Excel som text med Aspose.Cells – steg‑för‑steg‑guide
 
 Om du snabbt behöver **spara Excel som text**, visar den här handledningen exakt hur du gör det i C# med Aspose.Cells. Du kommer att se hur du **konverterar Excel till txt**, styr numerisk precision och hanterar vanliga edge‑cases — allt i ett enda körbart exempel.
@@ -269,8 +265,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Spara Excel som textfil med anpassad separator med Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Spara Excel som txt – Komplett C#‑guide för att exportera tal med signifikanta siffror](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
 - [Hur man sparar Excel‑filer i flera format med Aspose.Cells .NET (2023‑guide)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

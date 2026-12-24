@@ -49,10 +49,6 @@ title: Alterar o tamanho da fonte da caixa de texto no Excel com C# – Guia com
 url: /pt/net/excel-shape-text-modifications/change-textbox-font-size-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alterar o Tamanho da Fonte da Caixa de Texto no Excel com C# – Guia Completo
 
 Precisa **alterar o tamanho da fonte da caixa de texto** em uma planilha do Excel usando C#? Você está no lugar certo. Seja gerando relatórios, construindo um painel ou apenas ajustando um modelo, modificar a aparência de uma caixa de texto pode deixar sua planilha muito mais profissional.
@@ -248,15 +244,8 @@ Se você prefere uma pista visual rápida, imagine o diagrama a seguir:
 
 Juntando tudo, aqui está um único arquivo que você pode copiar‑colar em um projeto console e executar imediatamente (apenas atualize o caminho do arquivo e o nome da planilha).
 
-
-
 ## O que Você Deve Aprender a Seguir?
 
 - [Alterando o Tamanho da Fonte no Excel](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
 - [Como Personalizar o Tamanho da Fonte em Células do Excel Usando Aspose.Cells .NET | Guia Completo](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
 - [Como Definir Estilos de Fonte no Excel Usando Aspose.Cells para .NET (Guia Passo a Passo)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

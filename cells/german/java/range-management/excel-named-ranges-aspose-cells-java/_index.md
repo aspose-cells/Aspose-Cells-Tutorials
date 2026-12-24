@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Benannte Bereiche in Excel meistern mit Aspose.Cells für Java
 
 Nutzen Sie die Leistungsfähigkeit benannter Bereiche in Excel mit Aspose.Cells für Java, um Ihre Datenverwaltungsaufgaben zu optimieren.
@@ -192,11 +185,3 @@ Sie beherrschen nun die Erstellung und Verwendung benannter Bereiche mit Aspose.
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Mit dieser Anleitung sind Sie bestens gerüstet, um die Leistungsfähigkeit benannter Bereiche mit Aspose.Cells für Java in Ihren Projekten zu nutzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

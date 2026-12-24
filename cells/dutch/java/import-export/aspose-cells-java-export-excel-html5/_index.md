@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-gegevens exporteren naar HTML5 met Aspose.Cells Java
 
 ## Invoering
@@ -173,11 +166,3 @@ A: Doe mee met de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor hulp v
 - **Documentatie:** Ontdek uitgebreide gebruikshandleidingen op [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/).
 - **Downloaden:** Download de nieuwste versie van [Aspose-releases](https://releases.aspose.com/cells/java/).
 - **Aankoop en licenties:** Meer informatie over licenties en aankopen vindt u op [Aspose Aankooppagina](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

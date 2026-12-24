@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Baris Ringkasan Langsung dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -94,11 +88,3 @@ Aspose.Cells dapat bekerja dengan berbagai format Excel, termasuk XLS, XLSX, CSV
 Támogatást kaphatsz, ha ellátogatsz a következő oldalra: [Aspose.Cells támogatói fórum](https://forum.aspose.com/c/cells/9).
 ### Bisakah saya membuat bagan dengan Aspose.Cells?
 Tentu saja! Aspose.Cells mendukung pembuatan berbagai macam grafik, sehingga Anda dapat memvisualisasikan data secara efektif.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

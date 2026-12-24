@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel'den Şeffaf PNG'ler Oluşturma
 
 Günümüzün veri odaklı dünyasında, bilgileri görsel olarak sunmak etkili iletişim için çok önemlidir. Genellikle Excel sayfalarını web sayfalarına veya sunumlara sorunsuz bir şekilde entegre olan görsellere dönüştürmeniz gerekebilir. Bu eğitim, .NET için Aspose.Cells kullanarak bir Excel elektronik tablosunu şeffaf bir PNG görüntüsüne dönüştürme konusunda size rehberlik eder.
@@ -144,11 +137,3 @@ Farklı sayfa türlerini dönüştürmeyi deneyin ve Aspose.Cells tarafından su
 - **Ücretsiz Deneme**: [Aspose.Cells Ücretsiz Denemeler](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

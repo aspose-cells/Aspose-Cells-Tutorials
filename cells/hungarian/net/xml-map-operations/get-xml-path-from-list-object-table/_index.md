@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML elérési út lekérése a List Object táblából az Aspose.Cells használatával
 
 ## Bevezetés
@@ -84,11 +78,3 @@ Igen, az Aspose.Cells lehetővé teszi az XML-adatok kezelését és módosítá
 Igen, az Aspose.Cells teljes mértékben kompatibilis a .NET Core-ral, a .NET Frameworkkel és számos más platformmal, így sokoldalúan használható különböző projektekhez.
 ### Szükségem van licencre az Aspose.Cells for .NET használatához?
 Igen, az Aspose.Cells éles használatához licenc szükséges. Szerezhet egyet [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) vagy vásároljon teljes licencet a [Aspose vásárlási oldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

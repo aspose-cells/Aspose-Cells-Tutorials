@@ -74,10 +74,6 @@ url: /ko/java/charts-graphs/customize-excel-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Java를 사용하여 테마 색상으로 Excel 차트 사용자 지정 방법
 
 ## 소개
@@ -274,10 +270,3 @@ A7: 예—`chart.getTitle()`을 통해 차트 제목에 접근하고 `ThemeColor
 - [Aspose.Cells Java를 사용하여 Excel 차트 시리즈에 테마 적용하기](/cells/java/formatting/apply-themes-chart-series-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용하여 Excel 테마 색상 변경하기: 종합 가이드](/cells/java/formatting/change-excel-theme-colors-aspose-cells-java/)
 - [Aspose.Cells Java로 Excel 마스터하기: 워크북 생성 및 차트 사용자 지정](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

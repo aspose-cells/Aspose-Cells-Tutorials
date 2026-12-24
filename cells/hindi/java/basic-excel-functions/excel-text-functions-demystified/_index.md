@@ -74,12 +74,6 @@ url: /hi/java/basic-excel-functions/excel-text-functions-demystified/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel टेक्स्ट फ़ंक्शन्स का उपयोग करके Java में सेल्स को जोड़ना कैसे करें
 
 इस ट्यूटोरियल में आप **सेल्स को जोड़ना** कैसे करें और Aspose.Cells for Java API का उपयोग करके अन्य आवश्यक Excel टेक्स्ट फ़ंक्शन्स के साथ काम करना सीखेंगे। चाहे आपको नामों को मिलाना हो, डायनामिक URLs बनाना हो, या आयातित डेटा को साफ़ करना हो, इन फ़ंक्शन्स में निपुणता आपके स्प्रेडशीट को अधिक शक्तिशाली बनाएगी और आपका Java कोड साफ़ रहेगा।
@@ -271,12 +265,3 @@ cell.setFormula("=FIND(\"for\", A5)");
 - [Aspose.Cells for Java का उपयोग करके Excel में टेक्स्ट को नंबर में कैसे बदलें](/cells/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
 - [Aspose.Cells in Java के साथ वर्कबुक सेल मैनिपुलेशन में महारत: Excel ऑटोमेशन के लिए पूर्ण गाइड](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Aspose.Cells for Java के साथ Excel ऐड‑इन फ़ंक्शन्स में महारत](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

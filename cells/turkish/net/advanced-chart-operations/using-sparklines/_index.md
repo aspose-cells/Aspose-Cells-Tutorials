@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sparklines'ı Kullanma
 
 ## giriiş
@@ -175,11 +169,3 @@ Aspose.Cells for .NET için ayrıntılı belgelere ve örneklere erişebilirsini
 
 ### Ücretsiz deneme imkanı var mı?
 Evet, Aspose.Cells'in ücretsiz deneme sürümünü indirebilirsiniz [Burada](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

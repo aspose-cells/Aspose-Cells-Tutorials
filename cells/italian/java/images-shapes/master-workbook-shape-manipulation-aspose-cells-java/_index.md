@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la manipolazione di cartelle di lavoro e forme in Java con Aspose.Cells
 
 ## Introduzione
@@ -203,11 +196,3 @@ Pronti a portare le vostre competenze di automazione Excel basate su Java a un l
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Scarica Aspose.Cells](https://releases.aspose.com/cells/java/)
 - [Acquista una licenza](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: चार्ट को कैसे संरक्षित करें
 url: /hi/net/setting-chart-appearance/how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट को संरक्षित कैसे करें – PowerPoint C# में चार्ट फ़ॉर्मेटिंग को संरक्षित करें
 
 क्या आपने कभी सोचा है **how to preserve charts** जब आपको प्रोग्रामेटिकली PowerPoint फ़ाइल को एक्सपोर्ट या मैनीपुलेट करना हो? शायद आपने क्विक‑सेव किया और चार्ट स्थिर छवि में बदल गया, जिससे आप जिस एडिट‑एबिलिटी की उम्मीद कर रहे थे वह टूट गई।  
@@ -201,8 +197,3 @@ A: स्लाइड आकार प्रस्तुति मेटाड�
 - [Aspose.Cells for .NET का उपयोग करके Excel चार्ट्स को PDF में एक्सपोर्ट कैसे करें: एक चरण-दर-चरण गाइड](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Aspose.Cells for .NET का उपयोग करके Excel चार्ट्स को SVG में कैसे कनवर्ट करें (चरण-दर-चरण गाइड)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Aspose.Cells for .NET का उपयोग करके Excel में चार्ट्स कैसे बनाएं: एक डेवलपर गाइड](/cells/english/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

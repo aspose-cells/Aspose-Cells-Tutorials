@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF保存オプションのデフォルトフォントを設定する
 
 ## 導入
@@ -110,11 +104,3 @@ Aspose.Cellsは、Microsoft ExcelをインストールすることなくExcelフ
 Aspose.Cellsは商用製品ですが、機能制限付きの無料トライアル版をお試しいただけます。全機能をご利用いただくには、ライセンスをご購入いただく必要があります。
 ### Aspose.Cells のサポートはどこで見つかりますか?
 Aspose.Cellsのサポートについては、 [Asposeフォーラム](https://forum.aspose.com/c/cells/9)では、他のユーザーや開発者と質問したり、意見を共有したりすることができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

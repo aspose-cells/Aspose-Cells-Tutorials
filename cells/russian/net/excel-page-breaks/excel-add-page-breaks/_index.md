@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Добавить разрывы страниц
 
 ## Введение
@@ -127,11 +121,3 @@ Aspose.Cells — мощная библиотека для создания, об
 ### Существует ли сообщество поддержки Aspose?
 
 Определенно! Вы можете зайти на форум сообщества Aspose для поддержки и обсуждений [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

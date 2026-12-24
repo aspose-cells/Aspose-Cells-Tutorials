@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So lesen Sie Shape-Glüheffekte in Excel mit Aspose.Cells .NET: Ein umfassender Leitfaden
 
 In der heutigen datengetriebenen Welt ist die Erstellung visuell ansprechender Präsentationen entscheidend für die effektive Informationsvermittlung. Das programmgesteuerte Extrahieren und Bearbeiten visueller Eigenschaften wie Leuchteffekte von Formen aus Excel-Dateien kann eine Herausforderung sein. Dieses Tutorial führt Sie durch die Verwendung von Aspose.Cells für .NET zum Lesen der Farbe von Leuchteffekten von Formen in C#. Am Ende werden Sie diese leistungsstarke Bibliothek geschickt nutzen, um Ihre Excel-Automatisierungsaufgaben zu verbessern.
@@ -144,12 +137,3 @@ A5: Ja, das Aspose-Forum ist eine hervorragende Ressource, um sowohl von Kollege
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich noch heute auf Ihre Reise zur Beherrschung der Excel-Automatisierung mit Aspose.Cells für .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

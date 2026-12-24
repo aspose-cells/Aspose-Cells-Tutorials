@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Quản lý dữ liệu Excel hiệu quả với Aspose.Cells .NET: Tải, truy cập và xác thực dữ liệu trong tệp ODS
 
 ## Giới thiệu
@@ -149,11 +142,3 @@ Bây giờ bạn đã học cách tải tệp ODS vào ứng dụng .NET bằng 
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ thành thạo cách quản lý dữ liệu Excel bằng Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

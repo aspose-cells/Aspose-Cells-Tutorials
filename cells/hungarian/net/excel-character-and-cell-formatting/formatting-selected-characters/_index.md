@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kijelölt karakterek formázása Excelben
 
 ## Bevezetés
@@ -96,11 +90,3 @@ Igen, az Aspose.Cells kompatibilis a .NET Core-ral, így sokoldalúan használha
 Megnézheted a [Dokumentáció](https://reference.aspose.com/cells/net/) részletesebb példákért és oktatóanyagokért.
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?
 Ideiglenes jogosítványt ezen a módon szerezhetsz be. [Ideiglenes licenc link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Uložte sešit jako PDF pomocí Flask – Průvodce převodem Excelu na P
 url: /cs/python/import-and-export/save-workbook-as-pdf-with-flask-python-excel-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení sešitu jako PDF pomocí Flask – Průvodce Python Excel do PDF
 
 Potřebujete **uložit sešit jako PDF** z webové služby? Nejste jediní, kdo se ptá, jak během okamžiku převést nahraný soubor Excel na elegantní PDF. V tomto průvodci projdeme ukládání sešitu jako PDF pomocí Flask a Aspose.Cells, a také si ukážeme, jak **převést XLSX na PDF**, automaticky přizpůsobit sloupce v Excelu a nakonec výsledek doručit pomocí `flask send_file pdf`.
@@ -230,8 +226,3 @@ Následující tutoriály se zabývají úzce souvisejícími tématy, která st
 - [Jak uložit konkrétní stránky Excel souboru jako PDF pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Uložit Excel sešit jako PDF s vlastními fonty pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Převést Excel na PDF s přizpůsobením sloupců v Javě pomocí Aspose.Cells](/cells/english/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

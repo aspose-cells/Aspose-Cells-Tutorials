@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트의 주요 격자선 변경
 
 ## 소개
@@ -199,11 +193,3 @@ Aspose.Cells는 XLSX, XLS, CSV 등 다양한 파일 형식을 지원합니다.
 
 ### Aspose.Cells에 대한 문서는 어디에서 찾을 수 있나요?  
 자세한 내용은 다음에서 확인할 수 있습니다. [Aspose.Cells 문서](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

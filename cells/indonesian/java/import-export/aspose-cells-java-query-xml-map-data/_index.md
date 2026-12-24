@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells Java: Query dan Manipulasi Data Peta XML di Excel
 
 ## Bevezetés
@@ -149,11 +142,3 @@ Dengan menguasai pustaka Aspose.Cells untuk meminta data peta XML di Excel, Anda
 - **Támogatási fórum**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti tutorial ini, Anda akan diperlengkapi dengan baik untuk memanfaatkan kekuatan Aspose.Cells untuk Java dalam mengkueri data peta XML dalam file Excel. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como prefixar estilos de tabela em HTML com Aspose.Cells para Java
 
 ## Introdução
@@ -180,12 +173,3 @@ Este tutorial demonstrou como usar o Aspose.Cells para Java para formatar célul
 - **Teste gratuito:** [Comece com um teste gratuito](https://releases.aspose.com/cells/java/)
 - **Licença temporária:** [Solicitar uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** [Participe do fórum Aspose para obter ajuda](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

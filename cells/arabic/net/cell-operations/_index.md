@@ -5,13 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # عمليات الخلايا باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -104,11 +97,3 @@
 
 ### [قراءة وكتابة Excel C# – دليل شامل لقراءة وكتابة خلايا Excel](./read-write-excel-c-complete-guide-to-reading-and-writing-exc/)
 تعلم كيفية قراءة وكتابة خلايا Excel باستخدام C# و Aspose.Cells في دليل شامل خطوة بخطوة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

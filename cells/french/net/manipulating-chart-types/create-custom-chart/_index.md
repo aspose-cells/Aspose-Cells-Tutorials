@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un graphique personnalisé
 
 ## Introduction
@@ -78,7 +72,6 @@ Worksheet worksheet = workbook.Worksheets[0];
 Cette ligne accède à la première feuille de calcul (index 0). Aspose.Cells vous permet d'avoir plusieurs feuilles de calcul, ce qui vous permet de choisir en conséquence.
 
 ## Étape 4 : Ajout d'exemples de données à la feuille de calcul
-
 
 La feuille de calcul étant prête, il est temps d'ajouter des exemples de données à vos cellules. Un ensemble de données simple nous aidera à visualiser plus efficacement les données à l'aide de graphiques.
 
@@ -173,11 +166,3 @@ Oui, vous pouvez obtenir un permis temporaire auprès de [ce lien](https://purch
 
 ### Où puis-je trouver plus de documentation sur Aspose.Cells ?
 Vous pouvez explorer la documentation complète [ici](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

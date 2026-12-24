@@ -36,10 +36,6 @@ title: วิธีสร้างสมุดงาน Excel ใน C# ด้�
 url: /th/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-with-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง Excel workbook ใน C# ด้วยฟังก์ชัน EXPAND
 
 หากคุณต้องการ **สร้าง Excel workbook** อย่างอัตโนมัติ คู่มือนี้จะแสดงวิธีแก้ไขที่สมบูรณ์และพร้อมรัน คุณจะได้เห็นวิธี **populate column with numbers**, ใช้ฟังก์ชัน **EXPAND** เพื่อกระจายข้อมูลในแนวนอน, **force formula calculation**, และสุดท้าย **save workbook as XLSX**.  
@@ -209,8 +205,3 @@ class Program
 - [วิธีคำนวณ Cotangent ใน Excel ด้วย C# – สร้าง Workbook, ใช้ EXPAND,](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [วิธีใช้ WRAPCOLS ใน C# – สร้าง Excel Workbook ด้วยฟังก์ชัน Wrap](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [วิธีสร้างและบันทึก Excel Workbook เป็น ODS ด้วย Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

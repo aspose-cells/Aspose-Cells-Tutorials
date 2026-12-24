@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # استخراج ملفات الجزيئات المضمنة من Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -168,11 +161,3 @@ index++; // زيادة الفهرس لكائن OLE التالي
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 استكشف هذه الموارد لتعميق فهمك وتعظيم إمكانات Aspose.Cells for Java في مشاريعك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

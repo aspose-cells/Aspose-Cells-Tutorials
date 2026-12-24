@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel में इमेज हेडर कैसे जोड़ें (हेडर और फूटर)
 
 ## परिचय
@@ -163,11 +156,3 @@ Aspose.Cells दस्तावेज़ देखें [स्मृति अ
 - मुफ्त परीक्षण: [निःशुल्क डाउनलोड](https://releases.aspose.com/cells/java/)
 - अस्थायी लाइसेंस: [अस्थायी लाइसेंस अधिग्रहण](https://purchase.aspose.com/temporary-license/)
 - सहयता मंच: [एस्पोज सेल्स समुदाय](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

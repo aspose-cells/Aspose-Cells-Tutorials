@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام الأنماط والتنسيقات المحددة مسبقًا في Excel
 
 ## مقدمة
@@ -106,11 +100,3 @@ workbook.Save(dataDir + "book1.out.xlsx");
 يمكنك تصميم الخطوط والألوان والحدود وغير ذلك الكثير، مما يسمح بتخصيص جداول البيانات الخاصة بك على نطاق واسع.
 ### أين يمكنني العثور على المزيد من الوثائق التفصيلية؟
 تحقق من الشامل [التوثيق](https://reference.aspose.com/cells/net/) لمزيد من الأمثلة والميزات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

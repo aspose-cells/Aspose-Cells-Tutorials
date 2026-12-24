@@ -30,10 +30,6 @@ title: Associa il foglio di lavoro a GridJS in Python – Guida completa passo p
 url: /it/python/integration-and-interoperability/bind-worksheet-to-gridjs-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Associa Foglio di Lavoro a GridJS in Python – Guida Completa Passo‑Passo
 
 Ti sei mai chiesto come **bind worksheet to GridJS** senza lottare con acrobazie JavaScript? Non sei solo. Molti sviluppatori Python hanno bisogno di un modo rapido per trasformare un foglio Excel in una tabella elegante lato client, e la combinazione di un workbook `cells` e del wrapper Python `gridjs` rende tutto un gioco da ragazzi.
@@ -207,8 +203,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come caricare un workbook Excel senza nomi definiti usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Come caricare un workbook Excel e impostare le dimensioni della stampante usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Esporta le proprietà del workbook e del worksheet Excel in HTML usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

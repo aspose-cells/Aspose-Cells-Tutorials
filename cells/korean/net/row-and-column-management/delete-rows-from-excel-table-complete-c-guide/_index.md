@@ -44,10 +44,6 @@ title: Excel 테이블에서 행 삭제 – 완전한 C# 가이드
 url: /ko/net/row-and-column-management/delete-rows-from-excel-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 테이블에서 행 삭제 – 완전한 C# 가이드
 
 .NET 프로젝트에서 **Excel 테이블에서 행 삭제**가 필요하다면, 이 튜토리얼은 신뢰할 수 있는 방법을 보여줍니다. 가져온 데이터를 정리하거나 보고서를 축소할 때, API가 실수로 삭제되는 것을 자동으로 **protect header row excel** 방지하면서 데이터 행을 제거하는 방법을 확인할 수 있습니다.
@@ -211,8 +207,3 @@ Deletion prevented: Cannot delete the header row of a table.
 - [Aspose.Cells .NET으로 Excel에서 여러 행 삭제: 데이터 조작을 위한 종합 가이드](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [Aspose.Cells for .NET으로 Excel에서 행 삽입 및 삭제하는 방법: 종합 가이드](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Aspose.Cells .NET을 사용하여 Excel에서 빈 행 삭제하기: 데이터 정리를 위한 가이드](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

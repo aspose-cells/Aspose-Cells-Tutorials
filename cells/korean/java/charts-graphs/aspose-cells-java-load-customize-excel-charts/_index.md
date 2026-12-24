@@ -56,12 +56,6 @@ url: /ko/java/charts-graphs/aspose-cells-java-load-customize-excel-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Java를 사용하여 차트를 PNG로 내보내기
 
 ## 소개
@@ -254,20 +248,11 @@ A: PNG, JPEG, BMP, TIFF를 모두 지원하며, 무손실 품질을 위해 PNG�
 **테스트 환경:** Aspose.Cells 25.3 for Java  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Cells Java를 사용하여 Excel 차트를 SVG(확장 벡터 그래픽)로 내보내는 방법](/cells/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용하여 Excel 차트를 PDF로 내보내기: 맞춤 페이지 크기 가이드](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
 - [Aspose.Cells Java를 사용하여 테마 색상으로 Excel 차트 맞춤 설정하는 방법](/cells/java/charts-graphs/customize-excel-charts-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```text
 // Direct answer (no code block needed here as per preservation rules)

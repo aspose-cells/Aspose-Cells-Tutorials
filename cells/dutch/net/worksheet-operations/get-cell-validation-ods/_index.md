@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Celvalidatie verkrijgen in ODS-bestand
 
 ## Invoering
@@ -85,12 +79,3 @@ Aspose.Cells ondersteunt voornamelijk .NET-talen, waaronder C# en VB.NET.
 U kunt hulp vinden op het communityforum [hier](https://forum.aspose.com/c/cells/9).
 ### Hoe pas ik celvalidatie toe in een ODS-bestand?
 U kunt validatie toepassen met behulp van de `Validation` eigendom van de `Cell` klasse in de Aspose.Cells-bibliotheek.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

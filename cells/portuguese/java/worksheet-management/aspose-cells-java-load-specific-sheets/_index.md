@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Carregamento eficiente de planilhas específicas com Aspose.Cells para Java
 
 ## Introdução
@@ -203,12 +196,3 @@ Pronto para levar suas habilidades com Excel em Java para o próximo nível? Exp
 - **Teste grátis**: [Comece aqui](https://releases.aspose.com/cells/java/)
 - **Licença Temporária**: [Inscreva-se agora](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum da Comunidade](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập lề Excel
 
 ## Giới thiệu
@@ -147,11 +141,3 @@ Thật không may, cài đặt lề thường được áp dụng cho toàn bộ
 
 ### Tôi có thể lưu tệp Excel của mình ở định dạng nào?
 Aspose.Cells hỗ trợ nhiều định dạng khác nhau, bao gồm XLS, XLSX, CSV và PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

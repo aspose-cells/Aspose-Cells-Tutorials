@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells .NET: связывание свойств документа в Excel
 
 **Введение**
@@ -197,11 +190,3 @@ workbook.Save(outputDir + "out_sample-document-properties.xlsx");
 - **Форумы поддержки**: Общайтесь с другими пользователями и экспертами на [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Исследуйте дальше, реализуйте творчески и продолжайте совершенствовать свои приложения на основе Excel с помощью Aspose.Cells для .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Nastavit formát měny při importu dat do Excelu pomocí C#
 url: /cs/net/excel-custom-number-date-formatting/set-currency-format-while-importing-data-into-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení formátu měny při importu dat do Excelu pomocí C#
 
 Pokud potřebujete **nastavit formát měny** v listu Excelu, tento návod vám ukáže, jak **nastavit formát čísel** a stylovat sloupce během **importu listu Excel**. Uvidíte kompletní, spustitelný příklad, který přiřadí správný formát čísel každému sloupci `DataTable` a importuje data s požadovaným stylem.
@@ -212,8 +208,6 @@ columnStyles[1].HorizontalAlignment = TextAlignmentType.Center;
 
 ## Kompletní, spustitelný příklad
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -221,8 +215,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit Excel soubor C# – stylovat buňky a nastavit formát měny](/cells/english/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
 - [Jak formátovat sloupce v Excelu v C# – kompletní průvodce](/cells/english/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
 - [Vytvořit Excel sešit C# – aplikovat formát měny a importovat DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

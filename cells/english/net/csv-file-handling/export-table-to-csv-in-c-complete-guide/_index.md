@@ -22,10 +22,6 @@ title: Export Table to CSV in C# – Complete Guide
 url: /net/csv-file-handling/export-table-to-csv-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Table to CSV – Complete Programming Guide
 
 Ever needed to **export table to CSV** from an Excel worksheet but weren’t sure which flags to flip? You’re not alone. In many real‑world apps you’ll find yourself pulling data out of a structured table and feeding it to another system that only understands plain‑text CSV files.
@@ -207,8 +203,3 @@ That snippet shows the full round‑trip: Excel → CSV → Excel, which can be 
 | **File path not writable** | `UnauthorizedAccessException` thrown. | Verify the target folder exists and the process has write permissions. |
 
 > **Remember:** The **export table to csv** operation is I/O‑bound, not CPU‑bound.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -79,10 +79,6 @@ title: Utwórz prezentację PowerPoint z Excela – Pełny przewodnik Java
 url: /pl/java/integration-interoperability/create-powerpoint-from-excel-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz PowerPoint z Excela – Pełny przewodnik Java
 
 Zastanawiałeś się kiedyś, jak **create PowerPoint from Excel** bez ręcznego otwierania aplikacji? Nie jesteś jedyny. Wielu z nas musi przekształcić bogate w dane arkusze kalkulacyjne w gotowe do prezentacji zestawy slajdów, zarówno na cotygodniowe przeglądy sprzedaży, jak i szybkie aktualizacje dla interesariuszy. Dobra wiadomość? Kilka linijek kodu Java pozwala zautomatyzować cały proces — bez kopiowania‑wklejania, bez ręcznego formatowania.
@@ -291,8 +287,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Jak przekonwertować Excel do PDF w Javie przy użyciu Aspose.Cells: Przewodnik krok po kroku](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Jak przekonwertować arkusze Excel do formatu XPS przy użyciu Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
 - [Jak przekonwertować Excel do PowerPoint przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αποθήκευση αρχείων Excel σε μορφή XLSB χρησιμοποιώντας το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -144,12 +137,3 @@ workbook.Save(dataDir + "output.xlsb", SaveFormat.Xlsb);
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Με αυτούς τους πόρους, μπορείτε να εμβαθύνετε στις δυνατότητες του Aspose.Cells και να βελτιστοποιήσετε τις εργασίες επεξεργασίας του Excel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

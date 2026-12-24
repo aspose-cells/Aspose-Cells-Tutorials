@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une plage de cellules nommée dans Excel
 
 ## Introduction
@@ -153,11 +147,3 @@ Aspose.Cells prend principalement en charge les langages .NET tels que C#, VB.NE
 
 ### Où puis-je trouver de la documentation supplémentaire pour Aspose.Cells ?
 Vous trouverez une documentation complète et des exemples sur le [Page de documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

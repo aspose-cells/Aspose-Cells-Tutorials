@@ -49,10 +49,6 @@ title: Aspose.Cells का उपयोग करके Excel तालिका
 url: /hi/java/tables-structured-references/how-to-delete-excel-table-row-safely-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके Excel तालिका पंक्ति को सुरक्षित रूप से कैसे हटाएँ
 
 यदि आपको **how to delete Excel table row** तालिका की संरचना को तोड़े बिना हटाना है, तो यह गाइड Aspose.Cells for Java के साथ एक विश्वसनीय तरीका दिखाता है। आप एक पूर्ण, चलाने योग्य उदाहरण देखेंगे जो सुरक्षा अपवाद को पकड़ता है और हटाने के प्रयास के बाद वर्कबुक को सहेजता है।
@@ -287,8 +283,3 @@ public class SafeTableDeletion {
 - [Aspose.Cells for .NET के साथ Excel में पंक्तियों को सम्मिलित और हटाने का व्यापक गाइड](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Aspose.Cells .NET का उपयोग करके Excel में खाली पंक्तियों को हटाना – डेटा सफाई](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [Aspose.Cells .NET में C# का उपयोग करके Excel में कॉलम हटाने का व्यापक गाइड](/cells/english/net/worksheet-management/delete-column-aspose-cells-dotnet-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

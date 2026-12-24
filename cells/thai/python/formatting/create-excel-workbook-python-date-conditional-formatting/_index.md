@@ -33,10 +33,6 @@ title: สร้างเวิร์กบุ๊ก Excel ด้วย Python �
 url: /th/python/formatting/create-excel-workbook-python-date-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel workbook Python ด้วยการจัดรูปแบบตามเงื่อนไขของวันที่
 
 หากคุณต้องการ **create Excel workbook Python** และทำให้เซลล์ที่ตรงกับวันที่เฉพาะโดยอัตโนมัติเป็นสีไฮไลท์ บทแนะนำนี้จะแสดงวิธีทำอย่างละเอียด คุณจะได้เรียนรู้การใช้ **conditional formatting based on date** เพื่อให้วันที่ของเมื่อวานแสดงเป็นสีชมพูโดยใช้ไลบรารี Aspose.Cells
@@ -250,8 +246,3 @@ print(f"Workbook saved to: {output_path}")
 - [สร้าง Excel Workbook ด้วย Aspose.Cells ใน Java: คู่มือขั้นตอนโดยละเอียด](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [สร้าง Excel Workbook พร้อมแผนภูมิด้วย Aspose.Cells .NET | คู่มือขั้นตอนโดยละเอียด](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Excel Automation: สร้าง Workbook และเพิ่ม ListBox ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

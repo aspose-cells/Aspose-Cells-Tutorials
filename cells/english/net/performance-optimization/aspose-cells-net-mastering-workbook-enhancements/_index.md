@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Workbook and Shape Enhancements with Aspose.Cells for .NET
 
 Are you looking to enhance your Excel workbooks programmatically? Whether you're automating report generation or creating interactive spreadsheets, mastering the art of Excel automation is key. This comprehensive guide will walk you through using Aspose.Cells for .NET to create and configure workbooks, add shapes like text boxes, and apply styles such as WordArt.
@@ -200,11 +193,3 @@ You've now explored how to create, configure, and enhance Excel workbooks using 
 - **Support Forum**: [Ask Questions](https://forum.aspose.com/c/cells/9)
 
 Now that you have the knowledge and tools to create sophisticated Excel workbooks, why not give it a try? Explore the capabilities of Aspose.Cells for .NET and see how it can streamline your workflows!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

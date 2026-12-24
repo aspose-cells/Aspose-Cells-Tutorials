@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare segnalibri PDF in Excel utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -215,11 +208,3 @@ Si potrebbe valutare di fare un ulteriore passo avanti integrando questa funzion
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Esplora queste risorse per approfondire le funzionalità di Aspose.Cells per .NET e migliorare le tue soluzioni di gestione documentale. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Zellbereich in Aspose.Cells definieren und Excel‑Bereich in C# kopieren
 url: /de/net/range-management/define-cell-area-in-aspose-cells-and-copy-excel-range-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zellbereich in Aspose.Cells definieren und Excel‑Bereich in C# kopieren
 
 Wenn Sie **einen Zellbereich** für einen Bereich definieren und diesen dann im selben Arbeitsblatt kopieren müssen, zeigt Ihnen diese Anleitung genau, wie das mit Aspose.Cells für .NET funktioniert. Egal, ob Sie einen pivot‑gesteuerten Bericht verschieben oder einen Datenblock duplizieren möchten – Sie lernen den gesamten Vorgang in nur wenigen Schritten.
@@ -208,17 +204,10 @@ Als Nächstes können Sie verwandte Themen wie **how to copy pivot** über mehre
 
 Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

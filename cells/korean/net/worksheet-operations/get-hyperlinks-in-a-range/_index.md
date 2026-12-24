@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 범위 내 하이퍼링크 가져오기
 
 ## 소개
@@ -113,11 +107,3 @@ Aspose.Cells는 Microsoft Excel이 컴퓨터에 설치되어 있지 않아도 Ex
 라이브러리를 효과적으로 활용하려면 C# 또는 .NET에 대한 기본 프로그래밍 지식이 권장됩니다.
 ### Aspose.Cells에 문제가 있으면 어떻게 지원을 받을 수 있나요?
 지원 포럼에 접속할 수 있습니다 [여기](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

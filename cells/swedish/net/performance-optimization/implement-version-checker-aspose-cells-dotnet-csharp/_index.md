@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man implementerar en versionskontroll för Aspose.Cells i C#: En omfattande guide
 
 ## Introduktion
@@ -147,11 +140,3 @@ Den här handledningen behandlade hur man konfigurerar och använder en versions
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här omfattande guiden kan du sömlöst integrera Aspose.Cells för .NET i dina projekt och upprätthålla ett robust system. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

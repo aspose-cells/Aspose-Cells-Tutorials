@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση και ανάλυση αρχείων
 
 ## Εισαγωγή
@@ -73,11 +67,3 @@
 Μάθετε πώς να δημιουργήσετε ένα βιβλίο εργασίας Excel σε C# και να διαβάσετε ημερομηνίες από κελιά με το Aspose.Cells για .NET.
 ### [Ανάλυση ημερομηνίας ιαπωνικής εποχής σε C# – Πλήρης Οδηγός](./parse-japanese-era-date-in-c-complete-guide/)
 Μάθετε πώς να αναλύετε ημερομηνίες ιαπωνικής εποχής σε C# χρησιμοποιώντας το Aspose.Cells για .NET με αυτόν τον πλήρη οδηγό.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

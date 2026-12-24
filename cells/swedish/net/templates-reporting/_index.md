@@ -5,12 +5,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-mallar och rapportgenerering
 
 ## Introduktion
@@ -85,11 +79,3 @@ Lär dig hur du automatiskt fyller i en Excel‑mall och skapar flera blad med A
 
 ### [Hur man genererar Excel från mall med C# och Aspose.Cells](./how-to-generate-excel-from-template-with-c-and-aspose-cells)
 Lär dig steg för steg hur du skapar Excel-filer från en mall med C# och Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

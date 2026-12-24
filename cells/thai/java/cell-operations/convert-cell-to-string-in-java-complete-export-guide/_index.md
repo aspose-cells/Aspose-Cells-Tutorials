@@ -57,10 +57,6 @@ title: แปลง excel column เป็น string ใน Java – คู่�
 url: /th/java/cell-operations/convert-cell-to-string-in-java-complete-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงคอลัมน์ Excel เป็นสตริงใน Java – คู่มือการส่งออก
 
 เคยต้องการ **convert excel column to string** ขณะทำงานกับไฟล์ Excel ใน Java หรือไม่? เป็นปัญหาที่พบบ่อย—โดยเฉพาะเมื่อข้อมูลต้นทางมีตัวเลขที่คุณต้องการเก็บไว้ตามที่แสดง เช่น ID หรือค่าทางวิทยาศาสตร์ ในบทเรียนนี้เราจะพาไปผ่านโซลูชันแบบทำมือที่ไม่เพียงบังคับให้ค่าของเซลล์ถูกบันทึกเป็นสตริงเท่านั้น แต่ยังแสดง **how to export excel cell as text** โดยใช้การตั้งค่าที่กำหนดเองเช่นรูปแบบวิทยาศาสตร์
@@ -274,10 +270,3 @@ A: แน่นอน. ให้ใช้ conditional formatting ก่อนก
 - [แปลงดัชนีแถวคอลัมน์ของเซลล์ Excel ด้วย Aspose.Cells Java](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [แปลง Excel เป็นข้อความโดยใช้ Aspose.Cells for Java: คู่มือเชิงลึก](/cells/java/workbook-operations/convert-excel-text-aspose-cells-java/)
 - [วิธีแปลงดัชนีเป็นชื่อเซลล์ด้วย Aspose.Cells for Java](/cells/java/cell-operations/aspose-cells-java-cell-index-to-name-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

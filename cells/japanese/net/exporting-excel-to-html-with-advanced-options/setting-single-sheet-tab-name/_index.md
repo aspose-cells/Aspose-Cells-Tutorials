@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLエクスポートで単一シートのタブ名を設定する
 
 ## 導入
@@ -115,11 +109,3 @@ Aspose.Cells for .NET は、Microsoft Excel をインストールしなくても
 その [Asposeフォーラム](https://forum.aspose.com/c/cells/9) 質問したり解決策を見つけたりできるコミュニティ サポートを提供します。
 ### HTML エクスポートで非表示のシートを管理することは可能ですか?  
 絶対に！設定することで `options.ExportHiddenWorksheet = true;`非表示のシートもエクスポートに含まれます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

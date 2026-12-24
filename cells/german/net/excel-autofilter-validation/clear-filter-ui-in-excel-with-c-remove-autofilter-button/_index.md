@@ -25,10 +25,6 @@ title: Filter-UI in Excel mit C# zurücksetzen – AutoFilter-Schaltfläche entf
 url: /de/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Filter‑UI in Excel mit C# – AutoFilter‑Button entfernen
 
 Haben Sie jemals die **Filter‑UI** in einem Excel‑Blatt löschen müssen, waren sich aber nicht sicher, welche Code‑Zeile tatsächlich den kleinen Dropdown‑Pfeil ausblendet? Sie sind nicht der Einzige. Der Filter‑Button kann störend sein, wenn Sie einen Bericht an Endbenutzer ausliefern, die die Ansicht nie ändern müssen.  
@@ -228,8 +224,3 @@ Führen Sie `dotnet add package EPPlus --version 6.0.8` (oder die neueste Versio
 ## Fazit
 
 Wir haben Ihnen gerade **wie man AutoFilter** und **die Filter‑UI** in einer Excel‑Arbeitsmappe mit C# entfernt** gezeigt. Der Kern aus drei Zeilen (`AutoFilter = null;`, `ShowHeader = true;`) erledigt die Hauptarbeit, während das umgebende Boilerplate‑Gerüst die Lösung
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

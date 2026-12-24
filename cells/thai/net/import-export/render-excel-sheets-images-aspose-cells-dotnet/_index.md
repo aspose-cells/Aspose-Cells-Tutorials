@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเรนเดอร์แผ่นงาน Excel เป็นรูปภาพโดยใช้ Aspose.Cells .NET สำหรับการแสดงภาพข้อมูลอย่างราบรื่น
 
 ในโลกปัจจุบันที่ข้อมูลถูกขับเคลื่อน การสื่อสารข้อมูลเชิงลึกจากชุดข้อมูลที่ซับซ้อนได้อย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญ การแสดงข้อมูลในรูปแบบภาพ เช่น แผนภูมิและรูปภาพ ช่วยให้สามารถแสดงผลลัพธ์ได้ง่ายขึ้น หากคุณกำลังทำงานกับไฟล์ Excel ในแอปพลิเคชัน .NET และต้องการวิธีการแปลงเวิร์กชีตเป็นรูปภาพที่ราบรื่น บทช่วยสอนนี้เหมาะสำหรับคุณ ที่นี่ เราจะมาสำรวจวิธีการใช้ Aspose.Cells สำหรับ .NET เพื่อแสดงแผ่นงาน Excel เป็นรูปภาพพร้อมตัวเลือกที่ปรับแต่งได้
@@ -216,11 +209,3 @@ A: ใช่ โดยการตั้งค่า `OnlyArea` ในการ�
 - **ทดลองใช้งานฟรี:** [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว:** [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน:** [ฟอรั่ม Aspose สำหรับ .Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

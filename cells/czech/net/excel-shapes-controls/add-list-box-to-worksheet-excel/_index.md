@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat seznam do listu v Excelu
 
 ## Zavedení
@@ -115,11 +109,3 @@ Seznam můžete zobrazit a odebrat z `Shapes` sběr pomocí `sheet.Shapes.Remove
 Ano, stačí změnit `LinkedCell` vlastnost do jakékoli jiné buňky, kde chcete zobrazit vybranou hodnotu.
 ### Jak přidám další položky do seznamu?  
 Stačí aktualizovat vstupní rozsah vložením dalších hodnot do zadaných buněk a seznam se automaticky aktualizuje.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

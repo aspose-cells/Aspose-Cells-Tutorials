@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Papírszélesség és -magasság lekérése munkalapnyomtatáshoz
 
 ## Bevezetés
@@ -91,12 +85,3 @@ Az Aspose.Cells próbaverziót kínál, amellyel felfedezheti a funkcióit. Hoss
 Az Aspose.Cells különféle papírméreteket támogat, beleértve az A2, A3, A4, Letter és sok más méretet.
 ### Hol találok további forrásokat vagy támogatást az Aspose.Cells-hez?
 Ellenőrizheti a [Aspose fórum](https://forum.aspose.com/c/cells/9) a közösségi segítségért és a [dokumentáció](https://reference.aspose.com/cells/net/) oktatóanyagokért és referenciaanyagokért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiển thị hoặc ẩn tiêu đề hàng và cột trong trang tính
 
 ## Giới thiệu
@@ -140,11 +134,3 @@ Bạn có thể khám phá thêm chi tiết và phương pháp liên quan đến
 
 ### Tôi phải làm sao nếu gặp phải sự cố hoặc lỗi?
 Nếu bạn gặp bất kỳ vấn đề nào khi sử dụng Aspose.Cells, bạn có thể yêu cầu trợ giúp trong nhóm chuyên dụng của họ [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

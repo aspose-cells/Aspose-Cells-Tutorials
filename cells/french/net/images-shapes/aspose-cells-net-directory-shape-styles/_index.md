@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la création de répertoires et le style de formes dans Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -222,11 +215,3 @@ Tout au long de ce tutoriel, nous avons exploré comment intégrer efficacement 
 
 3. **Puis-je personnaliser le style du tableau de bord au-delà des options prédéfinies dans Aspose.Cells ?**
    - Bien qu'il existe des styles standards tels que le style plein ou le style en pointillés, les personnalisations peuvent nécessiter une logique supplémentaire en dehors des méthodes intégrées.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

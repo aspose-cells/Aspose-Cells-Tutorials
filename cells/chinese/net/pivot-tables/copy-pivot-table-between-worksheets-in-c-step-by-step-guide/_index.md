@@ -30,10 +30,6 @@ title: 在 C# 中跨工作表复制数据透视表——一步一步指南
 url: /zh/net/pivot-tables/copy-pivot-table-between-worksheets-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中跨工作表复制数据透视表 – 步骤指南
 
 如果你需要 **复制数据透视表** 从一个工作表到另一个 .xlsx 文件，本指南将手把手教你如何使用 C# 完成。你将学习如何 **加载 Excel 工作簿 C#**、定义匹配的范围，以及 **复制范围到工作表**，同时保持数据透视表完整。该方案基于 Aspose.Cells .NET，能够在复制过程中保留数据透视表的定义。
@@ -159,7 +155,6 @@ Sheet1 (original)          Sheet2 (copy)
 
 祝编码愉快！
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，可帮助你进一步掌握 API 功能并在项目中探索替代实现方式。
@@ -167,8 +162,3 @@ Sheet1 (original)          Sheet2 (copy)
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [How to copy range with pivot tables in C# – Complete Guide](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

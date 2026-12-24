@@ -25,10 +25,6 @@ title: Anpassade talformat i Excel med C# – Komplett guide
 url: /sv/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassat talformat Excel – Full‑Stack C#‑handledning
 
 Har du någonsin undrat hur man applicerar ett **custom number format excel**‑stil direkt från C#? Kanske har du försökt dumpa en DataTable i ett kalkylblad bara för att se rena siffror, inga färger och ingen valutformatering. Det är ett vanligt problem—särskilt när du behöver en polerad rapport för intressenter.
@@ -290,8 +286,3 @@ Ja—anropa `worksheet.AutoFitColumns();` efter importen. Det kör en snabb bred
 ## Slutsats
 
 Vi har gått igenom allt du behöver för att **custom number format excel**‑filer från C#: hämta data från en `DataTable`, **import datatable to excel**, applicera en **set column background color**, använda **format column as currency**, och slutligen **save workbook as x
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

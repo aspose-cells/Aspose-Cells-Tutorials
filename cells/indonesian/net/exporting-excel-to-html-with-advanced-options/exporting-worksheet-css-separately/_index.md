@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengekspor Lembar Kerja CSS Secara Terpisah dalam Output HTML
 
 ## Bevezetés
@@ -101,11 +95,3 @@ Ya, Aspose.Cells menyediakan berbagai opsi untuk menyesuaikan keluaran HTML sesu
 Tentu saja! Aspose.Cells memungkinkan Anda untuk memanipulasi grafik, gambar, dan banyak elemen lainnya dalam spreadsheet.
 ### Di mana saya dapat menemukan sumber daya tambahan?
 Nézd meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és API-referenciákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

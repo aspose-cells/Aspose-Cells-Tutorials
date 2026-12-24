@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Inställning av huvudpappersstorlek i Aspose.Cells Java: Konfigurera sidhuvuden och sidfot enkelt
 
 ## Så här ställer du in pappersstorlek med Aspose.Cells Java: En utvecklarguide
@@ -222,11 +215,3 @@ Utforska sedan fler funktioner i Aspose.Cells eller fördjupa dig i avancerade k
 **Vidare läsning:**
 - [Aspose.Cells-dokumentation](https://docs.aspose.com/cells/java/)
 - [Grunderna i Java-programmering](https://docs.oracle.com/javase/tutorial/index.html)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

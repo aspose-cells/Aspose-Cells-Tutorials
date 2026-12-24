@@ -29,10 +29,6 @@ title: Smart Markers を使用してプログラムで Excel ワークブック�
 url: /ja/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smart Markers を使用した Excel ワークブックのプログラムによる作成
 
 プログラムで **Excel workbook を作成** する必要がある場合、このガイドでは Aspose.Cells .NET を使用して正確に行う方法を示します。また、単一のデータ ソースから **複数の detail sheets を作成** する方法や、最終的に **workbook を xlsx ファイルとして保存** する方法も、手作業なしで学べます。  
@@ -247,8 +243,3 @@ Excel でファイルを開くと、各従業員がそれぞれのシートに�
 - [Excel ワークブック作成 C# – コメント追加 & XLSX として保存](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [C# で新しいワークブック作成 – 数式追加と Excel ファイルとして保存](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Excel ワークブック作成 C# – JSON 挿入と XLSX として保存](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

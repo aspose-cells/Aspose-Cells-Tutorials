@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-gegevens sorteren met Aspose.Cells Java
 
 ## Invoering
@@ -212,11 +205,3 @@ We moedigen u aan om de hier besproken oplossing in uw projecten te implementere
 - **Ondersteuningsforum**: [Aspose.Cells-ondersteuning](https://forum.aspose.com/c/cells/9)
 
 Door deze uitgebreide handleiding te volgen, kunt u met vertrouwen Excel-gegevenssortering implementeren en optimaliseren in uw Java-toepassingen met behulp van Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

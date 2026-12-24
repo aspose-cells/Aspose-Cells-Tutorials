@@ -22,10 +22,6 @@ title: Cách ràng buộc dữ liệu trong C# – Tạo workbook Excel
 url: /vi/net/excel-data-import-export/how-to-bind-data-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Bind Dữ liệu trong C# – Tạo Workbook Excel
 
 Bạn đã bao giờ tự hỏi **cách bind dữ liệu** vào một biểu đồ trong C# mà không phải rối bời không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần tạo file Excel một cách lập trình sao cho *trông* giống như những file họ tạo thủ công.  
@@ -188,8 +184,3 @@ Bạn giờ đã có một ví dụ toàn diện, đầu‑tới‑cuối, minh 
 Sẵn sàng cho bước tiếp theo? Hãy thử thêm nhiều series, thử nghiệm với biểu đồ stacked, hoặc tự động tạo báo cáo hàng tháng và gửi email tới các bên liên quan. Khi bạn đã nắm vững nền tảng tự động hoá Excel với Aspose.Cells, không gì là không thể.
 
 Chúc lập trình vui vẻ, và mong các bảng tính của bạn luôn render hoàn hảo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

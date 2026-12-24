@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengekstrak Persamaan Garis Tren Grafik Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -187,11 +180,3 @@ Tentu saja! Anda dapat membuat skrip seluruh alur kerja untuk menangani beberapa
 - **Támogatás**Kérdések esetén látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini, Anda akan siap untuk meningkatkan kemampuan otomatisasi Excel Anda menggunakan Aspose.Cells for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

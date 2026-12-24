@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Speichern der Arbeitsmappe im strikten Open XML-Tabellenkalkulationsformat in .NET
 
 ## Einführung
@@ -94,11 +88,3 @@ Sie können die Dokumentation für detaillierte Anleitungen und API-Referenzen �
 Wenn Sie Fragen haben oder Hilfe benötigen, können Sie das Support-Forum besuchen [Hier](https://forum.aspose.com/c/cells/9).
 ### Kann ich die Arbeitsmappe in verschiedenen Formaten speichern?
 Absolut! Mit Aspose.Cells können Sie Ihre Arbeitsmappe je nach Bedarf in verschiedenen Formaten wie PDF, CSV und mehr speichern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells Java 實作自動篩選“以...開頭”
 
 ## 介紹
@@ -187,11 +180,3 @@ workbook.save(outDir + "outSourceSampleCountryNames.xlsx");
 - **支持：** [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過本指南，您可以開始在 Java 應用程式中使用 Aspose.Cells。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

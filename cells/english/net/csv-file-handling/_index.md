@@ -7,10 +7,6 @@ weight: 26
 url: /net/csv-file-handling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CSV File Handling
 
 ## Introduction
@@ -44,72 +40,65 @@ Finally, once you’ve opened and parsed your CSV files, you’ll want to manipu
 
 Just think of it as throwing a party—you need to know how many guests are arriving, what snacks to prepare, and how to arrange the seating. With Aspose.Cells, you're the host that organizes everything efficiently, ensuring your “data party” runs smoothly! 
 
-For additional insights, feel free to check our detailed tutorials on [opening CSV files]({{< relref "csv-file-opening-csv-files" >}}) and [using preferred parsers]({{< relref "csv-file-opening-csv-files-with-preferred-parser" >}}). Happy coding, and may your CSV handling be ever efficient!
+For additional insights, feel free to check our detailed tutorials on [opening CSV files](csv-file-opening-csv-files/) and [using preferred parsers](csv-file-opening-csv-files-with-preferred-parser/). Happy coding, and may your CSV handling be ever efficient!
 
 ## CSV file handling tutorials
 
-### [How to save workbook as CSV in C# – step‑by‑step guide]({{< relref "how-to-save-workbook-as-csv-in-c-step-by-step-guide" >}})
+### [How to save workbook as CSV in C# – step‑by‑step guide](how-to-save-workbook-as-csv-in-c-step-by-step-guide/)
 
-### [Opening CSV files]({{< relref "csv-file-opening-csv-files" >}})
+### [Opening CSV files](csv-file-opening-csv-files/)
 Learn how to open CSV files using Aspose.Cells for .NET with our comprehensive, step-by-step guide. Master data manipulation.
 
-### [Opening CSV files with preferred parser]({{< relref "csv-file-opening-csv-files-with-preferred-parser" >}})
+### [Opening CSV files with preferred parser](csv-file-opening-csv-files-with-preferred-parser/)
 Learn how to open and parse CSV files with custom parsers in Aspose.Cells for .NET. Handle text and dates effortlessly. Perfect for developers.
 
-### [Save workbook as CSV in C# – Export Excel to CSV]({{< relref "save-workbook-as-csv-in-c-export-excel-to-csv" >}})
+### [Save workbook as CSV in C# – Export Excel to CSV](save-workbook-as-csv-in-c-export-excel-to-csv/)
 Learn how to save a workbook as CSV using C# with Aspose.Cells for .NET. Export Excel data efficiently to CSV format.
 
-### [How to export Excel workbook to CSV with Aspose.Cells in C#]({{< relref "how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c" >}})
+### [How to export Excel workbook to CSV with Aspose.Cells in C#](how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
 Learn how to export an Excel workbook to CSV using Aspose.Cells for .NET in C#, with step‑by‑step instructions.
 
-### [Create new workbook and export to CSV – step‑by‑Step C# guide]({{< relref "create-new-workbook-and-export-to-csv-step-by-step-c-guide" >}})
+### [Create new workbook and export to CSV – step‑by‑Step C# guide](create-new-workbook-and-export-to-csv-step-by-step-c-guide/)
 Learn how to create a new workbook and export it to CSV using Aspose.Cells for .NET with a clear step‑by‑step C# guide.
 
-### [How to create CSV from Excel using Aspose.Cells in C#]({{< relref "how-to-create-csv-from-excel-using-aspose-cells-in-c" >}})
+### [How to create CSV from Excel using Aspose.Cells in C#](how-to-create-csv-from-excel-using-aspose-cells-in-c/)
 Learn how to generate CSV files directly from Excel workbooks using Aspose.Cells for .NET in C#.
 
-### [How to export Excel to CSV in C# with Aspose.Cells]({{< relref "how-to-export-excel-to-csv-in-c-with-aspose-cells" >}})
+### [How to export Excel to CSV in C# with Aspose.Cells](how-to-export-excel-to-csv-in-c-with-aspose-cells/)
 Learn how to export Excel workbooks to CSV using C# with Aspose.Cells, covering options and best practices.
 
-### [Export table to CSV – complete C# guide with custom number formats]({{< relref "export-table-to-csv-complete-c-guide-with-custom-number-form" >}})
+### [Export table to CSV – complete C# guide with custom number formats](export-table-to-csv-complete-c-guide-with-custom-number-form/)
 Learn how to export tables to CSV in C# using Aspose.Cells, including custom number formats for precise data representation.
 
-### [Export Table to CSV in C# – Complete Guide]({{< relref "export-table-to-csv-in-c-complete-guide" >}})
+### [Export Table to CSV in C# – Complete Guide](export-table-to-csv-in-c-complete-guide/)
 Learn how to export tables to CSV using Aspose.Cells for .NET in C#. Follow our step‑by‑step guide for efficient data export.
 
-### [Save Excel as CSV in C# – Complete Guide to Export Xlsx to CSV]({{< relref "save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv" >}})
+### [Save Excel as CSV in C# – Complete Guide to Export Xlsx to CSV](save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
 Learn how to export Excel workbooks to CSV using Aspose.Cells for .NET in C#, covering options and best practices.
 
-### [Save Workbook as CSV – Complete Guide to Export Excel to CSV in C#]({{< relref "save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i" >}})
+### [Save Workbook as CSV – Complete Guide to Export Excel to CSV in C#](save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
 Learn how to export Excel workbooks to CSV format using Aspose.Cells for .NET with step‑by‑step C# examples.
 
-### [Create new workbook in C# – full guide to export excel to cSV]({{< relref "create-new-workbook-in-c-full-guide-to-export-excel-to-csv" >}})
+### [Create new workbook in C# – full guide to export excel to cSV](create-new-workbook-in-c-full-guide-to-export-excel-to-csv/)
 Step-by-step guide to create a new workbook in C# and export Excel data to CSV using Aspose.Cells for .NET.
 
-### [Convert excel workbook to CSV – complete C# guide]({{< relref "convert-excel-workbook-to-csv-complete-c-guide" >}})
+### [Convert excel workbook to CSV – complete C# guide](convert-excel-workbook-to-csv-complete-c-guide/)
 Learn how to convert an Excel workbook to CSV using Aspose.Cells for .NET with a complete C# guide. Efficient and easy conversion.
 
-### [Export table to CSV in C# – Complete Programming Guide]({{< relref "export-table-to-csv-in-c-complete-programming-guide" >}})
+### [Export table to CSV in C# – Complete Programming Guide](export-table-to-csv-in-c-complete-programming-guide/)
 Learn how to export a table to CSV using Aspose.Cells for .NET with a complete C# guide. Efficient and easy export.
 
-### [How to Export CSV from Excel with C# – Complete Guide]({{< relref "how-to-export-csv-from-excel-with-c-complete-guide" >}})
+### [How to Export CSV from Excel with C# – Complete Guide](how-to-export-csv-from-excel-with-c-complete-guide/)
 Learn how to export CSV from Excel using C# with Aspose.Cells for .NET. Follow a complete step‑by‑step guide for efficient data export.
 
-### [Save Workbook as CSV – Complete Guide to Export Excel to CSV with Controlled Digits]({{< relref "save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w" >}})
+### [Save Workbook as CSV – Complete Guide to Export Excel to CSV with Controlled Digits](save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
 Learn how to export Excel workbooks to CSV using Aspose.Cells for .NET, controlling digit precision and formatting for accurate data output.
 
-### [How to save workbook as CSV with precise formatting using Aspose.Cells]({{< relref "how-to-save-workbook-as-csv-with-precise-formatting-using-as" >}})
+### [How to save workbook as CSV with precise formatting using Aspose.Cells](how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
 Learn how to save an Aspose.Cells workbook as CSV while preserving exact formatting, number styles, and data precision.
 
-### [Save Workbook as CSV in C# – Complete Programming Guide]({{< relref "save-workbook-as-csv-in-c-complete-programming-guide" >}})
+### [Save Workbook as CSV in C# – Complete Programming Guide](save-workbook-as-csv-in-c-complete-programming-guide/)
 Learn how to save a workbook as CSV using Aspose.Cells for .NET in C#. Follow a complete programming guide for efficient export.
 
-### [How to save workbook as CSV with custom formatting in C#]({{< relref "how-to-save-workbook-as-csv-with-custom-formatting-in-c" >}})
+### [How to save workbook as CSV with custom formatting in C#](how-to-save-workbook-as-csv-with-custom-formatting-in-c/)
 Learn how to save a workbook as CSV with custom formatting using Aspose.Cells for .NET in C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

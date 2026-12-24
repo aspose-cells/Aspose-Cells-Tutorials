@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akıllı İşaretleyicilerde HTML Özelliğini Kullanın Aspose.Cells .NET
 
 ## giriiş
@@ -91,11 +85,3 @@ Evet, akıllı işaretçileri doğru biçimde biçimlendirdiğiniz sürece herha
 Öncelikle XLS, XLSX ve CSV gibi Excel formatlarıyla çalışır.
 ### Aspose.Cells için müşteri desteği mevcut mu?
 Evet, şuradan desteğe erişebilirsiniz: [Aspose forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

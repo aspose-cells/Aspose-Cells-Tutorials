@@ -20,10 +20,6 @@ title: 如何在 C# 中计算工作簿 – 排序与公式指南
 url: /zh/net/calculation-engine/how-to-calculate-workbook-in-c-sort-formula-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中计算工作簿 – 排序与公式指南
 
 是否曾想过 **如何在不打开 Excel 的情况下计算工作簿** 的数值？你并不孤单。在许多自动化场景中，你需要生成一个 Excel 文件，写入一些数字，对它们进行排序，然后把结果读取回你的 .NET 应用——全部通过代码实现。
@@ -210,8 +206,3 @@ public class WorkbookSorter
 尽情实验——更换数字、修改范围，或链式使用多个公式。自动化的核心在于快速迭代，而现在你已经拥有了坚实的基础。
 
 祝编码愉快，愿你的工作簿始终如你所愿地计算！ 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

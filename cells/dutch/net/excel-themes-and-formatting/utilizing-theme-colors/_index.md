@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thema-kleuren programmatisch gebruiken in Excel
 
 ## Invoering
@@ -125,11 +119,3 @@ Nee, Aspose.Cells werkt onafhankelijk van Excel, zodat u met spreadsheets kunt w
 Ja, u kunt ook aangepaste RGB- of HEX-kleuren instellen, maar door thema-kleuren te gebruiken, bent u verzekerd van compatibiliteit met de vooraf gedefinieerde thema's van Excel.
 ### Hoe krijg ik een gratis proefversie van Aspose.Cells?
 U kunt een gratis proefperiode krijgen van de [Aspose.Cells gratis proefpagina](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να δημιουργήσετε και να αποθηκεύσετε ένα βιβλίο εργασίας Excel χρησιμοποιώντας το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -172,11 +165,3 @@ A5: Επισκεφθείτε την επίσημη τεκμηρίωσή τους
 - **Υποστήριξη**: Συμμετέχετε σε συζητήσεις σχετικά με το [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) για την υποστήριξη της κοινότητας. 
 
 Ξεκινήστε το ταξίδι σας για να δημιουργήσετε δυναμικές λύσεις Excel χρησιμοποιώντας το Aspose.Cells για .NET σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

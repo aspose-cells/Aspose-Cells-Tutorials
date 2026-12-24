@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة مربع الاختيار إلى ورقة العمل في Excel
 
 ## مقدمة
@@ -109,11 +103,3 @@ Aspose.Cells هي مكتبة .NET قوية تسمح للمطورين بإنشا�
 الوثائق الكاملة متاحة [هنا](https://reference.aspose.com/cells/net/).
 ### كيف يمكنني الحصول على الدعم لـ Aspose.Cells؟
 إذا كان لديك أي أسئلة أو تحتاج إلى مساعدة، يمكنك زيارة منتدى دعم Aspose [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

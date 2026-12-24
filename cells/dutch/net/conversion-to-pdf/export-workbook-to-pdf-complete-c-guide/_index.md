@@ -25,10 +25,6 @@ title: Werkmap exporteren naar PDF – Complete C#‑gids
 url: /nl/net/conversion-to-pdf/export-workbook-to-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkmap exporteren naar PDF – Complete C#‑gids
 
 Export workbook to PDF is a common requirement when you need to share reports with stakeholders who may not have Excel installed. In this tutorial we’ll also show you how to **export charts to PowerPoint**, copy a **pivot table worksheet**, and embed fonts so the PDF looks exactly like your on‑screen design.  
@@ -223,8 +219,3 @@ De copy‑operatie omvat de cache, niet de externe verbinding. De pivot werkt no
 
 - **Dynamische gegevensbronnen** – Leer hoe je JSON of een DataTable in Smart Markers kunt voeren voor realtime‑rapportage.  
 - **Geavanceerde PDF‑styling** – Verken `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

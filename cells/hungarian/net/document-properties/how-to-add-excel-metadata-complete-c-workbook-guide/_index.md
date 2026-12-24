@@ -45,10 +45,6 @@ title: Hogyan adjunk hozzá Excel metaadatokat – Teljes C# munkafüzet útmuta
 url: /hu/net/document-properties/how-to-add-excel-metadata-complete-c-workbook-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá Excel metaadatokat – Teljes C# munkafüzet útmutató
 
 Gondolkodtál már azon, **hogyan adjunk hozzá Excel metaadatokat** egy fájlhoz anélkül, hogy manuálisan megnyitnánk a táblázatot? Nem vagy egyedül ezzel a kérdéssel. Sok üzleti alkalmazásban szükség van arra, hogy egy munkafüzetet címkézzünk például projekt‑azonosítóval, tulajdonos nevével vagy verziószámmal, és ezt programozottan megtenni órákat spórol meg az ismétlődő munkában.
@@ -230,8 +226,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Add Excel Worksheet To Existing Workbook C# Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

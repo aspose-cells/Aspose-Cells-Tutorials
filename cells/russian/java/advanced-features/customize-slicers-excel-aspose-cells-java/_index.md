@@ -80,10 +80,6 @@ url: /ru/java/advanced-features/customize-slicers-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение настройки срезов Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -326,11 +322,3 @@ workbook.save("outputChangeSlicerProperties.xlsx", SaveFormat.XLSX);
 - [Сохранить файл Excel Java и обновить срезы с помощью Aspose.Cells для Java](/cells/java/advanced-features/update-slicers-java-excel-aspose-cells/)
 - [Как обновить рабочие книги Excel в Java с помощью Aspose Cells](/cells/java/calculation-engine/how-to-refresh-excel-workbooks-in-java-using-aspose-cells/)
 - [Как использовать Aspose.Cells для Java — добавить кнопку в Excel](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

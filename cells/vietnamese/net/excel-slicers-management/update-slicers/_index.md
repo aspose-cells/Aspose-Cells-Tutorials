@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cập nhật Slicer trong Aspose.Cells .NET
 
 ## Giới thiệu
@@ -111,11 +105,3 @@ Chắc chắn rồi! Bạn có thể lặp lại `Slicers` thu thập và áp d�
 Có, bạn có thể tìm thấy sự hỗ trợ và kết nối với cộng đồng thông qua [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
 ### Tôi có thể lưu bảng tính của mình ở định dạng nào?
 Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm XLS, XLSX, CSV, v.v.!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

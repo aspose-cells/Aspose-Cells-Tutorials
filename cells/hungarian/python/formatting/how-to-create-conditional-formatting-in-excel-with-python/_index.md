@@ -38,10 +38,6 @@ title: Hogyan készítsünk feltételes formázást Excelben Python segítségé
 url: /hu/python/formatting/how-to-create-conditional-formatting-in-excel-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre feltételes formázást Excelben Python segítségével
 
 Ha **feltételes formázást** kell létrehoznod egy Excel‑fájlban Pythonban, ez az útmutató pontosan megmutatja, hogyan teheted meg. Megtanulod, hogyan **hozz létre excel workbook python**‑stílusú munkafüzetet, meghatározod a formázási tartományt, és kiemelsz dátumokat anélkül, hogy elhagynád az IDE‑t.
@@ -210,8 +206,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Create Excel workbook Python date conditional formatting](/cells/english/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
 - [How to apply time period conditional formatting in Excel using Python](/cells/english/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
 - [Create Excel Workbook Python – Full Guide to Styling & Conditional Formatting](/cells/english/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Jak použít WRAPCOLS v Javě – Kompletní příklad WRAPCOLS v Excelu
 url: /cs/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít WRAPCOLS v Javě – Kompletní příklad Excel WRAPCOLS
 
 Už jste se někdy zamysleli **jak použít WRAPCOLS**, když potřebujete převést jednoduché pole na přehlednou tabulku v Excelu? Nejste v tom sami. Mnoho vývojářů narazí na problém, když poprvé uvidí funkci `WRAPCOLS` a pomyslí si: „Jak vlastně zapíšu tento vzorec do buňky z Javy?“ Dobrá zpráva? Je to celkem jednoduché, jakmile znáte správné kroky.
@@ -242,8 +238,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vybrat rozsahy buněk v Excelu pomocí Aspose.Cells pro Java (průvodce 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 - [Jak nastavit aktivní buňku v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Jak vložit řádky do Excel sešitů pomocí Aspose.Cells pro Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

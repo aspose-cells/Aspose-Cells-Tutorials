@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukryj zakładki arkusza kalkulacyjnego
 
 ## Wstęp
@@ -123,11 +117,3 @@ Nie, ukrywanie kart jest specyficzne dla formatów plików Excel, takich jak `.x
 
 ### Czy Aspose.Cells to najlepsze narzędzie do programistycznego manipulowania plikami Excela?  
 Aspose.Cells to jedna z najpotężniejszych bibliotek do manipulowania plikami Excel w .NET. Oferuje szeroki zakres funkcji i działa bez konieczności instalowania programu Microsoft Excel na komputerze.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

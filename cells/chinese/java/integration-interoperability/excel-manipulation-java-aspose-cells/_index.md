@@ -6,12 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 实现 Excel 自动化 - 使用 Aspose.Cells 创建表格和交互式图表
 
 **释放 Java 的强大功能来自动执行 Excel 任务！** 本教程将指导您使用 Aspose.Cells for Java 以编程方式创建专业的 Excel 表格，并根据数据生成动态交互式图表。学习如何简化您的工作流程并增强数据可视化功能。
@@ -286,12 +280,3 @@ public class CreatingExcelTables {
 * **Aspose.Cells for Java文档：** [https://docs.aspose.com/cells/java/](https://docs.aspose.com/cells/java/)
 * **Aspose.Cells for Java API参考：** [https://reference.aspose.com/cells/java](https://reference.aspose.com/cells/java)
 * **Aspose.Cells for Java GitHub 示例：** [https://github.com/aspose-cells/Aspose.Cells-for-Java](https://github.com/aspose-cells/Aspose.Cells-for-Java)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

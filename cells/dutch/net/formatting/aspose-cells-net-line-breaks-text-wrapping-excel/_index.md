@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Regeleinden en tekstomloop implementeren in Excel met Aspose.Cells voor .NET
 
 ## Invoering
@@ -163,11 +156,3 @@ Voor verdere verkenning kunt u experimenteren met verschillende stijlen en forma
 - **Licentie kopen:** Verken licentieopties op hun [aankooppagina](https://purchase.aspose.com/buy).
 - **Gratis proefversie en tijdelijke licentie:** Probeer vrijblijvend functies uit op [Aspose's tijdelijke licentie sectie](https://purchase.aspose.com/temporary-license/).
 - **Steun:** Sluit je aan bij het communityforum voor ondersteuning en discussies met betrekking tot Aspose.Cells op hun [forumpagina](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni diagram létrehozása
 
 ## Bevezetés
@@ -78,7 +72,6 @@ Worksheet worksheet = workbook.Worksheets[0];
 Ez a sor az első munkalapot (0. index) éri el. Az Aspose.Cells lehetővé teszi több munkalap létrehozását, így ennek megfelelően választhatunk.
 
 ## 4. lépés: Mintaadatok hozzáadása a munkalaphoz
-
 
 Miután elkészült a munkalap, itt az ideje, hogy mintaadatokat adjunk a cellákhoz. Egy egyszerű adathalmaz segít a diagramok hatékonyabb vizualizációjában.
 
@@ -173,11 +166,3 @@ Igen, ideiglenes jogosítványt szerezhet be. [ezt a linket](https://purchase.as
 
 ### Hol találok további dokumentációt az Aspose.Cells-ről?
 A teljes dokumentációt megtekintheti [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # البحث عن الحد الأقصى للصفوف والأعمدة التي تدعمها تنسيقات XLS وXLSX
 
 ## مقدمة
@@ -86,12 +80,3 @@ Console.WriteLine("FindMaximumRowsAndColumnsSupportedByXLSAndXLSXFormats execute
 الحد الأقصى لعدد الأعمدة التي يدعمها تنسيق XLSX (Excel 2007 والإصدارات الأحدث) هو 16,384.
 ### هل يمكنني استخدام مكتبة Aspose.Cells for .NET للعمل مع تنسيقات ملفات Excel الأخرى؟
 نعم، تدعم مكتبة Aspose.Cells لـ .NET مجموعة واسعة من تنسيقات ملفات Excel، بما في ذلك XLS وXLSX وODS وغيرها. يمكنك استكشاف [التوثيق](https://reference.aspose.com/cells/net/) للتعرف على الميزات والوظائف المتاحة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

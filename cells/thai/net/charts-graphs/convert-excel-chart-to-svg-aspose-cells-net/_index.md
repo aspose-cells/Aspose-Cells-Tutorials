@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแปลงแผนภูมิ Excel เป็น SVG โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -167,12 +160,3 @@ chart.ToImage(outputDir + "/outputConvertChartToSvgImage.svg", opts);
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มแปลงแผนภูมิ Excel ของคุณเป็น SVG วันนี้และยกระดับทักษะการแสดงภาพข้อมูลของคุณไปสู่อีกระดับ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

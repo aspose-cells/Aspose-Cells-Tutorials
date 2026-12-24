@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bekerja dengan Gaya dan Memformat Objek
 
 ## Bevezetés
@@ -233,11 +227,3 @@ Anda dapat menerapkan berbagai gaya, termasuk pengaturan font, warna, batas, dan
 
 ### Hol találok támogatást az Aspose.Cells-hez?  
 Anda bisa mendapatkan dukungan melalui [Aspose fórum](https://forum.aspose.com/c/cells/9) jika Anda mengalami masalah atau memiliki pertanyaan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

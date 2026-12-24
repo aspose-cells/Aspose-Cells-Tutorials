@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter des signatures numériques à des fichiers Excel avec Aspose.Cells pour Java
 
 ## Introduction
@@ -189,11 +182,3 @@ Vous savez maintenant comment ajouter des signatures numériques à des classeur
 **Prochaines étapes :**
 - Expérimentez avec différents types de certificats
 - Explorez les fonctionnalités supplémentaires fournies par Aspose.Cells pour une manipulation plus avancée des feuilles de calcul
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

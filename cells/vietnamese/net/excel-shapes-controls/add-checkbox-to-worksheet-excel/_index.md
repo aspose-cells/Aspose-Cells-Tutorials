@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm hộp kiểm vào trang tính trong Excel
 
 ## Giới thiệu
@@ -109,11 +103,3 @@ Trong khi bạn có thể sử dụng phiên bản dùng thử miễn phí, bạ
 Tài liệu đầy đủ có sẵn [đây](https://reference.aspose.com/cells/net/).
 ### Tôi có thể nhận được hỗ trợ cho Aspose.Cells như thế nào?
 Nếu bạn có bất kỳ câu hỏi nào hoặc cần hỗ trợ, bạn có thể truy cập diễn đàn hỗ trợ Aspose [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

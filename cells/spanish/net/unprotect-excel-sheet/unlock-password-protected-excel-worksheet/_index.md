@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Desbloquear hoja de cálculo de Excel protegida con contraseña
 
 ## Introducción
@@ -154,11 +148,3 @@ Puedes instalarlo a través de NuGet o descargarlo directamente desde [aquí](ht
 
 ### ¿Dónde puedo obtener soporte para Aspose.Cells?  
 Puede encontrar apoyo impulsado por la comunidad en [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

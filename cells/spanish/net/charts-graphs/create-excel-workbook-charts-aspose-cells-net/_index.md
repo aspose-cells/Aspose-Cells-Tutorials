@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.Cells .NET: Creando un libro de Excel con gráficos y datos
 
 ## Introducción
@@ -214,11 +207,3 @@ A5: Uso `PlotArea.Area.FillFormat.ImageData` propiedad, asegurándose de proporc
 ## Recursos
 - **Documentación**: [Referencia de Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Descargar**: [Obtenga la última versión](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Преобразование markdown в таблицу в Java – по
 url: /ru/java/excel-import-export/convert-markdown-to-spreadsheet-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование markdown в электронную таблицу в Java – пошаговое руководство
 
 Если вам нужно **преобразовать markdown в электронную таблицу** программно, это руководство покажет вам, как это сделать. Вы увидите полный пример на Java, который импортирует файл Markdown напрямую в книгу Excel, а затем сохраняет результат в файл `.xlsx`.
@@ -265,8 +261,3 @@ class MarkdownExcelConverterTest {
 - [Как загрузить Markdown в Excel – импортировать файл Markdown с помощью Aspose.Cells](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
 - [Как загрузить и сохранить Excel как Markdown с помощью Aspose.Cells for Java](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
 - [Создание книги Excel с использованием Aspose.Cells в Java: пошаговое руководство](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

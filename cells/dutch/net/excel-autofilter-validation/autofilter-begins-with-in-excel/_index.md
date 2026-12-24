@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Autofilter begint met in Excel
 
 ## Invoering
@@ -155,11 +149,3 @@ U kunt gegevens filteren op waarde, voorwaarde (zoals begint met of eindigt met)
 
 ### Waar kan ik meer informatie vinden over Aspose.Cells voor .NET?  
 U kunt de documentatie raadplegen [hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

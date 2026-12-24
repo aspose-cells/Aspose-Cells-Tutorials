@@ -33,10 +33,6 @@ title: 在 Python 中创建带条件格式的 Excel 工作簿
 url: /zh/python/formatting/create-excel-workbook-in-python-with-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中创建带条件格式的 Excel 工作簿
 
 如果您需要 **create Excel workbook python** 来完成报告任务，本指南将向您展示如何生成工作簿并应用条件格式规则，以突出显示昨天的日期。您将看到完整的代码、每行代码的作用以及如何将解决方案适配到其他日期范围。
@@ -223,8 +219,6 @@ print(f"Workbook saved to {output_path}")
 
 如果您想在不打开 Excel 的情况下确认格式，可以在保存后检查单元格的样式：
 
-
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方案。
@@ -232,8 +226,3 @@ print(f"Workbook saved to {output_path}")
 - [Excel 自动化：使用 Aspose.Cells for .NET 创建工作簿并添加 ListBox](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [使用 Aspose.Cells for Java 创建 Excel 工作簿并添加标签](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [Excel 自动化 创建工作簿 添加 ListBox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

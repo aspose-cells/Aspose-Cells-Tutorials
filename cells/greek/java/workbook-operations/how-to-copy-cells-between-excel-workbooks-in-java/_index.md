@@ -62,10 +62,6 @@ title: Πώς να αντιγράψετε κελιά μεταξύ βιβλίων
 url: /el/java/workbook-operations/how-to-copy-cells-between-excel-workbooks-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αντιγράψετε κελιά μεταξύ βιβλίων εργασίας Excel σε Java
 
 Αν χρειάζεστε **copy cells** από ένα βιβλίο εργασίας Excel σε άλλο χρησιμοποιώντας Java, αυτός ο οδηγός σας δείχνει έναν αξιόπιστο τρόπο για να το κάνετε. Θα μάθετε πώς να **load Excel workbook Java**, να αντιγράψετε μια περιοχή που μπορεί να περιέχει pivot table, και τελικά να **save workbook file** με τα αντιγραμμένα δεδομένα.
@@ -280,8 +276,3 @@ destWb.save("dest.pdf");
 - [Save New Workbook in Java – Copy Range Between Workbooks Tutorial](/cells/english/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
 - [How to copy pivot tables between Excel workbooks in Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
 - [How to copy range in Java – Copy Pivot Table with Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

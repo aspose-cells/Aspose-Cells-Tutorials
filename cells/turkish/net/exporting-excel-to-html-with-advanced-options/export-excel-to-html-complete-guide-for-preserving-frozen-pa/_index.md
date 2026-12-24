@@ -73,10 +73,6 @@ title: Excel'i HTML'ye Dışa Aktarma – Dondurulmuş Bölmeleri Koruma İçin 
 url: /tr/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-complete-guide-for-preserving-frozen-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i HTML'ye Dışa Aktarma – Dondurulmuş Bölmeleri Korumak İçin Tam Kılavuz
 
 Hiç **Excel'i HTML'ye dışa aktarmak** istediğinizde dondurulmuş satırların tarayıcıda kaybolacağından endişe ettiniz mi? Tek başınıza değilsiniz. Birçok raporlama panosunda, en üstteki başlık satırları kaydırma sırasında görünür kalır ve bu davranışın kaybolması UI'nın bozuk hissettirmesine yol açar. İyi haber? Birkaç C# satırıyla **xlsx'yi html'ye dönüştürebilir**, dondurulmuş bölmeleri koruyabilir ve temiz, tarayıcıya hazır bir dosya elde edebilirsiniz.
@@ -322,8 +318,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayalı olarak 
 - [Export Excel to HTML in .NET with Aspose.Cells: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

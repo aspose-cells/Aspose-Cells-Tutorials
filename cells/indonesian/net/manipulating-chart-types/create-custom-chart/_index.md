@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Bagan Kustom
 
 ## Bevezetés
@@ -78,7 +72,6 @@ Worksheet worksheet = workbook.Worksheets[0];
 Baris ini mengakses lembar kerja pertama (indeks 0). Aspose.Cells memungkinkan Anda memiliki beberapa lembar kerja, sehingga Anda dapat memilihnya sesuai kebutuhan.
 
 ## Langkah 4: Menambahkan Data Sampel ke Lembar Kerja
-
 
 Setelah lembar kerja siap, sekarang saatnya menambahkan beberapa contoh data ke sel Anda. Kumpulan data sederhana akan membantu kita memvisualisasikan melalui diagram dengan lebih efektif.
 
@@ -173,11 +166,3 @@ Ya, Anda bisa mendapatkan lisensi sementara dari [ezt a linket](https://purchase
 
 ### Hol találok további dokumentációt az Aspose.Cells-ről?
 Anda dapat menjelajahi dokumentasi lengkapnya [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

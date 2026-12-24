@@ -58,10 +58,6 @@ title: Criar nova pasta de trabalho Aspose – adicionar propriedade personaliza
 url: /pt/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar nova pasta de trabalho Aspose – adicionar propriedade personalizada Excel e salvar como XLSB
 
 Se você precisa **criar nova pasta de trabalho Aspose** em uma aplicação Java, este guia mostra exatamente como fazer isso. Você aprenderá a **adicionar propriedade personalizada Excel**, recuperar o valor e **salvar a pasta de trabalho como XLSB** sem perder nenhum metadado.
@@ -230,8 +226,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 - [Criar e salvar pasta de trabalho Excel Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Como criar e salvar uma pasta de trabalho Excel como SVG usando Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Criar pasta de trabalho Excel e adicionar rótulos com Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

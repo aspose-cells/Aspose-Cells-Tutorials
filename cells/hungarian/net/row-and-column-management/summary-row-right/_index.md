@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Összefoglaló sor létrehozása jobbra az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -94,11 +88,3 @@ Az Aspose.Cells különféle Excel formátumokkal tud dolgozni, beleértve az XL
 Támogatást kaphatsz, ha ellátogatsz a következő oldalra: [Aspose.Cells támogatói fórum](https://forum.aspose.com/c/cells/9).
 ### Létrehozhatok diagramokat az Aspose.Cells segítségével?
 Abszolút! Az Aspose.Cells széles körű diagramok létrehozását támogatja, lehetővé téve az adatok hatékony vizualizációját.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

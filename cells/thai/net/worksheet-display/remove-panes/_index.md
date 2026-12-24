@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบบานหน้าต่างออกจากเวิร์กชีตโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -79,11 +73,3 @@ Aspose.Cells รองรับรูปแบบต่างๆ มากมา
 คุณสามารถเยี่ยมชม [ฟอรั่มสนับสนุน Aspose.Cells](https://forum.aspose.com/c/cells/9) เพื่อถามคำถามและรับความช่วยเหลือจากผู้เชี่ยวชาญ
 ### Aspose.Cells ทำงานร่วมกับ .NET Core ได้หรือไม่  
 ใช่ Aspose.Cells เข้ากันได้กับ .NET Core และ .NET Framework จึงทำให้มีความยืดหยุ่นกับการตั้งค่าโปรเจ็กต์ต่างๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Vollständige Berechnung erzwingen und Excel‑Arbeitsmappe dynamisch lad
 url: /de/java/calculation-engine/force-full-calculation-and-load-excel-workbook-dynamically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vollständige Berechnung erzwingen und Excel‑Arbeitsmappe dynamisch laden
 
 Wenn Sie beim Arbeiten mit Excel-Dateien in C# **die vollständige Berechnung erzwingen** müssen, zeigt Ihnen dieses Handbuch genau, wie Sie dies mit Aspose.Cells tun können. Unabhängig davon, ob Ihre Arbeitsmappe dynamische Array‑Formeln, volatile Funktionen oder benutzerlogikähnliche VBA‑Logik enthält, garantiert eine vollständige Neuberechnung, dass jede Zelle die neuesten Daten widerspiegelt.
@@ -197,8 +193,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man die Formelb berechnung in Java mit Aspose.Cells erzwingt](/cells/english/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
 - [Wie man eine Excel‑Arbeitsmappe ohne definierte Namen mit Aspose.Cells für .NET lädt](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Wie man die Formelb berechnung erzwingt und Lambda in Excel mit C# verwendet](/cells/english/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

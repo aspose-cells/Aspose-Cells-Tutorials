@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Markieren Sie sich überschneidende Bereiche in Excel mit Aspose.Cells .NET
 
 ## Einführung
@@ -166,11 +159,3 @@ Sie beherrschen nun das Erkennen und Hervorheben sich überschneidender Bereiche
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Jetzt sind Sie an der Reihe, diese Lösung zu implementieren und Ihre Excel-Tabellenverwaltung mit Aspose.Cells zu verbessern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

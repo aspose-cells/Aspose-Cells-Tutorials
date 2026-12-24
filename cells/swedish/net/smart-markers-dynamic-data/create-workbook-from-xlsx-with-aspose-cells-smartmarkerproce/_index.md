@@ -42,10 +42,6 @@ title: Skapa arbetsbok från XLSX med Aspose.Cells SmartMarkerProcessor
 url: /sv/net/smart-markers-dynamic-data/create-workbook-from-xlsx-with-aspose-cells-smartmarkerproce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa arbetsbok från XLSX med Aspose.Cells SmartMarkerProcessor
 
 Har du någonsin behövt **skapa arbetsbok från XLSX** men varit osäker på vilket API‑anrop du ska börja med? Du är inte ensam—de flesta utvecklare stöter på den muren när de går från en enkel filinläsning till en fullfjädrad mallmotor.  
@@ -212,8 +208,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar och sparar en Excel‑arbetsbok som ODS med Aspose.Cells för .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Hur man skapar arbetsboksomfattande namngivna områden i Excel med Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Excel‑automation: Skapa en arbetsbok och lägg till en ListBox med Aspose.Cells för .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

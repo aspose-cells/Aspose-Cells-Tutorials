@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beheer benoemde bereikformules in de Duitse landinstelling met Aspose.Cells Java
 
 ## Invoering
@@ -163,11 +156,3 @@ Als u uw vaardigheden verder wilt ontwikkelen, kunt u de geavanceerdere functies
 - **Aankoop**: Overweeg een volledige licentie aan te schaffen voor uitgebreid gebruik op [Aspose Aankoop](https://purchase.aspose.com/buy).
 - **Gratis proefversie en tijdelijke licentie**: Test functies met een [gratis proefperiode](https://releases.aspose.com/cells/java/) of een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Word lid van de community en ontvang ondersteuning op [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

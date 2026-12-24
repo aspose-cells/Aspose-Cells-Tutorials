@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ซ่อนแผ่นงาน Excel โดยใช้ Aspose.Cells Java: คำแนะนำทีละขั้นตอน
 
 การจัดการสเปรดชีตถือเป็นสิ่งสำคัญในสภาพแวดล้อมที่ขับเคลื่อนด้วยข้อมูลในปัจจุบัน ไม่ว่าคุณจะเป็นผู้จัดการสำนักงานหรือผู้พัฒนาซอฟต์แวร์ก็ตาม บางครั้งข้อมูลบางอย่างในไฟล์ Excel จำเป็นต้องซ่อนไว้ด้วยเหตุผลด้านความปลอดภัยหรือความเรียบง่าย คู่มือนี้จะแนะนำคุณเกี่ยวกับการซ่อนเวิร์กชีตในไฟล์ Excel โดยใช้ Aspose.Cells Java ซึ่งจะช่วยให้คุณมีเครื่องมือและเทคนิคอันทรงพลัง
@@ -145,11 +138,3 @@ workbook.save(outDir + "/HideUnhideWorksheet_out.xls");
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/cells/java/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

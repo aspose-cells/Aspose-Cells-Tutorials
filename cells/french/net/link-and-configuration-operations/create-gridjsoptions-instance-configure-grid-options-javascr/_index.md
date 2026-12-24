@@ -54,10 +54,6 @@ title: Créer une instance GridJsOptions – Configurer les options de la grille
 url: /fr/net/link-and-configuration-operations/create-gridjsoptions-instance-configure-grid-options-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une instance GridJsOptions – Configurer les options de grille JavaScript
 
 Vous vous êtes déjà demandé comment **créer une instance GridJsOptions** sans fouiller dans des docs éparses ? Vous n'êtes pas le seul. Lorsque vous avez besoin d'un tableau élégant et triable sur une page web, maîtriser la façon de **configurer les options de grille JavaScript** est la première étape vers une interface soignée.
@@ -246,8 +242,3 @@ Vous avez un cas d’utilisation qui vous pose problème ? Laissez un commenta
 - [Comment créer et configurer des classeurs Excel avec Aspose.Cells .NET : guide étape par étape](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Comment créer et styliser des tableaux Excel avec Aspose.Cells pour .NET | guide étape par étape](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
 - [Comment créer et formater des cellules Excel avec Aspose.Cells pour Java : guide étape par étape](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

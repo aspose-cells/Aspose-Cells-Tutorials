@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 빈 워크시트를 PNG 이미지로 렌더링하는 방법
 
 ## 소개
@@ -160,12 +153,3 @@ Aspose.Cells for .NET을 사용하여 빈 워크시트를 PNG 이미지로 렌�
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 다음 자료를 활용하여 Aspose.Cells for .NET에 대한 이해와 활용 능력을 심화하세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

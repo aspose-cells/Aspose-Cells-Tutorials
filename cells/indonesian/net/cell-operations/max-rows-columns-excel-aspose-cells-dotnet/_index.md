@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Temukan Jumlah Baris & Kolom Maksimum di Excel Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -172,11 +165,3 @@ Meskipun Aspose.Cells sangat efisien, kumpulan data yang sangat besar mungkin ma
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)
 - **Letöltés:** [Dapatkan Rilisan Terbaru](https://releases.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

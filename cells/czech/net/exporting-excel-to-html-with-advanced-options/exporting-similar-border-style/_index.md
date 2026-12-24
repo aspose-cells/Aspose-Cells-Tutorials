@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export podobného stylu ohraničení programově v Excelu
 
 ## Zavedení
@@ -90,11 +84,3 @@ Ano! Aspose.Cells podporuje více formátů, jako například XLSX, CSV, PDF a d
 Podpora je k dispozici prostřednictvím [Fórum Aspose](https://forum.aspose.com/c/cells/9) za pomoc komunitě.
 ### Jak si stáhnu Aspose.Cells?
 Můžete si ho stáhnout přímo z [Stránka s vydáními Aspose.Cells](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

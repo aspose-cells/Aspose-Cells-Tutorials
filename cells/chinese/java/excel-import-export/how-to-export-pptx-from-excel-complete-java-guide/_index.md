@@ -48,10 +48,6 @@ title: 如何从Excel导出PPTX——完整Java指南
 url: /zh/java/excel-import-export/how-to-export-pptx-from-excel-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何从 Excel 导出 PPTX – 完整 Java 指南
 
 是否曾想过 **如何直接从 Excel 工作簿导出 pptx** 且保持可编辑性？你并不是唯一有此需求的人。许多开发者在需要将电子表格即时转换为演示幻灯片时会遇到瓶颈，尤其是当图表和形状必须保持可编辑时。在本教程中，我们将通过 Aspose.Cells 与 Aspose.Slides 的实用方案，逐步演示 **如何导出 pptx** 并保留原始布局。
@@ -261,8 +257,3 @@ public class ExportShapesToPptx {
 - [Export Excel Print Area to HTML with Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)（将 Excel 打印区域导出为 HTML）
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)（使用 Aspose.Cells Java 创建并导出 Excel 为 HTML）
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)（创建带趋势线的 Excel 图表并导出为图片）
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

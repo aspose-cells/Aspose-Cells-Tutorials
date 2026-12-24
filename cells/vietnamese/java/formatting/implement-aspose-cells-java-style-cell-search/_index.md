@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Triển khai Aspose.Cells cho Java: Làm chủ tìm kiếm ô dựa trên kiểu trong Excel
 
 ## Giới thiệu
@@ -191,12 +184,3 @@ A4: Đảm bảo rằng các kiểu ô khớp chính xác và bảng tính đư�
 A5: Sử dụng `save()` phương pháp trên một `Workbook` đối tượng, chỉ định đường dẫn đầu ra.
 
 Để biết thêm tài nguyên, bạn có thể truy cập [Tài liệu chính thức của Aspose](https://reference.aspose.com/cells/java/)hoặc nếu bạn có câu hỏi cụ thể, hãy liên hệ với họ [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9). Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

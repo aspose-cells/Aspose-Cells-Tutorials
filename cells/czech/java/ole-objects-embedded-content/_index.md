@@ -5,13 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Výukové programy pro objekty OLE v Excelu a vložený obsah v Aspose.Cells v Javě
 
 Zvládněte složité komponenty dokumentů s našimi tutoriály Aspose.Cells pro objekty OLE a vložený obsah v Javě. Tyto podrobné návody ukazují, jak vkládat, extrahovat a manipulovat s vloženými objekty, spravovat propojené soubory a programově pracovat se složenými dokumenty. Každý tutoriál obsahuje funkční příklady kódu v Javě, které ukazují, jak implementovat bohaté dokumenty Excelu obsahující vložený obsah z různých zdrojů a vylepšit tak vaše tabulky o multimediální a interaktivní prvky.
@@ -22,7 +15,6 @@ Zvládněte složité komponenty dokumentů s našimi tutoriály Aspose.Cells pr
 - Podrobná implementace s kompletními příklady kódu
 - Nejlepší postupy a optimalizační techniky
 - Řešení běžných problémů s objekty OLE a vloženým obsahem
-
 
 ## Dostupné tutoriály
 
@@ -57,12 +49,3 @@ Naučte se, jak vložit písma do souborů při exportu do HTML, XPS a OLE pomoc
 - [Stáhněte si Aspose.Cells pro Javu](https://releases.aspose.com/cells/java/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

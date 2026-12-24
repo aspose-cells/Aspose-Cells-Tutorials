@@ -69,10 +69,6 @@ url: /zh/java/cell-operations/aspose-cells-java-cell-index-to-name-conversion/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells for Java 将单元格索引转换为名称
 
 ## 简介
@@ -261,11 +257,3 @@ public class IndexToName {
 - [通过索引访问 Aspose.Cells for Java 中的 Excel 单元格：综合指南](/cells/java/cell-operations/aspose-cells-java-access-cells-by-index/)
 - [使用 Aspose.Cells Java 转换 Excel 单元格行列索引](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 将 CSV 转换为 Excel – 工作簿与单元格操作指南](/cells/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

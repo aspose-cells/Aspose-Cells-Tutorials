@@ -69,12 +69,6 @@ url: /vi/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tự Động Hóa Các Smart Marker trong Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -231,16 +225,8 @@ A: Mặc dù Aspose.Cells xử lý các tệp lớn một cách hiệu quả, b�
 **Kiểm tra với:** Aspose.Cells 25.3 for Java  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Làm chủ Aspose.Cells cho Java: Tải và Lưu Tệp Excel Hiệu Quả](/cells/java/workbook-operations/aspose-cells-java-load-save-excel-files/)
 - [Làm chủ Aspose.Cells Java: Triển khai Smart Markers & Công thức cho Tự động hóa Excel](/cells/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [Tạo Báo cáo Excel Động bằng Aspose.Cells Java và Smart Markers](/cells/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

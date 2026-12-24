@@ -46,10 +46,6 @@ title: 在 SVG 中嵌入字体并使用 C# 将 Excel 导出到 PowerPoint
 url: /zh/net/converting-excel-files-to-other-formats/embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中将字体嵌入 SVG 并将 Excel 导出为 PowerPoint
 
 如果您需要在使用 C# 处理 Excel 文件时 **在 SVG 中嵌入字体**，本指南将为您展示一个完整的端到端解决方案。您还将学习如何 **将 Excel 导出为 PowerPoint**、**将工作簿保存为 SVG**，以及使用 Aspose.Cells for .NET **从 JSON 填充 Excel**。
@@ -227,8 +223,6 @@ Smart Marker 会扫描模板中 `${}` 包围的占位符。当 `RepeatWorksheet`
 
 下面是一个最小的控制台应用程序，演示了所有四个场景的完整可执行文件。调整文件路径后即可运行。
 
-
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖了与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
@@ -236,8 +230,3 @@ Smart Marker 会扫描模板中 `${}` 包围的占位符。当 `RepeatWorksheet`
 - [在将 Excel 文件转换为 SVG 和 PowerPoint 时如何在 SVG 中嵌入字体](/cells/english/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
 - [使用 Aspose.Cells for .NET 将 Excel 工作簿保存为带自定义字体的 PDF](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [在 HTML 中嵌入字体 – 使用 Aspose.Cells 将 Excel 工作簿导出为 HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

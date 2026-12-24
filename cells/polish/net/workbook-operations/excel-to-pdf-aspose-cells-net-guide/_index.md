@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konwersja Excela do PDF za pomocą Aspose.Cells .NET: Przewodnik krok po kroku
 
 ## Wstęp
@@ -175,11 +168,3 @@ Poznaj zaawansowane funkcje, takie jak stylizowanie komórek i zarządzanie typa
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Włączając Aspose.Cells do swoich projektów, odblokowujesz potężne możliwości przetwarzania dokumentów. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

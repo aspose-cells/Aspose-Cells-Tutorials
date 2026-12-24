@@ -70,10 +70,6 @@ title: C#'ta Excel sayıları nasıl yuvarlanır – tam programlama rehberi
 url: /tr/net/number-and-display-formats-in-excel/how-to-round-excel-numbers-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Excel sayıları nasıl yuvarlanır – tam programlama rehberi
 
 Eğer otomatik bir iş akışında **Excel sayıları nasıl yuvarlanır** sorusuna yanıt arıyorsanız, bu kılavuz tam adımları gösterir. Aspose.Cells for .NET kullanarak **Excel çalışma kitabını C# ile yükleyebilir**, **Excel'in** tutması gereken **önemli basamak sayısını** tanımlayabilir ve ardından **Excel'i hassasiyetle dışa aktararak** yeni bir dosyaya kaydedebilirsiniz.  
@@ -256,17 +252,10 @@ Farklı `SignificantDigits` değerleriyle deneyler yapın, kodu bir web API'sine
 
 *Artık Excel sayıları programatik olarak yuvarlamayı başarıyla öğrendiniz. Deseni uygulayın, hassasiyeti gerektiği gibi ayarlayın ve tüm .NET projelerinizde güvenilir sayısal çıktının tadını çıkarın.*
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [How to Load HTML into Excel with Aspose.Cells for .NET: A Precision Guide](/cells/english/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

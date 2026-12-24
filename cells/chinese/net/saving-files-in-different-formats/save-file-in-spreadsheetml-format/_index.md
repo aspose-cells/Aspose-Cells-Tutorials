@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以 SpreadsheetML 格式保存文件
 
 ## 介绍
@@ -75,11 +69,3 @@ SpreadsheetML 是一种基于 XML 的文件格式，用于表示 Excel 电子表
 Aspose.Cells主要支持.NET语言，包括C#和VB.NET。
 ### 我可以在哪里找到更多资源和支持？
 您可以访问完整的 [文档](https://reference.aspose.com/cells/net/)或寻求帮助 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

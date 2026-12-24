@@ -60,12 +60,6 @@ url: /th/java/charts-graphs/aspose-cells-java-pivot-charts-excel-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวอย่างแผนภูมิ Aspose Cells: เชี่ยวชาญแผนภูมิ Pivot ใน Java
 
 ในโลกที่ขับเคลื่อนด้วยข้อมูลในปัจจุบัน การเปลี่ยนตัวเลขดิบให้เป็นภาพเชิงวิชวลที่ชัดเจนเป็นสิ่งสำคัญ บทเรียนนี้จะแสดง **aspose cells chart example** ที่คุณต้องการเพื่อสร้างแผนภูมิ Pivot แบบไดนามิกใน Excel ด้วย Java เมื่อจบคู่มือคุณจะสามารถโหลดเวิร์กบุ๊ก, เพิ่มแผ่นแผนภูมิที่แยกออกมา, ผูกตาราง Pivot, และส่งออกผลลัพธ์—ทั้งหมดด้วยเพียงไม่กี่บรรทัดของโค้ด
@@ -295,10 +289,3 @@ Workbook workbook = new Workbook(dataDir + "/pivotTable_test.xls");
 - [Mastering Pivot Tables in Excel using Aspose.Cells for Java: A Comprehensive Guide to Data Analysis](/cells/java/data-analysis/excel-pivot-tables-aspose-cells-java-tutorial/)  
 - [Create a Workbook & Add Charts with Aspose.Cells for Java: A Comprehensive Guide](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)  
 - [Excel Chart Customization in Java: Mastering Aspose.Cells for Seamless Data Visualization](/cells/java/charts-graphs/excel-chart-customization-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

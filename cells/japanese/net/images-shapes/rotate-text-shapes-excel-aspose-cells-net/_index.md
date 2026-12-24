@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel で図形を含むテキストを回転する方法
 
 ## 導入
@@ -138,11 +131,3 @@ A: 訪問 [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/n
 - **サポート**ご質問がある場合は、サポートフォーラムをご覧ください。 [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
 
 今すぐ Aspose.Cells for .NET を活用して Excel ドキュメントを強化し、データ プレゼンテーションの新しい可能性を発見しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

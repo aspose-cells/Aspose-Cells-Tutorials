@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Contrôler la largeur de la barre d'onglets dans une feuille de calcul à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -86,12 +80,3 @@ Aspose.Cells cible principalement les langages .NET, mais dispose de bibliothèq
 Paramètre `ShowTabs` La valeur false masquera tous les onglets de feuille du classeur, ce qui peut améliorer la présentation visuelle si vous n'en avez pas besoin.
 ### Comment obtenir une assistance technique pour Aspose.Cells ?
 Vous pouvez demander de l'aide en visitant le [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de C#: Eliminar hoja de cálculo de Excel por índice
 
 ## Introducción
@@ -135,11 +129,3 @@ Si no ha guardado el libro después de eliminarlo, puede simplemente volver a ab
 
 ### ¿Dónde puedo encontrar documentación más detallada sobre Aspose.Cells?
 Puedes consultar la documentación [aquí](https://reference.aspose.com/cells/net/) para guías completas y funciones adicionales.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

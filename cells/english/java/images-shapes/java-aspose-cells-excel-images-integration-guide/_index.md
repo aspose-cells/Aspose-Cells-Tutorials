@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create an Excel Workbook with Aspose.Cells and Images in Java
 
 ## Introduction
@@ -212,12 +205,3 @@ When working with Aspose.Cells and handling large datasets or numerous images, c
 ## Conclusion
 
 By following this guide, you've learned how to integrate images into Excel workbooks using Java and Aspose.Cells. This technique is invaluable for enhancing reports and presentations with visual content.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

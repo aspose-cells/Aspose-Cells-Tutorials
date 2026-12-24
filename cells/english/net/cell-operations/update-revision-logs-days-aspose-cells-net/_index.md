@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Update Days Preserving History of Revision Logs in Shared Workbooks using Aspose.Cells .NET
 
 ## Introduction
@@ -180,11 +173,3 @@ By following this guide, you've learned how to efficiently manage revision logs 
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 By following this comprehensive guide, you'll be well-equipped to manage revision logs in shared workbooks effectively using Aspose.Cells for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

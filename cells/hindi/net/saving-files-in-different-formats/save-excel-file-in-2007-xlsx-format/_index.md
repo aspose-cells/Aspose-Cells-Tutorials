@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल फ़ाइल को 2007 xlsx प्रारूप में सहेजें
 
 ## परिचय
@@ -67,11 +61,3 @@ Aspose.Cells एक निःशुल्क परीक्षण प्रद�
 हां, आप Aspose.Cells का उपयोग केवल Visual Studio में ही नहीं, बल्कि किसी भी .NET-संगत वातावरण में कर सकते हैं।
 ### मैं Aspose.Cells के लिए समर्थन कैसे प्राप्त करूं?
 आप सामुदायिक सहायता तक पहुंच सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

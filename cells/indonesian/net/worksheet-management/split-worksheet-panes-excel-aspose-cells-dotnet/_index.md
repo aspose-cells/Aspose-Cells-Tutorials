@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan oszthatjuk fel a munkalap ablaktábláit Excelben az Aspose.Cells .NET használatával
 
 **Adatelemzés fejlesztése munkalap-panelek felosztásával az Aspose.Cells for .NET segítségével**
@@ -181,11 +174,3 @@ Optimalizálja a teljesítményt a felosztások számának korlátozásával és
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Indulj el az utazásodra az Aspose.Cells for .NET segítségével, és forradalmasítsd az Excel-adatok kezelésének módját!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

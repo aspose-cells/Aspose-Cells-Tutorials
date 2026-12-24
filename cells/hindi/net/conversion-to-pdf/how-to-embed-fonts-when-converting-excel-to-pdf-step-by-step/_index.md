@@ -67,10 +67,6 @@ title: Excel को PDF में बदलते समय फ़ॉन्ट �
 url: /hi/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को PDF में बदलते समय फ़ॉन्ट एम्बेड कैसे करें – पूर्ण ट्यूटोरियल
 
 Ever wondered **Excel को PDF में बदलते समय फ़ॉन्ट एम्बेड कैसे करें** so the output looks exactly like the original spreadsheet? You’re not alone—missing or substituted fonts are a common headache, especially when you share PDFs with colleagues who don’t have the same typefaces installed. In this guide we’ll walk through a concise, fully‑working solution that not only **Excel को PDF में बदलें** but also guarantees that the fonts travel with the file.  
@@ -235,8 +231,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Cells for .NET का उपयोग करके कस्टम फ़ॉन्ट्स के साथ Excel वर्कबुक को PDF में सहेजें](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Excel वर्कबुक PDF कस्टम फ़ॉन्ट्स Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Excel वर्कबुक PDF कस्टम फ़ॉन्ट्स Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra hantering av frågetabeller i Excel med Aspose.Cells i Java
 
 Att effektivt hantera frågetabeller i Excel-filer är avgörande för utvecklare som arbetar med dynamiska datakällor eller automatiserar rapportgenerering. Den här handledningen guidar dig genom processen att läsa och skriva Excel-frågetabeller med Aspose.Cells för Java, vilket förbättrar dina datahanteringsfärdigheter.
@@ -199,11 +192,3 @@ Du har nu utforskat hur man läser, modifierar och skriver Excel-frågetabeller 
 - **Tillfällig licens:** Hämta den via [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Lycka till med kodningen och njut av att hantera Excel-data som ett proffs med Aspose.Cells för Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός αυτόματων μονάδων άξονα γραφήματος όπως το Microsoft Excel
 
 ## Εισαγωγή
@@ -160,11 +154,3 @@ Console.WriteLine("HandleAutomaticUnitsOfChartAxisLikeMicrosoftExcel executed su
 
 ### Πού μπορώ να βρω υποστήριξη αν αντιμετωπίσω κάποιο πρόβλημα;
 Μπορείτε να ζητήσετε βοήθεια από την κοινότητα Aspose [εδώ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

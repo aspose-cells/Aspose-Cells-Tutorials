@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fonctionnalités de mise en page de la feuille de calcul
 
 ## Introduction
@@ -82,11 +76,3 @@ Découvrez comment définir la zone d'impression dans une feuille de calcul Exce
 Découvrez comment améliorer la qualité d'impression des feuilles de calcul dans Aspose.Cells pour .NET grâce à ce guide facile à suivre. Idéal pour gérer efficacement vos documents Excel.
 ### [Implémenter le titre imprimé dans la feuille de calcul](./implement-print-title/)
 Apprenez à implémenter des titres imprimés dans des feuilles de calcul Excel avec Aspose.Cells pour .NET à l'aide de ce didacticiel simple étape par étape.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

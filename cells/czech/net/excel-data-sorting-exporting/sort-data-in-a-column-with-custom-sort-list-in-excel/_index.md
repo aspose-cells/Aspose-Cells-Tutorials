@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seřazení dat ve sloupci s vlastním seznamem řazení v Excelu
 
 ## Zavedení
@@ -144,11 +138,3 @@ Rozhodně! Pokud chcete vyzkoušet všechny funkce knihovny bez omezení, může
 
 ### Mohu si stáhnout příklady nebo dokumentaci k Aspose.Cells?
 Ano! Aspose poskytuje rozsáhlou dokumentaci a vzorové projekty, které vám mohou velmi pomoci. Podívejte se na [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

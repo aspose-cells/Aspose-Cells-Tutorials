@@ -12,12 +12,6 @@ url: /ko/java/advanced-features/update-slicers-java-excel-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Excel 파일 저장 및 Aspose.Cells for Java를 사용한 슬라이서 업데이트 방법
 
 ## 소개
@@ -251,11 +245,3 @@ A: `WorkbookSettings.setMemorySetting(MemorySetting.MEMORY_PREFERENCE)`를 활�
 **마지막 업데이트:** 2026-02-27  
 **테스트 환경:** Aspose.Cells for Java 25.3  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: C#で和暦日付を解析する – 完全ガイド
 url: /ja/net/data-loading-and-parsing/parse-japanese-era-date-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で和暦日付をパースする – 完全ガイド
 
 .NET アプリで **和暦日付をパース** したいけど、結果が期待と違うことはありませんか？ 多くのレガシーシステムでは “R3‑04‑01” のような形式で日付が渡され、API やデータベース向けに **format datetime yyyy-mm-dd** の文字列に変換する必要があります。  
@@ -236,8 +232,3 @@ Converted ISO date: 2021-04-01
 - [How to Implement Date Validation in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
 - [Change Excel Date System to 1904 using Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
 - [How to Implement and Format Excel Comments Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

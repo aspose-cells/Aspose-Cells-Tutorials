@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak skrýt řádky a sloupce v Excelu pomocí Aspose.Cells .NET
 
 Vítejte v tomto komplexním průvodci používáním Aspose.Cells pro .NET ke správě viditelnosti řádků a sloupců v listu aplikace Excel. Pokud potřebujete přesnou kontrolu nad zobrazením tabulky, je tento tutoriál pro vás ideální. Ukážeme si, jak efektivně manipulovat s excelovými soubory pomocí Aspose.Cells.
@@ -172,11 +165,3 @@ Jste připraveni udělat další krok? Implementujte tato řešení ve svých pr
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

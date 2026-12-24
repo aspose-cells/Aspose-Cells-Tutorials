@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo biểu đồ đường với các điểm đánh dấu dữ liệu trong Aspose.Cells
 
 Hướng dẫn này trình bày cách tạo biểu đồ đường với các điểm đánh dấu dữ liệu trong sổ làm việc Excel bằng Aspose.Cells cho .NET. Bạn sẽ học cách tạo dữ liệu ngẫu nhiên, chèn dữ liệu vào bảng tính và định cấu hình biểu đồ hấp dẫn về mặt hình ảnh với các kiểu tùy chỉnh. Hướng dẫn này bao gồm mọi thứ từ thiết lập sổ làm việc của bạn đến lưu tệp cuối cùng. Cho dù bạn đang tự động hóa báo cáo Excel hay cải thiện khả năng trực quan hóa dữ liệu, ví dụ từng bước này sẽ giúp bạn triển khai biểu đồ đường dễ dàng bằng C#.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/create-line-with-data-marker-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt:  
 
 Để sử dụng Aspose.Cells cho .NET trong dự án của bạn, hãy làm theo các bước sau:  
@@ -54,11 +43,3 @@ Hướng dẫn này trình bày cách tạo biểu đồ đường với các đ
 Để mua giấy phép, hãy truy cập [Trang mua hàng Aspose](https://purchase.aspose.com/buy).  
 Để có tài liệu đầy đủ, hãy truy cập [Tài liệu Aspose.Cells cho .NET](https://docs.aspose.com/cells/net/).  
 Để khám phá tài liệu tham khảo API đầy đủ, hãy xem [Tài liệu tham khảo API Aspose.Cells cho .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

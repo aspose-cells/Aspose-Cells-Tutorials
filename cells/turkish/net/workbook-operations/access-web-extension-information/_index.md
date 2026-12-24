@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak Excel Web Uzantısı Bilgilerine Erişim
 
 ## giriiş
@@ -102,11 +96,3 @@ Kesinlikle! Aspose.Cells formüller, grafikler ve pivot tablolar gibi çeşitli 
 Keşfedebilirsiniz [belgeleme](https://reference.aspose.com/cells/net/) Ayrıntılı kılavuzlar ve kaynaklar için.
 ### Aspose.Cells için ücretsiz deneme sürümü mevcut mu?
 Evet! Ücretsiz deneme alabilirsiniz [Burada](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크시트에 텍스트 상자 추가
 
 ## 소개
@@ -158,11 +152,3 @@ Aspose.Cells for .NET은 개발자가 Excel 파일을 손쉽게 만들고, 조�
 물론입니다! 도움이 필요하시면 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 도움이 필요하면.
 ### 라이선스 없이 Aspose.Cells를 사용할 수 있나요?
 무료 체험판을 사용하실 수 있지만, 모든 기능을 이용하려면 라이선스를 구매하셔야 합니다. 가격을 확인해 보세요. [여기](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

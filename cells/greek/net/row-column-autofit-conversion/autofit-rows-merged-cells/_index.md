@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αυτόματη προσαρμογή γραμμών για συγχωνευμένα κελιά Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -146,11 +140,3 @@ Console.WriteLine("AutofitRowsforMergedCells executed successfully.\r\n");
 Σχεδιασμένο κυρίως για .NET, το Aspose.Cells μπορεί επίσης να χρησιμοποιηθεί με άλλες γλώσσες προγραμματισμού συμβατές με .NET, όπως C# και VB.NET.
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Cells;
 Μπορείτε να βρείτε βοήθεια και πόρους στο φόρουμ Aspose [εδώ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Główny kierunek tekstu komentarza programu Excel przy użyciu Aspose.Cells dla języka Java
 
 W zarządzaniu danymi prezentacja jest kluczowa. Zmiana kierunku tekstu w komentarzach programu Excel może poprawić czytelność i zapewnić przejrzystość w różnych kontekstach językowych. Ten samouczek przeprowadzi Cię przez używanie Aspose.Cells dla Java w celu dostosowania kierunku tekstu komentarzy, obsługując języki pisane od prawej do lewej, takie jak arabski lub hebrajski.
@@ -154,12 +147,3 @@ Aby uzyskać bardziej szczegółowe informacje, odwiedź oficjalną dokumentacj�
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Zacznij eksperymentować z Aspose.Cells for Java już dziś i zmień sposób obsługi dokumentów Excela w swoich aplikacjach!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

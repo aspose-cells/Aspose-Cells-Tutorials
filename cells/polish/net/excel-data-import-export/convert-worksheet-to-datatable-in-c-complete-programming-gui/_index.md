@@ -30,10 +30,6 @@ title: Konwersja arkusza kalkulacyjnego na DataTable w C# – Kompletny przewodn
 url: /pl/net/excel-data-import-export/convert-worksheet-to-datatable-in-c-complete-programming-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj arkusz kalkulacyjny na DataTable w C# – Kompletny przewodnik programistyczny
 
 Kiedykolwiek potrzebowałeś **convert worksheet to DataTable**, ale nie byłeś pewien, którego API użyć? Nie jesteś jedyny — wielu programistów napotyka ten problem przy automatyzacji raportów lub wprowadzaniu danych z Excela do bazy danych. Dobra wiadomość? Kilka linii C# pozwala wczytać plik Excel do `DataTable` i być gotowym do wykonywania zapytań LINQ, masowych wstawek lub czegokolwiek, co nastąpi.
@@ -232,8 +228,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak zaimportować DataTable do Excela przy użyciu Aspose.Cells dla .NET (przewodnik krok po kroku)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Eksportuj dane Excel do DataTable przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
 - [Eksportuj ciągi HTML z Excela do DataTable przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

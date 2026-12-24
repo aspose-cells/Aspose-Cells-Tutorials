@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa ett linjediagram med datamarkörer i Aspose.Cells
 
 Den här handledningen visar hur man skapar ett linjediagram med datamarkörer i en Excel-arbetsbok med hjälp av Aspose.Cells för .NET. Du lär dig hur du genererar slumpmässiga data, infogar dem i ett kalkylblad och konfigurerar ett visuellt tilltalande diagram med anpassningsbara stilar. Guiden täcker allt från att konfigurera din arbetsbok till att spara den slutliga filen. Oavsett om du automatiserar Excel-rapporter eller förbättrar datavisualisering, hjälper det här steg-för-steg-exemplet dig att enkelt implementera linjediagram med hjälp av C#.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/create-line-with-data-marker-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar:  
 
 För att använda Aspose.Cells för .NET i ditt projekt, följ dessa steg:  
@@ -54,11 +43,3 @@ För en gratis provperiod, besök [Aspose Gratis Provperiod](https://releases.as
 För att köpa en licens, gå till [Aspose köpsida](https://purchase.aspose.com/buy).  
 För fullständig dokumentation, besök [Aspose.Cells för .NET-dokumentation](https://docs.aspose.com/cells/net/).  
 För att utforska hela API-referensen, kolla in [Aspose.Cells för .NET API-referens](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

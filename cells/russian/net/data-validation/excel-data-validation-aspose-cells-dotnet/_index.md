@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Проверка данных в Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -239,11 +232,3 @@ workbook.Save(outputDir + "/output.out.xlsx");
 
 2. **Можно ли применять проверки динамически на основе изменений данных?**
    Да, используйте обработчики событий для динамической обработки изменений данных.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

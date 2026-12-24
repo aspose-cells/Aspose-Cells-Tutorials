@@ -38,10 +38,6 @@ title: Mendefinisikan rentang bernama di Excel dengan C# – membuat workbook
 url: /id/net/excel-working-with-named-ranges/define-named-range-in-excel-with-c-create-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Define named range in Excel with C# – create workbook
 
 Jika Anda perlu **mendefinisikan named range di Excel** dari kode C#, tutorial ini menunjukkan secara tepat cara melakukannya. Anda juga akan melihat cara **menambahkan tabel ke worksheet**, membuat workbook **secara programatis**, dan akhirnya **menyimpan workbook ke file** tanpa meninggalkan IDE.
@@ -219,17 +215,10 @@ Anda kini tahu cara **mendefinisikan named range di Excel** menggunakan C#, **me
 
 Selanjutnya, jelajahi topik terkait seperti **menambahkan chart ke worksheet**, **mengekspor ke PDF**, atau **membaca workbook yang ada**. Masing‑masing membangun di atas dasar yang sama yang dibahas di sini, sehingga Anda siap memperluas solusi ke skenario otomasi yang lebih kompleks. Selamat coding!
 
-
 ## What Should You Learn Next?
-
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Create Named Range of Cells in Excel](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
 - [How to Implement Named Range Formulas in .NET using Aspose.Cells for Excel Automation](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

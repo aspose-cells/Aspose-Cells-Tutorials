@@ -33,10 +33,6 @@ title: Como Calcular a Cotangente no Excel com C# – Guia Completo
 url: /pt/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Calcular a Cotangente no Excel com C# – Guia Completo
 
 Já se perguntou **como calcular a cotangente** dentro de uma planilha Excel a partir de código C#? Você não está sozinho — desenvolvedores que criam ferramentas de relatório ou calculadoras científicas encontram esse obstáculo o tempo todo. Neste tutorial vamos percorrer um exemplo prático que não só mostra o cálculo da cotangente, mas também demonstra como **criar uma pasta de trabalho Excel**, **definir a fórmula da célula**, **escrever fórmula de matriz** e, finalmente, **recuperar o valor da célula** — tudo com Aspose.Cells.
@@ -179,7 +175,6 @@ A seguir, você pode explorar fórmulas mais avançadas — talvez `SUMPRODUCT` 
 
 ---
 
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais abaixo abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
@@ -187,8 +182,3 @@ Os tutoriais abaixo abordam tópicos intimamente relacionados que ampliam as té
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [How to Adjust Excel Cell Size in Pixels Using Aspose.Cells for .NET](/cells/english/net/cell-operations/adjust-cell-size-pixels-aspose-cells-dotnet/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

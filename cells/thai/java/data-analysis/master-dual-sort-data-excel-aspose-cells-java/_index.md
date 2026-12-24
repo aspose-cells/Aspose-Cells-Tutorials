@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเรียงลำดับข้อมูลแบบคู่ที่มีประสิทธิภาพใน Excel โดยใช้ Aspose.Cells สำหรับ Java: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -192,12 +185,3 @@ workbook.save(outDir + "DataSorting_out.xls");
 - [ดาวน์โหลดทดลองใช้งานฟรี](https://releases.aspose.com/cells/java/)
 - [ข้อมูลใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

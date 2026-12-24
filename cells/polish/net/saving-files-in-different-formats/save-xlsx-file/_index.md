@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz plik XLSX
 
 ## Wstęp
@@ -89,11 +83,3 @@ Oczywiście! Możesz załadować istniejące pliki XLSX, przekazując ścieżkę
 Jeżeli nie znajdujesz się w środowisku internetowym, możesz po prostu zapisać skoroszyt w ścieżce pliku bez korzystania z `HttpResponse`.
 ### Gdzie mogę znaleźć dodatkową pomoc?
 Możesz uzyskać dostęp do [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) w razie pytań lub problemów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získejte rozměry stránky pracovního listu
 
 ## Zavedení
@@ -85,11 +79,3 @@ Výchozí velikost papíru je obvykle A4. Může to však záviset na místním 
 I když Aspose.Cells nenabízí grafický náhled, můžete programově nastavit rozvržení a používat náhledy tisku v Excelu.
 ### Jak nainstaluji Aspose.Cells pro .NET?  
 Aspose.Cells můžete nainstalovat pomocí Správce balíčků NuGet ve Visual Studiu nebo si stáhnout knihovnu DLL z [Stránka ke stažení Aspose.Cells](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

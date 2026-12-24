@@ -19,10 +19,6 @@ title: C#로 일본어 워크북 만들기 – 완전 단계별 가이드
 url: /ko/net/workbook-settings/create-japanese-workbook-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 일본 워크북 만들기 – 완전 단계별 가이드
 
 C#에서 **create Japanese workbook**을(를) 만들어야 했지만 어떤 설정을 조정해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다; 연호 기반 날짜를 다루는 것은 마치 미로를 헤매는 듯한 느낌일 수 있습니다, 특히 기본 그레고리오 달력이 충분하지 않을 때는 더욱 그렇습니다.  
@@ -229,8 +225,3 @@ else
 - **프로 팁:** 날짜 문자열을 쓰기 **전에** `workbook.Settings.CultureInfo`를 설정하세요. 이후에 변경해도 기존 셀을 다시 해석하지는 않습니다.  
 - **주의:** `Console.WriteLine`의 기본 `DateTime` 형식은 현재 스레드 문화권을 따릅니다. 안정적인 ISO 형식이 필요하면 `date:yyyy-MM-dd`를 사용하세요.  
 - **성능 참고:** 수천 행을 처리한다면 워크북 수준에서 한 번만 문화와 캘린더 설정을 적용하고, 매번 전환하지 마세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

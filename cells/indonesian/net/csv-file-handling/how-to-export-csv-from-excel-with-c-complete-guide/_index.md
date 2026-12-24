@@ -58,10 +58,6 @@ title: Cara Mengekspor CSV dari Excel dengan C# – Panduan Lengkap
 url: /id/net/csv-file-handling/how-to-export-csv-from-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor CSV dari Excel dengan C# – Panduan Lengkap
 
 Pernah bertanya-tanya **how to export csv** langsung dari sebuah workbook Excel tanpa membuka Excel itu sendiri? Anda tidak sendirian. Dalam banyak skenario data‑pipeline Anda perlu **save workbook as csv** dengan cepat, mempertahankan presisi numerik, dan menjaga proses sepenuhnya otomatis. Tutorial ini menunjukkan hal itu—cara mengekspor CSV menggunakan C#, mengonfigurasi ekspor untuk **set significant digits**, dan menangani keanehan mengonversi XLSX ke CSV.
@@ -274,8 +270,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Ekspor Excel ke CSV dengan Baris Kosong Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Cara Membuka dan Membersihkan File CSV Menggunakan Aspose.Cells untuk .NET (Tutorial Manipulasi Data)](/cells/english/net/data-manipulation/open-cleanse-csv-files-aspose-cells-dotnet/)
 - [Muat CSV & Ekspor ke JSON Menggunakan Aspose.Cells untuk .NET: Panduan Komprehensif](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

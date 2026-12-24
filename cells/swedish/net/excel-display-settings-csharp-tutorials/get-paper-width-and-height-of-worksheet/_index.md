@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta pappersbredd och höjd på arbetsbladet
 
 ## Introduktion
@@ -114,11 +108,3 @@ Grundläggande kodningskunskaper hjälper, men du kan följa handledningar för 
 
 ### Var kan jag hitta fler exempel?
 De [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) erbjuder en mängd exempel och handledningar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

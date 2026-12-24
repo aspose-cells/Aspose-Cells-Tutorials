@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 在 .NET 中設定條件單元格邊框
 
 在數據管理領域，清晰地呈現資訊至關重要。條件格式可讓您使用 Aspose.Cells for .NET 輕鬆直觀地區分特定資料。無論是準備報告還是分析電子表格，有條件地設定單元格邊框都可以提高效率和視覺吸引力。
@@ -152,11 +145,3 @@ workbook.Save("output.xlsx");
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 
 透過遵循本指南，您可以有效地使用 Aspose.Cells 透過條件格式增強您的 Excel 文件，從而提高資料可見性和決策過程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

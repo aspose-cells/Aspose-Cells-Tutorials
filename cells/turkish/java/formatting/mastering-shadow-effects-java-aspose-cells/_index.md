@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Kullanarak Java'da Gölge Efektleri Nasıl Uygulanır
 
 Aspose.Cells for Java kullanarak profesyonel gölge efektleri uygulayarak Excel grafiklerinizi ve şekillerinizi geliştirin. Bu kapsamlı kılavuz, verilerinizi ilgi çekici görsel hikayelere dönüştürmek için gereken adımlarda size yol gösterir.
@@ -163,12 +156,3 @@ Artık Java için Aspose.Cells'i kullanarak gölge efektlerini nasıl uygulayaca
 - **Destek Forumu**: Toplulukla etkileşim kurun [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuz, Aspose.Cells for Java kullanarak Excel belgelerinizi yaratıcı ve etkili bir şekilde geliştirmenize olanak tanır. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

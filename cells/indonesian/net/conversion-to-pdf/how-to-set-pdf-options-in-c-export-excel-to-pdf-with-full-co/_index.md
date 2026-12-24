@@ -25,10 +25,6 @@ title: Cara Mengatur Opsi PDF di C# – Ekspor Excel ke PDF dengan Kontrol Penuh
 url: /id/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengatur Opsi PDF di C# – Ekspor Excel ke PDF
 
 Pernah bertanya-tanya **bagaimana cara mengatur PDF** parameter ketika Anda perlu mengekspor workbook Excel dari C#? Anda bukan satu-satunya. Banyak pengembang mengalami kebuntuan ketika output PDF default terlihat baik tetapi gagal pada pemeriksaan kepatuhan atau kehilangan nuansa format.  
@@ -278,8 +274,3 @@ Selanjutnya, Anda dapat menjelajahi:
 - Mengotomatiskan konversi batch untuk seluruh folder file Excel
 
 Silakan bereksperimen dengan opsi-opsi tersebut, dan beri tahu kami di komentar variasi mana yang menghemat waktu Anda paling banyak. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

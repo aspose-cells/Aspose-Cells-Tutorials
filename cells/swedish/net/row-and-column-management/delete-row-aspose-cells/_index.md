@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort en rad i Aspose.Cells .NET
 
 ## Introduktion
@@ -87,12 +81,3 @@ Använda `worksheet.Cells.DeleteColumn(columnIndex)` där `columnIndex` är kolu
 Absolut. Du kan använda villkorliga satser för att identifiera och ta bort rader baserat på data eller värden i specifika celler.
 ### Hur kan jag få Aspose.Cells gratis?  
 Du kan prova Aspose.Cells gratis genom att skaffa en [tillfällig licens](https://purchase.aspose.com/temporary-license/) eller ladda ner [gratis provversion](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

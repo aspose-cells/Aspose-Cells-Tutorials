@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afficher et masquer le quadrillage d'une feuille de calcul
 
 ## Introduction
@@ -142,11 +136,3 @@ Vous devrez utiliser une bibliothèque Excel Interop, mais Aspose.Cells fournit 
 
 ### Quels formats de fichiers Aspose.Cells prend-il en charge ?  
 Aspose.Cells prend en charge une large gamme de formats, notamment `.xls`, `.xlsx`, `.csv`, `.pdf`, et plus encore.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

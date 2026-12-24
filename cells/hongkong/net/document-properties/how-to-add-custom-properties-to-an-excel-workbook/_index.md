@@ -43,10 +43,6 @@ title: 如何向 Excel 工作簿添加自訂屬性
 url: /zh-hant/net/document-properties/how-to-add-custom-properties-to-an-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何向 Excel 工作簿加入自訂屬性
 
 如果您需要 **加入自訂屬性** 到 Excel 工作簿，本指南將示範如何使用 Aspose.Cells for .NET 完成此操作。您還會學會如何加入專案 ID、設定審閱者名稱，並在之後 **讀取自訂屬性**。
@@ -273,8 +269,3 @@ namespace ExcelCustomPropertiesDemo
 - [建立 Excel 工作簿 – 新增自訂屬性並儲存為 XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [使用 Aspose.Cells for .NET 讀取 Excel 自訂文件屬性](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [精通 Aspose.Cells .NET 的 Excel 自訂屬性以提升資料管理](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

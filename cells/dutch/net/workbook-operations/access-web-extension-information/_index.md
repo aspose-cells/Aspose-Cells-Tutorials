@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toegang tot Excel Web Extension-informatie met Aspose.Cells
 
 ## Invoering
@@ -102,11 +96,3 @@ Absoluut! Aspose.Cells kan verschillende gegevenstypen verwerken, zoals formules
 Je kunt de [documentatie](https://reference.aspose.com/cells/net/) voor gedetailleerde gidsen en bronnen.
 ### Is er een gratis proefversie beschikbaar voor Aspose.Cells?
 Ja! Je kunt een gratis proefperiode krijgen [hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

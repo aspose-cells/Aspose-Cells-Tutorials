@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Реализовать порядок страниц на рабочем листе
 
 ## Введение
@@ -75,12 +69,3 @@ workbook.Save(dataDir + "SetPageOrder_out.xls");
 Хотя Aspose.Cells позволяет настраивать печать, для предварительного просмотра сохраненного файла вам придется открыть его в Excel, поскольку в Aspose нет функции прямого предварительного просмотра.
 ### Совместима ли эта настройка порядка страниц с другими форматами, такими как PDF?
 Да, после настройки порядок страниц будет применяться к экспорту в PDF или другим поддерживаемым форматам, обеспечивая единообразный поток страниц.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

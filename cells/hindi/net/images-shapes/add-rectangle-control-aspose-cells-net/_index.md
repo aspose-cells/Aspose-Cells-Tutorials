@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके आयत नियंत्रण कैसे जोड़ें
 
 आज की तेज़-तर्रार दुनिया में, Excel के भीतर कार्यों को स्वचालित करने से समय की बचत हो सकती है और त्रुटियों में उल्लेखनीय कमी आ सकती है। आयत नियंत्रण जैसे इंटरैक्टिव तत्वों को जोड़ने से उपयोगकर्ता की सहभागिता और कार्यक्षमता में वृद्धि होती है। यह ट्यूटोरियल आपको Aspose.Cells का उपयोग करके अपने .NET अनुप्रयोगों में आयत नियंत्रण को एकीकृत करने के बारे में मार्गदर्शन करेगा।
@@ -149,11 +142,3 @@ A5: सुनिश्चित करें कि आपने प्रति
 - **सहयता मंच**: [Aspose समर्थन](https://forum.aspose.com/c/cells/9)
 
 इस व्यापक गाइड का पालन करके, आप Aspose.Cells की आयत नियंत्रण कार्यक्षमता को अपने .NET अनुप्रयोगों में प्रभावी ढंग से एकीकृत करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握 .NET 中的数组公式：综合指南
 
 ## 介绍
@@ -149,11 +142,3 @@ Aspose.Cells 与其他系统无缝集成，增强了其满足不同业务需求�
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/cells/9)
 
 踏上 Aspose.Cells 之旅，释放 .NET 中电子表格自动化的全部潜力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

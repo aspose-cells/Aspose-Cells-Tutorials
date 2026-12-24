@@ -32,10 +32,6 @@ title: Criar Pasta de Trabalho do Excel com Aspose.Cells – Guia Completo
 url: /pt/net/excel-workbook/create-excel-workbook-with-aspose-cells-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Excel Workbook – Tutorial Completo do Aspose.Cells
 
 Já tentou **create excel workbook** programaticamente e encontrou um obstáculo quando o resultado parecia simples ou o PDF perdeu suas fontes? Você não é o único. Em muitos projetos do mundo real — pense em relatórios mensais de vendas ou painéis financeiros automatizados — você precisa de uma planilha bem elaborada **e** um PDF que respeite a identidade corporativa.  
@@ -237,8 +233,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Criar e Salvar Pasta de Trabalho Excel como PDF em ASP.NET Usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

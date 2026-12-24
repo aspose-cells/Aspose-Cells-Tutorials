@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres oldalak elkerülése a kimeneti PDF-ben az Aspose.Cells-ben
 
 ## Bevezetés
@@ -90,11 +84,3 @@ Igen, az Aspose.Cells úgy lett kialakítva, hogy hatékonyan kezelje a nagy mun
 Letöltheted innen: [weboldal](https://releases.aspose.com/cells/net/).
 ### Hogyan használhatom az Aspose.Cells-t a projektemben?
 A letöltés után az Aspose.Cells fájlt a NuGet csomagkezelőn keresztül, vagy közvetlenül a DLL-ekhez való hivatkozások hozzáadásával is beillesztheted a projektedbe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

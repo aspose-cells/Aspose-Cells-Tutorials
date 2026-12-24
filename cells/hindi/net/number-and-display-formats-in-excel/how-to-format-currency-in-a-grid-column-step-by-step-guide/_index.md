@@ -24,10 +24,6 @@ title: ग्रिड कॉलम में मुद्रा को कै�
 url: /hi/net/number-and-display-formats-in-excel/how-to-format-currency-in-a-grid-column-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ग्रिड कॉलम में मुद्रा को कैसे फ़ॉर्मेट करें – पूर्ण प्रोग्रामिंग ट्यूटोरियल
 
 क्या आपने कभी **मुद्रा को फ़ॉर्मेट करने** के बारे में सोचा है जब आप ग्रिड कॉलम में अपने बाल खींचे बिना? आप अकेले नहीं हैं। जब आप `1234.5` जैसे साधारण संख्या को देखते हैं और चाहते हैं कि वह जादूई रूप से `$1,234.50` दिखे, तो जवाब आमतौर पर सिर्फ कुछ पंक्तियों की कॉन्फ़िगरेशन होता है।  
@@ -228,8 +224,3 @@ Formatted Currency Grid:
 
 - **Dynamic cultures** – फ़ॉर्मेट स्ट्रिंग को उपयोगकर्ता के लोकेल के आधार पर स्विच करें।  
 - **Conditional
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

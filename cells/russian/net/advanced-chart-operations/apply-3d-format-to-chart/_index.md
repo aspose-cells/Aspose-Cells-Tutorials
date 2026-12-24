@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применить 3D-формат к диаграмме
 
 ## Введение
@@ -220,11 +214,3 @@ Aspose.Cells для .NET — это мощная библиотека, кото�
 
 ### Где я могу найти поддержку Aspose.Cells?
 Для получения поддержки вы можете посетить [Форум Aspose](https://forum.aspose.com/c/cells/9) для оказания помощи и содействия обществу.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

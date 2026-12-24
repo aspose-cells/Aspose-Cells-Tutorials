@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel कार्यों को स्वचालित करें: एक व्यापक गाइड
 
 क्या आप C# का उपयोग करके अपने Excel संचालन को सरल बनाना चाहते हैं? चाहे वह रिपोर्ट बनाना हो या बड़े डेटासेट को प्रोसेस करना हो, **.NET के लिए Aspose.Cells** एक शक्तिशाली समाधान प्रदान करता है। यह ट्यूटोरियल आपको वर्कबुक और वर्कशीट में हेरफेर के माध्यम से मार्गदर्शन करेगा और आपके अनुप्रयोगों में अनाम कस्टम ऑब्जेक्ट्स का उपयोग करने का तरीका प्रदर्शित करेगा।
@@ -156,12 +149,3 @@ designer.Workbook.Save(outputPath);
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 अब जब आप .NET के लिए Aspose.Cells का उपयोग करके Excel कार्यों को स्वचालित करने के ज्ञान से लैस हैं, तो अपने अनुप्रयोगों का निर्माण शुरू करें और देखें कि आप कितना समय बचा सकते हैं!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

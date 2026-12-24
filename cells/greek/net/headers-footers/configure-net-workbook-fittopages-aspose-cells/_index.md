@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ρυθμίσετε και να αποθηκεύσετε ένα βιβλίο εργασίας .NET για εκτύπωση χρησιμοποιώντας το Aspose.Cells: Οδηγός FitToPages
 
 ## Εισαγωγή
@@ -179,11 +172,3 @@ A5: Το φόρουμ υποστήριξης Aspose είναι διαθέσιμ�
 - **Αγορά**Για πλήρη πρόσβαση, επισκεφθείτε [Αγορά Aspose](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**Ξεκινήστε με μια δοκιμαστική περίοδο ή ζητήστε μια προσωρινή άδεια χρήσης στη διεύθυνση [Σελίδα Προσωρινής Άδειας Χρήσης](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**Χρειάζεστε βοήθεια; Συμμετέχετε στη συζήτηση της κοινότητας στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

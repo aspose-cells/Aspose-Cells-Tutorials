@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 掌握帶有智慧標記和圖表的動態 Excel 報告
 
 ## 介紹
@@ -183,11 +176,3 @@ A3：挑戰包括記憶體消耗和效能緩慢。透過分塊處理資料並有
 - **支援**：如有疑問，請訪問 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
 
 現在您已經掌握了這些知識，請在您的專案中實現這些功能以簡化資料報告！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

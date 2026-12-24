@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen der Standardschriftarteinstellung in Excel zur HTML-Konvertierung mit Aspose.Cells für .NET
 
 ## Einführung
@@ -182,11 +175,3 @@ Sie haben gelernt, wie Sie beim Konvertieren von Excel-Dateien in HTML mit Aspos
 - **Kaufen**: [Aspose.Cells kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion**: [Testversion herunterladen](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz**: [Lizenzanfrage](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

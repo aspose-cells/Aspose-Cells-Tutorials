@@ -21,10 +21,6 @@ title: Převod Excelu na XPS pomocí C# – kompletní průvodce
 url: /cs/net/xps-and-pdf-operations/convert-excel-to-xps-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # převod excel na xps pomocí C# – Kompletní průvodce
 
 Už jste někdy potřebovali **převést Excel na XPS**, ale nevedeli ste, kde začít? Nejste v tom sami — mnoho vývojářů narazí na tuto překážku, když chtějí mít tisknutelný, zařízení‑nezávislý formát pro reporty. Dobrá zpráva? S několika řádky C# a správnou knihovnou je převod `.xlsx` na `.xps` poměrně přímočarý.
@@ -222,8 +218,3 @@ Vyzkoušejte to, upravte nastavení stránky a případně zakomponujte převod 
 *Chcete automatizovat svůj dokumentační workflow? Zanechte komentář níže, podělte se o svůj případ použití nebo forkujte GitHub gist odkazovaný v postranním panelu. Šťastné kódování!*
 
 ![převod excel na xps diagram](placeholder-image.png "Diagram ukazující tok převodu Excel → XPS")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επιτρέπεται η αρχική απόστροφος
 
 ## Εισαγωγή
@@ -162,11 +156,3 @@ Console.WriteLine("AllowLeadingApostrophe executed successfully.");
 
 ### Πώς μπορώ να αγοράσω μια άδεια χρήσης για το Aspose.Cells;
 Μπορείτε να αγοράσετε μια άδεια χρήσης για το Aspose.Cells απευθείας από τη σελίδα αγοράς τους [εδώ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить проверку ячейки в файле ODS
 
 ## Введение
@@ -85,12 +79,3 @@ Aspose.Cells в первую очередь поддерживает языки 
 Вы можете найти помощь на форуме сообщества [здесь](https://forum.aspose.com/c/cells/9).
 ### Как применить проверку ячеек в ODS-файле?
 Вы можете применить проверку с помощью `Validation` собственность `Cell` класс в библиотеке Aspose.Cells.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

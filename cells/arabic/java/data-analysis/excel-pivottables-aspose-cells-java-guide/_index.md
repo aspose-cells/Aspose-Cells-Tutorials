@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان جداول البيانات المحورية في Excel باستخدام Aspose.Cells في Java: دليل شامل لتحليل البيانات
 
 ## مقدمة
@@ -188,11 +181,3 @@ A4: قم بتحديث إصدار مكتبتك بانتظام، وإدارة ال
 - **شراء**:احصل على ترخيص كامل لفتح جميع الميزات على [صفحة شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية**:اختبار Aspose.Cells مع [نسخة تجريبية مجانية](https://releases.aspose.com/cells/java/).
 - **رخصة مؤقتة**:تأمين الوصول المؤقت لإجراء اختبار شامل في [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

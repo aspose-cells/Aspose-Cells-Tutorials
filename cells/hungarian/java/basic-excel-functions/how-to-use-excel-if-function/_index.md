@@ -77,12 +77,6 @@ url: /hu/java/basic-excel-functions/how-to-use-excel-if-function/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel jegyek kiszámítása IF függvénnyel az Aspose.Cells for Java-ban
 
 ## Bevezetés
@@ -205,12 +199,3 @@ V: Igen. A könyvtár nagy teljesítményű képletszámítást kínál, több m
 - [Excel kiegészítő függvények elsajátítása az Aspose.Cells for Java-val](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
 - [Excel képletek számítása Java-ban: optimalizálás az Aspose.Cells-szal](/cells/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Adatok megjelenítésének mesteri kezelése Excelben: szám- és egyedi dátumformázás az Aspose.Cells for Java-val](/cells/java/formatting/aspose-cells-java-data-formatting-excel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

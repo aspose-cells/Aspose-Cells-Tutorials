@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přizpůsobení posuvníků v Excelu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -168,12 +161,3 @@ Využitím Aspose.Cells pro Javu si můžete snadno přizpůsobit nastavení pos
 - [Bezplatný zkušební přístup](https://releases.aspose.com/cells/java/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Podpora komunity](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

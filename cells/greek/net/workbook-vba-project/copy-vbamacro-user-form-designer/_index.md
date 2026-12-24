@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντιγραφή χώρου αποθήκευσης VBAMacro User Form Designer σε βιβλίο εργασίας χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -136,11 +130,3 @@ Console.WriteLine("CopyVBAMacroUserFormDesignerStorageToWorkbook executed succes
 Μπορείτε να εξερευνήσετε το [Τεκμηρίωση Aspose.Cells](https://reference.aspose.com/cells/net/) για περισσότερα παραδείγματα και αναλυτικές εξηγήσεις.
 ### Πώς μπορώ να επιλύσω προβλήματα κατά τη χρήση του Aspose.Cells;
 Θα πρέπει να επισκεφθείτε το [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9) για βοήθεια από την κοινότητα και το προσωπικό υποστήριξης της Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

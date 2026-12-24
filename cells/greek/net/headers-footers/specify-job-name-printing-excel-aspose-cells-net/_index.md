@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να καθορίσετε ένα όνομα εργασίας κατά την εκτύπωση αρχείων Excel χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -167,11 +160,3 @@ A5: Εξετάστε το ενδεχόμενο ανάγνωσης και εκτ�
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Κατακτώντας αυτές τις τεχνικές, θα είστε άρτια εξοπλισμένοι για να χειρίζεστε σύνθετες εργασίες εκτύπωσης στις εφαρμογές .NET σας χρησιμοποιώντας το Aspose.Cells. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

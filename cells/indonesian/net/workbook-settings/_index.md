@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkafüzet beállításai
 
 ## Bevezetés
@@ -54,11 +48,3 @@ Ismerje meg, hogyan kezelheti a névvel ellátott tartományképleteket német t
 Pelajari cara membuat workbook Jepang menggunakan Aspose.Cells for .NET dengan panduan lengkap langkah demi langkah.
 ### [Mengaktifkan Parsing Era Jepang di C# dengan Aspose.Cells](./enable-japanese-era-parsing-in-c-with-aspose-cells/)
 Pelajari cara mengaktifkan parsing era Jepang dalam C# menggunakan Aspose.Cells untuk memproses tanggal era Jepang dengan akurat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

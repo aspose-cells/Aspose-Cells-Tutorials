@@ -35,10 +35,6 @@ title: Как принудительно выполнить вычисление
 url: /ru/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как принудительно вычислять формулы в Java с Aspose.Cells
 
 Если вам нужно **принудительно вычислять формулы** в рабочей книге Java, это руководство покажет вам, как это сделать. Вы узнаете, как **устанавливать формулу в ячейке**, вызывать функцию **EXPAND** и **записывать Excel файл Java** с помощью Aspose.Cells всего за несколько шагов.
@@ -178,8 +174,3 @@ Aspose.Cells вычисляет формулы лениво, чтобы повы
 - [Освоить Aspose Cells Java: прерывание вычисления формул в рабочей книге](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Принудительное вычисление формул в C# – Полное руководство по автоматизации Excel](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
 - [Реализация пользовательского движка вычислений с использованием Aspose.Cells для .NET | Улучшение формул Excel](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

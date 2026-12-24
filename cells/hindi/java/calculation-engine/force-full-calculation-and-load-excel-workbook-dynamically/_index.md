@@ -34,10 +34,6 @@ title: पूरी गणना को बाध्य करें और ए�
 url: /hi/java/calculation-engine/force-full-calculation-and-load-excel-workbook-dynamically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पूर्ण गणना को मजबूर करें और Excel वर्कबुक को डायनामिकली लोड करें
 
 यदि आप C# में Excel फ़ाइलों के साथ काम करते समय **पूर्ण गणना को मजबूर** करना चाहते हैं, तो यह गाइड Aspose.Cells के साथ इसे करने का सटीक तरीका दिखाता है। चाहे आपका वर्कबुक डायनामिक एरे फ़ॉर्मूले, वोलटाइल फ़ंक्शन, या कस्टम VBA‑जैसी लॉजिक रखता हो, पूर्ण पुनर्गणना सुनिश्चित करती है कि हर सेल नवीनतम डेटा को प्रतिबिंबित करे।
@@ -195,8 +191,3 @@ A1 after calculation: 42
 - [जावा में Aspose.Cells के साथ फ़ॉर्मूला गणना को मजबूर करने का तरीका](/cells/english/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
 - [Aspose.Cells for .NET का उपयोग करके परिभाषित नामों के बिना Excel वर्कबुक लोड करने का तरीका](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [C# में फ़ॉर्मूला गणना को मजबूर करने और लैम्ब्डा का उपयोग करने का तरीका](/cells/english/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

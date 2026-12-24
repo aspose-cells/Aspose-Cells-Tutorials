@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Omfattande guide till att konvertera arbetsböcker till PDF-filer med Aspose.Cells Java
 
 ## Introduktion
@@ -194,11 +187,3 @@ Redo att ta dina färdigheter vidare? Dyk ner i [Aspose.Cells-dokumentation](htt
 - **Ladda ner:** Få tillgång till de senaste utgåvorna från [Aspose nedladdningssida](https://releases.aspose.com/cells/java)
 - **Köplicens:** Direktköpsalternativ tillgängliga på [Aspose-köp](https://purchase.aspose.com/buy)
 - **Gratis provperiod och tillfällig licens:** Utforska funktioner med en gratis provperiod eller begär en tillfällig licens.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

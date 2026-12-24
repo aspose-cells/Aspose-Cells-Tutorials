@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Loading and Converting Excel Workbooks to PDF
 
 ## Introduction
@@ -177,11 +170,3 @@ A: Absolutely! You can easily iterate over a collection of Excel files, applying
 
 **Q: How do I handle different locales or number formats when converting to PDF?**
 A: Aspose.Cells supports various locale settings, which you can configure during the save operation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

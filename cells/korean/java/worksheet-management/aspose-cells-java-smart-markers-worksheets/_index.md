@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 마스터하기: 워크시트의 동적 데이터에 스마트 마커 활용
 
 Aspose.Cells for Java를 활용하여 스마트 마커를 구현하고 워크시트에 원활하게 액세스하는 방법에 대한 완벽한 가이드에 오신 것을 환영합니다. 이 튜토리얼에서는 Aspose.Cells의 강력한 기능을 사용하여 동적 데이터를 포함하는 Excel 파일을 자동화하는 방법을 살펴보겠습니다.
@@ -204,11 +197,3 @@ A5: 방문하세요 [Aspose 문서](https://reference.aspose.com/cells/java/) �
 - **무료 체험**: [평가판 다운로드](https://releases.aspose.com/cells/java/)
 - **임시 면허**: [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

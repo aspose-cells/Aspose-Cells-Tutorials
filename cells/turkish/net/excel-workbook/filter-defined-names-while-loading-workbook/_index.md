@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Kitabını Yüklerken Tanımlı İsimleri Filtrele
 
 ## giriiş
@@ -115,11 +109,3 @@ Evet, satın almadan önce yeteneklerini test etmek için Aspose.Cells'in ücret
 
 ### Daha fazla örnek ve dokümanı nerede bulabilirim?
 Aspose.Cells referans sayfasında kapsamlı dokümantasyon ve daha fazla örnek bulabilirsiniz [Burada](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

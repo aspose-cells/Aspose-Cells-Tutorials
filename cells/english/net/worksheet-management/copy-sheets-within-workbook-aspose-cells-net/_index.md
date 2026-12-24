@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Copy Sheets Within Workbook Using Aspose.Cells for .NET
 ## Introduction
 Are you looking to automate and streamline Excel operations in C#? Whether managing large datasets or automating reports, the ability to copy sheets within a workbook can significantly enhance productivity. This functionality is crucial when data replication and organization are needed without manually editing spreadsheets. In this guide, we'll explore how Aspose.Cells for .NET enables efficient code-based sheet copying.
@@ -132,11 +125,3 @@ In this tutorial, you've learned how to use Aspose.Cells for .NET to copy sheets
 - **Purchase & Free Trial**: Start with a trial or purchase a license at [Aspose Purchase](https://purchase.aspose.com/buy) and [Free Trials](https://releases.aspose.com/cells/net/).
 - **Support**: Join the community on [Aspose Forum](https://forum.aspose.com/c/cells/9) for any questions.
 Embark on your journey to streamline Excel operations with Aspose.Cells today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

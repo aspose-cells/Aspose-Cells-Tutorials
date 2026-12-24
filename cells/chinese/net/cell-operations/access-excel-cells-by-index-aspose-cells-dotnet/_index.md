@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 通过行和列索引访问 Excel 单元格
 
 ## 介绍
@@ -150,11 +143,3 @@ A5：它支持多种格式，包括 XLS、XLSX、CSV 等。访问 [文档](https
 - **免费试用**：从试用版开始 [下载部分](https://releases.aspose.com/cells/net/)
 - **临时执照**申请 [这里](https://purchase.aspose.com/temporary-license/)
 - **支持**：加入社区或提问 [Aspose 论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

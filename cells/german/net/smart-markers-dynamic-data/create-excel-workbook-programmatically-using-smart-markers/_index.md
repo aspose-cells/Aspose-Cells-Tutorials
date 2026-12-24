@@ -33,10 +33,6 @@ title: Excel‑Arbeitsmappe programmgesteuert mit Smart‑Markern erstellen
 url: /de/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe programmgesteuert mit Smart Markers erstellen
 
 Wenn Sie **eine Excel-Arbeitsmappe programmgesteuert erstellen** müssen, zeigt Ihnen dieser Leitfaden genau, wie Sie dies mit Aspose.Cells .NET tun. Sie erfahren außerdem **wie Sie mehrere Detailblätter** aus einer einzigen Datenquelle erstellen und schließlich **die Arbeitsmappe als xlsx-Datei speichern** ohne manuelle Schritte.  
@@ -251,8 +247,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Create Excel Workbook C# – Add Comment & Save as XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Create Excel Workbook C# – Insert JSON and Save as XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

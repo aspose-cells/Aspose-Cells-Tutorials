@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So implementieren Sie Aspose.Cells Java zum Zusammenführen von Daten mit Benachrichtigungen
 
 ## Einführung
@@ -221,12 +214,3 @@ Hier sind einige reale Szenarien, in denen das Zusammenführen von Daten mit Ben
 ## Abschluss
 
 In dieser Anleitung haben Sie gelernt, wie Sie Aspose.Cells für Java effektiv nutzen, um Daten in Excel-Vorlagen einzufügen und gleichzeitig Echtzeitbenachrichtigungen zu erhalten. Diese Funktionalität ist von unschätzbarem Wert in Szenarien, in denen dynamische Inhaltsaktualisierungen mit Überwachung jedes einzelnen Schritts erforderlich sind.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

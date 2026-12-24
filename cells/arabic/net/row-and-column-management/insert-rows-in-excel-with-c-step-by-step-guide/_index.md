@@ -22,10 +22,6 @@ title: إدراج صفوف في Excel باستخدام C# – دليل خطوة 
 url: /ar/net/row-and-column-management/insert-rows-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج صفوف في Excel باستخدام C# – دليل خطوة بخطوة
 
 هل احتجت يومًا إلى **insert rows in Excel** لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك—معظم المطورين يواجهون هذه المشكلة عندما يبدأون بأتمتة الجداول. الخبر السار هو أنه ببضع أسطر من C# يمكنك إدراج صفوف في أي موضع، وإدراج صفوف بشكل جماعي، وحتى إضافة 500 صف في عملية واحدة دون تأثير على الأداء.
@@ -197,8 +193,3 @@ namespace ExcelRowInserter
 إذا كنت مهتمًا بمواضيع ذات صلة، اطلع على دروس حول **how to insert columns**، **apply conditional formatting via code**، أو **export Excel data to JSON**. كل منها يبني على نفس المبادئ التي تعلمتها للتو.
 
 برمجة سعيدة، ولتظل جداولك منظمة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Hogyan menthetünk DOCX-et Excelből – Teljes útmutató a diagramok Wo
 url: /hu/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse a DOCX-et Excelből – Teljes útmutató a diagramok Word-be exportálásához
 
 Gondolkodtál már azon, **hogyan mentheted a DOCX-et** közvetlenül egy Excel munkafüzetből manuális másolás‑beillesztés nélkül? Lehet, hogy egy jelentéskészítő motoron dolgozol, és szükséged van arra, hogy a diagram automatikusan megjelenjen egy Word dokumentumban. A jó hír? A megfelelő könyvtárral ez gyerekjáték. Ebben az útmutatóban végigvezetünk egy `.xlsx` fájl `.docx`-re konvertálásán, az egész munkafüzet **és** a diagramok exportálásán Word-be – mindezt néhány C# sorral.
@@ -239,8 +235,3 @@ docxOptions.MemorySetting = MemorySetting.MemoryPreference; // uses disk cache
 Most már tudod, **hogyan mentheted a DOCX-et** egy Excel munkafüzetből, hogyan **konvertálhatod az Excelt DOCX-be**, és hogyan **exportálhatod a diagramot Word-be** az Aspose.Cells for .NET segítségével. Az alaplépések – betöltés, konfigurálás, mentés – egyszerűek, mégis elég rugalmasak a valós helyzetekhez, mint például ügyfél‑kész jelentések generálása vagy dokumentumcsővezetékek automatizálása.
 
 Van még kérdésed? Lehet, hogy **export Excel workbook word**-ra van szükséged egyedi fejlécekkel, vagy érdekel a több DOCX fájl egyesítése export után. Nyugodtan böngészd az Aspose dokumentációt vagy hagyj megjegyzést alább. Boldog kódolást, és élvezd a táblázatok szerkeszthető Word dokumentummá alakítását teljesen manuális munka nélkül!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить файл Excel в формате xlsx 2007
 
 ## Введение
@@ -67,11 +61,3 @@ Aspose.Cells предлагает бесплатную пробную верси
 Да, вы можете использовать Aspose.Cells в любой среде, совместимой с .NET, а не только в Visual Studio.
 ### Как получить поддержку по Aspose.Cells?
 Вы можете получить доступ к поддержке сообщества через [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

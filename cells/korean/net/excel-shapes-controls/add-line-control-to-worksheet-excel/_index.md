@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 워크시트에 줄 컨트롤 추가
 
 ## 소개
@@ -135,11 +129,3 @@ Aspose.Cells는 유료 라이브러리이지만 다음으로 시작할 수 있�
 물론입니다! 선의 색상 속성을 선의 `LineColor` 재산.
 ### 기술 지원은 어디에 요청할 수 있나요?
 당신은에서 지원을 받을 수 있습니다 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 커뮤니티 멤버와 Aspose 팀 멤버가 사용자를 지원하는 곳입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

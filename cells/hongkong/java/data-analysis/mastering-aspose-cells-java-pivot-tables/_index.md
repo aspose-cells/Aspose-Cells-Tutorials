@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java 來優化資料透視表
 
 在現代數據驅動的環境中，有效的數據管理至關重要。無論您是資料分析師還是軟體開發人員，掌握資料透視表都可以將原始資料快速轉換為可操作的見解。本教學將指導您使用 Java 中的 Aspose.Cells 函式庫優化資料透視表，並專注於刷新和排序功能。
@@ -194,11 +187,3 @@ workbook.save(outDir + "/PivotTableHideAndSort_out.xlsx");
 - **購買：** 如需完全存取權限，請購買許可證 [Aspose的購買頁面](https://purchase。aspose.com/buy).
 - **免費試用：** 測試功能可免費試用，網址為 [Aspose 的試驗](https://releases。aspose.com/cells/java/).
 - **臨時執照：** 取得臨時許可證，探索所有功能 [Aspose](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

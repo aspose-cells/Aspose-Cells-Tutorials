@@ -51,10 +51,6 @@ title: how to preserve charts – preserve chart formatting in PowerPoint C#
 url: /net/setting-chart-appearance/how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to preserve charts – preserve chart formatting in PowerPoint C#
 
 Ever wondered **how to preserve charts** when you need to export or manipulate a PowerPoint file programmatically? Maybe you’ve tried a quick‑save and the chart turned into a static image, breaking the edit‑ability you were counting on.  
@@ -196,17 +192,10 @@ We’ve walked through **how to preserve charts** in a PowerPoint file using Asp
 
 Give it a spin, tweak the export options, and soon you’ll be automating presentation updates without ever losing the ability to fine‑tune chart data. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [How to Create Charts in Excel Using Aspose.Cells for .NET&#58; A Developer's Guide](/cells/english/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

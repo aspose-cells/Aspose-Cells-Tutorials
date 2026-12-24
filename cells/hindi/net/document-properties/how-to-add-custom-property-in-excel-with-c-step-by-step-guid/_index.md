@@ -25,10 +25,6 @@ title: C# के साथ Excel में कस्टम प्रॉपर्
 url: /hi/net/document-properties/how-to-add-custom-property-in-excel-with-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ Excel में कस्टम प्रॉपर्टी कैसे जोड़ें – चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है कि C# का उपयोग करके Excel फ़ाइल में **कस्टम प्रॉपर्टी कैसे जोड़ें**? इस ट्यूटोरियल में हम Excel वर्कबुक को लोड करने, कस्टम प्रॉपर्टी एक्सेस करने, और परिणाम को कंसोल में प्रिंट करने की प्रक्रिया दिखाएंगे। यह एक सामान्य स्थिति है जब आपको शीट को “Department” या “Budget” जैसे मेटाडेटा के साथ टैग करना हो, बिना दृश्यमान डेटा बदले।
@@ -228,8 +224,3 @@ worksheet.CustomProperties.Remove("Department");
 अगले चरण में, आप वर्कबुक स्तर पर **access custom properties c#** का अन्वेषण कर सकते हैं, या डेट और बूलियन जैसे अधिक जटिल डेटा टाइप्स के साथ प्रयोग कर सकते हैं। यदि आप रिपोर्ट जनरेशन को ऑटोमेट करने में रुचि रखते हैं, तो बड़े डेटा सेट्स को लॉग करने के लिए हमारे **write console output c#** गाइड को देखें, या उन्नत शीट मैनिपुलेशन के लिए **load excel workbook c#** सीरीज़ में डुबकी लगाएँ।  
 
 प्रॉपर्टी नामों को बदलने, अपना मेटाडेटा जोड़ने, और इस पैटर्न को बड़े डेटा‑प्रोसेसिंग पाइपलाइन में इंटीग्रेट करने में संकोच न करें। कोडिंग का आनंद लें, और आपकी स्प्रेडशीट्स हमेशा समृद्ध रूप से एनोटेटेड रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Αντιγραφή συγκεντρωτικού πίνακα και εξ�
 url: /el/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντιγραφή πίνακα Pivot και εξαγωγή Excel σε PPTX με το Aspose.Cells
 
 Αν χρειάζεστε να αντιγράψετε έναν πίνακα pivot από ένα φύλλο εργασίας σε ένα άλλο και στη συνέχεια να εξάγετε το αρχείο Excel σε μια παρουσίαση PowerPoint, αυτός ο οδηγός σας δείχνει πώς. Χρησιμοποιώντας το Aspose.Cells μπορείτε να δημιουργήσετε ένα επεξεργάσιμο PPTX και να αποθηκεύσετε το βιβλίο εργασίας ως PPTX με λίγες μόνο γραμμές κώδικα C#.
@@ -196,8 +192,3 @@ Pivot table copied and workbook exported to PPTX successfully.
 - [Πώς να αντιγράψετε πίνακα Pivot σε C# – Μετατροπή Excel σε PPTX, Αντιγραφή περιοχής & Δημιουργία Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Δημιουργία νέου βιβλίου εργασίας Excel – Αντιγραφή & Διπλασιασμός πίνακα Pivot](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Δημιουργία πίνακα Pivot στο Excel χρησιμοποιώντας το Aspose.Cells για .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

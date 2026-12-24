@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Эффективное управление данными Excel с помощью Aspose.Cells .NET: загрузка, доступ и проверка данных в файлах ODS
 
 ## Введение
@@ -149,11 +142,3 @@ Aspose.Cells для .NET можно интегрировать в различн
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 
 Следуя этому руководству, вы будете на пути к освоению управления данными Excel с помощью Aspose.Cells для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

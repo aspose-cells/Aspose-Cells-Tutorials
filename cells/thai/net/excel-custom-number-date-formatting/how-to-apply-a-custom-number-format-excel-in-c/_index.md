@@ -49,10 +49,6 @@ title: วิธีใช้รูปแบบตัวเลขกำหนด�
 url: /th/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ custom number format excel ใน C#
 
 หากคุณต้องการ **custom number format excel** ที่แสดงจำนวนหลักสำคัญตามที่กำหนด คำแนะนำนี้จะแสดงวิธีทำใน C# อย่างละเอียด คุณจะได้เรียนรู้วิธีตั้งค่าหลักสำคัญ สร้าง workbook ของ Excel และบันทึกเป็นไฟล์ XLSX — ทั้งหมดด้วยไม่กี่บรรทัดของโค้ด
@@ -206,8 +202,3 @@ ws.Cells["E1"].SetStyle(negStyle);
 - [Custom Number Format Excel in C# – Complete Guide](/cells/english/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
 - [Create Excel Workbook C# – Limit Significant Digits Excel](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
 - [How to apply number format excel with Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

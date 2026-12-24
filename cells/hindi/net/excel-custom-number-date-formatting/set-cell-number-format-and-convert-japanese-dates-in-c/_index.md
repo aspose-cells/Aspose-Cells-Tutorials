@@ -62,10 +62,6 @@ title: C# में सेल नंबर फ़ॉर्मेट सेट �
 url: /hi/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सेल नंबर फ़ॉर्मेट सेट करें और C# में जापानी तिथियों को परिवर्तित करें
 
 यदि आपको C# Excel ऑटोमेशन प्रोजेक्ट में **सेल नंबर फ़ॉर्मेट सेट** करने की आवश्यकता है, तो यह गाइड आपको दिखाता है कि कैसे **Excel डेट फ़ॉर्मेट लागू** किया जाए और जापानी युग तिथियों के लिए **C# Excel डेट कन्वर्ज़न** किया जाए। आपको एक पूर्ण, चलाने योग्य उदाहरण मिलेगा जो Reiwa‑युग स्ट्रिंग (जैसे, `R3/04/01`) को ग्रेगोरियन तिथि `2021‑04‑01` में परिवर्तित करता है।
@@ -244,8 +240,3 @@ wb.CalculateFormula();
 - [C# में Excel डेट फ़ॉर्मेट सेट करें – पूर्ण चरण‑दर‑चरण गाइड](/cells/english/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/)
 - [Aspose.Cells के साथ Excel में नंबर फ़ॉर्मेट कैसे लागू करें](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
 - [C# में Excel में कस्टम नंबर फ़ॉर्मेट कैसे लागू करें](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

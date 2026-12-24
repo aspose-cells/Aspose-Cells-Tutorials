@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحويل مخطط Excel إلى صورة باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -155,11 +148,3 @@ chart.ToImage("outputConvertingColumnChartToImage.jpeg", System.Drawing.Imaging.
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا البرنامج التعليمي، أصبحتَ الآن جاهزًا لتحويل مخططات Excel إلى صور بسلاسة باستخدام Aspose.Cells لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

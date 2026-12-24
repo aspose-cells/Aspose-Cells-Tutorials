@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การพิมพ์แผ่นงาน Excel โดยใช้ Aspose.Cells.NET และ SheetRender
 
 ## การแนะนำ
@@ -202,11 +195,3 @@ A5: ในขณะที่ `SheetRender` ได้รับการออก�
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 เราหวังว่าคู่มือนี้จะเป็นประโยชน์ต่อการใช้งาน Aspose.Cells สำหรับ .NET ของคุณ ขอให้สนุกกับการเขียนโค้ดและการพิมพ์!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuń istniejące ustawienia drukarki arkuszy kalkulacyjnych
 
 ## Wstęp
@@ -167,11 +161,3 @@ Możesz odwiedzić [Forum Aspose](https://forum.aspose.com/c/cells/9) w celu uzy
 
 ### Czy jest dostępna licencja tymczasowa?  
 Oczywiście! Możesz ubiegać się o [licencja tymczasowa](https://purchase.aspose.com/temporary-license/) aby uzyskać dostęp do wszystkich funkcji bez ograniczeń przez ograniczony czas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

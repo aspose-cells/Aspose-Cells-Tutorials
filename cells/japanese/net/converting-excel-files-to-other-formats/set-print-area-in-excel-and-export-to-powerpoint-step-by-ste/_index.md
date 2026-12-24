@@ -21,10 +21,6 @@ title: Excelで印刷範囲を設定し、PowerPointへエクスポートする 
 url: /ja/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelで印刷範囲を設定しPowerPointへエクスポート – 完全プログラミングチュートリアル
 
 Excelのワークシートで **印刷範囲を設定** し、そのスライスをPowerPointのスライドに変換したことがありますか？ あなただけではありません。多くのレポートパイプラインでは、きれいに印刷できるデータをプレゼンテーションにも表示する必要があり、しばしば最初の行をタイトルとして繰り返すことが求められます。良いニュースは、数行のC#コードで **excel を powerpoint に変換** でき、すべてのテキストボックスを編集可能に保ち、さらに **タイトル行を自動で繰り返す** ことができるということです。
@@ -175,8 +171,3 @@ Excel ワークシートで **印刷範囲を設定** し、最初の行をタ�
 次のステップに進みませんか？数十件のレポートをバッチ変換したり、エクスポート後に PowerPoint SDK を使ってカスタムスライドレイアウトを追加したりしてみましょう。可能性は無限大です—実験し、試行錯誤し、プログラムによる文書生成の力を存分に楽しんでください。
 
 このチュートリアルが役に立ったら、シェアしたり、独自の工夫をコメントで共有したり、 **excel を pptx にエクスポート** や関連自動化トピックに関する他のガイドもぜひご覧ください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

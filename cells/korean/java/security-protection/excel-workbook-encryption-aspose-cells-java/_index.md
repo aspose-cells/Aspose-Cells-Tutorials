@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용한 Excel 통합 문서 암호화 및 보호: 포괄적인 가이드
 
 ## 소개
@@ -179,11 +172,3 @@ Java용 Aspose.Cells를 사용할 때 성능을 최적화하기 위해 다음 �
    - 올바른 비밀번호를 사용하고 있는지 확인하고, 추가로 권한을 설정해야 하는지 확인하세요.
 3. **Aspose.Cells를 사용하여 파일을 일괄 처리할 수 있나요?**
    - 네, 여러 파일을 처리할 때 생산성을 크게 향상시킬 수 있는 일괄 작업을 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

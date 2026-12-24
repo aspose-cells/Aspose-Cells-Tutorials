@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับคำบรรยายแผนภูมิสำหรับไฟล์ ODS
 
 ## การแนะนำ
@@ -143,11 +137,3 @@ Aspose.Cells เป็นไลบรารี .NET ที่ทรงพลั�
 
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Cells ได้ที่ไหน
 สามารถขอความช่วยเหลือได้ผ่านฟอรัม Aspose ซึ่งคุณสามารถถามคำถามและค้นหาวิธีแก้ปัญหาที่มีอยู่ได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

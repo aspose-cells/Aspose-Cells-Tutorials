@@ -54,10 +54,6 @@ title: Acelere as fórmulas do Excel com cálculo paralelo – guia completo
 url: /pt/python/import-and-export/speed-up-excel-formulas-with-parallel-calculation-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Acelere Fórmulas do Excel com Cálculo Paralelo – Guia Completo
 
 **Acelere fórmulas do Excel** ativando o cálculo paralelo no Aspose.Cells. Neste tutorial você verá exatamente **como habilitar o paralelismo**, **recalcular todas as fórmulas**, e, finalmente, **melhorar a velocidade de cálculo do Excel** para planilhas massivas.  
@@ -247,8 +243,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as 
 - [Excel Formulas and Calculation Options](/cells/english/net/excel-formulas-and-calculation-options/)
 - [Excel Formulas And Calculation Options](/cells/german/net/excel-formulas-and-calculation-options/)
 - [Direct Calculation Formulas in Excel using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

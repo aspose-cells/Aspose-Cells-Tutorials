@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Άνοιγμα αρχείου μέσω ροής
 
 ## Εισαγωγή
@@ -78,11 +72,3 @@ fstream.Close();
 Απολύτως! Μπορείτε να δείτε το [δωρεάν δοκιμή](https://releases.aspose.com/) για να δείτε αν καλύπτει τις ανάγκες σας.
 ### Πώς μπορώ να αγοράσω το Aspose.Cells;
 Μπορείτε να αγοράσετε Aspose.Cells απευθείας από το [σύνδεσμος αγοράς](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

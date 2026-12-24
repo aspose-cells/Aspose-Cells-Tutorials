@@ -23,10 +23,6 @@ title: Hur man bäddar in teckensnitt i C# Excel‑export – Komplett guide
 url: /sv/net/working-with-fonts-in-excel/how-to-embed-fonts-in-c-excel-exports-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man bäddar in teckensnitt i C# Excel‑export – Komplett guide
 
 Har du någonsin undrat **hur man bäddar in teckensnitt** i en Excel‑export så att resultatet ser exakt likadant ut på varje maskin? Du är inte ensam. När du skickar ett kalkylblad till en kund som inte har samma teckensnitt installerade kan dokumentet bli förvrängt, särskilt om det innehåller speciella Unicode‑symboler. I den här handledningen går vi igenom en praktisk lösning som inte bara visar **hur man bäddar in teckensnitt**, utan också täcker **export excel to svg**, **how to write unicode** och **how to export xps** med Aspose.Cells.
@@ -172,8 +168,3 @@ Vi har gått igenom **how to embed fonts** i både XPS‑ och SVG‑export, demo
 Redo för nästa utmaning? Prova att bädda in ett eget TrueType‑teckensnitt som inte är installerat på servern, eller experimentera med att exportera till PDF samtidigt som du bevarar inbäddade teckensnitt. Båda vägarna bygger på samma principer som vi utforskade här.
 
 Lycka till med kodandet, och må dina exporterade dokument alltid se pixel‑perfekta ut!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

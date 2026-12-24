@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 有效率地讀取和轉換 CSV 文件
 
 ## 介紹
@@ -157,11 +150,3 @@ A5：訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 向社區�
 - **免費試用：** 從免費試用開始 [Aspose 版本](https://releases。aspose.com/cells/java/).
 - **臨時執照：** 透過以下方式取得臨時許可證以進行延長測試 [臨時許可證頁面](https://purchase。aspose.com/temporary-license/).
 - **支持：** 獲取協助和社區支持 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

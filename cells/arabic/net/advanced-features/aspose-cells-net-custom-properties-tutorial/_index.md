@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان الخصائص المخصصة في مصنفات Aspose.Cells.NET
 
 في عالمنا اليوم الذي يعتمد على البيانات، تُعدّ القدرة على تخصيص مصنفات Excel وإدارتها بكفاءة أمرًا بالغ الأهمية للشركات والمطورين على حد سواء. سواء كنت ترغب في تحسين تنظيم البيانات أو إضافة بيانات وصفية محددة إلى جداول بياناتك، فإن إتقان الخصائص المخصصة في مصنفات .NET باستخدام Aspose.Cells قد يُحدث فرقًا كبيرًا. في هذا البرنامج التعليمي، سنرشدك خلال إضافة خصائص مخصصة بسيطة وخصائص التاريخ والوقت إلى مصنف Excel باستخدام Aspose.Cells لـ .NET.
@@ -186,11 +179,3 @@ workbook.Save(outputPath);
 - **يدعم**: [انضم إلى منتدى Aspose](https://forum.aspose.com/c/cells/9)
 
 لا تتردد في استكشاف هذه الموارد لمزيد من المواضيع المتقدمة ودعم المجتمع. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

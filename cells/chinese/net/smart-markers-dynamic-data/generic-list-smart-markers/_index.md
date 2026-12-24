@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在智能标记 Aspose.Cells 中使用通用列表
 
 ## 介绍
@@ -170,12 +164,3 @@ Aspose.Cells 是一个 .NET 库，用于创建和管理 Excel 文件，无需安
 智能标记是 Excel 模板中的占位符，在由 Aspose.Cells 处理时会被实际数据替换。
 ### Aspose.Cells 适合大型数据集吗？
 当然！Aspose.Cells 针对性能进行了优化，使其能够高效处理大型数据集。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

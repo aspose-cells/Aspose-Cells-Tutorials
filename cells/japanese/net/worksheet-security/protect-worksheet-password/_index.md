@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用してワークシート全体をパスワードで保護する
 
 ## 導入
@@ -112,11 +106,3 @@ wb.Save(dataDir + "output.xls", SaveFormat.Excel97To2003);
 もちろんです！ `Unprotect` 保護を解除したい場合は、ワークシート上でメソッドを実行します。
 ### 購入前に Aspose.Cells をテストできますか?
 はい！Aspose.Cellsは [無料トライアル](https://releases.aspose.com/) その機能を探索することができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

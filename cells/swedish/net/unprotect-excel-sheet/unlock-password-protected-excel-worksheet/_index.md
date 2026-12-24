@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lås upp lösenordsskyddat Excel-arbetsblad
 
 ## Introduktion
@@ -154,11 +148,3 @@ Du kan installera det via NuGet eller ladda ner det direkt från [här](https://
 
 ### Var kan jag få support för Aspose.Cells?  
 Du kan hitta samhällsdrivet stöd på [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

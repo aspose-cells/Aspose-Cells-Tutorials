@@ -47,10 +47,6 @@ title: 建立 Docker 映像檔並執行 Docker 容器 – 完整指南
 url: /zh-hant/python/import-and-export/build-docker-image-and-run-docker-container-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Docker 映像檔並執行 Docker 容器 – 完整指南
 
 有沒有想過要 **build docker image** 一個簡單的 Web 應用，然後順利地讓它跑起來？你並不孤單——許多開發者在第一次接觸容器化時都會卡在同一個地方。在本教學中，我們會一步步說明整個流程，從撰寫 Dockerfile、開放正確的埠口，到最後使用 `docker run` 把埠口映射到主機。完成後，你將清楚知道如何 **run docker container** 並正確設定埠口映射，並了解在 Docker 中開放埠口的重要性。
@@ -285,8 +281,3 @@ docker rmi myflaskapp
 - [Master Image Rendering in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
 - [How to Add an Image to a Chart with Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [How to Add Image Hyperlinks in .NET Workbooks Using Aspose.Cells for Enhanced Interactivity](/cells/english/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

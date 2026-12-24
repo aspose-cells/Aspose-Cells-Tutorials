@@ -21,10 +21,6 @@ title: استخراج التاريخ من Excel وإخراج التاريخ بص
 url: /ar/net/data-loading-and-parsing/extract-date-from-excel-and-output-date-yyyy-mm-dd-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج التاريخ من Excel – كيفية إظهار التاريخ بصيغة yyyy‑mm‑dd في تنسيق ISO
 
 هل احتجت يوماً إلى **استخراج التاريخ من Excel** لكنك لم تكن متأكدًا من كيفية التعامل مع تواريخ العصور اليابانية أو الحصول على سلسلة `yyyy‑mm‑dd` نظيفة؟ لست وحدك. في العديد من مشاريع ترحيل البيانات، يخزن ملف العمل المصدر التواريخ باستخدام تقويم إمبراطور اليابان، بينما يتوقع النظام اللاحق تاريخًا متوافقًا مع ISO مثل `2024-04-01`.  
@@ -223,8 +219,3 @@ loadOptions.Calendar = new HebrewCalendar();         // for Hebrew dates
 لقد غطينا كل ما تحتاجه لـ **استخراج التاريخ من Excel**، التعامل مع قيم العصور اليابانية، و**إظهار التاريخ بصيغة yyyy‑mm‑dd** بحيث يتوافق مع **display date iso format** الذي تحبه الـ APIs الحديثة. الحل مستقل، يعمل مع أي نسخة .NET تدعم Aspose.Cells، ويمكن توسيعه لتقويمات أخرى بتغيير سطر واحد فقط.
 
 هل لديك تقويم مختلف في ذهنك؟ أو ربما تريد استخراج تواريخ من أعمدة متعددة؟ لا تتردد في تعديل الدالة `ExtractIsoDate` أو ترك تعليق أدناه. برمجة سعيدة، ولتظل تواريخك دائمًا متزامنة مع معيار ISO!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
